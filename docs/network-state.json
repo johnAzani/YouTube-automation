@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:57:45Z",
+  "generated_at": "2026-11-28T23:58:19Z",
   "monitor_generated_at": "2026-11-28T23:47:33.619471+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 959,
+    "published_total": 960,
     "published_longform": 287,
-    "published_shorts": 672,
-    "public_total": 957,
+    "published_shorts": 673,
+    "public_total": 958,
     "queued_longform": 203,
-    "queued_shorts": 9,
+    "queued_shorts": 8,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -164,23 +164,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 103,
+        "published_total": 104,
         "published_longform": 35,
-        "published_shorts": 68,
+        "published_shorts": 69,
         "thumbnail_pending": 0,
-        "public_total": 103,
+        "public_total": 104,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0109",
-        "title": "Grace When the Afternoon Gets Heavy: Hebrews 4:16 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "22f3vRsQwRM",
-        "watch_url": "https://youtu.be/22f3vRsQwRM",
+        "id": "SHORT-MIDDAYGALATIANS4V4",
+        "title": "Say This Galatians 4:4-5 Prayer for Strength at Noon | This Advent Midday #Shorts",
+        "format": "short",
+        "youtube_video_id": "zOwnE5PxrhQ",
+        "watch_url": "https://www.youtube.com/shorts/zOwnE5PxrhQ",
         "published_on": "2026-11-28",
-        "published_at": "2026-11-28T16:30:21Z"
+        "published_at": "2026-11-28T23:57:12Z"
       },
       "next_queued_longform": {
         "id": "0110",
@@ -188,12 +188,7 @@
         "words": 1130,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-middaygalatians4v4",
-        "scripture": "Galatians 4:4-5",
-        "target_window_utc": "12:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-28",
@@ -691,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYGALATIANS4V4",
+      "slug": "short-middaygalatians4v4-midday-prayer",
+      "file": "short-middaygalatians4v4-midday-prayer.md",
+      "title": "Say This Galatians 4:4-5 Prayer for Strength at Noon | This Advent Midday #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T23:57:12Z",
+      "youtube_video_id": "zOwnE5PxrhQ",
+      "watch_url": "https://www.youtube.com/shorts/zOwnE5PxrhQ",
+      "youtu_be_url": "https://youtu.be/zOwnE5PxrhQ",
+      "shorts_url": "https://www.youtube.com/shorts/zOwnE5PxrhQ",
+      "studio_url": "https://studio.youtube.com/video/zOwnE5PxrhQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zOwnE5PxrhQ/hqdefault.jpg",
+      "thumb_text": "MIDDAY WATCH \u00b7 WHEN WAITING",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 609
+    },
     {
       "id": "SHORT-FAMILYMATTHEW1V20",
       "slug": "short-familymatthew1v20-household-prayer",
@@ -26394,17 +26413,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middaygalatians4v4",
-        "file": "0000-short-middaygalatians4v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Galatians 4:4-5",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-midnightluke1v68",
