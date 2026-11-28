@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:01:48Z",
+  "generated_at": "2026-11-28T22:03:18Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 955,
-    "published_longform": 284,
+    "published_total": 956,
+    "published_longform": 285,
     "published_shorts": 671,
-    "public_total": 953,
-    "queued_longform": 196,
+    "public_total": 954,
+    "queued_longform": 195,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -368,28 +368,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 88,
-        "published_longform": 26,
+        "published_total": 89,
+        "published_longform": 27,
         "published_shorts": 62,
         "thumbnail_pending": 0,
-        "public_total": 88,
-        "queued_longform": 21,
+        "public_total": 89,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0421",
-        "title": "Power and Peace For Anxious Days: 2 Timothy 1:7 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "J1H4_Md7gNo",
-        "watch_url": "https://youtu.be/J1H4_Md7gNo",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T16:47:40Z"
-      },
-      "next_queued_longform": {
         "id": "0423",
         "title": "A Strong Hold in the Day of Trouble: Nahum 1:7 | The Healing Balm",
-        "words": 1724,
+        "format": "longform",
+        "youtube_video_id": "Mavg3e3MxZk",
+        "watch_url": "https://youtu.be/Mavg3e3MxZk",
+        "published_on": "2026-11-28",
+        "published_at": "2026-11-28T22:02:12Z"
+      },
+      "next_queued_longform": {
+        "id": "0424",
+        "title": "Rest for a Mind That Carries Too Much: 1 Peter 5:7 | The Healing Balm",
+        "words": 1196,
         "status": "approved"
       },
       "next_queued_short": {
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0423",
+      "slug": "a-strong-hold-in-the-day-of-trouble-nahum-1-7-the-healing-balm",
+      "file": "0423-a-strong-hold-in-the-day-of-trouble-nahum-1-7-the-healing-balm.md",
+      "title": "A Strong Hold in the Day of Trouble: Nahum 1:7 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T22:02:12Z",
+      "youtube_video_id": "Mavg3e3MxZk",
+      "watch_url": "https://youtu.be/Mavg3e3MxZk",
+      "youtu_be_url": "https://youtu.be/Mavg3e3MxZk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Mavg3e3MxZk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Mavg3e3MxZk/hqdefault.jpg",
+      "thumb_text": "STRONG HOLD",
+      "thumbnail_pending": false,
+      "duration_label": "12m 13s",
+      "words": 1724
+    },
     {
       "id": "0227",
       "slug": "light-in-the-darkness-micah-7-7-8",
@@ -24515,19 +24539,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "0423",
-        "slug": "a-strong-hold-in-the-day-of-trouble-nahum-1-7-the-healing-balm",
-        "file": "0423-a-strong-hold-in-the-day-of-trouble-nahum-1-7-the-healing-balm.md",
-        "title": "A Strong Hold in the Day of Trouble: Nahum 1:7 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1724
       },
       {
         "id": "0424",

@@ -2,7 +2,7 @@
 id: '0423'
 title: 'A Strong Hold in the Day of Trouble: Nahum 1:7 | The Healing Balm'
 slug: a-strong-hold-in-the-day-of-trouble-nahum-1-7-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -77,6 +77,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-28"
+published_at: "2026-11-28T22:02:12Z"
+youtube_video_id: "Mavg3e3MxZk"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 732.83
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
