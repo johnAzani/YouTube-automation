@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:22:29Z",
+  "generated_at": "2026-11-28T21:26:11Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 282,
     "published_shorts": 671,
     "public_total": 951,
-    "queued_longform": 195,
+    "queued_longform": 197,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -577,7 +577,7 @@
         "published_shorts": 62,
         "thumbnail_pending": 83,
         "public_total": 83,
-        "queued_longform": 13,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -25377,6 +25377,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1468
+      },
+      {
+        "id": "0737",
+        "slug": "thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10",
+        "file": "0737-thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10.md",
+        "title": "Thanksgiving Worship When Your Soul Is Quiet: 1 Chronicles 16:8-10",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1689
+      },
+      {
+        "id": "0738",
+        "slug": "whoso-offereth-praise-psalm-50-23",
+        "file": "0738-whoso-offereth-praise-psalm-50-23.md",
+        "title": "Whoso Offereth Praise: Psalm 50:23 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1411
       },
       {
         "id": "0816",
