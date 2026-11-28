@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:49:13Z",
+  "generated_at": "2026-11-28T23:57:45Z",
   "monitor_generated_at": "2026-11-28T23:47:33.619471+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 958,
+    "published_total": 959,
     "published_longform": 287,
-    "published_shorts": 671,
-    "public_total": 956,
+    "published_shorts": 672,
+    "public_total": 957,
     "queued_longform": 203,
-    "queued_shorts": 10,
+    "queued_shorts": 9,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 88,
+        "published_total": 89,
         "published_longform": 28,
-        "published_shorts": 60,
-        "thumbnail_pending": 88,
-        "public_total": 88,
+        "published_shorts": 61,
+        "thumbnail_pending": 89,
+        "public_total": 89,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0327",
-        "title": "When Fear Creeps Into Your Home: Proverbs 14:26 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "aUF4MArN7wo",
-        "watch_url": "https://youtu.be/aUF4MArN7wo",
+        "id": "SHORT-FAMILYMATTHEW1V20",
+        "title": "Pray This Matthew 1:20-21 Family Prayer Over Your Home | This Advent Has An Answer #Shorts",
+        "format": "short",
+        "youtube_video_id": "LE2V52viL_I",
+        "watch_url": "https://www.youtube.com/shorts/LE2V52viL_I",
         "published_on": "2026-11-28",
-        "published_at": "2026-11-28T16:08:40Z"
+        "published_at": "2026-11-28T23:56:41Z"
       },
       "next_queued_longform": {
         "id": "0328",
@@ -324,12 +324,7 @@
         "words": 860,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familymatthew1v20",
-        "scripture": "Matthew 1:20-21",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-28",
@@ -696,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYMATTHEW1V20",
+      "slug": "short-familymatthew1v20-household-prayer",
+      "file": "short-familymatthew1v20-household-prayer.md",
+      "title": "Pray This Matthew 1:20-21 Family Prayer Over Your Home | This Advent Has An Answer #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T23:56:41Z",
+      "youtube_video_id": "LE2V52viL_I",
+      "watch_url": "https://www.youtube.com/shorts/LE2V52viL_I",
+      "youtu_be_url": "https://youtu.be/LE2V52viL_I",
+      "shorts_url": "https://www.youtube.com/shorts/LE2V52viL_I",
+      "studio_url": "https://studio.youtube.com/video/LE2V52viL_I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LE2V52viL_I/hqdefault.jpg",
+      "thumb_text": "MATTHEW 1:20-21 \u00b7 FEAR NOT THIS SEASON",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 671
+    },
     {
       "id": "0816",
       "slug": "paths-of-righteousness-psalm-23-3",
@@ -26332,17 +26351,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familymatthew1v20",
-        "file": "0000-short-familymatthew1v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 1:20-21",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-gardenpsalm96v11",
         "file": "0000-short-gardenpsalm96v11.yml",
