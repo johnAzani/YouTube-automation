@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:11:45Z",
+  "generated_at": "2026-11-28T22:16:37Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 957,
-    "published_longform": 286,
+    "published_total": 958,
+    "published_longform": 287,
     "published_shorts": 671,
-    "public_total": 955,
-    "queued_longform": 194,
+    "public_total": 956,
+    "queued_longform": 195,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -640,28 +640,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 80,
-        "published_longform": 20,
+        "published_total": 81,
+        "published_longform": 21,
         "published_shorts": 60,
         "thumbnail_pending": 0,
-        "public_total": 80,
-        "queued_longform": 17,
+        "public_total": 81,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0821",
-        "title": "Clear Footing for the Way Ahead: Proverbs 4:11-12 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "db34RynQvkY",
-        "watch_url": "https://youtu.be/db34RynQvkY",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T13:33:44Z"
-      },
-      "next_queued_longform": {
         "id": "0816",
         "title": "Paths of Righteousness: Psalm 23:3 | The Guided Path",
-        "words": 1484,
+        "format": "longform",
+        "youtube_video_id": "w0w9VsvwBO8",
+        "watch_url": "https://youtu.be/w0w9VsvwBO8",
+        "published_on": "2026-11-28",
+        "published_at": "2026-11-28T22:15:44Z"
+      },
+      "next_queued_longform": {
+        "id": "0820",
+        "title": "A Plain Path Through Uncertain Ground: Psalm 27:11 | The Guided Path",
+        "words": 1056,
         "status": "approved"
       },
       "next_queued_short": {
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0816",
+      "slug": "paths-of-righteousness-psalm-23-3",
+      "file": "0816-paths-of-righteousness-psalm-23-3.md",
+      "title": "Paths of Righteousness: Psalm 23:3 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T22:15:44Z",
+      "youtube_video_id": "w0w9VsvwBO8",
+      "watch_url": "https://youtu.be/w0w9VsvwBO8",
+      "youtu_be_url": "https://youtu.be/w0w9VsvwBO8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/w0w9VsvwBO8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/w0w9VsvwBO8/hqdefault.jpg",
+      "thumb_text": "HE LEADETH ME",
+      "thumbnail_pending": false,
+      "duration_label": "9m 36s",
+      "words": 1484
+    },
     {
       "id": "0623",
       "slug": "when-you-need-strength-to-stand-firm-ephesians-6-10-11",
@@ -25462,19 +25486,6 @@
         "words": 1411
       },
       {
-        "id": "0816",
-        "slug": "paths-of-righteousness-psalm-23-3",
-        "file": "0816-paths-of-righteousness-psalm-23-3.md",
-        "title": "Paths of Righteousness: Psalm 23:3 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1484
-      },
-      {
         "id": "0820",
         "slug": "a-plain-path-through-uncertain-ground-psalm-27-11",
         "file": "0820-a-plain-path-through-uncertain-ground-psalm-27-11.md",
@@ -25486,6 +25497,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1056
+      },
+      {
+        "id": "0822",
+        "slug": "direction-when-the-next-step-is-unclear-psalm-5-8-the-guided path",
+        "file": "0822-direction-when-the-next-step-is-unclear-psalm-5-8-the-guided path.md",
+        "title": "Seeking Direction on an Unclear Road: Psalm 5:8 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1355
+      },
+      {
+        "id": "0823",
+        "slug": "prayer-for-peace-isaiah-48-17",
+        "file": "0823-prayer-for-peace-isaiah-48-17.md",
+        "title": "Quiet Rest for a Weary Heart: Isaiah 48:17 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1117
       },
       {
         "id": "0824",

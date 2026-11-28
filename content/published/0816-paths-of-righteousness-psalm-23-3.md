@@ -2,7 +2,7 @@
 id: 0816
 title: 'Paths of Righteousness: Psalm 23:3 | The Guided Path'
 slug: paths-of-righteousness-psalm-23-3
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-28"
+published_at: "2026-11-28T22:15:44Z"
+youtube_video_id: "w0w9VsvwBO8"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 575.96
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
