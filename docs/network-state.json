@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:16:37Z",
+  "generated_at": "2026-11-28T22:19:47Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 287,
     "published_shorts": 671,
     "public_total": 956,
-    "queued_longform": 195,
+    "queued_longform": 197,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -577,7 +577,7 @@
         "published_shorts": 62,
         "thumbnail_pending": 83,
         "public_total": 83,
-        "queued_longform": 15,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -25484,6 +25484,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1411
+      },
+      {
+        "id": "0739",
+        "slug": "exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2",
+        "file": "0739-exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2.md",
+        "title": "Exalting His Faithfulness Above All: Psalm 138:1-2 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1363
+      },
+      {
+        "id": "0740",
+        "slug": "exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden",
+        "file": "0740-exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden.md",
+        "title": "Exalting the Risen Lamb: Revelation 5:12-13 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1442
       },
       {
         "id": "0820",
