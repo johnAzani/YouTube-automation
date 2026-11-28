@@ -83,7 +83,7 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-11-28T16:51:09Z"
+thumbnail_retry_after: "2026-12-05T17:40:04Z"
 thumbnail_retry_reason: "permission"
 title_before: "Walking Out the Door in Faith: Deuteronomy 28:3-6 | The Family Altar"
 retitled_at: "2026-11-28"
