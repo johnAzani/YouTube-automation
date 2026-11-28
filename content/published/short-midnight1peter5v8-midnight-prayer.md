@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN FEAR PROWLS", "AT MIDNIGHT", "STAND STEADFAST", "IN FAITH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-28T11:27:18Z"
+thumbnail_retry_after: "2026-12-05T16:49:59Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 If an invisible fear is threatening to swallow your peace tonight, stand firm right now. Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour: Lord, at this midnight watch, we refuse to give place to terror or panic. Shield our weary hearts from the enemy's quiet attacks. We stand steadfast in faith, knowing that believers across the world fight this same fight tonight. Clothe us with courage to resist every dark scheme. Subscribe to The Midnight Watch and stand with us in midnight prayer.

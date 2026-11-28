@@ -22,14 +22,12 @@ scenes_verified: 6
 short_visual_fingerprints: ["sha256:11ccf7431fb21d1e1cdbe86dab312c0259462bc5a87c7305940ab74302b3c8c8", "sha256:1b306f040aeef7cb93d50540afe0c54999ecce70db44448eb247d022262cecd3", "sha256:a5eca3657597b9aab544f2f4c4455cffd50041b635dea4e07fc455529b645f81", "sha256:ab74ee791fbd91484e6cd509fd3476ab6a3a1267169175697f7d4c667e65edb7", "sha256:b29e3d3e4a093b2366e4979a9d7debf14ccf513b5d5b1ff26476c146520e3eb6", "sha256:f56ca0a3c117a3b06698f73f471e03958bacb40029fcc76077a97f9721470727", "url:2ae57b7727c5eea0be85d93550635612ad457c1b39aee4e1baf4bb5daefbd5c2", "url:57d3be2e5c62926168b9668c4958a7001c7233d7488fd8f5c64ae39ce9c483b4", "url:7f694855981a2d6341936410feb8641d9b77c40a83ee5b0b4996af82dcadbbfa", "url:a180fafc4eedae8d1c719d6e487607c4e0d5aa1be8b5a0a85fb05ec4cdd10e1e", "url:c02d05965159baf7dd97a46c9fd27ef7785ea92ff7e536443a24d5576c833e1f", "url:e42067130bb11bdd577520ba26b691db121926b68603e09baa9e8d7c52dd2ae3"]
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
-thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCKz4QT9W21j5S3GUvXiS3xQ; auth_channel_title=The Covenant Shield; long_uploads_status=eligible; video_channel_id=UCKz4QT9W21j5S3GUvXiS3xQ; video_channel_title=The Covenant Shield; video_privacy=public; upload_status=processed; same_channel=True"
+thumbnail_pending: false
 thumbnail_poster: ["GOD IS YOUR", "STRONG TOWER", "PROTECTION IS", "YOUR PORTION"]
 thumbnail_kicker: "THE LORD IS THY KEEPER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-28T11:27:31Z"
-thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 0
+thumbnail_revision: "shorts-poster-v1"
 ---
 
 If that recurring thought of opposition is darkening your view, stay and hear this truth. The Lord is on my side; I will not fear. What can man do to me? Heavenly Father, secure the heart of this viewer against the arrows of doubt and worry. Let your presence be a high tower surrounding them, keeping every secret fear far away. Grant them the stillness of soul that only comes from knowing you are their shield. May they walk forward today, rooted in your promise, entirely sheltered by your unchanging care.
