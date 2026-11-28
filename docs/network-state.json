@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:43:57Z",
+  "generated_at": "2026-11-28T15:47:10Z",
   "monitor_generated_at": "2026-11-28T08:06:30.892982+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 275,
     "published_shorts": 671,
     "public_total": 944,
-    "queued_longform": 176,
+    "queued_longform": 178,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -645,7 +645,7 @@
         "published_shorts": 60,
         "thumbnail_pending": 0,
         "public_total": 80,
-        "queued_longform": 9,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -25222,6 +25222,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1261
+      },
+      {
+        "id": "0834",
+        "slug": "holding-fast-when-the-ground-is-uneven-psalm-17-5",
+        "file": "0834-holding-fast-when-the-ground-is-uneven-psalm-17-5.md",
+        "title": "Holding Fast When the Ground Is Uneven: Psalm 17:5 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1388
+      },
+      {
+        "id": "0837",
+        "slug": "light-for-a-darkened-path-psalm-119-130-the-guided-path",
+        "file": "0837-light-for-a-darkened-path-psalm-119-130-the-guided-path.md",
+        "title": "Light For a Darkened Path: Psalm 119:130 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1001
       },
       {
         "id": "0900",
