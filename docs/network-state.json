@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:40:42Z",
+  "generated_at": "2026-11-28T15:43:57Z",
   "monitor_generated_at": "2026-11-28T08:06:30.892982+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 275,
     "published_shorts": 671,
     "public_total": 944,
-    "queued_longform": 174,
+    "queued_longform": 176,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -577,7 +577,7 @@
         "published_shorts": 62,
         "thumbnail_pending": 82,
         "public_total": 82,
-        "queued_longform": 10,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -25079,6 +25079,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1159
+      },
+      {
+        "id": "0733",
+        "slug": "thanksgiving-worship-when-your-heart-is-divided-psalm-86-12",
+        "file": "0733-thanksgiving-worship-when-your-heart-is-divided-psalm-86-12.md",
+        "title": "When Your Mind Is Distracted: Psalm 86:12 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1621
+      },
+      {
+        "id": "0734",
+        "slug": "thanksgiving-worship-when-breath-remains-psalm-146-1-2",
+        "file": "0734-thanksgiving-worship-when-breath-remains-psalm-146-1-2.md",
+        "title": "Thanksgiving Worship When Breath Remains: Psalm 146:1-2",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2023
       },
       {
         "id": "0824",
