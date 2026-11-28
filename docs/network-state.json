@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:53:38Z",
+  "generated_at": "2026-11-28T16:56:01Z",
   "monitor_generated_at": "2026-11-28T16:51:00.793358+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 279,
     "published_shorts": 671,
     "public_total": 948,
-    "queued_longform": 179,
+    "queued_longform": 181,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -645,7 +645,7 @@
         "published_shorts": 60,
         "thumbnail_pending": 0,
         "public_total": 80,
-        "queued_longform": 11,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -25357,6 +25357,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1001
+      },
+      {
+        "id": "0838",
+        "slug": "prayer-for-peace-hosea-14-9-the-guided-path",
+        "file": "0838-prayer-for-peace-hosea-14-9-the-guided-path.md",
+        "title": "Prayer for Peace: Hosea 14:9 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1385
+      },
+      {
+        "id": "0841",
+        "slug": "the-steps-we-cannot-see-proverbs-20-24",
+        "file": "0841-the-steps-we-cannot-see-proverbs-20-24.md",
+        "title": "The Steps We Cannot See: Proverbs 20:24 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1156
       },
       {
         "id": "0900",
