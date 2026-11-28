@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:23:18Z",
+  "generated_at": "2026-11-28T18:24:00Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 281,
     "published_shorts": 671,
     "public_total": 950,
-    "queued_longform": 192,
+    "queued_longform": 194,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,7 +237,7 @@
         "published_shorts": 69,
         "thumbnail_pending": 98,
         "public_total": 99,
-        "queued_longform": 18,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -24209,6 +24209,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1699
+      },
+      {
+        "id": "0248",
+        "slug": "the-keeper-who-never-sleeps-psalm-121-3-4",
+        "file": "0248-the-keeper-who-never-sleeps-psalm-121-3-4.md",
+        "title": "The Keeper Who Never Sleeps: Psalm 121:3-4 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1458
+      },
+      {
+        "id": "0249",
+        "slug": "when-weeping-lasts-all-night-psalm-30-5-the-midnight-watch",
+        "file": "0249-when-weeping-lasts-all-night-psalm-30-5-the-midnight-watch.md",
+        "title": "When Weeping Lasts All Night: Psalm 30:5 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1357
       },
       {
         "id": "0328",
