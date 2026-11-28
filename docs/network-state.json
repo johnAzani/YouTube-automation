@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:03:18Z",
+  "generated_at": "2026-11-28T22:11:45Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 956,
-    "published_longform": 285,
+    "published_total": 957,
+    "published_longform": 286,
     "published_shorts": 671,
-    "public_total": 954,
-    "queued_longform": 195,
+    "public_total": 955,
+    "queued_longform": 194,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -504,28 +504,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 82,
-        "published_longform": 22,
+        "published_total": 83,
+        "published_longform": 23,
         "published_shorts": 60,
         "thumbnail_pending": 4,
-        "public_total": 82,
-        "queued_longform": 19,
+        "public_total": 83,
+        "queued_longform": 18,
         "queued_other": 4,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0620",
-        "title": "Guarded in All Your Ways: Psalm 91:11 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "7BA0hLf9T5Q",
-        "watch_url": "https://youtu.be/7BA0hLf9T5Q",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T12:56:02Z"
-      },
-      "next_queued_longform": {
         "id": "0623",
         "title": "When You Need Strength to Stand Firm: Ephesians 6:10-11",
-        "words": 1862,
+        "format": "longform",
+        "youtube_video_id": "3l1Di-NKcx0",
+        "watch_url": "https://youtu.be/3l1Di-NKcx0",
+        "published_on": "2026-11-28",
+        "published_at": "2026-11-28T22:10:28Z"
+      },
+      "next_queued_longform": {
+        "id": "0626",
+        "title": "When Your Head Is Bowed by Trouble: Psalm 3:3 | The Covenant Shield",
+        "words": 1495,
         "status": "approved"
       },
       "next_queued_short": {
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0623",
+      "slug": "when-you-need-strength-to-stand-firm-ephesians-6-10-11",
+      "file": "0623-when-you-need-strength-to-stand-firm-ephesians-6-10-11.md",
+      "title": "When You Need Strength to Stand Firm: Ephesians 6:10-11",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T22:10:28Z",
+      "youtube_video_id": "3l1Di-NKcx0",
+      "watch_url": "https://youtu.be/3l1Di-NKcx0",
+      "youtu_be_url": "https://youtu.be/3l1Di-NKcx0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/3l1Di-NKcx0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3l1Di-NKcx0/hqdefault.jpg",
+      "thumb_text": "STAND IN CHRIST",
+      "thumbnail_pending": false,
+      "duration_label": "12m 41s",
+      "words": 1862
+    },
     {
       "id": "0423",
       "slug": "a-strong-hold-in-the-day-of-trouble-nahum-1-7-the-healing-balm",
@@ -25007,19 +25031,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1167
-      },
-      {
-        "id": "0623",
-        "slug": "when-you-need-strength-to-stand-firm-ephesians-6-10-11",
-        "file": "0623-when-you-need-strength-to-stand-firm-ephesians-6-10-11.md",
-        "title": "When You Need Strength to Stand Firm: Ephesians 6:10-11",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1862
       },
       {
         "id": "0626",

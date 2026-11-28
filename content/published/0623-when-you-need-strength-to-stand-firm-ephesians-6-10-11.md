@@ -2,7 +2,7 @@
 id: '0623'
 title: 'When You Need Strength to Stand Firm: Ephesians 6:10-11'
 slug: when-you-need-strength-to-stand-firm-ephesians-6-10-11
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -75,6 +75,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-28"
+published_at: "2026-11-28T22:10:28Z"
+youtube_video_id: "3l1Di-NKcx0"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 761.02
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Strength
