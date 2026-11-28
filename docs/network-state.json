@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:19:47Z",
+  "generated_at": "2026-11-28T22:20:40Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 287,
     "published_shorts": 671,
     "public_total": 956,
-    "queued_longform": 197,
+    "queued_longform": 199,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -106,7 +106,7 @@
         "published_shorts": 87,
         "thumbnail_pending": 0,
         "public_total": 125,
-        "queued_longform": 25,
+        "queued_longform": 27,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -26251,6 +26251,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1340
+      },
+      {
+        "id": "0981",
+        "slug": "when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar",
+        "file": "0981-when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar.md",
+        "title": "When You Need Mercy to Start Again: Lamentations 3:23",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1428
+      },
+      {
+        "id": "0982",
+        "slug": "remembering-gods-wonders-of-old-psalm-77-11",
+        "file": "0982-remembering-gods-wonders-of-old-psalm-77-11.md",
+        "title": "Remembering God's Wonders of Old: Psalm 77:11 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1399
       }
     ],
     "shorts": [
