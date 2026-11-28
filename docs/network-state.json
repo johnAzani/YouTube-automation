@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:47:10Z",
+  "generated_at": "2026-11-28T16:04:49Z",
   "monitor_generated_at": "2026-11-28T08:06:30.892982+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 946,
-    "published_longform": 275,
+    "published_total": 947,
+    "published_longform": 276,
     "published_shorts": 671,
-    "public_total": 944,
+    "public_total": 945,
     "queued_longform": 178,
     "queued_shorts": 10,
     "automations_ok": 11,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 114,
-        "published_longform": 31,
+        "published_total": 115,
+        "published_longform": 32,
         "published_shorts": 83,
         "thumbnail_pending": 1,
-        "public_total": 113,
+        "public_total": 114,
         "queued_longform": 29,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0115",
-        "title": "Rest for the Mind at Midnight: Psalm 119:55 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "4EE5JSVJeCY",
-        "watch_url": "https://youtu.be/4EE5JSVJeCY",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T05:19:56Z"
-      },
-      "next_queued_longform": {
         "id": "0116",
         "title": "Midnight Gratitude When Sleep Eludes You: Psalm 119:62",
-        "words": 1115,
+        "format": "longform",
+        "youtube_video_id": "1uvDtsaJKNU",
+        "watch_url": "https://youtu.be/1uvDtsaJKNU",
+        "published_on": "2026-11-28",
+        "published_at": "2026-11-28T16:03:41Z"
+      },
+      "next_queued_longform": {
+        "id": "0117",
+        "title": "Before You Sleep Tonight: Psalm 119:148 | The Secret Place",
+        "words": 997,
         "status": "approved"
       },
       "next_queued_short": {
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0116",
+      "slug": "midnight-gratitude-when-sleep-eludes-you-psalm-119-62",
+      "file": "0116-midnight-gratitude-when-sleep-eludes-you-psalm-119-62.md",
+      "title": "Midnight Gratitude When Sleep Eludes You: Psalm 119:62",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T16:03:41Z",
+      "youtube_video_id": "1uvDtsaJKNU",
+      "watch_url": "https://youtu.be/1uvDtsaJKNU",
+      "youtu_be_url": "https://youtu.be/1uvDtsaJKNU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/1uvDtsaJKNU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1uvDtsaJKNU/hqdefault.jpg",
+      "thumb_text": "GRATITUDE IN STILLNESS",
+      "thumbnail_pending": false,
+      "duration_label": "7m 52s",
+      "words": 1115
+    },
     {
       "id": "0821",
       "slug": "clear-footing-for-the-way-ahead-proverbs-4-11-12",
@@ -23469,19 +23493,6 @@
         "words": 1368
       },
       {
-        "id": "0116",
-        "slug": "midnight-gratitude-when-sleep-eludes-you-psalm-119-62",
-        "file": "0116-midnight-gratitude-when-sleep-eludes-you-psalm-119-62.md",
-        "title": "Midnight Gratitude When Sleep Eludes You: Psalm 119:62",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1115
-      },
-      {
         "id": "0117",
         "slug": "before-you-sleep-tonight-psalm-119-148",
         "file": "0117-before-you-sleep-tonight-psalm-119-148.md",
@@ -23779,6 +23790,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1766
+      },
+      {
+        "id": "0140",
+        "slug": "kept-through-the-night-when-you-feel-weak",
+        "file": "0140-kept-through-the-night-when-you-feel-weak.md",
+        "title": "Kept Through the Night When You Feel Weak: Jude 1:24-25",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1059
       },
       {
         "id": "0141",

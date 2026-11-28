@@ -2,7 +2,7 @@
 id: '0116'
 title: 'Midnight Gratitude When Sleep Eludes You: Psalm 119:62'
 slug: midnight-gratitude-when-sleep-eludes-you-psalm-119-62
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -76,6 +76,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-28"
+published_at: "2026-11-28T16:03:41Z"
+youtube_video_id: "1uvDtsaJKNU"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 472.12
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Midnight Hour and the Quiet Room
