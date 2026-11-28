@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:23:39Z",
+  "generated_at": "2026-11-28T22:25:22Z",
   "monitor_generated_at": "2026-11-28T22:22:12.699801+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 287,
     "published_shorts": 671,
     "public_total": 956,
-    "queued_longform": 199,
+    "queued_longform": 201,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -577,7 +577,7 @@
         "published_shorts": 62,
         "thumbnail_pending": 83,
         "public_total": 83,
-        "queued_longform": 17,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -25510,6 +25510,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1442
+      },
+      {
+        "id": "0741",
+        "slug": "strength-and-song-in-weary-days-exodus-15-2",
+        "file": "0741-strength-and-song-in-weary-days-exodus-15-2.md",
+        "title": "Strength and Song in Weary Days: Exodus 15:2 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1484
+      },
+      {
+        "id": "0742",
+        "slug": "thanksgiving-worship-when-god-restores-psalm-126-2-3",
+        "file": "0742-thanksgiving-worship-when-god-restores-psalm-126-2-3.md",
+        "title": "Thanksgiving Worship When God Restores: Psalm 126:2-3",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2072
       },
       {
         "id": "0820",
