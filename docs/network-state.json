@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:04:43Z",
+  "generated_at": "2026-11-28T18:17:04Z",
   "monitor_generated_at": "2026-11-28T17:40:37.656111+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 281,
     "published_shorts": 671,
     "public_total": 950,
-    "queued_longform": 183,
+    "queued_longform": 185,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -645,7 +645,7 @@
         "published_shorts": 60,
         "thumbnail_pending": 0,
         "public_total": 80,
-        "queued_longform": 13,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -25444,6 +25444,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1156
+      },
+      {
+        "id": "0842",
+        "slug": "the-path-of-delight-psalm-119-35",
+        "file": "0842-the-path-of-delight-psalm-119-35.md",
+        "title": "The Path of Delight: Psalm 119:35 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1104
+      },
+      {
+        "id": "0843",
+        "slug": "walking-wisely-in-an-uncertain-hour-ephesians-5-15-17",
+        "file": "0843-walking-wisely-in-an-uncertain-hour-ephesians-5-15-17.md",
+        "title": "Walking Wisely in an Uncertain Hour: Ephesians 5:15-17",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1604
       },
       {
         "id": "0901",
