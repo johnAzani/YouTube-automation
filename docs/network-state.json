@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:17:04Z",
+  "generated_at": "2026-11-28T18:17:15Z",
   "monitor_generated_at": "2026-11-28T17:40:37.656111+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 281,
     "published_shorts": 671,
     "public_total": 950,
-    "queued_longform": 185,
+    "queued_longform": 187,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,7 +237,7 @@
         "published_shorts": 69,
         "thumbnail_pending": 98,
         "public_total": 99,
-        "queued_longform": 16,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -24183,6 +24183,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1029
+      },
+      {
+        "id": "0246",
+        "slug": "a-song-in-the-night-hour-psalm-42-8",
+        "file": "0246-a-song-in-the-night-hour-psalm-42-8.md",
+        "title": "A Song in the Night Hour: Psalm 42:8 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1139
+      },
+      {
+        "id": "0247",
+        "slug": "finding-a-song-in-the-dark-psalm-77-6",
+        "file": "0247-finding-a-song-in-the-dark-psalm-77-6.md",
+        "title": "Finding a Song in the Dark: Psalm 77:6 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1699
       },
       {
         "id": "0328",
