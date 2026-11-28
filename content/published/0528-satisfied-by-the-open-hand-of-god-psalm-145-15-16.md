@@ -2,7 +2,7 @@
 id: 0528
 title: 'Satisfied by the Open Hand of God: Psalm 145:15-16'
 slug: satisfied-by-the-open-hand-of-god-psalm-145-15-16
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -76,6 +76,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-28"
+published_at: "2026-11-28T21:46:29Z"
+youtube_video_id: "WC6zWf2UF7Q"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 575.15
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

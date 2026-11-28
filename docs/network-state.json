@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:26:11Z",
+  "generated_at": "2026-11-28T21:47:45Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 953,
-    "published_longform": 282,
+    "published_total": 954,
+    "published_longform": 283,
     "published_shorts": 671,
-    "public_total": 951,
-    "queued_longform": 197,
+    "public_total": 952,
+    "queued_longform": 196,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -436,28 +436,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 88,
-        "published_longform": 28,
+        "published_total": 89,
+        "published_longform": 29,
         "published_shorts": 60,
         "thumbnail_pending": 0,
-        "public_total": 88,
-        "queued_longform": 17,
+        "public_total": 89,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0527",
-        "title": "Daily Bread for Every Need: Proverbs 30:8-9 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "QZZs_Fw7u9c",
-        "watch_url": "https://youtu.be/QZZs_Fw7u9c",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T13:07:57Z"
-      },
-      "next_queued_longform": {
         "id": "0528",
         "title": "Satisfied by the Open Hand of God: Psalm 145:15-16",
-        "words": 1449,
+        "format": "longform",
+        "youtube_video_id": "WC6zWf2UF7Q",
+        "watch_url": "https://youtu.be/WC6zWf2UF7Q",
+        "published_on": "2026-11-28",
+        "published_at": "2026-11-28T21:46:29Z"
+      },
+      "next_queued_longform": {
+        "id": "0529",
+        "title": "When Supplies Run Low: Ephesians 3:20 | The Provision Table",
+        "words": 1639,
         "status": "approved"
       },
       "next_queued_short": {
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0528",
+      "slug": "satisfied-by-the-open-hand-of-god-psalm-145-15-16",
+      "file": "0528-satisfied-by-the-open-hand-of-god-psalm-145-15-16.md",
+      "title": "Satisfied by the Open Hand of God: Psalm 145:15-16",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T21:46:29Z",
+      "youtube_video_id": "WC6zWf2UF7Q",
+      "watch_url": "https://youtu.be/WC6zWf2UF7Q",
+      "youtu_be_url": "https://youtu.be/WC6zWf2UF7Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/WC6zWf2UF7Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/WC6zWf2UF7Q/hqdefault.jpg",
+      "thumb_text": "THE OPEN HAND",
+      "thumbnail_pending": false,
+      "duration_label": "9m 35s",
+      "words": 1449
+    },
     {
       "id": "0117",
       "slug": "before-you-sleep-tonight-psalm-119-148",
@@ -24740,19 +24764,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1790
-      },
-      {
-        "id": "0528",
-        "slug": "satisfied-by-the-open-hand-of-god-psalm-145-15-16",
-        "file": "0528-satisfied-by-the-open-hand-of-god-psalm-145-15-16.md",
-        "title": "Satisfied by the Open Hand of God: Psalm 145:15-16",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1449
       },
       {
         "id": "0529",
