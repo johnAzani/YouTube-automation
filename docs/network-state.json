@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:56:01Z",
+  "generated_at": "2026-11-28T17:31:44Z",
   "monitor_generated_at": "2026-11-28T16:51:00.793358+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 950,
-    "published_longform": 279,
+    "published_total": 951,
+    "published_longform": 280,
     "published_shorts": 671,
-    "public_total": 948,
-    "queued_longform": 181,
+    "public_total": 949,
+    "queued_longform": 182,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 125,
-        "published_longform": 38,
+        "published_total": 126,
+        "published_longform": 39,
         "published_shorts": 87,
         "thumbnail_pending": 0,
-        "public_total": 124,
-        "queued_longform": 22,
+        "public_total": 125,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM86V3",
-        "title": "Say This Psalm 86:3 Prayer for Fresh Start at Sunrise | A Short Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "CpWndkNGh2g",
-        "watch_url": "https://www.youtube.com/shorts/CpWndkNGh2g",
+        "id": "0900",
+        "title": "Faithful Work Today: Ecclesiastes 11:6 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "ymhTseo28mw",
+        "watch_url": "https://youtu.be/ymhTseo28mw",
         "published_on": "2026-11-28",
-        "published_at": "2026-11-28T12:02:46Z"
+        "published_at": "2026-11-28T17:30:38Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0900",
+      "slug": "faithful-work-today-ecclesiastes-116-the-morning-altar",
+      "file": "0900-faithful-work-today-ecclesiastes-116-the-morning-altar.md",
+      "title": "Faithful Work Today: Ecclesiastes 11:6 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T17:30:38Z",
+      "youtube_video_id": "ymhTseo28mw",
+      "watch_url": "https://youtu.be/ymhTseo28mw",
+      "youtu_be_url": "https://youtu.be/ymhTseo28mw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ymhTseo28mw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ymhTseo28mw/hqdefault.jpg",
+      "thumb_text": "FAITHFUL WORK TODAY",
+      "thumbnail_pending": false,
+      "duration_label": "5m 41s",
+      "words": 896
+    },
     {
       "id": "0421",
       "slug": "power-and-peace-for-anxious-days-2-timothy-1-7-the-healing-balm",
@@ -25385,19 +25409,6 @@
         "words": 1156
       },
       {
-        "id": "0900",
-        "slug": "faithful-work-today-ecclesiastes-116-the-morning-altar",
-        "file": "0900-faithful-work-today-ecclesiastes-116-the-morning-altar.md",
-        "title": "Faithful Work Today: Ecclesiastes 11:6 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 896
-      },
-      {
         "id": "0901",
         "slug": "before-the-world-calls-your-name-psalm-63-1",
         "file": "0901-before-the-world-calls-your-name-psalm-63-1.md",
@@ -25851,6 +25862,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1629
+      },
+      {
+        "id": "0976",
+        "slug": "starting-a-day-with-god-psalm-145-2",
+        "file": "0976-starting-a-day-with-god-psalm-145-2.md",
+        "title": "Praising God Every Single Day: Psalm 145:2 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1525
+      },
+      {
+        "id": "0977",
+        "slug": "he-bowed-to-listen-psalm-116-1-2",
+        "file": "0977-he-bowed-to-listen-psalm-116-1-2.md",
+        "title": "He Bowed to Listen: Psalm 116:1-2 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1733
       }
     ],
     "shorts": [
