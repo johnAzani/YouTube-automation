@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:58:19Z",
+  "generated_at": "2026-11-28T23:59:02Z",
   "monitor_generated_at": "2026-11-28T23:47:33.619471+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 960,
+    "published_total": 961,
     "published_longform": 287,
-    "published_shorts": 673,
-    "public_total": 958,
+    "published_shorts": 674,
+    "public_total": 959,
     "queued_longform": 203,
-    "queued_shorts": 8,
+    "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 116,
+        "published_total": 117,
         "published_longform": 33,
-        "published_shorts": 83,
+        "published_shorts": 84,
         "thumbnail_pending": 1,
-        "public_total": 115,
+        "public_total": 116,
         "queued_longform": 28,
         "queued_other": 5,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0117",
-        "title": "Before You Sleep Tonight: Psalm 119:148 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "YtYQWjs4nAQ",
-        "watch_url": "https://youtu.be/YtYQWjs4nAQ",
+        "id": "SHORT-ISAIAH9V2",
+        "title": "Say This Isaiah 9:2 Prayer Before You Sleep | Advent Night Finds You Here #Shorts",
+        "format": "short",
+        "youtube_video_id": "jRs006Suq34",
+        "watch_url": "https://www.youtube.com/shorts/jRs006Suq34",
         "published_on": "2026-11-28",
-        "published_at": "2026-11-28T21:21:25Z"
+        "published_at": "2026-11-28T23:57:38Z"
       },
       "next_queued_longform": {
         "id": "0118",
@@ -57,12 +57,7 @@
         "words": 1074,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-isaiah9v2",
-        "scripture": "Isaiah 9:2",
-        "target_window_utc": "14:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-28",
@@ -686,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-ISAIAH9V2",
+      "slug": "short-isaiah9v2-pre-sleep-prayer",
+      "file": "short-isaiah9v2-pre-sleep-prayer.md",
+      "title": "Say This Isaiah 9:2 Prayer Before You Sleep | Advent Night Finds You Here #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T23:57:38Z",
+      "youtube_video_id": "jRs006Suq34",
+      "watch_url": "https://www.youtube.com/shorts/jRs006Suq34",
+      "youtu_be_url": "https://youtu.be/jRs006Suq34",
+      "shorts_url": "https://www.youtube.com/shorts/jRs006Suq34",
+      "studio_url": "https://studio.youtube.com/video/jRs006Suq34/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jRs006Suq34/hqdefault.jpg",
+      "thumb_text": "GREAT LIGHT \u00b7 IN THE SHADOW",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 613
+    },
     {
       "id": "SHORT-MIDDAYGALATIANS4V4",
       "slug": "short-middaygalatians4v4-midday-prayer",
@@ -26402,17 +26421,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-isaiah9v2",
-        "file": "0000-short-isaiah9v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 9:2",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-midnightluke1v68",
