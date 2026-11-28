@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:47:45Z",
+  "generated_at": "2026-11-28T22:01:48Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 954,
-    "published_longform": 283,
+    "published_total": 955,
+    "published_longform": 284,
     "published_shorts": 671,
-    "public_total": 952,
+    "public_total": 953,
     "queued_longform": 196,
     "queued_shorts": 10,
     "automations_ok": 12,
@@ -232,28 +232,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 99,
-        "published_longform": 30,
+        "published_total": 100,
+        "published_longform": 31,
         "published_shorts": 69,
-        "thumbnail_pending": 98,
-        "public_total": 99,
+        "thumbnail_pending": 99,
+        "public_total": 100,
         "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0230",
-        "title": "The Lord Shall Fight for You: Exodus 14:13-14 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "t0g5y5RdFIA",
-        "watch_url": "https://youtu.be/t0g5y5RdFIA",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T12:35:55Z"
-      },
-      "next_queued_longform": {
         "id": "0227",
         "title": "Light in the Darkness: Micah 7:7-8 | The Midnight Watch",
-        "words": 2245,
+        "format": "longform",
+        "youtube_video_id": "_X0JcxkbrwA",
+        "watch_url": "https://youtu.be/_X0JcxkbrwA",
+        "published_on": "2026-11-28",
+        "published_at": "2026-11-28T22:00:46Z"
+      },
+      "next_queued_longform": {
+        "id": "0231",
+        "title": "Songs in the Darkest Hour: Job 35:10 | The Midnight Watch",
+        "words": 1064,
         "status": "approved"
       },
       "next_queued_short": {
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0227",
+      "slug": "light-in-the-darkness-micah-7-7-8",
+      "file": "0227-light-in-the-darkness-micah-7-7-8.md",
+      "title": "Light in the Darkness: Micah 7:7-8 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T22:00:46Z",
+      "youtube_video_id": "_X0JcxkbrwA",
+      "watch_url": "https://youtu.be/_X0JcxkbrwA",
+      "youtu_be_url": "https://youtu.be/_X0JcxkbrwA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_X0JcxkbrwA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_X0JcxkbrwA/hqdefault.jpg",
+      "thumb_text": "I SHALL ARISE",
+      "thumbnail_pending": true,
+      "duration_label": "14m 55s",
+      "words": 2245
+    },
     {
       "id": "0528",
       "slug": "satisfied-by-the-open-hand-of-god-psalm-145-15-16",
@@ -24012,19 +24036,6 @@
         "words": 1264
       },
       {
-        "id": "0227",
-        "slug": "light-in-the-darkness-micah-7-7-8",
-        "file": "0227-light-in-the-darkness-micah-7-7-8.md",
-        "title": "Light in the Darkness: Micah 7:7-8 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2245
-      },
-      {
         "id": "0231",
         "slug": "songs-in-the-darkest-hour-job-35-10-the-midnight-watch",
         "file": "0231-songs-in-the-darkest-hour-job-35-10-the-midnight-watch.md",
@@ -24270,6 +24281,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1357
+      },
+      {
+        "id": "0250",
+        "slug": "peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch",
+        "file": "0250-peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch.md",
+        "title": "Quiet Rest for a Troubled Mind: Isaiah 26:3-4 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1796
       },
       {
         "id": "0328",
