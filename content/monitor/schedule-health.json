@@ -63,10 +63,17 @@
       "ran_at": "2026-11-28T05:45:30+00:00",
       "slot": "2026-11-28T03:37:00+00:00",
       "workflow": "channel-analytics.yml"
+    },
+    {
+      "late_minutes": 127,
+      "name": "automation-health",
+      "ran_at": "2026-11-28T22:21:01+00:00",
+      "slot": "2026-11-28T20:14:00+00:00",
+      "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-28T22:16:56.814133+00:00",
-  "last_run_at": "2026-11-28T22:16:04+00:00",
+  "generated_at": "2026-11-28T22:21:52.558546+00:00",
+  "last_run_at": "2026-11-28T22:21:01+00:00",
   "on_time": [
     {
       "late_minutes": 93,
@@ -81,6 +88,13 @@
       "ran_at": "2026-11-27T20:18:21+00:00",
       "slot": "2026-11-27T18:41:00+00:00",
       "workflow": "metrics.yml"
+    },
+    {
+      "late_minutes": 58,
+      "name": "Automation monitor",
+      "ran_at": "2026-11-28T22:21:01+00:00",
+      "slot": "2026-11-28T21:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 81,
