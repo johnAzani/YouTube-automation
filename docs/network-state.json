@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:53:05Z",
+  "generated_at": "2026-11-28T16:53:38Z",
   "monitor_generated_at": "2026-11-28T16:51:00.793358+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 279,
     "published_shorts": 671,
     "public_total": 948,
-    "queued_longform": 177,
+    "queued_longform": 179,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,7 +237,7 @@
         "published_shorts": 69,
         "thumbnail_pending": 98,
         "public_total": 99,
-        "queued_longform": 14,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -251,9 +251,9 @@
         "published_at": "2026-11-28T12:35:55Z"
       },
       "next_queued_longform": {
-        "id": "0231",
-        "title": "Songs in the Darkest Hour: Job 35:10 | The Midnight Watch",
-        "words": 1064,
+        "id": "0227",
+        "title": "Light in the Darkness: Micah 7:7-8 | The Midnight Watch",
+        "words": 2245,
         "status": "approved"
       },
       "next_queued_short": {
@@ -23929,6 +23929,19 @@
         "words": 1264
       },
       {
+        "id": "0227",
+        "slug": "light-in-the-darkness-micah-7-7-8",
+        "file": "0227-light-in-the-darkness-micah-7-7-8.md",
+        "title": "Light in the Darkness: Micah 7:7-8 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2245
+      },
+      {
         "id": "0231",
         "slug": "songs-in-the-darkest-hour-job-35-10-the-midnight-watch",
         "file": "0231-songs-in-the-darkest-hour-job-35-10-the-midnight-watch.md",
@@ -24109,6 +24122,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1207
+      },
+      {
+        "id": "0245",
+        "slug": "unto-thee-have-i-cried-psalm-88-1-2-the-midnight-watch",
+        "file": "0245-unto-thee-have-i-cried-psalm-88-1-2-the-midnight-watch.md",
+        "title": "Unto Thee Have I Cried: Psalm 88:1-2 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1029
       },
       {
         "id": "0328",
