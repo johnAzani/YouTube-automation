@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:31:33Z",
+  "generated_at": "2026-11-28T16:48:46Z",
   "monitor_generated_at": "2026-11-28T08:06:30.892982+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 949,
-    "published_longform": 278,
+    "published_total": 950,
+    "published_longform": 279,
     "published_shorts": 671,
-    "public_total": 947,
-    "queued_longform": 176,
+    "public_total": 948,
+    "queued_longform": 175,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -368,28 +368,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 87,
-        "published_longform": 25,
+        "published_total": 88,
+        "published_longform": 26,
         "published_shorts": 62,
         "thumbnail_pending": 0,
-        "public_total": 87,
-        "queued_longform": 22,
+        "public_total": 88,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0420",
-        "title": "Quiet Confidence in Troubled Times: Isaiah 26:3-4 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "zLZyqzkWKsk",
-        "watch_url": "https://youtu.be/zLZyqzkWKsk",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T05:35:36Z"
-      },
-      "next_queued_longform": {
         "id": "0421",
         "title": "Power and Peace For Anxious Days: 2 Timothy 1:7 | The Healing Balm",
-        "words": 1479,
+        "format": "longform",
+        "youtube_video_id": "J1H4_Md7gNo",
+        "watch_url": "https://youtu.be/J1H4_Md7gNo",
+        "published_on": "2026-11-28",
+        "published_at": "2026-11-28T16:47:40Z"
+      },
+      "next_queued_longform": {
+        "id": "0423",
+        "title": "A Strong Hold in the Day of Trouble: Nahum 1:7 | The Healing Balm",
+        "words": 1724,
         "status": "approved"
       },
       "next_queued_short": {
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0421",
+      "slug": "power-and-peace-for-anxious-days-2-timothy-1-7-the-healing-balm",
+      "file": "0421-power-and-peace-for-anxious-days-2-timothy-1-7-the-healing-balm.md",
+      "title": "Power and Peace For Anxious Days: 2 Timothy 1:7 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T16:47:40Z",
+      "youtube_video_id": "J1H4_Md7gNo",
+      "watch_url": "https://youtu.be/J1H4_Md7gNo",
+      "youtu_be_url": "https://youtu.be/J1H4_Md7gNo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/J1H4_Md7gNo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/J1H4_Md7gNo/hqdefault.jpg",
+      "thumb_text": "A SOUND MIND",
+      "thumbnail_pending": false,
+      "duration_label": "10m 28s",
+      "words": 1479
+    },
     {
       "id": "0109",
       "slug": "grace-when-the-afternoon-gets-heavy-hebrews-4-16",
@@ -24306,19 +24330,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "0421",
-        "slug": "power-and-peace-for-anxious-days-2-timothy-1-7-the-healing-balm",
-        "file": "0421-power-and-peace-for-anxious-days-2-timothy-1-7-the-healing-balm.md",
-        "title": "Power and Peace For Anxious Days: 2 Timothy 1:7 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1479
       },
       {
         "id": "0423",
