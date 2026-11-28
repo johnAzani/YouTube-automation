@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:22:45Z",
+  "generated_at": "2026-11-28T18:23:18Z",
   "monitor_generated_at": "2026-11-28T18:18:42.026540+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 281,
     "published_shorts": 671,
     "public_total": 950,
-    "queued_longform": 190,
+    "queued_longform": 192,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -645,7 +645,7 @@
         "published_shorts": 60,
         "thumbnail_pending": 0,
         "public_total": 80,
-        "queued_longform": 15,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -659,9 +659,9 @@
         "published_at": "2026-11-28T13:33:44Z"
       },
       "next_queued_longform": {
-        "id": "0824",
-        "title": "When You Need to Know the Path of Life: Psalm 16:11 | The Guided Path",
-        "words": 1861,
+        "id": "0816",
+        "title": "Paths of Righteousness: Psalm 23:3 | The Guided Path",
+        "words": 1484,
         "status": "approved"
       },
       "next_queued_short": {
@@ -25340,6 +25340,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1468
+      },
+      {
+        "id": "0816",
+        "slug": "paths-of-righteousness-psalm-23-3",
+        "file": "0816-paths-of-righteousness-psalm-23-3.md",
+        "title": "Paths of Righteousness: Psalm 23:3 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1484
+      },
+      {
+        "id": "0820",
+        "slug": "a-plain-path-through-uncertain-ground-psalm-27-11",
+        "file": "0820-a-plain-path-through-uncertain-ground-psalm-27-11.md",
+        "title": "A Plain Path Through Uncertain Ground: Psalm 27:11 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1056
       },
       {
         "id": "0824",
