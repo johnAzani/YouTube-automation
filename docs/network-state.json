@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:42:03Z",
+  "generated_at": "2026-11-28T18:04:43Z",
   "monitor_generated_at": "2026-11-28T17:40:37.656111+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 951,
-    "published_longform": 280,
+    "published_total": 952,
+    "published_longform": 281,
     "published_shorts": 671,
-    "public_total": 949,
-    "queued_longform": 182,
+    "public_total": 950,
+    "queued_longform": 183,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -572,28 +572,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 82,
-        "published_longform": 20,
+        "published_total": 83,
+        "published_longform": 21,
         "published_shorts": 62,
-        "thumbnail_pending": 82,
-        "public_total": 82,
-        "queued_longform": 12,
+        "thumbnail_pending": 83,
+        "public_total": 83,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0720",
-        "title": "Giving Thanks in All Things: Ephesians 5:20 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "w7Ho6o7mFX0",
-        "watch_url": "https://youtu.be/w7Ho6o7mFX0",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T08:57:12Z"
-      },
-      "next_queued_longform": {
         "id": "0721",
         "title": "Exalt the King Who Never Fails: Psalm 145:1-3 | The Praise Garden",
-        "words": 1526,
+        "format": "longform",
+        "youtube_video_id": "-2uUGjG7ZNw",
+        "watch_url": "https://youtu.be/-2uUGjG7ZNw",
+        "published_on": "2026-11-28",
+        "published_at": "2026-11-28T18:03:37Z"
+      },
+      "next_queued_longform": {
+        "id": "0722",
+        "title": "Finding God in the Good Gifts You Have: James 1:17 | The Praise Garden",
+        "words": 1016,
         "status": "approved"
       },
       "next_queued_short": {
@@ -696,6 +696,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0721",
+      "slug": "exalt-the-king-who-never-fails-psalm-145-1-3",
+      "file": "0721-exalt-the-king-who-never-fails-psalm-145-1-3.md",
+      "title": "Exalt the King Who Never Fails: Psalm 145:1-3 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-28",
+      "published_at": "2026-11-28T18:03:37Z",
+      "youtube_video_id": "-2uUGjG7ZNw",
+      "watch_url": "https://youtu.be/-2uUGjG7ZNw",
+      "youtu_be_url": "https://youtu.be/-2uUGjG7ZNw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/-2uUGjG7ZNw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-2uUGjG7ZNw/hqdefault.jpg",
+      "thumb_text": "GREAT IS THE LORD",
+      "thumbnail_pending": true,
+      "duration_label": "10m 36s",
+      "words": 1526
+    },
     {
       "id": "0900",
       "slug": "faithful-work-today-ecclesiastes-116-the-morning-altar",
@@ -25084,19 +25108,6 @@
         "words": 1354
       },
       {
-        "id": "0721",
-        "slug": "exalt-the-king-who-never-fails-psalm-145-1-3",
-        "file": "0721-exalt-the-king-who-never-fails-psalm-145-1-3.md",
-        "title": "Exalt the King Who Never Fails: Psalm 145:1-3 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1526
-      },
-      {
         "id": "0722",
         "slug": "finding-god-in-the-good-gifts-you-have",
         "file": "0722-finding-god-in-the-good-gifts-you-have.md",
@@ -25238,6 +25249,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 2023
+      },
+      {
+        "id": "0735",
+        "slug": "thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1",
+        "file": "0735-thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1.md",
+        "title": "Thanksgiving Worship When Your Soul Is Quiet: Psalm 89:1",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1496
+      },
+      {
+        "id": "0736",
+        "slug": "thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4",
+        "file": "0736-thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4.md",
+        "title": "Thanksgiving Worship for His Delight in You: Psalm 149:1-4",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1468
       },
       {
         "id": "0824",
