@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:17:15Z",
+  "generated_at": "2026-11-28T18:17:26Z",
   "monitor_generated_at": "2026-11-28T17:40:37.656111+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 281,
     "published_shorts": 671,
     "public_total": 950,
-    "queued_longform": 187,
+    "queued_longform": 189,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -509,7 +509,7 @@
         "published_shorts": 60,
         "thumbnail_pending": 4,
         "public_total": 82,
-        "queued_longform": 16,
+        "queued_longform": 18,
         "queued_other": 4,
         "queued_shorts": 1
       },
@@ -25119,6 +25119,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1196
+      },
+      {
+        "id": "0641",
+        "slug": "remembering-gods-name-when-tested-psalm-20-7",
+        "file": "0641-remembering-gods-name-when-tested-psalm-20-7.md",
+        "title": "Remembering God's Name When Tested: Psalm 20:7 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 864
+      },
+      {
+        "id": "0642",
+        "slug": "the-battle-is-not-yours-2-chronicles-20-15",
+        "file": "0642-the-battle-is-not-yours-2-chronicles-20-15.md",
+        "title": "The Battle Is Not Yours: 2 Chronicles 20:15 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1514
       },
       {
         "id": "0644",
