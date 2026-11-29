@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:27:50Z",
+  "generated_at": "2026-11-29T17:34:51Z",
   "monitor_generated_at": "2026-11-29T16:34:36.139925+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 986,
-    "published_longform": 305,
+    "published_total": 987,
+    "published_longform": 306,
     "published_shorts": 681,
-    "public_total": 984,
-    "queued_longform": 200,
+    "public_total": 985,
+    "queued_longform": 199,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 128,
-        "published_longform": 40,
+        "published_total": 129,
+        "published_longform": 41,
         "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 127,
-        "queued_longform": 32,
+        "public_total": 128,
+        "queued_longform": 31,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0901",
-        "title": "Before the World Calls Your Name: Psalm 63:1 | The Morning Altar",
+        "id": "0902",
+        "title": "Focus When Your Mind Is Scattered: Psalm 86:11 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "3qYZPhjp1XE",
-        "watch_url": "https://youtu.be/3qYZPhjp1XE",
+        "youtube_video_id": "vDHpVYQ3N5A",
+        "watch_url": "https://youtu.be/vDHpVYQ3N5A",
         "published_on": "2026-11-29",
-        "published_at": "2026-11-29T08:59:50Z"
+        "published_at": "2026-11-29T17:33:42Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0902",
+      "slug": "when-your-thoughts-are-divided-psalm-86-11",
+      "file": "0902-when-your-thoughts-are-divided-psalm-86-11.md",
+      "title": "Focus When Your Mind Is Scattered: Psalm 86:11 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T17:33:42Z",
+      "youtube_video_id": "vDHpVYQ3N5A",
+      "watch_url": "https://youtu.be/vDHpVYQ3N5A",
+      "youtu_be_url": "https://youtu.be/vDHpVYQ3N5A",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vDHpVYQ3N5A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vDHpVYQ3N5A/hqdefault.jpg",
+      "thumb_text": "UNITE MY HEART",
+      "thumbnail_pending": false,
+      "duration_label": "8m 12s",
+      "words": 1245
+    },
     {
       "id": "0119",
       "slug": "when-the-days-burdens-weigh-heavy-psalm-141-2-the-secret-place",
@@ -26319,19 +26343,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1431
-      },
-      {
-        "id": "0902",
-        "slug": "when-your-thoughts-are-divided-psalm-86-11",
-        "file": "0902-when-your-thoughts-are-divided-psalm-86-11.md",
-        "title": "Focus When Your Mind Is Scattered: Psalm 86:11 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1245
       },
       {
         "id": "0903",
