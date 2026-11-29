@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:01:01Z",
+  "generated_at": "2026-11-29T18:40:31Z",
   "monitor_generated_at": "2026-11-29T17:59:38.492665+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 987,
-    "published_longform": 306,
+    "published_total": 988,
+    "published_longform": 307,
     "published_shorts": 681,
-    "public_total": 985,
-    "queued_longform": 199,
+    "public_total": 986,
+    "queued_longform": 198,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -537,28 +537,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 85,
-        "published_longform": 22,
+        "published_total": 86,
+        "published_longform": 23,
         "published_shorts": 63,
-        "thumbnail_pending": 85,
-        "public_total": 85,
-        "queued_longform": 23,
+        "thumbnail_pending": 86,
+        "public_total": 86,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0713",
-        "title": "Thanksgiving Worship in Ordinary Days: Psalm 92:1-2",
-        "format": "longform",
-        "youtube_video_id": "YC9nTKxjdNM",
-        "watch_url": "https://youtu.be/YC9nTKxjdNM",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T09:31:39Z"
-      },
-      "next_queued_longform": {
         "id": "0722",
         "title": "Finding God in the Good Gifts You Have: James 1:17 | The Praise Garden",
-        "words": 1016,
+        "format": "longform",
+        "youtube_video_id": "WqI8Q1BlKgk",
+        "watch_url": "https://youtu.be/WqI8Q1BlKgk",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T18:39:33Z"
+      },
+      "next_queued_longform": {
+        "id": "0723",
+        "title": "When Weariness Pulls You Down: Psalm 28:7 | The Praise Garden",
+        "words": 1525,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0722",
+      "slug": "finding-god-in-the-good-gifts-you-have",
+      "file": "0722-finding-god-in-the-good-gifts-you-have.md",
+      "title": "Finding God in the Good Gifts You Have: James 1:17 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T18:39:33Z",
+      "youtube_video_id": "WqI8Q1BlKgk",
+      "watch_url": "https://youtu.be/WqI8Q1BlKgk",
+      "youtu_be_url": "https://youtu.be/WqI8Q1BlKgk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/WqI8Q1BlKgk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/WqI8Q1BlKgk/hqdefault.jpg",
+      "thumb_text": "EVERY GOOD GIFT",
+      "thumbnail_pending": true,
+      "duration_label": "6m 22s",
+      "words": 1016
+    },
     {
       "id": "0902",
       "slug": "when-your-thoughts-are-divided-psalm-86-11",
@@ -25758,19 +25782,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1354
-      },
-      {
-        "id": "0722",
-        "slug": "finding-god-in-the-good-gifts-you-have",
-        "file": "0722-finding-god-in-the-good-gifts-you-have.md",
-        "title": "Finding God in the Good Gifts You Have: James 1:17 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1016
       },
       {
         "id": "0723",
