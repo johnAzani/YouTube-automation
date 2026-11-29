@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:15:29Z",
+  "generated_at": "2026-11-29T12:46:07Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 978,
-    "published_longform": 297,
+    "published_total": 979,
+    "published_longform": 298,
     "published_shorts": 681,
-    "public_total": 976,
-    "queued_longform": 207,
+    "public_total": 977,
+    "queued_longform": 206,
     "queued_shorts": 2,
     "automations_ok": 9,
     "automations_total": 15,
@@ -474,28 +474,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 85,
-        "published_longform": 24,
+        "published_total": 86,
+        "published_longform": 25,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 85,
-        "queued_longform": 17,
+        "public_total": 86,
+        "queued_longform": 16,
         "queued_other": 4,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-SHIELDISAIAH7V14",
-        "title": "Pray This Isaiah 7:14 Prayer for Divine Protection | God Sees Your Heart Today #Shorts",
-        "format": "short",
-        "youtube_video_id": "o4Q6bG3ulng",
-        "watch_url": "https://www.youtube.com/shorts/o4Q6bG3ulng",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T08:44:23Z"
-      },
-      "next_queued_longform": {
         "id": "0627",
         "title": "If God Be For Us: Romans 8:31 | The Covenant Shield",
-        "words": 1140,
+        "format": "longform",
+        "youtube_video_id": "BuXV0kM4NLM",
+        "watch_url": "https://youtu.be/BuXV0kM4NLM",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T12:44:54Z"
+      },
+      "next_queued_longform": {
+        "id": "0628",
+        "title": "The Blessing of the LORD That Keeps You: Numbers 6:24-26",
+        "words": 1205,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -656,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0627",
+      "slug": "if-god-be-for-us-romans-8-31",
+      "file": "0627-if-god-be-for-us-romans-8-31.md",
+      "title": "If God Be For Us: Romans 8:31 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T12:44:54Z",
+      "youtube_video_id": "BuXV0kM4NLM",
+      "watch_url": "https://youtu.be/BuXV0kM4NLM",
+      "youtu_be_url": "https://youtu.be/BuXV0kM4NLM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/BuXV0kM4NLM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BuXV0kM4NLM/hqdefault.jpg",
+      "thumb_text": "GOD IS FOR US",
+      "thumbnail_pending": false,
+      "duration_label": "7m 41s",
+      "words": 1140
+    },
     {
       "id": "0529",
       "slug": "when-provisions-shrink-to-the-last-morsel-ephesians-3-20",
@@ -25417,19 +25441,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1167
-      },
-      {
-        "id": "0627",
-        "slug": "if-god-be-for-us-romans-8-31",
-        "file": "0627-if-god-be-for-us-romans-8-31.md",
-        "title": "If God Be For Us: Romans 8:31 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1140
       },
       {
         "id": "0628",
