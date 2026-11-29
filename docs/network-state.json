@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:39:22Z",
+  "generated_at": "2026-11-29T21:41:59Z",
   "monitor_generated_at": "2026-11-29T18:45:09.064308+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 989,
-    "published_longform": 308,
+    "published_total": 990,
+    "published_longform": 309,
     "published_shorts": 681,
-    "public_total": 987,
-    "queued_longform": 197,
+    "public_total": 988,
+    "queued_longform": 196,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 119,
-        "published_longform": 35,
+        "published_total": 120,
+        "published_longform": 36,
         "published_shorts": 84,
         "thumbnail_pending": 1,
-        "public_total": 118,
-        "queued_longform": 26,
+        "public_total": 119,
+        "queued_longform": 25,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0119",
-        "title": "Surrendering the Weight of This Day: Psalm 141:2 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "txHWEggQ_XY",
-        "watch_url": "https://youtu.be/txHWEggQ_XY",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T17:26:35Z"
-      },
-      "next_queued_longform": {
         "id": "0120",
         "title": "Cleared of Accusation at Midnight: Psalm 17:3 | The Secret Place",
-        "words": 1253,
+        "format": "longform",
+        "youtube_video_id": "6OmM2THPads",
+        "watch_url": "https://youtu.be/6OmM2THPads",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T21:41:03Z"
+      },
+      "next_queued_longform": {
+        "id": "0121",
+        "title": "Safe in the Shadow of His Wings: Psalm 17:8 | The Secret Place",
+        "words": 1678,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0120",
+      "slug": "cleared-of-accusation-at-midnight-psalm-17-3",
+      "file": "0120-cleared-of-accusation-at-midnight-psalm-17-3.md",
+      "title": "Cleared of Accusation at Midnight: Psalm 17:3 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T21:41:03Z",
+      "youtube_video_id": "6OmM2THPads",
+      "watch_url": "https://youtu.be/6OmM2THPads",
+      "youtu_be_url": "https://youtu.be/6OmM2THPads",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6OmM2THPads/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6OmM2THPads/hqdefault.jpg",
+      "thumb_text": "VISITED IN THE NIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "8m 29s",
+      "words": 1253
+    },
     {
       "id": "0428",
       "slug": "mercies-new-every-morning-lamentations-3-22-23-the-healing-balm",
@@ -24415,19 +24439,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1368
-      },
-      {
-        "id": "0120",
-        "slug": "cleared-of-accusation-at-midnight-psalm-17-3",
-        "file": "0120-cleared-of-accusation-at-midnight-psalm-17-3.md",
-        "title": "Cleared of Accusation at Midnight: Psalm 17:3 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1253
       },
       {
         "id": "0121",
