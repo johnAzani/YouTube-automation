@@ -58,8 +58,8 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-29T12:08:40.955286+00:00",
-  "last_run_at": "2026-11-29T12:07:47+00:00",
+  "generated_at": "2026-11-29T12:35:41.860939+00:00",
+  "last_run_at": "2026-11-29T12:34:55+00:00",
   "on_time": [
     {
       "late_minutes": 93,
@@ -81,6 +81,13 @@
       "ran_at": "2026-11-27T20:18:21+00:00",
       "slot": "2026-11-27T18:41:00+00:00",
       "workflow": "metrics.yml"
+    },
+    {
+      "late_minutes": 114,
+      "name": "Produce video",
+      "ran_at": "2026-11-29T12:08:55+00:00",
+      "slot": "2026-11-29T10:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 119,
