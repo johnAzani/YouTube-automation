@@ -2,7 +2,7 @@
 id: 0901
 title: 'Before the World Calls Your Name: Psalm 63:1 | The Morning Altar'
 slug: before-the-world-calls-your-name-psalm-63-1
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -80,6 +80,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-29"
+published_at: "2026-11-29T08:59:50Z"
+youtube_video_id: "3qYZPhjp1XE"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 514.63
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "poster"
 ---
 
 ## Scene 1 — Directing the Morning Prayer
