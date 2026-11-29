@@ -83,6 +83,7 @@ narration_voice: "Charon"
 duration_seconds: 509.44
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Midnight Audit
