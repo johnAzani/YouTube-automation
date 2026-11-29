@@ -82,6 +82,7 @@ narration_voice: "Charon"
 duration_seconds: 419.77
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Sacred Hook & Evening Surrender
