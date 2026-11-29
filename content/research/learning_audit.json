@@ -1,6 +1,5 @@
 {
  "acting": [
-  "shorts_steering",
   "night_tail_length"
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
@@ -8,49 +7,49 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-11-28T13:34:26.424873+00:00",
+   "stamp": "2026-11-29T07:46:51.251973+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-11-28T13:34:24.777221+00:00",
+   "stamp": "2026-11-29T07:46:49.940872+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 5.4,
+   "age_hours": 18.2,
    "stale": false,
-   "stamp": "2026-11-28T08:09:23.746024+00:00",
+   "stamp": "2026-11-28T13:34:26.879013+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 3.3,
+   "age_hours": 4.0,
    "stale": false,
-   "stamp": "2026-11-28T10:19:24.910645+00:00",
+   "stamp": "2026-11-29T03:47:07.058545+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-11-28T13:34:26.300035+00:00",
+   "stamp": "2026-11-29T07:46:51.150663+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 13.6,
+   "age_hours": 31.8,
    "stale": false,
    "stamp": "2026-11-28",
    "why": ""
   }
  },
- "generated_at": "2026-11-28T13:34:26.879013+00:00",
+ "generated_at": "2026-11-29T07:46:51.453916+00:00",
  "loops": [
   {
-   "channels_reordered": 10,
-   "evidence": "36 Shorts measured; 3 book(s) carry two or more, and the ranking reorders 10 channel(s)' roadmap",
+   "channels_reordered": 0,
+   "evidence": "Shorts are measured but no book or theme has enough of them to reorder",
    "loop": "shorts_steering",
    "measured_shorts": 36,
    "owner": "pipeline/performance_feedback.py: rank_candidates",
-   "state": "acting",
+   "state": "measuring",
    "what": "which passages and books the brain writes Shorts on next"
   },
   {
@@ -59,7 +58,7 @@
    "loop": "thumbnail_choice",
    "owner": "pipeline/thumbnail_campaign.py: live_concept",
    "state": "measuring",
-   "videos_assigned": 38,
+   "videos_assigned": 44,
    "what": "which of the three thumbnail concepts goes live"
   },
   {
@@ -100,6 +99,7 @@
   }
  ],
  "measuring_only": [
+  "shorts_steering",
   "thumbnail_choice",
   "first_frame_composition"
  ],
@@ -107,7 +107,7 @@
   "that a loop which is acting is improving anything. Acting means the measurement changes the next build; whether that build does better is what the next reading is for."
  ],
  "schema": 1,
- "sentence": "2 of 5 loops act on their own measurement; thumbnail_choice, first_frame_composition measure and change nothing yet; overlay_lessons have too few videos to conclude.",
+ "sentence": "1 of 5 loops act on their own measurement; shorts_steering, thumbnail_choice, first_frame_composition measure and change nothing yet; overlay_lessons have too few videos to conclude.",
  "stale_evidence": [],
  "waiting": [
   "overlay_lessons"
