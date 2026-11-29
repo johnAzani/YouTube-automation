@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:45:15Z",
+  "generated_at": "2026-11-29T08:07:07Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 968,
+    "published_total": 969,
     "published_longform": 289,
-    "published_shorts": 679,
-    "public_total": 966,
-    "queued_longform": 207,
-    "queued_shorts": 8,
+    "published_shorts": 680,
+    "public_total": 967,
+    "queued_longform": 210,
+    "queued_shorts": 10,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -101,9 +101,9 @@
         "published_shorts": 88,
         "thumbnail_pending": 0,
         "public_total": 126,
-        "queued_longform": 31,
+        "queued_longform": 32,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-MORNINGJOHN1V4",
@@ -227,23 +227,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 101,
+        "published_total": 102,
         "published_longform": 32,
-        "published_shorts": 69,
-        "thumbnail_pending": 100,
-        "public_total": 101,
+        "published_shorts": 70,
+        "thumbnail_pending": 101,
+        "public_total": 102,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0231",
-        "title": "Songs in the Darkest Hour: Job 35:10 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "pgnPLD8p3io",
-        "watch_url": "https://youtu.be/pgnPLD8p3io",
+        "id": "SHORT-MIDNIGHTLUKE1V68",
+        "title": "Pray This Luke 1:68-71 Midnight Prayer | Stand In Prayer #Shorts",
+        "format": "short",
+        "youtube_video_id": "LhHGKdDp0os",
+        "watch_url": "https://www.youtube.com/shorts/LhHGKdDp0os",
         "published_on": "2026-11-29",
-        "published_at": "2026-11-29T00:27:51Z"
+        "published_at": "2026-11-29T08:05:55Z"
       },
       "next_queued_longform": {
         "id": "0232",
@@ -251,12 +251,7 @@
         "words": 1060,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-midnightluke1v68",
-        "scripture": "Luke 1:68-71",
-        "target_window_utc": "23:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-29",
@@ -557,9 +552,9 @@
         "published_shorts": 63,
         "thumbnail_pending": 84,
         "public_total": 84,
-        "queued_longform": 21,
+        "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-GARDENPSALM96V11",
@@ -571,14 +566,14 @@
         "published_at": "2026-11-29T00:06:01Z"
       },
       "next_queued_longform": {
-        "id": "0722",
-        "title": "Finding God in the Good Gifts You Have: James 1:17 | The Praise Garden",
-        "words": 1016,
+        "id": "0713",
+        "title": "Thanksgiving Worship in Ordinary Days: Psalm 92:1-2",
+        "words": 2028,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm135v3",
-        "scripture": "Psalm 135:3",
+        "short": "short-gardenpsalm92v1",
+        "scripture": "Psalm 92:1-2",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -625,9 +620,9 @@
         "published_shorts": 61,
         "thumbnail_pending": 0,
         "public_total": 82,
-        "queued_longform": 20,
+        "queued_longform": 21,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-GUIDEDISAIAH40V3",
@@ -676,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTLUKE1V68",
+      "slug": "short-midnightluke1v68-midnight-prayer",
+      "file": "short-midnightluke1v68-midnight-prayer.md",
+      "title": "Pray This Luke 1:68-71 Midnight Prayer | Stand In Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T08:05:55Z",
+      "youtube_video_id": "LhHGKdDp0os",
+      "watch_url": "https://www.youtube.com/shorts/LhHGKdDp0os",
+      "youtu_be_url": "https://youtu.be/LhHGKdDp0os",
+      "shorts_url": "https://www.youtube.com/shorts/LhHGKdDp0os",
+      "studio_url": "https://studio.youtube.com/video/LhHGKdDp0os/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LhHGKdDp0os/hqdefault.jpg",
+      "thumb_text": "MIDNIGHT WATCH \u00b7 ADVENT DELIVERANCE",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 624
+    },
     {
       "id": "0626",
       "slug": "when-your-head-is-bowed-by-trouble-psalm-3-3",
@@ -25485,6 +25504,19 @@
         "words": 1354
       },
       {
+        "id": "0713",
+        "slug": "thanksgiving-worship-in-ordinary-days-psalm-92-1-2",
+        "file": "0713-thanksgiving-worship-in-ordinary-days-psalm-92-1-2.md",
+        "title": "Thanksgiving Worship in Ordinary Days: Psalm 92:1-2",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2028
+      },
+      {
         "id": "0722",
         "slug": "finding-god-in-the-good-gifts-you-have",
         "file": "0722-finding-god-in-the-good-gifts-you-have.md",
@@ -25951,6 +25983,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1485
+      },
+      {
+        "id": "0836",
+        "slug": "prayer-for-peace-jeremiah-33-3",
+        "file": "0836-prayer-for-peace-jeremiah-33-3.md",
+        "title": "Prayer for Peace: Jeremiah 33:3 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 981
       },
       {
         "id": "0837",
@@ -26601,20 +26646,22 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1326
+      },
+      {
+        "id": "0987",
+        "slug": "when-you-need-to-see-gods-hand",
+        "file": "0987-when-you-need-to-see-gods-hand.md",
+        "title": "When You Need to See God's Hand: Psalm 77:12 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1112
       }
     ],
     "shorts": [
-      {
-        "short": "short-midnightluke1v68",
-        "file": "0000-short-midnightluke1v68.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 1:68-71",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
       {
         "short": "short-shieldisaiah7v14",
         "file": "0000-short-shieldisaiah7v14.yml",
@@ -26625,6 +26672,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-gardenpsalm92v1",
+        "file": "0713-short-gardenpsalm92v1.yml",
+        "companion_longform_id": "0713",
+        "scripture": "Psalm 92:1-2",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm135v3",
@@ -26671,6 +26729,17 @@
         "target_window_utc": "18:44"
       },
       {
+        "short": "short-guidedjeremiah33v3",
+        "file": "0836-short-guidedjeremiah33v3.yml",
+        "companion_longform_id": "0836",
+        "scripture": "Jeremiah 33:3",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
         "short": "short-morningluke4v42",
         "file": "0985-short-morningluke4v42.yml",
         "companion_longform_id": "0985",
@@ -26686,6 +26755,17 @@
         "file": "0986-short-morningpsalm21v13.yml",
         "companion_longform_id": "0986",
         "scripture": "Psalm 21:13",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningpsalm77v12",
+        "file": "0987-short-morningpsalm77v12.yml",
+        "companion_longform_id": "0987",
+        "scripture": "Psalm 77:12",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
