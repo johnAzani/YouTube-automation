@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:46:07Z",
+  "generated_at": "2026-11-29T13:01:06Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 979,
-    "published_longform": 298,
+    "published_total": 980,
+    "published_longform": 299,
     "published_shorts": 681,
-    "public_total": 977,
-    "queued_longform": 206,
+    "public_total": 978,
+    "queued_longform": 205,
     "queued_shorts": 2,
     "automations_ok": 9,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 102,
-        "published_longform": 32,
+        "published_total": 103,
+        "published_longform": 33,
         "published_shorts": 70,
-        "thumbnail_pending": 101,
-        "public_total": 102,
-        "queued_longform": 19,
+        "thumbnail_pending": 102,
+        "public_total": 103,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTLUKE1V68",
-        "title": "Pray This Luke 1:68-71 Midnight Prayer | Stand In Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "LhHGKdDp0os",
-        "watch_url": "https://www.youtube.com/shorts/LhHGKdDp0os",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T08:05:55Z"
-      },
-      "next_queued_longform": {
         "id": "0232",
         "title": "The Midnight Wrestle at Jabbok: Genesis 32:24-28 | The Midnight Watch",
-        "words": 1060,
+        "format": "longform",
+        "youtube_video_id": "88KuZW2Y-BM",
+        "watch_url": "https://youtu.be/88KuZW2Y-BM",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T12:59:43Z"
+      },
+      "next_queued_longform": {
+        "id": "0233",
+        "title": "Peace Under Heavy Opposition: Romans 16:20 | The Midnight Watch",
+        "words": 1381,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -656,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0232",
+      "slug": "the-midnight-wrestle-at-jabbok-genesis-32-24-28-the-midnight-watch",
+      "file": "0232-the-midnight-wrestle-at-jabbok-genesis-32-24-28-the-midnight-watch.md",
+      "title": "The Midnight Wrestle at Jabbok: Genesis 32:24-28 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T12:59:43Z",
+      "youtube_video_id": "88KuZW2Y-BM",
+      "watch_url": "https://youtu.be/88KuZW2Y-BM",
+      "youtu_be_url": "https://youtu.be/88KuZW2Y-BM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/88KuZW2Y-BM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/88KuZW2Y-BM/hqdefault.jpg",
+      "thumb_text": "WRESTLE TILL DAYBREAK",
+      "thumbnail_pending": true,
+      "duration_label": "6m 32s",
+      "words": 1060
+    },
     {
       "id": "0627",
       "slug": "if-god-be-for-us-romans-8-31",
@@ -24544,19 +24568,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0232",
-        "slug": "the-midnight-wrestle-at-jabbok-genesis-32-24-28-the-midnight-watch",
-        "file": "0232-the-midnight-wrestle-at-jabbok-genesis-32-24-28-the-midnight-watch.md",
-        "title": "The Midnight Wrestle at Jabbok: Genesis 32:24-28 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1060
       },
       {
         "id": "0233",
