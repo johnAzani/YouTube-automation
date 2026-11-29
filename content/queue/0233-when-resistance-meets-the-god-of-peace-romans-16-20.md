@@ -1,6 +1,6 @@
 ---
 id: '0233'
-title: 'When Resistance Meets the God of Peace: Romans 16:20'
+title: "Peace Under Heavy Opposition: Romans 16:20 | The Midnight Watch"
 slug: when-resistance-meets-the-god-of-peace-romans-16-20
 status: approved
 channel: prayer4
@@ -70,6 +70,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Resistance Meets the God of Peace: Romans 16:20"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The Midnight Awakening
