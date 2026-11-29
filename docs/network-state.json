@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:38:25Z",
+  "generated_at": "2026-11-29T08:38:50Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 970,
-    "published_longform": 290,
+    "published_total": 971,
+    "published_longform": 291,
     "published_shorts": 680,
-    "public_total": 968,
-    "queued_longform": 209,
+    "public_total": 969,
+    "queued_longform": 208,
     "queued_shorts": 10,
     "automations_ok": 9,
     "automations_total": 15,
@@ -290,28 +290,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 89,
-        "published_longform": 28,
+        "published_total": 90,
+        "published_longform": 29,
         "published_shorts": 61,
-        "thumbnail_pending": 89,
-        "public_total": 89,
-        "queued_longform": 17,
+        "thumbnail_pending": 90,
+        "public_total": 90,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-FAMILYMATTHEW1V20",
-        "title": "Pray This Matthew 1:20-21 Family Prayer Over Your Home | This Advent Has An Answer #Shorts",
-        "format": "short",
-        "youtube_video_id": "LE2V52viL_I",
-        "watch_url": "https://www.youtube.com/shorts/LE2V52viL_I",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T23:56:41Z"
-      },
-      "next_queued_longform": {
         "id": "0328",
         "title": "When Your Household Needs Hope and Peace: Romans 15:13",
-        "words": 860,
+        "format": "longform",
+        "youtube_video_id": "KL8uwP7Wlro",
+        "watch_url": "https://youtu.be/KL8uwP7Wlro",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T08:37:43Z"
+      },
+      "next_queued_longform": {
+        "id": "0329",
+        "title": "When You Worry Your Family Will Stray: Jude 1:24-25 | The Family Altar",
+        "words": 1383,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0328",
+      "slug": "when-your-household-needs-hope-and-peace-romans-15-13-the-family-altar",
+      "file": "0328-when-your-household-needs-hope-and-peace-romans-15-13-the-family-altar.md",
+      "title": "When Your Household Needs Hope and Peace: Romans 15:13",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T08:37:43Z",
+      "youtube_video_id": "KL8uwP7Wlro",
+      "watch_url": "https://youtu.be/KL8uwP7Wlro",
+      "youtu_be_url": "https://youtu.be/KL8uwP7Wlro",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/KL8uwP7Wlro/edit",
+      "thumb_url": "https://i.ytimg.com/vi/KL8uwP7Wlro/hqdefault.jpg",
+      "thumb_text": "JOY AND PEACE",
+      "thumbnail_pending": true,
+      "duration_label": "5m 29s",
+      "words": 860
+    },
     {
       "id": "0118",
       "slug": "resting-in-the-presence-of-god-psalm-134",
@@ -24603,19 +24627,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0328",
-        "slug": "when-your-household-needs-hope-and-peace-romans-15-13-the-family-altar",
-        "file": "0328-when-your-household-needs-hope-and-peace-romans-15-13-the-family-altar.md",
-        "title": "When Your Household Needs Hope and Peace: Romans 15:13",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 860
       },
       {
         "id": "0329",
