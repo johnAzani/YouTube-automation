@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:43:50Z",
+  "generated_at": "2026-11-29T12:12:48Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,8 +12,8 @@
     "published_longform": 297,
     "published_shorts": 681,
     "public_total": 976,
-    "queued_longform": 202,
-    "queued_shorts": 0,
+    "queued_longform": 207,
+    "queued_shorts": 4,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -62,7 +62,7 @@
         "available": true,
         "as_of": "2026-11-29",
         "measured_longform_videos": 2,
-        "total_longform_videos": 13,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "anxiety_peace",
@@ -75,8 +75,8 @@
             "top_scripture": "Isaiah 40"
           },
           {
-            "theme": "protection",
-            "videos": 1,
+            "theme": "daily_guidance_wisdom",
+            "videos": 3,
             "top_scripture": ""
           }
         ]
@@ -101,7 +101,7 @@
         "published_shorts": 88,
         "thumbnail_pending": 0,
         "public_total": 127,
-        "queued_longform": 31,
+        "queued_longform": 32,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -125,7 +125,7 @@
         "available": true,
         "as_of": "2026-11-29",
         "measured_longform_videos": 0,
-        "total_longform_videos": 11,
+        "total_longform_videos": 12,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
@@ -138,7 +138,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "general_prayer",
+            "theme": "midday_strength_endurance",
             "videos": 1,
             "top_scripture": ""
           }
@@ -188,11 +188,11 @@
         "available": true,
         "as_of": "2026-11-29",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 12,
+            "videos": 13,
             "top_scripture": ""
           },
           {
@@ -251,16 +251,16 @@
         "available": true,
         "as_of": "2026-11-29",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "general_prayer",
-            "videos": 12,
+            "videos": 10,
             "top_scripture": ""
           },
           {
             "theme": "peace_rest",
-            "videos": 1,
+            "videos": 2,
             "top_scripture": ""
           },
           {
@@ -314,7 +314,7 @@
         "available": true,
         "as_of": "2026-11-29",
         "measured_longform_videos": 0,
-        "total_longform_videos": 14,
+        "total_longform_videos": 15,
         "top_themes": [
           {
             "theme": "general_prayer",
@@ -386,11 +386,11 @@
           },
           {
             "theme": "anxiety_peace",
-            "videos": 4,
+            "videos": 5,
             "top_scripture": ""
           },
           {
-            "theme": "peace_rest",
+            "theme": "daily_guidance_wisdom",
             "videos": 2,
             "top_scripture": ""
           }
@@ -440,11 +440,11 @@
         "available": true,
         "as_of": "2026-11-29",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "general_prayer",
-            "videos": 9,
+            "videos": 10,
             "top_scripture": ""
           },
           {
@@ -506,13 +506,13 @@
         "total_longform_videos": 13,
         "top_themes": [
           {
-            "theme": "protection",
-            "videos": 9,
+            "theme": "daily_guidance_wisdom",
+            "videos": 2,
             "top_scripture": ""
           },
           {
-            "theme": "daily_guidance_wisdom",
-            "videos": 2,
+            "theme": "protection",
+            "videos": 9,
             "top_scripture": ""
           },
           {
@@ -542,9 +542,9 @@
         "published_shorts": 63,
         "thumbnail_pending": 85,
         "public_total": 85,
-        "queued_longform": 21,
+        "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0713",
@@ -561,12 +561,17 @@
         "words": 1016,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-gardenpsalm28v7",
+        "scripture": "Psalm 28:7",
+        "target_window_utc": "09:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-11-29",
         "measured_longform_videos": 0,
-        "total_longform_videos": 12,
+        "total_longform_videos": 13,
         "top_themes": [
           {
             "theme": "general_prayer",
@@ -605,9 +610,9 @@
         "published_shorts": 61,
         "thumbnail_pending": 0,
         "public_total": 83,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0820",
@@ -624,12 +629,17 @@
         "words": 1355,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-guidedexodus13v21",
+        "scripture": "Exodus 13:21",
+        "target_window_utc": "18:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-11-29",
         "measured_longform_videos": 0,
-        "total_longform_videos": 12,
+        "total_longform_videos": 13,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
@@ -24377,7 +24387,7 @@
         "id": "0135",
         "slug": "a-strong-hold-in-the-day-of-trouble-nahum-1-7",
         "file": "0135-a-strong-hold-in-the-day-of-trouble-nahum-1-7.md",
-        "title": "A Strong Hold in the Day of Trouble: Nahum 1:7 | The Secret Place",
+        "title": "A Place of Refuge When Trouble Comes: Nahum 1:7 | The Secret Place",
         "channel": "secret-place",
         "channel_name": "The Secret Place",
         "status": "approved",
@@ -24533,7 +24543,7 @@
         "id": "0233",
         "slug": "when-resistance-meets-the-god-of-peace-romans-16-20",
         "file": "0233-when-resistance-meets-the-god-of-peace-romans-16-20.md",
-        "title": "When Resistance Meets the God of Peace: Romans 16:20",
+        "title": "Peace Under Heavy Opposition: Romans 16:20 | The Midnight Watch",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
@@ -25648,6 +25658,19 @@
         "words": 1016
       },
       {
+        "id": "0723",
+        "slug": "thanksgiving-worship-when-your-strength-is-gone-psalm-28-7",
+        "file": "0723-thanksgiving-worship-when-your-strength-is-gone-psalm-28-7.md",
+        "title": "When Weariness Pulls You Down: Psalm 28:7 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1525
+      },
+      {
         "id": "0724",
         "slug": "finding-hope-when-your-soul-is-downcast-psalm-42-11-the-praise-garden",
         "file": "0724-finding-hope-when-your-soul-is-downcast-psalm-42-11-the-praise-garden.md",
@@ -25724,6 +25747,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1596
+      },
+      {
+        "id": "0730",
+        "slug": "praise-all-day-in-ordinary-hours-psalm-113-3",
+        "file": "0730-praise-all-day-in-ordinary-hours-psalm-113-3.md",
+        "title": "Praise All Day in Ordinary Hours: Psalm 113:3 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2059
       },
       {
         "id": "0731",
@@ -26093,7 +26129,7 @@
         "id": "0836",
         "slug": "prayer-for-peace-jeremiah-33-3",
         "file": "0836-prayer-for-peace-jeremiah-33-3.md",
-        "title": "Prayer for Peace: Jeremiah 33:3 | The Guided Path",
+        "title": "Prayer for Peace in Troubled Times: Jeremiah 33:3 | The Guided Path",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
@@ -26119,7 +26155,7 @@
         "id": "0838",
         "slug": "prayer-for-peace-hosea-14-9-the-guided-path",
         "file": "0838-prayer-for-peace-hosea-14-9-the-guided-path.md",
-        "title": "Prayer for Peace: Hosea 14:9 | The Guided Path",
+        "title": "Seeking Peace in an Uncertain Season: Hosea 14:9 | The Guided Path",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
@@ -26127,6 +26163,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1385
+      },
+      {
+        "id": "0839",
+        "slug": "when-you-cannot-see-the-next-step-exodus-13-21",
+        "file": "0839-when-you-cannot-see-the-next-step-exodus-13-21.md",
+        "title": "When You Do Not Know Where to Go: Exodus 13:21 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1189
+      },
+      {
+        "id": "0840",
+        "slug": "when-you-fear-the-unknown-ahead-deuteronomy-31-8",
+        "file": "0840-when-you-fear-the-unknown-ahead-deuteronomy-31-8.md",
+        "title": "When You Fear the Unknown Ahead: Deuteronomy 31:8 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1302
       },
       {
         "id": "0841",
@@ -26636,6 +26698,19 @@
         "words": 1733
       },
       {
+        "id": "0978",
+        "slug": "when-you-wake-with-your-mind-reaching-for-him-psalm-63-6",
+        "file": "0978-when-you-wake-with-your-mind-reaching-for-him-psalm-63-6.md",
+        "title": "When You Wake With Your Mind Reaching For Him: Psalm 63:6",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1174
+      },
+      {
         "id": "0979",
         "slug": "when-you-need-mercy-today-psalm-86-3-the-morning-altar",
         "file": "0979-when-you-need-mercy-today-psalm-86-3-the-morning-altar.md",
@@ -26743,7 +26818,7 @@
         "id": "0987",
         "slug": "when-you-need-to-see-gods-hand",
         "file": "0987-when-you-need-to-see-gods-hand.md",
-        "title": "When You Need to See God's Hand: Psalm 77:12 | The Morning Altar",
+        "title": "When Your Faith Feels Weary: Psalm 77:12 | The Morning Altar",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
@@ -26753,7 +26828,52 @@
         "words": 1112
       }
     ],
-    "shorts": []
+    "shorts": [
+      {
+        "short": "short-gardenpsalm28v7",
+        "file": "0723-short-gardenpsalm28v7.yml",
+        "companion_longform_id": "0723",
+        "scripture": "Psalm 28:7",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardenpsalm113v3",
+        "file": "0730-short-gardenpsalm113v3.yml",
+        "companion_longform_id": "0730",
+        "scripture": "Psalm 113:3",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-guidedexodus13v21",
+        "file": "0839-short-guidedexodus13v21.yml",
+        "companion_longform_id": "0839",
+        "scripture": "Exodus 13:21",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guideddeuteronomy31v8",
+        "file": "0840-short-guideddeuteronomy31v8.yml",
+        "companion_longform_id": "0840",
+        "scripture": "Deuteronomy 31:8",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      }
+    ]
   },
   "automations": [
     {
