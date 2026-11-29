@@ -2,7 +2,7 @@
 id: '0531'
 title: 'When Blessings Chase You Down: Deuteronomy 28:2-6'
 slug: when-blessings-chase-you-down-deuteronomy-28-2-6
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -72,6 +72,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-29"
+published_at: "2026-11-29T22:03:11Z"
+youtube_video_id: "eejU_TO9jFs"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 602.35
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Table Prepared in the Presence of Anxious Toil
