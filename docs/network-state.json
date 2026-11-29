@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:45:24Z",
+  "generated_at": "2026-11-29T08:54:17Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 973,
-    "published_longform": 292,
+    "published_total": 974,
+    "published_longform": 293,
     "published_shorts": 681,
-    "public_total": 971,
-    "queued_longform": 207,
+    "public_total": 972,
+    "queued_longform": 206,
     "queued_shorts": 9,
     "automations_ok": 9,
     "automations_total": 15,
@@ -353,28 +353,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 90,
-        "published_longform": 27,
+        "published_total": 91,
+        "published_longform": 28,
         "published_shorts": 63,
         "thumbnail_pending": 0,
-        "public_total": 90,
-        "queued_longform": 20,
+        "public_total": 91,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-HEALINGISAIAH40V1",
-        "title": "Pray This Isaiah 40:1-2 Healing Prayer for Peace & Strength | God Sees Your Weary Hear #Shorts",
-        "format": "short",
-        "youtube_video_id": "LULiN_nO91o",
-        "watch_url": "https://www.youtube.com/shorts/LULiN_nO91o",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T00:03:13Z"
-      },
-      "next_queued_longform": {
         "id": "0424",
         "title": "Rest for a Mind That Carries Too Much: 1 Peter 5:7 | The Healing Balm",
-        "words": 1196,
+        "format": "longform",
+        "youtube_video_id": "DrentxB0R_Q",
+        "watch_url": "https://youtu.be/DrentxB0R_Q",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T08:53:20Z"
+      },
+      "next_queued_longform": {
+        "id": "0425",
+        "title": "Beside Still Waters He Restoreth My Soul: Psalm 23:1-3",
+        "words": 1024,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0424",
+      "slug": "rest-for-a-mind-that-carries-too-much-1-peter-5-7",
+      "file": "0424-rest-for-a-mind-that-carries-too-much-1-peter-5-7.md",
+      "title": "Rest for a Mind That Carries Too Much: 1 Peter 5:7 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T08:53:20Z",
+      "youtube_video_id": "DrentxB0R_Q",
+      "watch_url": "https://youtu.be/DrentxB0R_Q",
+      "youtu_be_url": "https://youtu.be/DrentxB0R_Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/DrentxB0R_Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DrentxB0R_Q/hqdefault.jpg",
+      "thumb_text": "HE CARETH FOR YOU",
+      "thumbnail_pending": false,
+      "duration_label": "8m 01s",
+      "words": 1196
+    },
     {
       "id": "SHORT-SHIELDISAIAH7V14",
       "slug": "short-shieldisaiah7v14-protection-prayer",
@@ -24865,19 +24889,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "0424",
-        "slug": "rest-for-a-mind-that-carries-too-much-1-peter-5-7",
-        "file": "0424-rest-for-a-mind-that-carries-too-much-1-peter-5-7.md",
-        "title": "Rest for a Mind That Carries Too Much: 1 Peter 5:7 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1196
       },
       {
         "id": "0425",
