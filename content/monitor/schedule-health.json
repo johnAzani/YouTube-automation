@@ -23,13 +23,6 @@
       "workflow": "channel-analytics.yml"
     },
     {
-      "late_minutes": 195,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-11-29T10:29:27+00:00",
-      "slot": "2026-11-29T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 189,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-11-29T07:46:21+00:00",
@@ -58,9 +51,16 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-29T12:35:41.860939+00:00",
-  "last_run_at": "2026-11-29T12:34:55+00:00",
+  "generated_at": "2026-11-29T16:18:19.666497+00:00",
+  "last_run_at": "2026-11-29T16:17:27+00:00",
   "on_time": [
+    {
+      "late_minutes": 57,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-11-29T16:11:20+00:00",
+      "slot": "2026-11-29T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 93,
       "name": "Autonomous Community Tab Automation",
@@ -83,10 +83,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 114,
+      "late_minutes": 79,
       "name": "Produce video",
-      "ran_at": "2026-11-29T12:08:55+00:00",
-      "slot": "2026-11-29T10:14:00+00:00",
+      "ran_at": "2026-11-29T15:33:05+00:00",
+      "slot": "2026-11-29T14:14:00+00:00",
       "workflow": "produce.yml"
     },
     {
@@ -97,10 +97,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 41,
+      "late_minutes": 30,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-11-29T10:28:39+00:00",
-      "slot": "2026-11-29T09:47:00+00:00",
+      "ran_at": "2026-11-29T16:17:27+00:00",
+      "slot": "2026-11-29T15:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
