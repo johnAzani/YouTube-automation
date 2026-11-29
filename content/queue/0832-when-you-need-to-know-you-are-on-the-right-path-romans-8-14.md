@@ -1,6 +1,6 @@
 ---
 id: 0832
-title: 'When You Need to Know You Are on the Right Path: Romans 8:14'
+title: "When Your Footsteps Are Unsure: Romans 8:14 | The Guided Path"
 slug: when-you-need-to-know-you-are-on-the-right-path-romans-8-14
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need to Know You Are on the Right Path: Romans 8:14"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

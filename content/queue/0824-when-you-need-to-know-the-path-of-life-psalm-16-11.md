@@ -1,6 +1,6 @@
 ---
 id: 0824
-title: 'When You Need to Know the Path of Life: Psalm 16:11 | The Guided Path'
+title: "When Every Door Seems Closed: Psalm 16:11 | The Guided Path"
 slug: when-you-need-to-know-the-path-of-life-psalm-16-11
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need to Know the Path of Life: Psalm 16:11 | The Guided Path"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
