@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:12:45Z",
+  "generated_at": "2026-11-29T17:27:50Z",
   "monitor_generated_at": "2026-11-29T16:34:36.139925+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 985,
-    "published_longform": 304,
+    "published_total": 986,
+    "published_longform": 305,
     "published_shorts": 681,
-    "public_total": 983,
-    "queued_longform": 201,
+    "public_total": 984,
+    "queued_longform": 200,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 118,
-        "published_longform": 34,
+        "published_total": 119,
+        "published_longform": 35,
         "published_shorts": 84,
         "thumbnail_pending": 1,
-        "public_total": 117,
-        "queued_longform": 27,
+        "public_total": 118,
+        "queued_longform": 26,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0118",
-        "title": "Resting in the Presence of God: Psalm 134:1-3 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "3b3lIx6_5rE",
-        "watch_url": "https://youtu.be/3b3lIx6_5rE",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T08:37:27Z"
-      },
-      "next_queued_longform": {
         "id": "0119",
         "title": "Surrendering the Weight of This Day: Psalm 141:2 | The Secret Place",
-        "words": 1133,
+        "format": "longform",
+        "youtube_video_id": "txHWEggQ_XY",
+        "watch_url": "https://youtu.be/txHWEggQ_XY",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T17:26:35Z"
+      },
+      "next_queued_longform": {
+        "id": "0120",
+        "title": "Cleared of Accusation at Midnight: Psalm 17:3 | The Secret Place",
+        "words": 1253,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0119",
+      "slug": "when-the-days-burdens-weigh-heavy-psalm-141-2-the-secret-place",
+      "file": "0119-when-the-days-burdens-weigh-heavy-psalm-141-2-the-secret-place.md",
+      "title": "Surrendering the Weight of This Day: Psalm 141:2 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T17:26:35Z",
+      "youtube_video_id": "txHWEggQ_XY",
+      "watch_url": "https://youtu.be/txHWEggQ_XY",
+      "youtu_be_url": "https://youtu.be/txHWEggQ_XY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/txHWEggQ_XY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/txHWEggQ_XY/hqdefault.jpg",
+      "thumb_text": "THE EVENING SACRIFICE",
+      "thumbnail_pending": false,
+      "duration_label": "7m 23s",
+      "words": 1133
+    },
     {
       "id": "0425",
       "slug": "beside-still-waters-he-restoreth-my-soul-psalm-23-1-3",
@@ -24319,19 +24343,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1368
-      },
-      {
-        "id": "0119",
-        "slug": "when-the-days-burdens-weigh-heavy-psalm-141-2-the-secret-place",
-        "file": "0119-when-the-days-burdens-weigh-heavy-psalm-141-2-the-secret-place.md",
-        "title": "Surrendering the Weight of This Day: Psalm 141:2 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1133
       },
       {
         "id": "0120",

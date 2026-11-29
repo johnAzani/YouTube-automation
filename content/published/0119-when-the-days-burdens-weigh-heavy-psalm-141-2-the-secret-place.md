@@ -2,7 +2,7 @@
 id: 0119
 title: "Surrendering the Weight of This Day: Psalm 141:2 | The Secret Place"
 slug: when-the-days-burdens-weigh-heavy-psalm-141-2-the-secret-place
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -76,6 +76,16 @@ originality:
   source_notes: true
 title_before: "When the Day's Burdens Weigh Heavy: Psalm 141:2 | The Secret Place"
 queue_title_fixed_at: "2026-11-27"
+published_on: "2026-11-29"
+published_at: "2026-11-29T17:26:35Z"
+youtube_video_id: "txHWEggQ_XY"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 443.15
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Day
