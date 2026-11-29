@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:06:49Z",
+  "generated_at": "2026-11-29T00:07:15Z",
   "monitor_generated_at": "2026-11-28T23:47:33.619471+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 964,
+    "published_total": 965,
     "published_longform": 287,
-    "published_shorts": 677,
-    "public_total": 962,
-    "queued_longform": 205,
-    "queued_shorts": 6,
+    "published_shorts": 678,
+    "public_total": 963,
+    "queued_longform": 207,
+    "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -547,23 +547,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 83,
+        "published_total": 84,
         "published_longform": 21,
-        "published_shorts": 62,
-        "thumbnail_pending": 83,
-        "public_total": 83,
-        "queued_longform": 19,
+        "published_shorts": 63,
+        "thumbnail_pending": 84,
+        "public_total": 84,
+        "queued_longform": 21,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0721",
-        "title": "Exalt the King Who Never Fails: Psalm 145:1-3 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "-2uUGjG7ZNw",
-        "watch_url": "https://youtu.be/-2uUGjG7ZNw",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T18:03:37Z"
+        "id": "SHORT-GARDENPSALM96V11",
+        "title": "Pray This Psalm 96:11-13 Prayer of Thanksgiving | Waiting For The Promise #Shorts",
+        "format": "short",
+        "youtube_video_id": "DV8whs2Sm68",
+        "watch_url": "https://www.youtube.com/shorts/DV8whs2Sm68",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T00:06:01Z"
       },
       "next_queued_longform": {
         "id": "0722",
@@ -572,8 +572,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm96v11",
-        "scripture": "Psalm 96:11-13",
+        "short": "short-gardenpsalm135v3",
+        "scripture": "Psalm 135:3",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM96V11",
+      "slug": "short-gardenpsalm96v11-thanksgiving-prayer",
+      "file": "short-gardenpsalm96v11-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 96:11-13 Prayer of Thanksgiving | Waiting For The Promise #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T00:06:01Z",
+      "youtube_video_id": "DV8whs2Sm68",
+      "watch_url": "https://www.youtube.com/shorts/DV8whs2Sm68",
+      "youtu_be_url": "https://youtu.be/DV8whs2Sm68",
+      "shorts_url": "https://www.youtube.com/shorts/DV8whs2Sm68",
+      "studio_url": "https://studio.youtube.com/video/DV8whs2Sm68/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DV8whs2Sm68/hqdefault.jpg",
+      "thumb_text": "GOD COMES \u00b7 TO JUDGE",
+      "thumbnail_pending": true,
+      "duration_label": "43s",
+      "words": 635
+    },
     {
       "id": "SHORT-PROVISIONLUKE1V53",
       "slug": "short-provisionluke1v53-stewardship-prayer",
@@ -25657,6 +25681,32 @@
         "words": 2072
       },
       {
+        "id": "0743",
+        "slug": "finding-joy-when-hearts-are-heavy-psalm-135-3",
+        "file": "0743-finding-joy-when-hearts-are-heavy-psalm-135-3.md",
+        "title": "Finding Joy When Hearts Are Heavy: Psalm 135:3 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1108
+      },
+      {
+        "id": "0744",
+        "slug": "when-you-have-waited-long-in-hard-times-psalm-40-1-3",
+        "file": "0744-when-you-have-waited-long-in-hard-times-psalm-40-1-3.md",
+        "title": "When You Have Waited Long in Hard Times: Psalm 40:1-3",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1505
+      },
+      {
         "id": "0820",
         "slug": "a-plain-path-through-uncertain-ground-psalm-27-11",
         "file": "0820-a-plain-path-through-uncertain-ground-psalm-27-11.md",
@@ -26478,17 +26528,6 @@
     ],
     "shorts": [
       {
-        "short": "short-gardenpsalm96v11",
-        "file": "0000-short-gardenpsalm96v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 96:11-13",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
         "short": "short-guidedisaiah40v3",
         "file": "0000-short-guidedisaiah40v3.yml",
         "companion_longform_id": "",
@@ -26520,6 +26559,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-gardenpsalm135v3",
+        "file": "0743-short-gardenpsalm135v3.yml",
+        "companion_longform_id": "0743",
+        "scripture": "Psalm 135:3",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardenpsalm40v1",
+        "file": "0744-short-gardenpsalm40v1.yml",
+        "companion_longform_id": "0744",
+        "scripture": "Psalm 40:1-3",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
       },
       {
         "short": "short-morningluke4v42",
