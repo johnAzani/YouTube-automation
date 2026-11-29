@@ -37,25 +37,11 @@
       "workflow": "comments.yml"
     },
     {
-      "late_minutes": 151,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-11-28T05:45:29+00:00",
-      "slot": "2026-11-28T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
       "late_minutes": 142,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-11-28T08:09:02+00:00",
       "slot": "2026-11-28T05:47:00+00:00",
       "workflow": "reporting-jobs.yml"
-    },
-    {
-      "late_minutes": 128,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-11-28T05:45:30+00:00",
-      "slot": "2026-11-28T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
     },
     {
       "late_minutes": 127,
@@ -65,8 +51,8 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-29T02:38:23.884206+00:00",
-  "last_run_at": "2026-11-29T02:37:33+00:00",
+  "generated_at": "2026-11-29T03:43:25.590184+00:00",
+  "last_run_at": "2026-11-29T03:42:42+00:00",
   "on_time": [
     {
       "late_minutes": 93,
@@ -83,10 +69,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 32,
+      "late_minutes": 19,
       "name": "Automation monitor",
-      "ran_at": "2026-11-29T00:55:42+00:00",
-      "slot": "2026-11-29T00:23:00+00:00",
+      "ran_at": "2026-11-29T03:42:42+00:00",
+      "slot": "2026-11-29T03:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
