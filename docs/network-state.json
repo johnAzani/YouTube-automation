@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:01:18Z",
+  "generated_at": "2026-11-29T13:02:43Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 981,
-    "published_longform": 300,
+    "published_total": 982,
+    "published_longform": 301,
     "published_shorts": 681,
-    "public_total": 979,
+    "public_total": 980,
     "queued_longform": 204,
-    "queued_shorts": 2,
+    "queued_shorts": 0,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -600,36 +600,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 83,
-        "published_longform": 22,
+        "published_total": 84,
+        "published_longform": 23,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 83,
+        "public_total": 84,
         "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0820",
-        "title": "A Plain Path Through Uncertain Ground: Psalm 27:11 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "khvaLIGCVqc",
-        "watch_url": "https://youtu.be/khvaLIGCVqc",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T09:24:44Z"
-      },
-      "next_queued_longform": {
         "id": "0822",
         "title": "Seeking Direction on an Unclear Road: Psalm 5:8 | The Guided Path",
-        "words": 1355,
+        "format": "longform",
+        "youtube_video_id": "ZX0nmeqE50M",
+        "watch_url": "https://youtu.be/ZX0nmeqE50M",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T13:01:39Z"
+      },
+      "next_queued_longform": {
+        "id": "0823",
+        "title": "Quiet Rest for a Weary Heart: Isaiah 48:17 | The Guided Path",
+        "words": 1117,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedexodus13v21",
-        "scripture": "Exodus 13:21",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-29",
@@ -656,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0822",
+      "slug": "direction-when-the-next-step-is-unclear-psalm-5-8-the-guided path",
+      "file": "0822-direction-when-the-next-step-is-unclear-psalm-5-8-the-guided path.md",
+      "title": "Seeking Direction on an Unclear Road: Psalm 5:8 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T13:01:39Z",
+      "youtube_video_id": "ZX0nmeqE50M",
+      "watch_url": "https://youtu.be/ZX0nmeqE50M",
+      "youtu_be_url": "https://youtu.be/ZX0nmeqE50M",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ZX0nmeqE50M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZX0nmeqE50M/hqdefault.jpg",
+      "thumb_text": "STRAIGHT WAY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 58s",
+      "words": 1355
+    },
     {
       "id": "0530",
       "slug": "the-generous-soul-and-the-open-hand-proverbs-11-24-25",
@@ -25972,19 +25991,6 @@
         "words": 1505
       },
       {
-        "id": "0822",
-        "slug": "direction-when-the-next-step-is-unclear-psalm-5-8-the-guided path",
-        "file": "0822-direction-when-the-next-step-is-unclear-psalm-5-8-the-guided path.md",
-        "title": "Seeking Direction on an Unclear Road: Psalm 5:8 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1355
-      },
-      {
         "id": "0823",
         "slug": "prayer-for-peace-isaiah-48-17",
         "file": "0823-prayer-for-peace-isaiah-48-17.md",
@@ -26256,6 +26262,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1604
+      },
+      {
+        "id": "0844",
+        "slug": "unto-perfection-psalm-138-8-the-guided-path",
+        "file": "0844-unto-perfection-psalm-138-8-the-guided-path.md",
+        "title": "Unto Perfection: Psalm 138:8 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1431
       },
       {
         "id": "0902",
@@ -26856,30 +26875,7 @@
         "words": 1112
       }
     ],
-    "shorts": [
-      {
-        "short": "short-guidedexodus13v21",
-        "file": "0839-short-guidedexodus13v21.yml",
-        "companion_longform_id": "0839",
-        "scripture": "Exodus 13:21",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guideddeuteronomy31v8",
-        "file": "0840-short-guideddeuteronomy31v8.yml",
-        "companion_longform_id": "0840",
-        "scripture": "Deuteronomy 31:8",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      }
-    ]
+    "shorts": []
   },
   "automations": [
     {
