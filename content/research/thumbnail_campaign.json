@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "concepts": [
     {
       "concept": "quiet",
-      "videos": 29,
+      "videos": 33,
       "impressions": 429,
       "clicks": 10,
       "click_rate_percent": 2.33,
@@ -12,7 +12,7 @@
     },
     {
       "concept": "poster",
-      "videos": 7,
+      "videos": 9,
       "impressions": 124,
       "clicks": 0,
       "click_rate_percent": 0.0,
@@ -20,7 +20,7 @@
     },
     {
       "concept": "hook",
-      "videos": 8,
+      "videos": 12,
       "impressions": 0,
       "clicks": 0,
       "click_rate_percent": null,
@@ -30,7 +30,7 @@
   "leader": "quiet",
   "leader_click_rate_percent": 2.33,
   "min_impressions": 300,
-  "videos_assigned": 44,
+  "videos_assigned": 54,
   "videos_in_reach": 3,
   "channels_with_reach": [
     "secret-place"
