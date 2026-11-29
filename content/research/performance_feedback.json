@@ -1,24 +1,32 @@
 {
-  "generated_at": "2026-11-28T10:19:24.910645+00:00",
-  "as_of": "2026-11-28",
-  "sufficient_data": true,
-  "measured_longform_videos": 3,
-  "total_longform_videos": 12,
+  "generated_at": "2026-11-29T03:47:07.058545+00:00",
+  "as_of": "2026-11-29",
+  "sufficient_data": false,
+  "measured_longform_videos": 2,
+  "total_longform_videos": 13,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 114,
+    "receipt_video_ids": 117,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 9,
+    "longform_below_view_threshold": 11,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 4,
+    "longform_too_young_or_undated": 5,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
   "ranked_themes": [
-    "midday_strength_endurance",
-    "anxiety_peace"
+    "anxiety_peace",
+    "midday_strength_endurance"
   ],
   "themes": [
+    {
+      "theme": "anxiety_peace",
+      "videos": 4,
+      "measured_videos": 1,
+      "avg_score": 0.8111,
+      "avg_engagement": 0.0612,
+      "top_scripture": "John 14"
+    },
     {
       "theme": "midday_strength_endurance",
       "videos": 1,
@@ -26,14 +34,6 @@
       "avg_score": 0.7593,
       "avg_engagement": 0.0317,
       "top_scripture": "Isaiah 40"
-    },
-    {
-      "theme": "anxiety_peace",
-      "videos": 5,
-      "measured_videos": 2,
-      "avg_score": 0.6191,
-      "avg_engagement": 0.0467,
-      "top_scripture": "John 14"
     },
     {
       "theme": "protection",
@@ -44,7 +44,7 @@
       "top_scripture": ""
     },
     {
-      "theme": "peace_rest",
+      "theme": "daily_guidance_wisdom",
       "videos": 3,
       "measured_videos": 0,
       "avg_score": 0.0,
@@ -52,8 +52,8 @@
       "top_scripture": ""
     },
     {
-      "theme": "daily_guidance_wisdom",
-      "videos": 1,
+      "theme": "peace_rest",
+      "videos": 3,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -70,10 +70,10 @@
   ],
   "shorts": {
     "measured_shorts": 36,
-    "total_shorts": 38,
+    "total_shorts": 37,
     "sufficient_data": true,
     "avg_views": 20.4,
-    "median_views": 14,
+    "median_views": 16,
     "total_views": 736,
     "minimum_age_days": 2,
     "by_book": {
@@ -107,11 +107,6 @@
         "avg_views": 14.0,
         "ratio": 0.811
       },
-      "jeremiah": {
-        "shorts": 1,
-        "avg_views": 10.0,
-        "ratio": 0.83
-      },
       "job": {
         "shorts": 1,
         "avg_views": 11.0,
@@ -138,9 +133,9 @@
         "ratio": 0.781
       },
       "psalm": {
-        "shorts": 19,
-        "avg_views": 22.0,
-        "ratio": 1.069,
+        "shorts": 20,
+        "avg_views": 21.4,
+        "ratio": 1.042,
         "avg_apv": 411.2,
         "loop_ratio": 1.0
       },
@@ -168,8 +163,8 @@
       },
       "daily_guidance_wisdom": {
         "shorts": 6,
-        "avg_views": 15.2,
-        "ratio": 0.806
+        "avg_views": 15.3,
+        "ratio": 0.812
       },
       "midday_strength_endurance": {
         "shorts": 4,
@@ -177,14 +172,14 @@
         "ratio": 0.643
       },
       "morning_mercy_renewal": {
-        "shorts": 3,
-        "avg_views": 57.7,
-        "ratio": 2.092
+        "shorts": 4,
+        "avg_views": 43.2,
+        "ratio": 1.744
       },
       "peace_rest": {
-        "shorts": 17,
-        "avg_views": 20.6,
-        "ratio": 1.006
+        "shorts": 16,
+        "avg_views": 21.8,
+        "ratio": 1.059
       },
       "protection": {
         "shorts": 3,
@@ -207,8 +202,7 @@
     ]
   },
   "guidance": [
-    "'midday_strength_endurance' is the strongest measured theme (avg score 0.76, 1 measured video(s)). Favour it when choosing the next devotional.",
-    "'anxiety_peace' is currently the weakest measured theme; deprioritise it until the audience signal changes."
+    "Only 2 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real."
   ],
   "cost_lock": "$0.00 \u2014 public Data API statistics only; no new quota or secret.",
   "privacy": "Aggregate theme scores only; raw per-video snapshot stays an Actions artifact.",
