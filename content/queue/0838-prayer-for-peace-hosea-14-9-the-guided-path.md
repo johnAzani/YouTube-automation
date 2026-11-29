@@ -1,6 +1,6 @@
 ---
 id: 0838
-title: 'Prayer for Peace: Hosea 14:9 | The Guided Path'
+title: "Seeking Peace in an Uncertain Season: Hosea 14:9 | The Guided Path"
 slug: prayer-for-peace-hosea-14-9-the-guided-path
 status: approved
 channel: prayer10
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Prayer for Peace: Hosea 14:9 | The Guided Path"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The Turning Point of Decision

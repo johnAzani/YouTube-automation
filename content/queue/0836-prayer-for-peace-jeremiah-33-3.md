@@ -1,6 +1,6 @@
 ---
 id: 0836
-title: 'Prayer for Peace: Jeremiah 33:3 | The Guided Path'
+title: "Prayer for Peace in Troubled Times: Jeremiah 33:3 | The Guided Path"
 slug: prayer-for-peace-jeremiah-33-3
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Prayer for Peace: Jeremiah 33:3 | The Guided Path"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
