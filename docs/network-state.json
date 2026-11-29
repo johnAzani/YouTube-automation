@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:39:01Z",
+  "generated_at": "2026-11-29T08:45:24Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 972,
+    "published_total": 973,
     "published_longform": 292,
-    "published_shorts": 680,
-    "public_total": 970,
+    "published_shorts": 681,
+    "public_total": 971,
     "queued_longform": 207,
-    "queued_shorts": 10,
+    "queued_shorts": 9,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -479,23 +479,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 84,
+        "published_total": 85,
         "published_longform": 24,
-        "published_shorts": 60,
+        "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 84,
+        "public_total": 85,
         "queued_longform": 17,
         "queued_other": 4,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0626",
-        "title": "When Your Head Is Bowed by Trouble: Psalm 3:3 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "K8K132X8aJg",
-        "watch_url": "https://youtu.be/K8K132X8aJg",
+        "id": "SHORT-SHIELDISAIAH7V14",
+        "title": "Pray This Isaiah 7:14 Prayer for Divine Protection | God Sees Your Heart Today #Shorts",
+        "format": "short",
+        "youtube_video_id": "o4Q6bG3ulng",
+        "watch_url": "https://www.youtube.com/shorts/o4Q6bG3ulng",
         "published_on": "2026-11-29",
-        "published_at": "2026-11-29T00:53:58Z"
+        "published_at": "2026-11-29T08:44:23Z"
       },
       "next_queued_longform": {
         "id": "0627",
@@ -503,12 +503,7 @@
         "words": 1140,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shieldisaiah7v14",
-        "scripture": "Isaiah 7:14",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-29",
@@ -671,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDISAIAH7V14",
+      "slug": "short-shieldisaiah7v14-protection-prayer",
+      "file": "short-shieldisaiah7v14-protection-prayer.md",
+      "title": "Pray This Isaiah 7:14 Prayer for Divine Protection | God Sees Your Heart Today #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T08:44:23Z",
+      "youtube_video_id": "o4Q6bG3ulng",
+      "watch_url": "https://www.youtube.com/shorts/o4Q6bG3ulng",
+      "youtu_be_url": "https://youtu.be/o4Q6bG3ulng",
+      "shorts_url": "https://www.youtube.com/shorts/o4Q6bG3ulng",
+      "studio_url": "https://studio.youtube.com/video/o4Q6bG3ulng/edit",
+      "thumb_url": "https://i.ytimg.com/vi/o4Q6bG3ulng/hqdefault.jpg",
+      "thumb_text": "IMMANUEL WITH US \u00b7 ADVENT COVENANT",
+      "thumbnail_pending": false,
+      "duration_label": "57s",
+      "words": 625
+    },
     {
       "id": "0110",
       "slug": "when-the-race-feels-too-long-hebrews-12-1-2",
@@ -26695,17 +26714,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-shieldisaiah7v14",
-        "file": "0000-short-shieldisaiah7v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 7:14",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
       {
         "short": "short-gardenpsalm92v1",
         "file": "0713-short-gardenpsalm92v1.yml",
