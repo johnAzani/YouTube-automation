@@ -23,6 +23,13 @@
       "workflow": "channel-analytics.yml"
     },
     {
+      "late_minutes": 195,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-11-29T10:29:27+00:00",
+      "slot": "2026-11-29T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 189,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-11-29T07:46:21+00:00",
@@ -51,8 +58,8 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-29T10:29:22.800319+00:00",
-  "last_run_at": "2026-11-29T10:28:39+00:00",
+  "generated_at": "2026-11-29T12:08:40.955286+00:00",
+  "last_run_at": "2026-11-29T12:07:47+00:00",
   "on_time": [
     {
       "late_minutes": 93,
