@@ -1,6 +1,6 @@
 ---
 id: 0985
-title: 'When You Need God''s Presence Before the Rush: Luke 4:42'
+title: "Quiet Moments Before the Rush: Luke 4:42 | The Morning Altar"
 slug: when-you-need-gods-presence-before-the-rush-luke-442
 status: approved
 channel: prayer2
@@ -76,6 +76,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need God's Presence Before the Rush: Luke 4:42"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The First Light and the Quiet Place

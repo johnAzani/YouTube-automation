@@ -1,6 +1,6 @@
 ---
 id: 0902
-title: 'When Your Thoughts Are Divided: Psalm 86:11 | The Morning Altar'
+title: "Focus When Your Mind Is Scattered: Psalm 86:11 | The Morning Altar"
 slug: when-your-thoughts-are-divided-psalm-86-11
 status: approved
 channel: prayer2
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Your Thoughts Are Divided: Psalm 86:11 | The Morning Altar"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The First Light and the Divided Mind

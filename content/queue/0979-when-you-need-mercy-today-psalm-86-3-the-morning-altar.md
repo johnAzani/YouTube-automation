@@ -1,6 +1,6 @@
 ---
 id: 0979
-title: "When You Need Mercy to Start Again: Psalm 86:3 | The Morning Altar"
+title: "Asking For Mercy Every Morning: Psalm 86:3 | The Morning Altar"
 slug: when-you-need-mercy-today-psalm-86-3-the-morning-altar
 status: approved
 channel: prayer2
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Mercy to Start Again: Psalm 86:3 | The Morning Altar"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The Morning Cry for Mercy

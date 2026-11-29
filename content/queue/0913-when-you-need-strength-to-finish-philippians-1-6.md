@@ -1,6 +1,6 @@
 ---
 id: 0913
-title: 'When You Need Strength to Finish: Philippians 1:6 | The Morning Altar'
+title: "Trusting God to Complete His Work: Philippians 1:6 | The Morning Altar"
 slug: when-you-need-strength-to-finish-philippians-1-6
 status: approved
 channel: prayer2
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Strength to Finish: Philippians 1:6 | The Morning Altar"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The First Light and the Unfinished Task

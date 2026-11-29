@@ -1,6 +1,6 @@
 ---
 id: 0981
-title: 'When You Need Mercy to Start Again: Lamentations 3:23'
+title: "Starting Fresh Each Morning: Lamentations 3:23 | The Morning Altar"
 slug: when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar
 status: approved
 channel: prayer2
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Mercy to Start Again: Lamentations 3:23"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The First Light of Morning

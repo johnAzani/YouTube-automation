@@ -1,6 +1,6 @@
 ---
 id: 0982
-title: 'Remembering God''s Wonders of Old: Psalm 77:11 | The Morning Altar'
+title: "Holding Fast to God's Faithfulness: Psalm 77:11 | The Morning Altar"
 slug: remembering-gods-wonders-of-old-psalm-77-11
 status: approved
 channel: prayer2
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Remembering God's Wonders of Old: Psalm 77:11 | The Morning Altar"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer
