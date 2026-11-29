@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:04:31Z",
+  "generated_at": "2026-11-29T00:06:49Z",
   "monitor_generated_at": "2026-11-28T23:47:33.619471+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 963,
+    "published_total": 964,
     "published_longform": 287,
-    "published_shorts": 676,
-    "public_total": 961,
+    "published_shorts": 677,
+    "public_total": 962,
     "queued_longform": 205,
-    "queued_shorts": 7,
+    "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -416,23 +416,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 89,
+        "published_total": 90,
         "published_longform": 29,
-        "published_shorts": 60,
+        "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 89,
+        "public_total": 90,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0528",
-        "title": "Satisfied by the Open Hand of God: Psalm 145:15-16",
-        "format": "longform",
-        "youtube_video_id": "WC6zWf2UF7Q",
-        "watch_url": "https://youtu.be/WC6zWf2UF7Q",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T21:46:29Z"
+        "id": "SHORT-PROVISIONLUKE1V53",
+        "title": "Pray This Luke 1:53 Prayer for Open Doors & Provision | Your Hands Feel Empty Today #Shorts",
+        "format": "short",
+        "youtube_video_id": "ZU47WD2sEZs",
+        "watch_url": "https://www.youtube.com/shorts/ZU47WD2sEZs",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T00:05:40Z"
       },
       "next_queued_longform": {
         "id": "0529",
@@ -440,12 +440,7 @@
         "words": 1639,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-provisionluke1v53",
-        "scripture": "Luke 1:53",
-        "target_window_utc": "10:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-28",
@@ -676,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONLUKE1V53",
+      "slug": "short-provisionluke1v53-stewardship-prayer",
+      "file": "short-provisionluke1v53-stewardship-prayer.md",
+      "title": "Pray This Luke 1:53 Prayer for Open Doors & Provision | Your Hands Feel Empty Today #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T00:05:40Z",
+      "youtube_video_id": "ZU47WD2sEZs",
+      "watch_url": "https://www.youtube.com/shorts/ZU47WD2sEZs",
+      "youtu_be_url": "https://youtu.be/ZU47WD2sEZs",
+      "shorts_url": "https://www.youtube.com/shorts/ZU47WD2sEZs",
+      "studio_url": "https://studio.youtube.com/video/ZU47WD2sEZs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZU47WD2sEZs/hqdefault.jpg",
+      "thumb_text": "HE FILLS THE HUNGRY \u00b7 WITH GOOD THINGS",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 615
+    },
     {
       "id": "SHORT-HEALINGISAIAH40V1",
       "slug": "short-healingisaiah40v1-restoration-prayer",
@@ -26490,17 +26509,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-provisionluke1v53",
-        "file": "0000-short-provisionluke1v53.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 1:53",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-shieldisaiah7v14",
