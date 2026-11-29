@@ -2,7 +2,7 @@
 id: 0118
 title: 'Resting in the Presence of God: Psalm 134:1-3 | The Secret Place'
 slug: resting-in-the-presence-of-god-psalm-134
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-29"
+published_at: "2026-11-29T08:37:27Z"
+youtube_video_id: "3b3lIx6_5rE"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 419.77
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "poster"
 ---
 
 ## Scene 1 — The Sacred Hook & Evening Surrender
