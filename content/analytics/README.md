@@ -23,7 +23,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 **Counted: 58.4 hours (64% of all watch hours read).**
 
-The threshold asks 61.2 hours a day for the 64 days left before it doubles; the channels run at 3.5 a day.
+The threshold asks 62.2 hours a day for the 63 days left before it doubles; the channels run at 3.5 a day.
 
 **Release length: 13 minutes.** the median view of a measured video is 13.5 minutes (across 9 videos); a release is not built longer than that
 
@@ -37,9 +37,9 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| quiet | 29 | 429 | 2.3% |
-| poster | 7 | 124 | 0% (too few impressions) |
-| hook | 8 | 0 | — (too few impressions) |
+| quiet | 33 | 429 | 2.3% |
+| poster | 9 | 124 | 0% (too few impressions) |
+| hook | 12 | 0 | — (too few impressions) |
 
 Leader: **quiet** at 2.3% click rate.
 
@@ -59,7 +59,7 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | click rate to 4% | 4.2 |
 | watch time to 3 minutes and a 4% click rate | 4.2 |
 
-The threshold asks 62.5 hours a day; the channels produce 1.31. With both format levers at their documented levels it would be 4.193. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 6,927 impressions a day where it serves 464. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 63.49 hours a day; the channels produce 1.31. With both format levers at their documented levels it would be 4.193. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 7,037 impressions a day where it serves 464. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
