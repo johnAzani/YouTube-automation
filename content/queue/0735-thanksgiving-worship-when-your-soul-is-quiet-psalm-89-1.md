@@ -1,6 +1,6 @@
 ---
 id: '0735'
-title: 'Thanksgiving Worship When Your Soul Is Quiet: Psalm 89:1'
+title: "When Your Heart Is Still Quiet: Psalm 89:1 | The Praise Garden"
 slug: thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1
 status: approved
 channel: prayer9
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Thanksgiving Worship When Your Soul Is Quiet: Psalm 89:1"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

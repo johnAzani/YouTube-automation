@@ -1,6 +1,6 @@
 ---
 id: '0725'
-title: 'Thanksgiving Worship for His Great Benefits: Psalm 116:12-13'
+title: "When Your Cup Runs Over: Psalm 116:12-13 | The Praise Garden"
 slug: thanksgiving-worship-for-his-great-benefits-psalm-116
 status: approved
 channel: prayer9
@@ -71,6 +71,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Thanksgiving Worship for His Great Benefits: Psalm 116:12-13"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
