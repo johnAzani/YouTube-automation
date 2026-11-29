@@ -1,6 +1,6 @@
 ---
 id: 0987
-title: 'When You Need to See God''s Hand: Psalm 77:12 | The Morning Altar'
+title: "When Your Faith Feels Weary: Psalm 77:12 | The Morning Altar"
 slug: when-you-need-to-see-gods-hand
 status: approved
 channel: prayer2
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need to See God's Hand: Psalm 77:12 | The Morning Altar"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The Sunrise Posture
