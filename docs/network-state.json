@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:01:04Z",
+  "generated_at": "2026-11-29T09:25:47Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 975,
-    "published_longform": 294,
+    "published_total": 976,
+    "published_longform": 295,
     "published_shorts": 681,
-    "public_total": 973,
-    "queued_longform": 205,
-    "queued_shorts": 6,
+    "public_total": 974,
+    "queued_longform": 204,
+    "queued_shorts": 3,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -605,36 +605,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 82,
-        "published_longform": 21,
+        "published_total": 83,
+        "published_longform": 22,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 82,
-        "queued_longform": 21,
+        "public_total": 83,
+        "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDISAIAH40V3",
-        "title": "Pray This Isaiah 40:3 Prayer for God's Guidance | Advent Season Of Waiting #Shorts",
-        "format": "short",
-        "youtube_video_id": "QwSVNUrCCcM",
-        "watch_url": "https://www.youtube.com/shorts/QwSVNUrCCcM",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T00:13:33Z"
-      },
-      "next_queued_longform": {
         "id": "0820",
         "title": "A Plain Path Through Uncertain Ground: Psalm 27:11 | The Guided Path",
-        "words": 1056,
+        "format": "longform",
+        "youtube_video_id": "khvaLIGCVqc",
+        "watch_url": "https://youtu.be/khvaLIGCVqc",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T09:24:44Z"
+      },
+      "next_queued_longform": {
+        "id": "0822",
+        "title": "Seeking Direction on an Unclear Road: Psalm 5:8 | The Guided Path",
+        "words": 1355,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedexodus33v14",
-        "scripture": "Exodus 33:14",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-29",
@@ -661,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0820",
+      "slug": "a-plain-path-through-uncertain-ground-psalm-27-11",
+      "file": "0820-a-plain-path-through-uncertain-ground-psalm-27-11.md",
+      "title": "A Plain Path Through Uncertain Ground: Psalm 27:11 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T09:24:44Z",
+      "youtube_video_id": "khvaLIGCVqc",
+      "watch_url": "https://youtu.be/khvaLIGCVqc",
+      "youtu_be_url": "https://youtu.be/khvaLIGCVqc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/khvaLIGCVqc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/khvaLIGCVqc/hqdefault.jpg",
+      "thumb_text": "TEACH ME THY WAY",
+      "thumbnail_pending": false,
+      "duration_label": "6m 43s",
+      "words": 1056
+    },
     {
       "id": "0901",
       "slug": "before-the-world-calls-your-name-psalm-63-1",
@@ -25872,19 +25891,6 @@
         "words": 1505
       },
       {
-        "id": "0820",
-        "slug": "a-plain-path-through-uncertain-ground-psalm-27-11",
-        "file": "0820-a-plain-path-through-uncertain-ground-psalm-27-11.md",
-        "title": "A Plain Path Through Uncertain Ground: Psalm 27:11 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1056
-      },
-      {
         "id": "0822",
         "slug": "direction-when-the-next-step-is-unclear-psalm-5-8-the-guided path",
         "file": "0822-direction-when-the-next-step-is-unclear-psalm-5-8-the-guided path.md",
@@ -26763,39 +26769,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedexodus33v14",
-        "file": "0829-short-guidedexodus33v14.yml",
-        "companion_longform_id": "0829",
-        "scripture": "Exodus 33:14",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedjeremiah29v11",
-        "file": "0835-short-guidedjeremiah29v11.yml",
-        "companion_longform_id": "0835",
-        "scripture": "Jeremiah 29:11",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedjeremiah33v3",
-        "file": "0836-short-guidedjeremiah33v3.yml",
-        "companion_longform_id": "0836",
-        "scripture": "Jeremiah 33:3",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       }
     ]
   },

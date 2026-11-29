@@ -2,7 +2,7 @@
 id: 0820
 title: 'A Plain Path Through Uncertain Ground: Psalm 27:11 | The Guided Path'
 slug: a-plain-path-through-uncertain-ground-psalm-27-11
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-29"
+published_at: "2026-11-29T09:24:44Z"
+youtube_video_id: "khvaLIGCVqc"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 403.22
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
