@@ -10,13 +10,6 @@
     },
     {
       "late_minutes": 211,
-      "name": "Growth autopilot",
-      "ran_at": "2026-11-28T05:45:27+00:00",
-      "slot": "2026-11-28T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
-    {
-      "late_minutes": 211,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-11-28T08:08:58+00:00",
       "slot": "2026-11-28T04:37:00+00:00",
@@ -72,8 +65,8 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-29T00:56:28.842195+00:00",
-  "last_run_at": "2026-11-29T00:55:42+00:00",
+  "generated_at": "2026-11-29T02:38:23.884206+00:00",
+  "last_run_at": "2026-11-29T02:37:33+00:00",
   "on_time": [
     {
       "late_minutes": 93,
