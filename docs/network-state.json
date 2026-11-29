@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:59:18Z",
+  "generated_at": "2026-11-29T00:04:31Z",
   "monitor_generated_at": "2026-11-28T23:47:33.619471+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 962,
+    "published_total": 963,
     "published_longform": 287,
-    "published_shorts": 675,
-    "public_total": 960,
+    "published_shorts": 676,
+    "public_total": 961,
     "queued_longform": 205,
-    "queued_shorts": 8,
+    "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -353,23 +353,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 89,
+        "published_total": 90,
         "published_longform": 27,
-        "published_shorts": 62,
+        "published_shorts": 63,
         "thumbnail_pending": 0,
-        "public_total": 89,
+        "public_total": 90,
         "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0423",
-        "title": "A Strong Hold in the Day of Trouble: Nahum 1:7 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "Mavg3e3MxZk",
-        "watch_url": "https://youtu.be/Mavg3e3MxZk",
-        "published_on": "2026-11-28",
-        "published_at": "2026-11-28T22:02:12Z"
+        "id": "SHORT-HEALINGISAIAH40V1",
+        "title": "Pray This Isaiah 40:1-2 Healing Prayer for Peace & Strength | God Sees Your Weary Hear #Shorts",
+        "format": "short",
+        "youtube_video_id": "LULiN_nO91o",
+        "watch_url": "https://www.youtube.com/shorts/LULiN_nO91o",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T00:03:13Z"
       },
       "next_queued_longform": {
         "id": "0424",
@@ -377,12 +377,7 @@
         "words": 1196,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-healingisaiah40v1",
-        "scripture": "Isaiah 40:1-2",
-        "target_window_utc": "15:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-11-28",
@@ -681,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGISAIAH40V1",
+      "slug": "short-healingisaiah40v1-restoration-prayer",
+      "file": "short-healingisaiah40v1-restoration-prayer.md",
+      "title": "Pray This Isaiah 40:1-2 Healing Prayer for Peace & Strength | God Sees Your Weary Hear #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T00:03:13Z",
+      "youtube_video_id": "LULiN_nO91o",
+      "watch_url": "https://www.youtube.com/shorts/LULiN_nO91o",
+      "youtu_be_url": "https://youtu.be/LULiN_nO91o",
+      "shorts_url": "https://www.youtube.com/shorts/LULiN_nO91o",
+      "studio_url": "https://studio.youtube.com/video/LULiN_nO91o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LULiN_nO91o/hqdefault.jpg",
+      "thumb_text": "IN THIS ADVENT \u00b7 SEASON",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 626
+    },
     {
       "id": "SHORT-MORNINGJOHN1V4",
       "slug": "short-morningjohn1v4-sunrise-prayer",
@@ -26460,17 +26479,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingisaiah40v1",
-        "file": "0000-short-healingisaiah40v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 40:1-2",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-midnightluke1v68",
