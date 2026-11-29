@@ -2,7 +2,7 @@
 id: '0110'
 title: "Strength to Keep Running: Hebrews 12:1-2 | The Midday Watch"
 slug: when-the-race-feels-too-long-hebrews-12-1-2
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -77,6 +77,16 @@ originality:
   source_notes: true
 title_before: "When the Race Feels Too Long: Hebrews 12:1-2 | The Midday Watch"
 queue_title_fixed_at: "2026-11-27"
+published_on: "2026-11-29"
+published_at: "2026-11-29T08:37:47Z"
+youtube_video_id: "GkkMltw49Z0"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 410.53
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — The Noonday Pause
