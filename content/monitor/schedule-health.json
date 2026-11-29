@@ -72,8 +72,8 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-29T00:45:11.044021+00:00",
-  "last_run_at": "2026-11-29T00:44:21+00:00",
+  "generated_at": "2026-11-29T00:56:28.842195+00:00",
+  "last_run_at": "2026-11-29T00:55:42+00:00",
   "on_time": [
     {
       "late_minutes": 93,
@@ -90,6 +90,13 @@
       "workflow": "metrics.yml"
     },
     {
+      "late_minutes": 32,
+      "name": "Automation monitor",
+      "ran_at": "2026-11-29T00:55:42+00:00",
+      "slot": "2026-11-29T00:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 36,
       "name": "Produce video",
       "ran_at": "2026-11-28T23:50:36+00:00",
@@ -97,10 +104,10 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 29,
+      "late_minutes": 8,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-11-28T22:16:04+00:00",
-      "slot": "2026-11-28T21:47:00+00:00",
+      "ran_at": "2026-11-29T00:55:42+00:00",
+      "slot": "2026-11-29T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
