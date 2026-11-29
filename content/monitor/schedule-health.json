@@ -51,8 +51,8 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-29T18:47:24.953593+00:00",
-  "last_run_at": "2026-11-29T18:46:31+00:00",
+  "generated_at": "2026-11-29T18:52:03.837572+00:00",
+  "last_run_at": "2026-11-29T18:51:16+00:00",
   "on_time": [
     {
       "late_minutes": 57,
@@ -102,6 +102,13 @@
       "ran_at": "2026-11-29T07:46:26+00:00",
       "slot": "2026-11-29T05:47:00+00:00",
       "workflow": "reporting-jobs.yml"
+    },
+    {
+      "late_minutes": 4,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-11-29T18:51:16+00:00",
+      "slot": "2026-11-29T18:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     }
   ],
   "silence_minutes": 0,
