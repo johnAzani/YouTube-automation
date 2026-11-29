@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["YOUR CHILDREN", "ARE SET APART", "ISAIAH 8:18", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-29T16:37:16Z"
+thumbnail_retry_after: "2026-12-06T17:59:25Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your children are quiet in their beds. You wonder what world waits outside their door tomorrow. Hear the word of the Lord from Isaiah: Behold, I and the children whom the LORD hath given me are for signs and for wonders in Israel from the LORD of hosts, which dwelleth in mount Zion. Heavenly Father, cover our household tonight with Your peace. Set our children apart as living signs of Your grace and holy truth. Where the world brings uncertainty, anchor their young hearts firmly in Your love. Shield their lives from harm and guide every step they take. Amen. Rest now, for your children are quiet in their beds.

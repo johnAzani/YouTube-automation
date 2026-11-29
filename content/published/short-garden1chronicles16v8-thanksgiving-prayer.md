@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN THOUGHTS CROWD", "YOUR QUIET ROOM", "1 CHRONICLES 16:8-10", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-29T16:37:41Z"
+thumbnail_retry_after: "2026-12-06T17:59:30Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 When tired thoughts crowd your quiet room, turn to the Lord. Scripture tells us: Give thanks unto the LORD, call upon his name, make known his deeds among the people. Sing unto him, sing psalms unto him, talk ye of all his wondrous works. Glory ye in his holy name: let the heart of them rejoice that seek the LORD. Father, we give thanks for your constant goodness right where we are. Remind us of your wondrous works, quiet our restless hearts, and fill us with gladness as we seek your holy face. Amen. When tired thoughts crowd your quiet room.
