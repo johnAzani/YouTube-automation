@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:55:39Z",
+  "generated_at": "2026-11-29T21:59:56Z",
   "monitor_generated_at": "2026-11-29T18:45:09.064308+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 991,
-    "published_longform": 310,
+    "published_total": 992,
+    "published_longform": 311,
     "published_shorts": 681,
-    "public_total": 989,
-    "queued_longform": 195,
+    "public_total": 990,
+    "queued_longform": 194,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 103,
-        "published_longform": 33,
+        "published_total": 104,
+        "published_longform": 34,
         "published_shorts": 70,
-        "thumbnail_pending": 102,
-        "public_total": 103,
-        "queued_longform": 18,
+        "thumbnail_pending": 103,
+        "public_total": 104,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0232",
-        "title": "The Midnight Wrestle at Jabbok: Genesis 32:24-28 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "88KuZW2Y-BM",
-        "watch_url": "https://youtu.be/88KuZW2Y-BM",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T12:59:43Z"
-      },
-      "next_queued_longform": {
         "id": "0233",
         "title": "Peace Under Heavy Opposition: Romans 16:20 | The Midnight Watch",
-        "words": 1381,
+        "format": "longform",
+        "youtube_video_id": "zYPEFpslMEo",
+        "watch_url": "https://youtu.be/zYPEFpslMEo",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T21:58:49Z"
+      },
+      "next_queued_longform": {
+        "id": "0234",
+        "title": "Before Zerubbabel Thou Shalt Become a Plain: Zechariah 4:7",
+        "words": 1689,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0233",
+      "slug": "when-resistance-meets-the-god-of-peace-romans-16-20",
+      "file": "0233-when-resistance-meets-the-god-of-peace-romans-16-20.md",
+      "title": "Peace Under Heavy Opposition: Romans 16:20 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T21:58:49Z",
+      "youtube_video_id": "zYPEFpslMEo",
+      "watch_url": "https://youtu.be/zYPEFpslMEo",
+      "youtu_be_url": "https://youtu.be/zYPEFpslMEo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/zYPEFpslMEo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zYPEFpslMEo/hqdefault.jpg",
+      "thumb_text": "UNDER YOUR FEET",
+      "thumbnail_pending": true,
+      "duration_label": "9m 09s",
+      "words": 1381
+    },
     {
       "id": "0628",
       "slug": "the-blessing-of-the-lord-that-keeps-you-numbers-6-24-26",
@@ -24788,19 +24812,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0233",
-        "slug": "when-resistance-meets-the-god-of-peace-romans-16-20",
-        "file": "0233-when-resistance-meets-the-god-of-peace-romans-16-20.md",
-        "title": "Peace Under Heavy Opposition: Romans 16:20 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1381
       },
       {
         "id": "0234",

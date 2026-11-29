@@ -2,7 +2,7 @@
 id: '0233'
 title: "Peace Under Heavy Opposition: Romans 16:20 | The Midnight Watch"
 slug: when-resistance-meets-the-god-of-peace-romans-16-20
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,16 @@ originality:
   source_notes: true
 title_before: "When Resistance Meets the God of Peace: Romans 16:20"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-11-29"
+published_at: "2026-11-29T21:58:49Z"
+youtube_video_id: "zYPEFpslMEo"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 548.66
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Awakening
