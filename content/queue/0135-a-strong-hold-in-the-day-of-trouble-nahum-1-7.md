@@ -1,6 +1,6 @@
 ---
 id: '0135'
-title: 'A Strong Hold in the Day of Trouble: Nahum 1:7 | The Secret Place'
+title: "A Place of Refuge When Trouble Comes: Nahum 1:7 | The Secret Place"
 slug: a-strong-hold-in-the-day-of-trouble-nahum-1-7
 status: approved
 channel: secret-place
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "A Strong Hold in the Day of Trouble: Nahum 1:7 | The Secret Place"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The Midnight Shelter
