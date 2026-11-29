@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:01:06Z",
+  "generated_at": "2026-11-29T13:01:18Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 980,
-    "published_longform": 299,
+    "published_total": 981,
+    "published_longform": 300,
     "published_shorts": 681,
-    "public_total": 978,
-    "queued_longform": 205,
+    "public_total": 979,
+    "queued_longform": 204,
     "queued_shorts": 2,
     "automations_ok": 9,
     "automations_total": 15,
@@ -411,28 +411,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 91,
-        "published_longform": 30,
+        "published_total": 92,
+        "published_longform": 31,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 91,
-        "queued_longform": 15,
+        "public_total": 92,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0529",
-        "title": "When Supplies Run Low: Ephesians 3:20 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "FIUktoXGQX8",
-        "watch_url": "https://youtu.be/FIUktoXGQX8",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T09:42:44Z"
-      },
-      "next_queued_longform": {
         "id": "0530",
         "title": "The Generous Soul and the Open Hand: Proverbs 11:24-25",
-        "words": 1418,
+        "format": "longform",
+        "youtube_video_id": "LiMylVkzzRw",
+        "watch_url": "https://youtu.be/LiMylVkzzRw",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T13:00:15Z"
+      },
+      "next_queued_longform": {
+        "id": "0531",
+        "title": "When Blessings Chase You Down: Deuteronomy 28:2-6",
+        "words": 1513,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -656,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0530",
+      "slug": "the-generous-soul-and-the-open-hand-proverbs-11-24-25",
+      "file": "0530-the-generous-soul-and-the-open-hand-proverbs-11-24-25.md",
+      "title": "The Generous Soul and the Open Hand: Proverbs 11:24-25",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T13:00:15Z",
+      "youtube_video_id": "LiMylVkzzRw",
+      "watch_url": "https://youtu.be/LiMylVkzzRw",
+      "youtu_be_url": "https://youtu.be/LiMylVkzzRw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/LiMylVkzzRw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LiMylVkzzRw/hqdefault.jpg",
+      "thumb_text": "WATERED IN RETURN",
+      "thumbnail_pending": false,
+      "duration_label": "9m 33s",
+      "words": 1418
+    },
     {
       "id": "0232",
       "slug": "the-midnight-wrestle-at-jabbok-genesis-32-24-28-the-midnight-watch",
@@ -25257,19 +25281,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1790
-      },
-      {
-        "id": "0530",
-        "slug": "the-generous-soul-and-the-open-hand-proverbs-11-24-25",
-        "file": "0530-the-generous-soul-and-the-open-hand-proverbs-11-24-25.md",
-        "title": "The Generous Soul and the Open Hand: Proverbs 11:24-25",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1418
       },
       {
         "id": "0531",

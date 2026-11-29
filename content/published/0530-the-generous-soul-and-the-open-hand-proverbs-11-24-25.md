@@ -2,7 +2,7 @@
 id: '0530'
 title: 'The Generous Soul and the Open Hand: Proverbs 11:24-25'
 slug: the-generous-soul-and-the-open-hand-proverbs-11-24-25
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-29"
+published_at: "2026-11-29T13:00:15Z"
+youtube_video_id: "LiMylVkzzRw"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 572.66
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
