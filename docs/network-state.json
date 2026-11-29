@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:05:14Z",
+  "generated_at": "2026-11-29T16:33:20Z",
   "monitor_generated_at": "2026-11-29T07:43:31.422531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 983,
-    "published_longform": 302,
+    "published_total": 984,
+    "published_longform": 303,
     "published_shorts": 681,
-    "public_total": 981,
-    "queued_longform": 203,
+    "public_total": 982,
+    "queued_longform": 202,
     "queued_shorts": 0,
     "automations_ok": 9,
     "automations_total": 15,
@@ -285,28 +285,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 90,
-        "published_longform": 29,
+        "published_total": 91,
+        "published_longform": 30,
         "published_shorts": 61,
-        "thumbnail_pending": 90,
-        "public_total": 90,
-        "queued_longform": 16,
+        "thumbnail_pending": 91,
+        "public_total": 91,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0328",
-        "title": "When Your Household Needs Hope and Peace: Romans 15:13",
-        "format": "longform",
-        "youtube_video_id": "KL8uwP7Wlro",
-        "watch_url": "https://youtu.be/KL8uwP7Wlro",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T08:37:43Z"
-      },
-      "next_queued_longform": {
         "id": "0329",
         "title": "When You Worry Your Family Will Stray: Jude 1:24-25 | The Family Altar",
-        "words": 1383,
+        "format": "longform",
+        "youtube_video_id": "PYYn6Gyi9fg",
+        "watch_url": "https://youtu.be/PYYn6Gyi9fg",
+        "published_on": "2026-11-29",
+        "published_at": "2026-11-29T16:32:17Z"
+      },
+      "next_queued_longform": {
+        "id": "0330",
+        "title": "Passing Down the Works of God: Psalm 78:4-7 | The Family Altar",
+        "words": 1581,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0329",
+      "slug": "when-you-worry-your-family-will-stray-jude-1-24-25-the-family-altar",
+      "file": "0329-when-you-worry-your-family-will-stray-jude-1-24-25-the-family-altar.md",
+      "title": "When You Worry Your Family Will Stray: Jude 1:24-25 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-29",
+      "published_at": "2026-11-29T16:32:17Z",
+      "youtube_video_id": "PYYn6Gyi9fg",
+      "watch_url": "https://youtu.be/PYYn6Gyi9fg",
+      "youtu_be_url": "https://youtu.be/PYYn6Gyi9fg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/PYYn6Gyi9fg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PYYn6Gyi9fg/hqdefault.jpg",
+      "thumb_text": "KEPT BY HIS GRACE",
+      "thumbnail_pending": true,
+      "duration_label": "9m 26s",
+      "words": 1383
+    },
     {
       "id": "0111",
       "slug": "when-words-are-heated-james-1-19-20",
@@ -24856,19 +24880,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0329",
-        "slug": "when-you-worry-your-family-will-stray-jude-1-24-25-the-family-altar",
-        "file": "0329-when-you-worry-your-family-will-stray-jude-1-24-25-the-family-altar.md",
-        "title": "When You Worry Your Family Will Stray: Jude 1:24-25 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1383
       },
       {
         "id": "0330",
