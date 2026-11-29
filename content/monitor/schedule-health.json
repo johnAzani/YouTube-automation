@@ -51,8 +51,8 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-11-29T03:43:25.590184+00:00",
-  "last_run_at": "2026-11-29T03:42:42+00:00",
+  "generated_at": "2026-11-29T03:50:50.729711+00:00",
+  "last_run_at": "2026-11-29T03:49:59+00:00",
   "on_time": [
     {
       "late_minutes": 93,
@@ -60,6 +60,13 @@
       "ran_at": "2026-11-25T20:47:53+00:00",
       "slot": "2026-11-25T19:14:00+00:00",
       "workflow": "community.yml"
+    },
+    {
+      "late_minutes": 92,
+      "name": "Growth autopilot",
+      "ran_at": "2026-11-29T03:46:09+00:00",
+      "slot": "2026-11-29T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
     },
     {
       "late_minutes": 97,
@@ -83,10 +90,10 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 8,
+      "late_minutes": 2,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-11-29T00:55:42+00:00",
-      "slot": "2026-11-29T00:47:00+00:00",
+      "ran_at": "2026-11-29T03:49:59+00:00",
+      "slot": "2026-11-29T03:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
