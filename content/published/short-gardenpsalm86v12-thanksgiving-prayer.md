@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["GIVE THANKS", "TO THE LORD", "WITH YOUR WHOLE HEART", "THE PRAISE GARDEN"]
 thumbnail_kicker: ""
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-29T00:49:16Z"
+thumbnail_retry_after: "2026-12-06T00:57:19Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 If that heavy decision weighing on your mind feels impossible to resolve, stay right here. I will praise thee, O Lord my God, with all my heart: and I will glorify thy name for evermore. Lord, help me to bring this same sincere devotion into my current circumstances right now. When my heart feels divided by fear or doubt, remind me of Your unchanging character. I offer You my full attention today, letting go of the need to control outcomes. Thank You for the grace that sustains me and for the hope found in Your word.

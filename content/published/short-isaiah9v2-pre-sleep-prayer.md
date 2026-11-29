@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["GREAT LIGHT", "IN THE SHADOW", "BEDTIME PRAYER", "ISAIAH 9:2"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Advent night finds you waiting in the dark. Isaiah wrote, The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined. Lord, in these quiet weeks of Advent, we bring every lingering fear and heavy shadow into your presence. As we wait for Christmas, let the promise of Christ's coming shine warmth into this silent room. Grant this weary heart restful sleep tonight, trusting that your morning light is already on its way. Amen. Advent night finds you waiting in the dark.
