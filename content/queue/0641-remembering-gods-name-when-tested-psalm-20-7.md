@@ -1,6 +1,6 @@
 ---
 id: '0641'
-title: 'Remembering God''s Name When Tested: Psalm 20:7 | The Covenant Shield'
+title: "When Outward Resources Fail: Psalm 20:7 | The Covenant Shield"
 slug: remembering-gods-name-when-tested-psalm-20-7
 status: approved
 channel: prayer8
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Remembering God's Name When Tested: Psalm 20:7 | The Covenant Shield"
+queue_title_fixed_at: "2026-11-29"
 ---
 
 ## Scene 1 — The Strong Tower of the Almighty
