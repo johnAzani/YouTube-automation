@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["STAY VIGILANT", "BEYOND THE WEARINESS", "HEAR THE CALL", "KEEP THE WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-29T17:48:23Z"
+thumbnail_retry_after: "2026-12-06T18:44:57Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That restlessness keeping you awake is the Lord calling you to his side. And he cometh unto the disciples, and findeth them asleep, and saith unto Peter, What, could ye not watch with me one hour? Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak. Lord, strengthen my resolve in this quiet hour. Keep my heart alert and fixed upon your holy truth. Deliver me from wandering thoughts. Make me a faithful watcher who guards the door of my soul. Let your grace sustain me when the world grows cold and my spirit finds its rest in you.
