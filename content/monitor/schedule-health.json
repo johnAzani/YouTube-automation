@@ -37,16 +37,9 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-11-30T06:15:15.651952+00:00",
-  "last_run_at": "2026-11-30T06:14:17+00:00",
+  "generated_at": "2026-11-30T11:39:37.837847+00:00",
+  "last_run_at": "2026-11-30T11:38:48+00:00",
   "on_time": [
-    {
-      "late_minutes": 100,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-11-29T20:54:31+00:00",
-      "slot": "2026-11-29T19:14:00+00:00",
-      "workflow": "comments.yml"
-    },
     {
       "late_minutes": 100,
       "name": "Autonomous Community Tab Automation",
@@ -69,17 +62,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 50,
-      "name": "Automation monitor",
-      "ran_at": "2026-11-30T04:13:35+00:00",
-      "slot": "2026-11-30T03:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 26,
+      "late_minutes": 111,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-11-30T04:13:35+00:00",
-      "slot": "2026-11-30T03:47:00+00:00",
+      "ran_at": "2026-11-30T11:38:48+00:00",
+      "slot": "2026-11-30T09:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
