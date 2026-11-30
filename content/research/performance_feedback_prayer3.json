@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-29T10:19:51.162707+00:00",
-  "as_of": "2026-11-29",
+  "generated_at": "2026-11-30T04:17:18.671701+00:00",
+  "as_of": "2026-11-30",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 17,
+  "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 105,
+    "receipt_video_ids": 107,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 17,
+    "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 7,
+    "longform_too_young_or_undated": 6,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -49,6 +49,14 @@
       "top_scripture": ""
     },
     {
+      "theme": "daily_guidance_wisdom",
+      "videos": 1,
+      "measured_videos": 0,
+      "avg_score": 0.0,
+      "avg_engagement": 0.0,
+      "top_scripture": ""
+    },
+    {
       "theme": "light_courage",
       "videos": 1,
       "measured_videos": 0,
@@ -59,134 +67,139 @@
   ],
   "shorts": {
     "measured_shorts": 32,
-    "total_shorts": 33,
+    "total_shorts": 32,
     "sufficient_data": true,
-    "avg_views": 5.7,
-    "median_views": 5,
-    "total_views": 183,
+    "avg_views": 5.5,
+    "median_views": 4,
+    "total_views": 176,
     "minimum_age_days": 2,
     "by_book": {
       "1 corinthians": {
         "shorts": 1,
         "avg_views": 6.0,
-        "ratio": 1.016
+        "ratio": 1.03
       },
       "1 kings": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.783
+        "ratio": 0.788
       },
       "1 peter": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.783
+        "ratio": 0.788
       },
       "1 thessalonians": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.842
+        "ratio": 0.848
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.958
+        "ratio": 0.97
       },
       "2 corinthians": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.783
+        "ratio": 0.788
       },
       "ecclesiastes": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.958
+        "ratio": 0.97
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 1.716
+        "ratio": 1.758
+      },
+      "galatians": {
+        "shorts": 1,
+        "avg_views": 3.0,
+        "ratio": 0.848
       },
       "habakkuk": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.842
+        "ratio": 0.848
       },
       "hebrews": {
         "shorts": 2,
         "avg_views": 2.0,
-        "ratio": 0.675
+        "ratio": 0.682
       },
       "isaiah": {
         "shorts": 2,
         "avg_views": 5.5,
-        "ratio": 0.981
+        "ratio": 1.0
       },
       "james": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.725
+        "ratio": 0.727
       },
       "john": {
-        "shorts": 2,
-        "avg_views": 6.0,
-        "ratio": 1.025
+        "shorts": 1,
+        "avg_views": 2.0,
+        "ratio": 0.788
       },
       "joshua": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.842
+        "ratio": 0.848
       },
       "mark": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.725
+        "ratio": 0.727
       },
       "nehemiah": {
         "shorts": 3,
         "avg_views": 13.0,
-        "ratio": 1.764
+        "ratio": 1.818
       },
       "philippians": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.725
+        "ratio": 0.727
       },
       "proverbs": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.783
+        "ratio": 0.788
       },
       "psalm": {
         "shorts": 9,
         "avg_views": 7.0,
-        "ratio": 1.183
+        "ratio": 1.223
       }
     },
     "by_theme": {
       "anxiety_peace": {
         "shorts": 2,
         "avg_views": 1.0,
-        "ratio": 0.587
+        "ratio": 0.591
       },
       "daily_guidance_wisdom": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.725
+        "ratio": 0.727
       },
       "midday_strength_endurance": {
-        "shorts": 24,
-        "avg_views": 6.2,
-        "ratio": 1.079
+        "shorts": 23,
+        "avg_views": 6.0,
+        "ratio": 1.091
       },
       "protection": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.783
+        "ratio": 0.788
       },
       "stillness_refuge": {
-        "shorts": 4,
-        "avg_views": 7.2,
-        "ratio": 1.179
+        "shorts": 5,
+        "avg_views": 6.4,
+        "ratio": 1.117
       }
     },
     "guidance": [
@@ -205,13 +218,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-11-25",
+      "counted_through": "2026-11-26",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 9,
-      "without_views": 48,
+      "without_videos": 11,
+      "without_views": 50,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 9 without it drew 48, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 11 without it drew 50, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "start your day",
@@ -219,13 +232,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-11-25",
+      "counted_through": "2026-11-26",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 9,
-      "without_views": 48,
+      "without_videos": 11,
+      "without_views": 50,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 9 without it drew 48, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 11 without it drew 50, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "blessed morning",
@@ -233,13 +246,13 @@
       "opened": "2026-11-24",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-11-25",
+      "counted_through": "2026-11-26",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 2,
-      "without_views": 7,
+      "without_videos": 4,
+      "without_views": 9,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 2 without it drew 7, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 4 without it drew 9, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
