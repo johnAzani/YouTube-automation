@@ -2,7 +2,7 @@
 id: 0903
 title: "Before the Day Begins Its Rush: Psalm 5:3 | The Morning Altar"
 slug: when-you-need-god-first-today-psalm-5-3
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -79,6 +79,16 @@ originality:
   source_notes: true
 title_before: "When You Need God First Today: Psalm 5:3 | The Morning Altar"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-11-30"
+published_at: "2026-11-30T01:44:57Z"
+youtube_video_id: "QJ_4rauXpf4"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 624.18
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "poster"
 ---
 
 ## Scene 1 — The First Sound of the Morning

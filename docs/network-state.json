@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:31:43Z",
+  "generated_at": "2026-11-30T01:46:16Z",
   "monitor_generated_at": "2026-11-30T00:29:51.821005+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 997,
-    "published_longform": 316,
+    "published_total": 998,
+    "published_longform": 317,
     "published_shorts": 681,
-    "public_total": 995,
-    "queued_longform": 189,
+    "public_total": 996,
+    "queued_longform": 188,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 129,
-        "published_longform": 41,
+        "published_total": 130,
+        "published_longform": 42,
         "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 128,
-        "queued_longform": 31,
+        "public_total": 129,
+        "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0902",
-        "title": "Focus When Your Mind Is Scattered: Psalm 86:11 | The Morning Altar",
+        "id": "0903",
+        "title": "Before the Day Begins Its Rush: Psalm 5:3 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "vDHpVYQ3N5A",
-        "watch_url": "https://youtu.be/vDHpVYQ3N5A",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T17:33:42Z"
+        "youtube_video_id": "QJ_4rauXpf4",
+        "watch_url": "https://youtu.be/QJ_4rauXpf4",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T01:44:57Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0903",
+      "slug": "when-you-need-god-first-today-psalm-5-3",
+      "file": "0903-when-you-need-god-first-today-psalm-5-3.md",
+      "title": "Before the Day Begins Its Rush: Psalm 5:3 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T01:44:57Z",
+      "youtube_video_id": "QJ_4rauXpf4",
+      "watch_url": "https://youtu.be/QJ_4rauXpf4",
+      "youtu_be_url": "https://youtu.be/QJ_4rauXpf4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/QJ_4rauXpf4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/QJ_4rauXpf4/hqdefault.jpg",
+      "thumb_text": "HEAR ME AT DAWN",
+      "thumbnail_pending": false,
+      "duration_label": "10m 24s",
+      "words": 1680
+    },
     {
       "id": "0330",
       "slug": "passing-down-the-works-of-god-psalm-78-4-7",
@@ -26453,19 +26477,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1431
-      },
-      {
-        "id": "0903",
-        "slug": "when-you-need-god-first-today-psalm-5-3",
-        "file": "0903-when-you-need-god-first-today-psalm-5-3.md",
-        "title": "Before the Day Begins Its Rush: Psalm 5:3 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1680
       },
       {
         "id": "0904",
