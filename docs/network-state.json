@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:53:05Z",
+  "generated_at": "2026-11-30T20:06:08Z",
   "monitor_generated_at": "2026-11-30T14:01:07.125141+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1011,
-    "published_longform": 330,
+    "published_total": 1012,
+    "published_longform": 331,
     "published_shorts": 681,
-    "public_total": 1009,
-    "queued_longform": 175,
+    "public_total": 1010,
+    "queued_longform": 174,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 121,
-        "published_longform": 37,
+        "published_total": 122,
+        "published_longform": 38,
         "published_shorts": 84,
         "thumbnail_pending": 1,
-        "public_total": 120,
-        "queued_longform": 24,
+        "public_total": 121,
+        "queued_longform": 23,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0121",
-        "title": "Safe in the Shadow of His Wings: Psalm 17:8 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "cA1314itcP8",
-        "watch_url": "https://youtu.be/cA1314itcP8",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T12:38:52Z"
-      },
-      "next_queued_longform": {
         "id": "0122",
         "title": "Under the Shadow of His Wings: Psalm 36:7 | The Secret Place",
-        "words": 1382,
+        "format": "longform",
+        "youtube_video_id": "EtCssATiyHE",
+        "watch_url": "https://youtu.be/EtCssATiyHE",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T20:04:49Z"
+      },
+      "next_queued_longform": {
+        "id": "0123",
+        "title": "Safe in the Dark: Psalm 57:1 | The Secret Place",
+        "words": 1649,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0122",
+      "slug": "under-the-shadow-of-his-wings-psalm-36-7",
+      "file": "0122-under-the-shadow-of-his-wings-psalm-36-7.md",
+      "title": "Under the Shadow of His Wings: Psalm 36:7 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T20:04:49Z",
+      "youtube_video_id": "EtCssATiyHE",
+      "watch_url": "https://youtu.be/EtCssATiyHE",
+      "youtu_be_url": "https://youtu.be/EtCssATiyHE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/EtCssATiyHE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EtCssATiyHE/hqdefault.jpg",
+      "thumb_text": "PRECIOUS MERCY",
+      "thumbnail_pending": false,
+      "duration_label": "9m 20s",
+      "words": 1382
+    },
     {
       "id": "0431",
       "slug": "restoration-when-trials-bruise-the-spirit-job-5-18",
@@ -24930,19 +24954,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0122",
-        "slug": "under-the-shadow-of-his-wings-psalm-36-7",
-        "file": "0122-under-the-shadow-of-his-wings-psalm-36-7.md",
-        "title": "Under the Shadow of His Wings: Psalm 36:7 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1382
       },
       {
         "id": "0123",
