@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:03:13Z",
+  "generated_at": "2026-11-30T19:53:05Z",
   "monitor_generated_at": "2026-11-30T14:01:07.125141+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1010,
-    "published_longform": 329,
+    "published_total": 1011,
+    "published_longform": 330,
     "published_shorts": 681,
-    "public_total": 1008,
-    "queued_longform": 176,
+    "public_total": 1009,
+    "queued_longform": 175,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -348,28 +348,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 94,
-        "published_longform": 31,
+        "published_total": 95,
+        "published_longform": 32,
         "published_shorts": 63,
         "thumbnail_pending": 0,
-        "public_total": 94,
-        "queued_longform": 16,
+        "public_total": 95,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0430",
-        "title": "I Will Bring It Health and Cure: Jeremiah 33:6 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "UyQ3l7Qk4XY",
-        "watch_url": "https://youtu.be/UyQ3l7Qk4XY",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T13:25:29Z"
-      },
-      "next_queued_longform": {
         "id": "0431",
         "title": "Restoration When Trials Bruise the Spirit: Job 5:18 | The Healing Balm",
-        "words": 930,
+        "format": "longform",
+        "youtube_video_id": "oqGRZHi7_5c",
+        "watch_url": "https://youtu.be/oqGRZHi7_5c",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T19:52:02Z"
+      },
+      "next_queued_longform": {
+        "id": "0432",
+        "title": "Carrying Grief Through the Long Day: Isaiah 61:1-3 | The Healing Balm",
+        "words": 1616,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0431",
+      "slug": "restoration-when-trials-bruise-the-spirit-job-5-18",
+      "file": "0431-restoration-when-trials-bruise-the-spirit-job-5-18.md",
+      "title": "Restoration When Trials Bruise the Spirit: Job 5:18 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T19:52:02Z",
+      "youtube_video_id": "oqGRZHi7_5c",
+      "watch_url": "https://youtu.be/oqGRZHi7_5c",
+      "youtu_be_url": "https://youtu.be/oqGRZHi7_5c",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/oqGRZHi7_5c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/oqGRZHi7_5c/hqdefault.jpg",
+      "thumb_text": "HIS HANDS MAKE WHOLE",
+      "thumbnail_pending": false,
+      "duration_label": "6m 24s",
+      "words": 930
+    },
     {
       "id": "0824",
       "slug": "when-you-need-to-know-the-path-of-life-psalm-16-11",
@@ -25582,19 +25606,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "0431",
-        "slug": "restoration-when-trials-bruise-the-spirit-job-5-18",
-        "file": "0431-restoration-when-trials-bruise-the-spirit-job-5-18.md",
-        "title": "Restoration When Trials Bruise the Spirit: Job 5:18 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 930
       },
       {
         "id": "0432",
