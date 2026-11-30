@@ -2,7 +2,7 @@
 id: '0430'
 title: 'I Will Bring It Health and Cure: Jeremiah 33:6 | The Healing Balm'
 slug: i-will-bring-it-health-and-cure-jeremiah-33-6-the-healing- balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -76,6 +76,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-30"
+published_at: "2026-11-30T13:25:29Z"
+youtube_video_id: "UyQ3l7Qk4XY"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 525.09
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
