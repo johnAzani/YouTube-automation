@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["FOR THIS CHILD", "I PRAYED", "1 SAMUEL 1:27-28", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-30T13:15:17Z"
+thumbnail_retry_after: "2026-12-07T14:00:45Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your quiet prayer for your child is remembered. Scripture records in First Samuel chapter one: For this child I prayed; and the LORD hath given me my petition which I asked of him: Therefore also I have lent him to the LORD; as long as he liveth he shall be lent to the LORD. And he worshipped the LORD there. Lord, we surrender our children into your faithful hands. Protect their steps, guard their hearts, and guide their path through every season. Give us wisdom as parents to trust your promise when worry fills our home. Amen. Your quiet prayer for your child is remembered.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN NIGHT IS HEAVY", "GOD GIVES A SONG", "JOB 35:10", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-30T13:15:16Z"
+thumbnail_retry_after: "2026-12-07T14:00:40Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The quiet weight in your hands remains tonight. In the dark, we search everywhere for peace except in our Creator. Job 35:10 reminds us, "But none saith, Where is God my maker, who giveth songs in the night;" Lord, forgive us for turning to silent walls instead of turning to You. We call upon You now, our Maker, who gives melodies in the deepest darkness. Fill this silent room with Your quiet presence and replace heavy sorrow with trust. Teach our heart to sing even while the night is long. Amen. The quiet weight in your hands remains tonight.
