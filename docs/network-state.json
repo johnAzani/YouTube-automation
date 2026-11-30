@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:31:05Z",
+  "generated_at": "2026-11-30T01:17:26Z",
   "monitor_generated_at": "2026-11-30T00:29:51.821005+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 994,
-    "published_longform": 313,
+    "published_total": 995,
+    "published_longform": 314,
     "published_shorts": 681,
-    "public_total": 992,
-    "queued_longform": 192,
+    "public_total": 993,
+    "queued_longform": 191,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,28 +159,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 106,
-        "published_longform": 37,
+        "published_total": 107,
+        "published_longform": 38,
         "published_shorts": 69,
         "thumbnail_pending": 0,
-        "public_total": 106,
-        "queued_longform": 16,
+        "public_total": 107,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0111",
-        "title": "Grace to Quiet a Quick Temper: James 1:19-20 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "b9Hya6L3iqI",
-        "watch_url": "https://youtu.be/b9Hya6L3iqI",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T16:04:13Z"
-      },
-      "next_queued_longform": {
         "id": "0112",
         "title": "Ministering With God-Given Ability: 1 Peter 4:11 | The Midday Watch",
-        "words": 1368,
+        "format": "longform",
+        "youtube_video_id": "wTPpgDB06m0",
+        "watch_url": "https://youtu.be/wTPpgDB06m0",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T01:16:27Z"
+      },
+      "next_queued_longform": {
+        "id": "0950",
+        "title": "When Work Feels Weary and Heavy: Ecclesiastes 9:10 | The Midday Watch",
+        "words": 1694,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0112",
+      "slug": "ministering-with-god-given-ability-1-peter-4-11",
+      "file": "0112-ministering-with-god-given-ability-1-peter-4-11.md",
+      "title": "Ministering With God-Given Ability: 1 Peter 4:11 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T01:16:27Z",
+      "youtube_video_id": "wTPpgDB06m0",
+      "watch_url": "https://youtu.be/wTPpgDB06m0",
+      "youtu_be_url": "https://youtu.be/wTPpgDB06m0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/wTPpgDB06m0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wTPpgDB06m0/hqdefault.jpg",
+      "thumb_text": "GOD GIVETH ABILITY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 43s",
+      "words": 1368
+    },
     {
       "id": "0823",
       "slug": "prayer-for-peace-isaiah-48-17",
@@ -24522,19 +24546,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0112",
-        "slug": "ministering-with-god-given-ability-1-peter-4-11",
-        "file": "0112-ministering-with-god-given-ability-1-peter-4-11.md",
-        "title": "Ministering With God-Given Ability: 1 Peter 4:11 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1368
       },
       {
         "id": "0121",
