@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:44:19Z",
+  "generated_at": "2026-11-30T21:10:00Z",
   "monitor_generated_at": "2026-11-30T20:08:04.666526+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1013,
-    "published_longform": 332,
+    "published_total": 1014,
+    "published_longform": 333,
     "published_shorts": 681,
-    "public_total": 1011,
-    "queued_longform": 173,
+    "public_total": 1012,
+    "queued_longform": 172,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,28 +159,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 108,
-        "published_longform": 39,
+        "published_total": 109,
+        "published_longform": 40,
         "published_shorts": 69,
         "thumbnail_pending": 0,
-        "public_total": 108,
-        "queued_longform": 14,
+        "public_total": 109,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0950",
-        "title": "When Work Feels Weary and Heavy: Ecclesiastes 9:10 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "3wmhalUbWVc",
-        "watch_url": "https://youtu.be/3wmhalUbWVc",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T12:55:26Z"
-      },
-      "next_queued_longform": {
         "id": "0951",
         "title": "The Work He Does Within Us: Isaiah 26:12 | The Midday Watch",
-        "words": 1674,
+        "format": "longform",
+        "youtube_video_id": "Tv4dJarrvcc",
+        "watch_url": "https://youtu.be/Tv4dJarrvcc",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T21:08:43Z"
+      },
+      "next_queued_longform": {
+        "id": "0952",
+        "title": "The Name That Outlasts Our Strength: Psalm 20:7 | The Midday Watch",
+        "words": 1792,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0951",
+      "slug": "the-work-he-does-within-us-isaiah-26-12-the-midday-watch",
+      "file": "0951-the-work-he-does-within-us-isaiah-26-12-the-midday-watch.md",
+      "title": "The Work He Does Within Us: Isaiah 26:12 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T21:08:43Z",
+      "youtube_video_id": "Tv4dJarrvcc",
+      "watch_url": "https://youtu.be/Tv4dJarrvcc",
+      "youtu_be_url": "https://youtu.be/Tv4dJarrvcc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Tv4dJarrvcc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Tv4dJarrvcc/hqdefault.jpg",
+      "thumb_text": "HE WORKS IN US",
+      "thumbnail_pending": false,
+      "duration_label": "10m 46s",
+      "words": 1674
+    },
     {
       "id": "0332",
       "slug": "the-legacy-of-generations-proverbs-17-6",
@@ -26837,19 +26861,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1332
-      },
-      {
-        "id": "0951",
-        "slug": "the-work-he-does-within-us-isaiah-26-12-the-midday-watch",
-        "file": "0951-the-work-he-does-within-us-isaiah-26-12-the-midday-watch.md",
-        "title": "The Work He Does Within Us: Isaiah 26:12 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1674
       },
       {
         "id": "0952",
