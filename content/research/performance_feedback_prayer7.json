@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:21:19.977230+00:00",
+  "generated_at": "2026-11-30T11:36:00.346691+00:00",
   "as_of": "2026-11-30",
   "sufficient_data": false,
   "measured_longform_videos": 0,
@@ -71,7 +71,7 @@
     "sufficient_data": true,
     "avg_views": 9.8,
     "median_views": 6,
-    "total_views": 303,
+    "total_views": 305,
     "minimum_age_days": 2,
     "by_book": {
       "1 kings": {
@@ -82,7 +82,7 @@
       "2 corinthians": {
         "shorts": 2,
         "avg_views": 3.0,
-        "ratio": 0.653
+        "ratio": 0.652
       },
       "colossians": {
         "shorts": 1,
@@ -91,18 +91,18 @@
       },
       "deuteronomy": {
         "shorts": 2,
-        "avg_views": 7.0,
-        "ratio": 0.858
+        "avg_views": 8.0,
+        "ratio": 0.907
       },
       "ephesians": {
         "shorts": 1,
         "avg_views": 15.0,
-        "ratio": 1.178
+        "ratio": 1.175
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.837
+        "ratio": 0.836
       },
       "genesis": {
         "shorts": 1,
@@ -112,32 +112,32 @@
       "isaiah": {
         "shorts": 2,
         "avg_views": 7.5,
-        "ratio": 0.884
+        "ratio": 0.881
       },
       "joel": {
         "shorts": 1,
         "avg_views": 6.0,
-        "ratio": 0.871
+        "ratio": 0.87
       },
       "john": {
         "shorts": 1,
         "avg_views": 4.0,
-        "ratio": 0.803
+        "ratio": 0.802
       },
       "luke": {
         "shorts": 1,
         "avg_views": 71.0,
-        "ratio": 3.088
+        "ratio": 3.072
       },
       "proverbs": {
         "shorts": 4,
         "avg_views": 6.0,
-        "ratio": 0.743
+        "ratio": 0.74
       },
       "psalm": {
         "shorts": 13,
         "avg_views": 10.8,
-        "ratio": 1.088
+        "ratio": 1.082
       }
     },
     "by_theme": {
@@ -149,32 +149,32 @@
       "daily_guidance_wisdom": {
         "shorts": 3,
         "avg_views": 2.7,
-        "ratio": 0.564
+        "ratio": 0.563
       },
       "general_prayer": {
         "shorts": 19,
-        "avg_views": 8.6,
-        "ratio": 0.889
+        "avg_views": 8.7,
+        "ratio": 0.894
       },
       "midday_strength_endurance": {
         "shorts": 2,
         "avg_views": 3.0,
-        "ratio": 0.653
+        "ratio": 0.652
       },
       "morning_mercy_renewal": {
         "shorts": 2,
         "avg_views": 4.5,
-        "ratio": 0.73
+        "ratio": 0.729
       },
       "protection": {
         "shorts": 1,
         "avg_views": 12.0,
-        "ratio": 1.076
+        "ratio": 1.073
       },
       "trust_surrender": {
         "shorts": 3,
         "avg_views": 34.7,
-        "ratio": 2.528
+        "ratio": 2.514
       }
     },
     "guidance": []
