@@ -1,6 +1,6 @@
 ---
 id: '0642'
-title: 'The Battle Is Not Yours: 2 Chronicles 20:15 | The Covenant Shield'
+title: "When Opposed on Every Side: 2 Chronicles 20:15 | The Covenant Shield"
 slug: the-battle-is-not-yours-2-chronicles-20-15
 status: approved
 channel: prayer8
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "The Battle Is Not Yours: 2 Chronicles 20:15 | The Covenant Shield"
+queue_title_fixed_at: "2026-11-30"
 ---
 
 ## Scene 1 — The Strong Tower in the Face of Conflict
