@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:51:10Z",
+  "generated_at": "2026-11-30T03:01:27Z",
   "monitor_generated_at": "2026-11-30T00:29:51.821005+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 999,
-    "published_longform": 318,
+    "published_total": 1000,
+    "published_longform": 319,
     "published_shorts": 681,
-    "public_total": 997,
-    "queued_longform": 187,
+    "public_total": 998,
+    "queued_longform": 186,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -537,28 +537,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 86,
-        "published_longform": 23,
+        "published_total": 87,
+        "published_longform": 24,
         "published_shorts": 63,
-        "thumbnail_pending": 86,
-        "public_total": 86,
-        "queued_longform": 22,
+        "thumbnail_pending": 87,
+        "public_total": 87,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0722",
-        "title": "Finding God in the Good Gifts You Have: James 1:17 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "WqI8Q1BlKgk",
-        "watch_url": "https://youtu.be/WqI8Q1BlKgk",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T18:39:33Z"
-      },
-      "next_queued_longform": {
         "id": "0723",
         "title": "When Weariness Pulls You Down: Psalm 28:7 | The Praise Garden",
-        "words": 1525,
+        "format": "longform",
+        "youtube_video_id": "yIf2Kf1svPo",
+        "watch_url": "https://youtu.be/yIf2Kf1svPo",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T03:00:23Z"
+      },
+      "next_queued_longform": {
+        "id": "0724",
+        "title": "Finding Hope When Your Soul Is Downcast: Psalm 42:11",
+        "words": 1302,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0723",
+      "slug": "thanksgiving-worship-when-your-strength-is-gone-psalm-28-7",
+      "file": "0723-thanksgiving-worship-when-your-strength-is-gone-psalm-28-7.md",
+      "title": "When Weariness Pulls You Down: Psalm 28:7 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T03:00:23Z",
+      "youtube_video_id": "yIf2Kf1svPo",
+      "watch_url": "https://youtu.be/yIf2Kf1svPo",
+      "youtu_be_url": "https://youtu.be/yIf2Kf1svPo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yIf2Kf1svPo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yIf2Kf1svPo/hqdefault.jpg",
+      "thumb_text": "MY HEART SINGS",
+      "thumbnail_pending": true,
+      "duration_label": "9m 48s",
+      "words": 1525
+    },
     {
       "id": "0234",
       "slug": "before-zerubbabel-thou-shalt-become-a-plain-zechariah-4-7-the-midnight-watch",
@@ -25929,19 +25953,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1354
-      },
-      {
-        "id": "0723",
-        "slug": "thanksgiving-worship-when-your-strength-is-gone-psalm-28-7",
-        "file": "0723-thanksgiving-worship-when-your-strength-is-gone-psalm-28-7.md",
-        "title": "When Weariness Pulls You Down: Psalm 28:7 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1525
       },
       {
         "id": "0724",
