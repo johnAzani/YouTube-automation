@@ -37,11 +37,11 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| quiet | 38 | 534 | 1.9% |
-| poster | 12 | 216 | 1.4% (too few impressions) |
-| hook | 13 | 80 | 2.5% (too few impressions) |
+| quiet | 44 | 543 | 1.8% |
+| poster | 17 | 302 | 0.99% |
+| hook | 14 | 258 | 1.9% (too few impressions) |
 
-Leader: **quiet** at 1.9% click rate.
+Leader: **quiet** at 1.8% click rate.
 
 ### How long a release should be
 
@@ -174,7 +174,7 @@ Of 4,648 plays across the 37 most-viewed videos, **1,794 were engaged views** â€
 | [fsnBaSiXhHY](https://youtu.be/fsnBaSiXhHY) | 123 | 59 | 0:37 (69.5%) |
 | [GQT7eKz9MAE](https://youtu.be/GQT7eKz9MAE) | 120 | 56 | 0:35 (81.3%) |
 
-Thumbnails, 2026-10-15 to 2026-11-28 (42 days of YouTube's daily reach files): shown 19,438 times, clicked 240 times, a click rate of 1.2%.
+Thumbnails, 2026-10-15 to 2026-11-28 (42 days of YouTube's daily reach files): shown 19,439 times, clicked 239 times, a click rate of 1.2%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -189,10 +189,10 @@ Videos by times shown (up to 25):
 | [When the Night Feels Too Dark: Psalm 139:11-12 / The Secret Place](https://youtu.be/VPAFfGNkCGs) | 1,352 | 10 | 0.74% |
 | [Bedtime Prayer for Anxiety and Overthinking: Philippians 4:6-7](https://youtu.be/YsHGDAO8uRE) | 1,220 | 5 | 0.41% |
 | [Night Prayer When You Feel Afraid: Isaiah 41:10 / The Secret Place](https://youtu.be/nBujp4zoTCk) | 1,103 | 18 | 1.6% |
-| [Bedtime Prayer to Let Go of Worry: 1 Peter 5:7 / The Secret Place](https://youtu.be/mzA1qTbk1Kc) | 753 | 9 | 1.2% |
+| [Bedtime Prayer to Let Go of Worry: 1 Peter 5:7 / The Secret Place](https://youtu.be/mzA1qTbk1Kc) | 752 | 9 | 1.2% |
 | [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 581 | 18 | 3.1% |
-| [Psalm 23 Night Prayer to Fall Asleep in Peace (Full KJV)](https://youtu.be/LFFs7Nwy_p0) | 229 | 2 | 0.87% |
-| [Psalm 91 Night Prayer for Protection While You Sleep (Full KJV)](https://youtu.be/n9-rm8KCtEk) | 206 | 8 | 3.9% |
+| [Psalm 23 Night Prayer to Fall Asleep in Peace (Full KJV)](https://youtu.be/LFFs7Nwy_p0) | 228 | 1 | 0.44% |
+| [Psalm 91 Night Prayer for Protection While You Sleep (Full KJV)](https://youtu.be/n9-rm8KCtEk) | 207 | 8 | 3.9% |
 | [Psalm 37:7 Bedtime Prayer / Rest in the Lord & Fret Not](https://youtu.be/sAyMduXhoeQ) | 203 | 5 | 2.5% |
 | [Rest for the Mind at Midnight: Psalm 119:55 / The Secret Place](https://youtu.be/4EE5JSVJeCY) | 173 | 3 | 1.7% |
 | [pbpPdG7_DQk](https://youtu.be/pbpPdG7_DQk) | 167 | 3 | 1.8% |
