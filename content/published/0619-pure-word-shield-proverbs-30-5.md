@@ -1,6 +1,6 @@
 ---
 id: 0619
-title: 'Pure Word Shield: Proverbs 30:5 | The Covenant Shield'
+title: "Safety When Facing the Unknown: Proverbs 30:5 | The Covenant Shield"
 slug: pure-word-shield-proverbs-30-5
 status: published
 channel: prayer8
@@ -80,12 +80,15 @@ originality:
 published_on: "2026-11-23"
 published_at: "2026-11-23T23:24:28Z"
 youtube_video_id: "sc7PHHmp5wQ"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 639.04
 thumbnail_revision: "ctr-v3-cinema"
+title_before: "Pure Word Shield: Proverbs 30:5 | The Covenant Shield"
+retitled_at: "2026-11-30"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
