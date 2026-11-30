@@ -1,6 +1,6 @@
 ---
 id: 0618
-title: 'Finding Sanctuary in the Storm: Psalm 32:7 | The Covenant Shield'
+title: "When Daily Burdens Weigh You Down: Psalm 32:7 | The Covenant Shield"
 slug: finding-sanctuary-in-the-storm-psalm-32-7
 status: published
 channel: prayer8
@@ -78,11 +78,14 @@ originality:
 published_on: "2026-11-23"
 published_at: "2026-11-23T01:14:08Z"
 youtube_video_id: "BoLlg3W2WrI"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 thumbnail_revision: "ctr-v3-cinema"
+title_before: "Finding Sanctuary in the Storm: Psalm 32:7 | The Covenant Shield"
+retitled_at: "2026-11-30"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Secrecy
