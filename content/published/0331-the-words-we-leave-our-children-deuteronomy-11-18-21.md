@@ -2,7 +2,7 @@
 id: '0331'
 title: 'The Words We Leave Our Children: Deuteronomy 11:18-21'
 slug: the-words-we-leave-our-children-deuteronomy-11-18-21
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-30"
+published_at: "2026-11-30T12:23:25Z"
+youtube_video_id: "b4guL2yVr94"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 468.44
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Table and the Threshold

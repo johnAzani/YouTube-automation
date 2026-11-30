@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:18:01Z",
+  "generated_at": "2026-11-30T12:24:28Z",
   "monitor_generated_at": "2026-11-30T06:16:49.642570+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1000,
-    "published_longform": 319,
+    "published_total": 1001,
+    "published_longform": 320,
     "published_shorts": 681,
-    "public_total": 998,
-    "queued_longform": 186,
+    "public_total": 999,
+    "queued_longform": 185,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -75,8 +75,8 @@
             "top_scripture": "Isaiah 40"
           },
           {
-            "theme": "daily_guidance_wisdom",
-            "videos": 3,
+            "theme": "peace_rest",
+            "videos": 5,
             "top_scripture": ""
           }
         ]
@@ -285,28 +285,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 92,
-        "published_longform": 31,
+        "published_total": 93,
+        "published_longform": 32,
         "published_shorts": 61,
-        "thumbnail_pending": 92,
-        "public_total": 92,
-        "queued_longform": 14,
+        "thumbnail_pending": 93,
+        "public_total": 93,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0330",
-        "title": "Passing Down the Works of God: Psalm 78:4-7 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "SW89fS6NC7k",
-        "watch_url": "https://youtu.be/SW89fS6NC7k",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T01:30:39Z"
-      },
-      "next_queued_longform": {
         "id": "0331",
         "title": "The Words We Leave Our Children: Deuteronomy 11:18-21",
-        "words": 1159,
+        "format": "longform",
+        "youtube_video_id": "b4guL2yVr94",
+        "watch_url": "https://youtu.be/b4guL2yVr94",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T12:23:25Z"
+      },
+      "next_queued_longform": {
+        "id": "0332",
+        "title": "The Legacy of Generations: Proverbs 17:6 | The Family Altar",
+        "words": 1294,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0331",
+      "slug": "the-words-we-leave-our-children-deuteronomy-11-18-21",
+      "file": "0331-the-words-we-leave-our-children-deuteronomy-11-18-21.md",
+      "title": "The Words We Leave Our Children: Deuteronomy 11:18-21",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T12:23:25Z",
+      "youtube_video_id": "b4guL2yVr94",
+      "watch_url": "https://youtu.be/b4guL2yVr94",
+      "youtu_be_url": "https://youtu.be/b4guL2yVr94",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/b4guL2yVr94/edit",
+      "thumb_url": "https://i.ytimg.com/vi/b4guL2yVr94/hqdefault.jpg",
+      "thumb_text": "HIS WORD",
+      "thumbnail_pending": true,
+      "duration_label": "7m 48s",
+      "words": 1159
+    },
     {
       "id": "0723",
       "slug": "thanksgiving-worship-when-your-strength-is-gone-psalm-28-7",
@@ -7375,7 +7399,7 @@
       "id": "0619",
       "slug": "pure-word-shield-proverbs-30-5",
       "file": "0619-pure-word-shield-proverbs-30-5.md",
-      "title": "Pure Word Shield: Proverbs 30:5 | The Covenant Shield",
+      "title": "Safety When Facing the Unknown: Proverbs 30:5 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -25201,19 +25225,6 @@
         "words": 1796
       },
       {
-        "id": "0331",
-        "slug": "the-words-we-leave-our-children-deuteronomy-11-18-21",
-        "file": "0331-the-words-we-leave-our-children-deuteronomy-11-18-21.md",
-        "title": "The Words We Leave Our Children: Deuteronomy 11:18-21",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1159
-      },
-      {
         "id": "0332",
         "slug": "the-legacy-of-generations-proverbs-17-6",
         "file": "0332-the-legacy-of-generations-proverbs-17-6.md",
@@ -26257,7 +26268,7 @@
         "id": "0826",
         "slug": "when-you-need-to-know-your-heart-psalm-139-23-24-the-guided-path",
         "file": "0826-when-you-need-to-know-your-heart-psalm-139-23-24-the-guided-path.md",
-        "title": "When Your Heart Is Uncertain: Psalm 139:23-24 | The Guided Path",
+        "title": "Asking God to Search Your Heart: Psalm 139:23-24 | The Guided Path",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
