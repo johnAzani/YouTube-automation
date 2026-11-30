@@ -44,13 +44,6 @@
       "workflow": "channel-analytics.yml"
     },
     {
-      "late_minutes": 121,
-      "name": "automation-health",
-      "ran_at": "2026-11-29T22:15:53+00:00",
-      "slot": "2026-11-29T20:14:00+00:00",
-      "workflow": "automation-health.yml"
-    },
-    {
       "late_minutes": 120,
       "name": "Growth autopilot",
       "ran_at": "2026-11-30T04:14:35+00:00",
@@ -58,8 +51,8 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-11-30T20:11:14.093585+00:00",
-  "last_run_at": "2026-11-30T20:10:14+00:00",
+  "generated_at": "2026-11-30T20:15:22.221795+00:00",
+  "last_run_at": "2026-11-30T20:14:18+00:00",
   "on_time": [
     {
       "late_minutes": 55,
