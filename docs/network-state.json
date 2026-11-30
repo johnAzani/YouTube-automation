@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:24:28Z",
+  "generated_at": "2026-11-30T12:37:13Z",
   "monitor_generated_at": "2026-11-30T06:16:49.642570+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1001,
-    "published_longform": 320,
+    "published_total": 1002,
+    "published_longform": 321,
     "published_shorts": 681,
-    "public_total": 999,
-    "queued_longform": 185,
+    "public_total": 1000,
+    "queued_longform": 184,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 130,
-        "published_longform": 42,
+        "published_total": 131,
+        "published_longform": 43,
         "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 129,
-        "queued_longform": 30,
+        "public_total": 130,
+        "queued_longform": 29,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0903",
-        "title": "Before the Day Begins Its Rush: Psalm 5:3 | The Morning Altar",
+        "id": "0904",
+        "title": "Order for Your Day Before it Begins: Job 38:12 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "QJ_4rauXpf4",
-        "watch_url": "https://youtu.be/QJ_4rauXpf4",
+        "youtube_video_id": "hVHu9fWWlgs",
+        "watch_url": "https://youtu.be/hVHu9fWWlgs",
         "published_on": "2026-11-30",
-        "published_at": "2026-11-30T01:44:57Z"
+        "published_at": "2026-11-30T12:36:00Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0904",
+      "slug": "order-for-your-day-before-it-begins-job-38-12",
+      "file": "0904-order-for-your-day-before-it-begins-job-38-12.md",
+      "title": "Order for Your Day Before it Begins: Job 38:12 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T12:36:00Z",
+      "youtube_video_id": "hVHu9fWWlgs",
+      "watch_url": "https://youtu.be/hVHu9fWWlgs",
+      "youtu_be_url": "https://youtu.be/hVHu9fWWlgs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hVHu9fWWlgs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hVHu9fWWlgs/hqdefault.jpg",
+      "thumb_text": "COMMAND THE MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "7m 45s",
+      "words": 1174
+    },
     {
       "id": "0331",
       "slug": "the-words-we-leave-our-children-deuteronomy-11-18-21",
@@ -26510,19 +26534,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1431
-      },
-      {
-        "id": "0904",
-        "slug": "order-for-your-day-before-it-begins-job-38-12",
-        "file": "0904-order-for-your-day-before-it-begins-job-38-12.md",
-        "title": "Order for Your Day Before it Begins: Job 38:12 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1174
       },
       {
         "id": "0905",
