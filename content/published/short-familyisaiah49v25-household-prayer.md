@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["GOD CONTIENDS", "FOR YOUR HOME", "ISAIAH 49:25", "STILL HERE"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-30T16:08:38Z"
+thumbnail_retry_after: "2026-12-07T20:07:42Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The anxiety inside your house is still here. You feel the weight of concerns that simply will not lie down tonight. But thus saith the LORD, Even the captives of the mighty shall be taken away, and the prey of the terrible shall be delivered: for I will contend with him that contendeth with thee, and I will save thy children. Lord, stand between these walls and the storms that threaten our quiet rest today. Let Your strength be the shelter where our children find their safety and hope. We trust You to battle for our household when our own strength has faded. Amen, the anxiety inside your house is still here.

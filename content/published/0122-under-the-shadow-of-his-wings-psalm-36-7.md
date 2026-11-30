@@ -84,6 +84,7 @@ narration_voice: "Charon"
 duration_seconds: 560.05
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Weight
