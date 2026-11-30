@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:25:31Z",
+  "generated_at": "2026-11-30T01:31:43Z",
   "monitor_generated_at": "2026-11-30T00:29:51.821005+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 996,
-    "published_longform": 315,
+    "published_total": 997,
+    "published_longform": 316,
     "published_shorts": 681,
-    "public_total": 994,
-    "queued_longform": 190,
+    "public_total": 995,
+    "queued_longform": 189,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -285,28 +285,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 91,
-        "published_longform": 30,
+        "published_total": 92,
+        "published_longform": 31,
         "published_shorts": 61,
-        "thumbnail_pending": 91,
-        "public_total": 91,
-        "queued_longform": 15,
+        "thumbnail_pending": 92,
+        "public_total": 92,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0329",
-        "title": "When You Worry Your Family Will Stray: Jude 1:24-25 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "PYYn6Gyi9fg",
-        "watch_url": "https://youtu.be/PYYn6Gyi9fg",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T16:32:17Z"
-      },
-      "next_queued_longform": {
         "id": "0330",
         "title": "Passing Down the Works of God: Psalm 78:4-7 | The Family Altar",
-        "words": 1581,
+        "format": "longform",
+        "youtube_video_id": "SW89fS6NC7k",
+        "watch_url": "https://youtu.be/SW89fS6NC7k",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T01:30:39Z"
+      },
+      "next_queued_longform": {
+        "id": "0331",
+        "title": "The Words We Leave Our Children: Deuteronomy 11:18-21",
+        "words": 1159,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0330",
+      "slug": "passing-down-the-works-of-god-psalm-78-4-7",
+      "file": "0330-passing-down-the-works-of-god-psalm-78-4-7.md",
+      "title": "Passing Down the Works of God: Psalm 78:4-7 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T01:30:39Z",
+      "youtube_video_id": "SW89fS6NC7k",
+      "watch_url": "https://youtu.be/SW89fS6NC7k",
+      "youtu_be_url": "https://youtu.be/SW89fS6NC7k",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/SW89fS6NC7k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SW89fS6NC7k/hqdefault.jpg",
+      "thumb_text": "TELL YOUR CHILDREN",
+      "thumbnail_pending": true,
+      "duration_label": "10m 13s",
+      "words": 1581
+    },
     {
       "id": "0629",
       "slug": "when-you-need-strength-to-stand-firm-jude-1-24-25",
@@ -25116,19 +25140,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0330",
-        "slug": "passing-down-the-works-of-god-psalm-78-4-7",
-        "file": "0330-passing-down-the-works-of-god-psalm-78-4-7.md",
-        "title": "Passing Down the Works of God: Psalm 78:4-7 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1581
       },
       {
         "id": "0331",
