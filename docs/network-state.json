@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:37:30Z",
+  "generated_at": "2026-11-30T12:39:53Z",
   "monitor_generated_at": "2026-11-30T06:16:49.642570+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1003,
-    "published_longform": 322,
+    "published_total": 1004,
+    "published_longform": 323,
     "published_shorts": 681,
-    "public_total": 1001,
-    "queued_longform": 183,
+    "public_total": 1002,
+    "queued_longform": 182,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 120,
-        "published_longform": 36,
+        "published_total": 121,
+        "published_longform": 37,
         "published_shorts": 84,
         "thumbnail_pending": 1,
-        "public_total": 119,
-        "queued_longform": 25,
+        "public_total": 120,
+        "queued_longform": 24,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0120",
-        "title": "Cleared of Accusation at Midnight: Psalm 17:3 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "6OmM2THPads",
-        "watch_url": "https://youtu.be/6OmM2THPads",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T21:41:03Z"
-      },
-      "next_queued_longform": {
         "id": "0121",
         "title": "Safe in the Shadow of His Wings: Psalm 17:8 | The Secret Place",
-        "words": 1678,
+        "format": "longform",
+        "youtube_video_id": "cA1314itcP8",
+        "watch_url": "https://youtu.be/cA1314itcP8",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T12:38:52Z"
+      },
+      "next_queued_longform": {
+        "id": "0122",
+        "title": "Under the Shadow of His Wings: Psalm 36:7 | The Secret Place",
+        "words": 1382,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0121",
+      "slug": "when-you-need-protection-in-the-dark-psalm-17-8",
+      "file": "0121-when-you-need-protection-in-the-dark-psalm-17-8.md",
+      "title": "Safe in the Shadow of His Wings: Psalm 17:8 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T12:38:52Z",
+      "youtube_video_id": "cA1314itcP8",
+      "watch_url": "https://youtu.be/cA1314itcP8",
+      "youtu_be_url": "https://youtu.be/cA1314itcP8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/cA1314itcP8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cA1314itcP8/hqdefault.jpg",
+      "thumb_text": "SHADOW OF THY WINGS",
+      "thumbnail_pending": false,
+      "duration_label": "10m 59s",
+      "words": 1678
+    },
     {
       "id": "0235",
       "slug": "arise-cry-out-in-the-night-lamentations-2-19-the-midnight-watch",
@@ -24738,19 +24762,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0121",
-        "slug": "when-you-need-protection-in-the-dark-psalm-17-8",
-        "file": "0121-when-you-need-protection-in-the-dark-psalm-17-8.md",
-        "title": "Safe in the Shadow of His Wings: Psalm 17:8 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1678
       },
       {
         "id": "0122",

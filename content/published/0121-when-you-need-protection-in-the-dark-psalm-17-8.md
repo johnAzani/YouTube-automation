@@ -2,7 +2,7 @@
 id: '0121'
 title: "Safe in the Shadow of His Wings: Psalm 17:8 | The Secret Place"
 slug: when-you-need-protection-in-the-dark-psalm-17-8
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   source_notes: true
 title_before: "When Terror of the Night Finds You: Psalm 17:8 | The Secret Place"
 queue_title_fixed_at: "2026-11-28"
+published_on: "2026-11-30"
+published_at: "2026-11-30T12:38:52Z"
+youtube_video_id: "cA1314itcP8"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 658.94
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — The Quiet Room and Evening Surrender
