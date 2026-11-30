@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:37:13Z",
+  "generated_at": "2026-11-30T12:37:30Z",
   "monitor_generated_at": "2026-11-30T06:16:49.642570+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1002,
-    "published_longform": 321,
+    "published_total": 1003,
+    "published_longform": 322,
     "published_shorts": 681,
-    "public_total": 1000,
-    "queued_longform": 184,
+    "public_total": 1001,
+    "queued_longform": 183,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 105,
-        "published_longform": 35,
+        "published_total": 106,
+        "published_longform": 36,
         "published_shorts": 70,
-        "thumbnail_pending": 104,
-        "public_total": 105,
-        "queued_longform": 16,
+        "thumbnail_pending": 105,
+        "public_total": 106,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0234",
-        "title": "Before Zerubbabel Thou Shalt Become a Plain: Zechariah 4:7",
-        "format": "longform",
-        "youtube_video_id": "tzrvGKuMuwc",
-        "watch_url": "https://youtu.be/tzrvGKuMuwc",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T01:50:02Z"
-      },
-      "next_queued_longform": {
         "id": "0235",
         "title": "Arise, Cry Out in the Night: Lamentations 2:19 | The Midnight Watch",
-        "words": 1210,
+        "format": "longform",
+        "youtube_video_id": "nx34M0ogtOA",
+        "watch_url": "https://youtu.be/nx34M0ogtOA",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T12:36:24Z"
+      },
+      "next_queued_longform": {
+        "id": "0236",
+        "title": "Longing for God in the Night Hours: Isaiah 26:9 | The Midnight Watch",
+        "words": 1490,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0235",
+      "slug": "arise-cry-out-in-the-night-lamentations-2-19-the-midnight-watch",
+      "file": "0235-arise-cry-out-in-the-night-lamentations-2-19-the-midnight-watch.md",
+      "title": "Arise, Cry Out in the Night: Lamentations 2:19 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T12:36:24Z",
+      "youtube_video_id": "nx34M0ogtOA",
+      "watch_url": "https://youtu.be/nx34M0ogtOA",
+      "youtu_be_url": "https://youtu.be/nx34M0ogtOA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/nx34M0ogtOA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nx34M0ogtOA/hqdefault.jpg",
+      "thumb_text": "CRY OUT AT MIDNIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "8m 06s",
+      "words": 1210
+    },
     {
       "id": "0904",
       "slug": "order-for-your-day-before-it-begins-job-38-12",
@@ -25039,19 +25063,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0235",
-        "slug": "arise-cry-out-in-the-night-lamentations-2-19-the-midnight-watch",
-        "file": "0235-arise-cry-out-in-the-night-lamentations-2-19-the-midnight-watch.md",
-        "title": "Arise, Cry Out in the Night: Lamentations 2:19 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1210
       },
       {
         "id": "0236",
