@@ -2,7 +2,7 @@
 id: '0234'
 title: 'Before Zerubbabel Thou Shalt Become a Plain: Zechariah 4:7'
 slug: before-zerubbabel-thou-shalt-become-a-plain-zechariah-4-7-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-30"
+published_at: "2026-11-30T01:50:02Z"
+youtube_video_id: "tzrvGKuMuwc"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 673.87
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour

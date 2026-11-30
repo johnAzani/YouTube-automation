@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:46:16Z",
+  "generated_at": "2026-11-30T01:51:10Z",
   "monitor_generated_at": "2026-11-30T00:29:51.821005+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 998,
-    "published_longform": 317,
+    "published_total": 999,
+    "published_longform": 318,
     "published_shorts": 681,
-    "public_total": 996,
-    "queued_longform": 188,
+    "public_total": 997,
+    "queued_longform": 187,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 104,
-        "published_longform": 34,
+        "published_total": 105,
+        "published_longform": 35,
         "published_shorts": 70,
-        "thumbnail_pending": 103,
-        "public_total": 104,
-        "queued_longform": 17,
+        "thumbnail_pending": 104,
+        "public_total": 105,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0233",
-        "title": "Peace Under Heavy Opposition: Romans 16:20 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "zYPEFpslMEo",
-        "watch_url": "https://youtu.be/zYPEFpslMEo",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T21:58:49Z"
-      },
-      "next_queued_longform": {
         "id": "0234",
         "title": "Before Zerubbabel Thou Shalt Become a Plain: Zechariah 4:7",
-        "words": 1689,
+        "format": "longform",
+        "youtube_video_id": "tzrvGKuMuwc",
+        "watch_url": "https://youtu.be/tzrvGKuMuwc",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T01:50:02Z"
+      },
+      "next_queued_longform": {
+        "id": "0235",
+        "title": "Arise, Cry Out in the Night: Lamentations 2:19 | The Midnight Watch",
+        "words": 1210,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0234",
+      "slug": "before-zerubbabel-thou-shalt-become-a-plain-zechariah-4-7-the-midnight-watch",
+      "file": "0234-before-zerubbabel-thou-shalt-become-a-plain-zechariah-4-7-the-midnight-watch.md",
+      "title": "Before Zerubbabel Thou Shalt Become a Plain: Zechariah 4:7",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T01:50:02Z",
+      "youtube_video_id": "tzrvGKuMuwc",
+      "watch_url": "https://youtu.be/tzrvGKuMuwc",
+      "youtu_be_url": "https://youtu.be/tzrvGKuMuwc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/tzrvGKuMuwc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tzrvGKuMuwc/hqdefault.jpg",
+      "thumb_text": "MOUNTAIN BE PLAIN",
+      "thumbnail_pending": true,
+      "duration_label": "11m 14s",
+      "words": 1689
+    },
     {
       "id": "0903",
       "slug": "when-you-need-god-first-today-psalm-5-3",
@@ -24943,19 +24967,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0234",
-        "slug": "before-zerubbabel-thou-shalt-become-a-plain-zechariah-4-7-the-midnight-watch",
-        "file": "0234-before-zerubbabel-thou-shalt-become-a-plain-zechariah-4-7-the-midnight-watch.md",
-        "title": "Before Zerubbabel Thou Shalt Become a Plain: Zechariah 4:7",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1689
       },
       {
         "id": "0235",
