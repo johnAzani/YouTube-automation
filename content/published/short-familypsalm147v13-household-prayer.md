@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["PEACE WITHIN YOUR WALLS", "A PRAYER FOR YOUR HOME", "STRENGTH AND PROTECTION", "THE FAMILY ALTAR"]
 thumbnail_kicker: ""
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-30T01:50:39Z"
+thumbnail_retry_after: "2026-12-07T03:02:59Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You locked the front door for your family. Yet your heart still wonders if they are safe inside. God's Word promises in Psalm 147: For he hath strengthened the bars of thy gates; he hath blessed thy children within thee. He maketh peace in thy borders, and filleth thee with the finest of the wheat. Lord, guard our home and strengthen our doors against anxiety. Bless our children sleeping inside, fill our rooms with your lasting peace, and satisfy every daily need of this household. We place our trust entirely in your faithful protection. Amen. Rest easy, knowing you locked the front door for your family.

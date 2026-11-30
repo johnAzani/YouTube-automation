@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["PRAYER AT MIDNIGHT", "STRENGTH FOR THE WEARY", "FINDING PEACE", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-30T01:16:21Z"
+thumbnail_retry_after: "2026-12-07T03:02:54Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The restless thoughts circling your mind right now find their quiet end in this prayer. Blessed be the LORD my strength, which teacheth my hands to war, and my fingers to fight: My goodness, and my fortress; my high tower, and my deliverer; my shield, and he in whom I trust; who subdueth my people under me. Heavenly Father, in the stillness of this hour, we acknowledge that our battles are won through Your grace. Grant us the quiet confidence to rest while You handle the storms that currently loom over our lives. We yield our burdens to You, trusting in Your deliverance as we wait for the coming dawn.
