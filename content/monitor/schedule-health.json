@@ -2,6 +2,27 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
+      "late_minutes": 180,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-11-30T06:14:14+00:00",
+      "slot": "2026-11-30T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 171,
+      "name": "Keepalive",
+      "ran_at": "2026-11-30T06:14:16+00:00",
+      "slot": "2026-11-30T03:23:00+00:00",
+      "workflow": "keepalive.yml"
+    },
+    {
+      "late_minutes": 157,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2026-11-30T06:14:17+00:00",
+      "slot": "2026-11-30T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
+    },
+    {
       "late_minutes": 121,
       "name": "automation-health",
       "ran_at": "2026-11-29T22:15:53+00:00",
@@ -16,8 +37,8 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-11-30T06:14:10.185704+00:00",
-  "last_run_at": "2026-11-30T06:13:12+00:00",
+  "generated_at": "2026-11-30T06:15:15.651952+00:00",
+  "last_run_at": "2026-11-30T06:14:17+00:00",
   "on_time": [
     {
       "late_minutes": 100,
