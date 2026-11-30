@@ -2,7 +2,7 @@
 id: 0905
 title: "Guidance for the Day Ahead: Psalm 143:10 | The Morning Altar"
 slug: when-you-need-direction-for-today-psalm-143-10
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -72,6 +72,16 @@ originality:
   source_notes: true
 title_before: "When You Need Your Path Made Clear: Psalm 143:10 | The Morning Altar"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-11-30"
+published_at: "2026-11-30T21:09:00Z"
+youtube_video_id: "_CBeAZ_FGZM"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 512.44
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — The First Light and the Cry for Guidance

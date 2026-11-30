@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:10:00Z",
+  "generated_at": "2026-11-30T21:10:19Z",
   "monitor_generated_at": "2026-11-30T20:08:04.666526+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1014,
-    "published_longform": 333,
+    "published_total": 1015,
+    "published_longform": 334,
     "published_shorts": 681,
-    "public_total": 1012,
-    "queued_longform": 172,
+    "public_total": 1013,
+    "queued_longform": 171,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 131,
-        "published_longform": 43,
+        "published_total": 132,
+        "published_longform": 44,
         "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 130,
-        "queued_longform": 29,
+        "public_total": 131,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0904",
-        "title": "Order for Your Day Before it Begins: Job 38:12 | The Morning Altar",
+        "id": "0905",
+        "title": "Guidance for the Day Ahead: Psalm 143:10 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "hVHu9fWWlgs",
-        "watch_url": "https://youtu.be/hVHu9fWWlgs",
+        "youtube_video_id": "_CBeAZ_FGZM",
+        "watch_url": "https://youtu.be/_CBeAZ_FGZM",
         "published_on": "2026-11-30",
-        "published_at": "2026-11-30T12:36:00Z"
+        "published_at": "2026-11-30T21:09:00Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0905",
+      "slug": "when-you-need-direction-for-today-psalm-143-10",
+      "file": "0905-when-you-need-direction-for-today-psalm-143-10.md",
+      "title": "Guidance for the Day Ahead: Psalm 143:10 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T21:09:00Z",
+      "youtube_video_id": "_CBeAZ_FGZM",
+      "watch_url": "https://youtu.be/_CBeAZ_FGZM",
+      "youtu_be_url": "https://youtu.be/_CBeAZ_FGZM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_CBeAZ_FGZM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_CBeAZ_FGZM/hqdefault.jpg",
+      "thumb_text": "TEACH ME YOUR WILL",
+      "thumbnail_pending": false,
+      "duration_label": "8m 32s",
+      "words": 1316
+    },
     {
       "id": "0951",
       "slug": "the-work-he-does-within-us-isaiah-26-12-the-midday-watch",
@@ -26692,19 +26716,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1431
-      },
-      {
-        "id": "0905",
-        "slug": "when-you-need-direction-for-today-psalm-143-10",
-        "file": "0905-when-you-need-direction-for-today-psalm-143-10.md",
-        "title": "Guidance for the Day Ahead: Psalm 143:10 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1316
       },
       {
         "id": "0906",
