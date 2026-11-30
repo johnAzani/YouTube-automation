@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:10:05Z",
+  "generated_at": "2026-11-30T20:44:19Z",
   "monitor_generated_at": "2026-11-30T20:08:04.666526+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1012,
-    "published_longform": 331,
+    "published_total": 1013,
+    "published_longform": 332,
     "published_shorts": 681,
-    "public_total": 1010,
-    "queued_longform": 174,
+    "public_total": 1011,
+    "queued_longform": 173,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -285,28 +285,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 93,
-        "published_longform": 32,
+        "published_total": 94,
+        "published_longform": 33,
         "published_shorts": 61,
-        "thumbnail_pending": 93,
-        "public_total": 93,
-        "queued_longform": 13,
+        "thumbnail_pending": 94,
+        "public_total": 94,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0331",
-        "title": "The Words We Leave Our Children: Deuteronomy 11:18-21",
-        "format": "longform",
-        "youtube_video_id": "b4guL2yVr94",
-        "watch_url": "https://youtu.be/b4guL2yVr94",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T12:23:25Z"
-      },
-      "next_queued_longform": {
         "id": "0332",
         "title": "The Legacy of Generations: Proverbs 17:6 | The Family Altar",
-        "words": 1294,
+        "format": "longform",
+        "youtube_video_id": "8Iq5bQq5C4E",
+        "watch_url": "https://youtu.be/8Iq5bQq5C4E",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T20:43:12Z"
+      },
+      "next_queued_longform": {
+        "id": "0333",
+        "title": "Restoring Hearts Within Your Walls: Malachi 4:6 | The Family Altar",
+        "words": 920,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0332",
+      "slug": "the-legacy-of-generations-proverbs-17-6",
+      "file": "0332-the-legacy-of-generations-proverbs-17-6.md",
+      "title": "The Legacy of Generations: Proverbs 17:6 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T20:43:12Z",
+      "youtube_video_id": "8Iq5bQq5C4E",
+      "watch_url": "https://youtu.be/8Iq5bQq5C4E",
+      "youtu_be_url": "https://youtu.be/8Iq5bQq5C4E",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/8Iq5bQq5C4E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8Iq5bQq5C4E/hqdefault.jpg",
+      "thumb_text": "CROWN OF THE FAMILY",
+      "thumbnail_pending": true,
+      "duration_label": "8m 31s",
+      "words": 1294
+    },
     {
       "id": "0122",
       "slug": "under-the-shadow-of-his-wings-psalm-36-7",
@@ -25448,19 +25472,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0332",
-        "slug": "the-legacy-of-generations-proverbs-17-6",
-        "file": "0332-the-legacy-of-generations-proverbs-17-6.md",
-        "title": "The Legacy of Generations: Proverbs 17:6 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1294
       },
       {
         "id": "0333",
