@@ -2,7 +2,7 @@
 id: '0724'
 title: 'Finding Hope When Your Soul Is Downcast: Psalm 42:11'
 slug: finding-hope-when-your-soul-is-downcast-psalm-42-11-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-11-30"
+published_at: "2026-11-30T13:40:19Z"
+youtube_video_id: "k08b3dek1-U"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 505.1
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

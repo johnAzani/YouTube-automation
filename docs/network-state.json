@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:31:07Z",
+  "generated_at": "2026-11-30T13:41:38Z",
   "monitor_generated_at": "2026-11-30T06:16:49.642570+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1008,
-    "published_longform": 327,
+    "published_total": 1009,
+    "published_longform": 328,
     "published_shorts": 681,
-    "public_total": 1006,
-    "queued_longform": 178,
+    "public_total": 1007,
+    "queued_longform": 177,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -537,28 +537,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 87,
-        "published_longform": 24,
+        "published_total": 88,
+        "published_longform": 25,
         "published_shorts": 63,
-        "thumbnail_pending": 87,
-        "public_total": 87,
-        "queued_longform": 21,
+        "thumbnail_pending": 88,
+        "public_total": 88,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0723",
-        "title": "When Weariness Pulls You Down: Psalm 28:7 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "yIf2Kf1svPo",
-        "watch_url": "https://youtu.be/yIf2Kf1svPo",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T03:00:23Z"
-      },
-      "next_queued_longform": {
         "id": "0724",
         "title": "Finding Hope When Your Soul Is Downcast: Psalm 42:11",
-        "words": 1302,
+        "format": "longform",
+        "youtube_video_id": "k08b3dek1-U",
+        "watch_url": "https://youtu.be/k08b3dek1-U",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T13:40:19Z"
+      },
+      "next_queued_longform": {
+        "id": "0725",
+        "title": "When Your Cup Runs Over: Psalm 116:12-13 | The Praise Garden",
+        "words": 1402,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0724",
+      "slug": "finding-hope-when-your-soul-is-downcast-psalm-42-11-the-praise-garden",
+      "file": "0724-finding-hope-when-your-soul-is-downcast-psalm-42-11-the-praise-garden.md",
+      "title": "Finding Hope When Your Soul Is Downcast: Psalm 42:11",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T13:40:19Z",
+      "youtube_video_id": "k08b3dek1-U",
+      "watch_url": "https://youtu.be/k08b3dek1-U",
+      "youtu_be_url": "https://youtu.be/k08b3dek1-U",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/k08b3dek1-U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/k08b3dek1-U/hqdefault.jpg",
+      "thumb_text": "YET PRAISE HIM",
+      "thumbnail_pending": true,
+      "duration_label": "8m 25s",
+      "words": 1302
+    },
     {
       "id": "0630",
       "slug": "covered-in-the-day-of-battle-psalm-140-7-the-covenant-shield",
@@ -26067,19 +26091,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1354
-      },
-      {
-        "id": "0724",
-        "slug": "finding-hope-when-your-soul-is-downcast-psalm-42-11-the-praise-garden",
-        "file": "0724-finding-hope-when-your-soul-is-downcast-psalm-42-11-the-praise-garden.md",
-        "title": "Finding Hope When Your Soul Is Downcast: Psalm 42:11",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1302
       },
       {
         "id": "0725",
