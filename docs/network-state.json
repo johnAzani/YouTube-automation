@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:56:49Z",
+  "generated_at": "2026-11-30T13:26:28Z",
   "monitor_generated_at": "2026-11-30T06:16:49.642570+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1005,
-    "published_longform": 324,
+    "published_total": 1006,
+    "published_longform": 325,
     "published_shorts": 681,
-    "public_total": 1003,
-    "queued_longform": 181,
+    "public_total": 1004,
+    "queued_longform": 180,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -411,28 +411,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 93,
-        "published_longform": 32,
+        "published_total": 94,
+        "published_longform": 33,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 93,
-        "queued_longform": 13,
+        "public_total": 94,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0531",
-        "title": "When Blessings Chase You Down: Deuteronomy 28:2-6",
-        "format": "longform",
-        "youtube_video_id": "eejU_TO9jFs",
-        "watch_url": "https://youtu.be/eejU_TO9jFs",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T22:03:11Z"
-      },
-      "next_queued_longform": {
         "id": "0532",
         "title": "The Sower's Provision and Bread: 2 Corinthians 9:10-11",
-        "words": 1270,
+        "format": "longform",
+        "youtube_video_id": "o6WlbtAx97Q",
+        "watch_url": "https://youtu.be/o6WlbtAx97Q",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T13:25:27Z"
+      },
+      "next_queued_longform": {
+        "id": "0533",
+        "title": "When Work Feels Like Endless Toil: Psalm 127:1-2 | The Provision Table",
+        "words": 1297,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0532",
+      "slug": "the-sowers-provision-and-bread-2-corinthians-9-10-11",
+      "file": "0532-the-sowers-provision-and-bread-2-corinthians-9-10-11.md",
+      "title": "The Sower's Provision and Bread: 2 Corinthians 9:10-11",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T13:25:27Z",
+      "youtube_video_id": "o6WlbtAx97Q",
+      "watch_url": "https://youtu.be/o6WlbtAx97Q",
+      "youtu_be_url": "https://youtu.be/o6WlbtAx97Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/o6WlbtAx97Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/o6WlbtAx97Q/hqdefault.jpg",
+      "thumb_text": "SEED AND BREAD",
+      "thumbnail_pending": false,
+      "duration_label": "8m 22s",
+      "words": 1270
+    },
     {
       "id": "0950",
       "slug": "when-work-feels-weary-and-heavy-ecclesiastes-910-the-midday-watch",
@@ -25683,19 +25707,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1790
-      },
-      {
-        "id": "0532",
-        "slug": "the-sowers-provision-and-bread-2-corinthians-9-10-11",
-        "file": "0532-the-sowers-provision-and-bread-2-corinthians-9-10-11.md",
-        "title": "The Sower's Provision and Bread: 2 Corinthians 9:10-11",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1270
       },
       {
         "id": "0533",
