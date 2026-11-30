@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:41:38Z",
+  "generated_at": "2026-11-30T13:45:37Z",
   "monitor_generated_at": "2026-11-30T06:16:49.642570+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1009,
-    "published_longform": 328,
+    "published_total": 1010,
+    "published_longform": 329,
     "published_shorts": 681,
-    "public_total": 1007,
-    "queued_longform": 177,
+    "public_total": 1008,
+    "queued_longform": 176,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -600,28 +600,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 85,
-        "published_longform": 24,
+        "published_total": 86,
+        "published_longform": 25,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 85,
-        "queued_longform": 21,
+        "public_total": 86,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0823",
-        "title": "Quiet Rest for a Weary Heart: Isaiah 48:17 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "Mmh0hFKzaAQ",
-        "watch_url": "https://youtu.be/Mmh0hFKzaAQ",
-        "published_on": "2026-11-29",
-        "published_at": "2026-11-29T22:11:18Z"
-      },
-      "next_queued_longform": {
         "id": "0824",
         "title": "Finding the Path Ahead When Stuck: Psalm 16:11 | The Guided Path",
-        "words": 1861,
+        "format": "longform",
+        "youtube_video_id": "xrmODr8v9bo",
+        "watch_url": "https://youtu.be/xrmODr8v9bo",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T13:44:29Z"
+      },
+      "next_queued_longform": {
+        "id": "0825",
+        "title": "Clarity for Choices That Matter: Philippians 1:9-10 | The Guided Path",
+        "words": 983,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0824",
+      "slug": "when-you-need-to-know-the-path-of-life-psalm-16-11",
+      "file": "0824-when-you-need-to-know-the-path-of-life-psalm-16-11.md",
+      "title": "Finding the Path Ahead When Stuck: Psalm 16:11 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T13:44:29Z",
+      "youtube_video_id": "xrmODr8v9bo",
+      "watch_url": "https://youtu.be/xrmODr8v9bo",
+      "youtu_be_url": "https://youtu.be/xrmODr8v9bo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/xrmODr8v9bo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xrmODr8v9bo/hqdefault.jpg",
+      "thumb_text": "PATH OF LIFE",
+      "thumbnail_pending": false,
+      "duration_label": "11m 37s",
+      "words": 1861
+    },
     {
       "id": "0724",
       "slug": "finding-hope-when-your-soul-is-downcast-psalm-42-11-the-praise-garden",
@@ -26351,19 +26375,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1505
-      },
-      {
-        "id": "0824",
-        "slug": "when-you-need-to-know-the-path-of-life-psalm-16-11",
-        "file": "0824-when-you-need-to-know-the-path-of-life-psalm-16-11.md",
-        "title": "Finding the Path Ahead When Stuck: Psalm 16:11 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1861
       },
       {
         "id": "0825",
