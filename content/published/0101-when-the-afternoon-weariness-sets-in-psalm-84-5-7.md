@@ -1,6 +1,6 @@
 ---
 id: '0101'
-title: 'When the Afternoon Weariness Sets In: Psalm 84:5-7 | The Midday Watch'
+title: "Renewal for a Weary Afternoon: Psalm 84:5-7 | The Midday Watch"
 slug: when-the-afternoon-weariness-sets-in-psalm-84-5-7
 status: published
 channel: prayer3
@@ -77,11 +77,14 @@ originality:
 published_on: "2026-11-23"
 published_at: "2026-11-23T16:59:37Z"
 youtube_video_id: "wz_jzDV0s5c"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 thumbnail_revision: "ctr-v3-cinema"
+title_before: "When the Afternoon Weariness Sets In: Psalm 84:5-7 | The Midday Watch"
+retitled_at: "2026-11-30"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause
