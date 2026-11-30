@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:26:35Z",
+  "generated_at": "2026-11-30T13:31:07Z",
   "monitor_generated_at": "2026-11-30T06:16:49.642570+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1007,
-    "published_longform": 326,
+    "published_total": 1008,
+    "published_longform": 327,
     "published_shorts": 681,
-    "public_total": 1005,
-    "queued_longform": 179,
+    "public_total": 1006,
+    "queued_longform": 178,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -474,28 +474,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 88,
-        "published_longform": 27,
+        "published_total": 89,
+        "published_longform": 28,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 88,
-        "queued_longform": 14,
+        "public_total": 89,
+        "queued_longform": 13,
         "queued_other": 4,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0629",
-        "title": "When You Fear Falling: Jude 1:24-25 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "lqR8Cn8o3hA",
-        "watch_url": "https://youtu.be/lqR8Cn8o3hA",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T01:24:33Z"
-      },
-      "next_queued_longform": {
         "id": "0630",
         "title": "Covered in the Day of Battle: Psalm 140:7 | The Covenant Shield",
-        "words": 1183,
+        "format": "longform",
+        "youtube_video_id": "lXNSGjUfGxs",
+        "watch_url": "https://youtu.be/lXNSGjUfGxs",
+        "published_on": "2026-11-30",
+        "published_at": "2026-11-30T13:29:44Z"
+      },
+      "next_queued_longform": {
+        "id": "0631",
+        "title": "Strength for the Battle You Face: Psalm 144:1-2 | The Covenant Shield",
+        "words": 1127,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0630",
+      "slug": "covered-in-the-day-of-battle-psalm-140-7-the-covenant-shield",
+      "file": "0630-covered-in-the-day-of-battle-psalm-140-7-the-covenant-shield.md",
+      "title": "Covered in the Day of Battle: Psalm 140:7 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-11-30",
+      "published_at": "2026-11-30T13:29:44Z",
+      "youtube_video_id": "lXNSGjUfGxs",
+      "watch_url": "https://youtu.be/lXNSGjUfGxs",
+      "youtu_be_url": "https://youtu.be/lXNSGjUfGxs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/lXNSGjUfGxs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lXNSGjUfGxs/hqdefault.jpg",
+      "thumb_text": "COVERED IN BATTLE",
+      "thumbnail_pending": false,
+      "duration_label": "7m 35s",
+      "words": 1183
+    },
     {
       "id": "0430",
       "slug": "i-will-bring-it-health-and-cure-jeremiah-33-6-the-healing- balm",
@@ -25874,19 +25898,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1167
-      },
-      {
-        "id": "0630",
-        "slug": "covered-in-the-day-of-battle-psalm-140-7-the-covenant-shield",
-        "file": "0630-covered-in-the-day-of-battle-psalm-140-7-the-covenant-shield.md",
-        "title": "Covered in the Day of Battle: Psalm 140:7 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1183
       },
       {
         "id": "0631",
