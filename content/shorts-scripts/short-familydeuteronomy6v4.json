@@ -1,0 +1,234 @@
+{
+  "key": "short-familydeuteronomy6v4",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "GOD IS ONE",
+    "LOVE HIM FULLY"
+  ],
+  "poster": [
+    "A PRAYER FOR",
+    "THE STEADY HEART",
+    "OF YOUR HOME",
+    "DEUTERONOMY SIX"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp light on open bible at kitchen table",
+    "peaceful olive branch on wooden table",
+    "soft morning light through farmhouse window",
+    "quiet countryside sunset over home",
+    "open bible with flickering candle",
+    "view of peaceful living room space",
+    "soft focused greenery in cozy room"
+  ],
+  "scenes": [
+    {
+      "a": "The restless thought you hold is still here.",
+      "img": "short-familydeuteronomy6v4-scene-01.jpg",
+      "kicker": "THE RESTLESS HOUR",
+      "sub": "THE THOUGHT YOU HOLD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Hear, O Israel: The LORD our God is one LORD:",
+      "img": "short-familydeuteronomy6v4-scene-02.jpg",
+      "kicker": "GOD IS ONE",
+      "sub": "THE ANCHOR OF FAITH",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might.",
+      "img": "short-familydeuteronomy6v4-scene-03.jpg",
+      "kicker": "LOVE HIM FULLY",
+      "sub": "WITH EVERYTHING YOU HAVE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Father, we bring this scattered focus to Your feet, asking that You steady our wandering minds.",
+      "img": "short-familydeuteronomy6v4-scene-04.jpg",
+      "kicker": "STEADY OUR MINDS",
+      "sub": "BRINGING FOCUS TO GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Help us to love You better in the ordinary tasks that fill our kitchen and hallways.",
+      "img": "short-familydeuteronomy6v4-scene-05.jpg",
+      "kicker": "LOVE IN THE ORDINARY",
+      "sub": "KITCHEN AND HALLWAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Let Your truth remain our firm foundation through every changing season, Amen.",
+      "img": "short-familydeuteronomy6v4-scene-06.jpg",
+      "kicker": "OUR FIRM FOUNDATION",
+      "sub": "THROUGH EVERY SEASON",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The restless thought you hold is still here.",
+      "img": "short-familydeuteronomy6v4-scene-07.jpg",
+      "kicker": "STILL HERE",
+      "sub": "THE THOUGHT YOU HOLD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The restless thought you hold is still here."
+    ],
+    [
+      3,
+      7,
+      "Hear, O Israel: The LORD our God is one LORD:"
+    ],
+    [
+      7,
+      13,
+      "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might."
+    ],
+    [
+      13,
+      19,
+      "Father, we bring this scattered focus to Your feet, asking that You steady our wandering minds."
+    ],
+    [
+      19,
+      25,
+      "Help us to love You better in the ordinary tasks that fill our kitchen and hallways."
+    ],
+    [
+      25,
+      30,
+      "Let Your truth remain our firm foundation through every changing season, Amen. The restless thought you hold is still here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE RESTLESS THOUGHT",
+        "YOU HOLD",
+        "IS STILL HERE"
+      ],
+      [
+        "RESTLESS THOUGHT"
+      ],
+      "DEUTERONOMY 6 : 4"
+    ],
+    [
+      3,
+      7,
+      [
+        "HEAR O ISRAEL",
+        "THE LORD OUR GOD",
+        "IS ONE LORD"
+      ],
+      [
+        "ONE LORD"
+      ],
+      "DEUTERONOMY 6 : 4"
+    ],
+    [
+      7,
+      13,
+      [
+        "LOVE THE LORD",
+        "WITH ALL THINE HEART",
+        "WITH ALL THY SOUL",
+        "WITH ALL THY MIGHT"
+      ],
+      [
+        "LOVE THE LORD"
+      ],
+      "DEUTERONOMY 6 : 5"
+    ],
+    [
+      13,
+      19,
+      [
+        "BRING SCATTERED FOCUS",
+        "TO YOUR FEET",
+        "STEADY OUR MINDS"
+      ],
+      [
+        "STEADY"
+      ],
+      "PRAYER"
+    ],
+    [
+      19,
+      25,
+      [
+        "LOVE YOU BETTER",
+        "IN ORDINARY TASKS",
+        "KITCHEN AND HALLWAYS"
+      ],
+      [
+        "LOVE YOU"
+      ],
+      "PRAYER"
+    ],
+    [
+      25,
+      30,
+      [
+        "TRUTH REMAINS",
+        "FIRM FOUNDATION",
+        "EVERY SEASON",
+        "AMEN"
+      ],
+      [
+        "FOUNDATION"
+      ],
+      "AMEN"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The restless thought you hold is still here.",
+      "kind": "phrase",
+      "words": [
+        "RESTLESS",
+        "THOUGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 6:4-5"
+}

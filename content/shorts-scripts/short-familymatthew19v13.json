@@ -1,0 +1,238 @@
+{
+  "key": "short-familymatthew19v13",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "BRINGING THEM TO JESUS",
+    "A PRAYER FOR THE LITTLE ONES"
+  ],
+  "poster": [
+    "FAITH IN THE HOME",
+    "CHILDREN AND THE KINGDOM",
+    "A PRAYER FOR PEACE",
+    "THE FAMILY ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm light on wooden nursery table",
+    "open bible on oak side table",
+    "soft focus morning sunlight through window",
+    "olive branches in ceramic vase",
+    "quiet cozy living room corner",
+    "gentle dust motes in sunbeam"
+  ],
+  "scenes": [
+    {
+      "a": "These little ones are weary from the noise.",
+      "img": "short-familymatthew19v13-scene-01.jpg",
+      "kicker": "THE LITTLE ONES",
+      "sub": "THEY ARE WEARY FROM THE NOISE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You seek to place them under His blessing.",
+      "img": "short-familymatthew19v13-scene-02.jpg",
+      "kicker": "SEEKING HIS BLESSING",
+      "sub": "PLACING THEM UNDER HIS HAND",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Then were there brought unto him little children, that he should put his hands on them, and pray: and the disciples rebuked them.",
+      "img": "short-familymatthew19v13-scene-03.jpg",
+      "kicker": "SCRIPTURE",
+      "sub": "MATTHEW NINETEEN THIRTEEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But Jesus said, Suffer little children, and forbid them not, to come unto me: for of such is the kingdom of heaven.",
+      "img": "short-familymatthew19v13-scene-04.jpg",
+      "kicker": "HIS INVITATION",
+      "sub": "THE KINGDOM IS THEIRS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And he laid his hands on them, and departed thence.",
+      "img": "short-familymatthew19v13-scene-05.jpg",
+      "kicker": "THE TOUCH OF PEACE",
+      "sub": "HE IS STILL WITH THEM",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, may Your hand rest upon this house today as the weary ones find rest.",
+      "img": "short-familymatthew19v13-scene-06.jpg",
+      "kicker": "A PRAYER FOR REST",
+      "sub": "HIS HAND UPON THE HOUSE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "These little ones are weary from the noise."
+    ],
+    [
+      3,
+      8,
+      "You seek to place them under His blessing."
+    ],
+    [
+      8,
+      18,
+      "Then were there brought unto him little children, that he should put his hands on them, and pray: and the disciples rebuked them."
+    ],
+    [
+      18,
+      28,
+      "But Jesus said, Suffer little children, and forbid them not, to come unto me: for of such is the kingdom of heaven."
+    ],
+    [
+      28,
+      35,
+      "And he laid his hands on them, and departed thence."
+    ],
+    [
+      35,
+      45,
+      "Lord, may Your hand rest upon this house today as the weary ones find rest. Amen."
+    ],
+    [
+      45,
+      48,
+      "These little ones are weary from the noise."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THESE LITTLE ONES",
+        "ARE WEARY FROM",
+        "THE NOISE"
+      ],
+      [
+        "WEARY"
+      ],
+      "MATTHEW 19:13"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU SEEK",
+        "TO PLACE THEM",
+        "UNDER HIS BLESSING"
+      ],
+      [
+        "BLESSING"
+      ],
+      "MATTHEW 19:13"
+    ],
+    [
+      8,
+      18,
+      [
+        "THEN WERE THERE",
+        "BROUGHT UNTO HIM",
+        "LITTLE CHILDREN"
+      ],
+      [
+        "LITTLE CHILDREN"
+      ],
+      "MATTHEW 19:13"
+    ],
+    [
+      18,
+      28,
+      [
+        "BUT JESUS SAID",
+        "SUFFER LITTLE CHILDREN",
+        "TO COME UNTO ME"
+      ],
+      [
+        "COME UNTO ME"
+      ],
+      "MATTHEW 19:14"
+    ],
+    [
+      28,
+      35,
+      [
+        "AND HE LAID",
+        "HIS HANDS ON THEM"
+      ],
+      [
+        "LAID HIS HANDS"
+      ],
+      "MATTHEW 19:15"
+    ],
+    [
+      35,
+      45,
+      [
+        "LORD MAY YOUR HAND",
+        "REST UPON THIS HOUSE",
+        "AS WEARY ONES REST"
+      ],
+      [
+        "REST"
+      ],
+      "MATTHEW 19:15"
+    ],
+    [
+      45,
+      48,
+      [
+        "THESE LITTLE ONES",
+        "ARE WEARY FROM",
+        "THE NOISE"
+      ],
+      [
+        "WEARY"
+      ],
+      "MATTHEW 19:13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "These little ones are weary from the noise.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "FROM",
+        "THE NOISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 19:13-15"
+}
