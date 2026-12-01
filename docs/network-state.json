@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:02:40Z",
+  "generated_at": "2026-12-01T09:38:39Z",
   "monitor_generated_at": "2026-12-01T06:01:15.728578+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1026,
-    "published_longform": 345,
+    "published_total": 1027,
+    "published_longform": 346,
     "published_shorts": 681,
-    "public_total": 1024,
-    "queued_longform": 160,
+    "public_total": 1025,
+    "queued_longform": 159,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -438,18 +438,18 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "general_prayer",
-            "videos": 12,
+            "videos": 14,
             "top_scripture": ""
           },
           {
-            "theme": "midday_strength_endurance",
-            "videos": 1,
+            "theme": "daily_guidance_wisdom",
+            "videos": 2,
             "top_scripture": ""
           },
           {
@@ -474,40 +474,40 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 90,
-        "published_longform": 29,
+        "published_total": 91,
+        "published_longform": 30,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 90,
-        "queued_longform": 12,
+        "public_total": 91,
+        "queued_longform": 11,
         "queued_other": 4,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0631",
-        "title": "Strength for the Battle You Face: Psalm 144:1-2 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "EHL1groECUI",
-        "watch_url": "https://youtu.be/EHL1groECUI",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T00:00:45Z"
-      },
-      "next_queued_longform": {
         "id": "0632",
         "title": "A Standard Raised Against the Enemy: Isaiah 59:19",
-        "words": 1459,
+        "format": "longform",
+        "youtube_video_id": "lzF2RThrRh0",
+        "watch_url": "https://youtu.be/lzF2RThrRh0",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T09:37:37Z"
+      },
+      "next_queued_longform": {
+        "id": "0634",
+        "title": "Courage When the Way Ahead Is Hard: Deuteronomy 31:6",
+        "words": 1090,
         "status": "approved"
       },
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 11,
+            "videos": 13,
             "top_scripture": ""
           },
           {
@@ -564,13 +564,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "general_prayer",
-            "videos": 7,
+            "videos": 8,
             "top_scripture": ""
           },
           {
@@ -580,7 +580,7 @@
           },
           {
             "theme": "morning_mercy_renewal",
-            "videos": 3,
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -627,13 +627,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 14,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 6,
+            "videos": 7,
             "top_scripture": ""
           },
           {
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0632",
+      "slug": "a-standard-raised-against-the-enemy-isaiah-59-19-the-covenant-shield",
+      "file": "0632-a-standard-raised-against-the-enemy-isaiah-59-19-the-covenant-shield.md",
+      "title": "A Standard Raised Against the Enemy: Isaiah 59:19",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T09:37:37Z",
+      "youtube_video_id": "lzF2RThrRh0",
+      "watch_url": "https://youtu.be/lzF2RThrRh0",
+      "youtu_be_url": "https://youtu.be/lzF2RThrRh0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/lzF2RThrRh0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lzF2RThrRh0/hqdefault.jpg",
+      "thumb_text": "A STANDARD RAISED",
+      "thumbnail_pending": false,
+      "duration_label": "9m 17s",
+      "words": 1459
+    },
     {
       "id": "0432",
       "slug": "when-your-heart-is-bruised-and-heavy-isaiah-61-1-3",
@@ -26215,19 +26239,6 @@
         "words": 1167
       },
       {
-        "id": "0632",
-        "slug": "a-standard-raised-against-the-enemy-isaiah-59-19-the-covenant-shield",
-        "file": "0632-a-standard-raised-against-the-enemy-isaiah-59-19-the-covenant-shield.md",
-        "title": "A Standard Raised Against the Enemy: Isaiah 59:19",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1459
-      },
-      {
         "id": "0634",
         "slug": "courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield",
         "file": "0634-courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield.md",
@@ -26296,7 +26307,7 @@
         "id": "0639",
         "slug": "when-fear-grips-your-heart-psalm-56-3-4",
         "file": "0639-when-fear-grips-your-heart-psalm-56-3-4.md",
-        "title": "When Fear Grips Your Heart: Psalm 56:3-4 | The Covenant Shield",
+        "title": "Peace When Anxiety Surrounds You: Psalm 56:3-4 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -26348,7 +26359,7 @@
         "id": "0643",
         "slug": "when-you-need-a-secret-place-of-safety-psalm-119114",
         "file": "0643-when-you-need-a-secret-place-of-safety-psalm-119114.md",
-        "title": "When You Need a Secret Place of Safety: Psalm 119:114",
+        "title": "Hiding in God For Safety: Psalm 119:114 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
