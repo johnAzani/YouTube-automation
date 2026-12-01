@@ -1,0 +1,225 @@
+{
+  "key": "short-gardenpsalm68v4",
+  "channel": "prayer9",
+  "psalm": 68,
+  "title": [
+    "EXTOL HIM",
+    "REJOICE BEFORE HIM"
+  ],
+  "poster": [
+    "SING UNTO GOD",
+    "SING PRAISES",
+    "EXTOL HIS NAME",
+    "REJOICE BEFORE HIM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "calm mountain lake at sunrise",
+    "sunlit forest glade with soft dew",
+    "misty golden countryside landscape",
+    "peaceful river flowing through trees",
+    "soft morning light on calm water",
+    "still lake reflecting clouds"
+  ],
+  "scenes": [
+    {
+      "a": "The confusion in your mind is still here.",
+      "img": "scene-01.jpg",
+      "kicker": "CONFUSION REMAINS",
+      "sub": "THE UNRESOLVED THOUGHTS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels as though you cannot find a place to set that heavy burden down.",
+      "img": "scene-02.jpg",
+      "kicker": "HEAVY BURDENS",
+      "sub": "LIFTING THE WEIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Sing unto God, sing praises to his name: extol him that rideth upon the heavens by his name JAH, and rejoice before him.",
+      "img": "scene-03.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "PSALM SIXTY EIGHT FOUR",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me fix my gaze upon your glory instead of my own limited strength today.",
+      "img": "scene-04.jpg",
+      "kicker": "FIXED GAZE",
+      "sub": "LOOKING ABOVE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Though the path forward remains hidden, let my lips offer a sacrifice of genuine thanksgiving.",
+      "img": "scene-05.jpg",
+      "kicker": "GRATEFUL HEART",
+      "sub": "TRUSTING YOUR PROMISE",
+      "cam": "push_in",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Let every lingering doubt fade as I rejoice before you, even amidst this unresolved confusion.",
+      "img": "scene-06.jpg",
+      "kicker": "PEACEFUL REST",
+      "sub": "REJOICE IN HIM",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The confusion in your mind is still here."
+    ],
+    [
+      3,
+      9,
+      "It feels as though you cannot find a place to set that heavy burden down."
+    ],
+    [
+      9,
+      21,
+      "Sing unto God, sing praises to his name: extol him that rideth upon the heavens by his name JAH, and rejoice before him."
+    ],
+    [
+      21,
+      31,
+      "Lord, help me fix my gaze upon your glory instead of my own limited strength today."
+    ],
+    [
+      31,
+      40,
+      "Though the path forward remains hidden, let my lips offer a sacrifice of genuine thanksgiving."
+    ],
+    [
+      40,
+      50,
+      "Let every lingering doubt fade as I rejoice before you, even amidst this unresolved confusion."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CONFUSION",
+        "IN YOUR MIND",
+        "IS STILL HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "PSALM 68:4"
+    ],
+    [
+      3,
+      9,
+      [
+        "IT FEELS AS THOUGH",
+        "YOU CANNOT FIND",
+        "A PLACE TO SET",
+        "THAT BURDEN DOWN"
+      ],
+      [
+        "BURDEN"
+      ],
+      "PSALM 68:4"
+    ],
+    [
+      9,
+      21,
+      [
+        "SING UNTO GOD",
+        "SING PRAISES",
+        "EXTOL HIM",
+        "BY HIS NAME JAH",
+        "REJOICE BEFORE HIM"
+      ],
+      [
+        "JAH"
+      ],
+      "PSALM 68:4"
+    ],
+    [
+      21,
+      31,
+      [
+        "LORD HELP ME",
+        "FIX MY GAZE",
+        "UPON YOUR GLORY",
+        "NOT MY STRENGTH"
+      ],
+      [
+        "GLORY"
+      ],
+      "PSALM 68:4"
+    ],
+    [
+      31,
+      40,
+      [
+        "THOUGH THE PATH",
+        "REMAINS HIDDEN",
+        "LET MY LIPS",
+        "OFFER THANKSGIVING"
+      ],
+      [
+        "THANKSGIVING"
+      ],
+      "PSALM 68:4"
+    ],
+    [
+      40,
+      50,
+      [
+        "LET DOUBT FADE",
+        "I REJOICE BEFORE YOU",
+        "AMIDST THE CONFUSION"
+      ],
+      [
+        "REJOICE"
+      ],
+      "PSALM 68:4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The confusion in your mind is still here.",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 68:4"
+}
