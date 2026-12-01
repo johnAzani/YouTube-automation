@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WAITING IN PATIENCE", "HE HEARD MY CRY", "FEET UPON A ROCK", "PSALM 40:1-3"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-11-30T23:26:40Z"
+thumbnail_retry_after: "2026-12-08T00:29:26Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You have waited long in the dark. The Psalmist wrote, I waited patiently for the LORD; and he inclined unto me, and heard my cry. He brought me up also out of an horrible pit, out of the miry clay, and set my feet upon a rock, and established my goings. Father, thank You for hearing every quiet cry when the ground beneath us felt unsure. You lift our feet onto firm stone and place a new song of thanksgiving in our heart. We trust Your faithful hand today. Amen. You have waited long in the dark.
