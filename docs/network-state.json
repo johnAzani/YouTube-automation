@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:25:50Z",
+  "generated_at": "2026-12-01T16:30:18Z",
   "monitor_generated_at": "2026-12-01T16:11:28.781439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 351,
     "published_shorts": 691,
     "public_total": 1040,
-    "queued_longform": 163,
+    "queued_longform": 165,
     "queued_shorts": 6,
     "automations_ok": 13,
     "automations_total": 15,
@@ -441,7 +441,7 @@
         "published_shorts": 61,
         "thumbnail_pending": 0,
         "public_total": 96,
-        "queued_longform": 10,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -27810,6 +27810,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1278
+      },
+      {
+        "id": "1088",
+        "slug": "trusting-the-living-god-for-daily-provision-1-timothy-6-17-19",
+        "file": "1088-trusting-the-living-god-for-daily-provision-1-timothy-6-17-19.md",
+        "title": "Trusting the Living God for Daily Provision: 1 Timothy 6:17-19",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1155
+      },
+      {
+        "id": "1089",
+        "slug": "when-your-labour-needs-heavens-rain-isaiah-30-23",
+        "file": "1089-when-your-labour-needs-heavens-rain-isaiah-30-23.md",
+        "title": "When Your Labour Needs Heaven's Rain: Isaiah 30:23",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1266
       }
     ],
     "shorts": [
