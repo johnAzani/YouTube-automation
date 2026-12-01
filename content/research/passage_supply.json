@@ -1,0 +1,4143 @@
+{
+ "channels": [
+  {
+   "channel": "secret-place",
+   "curated_short_passages_left": 16,
+   "display_name": "The Secret Place",
+   "need_words": [
+    "sleep",
+    "lie down",
+    "liest down",
+    "lieth down",
+    "lay me down",
+    "in peace",
+    "couch",
+    "lay down",
+    "rest",
+    "peace",
+    "quiet",
+    "refuge",
+    "trust",
+    "fear not",
+    "safety",
+    "sweet",
+    "wait upon",
+    "still",
+    "dwell",
+    "shadow",
+    "afraid",
+    "keepeth",
+    "preserv",
+    "safe",
+    "satisf",
+    "hide",
+    "abide",
+    "night",
+    "bed",
+    "dwelling"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "When a strong man armed keepeth his palace",
+      "his goods are in peace"
+     ],
+     "need_words": [
+      "in peace",
+      "peace",
+      "keepeth"
+     ],
+     "reference": "Luke 11:21",
+     "score": 6,
+     "text": "When a strong man armed keepeth his palace, his goods are in peace:",
+     "words": 13
+    },
+    {
+     "clauses": [
+      "Let no man therefore despise him",
+      "but conduct him forth in peace",
+      "that he may come unto me",
+      "for I look for him with the brethren"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "1 Corinthians 16:11",
+     "score": 5,
+     "text": "Let no man therefore despise him: but conduct him forth in peace, that he may come unto me: for I look for him with the brethren.",
+     "words": 26
+    },
+    {
+     "clauses": [
+      "The law of truth was in his mouth",
+      "and iniquity was not found in his lips",
+      "he walked with me in peace and equity",
+      "and did turn many away from iniquity"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "Malachi 2:6",
+     "score": 5,
+     "text": "The law of truth was in his mouth, and iniquity was not found in his lips: he walked with me in peace and equity, and did turn many away from iniquity.",
+     "words": 31
+    },
+    {
+     "clauses": [
+      "And in his estate shall stand up a vile person",
+      "to whom they shall not give the honour of the kingdom",
+      "but he shall come in peaceably",
+      "and obtain the kingdom by flatteries"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "Daniel 11:21",
+     "score": 5,
+     "text": "And in his estate shall stand up a vile person, to whom they shall not give the honour of the kingdom: but he shall come in peaceably, and obtain the kingdom by flatteries.",
+     "words": 33
+    },
+    {
+     "clauses": [
+      "Though it be given him to be in safety",
+      "whereon he resteth",
+      "yet his eyes are upon their ways"
+     ],
+     "need_words": [
+      "rest",
+      "safety",
+      "safe"
+     ],
+     "reference": "Job 24:23",
+     "score": 5,
+     "text": "Though it be given him to be in safety, whereon he resteth; yet his eyes are upon their ways.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "And thou shalt go to thy fathers in peace",
+      "thou shalt be buried in a good old age"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "Genesis 15:15",
+     "score": 5,
+     "text": "And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age.",
+     "words": 18
+    },
+    {
+     "clauses": [
+      "So that I come again to my father’s house in peace",
+      "then shall the LORD be my God"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "Genesis 28:21",
+     "score": 5,
+     "text": "So that I come again to my father’s house in peace; then shall the LORD be my God:",
+     "words": 18
+    },
+    {
+     "clauses": [
+      "And thou shalt say",
+      "I will go up to the land of unwalled villages",
+      "I will go to them that are at rest",
+      "that dwell safely",
+      "all of them dwelling without walls",
+      "and having neither bars nor gates"
+     ],
+     "need_words": [
+      "rest",
+      "dwell",
+      "dwelling",
+      "safe"
+     ],
+     "reference": "Ezekiel 38:11",
+     "score": 5,
+     "text": "And thou shalt say, I will go up to the land of unwalled villages; I will go to them that are at rest, that dwell safely, all of them dwelling without walls, and having neither bars nor gates,",
+     "words": 38
+    },
+    {
+     "clauses": [
+      "Then it shall be",
+      "that whatsoever cometh forth of the doors of my house to meet me",
+      "when I return in peace from the children of Ammon",
+      "shall surely be the LORD’s",
+      "and I will offer it up for a burnt offering"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "Judges 11:31",
+     "score": 5,
+     "text": "Then it shall be, that whatsoever cometh forth of the doors of my house to meet me, when I return in peace from the children of Ammon, shall surely be the LORD’s, and I will offer it up for a burnt offering.",
+     "words": 42
+    },
+    {
+     "clauses": [
+      "But thou shalt die in peace",
+      "and with the burnings of thy fathers",
+      "the former kings which were before thee",
+      "so shall they burn odours for thee",
+      "and they will lament thee",
+      "Ah lord! for I have pronounced the word",
+      "saith the LORD"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "Jeremiah 34:5",
+     "score": 5,
+     "text": "But thou shalt die in peace: and with the burnings of thy fathers, the former kings which were before thee, so shall they burn odours for thee; and they will lament thee, saying, Ah lord! for I have pronounced the word, saith the LORD.",
+     "words": 44
+    },
+    {
+     "clauses": [
+      "And I will kindle a fire in the houses of the gods of Egypt",
+      "and he shall burn them",
+      "and carry them away captives",
+      "and he shall array himself with the land of Egypt",
+      "as a shepherd putteth on his garment",
+      "and he shall go forth from thence in peace"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "Jeremiah 43:12",
+     "score": 5,
+     "text": "And I will kindle a fire in the houses of the gods of Egypt; and he shall burn them, and carry them away captives: and he shall array himself with the land of Egypt, as a shepherd putteth on his garment; and he shall go forth from thence in peace.",
+     "words": 50
+    },
+    {
+     "clauses": [
+      "Do therefore according to thy wisdom",
+      "and let not his hoar head go down to the grave in peace"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "1 Kings 2:6",
+     "score": 5,
+     "text": "Do therefore according to thy wisdom, and let not his hoar head go down to the grave in peace.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "Wherefore now return",
+      "and go in peace",
+      "that thou displease not the lords of the Philistines"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "1 Samuel 29:7",
+     "score": 5,
+     "text": "Wherefore now return, and go in peace, that thou displease not the lords of the Philistines.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "And say",
+      "Thus saith the king",
+      "Put this fellow in the prison",
+      "and feed him with bread of affliction and with water of affliction",
+      "until I come in peace"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "1 Kings 22:27",
+     "score": 5,
+     "text": "And say, Thus saith the king, Put this fellow in the prison, and feed him with bread of affliction and with water of affliction, until I come in peace.",
+     "words": 29
+    },
+    {
+     "clauses": [
+      "And say",
+      "Thus saith the king",
+      "Put this fellow in the prison",
+      "and feed him with bread of affliction and with water of affliction",
+      "until I return in peace"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "2 Chronicles 18:26",
+     "score": 5,
+     "text": "And say, Thus saith the king, Put this fellow in the prison, and feed him with bread of affliction and with water of affliction, until I return in peace.",
+     "words": 29
+    },
+    {
+     "clauses": [
+      "The king said also unto Zadok the priest",
+      "Art not thou a seer? return into the city in peace",
+      "and your two sons with you",
+      "Ahimaaz thy son",
+      "and Jonathan the son of Abiathar"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "2 Samuel 15:27",
+     "score": 5,
+     "text": "The king said also unto Zadok the priest, Art not thou a seer? return into the city in peace, and your two sons with you, Ahimaaz thy son, and Jonathan the son of Abiathar.",
+     "words": 34
+    },
+    {
+     "clauses": [
+      "The LORD do so and much more to Jonathan",
+      "but if it please my father to do thee evil",
+      "then I will shew it thee",
+      "and send thee away",
+      "that thou mayest go in peace",
+      "and the LORD be with thee",
+      "as he hath been with my father"
+     ],
+     "need_words": [
+      "in peace",
+      "peace"
+     ],
+     "reference": "1 Samuel 20:13",
+     "score": 5,
+     "text": "The LORD do so and much more to Jonathan: but if it please my father to do thee evil, then I will shew it thee, and send thee away, that thou mayest go in peace: and the LORD be with thee, as he hath been with my father.",
+     "words": 48
+    }
+   ],
+   "roadmap_left": 16,
+   "unused_fitting": 17
+  },
+  {
+   "channel": "prayer2",
+   "curated_short_passages_left": 16,
+   "display_name": "The Morning Altar",
+   "need_words": [
+    "morning",
+    "early",
+    "dawn",
+    "sunris",
+    "awake",
+    "awaketh",
+    "mercies",
+    "dew",
+    "arise",
+    "first",
+    "light",
+    "glad",
+    "rejoice",
+    "strength",
+    "voice",
+    "cry",
+    "hear",
+    "direct",
+    "path",
+    "new",
+    "day",
+    "hand",
+    "shew",
+    "lovingkindness",
+    "faithful",
+    "uphold",
+    "satisf",
+    "trust"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "O Ephraim",
+      "what shall I do unto thee? O Judah",
+      "what shall I do unto thee? for your goodness is as a morning cloud",
+      "and as the early dew it goeth away"
+     ],
+     "need_words": [
+      "morning",
+      "dew",
+      "early"
+     ],
+     "reference": "Hosea 6:4",
+     "score": 7,
+     "text": "O Ephraim, what shall I do unto thee? O Judah, what shall I do unto thee? for your goodness is as a morning cloud, and as the early dew it goeth away.",
+     "words": 32
+    },
+    {
+     "clauses": [
+      "Wherefore now rise up early in the morning with thy master’s servants that are come with thee",
+      "and as soon as ye be up early in the morning",
+      "and have light"
+     ],
+     "need_words": [
+      "morning",
+      "early",
+      "light"
+     ],
+     "reference": "1 Samuel 29:10",
+     "score": 7,
+     "text": "Wherefore now rise up early in the morning with thy master’s servants that are come with thee: and as soon as ye be up early in the morning, and have light, depart.",
+     "words": 32
+    },
+    {
+     "clauses": [
+      "Thy dead men shall live",
+      "together with my dead body shall they arise",
+      "Awake and sing",
+      "ye that dwell in dust",
+      "for thy dew is as the dew of herbs",
+      "and the earth shall cast out the dead"
+     ],
+     "need_words": [
+      "awake",
+      "dew",
+      "arise"
+     ],
+     "reference": "Isaiah 26:19",
+     "score": 5,
+     "text": "Thy dead men shall live, together with my dead body shall they arise. Awake and sing, ye that dwell in dust: for thy dew is as the dew of herbs, and the earth shall cast out the dead.",
+     "words": 38
+    },
+    {
+     "clauses": [
+      "And early in the morning he came again into the temple",
+      "and all the people came unto him",
+      "and he sat down",
+      "and taught them"
+     ],
+     "need_words": [
+      "morning",
+      "early"
+     ],
+     "reference": "John 8:2",
+     "score": 5,
+     "text": "And early in the morning he came again into the temple, and all the people came unto him; and he sat down, and taught them.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "And God called the light Day",
+      "and the darkness he called Night",
+      "And the evening and the morning were the first day"
+     ],
+     "need_words": [
+      "morning",
+      "light",
+      "day",
+      "first"
+     ],
+     "reference": "Genesis 1:5",
+     "score": 5,
+     "text": "And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.",
+     "words": 22
+    },
+    {
+     "clauses": [
+      "By his neesings a light doth shine",
+      "and his eyes are like the eyelids of the morning"
+     ],
+     "need_words": [
+      "morning",
+      "light"
+     ],
+     "reference": "Job 41:18",
+     "score": 5,
+     "text": "By his neesings a light doth shine, and his eyes are like the eyelids of the morning.",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "And let that man be as the cities which the LORD overthrew",
+      "and repented not",
+      "and let him hear the cry in the morning",
+      "and the shouting at noontide"
+     ],
+     "need_words": [
+      "morning",
+      "cry",
+      "hear"
+     ],
+     "reference": "Jeremiah 20:16",
+     "score": 5,
+     "text": "And let that man be as the cities which the LORD overthrew, and repented not: and let him hear the cry in the morning, and the shouting at noontide;",
+     "words": 29
+    },
+    {
+     "clauses": [
+      "And he arose early in the morning on the fifth day to depart",
+      "and the damsel’s father said",
+      "Comfort thine heart",
+      "I pray thee",
+      "And they tarried until afternoon",
+      "and they did eat both of them"
+     ],
+     "need_words": [
+      "morning",
+      "early",
+      "day",
+      "hear"
+     ],
+     "reference": "Judges 19:8",
+     "score": 5,
+     "text": "And he arose early in the morning on the fifth day to depart: and the damsel’s father said, Comfort thine heart, I pray thee. And they tarried until afternoon, and they did eat both of them.",
+     "words": 36
+    },
+    {
+     "clauses": [
+      "And there shall be no leavened bread seen with thee in all thy coast seven days",
+      "neither shall there any thing of the flesh",
+      "which thou sacrificedst the first day at even",
+      "remain all night until the morning"
+     ],
+     "need_words": [
+      "morning",
+      "day",
+      "first"
+     ],
+     "reference": "Deuteronomy 16:4",
+     "score": 5,
+     "text": "And there shall be no leavened bread seen with thee in all thy coast seven days; neither shall there any thing of the flesh, which thou sacrificedst the first day at even, remain all night until the morning.",
+     "words": 38
+    }
+   ],
+   "roadmap_left": 16,
+   "unused_fitting": 9
+  },
+  {
+   "channel": "prayer3",
+   "curated_short_passages_left": 16,
+   "display_name": "The Midday Watch",
+   "need_words": [
+    "strength",
+    "weary",
+    "faint",
+    "labour",
+    "labor",
+    "refresh",
+    "yoke",
+    "burden",
+    "rest",
+    "persever",
+    "endure",
+    "reward",
+    "diligent",
+    "hands",
+    "abound",
+    "bear",
+    "carry",
+    "satisf",
+    "bread",
+    "work",
+    "toil",
+    "renew",
+    "wait upon",
+    "not faint",
+    "prosper",
+    "heavy",
+    "strengthen",
+    "mount up",
+    "run",
+    "walk",
+    "slack",
+    "hand of the diligent",
+    "diligence",
+    "labour of",
+    "weary and heavy",
+    "come unto me",
+    "rest unto",
+    "burden is",
+    "easy",
+    "light",
+    "fruit",
+    "work of",
+    "doeth",
+    "prospereth",
+    "whatsoever he doeth",
+    "plenteous",
+    "rich",
+    "want",
+    "no want",
+    "diligent in",
+    "ironsharpens",
+    "sharpeneth",
+    "counteth",
+    "stirreth"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "And kept the feast of unleavened bread seven days with joy",
+      "for the LORD had made them joyful",
+      "and turned the heart of the king of Assyria unto them",
+      "to strengthen their hands in the work of the house of God",
+      "the God of Israel"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen",
+      "bread",
+      "hands",
+      "work",
+      "work of"
+     ],
+     "reference": "Ezra 6:22",
+     "score": 9,
+     "text": "And kept the feast of unleavened bread seven days with joy: for the LORD had made them joyful, and turned the heart of the king of Assyria unto them, to strengthen their hands in the work of the house of God, the God of Israel.",
+     "words": 45
+    },
+    {
+     "clauses": [
+      "this is the man that made not God his strength",
+      "but trusted in the abundance of his riches",
+      "and strengthened himself in his wickedness"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen",
+      "rich"
+     ],
+     "reference": "Psalm 52:7",
+     "score": 6,
+     "text": "Lo, this is the man that made not God his strength; but trusted in the abundance of his riches, and strengthened himself in his wickedness.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "The smith with the tongs both worketh in the coals",
+      "and fashioneth it with hammers",
+      "and worketh it with the strength of his arms",
+      "he is hungry",
+      "and his strength faileth",
+      "he drinketh no water",
+      "and is faint"
+     ],
+     "need_words": [
+      "strength",
+      "faint",
+      "work"
+     ],
+     "reference": "Isaiah 44:12",
+     "score": 6,
+     "text": "The smith with the tongs both worketh in the coals, and fashioneth it with hammers, and worketh it with the strength of his arms: yea, he is hungry, and his strength faileth: he drinketh no water, and is faint.",
+     "words": 39
+    },
+    {
+     "clauses": [
+      "That he would grant you",
+      "according to the riches of his glory",
+      "to be strengthened with might by his Spirit in the inner man"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen",
+      "rich"
+     ],
+     "reference": "Ephesians 3:16",
+     "score": 6,
+     "text": "That he would grant you, according to the riches of his glory, to be strengthened with might by his Spirit in the inner man;",
+     "words": 24
+    },
+    {
+     "clauses": [
+      "Because with lies ye have made the heart of the righteous sad",
+      "whom I have not made sad",
+      "and strengthened the hands of the wicked",
+      "that he should not return from his wicked way",
+      "by promising him life"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen",
+      "hands"
+     ],
+     "reference": "Ezekiel 13:22",
+     "score": 6,
+     "text": "Because with lies ye have made the heart of the righteous sad, whom I have not made sad; and strengthened the hands of the wicked, that he should not return from his wicked way, by promising him life:",
+     "words": 38
+    },
+    {
+     "clauses": [
+      "The yoke of my transgressions is bound by his hand",
+      "they are wreathed",
+      "and come up upon my neck",
+      "he hath made my strength to fall",
+      "the LORD hath delivered me into their hands",
+      "from whom I am not able to rise up"
+     ],
+     "need_words": [
+      "strength",
+      "yoke",
+      "hands"
+     ],
+     "reference": "Lamentations 1:14",
+     "score": 6,
+     "text": "The yoke of my transgressions is bound by his hand: they are wreathed, and come up upon my neck: he hath made my strength to fall, the LORD hath delivered me into their hands, from whom I am not able to rise up.",
+     "words": 43
+    },
+    {
+     "clauses": [
+      "So the workmen wrought",
+      "and the work was perfected by them",
+      "and they set the house of God in his state",
+      "and strengthened it"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen",
+      "work"
+     ],
+     "reference": "2 Chronicles 24:13",
+     "score": 6,
+     "text": "So the workmen wrought, and the work was perfected by them, and they set the house of God in his state, and strengthened it.",
+     "words": 24
+    },
+    {
+     "clauses": [
+      "Be watchful",
+      "and strengthen the things which remain",
+      "that are ready to die",
+      "for I have not found thy works perfect before God"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen",
+      "work"
+     ],
+     "reference": "Revelation 3:2",
+     "score": 6,
+     "text": "Be watchful, and strengthen the things which remain, that are ready to die: for I have not found thy works perfect before God.",
+     "words": 23
+    },
+    {
+     "clauses": [
+      "Enlarge the place of thy tent",
+      "and let them stretch forth the curtains of thine habitations",
+      "spare not",
+      "lengthen thy cords",
+      "and strengthen thy stakes"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Isaiah 54:2",
+     "score": 5,
+     "text": "Enlarge the place of thy tent, and let them stretch forth the curtains of thine habitations: spare not, lengthen thy cords, and strengthen thy stakes;",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "The LORD will strengthen him upon the bed of languishing",
+      "thou wilt make all his bed in his sickness"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Psalm 41:3",
+     "score": 5,
+     "text": "The LORD will strengthen him upon the bed of languishing: thou wilt make all his bed in his sickness.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "Thy tacklings are loosed",
+      "they could not well strengthen their mast",
+      "they could not spread the sail",
+      "then is the prey of a great spoil divided",
+      "the lame take the prey"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Isaiah 33:23",
+     "score": 5,
+     "text": "Thy tacklings are loosed; they could not well strengthen their mast, they could not spread the sail: then is the prey of a great spoil divided; the lame take the prey.",
+     "words": 31
+    },
+    {
+     "clauses": [
+      "With whom my hand shall be established",
+      "mine arm also shall strengthen him"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Psalm 89:21",
+     "score": 5,
+     "text": "With whom my hand shall be established: mine arm also shall strengthen him.",
+     "words": 13
+    },
+    {
+     "clauses": [
+      "O LORD",
+      "into thy rest",
+      "and the ark of thy strength"
+     ],
+     "need_words": [
+      "strength",
+      "rest"
+     ],
+     "reference": "Psalm 132:8",
+     "score": 5,
+     "text": "Arise, O LORD, into thy rest; thou, and the ark of thy strength.",
+     "words": 13
+    },
+    {
+     "clauses": [
+      "Send thee help from the sanctuary",
+      "and strengthen thee out of Zion"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Psalm 20:2",
+     "score": 5,
+     "text": "Send thee help from the sanctuary, and strengthen thee out of Zion;",
+     "words": 12
+    },
+    {
+     "clauses": [
+      "He heweth him down cedars",
+      "and taketh the cypress and the oak",
+      "which he strengtheneth for himself among the trees of the forest",
+      "he planteth an ash",
+      "and the rain doth nourish it"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Isaiah 44:14",
+     "score": 5,
+     "text": "He heweth him down cedars, and taketh the cypress and the oak, which he strengtheneth for himself among the trees of the forest: he planteth an ash, and the rain doth nourish it.",
+     "words": 33
+    },
+    {
+     "clauses": [
+      "And he shall be like a tree planted by the rivers of water",
+      "that bringeth forth his fruit in his season",
+      "his leaf also shall not wither",
+      "and whatsoever he doeth shall prosper"
+     ],
+     "need_words": [
+      "whatsoever he doeth",
+      "doeth",
+      "fruit",
+      "prosper"
+     ],
+     "reference": "Psalm 1:3",
+     "score": 5,
+     "text": "And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper.",
+     "words": 33
+    },
+    {
+     "clauses": [
+      "And I will clothe him with thy robe",
+      "and strengthen him with thy girdle",
+      "and I will commit thy government into his hand",
+      "and he shall be a father to the inhabitants of Jerusalem",
+      "and to the house of Judah"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Isaiah 22:21",
+     "score": 5,
+     "text": "And I will clothe him with thy robe, and strengthen him with thy girdle, and I will commit thy government into his hand: and he shall be a father to the inhabitants of Jerusalem, and to the house of Judah.",
+     "words": 40
+    },
+    {
+     "clauses": [
+      "Therefore the flight shall perish from the swift",
+      "and the strong shall not strengthen his force",
+      "neither shall the mighty deliver himself"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Amos 2:14",
+     "score": 5,
+     "text": "Therefore the flight shall perish from the swift, and the strong shall not strengthen his force, neither shall the mighty deliver himself:",
+     "words": 22
+    },
+    {
+     "clauses": [
+      "Also I in the first year of Darius the Mede",
+      "even I",
+      "stood to confirm and to strengthen him"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Daniel 11:1",
+     "score": 5,
+     "text": "Also I in the first year of Darius the Mede, even I, stood to confirm and to strengthen him.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "And I will strengthen the house of Judah",
+      "and I will save the house of Joseph",
+      "and I will bring them again to place them",
+      "for I have mercy upon them",
+      "and they shall be as though I had not cast them off",
+      "for I am the LORD their God",
+      "and will hear them"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Zechariah 10:6",
+     "score": 5,
+     "text": "And I will strengthen the house of Judah, and I will save the house of Joseph, and I will bring them again to place them; for I have mercy upon them: and they shall be as though I had not cast them off: for I am the LORD their God, and will hear them.",
+     "words": 54
+    },
+    {
+     "clauses": [
+      "Wilt thou trust him",
+      "because his strength is great? or wilt thou leave thy labour to him?"
+     ],
+     "need_words": [
+      "strength",
+      "labour"
+     ],
+     "reference": "Job 39:11",
+     "score": 5,
+     "text": "Wilt thou trust him, because his strength is great? or wilt thou leave thy labour to him?",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "Though Babylon should mount up to heaven",
+      "and though she should fortify the height of her strength",
+      "yet from me shall spoilers come unto her",
+      "saith the LORD"
+     ],
+     "need_words": [
+      "strength",
+      "mount up"
+     ],
+     "reference": "Jeremiah 51:53",
+     "score": 5,
+     "text": "Though Babylon should mount up to heaven, and though she should fortify the height of her strength, yet from me shall spoilers come unto her, saith the LORD.",
+     "words": 28
+    },
+    {
+     "clauses": [
+      "Though I have bound and strengthened their arms",
+      "yet do they imagine mischief against me"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Hosea 7:15",
+     "score": 5,
+     "text": "Though I have bound and strengthened their arms, yet do they imagine mischief against me.",
+     "words": 15
+    },
+    {
+     "clauses": [
+      "But charge Joshua",
+      "and encourage him",
+      "and strengthen him",
+      "for he shall go over before this people",
+      "and he shall cause them to inherit the land which thou shalt see"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Deuteronomy 3:28",
+     "score": 5,
+     "text": "But charge Joshua, and encourage him, and strengthen him: for he shall go over before this people, and he shall cause them to inherit the land which thou shalt see.",
+     "words": 30
+    },
+    {
+     "clauses": [
+      "For he stretcheth out his hand against God",
+      "and strengtheneth himself against the Almighty"
+     ],
+     "need_words": [
+      "strength",
+      "strengthen"
+     ],
+     "reference": "Job 15:25",
+     "score": 5,
+     "text": "For he stretcheth out his hand against God, and strengtheneth himself against the Almighty.",
+     "words": 14
+    }
+   ],
+   "roadmap_left": 16,
+   "unused_fitting": 39
+  },
+  {
+   "channel": "prayer4",
+   "curated_short_passages_left": 16,
+   "display_name": "The Midnight Watch",
+   "need_words": [
+    "watch",
+    "midnight",
+    "at midnight",
+    "fourth watch",
+    "night",
+    "by night",
+    "night season",
+    "dark",
+    "darkness",
+    "fight",
+    "battle",
+    "overcome",
+    "victory",
+    "prevail",
+    "wrestle",
+    "endure",
+    "faint not",
+    "faint",
+    "weary",
+    "armour",
+    "armor",
+    "shield",
+    "arise",
+    "awake",
+    "cry",
+    "deliver",
+    "snare",
+    "stand",
+    "stand still",
+    "enemy",
+    "keep",
+    "terror",
+    "counsellor",
+    "with thee",
+    "with you",
+    "i am with",
+    "strengthen",
+    "hold",
+    "help",
+    "strong",
+    "good courage",
+    "courage",
+    "fear not",
+    "afraid",
+    "patience",
+    "longsuffering",
+    "wait",
+    "hope",
+    "trust",
+    "salvation",
+    "light",
+    "morning",
+    "dawn",
+    "joy cometh",
+    "weeping",
+    "endureth",
+    "holdeth",
+    "slumber",
+    "sleepeth",
+    "keepeth israel",
+    "prayed",
+    "praying",
+    "pray",
+    "give thanks",
+    "songs in the night",
+    "in the night",
+    "candle",
+    "lamp",
+    "burning",
+    "cock",
+    "second watch",
+    "third watch",
+    "refuge",
+    "hold up",
+    "uphold",
+    "not be moved",
+    "not fear"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "Ye shall not need to fight in this battle",
+      "set yourselves",
+      "stand ye still",
+      "and see the salvation of the LORD with you",
+      "O Judah and Jerusalem",
+      "fear not",
+      "nor be dismayed",
+      "to morrow go out against them",
+      "for the LORD will be with you"
+     ],
+     "need_words": [
+      "battle",
+      "fear not",
+      "fight",
+      "stand",
+      "with you",
+      "salvation"
+     ],
+     "reference": "2 Chronicles 20:17",
+     "score": 11,
+     "text": "Ye shall not need to fight in this battle: set yourselves, stand ye still, and see the salvation of the LORD with you, O Judah and Jerusalem: fear not, nor be dismayed; to morrow go out against them: for the LORD will be with you.",
+     "words": 45
+    },
+    {
+     "clauses": [
+      "for this matter belongeth unto thee",
+      "we also will be with thee",
+      "be of good courage",
+      "and do it"
+     ],
+     "need_words": [
+      "good courage",
+      "arise",
+      "courage",
+      "with thee"
+     ],
+     "reference": "Ezra 10:4",
+     "score": 9,
+     "text": "Arise; for this matter belongeth unto thee: we also will be with thee: be of good courage, and do it.",
+     "words": 20
+    },
+    {
+     "clauses": [
+      "Have not I commanded thee? Be strong and of a good courage",
+      "be not afraid",
+      "neither be thou dismayed",
+      "for the LORD thy God is with thee whithersoever thou goest"
+     ],
+     "need_words": [
+      "good courage",
+      "courage",
+      "with thee",
+      "afraid",
+      "strong"
+     ],
+     "reference": "Joshua 1:9",
+     "score": 9,
+     "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+     "words": 30
+    },
+    {
+     "clauses": [
+      "Be not afraid of their faces",
+      "for I am with thee to deliver thee",
+      "saith the LORD"
+     ],
+     "need_words": [
+      "i am with",
+      "deliver",
+      "with thee",
+      "afraid"
+     ],
+     "reference": "Jeremiah 1:8",
+     "score": 8,
+     "text": "Be not afraid of their faces: for I am with thee to deliver thee, saith the LORD.",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "And Joshua said unto them",
+      "Fear not",
+      "nor be dismayed",
+      "be strong and of good courage",
+      "for thus shall the LORD do to all your enemies against whom ye fight"
+     ],
+     "need_words": [
+      "good courage",
+      "courage",
+      "fear not",
+      "fight",
+      "strong"
+     ],
+     "reference": "Joshua 10:25",
+     "score": 8,
+     "text": "And Joshua said unto them, Fear not, nor be dismayed, be strong and of good courage: for thus shall the LORD do to all your enemies against whom ye fight.",
+     "words": 30
+    },
+    {
+     "clauses": [
+      "And the LORD appeared unto him the same night",
+      "and said",
+      "I am the God of Abraham thy father",
+      "fear not",
+      "for I am with thee",
+      "and will bless thee",
+      "and multiply thy seed for my servant Abraham’s sake"
+     ],
+     "need_words": [
+      "i am with",
+      "fear not",
+      "with thee",
+      "night"
+     ],
+     "reference": "Genesis 26:24",
+     "score": 8,
+     "text": "And the LORD appeared unto him the same night, and said, I am the God of Abraham thy father: fear not, for I am with thee, and will bless thee, and multiply thy seed for my servant Abraham’s sake.",
+     "words": 39
+    },
+    {
+     "clauses": [
+      "Fear not",
+      "for I am with thee",
+      "I will bring thy seed from the east",
+      "and gather thee from the west"
+     ],
+     "need_words": [
+      "i am with",
+      "fear not",
+      "with thee"
+     ],
+     "reference": "Isaiah 43:5",
+     "score": 7,
+     "text": "Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west;",
+     "words": 21
+    },
+    {
+     "clauses": [
+      "And there were in the same country shepherds abiding in the field",
+      "keeping watch over their flock by night"
+     ],
+     "need_words": [
+      "watch",
+      "by night",
+      "keep",
+      "night"
+     ],
+     "reference": "Luke 2:8",
+     "score": 7,
+     "text": "And there were in the same country shepherds abiding in the field, keeping watch over their flock by night.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "Now therefore up by night",
+      "thou and the people that is with thee",
+      "and lie in wait in the field"
+     ],
+     "need_words": [
+      "by night",
+      "wait",
+      "with thee",
+      "night"
+     ],
+     "reference": "Judges 9:32",
+     "score": 7,
+     "text": "Now therefore up by night, thou and the people that is with thee, and lie in wait in the field:",
+     "words": 20
+    },
+    {
+     "clauses": [
+      "They helped every one his neighbour",
+      "and every one said to his brother",
+      "Be of good courage"
+     ],
+     "need_words": [
+      "good courage",
+      "courage",
+      "help"
+     ],
+     "reference": "Isaiah 41:6",
+     "score": 6,
+     "text": "They helped every one his neighbour; and every one said to his brother, Be of good courage.",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "O give thanks unto the LORD",
+      "for he is good",
+      "because his mercy endureth for ever"
+     ],
+     "need_words": [
+      "endure",
+      "endureth",
+      "give thanks"
+     ],
+     "reference": "Psalm 118:1",
+     "score": 6,
+     "text": "O give thanks unto the LORD; for he is good: because his mercy endureth for ever.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "O give thanks unto the LORD",
+      "for he is good",
+      "for his mercy endureth for ever"
+     ],
+     "need_words": [
+      "endure",
+      "endureth",
+      "give thanks"
+     ],
+     "reference": "Psalm 118:29",
+     "score": 6,
+     "text": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "O give thanks unto the God of gods",
+      "for his mercy endureth for ever"
+     ],
+     "need_words": [
+      "endure",
+      "endureth",
+      "give thanks"
+     ],
+     "reference": "Psalm 136:2",
+     "score": 6,
+     "text": "O give thanks unto the God of gods: for his mercy endureth for ever.",
+     "words": 14
+    },
+    {
+     "clauses": [
+      "O give thanks to the Lord of lords",
+      "for his mercy endureth for ever"
+     ],
+     "need_words": [
+      "endure",
+      "endureth",
+      "give thanks"
+     ],
+     "reference": "Psalm 136:3",
+     "score": 6,
+     "text": "O give thanks to the Lord of lords: for his mercy endureth for ever.",
+     "words": 14
+    },
+    {
+     "clauses": [
+      "O give thanks unto the God of heaven",
+      "for his mercy endureth for ever"
+     ],
+     "need_words": [
+      "endure",
+      "endureth",
+      "give thanks"
+     ],
+     "reference": "Psalm 136:26",
+     "score": 6,
+     "text": "O give thanks unto the God of heaven: for his mercy endureth for ever.",
+     "words": 14
+    },
+    {
+     "clauses": [
+      "Praying always with all prayer and supplication in the Spirit",
+      "and watching thereunto with all perseverance and supplication for all saints"
+     ],
+     "need_words": [
+      "watch",
+      "praying",
+      "pray"
+     ],
+     "reference": "Ephesians 6:18",
+     "score": 6,
+     "text": "Praying always with all prayer and supplication in the Spirit, and watching thereunto with all perseverance and supplication for all saints;",
+     "words": 21
+    },
+    {
+     "clauses": [
+      "But when a stronger than he shall come upon him",
+      "and overcome him",
+      "he taketh from him all his armour wherein he trusted",
+      "and divideth his spoils"
+     ],
+     "need_words": [
+      "armour",
+      "overcome",
+      "strong",
+      "trust"
+     ],
+     "reference": "Luke 11:22",
+     "score": 6,
+     "text": "But when a stronger than he shall come upon him, and overcome him, he taketh from him all his armour wherein he trusted, and divideth his spoils.",
+     "words": 27
+    },
+    {
+     "clauses": [
+      "Yet now be strong",
+      "O Zerubbabel",
+      "saith the LORD",
+      "and be strong",
+      "O Joshua",
+      "son of Josedech",
+      "the high priest",
+      "and be strong",
+      "all ye people of the land",
+      "saith the LORD",
+      "and work",
+      "for I am with you",
+      "saith the LORD of hosts"
+     ],
+     "need_words": [
+      "i am with",
+      "with you",
+      "strong"
+     ],
+     "reference": "Haggai 2:4",
+     "score": 6,
+     "text": "Yet now be strong, O Zerubbabel, saith the LORD; and be strong, O Joshua, son of Josedech, the high priest; and be strong, all ye people of the land, saith the LORD, and work: for I am with you, saith the LORD of hosts:",
+     "words": 44
+    },
+    {
+     "clauses": [
+      "And he shall stir up his power and his courage against the king of the south with a great army",
+      "and the king of the south shall be stirred up to battle with a very great and mighty army",
+      "but he shall not stand",
+      "for they shall forecast devices against him"
+     ],
+     "need_words": [
+      "battle",
+      "courage",
+      "stand"
+     ],
+     "reference": "Daniel 11:25",
+     "score": 6,
+     "text": "And he shall stir up his power and his courage against the king of the south with a great army; and the king of the south shall be stirred up to battle with a very great and mighty army; but he shall not stand: for they shall forecast devices against him.",
+     "words": 51
+    },
+    {
+     "clauses": [
+      "Be strong and of a good courage",
+      "for unto this people shalt thou divide for an inheritance the land",
+      "which I sware unto their fathers to give them"
+     ],
+     "need_words": [
+      "good courage",
+      "courage",
+      "strong"
+     ],
+     "reference": "Joshua 1:6",
+     "score": 6,
+     "text": "Be strong and of a good courage: for unto this people shalt thou divide for an inheritance the land, which I sware unto their fathers to give them.",
+     "words": 28
+    },
+    {
+     "clauses": [
+      "For there shall be a day",
+      "that the watchmen upon the mount Ephraim shall cry",
+      "Arise ye",
+      "and let us go up to Zion unto the LORD our God"
+     ],
+     "need_words": [
+      "watch",
+      "arise",
+      "cry"
+     ],
+     "reference": "Jeremiah 31:6",
+     "score": 6,
+     "text": "For there shall be a day, that the watchmen upon the mount Ephraim shall cry, Arise ye, and let us go up to Zion unto the LORD our God.",
+     "words": 29
+    },
+    {
+     "clauses": [
+      "Whosoever he be that doth rebel against thy commandment",
+      "and will not hearken unto thy words in all that thou commandest him",
+      "he shall be put to death",
+      "only be strong and of a good courage"
+     ],
+     "need_words": [
+      "good courage",
+      "courage",
+      "strong"
+     ],
+     "reference": "Joshua 1:18",
+     "score": 6,
+     "text": "Whosoever he be that doth rebel against thy commandment, and will not hearken unto thy words in all that thou commandest him, he shall be put to death: only be strong and of a good courage.",
+     "words": 36
+    },
+    {
+     "clauses": [
+      "And with them Heman and Jeduthun",
+      "and the rest that were chosen",
+      "who were expressed by name",
+      "to give thanks to the LORD",
+      "because his mercy endureth for ever"
+     ],
+     "need_words": [
+      "endure",
+      "endureth",
+      "give thanks"
+     ],
+     "reference": "1 Chronicles 16:41",
+     "score": 6,
+     "text": "And with them Heman and Jeduthun, and the rest that were chosen, who were expressed by name, to give thanks to the LORD, because his mercy endureth for ever;",
+     "words": 29
+    },
+    {
+     "clauses": [
+      "Now therefore stand still",
+      "that I may reason with you before the LORD of all the righteous acts of the LORD",
+      "which he did to you and to your fathers"
+     ],
+     "need_words": [
+      "stand",
+      "stand still",
+      "with you"
+     ],
+     "reference": "1 Samuel 12:7",
+     "score": 6,
+     "text": "Now therefore stand still, that I may reason with you before the LORD of all the righteous acts of the LORD, which he did to you and to your fathers.",
+     "words": 30
+    },
+    {
+     "clauses": [
+      "Then shalt thou prosper",
+      "if thou takest heed to fulfil the statutes and judgments which the LORD charged Moses with concerning Israel",
+      "be strong",
+      "and of good courage",
+      "dread not",
+      "nor be dismayed"
+     ],
+     "need_words": [
+      "good courage",
+      "courage",
+      "strong"
+     ],
+     "reference": "1 Chronicles 22:13",
+     "score": 6,
+     "text": "Then shalt thou prosper, if thou takest heed to fulfil the statutes and judgments which the LORD charged Moses with concerning Israel: be strong, and of good courage; dread not, nor be dismayed.",
+     "words": 33
+    }
+   ],
+   "roadmap_left": 16,
+   "unused_fitting": 62
+  },
+  {
+   "channel": "prayer5",
+   "curated_short_passages_left": 16,
+   "display_name": "The Family Altar",
+   "need_words": [
+    "household",
+    "children",
+    "family",
+    "olive plants",
+    "round about thy table",
+    "children's children",
+    "thy house",
+    "dwell together",
+    "in unity",
+    "buildeth the house",
+    "commandeth his children",
+    "household of",
+    "thy seed",
+    "wife",
+    "husband",
+    "inherit",
+    "mother",
+    "father",
+    "child",
+    "home",
+    "generation",
+    "brethren",
+    "marriage",
+    "widow",
+    "fatherless",
+    "orphan",
+    "depart not",
+    "old men",
+    "boys and girls",
+    "playing",
+    "streets of",
+    "table",
+    "house",
+    "seed",
+    "son",
+    "daughter",
+    "together",
+    "dwell",
+    "peace",
+    "bless",
+    "love",
+    "kind",
+    "merciful",
+    "establish",
+    "sure house",
+    "build",
+    "labour",
+    "heritage",
+    "inheritance of the lord",
+    "reward",
+    "arrow",
+    "quiver",
+    "happy",
+    "blessed",
+    "generation of",
+    "seed shall"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "And every one that hath forsaken houses",
+      "or brethren",
+      "or sisters",
+      "or father",
+      "or mother",
+      "or wife",
+      "or children",
+      "or lands",
+      "for my name’s sake",
+      "shall receive an hundredfold",
+      "and shall inherit everlasting life"
+     ],
+     "need_words": [
+      "children",
+      "brethren",
+      "child",
+      "father",
+      "inherit",
+      "mother",
+      "wife",
+      "house"
+     ],
+     "reference": "Matthew 19:29",
+     "score": 16,
+     "text": "And every one that hath forsaken houses, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my name’s sake, shall receive an hundredfold, and shall inherit everlasting life.",
+     "words": 34
+    },
+    {
+     "clauses": [
+      "Thy wife shall be as a fruitful vine by the sides of thine house",
+      "thy children like olive plants round about thy table"
+     ],
+     "need_words": [
+      "children",
+      "olive plants",
+      "round about thy table",
+      "child",
+      "wife",
+      "house",
+      "table"
+     ],
+     "reference": "Psalm 128:3",
+     "score": 15,
+     "text": "Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table.",
+     "words": 23
+    },
+    {
+     "clauses": [
+      "Ye are the children of the prophets",
+      "and of the covenant which God made with our fathers",
+      "saying unto Abraham",
+      "And in thy seed shall all the kindreds of the earth be blessed"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "seed shall",
+      "thy seed",
+      "bless",
+      "blessed",
+      "kind",
+      "seed"
+     ],
+     "reference": "Acts 3:25",
+     "score": 15,
+     "text": "Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed.",
+     "words": 33
+    },
+    {
+     "clauses": [
+      "If any man come to me",
+      "and hate not his father",
+      "and mother",
+      "and wife",
+      "and children",
+      "and brethren",
+      "and sisters",
+      "and his own life also",
+      "he cannot be my disciple"
+     ],
+     "need_words": [
+      "children",
+      "brethren",
+      "child",
+      "father",
+      "mother",
+      "wife"
+     ],
+     "reference": "Luke 14:26",
+     "score": 13,
+     "text": "If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.",
+     "words": 32
+    },
+    {
+     "clauses": [
+      "If brethren dwell together",
+      "and one of them die",
+      "and have no child",
+      "the wife of the dead shall not marry without unto a stranger",
+      "her husband’s brother shall go in unto her",
+      "and take her to him to wife",
+      "and perform the duty of an husband’s brother unto her"
+     ],
+     "need_words": [
+      "dwell together",
+      "brethren",
+      "child",
+      "husband",
+      "wife",
+      "dwell",
+      "together"
+     ],
+     "reference": "Deuteronomy 25:5",
+     "score": 13,
+     "text": "If brethren dwell together, and one of them die, and have no child, the wife of the dead shall not marry without unto a stranger: her husband’s brother shall go in unto her, and take her to him to wife, and perform the duty of an husband’s brother unto her.",
+     "words": 50
+    },
+    {
+     "clauses": [
+      "Let his children be fatherless",
+      "and his wife a widow"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "fatherless",
+      "wife",
+      "widow"
+     ],
+     "reference": "Psalm 109:9",
+     "score": 12,
+     "text": "Let his children be fatherless, and his wife a widow.",
+     "words": 10
+    },
+    {
+     "clauses": [
+      "And Jesus answered and said",
+      "Verily I say unto you",
+      "There is no man that hath left house",
+      "or brethren",
+      "or sisters",
+      "or father",
+      "or mother",
+      "or wife",
+      "or children",
+      "or lands",
+      "for my sake",
+      "and the gospel’s"
+     ],
+     "need_words": [
+      "children",
+      "brethren",
+      "child",
+      "father",
+      "mother",
+      "wife",
+      "house"
+     ],
+     "reference": "Mark 10:29",
+     "score": 12,
+     "text": "And Jesus answered and said, Verily I say unto you, There is no man that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my sake, and the gospel’s,",
+     "words": 38
+    },
+    {
+     "clauses": [
+      "Thou art thy mother’s daughter",
+      "that lotheth her husband and her children",
+      "and thou art the sister of thy sisters",
+      "which lothed their husbands and their children",
+      "your mother was an Hittite",
+      "and your father an Amorite"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "husband",
+      "mother",
+      "daughter"
+     ],
+     "reference": "Ezekiel 16:45",
+     "score": 12,
+     "text": "Thou art thy mother’s daughter, that lotheth her husband and her children; and thou art the sister of thy sisters, which lothed their husbands and their children: your mother was an Hittite, and your father an Amorite.",
+     "words": 37
+    },
+    {
+     "clauses": [
+      "And Shimei had sixteen sons and six daughters",
+      "but his brethren had not many children",
+      "neither did all their family multiply",
+      "like to the children of Judah"
+     ],
+     "need_words": [
+      "children",
+      "family",
+      "brethren",
+      "child",
+      "daughter",
+      "son"
+     ],
+     "reference": "1 Chronicles 4:27",
+     "score": 12,
+     "text": "And Shimei had sixteen sons and six daughters; but his brethren had not many children, neither did all their family multiply, like to the children of Judah.",
+     "words": 27
+    },
+    {
+     "clauses": [
+      "Leave thy fatherless children",
+      "I will preserve them alive",
+      "and let thy widows trust in me"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "fatherless",
+      "widow"
+     ],
+     "reference": "Jeremiah 49:11",
+     "score": 10,
+     "text": "Leave thy fatherless children, I will preserve them alive; and let thy widows trust in me.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "And the children of Dan said unto him",
+      "Let not thy voice be heard among us",
+      "lest angry fellows run upon thee",
+      "and thou lose thy life",
+      "with the lives of thy household"
+     ],
+     "need_words": [
+      "children",
+      "household",
+      "thy house",
+      "child",
+      "house"
+     ],
+     "reference": "Judges 18:25",
+     "score": 10,
+     "text": "And the children of Dan said unto him, Let not thy voice be heard among us, lest angry fellows run upon thee, and thou lose thy life, with the lives of thy household.",
+     "words": 33
+    },
+    {
+     "clauses": [
+      "Thou shalt not bow down thyself unto them",
+      "nor serve them",
+      "for I the LORD thy God am a jealous God",
+      "visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "generation",
+      "generation of"
+     ],
+     "reference": "Deuteronomy 5:9",
+     "score": 10,
+     "text": "Thou shalt not bow down thyself unto them, nor serve them: for I the LORD thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me,",
+     "words": 41
+    },
+    {
+     "clauses": [
+      "Thou shalt not bow down thyself to them",
+      "nor serve them",
+      "for I the LORD thy God am a jealous God",
+      "visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "generation",
+      "generation of"
+     ],
+     "reference": "Exodus 20:5",
+     "score": 10,
+     "text": "Thou shalt not bow down thyself to them, nor serve them: for I the LORD thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me;",
+     "words": 41
+    },
+    {
+     "clauses": [
+      "when we come into the land",
+      "thou shalt bind this line of scarlet thread in the window which thou didst let us down by",
+      "and thou shalt bring thy father",
+      "and thy mother",
+      "and thy brethren",
+      "and all thy father’s household",
+      "home unto thee"
+     ],
+     "need_words": [
+      "household",
+      "brethren",
+      "father",
+      "home",
+      "mother",
+      "house"
+     ],
+     "reference": "Joshua 2:18",
+     "score": 10,
+     "text": "Behold, when we come into the land, thou shalt bind this line of scarlet thread in the window which thou didst let us down by: and thou shalt bring thy father, and thy mother, and thy brethren, and all thy father’s household, home unto thee.",
+     "words": 45
+    },
+    {
+     "clauses": [
+      "Therefore I am full of the fury of the LORD",
+      "I am weary with holding in",
+      "I will pour it out upon the children abroad",
+      "and upon the assembly of young men together",
+      "for even the husband with the wife shall be taken",
+      "the aged with him that is full of days"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "husband",
+      "wife",
+      "together"
+     ],
+     "reference": "Jeremiah 6:11",
+     "score": 10,
+     "text": "Therefore I am full of the fury of the LORD; I am weary with holding in: I will pour it out upon the children abroad, and upon the assembly of young men together: for even the husband with the wife shall be taken, the aged with him that is full of days.",
+     "words": 52
+    },
+    {
+     "clauses": [
+      "And then shall he depart from thee",
+      "both he and his children with him",
+      "and shall return unto his own family",
+      "and unto the possession of his fathers shall he return"
+     ],
+     "need_words": [
+      "children",
+      "family",
+      "child",
+      "father"
+     ],
+     "reference": "Leviticus 25:41",
+     "score": 10,
+     "text": "And then shall he depart from thee, both he and his children with him, and shall return unto his own family, and unto the possession of his fathers shall he return.",
+     "words": 31
+    },
+    {
+     "clauses": [
+      "Let there be none to extend mercy unto him",
+      "neither let there be any to favour his fatherless children"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "fatherless"
+     ],
+     "reference": "Psalm 109:12",
+     "score": 9,
+     "text": "Let there be none to extend mercy unto him: neither let there be any to favour his fatherless children.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "thou art he whom thy brethren shall praise",
+      "thy hand shall be in the neck of thine enemies",
+      "thy father’s children shall bow down before thee"
+     ],
+     "need_words": [
+      "children",
+      "brethren",
+      "child",
+      "father"
+     ],
+     "reference": "Genesis 49:8",
+     "score": 9,
+     "text": "Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.",
+     "words": 27
+    },
+    {
+     "clauses": [
+      "And Abimelech the son of Jerubbaal went to Shechem unto his mother’s brethren",
+      "and communed with them",
+      "and with all the family of the house of his mother’s father"
+     ],
+     "need_words": [
+      "family",
+      "brethren",
+      "father",
+      "mother",
+      "house",
+      "son"
+     ],
+     "reference": "Judges 9:1",
+     "score": 9,
+     "text": "And Abimelech the son of Jerubbaal went to Shechem unto his mother’s brethren, and communed with them, and with all the family of the house of his mother’s father, saying,",
+     "words": 30
+    },
+    {
+     "clauses": [
+      "If his master have given him a wife",
+      "and she have born him sons or daughters",
+      "the wife and her children shall be her master’s",
+      "and he shall go out by himself"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "wife",
+      "daughter",
+      "son"
+     ],
+     "reference": "Exodus 21:4",
+     "score": 9,
+     "text": "If his master have given him a wife, and she have born him sons or daughters; the wife and her children shall be her master’s, and he shall go out by himself.",
+     "words": 32
+    },
+    {
+     "clauses": [
+      "Whereas thou hast searched all my stuff",
+      "what hast thou found of all thy household stuff? set it here before my brethren and thy brethren",
+      "that they may judge betwixt us both"
+     ],
+     "need_words": [
+      "household",
+      "thy house",
+      "brethren",
+      "house"
+     ],
+     "reference": "Genesis 31:37",
+     "score": 9,
+     "text": "Whereas thou hast searched all my stuff, what hast thou found of all thy household stuff? set it here before my brethren and thy brethren, that they may judge betwixt us both.",
+     "words": 32
+    },
+    {
+     "clauses": [
+      "We are orphans and fatherless",
+      "our mothers are as widows"
+     ],
+     "need_words": [
+      "father",
+      "fatherless",
+      "mother",
+      "orphan",
+      "widow"
+     ],
+     "reference": "Lamentations 5:3",
+     "score": 9,
+     "text": "We are orphans and fatherless, our mothers are as widows.",
+     "words": 10
+    },
+    {
+     "clauses": [
+      "Who said unto his father and to his mother",
+      "I have not seen him",
+      "neither did he acknowledge his brethren",
+      "nor knew his own children",
+      "for they have observed thy word",
+      "and kept thy covenant"
+     ],
+     "need_words": [
+      "children",
+      "brethren",
+      "child",
+      "father",
+      "mother"
+     ],
+     "reference": "Deuteronomy 33:9",
+     "score": 9,
+     "text": "Who said unto his father and to his mother, I have not seen him; neither did he acknowledge his brethren, nor knew his own children: for they have observed thy word, and kept thy covenant.",
+     "words": 35
+    },
+    {
+     "clauses": [
+      "But I said",
+      "How shall I put thee among the children",
+      "and give thee a pleasant land",
+      "a goodly heritage of the hosts of nations? and I said",
+      "Thou shalt call me",
+      "My father",
+      "and shalt not turn away from me"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "heritage"
+     ],
+     "reference": "Jeremiah 3:19",
+     "score": 9,
+     "text": "But I said, How shall I put thee among the children, and give thee a pleasant land, a goodly heritage of the hosts of nations? and I said, Thou shalt call me, My father; and shalt not turn away from me.",
+     "words": 41
+    },
+    {
+     "clauses": [
+      "The LORD is longsuffering",
+      "and of great mercy",
+      "forgiving iniquity and transgression",
+      "and by no means clearing the guilty",
+      "visiting the iniquity of the fathers upon the children unto the third and fourth generation"
+     ],
+     "need_words": [
+      "children",
+      "child",
+      "father",
+      "generation"
+     ],
+     "reference": "Numbers 14:18",
+     "score": 9,
+     "text": "The LORD is longsuffering, and of great mercy, forgiving iniquity and transgression, and by no means clearing the guilty, visiting the iniquity of the fathers upon the children unto the third and fourth generation.",
+     "words": 34
+    }
+   ],
+   "roadmap_left": 16,
+   "unused_fitting": 397
+  },
+  {
+   "channel": "prayer6",
+   "curated_short_passages_left": 20,
+   "display_name": "The Healing Balm",
+   "need_words": [
+    "heal",
+    "health",
+    "sick",
+    "sickness",
+    "disease",
+    "physician",
+    "restore",
+    "recover",
+    "mend",
+    "whole",
+    "pain",
+    "hurt",
+    "wounded",
+    "broken",
+    "infirm",
+    "strength",
+    "bear",
+    "carry",
+    "grief",
+    "sorrow",
+    "comfort",
+    "mercy",
+    "touch",
+    "cure",
+    "trouble",
+    "heavy",
+    "weary",
+    "afflict",
+    "bind up",
+    "healed"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "And he healed many that were sick of divers diseases",
+      "and cast out many devils",
+      "and suffered not the devils to speak",
+      "because they knew him"
+     ],
+     "need_words": [
+      "heal",
+      "disease",
+      "healed",
+      "sick"
+     ],
+     "reference": "Mark 1:34",
+     "score": 9,
+     "text": "And he healed many that were sick of divers diseases, and cast out many devils; and suffered not the devils to speak, because they knew him.",
+     "words": 26
+    },
+    {
+     "clauses": [
+      "And he could there do no mighty work",
+      "save that he laid his hands upon a few sick folk",
+      "and healed them"
+     ],
+     "need_words": [
+      "heal",
+      "healed",
+      "sick"
+     ],
+     "reference": "Mark 6:5",
+     "score": 7,
+     "text": "And he could there do no mighty work, save that he laid his hands upon a few sick folk, and healed them.",
+     "words": 22
+    },
+    {
+     "clauses": [
+      "And Jesus went about all Galilee",
+      "teaching in their synagogues",
+      "and preaching the gospel of the kingdom",
+      "and healing all manner of sickness and all manner of disease among the people"
+     ],
+     "need_words": [
+      "heal",
+      "disease",
+      "sick",
+      "sickness"
+     ],
+     "reference": "Matthew 4:23",
+     "score": 7,
+     "text": "And Jesus went about all Galilee, teaching in their synagogues, and preaching the gospel of the kingdom, and healing all manner of sickness and all manner of disease among the people.",
+     "words": 31
+    },
+    {
+     "clauses": [
+      "Now when the sun was setting",
+      "all they that had any sick with divers diseases brought them unto him",
+      "and he laid his hands on every one of them",
+      "and healed them"
+     ],
+     "need_words": [
+      "heal",
+      "disease",
+      "healed",
+      "sick"
+     ],
+     "reference": "Luke 4:40",
+     "score": 7,
+     "text": "Now when the sun was setting, all they that had any sick with divers diseases brought them unto him; and he laid his hands on every one of them, and healed them.",
+     "words": 32
+    },
+    {
+     "clauses": [
+      "Why is my pain perpetual",
+      "and my wound incurable",
+      "which refuseth to be healed? wilt thou be altogether unto me as a liar",
+      "and as waters that fail?"
+     ],
+     "need_words": [
+      "heal",
+      "healed",
+      "pain"
+     ],
+     "reference": "Jeremiah 15:18",
+     "score": 7,
+     "text": "Why is my pain perpetual, and my wound incurable, which refuseth to be healed? wilt thou be altogether unto me as a liar, and as waters that fail?",
+     "words": 28
+    },
+    {
+     "clauses": [
+      "The writing of Hezekiah king of Judah",
+      "when he had been sick",
+      "and was recovered of his sickness"
+     ],
+     "need_words": [
+      "recover",
+      "sick",
+      "sickness"
+     ],
+     "reference": "Isaiah 38:9",
+     "score": 6,
+     "text": "The writing of Hezekiah king of Judah, when he had been sick, and was recovered of his sickness:",
+     "words": 18
+    },
+    {
+     "clauses": [
+      "That thy way may be known upon earth",
+      "thy saving health among all nations"
+     ],
+     "need_words": [
+      "heal",
+      "health"
+     ],
+     "reference": "Psalm 67:2",
+     "score": 6,
+     "text": "That thy way may be known upon earth, thy saving health among all nations.",
+     "words": 14
+    },
+    {
+     "clauses": [
+      "It shall be health to thy navel",
+      "and marrow to thy bones"
+     ],
+     "need_words": [
+      "heal",
+      "health"
+     ],
+     "reference": "Proverbs 3:8",
+     "score": 6,
+     "text": "It shall be health to thy navel, and marrow to thy bones.",
+     "words": 12
+    },
+    {
+     "clauses": [
+      "Why art thou cast down",
+      "O my soul? and why art thou disquieted within me? hope in God",
+      "for I shall yet praise him",
+      "who is the health of my countenance",
+      "and my God"
+     ],
+     "need_words": [
+      "heal",
+      "health"
+     ],
+     "reference": "Psalm 43:5",
+     "score": 6,
+     "text": "Why art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, who is the health of my countenance, and my God.",
+     "words": 34
+    },
+    {
+     "clauses": [
+      "When Jesus heard it",
+      "he saith unto them",
+      "They that are whole have no need of the physician",
+      "but they that are sick",
+      "I came not to call the righteous",
+      "but sinners to repentance"
+     ],
+     "need_words": [
+      "physician",
+      "sick",
+      "whole"
+     ],
+     "reference": "Mark 2:17",
+     "score": 6,
+     "text": "When Jesus heard it, he saith unto them, They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance.",
+     "words": 34
+    },
+    {
+     "clauses": [
+      "All his days also he eateth in darkness",
+      "and he hath much sorrow and wrath with his sickness"
+     ],
+     "need_words": [
+      "sick",
+      "sickness",
+      "sorrow"
+     ],
+     "reference": "Ecclesiastes 5:17",
+     "score": 6,
+     "text": "All his days also he eateth in darkness, and he hath much sorrow and wrath with his sickness.",
+     "words": 18
+    },
+    {
+     "clauses": [
+      "The LORD will strengthen him upon the bed of languishing",
+      "thou wilt make all his bed in his sickness"
+     ],
+     "need_words": [
+      "sick",
+      "sickness",
+      "strength"
+     ],
+     "reference": "Psalm 41:3",
+     "score": 5,
+     "text": "The LORD will strengthen him upon the bed of languishing: thou wilt make all his bed in his sickness.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "Who forgiveth all thine iniquities",
+      "who healeth all thy diseases"
+     ],
+     "need_words": [
+      "heal",
+      "disease"
+     ],
+     "reference": "Psalm 103:3",
+     "score": 5,
+     "text": "Who forgiveth all thine iniquities; who healeth all thy diseases;",
+     "words": 10
+    },
+    {
+     "clauses": [
+      "And he that was healed wist not who it was",
+      "for Jesus had conveyed himself away",
+      "a multitude being in that place"
+     ],
+     "need_words": [
+      "heal",
+      "healed"
+     ],
+     "reference": "John 5:13",
+     "score": 5,
+     "text": "And he that was healed wist not who it was: for Jesus had conveyed himself away, a multitude being in that place.",
+     "words": 22
+    },
+    {
+     "clauses": [
+      "Wherefore neither thought I myself worthy to come unto thee",
+      "but say in a word",
+      "and my servant shall be healed"
+     ],
+     "need_words": [
+      "heal",
+      "healed"
+     ],
+     "reference": "Luke 7:7",
+     "score": 5,
+     "text": "Wherefore neither thought I myself worthy to come unto thee: but say in a word, and my servant shall be healed.",
+     "words": 21
+    },
+    {
+     "clauses": [
+      "And heal the sick that are therein",
+      "and say unto them",
+      "The kingdom of God is come nigh unto you"
+     ],
+     "need_words": [
+      "heal",
+      "sick"
+     ],
+     "reference": "Luke 10:9",
+     "score": 5,
+     "text": "And heal the sick that are therein, and say unto them, The kingdom of God is come nigh unto you.",
+     "words": 20
+    },
+    {
+     "clauses": [
+      "But when Jesus knew it",
+      "he withdrew himself from thence",
+      "and great multitudes followed him",
+      "and he healed them all"
+     ],
+     "need_words": [
+      "heal",
+      "healed"
+     ],
+     "reference": "Matthew 12:15",
+     "score": 5,
+     "text": "But when Jesus knew it, he withdrew himself from thence: and great multitudes followed him, and he healed them all;",
+     "words": 20
+    },
+    {
+     "clauses": [
+      "And the whole multitude sought to touch him",
+      "for there went virtue out of him",
+      "and healed them all"
+     ],
+     "need_words": [
+      "heal",
+      "healed",
+      "touch",
+      "whole"
+     ],
+     "reference": "Luke 6:19",
+     "score": 5,
+     "text": "And the whole multitude sought to touch him: for there went virtue out of him, and healed them all.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "When the even was come",
+      "they brought unto him many that were possessed with devils",
+      "and he cast out the spirits with his word",
+      "and healed all that were sick"
+     ],
+     "need_words": [
+      "heal",
+      "healed",
+      "sick"
+     ],
+     "reference": "Matthew 8:16",
+     "score": 5,
+     "text": "When the even was come, they brought unto him many that were possessed with devils: and he cast out the spirits with his word, and healed all that were sick:",
+     "words": 30
+    },
+    {
+     "clauses": [
+      "For indeed he was sick nigh unto death",
+      "but God had mercy on him",
+      "and not on him only",
+      "but on me also",
+      "lest I should have sorrow upon sorrow"
+     ],
+     "need_words": [
+      "sick",
+      "sorrow",
+      "mercy"
+     ],
+     "reference": "Philippians 2:27",
+     "score": 5,
+     "text": "For indeed he was sick nigh unto death: but God had mercy on him; and not on him only, but on me also, lest I should have sorrow upon sorrow.",
+     "words": 30
+    },
+    {
+     "clauses": [
+      "And besought him greatly",
+      "My little daughter lieth at the point of death",
+      "I pray thee",
+      "come and lay thy hands on her",
+      "that she may be healed",
+      "and she shall live"
+     ],
+     "need_words": [
+      "heal",
+      "healed"
+     ],
+     "reference": "Mark 5:23",
+     "score": 5,
+     "text": "And besought him greatly, saying, My little daughter lieth at the point of death: I pray thee, come and lay thy hands on her, that she may be healed; and she shall live.",
+     "words": 33
+    },
+    {
+     "clauses": [
+      "And great multitudes followed him",
+      "and he healed them there"
+     ],
+     "need_words": [
+      "heal",
+      "healed"
+     ],
+     "reference": "Matthew 19:2",
+     "score": 5,
+     "text": "And great multitudes followed him; and he healed them there.",
+     "words": 10
+    },
+    {
+     "clauses": [
+      "And his fame went throughout all Syria",
+      "and they brought unto him all sick people that were taken with divers diseases and torments",
+      "and those which were possessed with devils",
+      "and those which were lunatick",
+      "and those that had the palsy",
+      "and he healed them"
+     ],
+     "need_words": [
+      "heal",
+      "disease",
+      "healed",
+      "sick"
+     ],
+     "reference": "Matthew 4:24",
+     "score": 5,
+     "text": "And his fame went throughout all Syria: and they brought unto him all sick people that were taken with divers diseases and torments, and those which were possessed with devils, and those which were lunatick, and those that had the palsy; and he healed them.",
+     "words": 45
+    },
+    {
+     "clauses": [
+      "The LORD will smite thee with the botch of Egypt",
+      "and with the emerods",
+      "and with the scab",
+      "and with the itch",
+      "whereof thou canst not be healed"
+     ],
+     "need_words": [
+      "heal",
+      "healed"
+     ],
+     "reference": "Deuteronomy 28:27",
+     "score": 5,
+     "text": "The LORD will smite thee with the botch of Egypt, and with the emerods, and with the scab, and with the itch, whereof thou canst not be healed.",
+     "words": 28
+    },
+    {
+     "clauses": [
+      "The LORD shall smite thee in the knees",
+      "and in the legs",
+      "with a sore botch that cannot be healed",
+      "from the sole of thy foot unto the top of thy head"
+     ],
+     "need_words": [
+      "heal",
+      "healed"
+     ],
+     "reference": "Deuteronomy 28:35",
+     "score": 5,
+     "text": "The LORD shall smite thee in the knees, and in the legs, with a sore botch that cannot be healed, from the sole of thy foot unto the top of thy head.",
+     "words": 32
+    }
+   ],
+   "roadmap_left": 20,
+   "unused_fitting": 32
+  },
+  {
+   "channel": "prayer7",
+   "curated_short_passages_left": 20,
+   "display_name": "The Provision Table",
+   "need_words": [
+    "bread",
+    "provision",
+    "provide",
+    "plenty",
+    "abundance",
+    "abundant",
+    "rich",
+    "riches",
+    "wealth",
+    "treasure",
+    "storehouse",
+    "increase",
+    "prosper",
+    "bounty",
+    "open door",
+    "work",
+    "hands",
+    "seed",
+    "harvest",
+    "satisf",
+    "overflow",
+    "filled",
+    "give",
+    "give thee",
+    "want no good thing",
+    "food",
+    "feed",
+    "poor",
+    "need"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "And they will salute thee",
+      "and give thee two loaves of bread",
+      "which thou shalt receive of their hands"
+     ],
+     "need_words": [
+      "bread",
+      "give thee",
+      "give",
+      "hands"
+     ],
+     "reference": "1 Samuel 10:4",
+     "score": 7,
+     "text": "And they will salute thee, and give thee two loaves of bread; which thou shalt receive of their hands.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "He that oppresseth the poor to increase his riches",
+      "and he that giveth to the rich",
+      "shall surely come to want"
+     ],
+     "need_words": [
+      "increase",
+      "give",
+      "poor",
+      "rich",
+      "riches"
+     ],
+     "reference": "Proverbs 22:16",
+     "score": 6,
+     "text": "He that oppresseth the poor to increase his riches, and he that giveth to the rich, shall surely come to want.",
+     "words": 21
+    },
+    {
+     "clauses": [
+      "And I will give thee the treasures of darkness",
+      "and hidden riches of secret places",
+      "that thou mayest know that I",
+      "the LORD",
+      "which call thee by thy name",
+      "am the God of Israel"
+     ],
+     "need_words": [
+      "give thee",
+      "give",
+      "rich",
+      "riches",
+      "treasure"
+     ],
+     "reference": "Isaiah 45:3",
+     "score": 6,
+     "text": "And I will give thee the treasures of darkness, and hidden riches of secret places, that thou mayest know that I, the LORD, which call thee by thy name, am the God of Israel.",
+     "words": 34
+    },
+    {
+     "clauses": [
+      "And Ahab came into his house heavy and displeased because of the word which Naboth the Jezreelite had spoken to him",
+      "for he had said",
+      "I will not give thee the inheritance of my fathers",
+      "And he laid him down upon his bed",
+      "and turned away his face",
+      "and would eat no bread"
+     ],
+     "need_words": [
+      "bread",
+      "give thee",
+      "give"
+     ],
+     "reference": "1 Kings 21:4",
+     "score": 6,
+     "text": "And Ahab came into his house heavy and displeased because of the word which Naboth the Jezreelite had spoken to him: for he had said, I will not give thee the inheritance of my fathers. And he laid him down upon his bed, and turned away his face, and would eat no bread.",
+     "words": 53
+    },
+    {
+     "clauses": [
+      "this is the man that made not God his strength",
+      "but trusted in the abundance of his riches",
+      "and strengthened himself in his wickedness"
+     ],
+     "need_words": [
+      "abundance",
+      "rich",
+      "riches"
+     ],
+     "reference": "Psalm 52:7",
+     "score": 5,
+     "text": "Lo, this is the man that made not God his strength; but trusted in the abundance of his riches, and strengthened himself in his wickedness.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "Thou feedest them with the bread of tears",
+      "and givest them tears to drink in great measure"
+     ],
+     "need_words": [
+      "bread",
+      "feed",
+      "give"
+     ],
+     "reference": "Psalm 80:5",
+     "score": 5,
+     "text": "Thou feedest them with the bread of tears; and givest them tears to drink in great measure.",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "And he shall pass through Judah",
+      "he shall overflow and go over",
+      "he shall reach even to the neck",
+      "and the stretching out of his wings shall fill the breadth of thy land",
+      "O Immanuel"
+     ],
+     "need_words": [
+      "bread",
+      "overflow"
+     ],
+     "reference": "Isaiah 8:8",
+     "score": 5,
+     "text": "And he shall pass through Judah; he shall overflow and go over, he shall reach even to the neck; and the stretching out of his wings shall fill the breadth of thy land, O Immanuel.",
+     "words": 35
+    },
+    {
+     "clauses": [
+      "Therefore God give thee of the dew of heaven",
+      "and the fatness of the earth",
+      "and plenty of corn and wine"
+     ],
+     "need_words": [
+      "give thee",
+      "plenty",
+      "give"
+     ],
+     "reference": "Genesis 27:28",
+     "score": 5,
+     "text": "Therefore God give thee of the dew of heaven, and the fatness of the earth, and plenty of corn and wine:",
+     "words": 21
+    },
+    {
+     "clauses": [
+      "And the princes of Succoth said",
+      "Are the hands of Zebah and Zalmunna now in thine hand",
+      "that we should give bread unto thine army?"
+     ],
+     "need_words": [
+      "bread",
+      "give",
+      "hands"
+     ],
+     "reference": "Judges 8:6",
+     "score": 5,
+     "text": "And the princes of Succoth said, Are the hands of Zebah and Zalmunna now in thine hand, that we should give bread unto thine army?",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "The tabernacles of robbers prosper",
+      "and they that provoke God are secure",
+      "into whose hand God bringeth abundantly"
+     ],
+     "need_words": [
+      "prosper",
+      "abundant"
+     ],
+     "reference": "Job 12:6",
+     "score": 5,
+     "text": "The tabernacles of robbers prosper, and they that provoke God are secure; into whose hand God bringeth abundantly.",
+     "words": 18
+    },
+    {
+     "clauses": [
+      "Every man also to whom God hath given riches and wealth",
+      "and hath given him power to eat thereof",
+      "and to take his portion",
+      "and to rejoice in his labour",
+      "this is the gift of God"
+     ],
+     "need_words": [
+      "wealth",
+      "give",
+      "rich",
+      "riches"
+     ],
+     "reference": "Ecclesiastes 5:19",
+     "score": 5,
+     "text": "Every man also to whom God hath given riches and wealth, and hath given him power to eat thereof, and to take his portion, and to rejoice in his labour; this is the gift of God.",
+     "words": 36
+    },
+    {
+     "clauses": [
+      "And kept the feast of unleavened bread seven days with joy",
+      "for the LORD had made them joyful",
+      "and turned the heart of the king of Assyria unto them",
+      "to strengthen their hands in the work of the house of God",
+      "the God of Israel"
+     ],
+     "need_words": [
+      "bread",
+      "hands",
+      "work"
+     ],
+     "reference": "Ezra 6:22",
+     "score": 5,
+     "text": "And kept the feast of unleavened bread seven days with joy: for the LORD had made them joyful, and turned the heart of the king of Assyria unto them, to strengthen their hands in the work of the house of God, the God of Israel.",
+     "words": 45
+    },
+    {
+     "clauses": [
+      "Wherefore shall we die before thine eyes",
+      "both we and our land? buy us and our land for bread",
+      "and we and our land will be servants unto Pharaoh",
+      "and give us seed",
+      "that we may live",
+      "and not die",
+      "that the land be not desolate"
+     ],
+     "need_words": [
+      "bread",
+      "give",
+      "seed"
+     ],
+     "reference": "Genesis 47:19",
+     "score": 5,
+     "text": "Wherefore shall we die before thine eyes, both we and our land? buy us and our land for bread, and we and our land will be servants unto Pharaoh: and give us seed, that we may live, and not die, that the land be not desolate.",
+     "words": 46
+    },
+    {
+     "clauses": [
+      "A man to whom God hath given riches",
+      "and honour",
+      "so that he wanteth nothing for his soul of all that he desireth",
+      "yet God giveth him not power to eat thereof",
+      "but a stranger eateth it",
+      "this is vanity",
+      "and it is an evil disease"
+     ],
+     "need_words": [
+      "wealth",
+      "give",
+      "rich",
+      "riches"
+     ],
+     "reference": "Ecclesiastes 6:2",
+     "score": 5,
+     "text": "A man to whom God hath given riches, wealth, and honour, so that he wanteth nothing for his soul of all that he desireth, yet God giveth him not power to eat thereof, but a stranger eateth it: this is vanity, and it is an evil disease.",
+     "words": 47
+    },
+    {
+     "clauses": [
+      "And he will love thee",
+      "and bless thee",
+      "and multiply thee",
+      "he will also bless the fruit of thy womb",
+      "and the fruit of thy land",
+      "thy corn",
+      "and thy wine",
+      "and thine oil",
+      "the increase of thy kine",
+      "and the flocks of thy sheep",
+      "in the land which he sware unto thy fathers to give thee"
+     ],
+     "need_words": [
+      "give thee",
+      "increase",
+      "give"
+     ],
+     "reference": "Deuteronomy 7:13",
+     "score": 5,
+     "text": "And he will love thee, and bless thee, and multiply thee: he will also bless the fruit of thy womb, and the fruit of thy land, thy corn, and thy wine, and thine oil, the increase of thy kine, and the flocks of thy sheep, in the land which he sware unto thy fathers to give thee.",
+     "words": 57
+    },
+    {
+     "clauses": [
+      "And Solomon had twelve officers over all Israel",
+      "which provided victuals for the king and his household",
+      "each man his month in a year made provision"
+     ],
+     "need_words": [
+      "provision",
+      "provide"
+     ],
+     "reference": "1 Kings 4:7",
+     "score": 5,
+     "text": "And Solomon had twelve officers over all Israel, which provided victuals for the king and his household: each man his month in a year made provision.",
+     "words": 26
+    },
+    {
+     "clauses": [
+      "Because thou sayest",
+      "I am rich",
+      "and increased with goods",
+      "and have need of nothing",
+      "and knowest not that thou art wretched",
+      "and miserable",
+      "and poor",
+      "and blind",
+      "and naked"
+     ],
+     "need_words": [
+      "increase",
+      "need",
+      "poor",
+      "rich"
+     ],
+     "reference": "Revelation 3:17",
+     "score": 5,
+     "text": "Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked:",
+     "words": 30
+    }
+   ],
+   "roadmap_left": 20,
+   "unused_fitting": 17
+  },
+  {
+   "channel": "prayer8",
+   "curated_short_passages_left": 20,
+   "display_name": "The Covenant Shield",
+   "need_words": [
+    "protect",
+    "refuge",
+    "fortress",
+    "shield",
+    "preserv",
+    "danger",
+    "arrow",
+    "snare",
+    "terror",
+    "journey",
+    "fear",
+    "afraid",
+    "trust",
+    "hide",
+    "shadow",
+    "keep",
+    "safe",
+    "deliver",
+    "enemy",
+    "way",
+    "path",
+    "tent",
+    "dwelling",
+    "no evil",
+    "buckler",
+    "strong hold",
+    "go out",
+    "come in",
+    "wings",
+    "cover",
+    "preserveth"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "He keepeth the paths of judgment",
+      "and preserveth the way of his saints"
+     ],
+     "need_words": [
+      "keep",
+      "preserv",
+      "preserveth",
+      "path",
+      "way"
+     ],
+     "reference": "Proverbs 2:8",
+     "score": 8,
+     "text": "He keepeth the paths of judgment, and preserveth the way of his saints.",
+     "words": 13
+    },
+    {
+     "clauses": [
+      "The highway of the upright is to depart from evil",
+      "he that keepeth his way preserveth his soul"
+     ],
+     "need_words": [
+      "keep",
+      "preserv",
+      "preserveth",
+      "way"
+     ],
+     "reference": "Proverbs 16:17",
+     "score": 7,
+     "text": "The highway of the upright is to depart from evil: he that keepeth his way preserveth his soul.",
+     "words": 18
+    },
+    {
+     "clauses": [
+      "O keep my soul",
+      "and deliver me",
+      "let me not be ashamed",
+      "for I put my trust in thee"
+     ],
+     "need_words": [
+      "deliver",
+      "keep",
+      "trust"
+     ],
+     "reference": "Psalm 25:20",
+     "score": 6,
+     "text": "O keep my soul, and deliver me: let me not be ashamed; for I put my trust in thee.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "The LORD will preserve him",
+      "and keep him alive",
+      "and he shall be blessed upon the earth",
+      "and thou wilt not deliver him unto the will of his enemies"
+     ],
+     "need_words": [
+      "deliver",
+      "keep",
+      "preserv"
+     ],
+     "reference": "Psalm 41:2",
+     "score": 6,
+     "text": "The LORD will preserve him, and keep him alive; and he shall be blessed upon the earth: and thou wilt not deliver him unto the will of his enemies.",
+     "words": 29
+    },
+    {
+     "clauses": [
+      "Thorns and snares are in the way of the froward",
+      "he that doth keep his soul shall be far from them"
+     ],
+     "need_words": [
+      "keep",
+      "snare",
+      "way"
+     ],
+     "reference": "Proverbs 22:5",
+     "score": 5,
+     "text": "Thorns and snares are in the way of the froward: he that doth keep his soul shall be far from them.",
+     "words": 21
+    },
+    {
+     "clauses": [
+      "The LORD preserveth the strangers",
+      "he relieveth the fatherless and widow",
+      "but the way of the wicked he turneth upside down"
+     ],
+     "need_words": [
+      "preserv",
+      "preserveth",
+      "way"
+     ],
+     "reference": "Psalm 146:9",
+     "score": 5,
+     "text": "The LORD preserveth the strangers; he relieveth the fatherless and widow: but the way of the wicked he turneth upside down.",
+     "words": 21
+    },
+    {
+     "clauses": [
+      "As for God",
+      "his way is perfect",
+      "the word of the LORD is tried",
+      "he is a buckler to all those that trust in him"
+     ],
+     "need_words": [
+      "buckler",
+      "trust",
+      "way"
+     ],
+     "reference": "Psalm 18:30",
+     "score": 5,
+     "text": "As for God, his way is perfect: the word of the LORD is tried: he is a buckler to all those that trust in him.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "Ye that fear the LORD",
+      "trust in the LORD",
+      "he is their help and their shield"
+     ],
+     "need_words": [
+      "shield",
+      "trust",
+      "fear"
+     ],
+     "reference": "Psalm 115:11",
+     "score": 5,
+     "text": "Ye that fear the LORD, trust in the LORD: he is their help and their shield.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "And he shall pass over to his strong hold for fear",
+      "and his princes shall be afraid of the ensign",
+      "saith the LORD",
+      "whose fire is in Zion",
+      "and his furnace in Jerusalem"
+     ],
+     "need_words": [
+      "afraid",
+      "strong hold",
+      "fear"
+     ],
+     "reference": "Isaiah 31:9",
+     "score": 5,
+     "text": "And he shall pass over to his strong hold for fear, and his princes shall be afraid of the ensign, saith the LORD, whose fire is in Zion, and his furnace in Jerusalem.",
+     "words": 33
+    },
+    {
+     "clauses": [
+      "Therefore thus saith the LORD concerning the king of Assyria",
+      "He shall not come into this city",
+      "nor shoot an arrow there",
+      "nor come before it with shields",
+      "nor cast a bank against it"
+     ],
+     "need_words": [
+      "arrow",
+      "shield",
+      "come in"
+     ],
+     "reference": "Isaiah 37:33",
+     "score": 5,
+     "text": "Therefore thus saith the LORD concerning the king of Assyria, He shall not come into this city, nor shoot an arrow there, nor come before it with shields, nor cast a bank against it.",
+     "words": 34
+    },
+    {
+     "clauses": [
+      "He shall deliver thee in six troubles",
+      "in seven there shall no evil touch thee"
+     ],
+     "need_words": [
+      "no evil",
+      "deliver"
+     ],
+     "reference": "Job 5:19",
+     "score": 5,
+     "text": "He shall deliver thee in six troubles: yea, in seven there shall no evil touch thee.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "O LORD",
+      "my strength",
+      "and my fortress",
+      "and my refuge in the day of affliction",
+      "the Gentiles shall come unto thee from the ends of the earth",
+      "and shall say",
+      "Surely our fathers have inherited lies",
+      "and things wherein there is no profit"
+     ],
+     "need_words": [
+      "fortress",
+      "refuge"
+     ],
+     "reference": "Jeremiah 16:19",
+     "score": 5,
+     "text": "O LORD, my strength, and my fortress, and my refuge in the day of affliction, the Gentiles shall come unto thee from the ends of the earth, and shall say, Surely our fathers have inherited lies, vanity, and things wherein there is no profit.",
+     "words": 44
+    },
+    {
+     "clauses": [
+      "Therefore thus saith the LORD concerning the king of Assyria",
+      "He shall not come into this city",
+      "nor shoot an arrow there",
+      "nor come before it with shield",
+      "nor cast a bank against it"
+     ],
+     "need_words": [
+      "arrow",
+      "shield",
+      "come in"
+     ],
+     "reference": "2 Kings 19:32",
+     "score": 5,
+     "text": "Therefore thus saith the LORD concerning the king of Assyria, He shall not come into this city, nor shoot an arrow there, nor come before it with shield, nor cast a bank against it.",
+     "words": 34
+    }
+   ],
+   "roadmap_left": 20,
+   "unused_fitting": 13
+  },
+  {
+   "channel": "prayer9",
+   "curated_short_passages_left": 20,
+   "display_name": "The Praise Garden",
+   "need_words": [
+    "praise",
+    "thank",
+    "thanks",
+    "sing",
+    "rejoice",
+    "joy",
+    "glad",
+    "glory",
+    "worship",
+    "magnify",
+    "bless",
+    "shout",
+    "timbrel",
+    "harp",
+    "psaltery",
+    "song",
+    "musick",
+    "music",
+    "dance",
+    "gladness",
+    "mercy",
+    "goodness",
+    "give thanks",
+    "bless the lord",
+    "praises",
+    "joyful",
+    "rejoiceth",
+    "new song",
+    "strings",
+    "sing unto"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "To the end that my glory may sing praise to thee",
+      "and not be silent",
+      "O LORD my God",
+      "I will give thanks unto thee for ever"
+     ],
+     "need_words": [
+      "give thanks",
+      "praise",
+      "thank",
+      "thanks",
+      "sing",
+      "glory"
+     ],
+     "reference": "Psalm 30:12",
+     "score": 15,
+     "text": "To the end that my glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever.",
+     "words": 27
+    },
+    {
+     "clauses": [
+      "For in the days of David and Asaph of old there were chief of the singers",
+      "and songs of praise and thanksgiving unto God"
+     ],
+     "need_words": [
+      "praise",
+      "thank",
+      "thanks",
+      "sing",
+      "song"
+     ],
+     "reference": "Nehemiah 12:46",
+     "score": 13,
+     "text": "For in the days of David and Asaph of old there were chief of the singers, and songs of praise and thanksgiving unto God.",
+     "words": 24
+    },
+    {
+     "clauses": [
+      "Of Jeduthun",
+      "the sons of Jeduthun",
+      "and Zeri",
+      "and Jeshaiah",
+      "and Mattithiah",
+      "under the hands of their father Jeduthun",
+      "who prophesied with a harp",
+      "to give thanks and to praise the LORD"
+     ],
+     "need_words": [
+      "give thanks",
+      "praise",
+      "thank",
+      "thanks",
+      "harp"
+     ],
+     "reference": "1 Chronicles 25:3",
+     "score": 13,
+     "text": "Of Jeduthun: the sons of Jeduthun; Gedaliah, and Zeri, and Jeshaiah, Hashabiah, and Mattithiah, six, under the hands of their father Jeduthun, who prophesied with a harp, to give thanks and to praise the LORD.",
+     "words": 35
+    },
+    {
+     "clauses": [
+      "Moreover Hezekiah the king and the princes commanded the Levites to sing praise unto the LORD with the words of David",
+      "and of Asaph the seer",
+      "And they sang praises with gladness",
+      "and they bowed their heads and worshipped"
+     ],
+     "need_words": [
+      "praise",
+      "glad",
+      "gladness",
+      "praises",
+      "sing",
+      "worship"
+     ],
+     "reference": "2 Chronicles 29:30",
+     "score": 13,
+     "text": "Moreover Hezekiah the king and the princes commanded the Levites to sing praise unto the LORD with the words of David, and of Asaph the seer. And they sang praises with gladness, and they bowed their heads and worshipped.",
+     "words": 39
+    },
+    {
+     "clauses": [
+      "And the chief of the Levites",
+      "and Jeshua the son of Kadmiel",
+      "with their brethren over against them",
+      "to praise and to give thanks",
+      "according to the commandment of David the man of God",
+      "ward over against ward"
+     ],
+     "need_words": [
+      "give thanks",
+      "praise",
+      "thank",
+      "thanks"
+     ],
+     "reference": "Nehemiah 12:24",
+     "score": 12,
+     "text": "And the chief of the Levites: Hashabiah, Sherebiah, and Jeshua the son of Kadmiel, with their brethren over against them, to praise and to give thanks, according to the commandment of David the man of God, ward over against ward.",
+     "words": 40
+    },
+    {
+     "clauses": [
+      "And Hezekiah appointed the courses of the priests and the Levites after their courses",
+      "every man according to his service",
+      "the priests and Levites for burnt offerings and for peace offerings",
+      "to minister",
+      "and to give thanks",
+      "and to praise in the gates of the tents of the LORD"
+     ],
+     "need_words": [
+      "give thanks",
+      "praise",
+      "thank",
+      "thanks"
+     ],
+     "reference": "2 Chronicles 31:2",
+     "score": 12,
+     "text": "And Hezekiah appointed the courses of the priests and the Levites after their courses, every man according to his service, the priests and Levites for burnt offerings and for peace offerings, to minister, and to give thanks, and to praise in the gates of the tents of the LORD.",
+     "words": 49
+    },
+    {
+     "clauses": [
+      "Sing unto the LORD a new song",
+      "and his praise from the end of the earth",
+      "ye that go down to the sea",
+      "and all that is therein",
+      "the isles",
+      "and the inhabitants thereof"
+     ],
+     "need_words": [
+      "praise",
+      "new song",
+      "sing",
+      "sing unto",
+      "song"
+     ],
+     "reference": "Isaiah 42:10",
+     "score": 11,
+     "text": "Sing unto the LORD a new song, and his praise from the end of the earth, ye that go down to the sea, and all that is therein; the isles, and the inhabitants thereof.",
+     "words": 34
+    },
+    {
+     "clauses": [
+      "And they sang together by course in praising and giving thanks unto the LORD",
+      "because he is good",
+      "for his mercy endureth for ever toward Israel",
+      "And all the people shouted with a great shout",
+      "when they praised the LORD",
+      "because the foundation of the house of the LORD was laid"
+     ],
+     "need_words": [
+      "praise",
+      "thank",
+      "thanks",
+      "mercy",
+      "shout"
+     ],
+     "reference": "Ezra 3:11",
+     "score": 11,
+     "text": "And they sang together by course in praising and giving thanks unto the LORD; because he is good, for his mercy endureth for ever toward Israel. And all the people shouted with a great shout, when they praised the LORD, because the foundation of the house of the LORD was laid.",
+     "words": 51
+    },
+    {
+     "clauses": [
+      "Let them praise his name in the dance",
+      "let them sing praises unto him with the timbrel and harp"
+     ],
+     "need_words": [
+      "praise",
+      "praises",
+      "sing",
+      "dance",
+      "harp",
+      "timbrel"
+     ],
+     "reference": "Psalm 149:3",
+     "score": 10,
+     "text": "Let them praise his name in the dance: let them sing praises unto him with the timbrel and harp.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "Praise the LORD with harp",
+      "sing unto him with the psaltery and an instrument of ten strings"
+     ],
+     "need_words": [
+      "praise",
+      "sing",
+      "sing unto",
+      "harp",
+      "psaltery",
+      "strings"
+     ],
+     "reference": "Psalm 33:2",
+     "score": 10,
+     "text": "Praise the LORD with harp: sing unto him with the psaltery and an instrument of ten strings.",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "Let us come before his presence with thanksgiving",
+      "and make a joyful noise unto him with psalms"
+     ],
+     "need_words": [
+      "thank",
+      "thanks",
+      "joy",
+      "joyful"
+     ],
+     "reference": "Psalm 95:2",
+     "score": 10,
+     "text": "Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms.",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "O give thanks unto the LORD",
+      "for he is good",
+      "because his mercy endureth for ever"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks",
+      "mercy"
+     ],
+     "reference": "Psalm 118:1",
+     "score": 10,
+     "text": "O give thanks unto the LORD; for he is good: because his mercy endureth for ever.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "O give thanks unto the LORD",
+      "for he is good",
+      "for his mercy endureth for ever"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks",
+      "mercy"
+     ],
+     "reference": "Psalm 118:29",
+     "score": 10,
+     "text": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "O give thanks unto the God of gods",
+      "for his mercy endureth for ever"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks",
+      "mercy"
+     ],
+     "reference": "Psalm 136:2",
+     "score": 10,
+     "text": "O give thanks unto the God of gods: for his mercy endureth for ever.",
+     "words": 14
+    },
+    {
+     "clauses": [
+      "O give thanks to the Lord of lords",
+      "for his mercy endureth for ever"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks",
+      "mercy"
+     ],
+     "reference": "Psalm 136:3",
+     "score": 10,
+     "text": "O give thanks to the Lord of lords: for his mercy endureth for ever.",
+     "words": 14
+    },
+    {
+     "clauses": [
+      "O give thanks unto the God of heaven",
+      "for his mercy endureth for ever"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks",
+      "mercy"
+     ],
+     "reference": "Psalm 136:26",
+     "score": 10,
+     "text": "O give thanks unto the God of heaven: for his mercy endureth for ever.",
+     "words": 14
+    },
+    {
+     "clauses": [
+      "For thus saith the LORD",
+      "Sing with gladness for Jacob",
+      "and shout among the chief of the nations",
+      "publish ye",
+      "praise ye",
+      "and say",
+      "O LORD",
+      "save thy people",
+      "the remnant of Israel"
+     ],
+     "need_words": [
+      "praise",
+      "glad",
+      "gladness",
+      "sing",
+      "shout"
+     ],
+     "reference": "Jeremiah 31:7",
+     "score": 10,
+     "text": "For thus saith the LORD; Sing with gladness for Jacob, and shout among the chief of the nations: publish ye, praise ye, and say, O LORD, save thy people, the remnant of Israel.",
+     "words": 33
+    },
+    {
+     "clauses": [
+      "And with them Heman and Jeduthun",
+      "and the rest that were chosen",
+      "who were expressed by name",
+      "to give thanks to the LORD",
+      "because his mercy endureth for ever"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks",
+      "mercy"
+     ],
+     "reference": "1 Chronicles 16:41",
+     "score": 10,
+     "text": "And with them Heman and Jeduthun, and the rest that were chosen, who were expressed by name, to give thanks to the LORD, because his mercy endureth for ever;",
+     "words": 29
+    },
+    {
+     "clauses": [
+      "Unto thee",
+      "O God",
+      "do we give thanks",
+      "unto thee do we give thanks",
+      "for that thy name is near thy wondrous works declare"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks"
+     ],
+     "reference": "Psalm 75:1",
+     "score": 9,
+     "text": "Unto thee, O God, do we give thanks, unto thee do we give thanks: for that thy name is near thy wondrous works declare.",
+     "words": 24
+    },
+    {
+     "clauses": [
+      "I will be glad and rejoice in thee",
+      "I will sing praise to thy name",
+      "O thou most High"
+     ],
+     "need_words": [
+      "praise",
+      "glad",
+      "rejoice",
+      "sing"
+     ],
+     "reference": "Psalm 9:2",
+     "score": 9,
+     "text": "I will be glad and rejoice in thee: I will sing praise to thy name, O thou most High.",
+     "words": 19
+    },
+    {
+     "clauses": [
+      "I will give thee thanks in the great congregation",
+      "I will praise thee among much people"
+     ],
+     "need_words": [
+      "praise",
+      "thank",
+      "thanks"
+     ],
+     "reference": "Psalm 35:18",
+     "score": 9,
+     "text": "I will give thee thanks in the great congregation: I will praise thee among much people.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "Surely the righteous shall give thanks unto thy name",
+      "the upright shall dwell in thy presence"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks"
+     ],
+     "reference": "Psalm 140:13",
+     "score": 9,
+     "text": "Surely the righteous shall give thanks unto thy name: the upright shall dwell in thy presence.",
+     "words": 16
+    },
+    {
+     "clauses": [
+      "Sing unto God",
+      "ye kingdoms of the earth",
+      "O sing praises unto the Lord"
+     ],
+     "need_words": [
+      "praise",
+      "praises",
+      "sing",
+      "sing unto"
+     ],
+     "reference": "Psalm 68:32",
+     "score": 9,
+     "text": "Sing unto God, ye kingdoms of the earth; O sing praises unto the Lord; Selah:",
+     "words": 15
+    },
+    {
+     "clauses": [
+      "In every thing give thanks",
+      "for this is the will of God in Christ Jesus concerning you"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks"
+     ],
+     "reference": "1 Thessalonians 5:18",
+     "score": 9,
+     "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "We give thanks to God and the Father of our Lord Jesus Christ",
+      "praying always for you"
+     ],
+     "need_words": [
+      "give thanks",
+      "thank",
+      "thanks"
+     ],
+     "reference": "Colossians 1:3",
+     "score": 9,
+     "text": "We give thanks to God and the Father of our Lord Jesus Christ, praying always for you,",
+     "words": 17
+    }
+   ],
+   "roadmap_left": 20,
+   "unused_fitting": 142
+  },
+  {
+   "channel": "prayer10",
+   "curated_short_passages_left": 20,
+   "display_name": "The Guided Path",
+   "need_words": [
+    "guide",
+    "lead",
+    "wisdom",
+    "counsel",
+    "direct",
+    "instruct",
+    "teach",
+    "discern",
+    "acknowledge",
+    "path",
+    "steps",
+    "understand",
+    "shew",
+    "show",
+    "knowledge",
+    "trust",
+    "go",
+    "walk",
+    "light",
+    "upright",
+    "way",
+    "lead me",
+    "guide me",
+    "thy way",
+    "direct thy",
+    "understanding",
+    "wise",
+    "ordered",
+    "establish",
+    "plain"
+   ],
+   "proposed": [
+    {
+     "clauses": [
+      "With whom took he counsel",
+      "and who instructed him",
+      "and taught him in the path of judgment",
+      "and taught him knowledge",
+      "and shewed to him the way of understanding?"
+     ],
+     "need_words": [
+      "counsel",
+      "instruct",
+      "knowledge",
+      "path",
+      "understand",
+      "understanding",
+      "shew",
+      "way"
+     ],
+     "reference": "Isaiah 40:14",
+     "score": 12,
+     "text": "With whom took he counsel, and who instructed him, and taught him in the path of judgment, and taught him knowledge, and shewed to him the way of understanding?",
+     "words": 29
+    },
+    {
+     "clauses": [
+      "In all thy ways acknowledge him",
+      "and he shall direct thy paths"
+     ],
+     "need_words": [
+      "acknowledge",
+      "direct",
+      "direct thy",
+      "path",
+      "thy way",
+      "way"
+     ],
+     "reference": "Proverbs 3:6",
+     "score": 10,
+     "text": "In all thy ways acknowledge him, and he shall direct thy paths.",
+     "words": 12
+    },
+    {
+     "clauses": [
+      "And he hath filled him with the spirit of God",
+      "in wisdom",
+      "in understanding",
+      "and in knowledge",
+      "and in all manner of workmanship"
+     ],
+     "need_words": [
+      "wisdom",
+      "knowledge",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "Exodus 35:31",
+     "score": 10,
+     "text": "And he hath filled him with the spirit of God, in wisdom, in understanding, and in knowledge, and in all manner of workmanship;",
+     "words": 23
+    },
+    {
+     "clauses": [
+      "And I have filled him with the spirit of God",
+      "in wisdom",
+      "and in understanding",
+      "and in knowledge",
+      "and in all manner of workmanship"
+     ],
+     "need_words": [
+      "wisdom",
+      "knowledge",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "Exodus 31:3",
+     "score": 10,
+     "text": "And I have filled him with the spirit of God, in wisdom, and in understanding, and in knowledge, and in all manner of workmanship,",
+     "words": 24
+    },
+    {
+     "clauses": [
+      "Folly is joy to him that is destitute of wisdom",
+      "but a man of understanding walketh uprightly"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "upright",
+      "walk"
+     ],
+     "reference": "Proverbs 15:21",
+     "score": 9,
+     "text": "Folly is joy to him that is destitute of wisdom: but a man of understanding walketh uprightly.",
+     "words": 17
+    },
+    {
+     "clauses": [
+      "There is no wisdom nor understanding nor counsel against the LORD"
+     ],
+     "need_words": [
+      "wisdom",
+      "counsel",
+      "understand",
+      "understanding"
+     ],
+     "reference": "Proverbs 21:30",
+     "score": 9,
+     "text": "There is no wisdom nor understanding nor counsel against the LORD.",
+     "words": 11
+    },
+    {
+     "clauses": [
+      "I have even heard of thee",
+      "that the spirit of the gods is in thee",
+      "and that light and understanding and excellent wisdom is found in thee"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "go",
+      "light"
+     ],
+     "reference": "Daniel 5:14",
+     "score": 9,
+     "text": "I have even heard of thee, that the spirit of the gods is in thee, and that light and understanding and excellent wisdom is found in thee.",
+     "words": 27
+    },
+    {
+     "clauses": [
+      "There is a man in thy kingdom",
+      "in whom is the spirit of the holy gods",
+      "and in the days of thy father light and understanding and wisdom",
+      "like the wisdom of the gods",
+      "was found in him",
+      "whom the king Nebuchadnezzar thy father",
+      "the king",
+      "I say",
+      "thy father",
+      "made master of the magicians",
+      "and soothsayers"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "go",
+      "light"
+     ],
+     "reference": "Daniel 5:11",
+     "score": 9,
+     "text": "There is a man in thy kingdom, in whom is the spirit of the holy gods; and in the days of thy father light and understanding and wisdom, like the wisdom of the gods, was found in him; whom the king Nebuchadnezzar thy father, the king, I say, thy father, made master of the magicians, astrologers, Chaldeans, and soothsayers;",
+     "words": 59
+    },
+    {
+     "clauses": [
+      "With him is wisdom and strength",
+      "he hath counsel and understanding"
+     ],
+     "need_words": [
+      "wisdom",
+      "counsel",
+      "understand",
+      "understanding"
+     ],
+     "reference": "Job 12:13",
+     "score": 9,
+     "text": "With him is wisdom and strength, he hath counsel and understanding.",
+     "words": 11
+    },
+    {
+     "clauses": [
+      "Lead me in thy truth",
+      "and teach me",
+      "for thou art the God of my salvation",
+      "on thee do I wait all the day"
+     ],
+     "need_words": [
+      "lead me",
+      "lead",
+      "teach",
+      "go"
+     ],
+     "reference": "Psalm 25:5",
+     "score": 8,
+     "text": "Lead me in thy truth, and teach me: for thou art the God of my salvation; on thee do I wait all the day.",
+     "words": 24
+    },
+    {
+     "clauses": [
+      "The fear of the LORD is the beginning of wisdom",
+      "a good understanding have all they that do his commandments",
+      "his praise endureth for ever"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "Psalm 111:10",
+     "score": 8,
+     "text": "The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "The LORD by wisdom hath founded the earth",
+      "by understanding hath he established the heavens"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "establish"
+     ],
+     "reference": "Proverbs 3:19",
+     "score": 8,
+     "text": "The LORD by wisdom hath founded the earth; by understanding hath he established the heavens.",
+     "words": 15
+    },
+    {
+     "clauses": [
+      "He that getteth wisdom loveth his own soul",
+      "he that keepeth understanding shall find good"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "Proverbs 19:8",
+     "score": 8,
+     "text": "He that getteth wisdom loveth his own soul: he that keepeth understanding shall find good.",
+     "words": 15
+    },
+    {
+     "clauses": [
+      "As for these four children",
+      "God gave them knowledge and skill in all learning and wisdom",
+      "and Daniel had understanding in all visions and dreams"
+     ],
+     "need_words": [
+      "wisdom",
+      "knowledge",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "Daniel 1:17",
+     "score": 8,
+     "text": "As for these four children, God gave them knowledge and skill in all learning and wisdom: and Daniel had understanding in all visions and dreams.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "Who is a wise man and endued with knowledge among you? let him shew out of a good conversation his works with meekness of wisdom"
+     ],
+     "need_words": [
+      "wisdom",
+      "knowledge",
+      "go",
+      "shew",
+      "wise"
+     ],
+     "reference": "James 3:13",
+     "score": 8,
+     "text": "Who is a wise man and endued with knowledge among you? let him shew out of a good conversation his works with meekness of wisdom.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "With thy wisdom and with thine understanding thou hast gotten thee riches",
+      "and hast gotten gold and silver into thy treasures"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "Ezekiel 28:4",
+     "score": 8,
+     "text": "With thy wisdom and with thine understanding thou hast gotten thee riches, and hast gotten gold and silver into thy treasures:",
+     "words": 21
+    },
+    {
+     "clauses": [
+      "He hath made the earth by his power",
+      "he hath established the world by his wisdom",
+      "and hath stretched out the heaven by his understanding"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "establish"
+     ],
+     "reference": "Jeremiah 51:15",
+     "score": 8,
+     "text": "He hath made the earth by his power, he hath established the world by his wisdom, and hath stretched out the heaven by his understanding.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "Because God hath deprived her of wisdom",
+      "neither hath he imparted to her understanding"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "Job 39:17",
+     "score": 8,
+     "text": "Because God hath deprived her of wisdom, neither hath he imparted to her understanding.",
+     "words": 14
+    },
+    {
+     "clauses": [
+      "Then wrought Bezaleel and Aholiab",
+      "and every wise hearted man",
+      "in whom the LORD put wisdom and understanding to know how to work all manner of work for the service of the sanctuary",
+      "according to all that the LORD had commanded"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "wise"
+     ],
+     "reference": "Exodus 36:1",
+     "score": 8,
+     "text": "Then wrought Bezaleel and Aholiab, and every wise hearted man, in whom the LORD put wisdom and understanding to know how to work all manner of work for the service of the sanctuary, according to all that the LORD had commanded.",
+     "words": 41
+    },
+    {
+     "clauses": [
+      "And God gave Solomon wisdom and understanding exceeding much",
+      "and largeness of heart",
+      "even as the sand that is on the sea shore"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "1 Kings 4:29",
+     "score": 8,
+     "text": "And God gave Solomon wisdom and understanding exceeding much, and largeness of heart, even as the sand that is on the sea shore.",
+     "words": 23
+    },
+    {
+     "clauses": [
+      "Only the LORD give thee wisdom and understanding",
+      "and give thee charge concerning Israel",
+      "that thou mayest keep the law of the LORD thy God"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding",
+      "go"
+     ],
+     "reference": "1 Chronicles 22:12",
+     "score": 8,
+     "text": "Only the LORD give thee wisdom and understanding, and give thee charge concerning Israel, that thou mayest keep the law of the LORD thy God.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "Wisdom resteth in the heart of him that hath understanding",
+      "but that which is in the midst of fools is made known"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding"
+     ],
+     "reference": "Proverbs 14:33",
+     "score": 7,
+     "text": "Wisdom resteth in the heart of him that hath understanding: but that which is in the midst of fools is made known.",
+     "words": 22
+    },
+    {
+     "clauses": [
+      "Wisdom is before him that hath understanding",
+      "but the eyes of a fool are in the ends of the earth"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding"
+     ],
+     "reference": "Proverbs 17:24",
+     "score": 7,
+     "text": "Wisdom is before him that hath understanding; but the eyes of a fool are in the ends of the earth.",
+     "words": 20
+    },
+    {
+     "clauses": [
+      "In the lips of him that hath understanding wisdom is found",
+      "but a rod is for the back of him that is void of understanding"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding"
+     ],
+     "reference": "Proverbs 10:13",
+     "score": 7,
+     "text": "In the lips of him that hath understanding wisdom is found: but a rod is for the back of him that is void of understanding.",
+     "words": 25
+    },
+    {
+     "clauses": [
+      "It is as sport to a fool to do mischief",
+      "but a man of understanding hath wisdom"
+     ],
+     "need_words": [
+      "wisdom",
+      "understand",
+      "understanding"
+     ],
+     "reference": "Proverbs 10:23",
+     "score": 7,
+     "text": "It is as sport to a fool to do mischief: but a man of understanding hath wisdom.",
+     "words": 17
+    }
+   ],
+   "roadmap_left": 20,
+   "unused_fitting": 101
+  }
+ ],
+ "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
+ "curated_empty": [],
+ "generated_at": "2026-11-30T05:49:19.544264+00:00",
+ "not_claimed": [
+  "that a fitting verse is well known or searched for. Fit means unused and on the channel's subject; familiarity is the evergreen lists' standard and a keyword cannot see it.",
+  "that a proposed passage will be watched. The reading says what can be planned, not what will be viewed."
+ ],
+ "passages_prayed_anywhere": 771,
+ "roadmap_empty": [],
+ "schema": 1,
+ "sentence": "0 of 10 channel(s) have no curated Short passage left and 0 of 10 no unqueued roadmap row; the Bible holds 9–397 unused verses that fit each channel's need; prayer2 have fewer than ten."
+}

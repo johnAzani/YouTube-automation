@@ -2082,9 +2082,11 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
 
         In order: standalone Shorts on the channel's evergreen passages, then
         companions of its queued and published long-forms, then standalone Shorts
-        on roadmap passages that have no long-form yet
-        (`pipeline/evergreen_shorts.py`). A channel publishes five Shorts a day and
-        one long-form, so companions alone can no longer keep the queue fed.
+        on roadmap passages that have no long-form yet, and — only when both of
+        those lists are empty — on the passages a person approved for the channel
+        (`pipeline/evergreen_shorts.py`, `pipeline/passage_supply.py`). A channel
+        publishes five Shorts a day and one long-form, so companions alone can no
+        longer keep the queue fed.
         """
         from .short_release import EDITIONS, _renderer_script_keys, resolve_edition
 
@@ -2183,6 +2185,10 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
             })
         state["ready"] = ready_count
         self._standalone_pass("roadmap", state, rows, min_ready)
+        # Last resort: a channel with nothing in either list is offered the passages
+        # a person approved for it (`pipeline.passage_supply.CORPUS`); the pass is
+        # a no-op while either curated list still has something.
+        self._standalone_pass("corpus", state, rows, min_ready)
         return rows
 
     def _require_own_channel(self, doc: ScriptDoc, script_path: Path) -> None:

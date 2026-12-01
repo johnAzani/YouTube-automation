@@ -1,0 +1,333 @@
+"""Passages no channel has prayed, and the supply that ran out on 30 November 2026.
+
+Measured that morning: `scripts/roadmap_headroom.py` reported **0 left on all ten
+channels**, `pipeline/shorts_supply.py` reported every channel dry, and thirteen
+unit tests were red on `main` for those two reasons alone. Every roadmap row and
+every evergreen passage had been hand-researched, and one long-form and five
+Shorts per channel per day had drained them.
+
+Two things were done, and these tests hold them:
+
+* 180 roadmap rows (ids 0988–1167; 16 per thin channel, 20 per deep one) written
+  after reading each verse. Every verse in every one of them is unused at the
+  strictest level the repository can check — not in a Short spec, a Shorts queue,
+  a published Short, a long-form's front matter, any other roadmap row (the first
+  verse of another row's range included), the seasonal lists or the evergreen
+  lists. The repository's own rule (`pipeline/passage_ownership.py`) compares
+  first verses; the twenty-three rows that rule would have let through on the
+  first draft were all a verse another channel already prayed.
+* a hand-approved ``CORPUS`` of Short passages per channel, offered by
+  `pipeline.evergreen_shorts.candidates` **only** when the channel's evergreen list
+  and its roadmap-ahead are both empty, labelled ``corpus`` on the manifest. The
+  keyword search (`propose`) finds candidates; nothing it finds is offered
+  without a person reading it.
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from pipeline import evergreen_shorts as ev  # noqa: E402
+from pipeline import passage_supply as ps  # noqa: E402
+from pipeline import seasonal as se  # noqa: E402
+from pipeline.channels import scheduled_channels  # noqa: E402
+from pipeline.evergreen_shorts import reference_parts, same_passage  # noqa: E402
+from pipeline.scripture_text import UnknownReference, parse_reference, passage  # noqa: E402
+from scripts.continuous_research import ROADMAPS, roadmap_for_channel  # noqa: E402
+
+#: The block written on 30 November 2026: ids 0988 and up on channels one to
+#: seven; the Shield, the Garden and the Path keep to their own hundreds.
+FIRST_NEW_ID = 988
+OWNED_RANGES = {"prayer8": ("0645", "0664"), "prayer9": ("0745", "0764"), "prayer10": ("0845", "0864")}
+
+
+def is_new(channel: str, row_id: str) -> bool:
+    if int(row_id) >= FIRST_NEW_ID:
+        return True
+    span = OWNED_RANGES.get(channel)
+    return bool(span) and span[0] <= row_id <= span[1]
+
+
+def _verses(reference: str) -> set[tuple[str, int, int]]:
+    """Every ``(book, chapter, verse)`` a reference covers."""
+    book, chapter, verses = parse_reference(reference)
+    assert verses, f"{reference} names no verse"
+    return {(book, chapter, number) for number in verses}
+
+
+def _every_row() -> list[tuple[str, dict]]:
+    return [(channel, row) for channel, rows in ROADMAPS.items() for row in rows]
+
+
+@pytest.fixture(scope="module")
+def new_rows() -> list[tuple[str, dict]]:
+    rows = [(channel, row) for channel, row in _every_row() if is_new(channel, row["id"])]
+    assert len(rows) == 180, f"{len(rows)} rows were added on 30 November 2026, not 180"
+    return rows
+
+
+@pytest.fixture(scope="module")
+def taken_elsewhere() -> set[tuple[str, int, int]]:
+    """Verses prayed, queued, planned or listed anywhere other than the new block.
+
+    Verses, not first verses: the strict reading. Whole-chapter passages (a
+    Secret Place founding row on ``Psalm 91``) are expanded through the Bible.
+    """
+    from pipeline.scripture_text import _bible
+
+    bible = _bible()
+    new_verses: set[tuple[str, int, int]] = set()
+    for channel, row in _every_row():
+        if is_new(channel, row["id"]):
+            new_verses |= _verses(row["scripture"])
+
+    def expand(parts) -> set[tuple[str, int, int]]:
+        book, chapter, first = parts
+        if first is not None:
+            return {(book, chapter, first)}
+        return {(book, chapter, number) for number in range(1, len(bible[book][str(chapter)]) + 1)}
+
+    busy: set[tuple[str, int, int]] = set()
+    for channel in scheduled_channels():
+        for parts in ev.used_references(channel):
+            busy |= expand(parts)
+        for row in roadmap_for_channel(channel):
+            parts = reference_parts(str(row.get("scripture") or ""))
+            if parts is not None and not is_new(channel, row["id"]):
+                busy |= expand(parts)
+    busy |= {verse for parts in ps.prayed_anywhere() for verse in expand(parts)}
+    for table in se.PASSAGES.values():
+        for references in table.values():
+            for reference in references:
+                busy |= _verses(reference)
+    for references in ev.EVERGREEN.values():
+        for reference in references:
+            busy |= _verses(reference)
+    return busy - new_verses
+
+
+# --------------------------------------------------------------------------- #
+# The 180 rows
+# --------------------------------------------------------------------------- #
+def test_every_channel_got_at_least_sixteen_rows_and_the_ids_are_new(new_rows):
+    ids = [row["id"] for _channel, row in new_rows]
+    assert len(set(ids)) == len(ids) == 180
+    every_id = [row["id"] for _channel, row in _every_row()]
+    assert len(set(every_id)) == len(every_id), "a job id is used twice in the roadmaps"
+    for channel in scheduled_channels():
+        assert sum(1 for owner, row in new_rows if owner == channel) >= 16, channel
+        span = OWNED_RANGES.get(channel)
+        if span:  # the Shield, the Garden and the Path: every id in its own hundreds
+            assert all(row["id"].startswith(span[0][:2]) for row in roadmap_for_channel(channel)), channel
+    from scripts.roadmap_headroom import used_ids
+    assert not set(ids) & used_ids(), "a new id is already a queued or published long-form"
+
+
+def test_every_new_row_is_a_passage_the_bible_holds_and_the_channel_can_write(new_rows):
+    for channel, row in new_rows:
+        reference = row["scripture"]
+        try:
+            verses = passage(reference)
+        except UnknownReference:  # pragma: no cover - the message is the point
+            pytest.fail(f"{row['id']} {reference} is not in the bundled Bible")
+        assert len(verses) >= 1, reference
+        assert row["status"] == "planned" and row["video_id"] is None
+        assert row["theme"] and row["hook"] and row["primary_intent"] and row["search_volume_tier"], row["id"]
+        assert reference_parts(reference) is not None, reference
+
+
+def test_no_new_row_prays_a_verse_any_channel_has_prayed_or_listed(new_rows, taken_elsewhere):
+    """The strict rule, on every verse of every range, against every list."""
+    offenders = []
+    for _channel, row in new_rows:
+        shared = _verses(row["scripture"]) & taken_elsewhere
+        if shared:
+            offenders.append((row["id"], row["scripture"], sorted(shared)[:3]))
+    assert not offenders, offenders
+
+
+def test_no_two_new_rows_share_a_verse(new_rows):
+    seen: dict[tuple[str, int, int], str] = {}
+    for _channel, row in new_rows:
+        for verse in _verses(row["scripture"]):
+            assert verse not in seen, f"{row['id']} and {seen[verse]} both pray {verse}"
+            seen[verse] = row["id"]
+
+
+def test_the_repository_rule_also_holds_for_the_whole_roadmap():
+    """`passage_ownership`'s own reading (first verse / whole chapter), every row, live."""
+    from pipeline import passage_ownership as po
+
+    rows = po.passages()
+    index = po.ledger(rows)
+    for channel in scheduled_channels():
+        ahead = po.roadmap_ahead(channel, po.taken_longform_ids())
+        own, _shared = po.own_first(ahead, channel, index=index)
+        assert own, f"{channel} has nothing of its own left to write"
+        parts = reference_parts(str(own[0]["scripture"]))
+        assert not any(po.same_passage(parts, other)
+                       for other in po.prayed_elsewhere(channel, index=index))
+
+
+# --------------------------------------------------------------------------- #
+# The corpus
+# --------------------------------------------------------------------------- #
+def test_the_corpus_covers_every_channel_with_known_passages():
+    assert set(ps.CORPUS) == set(scheduled_channels())
+    for channel in scheduled_channels():
+        references = ps.corpus(channel)
+        assert len(set(references)) == len(references), channel
+        for reference in references:
+            assert passage(reference), reference
+            assert reference_parts(reference) is not None, reference
+
+
+def test_no_corpus_passage_is_prayed_listed_or_given_to_two_channels(taken_elsewhere):
+    seen: dict[tuple[str, int, int], str] = {}
+    for channel in scheduled_channels():
+        for reference in ps.corpus(channel):
+            verses = _verses(reference)
+            assert not verses & taken_elsewhere, (channel, reference, sorted(verses & taken_elsewhere))
+            for verse in verses:
+                assert verse not in seen, f"{reference} is in the corpus of {seen[verse]} and {channel}"
+                seen[verse] = channel
+            # Not on a roadmap row written after the corpus either, first verse or whole chapter.
+            parts = reference_parts(reference)
+            for _owner, row in _every_row():
+                assert not same_passage(parts, reference_parts(row["scripture"])), (reference, row["id"])
+
+
+def test_the_corpus_is_offered_only_when_both_curated_lists_are_empty(monkeypatch):
+    monkeypatch.setattr(ev, "used_references", lambda channel, **_k: set())
+    monkeypatch.setattr(ev, "_by_what_is_watched", lambda channel, references: list(references))
+
+    # A channel with an evergreen passage: no corpus, order as written.
+    monkeypatch.setitem(ev.EVERGREEN, "prayer8", ("Psalm 23:4", "Psalm 91:4"))
+    monkeypatch.setattr(ev, "_roadmap_ahead", lambda channel, taken: [])
+    assert ev.candidates("prayer8") == [("Psalm 23:4", "evergreen"), ("Psalm 91:4", "evergreen")]
+
+    # A channel with a roadmap passage only: no corpus either.
+    monkeypatch.setitem(ev.EVERGREEN, "prayer8", ())
+    monkeypatch.setattr(ev, "_roadmap_ahead", lambda channel, taken: ["Nahum 1:7"])
+    assert ev.candidates("prayer8") == [("Nahum 1:7", "roadmap")]
+
+    # Both empty: the corpus, in the order written, labelled corpus.
+    monkeypatch.setattr(ev, "_roadmap_ahead", lambda channel, taken: [])
+    offered = ev.candidates("prayer8")
+    assert [source for _reference, source in offered] == ["corpus"] * len(ps.corpus("prayer8"))
+    assert [reference for reference, _source in offered] == list(ps.corpus("prayer8"))
+
+    # A passage the channel already has a Short of is left out of the corpus too.
+    parts = reference_parts(ps.corpus("prayer8")[0])
+    monkeypatch.setattr(ev, "used_references", lambda channel, **_k: {parts})
+    offered = [reference for reference, _source in ev.candidates("prayer8")]
+    assert ps.corpus("prayer8")[0] not in offered and len(offered) == len(ps.corpus("prayer8")) - 1
+
+
+def test_a_live_channel_with_a_roadmap_ahead_is_offered_no_corpus():
+    """What the brain sees today: the roadmap rows, never the corpus behind them."""
+    for channel in scheduled_channels():
+        sources = {source for _reference, source in ev.candidates(channel)}
+        assert "corpus" not in sources, channel
+        assert sources == {"roadmap"}, (channel, sources)
+
+
+# --------------------------------------------------------------------------- #
+# The search
+# --------------------------------------------------------------------------- #
+FAKE_BIBLE = {
+    "psalm": {
+        "23": [
+            "The LORD is my shepherd; I shall not want.",                      # 1: taken
+            "He maketh me to lie down in green pastures: he leadeth me beside the still waters.",  # 2
+            "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",  # 3: 31 words
+            "And I will dwell in the house of the LORD for ever: I will lie down in peace and rest in safety, and my sleep shall be sweet.",  # 4: the best fit
+        ],
+        "24": [
+            "Short.",                                                          # 1: too short
+            "The earth is the LORD'S, and the fulness thereof; and they that dwell therein shall rest in peace "
+            + "for ever " * 45,  # 2: too long (65 words)
+            "The wicked watcheth the righteous and seeketh to slay him and to kill him before the morning.",  # 3: unsuitable
+            "They that dwell in the house of the LORD rest in peace and dwell in safety for ever.",  # 4: fits the Secret Place
+            "And it came to pass that a man went out from his house unto the field in the morning.",  # 5: narrative, no God
+        ],
+    },
+    "song of solomon": {"2": ["I am the rose of Sharon, and the lily of the valleys: my beloved is mine and I am his, and he feedeth among the lilies, and rest in peace."] * 3},
+}
+
+
+def test_propose_leaves_out_what_is_taken_short_long_unsuitable_or_off_subject():
+    taken = {("psalm", 23, 1)}
+    rows = ps.propose("secret-place", taken, limit=None, bible=FAKE_BIBLE)
+    references = [row["reference"] for row in rows]
+    assert "Psalm 23:1" not in references, "a taken verse was proposed"
+    assert "Psalm 24:1" not in references, "a verse under the word floor was proposed"
+    assert "Psalm 24:2" not in references, "a verse over the word ceiling was proposed"
+    assert "Psalm 24:3" not in references, "an unsuitable verse was proposed"
+    assert "Psalm 24:5" not in references, "a verse that does not speak of God was proposed"
+    assert not any(r.startswith("Song of Solomon") for r in references), "Song of Solomon was proposed"
+    assert "Psalm 23:4" in references and "Psalm 24:4" in references
+    for row in rows:
+        assert ps.MIN_WORDS <= row["words"] <= ps.MAX_WORDS
+        assert row["score"] >= ps.MIN_SCORE and row["need_words"] and row["clauses"]
+        assert {"reference", "score", "need_words", "words", "text", "clauses"} <= set(row)
+
+
+def test_a_chapter_prayed_whole_is_left_out_entirely():
+    taken = {("psalm", 23, None)}
+    rows = ps.propose("secret-place", taken, limit=None, bible=FAKE_BIBLE)
+    assert not any(row["reference"].startswith("Psalm 23") for row in rows)
+
+
+def test_the_best_fit_comes_first_and_the_limit_is_honoured():
+    every = ps.propose("secret-place", set(), limit=None, bible=FAKE_BIBLE)
+    scores = [row["score"] for row in every]
+    assert scores == sorted(scores, reverse=True)
+    assert ps.propose("secret-place", set(), limit=1, bible=FAKE_BIBLE) == every[:1]
+    assert ps.available("secret-place", set(), bible=FAKE_BIBLE) == [row["reference"] for row in every]
+
+
+def test_the_search_reads_the_bible_the_repository_ships():
+    """On the real Bible: every proposal is a real verse no channel has prayed, best first."""
+    taken = ps.prayed_anywhere()
+    rows = ps.propose("prayer4", taken, limit=12)
+    assert rows, "the Midnight Watch has nothing left to be proposed"
+    for row in rows:
+        assert passage(row["reference"])
+        parts = reference_parts(row["reference"])
+        assert not any(same_passage(parts, other) for other in taken), row["reference"]
+        assert ps.MIN_SCORE <= row["score"]
+
+
+# --------------------------------------------------------------------------- #
+# The reading
+# --------------------------------------------------------------------------- #
+def test_the_report_says_what_is_measured_and_what_is_not():
+    report = ps.build_report(["prayer4"], per_channel=3)
+    assert report["schema"] == 1
+    assert report["cost_lock"] == "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)"
+    assert len(report["not_claimed"]) == 2
+    (row,) = report["channels"]
+    assert row["channel"] == "prayer4" and row["display_name"] == "The Midnight Watch"
+    assert set(row["need_words"]) == set(ps.NEEDS["prayer4"])
+    assert 0 <= len(row["proposed"]) <= 3 <= row["unused_fitting"]
+    assert row["roadmap_left"] >= 16, "the Midnight Watch has fewer than sixteen unqueued rows"
+    assert report["roadmap_empty"] == [] and "prayer4" not in report["curated_empty"] + report["roadmap_empty"]
+    assert "unused verses that fit" in report["sentence"]
+    assert report["passages_prayed_anywhere"] >= 591
+
+
+def test_the_cli_leaves_the_committed_file_alone_when_asked(tmp_path, monkeypatch, capsys):
+    out = tmp_path / "research" / "passage_supply.json"
+    monkeypatch.setattr(ps, "REPORT_PATH", out)
+    assert ps.main(["--no-write", "--channel", "prayer4", "--per-channel", "1"]) == 0
+    assert not out.exists()
+    printed = capsys.readouterr().out
+    assert "prayer4" in printed and "unused verses that fit" in printed
+    assert ps.main(["--json", "--channel", "prayer4", "--per-channel", "1"]) == 0
+    assert out.is_file() and '"schema": 1' in out.read_text(encoding="utf-8")

@@ -262,7 +262,7 @@ def test_each_pass_rewrites_a_bounded_number_of_misquoting_shorts(queue, monkeyp
     brain = gb.GeminiBrain(api_key="fake", channel_id="secret-place")
     asked: list[str] = []
 
-    def author(_doc, key=None, *, scripture=None):
+    def author(_doc, key=None, *, scripture=None, occasion=""):
         asked.append(scripture)
         text = " ".join(v.text for v in st.passage(scripture))
         return ss.require_valid(ss.validate_spec(_spec(key, scripture, "secret-place", text),

@@ -267,21 +267,28 @@ def candidates(channel_id: str, *, taken_longform_ids: Iterable[str] = (),
                ) -> list[tuple[str, str]]:
     """``[(reference, source)]`` this channel can still make a standalone Short of.
 
-    ``source`` is ``"evergreen"`` or ``"roadmap"``. Evergreen passages come first;
-    within each list, passages from the books and themes this channel's Shorts
-    are watched for come before the rest.
+    ``source`` is ``"evergreen"``, ``"roadmap"`` or ``"corpus"``. Evergreen passages
+    come first; within each list, passages from the books and themes this channel's
+    Shorts are watched for come before the rest.
     A passage the channel already has a Short of is left out, and so is a second
     candidate for a passage listed earlier.
+
+    The corpus is the last resort (30 November 2026): a channel with nothing in
+    either list is offered the passages a person read and approved for it in
+    `pipeline.passage_supply.CORPUS`, in the order written there. Nothing from the
+    keyword search is offered without that reading. The list is only consulted
+    when the two curated lists are empty, so a channel that still has an evergreen
+    or roadmap passage keeps its order and its low-pool warning as before.
     """
     from .channels import normalize_channel_id
 
     channel = normalize_channel_id(channel_id)
     seen = set(used_references(channel) if used is None else used)
     out: list[tuple[str, str]] = []
-    pools = (
+    pools = [
         ("evergreen", _by_what_is_watched(channel, EVERGREEN.get(channel, ()))),
         ("roadmap", _by_what_is_watched(channel, _roadmap_ahead(channel, taken_longform_ids))),
-    )
+    ]
     for source, references in pools:
         for reference in references:
             parts = reference_parts(reference)
@@ -289,4 +296,13 @@ def candidates(channel_id: str, *, taken_longform_ids: Iterable[str] = (),
                 continue
             seen.add(parts)
             out.append((reference, source))
+    if not out:
+        from .passage_supply import corpus
+
+        for reference in corpus(channel):
+            parts = reference_parts(reference)
+            if parts is None or any(same_passage(parts, other) for other in seen):
+                continue
+            seen.add(parts)
+            out.append((reference, "corpus"))
     return out

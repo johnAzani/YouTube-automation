@@ -2,7 +2,7 @@
 **Document Status:** Permanent Single Source of Truth (`STATE.md`)  
 **Channel Identity:** *The Secret Place* (`@SecretPlaceSanctuary`)  
 **Production Studio:** Autonomous ₦0 / $0 Faith & Scripture Production Lab on GitHub Actions  
-**Last Synchronized:** 2026-11-03 (Nigeria time, WAT / UTC+1 — all human-facing times in this document are Nigeria time, see §7)  
+**Last Synchronized:** 2026-11-30 (Nigeria time, WAT / UTC+1 — all human-facing times in this document are Nigeria time, see §7)  
 **Primary Banking Rail:** First Bank of Nigeria (FBN) USD Domiciliary Account (`FBNINGLA`)
 
 ---
@@ -201,6 +201,10 @@
    * The current compilation is a static plate + ambient tone bed with **no narration** — the "minimal narrative" pattern YouTube's inauthentic-content policy flags, and `synthesize_sleep_bed` would OOM at multi-hour lengths. **Not auto-published.** Safe path forward: chunked/streaming audio synthesis + a real narration library first. See `docs/GROWTH_FEEDBACK_LOOP_2026-11-04.md` §5.
 5. **Monitor YouTube Analytics Telemetry:**
    * Track subscriber velocity and watch hours via the daily growth-autopilot snapshot + weekly `metrics.yml`. Per-video thumbnail CTR/impressions are **not** available via targeted Analytics queries (bulk Reporting API only); the loop uses public view velocity + engagement as the proxy and never fabricates CTR. Optional Analytics enrichment (retention/APV) needs a one-time `--purpose analytics` OAuth token; the loop works without it.
+6. **Passage supply — refilled 30 November 2026, and the next refill starts from a search (Monday 30 November, Nigeria time):**
+   * Every roadmap hit **0 rows left** that morning; 180 rows were added (16 per thin channel, 20 per deep one), every verse checked against every list the repository holds, and `tests/test_passage_supply.py` keeps that check. Every channel has **16–20 Short passages to author from**; behind them a hand-approved `CORPUS` of 94 passages is offered only when a channel's evergreen and roadmap-ahead lists are both empty (`source: corpus` on the manifest).
+   * **Next step:** merge, let the **7:14am Tuesday 1 December** pass author Shorts, then read `python -m scripts.automation_health --json` — every `shorts:<channel>` should show `ready ≥ 2`. **Expect the headroom test to go red again around Wednesday 2 December** (thin channels) / **Sunday 6 December** (deep ones): the floor of 15 is a fifteen-rows-before-exhaustion warning, not exhaustion. The refill then starts from `python -m pipeline.passage_supply --no-write` and a reading of its list, not from a concordance.
+   * **Owner's call:** four older same-channel duplicate rows (`0038`/`0981`, `0909`/`0980`, `0410`/`0446`, `0414`/`0445`); and `Ecclesiastes 11:6` classifies as `general_prayer` in `pipeline/performance_feedback.py`. Reading: `docs/SUPPLY_CLIFF_2026-11-30.md`.
 
 ---
 
@@ -1227,3 +1231,43 @@ tests that pinned the old stale behavior updated to the new correct behavior, an
 scheduler-supervisor tests made robust to new workflows. **Full suite: 734 passed + 1632
 subtests, 0 failed.** Nothing here guarantees results; it guarantees the channel stops
 publishing blind and starts compounding.
+
+---
+
+## Every roadmap ran out at once — 30 November 2026 (Monday, Nigeria time)
+
+**What was measured.** `python -m scripts.roadmap_headroom` said **0 left** on all ten
+channels; `python -m pipeline.shorts_supply --no-write` said every channel dry;
+`content/shorts-queue/` did not exist. The monitor had failed every run since
+**Sunday 29 November, 7:44pm** ("Planned passages running low: 0 left (floor 15)" ×10),
+`tests-on-main` was red with thirteen failures, and issue #473 — open since 19 November —
+had named the date each channel would run dry. Long-forms were still publishing from
+13 to 30 approved scripts per channel; Shorts had stopped network-wide. The cause was
+not a bug: a roadmap row and an evergreen passage were both hand-researched, twice in
+the week before, and one long-form and five Shorts a channel a day drank them in days.
+
+**What was done.** 180 roadmap rows, read against their verses and checked **verse by
+verse** against specs, Shorts queues, published Shorts, long-form front matter, every
+roadmap row, the seasonal lists and the evergreen lists. The well-known verses were all
+taken; the rows come from the long tail and say so. The repository's first-verse rule
+would have let 23 of the first draft through — all another channel's verse; replaced,
+with 4 seasonal collisions and 36 hooks too long for the thumbnail hero.
+`pipeline/passage_supply.py` now does the search (the bundled King James text, each
+channel's need words, unused anywhere) and writes `content/research/passage_supply.json`;
+it proposes and never plans. A hand-approved `CORPUS` of 94 Short passages is offered
+only when a channel's evergreen and roadmap-ahead lists are both empty, labelled
+`corpus`, as the last pass. Three stale test fixtures (a fake author without the seasonal
+`occasion` keyword; a brain reading the real date in Advent; a quota test whose id `0098`
+met the real long-form published under it) were fixed without touching production code.
+
+**After.** Every channel **16–20 rows left and 16–20 Short passages to author from**.
+`channel_protection` unchanged: 0 duplicate titles, 0 shared sentences, the same 3
+Short-title openings. No channel's videos-per-day moved. Full suite:
+****9 failed, 2,601 passed, 14,632 subtests passed** (640 s, `-n auto --dist loadfile`) — 7 of the 9 need live Shorts (five registration/runway tests) or the `Ecclesiastes 11:6 → general_prayer` classifier gap; the other 2 (`test_channel_autopilot_lock` quota-cooldown) pass serially and race under xdist, untouched by this change** — the seven still red need live Shorts (the 7:14am Tuesday pass writes
+them) or the Ecclesiastes classifier gap. **Cost: $0.00**, nothing installed.
+
+**Not claimed.** That any of these passages will be watched. That the cliff is gone:
+the headroom floor of 15 is crossed again around **Wednesday 2 December** on the thin
+channels and **Sunday 6 December** on the deep ones — the designed warning, fifteen rows
+before exhaustion. The difference is that the next refill starts from a search and a
+reading, not a concordance.

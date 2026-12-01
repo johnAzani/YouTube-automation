@@ -160,6 +160,12 @@ def test_select_next_queued_short_auto_resumes_expired_pause(tmp_path: Path):
 
 def test_select_jobs_auto_resumes_expired_longform_pause(tmp_path: Path, monkeypatch):
     monkeypatch.setattr("pipeline.run.QUEUE_DIR", tmp_path)
+    # A resumed job still meets the duplicate-receipt check. Point that at an
+    # empty directory too, so a long-form the live queue later publishes under
+    # this id (0098 went out on 30 November 2026) cannot collide with the test.
+    published = tmp_path / "published"
+    published.mkdir()
+    monkeypatch.setattr("pipeline.run.PUBLISHED_DIR", published)
     job_file = tmp_path / "0098-test-expired-pause.md"
     past_reset = datetime(2020, 1, 1, 8, 0, 0, tzinfo=timezone.utc).isoformat()
     job_file.write_text(

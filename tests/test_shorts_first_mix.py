@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import sys
+from datetime import date
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
@@ -26,6 +27,7 @@ sys.path.insert(0, str(ROOT))
 
 from pipeline import evergreen_shorts as ev  # noqa: E402
 from pipeline import gemini_brain as gb  # noqa: E402
+from pipeline import seasonal as se  # noqa: E402
 from pipeline import short_release as sr  # noqa: E402
 from pipeline import short_script as ss  # noqa: E402
 
@@ -448,10 +450,15 @@ def brain(tmp_path, monkeypatch):
     monkeypatch.setattr(ev, "_roadmap_ahead", lambda channel, taken: ["Nahum 1:7", "Psalm 125:2"])
     monkeypatch.setitem(ev.EVERGREEN, "prayer8", ("Psalm 23:4", "Psalm 91:4", "Psalm 91:7"))
     monkeypatch.setenv("CHANNEL_ID", "prayer8")
+    # The season's Shorts go first whenever a season is open or two days off
+    # (pipeline/seasonal.py). These tests are about the evergreen-then-roadmap
+    # order behind that, so they run on an ordinary mid-July day with no season
+    # anywhere near it; the seasonal pass has its own tests in test_seasonal.py.
+    monkeypatch.setattr(se, "today", lambda now=None: date(2026, 7, 15))
     made = gb.GeminiBrain(api_key="fake", channel_id="prayer8")
     asked: list[str] = []
 
-    def author(_doc, key=None, *, scripture=None):
+    def author(_doc, key=None, *, scripture=None, occasion=""):
         asked.append(scripture)
         if scripture in made.refuse:
             raise gb.BrainAuthoringError(f"{scripture} rejected on every candidate model")
@@ -527,6 +534,36 @@ def test_the_queue_is_topped_up_from_evergreen_first_then_the_roadmap(brain):
     brain.asked.clear()
     assert brain.replenish_shorts_queue(min_ready=5) == []
     assert brain.asked == []
+
+
+def _corpus_only(brain, monkeypatch, roadmap: list[str]) -> None:
+    monkeypatch.setitem(ev.EVERGREEN, "prayer8", ())
+    monkeypatch.setattr(ev, "_roadmap_ahead", lambda channel, taken: list(roadmap))
+
+
+def test_with_nothing_curated_left_the_corpus_is_offered_and_said_so_on_the_manifest(brain, monkeypatch):
+    """30 November 2026: both lists empty on every channel. The corpus a person approved is the last resort."""
+    queue, _, _ = brain.dirs
+    _corpus_only(brain, monkeypatch, [])
+    rows = brain.replenish_shorts_queue(min_ready=3)
+    from pipeline import passage_supply as ps
+    assert brain.asked == list(ps.corpus("prayer8")[:3])
+    assert [row["verdict"] for row in rows] == ["authored"] * 3
+    manifests = [yaml.safe_load(p.read_text()) for p in sorted(queue.glob("0000-*.yml"))]
+    assert {m["source"] for m in manifests} == {"corpus"}
+    assert all(m["standalone"] and m["channel"] == "prayer8" for m in manifests)
+    assert "(corpus list)" in manifests[0]["notes"]
+
+
+def test_the_corpus_comes_after_the_roadmap_not_before_it(brain, monkeypatch):
+    queue, _, _ = brain.dirs
+    _corpus_only(brain, monkeypatch, ["Nahum 1:7"])
+    brain.replenish_shorts_queue(min_ready=2)
+    from pipeline import passage_supply as ps
+    assert brain.asked == ["Nahum 1:7", ps.corpus("prayer8")[0]]
+    manifests = {yaml.safe_load(p.read_text())["scripture"]: yaml.safe_load(p.read_text())["source"]
+                 for p in queue.glob("*.yml")}
+    assert manifests == {"Nahum 1:7": "roadmap", ps.corpus("prayer8")[0]: "corpus"}
 
 
 def test_one_pass_authors_a_bounded_number_of_standalone_shorts(brain, monkeypatch):
