@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:18:07Z",
+  "generated_at": "2026-12-01T16:25:50Z",
   "monitor_generated_at": "2026-12-01T16:11:28.781439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 351,
     "published_shorts": 691,
     "public_total": 1040,
-    "queued_longform": 161,
+    "queued_longform": 163,
     "queued_shorts": 6,
     "automations_ok": 13,
     "automations_total": 15,
@@ -504,7 +504,7 @@
         "published_shorts": 62,
         "thumbnail_pending": 0,
         "public_total": 92,
-        "queued_longform": 12,
+        "queued_longform": 14,
         "queued_other": 4,
         "queued_shorts": 0
       },
@@ -26757,6 +26757,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
+      },
+      {
+        "id": "0646",
+        "slug": "comfort-from-the-maker-isaiah-51-12-16",
+        "file": "0646-comfort-from-the-maker-isaiah-51-12-16.md",
+        "title": "Comfort From the Maker: Isaiah 51:12-16 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1362
+      },
+      {
+        "id": "0647",
+        "slug": "when-fear-of-man-binds-your-steps-proverbs-29-25",
+        "file": "0647-when-fear-of-man-binds-your-steps-proverbs-29-25.md",
+        "title": "When Fear of Man Binds Your Steps: Proverbs 29:25",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1395
       },
       {
         "id": "0727",
