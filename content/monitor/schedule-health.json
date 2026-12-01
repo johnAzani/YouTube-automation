@@ -23,6 +23,13 @@
       "workflow": "thumbnail-campaign.yml"
     },
     {
+      "late_minutes": 233,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-01T19:07:50+00:00",
+      "slot": "2026-12-01T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 222,
       "name": "Growth autopilot",
       "ran_at": "2026-12-01T05:56:12+00:00",
@@ -58,8 +65,8 @@
       "workflow": "channel-analytics.yml"
     }
   ],
-  "generated_at": "2026-12-01T19:07:32.982822+00:00",
-  "last_run_at": "2026-12-01T19:06:34+00:00",
+  "generated_at": "2026-12-01T19:10:10.347073+00:00",
+  "last_run_at": "2026-12-01T19:09:35+00:00",
   "on_time": [
     {
       "late_minutes": 100,
