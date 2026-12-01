@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:20:15Z",
+  "generated_at": "2026-12-01T00:28:02Z",
   "monitor_generated_at": "2026-11-30T20:08:04.666526+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1020,
-    "published_longform": 339,
+    "published_total": 1021,
+    "published_longform": 340,
     "published_shorts": 681,
-    "public_total": 1018,
-    "queued_longform": 166,
+    "public_total": 1019,
+    "queued_longform": 165,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 107,
-        "published_longform": 37,
+        "published_total": 108,
+        "published_longform": 38,
         "published_shorts": 70,
-        "thumbnail_pending": 106,
-        "public_total": 107,
-        "queued_longform": 14,
+        "thumbnail_pending": 107,
+        "public_total": 108,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0236",
-        "title": "Longing for God in the Night Hours: Isaiah 26:9 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "JVQUM4_4XhA",
-        "watch_url": "https://youtu.be/JVQUM4_4XhA",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T21:16:33Z"
-      },
-      "next_queued_longform": {
         "id": "0237",
         "title": "When You Struggle to Keep Vigil: Matthew 26:40-41 | The Midnight Watch",
-        "words": 1312,
+        "format": "longform",
+        "youtube_video_id": "6fSgEfT2eb4",
+        "watch_url": "https://youtu.be/6fSgEfT2eb4",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T00:26:50Z"
+      },
+      "next_queued_longform": {
+        "id": "0238",
+        "title": "Staying Watchful in the Dark Watch: 1 Peter 5:8-9 | The Midnight Watch",
+        "words": 2124,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0237",
+      "slug": "when-you-struggle-to-keep-vigil-matthew-26-40-41",
+      "file": "0237-when-you-struggle-to-keep-vigil-matthew-26-40-41.md",
+      "title": "When You Struggle to Keep Vigil: Matthew 26:40-41 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T00:26:50Z",
+      "youtube_video_id": "6fSgEfT2eb4",
+      "watch_url": "https://youtu.be/6fSgEfT2eb4",
+      "youtu_be_url": "https://youtu.be/6fSgEfT2eb4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6fSgEfT2eb4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6fSgEfT2eb4/hqdefault.jpg",
+      "thumb_text": "WATCH AND PRAY",
+      "thumbnail_pending": true,
+      "duration_label": "9m 14s",
+      "words": 1312
+    },
     {
       "id": "0725",
       "slug": "thanksgiving-worship-for-his-great-benefits-psalm-116",
@@ -25445,19 +25469,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0237",
-        "slug": "when-you-struggle-to-keep-vigil-matthew-26-40-41",
-        "file": "0237-when-you-struggle-to-keep-vigil-matthew-26-40-41.md",
-        "title": "When You Struggle to Keep Vigil: Matthew 26:40-41 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1312
       },
       {
         "id": "0238",

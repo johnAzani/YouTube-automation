@@ -2,7 +2,7 @@
 id: '0237'
 title: 'When You Struggle to Keep Vigil: Matthew 26:40-41 | The Midnight Watch'
 slug: when-you-struggle-to-keep-vigil-matthew-26-40-41
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-01"
+published_at: "2026-12-01T00:26:50Z"
+youtube_video_id: "6fSgEfT2eb4"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 553.98
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Hour of Decision
