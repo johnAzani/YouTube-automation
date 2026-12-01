@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:33:46Z",
+  "generated_at": "2026-12-01T19:56:39Z",
   "monitor_generated_at": "2026-12-01T19:31:27.552585+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1050,
-    "published_longform": 353,
+    "published_total": 1051,
+    "published_longform": 354,
     "published_shorts": 697,
-    "public_total": 1048,
-    "queued_longform": 170,
+    "public_total": 1049,
+    "queued_longform": 169,
     "queued_shorts": 4,
     "automations_ok": 13,
     "automations_total": 15,
@@ -469,28 +469,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 92,
-        "published_longform": 30,
+        "published_total": 93,
+        "published_longform": 31,
         "published_shorts": 62,
         "thumbnail_pending": 0,
-        "public_total": 92,
-        "queued_longform": 14,
+        "public_total": 93,
+        "queued_longform": 13,
         "queued_other": 4,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-SHIELDISAIAH43V1",
-        "title": "Pray This Isaiah 43:1 Prayer for Divine Protection | God Sees Your Heavy Breath #Shorts",
-        "format": "short",
-        "youtube_video_id": "Vtw-RoqJmqE",
-        "watch_url": "https://www.youtube.com/shorts/Vtw-RoqJmqE",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T12:36:22Z"
-      },
-      "next_queued_longform": {
         "id": "0634",
         "title": "Courage When the Way Ahead Is Hard: Deuteronomy 31:6",
-        "words": 1090,
+        "format": "longform",
+        "youtube_video_id": "5vbwn0WyWmc",
+        "watch_url": "https://youtu.be/5vbwn0WyWmc",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T19:55:27Z"
+      },
+      "next_queued_longform": {
+        "id": "0635",
+        "title": "Delivered From Hidden Traps: Psalm 124:6-8 | The Covenant Shield",
+        "words": 1159,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0634",
+      "slug": "courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield",
+      "file": "0634-courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield.md",
+      "title": "Courage When the Way Ahead Is Hard: Deuteronomy 31:6",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T19:55:27Z",
+      "youtube_video_id": "5vbwn0WyWmc",
+      "watch_url": "https://youtu.be/5vbwn0WyWmc",
+      "youtu_be_url": "https://youtu.be/5vbwn0WyWmc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5vbwn0WyWmc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5vbwn0WyWmc/hqdefault.jpg",
+      "thumb_text": "HE WILL NOT FAIL",
+      "thumbnail_pending": false,
+      "duration_label": "7m 25s",
+      "words": 1090
+    },
     {
       "id": "SHORT-GUIDEDPSALM43V3",
       "slug": "short-guidedpsalm43v3-guidance-prayer",
@@ -26745,19 +26769,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1167
-      },
-      {
-        "id": "0634",
-        "slug": "courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield",
-        "file": "0634-courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield.md",
-        "title": "Courage When the Way Ahead Is Hard: Deuteronomy 31:6",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1090
       },
       {
         "id": "0635",
