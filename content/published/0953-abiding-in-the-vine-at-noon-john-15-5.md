@@ -2,7 +2,7 @@
 id: 0953
 title: 'Abiding in the Vine at Noon: John 15:5 | The Midday Watch'
 slug: abiding-in-the-vine-at-noon-john-15-5
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -78,6 +78,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-01"
+published_at: "2026-12-01T16:54:20Z"
+youtube_video_id: "ppqavkm6wEg"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 499.52
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — The Noonday Pause

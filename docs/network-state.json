@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:43:03Z",
+  "generated_at": "2026-12-01T16:55:42Z",
   "monitor_generated_at": "2026-12-01T16:11:28.781439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1045,
-    "published_longform": 352,
-    "published_shorts": 693,
-    "public_total": 1043,
+    "published_total": 1047,
+    "published_longform": 353,
+    "published_shorts": 694,
+    "public_total": 1045,
     "queued_longform": 166,
     "queued_shorts": 4,
     "automations_ok": 13,
@@ -169,28 +169,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 111,
-        "published_longform": 41,
-        "published_shorts": 70,
+        "published_total": 113,
+        "published_longform": 42,
+        "published_shorts": 71,
         "thumbnail_pending": 0,
-        "public_total": 111,
+        "public_total": 113,
         "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYNEHEMIAH2V18",
-        "title": "Say This Nehemiah 2:18 Prayer for Strength at Noon | Still Tired #Shorts",
-        "format": "short",
-        "youtube_video_id": "BO-T_NMlMWI",
-        "watch_url": "https://www.youtube.com/shorts/BO-T_NMlMWI",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T12:14:23Z"
-      },
-      "next_queued_longform": {
         "id": "0953",
         "title": "Abiding in the Vine at Noon: John 15:5 | The Midday Watch",
-        "words": 1311,
+        "format": "longform",
+        "youtube_video_id": "ppqavkm6wEg",
+        "watch_url": "https://youtu.be/ppqavkm6wEg",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T16:54:20Z"
+      },
+      "next_queued_longform": {
+        "id": "0954",
+        "title": "Steadfast When the Noise Is Loud: Nehemiah 6:3 | The Midday Watch",
+        "words": 1637,
         "status": "approved"
       },
       "next_queued_short": {
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0953",
+      "slug": "abiding-in-the-vine-at-noon-john-15-5",
+      "file": "0953-abiding-in-the-vine-at-noon-john-15-5.md",
+      "title": "Abiding in the Vine at Noon: John 15:5 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T16:54:20Z",
+      "youtube_video_id": "ppqavkm6wEg",
+      "watch_url": "https://youtu.be/ppqavkm6wEg",
+      "youtu_be_url": "https://youtu.be/ppqavkm6wEg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ppqavkm6wEg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ppqavkm6wEg/hqdefault.jpg",
+      "thumb_text": "ABIDE AT MIDDAY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 20s",
+      "words": 1311
+    },
+    {
       "id": "0334",
       "slug": "signs-and-wonders-in-your-home-isaiah-8-18",
       "file": "0334-signs-and-wonders-in-your-home-isaiah-8-18.md",
@@ -813,6 +837,30 @@
       "thumb_text": "WHEN THOU SLEEPEST \u00b7 IT SHALL KEEP THEE",
       "thumbnail_pending": false,
       "duration_label": "50s",
+      "words": 604
+    },
+    {
+      "id": "SHORT-MIDDAYEXODUS23V12",
+      "slug": "short-middayexodus23v12-midday-prayer",
+      "file": "short-middayexodus23v12-midday-prayer.md",
+      "title": "Say This Exodus 23:12 Prayer for Strength at Noon | When The Work Does Not Cease #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T15:57:25Z",
+      "youtube_video_id": "Q2YYXv1eoWE",
+      "watch_url": "https://www.youtube.com/shorts/Q2YYXv1eoWE",
+      "youtu_be_url": "https://youtu.be/Q2YYXv1eoWE",
+      "shorts_url": "https://www.youtube.com/shorts/Q2YYXv1eoWE",
+      "studio_url": "https://studio.youtube.com/video/Q2YYXv1eoWE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Q2YYXv1eoWE/hqdefault.jpg",
+      "thumb_text": "MIDDAY WATCH \u00b7 EXODUS 23:12",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
       "words": 604
     },
     {
@@ -27471,19 +27519,6 @@
         "words": 1332
       },
       {
-        "id": "0953",
-        "slug": "abiding-in-the-vine-at-noon-john-15-5",
-        "file": "0953-abiding-in-the-vine-at-noon-john-15-5.md",
-        "title": "Abiding in the Vine at Noon: John 15:5 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1311
-      },
-      {
         "id": "0954",
         "slug": "steadfast-when-the-noise-is-loud-nehemiah-6-3",
         "file": "0954-steadfast-when-the-noise-is-loud-nehemiah-6-3.md",
@@ -27859,6 +27894,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1309
+      },
+      {
+        "id": "1020",
+        "slug": "strength-for-the-midday-hours-zechariah-1012",
+        "file": "1020-strength-for-the-midday-hours-zechariah-1012.md",
+        "title": "Strength for the Midday Hours: Zechariah 10:12 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 912
       },
       {
         "id": "1036",

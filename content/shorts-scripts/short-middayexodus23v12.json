@@ -1,0 +1,272 @@
+{
+  "key": "short-middayexodus23v12",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "ENDLESS WORK",
+    "CAN WAIT"
+  ],
+  "poster": [
+    "MIDDAY WATCH",
+    "EXODUS 23:12",
+    "FIND REST",
+    "AT NOON"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "midday sunlight streaming through quiet office window",
+    "sunbeams on rustic wooden desk in calm room",
+    "bright high noon sun over quiet wheat field",
+    "warm daylight illuminating open Bible on table",
+    "calm sunlit garden bench at noon",
+    "peaceful midday sky with bright sunlight through leaves"
+  ],
+  "scenes": [
+    {
+      "a": "The endless work on your desk can wait.",
+      "img": "short-middayexodus23v12-scene-01.jpg",
+      "kicker": "ENDLESS LABOR",
+      "sub": "WHEN THE WORK DOES NOT CEASE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "In the middle of your labor, remember God's commandment written in Exodus 23:12:",
+      "img": "short-middayexodus23v12-scene-02.jpg",
+      "kicker": "EXODUS 23:12",
+      "sub": "A COMMAND TO REST",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Six days thou shalt do thy work, and on the seventh day thou shalt rest: that thine ox and thine ass may rest, and the son of thy handmaid, and the stranger, may be refreshed.",
+      "img": "short-middayexodus23v12-scene-03.jpg",
+      "kicker": "HOLY SABBATH",
+      "sub": "THAT THOU MAYEST BE REFRESHED",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, in this demanding midday hour, we pause to lay down our relentless striving.",
+      "img": "short-middayexodus23v12-scene-04.jpg",
+      "kicker": "MIDDAY PRAYER",
+      "sub": "LAYING DOWN OUR STRIVING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Refresh our weary bodies, steady our anxious thoughts, and cover us with your quiet peace.",
+      "img": "short-middayexodus23v12-scene-05.jpg",
+      "kicker": "QUIET REFRESHMENT",
+      "sub": "PEACE FOR THE WEARY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Teach us to rely on your strength rather than our own endless effort. Amen. The endless work on your desk can wait.",
+      "img": "short-middayexodus23v12-scene-06.jpg",
+      "kicker": "RENEWED STRENGTH",
+      "sub": "REST IN HIS GRACE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The endless work on your desk can wait."
+    ],
+    [
+      3,
+      9,
+      "In the middle of your labor, remember God's commandment written in Exodus 23:12:"
+    ],
+    [
+      9,
+      23,
+      "Six days thou shalt do thy work, and on the seventh day thou shalt rest: that thine ox and thine ass may rest, and the son of thy handmaid, and the stranger, may be refreshed."
+    ],
+    [
+      23,
+      31,
+      "Lord, in this demanding midday hour, we pause to lay down our relentless striving."
+    ],
+    [
+      31,
+      39,
+      "Refresh our weary bodies, steady our anxious thoughts, and cover us with your quiet peace."
+    ],
+    [
+      39,
+      48,
+      "Teach us to rely on your strength rather than our own endless effort. Amen. The endless work on your desk can wait."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE ENDLESS WORK",
+        "ON YOUR DESK CAN WAIT"
+      ],
+      [
+        "ENDLESS",
+        "WAIT"
+      ],
+      "EXODUS 23 : 12"
+    ],
+    [
+      3,
+      9,
+      [
+        "REMEMBER GOD'S COMMANDMENT",
+        "WRITTEN IN EXODUS"
+      ],
+      [
+        "GOD'S",
+        "COMMANDMENT"
+      ],
+      "EXODUS 23 : 12"
+    ],
+    [
+      9,
+      23,
+      [
+        "SIX DAYS SHALT THOU WORK",
+        "AND REST ON THE SEVENTH",
+        "THAT THOU MAYEST BE REFRESHED"
+      ],
+      [
+        "REST",
+        "REFRESHED"
+      ],
+      "EXODUS 23 : 12"
+    ],
+    [
+      23,
+      31,
+      [
+        "IN THIS MIDDAY HOUR",
+        "WE LAY DOWN OUR STRIVING"
+      ],
+      [
+        "MIDDAY",
+        "STRIVING"
+      ],
+      "EXODUS 23 : 12"
+    ],
+    [
+      31,
+      39,
+      [
+        "REFRESH OUR WEARY BODIES",
+        "STEADY OUR ANXIOUS THOUGHTS"
+      ],
+      [
+        "REFRESH",
+        "PEACE"
+      ],
+      "EXODUS 23 : 12"
+    ],
+    [
+      39,
+      48,
+      [
+        "RELY ON YOUR STRENGTH",
+        "THE ENDLESS WORK CAN WAIT"
+      ],
+      [
+        "STRENGTH",
+        "WAIT"
+      ],
+      "EXODUS 23 : 12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The endless work on your desk can wait.",
+      "kind": "phrase",
+      "words": [
+        "ENDLESS",
+        "WORK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In the middle of your labor, remember God's commandment written in Exodus 23:12:",
+      "kind": "phrase",
+      "words": [
+        "GOD'S",
+        "COMMANDMENT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Six days thou shalt do thy work, and on the seventh day thou shalt rest: that thine ox and thine ass may rest, and the son of thy handmaid, and the stranger, may be refreshed.",
+      "kind": "phrase",
+      "words": [
+        "SEVENTH",
+        "DAY",
+        "REST"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, in this demanding midday hour, we pause to lay down our relentless striving.",
+      "kind": "phrase",
+      "words": [
+        "MIDDAY",
+        "HOUR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Refresh our weary bodies, steady our anxious thoughts, and cover us with your quiet peace.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Teach us to rely on your strength rather than our own endless effort. Amen. The endless work on your desk can wait.",
+      "kind": "phrase",
+      "words": [
+        "RELY",
+        "STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Exodus 23:12"
+}
