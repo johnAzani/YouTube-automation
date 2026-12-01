@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:32:21Z",
+  "generated_at": "2026-12-01T05:41:20Z",
   "monitor_generated_at": "2026-12-01T00:29:32.090686+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1024,
-    "published_longform": 343,
+    "published_total": 1025,
+    "published_longform": 344,
     "published_shorts": 681,
-    "public_total": 1022,
-    "queued_longform": 162,
+    "public_total": 1023,
+    "queued_longform": 161,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 122,
-        "published_longform": 38,
+        "published_total": 123,
+        "published_longform": 39,
         "published_shorts": 84,
         "thumbnail_pending": 1,
-        "public_total": 121,
-        "queued_longform": 23,
+        "public_total": 122,
+        "queued_longform": 22,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0122",
-        "title": "Under the Shadow of His Wings: Psalm 36:7 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "EtCssATiyHE",
-        "watch_url": "https://youtu.be/EtCssATiyHE",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T20:04:49Z"
-      },
-      "next_queued_longform": {
         "id": "0123",
         "title": "Safe in the Dark: Psalm 57:1 | The Secret Place",
-        "words": 1649,
+        "format": "longform",
+        "youtube_video_id": "95YgBV-9ILg",
+        "watch_url": "https://youtu.be/95YgBV-9ILg",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T05:40:20Z"
+      },
+      "next_queued_longform": {
+        "id": "0124",
+        "title": "Overwhelmed and Weary at Night: Psalm 61:2-4 | The Secret Place",
+        "words": 1741,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0123",
+      "slug": "safe-in-the-dark-psalm-57-1",
+      "file": "0123-safe-in-the-dark-psalm-57-1.md",
+      "title": "Safe in the Dark: Psalm 57:1 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T05:40:20Z",
+      "youtube_video_id": "95YgBV-9ILg",
+      "watch_url": "https://youtu.be/95YgBV-9ILg",
+      "youtu_be_url": "https://youtu.be/95YgBV-9ILg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/95YgBV-9ILg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/95YgBV-9ILg/hqdefault.jpg",
+      "thumb_text": "REFUGE TONIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "11m 02s",
+      "words": 1649
+    },
     {
       "id": "0952",
       "slug": "the-name-that-outlasts-our-strength-psalm-20-7",
@@ -25242,19 +25266,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0123",
-        "slug": "safe-in-the-dark-psalm-57-1",
-        "file": "0123-safe-in-the-dark-psalm-57-1.md",
-        "title": "Safe in the Dark: Psalm 57:1 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1649
       },
       {
         "id": "0124",
