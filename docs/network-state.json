@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:56:05Z",
+  "generated_at": "2026-12-01T15:59:59Z",
   "monitor_generated_at": "2026-12-01T15:54:00.957225+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1039,
+    "published_total": 1040,
     "published_longform": 351,
-    "published_shorts": 688,
-    "public_total": 1037,
-    "queued_longform": 156,
-    "queued_shorts": 9,
+    "published_shorts": 689,
+    "public_total": 1038,
+    "queued_longform": 157,
+    "queued_shorts": 8,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 124,
+        "published_total": 125,
         "published_longform": 39,
-        "published_shorts": 85,
+        "published_shorts": 86,
         "thumbnail_pending": 1,
-        "public_total": 123,
-        "queued_longform": 22,
+        "public_total": 124,
+        "queued_longform": 23,
         "queued_other": 5,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-ISAIAH57V2",
-        "title": "Say This Isaiah 57:2 Prayer Before You Sleep | Still Awake In The Dark #Shorts",
+        "id": "SHORT-PROVERBS6V22",
+        "title": "Say This Proverbs 6:22 Prayer Before You Sleep | Bedtime Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "o2Xzxlix_bA",
-        "watch_url": "https://www.youtube.com/shorts/o2Xzxlix_bA",
+        "youtube_video_id": "GANKjQquJaw",
+        "watch_url": "https://www.youtube.com/shorts/GANKjQquJaw",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T12:30:09Z"
+        "published_at": "2026-12-01T15:58:00Z"
       },
       "next_queued_longform": {
         "id": "0124",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-proverbs6v22",
-        "scripture": "Proverbs 6:22",
+        "short": "short-psalm55v18",
+        "scripture": "Psalm 55:18",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVERBS6V22",
+      "slug": "short-proverbs6v22-pre-sleep-prayer",
+      "file": "short-proverbs6v22-pre-sleep-prayer.md",
+      "title": "Say This Proverbs 6:22 Prayer Before You Sleep | Bedtime Prayer #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T15:58:00Z",
+      "youtube_video_id": "GANKjQquJaw",
+      "watch_url": "https://www.youtube.com/shorts/GANKjQquJaw",
+      "youtu_be_url": "https://youtu.be/GANKjQquJaw",
+      "shorts_url": "https://www.youtube.com/shorts/GANKjQquJaw",
+      "studio_url": "https://studio.youtube.com/video/GANKjQquJaw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GANKjQquJaw/hqdefault.jpg",
+      "thumb_text": "WHEN THOU SLEEPEST \u00b7 IT SHALL KEEP THEE",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 604
+    },
     {
       "id": "SHORT-GARDENISAIAH51V3",
       "slug": "short-gardenisaiah51v3-thanksgiving-prayer",
@@ -27647,6 +27671,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1112
+      },
+      {
+        "id": "0988",
+        "slug": "rest-for-a-weary-heart-isaiah-57-2",
+        "file": "0988-rest-for-a-weary-heart-isaiah-57-2.md",
+        "title": "Quiet Stillness for a Heavy Spirit: Isaiah 57:2 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1327
       }
     ],
     "shorts": [
@@ -27726,17 +27763,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-proverbs6v22",
-        "file": "0000-short-proverbs6v22.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 6:22",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-psalm55v18",
