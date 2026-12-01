@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T06:00:13.009257+00:00",
+  "generated_at": "2026-12-01T19:13:32.018461+00:00",
   "as_of": "2026-12-01",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 19,
+  "total_longform_videos": 20,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 108,
+    "receipt_video_ids": 109,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 19,
+    "longform_below_view_threshold": 20,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 7,
+    "longform_too_young_or_undated": 8,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
   "ranked_themes": [],
   "themes": [
     {
-      "theme": "general_prayer",
-      "videos": 12,
+      "theme": "midnight_vigil",
+      "videos": 19,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -26,22 +26,6 @@
     },
     {
       "theme": "peace_rest",
-      "videos": 4,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "anxiety_peace",
-      "videos": 2,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "daily_guidance_wisdom",
       "videos": 1,
       "measured_videos": 0,
       "avg_score": 0.0,
@@ -50,53 +34,53 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 31,
-    "total_shorts": 31,
+    "measured_shorts": 30,
+    "total_shorts": 30,
     "sufficient_data": true,
-    "avg_views": 6.9,
+    "avg_views": 7.0,
     "median_views": 6,
-    "total_views": 213,
+    "total_views": 209,
     "minimum_age_days": 2,
     "by_book": {
       "1 peter": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.764
+        "ratio": 0.762
       },
       "1 samuel": {
         "shorts": 1,
         "avg_views": 9.0,
-        "ratio": 1.103
+        "ratio": 1.097
       },
       "acts": {
         "shorts": 2,
         "avg_views": 2.0,
-        "ratio": 0.646
+        "ratio": 0.644
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.764
+        "ratio": 0.762
       },
       "daniel": {
         "shorts": 2,
         "avg_views": 12.0,
-        "ratio": 1.373
+        "ratio": 1.361
       },
       "hebrews": {
         "shorts": 1,
         "avg_views": 6.0,
-        "ratio": 0.958
+        "ratio": 0.954
       },
       "isaiah": {
         "shorts": 3,
         "avg_views": 8.3,
-        "ratio": 1.128
+        "ratio": 1.118
       },
       "jeremiah": {
         "shorts": 1,
         "avg_views": 9.0,
-        "ratio": 1.103
+        "ratio": 1.097
       },
       "job": {
         "shorts": 1,
@@ -106,78 +90,43 @@
       "judges": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.812
+        "ratio": 0.81
       },
       "luke": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.764
+        "ratio": 0.762
       },
       "matthew": {
         "shorts": 2,
         "avg_views": 3.5,
-        "ratio": 0.755
+        "ratio": 0.751
       },
       "micah": {
         "shorts": 2,
         "avg_views": 18.0,
-        "ratio": 1.81
+        "ratio": 1.792
       },
       "nehemiah": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.764
+        "ratio": 0.762
       },
       "psalm": {
         "shorts": 10,
-        "avg_views": 7.6,
+        "avg_views": 7.7,
         "ratio": 1.088
-      },
-      "romans": {
-        "shorts": 1,
-        "avg_views": 5.0,
-        "ratio": 0.909
       }
     },
     "by_theme": {
-      "anxiety_peace": {
-        "shorts": 2,
-        "avg_views": 5.5,
-        "ratio": 0.9
-      },
-      "daily_guidance_wisdom": {
-        "shorts": 2,
-        "avg_views": 18.0,
-        "ratio": 1.81
-      },
-      "general_prayer": {
-        "shorts": 17,
-        "avg_views": 4.8,
-        "ratio": 0.726
-      },
-      "midday_strength_endurance": {
-        "shorts": 1,
-        "avg_views": 19.0,
-        "ratio": 1.588
-      },
-      "morning_mercy_renewal": {
-        "shorts": 3,
+      "midnight_vigil": {
+        "shorts": 30,
         "avg_views": 7.0,
-        "ratio": 1.011
-      },
-      "peace_rest": {
-        "shorts": 3,
-        "avg_views": 9.0,
-        "ratio": 1.186
-      },
-      "stillness_refuge": {
-        "shorts": 3,
-        "avg_views": 6.0,
-        "ratio": 0.924
+        "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Micah runs 1.8x this channel's average Short (7 views over 31 Shorts); its passages are written first."
+      "Shorts: Micah runs 1.8x this channel's average Short (7 views over 30 Shorts); its passages are written first."
     ]
   },
   "guidance": [
