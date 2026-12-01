@@ -1,0 +1,434 @@
+{
+  "key": "short-morningpsalm110v3",
+  "channel": "prayer2",
+  "psalm": 110,
+  "title": [
+    "STRENGTH FOR THE",
+    "WEARY MORNING"
+  ],
+  "poster": [
+    "WHEN YOU WAKE UP",
+    "FEELING DRAINED",
+    "FIND FRESH STRENGTH",
+    "PSALM 110:3"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "foggy mountain forest sunrise soft light",
+    "calm lake reflection early morning dawn",
+    "golden sunrise over misty hills horizon",
+    "morning dew on grass blade close up sunlight",
+    "soft morning sunbeams through trees pine forest",
+    "peaceful valley dawn mist morning sun",
+    "calm ocean coast sunrise gentle waves",
+    "sunlight shining through morning fog meadow",
+    "scenic mountain peak first golden light",
+    "quiet morning meadow dew golden hour"
+  ],
+  "scenes": [
+    {
+      "a": "You woke up feeling already drained.",
+      "img": "short-morningpsalm110v3-scene-01.jpg",
+      "kicker": "ALREADY DRAINED",
+      "sub": "BEFORE THE DAY BEGINS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Before the pressure of this hour builds, listen to Psalm 110 verse 3:",
+      "img": "short-morningpsalm110v3-scene-02.jpg",
+      "kicker": "PSALM 110:3",
+      "sub": "STILLNESS BEFORE THE DAY",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Thy people shall be willing in the day of thy power,",
+      "img": "short-morningpsalm110v3-scene-03.jpg",
+      "kicker": "DAY OF HIS POWER",
+      "sub": "GOD STRENGTHENS HIS PEOPLE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "in the beauties of holiness from the womb of the morning:",
+      "img": "short-morningpsalm110v3-scene-04.jpg",
+      "kicker": "WOMB OF THE MORNING",
+      "sub": "BEAUTY IN THE FIRST LIGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "thou hast the dew of thy youth.",
+      "img": "short-morningpsalm110v3-scene-05.jpg",
+      "kicker": "DEW OF YOUTH",
+      "sub": "EVERLASTING FRESHNESS",
+      "cam": "push_in",
+      "focus": [
+        0.45,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, when our energy feels spent before the sun rises, meet us here.",
+      "img": "short-morningpsalm110v3-scene-06.jpg",
+      "kicker": "MEET US HERE",
+      "sub": "BEFORE THE SUN RISES",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Refresh our weary souls with the quiet power of Your holy presence today.",
+      "img": "short-morningpsalm110v3-scene-07.jpg",
+      "kicker": "QUIET POWER",
+      "sub": "HOLY PRESENCE TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Pour out fresh strength like morning dew upon every heavy thought we carry.",
+      "img": "short-morningpsalm110v3-scene-08.jpg",
+      "kicker": "FRESH STRENGTH",
+      "sub": "LIKE MORNING DEW",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Make our hearts willing and glad to walk with You.",
+      "img": "short-morningpsalm110v3-scene-09.jpg",
+      "kicker": "WILLING HEARTS",
+      "sub": "WALK WITH HIM TODAY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Rest in His strength when you woke up feeling already drained.",
+      "img": "short-morningpsalm110v3-scene-10.jpg",
+      "kicker": "REST IN HIS STRENGTH",
+      "sub": "THE MORNING ALTAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You woke up feeling already drained."
+    ],
+    [
+      3,
+      8,
+      "Before the pressure of this hour builds, listen to Psalm 110 verse 3:"
+    ],
+    [
+      8,
+      14,
+      "Thy people shall be willing in the day of thy power,"
+    ],
+    [
+      14,
+      20,
+      "in the beauties of holiness from the womb of the morning:"
+    ],
+    [
+      20,
+      25,
+      "thou hast the dew of thy youth."
+    ],
+    [
+      25,
+      31,
+      "Lord, when our energy feels spent before the sun rises, meet us here."
+    ],
+    [
+      31,
+      37,
+      "Refresh our weary souls with the quiet power of Your holy presence today."
+    ],
+    [
+      37,
+      43,
+      "Pour out fresh strength like morning dew upon every heavy thought we carry."
+    ],
+    [
+      43,
+      48,
+      "Make our hearts willing and glad to walk with You."
+    ],
+    [
+      48,
+      54,
+      "Amen. Rest in His strength when you woke up feeling already drained."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU WOKE UP",
+        "FEELING ALREADY DRAINED"
+      ],
+      [
+        "FEELING",
+        "DRAINED"
+      ],
+      "MORNING PRAYER"
+    ],
+    [
+      3,
+      8,
+      [
+        "BEFORE THE PRESSURE",
+        "BUILDS, LISTEN TO",
+        "PSALM 110 VERSE 3"
+      ],
+      [
+        "PSALM",
+        "110"
+      ],
+      "PSALM 110 : 3"
+    ],
+    [
+      8,
+      14,
+      [
+        "THY PEOPLE SHALL BE",
+        "WILLING IN THE DAY",
+        "OF THY POWER"
+      ],
+      [
+        "WILLING",
+        "POWER"
+      ],
+      "PSALM 110 : 3"
+    ],
+    [
+      14,
+      20,
+      [
+        "IN THE BEAUTIES",
+        "OF HOLINESS FROM THE",
+        "WOMB OF THE MORNING"
+      ],
+      [
+        "BEAUTIES",
+        "MORNING"
+      ],
+      "PSALM 110 : 3"
+    ],
+    [
+      20,
+      25,
+      [
+        "THOU HAST THE DEW",
+        "OF THY YOUTH"
+      ],
+      [
+        "DEW",
+        "YOUTH"
+      ],
+      "PSALM 110 : 3"
+    ],
+    [
+      25,
+      31,
+      [
+        "LORD WHEN OUR ENERGY",
+        "FEELS SPENT, MEET US HERE"
+      ],
+      [
+        "MEET",
+        "US"
+      ],
+      "PRAYER"
+    ],
+    [
+      31,
+      37,
+      [
+        "REFRESH OUR WEARY SOULS",
+        "WITH YOUR QUIET POWER"
+      ],
+      [
+        "REFRESH",
+        "POWER"
+      ],
+      "PRAYER"
+    ],
+    [
+      37,
+      43,
+      [
+        "POUR OUT FRESH STRENGTH",
+        "LIKE MORNING DEW"
+      ],
+      [
+        "FRESH",
+        "STRENGTH"
+      ],
+      "PRAYER"
+    ],
+    [
+      43,
+      48,
+      [
+        "MAKE OUR HEARTS",
+        "WILLING AND GLAD"
+      ],
+      [
+        "WILLING",
+        "GLAD"
+      ],
+      "PRAYER"
+    ],
+    [
+      48,
+      54,
+      [
+        "REST IN HIS STRENGTH WHEN",
+        "YOU WOKE UP FEELING",
+        "ALREADY DRAINED"
+      ],
+      [
+        "REST",
+        "STRENGTH"
+      ],
+      "PSALM 110 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You woke up feeling already drained.",
+      "kind": "phrase",
+      "words": [
+        "FEELING",
+        "DRAINED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Before the pressure of this hour builds, listen to Psalm 110 verse 3:",
+      "kind": "phrase",
+      "words": [
+        "PSALM",
+        "110"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thy people shall be willing in the day of thy power,",
+      "kind": "phrase",
+      "words": [
+        "WILLING",
+        "POWER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "in the beauties of holiness from the womb of the morning:",
+      "kind": "phrase",
+      "words": [
+        "BEAUTIES",
+        "MORNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "thou hast the dew of thy youth.",
+      "kind": "phrase",
+      "words": [
+        "DEW",
+        "YOUTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when our energy feels spent before the sun rises, meet us here.",
+      "kind": "phrase",
+      "words": [
+        "MEET",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Refresh our weary souls with the quiet power of Your holy presence today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "POWER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Pour out fresh strength like morning dew upon every heavy thought we carry.",
+      "kind": "phrase",
+      "words": [
+        "MORNING",
+        "DEW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Make our hearts willing and glad to walk with You.",
+      "kind": "phrase",
+      "words": [
+        "WILLING",
+        "GLAD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Rest in His strength when you woke up feeling already drained.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 110:3"
+}

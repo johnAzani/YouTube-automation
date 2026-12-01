@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:55:40Z",
+  "generated_at": "2026-12-01T12:04:15Z",
   "monitor_generated_at": "2026-12-01T10:39:52.790940+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1033,
+    "published_total": 1034,
     "published_longform": 351,
-    "published_shorts": 682,
-    "public_total": 1031,
+    "published_shorts": 683,
+    "public_total": 1032,
     "queued_longform": 155,
-    "queued_shorts": 2,
+    "queued_shorts": 4,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 134,
+        "published_total": 135,
         "published_longform": 46,
-        "published_shorts": 88,
+        "published_shorts": 89,
         "thumbnail_pending": 0,
-        "public_total": 133,
+        "public_total": 134,
         "queued_longform": 26,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0907",
-        "title": "Rest Kept and Morning Given: Psalm 3:5 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "FcPv9DIX4xY",
-        "watch_url": "https://youtu.be/FcPv9DIX4xY",
+        "id": "SHORT-MORNING1SAMUEL1V19",
+        "title": "Say This 1 Samuel 1:19 Prayer for Fresh Start at Sunrise | Silent Prayer #Shorts",
+        "format": "short",
+        "youtube_video_id": "0KZnfXsiHk8",
+        "watch_url": "https://www.youtube.com/shorts/0KZnfXsiHk8",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T09:53:06Z"
+        "published_at": "2026-12-01T12:02:44Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -120,7 +120,12 @@
         "words": 780,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-morninggenesis19v27",
+        "scripture": "Genesis 19:27",
+        "target_window_utc": "06:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-01",
@@ -656,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNING1SAMUEL1V19",
+      "slug": "short-morning1samuel1v19-sunrise-prayer",
+      "file": "short-morning1samuel1v19-sunrise-prayer.md",
+      "title": "Say This 1 Samuel 1:19 Prayer for Fresh Start at Sunrise | Silent Prayer #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T12:02:44Z",
+      "youtube_video_id": "0KZnfXsiHk8",
+      "watch_url": "https://www.youtube.com/shorts/0KZnfXsiHk8",
+      "youtu_be_url": "https://youtu.be/0KZnfXsiHk8",
+      "shorts_url": "https://www.youtube.com/shorts/0KZnfXsiHk8",
+      "studio_url": "https://studio.youtube.com/video/0KZnfXsiHk8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0KZnfXsiHk8/hqdefault.jpg",
+      "thumb_text": "THE GOD WHO \u00b7 REMEMBERS YOU",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 611
+    },
     {
       "id": "SHORT-HEALINGACTS28V8",
       "slug": "short-healingacts28v8-restoration-prayer",
@@ -27489,6 +27518,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-morninggenesis19v27",
+        "file": "0000-short-morninggenesis19v27.yml",
+        "companion_longform_id": "",
+        "scripture": "Genesis 19:27",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningpsalm110v3",
+        "file": "0000-short-morningpsalm110v3.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 110:3",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
       }
     ]
   },
