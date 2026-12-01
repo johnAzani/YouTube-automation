@@ -6,16 +6,16 @@
   "hours_a_day_needed": 65.57,
   "measured": {
     "impressions_a_day": 464.3,
-    "click_rate_percent": 1.27,
+    "click_rate_percent": 1.26,
     "watch_seconds_a_view": 723.0,
-    "views_a_day": 216.8,
+    "views_a_day": 209.7,
     "reach_sufficient": true,
     "watch_sufficient": true
   },
   "levers": [
     {
       "lever": "as it stands",
-      "hours_a_day": 1.184,
+      "hours_a_day": 1.175,
       "note": "the measured impressions, click rate and watch time"
     },
     {
@@ -31,10 +31,10 @@
   ],
   "verdict": {
     "reachable_on_impressions_alone": false,
-    "times_the_pace_must_rise": 55.4,
+    "times_the_pace_must_rise": 55.8,
     "impressions_a_day_needed": 8162,
     "impressions_multiple_needed": 17.6,
-    "sentence": "The threshold asks 65.57 hours a day; the channels produce 1.184. With both format levers at their documented levels it would be 3.73. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 8,162 impressions a day where it serves 464. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
+    "sentence": "The threshold asks 65.57 hours a day; the channels produce 1.175. With both format levers at their documented levels it would be 3.73. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 8,162 impressions a day where it serves 464. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
   },
   "not_claimed": [
     "any particular view count on any particular video",
