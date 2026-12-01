@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:30:58Z",
+  "generated_at": "2026-12-01T05:17:40Z",
   "monitor_generated_at": "2026-12-01T00:29:32.090686+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1021,
-    "published_longform": 340,
+    "published_total": 1022,
+    "published_longform": 341,
     "published_shorts": 681,
-    "public_total": 1019,
-    "queued_longform": 165,
+    "public_total": 1020,
+    "queued_longform": 164,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 132,
-        "published_longform": 44,
+        "published_total": 133,
+        "published_longform": 45,
         "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 131,
-        "queued_longform": 28,
+        "public_total": 132,
+        "queued_longform": 27,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0905",
-        "title": "Guidance for the Day Ahead: Psalm 143:10 | The Morning Altar",
+        "id": "0906",
+        "title": "The Presence of God in Your Morning: Genesis 28:16-18",
         "format": "longform",
-        "youtube_video_id": "_CBeAZ_FGZM",
-        "watch_url": "https://youtu.be/_CBeAZ_FGZM",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T21:09:00Z"
+        "youtube_video_id": "TKE-_PZBriQ",
+        "watch_url": "https://youtu.be/TKE-_PZBriQ",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T05:16:31Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0906",
+      "slug": "the-presence-of-god-in-your-morning",
+      "file": "0906-the-presence-of-god-in-your-morning.md",
+      "title": "The Presence of God in Your Morning: Genesis 28:16-18",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T05:16:31Z",
+      "youtube_video_id": "TKE-_PZBriQ",
+      "watch_url": "https://youtu.be/TKE-_PZBriQ",
+      "youtu_be_url": "https://youtu.be/TKE-_PZBriQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/TKE-_PZBriQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TKE-_PZBriQ/hqdefault.jpg",
+      "thumb_text": "GOD IS IN THIS",
+      "thumbnail_pending": false,
+      "duration_label": "8m 37s",
+      "words": 1427
+    },
     {
       "id": "0237",
       "slug": "when-you-struggle-to-keep-vigil-matthew-26-40-41",
@@ -26782,19 +26806,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1431
-      },
-      {
-        "id": "0906",
-        "slug": "the-presence-of-god-in-your-morning",
-        "file": "0906-the-presence-of-god-in-your-morning.md",
-        "title": "The Presence of God in Your Morning: Genesis 28:16-18",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1427
       },
       {
         "id": "0907",
