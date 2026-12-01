@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:52:28Z",
+  "generated_at": "2026-12-01T09:54:45Z",
   "monitor_generated_at": "2026-12-01T09:50:58.094266+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1028,
-    "published_longform": 347,
+    "published_total": 1029,
+    "published_longform": 348,
     "published_shorts": 681,
-    "public_total": 1026,
-    "queued_longform": 158,
+    "public_total": 1027,
+    "queued_longform": 157,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 133,
-        "published_longform": 45,
+        "published_total": 134,
+        "published_longform": 46,
         "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 132,
-        "queued_longform": 27,
+        "public_total": 133,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0906",
-        "title": "The Presence of God in Your Morning: Genesis 28:16-18",
+        "id": "0907",
+        "title": "Rest Kept and Morning Given: Psalm 3:5 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "TKE-_PZBriQ",
-        "watch_url": "https://youtu.be/TKE-_PZBriQ",
+        "youtube_video_id": "FcPv9DIX4xY",
+        "watch_url": "https://youtu.be/FcPv9DIX4xY",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T05:16:31Z"
+        "published_at": "2026-12-01T09:53:06Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0907",
+      "slug": "rest-kept-and-morning-given-psalm-3-5",
+      "file": "0907-rest-kept-and-morning-given-psalm-3-5.md",
+      "title": "Rest Kept and Morning Given: Psalm 3:5 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T09:53:06Z",
+      "youtube_video_id": "FcPv9DIX4xY",
+      "watch_url": "https://youtu.be/FcPv9DIX4xY",
+      "youtu_be_url": "https://youtu.be/FcPv9DIX4xY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/FcPv9DIX4xY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FcPv9DIX4xY/hqdefault.jpg",
+      "thumb_text": "HE SUSTAINED ME",
+      "thumbnail_pending": false,
+      "duration_label": "8m 03s",
+      "words": 1285
+    },
     {
       "id": "0726",
       "slug": "exalting-his-majesty-in-every-season-psalm-8-1-the-praise-garden",
@@ -26885,19 +26909,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1431
-      },
-      {
-        "id": "0907",
-        "slug": "rest-kept-and-morning-given-psalm-3-5",
-        "file": "0907-rest-kept-and-morning-given-psalm-3-5.md",
-        "title": "Rest Kept and Morning Given: Psalm 3:5 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1285
       },
       {
         "id": "0908",

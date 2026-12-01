@@ -2,7 +2,7 @@
 id: 0907
 title: 'Rest Kept and Morning Given: Psalm 3:5 | The Morning Altar'
 slug: rest-kept-and-morning-given-psalm-3-5
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-01"
+published_at: "2026-12-01T09:53:06Z"
+youtube_video_id: "FcPv9DIX4xY"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 483.08
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer
