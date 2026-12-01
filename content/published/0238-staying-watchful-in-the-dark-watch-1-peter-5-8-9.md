@@ -2,7 +2,7 @@
 id: 0238
 title: 'Staying Watchful in the Dark Watch: 1 Peter 5:8-9 | The Midnight Watch'
 slug: staying-watchful-in-the-dark-watch-1-peter-5-8-9
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-01"
+published_at: "2026-12-01T10:17:30Z"
+youtube_video_id: "cLUzOGG7AOc"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 869.4
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour

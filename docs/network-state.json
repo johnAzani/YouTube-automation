@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:16:45Z",
+  "generated_at": "2026-12-01T10:18:59Z",
   "monitor_generated_at": "2026-12-01T10:15:05.781911+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1029,
-    "published_longform": 348,
+    "published_total": 1030,
+    "published_longform": 349,
     "published_shorts": 681,
-    "public_total": 1027,
-    "queued_longform": 157,
+    "public_total": 1028,
+    "queued_longform": 156,
     "queued_shorts": 0,
     "automations_ok": 13,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 108,
-        "published_longform": 38,
+        "published_total": 109,
+        "published_longform": 39,
         "published_shorts": 70,
-        "thumbnail_pending": 107,
-        "public_total": 108,
-        "queued_longform": 13,
+        "thumbnail_pending": 108,
+        "public_total": 109,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0237",
-        "title": "When You Struggle to Keep Vigil: Matthew 26:40-41 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "6fSgEfT2eb4",
-        "watch_url": "https://youtu.be/6fSgEfT2eb4",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T00:26:50Z"
-      },
-      "next_queued_longform": {
         "id": "0238",
         "title": "Staying Watchful in the Dark Watch: 1 Peter 5:8-9 | The Midnight Watch",
-        "words": 2124,
+        "format": "longform",
+        "youtube_video_id": "cLUzOGG7AOc",
+        "watch_url": "https://youtu.be/cLUzOGG7AOc",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T10:17:30Z"
+      },
+      "next_queued_longform": {
+        "id": "0239",
+        "title": "Breaking the Pitcher in the Night: Judges 7:19-21 | The Midnight Watch",
+        "words": 1925,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0238",
+      "slug": "staying-watchful-in-the-dark-watch-1-peter-5-8-9",
+      "file": "0238-staying-watchful-in-the-dark-watch-1-peter-5-8-9.md",
+      "title": "Staying Watchful in the Dark Watch: 1 Peter 5:8-9 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T10:17:30Z",
+      "youtube_video_id": "cLUzOGG7AOc",
+      "watch_url": "https://youtu.be/cLUzOGG7AOc",
+      "youtu_be_url": "https://youtu.be/cLUzOGG7AOc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/cLUzOGG7AOc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cLUzOGG7AOc/hqdefault.jpg",
+      "thumb_text": "RESIST STEADFAST",
+      "thumbnail_pending": true,
+      "duration_label": "14m 29s",
+      "words": 2124
+    },
     {
       "id": "0907",
       "slug": "rest-kept-and-morning-given-psalm-3-5",
@@ -25648,19 +25672,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0238",
-        "slug": "staying-watchful-in-the-dark-watch-1-peter-5-8-9",
-        "file": "0238-staying-watchful-in-the-dark-watch-1-peter-5-8-9.md",
-        "title": "Staying Watchful in the Dark Watch: 1 Peter 5:8-9 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2124
       },
       {
         "id": "0239",
