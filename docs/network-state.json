@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:15:59Z",
+  "generated_at": "2026-12-01T12:29:56Z",
   "monitor_generated_at": "2026-12-01T10:39:52.790940+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1035,
+    "published_total": 1036,
     "published_longform": 351,
-    "published_shorts": 684,
-    "public_total": 1033,
+    "published_shorts": 685,
+    "public_total": 1034,
     "queued_longform": 155,
-    "queued_shorts": 5,
+    "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -295,23 +295,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 95,
+        "published_total": 96,
         "published_longform": 34,
-        "published_shorts": 61,
-        "thumbnail_pending": 95,
-        "public_total": 95,
+        "published_shorts": 62,
+        "thumbnail_pending": 96,
+        "public_total": 96,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0333",
-        "title": "Restoring Hearts Within Your Walls: Malachi 4:6 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "XI7R6JV0iHQ",
-        "watch_url": "https://youtu.be/XI7R6JV0iHQ",
+        "id": "SHORT-FAMILYMATTHEW18V2",
+        "title": "Pray This Matthew 18:2-5 Family Prayer Over Your Home | A Tired Parent Rests Tonight #Shorts",
+        "format": "short",
+        "youtube_video_id": "3VzkMfvsG0c",
+        "watch_url": "https://www.youtube.com/shorts/3VzkMfvsG0c",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T05:26:25Z"
+        "published_at": "2026-12-01T12:28:43Z"
       },
       "next_queued_longform": {
         "id": "0334",
@@ -319,7 +319,12 @@
         "words": 1603,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-familypsalm102v28",
+        "scripture": "Psalm 102:28",
+        "target_window_utc": "17:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-01",
@@ -666,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYMATTHEW18V2",
+      "slug": "short-familymatthew18v2-household-prayer",
+      "file": "short-familymatthew18v2-household-prayer.md",
+      "title": "Pray This Matthew 18:2-5 Family Prayer Over Your Home | A Tired Parent Rests Tonight #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T12:28:43Z",
+      "youtube_video_id": "3VzkMfvsG0c",
+      "watch_url": "https://www.youtube.com/shorts/3VzkMfvsG0c",
+      "youtu_be_url": "https://youtu.be/3VzkMfvsG0c",
+      "shorts_url": "https://www.youtube.com/shorts/3VzkMfvsG0c",
+      "studio_url": "https://studio.youtube.com/video/3VzkMfvsG0c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3VzkMfvsG0c/hqdefault.jpg",
+      "thumb_text": "A PRAYER FOR \u00b7 HUMBLE HEARTS",
+      "thumbnail_pending": true,
+      "duration_label": "56s",
+      "words": 640
+    },
     {
       "id": "SHORT-MIDDAYNEHEMIAH2V18",
       "slug": "short-middaynehemiah2v18-midday-prayer",
@@ -27526,6 +27555,17 @@
       }
     ],
     "shorts": [
+      {
+        "short": "short-familypsalm102v28",
+        "file": "0000-short-familypsalm102v28.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 102:28",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
       {
         "short": "short-healingacts5v15",
         "file": "0000-short-healingacts5v15.yml",
