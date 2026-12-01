@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["WHEN THOU SLEEPEST", "IT SHALL KEEP THEE", "PROVERBS 6:22", "BEDTIME PRAYER"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Uncertainty follows you into this quiet room. You replay every step of today, wondering if you walked the right path. God’s word speaks to your heavy heart tonight: When thou goest, it shall lead thee; when thou sleepest, it shall keep thee; and when thou awakest, it shall talk with thee. Lord, cover this home in your steady protection. Guard this mind from restless fear while sleep takes over. Let your wisdom guard every quiet hour of rest. Awaken us with your gentle presence in the morning light. Amen. Rest now while uncertainty follows you into this quiet room.
