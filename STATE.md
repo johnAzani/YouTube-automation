@@ -222,6 +222,7 @@
    * **The check found six of my first choices already held** (Isaiah 54:2, Jeremiah 49:11, Proverbs 2:8, Proverbs 16:17, Psalm 33:2, Psalm 20:2) and all six were replaced. `tools/check_corpus_candidates.py` is new and runs that check using the same helpers as the test. A reading from memory is not enough; the repository's lists are the only authority on what is taken.
    * **Also fixed:** `test_every_channel_got_at_least_sixteen_rows_and_the_ids_are_new` asserted that no roadmap id is already a queued or published long-form. By today the brain had written and published **328** of the roadmap rows, each under its own id and its own passage — the design working. The test now asserts the truer thing: every written roadmap row is published under the passage its row names.
    * Reading: `docs/corpus_additions_2026-12-01.md`.
+   * **CI:** commit `928d0b63` on `main`. The unit-test job still fails on **3** tests, down from 6 — `test_every_scheduled_channel_has_ready_shorts_runway`, `test_provisioned_channel_is_active_in_scheduler_and_watchdog` (seventh channel) and (fourth channel). All three were reproduced on `origin/main` without this change; they need live Shorts from the Gemini workflow, which only runs in CI with the API key.
 
 ---
 
