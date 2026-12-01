@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:31:39Z",
+  "generated_at": "2026-12-01T16:43:03Z",
   "monitor_generated_at": "2026-12-01T16:11:28.781439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1043,
-    "published_longform": 351,
-    "published_shorts": 692,
-    "public_total": 1041,
-    "queued_longform": 167,
-    "queued_shorts": 5,
+    "published_total": 1045,
+    "published_longform": 352,
+    "published_shorts": 693,
+    "public_total": 1043,
+    "queued_longform": 166,
+    "queued_shorts": 4,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -300,36 +300,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 96,
-        "published_longform": 34,
-        "published_shorts": 62,
-        "thumbnail_pending": 96,
-        "public_total": 96,
-        "queued_longform": 11,
+        "published_total": 98,
+        "published_longform": 35,
+        "published_shorts": 63,
+        "thumbnail_pending": 98,
+        "public_total": 98,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-FAMILYMATTHEW18V2",
-        "title": "Pray This Matthew 18:2-5 Family Prayer Over Your Home | A Tired Parent Rests Tonight #Shorts",
-        "format": "short",
-        "youtube_video_id": "3VzkMfvsG0c",
-        "watch_url": "https://www.youtube.com/shorts/3VzkMfvsG0c",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T12:28:43Z"
-      },
-      "next_queued_longform": {
         "id": "0334",
         "title": "Signs and Wonders in Your Home: Isaiah 8:18 | The Family Altar",
-        "words": 1603,
+        "format": "longform",
+        "youtube_video_id": "7gbQOudvFvI",
+        "watch_url": "https://youtu.be/7gbQOudvFvI",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T16:41:50Z"
+      },
+      "next_queued_longform": {
+        "id": "0335",
+        "title": "The Legacy of Integrity: Proverbs 20:7 | The Family Altar",
+        "words": 1439,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familypsalm102v28",
-        "scripture": "Psalm 102:28",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-01",
@@ -677,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0334",
+      "slug": "signs-and-wonders-in-your-home-isaiah-8-18",
+      "file": "0334-signs-and-wonders-in-your-home-isaiah-8-18.md",
+      "title": "Signs and Wonders in Your Home: Isaiah 8:18 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T16:41:50Z",
+      "youtube_video_id": "7gbQOudvFvI",
+      "watch_url": "https://youtu.be/7gbQOudvFvI",
+      "youtu_be_url": "https://youtu.be/7gbQOudvFvI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7gbQOudvFvI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7gbQOudvFvI/hqdefault.jpg",
+      "thumb_text": "SIGNS AND WONDERS",
+      "thumbnail_pending": true,
+      "duration_label": "10m 18s",
+      "words": 1603
+    },
+    {
       "id": "SHORT-GARDENPSALM106V1",
       "slug": "short-gardenpsalm106v1-thanksgiving-prayer",
       "file": "short-gardenpsalm106v1-thanksgiving-prayer.md",
@@ -723,6 +742,30 @@
       "thumbnail_pending": false,
       "duration_label": "52s",
       "words": 630
+    },
+    {
+      "id": "SHORT-FAMILYPSALM102V28",
+      "slug": "short-familypsalm102v28-household-prayer",
+      "file": "short-familypsalm102v28-household-prayer.md",
+      "title": "Pray This Psalm 102:28 Family Prayer Over Your Home | They Shall Continue #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T16:01:53Z",
+      "youtube_video_id": "xtaSHJ5VZuI",
+      "watch_url": "https://www.youtube.com/shorts/xtaSHJ5VZuI",
+      "youtu_be_url": "https://youtu.be/xtaSHJ5VZuI",
+      "shorts_url": "https://www.youtube.com/shorts/xtaSHJ5VZuI",
+      "studio_url": "https://studio.youtube.com/video/xtaSHJ5VZuI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xtaSHJ5VZuI/hqdefault.jpg",
+      "thumb_text": "A PRAYER \u00b7 FOR YOUR",
+      "thumbnail_pending": true,
+      "duration_label": "53s",
+      "words": 641
     },
     {
       "id": "SHORT-MORNINGGENESIS19V27",
@@ -26167,19 +26210,6 @@
         "words": 1796
       },
       {
-        "id": "0334",
-        "slug": "signs-and-wonders-in-your-home-isaiah-8-18",
-        "file": "0334-signs-and-wonders-in-your-home-isaiah-8-18.md",
-        "title": "Signs and Wonders in Your Home: Isaiah 8:18 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1603
-      },
-      {
         "id": "0335",
         "slug": "the-legacy-of-integrity-proverbs-20-7",
         "file": "0335-the-legacy-of-integrity-proverbs-20-7.md",
@@ -27884,17 +27914,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familypsalm102v28",
-        "file": "0000-short-familypsalm102v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 102:28",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-healingisaiah42v3",
         "file": "0000-short-healingisaiah42v3.yml",

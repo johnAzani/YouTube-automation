@@ -2,7 +2,7 @@
 id: '0334'
 title: 'Signs and Wonders in Your Home: Isaiah 8:18 | The Family Altar'
 slug: signs-and-wonders-in-your-home-isaiah-8-18
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -78,6 +78,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-01"
+published_at: "2026-12-01T16:41:50Z"
+youtube_video_id: "7gbQOudvFvI"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 617.66
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The House Set Apart
