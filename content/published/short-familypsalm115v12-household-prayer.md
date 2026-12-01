@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["HIS MINDFULNESS", "UPON YOUR HOME", "A PROMISE KEPT", "FOR YOUR LINEAGE"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-01T03:15:51Z"
+thumbnail_retry_after: "2026-12-08T06:01:01Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 If you are worried that your efforts to raise your family are going unnoticed, hear this. The LORD hath been mindful of us: he will bless us; he will bless the house of Israel; he will bless the house of Aaron. He will bless them that fear the LORD, both small and great. The LORD shall increase you more and more, you and your children. Ye are blessed of the LORD which made heaven and earth. Lord, anchor our home in this truth and keep our hearts set on your eternal goodness.

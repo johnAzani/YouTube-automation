@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["RUTH 2:12", "GOD SEES YOUR", "QUIET FAITHFULNESS", "AT HOME"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-01T04:17:42Z"
+thumbnail_retry_after: "2026-12-08T06:01:02Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your quiet labor for your family feels unseen. You serve through long hours without complaint, tending daily to details no one notices. Hear God's Word in Ruth chapter two, verse twelve: The LORD recompense thy work, and a full reward be given thee of the LORD God of Israel, under whose wings thou art come to trust. Heavenly Father, grant strength to this weary heart. Remind them that every unseen act of devotion is remembered in Your presence. Shelter their home under Your faithful wings today, and fill their spirit with deep peace. Amen. Your quiet labor for your family is seen.

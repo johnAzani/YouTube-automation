@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHY ART THOU", "CAST DOWN", "HOPE THOU IN GOD", "PSALM 42:11"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-01T03:15:59Z"
+thumbnail_retry_after: "2026-12-08T06:01:07Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your soul feels heavy in the silence. Hear the quiet truth of Psalm 42:11: Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God. Lord, when disquiet stirs inside us today, we thank You that our hope is never anchored in our feelings. You are the restoration of our countenance, turning our downward gaze back to Your faithful presence. We praise You now, trusting You with every quiet sorrow. Amen. Rest easy when your soul feels heavy.
