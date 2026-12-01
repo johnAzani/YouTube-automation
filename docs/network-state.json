@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:31:50Z",
+  "generated_at": "2026-12-01T12:37:35Z",
   "monitor_generated_at": "2026-12-01T10:39:52.790940+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1037,
+    "published_total": 1038,
     "published_longform": 351,
-    "published_shorts": 686,
-    "public_total": 1035,
-    "queued_longform": 155,
+    "published_shorts": 687,
+    "public_total": 1036,
+    "queued_longform": 156,
     "queued_shorts": 8,
     "automations_ok": 12,
     "automations_total": 15,
@@ -499,23 +499,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 91,
+        "published_total": 92,
         "published_longform": 30,
-        "published_shorts": 61,
+        "published_shorts": 62,
         "thumbnail_pending": 0,
-        "public_total": 91,
-        "queued_longform": 11,
+        "public_total": 92,
+        "queued_longform": 12,
         "queued_other": 4,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0632",
-        "title": "A Standard Raised Against the Enemy: Isaiah 59:19",
-        "format": "longform",
-        "youtube_video_id": "lzF2RThrRh0",
-        "watch_url": "https://youtu.be/lzF2RThrRh0",
+        "id": "SHORT-SHIELDISAIAH43V1",
+        "title": "Pray This Isaiah 43:1 Prayer for Divine Protection | God Sees Your Heavy Breath #Shorts",
+        "format": "short",
+        "youtube_video_id": "Vtw-RoqJmqE",
+        "watch_url": "https://www.youtube.com/shorts/Vtw-RoqJmqE",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T09:37:37Z"
+        "published_at": "2026-12-01T12:36:22Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDISAIAH43V1",
+      "slug": "short-shieldisaiah43v1-protection-prayer",
+      "file": "short-shieldisaiah43v1-protection-prayer.md",
+      "title": "Pray This Isaiah 43:1 Prayer for Divine Protection | God Sees Your Heavy Breath #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T12:36:22Z",
+      "youtube_video_id": "Vtw-RoqJmqE",
+      "watch_url": "https://www.youtube.com/shorts/Vtw-RoqJmqE",
+      "youtu_be_url": "https://youtu.be/Vtw-RoqJmqE",
+      "shorts_url": "https://www.youtube.com/shorts/Vtw-RoqJmqE",
+      "studio_url": "https://studio.youtube.com/video/Vtw-RoqJmqE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Vtw-RoqJmqE/hqdefault.jpg",
+      "thumb_text": "FEAR NOT \u00b7 GOD HAS REDEEMED",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 602
+    },
     {
       "id": "SHORT-ISAIAH57V2",
       "slug": "short-isaiah57v2-pre-sleep-prayer",
@@ -26619,6 +26643,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1354
+      },
+      {
+        "id": "0645",
+        "slug": "when-fear-whispers-your-name-isaiah-43-1",
+        "file": "0645-when-fear-whispers-your-name-isaiah-43-1.md",
+        "title": "When Fear Whispers Your Name: Isaiah 43:1 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 777
       },
       {
         "id": "0727",
