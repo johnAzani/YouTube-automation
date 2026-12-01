@@ -1,0 +1,360 @@
+{
+  "key": "short-healingacts5v15",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "THE SHADOW OF GRACE",
+    "ACTS 5:15-16"
+  ],
+  "poster": [
+    "THE SHADOW",
+    "OF HIS",
+    "HEALING",
+    "PRESENCE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "warm golden sanctuary light peaceful church interior",
+    "tranquil turquoise living waters flowing gently",
+    "soft morning sunlight through old stone arches",
+    "white dove peace imagery in soft natural light",
+    "gentle evening glow on quiet mountain river",
+    "serene morning light over calm water",
+    "warm amber illumination in quiet sanctuary",
+    "peaceful morning light on still water surface"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy step lingers in the hallway tonight.",
+      "img": "short-healingacts5v15-scene-01.jpg",
+      "kicker": "HEAVY STEP",
+      "sub": "THE HALLWAY TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You wonder if help will reach this room.",
+      "img": "short-healingacts5v15-scene-02.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "WAITING IN THE DARK",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to how the scripture describes the crowds seeking the Lord.",
+      "img": "short-healingacts5v15-scene-03.jpg",
+      "kicker": "THE CROWDS",
+      "sub": "ACTS FIVE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Insomuch that they brought forth the sick into the streets, and laid them on beds and couches, that at the least the shadow of Peter passing by might overshadow some of them.",
+      "img": "short-healingacts5v15-scene-04.jpg",
+      "kicker": "IN THE STREETS",
+      "sub": "LAYING DOWN THE BURDEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "There came also a multitude out of the cities round about unto Jerusalem, bringing sick folks, and them which were vexed with unclean spirits: and they were healed every one.",
+      "img": "short-healingacts5v15-scene-05.jpg",
+      "kicker": "MULTITUDE",
+      "sub": "HEALED EVERY ONE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, we bring our weakness to your mercy today.",
+      "img": "short-healingacts5v15-scene-06.jpg",
+      "kicker": "OUR WEAKNESS",
+      "sub": "MERCY TODAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Let your quiet restoration touch every weary soul.",
+      "img": "short-healingacts5v15-scene-07.jpg",
+      "kicker": "RESTORATION",
+      "sub": "WEARY SOUL",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. That heavy step lingers.",
+      "img": "short-healingacts5v15-scene-08.jpg",
+      "kicker": "REST HERE",
+      "sub": "THAT HEAVY STEP",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy step lingers in the hallway tonight."
+    ],
+    [
+      3,
+      7,
+      "You wonder if help will reach this room."
+    ],
+    [
+      7,
+      12,
+      "Listen to how the scripture describes the crowds seeking the Lord."
+    ],
+    [
+      12,
+      22,
+      "Insomuch that they brought forth the sick into the streets, and laid them on beds and couches, that at the least the shadow of Peter passing by might overshadow some of them."
+    ],
+    [
+      22,
+      32,
+      "There came also a multitude out of the cities round about unto Jerusalem, bringing sick folks, and them which were vexed with unclean spirits: and they were healed every one."
+    ],
+    [
+      32,
+      38,
+      "Lord, we bring our weakness to your mercy today."
+    ],
+    [
+      38,
+      44,
+      "Let your quiet restoration touch every weary soul."
+    ],
+    [
+      44,
+      48,
+      "Amen. That heavy step lingers."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY STEP",
+        "LINGERS IN THE",
+        "HALLWAY TONIGHT"
+      ],
+      [
+        "HEAVY",
+        "STEP"
+      ],
+      "ACTS 5 : 15"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU WONDER IF",
+        "HELP WILL REACH",
+        "THIS ROOM"
+      ],
+      [
+        "WONDER",
+        "HELP"
+      ],
+      "ACTS 5 : 15"
+    ],
+    [
+      7,
+      12,
+      [
+        "LISTEN TO HOW",
+        "THE SCRIPTURE",
+        "DESCRIBES THE CROWDS"
+      ],
+      [
+        "SCRIPTURE",
+        "CROWDS"
+      ],
+      "ACTS 5 : 15"
+    ],
+    [
+      12,
+      22,
+      [
+        "BROUGHT FORTH THE SICK",
+        "INTO THE STREETS",
+        "ON BEDS AND COUCHES",
+        "MIGHT OVERSHADOW SOME"
+      ],
+      [
+        "STREETS",
+        "OVERSHADOW"
+      ],
+      "ACTS 5 : 15"
+    ],
+    [
+      22,
+      32,
+      [
+        "A MULTITUDE OUT OF",
+        "CITIES ROUND ABOUT",
+        "BRINGING SICK FOLKS",
+        "HEALED EVERY ONE"
+      ],
+      [
+        "MULTITUDE",
+        "EVERY ONE"
+      ],
+      "ACTS 5 : 16"
+    ],
+    [
+      32,
+      38,
+      [
+        "LORD WE BRING",
+        "OUR WEAKNESS TO",
+        "YOUR MERCY TODAY"
+      ],
+      [
+        "WEAKNESS",
+        "MERCY"
+      ],
+      "PRAYER"
+    ],
+    [
+      38,
+      44,
+      [
+        "LET YOUR QUIET",
+        "RESTORATION TOUCH",
+        "EVERY WEARY SOUL"
+      ],
+      [
+        "RESTORATION",
+        "WEARY"
+      ],
+      "PRAYER"
+    ],
+    [
+      44,
+      48,
+      [
+        "AMEN",
+        "THAT HEAVY STEP",
+        "LINGERS"
+      ],
+      [
+        "AMEN",
+        "LINGERS"
+      ],
+      "REST"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy step lingers in the hallway tonight.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "STEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You wonder if help will reach this room.",
+      "kind": "phrase",
+      "words": [
+        "WONDER",
+        "HELP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to how the scripture describes the crowds seeking the Lord.",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "CROWDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Insomuch that they brought forth the sick into the streets, and laid them on beds and couches, that at the least the shadow of Peter passing by might overshadow some of them.",
+      "kind": "phrase",
+      "words": [
+        "STREETS",
+        "OVERSHADOW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "There came also a multitude out of the cities round about unto Jerusalem, bringing sick folks, and them which were vexed with unclean spirits: and they were healed every one.",
+      "kind": "phrase",
+      "words": [
+        "MULTITUDE",
+        "EVERY ONE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we bring our weakness to your mercy today.",
+      "kind": "phrase",
+      "words": [
+        "WEAKNESS",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let your quiet restoration touch every weary soul.",
+      "kind": "phrase",
+      "words": [
+        "RESTORATION",
+        "WEARY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That heavy step lingers.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "LINGERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 5:15-16"
+}
