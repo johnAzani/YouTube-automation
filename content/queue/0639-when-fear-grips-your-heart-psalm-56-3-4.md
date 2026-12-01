@@ -1,6 +1,6 @@
 ---
 id: 0639
-title: 'When Fear Grips Your Heart: Psalm 56:3-4 | The Covenant Shield'
+title: "Peace When Anxiety Surrounds You: Psalm 56:3-4 | The Covenant Shield"
 slug: when-fear-grips-your-heart-psalm-56-3-4
 status: approved
 channel: prayer8
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Fear Grips Your Heart: Psalm 56:3-4 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-01"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD

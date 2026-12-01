@@ -1,6 +1,6 @@
 ---
 id: '0643'
-title: 'When You Need a Secret Place of Safety: Psalm 119:114'
+title: "Hiding in God For Safety: Psalm 119:114 | The Covenant Shield"
 slug: when-you-need-a-secret-place-of-safety-psalm-119114
 status: approved
 channel: prayer8
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need a Secret Place of Safety: Psalm 119:114"
+queue_title_fixed_at: "2026-12-01"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
