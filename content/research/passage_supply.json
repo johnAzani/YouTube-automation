@@ -2,7 +2,7 @@
  "channels": [
   {
    "channel": "secret-place",
-   "curated_short_passages_left": 16,
+   "curated_short_passages_left": 13,
    "display_name": "The Secret Place",
    "need_words": [
     "sleep",
@@ -323,7 +323,7 @@
   },
   {
    "channel": "prayer2",
-   "curated_short_passages_left": 16,
+   "curated_short_passages_left": 13,
    "display_name": "The Morning Altar",
    "need_words": [
     "morning",
@@ -515,7 +515,7 @@
   },
   {
    "channel": "prayer3",
-   "curated_short_passages_left": 16,
+   "curated_short_passages_left": 14,
    "display_name": "The Midday Watch",
    "need_words": [
     "strength",
@@ -1521,7 +1521,7 @@
   },
   {
    "channel": "prayer5",
-   "curated_short_passages_left": 16,
+   "curated_short_passages_left": 14,
    "display_name": "The Family Altar",
    "need_words": [
     "household",
@@ -2101,7 +2101,7 @@
   },
   {
    "channel": "prayer6",
-   "curated_short_passages_left": 20,
+   "curated_short_passages_left": 17,
    "display_name": "The Healing Balm",
    "need_words": [
     "heal",
@@ -2901,7 +2901,7 @@
   },
   {
    "channel": "prayer8",
-   "curated_short_passages_left": 20,
+   "curated_short_passages_left": 19,
    "display_name": "The Covenant Shield",
    "need_words": [
     "protect",
@@ -3157,12 +3157,12 @@
      "words": 34
     }
    ],
-   "roadmap_left": 20,
+   "roadmap_left": 19,
    "unused_fitting": 13
   },
   {
    "channel": "prayer9",
-   "curated_short_passages_left": 20,
+   "curated_short_passages_left": 18,
    "display_name": "The Praise Garden",
    "need_words": [
     "praise",
@@ -3654,7 +3654,7 @@
   },
   {
    "channel": "prayer10",
-   "curated_short_passages_left": 20,
+   "curated_short_passages_left": 19,
    "display_name": "The Guided Path",
    "need_words": [
     "guide",
@@ -4125,13 +4125,13 @@
      "words": 17
     }
    ],
-   "roadmap_left": 20,
+   "roadmap_left": 19,
    "unused_fitting": 101
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "curated_empty": [],
- "generated_at": "2026-11-30T05:49:19.544264+00:00",
+ "generated_at": "2026-12-01T15:27:09.079620+00:00",
  "not_claimed": [
   "that a fitting verse is well known or searched for. Fit means unused and on the channel's subject; familiarity is the evergreen lists' standard and a keyword cannot see it.",
   "that a proposed passage will be watched. The reading says what can be planned, not what will be viewed."

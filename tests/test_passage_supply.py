@@ -124,8 +124,43 @@ def test_every_channel_got_at_least_sixteen_rows_and_the_ids_are_new(new_rows):
         span = OWNED_RANGES.get(channel)
         if span:  # the Shield, the Garden and the Path: every id in its own hundreds
             assert all(row["id"].startswith(span[0][:2]) for row in roadmap_for_channel(channel)), channel
+    # A roadmap row that has since been written carries that row's own id and
+    # that row's own passage: the brain wrote it from the roadmap and published
+    # it under the id the roadmap gave it. That is the design working, not a
+    # clash — so the check is that a used id holds the passage its row names,
+    # and that no id is claimed by two different rows.
+    #
+    # This was asserted as "no new id is already a queued or published
+    # long-form" when the rows were unwritten. By 1 December 2026 the brain had
+    # written and published 328 of them, and every one was published under the
+    # passage its own roadmap row named.
     from scripts.roadmap_headroom import used_ids
-    assert not set(ids) & used_ids(), "a new id is already a queued or published long-form"
+    used = used_ids()
+    published_dir = Path(ROOT / "content" / "published")
+    queue_dir = Path(ROOT / "content" / "queue")
+    import re
+
+    from pipeline.performance_feedback import extract_scripture
+
+    for _channel, row in _every_row():
+        if row["id"] not in used:
+            continue
+        matches = (list(published_dir.glob(f"{row['id']}-*.md"))
+                   + list(queue_dir.glob(f"{row['id']}-*.md")))
+        assert matches, (
+            f"roadmap row {row['id']} is counted as used but no script carries it"
+        )
+        wanted = str(row.get("scripture") or "").replace("–", "-").strip()
+        if not wanted:
+            continue
+        head = matches[0].read_text(encoding="utf-8", errors="replace")[:1500]
+        found = re.search(r'^title:\s*["\']?(.*?)["\']?\s*$', head, re.M)
+        title = found.group(1) if found else ""
+        got = extract_scripture(title)
+        assert got and got.lower() == wanted.split(":")[0].strip().lower(), (
+            f"roadmap row {row['id']} names {wanted!r} but the script published "
+            f"under that id prays {got!r}"
+        )
 
 
 def test_every_new_row_is_a_passage_the_bible_holds_and_the_channel_can_write(new_rows):

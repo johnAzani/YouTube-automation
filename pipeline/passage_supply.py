@@ -280,44 +280,62 @@ CORPUS: dict[str, tuple[str, ...]] = {
     "secret-place": (
         "Psalm 31:19", "Psalm 142:3", "Genesis 28:11", "Deuteronomy 33:28",
         "Isaiah 7:4", "1 Timothy 2:2", "1 Samuel 22:23",
+        # Read and added 1 December 2026 (docs/corpus_additions_2026-12-01.md).
+        "Genesis 28:21", "Job 24:23", "Genesis 15:15", "1 Kings 2:6",
+        "Malachi 2:6",
     ),
     # The Morning Altar: the day begun with God.
     "prayer2": (
         "Psalm 28:2", "Exodus 16:7", "Genesis 22:3", "Genesis 1:5", "Mark 16:9",
         "Psalm 119:149", "Psalm 95:7", "Psalm 40:11",
+        # Read and added 1 December 2026.
+        "Isaiah 26:19", "Hosea 6:4",
     ),
     # The Midday Watch: strength for the work in front of you.
     "prayer3": (
         "Psalm 89:21", "2 Chronicles 24:13", "Revelation 3:2", "Ezra 7:28",
         "2 Chronicles 1:1", "Zechariah 10:6", "Isaiah 54:2",
+        # Read and added 1 December 2026.
+        "Ephesians 3:16", "Psalm 41:3", "Psalm 1:3",
     ),
     # The Midnight Watch: the Lord with you in the night.
     "prayer4": (
         "Jeremiah 1:8", "Isaiah 43:5", "2 Timothy 4:5", "Psalm 39:12",
         "2 Timothy 4:17", "Mark 11:25", "Colossians 1:3", "Jeremiah 32:16",
+        # Read and added 1 December 2026.
+        "2 Chronicles 20:17", "Ezra 10:4", "Genesis 26:24", "Luke 2:8",
     ),
     # The Family Altar: the household and its children.
     "prayer5": (
         "Jeremiah 49:11", "1 Timothy 5:4", "Genesis 47:12", "Matthew 21:15-16",
         "2 Timothy 3:15", "Ruth 4:14-15",
+        # Read and added 1 December 2026.
+        "Psalm 128:3", "Matthew 19:29", "Joshua 2:18",
     ),
     # The Healing Balm: healing.
     "prayer6": (
         "John 11:41-44", "Luke 18:43", "Psalm 41:4", "Matthew 9:28-30",
         "John 4:50-53", "Matthew 8:13", "Matthew 12:13", "Luke 7:21",
         "Matthew 4:23-24",
+        # Read and added 1 December 2026.
+        "Proverbs 3:8", "Psalm 67:2", "Mark 1:34",
     ),
     # The Provision Table: God's supply.
     "prayer7": (
         "John 6:35", "Genesis 45:5-11", "Mark 10:29-30", "Jeremiah 31:14",
         "Proverbs 28:27", "Ezekiel 34:26-27", "Deuteronomy 8:4", "Haggai 2:19",
         "Nehemiah 9:20-21", "2 Kings 4:43-44", "Psalm 37:16",
+        # Read and added 1 December 2026.
+        "Genesis 27:28", "Isaiah 45:3", "Proverbs 22:16",
     ),
     # The Covenant Shield: protection and fearlessness.
     "prayer8": (
         "Psalm 59:1-4", "Psalm 140:1-4", "Psalm 37:32-33", "Matthew 10:28-31",
         "Luke 21:18-19", "Acts 18:9-10", "Proverbs 21:31", "Proverbs 16:17",
         "Proverbs 2:8", "Zechariah 9:8", "Malachi 3:6", "Hosea 2:18",
+        # Read and added 1 December 2026.
+        "Psalm 115:11", "Psalm 18:30", "Psalm 25:20", "Job 5:19",
+        "Jeremiah 16:19",
     ),
     # The Praise Garden: thanks and praise.
     "prayer9": (
@@ -325,6 +343,8 @@ CORPUS: dict[str, tuple[str, ...]] = {
         "Psalm 118:1-4", "Psalm 118:28-29", "Jeremiah 33:10-11", "Revelation 15:3-4",
         "Revelation 19:5-8", "2 Samuel 22:4", "Ezra 3:10-11", "Nehemiah 12:27-43",
         "Colossians 2:6-7",
+        # Read and added 1 December 2026.
+        "Psalm 30:12", "Psalm 149:3", "Isaiah 42:10", "Psalm 95:2",
     ),
     # The Guided Path: guidance, wisdom, the decision in front of you.
     "prayer10": (
@@ -332,6 +352,8 @@ CORPUS: dict[str, tuple[str, ...]] = {
         "2 Samuel 5:19-25", "Numbers 9:15-23", "Deuteronomy 1:30-33",
         "Psalm 119:9-11", "Psalm 119:66-67", "Psalm 119:97-104", "Proverbs 12:15",
         "Proverbs 19:20", "Exodus 31:3",
+        # Read and added 1 December 2026.
+        "Psalm 25:5", "Proverbs 15:21", "Proverbs 21:30",
     ),
 }
 
