@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:17:40Z",
+  "generated_at": "2026-12-01T05:27:30Z",
   "monitor_generated_at": "2026-12-01T00:29:32.090686+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1022,
-    "published_longform": 341,
+    "published_total": 1023,
+    "published_longform": 342,
     "published_shorts": 681,
-    "public_total": 1020,
-    "queued_longform": 164,
+    "public_total": 1021,
+    "queued_longform": 163,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -285,28 +285,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 94,
-        "published_longform": 33,
+        "published_total": 95,
+        "published_longform": 34,
         "published_shorts": 61,
-        "thumbnail_pending": 94,
-        "public_total": 94,
-        "queued_longform": 12,
+        "thumbnail_pending": 95,
+        "public_total": 95,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0332",
-        "title": "The Legacy of Generations: Proverbs 17:6 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "8Iq5bQq5C4E",
-        "watch_url": "https://youtu.be/8Iq5bQq5C4E",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T20:43:12Z"
-      },
-      "next_queued_longform": {
         "id": "0333",
         "title": "Restoring Hearts Within Your Walls: Malachi 4:6 | The Family Altar",
-        "words": 920,
+        "format": "longform",
+        "youtube_video_id": "XI7R6JV0iHQ",
+        "watch_url": "https://youtu.be/XI7R6JV0iHQ",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T05:26:25Z"
+      },
+      "next_queued_longform": {
+        "id": "0334",
+        "title": "Signs and Wonders in Your Home: Isaiah 8:18 | The Family Altar",
+        "words": 1603,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0333",
+      "slug": "restoring-hearts-within-your-walls-malachi-4-6",
+      "file": "0333-restoring-hearts-within-your-walls-malachi-4-6.md",
+      "title": "Restoring Hearts Within Your Walls: Malachi 4:6 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T05:26:25Z",
+      "youtube_video_id": "XI7R6JV0iHQ",
+      "watch_url": "https://youtu.be/XI7R6JV0iHQ",
+      "youtu_be_url": "https://youtu.be/XI7R6JV0iHQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/XI7R6JV0iHQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XI7R6JV0iHQ/hqdefault.jpg",
+      "thumb_text": "HEARTS TURNED HOME",
+      "thumbnail_pending": true,
+      "duration_label": "6m 04s",
+      "words": 920
+    },
     {
       "id": "0906",
       "slug": "the-presence-of-god-in-your-morning",
@@ -25662,19 +25686,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0333",
-        "slug": "restoring-hearts-within-your-walls-malachi-4-6",
-        "file": "0333-restoring-hearts-within-your-walls-malachi-4-6.md",
-        "title": "Restoring Hearts Within Your Walls: Malachi 4:6 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 920
       },
       {
         "id": "0334",
