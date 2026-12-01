@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:13:43Z",
+  "generated_at": "2026-12-01T00:20:15Z",
   "monitor_generated_at": "2026-11-30T20:08:04.666526+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1019,
-    "published_longform": 338,
+    "published_total": 1020,
+    "published_longform": 339,
     "published_shorts": 681,
-    "public_total": 1017,
-    "queued_longform": 167,
+    "public_total": 1018,
+    "queued_longform": 166,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -537,28 +537,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 88,
-        "published_longform": 25,
+        "published_total": 89,
+        "published_longform": 26,
         "published_shorts": 63,
-        "thumbnail_pending": 88,
-        "public_total": 88,
-        "queued_longform": 20,
+        "thumbnail_pending": 89,
+        "public_total": 89,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0724",
-        "title": "Finding Hope When Your Soul Is Downcast: Psalm 42:11",
-        "format": "longform",
-        "youtube_video_id": "k08b3dek1-U",
-        "watch_url": "https://youtu.be/k08b3dek1-U",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T13:40:19Z"
-      },
-      "next_queued_longform": {
         "id": "0725",
         "title": "When Your Cup Runs Over: Psalm 116:12-13 | The Praise Garden",
-        "words": 1402,
+        "format": "longform",
+        "youtube_video_id": "TpRaItF--rM",
+        "watch_url": "https://youtu.be/TpRaItF--rM",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T00:19:15Z"
+      },
+      "next_queued_longform": {
+        "id": "0726",
+        "title": "Exalting His Majesty in Every Season: Psalm 8:1 | The Praise Garden",
+        "words": 1157,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0725",
+      "slug": "thanksgiving-worship-for-his-great-benefits-psalm-116",
+      "file": "0725-thanksgiving-worship-for-his-great-benefits-psalm-116.md",
+      "title": "When Your Cup Runs Over: Psalm 116:12-13 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T00:19:15Z",
+      "youtube_video_id": "TpRaItF--rM",
+      "watch_url": "https://youtu.be/TpRaItF--rM",
+      "youtu_be_url": "https://youtu.be/TpRaItF--rM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/TpRaItF--rM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TpRaItF--rM/hqdefault.jpg",
+      "thumb_text": "RENDER THANKS",
+      "thumbnail_pending": true,
+      "duration_label": "9m 17s",
+      "words": 1402
+    },
     {
       "id": "0533",
       "slug": "when-work-feels-like-endless-toil-psalm-127-1-2",
@@ -26253,19 +26277,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1354
-      },
-      {
-        "id": "0725",
-        "slug": "thanksgiving-worship-for-his-great-benefits-psalm-116",
-        "file": "0725-thanksgiving-worship-for-his-great-benefits-psalm-116.md",
-        "title": "When Your Cup Runs Over: Psalm 116:12-13 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1402
       },
       {
         "id": "0726",
