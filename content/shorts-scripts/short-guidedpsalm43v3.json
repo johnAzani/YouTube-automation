@@ -1,0 +1,243 @@
+{
+  "key": "short-guidedpsalm43v3",
+  "channel": "prayer10",
+  "psalm": 43,
+  "title": [
+    "SEEK HIS LIGHT",
+    "FIND YOUR WAY"
+  ],
+  "poster": [
+    "THE BURDENED MIND",
+    "A PRAYER FOR GUIDANCE",
+    "THE LIGHT OF TRUTH",
+    "PSALM FORTY-THREE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty mountain pass dawn",
+    "calm alpine lake reflection",
+    "soft morning light through forest",
+    "peaceful valley quiet stream",
+    "ancient stone path at dusk",
+    "glowing horizon over hills"
+  ],
+  "scenes": [
+    {
+      "a": "The confusion behind your eyes is persistent today.",
+      "img": "short-guidedpsalm43v3-scene-01.jpg",
+      "kicker": "PERSISTENT DOUBT",
+      "sub": "THE CONFUSION BEHIND YOUR EYES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "You are staring at that decision as if the answer might suddenly appear on the wall.",
+      "img": "short-guidedpsalm43v3-scene-02.jpg",
+      "kicker": "THE UNKNOWN",
+      "sub": "WAITING FOR AN ANSWER",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Instead of turning circles in your own thoughts, bring this weight before the Lord now.",
+      "img": "short-guidedpsalm43v3-scene-03.jpg",
+      "kicker": "BRING IT TO HIM",
+      "sub": "LAY DOWN THE BURDEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "O send out thy light and thy truth: let them lead me; let them bring me unto thy holy hill, and to thy tabernacles.",
+      "img": "short-guidedpsalm43v3-scene-04.jpg",
+      "kicker": "THE WORD",
+      "sub": "PSALM FORTY-THREE THREE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, clarify the next step for this soul because the path forward remains hidden.",
+      "img": "short-guidedpsalm43v3-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "SEEKING HIS GUIDANCE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Replace my uncertainty with Your wisdom, removing the confusion that remains so persistent today.",
+      "img": "short-guidedpsalm43v3-scene-06.jpg",
+      "kicker": "HIS WISDOM",
+      "sub": "AMEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The confusion behind your eyes is persistent today."
+    ],
+    [
+      3,
+      8,
+      "You are staring at that decision as if the answer might suddenly appear on the wall."
+    ],
+    [
+      8,
+      14,
+      "Instead of turning circles in your own thoughts, bring this weight before the Lord now."
+    ],
+    [
+      14,
+      25,
+      "O send out thy light and thy truth: let them lead me; let them bring me unto thy holy hill, and to thy tabernacles."
+    ],
+    [
+      25,
+      30,
+      "Father, clarify the next step for this soul because the path forward remains hidden."
+    ],
+    [
+      30,
+      36,
+      "Replace my uncertainty with Your wisdom, removing the confusion that remains so persistent today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CONFUSION",
+        "BEHIND YOUR EYES",
+        "IS PERSISTENT TODAY"
+      ],
+      [
+        "PERSISTENT"
+      ],
+      "PSALM 43:3"
+    ],
+    [
+      3,
+      8,
+      [
+        "STARING AT THAT",
+        "DECISION",
+        "AS IF THE ANSWER",
+        "MIGHT APPEAR"
+      ],
+      [
+        "DECISION"
+      ],
+      "PSALM 43:3"
+    ],
+    [
+      8,
+      14,
+      [
+        "BRING THIS WEIGHT",
+        "BEFORE",
+        "THE LORD"
+      ],
+      [
+        "WEIGHT"
+      ],
+      "PSALM 43:3"
+    ],
+    [
+      14,
+      25,
+      [
+        "SEND OUT THY LIGHT",
+        "AND THY TRUTH",
+        "LET THEM LEAD ME"
+      ],
+      [
+        "LIGHT",
+        "TRUTH"
+      ],
+      "PSALM 43:3"
+    ],
+    [
+      25,
+      30,
+      [
+        "CLARIFY THE",
+        "NEXT STEP",
+        "FOR THIS SOUL"
+      ],
+      [
+        "CLARIFY"
+      ],
+      "PSALM 43:3"
+    ],
+    [
+      30,
+      36,
+      [
+        "REPLACE MY",
+        "UNCERTAINTY",
+        "WITH HIS WISDOM"
+      ],
+      [
+        "WISDOM"
+      ],
+      "PSALM 43:3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The confusion behind your eyes is persistent today.",
+      "kind": "phrase",
+      "words": [
+        "PERSISTENT",
+        "CONFUSION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "O send out thy light and thy truth: let them lead me; let them bring me unto thy holy hill, and to thy tabernacles.",
+      "kind": "phrase",
+      "words": [
+        "LIGHT",
+        "TRUTH",
+        "LEAD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Replace my uncertainty with Your wisdom, removing the confusion that remains so persistent today.",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "REPLACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 43:3"
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:30:00Z",
+  "generated_at": "2026-12-01T19:31:01Z",
   "monitor_generated_at": "2026-12-01T19:28:10.476914+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1049,
+    "published_total": 1050,
     "published_longform": 353,
-    "published_shorts": 696,
-    "public_total": 1047,
-    "queued_longform": 168,
+    "published_shorts": 697,
+    "public_total": 1048,
+    "queued_longform": 170,
     "queued_shorts": 4,
     "automations_ok": 13,
     "automations_total": 15,
@@ -595,23 +595,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 88,
+        "published_total": 89,
         "published_longform": 27,
-        "published_shorts": 61,
+        "published_shorts": 62,
         "thumbnail_pending": 0,
-        "public_total": 88,
-        "queued_longform": 19,
+        "public_total": 89,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0826",
-        "title": "Asking God to Search Your Heart: Psalm 139:23-24 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "uFBb3wisNdQ",
-        "watch_url": "https://youtu.be/uFBb3wisNdQ",
+        "id": "SHORT-GUIDEDPSALM43V3",
+        "title": "Pray This Psalm 43:3 Prayer for God's Guidance | Psalm Forty-three #Shorts",
+        "format": "short",
+        "youtube_video_id": "CTeqRYLGNJw",
+        "watch_url": "https://www.youtube.com/shorts/CTeqRYLGNJw",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T10:33:44Z"
+        "published_at": "2026-12-01T19:29:15Z"
       },
       "next_queued_longform": {
         "id": "0827",
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPSALM43V3",
+      "slug": "short-guidedpsalm43v3-guidance-prayer",
+      "file": "short-guidedpsalm43v3-guidance-prayer.md",
+      "title": "Pray This Psalm 43:3 Prayer for God's Guidance | Psalm Forty-three #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T19:29:15Z",
+      "youtube_video_id": "CTeqRYLGNJw",
+      "watch_url": "https://www.youtube.com/shorts/CTeqRYLGNJw",
+      "youtu_be_url": "https://youtu.be/CTeqRYLGNJw",
+      "shorts_url": "https://www.youtube.com/shorts/CTeqRYLGNJw",
+      "studio_url": "https://studio.youtube.com/video/CTeqRYLGNJw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/CTeqRYLGNJw/hqdefault.jpg",
+      "thumb_text": "THE BURDENED MIND \u00b7 A PRAYER FOR",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 599
+    },
     {
       "id": "SHORT-PROVISION1TIMOTHY6V17",
       "slug": "short-provision1timothy6v17-stewardship-prayer",
@@ -27410,6 +27434,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 892
+      },
+      {
+        "id": "0846",
+        "slug": "prayer-for-peace-and-guidance-psalm-43-3-the-guided-path",
+        "file": "0846-prayer-for-peace-and-guidance-psalm-43-3-the-guided-path.md",
+        "title": "Prayer for Peace and Guidance: Psalm 43:3 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1492
+      },
+      {
+        "id": "0847",
+        "slug": "prayer-for-peace-and-guidance-psalm-25-12",
+        "file": "0847-prayer-for-peace-and-guidance-psalm-25-12.md",
+        "title": "Prayer for Peace and Guidance: Psalm 25:12 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1546
       },
       {
         "id": "0908",
