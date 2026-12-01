@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:28:12Z",
+  "generated_at": "2026-12-01T10:29:01Z",
   "monitor_generated_at": "2026-12-01T10:26:38.787371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1030,
-    "published_longform": 349,
+    "published_total": 1031,
+    "published_longform": 350,
     "published_shorts": 681,
-    "public_total": 1028,
-    "queued_longform": 156,
+    "public_total": 1029,
+    "queued_longform": 155,
     "queued_shorts": 0,
     "automations_ok": 13,
     "automations_total": 15,
@@ -411,28 +411,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 95,
-        "published_longform": 34,
+        "published_total": 96,
+        "published_longform": 35,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 95,
-        "queued_longform": 11,
+        "public_total": 96,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0533",
-        "title": "When Work Feels Like Endless Toil: Psalm 127:1-2 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "d10PXxS23QQ",
-        "watch_url": "https://youtu.be/d10PXxS23QQ",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T00:12:35Z"
-      },
-      "next_queued_longform": {
         "id": "0534",
         "title": "When Daily Bread Is All You Have: Exodus 16:4 | The Provision Table",
-        "words": 1828,
+        "format": "longform",
+        "youtube_video_id": "Q1QMNErR1FY",
+        "watch_url": "https://youtu.be/Q1QMNErR1FY",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T10:26:49Z"
+      },
+      "next_queued_longform": {
+        "id": "0535",
+        "title": "The Lord Shall Give That Which Is Good: Psalm 85:12",
+        "words": 1230,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0534",
+      "slug": "when-provisions-shrink-to-the-last-morsel-exodus-16-4-the-provision-table",
+      "file": "0534-when-provisions-shrink-to-the-last-morsel-exodus-16-4-the-provision-table.md",
+      "title": "When Daily Bread Is All You Have: Exodus 16:4 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T10:26:49Z",
+      "youtube_video_id": "Q1QMNErR1FY",
+      "watch_url": "https://youtu.be/Q1QMNErR1FY",
+      "youtu_be_url": "https://youtu.be/Q1QMNErR1FY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Q1QMNErR1FY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Q1QMNErR1FY/hqdefault.jpg",
+      "thumb_text": "BREAD FROM HEAVEN",
+      "thumbnail_pending": false,
+      "duration_label": "12m 13s",
+      "words": 1828
+    },
     {
       "id": "0238",
       "slug": "staying-watchful-in-the-dark-watch-1-peter-5-8-9",
@@ -26153,19 +26177,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1790
-      },
-      {
-        "id": "0534",
-        "slug": "when-provisions-shrink-to-the-last-morsel-exodus-16-4-the-provision-table",
-        "file": "0534-when-provisions-shrink-to-the-last-morsel-exodus-16-4-the-provision-table.md",
-        "title": "When Daily Bread Is All You Have: Exodus 16:4 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1828
       },
       {
         "id": "0535",
