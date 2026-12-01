@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:27:30Z",
+  "generated_at": "2026-12-01T05:32:21Z",
   "monitor_generated_at": "2026-12-01T00:29:32.090686+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1023,
-    "published_longform": 342,
+    "published_total": 1024,
+    "published_longform": 343,
     "published_shorts": 681,
-    "public_total": 1021,
-    "queued_longform": 163,
+    "public_total": 1022,
+    "queued_longform": 162,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,28 +159,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 109,
-        "published_longform": 40,
+        "published_total": 110,
+        "published_longform": 41,
         "published_shorts": 69,
         "thumbnail_pending": 0,
-        "public_total": 109,
-        "queued_longform": 13,
+        "public_total": 110,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0951",
-        "title": "The Work He Does Within Us: Isaiah 26:12 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "Tv4dJarrvcc",
-        "watch_url": "https://youtu.be/Tv4dJarrvcc",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T21:08:43Z"
-      },
-      "next_queued_longform": {
         "id": "0952",
         "title": "The Name That Outlasts Our Strength: Psalm 20:7 | The Midday Watch",
-        "words": 1792,
+        "format": "longform",
+        "youtube_video_id": "3bPURzo-W9g",
+        "watch_url": "https://youtu.be/3bPURzo-W9g",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T05:31:09Z"
+      },
+      "next_queued_longform": {
+        "id": "0953",
+        "title": "Abiding in the Vine at Noon: John 15:5 | The Midday Watch",
+        "words": 1311,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0952",
+      "slug": "the-name-that-outlasts-our-strength-psalm-20-7",
+      "file": "0952-the-name-that-outlasts-our-strength-psalm-20-7.md",
+      "title": "The Name That Outlasts Our Strength: Psalm 20:7 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T05:31:09Z",
+      "youtube_video_id": "3bPURzo-W9g",
+      "watch_url": "https://youtu.be/3bPURzo-W9g",
+      "youtu_be_url": "https://youtu.be/3bPURzo-W9g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/3bPURzo-W9g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3bPURzo-W9g/hqdefault.jpg",
+      "thumb_text": "TRUST HIS NAME",
+      "thumbnail_pending": false,
+      "duration_label": "11m 50s",
+      "words": 1792
+    },
     {
       "id": "0333",
       "slug": "restoring-hearts-within-your-walls-malachi-4-6",
@@ -26960,19 +26984,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1332
-      },
-      {
-        "id": "0952",
-        "slug": "the-name-that-outlasts-our-strength-psalm-20-7",
-        "file": "0952-the-name-that-outlasts-our-strength-psalm-20-7.md",
-        "title": "The Name That Outlasts Our Strength: Psalm 20:7 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1792
       },
       {
         "id": "0953",

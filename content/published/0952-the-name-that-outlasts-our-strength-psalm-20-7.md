@@ -2,7 +2,7 @@
 id: 0952
 title: 'The Name That Outlasts Our Strength: Psalm 20:7 | The Midday Watch'
 slug: the-name-that-outlasts-our-strength-psalm-20-7
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -72,6 +72,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-01"
+published_at: "2026-12-01T05:31:09Z"
+youtube_video_id: "3bPURzo-W9g"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 709.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Midday Pause and the Sieve of the Day
