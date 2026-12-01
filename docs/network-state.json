@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:17:44Z",
+  "generated_at": "2026-12-01T00:01:42Z",
   "monitor_generated_at": "2026-11-30T20:08:04.666526+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1016,
-    "published_longform": 335,
+    "published_total": 1017,
+    "published_longform": 336,
     "published_shorts": 681,
-    "public_total": 1014,
-    "queued_longform": 170,
+    "public_total": 1015,
+    "queued_longform": 169,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -474,28 +474,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 89,
-        "published_longform": 28,
+        "published_total": 90,
+        "published_longform": 29,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 89,
-        "queued_longform": 13,
+        "public_total": 90,
+        "queued_longform": 12,
         "queued_other": 4,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0630",
-        "title": "Covered in the Day of Battle: Psalm 140:7 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "lXNSGjUfGxs",
-        "watch_url": "https://youtu.be/lXNSGjUfGxs",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T13:29:44Z"
-      },
-      "next_queued_longform": {
         "id": "0631",
         "title": "Strength for the Battle You Face: Psalm 144:1-2 | The Covenant Shield",
-        "words": 1127,
+        "format": "longform",
+        "youtube_video_id": "EHL1groECUI",
+        "watch_url": "https://youtu.be/EHL1groECUI",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T00:00:45Z"
+      },
+      "next_queued_longform": {
+        "id": "0632",
+        "title": "A Standard Raised Against the Enemy: Isaiah 59:19",
+        "words": 1459,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0631",
+      "slug": "strength-for-the-battle-you-face-psalm-144-1-2",
+      "file": "0631-strength-for-the-battle-you-face-psalm-144-1-2.md",
+      "title": "Strength for the Battle You Face: Psalm 144:1-2 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T00:00:45Z",
+      "youtube_video_id": "EHL1groECUI",
+      "watch_url": "https://youtu.be/EHL1groECUI",
+      "youtu_be_url": "https://youtu.be/EHL1groECUI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/EHL1groECUI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EHL1groECUI/hqdefault.jpg",
+      "thumb_text": "MY FORTRESS. MY DELIVERER.",
+      "thumbnail_pending": false,
+      "duration_label": "6m 41s",
+      "words": 1127
+    },
     {
       "id": "0236",
       "slug": "when-longing-keeps-you-awake-isaiah-26-9-the-midnight-watch",
@@ -26038,19 +26062,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1167
-      },
-      {
-        "id": "0631",
-        "slug": "strength-for-the-battle-you-face-psalm-144-1-2",
-        "file": "0631-strength-for-the-battle-you-face-psalm-144-1-2.md",
-        "title": "Strength for the Battle You Face: Psalm 144:1-2 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1127
       },
       {
         "id": "0632",
