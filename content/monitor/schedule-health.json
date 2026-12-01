@@ -58,16 +58,9 @@
       "workflow": "channel-analytics.yml"
     }
   ],
-  "generated_at": "2026-12-01T12:51:41.359199+00:00",
-  "last_run_at": "2026-12-01T12:50:46+00:00",
+  "generated_at": "2026-12-01T15:39:38.405376+00:00",
+  "last_run_at": "2026-12-01T15:38:36+00:00",
   "on_time": [
-    {
-      "late_minutes": 103,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-01T08:57:31+00:00",
-      "slot": "2026-12-01T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
     {
       "late_minutes": 100,
       "name": "Autonomous Community Tab Automation",
@@ -90,18 +83,11 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 21,
+      "late_minutes": 15,
       "name": "Automation monitor",
-      "ran_at": "2026-12-01T12:44:17+00:00",
-      "slot": "2026-12-01T12:23:00+00:00",
+      "ran_at": "2026-12-01T15:38:36+00:00",
+      "slot": "2026-12-01T15:23:00+00:00",
       "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 90,
-      "name": "Produce video",
-      "ran_at": "2026-12-01T11:44:19+00:00",
-      "slot": "2026-12-01T10:14:00+00:00",
-      "workflow": "produce.yml"
     },
     {
       "late_minutes": 3,
@@ -111,6 +97,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
