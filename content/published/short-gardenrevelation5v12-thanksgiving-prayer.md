@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE THING YOU CARRIED", "IS STILL HERE", "REVELATION FIVE", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-01T17:38:08Z"
+thumbnail_retry_after: "2026-12-08T19:07:30Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The thing you carried is still here. Lord we lift our eyes above the weight of this day. Saying with a loud voice, Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honor, and glory, and blessing. And every creature which is in heaven, and on the earth, and under the earth, heard I saying, Blessing, and honor, and glory, and power, be unto him that sitteth upon the throne, and unto the Lamb for ever and ever. Lord we bring our praise to Your throne today. The thing you carried is still here.

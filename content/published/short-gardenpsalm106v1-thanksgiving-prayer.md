@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PSALM 106:1", "GIVE THANKS", "FOR HE IS GOOD", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-08T19:07:29Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 This quiet room holds your heaviest thoughts. Yet right now, God's Word invites us into honest praise and simple thanksgiving. Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever. Father, when our spirit feels weary, remind us that Your goodness never changes with our circumstances. We thank You for the quiet mercies of this hour, for every breath, and for Your steady, forgiving hand. Teach our souls to rest completely in Your enduring love. We honor You for all You have already done. Amen. This quiet room holds your heaviest thoughts.
