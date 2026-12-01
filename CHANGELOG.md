@@ -1,3 +1,9 @@
+## 2026-12-01 — a queued title the variety gate would have refused
+
+- **Measured:** `scripts/channel_protection` reported that one queued long-form on The Praise Garden would be refused by the variety gate today and would publish as it stands — job `0737`, "Thanksgiving Worship When Your Soul Is Quiet: 1 Chronicles 16:8-10", too close to the published "Thanksgiving Worship When Your Soul Is Thirsty".
+- **Changed:** retitled through the repository's own gate-checked path (`scripts/retitle_queue.py --proposals`), not by hand. The new title is refused by `retitle.title_problems` and by the leave-one-out variety check before it is written, so a proposals file is a convenience and never a way past the gate. The passage is word for word — 1 Chronicles 16:8-10 — and the new need comes from the verse's own words: "talk ye of all his wondrous works" (1 Chronicles 16:9). The fact-check worksheet was regenerated against the changed script, as the sha256 binding requires, and the old title and the date are recorded in the script's front matter.
+- **After:** `channel_protection` **25 warnings before, 24 after**; **no** queued long-form on any of the ten channels fails the variety gate.
+
 ## 2026-12-01 — the taxonomy learned four ministries it did not have
 
 - **Measured:** `python -m scripts.performance_feedback` classified **242 of the 1,027 published videos into `general_prayer`** — the bucket the system uses when it cannot tell what a video is about. **80 of the 346 published long-forms** were in it: 20 of The Midnight Watch's 38, 20 of The Family Altar's 34, 20 of The Provision Table's 34, 14 of The Praise Garden's 26, and 6 of The Healing Balm's 33. The first three channels were clean. A video in `general_prayer` is skipped by `short_passage_ratio` and by `rank_candidates`, so the automation could not learn from it and could not steer the brain by it — a fifth of the catalogue was outside the loop.

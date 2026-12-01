@@ -210,6 +210,10 @@
    * **Fixed:** `classify_theme` now names a **verse** (`psalm 86:11`), not only a chapter, and matches the precise form first — Psalm 86:11 asks to be taught the way, Psalm 86:12 is praise and Psalm 86:3 asks to be kept, so one theme cannot hold all three. Five ministry buckets were added — `midnight_vigil`, `family_household`, `provision_work`, `thanksgiving_praise`, `healing_recovery` — matched **by the channel's own words in the title, before any scripture**, because a passage cannot say whose video this is (Nahum 1:7 is prayed by three channels on purpose). Every extra word was checked against the whole catalogue and kept only if it appears in **no other channel's titles**.
    * **After:** **1 of 1,027** unranked (a stale Enron short that is not a prayer), **0 of 346** long-forms unranked, **0** ministry buckets holding another channel's videos, and `channel_protection` unchanged at **25 warnings before and after**. The channels are further apart than before, not closer.
    * Reading: `docs/THEME_TAXONOMY_2026-12-01.md`.
+8. **A queued title the variety gate would have refused — retitled 1 December 2026 (Tuesday):**
+   * `scripts/channel_protection` reported that one queued long-form on The Praise Garden would be refused by the variety gate today and would publish as it stands: job `0737`, "Thanksgiving Worship When Your Soul Is Quiet: 1 Chronicles 16:8-10", too close to the published "Thanksgiving Worship When Your Soul Is Thirsty".
+   * Retitled through the repository's own gate-checked path (`scripts/retitle_queue.py --proposals`), not by hand: the new title is refused by `retitle.title_problems` and by the leave-one-out variety check before it is written, so a proposals file is a convenience and never a way past the gate. The passage is word for word and the new need comes from the verse's own words — "talk ye of all his wondrous works" (1 Chronicles 16:9). The fact-check worksheet was regenerated against the changed script, as the sha256 binding requires.
+   * **After:** `channel_protection` **25 warnings before, 24 after**; **no** queued long-form on any of the ten channels fails the variety gate.
 
 ---
 
