@@ -1,127 +1,176 @@
 {
  "channels": [
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "secret-place",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 16,
+   "standalone_examples": [
+    "Isaiah 57:2",
+    "Psalm 55:18",
+    "Proverbs 6:22",
+    "Luke 2:29",
+    "Psalm 93:3-4"
+   ],
+   "standalone_passages": 16,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer2",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 16,
+   "standalone_examples": [
+    "Genesis 19:27",
+    "Psalm 110:3",
+    "1 Samuel 1:19",
+    "Psalm 74:16",
+    "Psalm 69:16"
+   ],
+   "standalone_passages": 16,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer3",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 16,
+   "standalone_examples": [
+    "Exodus 23:12",
+    "Nehemiah 2:18",
+    "Psalm 68:35",
+    "Psalm 104:15",
+    "Psalm 68:28"
+   ],
+   "standalone_passages": 16,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer4",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 16,
+   "standalone_examples": [
+    "1 Thessalonians 5:5-8",
+    "Psalm 90:4",
+    "Mark 6:47-48",
+    "Jeremiah 1:19",
+    "Jeremiah 15:20"
+   ],
+   "standalone_passages": 16,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer5",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 16,
+   "standalone_examples": [
+    "Psalm 102:28",
+    "Ephesians 5:22-33",
+    "Matthew 18:2-5",
+    "Deuteronomy 6:4-5",
+    "Colossians 3:18-21"
+   ],
+   "standalone_passages": 16,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer6",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 20,
+   "standalone_examples": [
+    "Isaiah 42:3",
+    "Acts 28:8-9",
+    "Acts 5:15-16",
+    "Hosea 14:4-6",
+    "Mark 1:40-42"
+   ],
+   "standalone_passages": 20,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer7",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 20,
+   "standalone_examples": [
+    "1 Timothy 6:17-19",
+    "Isaiah 30:23",
+    "Proverbs 22:4",
+    "Proverbs 13:11",
+    "Proverbs 21:5"
+   ],
+   "standalone_passages": 20,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer8",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 20,
+   "standalone_examples": [
+    "Isaiah 43:1",
+    "Isaiah 51:12-16",
+    "Proverbs 29:25",
+    "Psalm 37:39-40",
+    "2 Samuel 22:3"
+   ],
+   "standalone_passages": 20,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer9",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 20,
+   "standalone_examples": [
+    "Psalm 106:1",
+    "Psalm 147:7",
+    "Isaiah 51:3",
+    "Psalm 30:4",
+    "Psalm 144:9"
+   ],
+   "standalone_passages": 20,
+   "verdict": "can author"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer10",
    "companion_longforms": 0,
    "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "sources": 20,
+   "standalone_examples": [
+    "Psalm 43:3",
+    "Psalm 85:13",
+    "Psalm 119:34",
+    "Psalm 25:12",
+    "Psalm 25:8"
+   ],
+   "standalone_passages": 20,
+   "verdict": "can author"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
- "dry": [
-  "secret-place",
-  "prayer2",
-  "prayer3",
-  "prayer4",
-  "prayer5",
-  "prayer6",
-  "prayer7",
-  "prayer8",
-  "prayer9",
-  "prayer10"
- ],
- "generated_at": "2026-12-01T06:08:16.023684+00:00",
+ "dry": [],
+ "generated_at": "2026-12-01T09:39:37.133651+00:00",
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "schema": 1,
- "sentence": "secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 are below the floor of 2 ready Shorts; and secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion.",
- "total_sources": 0,
+ "sentence": "secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 are below the floor of 2 ready Shorts; but they have passages to author from, so the next scheduled pass fills them.",
+ "total_sources": 180,
  "under_floor": [
   "secret-place",
   "prayer2",
