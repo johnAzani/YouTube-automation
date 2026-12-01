@@ -2,7 +2,7 @@
 id: 0825
 title: "Clarity for Choices That Matter: Philippians 1:9-10 | The Guided Path"
 slug: when-you-need-to-discern-what-matters
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,16 @@ originality:
   source_notes: true
 title_before: "When You Need to Discern What Matters: Philippians 1:9-10"
 queue_title_fixed_at: "2026-11-30"
+published_on: "2026-12-01"
+published_at: "2026-12-01T00:10:36Z"
+youtube_video_id: "oJ96WrDIxac"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 353.37
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Weight of Choice
