@@ -1,0 +1,451 @@
+{
+  "key": "short-morningpsalm69v16",
+  "channel": "prayer2",
+  "psalm": 69,
+  "title": [
+    "WHEN HEAVY NEWS",
+    "MEETS THE MORNING"
+  ],
+  "poster": [
+    "WHEN HEAVY NEWS",
+    "MEETS THE MORNING",
+    "PSALM 69:16",
+    "THE MORNING ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "morning mist over quiet valley sunrise golden hour",
+    "solitary tree silhouette dawn first light hill",
+    "gentle sunrise light through morning clouds soft horizon",
+    "calm mountain lake still water sunrise reflection",
+    "fog rolling over pine forest sunrise golden light",
+    "open grassy field golden sunrise peaceful dawn",
+    "warm morning sunlight breaking through mist trees",
+    "sunbeams streaming through early morning clouds",
+    "tranquil ocean shoreline gentle waves sunrise pastel sky",
+    "soft early sunrise glow over distant mountains"
+  ],
+  "scenes": [
+    {
+      "a": "Heavy news waited for you overnight.",
+      "img": "short-morningpsalm69v16-scene-01.jpg",
+      "kicker": "HEAVY NEWS",
+      "sub": "BURDENS CARRIED OVERNIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You may have woken to a sorrow you cannot fix this hour.",
+      "img": "short-morningpsalm69v16-scene-02.jpg",
+      "kicker": "AN UNRESOLVED ACHING",
+      "sub": "FACING WHAT YOU CANNOT FIX",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture gives us these words: Hear me, O LORD; for thy lovingkindness is good: turn unto me according to the multitude of thy tender mercies.",
+      "img": "short-morningpsalm69v16-scene-03.jpg",
+      "kicker": "PSALM 69:16",
+      "sub": "ACCORDING TO THY TENDER MERCIES",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, turn toward this quiet room.",
+      "img": "short-morningpsalm69v16-scene-04.jpg",
+      "kicker": "TURN UNTO ME",
+      "sub": "A MORNING CRY FOR MERCY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "When strength feels thin and worries press in early, meet us with Your faithful love.",
+      "img": "short-morningpsalm69v16-scene-05.jpg",
+      "kicker": "WHEN STRENGTH IS LOW",
+      "sub": "YOUR FAITHFUL LOVE MEETS US",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Do not overlook the burdens carried here today.",
+      "img": "short-morningpsalm69v16-scene-06.jpg",
+      "kicker": "SEEN BY GOD",
+      "sub": "NOT ONE BURDEN OVERLOOKED",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Pour out tender mercy upon this weary heart.",
+      "img": "short-morningpsalm69v16-scene-07.jpg",
+      "kicker": "TENDER MERCY",
+      "sub": "POURED OUT ON WEARY HEARTS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Be near through every uncertain step before sunset.",
+      "img": "short-morningpsalm69v16-scene-08.jpg",
+      "kicker": "EVERY STEP AHEAD",
+      "sub": "WALKING THROUGH UNCERTAINTY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "We place this day in Your hands.",
+      "img": "short-morningpsalm69v16-scene-09.jpg",
+      "kicker": "INTO THY HANDS",
+      "sub": "HELD BEFORE SUNSET",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Heavy news waited for you overnight.",
+      "img": "short-morningpsalm69v16-scene-10.jpg",
+      "kicker": "HEAVY NEWS",
+      "sub": "HE WILL MEET YOU HERE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Heavy news waited for you overnight."
+    ],
+    [
+      3,
+      8,
+      "You may have woken to a sorrow you cannot fix this hour."
+    ],
+    [
+      8,
+      17,
+      "Scripture gives us these words: Hear me, O LORD; for thy lovingkindness is good: turn unto me according to the multitude of thy tender mercies."
+    ],
+    [
+      17,
+      21,
+      "Lord, turn toward this quiet room."
+    ],
+    [
+      21,
+      28,
+      "When strength feels thin and worries press in early, meet us with Your faithful love."
+    ],
+    [
+      28,
+      33,
+      "Do not overlook the burdens carried here today."
+    ],
+    [
+      33,
+      38,
+      "Pour out tender mercy upon this weary heart."
+    ],
+    [
+      38,
+      43,
+      "Be near through every uncertain step before sunset."
+    ],
+    [
+      43,
+      47,
+      "We place this day in Your hands."
+    ],
+    [
+      47,
+      52,
+      "Amen. Heavy news waited for you overnight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "HEAVY NEWS WAITED",
+        "FOR YOU OVERNIGHT"
+      ],
+      [
+        "HEAVY",
+        "OVERNIGHT"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU MAY HAVE WOKEN",
+        "TO A SORROW",
+        "YOU CANNOT FIX THIS HOUR"
+      ],
+      [
+        "SORROW",
+        "FIX"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      8,
+      17,
+      [
+        "HEAR ME O LORD",
+        "FOR THY LOVINGKINDNESS IS GOOD",
+        "TURN UNTO ME ACCORDING TO",
+        "THE MULTITUDE OF THY TENDER MERCIES"
+      ],
+      [
+        "LOVINGKINDNESS",
+        "TENDER",
+        "MERCIES"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      17,
+      21,
+      [
+        "LORD TURN TOWARD",
+        "THIS QUIET ROOM"
+      ],
+      [
+        "LORD",
+        "QUIET"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      21,
+      28,
+      [
+        "WHEN STRENGTH FEELS THIN",
+        "AND WORRIES PRESS IN EARLY",
+        "MEET US WITH YOUR FAITHFUL LOVE"
+      ],
+      [
+        "STRENGTH",
+        "FAITHFUL",
+        "LOVE"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      28,
+      33,
+      [
+        "DO NOT OVERLOOK",
+        "THE BURDENS CARRIED",
+        "HERE TODAY"
+      ],
+      [
+        "BURDENS",
+        "TODAY"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      33,
+      38,
+      [
+        "POUR OUT TENDER MERCY",
+        "UPON THIS WEARY HEART"
+      ],
+      [
+        "TENDER",
+        "MERCY",
+        "WEARY"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      38,
+      43,
+      [
+        "BE NEAR THROUGH EVERY",
+        "UNCERTAIN STEP",
+        "BEFORE SUNSET"
+      ],
+      [
+        "UNCERTAIN",
+        "STEP"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      43,
+      47,
+      [
+        "WE PLACE THIS DAY",
+        "IN YOUR HANDS"
+      ],
+      [
+        "THIS",
+        "DAY",
+        "HANDS"
+      ],
+      "PSALM 69:16"
+    ],
+    [
+      47,
+      52,
+      [
+        "AMEN",
+        "HEAVY NEWS WAITED",
+        "FOR YOU OVERNIGHT"
+      ],
+      [
+        "AMEN",
+        "HEAVY"
+      ],
+      "PSALM 69:16"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Heavy news waited for you overnight.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "NEWS",
+        "OVERNIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You may have woken to a sorrow you cannot fix this hour.",
+      "kind": "phrase",
+      "words": [
+        "SORROW",
+        "CANNOT",
+        "FIX"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture gives us these words: Hear me, O LORD; for thy lovingkindness is good: turn unto me according to the multitude of thy tender mercies.",
+      "kind": "phrase",
+      "words": [
+        "LOVINGKINDNESS",
+        "TENDER",
+        "MERCIES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, turn toward this quiet room.",
+      "kind": "phrase",
+      "words": [
+        "TURN",
+        "QUIET",
+        "ROOM"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "When strength feels thin and worries press in early, meet us with Your faithful love.",
+      "kind": "phrase",
+      "words": [
+        "STRENGTH",
+        "FAITHFUL",
+        "LOVE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Do not overlook the burdens carried here today.",
+      "kind": "phrase",
+      "words": [
+        "BURDENS",
+        "CARRIED",
+        "TODAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Pour out tender mercy upon this weary heart.",
+      "kind": "phrase",
+      "words": [
+        "TENDER",
+        "MERCY",
+        "HEART"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Be near through every uncertain step before sunset.",
+      "kind": "phrase",
+      "words": [
+        "UNCERTAIN",
+        "STEP",
+        "SUNSET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We place this day in Your hands.",
+      "kind": "phrase",
+      "words": [
+        "PLACE",
+        "YOUR",
+        "HANDS"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Heavy news waited for you overnight.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "HEAVY",
+        "NEWS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 69:16"
+}

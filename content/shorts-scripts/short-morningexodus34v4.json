@@ -1,0 +1,243 @@
+{
+  "key": "short-morningexodus34v4",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "THE WEIGHT OF",
+    "THE MORNING"
+  ],
+  "poster": [
+    "THE HEAVY STONE",
+    "THE EARLY ASCENT",
+    "THE QUIET HAND",
+    "THE GRACE OF GOD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "soft golden light on stone mountain path",
+    "mist rising off a cold alpine lake",
+    "sunlight illuminating textured slate rock",
+    "climbing path during early dawn",
+    "hands holding smooth river stone in light",
+    "distant peak in morning haze"
+  ],
+  "scenes": [
+    {
+      "a": "The heavy stone you carry.",
+      "img": "short-morningexodus34v4-scene-01.jpg",
+      "kicker": "THE HEAVY STONE",
+      "sub": "THE WEIGHT IN YOUR HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "It feels too much today.",
+      "img": "short-morningexodus34v4-scene-02.jpg",
+      "kicker": "TOO MUCH TO BEAR",
+      "sub": "FEELING THE LOAD",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And he hewed two tables of stone like unto the first; and Moses rose up early in the morning, and went up unto mount Sinai, as the LORD had commanded him, and took in his hand the two tables of stone.",
+      "img": "short-morningexodus34v4-scene-03.jpg",
+      "kicker": "THE EARLY ASCENT",
+      "sub": "EXODUS THIRTY-FOUR FOUR",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Lord, give me strength to carry what is placed in my hands this morning.",
+      "img": "short-morningexodus34v4-scene-04.jpg",
+      "kicker": "A HUMBLE PETITION",
+      "sub": "STRENGTH TO CLIMB",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Help me rise early and trust the path you have set before me now.",
+      "img": "short-morningexodus34v4-scene-05.jpg",
+      "kicker": "TRUSTING THE PATH",
+      "sub": "GUIDED STEPS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "May your command be my comfort as I face this heavy stone again. Amen.",
+      "img": "short-morningexodus34v4-scene-06.jpg",
+      "kicker": "COMFORT IN COMMAND",
+      "sub": "THE WEIGHT STILL HERE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The heavy stone you carry."
+    ],
+    [
+      3,
+      7,
+      "It feels too much today."
+    ],
+    [
+      7,
+      24,
+      "And he hewed two tables of stone like unto the first; and Moses rose up early in the morning, and went up unto mount Sinai, as the LORD had commanded him, and took in his hand the two tables of stone."
+    ],
+    [
+      24,
+      32,
+      "Lord, give me strength to carry what is placed in my hands this morning."
+    ],
+    [
+      32,
+      40,
+      "Help me rise early and trust the path you have set before me now."
+    ],
+    [
+      40,
+      48,
+      "May your command be my comfort as I face this heavy stone again. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE HEAVY",
+        "STONE YOU",
+        "CARRY"
+      ],
+      [
+        "HEAVY",
+        "STONE"
+      ],
+      "EXODUS 34:4"
+    ],
+    [
+      3,
+      7,
+      [
+        "IT FEELS",
+        "TOO MUCH",
+        "TODAY"
+      ],
+      [
+        "TOO",
+        "MUCH"
+      ],
+      "EXODUS 34:4"
+    ],
+    [
+      7,
+      24,
+      [
+        "MOSES ROSE",
+        "UP EARLY",
+        "AND WENT",
+        "UP TO",
+        "THE LORD"
+      ],
+      [
+        "ROSE",
+        "EARLY",
+        "LORD"
+      ],
+      "EXODUS 34:4"
+    ],
+    [
+      24,
+      32,
+      [
+        "STRENGTH TO",
+        "CARRY WHAT",
+        "IS PLACED",
+        "IN MY",
+        "HANDS"
+      ],
+      [
+        "STRENGTH",
+        "CARRY"
+      ],
+      "EXODUS 34:4"
+    ],
+    [
+      32,
+      40,
+      [
+        "TRUST THE",
+        "PATH YOU",
+        "SET BEFORE",
+        "ME NOW"
+      ],
+      [
+        "TRUST",
+        "PATH"
+      ],
+      "EXODUS 34:4"
+    ],
+    [
+      40,
+      48,
+      [
+        "COMFORT AS",
+        "I FACE",
+        "THIS HEAVY",
+        "STONE AGAIN"
+      ],
+      [
+        "COMFORT",
+        "HEAVY"
+      ],
+      "EXODUS 34:4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The heavy stone you carry.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "STONE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And he hewed two tables of stone like unto the first; and Moses rose up early in the morning, and went up unto mount Sinai, as the LORD had commanded him, and took in his hand the two tables of stone.",
+      "kind": "phrase",
+      "words": [
+        "ROSE",
+        "EARLY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Exodus 34:4"
+}
