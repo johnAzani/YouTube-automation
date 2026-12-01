@@ -2,7 +2,7 @@
 **Document Status:** Permanent Single Source of Truth (`STATE.md`)  
 **Channel Identity:** *The Secret Place* (`@SecretPlaceSanctuary`)  
 **Production Studio:** Autonomous ₦0 / $0 Faith & Scripture Production Lab on GitHub Actions  
-**Last Synchronized:** 2026-11-30 (Nigeria time, WAT / UTC+1 — all human-facing times in this document are Nigeria time, see §7)  
+**Last Synchronized:** 2026-12-01 (Nigeria time, WAT / UTC+1 — all human-facing times in this document are Nigeria time, see §7)  
 **Primary Banking Rail:** First Bank of Nigeria (FBN) USD Domiciliary Account (`FBNINGLA`)
 
 ---
@@ -203,8 +203,13 @@
    * Track subscriber velocity and watch hours via the daily growth-autopilot snapshot + weekly `metrics.yml`. Per-video thumbnail CTR/impressions are **not** available via targeted Analytics queries (bulk Reporting API only); the loop uses public view velocity + engagement as the proxy and never fabricates CTR. Optional Analytics enrichment (retention/APV) needs a one-time `--purpose analytics` OAuth token; the loop works without it.
 6. **Passage supply — refilled 30 November 2026, and the next refill starts from a search (Monday 30 November, Nigeria time):**
    * Every roadmap hit **0 rows left** that morning; 180 rows were added (16 per thin channel, 20 per deep one), every verse checked against every list the repository holds, and `tests/test_passage_supply.py` keeps that check. Every channel has **16–20 Short passages to author from**; behind them a hand-approved `CORPUS` of 94 passages is offered only when a channel's evergreen and roadmap-ahead lists are both empty (`source: corpus` on the manifest).
-   * **Next step:** merge, let the **7:14am Tuesday 1 December** pass author Shorts, then read `python -m scripts.automation_health --json` — every `shorts:<channel>` should show `ready ≥ 2`. **Expect the headroom test to go red again around Wednesday 2 December** (thin channels) / **Sunday 6 December** (deep ones): the floor of 15 is a fifteen-rows-before-exhaustion warning, not exhaustion. The refill then starts from `python -m pipeline.passage_supply --no-write` and a reading of its list, not from a concordance.
-   * **Owner's call:** four older same-channel duplicate rows (`0038`/`0981`, `0909`/`0980`, `0410`/`0446`, `0414`/`0445`); and `Ecclesiastes 11:6` classifies as `general_prayer` in `pipeline/performance_feedback.py`. Reading: `docs/SUPPLY_CLIFF_2026-11-30.md`.
+   * **Next step:** merged to `main` on 1 December; let the **7:14am Tuesday 1 December** pass author Shorts, then read `python -m scripts.automation_health --json` — every `shorts:<channel>` should show `ready ≥ 2`. **Expect the headroom test to go red again around Wednesday 2 December** (thin channels) / **Sunday 6 December** (deep ones): the floor of 15 is a fifteen-rows-before-exhaustion warning, not exhaustion. The refill then starts from `python -m pipeline.passage_supply --no-write` and a reading of its list, not from a concordance.
+   * **Owner's call:** four older same-channel duplicate rows (`0038`/`0981`, `0909`/`0980`, `0410`/`0446`, `0414`/`0445`). Reading: `docs/SUPPLY_CLIFF_2026-11-30.md`.
+7. **The theme taxonomy learned four ministries it did not have — 1 December 2026 (Tuesday):**
+   * **Measured:** **242 of the 1,027 published videos** sat in `general_prayer`, the bucket the system uses when it cannot tell what a video is about — **80 of the 346 long-forms**. The Midnight Watch, the Family Altar, the Provision Table, the Praise Garden and the Healing Balm had no bucket of their own, and a video in `general_prayer` is skipped by `short_passage_ratio` and by `rank_candidates`: a fifth of the catalogue was outside the loop that learns from what the channels published.
+   * **Fixed:** `classify_theme` now names a **verse** (`psalm 86:11`), not only a chapter, and matches the precise form first — Psalm 86:11 asks to be taught the way, Psalm 86:12 is praise and Psalm 86:3 asks to be kept, so one theme cannot hold all three. Five ministry buckets were added — `midnight_vigil`, `family_household`, `provision_work`, `thanksgiving_praise`, `healing_recovery` — matched **by the channel's own words in the title, before any scripture**, because a passage cannot say whose video this is (Nahum 1:7 is prayed by three channels on purpose). Every extra word was checked against the whole catalogue and kept only if it appears in **no other channel's titles**.
+   * **After:** **1 of 1,027** unranked (a stale Enron short that is not a prayer), **0 of 346** long-forms unranked, **0** ministry buckets holding another channel's videos, and `channel_protection` unchanged at **25 warnings before and after**. The channels are further apart than before, not closer.
+   * Reading: `docs/THEME_TAXONOMY_2026-12-01.md`.
 
 ---
 

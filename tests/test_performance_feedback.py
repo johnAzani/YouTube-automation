@@ -62,6 +62,165 @@ class TestClassification:
         assert extract_scripture("no scripture here") == ""
 
 
+class TestVerseLevelClassification:
+    """A theme tied to one verse must not swallow the rest of its chapter.
+
+    On 1 December 2026 five published long-forms on The Morning Altar fell into
+    `general_prayer`, the bucket the system uses when it cannot tell what a
+    video is about. A video in that bucket is skipped by the theme ranking
+    (`short_passage_ratio`, `rank_candidates`), so the automation could not
+    learn from it and could not steer the brain by it. The fix names the
+    passages. These tests hold the naming to the verse, so a later passage
+    cannot quietly widen the theme.
+    """
+
+    def test_psalm_86_11_is_guidance(self):
+        assert classify_theme(
+            "Focus When Your Mind Is Scattered: Psalm 86:11 | The Morning Altar"
+        ) == "daily_guidance_wisdom"
+
+    def test_psalm_86_12_is_not_swept_into_that_theme(self):
+        # Psalm 86:12 is a verse of praise ("With the upright shall I dwell"),
+        # not a prayer to be taught the way. It must keep its own bucket.
+        assert classify_theme(
+            "Pray This Psalm 86:12 Prayer of Thanksgiving | Whole Heart #Shorts"
+        ) != "daily_guidance_wisdom"
+
+    def test_psalm_86_3_is_not_swept_into_that_theme(self):
+        # Psalm 86:3 asks to be preserved in lovingkindness.
+        assert classify_theme(
+            "Say This Psalm 86:3 Prayer for Fresh Start at Sunrise | A Short Prayer"
+        ) != "daily_guidance_wisdom"
+
+    def test_ecclesiastes_11_6_is_a_morning_verse(self):
+        # "In the morning sow thy seed..." (Ecclesiastes 11:6)
+        assert classify_theme(
+            "Faithful Work Today: Ecclesiastes 11:6 | The Morning Altar"
+        ) == "morning_mercy_renewal"
+
+    def test_job_38_12_is_a_morning_verse(self):
+        # "Hast thou commanded the morning since thy days..." (Job 38:12)
+        assert classify_theme(
+            "Order for Your Day Before it Begins: Job 38:12 | The Morning Altar"
+        ) == "morning_mercy_renewal"
+
+    def test_genesis_28_16_is_a_morning_verse(self):
+        # "Jacob rose up early in the morning" (Genesis 28:16-18)
+        assert classify_theme(
+            "The Presence of God in Your Morning: Genesis 28:16-18"
+        ) == "morning_mercy_renewal"
+
+    def test_a_chapter_reference_does_not_match_a_verse_keyword(self):
+        # A title that names only the chapter must not be claimed by a theme
+        # that was written for one verse of it.
+        assert classify_theme("Ecclesiastes 11 Morning Prayer") != "morning_mercy_renewal"
+
+    def test_no_published_long_form_is_left_unranked(self):
+        """The whole catalogue, not one title: every published long-form must
+        land in a bucket the system can rank and steer by."""
+        from pipeline.performance_feedback import load_published_index
+
+        for cid in ("secret-place", "prayer2", "prayer3", "prayer4", "prayer5",
+                    "prayer6", "prayer7", "prayer8", "prayer9", "prayer10"):
+            index = load_published_index(channel_id=cid)
+            longforms = [v for v in index.values() if v["format"] != "short"]
+            assert longforms, f"{cid} published no long-forms to check"
+            for video in longforms:
+                assert video["theme"] != "general_prayer", (
+                    f"{cid} video {video['title']!r} fell into unranked general_prayer"
+                )
+                assert video["scripture"], (
+                    f"{cid} video {video['title']!r} extracted blank scripture"
+                )
+
+
+class TestMinistryBuckets:
+    """A ministry bucket belongs to one channel and to no other.
+
+    AGENTS.md forbids making the channels look alike. A theme that another
+    channel's videos fall into does exactly that: it says the Midnight Watch
+    and The Secret Place serve the same need, when one is a watchtower and the
+    other is a bedside sanctuary. These tests hold each ministry bucket to
+    its own channel, measured against the whole published catalogue.
+    """
+
+    OWNER = {
+        "midnight_vigil": "prayer4",
+        "family_household": "prayer5",
+        "provision_work": "prayer7",
+        "thanksgiving_praise": "prayer9",
+        "healing_recovery": "prayer6",
+    }
+
+    def _index(self):
+        from pipeline.performance_feedback import load_published_index
+
+        return {
+            cid: load_published_index(channel_id=cid)
+            for cid in ("secret-place", "prayer2", "prayer3", "prayer4", "prayer5",
+                        "prayer6", "prayer7", "prayer8", "prayer9", "prayer10")
+        }
+
+    def test_a_ministry_bucket_never_holds_another_channels_videos(self):
+        index = self._index()
+        for theme, owner in self.OWNER.items():
+            for cid, videos in index.items():
+                if cid == owner:
+                    continue
+                for video in videos.values():
+                    assert video["theme"] != theme, (
+                        f"{theme} is {owner}'s bucket but {cid} video "
+                        f"{video['title']!r} fell into it"
+                    )
+
+    def test_every_ministry_bucket_is_actually_used(self):
+        """A bucket nothing lands in is a bucket that cannot teach anything."""
+        index = self._index()
+        for theme, owner in self.OWNER.items():
+            used = sum(
+                1 for v in index[owner].values() if v["theme"] == theme
+            )
+            assert used >= 20, (
+                f"{theme} ({owner}) matched only {used} videos; it is meant to "
+                f"carry that channel's own ministry"
+            )
+
+    def test_the_middle_watch_belongs_to_the_middle_watch(self):
+        index = self._index()
+        assert any(
+            v["theme"] == "midnight_vigil" for v in index["prayer4"].values()
+        )
+        # ...and not to the bedtime channel, which is a different ministry.
+        assert not any(
+            v["theme"] == "midnight_vigil" for v in index["secret-place"].values()
+        )
+
+    def test_ministry_words_beat_a_shared_verse(self):
+        """The same verse is prayed by several channels on purpose, so the
+        verse cannot decide whose video this is; the channel's own word can."""
+        # Nahum 1:7 is prayed by The Secret Place, The Healing Balm and The
+        # Covenant Shield. Each lands in its own bucket, and no two share one.
+        index = self._index()
+        themes = {
+            cid: v["theme"]
+            for cid, videos in index.items()
+            for v in videos.values()
+            if "Nahum 1:7" in v["title"]
+        }
+        assert len(set(themes.values())) == len(themes), (
+            f"two channels landed in the same bucket for Nahum 1:7: {themes}"
+        )
+
+    def test_a_ministry_word_in_a_tag_does_not_claim_the_video(self):
+        """Tags are the shared SEO vocabulary. "midnight prayer" is a tag on
+        The Secret Place's own night videos, so a tag must not move a video
+        into The Midnight Watch's ministry."""
+        assert classify_theme(
+            "Midnight Gratitude When Sleep Eludes You: Psalm 119:62",
+            tags=["the secret place", "prayer before sleep", "midnight prayer"],
+        ) != "midnight_vigil"
+
+
 class TestPerformance:
     def test_latest_snapshot_wins(self):
         snaps = [

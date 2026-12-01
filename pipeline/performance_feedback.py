@@ -83,6 +83,17 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "psalm 139", "mark 1", "hosea 6", "zephaniah 3", "exodus 16",
         "new mercies", "lovingkindness", "sunrise", "awake early", "dawn",
         "daybreak", "morning mercy", "fresh manna", "rising early",
+        # "Hast thou commanded the morning since thy days; and caused the
+        # dayspring to know his place" (Job 38:12) — the morning itself
+        # summoned and placed by God.
+        "job 38:12",
+        # "Surely the LORD is in this place... and Jacob rose up early in the
+        # morning" (Genesis 28:16-18) — waking to find God present.
+        "genesis 28:16",
+        # "In the morning sow thy seed, and in the evening withhold not thine
+        # hand" (Ecclesiastes 11:6) — morning work that trusts the Giver of the
+        # harvest whatever it brings.
+        "ecclesiastes 11:6",
     ],
     "daily_guidance_wisdom": [
         "psalm 25", "psalm 119", "psalm 118", "psalm 19", "proverbs 4",
@@ -91,6 +102,11 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "romans 12", "ephesians 6", "colossians 3", "direct my",
         "ordered steps", "giving god your day", "wisdom", "guidance", "lamp unto my feet",
         "seek ye first", "armour of god",
+        # "Teach me thy way, O LORD; I will walk in thy truth: unite my heart to
+        # fear thy name." (Psalm 86:11) — a morning prayer for a scattered mind
+        # that asks to be shown the way. Named by passage, not by a loose word:
+        # "teach me" alone is too wide a net to steer a channel by.
+        "psalm 86:11",
     ],
     "midday_strength_endurance": [
         "psalm 55", "psalm 63", "psalm 73", "psalm 84", "psalm 62",
@@ -101,6 +117,65 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "hebrews 12", "1 peter 4", "proverbs 15", "proverbs 18", "psalm 37",
         "noonday", "midday", "at noon", "sixth hour", "endurance",
         "renewed strength", "work of our hands", "living water",
+    ],
+    # ---------------------------------------------------------------------
+    # The ministries that had no bucket of their own.
+    #
+    # Until 1 December 2026 the taxonomy above covered the ministries of the
+    # first three channels (night, sunrise, noonday) plus protection, healing
+    # and guidance. The Midnight Watch, the Family Altar, the Provision Table
+    # and the Praise Garden had nothing, so 80 of their 346 published
+    # long-forms fell into `general_prayer` — the bucket the system uses when
+    # it cannot tell what a video is about.
+    #
+    # A video in `general_prayer` is skipped by `short_passage_ratio` and by
+    # `rank_candidates`, so the automation could not learn from those videos
+    # and could not steer the brain toward what worked on them.
+    #
+    # These buckets are matched by the channel's OWN ministry words and by
+    # nothing else — in particular, not by a scripture reference. The same
+    # verse is prayed by more than one channel by design (Nahum 1:7 appears on
+    # The Secret Place, The Healing Balm and The Covenant Shield), so a
+    # passage cannot say which channel a video belongs to. A ministry bucket
+    # that another channel's videos fell into would make the channels look
+    # alike, which AGENTS.md forbids outright (protection rule 2). These
+    # words are checked FIRST, before any scripture, for that reason.
+    # ---------------------------------------------------------------------
+    "midnight_vigil": [
+        "midnight prayer", "midnight watch", "the midnight watch",
+        "keep the watch", "keep vigil", "watchman",
+        # The Midnight Watch's own subject matter. Each of these words appears
+        # in this channel's titles and in no other channel's — checked against
+        # the whole published catalogue, so a word that another channel also
+        # uses is not here.
+        "vigil", "zerubbabel", "brass", "wrestle", "struggle", "flood",
+        "whispers",
+    ],
+    "family_household": [
+        "family prayer", "family altar", "the family altar",
+        "household prayer", "over your home", "for your home", "your household",
+        "for your family", "your family", "your children", "your child",
+        # The Family Altar's own subject matter, exclusive to this channel.
+        "generation", "generations", "legacy", "covenant blessing",
+        "blessing for every", "words we leave", "leave our children",
+    ],
+    "provision_work": [
+        "provision prayer", "the provision table", "open doors", "open door",
+        "your daily work", "daily affairs", "provision",
+        # The Provision Table's own subject matter, exclusive to this channel.
+        "affairs", "open hand", "generous", "wages", "money", "finances",
+        "bread", "bills", "discretion", "blessings chase", "chase you down",
+    ],
+    "thanksgiving_praise": [
+        "prayer of thanksgiving", "thanksgiving prayer", "praise garden",
+        "the praise garden", "give thanks", "giving thanks", "thanksgiving",
+        # The Praise Garden's own subject matter, exclusive to this channel.
+        "worship", "sacrifice of praise",
+    ],
+    "healing_recovery": [
+        "healing prayer", "the healing balm", "healing balm",
+        "prayer of faith for healing", "for healing", "healing when",
+        "healing prayer for peace", "healing prayer for strength",
     ],
 }
 
@@ -114,6 +189,18 @@ _SCRIPTURE_BOOK_NAMES = (
     r"Hebrews|James|Peter|Jude|Revelation)"
 )
 
+#: The buckets that name a channel's own ministry, matched before anything
+#: else. A video that carries its channel's ministry word belongs to that
+#: ministry, whatever verse it prays — and a passage cannot decide this,
+#: because the same verse is prayed by several channels by design.
+MINISTRY_THEMES = (
+    "midnight_vigil",
+    "family_household",
+    "provision_work",
+    "thanksgiving_praise",
+    "healing_recovery",
+)
+
 
 def classify_theme(title: str, tags: Iterable[str] = ()) -> str:
     """Return the dominant intent bucket for a title (+optional tags).
@@ -123,19 +210,53 @@ def classify_theme(title: str, tags: Iterable[str] = ()) -> str:
     """
     hay = (title or "").lower()
     tag_hay = " ".join(t.lower() for t in tags)
+    # A channel's own ministry comes first. Every video of The Midnight Watch
+    # names the midnight watch, every video of The Praise Garden names
+    # thanksgiving or praise, and those words are the channel's own. Nothing
+    # else in the taxonomy may claim them: the same verse is prayed by several
+    # channels on purpose, so a passage cannot say whose video this is, and a
+    # ministry bucket that another channel's videos fell into would make the
+    # channels look alike (AGENTS.md, protection rule 2).
+    #
+    # The TITLE only. Tags are the channel's shared SEO vocabulary — "midnight
+    # prayer" is a tag on The Secret Place's own night videos as well as on
+    # The Midnight Watch's — so a tag cannot say whose video this is either.
+    for theme in MINISTRY_THEMES:
+        for kw in THEME_KEYWORDS[theme]:
+            if kw in hay:
+                return theme
     # Scripture references are the strongest signal. Match with a digit boundary so
     # "psalm 4" does not accidentally match "psalm 46".
+    #
+    # A reference may name a chapter ("psalm 86") or a chapter and a verse
+    # ("psalm 86:11"). The chapter-and-verse form is the precise one and is
+    # matched first: when a theme is tied to one verse, the other verses of the
+    # same chapter must not be swept in with it. Psalm 86:11 asks to be taught
+    # the way; Psalm 86:12 is a verse of praise and Psalm 86:3 asks to be kept
+    # in lovingkindness. One theme cannot hold all three.
+    for theme, kws in THEME_KEYWORDS.items():
+        for kw in kws:
+            if re.match(rf"^(?:[123]\s+)?{_SCRIPTURE_BOOK_NAMES}\s+\d+:\d+(?:-\d+)?$",
+                        kw, re.IGNORECASE):
+                if re.search(r"\b" + re.escape(kw) + r"(?!\d)", hay):
+                    return theme
     for theme, kws in THEME_KEYWORDS.items():
         for kw in kws:
             if re.match(rf"^(?:[123]\s+)?{_SCRIPTURE_BOOK_NAMES}\s+\d+$", kw, re.IGNORECASE):
                 if re.search(r"\b" + re.escape(kw) + r"(?!\d)", hay):
                     return theme
-    # Then keyword matches in title, then tags.
+    # Then keyword matches in title, then tags. The ministry buckets are left
+    # out: they were matched above, and a ministry word that only appears in
+    # the tags must not pull a video into a ministry it does not serve.
     for theme, kws in THEME_KEYWORDS.items():
+        if theme in MINISTRY_THEMES:
+            continue
         for kw in kws:
             if kw in hay:
                 return theme
     for theme, kws in THEME_KEYWORDS.items():
+        if theme in MINISTRY_THEMES:
+            continue
         for kw in kws:
             if kw in tag_hay:
                 return theme
