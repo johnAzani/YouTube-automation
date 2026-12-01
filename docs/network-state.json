@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:37:35Z",
+  "generated_at": "2026-12-01T12:43:56Z",
   "monitor_generated_at": "2026-12-01T10:39:52.790940+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1038,
+    "published_total": 1039,
     "published_longform": 351,
-    "published_shorts": 687,
-    "public_total": 1036,
+    "published_shorts": 688,
+    "public_total": 1037,
     "queued_longform": 156,
-    "queued_shorts": 8,
+    "queued_shorts": 9,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 90,
+        "published_total": 91,
         "published_longform": 27,
-        "published_shorts": 63,
-        "thumbnail_pending": 90,
-        "public_total": 90,
+        "published_shorts": 64,
+        "thumbnail_pending": 91,
+        "public_total": 91,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0726",
-        "title": "Exalting His Majesty in Every Season: Psalm 8:1 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "HvZOkxm1fC8",
-        "watch_url": "https://youtu.be/HvZOkxm1fC8",
+        "id": "SHORT-GARDENISAIAH51V3",
+        "title": "Pray This Isaiah 51:3 Prayer of Thanksgiving | The Restlessness In Your Chest #Shorts",
+        "format": "short",
+        "youtube_video_id": "M-UYHNEHzn0",
+        "watch_url": "https://www.youtube.com/shorts/M-UYHNEHzn0",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T09:42:57Z"
+        "published_at": "2026-12-01T12:42:21Z"
       },
       "next_queued_longform": {
         "id": "0727",
@@ -586,7 +586,12 @@
         "words": 1930,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-gardenpsalm106v1",
+        "scripture": "Psalm 106:1",
+        "target_window_utc": "09:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-01",
@@ -676,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENISAIAH51V3",
+      "slug": "short-gardenisaiah51v3-thanksgiving-prayer",
+      "file": "short-gardenisaiah51v3-thanksgiving-prayer.md",
+      "title": "Pray This Isaiah 51:3 Prayer of Thanksgiving | The Restlessness In Your Chest #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T12:42:21Z",
+      "youtube_video_id": "M-UYHNEHzn0",
+      "watch_url": "https://www.youtube.com/shorts/M-UYHNEHzn0",
+      "youtu_be_url": "https://youtu.be/M-UYHNEHzn0",
+      "shorts_url": "https://www.youtube.com/shorts/M-UYHNEHzn0",
+      "studio_url": "https://studio.youtube.com/video/M-UYHNEHzn0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/M-UYHNEHzn0/hqdefault.jpg",
+      "thumb_text": "THE GARDEN \u00b7 OF HIS",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 629
+    },
     {
       "id": "SHORT-SHIELDISAIAH43V1",
       "slug": "short-shieldisaiah43v1-protection-prayer",
@@ -27631,6 +27660,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-gardenpsalm106v1",
+        "file": "0000-short-gardenpsalm106v1.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 106:1",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
       },
       {
         "short": "short-healingacts5v15",

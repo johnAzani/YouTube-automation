@@ -1,0 +1,233 @@
+{
+  "key": "short-gardenisaiah51v3",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "GOD RESTORES",
+    "WASTE PLACES"
+  ],
+  "poster": [
+    "THE GARDEN",
+    "OF HIS",
+    "PROMISE",
+    "IS OPEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty morning forest floor",
+    "soft golden sunlight through trees",
+    "wildflower meadow in morning light",
+    "dew drops on green leaves",
+    "flowing stream in quiet woods",
+    "sunlight breaking through dense canopy"
+  ],
+  "scenes": [
+    {
+      "a": "That restlessness in your chest still lingers.",
+      "img": "short-gardenisaiah51v3-scene-01.jpg",
+      "kicker": "LINGERING DOUBT",
+      "sub": "THE RESTLESSNESS IN YOUR CHEST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You wonder if these barren patches of life will ever know growth again.",
+      "img": "short-gardenisaiah51v3-scene-02.jpg",
+      "kicker": "BARREN PATCHES",
+      "sub": "WAITING FOR GROWTH",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Hear the promise of the LORD for your dry ground.",
+      "img": "short-gardenisaiah51v3-scene-03.jpg",
+      "kicker": "HIS PROMISE",
+      "sub": "THE VOICE OF THE LORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "For the LORD shall comfort Zion: he will comfort all her waste places; and he will make her wilderness like Eden, and her desert like the garden of the LORD; joy and gladness shall be found therein, thanksgiving, and the voice of melody.",
+      "img": "short-gardenisaiah51v3-scene-04.jpg",
+      "kicker": "ISAIAH 51:3",
+      "sub": "THE GARDEN OF THE LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, bring Your touch to the places in my heart that feel withered and forgotten.",
+      "img": "short-gardenisaiah51v3-scene-05.jpg",
+      "kicker": "A HUMBLE PRAYER",
+      "sub": "BRINGING THE WITHERED PLACES",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Replace my desert with Your gladness, settling the restlessness that still lingers.",
+      "img": "short-gardenisaiah51v3-scene-06.jpg",
+      "kicker": "AMEN",
+      "sub": "RESTORED BY HIS JOY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That restlessness in your chest still lingers."
+    ],
+    [
+      3,
+      7,
+      "You wonder if these barren patches of life will ever know growth again."
+    ],
+    [
+      7,
+      10,
+      "Hear the promise of the LORD for your dry ground."
+    ],
+    [
+      10,
+      24,
+      "For the LORD shall comfort Zion: he will comfort all her waste places; and he will make her wilderness like Eden, and her desert like the garden of the LORD; joy and gladness shall be found therein, thanksgiving, and the voice of melody."
+    ],
+    [
+      24,
+      29,
+      "Father, bring Your touch to the places in my heart that feel withered and forgotten."
+    ],
+    [
+      29,
+      34,
+      "Replace my desert with Your gladness, settling the restlessness that still lingers."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "RESTLESSNESS",
+        "IN YOUR CHEST",
+        "STILL LINGERS"
+      ],
+      [
+        "LINGERS"
+      ],
+      "ISAIAH 51 : 3"
+    ],
+    [
+      3,
+      7,
+      [
+        "BARREN PATCHES",
+        "OF LIFE",
+        "WILL GROW AGAIN"
+      ],
+      [
+        "GROW"
+      ],
+      "ISAIAH 51 : 3"
+    ],
+    [
+      7,
+      10,
+      [
+        "PROMISE OF",
+        "THE LORD",
+        "FOR DRY GROUND"
+      ],
+      [
+        "PROMISE"
+      ],
+      "ISAIAH 51 : 3"
+    ],
+    [
+      10,
+      24,
+      [
+        "COMFORT ALL",
+        "WASTE PLACES",
+        "JOY AND GLADNESS",
+        "VOICE OF MELODY"
+      ],
+      [
+        "COMFORT"
+      ],
+      "ISAIAH 51 : 3"
+    ],
+    [
+      24,
+      29,
+      [
+        "TOUCH THE",
+        "WITHERED PLACES",
+        "OF MY HEART"
+      ],
+      [
+        "TOUCH"
+      ],
+      "ISAIAH 51 : 3"
+    ],
+    [
+      29,
+      34,
+      [
+        "DESERT TO",
+        "GLADNESS",
+        "SETTLING THE",
+        "RESTLESSNESS"
+      ],
+      [
+        "GLADNESS"
+      ],
+      "ISAIAH 51 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That restlessness in your chest still lingers.",
+      "kind": "phrase",
+      "words": [
+        "RESTLESSNESS",
+        "LINGERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "For the LORD shall comfort Zion: he will comfort all her waste places; and he will make her wilderness like Eden, and her desert like the garden of the LORD; joy and gladness shall be found therein, thanksgiving, and the voice of melody.",
+      "kind": "phrase",
+      "words": [
+        "COMFORT",
+        "JOY",
+        "GLADNESS"
+      ],
+      "hi": 10,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 51:3"
+}

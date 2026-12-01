@@ -1,0 +1,348 @@
+{
+  "key": "short-gardenpsalm106v1",
+  "channel": "prayer9",
+  "psalm": 106,
+  "title": [
+    "FOR HIS MERCY",
+    "ENDURETH FOR EVER"
+  ],
+  "poster": [
+    "PSALM 106:1",
+    "GIVE THANKS",
+    "FOR HE IS GOOD",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest path at sunrise soft light",
+    "golden sunbeams through pine trees glade",
+    "calm meadow river glowing sunset landscape",
+    "peaceful lake golden hour soft light",
+    "misty mountain forest morning light",
+    "quiet sunlit woodland grove nature"
+  ],
+  "scenes": [
+    {
+      "a": "This quiet room holds your heaviest thoughts.",
+      "img": "short-gardenpsalm106v1-scene-01.jpg",
+      "kicker": "HEAVY THOUGHTS",
+      "sub": "THIS QUIET HOUR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+      "img": "short-gardenpsalm106v1-scene-02.jpg",
+      "kicker": "PSALM 106:1",
+      "sub": "HIS MERCY ENDURETH FOR EVER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, when our spirit feels weary, remind us that Your goodness never changes with our circumstances.",
+      "img": "short-gardenpsalm106v1-scene-03.jpg",
+      "kicker": "UNCHANGING GOODNESS",
+      "sub": "TRUSTING HIS GRACE",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "We thank You for the quiet mercies of this hour, for every breath, and for Your steady, forgiving hand.",
+      "img": "short-gardenpsalm106v1-scene-04.jpg",
+      "kicker": "QUIET MERCIES",
+      "sub": "FOR EVERY BREATH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Teach our souls to rest completely in Your enduring love.",
+      "img": "short-gardenpsalm106v1-scene-05.jpg",
+      "kicker": "ENDURING LOVE",
+      "sub": "REST IN HIS PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. This quiet room holds your heaviest thoughts.",
+      "img": "short-gardenpsalm106v1-scene-06.jpg",
+      "kicker": "GIVE THANKS",
+      "sub": "THE PRAISE GARDEN",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "This quiet room holds your heaviest thoughts."
+    ],
+    [
+      3,
+      8,
+      "Yet right now, God's Word invites us into honest praise and simple thanksgiving."
+    ],
+    [
+      8,
+      17,
+      "Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever."
+    ],
+    [
+      17,
+      25,
+      "Father, when our spirit feels weary, remind us that Your goodness never changes with our circumstances."
+    ],
+    [
+      25,
+      33,
+      "We thank You for the quiet mercies of this hour, for every breath, and for Your steady, forgiving hand."
+    ],
+    [
+      33,
+      39,
+      "Teach our souls to rest completely in Your enduring love."
+    ],
+    [
+      39,
+      44,
+      "We honor You for all You have already done."
+    ],
+    [
+      44,
+      49,
+      "Amen. This quiet room holds your heaviest thoughts."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THIS QUIET ROOM",
+        "HOLDS YOUR",
+        "HEAVIEST THOUGHTS"
+      ],
+      [
+        "HEAVIEST",
+        "THOUGHTS"
+      ],
+      "PSALM 106 : 1"
+    ],
+    [
+      3,
+      8,
+      [
+        "GOD'S WORD INVITES US",
+        "INTO HONEST PRAISE",
+        "AND THANKSGIVING"
+      ],
+      [
+        "HONEST",
+        "PRAISE"
+      ],
+      "PSALM 106 : 1"
+    ],
+    [
+      8,
+      17,
+      [
+        "PRAISE YE THE LORD",
+        "GIVE THANKS UNTO THE LORD",
+        "FOR HE IS GOOD",
+        "HIS MERCY ENDURETH FOR EVER"
+      ],
+      [
+        "GOOD",
+        "MERCY",
+        "FOR EVER"
+      ],
+      "PSALM 106 : 1"
+    ],
+    [
+      17,
+      25,
+      [
+        "WHEN OUR SPIRIT FEELS WEARY",
+        "YOUR GOODNESS NEVER CHANGES",
+        "WITH OUR CIRCUMSTANCES"
+      ],
+      [
+        "GOODNESS",
+        "NEVER",
+        "CHANGES"
+      ],
+      "PSALM 106 : 1"
+    ],
+    [
+      25,
+      33,
+      [
+        "WE THANK YOU FOR THE QUIET MERCIES",
+        "FOR EVERY BREATH",
+        "AND YOUR STEADY HAND"
+      ],
+      [
+        "QUIET",
+        "MERCIES",
+        "STEADY"
+      ],
+      "PSALM 106 : 1"
+    ],
+    [
+      33,
+      39,
+      [
+        "TEACH OUR SOULS TO REST",
+        "COMPLETELY IN YOUR",
+        "ENDURING LOVE"
+      ],
+      [
+        "REST",
+        "ENDURING",
+        "LOVE"
+      ],
+      "PSALM 106 : 1"
+    ],
+    [
+      39,
+      44,
+      [
+        "WE HONOR YOU FOR ALL",
+        "YOU HAVE ALREADY DONE"
+      ],
+      [
+        "HONOR",
+        "DONE"
+      ],
+      "PSALM 106 : 1"
+    ],
+    [
+      44,
+      49,
+      [
+        "AMEN",
+        "THIS QUIET ROOM",
+        "HOLDS YOUR HEAVIEST THOUGHTS"
+      ],
+      [
+        "AMEN",
+        "QUIET"
+      ],
+      "PSALM 106 : 1"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "This quiet room holds your heaviest thoughts.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "ROOM",
+        "HEAVIEST",
+        "THOUGHTS"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Yet right now, God's Word invites us into honest praise and simple thanksgiving.",
+      "kind": "phrase",
+      "words": [
+        "HONEST",
+        "PRAISE",
+        "THANKSGIVING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "THANKS",
+        "GOOD",
+        "MERCY"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Father, when our spirit feels weary, remind us that Your goodness never changes with our circumstances.",
+      "kind": "phrase",
+      "words": [
+        "GOODNESS",
+        "NEVER",
+        "CHANGES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "We thank You for the quiet mercies of this hour, for every breath, and for Your steady, forgiving hand.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "MERCIES",
+        "STEADY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Teach our souls to rest completely in Your enduring love.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "ENDURING",
+        "LOVE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We honor You for all You have already done.",
+      "kind": "phrase",
+      "words": [
+        "HONOR",
+        "ALREADY",
+        "DONE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. This quiet room holds your heaviest thoughts.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "HEAVIEST",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 106:1"
+}
