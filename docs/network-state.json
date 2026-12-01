@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:04:15Z",
+  "generated_at": "2026-12-01T12:15:59Z",
   "monitor_generated_at": "2026-12-01T10:39:52.790940+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1034,
+    "published_total": 1035,
     "published_longform": 351,
-    "published_shorts": 683,
-    "public_total": 1032,
+    "published_shorts": 684,
+    "public_total": 1033,
     "queued_longform": 155,
-    "queued_shorts": 4,
+    "queued_shorts": 5,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -164,23 +164,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 110,
+        "published_total": 111,
         "published_longform": 41,
-        "published_shorts": 69,
+        "published_shorts": 70,
         "thumbnail_pending": 0,
-        "public_total": 110,
+        "public_total": 111,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0952",
-        "title": "The Name That Outlasts Our Strength: Psalm 20:7 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "3bPURzo-W9g",
-        "watch_url": "https://youtu.be/3bPURzo-W9g",
+        "id": "SHORT-MIDDAYNEHEMIAH2V18",
+        "title": "Say This Nehemiah 2:18 Prayer for Strength at Noon | Still Tired #Shorts",
+        "format": "short",
+        "youtube_video_id": "BO-T_NMlMWI",
+        "watch_url": "https://www.youtube.com/shorts/BO-T_NMlMWI",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T05:31:09Z"
+        "published_at": "2026-12-01T12:14:23Z"
       },
       "next_queued_longform": {
         "id": "0953",
@@ -188,7 +188,12 @@
         "words": 1311,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-middaypsalm104v15",
+        "scripture": "Psalm 104:15",
+        "target_window_utc": "12:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-01",
@@ -661,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYNEHEMIAH2V18",
+      "slug": "short-middaynehemiah2v18-midday-prayer",
+      "file": "short-middaynehemiah2v18-midday-prayer.md",
+      "title": "Say This Nehemiah 2:18 Prayer for Strength at Noon | Still Tired #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T12:14:23Z",
+      "youtube_video_id": "BO-T_NMlMWI",
+      "watch_url": "https://www.youtube.com/shorts/BO-T_NMlMWI",
+      "youtu_be_url": "https://youtu.be/BO-T_NMlMWI",
+      "shorts_url": "https://www.youtube.com/shorts/BO-T_NMlMWI",
+      "studio_url": "https://studio.youtube.com/video/BO-T_NMlMWI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BO-T_NMlMWI/hqdefault.jpg",
+      "thumb_text": "THE WALL \u00b7 STILL BROKEN",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 596
+    },
     {
       "id": "SHORT-MORNING1SAMUEL1V19",
       "slug": "short-morning1samuel1v19-sunrise-prayer",
@@ -27518,6 +27547,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-middaypsalm104v15",
+        "file": "0000-short-middaypsalm104v15.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 104:15",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
       },
       {
         "short": "short-morninggenesis19v27",

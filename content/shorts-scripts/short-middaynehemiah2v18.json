@@ -1,0 +1,225 @@
+{
+  "key": "short-middaynehemiah2v18",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "BUILDING UNDER",
+    "GOD'S HAND"
+  ],
+  "poster": [
+    "THE WALL",
+    "STILL BROKEN",
+    "YOUR HANDS",
+    "STILL TIRED"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "bright midday light through office window",
+    "empty wooden desk with warm sun shadow",
+    "high noon sun over stone wall",
+    "dust particles floating in sunbeams",
+    "quiet open field at high noon",
+    "sunlit workspace without people"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy task sits unfinished upon your desk.",
+      "img": "short-middaynehemiah2v18-scene-01.jpg",
+      "kicker": "TASK UNFINISHED",
+      "sub": "THE WORK STILL REMAINS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It feels like the mortar never sets and the structure remains unsteady.",
+      "img": "short-middaynehemiah2v18-scene-02.jpg",
+      "kicker": "STEADY THE HEART",
+      "sub": "FINDING STRENGTH AT NOON",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the word of the Lord for your afternoon:",
+      "img": "short-middaynehemiah2v18-scene-03.jpg",
+      "kicker": "SCRIPTURE REF",
+      "sub": "NEHEMIAH 2:18",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Then I told them of the hand of my God which was good upon me; as also the king’s words that he had spoken unto me. And they said, Let us rise up and build. So they strengthened their hands for this good work.",
+      "img": "short-middaynehemiah2v18-scene-04.jpg",
+      "kicker": "HIS HAND UPON YOU",
+      "sub": "STRENGTH FOR THE WORK",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, remind me that Your hand is good even when the progress is slow.",
+      "img": "short-middaynehemiah2v18-scene-05.jpg",
+      "kicker": "PRAYING FOR GRACE",
+      "sub": "HIS HAND IS GOOD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Strengthen my resolve for the work before me and help me trust Your timing. Amen.",
+      "img": "short-middaynehemiah2v18-scene-06.jpg",
+      "kicker": "RESTORED PURPOSE",
+      "sub": "THE TASK UNFINISHED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy task sits unfinished upon your desk."
+    ],
+    [
+      3,
+      8,
+      "It feels like the mortar never sets and the structure remains unsteady."
+    ],
+    [
+      8,
+      12,
+      "Listen to the word of the Lord for your afternoon:"
+    ],
+    [
+      12,
+      28,
+      "Then I told them of the hand of my God which was good upon me; as also the king’s words that he had spoken unto me. And they said, Let us rise up and build. So they strengthened their hands for this good work."
+    ],
+    [
+      28,
+      36,
+      "Lord, remind me that Your hand is good even when the progress is slow."
+    ],
+    [
+      36,
+      45,
+      "Strengthen my resolve for the work before me and help me trust Your timing. Amen. That heavy task sits unfinished."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY TASK",
+        "SITS UNFINISHED",
+        "UPON YOUR DESK"
+      ],
+      [
+        "HEAVY",
+        "TASK"
+      ],
+      "NEHEMIAH 2 : 18"
+    ],
+    [
+      3,
+      8,
+      [
+        "MORTAR NEVER SETS",
+        "STRUCTURE REMAINS",
+        "UNSTEADY"
+      ],
+      [
+        "MORTAR",
+        "UNSTEADY"
+      ],
+      "NEHEMIAH 2 : 18"
+    ],
+    [
+      8,
+      12,
+      [
+        "WORD OF THE LORD",
+        "FOR YOUR",
+        "AFTERNOON"
+      ],
+      [
+        "WORD",
+        "LORD"
+      ],
+      "NEHEMIAH 2 : 18"
+    ],
+    [
+      12,
+      28,
+      [
+        "HAND OF MY GOD",
+        "RISE UP AND BUILD",
+        "STRENGTHENED THEIR HANDS"
+      ],
+      [
+        "HAND",
+        "BUILD"
+      ],
+      "NEHEMIAH 2 : 18"
+    ],
+    [
+      28,
+      36,
+      [
+        "HIS HAND IS GOOD",
+        "PROGRESS IS SLOW"
+      ],
+      [
+        "HAND",
+        "GOOD"
+      ],
+      "NEHEMIAH 2 : 18"
+    ],
+    [
+      36,
+      45,
+      [
+        "STRENGTHEN MY RESOLVE",
+        "TRUST YOUR TIMING",
+        "AMEN"
+      ],
+      [
+        "STRENGTHEN",
+        "TRUST"
+      ],
+      "NEHEMIAH 2 : 18"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy task sits unfinished upon your desk.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "TASK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Nehemiah 2:18"
+}
