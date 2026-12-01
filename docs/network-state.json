@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:24:28Z",
+  "generated_at": "2026-12-01T19:27:13Z",
   "monitor_generated_at": "2026-12-01T19:15:36.481806+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1048,
+    "published_total": 1049,
     "published_longform": 353,
-    "published_shorts": 695,
-    "public_total": 1046,
-    "queued_longform": 167,
+    "published_shorts": 696,
+    "public_total": 1047,
+    "queued_longform": 168,
     "queued_shorts": 4,
     "automations_ok": 13,
     "automations_total": 15,
@@ -416,23 +416,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 96,
+        "published_total": 97,
         "published_longform": 35,
-        "published_shorts": 61,
+        "published_shorts": 62,
         "thumbnail_pending": 0,
-        "public_total": 96,
-        "queued_longform": 12,
+        "public_total": 97,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0534",
-        "title": "When Daily Bread Is All You Have: Exodus 16:4 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "Q1QMNErR1FY",
-        "watch_url": "https://youtu.be/Q1QMNErR1FY",
+        "id": "SHORT-PROVISION1TIMOTHY6V17",
+        "title": "Pray This 1 Timothy 6:17-19 Prayer for Open Doors & Provision | Your Bills #Shorts",
+        "format": "short",
+        "youtube_video_id": "VtxfsSc29Qo",
+        "watch_url": "https://www.youtube.com/shorts/VtxfsSc29Qo",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T10:26:49Z"
+        "published_at": "2026-12-01T19:25:46Z"
       },
       "next_queued_longform": {
         "id": "0535",
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION1TIMOTHY6V17",
+      "slug": "short-provision1timothy6v17-stewardship-prayer",
+      "file": "short-provision1timothy6v17-stewardship-prayer.md",
+      "title": "Pray This 1 Timothy 6:17-19 Prayer for Open Doors & Provision | Your Bills #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T19:25:46Z",
+      "youtube_video_id": "VtxfsSc29Qo",
+      "watch_url": "https://www.youtube.com/shorts/VtxfsSc29Qo",
+      "youtu_be_url": "https://youtu.be/VtxfsSc29Qo",
+      "shorts_url": "https://www.youtube.com/shorts/VtxfsSc29Qo",
+      "studio_url": "https://studio.youtube.com/video/VtxfsSc29Qo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VtxfsSc29Qo/hqdefault.jpg",
+      "thumb_text": "AS YOU HOLD \u00b7 THAT BRIEFCASE",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 582
+    },
     {
       "id": "SHORT-MIDNIGHTMARK6V47",
       "slug": "short-midnightmark6v47-midnight-prayer",
@@ -27971,6 +27995,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1266
+      },
+      {
+        "id": "1090",
+        "slug": "true-honour-in-quiet-work-proverbs-22-4",
+        "file": "1090-true-honour-in-quiet-work-proverbs-22-4.md",
+        "title": "True Honour in Quiet Work: Proverbs 22:4 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1380
       }
     ],
     "shorts": [
