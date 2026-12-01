@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:59:59Z",
+  "generated_at": "2026-12-01T16:02:12Z",
   "monitor_generated_at": "2026-12-01T15:54:00.957225+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1040,
+    "published_total": 1041,
     "published_longform": 351,
-    "published_shorts": 689,
-    "public_total": 1038,
-    "queued_longform": 157,
-    "queued_shorts": 8,
+    "published_shorts": 690,
+    "public_total": 1039,
+    "queued_longform": 159,
+    "queued_shorts": 7,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
+        "published_total": 136,
         "published_longform": 46,
-        "published_shorts": 89,
+        "published_shorts": 90,
         "thumbnail_pending": 0,
-        "public_total": 134,
-        "queued_longform": 26,
+        "public_total": 135,
+        "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MORNING1SAMUEL1V19",
-        "title": "Say This 1 Samuel 1:19 Prayer for Fresh Start at Sunrise | Silent Prayer #Shorts",
+        "id": "SHORT-MORNINGGENESIS19V27",
+        "title": "Say This Genesis 19:27 Prayer for Fresh Start at Sunrise | Where You Stood Yesterday #Shorts",
         "format": "short",
-        "youtube_video_id": "0KZnfXsiHk8",
-        "watch_url": "https://www.youtube.com/shorts/0KZnfXsiHk8",
+        "youtube_video_id": "3scC4VKZWOs",
+        "watch_url": "https://www.youtube.com/shorts/3scC4VKZWOs",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T12:02:44Z"
+        "published_at": "2026-12-01T15:59:58Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morninggenesis19v27",
-        "scripture": "Genesis 19:27",
+        "short": "short-morningpsalm110v3",
+        "scripture": "Psalm 110:3",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGGENESIS19V27",
+      "slug": "short-morninggenesis19v27-sunrise-prayer",
+      "file": "short-morninggenesis19v27-sunrise-prayer.md",
+      "title": "Say This Genesis 19:27 Prayer for Fresh Start at Sunrise | Where You Stood Yesterday #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T15:59:58Z",
+      "youtube_video_id": "3scC4VKZWOs",
+      "watch_url": "https://www.youtube.com/shorts/3scC4VKZWOs",
+      "youtu_be_url": "https://youtu.be/3scC4VKZWOs",
+      "shorts_url": "https://www.youtube.com/shorts/3scC4VKZWOs",
+      "studio_url": "https://studio.youtube.com/video/3scC4VKZWOs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3scC4VKZWOs/hqdefault.jpg",
+      "thumb_text": "THE PLACE YOU STAND \u00b7 A SUNRISE PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 618
+    },
     {
       "id": "SHORT-PROVERBS6V22",
       "slug": "short-proverbs6v22-pre-sleep-prayer",
@@ -27684,6 +27708,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1327
+      },
+      {
+        "id": "1004",
+        "slug": "finding-strength-in-the-first-light-psalm-110-3",
+        "file": "1004-finding-strength-in-the-first-light-psalm-110-3.md",
+        "title": "Finding Strength in the First Light: Psalm 110:3 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1270
+      },
+      {
+        "id": "1005",
+        "slug": "standing-before-him-early-genesis-19-27-the-morning-altar",
+        "file": "1005-standing-before-him-early-genesis-19-27-the-morning-altar.md",
+        "title": "Standing Before Him Early: Genesis 19:27 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1309
       }
     ],
     "shorts": [
@@ -27741,17 +27791,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-morninggenesis19v27",
-        "file": "0000-short-morninggenesis19v27.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 19:27",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm110v3",
