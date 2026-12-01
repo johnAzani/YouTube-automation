@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:41:56Z",
+  "generated_at": "2026-12-01T09:44:23Z",
   "monitor_generated_at": "2026-12-01T09:40:22.976743+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1027,
-    "published_longform": 346,
+    "published_total": 1028,
+    "published_longform": 347,
     "published_shorts": 681,
-    "public_total": 1025,
-    "queued_longform": 159,
+    "public_total": 1026,
+    "queued_longform": 158,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -537,28 +537,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 89,
-        "published_longform": 26,
+        "published_total": 90,
+        "published_longform": 27,
         "published_shorts": 63,
-        "thumbnail_pending": 89,
-        "public_total": 89,
-        "queued_longform": 19,
+        "thumbnail_pending": 90,
+        "public_total": 90,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0725",
-        "title": "When Your Cup Runs Over: Psalm 116:12-13 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "TpRaItF--rM",
-        "watch_url": "https://youtu.be/TpRaItF--rM",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T00:19:15Z"
-      },
-      "next_queued_longform": {
         "id": "0726",
         "title": "Exalting His Majesty in Every Season: Psalm 8:1 | The Praise Garden",
-        "words": 1157,
+        "format": "longform",
+        "youtube_video_id": "HvZOkxm1fC8",
+        "watch_url": "https://youtu.be/HvZOkxm1fC8",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T09:42:57Z"
+      },
+      "next_queued_longform": {
+        "id": "0727",
+        "title": "Unspeakable Gift Beyond All Words: 2 Corinthians 9:15",
+        "words": 1930,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0726",
+      "slug": "exalting-his-majesty-in-every-season-psalm-8-1-the-praise-garden",
+      "file": "0726-exalting-his-majesty-in-every-season-psalm-8-1-the-praise-garden.md",
+      "title": "Exalting His Majesty in Every Season: Psalm 8:1 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T09:42:57Z",
+      "youtube_video_id": "HvZOkxm1fC8",
+      "watch_url": "https://youtu.be/HvZOkxm1fC8",
+      "youtu_be_url": "https://youtu.be/HvZOkxm1fC8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/HvZOkxm1fC8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HvZOkxm1fC8/hqdefault.jpg",
+      "thumb_text": "HOW EXCELLENT",
+      "thumbnail_pending": true,
+      "duration_label": "7m 32s",
+      "words": 1157
+    },
     {
       "id": "0632",
       "slug": "a-standard-raised-against-the-enemy-isaiah-59-19-the-covenant-shield",
@@ -26380,19 +26404,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1354
-      },
-      {
-        "id": "0726",
-        "slug": "exalting-his-majesty-in-every-season-psalm-8-1-the-praise-garden",
-        "file": "0726-exalting-his-majesty-in-every-season-psalm-8-1-the-praise-garden.md",
-        "title": "Exalting His Majesty in Every Season: Psalm 8:1 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1157
       },
       {
         "id": "0727",

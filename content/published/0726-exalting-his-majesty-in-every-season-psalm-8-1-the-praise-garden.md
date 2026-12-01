@@ -2,7 +2,7 @@
 id: '0726'
 title: 'Exalting His Majesty in Every Season: Psalm 8:1 | The Praise Garden'
 slug: exalting-his-majesty-in-every-season-psalm-8-1-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-01"
+published_at: "2026-12-01T09:42:57Z"
+youtube_video_id: "HvZOkxm1fC8"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 451.58
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
