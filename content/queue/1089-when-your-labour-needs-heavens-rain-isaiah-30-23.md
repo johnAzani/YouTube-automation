@@ -1,6 +1,6 @@
 ---
 id: '1089'
-title: 'When Your Labour Needs Heaven''s Rain: Isaiah 30:23'
+title: "When You Need Rain for Your Labour: Isaiah 30:23 | The Provision Table"
 slug: when-your-labour-needs-heavens-rain-isaiah-30-23
 status: approved
 channel: prayer7
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Your Labour Needs Heaven's Rain: Isaiah 30:23"
+queue_title_fixed_at: "2026-12-01"
 ---
 
 ## Scene 1 — Approaching the Prepared Table at Dawn
