@@ -2,7 +2,7 @@
 id: 0826
 title: "Asking God to Search Your Heart: Psalm 139:23-24 | The Guided Path"
 slug: when-you-need-to-know-your-heart-psalm-139-23-24-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,16 @@ originality:
   source_notes: true
 title_before: "When Your Heart Is Uncertain: Psalm 139:23-24 | The Guided Path"
 queue_title_fixed_at: "2026-11-30"
+published_on: "2026-12-01"
+published_at: "2026-12-01T10:33:44Z"
+youtube_video_id: "uFBb3wisNdQ"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 486.64
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — The Honest Petition

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:29:01Z",
+  "generated_at": "2026-12-01T10:34:55Z",
   "monitor_generated_at": "2026-12-01T10:26:38.787371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1031,
-    "published_longform": 350,
+    "published_total": 1032,
+    "published_longform": 351,
     "published_shorts": 681,
-    "public_total": 1029,
+    "public_total": 1030,
     "queued_longform": 155,
     "queued_shorts": 0,
     "automations_ok": 13,
@@ -600,28 +600,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 87,
-        "published_longform": 26,
+        "published_total": 88,
+        "published_longform": 27,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 87,
+        "public_total": 88,
         "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0825",
-        "title": "Clarity for Choices That Matter: Philippians 1:9-10 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "oJ96WrDIxac",
-        "watch_url": "https://youtu.be/oJ96WrDIxac",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T00:10:36Z"
-      },
-      "next_queued_longform": {
         "id": "0826",
         "title": "Asking God to Search Your Heart: Psalm 139:23-24 | The Guided Path",
-        "words": 1207,
+        "format": "longform",
+        "youtube_video_id": "uFBb3wisNdQ",
+        "watch_url": "https://youtu.be/uFBb3wisNdQ",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T10:33:44Z"
+      },
+      "next_queued_longform": {
+        "id": "0827",
+        "title": "Finding Safety in Godly Counsel: Proverbs 11:14 | The Guided Path",
+        "words": 941,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0826",
+      "slug": "when-you-need-to-know-your-heart-psalm-139-23-24-the-guided-path",
+      "file": "0826-when-you-need-to-know-your-heart-psalm-139-23-24-the-guided-path.md",
+      "title": "Asking God to Search Your Heart: Psalm 139:23-24 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T10:33:44Z",
+      "youtube_video_id": "uFBb3wisNdQ",
+      "watch_url": "https://youtu.be/uFBb3wisNdQ",
+      "youtu_be_url": "https://youtu.be/uFBb3wisNdQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/uFBb3wisNdQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uFBb3wisNdQ/hqdefault.jpg",
+      "thumb_text": "SEARCH ME LORD",
+      "thumbnail_pending": false,
+      "duration_label": "8m 07s",
+      "words": 1207
+    },
     {
       "id": "0534",
       "slug": "when-provisions-shrink-to-the-last-morsel-exodus-16-4-the-provision-table",
@@ -26686,19 +26710,6 @@
         "words": 1505
       },
       {
-        "id": "0826",
-        "slug": "when-you-need-to-know-your-heart-psalm-139-23-24-the-guided-path",
-        "file": "0826-when-you-need-to-know-your-heart-psalm-139-23-24-the-guided-path.md",
-        "title": "Asking God to Search Your Heart: Psalm 139:23-24 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1207
-      },
-      {
         "id": "0827",
         "slug": "finding-safety-in-godly-counsel-proverbs-1114",
         "file": "0827-finding-safety-in-godly-counsel-proverbs-1114.md",
@@ -26931,6 +26942,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1431
+      },
+      {
+        "id": "0845",
+        "slug": "understanding-for-the-path-before-you-psalm-119-34",
+        "file": "0845-understanding-for-the-path-before-you-psalm-119-34.md",
+        "title": "Understanding for the Path Before You: Psalm 119:34 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 892
       },
       {
         "id": "0908",
