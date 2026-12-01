@@ -1,0 +1,223 @@
+{
+  "key": "short-healinghosea14v4",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "HEALING THE BACKSLIDING",
+    "ROOTS OF LEBANON"
+  ],
+  "poster": [
+    "GOD HEALS",
+    "FREELY LOVES",
+    "ROOTED DEEP",
+    "BEAUTY RESTORED"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "misty morning forest sunrise",
+    "blooming white lily close up",
+    "ancient olive tree in golden sunlight",
+    "calm mountain lake reflecting stars",
+    "gentle dew drops on green leaves",
+    "peaceful sunbeams through cathedral glass"
+  ],
+  "scenes": [
+    {
+      "a": "That sharp regret echoes in the empty hallway.",
+      "img": "short-healinghosea14v4-scene-01.jpg",
+      "kicker": "SHARP REGRET",
+      "sub": "THE ECHO IN THE HALLWAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You feel disconnected from the peace you once knew.",
+      "img": "short-healinghosea14v4-scene-02.jpg",
+      "kicker": "LOST CONNECTION",
+      "sub": "RESTORATION FOR THE WEARY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "I will heal their backsliding, I will love them freely: for mine anger is turned away from him.",
+      "img": "short-healinghosea14v4-scene-03.jpg",
+      "kicker": "HIS PROMISE",
+      "sub": "HOSEA 14:4",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "I will be as the dew unto Israel: he shall grow as the lily, and cast forth his roots as Lebanon.",
+      "img": "short-healinghosea14v4-scene-04.jpg",
+      "kicker": "GROWING DEEP",
+      "sub": "HOSEA 14:5",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "His branches shall spread, and his beauty shall be as the olive tree, and his smell as Lebanon.",
+      "img": "short-healinghosea14v4-scene-05.jpg",
+      "kicker": "SPREADING BRANCHES",
+      "sub": "HOSEA 14:6",
+      "cam": "pan_right",
+      "focus": [
+        0.8,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, plant me in your mercy, refreshing my heart so the sharp regret finally fades into your peace.",
+      "img": "short-healinghosea14v4-scene-06.jpg",
+      "kicker": "PLANTED IN MERCY",
+      "sub": "PRAYER OF RESTORATION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sharp regret echoes in the empty hallway."
+    ],
+    [
+      3,
+      10,
+      "You feel disconnected from the peace you once knew."
+    ],
+    [
+      10,
+      22,
+      "I will heal their backsliding, I will love them freely: for mine anger is turned away from him."
+    ],
+    [
+      22,
+      34,
+      "I will be as the dew unto Israel: he shall grow as the lily, and cast forth his roots as Lebanon."
+    ],
+    [
+      34,
+      46,
+      "His branches shall spread, and his beauty shall be as the olive tree, and his smell as Lebanon."
+    ],
+    [
+      46,
+      60,
+      "Lord, plant me in your mercy, refreshing my heart so the sharp regret finally fades into your peace."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SHARP REGRET",
+        "ECHOES IN THE",
+        "EMPTY HALLWAY"
+      ],
+      [
+        "REGRET"
+      ],
+      "HOSEA 14:4"
+    ],
+    [
+      3,
+      10,
+      [
+        "DISCONNECTED",
+        "FROM THE PEACE",
+        "YOU ONCE KNEW"
+      ],
+      [
+        "DISCONNECTED"
+      ],
+      "HOSEA 14:4"
+    ],
+    [
+      10,
+      22,
+      [
+        "I WILL HEAL",
+        "THEIR BACKSLIDING",
+        "I WILL LOVE THEM",
+        "FREELY"
+      ],
+      [
+        "HEAL",
+        "FREELY"
+      ],
+      "HOSEA 14:4"
+    ],
+    [
+      22,
+      34,
+      [
+        "BE AS THE DEW",
+        "GROW AS THE LILY",
+        "ROOTS AS LEBANON"
+      ],
+      [
+        "DEW",
+        "ROOTS"
+      ],
+      "HOSEA 14:5"
+    ],
+    [
+      34,
+      46,
+      [
+        "BRANCHES SPREAD",
+        "BEAUTY LIKE THE",
+        "OLIVE TREE"
+      ],
+      [
+        "BEAUTY"
+      ],
+      "HOSEA 14:6"
+    ],
+    [
+      46,
+      60,
+      [
+        "PLANT ME",
+        "IN YOUR MERCY",
+        "REFRESHING MY HEART"
+      ],
+      [
+        "MERCY"
+      ],
+      "HOSEA 14:6"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sharp regret echoes in the empty hallway.",
+      "kind": "phrase",
+      "words": [
+        "SHARP",
+        "REGRET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Hosea 14:4-6"
+}

@@ -1,0 +1,277 @@
+{
+  "key": "short-healingmark1v40",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "IF THOU WILT",
+    "THE HEALING TOUCH"
+  ],
+  "poster": [
+    "MARK",
+    "ONE",
+    "FORTY",
+    "CLEANSED"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters",
+    "warm golden sanctuary light",
+    "white dove peace imagery",
+    "tranquil turquoise living waters",
+    "warm golden sanctuary light",
+    "white dove peace imagery"
+  ],
+  "scenes": [
+    {
+      "a": "When isolation surrounds you in the quiet room.",
+      "img": "short-healingmark1v40-scene-01.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "WHEN ISOLATION SURROUNDS YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "A desperate plea rises from a weary soul.",
+      "img": "short-healingmark1v40-scene-02.jpg",
+      "kicker": "DESPERATE PLEA",
+      "sub": "A VOICE IN THE SILENCE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean.",
+      "img": "short-healingmark1v40-scene-03.jpg",
+      "kicker": "THE LEPER",
+      "sub": "KNEELING IN FAITH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "And Jesus, moved with compassion, put forth his hand, and touched him, and saith unto him, I will; be thou clean.",
+      "img": "short-healingmark1v40-scene-04.jpg",
+      "kicker": "COMPASSION",
+      "sub": "THE MASTER'S HAND",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And as soon as he had spoken, immediately the leprosy departed from him, and he was cleansed.",
+      "img": "short-healingmark1v40-scene-05.jpg",
+      "kicker": "RESTORATION",
+      "sub": "MADE WHOLE AGAIN",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord reach out your hand to every hidden hurt until we rest in you again.",
+      "img": "short-healingmark1v40-scene-06.jpg",
+      "kicker": "YOUR HAND",
+      "sub": "REST IN HIS PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "When isolation surrounds you in the quiet room."
+    ],
+    [
+      3,
+      6,
+      "A desperate plea rises from a weary soul."
+    ],
+    [
+      6,
+      14,
+      "And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean."
+    ],
+    [
+      14,
+      22,
+      "And Jesus, moved with compassion, put forth his hand, and touched him, and saith unto him, I will; be thou clean."
+    ],
+    [
+      22,
+      30,
+      "And as soon as he had spoken, immediately the leprosy departed from him, and he was cleansed."
+    ],
+    [
+      30,
+      36,
+      "Lord reach out your hand to every hidden hurt until we rest in you again."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHEN ISOLATION SURROUNDS YOU",
+        "IN THE QUIET ROOM"
+      ],
+      [
+        "QUIET",
+        "ROOM"
+      ],
+      "MARK 1 : 40"
+    ],
+    [
+      3,
+      6,
+      [
+        "A DESPERATE PLEA",
+        "RISES FROM A WEARY SOUL"
+      ],
+      [
+        "WEARY",
+        "SOUL"
+      ],
+      "MARK 1 : 40"
+    ],
+    [
+      6,
+      14,
+      [
+        "IF THOU WILT",
+        "THOU CANST MAKE ME CLEAN"
+      ],
+      [
+        "MAKE",
+        "ME",
+        "CLEAN"
+      ],
+      "MARK 1 : 40"
+    ],
+    [
+      14,
+      22,
+      [
+        "MOVED WITH COMPASSION",
+        "I WILL BE THOU CLEAN"
+      ],
+      [
+        "COMPASSION",
+        "CLEAN"
+      ],
+      "MARK 1 : 41"
+    ],
+    [
+      22,
+      30,
+      [
+        "IMMEDIATELY THE LEPROSY",
+        "DEPARTED AND HE WAS CLEANSED"
+      ],
+      [
+        "IMMEDIATELY",
+        "CLEANSED"
+      ],
+      "MARK 1 : 42"
+    ],
+    [
+      30,
+      36,
+      [
+        "LORD REACH OUT",
+        "TO EVERY HIDDEN HURT"
+      ],
+      [
+        "HIDDEN",
+        "HURT"
+      ],
+      "MARK 1 : 40"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "When isolation surrounds you in the quiet room.",
+      "kind": "phrase",
+      "words": [
+        "ISOLATION",
+        "QUIET",
+        "ROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "A desperate plea rises from a weary soul.",
+      "kind": "phrase",
+      "words": [
+        "DESPERATE",
+        "PLEA",
+        "WEARY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, If thou wilt, thou canst make me clean.",
+      "kind": "phrase",
+      "words": [
+        "LEPER",
+        "BESEECHING",
+        "CLEAN"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "And Jesus, moved with compassion, put forth his hand, and touched him, and saith unto him, I will; be thou clean.",
+      "kind": "phrase",
+      "words": [
+        "COMPASSION",
+        "TOUCHED",
+        "WILL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And as soon as he had spoken, immediately the leprosy departed from him, and he was cleansed.",
+      "kind": "phrase",
+      "words": [
+        "IMMEDIATELY",
+        "DEPARTED",
+        "CLEANSED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord reach out your hand to every hidden hurt until we rest in you again.",
+      "kind": "phrase",
+      "words": [
+        "REACH",
+        "HIDDEN",
+        "REST"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Mark 1:40-42"
+}

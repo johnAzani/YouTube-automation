@@ -1,0 +1,279 @@
+{
+  "key": "short-healingmatthew15v30",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "HEALING FOR CHRONIC PAIN",
+    "MATTHEW 15:30 PRAYER"
+  ],
+  "poster": [
+    "WHEN PAIN",
+    "WEARS YOU DOWN",
+    "HE RESTORES",
+    "YOUR BODY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "warm golden sanctuary candlelight glowing in silent tranquil room",
+    "tranquil turquoise living waters gently flowing over smooth stones",
+    "soft sunbeams illuminating calm turquoise spring water peaceful morning",
+    "white dove flying gently over serene turquoise mountain lake",
+    "warm golden light reflecting on calm crystal clear river",
+    "peaceful turquoise waterfall pool with warm heavenly light beams"
+  ],
+  "scenes": [
+    {
+      "a": "The chronic ache returned to your body.",
+      "img": "short-healingmatthew15v30-scene-01.jpg",
+      "kicker": "CHRONIC ACHE",
+      "sub": "WHEN PAIN RETURNS TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "And great multitudes came unto him,",
+      "img": "short-healingmatthew15v30-scene-02.jpg",
+      "kicker": "CAST AT HIS FEET",
+      "sub": "MATTHEW 15:30",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord Jesus, I bring this worn and weary vessel",
+      "img": "short-healingmatthew15v30-scene-03.jpg",
+      "kicker": "LAYING IT DOWN",
+      "sub": "SURRENDERING EVERY SYMPTOM",
+      "cam": "pan_right",
+      "focus": [
+        0.45,
+        0.55
+      ]
+    },
+    {
+      "a": "Where long illness has drained every reserve,",
+      "img": "short-healingmatthew15v30-scene-04.jpg",
+      "kicker": "RENEWING LIFE",
+      "sub": "PEACE FOR BREATH AND BODY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant holy rest to this flesh tonight,",
+      "img": "short-healingmatthew15v30-scene-05.jpg",
+      "kicker": "HOLY REST",
+      "sub": "MENDING WHAT IS BROKEN",
+      "cam": "push_in",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "Amen. Receive His peace tonight,",
+      "img": "short-healingmatthew15v30-scene-06.jpg",
+      "kicker": "REST SAFELY",
+      "sub": "RECEIVE HIS PEACE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The chronic ache returned to your body."
+    ],
+    [
+      3,
+      18,
+      "And great multitudes came unto him, having with them those that were lame, blind, dumb, maimed, and many others, and cast them down at Jesus’ feet; and he healed them:"
+    ],
+    [
+      18,
+      27,
+      "Lord Jesus, I bring this worn and weary vessel straight to Your feet, laying down every heavy symptom."
+    ],
+    [
+      27,
+      36,
+      "Where long illness has drained every reserve, breathe Your renewing life into each aching joint and quiet thought."
+    ],
+    [
+      36,
+      45,
+      "Grant holy rest to this flesh tonight, mend what is broken, and surround me with Your gentle mercy."
+    ],
+    [
+      45,
+      52,
+      "Amen. Receive His peace tonight, though the chronic ache returned to your body."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CHRONIC ACHE",
+        "RETURNED TO YOUR BODY"
+      ],
+      [
+        "CHRONIC",
+        "ACHE"
+      ],
+      "THE HEALING BALM"
+    ],
+    [
+      3,
+      18,
+      [
+        "AND GREAT MULTITUDES",
+        "CAME UNTO HIM",
+        "HAVING WITH THEM THE WEAK",
+        "AND CAST THEM AT HIS FEET",
+        "AND HE HEALED THEM"
+      ],
+      [
+        "HEALED",
+        "THEM"
+      ],
+      "MATTHEW 15 : 30"
+    ],
+    [
+      18,
+      27,
+      [
+        "LORD JESUS I BRING",
+        "THIS WORN WEARY VESSEL",
+        "STRAIGHT TO YOUR FEET",
+        "LAYING DOWN EVERY BURDEN"
+      ],
+      [
+        "YOUR",
+        "FEET"
+      ],
+      "MATTHEW 15 : 30"
+    ],
+    [
+      27,
+      36,
+      [
+        "WHERE ILLNESS DRAINED RESERVE",
+        "BREATHE YOUR RENEWING LIFE",
+        "INTO EACH ACHING JOINT",
+        "AND QUIET THOUGHT"
+      ],
+      [
+        "RENEWING",
+        "LIFE"
+      ],
+      "MATTHEW 15 : 30"
+    ],
+    [
+      36,
+      45,
+      [
+        "GRANT HOLY REST TONIGHT",
+        "MEND WHAT IS BROKEN",
+        "SURROUND ME WITH MERCY"
+      ],
+      [
+        "HOLY",
+        "REST"
+      ],
+      "MATTHEW 15 : 30"
+    ],
+    [
+      45,
+      52,
+      [
+        "AMEN RECEIVE HIS PEACE",
+        "THOUGH THE CHRONIC ACHE",
+        "RETURNED TO YOUR BODY"
+      ],
+      [
+        "RECEIVE",
+        "PEACE"
+      ],
+      "MATTHEW 15 : 30"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The chronic ache returned to your body.",
+      "kind": "phrase",
+      "words": [
+        "CHRONIC",
+        "ACHE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and cast them down at Jesus’ feet; and he healed them:",
+      "kind": "phrase",
+      "words": [
+        "HEALED",
+        "THEM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord Jesus, I bring this worn and weary vessel",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "VESSEL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "breathe Your renewing life into each aching joint",
+      "kind": "phrase",
+      "words": [
+        "RENEWING",
+        "LIFE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant holy rest to this flesh tonight,",
+      "kind": "phrase",
+      "words": [
+        "HOLY",
+        "REST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Receive His peace tonight,",
+      "kind": "phrase",
+      "words": [
+        "RECEIVE",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 15:30-31"
+}

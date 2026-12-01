@@ -1,0 +1,270 @@
+{
+  "key": "short-healingacts14v8",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "WHEN STRENGTH FAILS",
+    "GOD MEETS YOU THERE"
+  ],
+  "poster": [
+    "SITTING IN WEAKNESS",
+    "HEARING THE WORD",
+    "FAITH TO BE HEALED",
+    "STAND UPRIGHT"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "warm golden sanctuary light stone floor peaceful empty room",
+    "tranquil turquoise living waters gentle ripples morning light",
+    "soft white dove peace imagery stone pillars calm light",
+    "golden sanctuary morning light empty stone arches prayer",
+    "peaceful turquoise river water gentle flow healing calm",
+    "warm golden morning light through stone pillars quiet sanctuary"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy chair holds you still today.",
+      "img": "short-healingacts14v8-scene-01.jpg",
+      "kicker": "THE HEAVY CHAIR",
+      "sub": "WHEN STRENGTH FAILS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Perhaps your feet have known only weakness since your earliest days.",
+      "img": "short-healingacts14v8-scene-02.jpg",
+      "kicker": "LONG WEAKNESS",
+      "sub": "YEARS OF WAITING",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "And there sat a certain man at Lystra, impotent in his feet, being a cripple from his mother’s womb, who never had walked:",
+      "img": "short-healingacts14v8-scene-03.jpg",
+      "kicker": "LYSTRA",
+      "sub": "ACTS 14:8",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The same heard Paul speak: who stedfastly beholding him, and perceiving that he had faith to be healed,",
+      "img": "short-healingacts14v8-scene-04.jpg",
+      "kicker": "HEARD PAUL",
+      "sub": "FAITH TO BE HEALED",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.45
+      ]
+    },
+    {
+      "a": "Said with a loud voice, Stand upright on thy feet. And he leaped and walked.",
+      "img": "short-healingacts14v8-scene-05.jpg",
+      "kicker": "STAND UPRIGHT",
+      "sub": "ACTS 14:10",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, meet us right where we cannot stand, and grant your sustaining grace today.",
+      "img": "short-healingacts14v8-scene-06.jpg",
+      "kicker": "SUSTAINING GRACE",
+      "sub": "RESTORE OUR STEPS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy chair holds you still today."
+    ],
+    [
+      3,
+      7,
+      "Perhaps your feet have known only weakness since your earliest days."
+    ],
+    [
+      7,
+      13,
+      "And there sat a certain man at Lystra, impotent in his feet, being a cripple from his mother’s womb, who never had walked:"
+    ],
+    [
+      13,
+      19,
+      "The same heard Paul speak: who stedfastly beholding him, and perceiving that he had faith to be healed,"
+    ],
+    [
+      19,
+      25,
+      "Said with a loud voice, Stand upright on thy feet. And he leaped and walked."
+    ],
+    [
+      25,
+      31,
+      "Lord, meet us right where we cannot stand, and grant your sustaining grace today. That heavy chair holds you still."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY",
+        "CHAIR HOLDS",
+        "YOU STILL TODAY"
+      ],
+      [
+        "HEAVY CHAIR"
+      ],
+      "ACTS 14 : 8"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOUR FEET HAVE",
+        "KNOWN ONLY WEAKNESS",
+        "SINCE EARLY DAYS"
+      ],
+      [
+        "ONLY WEAKNESS"
+      ],
+      "ACTS 14 : 8"
+    ],
+    [
+      7,
+      13,
+      [
+        "AND THERE SAT",
+        "A CERTAIN MAN",
+        "IMPOTENT IN HIS FEET"
+      ],
+      [
+        "CERTAIN MAN"
+      ],
+      "ACTS 14 : 8"
+    ],
+    [
+      13,
+      19,
+      [
+        "THE SAME HEARD",
+        "PAUL SPEAK WITH",
+        "FAITH TO BE HEALED"
+      ],
+      [
+        "FAITH TO BE HEALED"
+      ],
+      "ACTS 14 : 9"
+    ],
+    [
+      19,
+      25,
+      [
+        "STAND UPRIGHT ON",
+        "THY FEET AND",
+        "HE LEAPED AND WALKED"
+      ],
+      [
+        "STAND UPRIGHT"
+      ],
+      "ACTS 14 : 10"
+    ],
+    [
+      25,
+      31,
+      [
+        "LORD MEET US",
+        "WHERE WE CANNOT STAND",
+        "THAT HEAVY CHAIR"
+      ],
+      [
+        "CANNOT STAND"
+      ],
+      "ACTS 14 : 10"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy chair holds you still today.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "CHAIR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Perhaps your feet have known only weakness since your earliest days.",
+      "kind": "phrase",
+      "words": [
+        "WEAKNESS",
+        "EARLIEST"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And there sat a certain man at Lystra, impotent in his feet, being a cripple from his mother’s womb, who never had walked:",
+      "kind": "phrase",
+      "words": [
+        "IMPOTENT",
+        "WALKED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The same heard Paul speak: who stedfastly beholding him, and perceiving that he had faith to be healed,",
+      "kind": "phrase",
+      "words": [
+        "STEDFASTLY",
+        "HEALED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Said with a loud voice, Stand upright on thy feet. And he leaped and walked.",
+      "kind": "phrase",
+      "words": [
+        "STAND",
+        "UPRIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, meet us right where we cannot stand, and grant your sustaining grace today.",
+      "kind": "phrase",
+      "words": [
+        "SUSTAINING",
+        "GRACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 14:8-10"
+}
