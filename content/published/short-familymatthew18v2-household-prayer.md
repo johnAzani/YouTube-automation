@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A PRAYER FOR", "HUMBLE HEARTS", "MATTHEW 18:4", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-08T12:44:56Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Small shoes sit quietly by the door. You carry so much responsibility trying to guide your family well. Jesus said, Whosoever therefore shall humble himself as this little child, the same is greatest in the kingdom of heaven. Lord Jesus, strip away all our quiet pride and anxious striving today. Teach our household how to trust Your loving hands with childlike simplicity. Make every room of our home a dwelling of patience, warmth, and grace. When the burdens of providing feel too heavy, soften our hurried hearts. Grant us humble peace to rest securely under Your faithful watch. Amen. Small shoes sit quietly by the door.

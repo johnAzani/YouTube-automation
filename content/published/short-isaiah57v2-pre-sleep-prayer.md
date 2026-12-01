@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["BEDTIME PRAYER", "FINDING PEACE", "IN THE DARK", "ISAIAH 57:2"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You are still awake, holding onto today's troubles. The dark outside your window calls for rest, yet your heart remains restless. Hear the quiet promise of Scripture: He shall enter into peace: they shall rest in their beds, each one walking in his uprightness. Lord, we bring this quiet night into Your presence. Lay Your soothing hand upon this weary mind as sleep draws near. Grant stillness to this room, replacing every lingering fear with Your deep and holy rest. Let Your peace guard this pillow through every hour of the night. Amen. Lay down the heavy weight you carry while you are still awake.
