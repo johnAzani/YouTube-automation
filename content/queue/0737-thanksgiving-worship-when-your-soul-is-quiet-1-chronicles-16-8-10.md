@@ -1,6 +1,6 @@
 ---
 id: '0737'
-title: 'Thanksgiving Worship When Your Soul Is Quiet: 1 Chronicles 16:8-10'
+title: "When You Talk of His Wondrous Works: 1 Chronicles 16:8-10"
 slug: thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10
 status: approved
 channel: prayer9
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Thanksgiving Worship When Your Soul Is Quiet: 1 Chronicles 16:8-10"
+queue_title_fixed_at: "2026-12-01"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
