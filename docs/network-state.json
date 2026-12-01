@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:30:18Z",
+  "generated_at": "2026-12-01T16:31:39Z",
   "monitor_generated_at": "2026-12-01T16:11:28.781439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1042,
+    "published_total": 1043,
     "published_longform": 351,
-    "published_shorts": 691,
-    "public_total": 1040,
-    "queued_longform": 165,
-    "queued_shorts": 6,
+    "published_shorts": 692,
+    "public_total": 1041,
+    "queued_longform": 167,
+    "queued_shorts": 5,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 91,
+        "published_total": 92,
         "published_longform": 27,
-        "published_shorts": 64,
-        "thumbnail_pending": 91,
-        "public_total": 91,
-        "queued_longform": 18,
+        "published_shorts": 65,
+        "thumbnail_pending": 92,
+        "public_total": 92,
+        "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GARDENISAIAH51V3",
-        "title": "Pray This Isaiah 51:3 Prayer of Thanksgiving | The Restlessness In Your Chest #Shorts",
+        "id": "SHORT-GARDENPSALM106V1",
+        "title": "Pray This Psalm 106:1 Prayer of Thanksgiving | This Quiet Hour #Shorts",
         "format": "short",
-        "youtube_video_id": "M-UYHNEHzn0",
-        "watch_url": "https://www.youtube.com/shorts/M-UYHNEHzn0",
+        "youtube_video_id": "7tfeNVnf7uE",
+        "watch_url": "https://www.youtube.com/shorts/7tfeNVnf7uE",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T12:42:21Z"
+        "published_at": "2026-12-01T16:30:02Z"
       },
       "next_queued_longform": {
         "id": "0727",
@@ -586,12 +586,7 @@
         "words": 1930,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-gardenpsalm106v1",
-        "scripture": "Psalm 106:1",
-        "target_window_utc": "09:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-01",
@@ -681,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM106V1",
+      "slug": "short-gardenpsalm106v1-thanksgiving-prayer",
+      "file": "short-gardenpsalm106v1-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 106:1 Prayer of Thanksgiving | This Quiet Hour #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T16:30:02Z",
+      "youtube_video_id": "7tfeNVnf7uE",
+      "watch_url": "https://www.youtube.com/shorts/7tfeNVnf7uE",
+      "youtu_be_url": "https://youtu.be/7tfeNVnf7uE",
+      "shorts_url": "https://www.youtube.com/shorts/7tfeNVnf7uE",
+      "studio_url": "https://studio.youtube.com/video/7tfeNVnf7uE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7tfeNVnf7uE/hqdefault.jpg",
+      "thumb_text": "PSALM 106:1 \u00b7 GIVE THANKS",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 630
+    },
     {
       "id": "SHORT-HEALINGACTS5V15",
       "slug": "short-healingacts5v15-restoration-prayer",
@@ -27019,6 +27038,32 @@
         "words": 1505
       },
       {
+        "id": "0745",
+        "slug": "thanksgiving-worship-in-ordinary-hours-psalm-106-1",
+        "file": "0745-thanksgiving-worship-in-ordinary-hours-psalm-106-1.md",
+        "title": "Giving Thanks Through Ordinary Hours: Psalm 106:1 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1983
+      },
+      {
+        "id": "0746",
+        "slug": "thanksgiving-worship-for-ordinary-days-psalm-147-7",
+        "file": "0746-thanksgiving-worship-for-ordinary-days-psalm-147-7.md",
+        "title": "Finding Quiet Joy in Routine Hours: Psalm 147:7 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1204
+      },
+      {
         "id": "0827",
         "slug": "finding-safety-in-godly-counsel-proverbs-1114",
         "file": "0827-finding-safety-in-godly-counsel-proverbs-1114.md",
@@ -27849,17 +27894,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm106v1",
-        "file": "0000-short-gardenpsalm106v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 106:1",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-healingisaiah42v3",
