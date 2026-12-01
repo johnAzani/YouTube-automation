@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:02:47Z",
+  "generated_at": "2026-12-01T16:03:56Z",
   "monitor_generated_at": "2026-12-01T15:59:57.316317+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 351,
     "published_shorts": 690,
     "public_total": 1039,
-    "queued_longform": 159,
+    "queued_longform": 160,
     "queued_shorts": 7,
     "automations_ok": 13,
     "automations_total": 15,
@@ -242,7 +242,7 @@
         "published_shorts": 70,
         "thumbnail_pending": 108,
         "public_total": 109,
-        "queued_longform": 12,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -27734,6 +27734,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1309
+      },
+      {
+        "id": "1036",
+        "slug": "strength-for-the-fourth-watch-mark-6-47-48",
+        "file": "1036-strength-for-the-fourth-watch-mark-6-47-48.md",
+        "title": "Strength for the Fourth Watch: Mark 6:47-48 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1815
       }
     ],
     "shorts": [
