@@ -51,8 +51,8 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-01T05:58:27.296743+00:00",
-  "last_run_at": "2026-12-01T05:57:31+00:00",
+  "generated_at": "2026-12-01T06:08:40.813341+00:00",
+  "last_run_at": "2026-12-01T06:07:44+00:00",
   "on_time": [
     {
       "late_minutes": 55,
@@ -67,6 +67,13 @@
       "ran_at": "2026-11-29T20:54:33+00:00",
       "slot": "2026-11-29T19:14:00+00:00",
       "workflow": "community.yml"
+    },
+    {
+      "late_minutes": 90,
+      "name": "Growth score (where the watch hours come from)",
+      "ran_at": "2026-12-01T06:07:44+00:00",
+      "slot": "2026-12-01T04:37:00+00:00",
+      "workflow": "growth-score.yml"
     },
     {
       "late_minutes": 97,
