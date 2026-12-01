@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:14:03Z",
+  "generated_at": "2026-12-01T16:18:07Z",
   "monitor_generated_at": "2026-12-01T16:11:28.781439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1041,
+    "published_total": 1042,
     "published_longform": 351,
-    "published_shorts": 690,
-    "public_total": 1039,
-    "queued_longform": 160,
-    "queued_shorts": 7,
+    "published_shorts": 691,
+    "public_total": 1040,
+    "queued_longform": 161,
+    "queued_shorts": 6,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -368,23 +368,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 97,
+        "published_total": 98,
         "published_longform": 33,
-        "published_shorts": 64,
+        "published_shorts": 65,
         "thumbnail_pending": 0,
-        "public_total": 97,
-        "queued_longform": 14,
+        "public_total": 98,
+        "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-HEALINGACTS28V8",
-        "title": "Pray This Acts 28:8-9 Healing Prayer for Peace & Strength | The Body Burns In Quiet #Shorts",
+        "id": "SHORT-HEALINGACTS5V15",
+        "title": "Pray This Acts 5:15-16 Healing Prayer for Peace & Strength | The Hallway Tonight #Shorts",
         "format": "short",
-        "youtube_video_id": "WHFgEOVDodw",
-        "watch_url": "https://www.youtube.com/shorts/WHFgEOVDodw",
+        "youtube_video_id": "otv4Bxszi6E",
+        "watch_url": "https://www.youtube.com/shorts/otv4Bxszi6E",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T11:54:20Z"
+        "published_at": "2026-12-01T16:16:11Z"
       },
       "next_queued_longform": {
         "id": "0433",
@@ -393,8 +393,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingacts5v15",
-        "scripture": "Acts 5:15-16",
+        "short": "short-healingisaiah42v3",
+        "scripture": "Isaiah 42:3",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGACTS5V15",
+      "slug": "short-healingacts5v15-restoration-prayer",
+      "file": "short-healingacts5v15-restoration-prayer.md",
+      "title": "Pray This Acts 5:15-16 Healing Prayer for Peace & Strength | The Hallway Tonight #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T16:16:11Z",
+      "youtube_video_id": "otv4Bxszi6E",
+      "watch_url": "https://www.youtube.com/shorts/otv4Bxszi6E",
+      "youtu_be_url": "https://youtu.be/otv4Bxszi6E",
+      "shorts_url": "https://www.youtube.com/shorts/otv4Bxszi6E",
+      "studio_url": "https://studio.youtube.com/video/otv4Bxszi6E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/otv4Bxszi6E/hqdefault.jpg",
+      "thumb_text": "THE SHADOW \u00b7 OF HIS",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 630
+    },
     {
       "id": "SHORT-MORNINGGENESIS19V27",
       "slug": "short-morninggenesis19v27-sunrise-prayer",
@@ -27747,6 +27771,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1815
+      },
+      {
+        "id": "1068",
+        "slug": "the-nearness-of-god-in-sickness-acts-28-8-9",
+        "file": "1068-the-nearness-of-god-in-sickness-acts-28-8-9.md",
+        "title": "The Nearness of God in Sickness: Acts 28:8-9 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1278
       }
     ],
     "shorts": [
@@ -27771,17 +27808,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-healingacts5v15",
-        "file": "0000-short-healingacts5v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 5:15-16",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingisaiah42v3",
