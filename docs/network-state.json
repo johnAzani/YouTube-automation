@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:17:37Z",
+  "generated_at": "2026-12-01T19:24:28Z",
   "monitor_generated_at": "2026-12-01T19:15:36.481806+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1047,
+    "published_total": 1048,
     "published_longform": 353,
-    "published_shorts": 694,
-    "public_total": 1045,
-    "queued_longform": 166,
+    "published_shorts": 695,
+    "public_total": 1046,
+    "queued_longform": 167,
     "queued_shorts": 4,
     "automations_ok": 13,
     "automations_total": 15,
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 109,
+        "published_total": 110,
         "published_longform": 39,
-        "published_shorts": 70,
-        "thumbnail_pending": 108,
-        "public_total": 109,
-        "queued_longform": 13,
+        "published_shorts": 71,
+        "thumbnail_pending": 109,
+        "public_total": 110,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0238",
-        "title": "Staying Watchful in the Dark Watch: 1 Peter 5:8-9 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "cLUzOGG7AOc",
-        "watch_url": "https://youtu.be/cLUzOGG7AOc",
+        "id": "SHORT-MIDNIGHTMARK6V47",
+        "title": "Pray This Mark 6:47-48 Midnight Prayer | He Cometh Unto Them #Shorts",
+        "format": "short",
+        "youtube_video_id": "iLFMnuNe-0Q",
+        "watch_url": "https://www.youtube.com/shorts/iLFMnuNe-0Q",
         "published_on": "2026-12-01",
-        "published_at": "2026-12-01T10:17:30Z"
+        "published_at": "2026-12-01T19:23:14Z"
       },
       "next_queued_longform": {
         "id": "0239",
@@ -502,16 +502,16 @@
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 13,
-            "top_scripture": ""
-          },
-          {
-            "theme": "daily_guidance_wisdom",
-            "videos": 2,
+            "videos": 14,
             "top_scripture": ""
           },
           {
             "theme": "blessing_benediction",
+            "videos": 1,
+            "top_scripture": ""
+          },
+          {
+            "theme": "daily_guidance_wisdom",
             "videos": 1,
             "top_scripture": ""
           }
@@ -564,18 +564,18 @@
         "total_longform_videos": 16,
         "top_themes": [
           {
-            "theme": "general_prayer",
-            "videos": 8,
+            "theme": "thanksgiving_praise",
+            "videos": 14,
             "top_scripture": ""
           },
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 3,
+            "videos": 1,
             "top_scripture": ""
           },
           {
-            "theme": "morning_mercy_renewal",
-            "videos": 2,
+            "theme": "peace_rest",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -624,7 +624,7 @@
         "available": true,
         "as_of": "2026-12-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTMARK6V47",
+      "slug": "short-midnightmark6v47-midnight-prayer",
+      "file": "short-midnightmark6v47-midnight-prayer.md",
+      "title": "Pray This Mark 6:47-48 Midnight Prayer | He Cometh Unto Them #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T19:23:14Z",
+      "youtube_video_id": "iLFMnuNe-0Q",
+      "watch_url": "https://www.youtube.com/shorts/iLFMnuNe-0Q",
+      "youtu_be_url": "https://youtu.be/iLFMnuNe-0Q",
+      "shorts_url": "https://www.youtube.com/shorts/iLFMnuNe-0Q",
+      "studio_url": "https://studio.youtube.com/video/iLFMnuNe-0Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iLFMnuNe-0Q/hqdefault.jpg",
+      "thumb_text": "MIDNIGHT WATCH \u00b7 MARK 6:47-48",
+      "thumbnail_pending": true,
+      "duration_label": "37s",
+      "words": 612
+    },
     {
       "id": "0953",
       "slug": "abiding-in-the-vine-at-noon-john-15-5",
@@ -27895,6 +27919,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1815
+      },
+      {
+        "id": "1037",
+        "slug": "the-promise-when-opposition-rises-jeremiah-1-19",
+        "file": "1037-the-promise-when-opposition-rises-jeremiah-1-19.md",
+        "title": "The Promise When Opposition Rises: Jeremiah 1:19 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1830
       },
       {
         "id": "1068",
