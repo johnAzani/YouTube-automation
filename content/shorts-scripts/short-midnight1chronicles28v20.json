@@ -1,0 +1,257 @@
+{
+  "key": "short-midnight1chronicles28v20",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "STRENGTH FOR THE TASK",
+    "THE MIDNIGHT WATCH"
+  ],
+  "poster": [
+    "MIDNIGHT PRAYER",
+    "1 CHRONICLES 28:20",
+    "THE MIDNIGHT WATCH",
+    "STAND IN PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "midnight watchtower silhouette under starry night sky",
+    "lamp lit desk in a quiet dark room at night",
+    "ancient stone archway under deep blue night sky",
+    "calm dark mountain lake reflecting midnight stars",
+    "open ancient book on a dark wooden table with candlelight",
+    "serene night sky with glowing stars over a quiet valley"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy blueprint sits",
+      "img": "short-midnight1chronicles28v20-scene-01.jpg",
+      "kicker": "THE UNFINISHED TASK",
+      "sub": "THE BLUEPRINT ON THE DESK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "and the hands feel tired",
+      "img": "short-midnight1chronicles28v20-scene-02.jpg",
+      "kicker": "WEARY HANDS",
+      "sub": "HOURS SLIPPING AWAY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to these words",
+      "img": "short-midnight1chronicles28v20-scene-03.jpg",
+      "kicker": "ANCIENT PROMISE",
+      "sub": "THE VOICE OF THE FATHER",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And David said to Solomon his son",
+      "img": "short-midnight1chronicles28v20-scene-04.jpg",
+      "kicker": "KING TO SON",
+      "sub": "1 CHRONICLES 28:20",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "he will not fail thee",
+      "img": "short-midnight1chronicles28v20-scene-05.jpg",
+      "kicker": "STEADFAST HELP",
+      "sub": "NEVER FORSAKEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Lord steady these hands",
+      "img": "short-midnight1chronicles28v20-scene-06.jpg",
+      "kicker": "MIDNIGHT PRAYER",
+      "sub": "FINISHING THE WORK",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy blueprint sits unfinished before you tonight."
+    ],
+    [
+      3,
+      8,
+      "And the hands feel tired while the room grows still."
+    ],
+    [
+      8,
+      13,
+      "Listen to these words given for the midnight hour."
+    ],
+    [
+      13,
+      23,
+      "And David said to Solomon his son, Be strong and of good courage, and do it: fear not, nor be dismayed: for the LORD God, even my God, will be with thee; he will not fail thee, nor forsake thee, until thou hast finished all the work for the service of the house of the LORD."
+    ],
+    [
+      23,
+      30,
+      "Lord steady these hands to finish the work."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY BLUEPRINT",
+        "SITS UNFINISHED",
+        "BEFORE YOU TONIGHT"
+      ],
+      [
+        "BLUEPRINT",
+        "TONIGHT"
+      ],
+      "1 CHRONICLES 28 : 20"
+    ],
+    [
+      3,
+      8,
+      [
+        "AND THE HANDS",
+        "FEEL TIRED WHILE",
+        "THE ROOM GROWS STILL"
+      ],
+      [
+        "TIRED",
+        "STILL"
+      ],
+      "1 CHRONICLES 28 : 20"
+    ],
+    [
+      8,
+      13,
+      [
+        "LISTEN TO THESE WORDS",
+        "GIVEN FOR THE",
+        "MIDNIGHT HOUR"
+      ],
+      [
+        "LISTEN",
+        "MIDNIGHT"
+      ],
+      "1 CHRONICLES 28 : 20"
+    ],
+    [
+      13,
+      23,
+      [
+        "BE STRONG AND",
+        "OF GOOD COURAGE",
+        "HE WILL NOT FAIL"
+      ],
+      [
+        "STRONG",
+        "FAIL"
+      ],
+      "1 CHRONICLES 28 : 20"
+    ],
+    [
+      23,
+      30,
+      [
+        "LORD STEADY THESE",
+        "HANDS TO FINISH",
+        "THE WORK TONIGHT"
+      ],
+      [
+        "STEADY",
+        "WORK"
+      ],
+      "1 CHRONICLES 28 : 20"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy blueprint sits",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "BLUEPRINT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and the hands feel tired",
+      "kind": "phrase",
+      "words": [
+        "HANDS",
+        "TIRED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to these words",
+      "kind": "phrase",
+      "words": [
+        "LISTEN",
+        "WORDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And David said to Solomon his son",
+      "kind": "phrase",
+      "words": [
+        "DAVID",
+        "SOLOMON"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "he will not fail thee",
+      "kind": "phrase",
+      "words": [
+        "NOT",
+        "FAIL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord steady these hands",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "HANDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Chronicles 28:20"
+}
