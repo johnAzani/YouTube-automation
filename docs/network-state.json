@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:11:57Z",
+  "generated_at": "2026-12-01T00:13:43Z",
   "monitor_generated_at": "2026-11-30T20:08:04.666526+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1018,
-    "published_longform": 337,
+    "published_total": 1019,
+    "published_longform": 338,
     "published_shorts": 681,
-    "public_total": 1016,
-    "queued_longform": 168,
+    "public_total": 1017,
+    "queued_longform": 167,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -411,28 +411,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 94,
-        "published_longform": 33,
+        "published_total": 95,
+        "published_longform": 34,
         "published_shorts": 61,
         "thumbnail_pending": 0,
-        "public_total": 94,
-        "queued_longform": 12,
+        "public_total": 95,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0532",
-        "title": "The Sower's Provision and Bread: 2 Corinthians 9:10-11",
-        "format": "longform",
-        "youtube_video_id": "o6WlbtAx97Q",
-        "watch_url": "https://youtu.be/o6WlbtAx97Q",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T13:25:27Z"
-      },
-      "next_queued_longform": {
         "id": "0533",
         "title": "When Work Feels Like Endless Toil: Psalm 127:1-2 | The Provision Table",
-        "words": 1297,
+        "format": "longform",
+        "youtube_video_id": "d10PXxS23QQ",
+        "watch_url": "https://youtu.be/d10PXxS23QQ",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T00:12:35Z"
+      },
+      "next_queued_longform": {
+        "id": "0534",
+        "title": "When Daily Bread Is All You Have: Exodus 16:4 | The Provision Table",
+        "words": 1828,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0533",
+      "slug": "when-work-feels-like-endless-toil-psalm-127-1-2",
+      "file": "0533-when-work-feels-like-endless-toil-psalm-127-1-2.md",
+      "title": "When Work Feels Like Endless Toil: Psalm 127:1-2 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T00:12:35Z",
+      "youtube_video_id": "d10PXxS23QQ",
+      "watch_url": "https://youtu.be/d10PXxS23QQ",
+      "youtu_be_url": "https://youtu.be/d10PXxS23QQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/d10PXxS23QQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/d10PXxS23QQ/hqdefault.jpg",
+      "thumb_text": "BUILD MY HOUSE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 47s",
+      "words": 1297
+    },
     {
       "id": "0825",
       "slug": "when-you-need-to-discern-what-matters",
@@ -25930,19 +25954,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1790
-      },
-      {
-        "id": "0533",
-        "slug": "when-work-feels-like-endless-toil-psalm-127-1-2",
-        "file": "0533-when-work-feels-like-endless-toil-psalm-127-1-2.md",
-        "title": "When Work Feels Like Endless Toil: Psalm 127:1-2 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1297
       },
       {
         "id": "0534",
