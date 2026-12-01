@@ -1,0 +1,219 @@
+{
+  "key": "short-middayluke22v32",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "FAITH IN THE",
+    "MIDDAY SHADOWS"
+  ],
+  "poster": [
+    "THE WEIGHT",
+    "OF DOUBT",
+    "IN THE",
+    "NOON HOUR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "midday light through a wooden window frame",
+    "empty wooden desk with single cup of tea",
+    "bright sun on golden wheat field",
+    "dust motes dancing in midday sunbeam",
+    "open Bible on a quiet wooden table",
+    "soft shadows moving across an office floor"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy doubt is lingering in your thoughts.",
+      "img": "short-middayluke22v32-scene-01.jpg",
+      "kicker": "DOUBT LINGERS",
+      "sub": "THE THOUGHT YOU CANNOT SHAKE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It settles into the silence of this midday hour, competing for your attention.",
+      "img": "short-middayluke22v32-scene-02.jpg",
+      "kicker": "THE NOON HOUR",
+      "sub": "QUIET COMPETITION",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to these words meant for you: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren.",
+      "img": "short-middayluke22v32-scene-03.jpg",
+      "kicker": "THE PROMISED PRAYER",
+      "sub": "LUKE 22:32",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Lord, when the burden feels too much to carry through the afternoon, remind me that you are interceding.",
+      "img": "short-middayluke22v32-scene-04.jpg",
+      "kicker": "STEADFAST PRAYER",
+      "sub": "HE INTERCEDES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant me the grace to hold onto your promise when my own confidence begins to waver.",
+      "img": "short-middayluke22v32-scene-05.jpg",
+      "kicker": "GRACE TO HOLD",
+      "sub": "STEADYING YOUR HEART",
+      "cam": "pan_right",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Use this weakness to reveal your strength to those around me today. Amen. That heavy doubt is lingering.",
+      "img": "short-middayluke22v32-scene-06.jpg",
+      "kicker": "STRENGTH REVEALED",
+      "sub": "AMEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy doubt is lingering in your thoughts."
+    ],
+    [
+      3,
+      10,
+      "It settles into the silence of this midday hour, competing for your attention."
+    ],
+    [
+      10,
+      24,
+      "Listen to these words: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren."
+    ],
+    [
+      24,
+      34,
+      "Lord, when the burden feels too much to carry, remind me that you are interceding."
+    ],
+    [
+      34,
+      44,
+      "Grant me the grace to hold onto your promise when my own confidence wavers."
+    ],
+    [
+      44,
+      55,
+      "Use this weakness to reveal your strength to those around me. Amen. That heavy doubt is lingering."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY DOUBT",
+        "IS LINGERING IN",
+        "YOUR THOUGHTS"
+      ],
+      [
+        "HEAVY DOUBT"
+      ],
+      "LUKE 22:32"
+    ],
+    [
+      3,
+      10,
+      [
+        "IT SETTLES INTO",
+        "THE SILENCE",
+        "OF MIDDAY"
+      ],
+      [
+        "SILENCE"
+      ],
+      "LUKE 22:32"
+    ],
+    [
+      10,
+      24,
+      [
+        "BUT I HAVE PRAYED",
+        "THAT THY FAITH",
+        "FAIL NOT"
+      ],
+      [
+        "FAITH"
+      ],
+      "LUKE 22:32"
+    ],
+    [
+      24,
+      34,
+      [
+        "REMIND ME",
+        "THAT YOU ARE",
+        "INTERCEDING"
+      ],
+      [
+        "INTERCEDING"
+      ],
+      "LUKE 22:32"
+    ],
+    [
+      34,
+      44,
+      [
+        "GRACE TO HOLD",
+        "ONTO YOUR PROMISE"
+      ],
+      [
+        "GRACE"
+      ],
+      "LUKE 22:32"
+    ],
+    [
+      44,
+      55,
+      [
+        "USE THIS WEAKNESS",
+        "STRENGTH TO OTHERS",
+        "AMEN"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "LUKE 22:32"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy doubt is lingering in your thoughts.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "DOUBT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 22:32"
+}
