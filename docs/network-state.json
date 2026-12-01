@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:41:20Z",
+  "generated_at": "2026-12-01T05:59:40Z",
   "monitor_generated_at": "2026-12-01T00:29:32.090686+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1025,
-    "published_longform": 344,
+    "published_total": 1026,
+    "published_longform": 345,
     "published_shorts": 681,
-    "public_total": 1023,
-    "queued_longform": 161,
+    "public_total": 1024,
+    "queued_longform": 160,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -60,23 +60,23 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-11-30",
-        "measured_longform_videos": 2,
-        "total_longform_videos": 16,
+        "as_of": "2026-12-01",
+        "measured_longform_videos": 1,
+        "total_longform_videos": 18,
         "top_themes": [
-          {
-            "theme": "anxiety_peace",
-            "videos": 4,
-            "top_scripture": "John 14"
-          },
           {
             "theme": "midday_strength_endurance",
             "videos": 1,
             "top_scripture": "Isaiah 40"
           },
           {
+            "theme": "anxiety_peace",
+            "videos": 3,
+            "top_scripture": ""
+          },
+          {
             "theme": "peace_rest",
-            "videos": 5,
+            "videos": 6,
             "top_scripture": ""
           }
         ]
@@ -123,23 +123,23 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "measured_longform_videos": 1,
-        "total_longform_videos": 14,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 8,
+            "videos": 7,
             "top_scripture": "James 1"
           },
           {
             "theme": "morning_mercy_renewal",
-            "videos": 3,
+            "videos": 4,
             "top_scripture": ""
           },
           {
             "theme": "general_prayer",
-            "videos": 2,
+            "videos": 4,
             "top_scripture": ""
           }
         ]
@@ -186,9 +186,9 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
@@ -196,12 +196,12 @@
             "top_scripture": ""
           },
           {
-            "theme": "protection",
-            "videos": 1,
+            "theme": "anxiety_peace",
+            "videos": 3,
             "top_scripture": ""
           },
           {
-            "theme": "stillness_refuge",
+            "theme": "protection",
             "videos": 1,
             "top_scripture": ""
           }
@@ -348,28 +348,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 95,
-        "published_longform": 32,
+        "published_total": 96,
+        "published_longform": 33,
         "published_shorts": 63,
         "thumbnail_pending": 0,
-        "public_total": 95,
-        "queued_longform": 15,
+        "public_total": 96,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0431",
-        "title": "Restoration When Trials Bruise the Spirit: Job 5:18 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "oqGRZHi7_5c",
-        "watch_url": "https://youtu.be/oqGRZHi7_5c",
-        "published_on": "2026-11-30",
-        "published_at": "2026-11-30T19:52:02Z"
-      },
-      "next_queued_longform": {
         "id": "0432",
         "title": "Carrying Grief Through the Long Day: Isaiah 61:1-3 | The Healing Balm",
-        "words": 1616,
+        "format": "longform",
+        "youtube_video_id": "RfvnSkCfiFg",
+        "watch_url": "https://youtu.be/RfvnSkCfiFg",
+        "published_on": "2026-12-01",
+        "published_at": "2026-12-01T05:58:30Z"
+      },
+      "next_queued_longform": {
+        "id": "0433",
+        "title": "When Oppression Weighs Down Body and Mind: Acts 10:38",
+        "words": 1317,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0432",
+      "slug": "when-your-heart-is-bruised-and-heavy-isaiah-61-1-3",
+      "file": "0432-when-your-heart-is-bruised-and-heavy-isaiah-61-1-3.md",
+      "title": "Carrying Grief Through the Long Day: Isaiah 61:1-3 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-01",
+      "published_at": "2026-12-01T05:58:30Z",
+      "youtube_video_id": "RfvnSkCfiFg",
+      "watch_url": "https://youtu.be/RfvnSkCfiFg",
+      "youtu_be_url": "https://youtu.be/RfvnSkCfiFg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/RfvnSkCfiFg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/RfvnSkCfiFg/hqdefault.jpg",
+      "thumb_text": "BEAUTY FOR ASHES",
+      "thumbnail_pending": false,
+      "duration_label": "10m 34s",
+      "words": 1616
+    },
     {
       "id": "0123",
       "slug": "safe-in-the-dark-psalm-57-1",
@@ -25864,19 +25888,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "0432",
-        "slug": "when-your-heart-is-bruised-and-heavy-isaiah-61-1-3",
-        "file": "0432-when-your-heart-is-bruised-and-heavy-isaiah-61-1-3.md",
-        "title": "Carrying Grief Through the Long Day: Isaiah 61:1-3 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1616
       },
       {
         "id": "0433",
