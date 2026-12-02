@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:08:11Z",
+  "generated_at": "2026-12-02T03:22:44Z",
   "monitor_generated_at": "2026-12-02T03:06:31.056473+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1059,
-    "published_longform": 354,
-    "published_shorts": 705,
-    "public_total": 1057,
-    "queued_longform": 179,
-    "queued_shorts": 28,
+    "published_total": 1061,
+    "published_longform": 355,
+    "published_shorts": 706,
+    "public_total": 1059,
+    "queued_longform": 178,
+    "queued_shorts": 27,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,33 +237,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 110,
-        "published_longform": 39,
-        "published_shorts": 71,
-        "thumbnail_pending": 109,
-        "public_total": 110,
-        "queued_longform": 14,
+        "published_total": 112,
+        "published_longform": 40,
+        "published_shorts": 72,
+        "thumbnail_pending": 111,
+        "public_total": 112,
+        "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTMARK6V47",
-        "title": "Pray This Mark 6:47-48 Midnight Prayer | He Cometh Unto Them #Shorts",
-        "format": "short",
-        "youtube_video_id": "iLFMnuNe-0Q",
-        "watch_url": "https://www.youtube.com/shorts/iLFMnuNe-0Q",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T19:23:14Z"
-      },
-      "next_queued_longform": {
         "id": "0239",
         "title": "Breaking the Pitcher in the Night: Judges 7:19-21 | The Midnight Watch",
-        "words": 1925,
+        "format": "longform",
+        "youtube_video_id": "GWOUDFHHNTI",
+        "watch_url": "https://youtu.be/GWOUDFHHNTI",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T03:21:32Z"
+      },
+      "next_queued_longform": {
+        "id": "0240",
+        "title": "When the Storm Hits the Fourth Watch: Matthew 14:25-27",
+        "words": 1581,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnight1chronicles28v20",
-        "scripture": "1 Chronicles 28:20",
+        "short": "short-midnightjeremiah15v20",
+        "scripture": "Jeremiah 15:20",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0239",
+      "slug": "breaking-the-pitcher-in-the-night-judges-7-19-21-the-midnight-watch",
+      "file": "0239-breaking-the-pitcher-in-the-night-judges-7-19-21-the-midnight-watch.md",
+      "title": "Breaking the Pitcher in the Night: Judges 7:19-21 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T03:21:32Z",
+      "youtube_video_id": "GWOUDFHHNTI",
+      "watch_url": "https://youtu.be/GWOUDFHHNTI",
+      "youtu_be_url": "https://youtu.be/GWOUDFHHNTI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GWOUDFHHNTI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GWOUDFHHNTI/hqdefault.jpg",
+      "thumb_text": "THE MIDDLE WATCH",
+      "thumbnail_pending": true,
+      "duration_label": "12m 04s",
+      "words": 1925
+    },
+    {
       "id": "SHORT-PROVISIONPROVERBS21V5",
       "slug": "short-provisionproverbs21v5-stewardship-prayer",
       "file": "short-provisionproverbs21v5-stewardship-prayer.md",
@@ -867,6 +891,30 @@
       "thumbnail_pending": true,
       "duration_label": "43s",
       "words": 620
+    },
+    {
+      "id": "SHORT-MIDNIGHT1CHRONICLES28V20",
+      "slug": "short-midnight1chronicles28v20-midnight-prayer",
+      "file": "short-midnight1chronicles28v20-midnight-prayer.md",
+      "title": "Pray This 1 Chronicles 28:20 Midnight Prayer | Stand In Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T02:33:30Z",
+      "youtube_video_id": "j9j_moG5quQ",
+      "watch_url": "https://www.youtube.com/shorts/j9j_moG5quQ",
+      "youtu_be_url": "https://youtu.be/j9j_moG5quQ",
+      "shorts_url": "https://www.youtube.com/shorts/j9j_moG5quQ",
+      "studio_url": "https://studio.youtube.com/video/j9j_moG5quQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/j9j_moG5quQ/hqdefault.jpg",
+      "thumb_text": "MIDNIGHT PRAYER \u00b7 1 CHRONICLES 28:20",
+      "thumbnail_pending": true,
+      "duration_label": "41s",
+      "words": 612
     },
     {
       "id": "0634",
@@ -26395,19 +26443,6 @@
         "words": 1264
       },
       {
-        "id": "0239",
-        "slug": "breaking-the-pitcher-in-the-night-judges-7-19-21-the-midnight-watch",
-        "file": "0239-breaking-the-pitcher-in-the-night-judges-7-19-21-the-midnight-watch.md",
-        "title": "Breaking the Pitcher in the Night: Judges 7:19-21 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1925
-      },
-      {
         "id": "0240",
         "slug": "when-the-storm-hits-the-fourth-watch-matthew-14-25-27",
         "file": "0240-when-the-storm-hits-the-fourth-watch-matthew-14-25-27.md",
@@ -28566,17 +28601,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnight1chronicles28v20",
-        "file": "0000-short-midnight1chronicles28v20.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 28:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightjeremiah15v20",
