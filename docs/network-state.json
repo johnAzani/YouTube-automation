@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:56:03Z",
+  "generated_at": "2026-12-02T18:41:27Z",
   "monitor_generated_at": "2026-12-02T14:49:42.315532+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1094,
-    "published_longform": 363,
-    "published_shorts": 731,
-    "public_total": 1092,
-    "queued_longform": 182,
-    "queued_shorts": 36,
+    "published_total": 1096,
+    "published_longform": 364,
+    "published_shorts": 732,
+    "public_total": 1094,
+    "queued_longform": 181,
+    "queued_shorts": 34,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -169,33 +169,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 116,
-        "published_longform": 42,
-        "published_shorts": 74,
+        "published_total": 118,
+        "published_longform": 43,
+        "published_shorts": 75,
         "thumbnail_pending": 0,
-        "public_total": 116,
-        "queued_longform": 13,
+        "public_total": 118,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYLUKE22V43",
-        "title": "Say This Luke 22:43 Prayer for Strength at Noon | Spirit Feels Thin And Drained #Shorts",
-        "format": "short",
-        "youtube_video_id": "tKG59jnQjNg",
-        "watch_url": "https://www.youtube.com/shorts/tKG59jnQjNg",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T13:38:56Z"
-      },
-      "next_queued_longform": {
         "id": "0954",
         "title": "Steadfast When the Noise Is Loud: Nehemiah 6:3 | The Midday Watch",
-        "words": 1637,
+        "format": "longform",
+        "youtube_video_id": "uZz1IA4FIMY",
+        "watch_url": "https://youtu.be/uZz1IA4FIMY",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T18:39:54Z"
+      },
+      "next_queued_longform": {
+        "id": "0955",
+        "title": "Strength to Walk on High Places: Habakkuk 3:19 | The Midday Watch",
+        "words": 859,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaypsalm104v15",
-        "scripture": "Psalm 104:15",
+        "short": "short-middayzechariah10v12",
+        "scripture": "Zechariah 10:12",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0954",
+      "slug": "steadfast-when-the-noise-is-loud-nehemiah-6-3",
+      "file": "0954-steadfast-when-the-noise-is-loud-nehemiah-6-3.md",
+      "title": "Steadfast When the Noise Is Loud: Nehemiah 6:3 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T18:39:54Z",
+      "youtube_video_id": "uZz1IA4FIMY",
+      "watch_url": "https://youtu.be/uZz1IA4FIMY",
+      "youtu_be_url": "https://youtu.be/uZz1IA4FIMY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/uZz1IA4FIMY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uZz1IA4FIMY/hqdefault.jpg",
+      "thumb_text": "I CANNOT COME DOWN",
+      "thumbnail_pending": false,
+      "duration_label": "10m 05s",
+      "words": 1637
+    },
+    {
       "id": "SHORT-GARDENPSALM107V21",
       "slug": "short-gardenpsalm107v21-thanksgiving-prayer",
       "file": "short-gardenpsalm107v21-thanksgiving-prayer.md",
@@ -747,6 +771,30 @@
       "thumbnail_pending": false,
       "duration_label": "56s",
       "words": 625
+    },
+    {
+      "id": "SHORT-MIDDAYPSALM104V15",
+      "slug": "short-middaypsalm104v15-midday-prayer",
+      "file": "short-middaypsalm104v15-midday-prayer.md",
+      "title": "Say This Psalm 104:15 Prayer for Strength at Noon | Pause At Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T17:44:30Z",
+      "youtube_video_id": "GFf3GlKsR6I",
+      "watch_url": "https://www.youtube.com/shorts/GFf3GlKsR6I",
+      "youtu_be_url": "https://youtu.be/GFf3GlKsR6I",
+      "shorts_url": "https://www.youtube.com/shorts/GFf3GlKsR6I",
+      "studio_url": "https://studio.youtube.com/video/GFf3GlKsR6I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GFf3GlKsR6I/hqdefault.jpg",
+      "thumb_text": "MIDDAY WATCH \u00b7 PSALM 104:15",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 631
     },
     {
       "id": "SHORT-MORNINGPSALM69V16",
@@ -28639,19 +28687,6 @@
         "words": 1332
       },
       {
-        "id": "0954",
-        "slug": "steadfast-when-the-noise-is-loud-nehemiah-6-3",
-        "file": "0954-steadfast-when-the-noise-is-loud-nehemiah-6-3.md",
-        "title": "Steadfast When the Noise Is Loud: Nehemiah 6:3 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1637
-      },
-      {
         "id": "0955",
         "slug": "strength-to-walk-on-high-places-habakkuk-3-19",
         "file": "0955-strength-to-walk-on-high-places-habakkuk-3-19.md",
@@ -29480,17 +29515,6 @@
         "target_window_utc": "15:44"
       },
       {
-        "short": "short-middaypsalm104v15",
-        "file": "0000-short-middaypsalm104v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 104:15",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
         "short": "short-midnightluke21v36",
         "file": "0000-short-midnightluke21v36.yml",
         "companion_longform_id": "",
@@ -29638,17 +29662,6 @@
         "file": "1020-short-middayzechariah10v12.yml",
         "companion_longform_id": "1020",
         "scripture": "Zechariah 10:12",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middayluke22v43",
-        "file": "1021-short-middayluke22v43.yml",
-        "companion_longform_id": "1021",
-        "scripture": "Luke 22:43",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
