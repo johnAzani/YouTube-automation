@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:41:17Z",
+  "generated_at": "2026-12-02T13:45:42Z",
   "monitor_generated_at": "2026-12-02T09:50:15.294018+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1081,
+    "published_total": 1082,
     "published_longform": 360,
-    "published_shorts": 721,
-    "public_total": 1079,
+    "published_shorts": 722,
+    "public_total": 1080,
     "queued_longform": 179,
-    "queued_shorts": 34,
+    "queued_shorts": 33,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 101,
+        "published_total": 102,
         "published_longform": 34,
-        "published_shorts": 67,
+        "published_shorts": 68,
         "thumbnail_pending": 0,
-        "public_total": 101,
+        "public_total": 102,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0433",
-        "title": "When Oppression Weighs Down Body and Mind: Acts 10:38",
-        "format": "longform",
-        "youtube_video_id": "DmkoDdqqvVI",
-        "watch_url": "https://youtu.be/DmkoDdqqvVI",
+        "id": "SHORT-HEALINGACTS9V32",
+        "title": "Pray This Acts 9:32-35 Healing Prayer for Peace & Strength | Made Whole #Shorts",
+        "format": "short",
+        "youtube_video_id": "01RoiUXc5jM",
+        "watch_url": "https://www.youtube.com/shorts/01RoiUXc5jM",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T09:16:58Z"
+        "published_at": "2026-12-02T13:44:19Z"
       },
       "next_queued_longform": {
         "id": "0434",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingacts9v32",
-        "scripture": "Acts 9:32-35",
+        "short": "short-healingisaiah42v3",
+        "scripture": "Isaiah 42:3",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGACTS9V32",
+      "slug": "short-healingacts9v32-restoration-prayer",
+      "file": "short-healingacts9v32-restoration-prayer.md",
+      "title": "Pray This Acts 9:32-35 Healing Prayer for Peace & Strength | Made Whole #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T13:44:19Z",
+      "youtube_video_id": "01RoiUXc5jM",
+      "watch_url": "https://www.youtube.com/shorts/01RoiUXc5jM",
+      "youtu_be_url": "https://youtu.be/01RoiUXc5jM",
+      "shorts_url": "https://www.youtube.com/shorts/01RoiUXc5jM",
+      "studio_url": "https://studio.youtube.com/video/01RoiUXc5jM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/01RoiUXc5jM/hqdefault.jpg",
+      "thumb_text": "ACTS NINE \u00b7 AENEAS",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 622
+    },
     {
       "id": "SHORT-MIDNIGHT1THESSALONIANS5V5",
       "slug": "short-midnight1thessalonians5v5-midnight-prayer",
@@ -28973,17 +28997,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-healingacts9v32",
-        "file": "0000-short-healingacts9v32.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 9:32-35",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingisaiah42v3",
