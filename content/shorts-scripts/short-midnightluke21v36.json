@@ -1,0 +1,221 @@
+{
+  "key": "short-midnightluke21v36",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "STAY VIGILANT",
+    "THROUGH THE NIGHT"
+  ],
+  "poster": [
+    "THE MIDNIGHT VIGIL",
+    "STRENGTH TO STAND",
+    "WATCHING IN PRAYER",
+    "LUKE 21:36"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "dark lonely watchtower silhouette",
+    "deep starry heavens midnight",
+    "flickering lamp in empty sanctuary",
+    "distant horizon at midnight",
+    "shadowy prayer room chair",
+    "quiet embers in a fireplace"
+  ],
+  "scenes": [
+    {
+      "a": "Your restless thoughts demand attention.",
+      "img": "short-midnightluke21v36-scene-01.jpg",
+      "kicker": "RESTLESS THOUGHTS",
+      "sub": "THE QUIET MIDNIGHT HOUR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "They circle the spaces where you seek peace.",
+      "img": "short-midnightluke21v36-scene-02.jpg",
+      "kicker": "SEEKING PEACE",
+      "sub": "THE SILENT STRUGGLE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Watch ye therefore, and pray always, that ye may be accounted worthy to escape all these things that shall come to pass, and to stand before the Son of man.",
+      "img": "short-midnightluke21v36-scene-03.jpg",
+      "kicker": "THE HOLY WORD",
+      "sub": "LUKE TWENTY ONE THIRTY SIX",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Lord, give me the strength to remain alert when the shadows lengthen across my path.",
+      "img": "short-midnightluke21v36-scene-04.jpg",
+      "kicker": "STRENGTH TO STAND",
+      "sub": "HELP ME REMAIN ALERT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Let my spirit be anchored in Your promise as the darkness presses in around me.",
+      "img": "short-midnightluke21v36-scene-05.jpg",
+      "kicker": "ANCHORED IN PROMISE",
+      "sub": "STEADFAST AT MIDNIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "May I stand ready for Your purpose tonight, keeping my eyes fixed upon Your grace. Amen.",
+      "img": "short-midnightluke21v36-scene-06.jpg",
+      "kicker": "FIXED ON GRACE",
+      "sub": "READY FOR YOUR PURPOSE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your restless thoughts demand attention."
+    ],
+    [
+      3,
+      9,
+      "They circle the spaces where you seek peace."
+    ],
+    [
+      9,
+      25,
+      "Watch ye therefore, and pray always, that ye may be accounted worthy to escape all these things that shall come to pass, and to stand before the Son of man."
+    ],
+    [
+      25,
+      35,
+      "Lord, give me the strength to remain alert when the shadows lengthen across my path."
+    ],
+    [
+      35,
+      45,
+      "Let my spirit be anchored in Your promise as the darkness presses in around me."
+    ],
+    [
+      45,
+      55,
+      "May I stand ready for Your purpose tonight, keeping my eyes fixed upon Your grace. Amen. Your restless thoughts."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR RESTLESS",
+        "THOUGHTS DEMAND",
+        "ATTENTION"
+      ],
+      [
+        "THOUGHTS"
+      ],
+      "LUKE 21:36"
+    ],
+    [
+      3,
+      9,
+      [
+        "THEY CIRCLE",
+        "THE SPACES",
+        "WHERE YOU SEEK",
+        "PEACE"
+      ],
+      [
+        "PEACE"
+      ],
+      "LUKE 21:36"
+    ],
+    [
+      9,
+      25,
+      [
+        "WATCH YE",
+        "THEREFORE AND",
+        "PRAY ALWAYS"
+      ],
+      [
+        "ALWAYS"
+      ],
+      "LUKE 21:36"
+    ],
+    [
+      25,
+      35,
+      [
+        "STRENGTH TO",
+        "REMAIN ALERT",
+        "SHADOWS LENGTHEN"
+      ],
+      [
+        "ALERT"
+      ],
+      "LUKE 21:36"
+    ],
+    [
+      35,
+      45,
+      [
+        "ANCHORED IN",
+        "YOUR PROMISE",
+        "DARKNESS PRESSES"
+      ],
+      [
+        "PROMISE"
+      ],
+      "LUKE 21:36"
+    ],
+    [
+      45,
+      55,
+      [
+        "FIXED UPON",
+        "YOUR GRACE",
+        "AMEN"
+      ],
+      [
+        "GRACE"
+      ],
+      "LUKE 21:36"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your restless thoughts demand attention.",
+      "kind": "phrase",
+      "words": [
+        "YOUR",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 21:36"
+}

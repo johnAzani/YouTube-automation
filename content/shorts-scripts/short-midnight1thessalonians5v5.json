@@ -1,0 +1,310 @@
+{
+  "key": "short-midnight1thessalonians5v5",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "CHILDREN OF LIGHT",
+    "THE MIDNIGHT WATCH"
+  ],
+  "poster": [
+    "STAND",
+    "WATCH",
+    "AND BE",
+    "SOBER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "midnight watchtower silhouette starry sky",
+    "deep starry heavens wide landscape night",
+    "calm mountain lake under starry night",
+    "lamp lit sanctuary vigil quiet dark room",
+    "watchtower silhouette against deep night sky",
+    "distant night stars over quiet valley",
+    "midnight watchtower silhouette starry sky"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy fog",
+      "img": "short-midnight1thessalonians5v5-scene-01.jpg",
+      "kicker": "THE HOUR",
+      "sub": "THAT HEAVY FOG",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Ye are all the children of light",
+      "img": "short-midnight1thessalonians5v5-scene-02.jpg",
+      "kicker": "CHILDREN",
+      "sub": "OF LIGHT AND OF DAY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Therefore let us not sleep",
+      "img": "short-midnight1thessalonians5v5-scene-03.jpg",
+      "kicker": "AWAKE",
+      "sub": "LET US WATCH AND BE SOBER",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "For they that sleep sleep in the night",
+      "img": "short-midnight1thessalonians5v5-scene-04.jpg",
+      "kicker": "NIGHT",
+      "sub": "THE DARKNESS SURROUNDS",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "But let us, who are of the day, be sober",
+      "img": "short-midnight1thessalonians5v5-scene-05.jpg",
+      "kicker": "ARMOR",
+      "sub": "FAITH AND LOVE AND HOPE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, when the shadows press in",
+      "img": "short-midnight1thessalonians5v5-scene-06.jpg",
+      "kicker": "PRAYER",
+      "sub": "HOLD FAST TO TRUTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "That heavy fog",
+      "img": "short-midnight1thessalonians5v5-scene-07.jpg",
+      "kicker": "RESTORE",
+      "sub": "THAT HEAVY FOG",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy fog in your mind."
+    ],
+    [
+      3,
+      15,
+      "Ye are all the children of light, and the children of the day: we are not of the night, nor of darkness."
+    ],
+    [
+      15,
+      27,
+      "Therefore let us not sleep, as do others; but let us watch and be sober."
+    ],
+    [
+      27,
+      38,
+      "For they that sleep sleep in the night; and they that be drunken are drunken in the night."
+    ],
+    [
+      38,
+      50,
+      "But let us, who are of the day, be sober, putting on the breastplate of faith and love; and for an helmet, the hope of salvation."
+    ],
+    [
+      50,
+      62,
+      "Lord, when the shadows press in close, keep our hearts awake to your enduring grace tonight."
+    ],
+    [
+      62,
+      70,
+      "Amen. That heavy fog."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY FOG",
+        "IN YOUR MIND"
+      ],
+      [
+        "HEAVY",
+        "FOG"
+      ],
+      "1 THESSALONIANS 5 : 5"
+    ],
+    [
+      3,
+      15,
+      [
+        "CHILDREN OF LIGHT",
+        "AND OF THE DAY"
+      ],
+      [
+        "CHILDREN",
+        "LIGHT"
+      ],
+      "1 THESSALONIANS 5 : 5"
+    ],
+    [
+      15,
+      27,
+      [
+        "LET US NOT SLEEP",
+        "WATCH AND BE SOBER"
+      ],
+      [
+        "WATCH",
+        "SOBER"
+      ],
+      "1 THESSALONIANS 5 : 6"
+    ],
+    [
+      27,
+      38,
+      [
+        "THEY THAT SLEEP",
+        "SLEEP IN THE NIGHT"
+      ],
+      [
+        "SLEEP",
+        "NIGHT"
+      ],
+      "1 THESSALONIANS 5 : 7"
+    ],
+    [
+      38,
+      50,
+      [
+        "OF THE DAY BE SOBER",
+        "BREASTPLATE OF FAITH"
+      ],
+      [
+        "FAITH",
+        "HOPE"
+      ],
+      "1 THESSALONIANS 5 : 8"
+    ],
+    [
+      50,
+      62,
+      [
+        "WHEN SHADOWS PRESS",
+        "KEEP OUR HEARTS AWAKE"
+      ],
+      [
+        "SHADOWS",
+        "AWAKE"
+      ],
+      "PRAYER"
+    ],
+    [
+      62,
+      70,
+      [
+        "AMEN",
+        "THAT HEAVY FOG"
+      ],
+      [
+        "AMEN",
+        "FOG"
+      ],
+      "THE MIDNIGHT WATCH"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy fog",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "FOG"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Ye are all the children of light",
+      "kind": "phrase",
+      "words": [
+        "CHILDREN",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Therefore let us not sleep",
+      "kind": "phrase",
+      "words": [
+        "NOT",
+        "SLEEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "For they that sleep sleep in the night",
+      "kind": "phrase",
+      "words": [
+        "SLEEP",
+        "NIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "But let us, who are of the day, be sober",
+      "kind": "phrase",
+      "words": [
+        "DAY",
+        "SOBER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when the shadows press in",
+      "kind": "phrase",
+      "words": [
+        "SHADOWS",
+        "PRESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "That heavy fog",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "FOG"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Thessalonians 5:5-8"
+}

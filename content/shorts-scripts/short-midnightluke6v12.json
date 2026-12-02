@@ -1,0 +1,231 @@
+{
+  "key": "short-midnightluke6v12",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "MIDNIGHT MOUNTAIN PRAYER",
+    "LUKE 6:12"
+  ],
+  "poster": [
+    "A QUIET MOUNTAIN",
+    "A LONELY VIGIL",
+    "THE ALL-NIGHT PRAYER",
+    "HEARING HIS VOICE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "dark mountain silhouette night sky",
+    "flickering candle in dark room",
+    "vast starry night sky timelapse",
+    "solitary silhouette on mountain top",
+    "deep blue twilight forest landscape",
+    "glowing lantern on stone ledge"
+  ],
+  "scenes": [
+    {
+      "a": "That restless thought won't leave you alone tonight.",
+      "img": "short-midnightluke6v12-scene-01.jpg",
+      "kicker": "RESTLESS THOUGHT",
+      "sub": "IT WON'T LEAVE YOU ALONE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And it came to pass in those days, that he went out into a mountain to pray, and continued all night in prayer to God.",
+      "img": "short-midnightluke6v12-scene-02.jpg",
+      "kicker": "THE SACRED VIGIL",
+      "sub": "HE CONTINUED ALL NIGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "Lord, give me that same strength to stay in the silence and wait for Your direction.",
+      "img": "short-midnightluke6v12-scene-03.jpg",
+      "kicker": "SEEKING STRENGTH",
+      "sub": "WAITING FOR DIRECTION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "My mind feels scattered by the weight of tomorrow, but I surrender this hour now.",
+      "img": "short-midnightluke6v12-scene-04.jpg",
+      "kicker": "SURRENDERING WEIGHT",
+      "sub": "HEARING HIS STILL VOICE",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Help me trust the outcome even if the answer remains hidden in this deep darkness.",
+      "img": "short-midnightluke6v12-scene-05.jpg",
+      "kicker": "TRUSTING THE DARK",
+      "sub": "THE ANSWER IS HIDDEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "May this stillness settle my heart, for that restless thought finds its peace in You, Amen.",
+      "img": "short-midnightluke6v12-scene-06.jpg",
+      "kicker": "RESTLESS PEACE",
+      "sub": "THE THOUGHT FINDS PEACE",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That restless thought won't leave you alone tonight."
+    ],
+    [
+      3,
+      10,
+      "And it came to pass in those days, that he went out into a mountain to pray, and continued all night in prayer to God."
+    ],
+    [
+      10,
+      16,
+      "Lord, give me that same strength to stay in the silence and wait for Your direction."
+    ],
+    [
+      16,
+      22,
+      "My mind feels scattered by the weight of tomorrow, but I surrender this hour now."
+    ],
+    [
+      22,
+      28,
+      "Help me trust the outcome even if the answer remains hidden in this deep darkness."
+    ],
+    [
+      28,
+      35,
+      "May this stillness settle my heart, for that restless thought finds its peace in You, Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT RESTLESS THOUGHT",
+        "WON'T LEAVE YOU",
+        "ALONE TONIGHT"
+      ],
+      [
+        "RESTLESS"
+      ],
+      "LUKE 6 : 12"
+    ],
+    [
+      3,
+      10,
+      [
+        "HE WENT OUT",
+        "INTO A MOUNTAIN",
+        "TO PRAY",
+        "CONTINUED ALL NIGHT"
+      ],
+      [
+        "CONTINUED"
+      ],
+      "LUKE 6 : 12"
+    ],
+    [
+      10,
+      16,
+      [
+        "GIVE ME STRENGTH",
+        "TO STAY",
+        "IN THE SILENCE",
+        "WAITING FOR DIRECTION"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "LUKE 6 : 12"
+    ],
+    [
+      16,
+      22,
+      [
+        "MIND SCATTERED",
+        "BY THE WEIGHT",
+        "SURRENDER THIS HOUR"
+      ],
+      [
+        "SURRENDER"
+      ],
+      "LUKE 6 : 12"
+    ],
+    [
+      22,
+      28,
+      [
+        "TRUST THE OUTCOME",
+        "ANSWER REMAINS HIDDEN",
+        "IN DEEP DARKNESS"
+      ],
+      [
+        "TRUST"
+      ],
+      "LUKE 6 : 12"
+    ],
+    [
+      28,
+      35,
+      [
+        "STILLNESS SETTLE MY HEART",
+        "RESTLESS THOUGHT FINDS PEACE"
+      ],
+      [
+        "PEACE"
+      ],
+      "LUKE 6 : 12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That restless thought won't leave you alone tonight.",
+      "kind": "phrase",
+      "words": [
+        "RESTLESS",
+        "THOUGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, give me that same strength to stay in the silence and wait for Your direction.",
+      "kind": "phrase",
+      "words": [
+        "STRENGTH",
+        "STAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 6:12"
+}

@@ -1,0 +1,223 @@
+{
+  "key": "short-midnightjeremiah42v11",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "GOD IS WITH YOU",
+    "JEREMIAH FORTY TWO ELEVEN"
+  ],
+  "poster": [
+    "FEAR NOT THE KING",
+    "OF BABYLON",
+    "MIDNIGHT STRENGTH",
+    "THE LORD SAVES"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "silhouette of watchtower at midnight",
+    "starry night sky over dark field",
+    "faint light in empty sanctuary",
+    "deep blue hour landscape",
+    "ancient stone archway midnight",
+    "quiet path in moonlight"
+  ],
+  "scenes": [
+    {
+      "a": "That looming fear won't let you sleep.",
+      "img": "short-midnightjeremiah42v11-scene-01.jpg",
+      "kicker": "LOOMING FEAR",
+      "sub": "WON'T LET YOU SLEEP",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It stands like a king of Babylon in your thoughts.",
+      "img": "short-midnightjeremiah42v11-scene-02.jpg",
+      "kicker": "THE BURDEN",
+      "sub": "STUBBORN IN YOUR MIND",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Be not afraid of the king of Babylon, of whom ye are afraid; be not afraid of him, saith the LORD: for I am with you to save you, and to deliver you from his hand.",
+      "img": "short-midnightjeremiah42v11-scene-03.jpg",
+      "kicker": "HOLY PROMISE",
+      "sub": "THE WORD FOR TONIGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Lord, the shadow of this threat feels so immense in the dark.",
+      "img": "short-midnightjeremiah42v11-scene-04.jpg",
+      "kicker": "PRAYER",
+      "sub": "HEAR THE PETITION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Yet You are here, and Your presence is greater than any power I face.",
+      "img": "short-midnightjeremiah42v11-scene-05.jpg",
+      "kicker": "FAITH",
+      "sub": "HIS PRESENCE STAYS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Deliver my heart from this trembling, that I might trust in Your salvation alone. Amen.",
+      "img": "short-midnightjeremiah42v11-scene-06.jpg",
+      "kicker": "TRUST",
+      "sub": "REST IN HIS HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That looming fear won't let you sleep."
+    ],
+    [
+      3,
+      8,
+      "It stands like a king of Babylon in your thoughts."
+    ],
+    [
+      8,
+      22,
+      "Be not afraid of the king of Babylon, of whom ye are afraid; be not afraid of him, saith the LORD: for I am with you to save you, and to deliver you from his hand."
+    ],
+    [
+      22,
+      30,
+      "Lord, the shadow of this threat feels so immense in the dark."
+    ],
+    [
+      30,
+      38,
+      "Yet You are here, and Your presence is greater than any power I face."
+    ],
+    [
+      38,
+      48,
+      "Deliver my heart from this trembling, that I might trust in Your salvation alone. Amen. That looming fear."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT LOOMING FEAR",
+        "WON'T LET YOU SLEEP"
+      ],
+      [
+        "LOOMING FEAR"
+      ],
+      "J E R E M I A H 42:11"
+    ],
+    [
+      3,
+      8,
+      [
+        "IT STANDS LIKE",
+        "A KING OF BABYLON",
+        "IN YOUR THOUGHTS"
+      ],
+      [
+        "KING",
+        "BABYLON"
+      ],
+      "J E R E M I A H 42:11"
+    ],
+    [
+      8,
+      22,
+      [
+        "BE NOT AFRAID",
+        "OF THE KING",
+        "SAITH THE LORD",
+        "I AM WITH YOU",
+        "TO SAVE YOU"
+      ],
+      [
+        "SAITH THE LORD"
+      ],
+      "J E R E M I A H 42:11"
+    ],
+    [
+      22,
+      30,
+      [
+        "LORD, THE SHADOW",
+        "OF THIS THREAT",
+        "FEELS SO IMMENSE"
+      ],
+      [
+        "SHADOW",
+        "IMMENSE"
+      ],
+      "J E R E M I A H 42:11"
+    ],
+    [
+      30,
+      38,
+      [
+        "YET YOU ARE HERE",
+        "YOUR PRESENCE IS GREATER",
+        "THAN ANY POWER"
+      ],
+      [
+        "GREATER"
+      ],
+      "J E R E M I A H 42:11"
+    ],
+    [
+      38,
+      48,
+      [
+        "DELIVER MY HEART",
+        "TRUST IN YOUR SALVATION",
+        "AMEN. THAT LOOMING FEAR"
+      ],
+      [
+        "SALVATION"
+      ],
+      "J E R E M I A H 42:11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That looming fear won't let you sleep.",
+      "kind": "phrase",
+      "words": [
+        "LOOMING",
+        "FEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Jeremiah 42:11"
+}
