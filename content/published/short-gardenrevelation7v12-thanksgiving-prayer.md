@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN YOUR EFFORT", "FEELS UNSEEN", "HEAVEN REJOICES", "REVELATION 7:12"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-01T21:45:36Z"
+thumbnail_retry_after: "2026-12-09T02:44:42Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your quiet labor went completely unnoticed today. When your hard work feels small or forgotten, lift up your eyes. For the angels gather around the throne, saying, Amen: Blessing, and glory, and wisdom, and thanksgiving, and honor, and power, and might, be unto our God for ever and ever. Amen. Lord, we join our humble voices to this eternal song. Receive our quiet gratitude when no one else sees our effort. Teach us to rest in your everlasting strength and honor. May our daily praise glorify your holy name through every shadow. Amen, even when quiet labor goes unnoticed today.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["BLESS THE LADS", "GOD OF OUR FATHERS", "A HOUSEHOLD PRAYER", "GENESIS 48:15-16"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-01T21:45:28Z"
+thumbnail_retry_after: "2026-12-09T02:44:36Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You carry quiet worries for your children tonight. And he blessed Joseph, and said, God, before whom my fathers Abraham and Isaac did walk, the God which fed me all my life long unto this day, The Angel which redeemed me from all evil, bless the lads; and let my name be named on them, and the name of my fathers Abraham and Isaac; and let them grow into a multitude in the midst of the earth. Heavenly Father, redeem our home from evil and nourish our children all their days. Keep their hearts secure in Your grace. Amen. You carry quiet worries for your children tonight.

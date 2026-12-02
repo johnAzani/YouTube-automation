@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["DEPART IN PEACE", "LUKE 2:29", "NIGHT PRAYER FOR REST", "THE SECRET PLACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You are still holding the weight of today. As night falls, your hands want to release what you could not finish. In the quiet darkness, hear how Simeon prayed: Lord, now lettest thou thy servant depart in peace, according to thy word: Father, we lay down our unfinished tasks and silent worries at your feet. Grant this weary heart true permission to rest in your faithful promise tonight. You hold tomorrow, so we do not have to carry its heavy burdens into sleep. Let your calm presence replace every lingering fear with deep stillness. Amen. Rest now, letting go of the weight of today.
