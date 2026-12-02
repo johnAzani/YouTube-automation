@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:18:58Z",
+  "generated_at": "2026-12-02T08:07:53Z",
   "monitor_generated_at": "2026-12-02T04:16:56.118238+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1063,
+    "published_total": 1064,
     "published_longform": 356,
-    "published_shorts": 707,
-    "public_total": 1061,
+    "published_shorts": 708,
+    "public_total": 1062,
     "queued_longform": 178,
-    "queued_shorts": 27,
+    "queued_shorts": 26,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 114,
+        "published_total": 115,
         "published_longform": 42,
-        "published_shorts": 72,
+        "published_shorts": 73,
         "thumbnail_pending": 0,
-        "public_total": 114,
+        "public_total": 115,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYISAIAH49V4",
-        "title": "Say This Isaiah 49:4 Prayer for Strength at Noon | When Your Effort Feels Wasted #Shorts",
+        "id": "SHORT-MIDDAYLUKE22V32",
+        "title": "Say This Luke 22:32 Prayer for Strength at Noon | Noon Hour #Shorts",
         "format": "short",
-        "youtube_video_id": "EecsC2ccsWw",
-        "watch_url": "https://www.youtube.com/shorts/EecsC2ccsWw",
+        "youtube_video_id": "RQmwThcQFFQ",
+        "watch_url": "https://www.youtube.com/shorts/RQmwThcQFFQ",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T02:35:02Z"
+        "published_at": "2026-12-02T08:06:35Z"
       },
       "next_queued_longform": {
         "id": "0954",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayluke22v32",
-        "scripture": "Luke 22:32",
+        "short": "short-middayluke22v43",
+        "scripture": "Luke 22:43",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYLUKE22V32",
+      "slug": "short-middayluke22v32-midday-prayer",
+      "file": "short-middayluke22v32-midday-prayer.md",
+      "title": "Say This Luke 22:32 Prayer for Strength at Noon | Noon Hour #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T08:06:35Z",
+      "youtube_video_id": "RQmwThcQFFQ",
+      "watch_url": "https://www.youtube.com/shorts/RQmwThcQFFQ",
+      "youtu_be_url": "https://youtu.be/RQmwThcQFFQ",
+      "shorts_url": "https://www.youtube.com/shorts/RQmwThcQFFQ",
+      "studio_url": "https://studio.youtube.com/video/RQmwThcQFFQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/RQmwThcQFFQ/hqdefault.jpg",
+      "thumb_text": "THE WEIGHT \u00b7 OF DOUBT",
+      "thumbnail_pending": false,
+      "duration_label": "42s",
+      "words": 598
+    },
     {
       "id": "0635",
       "slug": "delivered-from-hidden-traps-psalm-124-6-8",
@@ -28616,17 +28640,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middayluke22v32",
-        "file": "0000-short-middayluke22v32.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 22:32",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayluke22v43",
