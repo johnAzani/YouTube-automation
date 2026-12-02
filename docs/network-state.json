@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:37:35Z",
+  "generated_at": "2026-12-02T13:40:49Z",
   "monitor_generated_at": "2026-12-02T09:50:15.294018+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1078,
+    "published_total": 1079,
     "published_longform": 360,
-    "published_shorts": 718,
-    "public_total": 1076,
+    "published_shorts": 719,
+    "public_total": 1077,
     "queued_longform": 179,
-    "queued_shorts": 37,
+    "queued_shorts": 36,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 115,
+        "published_total": 116,
         "published_longform": 42,
-        "published_shorts": 73,
+        "published_shorts": 74,
         "thumbnail_pending": 0,
-        "public_total": 115,
+        "public_total": 116,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYLUKE22V32",
-        "title": "Say This Luke 22:32 Prayer for Strength at Noon | Noon Hour #Shorts",
+        "id": "SHORT-MIDDAYLUKE22V43",
+        "title": "Say This Luke 22:43 Prayer for Strength at Noon | Spirit Feels Thin And Drained #Shorts",
         "format": "short",
-        "youtube_video_id": "RQmwThcQFFQ",
-        "watch_url": "https://www.youtube.com/shorts/RQmwThcQFFQ",
+        "youtube_video_id": "tKG59jnQjNg",
+        "watch_url": "https://www.youtube.com/shorts/tKG59jnQjNg",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T08:06:35Z"
+        "published_at": "2026-12-02T13:38:56Z"
       },
       "next_queued_longform": {
         "id": "0954",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayluke22v43",
-        "scripture": "Luke 22:43",
+        "short": "short-middaypsalm104v15",
+        "scripture": "Psalm 104:15",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYLUKE22V43",
+      "slug": "short-middayluke22v43-midday-prayer",
+      "file": "short-middayluke22v43-midday-prayer.md",
+      "title": "Say This Luke 22:43 Prayer for Strength at Noon | Spirit Feels Thin And Drained #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T13:38:56Z",
+      "youtube_video_id": "tKG59jnQjNg",
+      "watch_url": "https://www.youtube.com/shorts/tKG59jnQjNg",
+      "youtu_be_url": "https://youtu.be/tKG59jnQjNg",
+      "shorts_url": "https://www.youtube.com/shorts/tKG59jnQjNg",
+      "studio_url": "https://studio.youtube.com/video/tKG59jnQjNg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tKG59jnQjNg/hqdefault.jpg",
+      "thumb_text": "MIDDAY PRAYER \u00b7 WHEN YOUR",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 614
+    },
     {
       "id": "SHORT-MORNINGPSALM110V3",
       "slug": "short-morningpsalm110v3-sunrise-prayer",
@@ -29022,17 +29046,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayluke22v43",
-        "file": "0000-short-middayluke22v43.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 22:43",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaypsalm104v15",
