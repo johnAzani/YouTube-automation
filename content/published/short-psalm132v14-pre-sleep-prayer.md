@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["DESIRED REST", "GOD DWELLS HERE", "BEDTIME PRAYER", "PSALM 132:14"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your quiet bed feels full of heavy thoughts. You wander through what went wrong today, wondering where real rest can be found. Scripture speaks of God's promise in Psalm 132:14: This is my rest for ever: here will I dwell; for I have desired it. Lord, You chose to make Your home with us, creating quiet for weary souls. We lay down our endless worrying and enter into the stillness You prepared. Calm every racing thought tonight, and settle our hearts in Your abiding presence. Guard our sleep in peace, knowing You delight to stay beside us. Amen. Rest peacefully tonight when your bed feels full of heavy thoughts.

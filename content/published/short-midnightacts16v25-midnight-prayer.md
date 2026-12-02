@@ -24,8 +24,8 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT WATCH", "CHAINS MUST BREAK", "ACTS 16:25-26", "MIDNIGHT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_attempts: 8
-thumbnail_retry_after: "2026-12-02T17:32:35Z"
+thumbnail_attempts: 9
+thumbnail_retry_after: "2026-12-09T19:05:47Z"
 thumbnail_retry_reason: "permission"
 ---
 
