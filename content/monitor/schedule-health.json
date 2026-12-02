@@ -16,18 +16,18 @@
       "workflow": "thumbnail-campaign.yml"
     },
     {
-      "late_minutes": 222,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-01T05:56:12+00:00",
-      "slot": "2026-12-01T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
-    {
       "late_minutes": 198,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-01T09:05:20+00:00",
       "slot": "2026-12-01T05:47:00+00:00",
       "workflow": "reporting-jobs.yml"
+    },
+    {
+      "late_minutes": 194,
+      "name": "Produce video",
+      "ran_at": "2026-12-02T02:28:09+00:00",
+      "slot": "2026-12-01T23:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 171,
@@ -44,6 +44,13 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 140,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-02T02:43:37+00:00",
+      "slot": "2026-12-02T00:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 139,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-01T05:56:15+00:00",
@@ -51,8 +58,8 @@
       "workflow": "channel-analytics.yml"
     }
   ],
-  "generated_at": "2026-12-01T23:20:13.102870+00:00",
-  "last_run_at": "2026-12-01T23:19:21+00:00",
+  "generated_at": "2026-12-02T02:44:39.737861+00:00",
+  "last_run_at": "2026-12-02T02:43:37+00:00",
   "on_time": [
     {
       "late_minutes": 100,
@@ -76,13 +83,13 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 92,
+      "late_minutes": 116,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-01T23:19:21+00:00",
-      "slot": "2026-12-01T21:47:00+00:00",
+      "ran_at": "2026-12-02T02:43:37+00:00",
+      "slot": "2026-12-02T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
