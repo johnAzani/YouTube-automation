@@ -2,13 +2,6 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 545,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-02T04:19:31+00:00",
-      "slot": "2026-12-01T19:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 453,
       "name": "automation-health",
       "ran_at": "2026-12-02T03:47:22+00:00",
@@ -16,39 +9,11 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 253,
-      "name": "Tests on main (daily)",
-      "ran_at": "2026-12-01T09:05:16+00:00",
-      "slot": "2026-12-01T04:52:00+00:00",
-      "workflow": "tests-on-main.yml"
-    },
-    {
-      "late_minutes": 245,
+      "late_minutes": 418,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-11-27T22:46:27+00:00",
+      "ran_at": "2026-11-28T01:39:04+00:00",
       "slot": "2026-11-27T18:41:00+00:00",
       "workflow": "metrics.yml"
-    },
-    {
-      "late_minutes": 238,
-      "name": "Thumbnail campaign (which concept earns the click)",
-      "ran_at": "2026-12-01T09:05:18+00:00",
-      "slot": "2026-12-01T05:07:00+00:00",
-      "workflow": "thumbnail-campaign.yml"
-    },
-    {
-      "late_minutes": 198,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-01T09:05:20+00:00",
-      "slot": "2026-12-01T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
-    },
-    {
-      "late_minutes": 194,
-      "name": "Produce video",
-      "ran_at": "2026-12-02T02:28:09+00:00",
-      "slot": "2026-12-01T23:14:00+00:00",
-      "workflow": "produce.yml"
     },
     {
       "late_minutes": 171,
@@ -58,8 +23,8 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-02T04:19:58.724797+00:00",
-  "last_run_at": "2026-12-02T04:19:31+00:00",
+  "generated_at": "2026-12-02T09:50:03.864751+00:00",
+  "last_run_at": "2026-12-02T09:49:21+00:00",
   "on_time": [
     {
       "late_minutes": 100,
@@ -76,24 +41,24 @@
       "workflow": "growth-autopilot.yml"
     },
     {
-      "late_minutes": 90,
-      "name": "Growth score (where the watch hours come from)",
-      "ran_at": "2026-12-01T06:07:44+00:00",
-      "slot": "2026-12-01T04:37:00+00:00",
-      "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 24,
+      "late_minutes": 26,
       "name": "Automation monitor",
-      "ran_at": "2026-12-02T03:47:22+00:00",
-      "slot": "2026-12-02T03:23:00+00:00",
+      "ran_at": "2026-12-02T09:49:21+00:00",
+      "slot": "2026-12-02T09:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 0,
+      "late_minutes": 102,
+      "name": "Produce video",
+      "ran_at": "2026-12-02T07:56:50+00:00",
+      "slot": "2026-12-02T06:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 2,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-02T03:47:22+00:00",
-      "slot": "2026-12-02T03:47:00+00:00",
+      "ran_at": "2026-12-02T09:49:21+00:00",
+      "slot": "2026-12-02T09:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
