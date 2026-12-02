@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:26:23Z",
+  "generated_at": "2026-12-02T08:32:02Z",
   "monitor_generated_at": "2026-12-02T04:16:56.118238+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1066,
+    "published_total": 1067,
     "published_longform": 356,
-    "published_shorts": 710,
-    "public_total": 1064,
+    "published_shorts": 711,
+    "public_total": 1065,
     "queued_longform": 179,
-    "queued_shorts": 25,
+    "queued_shorts": 26,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 98,
+        "published_total": 99,
         "published_longform": 35,
-        "published_shorts": 63,
+        "published_shorts": 64,
         "thumbnail_pending": 0,
-        "public_total": 98,
+        "public_total": 99,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPROVERBS21V5",
-        "title": "Pray This Proverbs 21:5 Prayer for Open Doors & Provision | Stewardship Today #Shorts",
+        "id": "SHORT-PROVISIONISAIAH62V8",
+        "title": "Pray This Isaiah 62:8-9 Prayer for Open Doors & Provision | Daily Provision #Shorts",
         "format": "short",
-        "youtube_video_id": "iC5xdbl74eo",
-        "watch_url": "https://www.youtube.com/shorts/iC5xdbl74eo",
+        "youtube_video_id": "P6cD2zOfirM",
+        "watch_url": "https://www.youtube.com/shorts/P6cD2zOfirM",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T02:50:18Z"
+        "published_at": "2026-12-02T08:30:50Z"
       },
       "next_queued_longform": {
         "id": "0535",
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONISAIAH62V8",
+      "slug": "short-provisionisaiah62v8-stewardship-prayer",
+      "file": "short-provisionisaiah62v8-stewardship-prayer.md",
+      "title": "Pray This Isaiah 62:8-9 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T08:30:50Z",
+      "youtube_video_id": "P6cD2zOfirM",
+      "watch_url": "https://www.youtube.com/shorts/P6cD2zOfirM",
+      "youtu_be_url": "https://youtu.be/P6cD2zOfirM",
+      "shorts_url": "https://www.youtube.com/shorts/P6cD2zOfirM",
+      "studio_url": "https://studio.youtube.com/video/P6cD2zOfirM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/P6cD2zOfirM/hqdefault.jpg",
+      "thumb_text": "THE LABORED HARVEST \u00b7 GODS RIGHT HAND",
+      "thumbnail_pending": false,
+      "duration_label": "40s",
+      "words": 593
+    },
     {
       "id": "SHORT-FAMILYMATTHEW19V13",
       "slug": "short-familymatthew19v13-household-prayer",
@@ -28861,6 +28885,17 @@
         "file": "1090-short-provisionproverbs22v4.yml",
         "companion_longform_id": "1090",
         "scripture": "Proverbs 22:4",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-provisionproverbs28v19",
+        "file": "1093-short-provisionproverbs28v19.yml",
+        "companion_longform_id": "1093",
+        "scripture": "Proverbs 28:19-20",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",

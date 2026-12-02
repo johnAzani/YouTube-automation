@@ -1,0 +1,303 @@
+{
+  "key": "short-provisionisaiah62v8",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "GOD SWORNS HIS STRENGTH",
+    "THE PROVISION TABLE"
+  ],
+  "poster": [
+    "THE LABORED HARVEST",
+    "GODS RIGHT HAND",
+    "THE COURTS OF HOLINESS",
+    "DAILY PROVISION"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit golden wheat field morning light",
+    "peaceful mountain valley sunlight river",
+    "ancient stone table countryside morning",
+    "warm sunlit harvest orchard rows",
+    "tranquil river canyon sunrise light",
+    "golden wheat stalks close up sunshine",
+    "sunlit stone courtyard ancient pillars"
+  ],
+  "scenes": [
+    {
+      "a": "That depleted storehouse",
+      "img": "short-provisionisaiah62v8-scene-01.jpg",
+      "kicker": "EMPTY STOREHOUSE",
+      "sub": "THE LABOR OF YOUR HANDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Hear the oath of the Lord",
+      "img": "short-provisionisaiah62v8-scene-02.jpg",
+      "kicker": "HIS RIGHT HAND",
+      "sub": "A SURE PROMISE GIVEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The Lord hath sworn by his right hand",
+      "img": "short-provisionisaiah62v8-scene-03.jpg",
+      "kicker": "DIVINE OATH",
+      "sub": "BY THE ARM OF HIS STRENGTH",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Surely I will no more give thy corn to be meat for thine enemies",
+      "img": "short-provisionisaiah62v8-scene-04.jpg",
+      "kicker": "PROTECTED HARVEST",
+      "sub": "NO STRANGER SHALL CONSUME IT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "and the sons of the stranger shall not drink thy wine",
+      "img": "short-provisionisaiah62v8-scene-05.jpg",
+      "kicker": "SECURED FRUIT",
+      "sub": "FOR WHICH THOU HAST LABORED",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "But they that have gathered it shall eat it",
+      "img": "short-provisionisaiah62v8-scene-06.jpg",
+      "kicker": "FULL TABLES",
+      "sub": "PRAISE THE LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "and they that have brought it together shall drink it in the courts of my holiness",
+      "img": "short-provisionisaiah62v8-scene-07.jpg",
+      "kicker": "HOLY COURTS",
+      "sub": "SUSTAINED BY HIS GRACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That depleted storehouse weighs on you."
+    ],
+    [
+      3,
+      8,
+      "Hear the oath of the Lord regarding your daily bread."
+    ],
+    [
+      8,
+      17,
+      "The Lord hath sworn by his right hand, and by the arm of his strength, Surely I will no more give thy corn to be meat for thine enemies;"
+    ],
+    [
+      17,
+      23,
+      "and the sons of the stranger shall not drink thy wine, for the which thou hast labored:"
+    ],
+    [
+      23,
+      30,
+      "But they that have gathered it shall eat it, and praise the LORD;"
+    ],
+    [
+      30,
+      38,
+      "and they that have brought it together shall drink it in the courts of my holiness."
+    ],
+    [
+      38,
+      45,
+      "Father, secure our harvest and sustain our steps today. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT DEPLETED",
+        "STOREHOUSE",
+        "WEIGHS ON YOU"
+      ],
+      "STOREHOUSE",
+      "ISAIAH 62 : 8"
+    ],
+    [
+      3,
+      8,
+      [
+        "HEAR THE OATH",
+        "OF THE LORD",
+        "REGARDING YOUR BREAD"
+      ],
+      "OATH",
+      "ISAIAH 62 : 8"
+    ],
+    [
+      8,
+      17,
+      [
+        "THE LORD HATH SWORN",
+        "BY HIS RIGHT HAND",
+        "BY THE ARM OF STRENGTH"
+      ],
+      "SWORN",
+      "ISAIAH 62 : 8"
+    ],
+    [
+      17,
+      23,
+      [
+        "NO STRANGER SHALL",
+        "DRINK THY WINE",
+        "FOR THY LABOR"
+      ],
+      "LABOR",
+      "ISAIAH 62 : 8"
+    ],
+    [
+      23,
+      30,
+      [
+        "THEY THAT GATHERED",
+        "IT SHALL EAT",
+        "AND PRAISE THE LORD"
+      ],
+      "EAT",
+      "ISAIAH 62 : 9"
+    ],
+    [
+      30,
+      38,
+      [
+        "BROUGHT TOGETHER",
+        "DRINK IT IN",
+        "HOLY COURTS"
+      ],
+      "COURTS",
+      "ISAIAH 62 : 9"
+    ],
+    [
+      38,
+      45,
+      [
+        "SECURE OUR HARVEST",
+        "SUSTAIN OUR STEPS",
+        "TODAY AMEN"
+      ],
+      "AMEN",
+      "ISAIAH 62 : 9"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That depleted storehouse",
+      "kind": "phrase",
+      "words": [
+        "That",
+        "depleted",
+        "storehouse"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the oath of the Lord",
+      "kind": "phrase",
+      "words": [
+        "Hear",
+        "the",
+        "oath"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "The Lord hath sworn by his right hand",
+      "kind": "phrase",
+      "words": [
+        "sworn",
+        "right",
+        "hand"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Surely I will no more give thy corn to be meat for thine enemies",
+      "kind": "phrase",
+      "words": [
+        "no",
+        "more",
+        "give"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "and the sons of the stranger shall not drink thy wine",
+      "kind": "phrase",
+      "words": [
+        "shall",
+        "not",
+        "drink"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "But they that have gathered it shall eat it",
+      "kind": "phrase",
+      "words": [
+        "gathered",
+        "shall",
+        "eat"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "and they that have brought it together shall drink it in the courts of my holiness",
+      "kind": "phrase",
+      "words": [
+        "brought",
+        "together",
+        "holiness"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 62:8-9"
+}
