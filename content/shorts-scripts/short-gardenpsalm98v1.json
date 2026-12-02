@@ -1,0 +1,321 @@
+{
+  "key": "short-gardenpsalm98v1",
+  "channel": "prayer9",
+  "psalm": 98,
+  "title": [
+    "A NEW SONG FOR",
+    "YOUR HEAVY HEART"
+  ],
+  "poster": [
+    "WHEN DEFEAT WHISPERS",
+    "PRAISE THE LORD",
+    "HE GIVES VICTORY",
+    "PSALM 98:1-3"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest glade morning sunlight",
+    "calm river in golden sunlight peaceful",
+    "sunlit meadow misty mountain landscape",
+    "golden light over quiet forest river",
+    "misty countryside soft morning sunlight",
+    "sunlit peaceful forest stream landscape",
+    "soft golden light misty valley morning"
+  ],
+  "scenes": [
+    {
+      "a": "Your quiet struggle feels heavy today.",
+      "img": "short-gardenpsalm98v1-scene-01.jpg",
+      "kicker": "QUIET STRUGGLE",
+      "sub": "WHEN THE WEIGHT FEELS HEAVY TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When old defeats whisper that nothing will change, remember how the Scriptures invite us into hope:",
+      "img": "short-gardenpsalm98v1-scene-02.jpg",
+      "kicker": "OLD DEFEATS",
+      "sub": "REMEMBER HIS FAITHFUL PROMISES",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "O sing unto the LORD a new song; for he hath done marvelous things: his right hand, and his holy arm, hath gotten him the victory.",
+      "img": "short-gardenpsalm98v1-scene-03.jpg",
+      "kicker": "SING A NEW SONG",
+      "sub": "HIS HOLY ARM HATH GOT VICTORY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, we thank You that Your holy arm is never shortened when we feel weak.",
+      "img": "short-gardenpsalm98v1-scene-04.jpg",
+      "kicker": "NEVER SHORTENED",
+      "sub": "YOUR STRENGTH IN OUR WEAKNESS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You remember Your mercy even in our quietest battles, and You give us a new song to sing today.",
+      "img": "short-gardenpsalm98v1-scene-05.jpg",
+      "kicker": "QUIET BATTLES",
+      "sub": "HE REMEMBERS HIS MERCY TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach us to praise You before we see the full answer, resting in Your faithful promises.",
+      "img": "short-gardenpsalm98v1-scene-06.jpg",
+      "kicker": "FAITHFUL PROMISES",
+      "sub": "PRAISING BEFORE THE OUTCOME",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Amen. Your quiet struggle feels heavy today.",
+      "img": "short-gardenpsalm98v1-scene-07.jpg",
+      "kicker": "STILL HELD",
+      "sub": "YOUR QUIET STRUGGLE FEELS HEAVY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your quiet struggle feels heavy today."
+    ],
+    [
+      3,
+      8,
+      "When old defeats whisper that nothing will change, remember how the Scriptures invite us into hope:"
+    ],
+    [
+      8,
+      17,
+      "O sing unto the LORD a new song; for he hath done marvelous things: his right hand, and his holy arm, hath gotten him the victory."
+    ],
+    [
+      17,
+      23,
+      "Lord, we thank You that Your holy arm is never shortened when we feel weak."
+    ],
+    [
+      23,
+      30,
+      "You remember Your mercy even in our quietest battles, and You give us a new song to sing today."
+    ],
+    [
+      30,
+      36,
+      "Teach us to praise You before we see the full answer, resting in Your faithful promises."
+    ],
+    [
+      36,
+      40,
+      "Amen. Your quiet struggle feels heavy today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR QUIET STRUGGLE",
+        "FEELS HEAVY TODAY"
+      ],
+      [
+        "QUIET",
+        "HEAVY"
+      ],
+      "PSALM 98 : 1"
+    ],
+    [
+      3,
+      8,
+      [
+        "WHEN OLD DEFEATS WHISPER",
+        "THAT NOTHING WILL CHANGE",
+        "REMEMBER THE SCRIPTURES"
+      ],
+      [
+        "DEFEATS",
+        "HOPE"
+      ],
+      "PSALM 98 : 1"
+    ],
+    [
+      8,
+      17,
+      [
+        "O SING UNTO THE LORD",
+        "A NEW SONG",
+        "FOR HE HATH DONE MARVELOUS THINGS",
+        "HIS HOLY ARM HATH GOT TEN HIM THE VICTORY"
+      ],
+      [
+        "NEW",
+        "SONG",
+        "VICTORY"
+      ],
+      "PSALM 98 : 1"
+    ],
+    [
+      17,
+      23,
+      [
+        "LORD WE THANK YOU THAT",
+        "YOUR HOLY ARM IS NEVER SHORTENED",
+        "WHEN WE FEEL WEAK"
+      ],
+      [
+        "THANK",
+        "HOLY",
+        "ARM"
+      ],
+      "PSALM 98 : 1"
+    ],
+    [
+      23,
+      30,
+      [
+        "YOU REMEMBER YOUR MERCY",
+        "EVEN IN OUR QUIETEST BATTLES",
+        "YOU GIVE US A NEW SONG"
+      ],
+      [
+        "MERCY",
+        "NEW",
+        "SONG"
+      ],
+      "PSALM 98 : 1"
+    ],
+    [
+      30,
+      36,
+      [
+        "TEACH US TO PRAISE YOU",
+        "BEFORE WE SEE THE FULL ANSWER",
+        "RESTING IN YOUR PROMISES"
+      ],
+      [
+        "PRAISE",
+        "RESTING",
+        "PROMISES"
+      ],
+      "PSALM 98 : 1"
+    ],
+    [
+      36,
+      40,
+      [
+        "AMEN",
+        "YOUR QUIET STRUGGLE",
+        "FEELS HEAVY TODAY"
+      ],
+      [
+        "AMEN",
+        "HEAVY"
+      ],
+      "PSALM 98 : 1"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your quiet struggle feels heavy today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When old defeats whisper that nothing will change, remember how the Scriptures invite us into hope:",
+      "kind": "phrase",
+      "words": [
+        "DEFEATS",
+        "HOPE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "O sing unto the LORD a new song; for he hath done marvelous things: his right hand, and his holy arm, hath gotten him the victory.",
+      "kind": "phrase",
+      "words": [
+        "NEW",
+        "SONG",
+        "VICTORY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we thank You that Your holy arm is never shortened when we feel weak.",
+      "kind": "phrase",
+      "words": [
+        "HOLY",
+        "ARM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You remember Your mercy even in our quietest battles, and You give us a new song to sing today.",
+      "kind": "phrase",
+      "words": [
+        "MERCY",
+        "SONG"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Teach us to praise You before we see the full answer, resting in Your faithful promises.",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "PROMISES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your quiet struggle feels heavy today.",
+      "kind": "phrase",
+      "words": [
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 98:1-3"
+}
