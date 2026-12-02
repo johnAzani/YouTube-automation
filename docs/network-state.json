@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:41:27Z",
+  "generated_at": "2026-12-02T18:43:12Z",
   "monitor_generated_at": "2026-12-02T14:49:42.315532+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1096,
-    "published_longform": 364,
-    "published_shorts": 732,
-    "public_total": 1094,
-    "queued_longform": 181,
-    "queued_shorts": 34,
+    "published_total": 1098,
+    "published_longform": 365,
+    "published_shorts": 733,
+    "public_total": 1096,
+    "queued_longform": 180,
+    "queued_shorts": 35,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -300,33 +300,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 101,
-        "published_longform": 35,
-        "published_shorts": 66,
-        "thumbnail_pending": 101,
-        "public_total": 101,
-        "queued_longform": 15,
+        "published_total": 103,
+        "published_longform": 36,
+        "published_shorts": 67,
+        "thumbnail_pending": 103,
+        "public_total": 103,
+        "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-FAMILYEPHESIANS5V22",
-        "title": "Pray This Ephesians 5:22-33 Family Prayer Over Your Home | When Distance Creeps In #Shorts",
-        "format": "short",
-        "youtube_video_id": "7V2LNmFJbP4",
-        "watch_url": "https://www.youtube.com/shorts/7V2LNmFJbP4",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T13:50:15Z"
-      },
-      "next_queued_longform": {
         "id": "0335",
         "title": "The Legacy of Integrity: Proverbs 20:7 | The Family Altar",
-        "words": 1439,
+        "format": "longform",
+        "youtube_video_id": "yJEGs4nLnwo",
+        "watch_url": "https://youtu.be/yJEGs4nLnwo",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T18:41:47Z"
+      },
+      "next_queued_longform": {
+        "id": "0336",
+        "title": "When Your Children Ask, What Mean These Stones: Joshua 4:6-7",
+        "words": 932,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyjoel1v3",
-        "scripture": "Joel 1:3",
+        "short": "short-familytitus2v2",
+        "scripture": "Titus 2:2-6",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0335",
+      "slug": "the-legacy-of-integrity-proverbs-20-7",
+      "file": "0335-the-legacy-of-integrity-proverbs-20-7.md",
+      "title": "The Legacy of Integrity: Proverbs 20:7 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T18:41:47Z",
+      "youtube_video_id": "yJEGs4nLnwo",
+      "watch_url": "https://youtu.be/yJEGs4nLnwo",
+      "youtu_be_url": "https://youtu.be/yJEGs4nLnwo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yJEGs4nLnwo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yJEGs4nLnwo/hqdefault.jpg",
+      "thumb_text": "A PARENT'S INTEGRITY",
+      "thumbnail_pending": true,
+      "duration_label": "9m 35s",
+      "words": 1439
+    },
+    {
       "id": "0954",
       "slug": "steadfast-when-the-noise-is-loud-nehemiah-6-3",
       "file": "0954-steadfast-when-the-noise-is-loud-nehemiah-6-3.md",
@@ -747,6 +771,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 634
+    },
+    {
+      "id": "SHORT-FAMILYJOEL1V3",
+      "slug": "short-familyjoel1v3-household-prayer",
+      "file": "short-familyjoel1v3-household-prayer.md",
+      "title": "Pray This Joel 1:3 Family Prayer Over Your Home | What Will They Remember #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T17:48:58Z",
+      "youtube_video_id": "uwGCUxKs9aA",
+      "watch_url": "https://www.youtube.com/shorts/uwGCUxKs9aA",
+      "youtu_be_url": "https://youtu.be/uwGCUxKs9aA",
+      "shorts_url": "https://www.youtube.com/shorts/uwGCUxKs9aA",
+      "studio_url": "https://studio.youtube.com/video/uwGCUxKs9aA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uwGCUxKs9aA/hqdefault.jpg",
+      "thumb_text": "TELL YOUR CHILDREN \u00b7 FROM GENERATION",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 645
     },
     {
       "id": "SHORT-PSALM132V14",
@@ -27413,19 +27461,6 @@
         "words": 1796
       },
       {
-        "id": "0335",
-        "slug": "the-legacy-of-integrity-proverbs-20-7",
-        "file": "0335-the-legacy-of-integrity-proverbs-20-7.md",
-        "title": "The Legacy of Integrity: Proverbs 20:7 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1439
-      },
-      {
         "id": "0336",
         "slug": "when-your-children-ask-what-mean-these-stones-joshua-4-6-7",
         "file": "0336-when-your-children-ask-what-mean-these-stones-joshua-4-6-7.md",
@@ -29680,10 +29715,21 @@
         "target_window_utc": "23:14"
       },
       {
-        "short": "short-familyjoel1v3",
-        "file": "1052-short-familyjoel1v3.yml",
-        "companion_longform_id": "1052",
-        "scripture": "Joel 1:3",
+        "short": "short-familytitus2v2",
+        "file": "1055-short-familytitus2v2.yml",
+        "companion_longform_id": "1055",
+        "scripture": "Titus 2:2-6",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-familygenesis17v7",
+        "file": "1056-short-familygenesis17v7.yml",
+        "companion_longform_id": "1056",
+        "scripture": "Genesis 17:7",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
