@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:45:42Z",
+  "generated_at": "2026-12-02T13:50:26Z",
   "monitor_generated_at": "2026-12-02T09:50:15.294018+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1082,
+    "published_total": 1083,
     "published_longform": 360,
-    "published_shorts": 722,
-    "public_total": 1080,
+    "published_shorts": 723,
+    "public_total": 1081,
     "queued_longform": 179,
-    "queued_shorts": 33,
+    "queued_shorts": 32,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 95,
+        "published_total": 96,
         "published_longform": 28,
-        "published_shorts": 67,
-        "thumbnail_pending": 95,
-        "public_total": 95,
+        "published_shorts": 68,
+        "thumbnail_pending": 96,
+        "public_total": 96,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0727",
-        "title": "Unspeakable Gift Beyond All Words: 2 Corinthians 9:15",
-        "format": "longform",
-        "youtube_video_id": "_Qj624qYD4M",
-        "watch_url": "https://youtu.be/_Qj624qYD4M",
+        "id": "SHORT-GARDENPSALM68V4",
+        "title": "Pray This Psalm 68:4 Prayer of Thanksgiving | Rejoice Before Him #Shorts",
+        "format": "short",
+        "youtube_video_id": "NQrZrjyAUr4",
+        "watch_url": "https://www.youtube.com/shorts/NQrZrjyAUr4",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T09:47:42Z"
+        "published_at": "2026-12-02T13:48:54Z"
       },
       "next_queued_longform": {
         "id": "0728",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm68v4",
-        "scripture": "Psalm 68:4",
+        "short": "short-gardenpsalm97v12",
+        "scripture": "Psalm 97:12",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM68V4",
+      "slug": "short-gardenpsalm68v4-thanksgiving-prayer",
+      "file": "short-gardenpsalm68v4-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 68:4 Prayer of Thanksgiving | Rejoice Before Him #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T13:48:54Z",
+      "youtube_video_id": "NQrZrjyAUr4",
+      "watch_url": "https://www.youtube.com/shorts/NQrZrjyAUr4",
+      "youtu_be_url": "https://youtu.be/NQrZrjyAUr4",
+      "shorts_url": "https://www.youtube.com/shorts/NQrZrjyAUr4",
+      "studio_url": "https://studio.youtube.com/video/NQrZrjyAUr4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NQrZrjyAUr4/hqdefault.jpg",
+      "thumb_text": "SING UNTO GOD \u00b7 SING PRAISES",
+      "thumbnail_pending": true,
+      "duration_label": "44s",
+      "words": 619
+    },
     {
       "id": "SHORT-HEALINGACTS9V32",
       "slug": "short-healingacts9v32-restoration-prayer",
@@ -28976,17 +29000,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-gardenpsalm68v4",
-        "file": "0000-short-gardenpsalm68v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 68:4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
       {
         "short": "short-gardenpsalm97v12",
         "file": "0000-short-gardenpsalm97v12.yml",
