@@ -1,6 +1,6 @@
 ---
 id: 0846
-title: 'Prayer for Peace and Guidance: Psalm 43:3 | The Guided Path'
+title: "Seeking Light and Truth: Psalm 43:3 | The Guided Path"
 slug: prayer-for-peace-and-guidance-psalm-43-3-the-guided-path
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Prayer for Peace and Guidance: Psalm 43:3 | The Guided Path"
+queue_title_fixed_at: "2026-12-02"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

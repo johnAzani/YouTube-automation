@@ -1,6 +1,6 @@
 ---
 id: 0847
-title: 'Prayer for Peace and Guidance: Psalm 25:12 | The Guided Path'
+title: "Peace in the Midst of Uncertainty: Psalm 25:12 | The Guided Path"
 slug: prayer-for-peace-and-guidance-psalm-25-12
 status: approved
 channel: prayer10
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Prayer for Peace and Guidance: Psalm 25:12 | The Guided Path"
+queue_title_fixed_at: "2026-12-02"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

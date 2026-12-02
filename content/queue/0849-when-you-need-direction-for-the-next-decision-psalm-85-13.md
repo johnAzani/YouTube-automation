@@ -1,6 +1,6 @@
 ---
 id: 0849
-title: 'When You Need Direction for the Next Decision: Psalm 85:13'
+title: "Choosing the Right Path Ahead: Psalm 85:13 | The Guided Path"
 slug: when-you-need-direction-for-the-next-decision-psalm-85-13
 status: approved
 channel: prayer10
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Direction for the Next Decision: Psalm 85:13"
+queue_title_fixed_at: "2026-12-02"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
