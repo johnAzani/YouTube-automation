@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:06:25Z",
+  "generated_at": "2026-12-02T09:08:42Z",
   "monitor_generated_at": "2026-12-02T04:16:56.118238+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1069,
-    "published_longform": 356,
-    "published_shorts": 713,
-    "public_total": 1067,
-    "queued_longform": 179,
+    "published_total": 1071,
+    "published_longform": 357,
+    "published_shorts": 714,
+    "public_total": 1069,
+    "queued_longform": 180,
     "queued_shorts": 27,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,33 +33,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 126,
-        "published_longform": 39,
-        "published_shorts": 87,
+        "published_total": 128,
+        "published_longform": 40,
+        "published_shorts": 88,
         "thumbnail_pending": 1,
-        "public_total": 125,
-        "queued_longform": 25,
+        "public_total": 127,
+        "queued_longform": 26,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-LUKE2V29",
-        "title": "Say This Luke 2:29 Prayer Before You Sleep | Lay Down The Weight Of Today #Shorts",
-        "format": "short",
-        "youtube_video_id": "3kSfvzrMITc",
-        "watch_url": "https://www.youtube.com/shorts/3kSfvzrMITc",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T02:36:33Z"
-      },
-      "next_queued_longform": {
         "id": "0124",
         "title": "Overwhelmed and Weary at Night: Psalm 61:2-4 | The Secret Place",
-        "words": 1741,
+        "format": "longform",
+        "youtube_video_id": "srqA20HQhko",
+        "watch_url": "https://youtu.be/srqA20HQhko",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T09:07:39Z"
+      },
+      "next_queued_longform": {
+        "id": "0125",
+        "title": "Peace in the Stillness of Midnight: Psalm 85:8 | The Secret Place",
+        "words": 1542,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-psalm55v18",
-        "scripture": "Psalm 55:18",
+        "short": "short-psalm112v7",
+        "scripture": "Psalm 112:7",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0124",
+      "slug": "when-your-heart-is-overwhelmed-psalm-61-night-prayer",
+      "file": "0124-when-your-heart-is-overwhelmed-psalm-61-night-prayer.md",
+      "title": "Overwhelmed and Weary at Night: Psalm 61:2-4 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T09:07:39Z",
+      "youtube_video_id": "srqA20HQhko",
+      "watch_url": "https://youtu.be/srqA20HQhko",
+      "youtu_be_url": "https://youtu.be/srqA20HQhko",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/srqA20HQhko/edit",
+      "thumb_url": "https://i.ytimg.com/vi/srqA20HQhko/hqdefault.jpg",
+      "thumb_text": "THE HIGHER ROCK",
+      "thumbnail_pending": false,
+      "duration_label": "11m 23s",
+      "words": 1741
+    },
+    {
       "id": "SHORT-GUIDEDPSALM25V12",
       "slug": "short-guidedpsalm25v12-guidance-prayer",
       "file": "short-guidedpsalm25v12-guidance-prayer.md",
@@ -771,6 +795,30 @@
       "thumbnail_pending": true,
       "duration_label": "40s",
       "words": 628
+    },
+    {
+      "id": "SHORT-PSALM55V18",
+      "slug": "short-psalm55v18-pre-sleep-prayer",
+      "file": "short-psalm55v18-pre-sleep-prayer.md",
+      "title": "Say This Psalm 55:18 Prayer Before You Sleep | When Conflict Follows You To Bed #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T08:24:30Z",
+      "youtube_video_id": "sRCjt9wV_50",
+      "watch_url": "https://www.youtube.com/shorts/sRCjt9wV_50",
+      "youtu_be_url": "https://youtu.be/sRCjt9wV_50",
+      "shorts_url": "https://www.youtube.com/shorts/sRCjt9wV_50",
+      "studio_url": "https://studio.youtube.com/video/sRCjt9wV_50/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sRCjt9wV_50/hqdefault.jpg",
+      "thumb_text": "DELIVERED \u00b7 IN",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 616
     },
     {
       "id": "SHORT-MIDNIGHTJEREMIAH15V20",
@@ -26349,19 +26397,6 @@
         "words": 780
       },
       {
-        "id": "0124",
-        "slug": "when-your-heart-is-overwhelmed-psalm-61-night-prayer",
-        "file": "0124-when-your-heart-is-overwhelmed-psalm-61-night-prayer.md",
-        "title": "Overwhelmed and Weary at Night: Psalm 61:2-4 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1741
-      },
-      {
         "id": "0125",
         "slug": "peace-in-the-stillness-of-midnight-psalm-85-8",
         "file": "0125-peace-in-the-stillness-of-midnight-psalm-85-8.md",
@@ -28468,6 +28503,32 @@
         "words": 954
       },
       {
+        "id": "0991",
+        "slug": "when-fearful-rumors-wake-you-psalm-112-7",
+        "file": "0991-when-fearful-rumors-wake-you-psalm-112-7.md",
+        "title": "When Fearful Rumors Wake You: Psalm 112:7 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1309
+      },
+      {
+        "id": "0992",
+        "slug": "rest-for-a-weary-mind-after-a-long-day-ecclesiastes-5-12",
+        "file": "0992-rest-for-a-weary-mind-after-a-long-day-ecclesiastes-5-12.md",
+        "title": "Rest for a Weary Mind After a Long Day: Ecclesiastes 5:12",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1430
+      },
+      {
         "id": "1004",
         "slug": "finding-strength-in-the-first-light-psalm-110-3",
         "file": "1004-finding-strength-in-the-first-light-psalm-110-3.md",
@@ -28841,17 +28902,6 @@
         "target_window_utc": "06:14"
       },
       {
-        "short": "short-psalm55v18",
-        "file": "0000-short-psalm55v18.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 55:18",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
         "short": "short-shieldpsalm37v39",
         "file": "0648-short-shieldpsalm37v39.yml",
         "companion_longform_id": "0648",
@@ -28905,6 +28955,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-psalm112v7",
+        "file": "0991-short-psalm112v7.yml",
+        "companion_longform_id": "0991",
+        "scripture": "Psalm 112:7",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
       },
       {
         "short": "short-middayzechariah10v12",

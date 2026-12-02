@@ -2,7 +2,7 @@
 id: '0124'
 title: "Overwhelmed and Weary at Night: Psalm 61:2-4 | The Secret Place"
 slug: when-your-heart-is-overwhelmed-psalm-61-night-prayer
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   source_notes: true
 title_before: "When Sorrow Weighs Down the Soul: Psalm 61:2-4 | The Secret Place"
 queue_title_fixed_at: "2026-11-28"
+published_on: "2026-12-02"
+published_at: "2026-12-02T09:07:39Z"
+youtube_video_id: "srqA20HQhko"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 682.56
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Nighttime Burden and the Cry from Afar
