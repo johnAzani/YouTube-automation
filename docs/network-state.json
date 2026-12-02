@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:37:55Z",
+  "generated_at": "2026-12-02T02:38:05Z",
   "monitor_generated_at": "2026-12-01T19:31:27.552585+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1054,
+    "published_total": 1055,
     "published_longform": 354,
-    "published_shorts": 700,
-    "public_total": 1052,
+    "published_shorts": 701,
+    "public_total": 1053,
     "queued_longform": 177,
-    "queued_shorts": 32,
+    "queued_shorts": 31,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 136,
+        "published_total": 137,
         "published_longform": 46,
-        "published_shorts": 90,
+        "published_shorts": 91,
         "thumbnail_pending": 0,
-        "public_total": 135,
+        "public_total": 136,
         "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MORNINGGENESIS19V27",
-        "title": "Say This Genesis 19:27 Prayer for Fresh Start at Sunrise | Where You Stood Yesterday #Shorts",
+        "id": "SHORT-MORNING2CHRONICLES29V20",
+        "title": "Say This 2 Chronicles 29:20 Prayer for Fresh Start at Sunrise | Steady Hands For Today #Shorts",
         "format": "short",
-        "youtube_video_id": "3scC4VKZWOs",
-        "watch_url": "https://www.youtube.com/shorts/3scC4VKZWOs",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T15:59:58Z"
+        "youtube_video_id": "fHzkTy8UMsY",
+        "watch_url": "https://www.youtube.com/shorts/fHzkTy8UMsY",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T02:36:38Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morning2chronicles29v20",
-        "scripture": "2 Chronicles 29:20",
+        "short": "short-morningexodus34v4",
+        "scripture": "Exodus 34:4",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNING2CHRONICLES29V20",
+      "slug": "short-morning2chronicles29v20-sunrise-prayer",
+      "file": "short-morning2chronicles29v20-sunrise-prayer.md",
+      "title": "Say This 2 Chronicles 29:20 Prayer for Fresh Start at Sunrise | Steady Hands For Today #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T02:36:38Z",
+      "youtube_video_id": "fHzkTy8UMsY",
+      "watch_url": "https://www.youtube.com/shorts/fHzkTy8UMsY",
+      "youtu_be_url": "https://youtu.be/fHzkTy8UMsY",
+      "shorts_url": "https://www.youtube.com/shorts/fHzkTy8UMsY",
+      "studio_url": "https://studio.youtube.com/video/fHzkTy8UMsY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fHzkTy8UMsY/hqdefault.jpg",
+      "thumb_text": "HEAVY DECISIONS WAIT \u00b7 SEEK GOD FIRST",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 628
+    },
     {
       "id": "SHORT-LUKE2V29",
       "slug": "short-luke2v29-pre-sleep-prayer",
@@ -28464,17 +28488,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morning2chronicles29v20",
-        "file": "0000-short-morning2chronicles29v20.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 29:20",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningexodus34v4",
