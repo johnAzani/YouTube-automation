@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:47:00Z",
+  "generated_at": "2026-12-02T17:53:24Z",
   "monitor_generated_at": "2026-12-02T14:49:42.315532+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1092,
+    "published_total": 1093,
     "published_longform": 363,
-    "published_shorts": 729,
-    "public_total": 1090,
+    "published_shorts": 730,
+    "public_total": 1091,
     "queued_longform": 182,
-    "queued_shorts": 38,
+    "queued_shorts": 37,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 102,
+        "published_total": 103,
         "published_longform": 34,
-        "published_shorts": 68,
+        "published_shorts": 69,
         "thumbnail_pending": 0,
-        "public_total": 102,
+        "public_total": 103,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-HEALINGACTS9V32",
-        "title": "Pray This Acts 9:32-35 Healing Prayer for Peace & Strength | Made Whole #Shorts",
+        "id": "SHORT-HEALING2KINGS5V10",
+        "title": "Pray This 2 Kings 5:10-14 Healing Prayer for Peace & Strength | Surrender Your Burden #Shorts",
         "format": "short",
-        "youtube_video_id": "01RoiUXc5jM",
-        "watch_url": "https://www.youtube.com/shorts/01RoiUXc5jM",
+        "youtube_video_id": "J4QT1Bp4j-k",
+        "watch_url": "https://www.youtube.com/shorts/J4QT1Bp4j-k",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T13:44:19Z"
+        "published_at": "2026-12-02T17:52:02Z"
       },
       "next_queued_longform": {
         "id": "0434",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healing2kings5v10",
-        "scripture": "2 Kings 5:10-14",
+        "short": "short-healingisaiah42v3",
+        "scripture": "Isaiah 42:3",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALING2KINGS5V10",
+      "slug": "short-healing2kings5v10-restoration-prayer",
+      "file": "short-healing2kings5v10-restoration-prayer.md",
+      "title": "Pray This 2 Kings 5:10-14 Healing Prayer for Peace & Strength | Surrender Your Burden #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T17:52:02Z",
+      "youtube_video_id": "J4QT1Bp4j-k",
+      "watch_url": "https://www.youtube.com/shorts/J4QT1Bp4j-k",
+      "youtu_be_url": "https://youtu.be/J4QT1Bp4j-k",
+      "shorts_url": "https://www.youtube.com/shorts/J4QT1Bp4j-k",
+      "studio_url": "https://studio.youtube.com/video/J4QT1Bp4j-k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/J4QT1Bp4j-k/hqdefault.jpg",
+      "thumb_text": "WHEN YOU ARE \u00b7 TIRED OF STRIVING",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 634
+    },
     {
       "id": "SHORT-PSALM132V14",
       "slug": "short-psalm132v14-pre-sleep-prayer",
@@ -29342,17 +29366,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healing2kings5v10",
-        "file": "0000-short-healing2kings5v10.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Kings 5:10-14",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingisaiah42v3",
