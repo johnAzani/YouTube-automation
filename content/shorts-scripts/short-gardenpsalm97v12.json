@@ -1,0 +1,276 @@
+{
+  "key": "short-gardenpsalm97v12",
+  "channel": "prayer9",
+  "psalm": 97,
+  "title": [
+    "WHEN WORRY LINGERS IN YOUR HANDS",
+    "A PRAYER OF PRAISE AND HOLINESS"
+  ],
+  "poster": [
+    "REJOICE IN THE LORD",
+    "GIVE THANKS TODAY",
+    "REMEMBER HIS HOLINESS",
+    "PSALM 97:12 PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit forest glade soft morning light",
+    "misty meadow calm countryside sunrise",
+    "golden light over peaceful pine forest",
+    "calm mountain lake gentle reflection daylight",
+    "soft sunlight filtering through quiet trees",
+    "peaceful meadow golden hour twilight"
+  ],
+  "scenes": [
+    {
+      "a": "This lingering worry still sits in your hands.",
+      "img": "short-gardenpsalm97v12-scene-01.jpg",
+      "kicker": "LINGERING WORRY",
+      "sub": "THE WEIGHT STILL IN YOUR HANDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You keep measuring today by what feels uncertain, forgetting the quiet strength of God's purity.",
+      "img": "short-gardenpsalm97v12-scene-02.jpg",
+      "kicker": "UNCERTAIN DAYS",
+      "sub": "REMEMBERING HIS QUIET STRENGTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture speaks directly to our weary heart: Rejoice in the LORD, ye righteous; and give thanks at the remembrance of his holiness.",
+      "img": "short-gardenpsalm97v12-scene-03.jpg",
+      "kicker": "PSALM 97:12",
+      "sub": "GIVE THANKS AT HIS HOLINESS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when trouble clouds our view, turn our thoughts back to Your light.",
+      "img": "short-gardenpsalm97v12-scene-04.jpg",
+      "kicker": "TURN TO HIS LIGHT",
+      "sub": "WHEN TROUBLE CLOUDS YOUR VIEW",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Your holiness never changes, and Your goodness does not fade. Teach us to praise You with honest hearts today, anchored in who You are rather than what we face.",
+      "img": "short-gardenpsalm97v12-scene-05.jpg",
+      "kicker": "UNCHANGING GRACE",
+      "sub": "ANCHORED IN WHO HE IS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. We thank You, Lord, even while this lingering worry still sits in your hands.",
+      "img": "short-gardenpsalm97v12-scene-06.jpg",
+      "kicker": "THANKFUL HEART",
+      "sub": "ENTER HIS GATES WITH PRAISE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "This lingering worry still sits in your hands."
+    ],
+    [
+      3,
+      9,
+      "You keep measuring today by what feels uncertain, forgetting the quiet strength of God's purity."
+    ],
+    [
+      9,
+      15,
+      "Scripture speaks directly to our weary heart: Rejoice in the LORD, ye righteous; and give thanks at the remembrance of his holiness."
+    ],
+    [
+      15,
+      22,
+      "Lord, when trouble clouds our view, turn our thoughts back to Your light."
+    ],
+    [
+      22,
+      30,
+      "Your holiness never changes, and Your goodness does not fade. Teach us to praise You with honest hearts today, anchored in who You are rather than what we face."
+    ],
+    [
+      30,
+      38,
+      "Amen. We thank You, Lord, even while this lingering worry still sits in your hands."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THIS LINGERING WORRY",
+        "STILL SITS IN YOUR HANDS."
+      ],
+      [
+        "WORRY",
+        "HANDS"
+      ],
+      "PSALM 97 : 12"
+    ],
+    [
+      3,
+      9,
+      [
+        "YOU MEASURE TODAY BY UNCERTAINTY,",
+        "FORGETTING THE STRENGTH OF GOD'S PURITY."
+      ],
+      [
+        "UNCERTAINTY",
+        "PURITY"
+      ],
+      "PSALM 97 : 12"
+    ],
+    [
+      9,
+      15,
+      [
+        "REJOICE IN THE LORD, YE RIGHTEOUS;",
+        "GIVE THANKS AT THE REMEMBRANCE",
+        "OF HIS HOLINESS."
+      ],
+      [
+        "REJOICE",
+        "THANKS",
+        "HOLINESS"
+      ],
+      "PSALM 97 : 12"
+    ],
+    [
+      15,
+      22,
+      [
+        "WHEN TROUBLE CLOUDS OUR VIEW,",
+        "TURN OUR THOUGHTS TO YOUR LIGHT."
+      ],
+      [
+        "TROUBLE",
+        "LIGHT"
+      ],
+      "PSALM 97 : 12"
+    ],
+    [
+      22,
+      30,
+      [
+        "YOUR HOLINESS NEVER CHANGES,",
+        "TEACH US TO PRAISE YOU TODAY,",
+        "ANCHORED IN WHO YOU ARE."
+      ],
+      [
+        "CHANGES",
+        "PRAISE",
+        "ANCHORED"
+      ],
+      "PSALM 97 : 12"
+    ],
+    [
+      30,
+      38,
+      [
+        "WE THANK YOU, LORD,",
+        "EVEN WHILE WORRY SITS",
+        "IN YOUR HANDS."
+      ],
+      [
+        "THANK",
+        "WORRY",
+        "HANDS"
+      ],
+      "PSALM 97 : 12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "This lingering worry still sits in your hands.",
+      "kind": "phrase",
+      "words": [
+        "WORRY",
+        "HANDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You keep measuring today by what feels uncertain, forgetting the quiet strength of God's purity.",
+      "kind": "phrase",
+      "words": [
+        "UNCERTAIN",
+        "PURITY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture speaks directly to our weary heart: Rejoice in the LORD, ye righteous; and give thanks at the remembrance of his holiness.",
+      "kind": "phrase",
+      "words": [
+        "REJOICE",
+        "HOLINESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when trouble clouds our view, turn our thoughts back to Your light.",
+      "kind": "phrase",
+      "words": [
+        "TROUBLE",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your holiness never changes, and Your goodness does not fade. Teach us to praise You with honest hearts today, anchored in who You are rather than what we face.",
+      "kind": "phrase",
+      "words": [
+        "HOLINESS",
+        "ANCHORED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. We thank You, Lord, even while this lingering worry still sits in your hands.",
+      "kind": "phrase",
+      "words": [
+        "THANK",
+        "WORRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 97:12"
+}
