@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:50:26Z",
+  "generated_at": "2026-12-02T13:51:57Z",
   "monitor_generated_at": "2026-12-02T09:50:15.294018+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1083,
+    "published_total": 1084,
     "published_longform": 360,
-    "published_shorts": 723,
-    "public_total": 1081,
-    "queued_longform": 179,
+    "published_shorts": 724,
+    "public_total": 1082,
+    "queued_longform": 181,
     "queued_shorts": 32,
     "automations_ok": 13,
     "automations_total": 15,
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 100,
+        "published_total": 101,
         "published_longform": 35,
-        "published_shorts": 65,
-        "thumbnail_pending": 100,
-        "public_total": 100,
-        "queued_longform": 13,
+        "published_shorts": 66,
+        "thumbnail_pending": 101,
+        "public_total": 101,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-FAMILYMATTHEW19V13",
-        "title": "Pray This Matthew 19:13-15 Family Prayer Over Your Home | Placing Them Under His Hand #Shorts",
+        "id": "SHORT-FAMILYEPHESIANS5V22",
+        "title": "Pray This Ephesians 5:22-33 Family Prayer Over Your Home | When Distance Creeps In #Shorts",
         "format": "short",
-        "youtube_video_id": "xdzh8a9ReC8",
-        "watch_url": "https://www.youtube.com/shorts/xdzh8a9ReC8",
+        "youtube_video_id": "7V2LNmFJbP4",
+        "watch_url": "https://www.youtube.com/shorts/7V2LNmFJbP4",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T08:25:01Z"
+        "published_at": "2026-12-02T13:50:15Z"
       },
       "next_queued_longform": {
         "id": "0335",
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYEPHESIANS5V22",
+      "slug": "short-familyephesians5v22-household-prayer",
+      "file": "short-familyephesians5v22-household-prayer.md",
+      "title": "Pray This Ephesians 5:22-33 Family Prayer Over Your Home | When Distance Creeps In #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T13:50:15Z",
+      "youtube_video_id": "7V2LNmFJbP4",
+      "watch_url": "https://www.youtube.com/shorts/7V2LNmFJbP4",
+      "youtu_be_url": "https://youtu.be/7V2LNmFJbP4",
+      "shorts_url": "https://www.youtube.com/shorts/7V2LNmFJbP4",
+      "studio_url": "https://studio.youtube.com/video/7V2LNmFJbP4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7V2LNmFJbP4/hqdefault.jpg",
+      "thumb_text": "A PRAYER FOR \u00b7 MARRIAGE AND",
+      "thumbnail_pending": true,
+      "duration_label": "57s",
+      "words": 641
+    },
     {
       "id": "SHORT-GARDENPSALM68V4",
       "slug": "short-gardenpsalm68v4-thanksgiving-prayer",
@@ -28906,6 +28930,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1613
+      },
+      {
+        "id": "1055",
+        "slug": "generations-anchored-in-truth-titus-2-2-6",
+        "file": "1055-generations-anchored-in-truth-titus-2-2-6.md",
+        "title": "Generations Anchored in Truth: Titus 2:2-6 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 885
+      },
+      {
+        "id": "1056",
+        "slug": "the-promise-for-your-generations-genesis-17-7",
+        "file": "1056-the-promise-for-your-generations-genesis-17-7.md",
+        "title": "The Promise for Your Generations: Genesis 17:7 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1364
       },
       {
         "id": "1068",
