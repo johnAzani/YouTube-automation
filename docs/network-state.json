@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:38:05Z",
+  "generated_at": "2026-12-02T02:43:24Z",
   "monitor_generated_at": "2026-12-01T19:31:27.552585+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1055,
+    "published_total": 1056,
     "published_longform": 354,
-    "published_shorts": 701,
-    "public_total": 1053,
+    "published_shorts": 702,
+    "public_total": 1054,
     "queued_longform": 177,
-    "queued_shorts": 31,
+    "queued_shorts": 30,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 98,
+        "published_total": 99,
         "published_longform": 33,
-        "published_shorts": 65,
+        "published_shorts": 66,
         "thumbnail_pending": 0,
-        "public_total": 98,
+        "public_total": 99,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-HEALINGACTS5V15",
-        "title": "Pray This Acts 5:15-16 Healing Prayer for Peace & Strength | The Hallway Tonight #Shorts",
+        "id": "SHORT-HEALINGACTS14V8",
+        "title": "Pray This Acts 14:8-10 Healing Prayer for Peace & Strength | Stand Upright #Shorts",
         "format": "short",
-        "youtube_video_id": "otv4Bxszi6E",
-        "watch_url": "https://www.youtube.com/shorts/otv4Bxszi6E",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T16:16:11Z"
+        "youtube_video_id": "iu5lzhEICIk",
+        "watch_url": "https://www.youtube.com/shorts/iu5lzhEICIk",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T02:42:12Z"
       },
       "next_queued_longform": {
         "id": "0433",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingacts14v8",
-        "scripture": "Acts 14:8-10",
+        "short": "short-healinghosea14v4",
+        "scripture": "Hosea 14:4-6",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGACTS14V8",
+      "slug": "short-healingacts14v8-restoration-prayer",
+      "file": "short-healingacts14v8-restoration-prayer.md",
+      "title": "Pray This Acts 14:8-10 Healing Prayer for Peace & Strength | Stand Upright #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T02:42:12Z",
+      "youtube_video_id": "iu5lzhEICIk",
+      "watch_url": "https://www.youtube.com/shorts/iu5lzhEICIk",
+      "youtu_be_url": "https://youtu.be/iu5lzhEICIk",
+      "shorts_url": "https://www.youtube.com/shorts/iu5lzhEICIk",
+      "studio_url": "https://studio.youtube.com/video/iu5lzhEICIk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iu5lzhEICIk/hqdefault.jpg",
+      "thumb_text": "SITTING IN WEAKNESS \u00b7 HEARING THE WORD",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 611
+    },
     {
       "id": "SHORT-MORNING2CHRONICLES29V20",
       "slug": "short-morning2chronicles29v20-sunrise-prayer",
@@ -28334,17 +28358,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-healingacts14v8",
-        "file": "0000-short-healingacts14v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 14:8-10",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healinghosea14v4",
