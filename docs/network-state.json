@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:32:02Z",
+  "generated_at": "2026-12-02T08:52:18Z",
   "monitor_generated_at": "2026-12-02T04:16:56.118238+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1067,
+    "published_total": 1068,
     "published_longform": 356,
-    "published_shorts": 711,
-    "public_total": 1065,
+    "published_shorts": 712,
+    "public_total": 1066,
     "queued_longform": 179,
-    "queued_shorts": 26,
+    "queued_shorts": 27,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 95,
+        "published_total": 96,
         "published_longform": 32,
-        "published_shorts": 63,
+        "published_shorts": 64,
         "thumbnail_pending": 0,
-        "public_total": 95,
+        "public_total": 96,
         "queued_longform": 14,
         "queued_other": 5,
-        "queued_shorts": 1
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0635",
-        "title": "Delivered From Hidden Traps: Psalm 124:6-8 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "C5T8MLEfXLE",
-        "watch_url": "https://youtu.be/C5T8MLEfXLE",
+        "id": "SHORT-SHIELDLUKE12V4",
+        "title": "Pray This Luke 12:4-7 Prayer for Divine Protection | The Threat Facing Your Heart #Shorts",
+        "format": "short",
+        "youtube_video_id": "w2RPih-ioKU",
+        "watch_url": "https://www.youtube.com/shorts/w2RPih-ioKU",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T03:45:45Z"
+        "published_at": "2026-12-02T08:51:06Z"
       },
       "next_queued_longform": {
         "id": "0636",
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDLUKE12V4",
+      "slug": "short-shieldluke12v4-protection-prayer",
+      "file": "short-shieldluke12v4-protection-prayer.md",
+      "title": "Pray This Luke 12:4-7 Prayer for Divine Protection | The Threat Facing Your Heart #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T08:51:06Z",
+      "youtube_video_id": "w2RPih-ioKU",
+      "watch_url": "https://www.youtube.com/shorts/w2RPih-ioKU",
+      "youtu_be_url": "https://youtu.be/w2RPih-ioKU",
+      "shorts_url": "https://www.youtube.com/shorts/w2RPih-ioKU",
+      "studio_url": "https://studio.youtube.com/video/w2RPih-ioKU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/w2RPih-ioKU/hqdefault.jpg",
+      "thumb_text": "WHEN HUMAN THREATS \u00b7 LOOM",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 600
+    },
     {
       "id": "SHORT-PROVISIONISAIAH62V8",
       "slug": "short-provisionisaiah62v8-stewardship-prayer",
@@ -28808,6 +28832,17 @@
         "file": "0648-short-shieldpsalm37v39.yml",
         "companion_longform_id": "0648",
         "scripture": "Psalm 37:39-40",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shield2samuel22v3",
+        "file": "0649-short-shield2samuel22v3.yml",
+        "companion_longform_id": "0649",
+        "scripture": "2 Samuel 22:3",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",

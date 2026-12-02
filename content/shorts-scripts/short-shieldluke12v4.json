@@ -1,0 +1,270 @@
+{
+  "key": "short-shieldluke12v4",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "FREEDOM FROM MAN'S THREAT",
+    "LUKE 12:4-7 PRAYER"
+  ],
+  "poster": [
+    "WHEN HUMAN THREATS LOOM",
+    "STAND IN GOD'S VALUE",
+    "LUKE 12:4-7",
+    "THE COVENANT SHIELD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "golden light rays through dramatic cloud mountain landscape",
+    "peaceful mountain river at sunrise quiet waters",
+    "ancient stone watchtower on misty cliff cinematic",
+    "sunlit alpine valley green valley rays of light",
+    "calm lake mountain reflection golden hour sunlight",
+    "dramatic sky golden sunbeam over quiet pine forest"
+  ],
+  "scenes": [
+    {
+      "a": "The threat facing your heart carries no power.",
+      "img": "short-shieldluke12v4-scene-01.jpg",
+      "kicker": "NO POWER",
+      "sub": "THE THREAT FACING YOUR HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Hear the Lord: Are not five sparrows sold for two farthings, and not one of them is forgotten before God?",
+      "img": "short-shieldluke12v4-scene-02.jpg",
+      "kicker": "LUKE 12:6",
+      "sub": "NOT ONE IS FORGOTTEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But even the very hairs of your head are all numbered. Fear not therefore: ye are of more value than many sparrows.",
+      "img": "short-shieldluke12v4-scene-03.jpg",
+      "kicker": "LUKE 12:7",
+      "sub": "MORE VALUE THAN SPARROWS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Heavenly Father, when harsh human opinions threaten to shake us, anchor our souls in Your constant, loving oversight.",
+      "img": "short-shieldluke12v4-scene-04.jpg",
+      "kicker": "DIVINE COVERING",
+      "sub": "ANCHOR OUR SOULS IN YOU",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "You count every single hair upon our heads and hold us close.",
+      "img": "short-shieldluke12v4-scene-05.jpg",
+      "kicker": "HELD CLOSE",
+      "sub": "EVERY HAIR NUMBERED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Shield us from the fear of man today, knowing that the threat facing your heart carries no power. Amen.",
+      "img": "short-shieldluke12v4-scene-06.jpg",
+      "kicker": "SAFE SHELTER",
+      "sub": "UNDER HIS COVERING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The threat facing your heart carries no power."
+    ],
+    [
+      3,
+      10,
+      "Hear the Lord: Are not five sparrows sold for two farthings, and not one of them is forgotten before God?"
+    ],
+    [
+      10,
+      18,
+      "But even the very hairs of your head are all numbered. Fear not therefore: ye are of more value than many sparrows."
+    ],
+    [
+      18,
+      25,
+      "Heavenly Father, when harsh human opinions threaten to shake us, anchor our souls in Your constant, loving oversight."
+    ],
+    [
+      25,
+      31,
+      "You count every single hair upon our heads and hold us close."
+    ],
+    [
+      31,
+      38,
+      "Shield us from the fear of man today, knowing that the threat facing your heart carries no power. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE THREAT FACING",
+        "YOUR HEART CARRIES",
+        "NO POWER"
+      ],
+      [
+        "POWER"
+      ],
+      "LUKE 12 : 4-7"
+    ],
+    [
+      3,
+      10,
+      [
+        "NOT ONE SPARROW",
+        "IS FORGOTTEN",
+        "BEFORE GOD"
+      ],
+      [
+        "FORGOTTEN"
+      ],
+      "LUKE 12 : 6"
+    ],
+    [
+      10,
+      18,
+      [
+        "EVERY HAIR NUMBERED",
+        "YE ARE OF MORE VALUE",
+        "THAN SPARROWS"
+      ],
+      [
+        "NUMBERED",
+        "VALUE"
+      ],
+      "LUKE 12 : 7"
+    ],
+    [
+      18,
+      25,
+      [
+        "ANCHOR OUR SOULS IN YOUR",
+        "CONSTANT LOVING OVERSIGHT"
+      ],
+      [
+        "ANCHOR"
+      ],
+      "LUKE 12 : 4-7"
+    ],
+    [
+      25,
+      31,
+      [
+        "YOU COUNT EVERY HAIR",
+        "AND HOLD US CLOSE"
+      ],
+      [
+        "HOLD"
+      ],
+      "LUKE 12 : 4-7"
+    ],
+    [
+      31,
+      38,
+      [
+        "SHIELD US FROM FEAR",
+        "THIS THREAT CARRIES",
+        "NO POWER"
+      ],
+      [
+        "SHIELD",
+        "POWER"
+      ],
+      "LUKE 12 : 4-7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The threat facing your heart carries no power.",
+      "kind": "phrase",
+      "words": [
+        "THREAT",
+        "POWER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the Lord: Are not five sparrows sold for two farthings, and not one of them is forgotten before God?",
+      "kind": "phrase",
+      "words": [
+        "SPARROWS",
+        "FORGOTTEN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "But even the very hairs of your head are all numbered. Fear not therefore: ye are of more value than many sparrows.",
+      "kind": "phrase",
+      "words": [
+        "NUMBERED",
+        "VALUE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Heavenly Father, when harsh human opinions threaten to shake us, anchor our souls in Your constant, loving oversight.",
+      "kind": "phrase",
+      "words": [
+        "ANCHOR",
+        "OVERSIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You count every single hair upon our heads and hold us close.",
+      "kind": "phrase",
+      "words": [
+        "COUNT",
+        "HOLD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Shield us from the fear of man today, knowing that the threat facing your heart carries no power. Amen.",
+      "kind": "phrase",
+      "words": [
+        "SHIELD",
+        "POWER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 12:4-7"
+}
