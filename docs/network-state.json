@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:07:53Z",
+  "generated_at": "2026-12-02T08:12:17Z",
   "monitor_generated_at": "2026-12-02T04:16:56.118238+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1064,
+    "published_total": 1065,
     "published_longform": 356,
-    "published_shorts": 708,
-    "public_total": 1062,
+    "published_shorts": 709,
+    "public_total": 1063,
     "queued_longform": 178,
     "queued_shorts": 26,
     "automations_ok": 11,
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 112,
+        "published_total": 113,
         "published_longform": 40,
-        "published_shorts": 72,
-        "thumbnail_pending": 111,
-        "public_total": 112,
+        "published_shorts": 73,
+        "thumbnail_pending": 112,
+        "public_total": 113,
         "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0239",
-        "title": "Breaking the Pitcher in the Night: Judges 7:19-21 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "GWOUDFHHNTI",
-        "watch_url": "https://youtu.be/GWOUDFHHNTI",
+        "id": "SHORT-MIDNIGHTJEREMIAH15V20",
+        "title": "Pray This Jeremiah 15:20 Midnight Prayer | Your Quiet Room Tonight #Shorts",
+        "format": "short",
+        "youtube_video_id": "dXx98qOSmxA",
+        "watch_url": "https://www.youtube.com/shorts/dXx98qOSmxA",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T03:21:32Z"
+        "published_at": "2026-12-02T08:11:00Z"
       },
       "next_queued_longform": {
         "id": "0240",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightjeremiah15v20",
-        "scripture": "Jeremiah 15:20",
+        "short": "short-midnightrevelation16v15",
+        "scripture": "Revelation 16:15",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJEREMIAH15V20",
+      "slug": "short-midnightjeremiah15v20-midnight-prayer",
+      "file": "short-midnightjeremiah15v20-midnight-prayer.md",
+      "title": "Pray This Jeremiah 15:20 Midnight Prayer | Your Quiet Room Tonight #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T08:11:00Z",
+      "youtube_video_id": "dXx98qOSmxA",
+      "watch_url": "https://www.youtube.com/shorts/dXx98qOSmxA",
+      "youtu_be_url": "https://youtu.be/dXx98qOSmxA",
+      "shorts_url": "https://www.youtube.com/shorts/dXx98qOSmxA",
+      "studio_url": "https://studio.youtube.com/video/dXx98qOSmxA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dXx98qOSmxA/hqdefault.jpg",
+      "thumb_text": "THEY SHALL NOT \u00b7 PREVAIL AGAINST YOU",
+      "thumbnail_pending": true,
+      "duration_label": "53s",
+      "words": 629
+    },
     {
       "id": "SHORT-MIDDAYLUKE22V32",
       "slug": "short-middayluke22v32-midday-prayer",
@@ -28664,10 +28688,10 @@
         "target_window_utc": "12:14"
       },
       {
-        "short": "short-midnightjeremiah15v20",
-        "file": "0000-short-midnightjeremiah15v20.yml",
+        "short": "short-midnightrevelation16v15",
+        "file": "0000-short-midnightrevelation16v15.yml",
         "companion_longform_id": "",
-        "scripture": "Jeremiah 15:20",
+        "scripture": "Revelation 16:15",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
