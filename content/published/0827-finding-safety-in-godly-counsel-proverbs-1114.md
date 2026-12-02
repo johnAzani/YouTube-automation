@@ -2,7 +2,7 @@
 id: 0827
 title: 'Finding Safety in Godly Counsel: Proverbs 11:14 | The Guided Path'
 slug: finding-safety-in-godly-counsel-proverbs-1114
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-02"
+published_at: "2026-12-02T14:34:41Z"
+youtube_video_id: "eSsRPT8CgJo"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 373.79
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "poster"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
