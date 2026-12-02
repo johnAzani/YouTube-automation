@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE BURDENED MIND", "A PRAYER OF", "HONEST THANKS", "FOR TODAY"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-09T09:50:09Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That sharp anxiety is lingering here again. It feels like a heavy fog that just refuses to lift from your thoughts. Sing unto the LORD, O ye saints of his, and give thanks at the remembrance of his holiness. Lord, even in this confusion, I choose to praise You because Your nature is pure. Help me to stop staring at my own trouble and look toward Your perfect goodness instead. Even if this feeling remains, You are steady, and I find my rest in You. Amen. That sharp anxiety is lingering here again.

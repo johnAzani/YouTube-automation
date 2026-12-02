@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["DELIVERED", "IN", "PEACE", "TONIGHT"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Tonight the battle followed you to bed. Your chest feels tight with words left unsaid, and the noise of today keeps echoing in the dark. Scripture speaks peace into your quiet room: He hath delivered my soul in peace from the battle that was against me: for there were many with me. Lord, release this tired heart from every fight it carried across the threshold. You stand between my weary spirit and the turmoil I could not resolve before sleep. Send Your unseen peace to surround this room, disarming every fear before midnight. Grant quiet rest tonight, delivered from the battle that followed me to bed. Amen.
