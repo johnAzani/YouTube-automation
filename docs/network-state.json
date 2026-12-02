@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:46:13Z",
+  "generated_at": "2026-12-02T02:47:54Z",
   "monitor_generated_at": "2026-12-02T02:44:48.734609+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1056,
+    "published_total": 1057,
     "published_longform": 354,
-    "published_shorts": 702,
-    "public_total": 1054,
+    "published_shorts": 703,
+    "public_total": 1055,
     "queued_longform": 177,
-    "queued_shorts": 30,
+    "queued_shorts": 29,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 92,
+        "published_total": 93,
         "published_longform": 27,
-        "published_shorts": 65,
-        "thumbnail_pending": 92,
-        "public_total": 92,
+        "published_shorts": 66,
+        "thumbnail_pending": 93,
+        "public_total": 93,
         "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM106V1",
-        "title": "Pray This Psalm 106:1 Prayer of Thanksgiving | This Quiet Hour #Shorts",
+        "id": "SHORT-GARDENPSALM144V9",
+        "title": "Pray This Psalm 144:9 Prayer of Thanksgiving | When Your Quiet Room Feels Heavy #Shorts",
         "format": "short",
-        "youtube_video_id": "7tfeNVnf7uE",
-        "watch_url": "https://www.youtube.com/shorts/7tfeNVnf7uE",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T16:30:02Z"
+        "youtube_video_id": "dmvjb007pAE",
+        "watch_url": "https://www.youtube.com/shorts/dmvjb007pAE",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T02:46:35Z"
       },
       "next_queued_longform": {
         "id": "0727",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm144v9",
-        "scripture": "Psalm 144:9",
+        "short": "short-gardenpsalm68v4",
+        "scripture": "Psalm 68:4",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM144V9",
+      "slug": "short-gardenpsalm144v9-thanksgiving-prayer",
+      "file": "short-gardenpsalm144v9-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 144:9 Prayer of Thanksgiving | When Your Quiet Room Feels Heavy #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T02:46:35Z",
+      "youtube_video_id": "dmvjb007pAE",
+      "watch_url": "https://www.youtube.com/shorts/dmvjb007pAE",
+      "youtu_be_url": "https://youtu.be/dmvjb007pAE",
+      "shorts_url": "https://www.youtube.com/shorts/dmvjb007pAE",
+      "studio_url": "https://studio.youtube.com/video/dmvjb007pAE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dmvjb007pAE/hqdefault.jpg",
+      "thumb_text": "A NEW SONG \u00b7 PSALM 144:9",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 641
+    },
     {
       "id": "SHORT-HEALINGACTS14V8",
       "slug": "short-healingacts14v8-restoration-prayer",
@@ -28336,17 +28360,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm144v9",
-        "file": "0000-short-gardenpsalm144v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 144:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm68v4",
