@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A PRAYER FOR", "MARRIAGE AND", "GENTLE PEACE", "IN YOUR HOME"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-09T14:49:30Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 A quiet tension fills your home tonight. When distance or sharp words creep between husband and wife, God's word restores gentle unity. Husbands, love your wives, even as Christ also loved the church, and gave himself for it; Nevertheless let every one of you in particular so love his wife even as himself; and the wife see that she reverence her husband. Lord, heal the quiet rifts in our marriage today. Soften our hearts, strip away all stubborn pride, and teach us to honor one another in patience and grace. Cover our household with Your peaceful presence. Amen. A quiet tension fills your home.

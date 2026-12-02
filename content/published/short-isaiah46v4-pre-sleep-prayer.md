@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["HEAVY HANDS", "GOD CARRIES YOU", "THROUGH EVERY AGE", "PEACEFUL REST"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Tonight your weary hands can finally let go. You do not have to carry tomorrow into this dark room. God speaks to your heart: And even to your old age I am he; and even to hoar hairs will I carry you: I have made, and I will bear; even I will carry, and will deliver you. Lord, as the stillness settles, I give You the weight I cannot lift. You made me, You know my frame, and You will hold me through every season. Deliver my anxious mind into Your rest. Amen. Tonight your weary hands can finally let go.
