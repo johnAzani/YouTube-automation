@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:52:18Z",
+  "generated_at": "2026-12-02T09:06:25Z",
   "monitor_generated_at": "2026-12-02T04:16:56.118238+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1068,
+    "published_total": 1069,
     "published_longform": 356,
-    "published_shorts": 712,
-    "public_total": 1066,
+    "published_shorts": 713,
+    "public_total": 1067,
     "queued_longform": 179,
     "queued_shorts": 27,
     "automations_ok": 11,
@@ -620,23 +620,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 90,
+        "published_total": 91,
         "published_longform": 27,
-        "published_shorts": 63,
+        "published_shorts": 64,
         "thumbnail_pending": 0,
-        "public_total": 90,
+        "public_total": 91,
         "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPSALM119V34",
-        "title": "Pray This Psalm 119:34 Prayer for God's Guidance | When Obedience Feels Distant #Shorts",
+        "id": "SHORT-GUIDEDPSALM25V12",
+        "title": "Pray This Psalm 25:12 Prayer for God's Guidance | The Way To Choose #Shorts",
         "format": "short",
-        "youtube_video_id": "-IUdz7LInVw",
-        "watch_url": "https://www.youtube.com/shorts/-IUdz7LInVw",
+        "youtube_video_id": "wLfH3r3ZoVY",
+        "watch_url": "https://www.youtube.com/shorts/wLfH3r3ZoVY",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T02:50:15Z"
+        "published_at": "2026-12-02T09:04:56Z"
       },
       "next_queued_longform": {
         "id": "0827",
@@ -645,8 +645,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedpsalm25v12",
-        "scripture": "Psalm 25:12",
+        "short": "short-guidedpsalm25v8",
+        "scripture": "Psalm 25:8",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPSALM25V12",
+      "slug": "short-guidedpsalm25v12-guidance-prayer",
+      "file": "short-guidedpsalm25v12-guidance-prayer.md",
+      "title": "Pray This Psalm 25:12 Prayer for God's Guidance | The Way To Choose #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T09:04:56Z",
+      "youtube_video_id": "wLfH3r3ZoVY",
+      "watch_url": "https://www.youtube.com/shorts/wLfH3r3ZoVY",
+      "youtu_be_url": "https://youtu.be/wLfH3r3ZoVY",
+      "shorts_url": "https://www.youtube.com/shorts/wLfH3r3ZoVY",
+      "studio_url": "https://studio.youtube.com/video/wLfH3r3ZoVY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wLfH3r3ZoVY/hqdefault.jpg",
+      "thumb_text": "PRAYER FOR WISDOM \u00b7 PSALM 25:12",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 621
+    },
     {
       "id": "SHORT-SHIELDLUKE12V4",
       "slug": "short-shieldluke12v4-protection-prayer",
@@ -28861,10 +28885,10 @@
         "target_window_utc": "09:44"
       },
       {
-        "short": "short-guidedpsalm25v12",
-        "file": "0847-short-guidedpsalm25v12.yml",
-        "companion_longform_id": "0847",
-        "scripture": "Psalm 25:12",
+        "short": "short-guidedpsalm25v8",
+        "file": "0848-short-guidedpsalm25v8.yml",
+        "companion_longform_id": "0848",
+        "scripture": "Psalm 25:8",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
@@ -28872,10 +28896,10 @@
         "target_window_utc": "18:44"
       },
       {
-        "short": "short-guidedpsalm25v8",
-        "file": "0848-short-guidedpsalm25v8.yml",
-        "companion_longform_id": "0848",
-        "scripture": "Psalm 25:8",
+        "short": "short-guidedpsalm85v13",
+        "file": "0849-short-guidedpsalm85v13.yml",
+        "companion_longform_id": "0849",
+        "scripture": "Psalm 85:13",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
