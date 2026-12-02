@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:10:41Z",
+  "generated_at": "2026-12-02T09:18:27Z",
   "monitor_generated_at": "2026-12-02T04:16:56.118238+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1073,
-    "published_longform": 358,
-    "published_shorts": 715,
-    "public_total": 1071,
-    "queued_longform": 179,
-    "queued_shorts": 26,
+    "published_total": 1075,
+    "published_longform": 359,
+    "published_shorts": 716,
+    "public_total": 1073,
+    "queued_longform": 178,
+    "queued_shorts": 25,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -358,33 +358,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 99,
-        "published_longform": 33,
-        "published_shorts": 66,
+        "published_total": 101,
+        "published_longform": 34,
+        "published_shorts": 67,
         "thumbnail_pending": 0,
-        "public_total": 99,
-        "queued_longform": 15,
+        "public_total": 101,
+        "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-HEALINGACTS14V8",
-        "title": "Pray This Acts 14:8-10 Healing Prayer for Peace & Strength | Stand Upright #Shorts",
-        "format": "short",
-        "youtube_video_id": "iu5lzhEICIk",
-        "watch_url": "https://www.youtube.com/shorts/iu5lzhEICIk",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T02:42:12Z"
-      },
-      "next_queued_longform": {
         "id": "0433",
         "title": "When Oppression Weighs Down Body and Mind: Acts 10:38",
-        "words": 1317,
+        "format": "longform",
+        "youtube_video_id": "DmkoDdqqvVI",
+        "watch_url": "https://youtu.be/DmkoDdqqvVI",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T09:16:58Z"
+      },
+      "next_queued_longform": {
+        "id": "0434",
+        "title": "Health to Your Body and Strength to Your Bones: Proverbs 3:7-8",
+        "words": 1089,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healinghosea14v4",
-        "scripture": "Hosea 14:4-6",
+        "short": "short-healingisaiah42v3",
+        "scripture": "Isaiah 42:3",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0433",
+      "slug": "when-oppression-weighs-down-body-and-mind-acts-10-38",
+      "file": "0433-when-oppression-weighs-down-body-and-mind-acts-10-38.md",
+      "title": "When Oppression Weighs Down Body and Mind: Acts 10:38",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T09:16:58Z",
+      "youtube_video_id": "DmkoDdqqvVI",
+      "watch_url": "https://youtu.be/DmkoDdqqvVI",
+      "youtu_be_url": "https://youtu.be/DmkoDdqqvVI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/DmkoDdqqvVI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DmkoDdqqvVI/hqdefault.jpg",
+      "thumb_text": "HE HEALED THEM ALL",
+      "thumbnail_pending": false,
+      "duration_label": "9m 09s",
+      "words": 1317
+    },
+    {
       "id": "0908",
       "slug": "satisfied-when-i-awake-psalm-17-15-the-morning-altar",
       "file": "0908-satisfied-when-i-awake-psalm-17-15-the-morning-altar.md",
@@ -843,6 +867,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 616
+    },
+    {
+      "id": "SHORT-HEALINGHOSEA14V4",
+      "slug": "short-healinghosea14v4-restoration-prayer",
+      "file": "short-healinghosea14v4-restoration-prayer.md",
+      "title": "Pray This Hosea 14:4-6 Healing Prayer for Peace & Strength | Beauty Restored #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T08:15:06Z",
+      "youtube_video_id": "84LOmxAIOuU",
+      "watch_url": "https://www.youtube.com/shorts/84LOmxAIOuU",
+      "youtu_be_url": "https://youtu.be/84LOmxAIOuU",
+      "shorts_url": "https://www.youtube.com/shorts/84LOmxAIOuU",
+      "studio_url": "https://studio.youtube.com/video/84LOmxAIOuU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/84LOmxAIOuU/hqdefault.jpg",
+      "thumb_text": "GOD HEALS \u00b7 FREELY LOVES",
+      "thumbnail_pending": false,
+      "duration_label": "42s",
+      "words": 614
     },
     {
       "id": "SHORT-MIDNIGHTJEREMIAH15V20",
@@ -26991,19 +27039,6 @@
         "words": 1487
       },
       {
-        "id": "0433",
-        "slug": "when-oppression-weighs-down-body-and-mind-acts-10-38",
-        "file": "0433-when-oppression-weighs-down-body-and-mind-acts-10-38.md",
-        "title": "When Oppression Weighs Down Body and Mind: Acts 10:38",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1317
-      },
-      {
         "id": "0434",
         "slug": "health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8",
         "file": "0434-health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8.md",
@@ -28770,17 +28805,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-healinghosea14v4",
-        "file": "0000-short-healinghosea14v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Hosea 14:4-6",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingisaiah42v3",
