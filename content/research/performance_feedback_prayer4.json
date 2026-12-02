@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T19:13:32.018461+00:00",
-  "as_of": "2026-12-01",
+  "generated_at": "2026-12-02T03:52:03.354592+00:00",
+  "as_of": "2026-12-02",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 20,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 109,
+    "receipt_video_ids": 112,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 20,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 8,
+    "longform_too_young_or_undated": 6,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -34,12 +34,12 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 30,
+    "measured_shorts": 28,
     "total_shorts": 30,
     "sufficient_data": true,
     "avg_views": 7.0,
     "median_views": 6,
-    "total_views": 209,
+    "total_views": 195,
     "minimum_age_days": 2,
     "by_book": {
       "1 peter": {
@@ -65,7 +65,7 @@
       "daniel": {
         "shorts": 2,
         "avg_views": 12.0,
-        "ratio": 1.361
+        "ratio": 1.362
       },
       "hebrews": {
         "shorts": 1,
@@ -94,8 +94,8 @@
       },
       "luke": {
         "shorts": 1,
-        "avg_views": 2.0,
-        "ratio": 0.762
+        "avg_views": 3.0,
+        "ratio": 0.81
       },
       "matthew": {
         "shorts": 2,
@@ -113,20 +113,20 @@
         "ratio": 0.762
       },
       "psalm": {
-        "shorts": 10,
-        "avg_views": 7.7,
-        "ratio": 1.088
+        "shorts": 8,
+        "avg_views": 7.8,
+        "ratio": 1.09
       }
     },
     "by_theme": {
       "midnight_vigil": {
-        "shorts": 30,
+        "shorts": 28,
         "avg_views": 7.0,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Micah runs 1.8x this channel's average Short (7 views over 30 Shorts); its passages are written first."
+      "Shorts: Micah runs 1.8x this channel's average Short (7 views over 28 Shorts); its passages are written first."
     ]
   },
   "guidance": [
