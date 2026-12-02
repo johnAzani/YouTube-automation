@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:35:51Z",
+  "generated_at": "2026-12-02T02:36:12Z",
   "monitor_generated_at": "2026-12-01T19:31:27.552585+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1052,
+    "published_total": 1053,
     "published_longform": 354,
-    "published_shorts": 698,
-    "public_total": 1050,
+    "published_shorts": 699,
+    "public_total": 1051,
     "queued_longform": 177,
-    "queued_shorts": 34,
+    "queued_shorts": 33,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 113,
+        "published_total": 114,
         "published_longform": 42,
-        "published_shorts": 71,
+        "published_shorts": 72,
         "thumbnail_pending": 0,
-        "public_total": 113,
+        "public_total": 114,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "0953",
-        "title": "Abiding in the Vine at Noon: John 15:5 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "ppqavkm6wEg",
-        "watch_url": "https://youtu.be/ppqavkm6wEg",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T16:54:20Z"
+        "id": "SHORT-MIDDAYISAIAH49V4",
+        "title": "Say This Isaiah 49:4 Prayer for Strength at Noon | When Your Effort Feels Wasted #Shorts",
+        "format": "short",
+        "youtube_video_id": "EecsC2ccsWw",
+        "watch_url": "https://www.youtube.com/shorts/EecsC2ccsWw",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T02:35:02Z"
       },
       "next_queued_longform": {
         "id": "0954",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayisaiah49v4",
-        "scripture": "Isaiah 49:4",
+        "short": "short-middayluke22v32",
+        "scripture": "Luke 22:32",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYISAIAH49V4",
+      "slug": "short-middayisaiah49v4-midday-prayer",
+      "file": "short-middayisaiah49v4-midday-prayer.md",
+      "title": "Say This Isaiah 49:4 Prayer for Strength at Noon | When Your Effort Feels Wasted #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T02:35:02Z",
+      "youtube_video_id": "EecsC2ccsWw",
+      "watch_url": "https://www.youtube.com/shorts/EecsC2ccsWw",
+      "youtu_be_url": "https://youtu.be/EecsC2ccsWw",
+      "shorts_url": "https://www.youtube.com/shorts/EecsC2ccsWw",
+      "studio_url": "https://studio.youtube.com/video/EecsC2ccsWw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EecsC2ccsWw/hqdefault.jpg",
+      "thumb_text": "FEELING LIKE YOUR \u00b7 WORK WAS IN VAIN?",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 612
+    },
     {
       "id": "SHORT-FAMILYDEUTERONOMY6V4",
       "slug": "short-familydeuteronomy6v4-household-prayer",
@@ -28361,17 +28385,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middayisaiah49v4",
-        "file": "0000-short-middayisaiah49v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 49:4",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayluke22v32",
