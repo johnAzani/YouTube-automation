@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:52:04Z",
+  "generated_at": "2026-12-02T17:45:15Z",
   "monitor_generated_at": "2026-12-02T14:49:42.315532+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1089,
+    "published_total": 1090,
     "published_longform": 363,
-    "published_shorts": 726,
-    "public_total": 1087,
-    "queued_longform": 178,
-    "queued_shorts": 31,
+    "published_shorts": 727,
+    "public_total": 1088,
+    "queued_longform": 182,
+    "queued_shorts": 41,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -106,9 +106,9 @@
         "published_shorts": 93,
         "thumbnail_pending": 0,
         "public_total": 139,
-        "queued_longform": 27,
+        "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-MORNINGPSALM110V3",
@@ -174,9 +174,9 @@
         "published_shorts": 74,
         "thumbnail_pending": 0,
         "public_total": 116,
-        "queued_longform": 12,
+        "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-MIDDAYLUKE22V43",
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 114,
+        "published_total": 115,
         "published_longform": 40,
-        "published_shorts": 74,
-        "thumbnail_pending": 113,
-        "public_total": 114,
+        "published_shorts": 75,
+        "thumbnail_pending": 114,
+        "public_total": 115,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT1THESSALONIANS5V5",
-        "title": "Pray This 1 Thessalonians 5:5-8 Midnight Prayer | That Heavy Fog #Shorts",
+        "id": "SHORT-MIDNIGHTJEREMIAH42V11",
+        "title": "Pray This Jeremiah 42:11 Midnight Prayer | The Lord Saves #Shorts",
         "format": "short",
-        "youtube_video_id": "mBHsAnLIBoo",
-        "watch_url": "https://www.youtube.com/shorts/mBHsAnLIBoo",
+        "youtube_video_id": "_tSpIf6VYOM",
+        "watch_url": "https://www.youtube.com/shorts/_tSpIf6VYOM",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T13:40:02Z"
+        "published_at": "2026-12-02T17:44:01Z"
       },
       "next_queued_longform": {
         "id": "0240",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightjeremiah42v11",
-        "scripture": "Jeremiah 42:11",
+        "short": "short-midnightluke21v36",
+        "scripture": "Luke 21:36",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -365,7 +365,7 @@
         "public_total": 102,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-HEALINGACTS9V32",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingisaiah42v3",
-        "scripture": "Isaiah 42:3",
+        "short": "short-healing2kings5v10",
+        "scripture": "2 Kings 5:10-14",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -431,9 +431,9 @@
         "published_shorts": 65,
         "thumbnail_pending": 0,
         "public_total": 101,
-        "queued_longform": 15,
+        "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "0535",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionproverbs22v4",
-        "scripture": "Proverbs 22:4",
+        "short": "short-provisiondeuteronomy30v9",
+        "scripture": "Deuteronomy 30:9",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -489,7 +489,7 @@
         "published_shorts": 64,
         "thumbnail_pending": 0,
         "public_total": 97,
-        "queued_longform": 14,
+        "queued_longform": 15,
         "queued_other": 5,
         "queued_shorts": 2
       },
@@ -559,7 +559,7 @@
         "public_total": 96,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 6
       },
       "latest_video": {
         "id": "SHORT-GARDENPSALM68V4",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm97v12",
-        "scripture": "Psalm 97:12",
+        "short": "short-gardenpsalm107v21",
+        "scripture": "Psalm 107:21-22",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -627,7 +627,7 @@
         "public_total": 93,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 5
       },
       "latest_video": {
         "id": "0827",
@@ -645,8 +645,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedpsalm85v13",
-        "scripture": "Psalm 85:13",
+        "short": "short-guidedisaiah11v2",
+        "scripture": "Isaiah 11:2",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJEREMIAH42V11",
+      "slug": "short-midnightjeremiah42v11-midnight-prayer",
+      "file": "short-midnightjeremiah42v11-midnight-prayer.md",
+      "title": "Pray This Jeremiah 42:11 Midnight Prayer | The Lord Saves #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T17:44:01Z",
+      "youtube_video_id": "_tSpIf6VYOM",
+      "watch_url": "https://www.youtube.com/shorts/_tSpIf6VYOM",
+      "youtu_be_url": "https://youtu.be/_tSpIf6VYOM",
+      "shorts_url": "https://www.youtube.com/shorts/_tSpIf6VYOM",
+      "studio_url": "https://studio.youtube.com/video/_tSpIf6VYOM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_tSpIf6VYOM/hqdefault.jpg",
+      "thumb_text": "FEAR NOT THE KING \u00b7 OF BABYLON",
+      "thumbnail_pending": true,
+      "duration_label": "43s",
+      "words": 622
+    },
     {
       "id": "0636",
       "slug": "unshakable-stability-in-uncertain-times-psalm-16-8",
@@ -27843,6 +27867,19 @@
         "words": 1178
       },
       {
+        "id": "0652",
+        "slug": "a-refuge-when-overwhelmed-by-trials-psalm-71-1-2",
+        "file": "0652-a-refuge-when-overwhelmed-by-trials-psalm-71-1-2.md",
+        "title": "A Refuge When Overwhelmed by Trials: Psalm 71:1-2",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1549
+      },
+      {
         "id": "0728",
         "slug": "a-new-song-when-your-spirit-is-quiet-psalm-96-1-4",
         "file": "0728-a-new-song-when-your-spirit-is-quiet-psalm-96-1-4.md",
@@ -28935,6 +28972,19 @@
         "words": 1309
       },
       {
+        "id": "1006",
+        "slug": "morning-worship-and-your-day-with-god-1-samuel-1-19",
+        "file": "1006-morning-worship-and-your-day-with-god-1-samuel-1-19.md",
+        "title": "Starting Your Day With Worship: 1 Samuel 1:19 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 942
+      },
+      {
         "id": "1020",
         "slug": "strength-for-the-midday-hours-zechariah-1012",
         "file": "1020-strength-for-the-midday-hours-zechariah-1012.md",
@@ -28946,6 +28996,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 912
+      },
+      {
+        "id": "1021",
+        "slug": "strength-when-the-afternoon-breaks-you-luke-22-43",
+        "file": "1021-strength-when-the-afternoon-breaks-you-luke-22-43.md",
+        "title": "Strength When the Afternoon Breaks You: Luke 22:43 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1828
       },
       {
         "id": "1036",
@@ -29128,9 +29191,55 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1416
+      },
+      {
+        "id": "1094",
+        "slug": "finding-joy-in-your-daily-work-ecclesiastes-5-18-19",
+        "file": "1094-finding-joy-in-your-daily-work-ecclesiastes-5-18-19.md",
+        "title": "Finding Joy in Your Daily Work: Ecclesiastes 5:18-19",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1269
       }
     ],
     "shorts": [
+      {
+        "short": "short-gardenpsalm107v21",
+        "file": "0000-short-gardenpsalm107v21.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 107:21-22",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardenpsalm118v21",
+        "file": "0000-short-gardenpsalm118v21.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 118:21-23",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardenpsalm71v14",
+        "file": "0000-short-gardenpsalm71v14.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 71:14",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
       {
         "short": "short-gardenpsalm97v12",
         "file": "0000-short-gardenpsalm97v12.yml",
@@ -29141,6 +29250,61 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardenpsalm98v1",
+        "file": "0000-short-gardenpsalm98v1.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 98:1-3",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-guidedisaiah11v2",
+        "file": "0000-short-guidedisaiah11v2.yml",
+        "companion_longform_id": "",
+        "scripture": "Isaiah 11:2",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidedproverbs2v3",
+        "file": "0000-short-guidedproverbs2v3.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 2:3-5",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidedpsalm119v27",
+        "file": "0000-short-guidedpsalm119v27.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 119:27",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-healing2kings5v10",
+        "file": "0000-short-healing2kings5v10.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Kings 5:10-14",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingisaiah42v3",
@@ -29253,17 +29417,6 @@
         "target_window_utc": "12:14"
       },
       {
-        "short": "short-midnightjeremiah42v11",
-        "file": "0000-short-midnightjeremiah42v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 42:11",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
         "short": "short-midnightluke21v36",
         "file": "0000-short-midnightluke21v36.yml",
         "companion_longform_id": "",
@@ -29317,6 +29470,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-provisiondeuteronomy30v9",
+        "file": "0000-short-provisiondeuteronomy30v9.yml",
+        "companion_longform_id": "",
+        "scripture": "Deuteronomy 30:9",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
       },
       {
         "short": "short-psalm132v14",
@@ -29418,10 +29582,32 @@
         "target_window_utc": "14:14"
       },
       {
+        "short": "short-morning1samuel1v19",
+        "file": "1006-short-morning1samuel1v19.yml",
+        "companion_longform_id": "1006",
+        "scripture": "1 Samuel 1:19",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
         "short": "short-middayzechariah10v12",
         "file": "1020-short-middayzechariah10v12.yml",
         "companion_longform_id": "1020",
         "scripture": "Zechariah 10:12",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
+        "short": "short-middayluke22v43",
+        "file": "1021-short-middayluke22v43.yml",
+        "companion_longform_id": "1021",
+        "scripture": "Luke 22:43",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
