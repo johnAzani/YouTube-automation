@@ -79,8 +79,8 @@
       "workflow": "monitor.yml"
     }
   ],
-  "generated_at": "2026-12-02T14:49:40.674207+00:00",
-  "last_run_at": "2026-12-02T14:48:35+00:00",
+  "generated_at": "2026-12-02T14:53:09.837083+00:00",
+  "last_run_at": "2026-12-02T14:52:14+00:00",
   "on_time": [
     {
       "late_minutes": 100,
@@ -97,6 +97,13 @@
       "workflow": "growth-autopilot.yml"
     },
     {
+      "late_minutes": 35,
+      "name": "Produce video",
+      "ran_at": "2026-12-02T14:49:59+00:00",
+      "slot": "2026-12-02T14:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 27,
       "name": "Scheduler supervisor",
       "ran_at": "2026-12-02T13:14:34+00:00",
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
