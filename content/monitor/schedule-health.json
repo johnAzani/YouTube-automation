@@ -51,8 +51,8 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-02T03:48:15.384926+00:00",
-  "last_run_at": "2026-12-02T03:47:22+00:00",
+  "generated_at": "2026-12-02T03:50:57.673098+00:00",
+  "last_run_at": "2026-12-02T03:50:09+00:00",
   "on_time": [
     {
       "late_minutes": 100,
@@ -60,6 +60,13 @@
       "ran_at": "2026-11-29T20:54:33+00:00",
       "slot": "2026-11-29T19:14:00+00:00",
       "workflow": "community.yml"
+    },
+    {
+      "late_minutes": 94,
+      "name": "Growth autopilot",
+      "ran_at": "2026-12-02T03:48:22+00:00",
+      "slot": "2026-12-02T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
     },
     {
       "late_minutes": 90,
