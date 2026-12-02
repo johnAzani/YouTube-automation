@@ -2,6 +2,13 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
+      "late_minutes": 545,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-02T04:19:31+00:00",
+      "slot": "2026-12-01T19:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 453,
       "name": "automation-health",
       "ran_at": "2026-12-02T03:47:22+00:00",
@@ -51,8 +58,8 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-02T03:50:57.673098+00:00",
-  "last_run_at": "2026-12-02T03:50:09+00:00",
+  "generated_at": "2026-12-02T04:19:58.724797+00:00",
+  "last_run_at": "2026-12-02T04:19:31+00:00",
   "on_time": [
     {
       "late_minutes": 100,
