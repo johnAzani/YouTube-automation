@@ -2,7 +2,7 @@
 id: 0908
 title: 'Satisfied When I Awake: Psalm 17:15 | The Morning Altar'
 slug: satisfied-when-i-awake-psalm-17-15-the-morning-altar
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -78,6 +78,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-02"
+published_at: "2026-12-02T09:09:16Z"
+youtube_video_id: "9iSWr53XrUE"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 574.7
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — The First Light and the Waking Heart
