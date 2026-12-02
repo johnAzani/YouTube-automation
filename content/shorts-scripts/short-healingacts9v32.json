@@ -1,0 +1,246 @@
+{
+  "key": "short-healingacts9v32",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "EIGHT LONG YEARS",
+    "JESUS CHRIST MAKETH THEE WHOLE"
+  ],
+  "poster": [
+    "ACTS NINE",
+    "AENEAS",
+    "THE PALSY",
+    "MADE WHOLE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters",
+    "warm golden sanctuary light",
+    "white dove peace imagery",
+    "tranquil turquoise living waters",
+    "warm golden sanctuary light",
+    "white dove peace imagery",
+    "tranquil turquoise living waters"
+  ],
+  "scenes": [
+    {
+      "a": "Eight long years bound to one bed.",
+      "img": "short-healingacts9v32-scene-01.jpg",
+      "kicker": "BOUND TO ONE BED",
+      "sub": "EIGHT LONG YEARS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Listen to the word recorded in Acts nine.",
+      "img": "short-healingacts9v32-scene-02.jpg",
+      "kicker": "ACTS NINE",
+      "sub": "THE SCRIPTURE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And there he found a certain man named Aeneas, which had kept his bed eight years, and was sick of the palsy.",
+      "img": "short-healingacts9v32-scene-03.jpg",
+      "kicker": "AENEAS",
+      "sub": "EIGHT YEARS",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And Peter said unto him, Aeneas, Jesus Christ maketh thee whole: arise, and make thy bed. And he arose immediately.",
+      "img": "short-healingacts9v32-scene-04.jpg",
+      "kicker": "ARISE",
+      "sub": "MADE WHOLE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Lord, when weariness binds our frame for days or years, we look to your power.",
+      "img": "short-healingacts9v32-scene-05.jpg",
+      "kicker": "YOUR POWER",
+      "sub": "WE LOOK TO YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant strength where the body is frail and peace where the mind grows tired.",
+      "img": "short-healingacts9v32-scene-06.jpg",
+      "kicker": "GRANT STRENGTH",
+      "sub": "PEACE TO THE MIND",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "In your mercy, sustain us this day. Amen. Bound to one bed.",
+      "img": "short-healingacts9v32-scene-07.jpg",
+      "kicker": "SUSTAIN US",
+      "sub": "AMEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Eight long years bound to one bed."
+    ],
+    [
+      3,
+      8,
+      "Listen to the word recorded in Acts nine."
+    ],
+    [
+      8,
+      28,
+      "And there he found a certain man named Aeneas, which had kept his bed eight years, and was sick of the palsy."
+    ],
+    [
+      28,
+      50,
+      "And Peter said unto him, Aeneas, Jesus Christ maketh thee whole: arise, and make thy bed. And he arose immediately."
+    ],
+    [
+      50,
+      68,
+      "Lord, when weariness binds our frame for days or years, we look to your power."
+    ],
+    [
+      68,
+      85,
+      "Grant strength where the body is frail and peace where the mind grows tired."
+    ],
+    [
+      85,
+      105,
+      "In your mercy, sustain us this day. Amen. Bound to one bed."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "EIGHT LONG YEARS",
+        "BOUND TO ONE BED"
+      ],
+      "BOUND",
+      "ACTS 9 : 32"
+    ],
+    [
+      3,
+      8,
+      [
+        "LISTEN TO",
+        "THE WORD RECORDED",
+        "IN ACTS NINE"
+      ],
+      "WORD",
+      "ACTS 9 : 32"
+    ],
+    [
+      8,
+      28,
+      [
+        "FOUND A CERTAIN MAN",
+        "NAMED AENEAS",
+        "KEPT HIS BED EIGHT YEARS"
+      ],
+      "AENEAS",
+      "ACTS 9 : 33"
+    ],
+    [
+      28,
+      50,
+      [
+        "JESUS CHRIST",
+        "MAKETH THEE WHOLE",
+        "ARISE AND MAKE THY BED"
+      ],
+      "WHOLE",
+      "ACTS 9 : 34"
+    ],
+    [
+      50,
+      68,
+      [
+        "WHEN WEARINESS BINDS",
+        "OUR FRAME",
+        "WE LOOK TO YOUR POWER"
+      ],
+      "POWER",
+      "PRAYER"
+    ],
+    [
+      68,
+      85,
+      [
+        "GRANT STRENGTH WHERE",
+        "THE BODY IS FRAIL",
+        "AND PEACE GROWS TIRED"
+      ],
+      "STRENGTH",
+      "PRAYER"
+    ],
+    [
+      85,
+      105,
+      [
+        "IN YOUR MERCY",
+        "SUSTAIN US THIS DAY",
+        "AMEN"
+      ],
+      "AMEN",
+      "PRAYER"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Eight long years bound to one bed.",
+      "kind": "phrase",
+      "words": [
+        "EIGHT",
+        "YEARS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And Peter said unto him, Aeneas, Jesus Christ maketh thee whole: arise, and make thy bed. And he arose immediately.",
+      "kind": "phrase",
+      "words": [
+        "JESUS",
+        "CHRIST",
+        "WHOLE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 9:32-35"
+}
