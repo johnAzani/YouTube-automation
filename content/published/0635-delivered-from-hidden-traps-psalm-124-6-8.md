@@ -2,7 +2,7 @@
 id: '0635'
 title: 'Delivered From Hidden Traps: Psalm 124:6-8 | The Covenant Shield'
 slug: delivered-from-hidden-traps-psalm-124-6-8
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -80,6 +80,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-02"
+published_at: "2026-12-02T03:45:45Z"
+youtube_video_id: "C5T8MLEfXLE"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 468.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "quiet"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD

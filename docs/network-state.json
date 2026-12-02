@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:22:44Z",
+  "generated_at": "2026-12-02T03:46:53Z",
   "monitor_generated_at": "2026-12-02T03:06:31.056473+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1061,
-    "published_longform": 355,
-    "published_shorts": 706,
-    "public_total": 1059,
+    "published_total": 1063,
+    "published_longform": 356,
+    "published_shorts": 707,
+    "public_total": 1061,
     "queued_longform": 178,
     "queued_shorts": 27,
     "automations_ok": 11,
@@ -484,33 +484,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 93,
-        "published_longform": 31,
-        "published_shorts": 62,
+        "published_total": 95,
+        "published_longform": 32,
+        "published_shorts": 63,
         "thumbnail_pending": 0,
-        "public_total": 93,
+        "public_total": 95,
         "queued_longform": 14,
-        "queued_other": 4,
+        "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0634",
-        "title": "Courage When the Way Ahead Is Hard: Deuteronomy 31:6",
-        "format": "longform",
-        "youtube_video_id": "5vbwn0WyWmc",
-        "watch_url": "https://youtu.be/5vbwn0WyWmc",
-        "published_on": "2026-12-01",
-        "published_at": "2026-12-01T19:55:27Z"
-      },
-      "next_queued_longform": {
         "id": "0635",
         "title": "Delivered From Hidden Traps: Psalm 124:6-8 | The Covenant Shield",
-        "words": 1159,
+        "format": "longform",
+        "youtube_video_id": "C5T8MLEfXLE",
+        "watch_url": "https://youtu.be/C5T8MLEfXLE",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T03:45:45Z"
+      },
+      "next_queued_longform": {
+        "id": "0636",
+        "title": "Unshakable Stability in Uncertain Times: Psalm 16:8",
+        "words": 1655,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldisaiah51v12",
-        "scripture": "Isaiah 51:12-16",
+        "short": "short-shieldpsalm37v39",
+        "scripture": "Psalm 37:39-40",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0635",
+      "slug": "delivered-from-hidden-traps-psalm-124-6-8",
+      "file": "0635-delivered-from-hidden-traps-psalm-124-6-8.md",
+      "title": "Delivered From Hidden Traps: Psalm 124:6-8 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T03:45:45Z",
+      "youtube_video_id": "C5T8MLEfXLE",
+      "watch_url": "https://youtu.be/C5T8MLEfXLE",
+      "youtu_be_url": "https://youtu.be/C5T8MLEfXLE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/C5T8MLEfXLE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/C5T8MLEfXLE/hqdefault.jpg",
+      "thumb_text": "THE SNARE IS BROKEN",
+      "thumbnail_pending": false,
+      "duration_label": "7m 49s",
+      "words": 1159
+    },
+    {
       "id": "0239",
       "slug": "breaking-the-pitcher-in-the-night-judges-7-19-21-the-midnight-watch",
       "file": "0239-breaking-the-pitcher-in-the-night-judges-7-19-21-the-midnight-watch.md",
@@ -699,6 +723,30 @@
       "thumbnail_pending": true,
       "duration_label": "12m 04s",
       "words": 1925
+    },
+    {
+      "id": "SHORT-SHIELDISAIAH51V12",
+      "slug": "short-shieldisaiah51v12-protection-prayer",
+      "file": "short-shieldisaiah51v12-protection-prayer.md",
+      "title": "Pray This Isaiah 51:12-16 Prayer for Divine Protection | That Lingering Fear Of Man #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T02:52:00Z",
+      "youtube_video_id": "dnvtZEESazI",
+      "watch_url": "https://www.youtube.com/shorts/dnvtZEESazI",
+      "youtu_be_url": "https://youtu.be/dnvtZEESazI",
+      "shorts_url": "https://www.youtube.com/shorts/dnvtZEESazI",
+      "studio_url": "https://studio.youtube.com/video/dnvtZEESazI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dnvtZEESazI/hqdefault.jpg",
+      "thumb_text": "DO NOT FEAR \u00b7 MORTAL MAN",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 601
     },
     {
       "id": "SHORT-PROVISIONPROVERBS21V5",
@@ -27028,19 +27076,6 @@
         "words": 1167
       },
       {
-        "id": "0635",
-        "slug": "delivered-from-hidden-traps-psalm-124-6-8",
-        "file": "0635-delivered-from-hidden-traps-psalm-124-6-8.md",
-        "title": "Delivered From Hidden Traps: Psalm 124:6-8 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1159
-      },
-      {
         "id": "0636",
         "slug": "unshakable-stability-in-uncertain-times-psalm-16-8",
         "file": "0636-unshakable-stability-in-uncertain-times-psalm-16-8.md",
@@ -27208,6 +27243,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1513
+      },
+      {
+        "id": "0649",
+        "slug": "the-god-of-my-rock-and-shield-2-samuel-22-3",
+        "file": "0649-the-god-of-my-rock-and-shield-2-samuel-22-3.md",
+        "title": "The God of My Rock and Shield: 2 Samuel 22:3 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1328
       },
       {
         "id": "0727",
@@ -28669,10 +28717,10 @@
         "target_window_utc": "14:14"
       },
       {
-        "short": "short-shieldisaiah51v12",
-        "file": "0646-short-shieldisaiah51v12.yml",
-        "companion_longform_id": "0646",
-        "scripture": "Isaiah 51:12-16",
+        "short": "short-shieldpsalm37v39",
+        "file": "0648-short-shieldpsalm37v39.yml",
+        "companion_longform_id": "0648",
+        "scripture": "Psalm 37:39-40",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
