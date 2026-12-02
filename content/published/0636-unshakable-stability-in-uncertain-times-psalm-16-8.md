@@ -2,7 +2,7 @@
 id: '0636'
 title: 'Unshakable Stability in Uncertain Times: Psalm 16:8'
 slug: unshakable-stability-in-uncertain-times-psalm-16-8
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-02"
+published_at: "2026-12-02T14:46:53Z"
+youtube_video_id: "oT_Mf8IY_bc"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 681.26
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "poster"
 ---
 
 ## Scene 1 — The Strong Tower of Unmovable Presence

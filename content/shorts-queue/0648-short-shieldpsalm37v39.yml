@@ -10,3 +10,8 @@ replace: false
 target_window_utc: 08:44
 notes: "Companion Short for Strength in the Time of Trouble: Psalm 37:39-40 | The\
   \ Covenant Shield \u2014 spec authored by the brain (101 narration words)"
+alignment_failures: 1
+last_alignment_error: 'cannot prepare Charon narration for short-shieldpsalm37v39
+  (Short speech alignment unavailable or incomplete; refusing to render [ValueError:
+  Narration does not match the script: only 48% of the 101 script words were recognised
+  (floor 85%); the audio is not this script]); refusing to render'
