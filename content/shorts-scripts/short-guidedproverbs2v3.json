@@ -1,0 +1,372 @@
+{
+  "key": "short-guidedproverbs2v3",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "SEEKING WISDOM",
+    "THE PATH OF GOD"
+  ],
+  "poster": [
+    "PROVERBS TWO",
+    "KNOWLEDGE",
+    "UNDERSTANDING",
+    "THE GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty alpine valley at dawn",
+    "quiet river in early morning light",
+    "peaceful mountain pass at sunrise",
+    "silent valley with morning fog",
+    "tranquil river winding through woods",
+    "distant mountain peaks under soft light",
+    "calm waters reflecting morning sky",
+    "sunlight breaking over alpine ridge",
+    "gentle stream through peaceful woods"
+  ],
+  "scenes": [
+    {
+      "a": "That unanswered question about tomorrow remains heavy.",
+      "img": "short-guidedproverbs2v3-scene-01.jpg",
+      "kicker": "THE QUESTION",
+      "sub": "UNANSWERED AND HEAVY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You try to map out the days ahead, but the way is hidden.",
+      "img": "short-guidedproverbs2v3-scene-02.jpg",
+      "kicker": "HIDDEN WAY",
+      "sub": "SEARCHING FOR DIRECTION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Scripture directs our hearts toward a higher source.",
+      "img": "short-guidedproverbs2v3-scene-03.jpg",
+      "kicker": "HIGHER SOURCE",
+      "sub": "TURNING TO SCRIPTURE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Yea, if thou criest after knowledge, and liftest up thy voice for understanding;",
+      "img": "short-guidedproverbs2v3-scene-04.jpg",
+      "kicker": "KNOWLEDGE",
+      "sub": "LIFTING UP YOUR VOICE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "If thou seekest her as silver, and searchest for her as for hid treasures;",
+      "img": "short-guidedproverbs2v3-scene-05.jpg",
+      "kicker": "TREASURE",
+      "sub": "SEARCHING FOR TRUTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Then shalt thou understand the fear of the LORD, and find the knowledge of God.",
+      "img": "short-guidedproverbs2v3-scene-06.jpg",
+      "kicker": "THE LORD",
+      "sub": "FINDING TRUE WISDOM",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, grant us the humility to seek Your wisdom above our own understanding.",
+      "img": "short-guidedproverbs2v3-scene-07.jpg",
+      "kicker": "HUMILITY",
+      "sub": "PRAYING FOR GUIDANCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lead our steps when the path ahead is unclear.",
+      "img": "short-guidedproverbs2v3-scene-08.jpg",
+      "kicker": "STEPS",
+      "sub": "GUIDED BY HIS HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "That unanswered question finds its rest in You. Amen.",
+      "img": "short-guidedproverbs2v3-scene-09.jpg",
+      "kicker": "REST",
+      "sub": "RESTING IN HIS GRACE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That unanswered question about tomorrow remains heavy."
+    ],
+    [
+      3,
+      6,
+      "You try to map out the days ahead, but the way is hidden."
+    ],
+    [
+      6,
+      10,
+      "Scripture directs our hearts toward a higher source."
+    ],
+    [
+      10,
+      17,
+      "Yea, if thou criest after knowledge, and liftest up thy voice for understanding;"
+    ],
+    [
+      17,
+      24,
+      "If thou seekest her as silver, and searchest for her as for hid treasures;"
+    ],
+    [
+      24,
+      32,
+      "Then shalt thou understand the fear of the LORD, and find the knowledge of God."
+    ],
+    [
+      32,
+      38,
+      "Lord, grant us the humility to seek Your wisdom above our own understanding."
+    ],
+    [
+      38,
+      43,
+      "Lead our steps when the path ahead is unclear."
+    ],
+    [
+      43,
+      48,
+      "That unanswered question finds its rest in You. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT UNANSWERED QUESTION",
+        "ABOUT TOMORROW"
+      ],
+      "QUESTION",
+      "PROVERBS 2 : 3"
+    ],
+    [
+      3,
+      6,
+      [
+        "YOU TRY TO MAP OUT",
+        "THE DAYS AHEAD"
+      ],
+      "AHEAD",
+      "PROVERBS 2 : 3"
+    ],
+    [
+      6,
+      10,
+      [
+        "SCRIPTURE DIRECTS OUR HEARTS",
+        "TOWARD A HIGHER SOURCE"
+      ],
+      "SOURCE",
+      "PROVERBS 2 : 3"
+    ],
+    [
+      10,
+      17,
+      [
+        "YEA IF THOU CRIEST",
+        "AFTER KNOWLEDGE"
+      ],
+      "KNOWLEDGE",
+      "PROVERBS 2 : 3"
+    ],
+    [
+      17,
+      24,
+      [
+        "IF THOU SEEKEST HER",
+        "AS HID SILVER"
+      ],
+      "SILVER",
+      "PROVERBS 2 : 4"
+    ],
+    [
+      24,
+      32,
+      [
+        "THEN SHALT THOU UNDERSTAND",
+        "THE FEAR OF THE LORD"
+      ],
+      "LORD",
+      "PROVERBS 2 : 5"
+    ],
+    [
+      32,
+      38,
+      [
+        "LORD GRANT US HUMILITY",
+        "TO SEEK YOUR WISDOM"
+      ],
+      "WISDOM",
+      "PRAYER"
+    ],
+    [
+      38,
+      43,
+      [
+        "LEAD OUR STEPS WHEN",
+        "THE PATH IS UNCLEAR"
+      ],
+      "STEPS",
+      "PRAYER"
+    ],
+    [
+      43,
+      48,
+      [
+        "THAT UNANSWERED QUESTION",
+        "FINDS REST IN YOU AMEN"
+      ],
+      "REST",
+      "PRAYER"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That unanswered question about tomorrow remains heavy.",
+      "kind": "phrase",
+      "words": [
+        "QUESTION",
+        "REMAINS",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You try to map out the days ahead, but the way is hidden.",
+      "kind": "phrase",
+      "words": [
+        "MAP",
+        "OUT",
+        "HIDDEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture directs our hearts toward a higher source.",
+      "kind": "phrase",
+      "words": [
+        "DIRECTS",
+        "HEARTS",
+        "HIGHER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Yea, if thou criest after knowledge, and liftest up thy voice for understanding;",
+      "kind": "phrase",
+      "words": [
+        "CRIEST",
+        "KNOWLEDGE",
+        "UNDERSTANDING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "If thou seekest her as silver, and searchest for her as for hid treasures;",
+      "kind": "phrase",
+      "words": [
+        "SEEKEST",
+        "SILVER",
+        "TREASURES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Then shalt thou understand the fear of the LORD, and find the knowledge of God.",
+      "kind": "phrase",
+      "words": [
+        "UNDERSTAND",
+        "FEAR",
+        "KNOWLEDGE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, grant us the humility to seek Your wisdom above our own understanding.",
+      "kind": "phrase",
+      "words": [
+        "GRANT",
+        "HUMILITY",
+        "WISDOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lead our steps when the path ahead is unclear.",
+      "kind": "phrase",
+      "words": [
+        "LEAD",
+        "STEPS",
+        "UNCLEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "That unanswered question finds its rest in You. Amen.",
+      "kind": "phrase",
+      "words": [
+        "QUESTION",
+        "REST",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Proverbs 2:3-5"
+}
