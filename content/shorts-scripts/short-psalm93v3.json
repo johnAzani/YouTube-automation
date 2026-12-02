@@ -1,0 +1,332 @@
+{
+  "key": "short-psalm93v3",
+  "channel": "secret-place",
+  "psalm": 93,
+  "title": [
+    "WHEN WORRY RISES",
+    "GOD IS MIGHTIER"
+  ],
+  "poster": [
+    "PEACE OVER THE FLOODS",
+    "PSALM 93:3-4",
+    "BEDTIME PRAYER",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm dark ocean waves at night blue",
+    "misty lake night moonlight still water",
+    "crashing waves dark stormy night sea",
+    "peaceful lake night stars reflection",
+    "candle glowing dark quiet room bed",
+    "calm mountain lake evening moonlight",
+    "night sky twinkling stars calm water"
+  ],
+  "scenes": [
+    {
+      "a": "The roaring thoughts inside your head won't settle.",
+      "img": "short-psalm93v3-scene-01.jpg",
+      "kicker": "ROARING THOUGHTS",
+      "sub": "WHEN WAVES OF WORRY RISE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Listen to Psalm ninety-three.",
+      "img": "short-psalm93v3-scene-02.jpg",
+      "kicker": "PSALM 93:3-4",
+      "sub": "MIGHTIER THAN THE SEA",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The floods have lifted up, O LORD, the floods have lifted up their voice; the floods lift up their waves.",
+      "img": "short-psalm93v3-scene-03.jpg",
+      "kicker": "THE FLOODS LIFT UP",
+      "sub": "THEY LIFT UP THEIR VOICE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "The LORD on high is mightier than the noise of many waters, yea, than the mighty waves of the sea.",
+      "img": "short-psalm93v3-scene-04.jpg",
+      "kicker": "MIGHTIER ON HIGH",
+      "sub": "ABOVE THE NOISE OF WATERS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, when the heavy waves of worry rise in the dark, pull this mind into your stillness.",
+      "img": "short-psalm93v3-scene-05.jpg",
+      "kicker": "PULL INTO STILLNESS",
+      "sub": "QUIET THE NIGHT STORM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You are stronger than the loudest storm in this room. Anchor this heart in your peace and give rest to the weary tonight.",
+      "img": "short-psalm93v3-scene-06.jpg",
+      "kicker": "ANCHORED IN PEACE",
+      "sub": "REST FOR THE WEARY HEART",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. Sleep safe while God reigns over your roaring thoughts.",
+      "img": "short-psalm93v3-scene-07.jpg",
+      "kicker": "GOD REIGNS OVER ALL",
+      "sub": "SLEEP SAFE TONIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The roaring thoughts inside your head won't settle."
+    ],
+    [
+      3,
+      7,
+      "Listen to Psalm ninety-three."
+    ],
+    [
+      7,
+      13,
+      "The floods have lifted up, O LORD, the floods have lifted up their voice; the floods lift up their waves."
+    ],
+    [
+      13,
+      20,
+      "The LORD on high is mightier than the noise of many waters, yea, than the mighty waves of the sea."
+    ],
+    [
+      20,
+      26,
+      "Father, when the heavy waves of worry rise in the dark, pull this mind into your stillness."
+    ],
+    [
+      26,
+      31,
+      "You are stronger than the loudest storm in this room. Anchor this heart in your peace and give rest to the weary tonight."
+    ],
+    [
+      31,
+      38,
+      "Amen. Sleep safe while God reigns over your roaring thoughts."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE ROARING THOUGHTS",
+        "INSIDE YOUR HEAD",
+        "WON'T SETTLE"
+      ],
+      [
+        "ROARING",
+        "SETTLE"
+      ],
+      "PSALM 93:3-4"
+    ],
+    [
+      3,
+      7,
+      [
+        "LISTEN TO PSALM",
+        "NINETY-THREE"
+      ],
+      [
+        "LISTEN",
+        "PSALM"
+      ],
+      "PSALM 93:3-4"
+    ],
+    [
+      7,
+      13,
+      [
+        "THE FLOODS HAVE LIFTED UP",
+        "O LORD THE FLOODS HAVE",
+        "LIFTED UP THEIR VOICE",
+        "THE FLOODS LIFT UP WAVES"
+      ],
+      [
+        "FLOODS",
+        "LIFTED",
+        "VOICE"
+      ],
+      "PSALM 93:3"
+    ],
+    [
+      13,
+      20,
+      [
+        "THE LORD ON HIGH IS MIGHTIER",
+        "THAN THE NOISE OF WATERS",
+        "YEA THAN THE MIGHTY",
+        "WAVES OF THE SEA"
+      ],
+      [
+        "MIGHTIER",
+        "NOISE",
+        "SEA"
+      ],
+      "PSALM 93:4"
+    ],
+    [
+      20,
+      26,
+      [
+        "FATHER WHEN HEAVY WAVES",
+        "OF WORRY RISE IN DARK",
+        "PULL THIS MIND INTO",
+        "YOUR STILLNESS"
+      ],
+      [
+        "FATHER",
+        "WORRY",
+        "STILLNESS"
+      ],
+      "PSALM 93:3-4"
+    ],
+    [
+      26,
+      31,
+      [
+        "YOU ARE STRONGER THAN",
+        "THE LOUDEST STORM HERE",
+        "ANCHOR THIS HEART IN PEACE",
+        "AND GIVE WEARY REST"
+      ],
+      [
+        "STRONGER",
+        "PEACE",
+        "REST"
+      ],
+      "PSALM 93:3-4"
+    ],
+    [
+      31,
+      38,
+      [
+        "AMEN SLEEP SAFE WHILE",
+        "GOD REIGNS OVER YOUR",
+        "ROARING THOUGHTS"
+      ],
+      [
+        "AMEN",
+        "GOD",
+        "REIGNS"
+      ],
+      "PSALM 93:3-4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The roaring thoughts inside your head won't settle.",
+      "kind": "phrase",
+      "words": [
+        "ROARING",
+        "THOUGHTS",
+        "SETTLE"
+      ],
+      "hi": 0,
+      "slot": "A"
+    },
+    {
+      "a": "Listen to Psalm ninety-three.",
+      "kind": "phrase",
+      "words": [
+        "LISTEN",
+        "PSALM"
+      ],
+      "hi": 1,
+      "slot": "B"
+    },
+    {
+      "a": "The floods have lifted up, O LORD, the floods have lifted up their voice; the floods lift up their waves.",
+      "kind": "phrase",
+      "words": [
+        "FLOODS",
+        "LIFTED",
+        "VOICE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The LORD on high is mightier than the noise of many waters, yea, than the mighty waves of the sea.",
+      "kind": "phrase",
+      "words": [
+        "MIGHTIER",
+        "NOISE",
+        "SEA"
+      ],
+      "hi": 0,
+      "slot": "D"
+    },
+    {
+      "a": "Father, when the heavy waves of worry rise in the dark, pull this mind into your stillness.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "WORRY",
+        "STILLNESS"
+      ],
+      "hi": 2,
+      "slot": "E"
+    },
+    {
+      "a": "You are stronger than the loudest storm in this room. Anchor this heart in your peace and give rest to the weary tonight.",
+      "kind": "phrase",
+      "words": [
+        "STRONGER",
+        "ANCHOR",
+        "PEACE",
+        "REST"
+      ],
+      "hi": 1,
+      "slot": "F"
+    },
+    {
+      "a": "Amen. Sleep safe while God reigns over your roaring thoughts.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "SLEEP",
+        "REIGNS"
+      ],
+      "hi": 0,
+      "slot": "G"
+    }
+  ],
+  "scripture": "Psalm 93:3-4"
+}
