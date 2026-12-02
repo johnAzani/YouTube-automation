@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:52:08Z",
+  "generated_at": "2026-12-02T13:37:35Z",
   "monitor_generated_at": "2026-12-02T09:50:15.294018+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1077,
+    "published_total": 1078,
     "published_longform": 360,
-    "published_shorts": 717,
-    "public_total": 1075,
-    "queued_longform": 177,
-    "queued_shorts": 25,
+    "published_shorts": 718,
+    "public_total": 1076,
+    "queued_longform": 179,
+    "queued_shorts": 37,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -40,7 +40,7 @@
         "public_total": 127,
         "queued_longform": 26,
         "queued_other": 5,
-        "queued_shorts": 1
+        "queued_shorts": 5
       },
       "latest_video": {
         "id": "0124",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-psalm112v7",
-        "scripture": "Psalm 112:7",
+        "short": "short-isaiah46v4",
+        "scripture": "Isaiah 46:4",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 139,
+        "published_total": 140,
         "published_longform": 47,
-        "published_shorts": 92,
+        "published_shorts": 93,
         "thumbnail_pending": 0,
-        "public_total": 138,
+        "public_total": 139,
         "queued_longform": 27,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0908",
-        "title": "Satisfied When I Awake: Psalm 17:15 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "9iSWr53XrUE",
-        "watch_url": "https://youtu.be/9iSWr53XrUE",
+        "id": "SHORT-MORNINGPSALM110V3",
+        "title": "Say This Psalm 110:3 Prayer for Fresh Start at Sunrise | Before The Day Begins #Shorts",
+        "format": "short",
+        "youtube_video_id": "_JKpy7ggXF0",
+        "watch_url": "https://www.youtube.com/shorts/_JKpy7ggXF0",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T09:09:16Z"
+        "published_at": "2026-12-02T13:36:13Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm110v3",
-        "scripture": "Psalm 110:3",
+        "short": "short-morningpsalm69v16",
+        "scripture": "Psalm 69:16",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -244,7 +244,7 @@
         "public_total": 113,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 6
       },
       "latest_video": {
         "id": "SHORT-MIDNIGHTJEREMIAH15V20",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightrevelation16v15",
-        "scripture": "Revelation 16:15",
+        "short": "short-midnight1thessalonians5v5",
+        "scripture": "1 Thessalonians 5:5-8",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -365,7 +365,7 @@
         "public_total": 101,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "0433",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingisaiah42v3",
-        "scripture": "Isaiah 42:3",
+        "short": "short-healingacts9v32",
+        "scripture": "Acts 9:32-35",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -489,9 +489,9 @@
         "published_shorts": 64,
         "thumbnail_pending": 0,
         "public_total": 96,
-        "queued_longform": 14,
+        "queued_longform": 15,
         "queued_other": 5,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-SHIELDLUKE12V4",
@@ -559,7 +559,7 @@
         "public_total": 95,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "0727",
@@ -625,7 +625,7 @@
         "published_shorts": 64,
         "thumbnail_pending": 0,
         "public_total": 91,
-        "queued_longform": 23,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 2
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGPSALM110V3",
+      "slug": "short-morningpsalm110v3-sunrise-prayer",
+      "file": "short-morningpsalm110v3-sunrise-prayer.md",
+      "title": "Say This Psalm 110:3 Prayer for Fresh Start at Sunrise | Before The Day Begins #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T13:36:13Z",
+      "youtube_video_id": "_JKpy7ggXF0",
+      "watch_url": "https://www.youtube.com/shorts/_JKpy7ggXF0",
+      "youtu_be_url": "https://youtu.be/_JKpy7ggXF0",
+      "shorts_url": "https://www.youtube.com/shorts/_JKpy7ggXF0",
+      "studio_url": "https://studio.youtube.com/video/_JKpy7ggXF0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_JKpy7ggXF0/hqdefault.jpg",
+      "thumb_text": "WHEN YOU WAKE UP \u00b7 FEELING DRAINED",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 627
+    },
     {
       "id": "0727",
       "slug": "unspeakable-gift-beyond-all-words-2-corinthians-9-15-the-praise-garden",
@@ -27568,6 +27592,19 @@
         "words": 1328
       },
       {
+        "id": "0651",
+        "slug": "the-fathers-care-over-every-sparrow-luke-12-4-7",
+        "file": "0651-the-fathers-care-over-every-sparrow-luke-12-4-7.md",
+        "title": "The Father's Care Over Every Sparrow: Luke 12:4-7",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1178
+      },
+      {
         "id": "0728",
         "slug": "a-new-song-when-your-spirit-is-quiet-psalm-96-1-4",
         "file": "0728-a-new-song-when-your-spirit-is-quiet-psalm-96-1-4.md",
@@ -28112,6 +28149,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1572
+      },
+      {
+        "id": "0850",
+        "slug": "when-you-need-strength-for-the-road-ahead-psalm-18-32",
+        "file": "0850-when-you-need-strength-for-the-road-ahead-psalm-18-32.md",
+        "title": "When You Need Strength for the Road Ahead: Psalm 18:32",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 792
       },
       {
         "id": "0909",
@@ -28842,6 +28892,28 @@
         "target_window_utc": "09:44"
       },
       {
+        "short": "short-gardenpsalm97v12",
+        "file": "0000-short-gardenpsalm97v12.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 97:12",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-healingacts9v32",
+        "file": "0000-short-healingacts9v32.yml",
+        "companion_longform_id": "",
+        "scripture": "Acts 9:32-35",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
         "short": "short-healingisaiah42v3",
         "file": "0000-short-healingisaiah42v3.yml",
         "companion_longform_id": "",
@@ -28897,10 +28969,32 @@
         "target_window_utc": "15:44"
       },
       {
+        "short": "short-healingluke9v11",
+        "file": "0000-short-healingluke9v11.yml",
+        "companion_longform_id": "",
+        "scripture": "Luke 9:11",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
         "short": "short-healingmark1v40",
         "file": "0000-short-healingmark1v40.yml",
         "companion_longform_id": "",
         "scripture": "Mark 1:40-42",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingmatthew14v34",
+        "file": "0000-short-healingmatthew14v34.yml",
+        "companion_longform_id": "",
+        "scripture": "Matthew 14:34-36",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
@@ -28917,6 +29011,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-isaiah46v4",
+        "file": "0000-short-isaiah46v4.yml",
+        "companion_longform_id": "",
+        "scripture": "Isaiah 46:4",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
       },
       {
         "short": "short-middayluke22v43",
@@ -28941,6 +29046,50 @@
         "target_window_utc": "12:14"
       },
       {
+        "short": "short-midnight1thessalonians5v5",
+        "file": "0000-short-midnight1thessalonians5v5.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Thessalonians 5:5-8",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-midnightjeremiah42v11",
+        "file": "0000-short-midnightjeremiah42v11.yml",
+        "companion_longform_id": "",
+        "scripture": "Jeremiah 42:11",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-midnightluke21v36",
+        "file": "0000-short-midnightluke21v36.yml",
+        "companion_longform_id": "",
+        "scripture": "Luke 21:36",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-midnightluke6v12",
+        "file": "0000-short-midnightluke6v12.yml",
+        "companion_longform_id": "",
+        "scripture": "Luke 6:12",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
         "short": "short-midnightrevelation16v15",
         "file": "0000-short-midnightrevelation16v15.yml",
         "companion_longform_id": "",
@@ -28950,17 +29099,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningpsalm110v3",
-        "file": "0000-short-morningpsalm110v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 110:3",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm69v16",
@@ -28985,6 +29123,28 @@
         "target_window_utc": "06:14"
       },
       {
+        "short": "short-psalm132v14",
+        "file": "0000-short-psalm132v14.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 132:14",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-psalm93v3",
+        "file": "0000-short-psalm93v3.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 93:3-4",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
         "short": "short-shieldpsalm37v39",
         "file": "0648-short-shieldpsalm37v39.yml",
         "companion_longform_id": "0648",
@@ -29000,6 +29160,17 @@
         "file": "0649-short-shield2samuel22v3.yml",
         "companion_longform_id": "0649",
         "scripture": "2 Samuel 22:3",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldluke12v4",
+        "file": "0651-short-shieldluke12v4.yml",
+        "companion_longform_id": "0651",
+        "scripture": "Luke 12:4-7",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -29044,6 +29215,17 @@
         "file": "0991-short-psalm112v7.yml",
         "companion_longform_id": "0991",
         "scripture": "Psalm 112:7",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-ecclesiastes5v12",
+        "file": "0992-short-ecclesiastes5v12.yml",
+        "companion_longform_id": "0992",
+        "scripture": "Ecclesiastes 5:12",
         "channel": "secret-place",
         "channel_name": "The Secret Place",
         "status": "approved",
