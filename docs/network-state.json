@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:36:03Z",
+  "generated_at": "2026-12-02T14:41:34Z",
   "monitor_generated_at": "2026-12-02T09:50:15.294018+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1086,
-    "published_longform": 361,
-    "published_shorts": 725,
-    "public_total": 1084,
-    "queued_longform": 180,
+    "published_total": 1088,
+    "published_longform": 362,
+    "published_shorts": 726,
+    "public_total": 1086,
+    "queued_longform": 179,
     "queued_shorts": 32,
     "automations_ok": 13,
     "automations_total": 15,
@@ -426,28 +426,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 99,
-        "published_longform": 35,
-        "published_shorts": 64,
+        "published_total": 101,
+        "published_longform": 36,
+        "published_shorts": 65,
         "thumbnail_pending": 0,
-        "public_total": 99,
-        "queued_longform": 16,
+        "public_total": 101,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONISAIAH62V8",
-        "title": "Pray This Isaiah 62:8-9 Prayer for Open Doors & Provision | Daily Provision #Shorts",
-        "format": "short",
-        "youtube_video_id": "P6cD2zOfirM",
-        "watch_url": "https://www.youtube.com/shorts/P6cD2zOfirM",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T08:30:50Z"
-      },
-      "next_queued_longform": {
         "id": "0535",
         "title": "The Lord Shall Give That Which Is Good: Psalm 85:12",
-        "words": 1230,
+        "format": "longform",
+        "youtube_video_id": "hB55921RQq8",
+        "watch_url": "https://youtu.be/hB55921RQq8",
+        "published_on": "2026-12-02",
+        "published_at": "2026-12-02T14:40:23Z"
+      },
+      "next_queued_longform": {
+        "id": "0536",
+        "title": "Restoration of What Was Lost: Joel 2:25-26 | The Provision Table",
+        "words": 978,
         "status": "approved"
       },
       "next_queued_short": {
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0535",
+      "slug": "the-lord-shall-give-that-which-is-good-psalm-85-12",
+      "file": "0535-the-lord-shall-give-that-which-is-good-psalm-85-12.md",
+      "title": "The Lord Shall Give That Which Is Good: Psalm 85:12",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T14:40:23Z",
+      "youtube_video_id": "hB55921RQq8",
+      "watch_url": "https://youtu.be/hB55921RQq8",
+      "youtu_be_url": "https://youtu.be/hB55921RQq8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hB55921RQq8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hB55921RQq8/hqdefault.jpg",
+      "thumb_text": "GOD GIVES GOOD",
+      "thumbnail_pending": false,
+      "duration_label": "8m 10s",
+      "words": 1230
+    },
+    {
       "id": "0827",
       "slug": "finding-safety-in-godly-counsel-proverbs-1114",
       "file": "0827-finding-safety-in-godly-counsel-proverbs-1114.md",
@@ -723,6 +747,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 617
+    },
+    {
+      "id": "SHORT-PROVISION2CORINTHIANS9V6",
+      "slug": "short-provision2corinthians9v6-stewardship-prayer",
+      "file": "short-provision2corinthians9v6-stewardship-prayer.md",
+      "title": "Pray This 2 Corinthians 9:6-7 Prayer for Open Doors & Provision | The Weight In Your H #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T13:58:42Z",
+      "youtube_video_id": "bRKw_5nnQwk",
+      "watch_url": "https://www.youtube.com/shorts/bRKw_5nnQwk",
+      "youtu_be_url": "https://youtu.be/bRKw_5nnQwk",
+      "shorts_url": "https://www.youtube.com/shorts/bRKw_5nnQwk",
+      "studio_url": "https://studio.youtube.com/video/bRKw_5nnQwk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bRKw_5nnQwk/hqdefault.jpg",
+      "thumb_text": "GOD'S PROMISE \u00b7 OF PROVISION",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 596
     },
     {
       "id": "SHORT-FAMILYEPHESIANS5V22",
@@ -27470,19 +27518,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1790
-      },
-      {
-        "id": "0535",
-        "slug": "the-lord-shall-give-that-which-is-good-psalm-85-12",
-        "file": "0535-the-lord-shall-give-that-which-is-good-psalm-85-12.md",
-        "title": "The Lord Shall Give That Which Is Good: Psalm 85:12",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1230
       },
       {
         "id": "0536",

@@ -1,0 +1,228 @@
+{
+  "key": "short-provision2corinthians9v6",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "SOWING WITH",
+    "A FAITHFUL HEART"
+  ],
+  "poster": [
+    "GOD'S PROMISE",
+    "OF PROVISION",
+    "IN YOUR",
+    "STEWARDSHIP"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "golden morning light over mountain pass",
+    "sunlit rustic stone table in garden",
+    "peaceful flowing river at dawn",
+    "mist clearing over green valley",
+    "soft light filtering through sanctuary windows",
+    "dew on morning wheat field"
+  ],
+  "scenes": [
+    {
+      "a": "The seed in your hand feels heavier tonight.",
+      "img": "short-provision2corinthians9v6-scene-01.jpg",
+      "kicker": "HEAVY SEED",
+      "sub": "THE WEIGHT IN YOUR HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You worry that the storehouse will not hold.",
+      "img": "short-provision2corinthians9v6-scene-02.jpg",
+      "kicker": "EMPTY STOREHOUSE",
+      "sub": "FEARING THE SCARCE HARVEST",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But this I say, He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully.",
+      "img": "short-provision2corinthians9v6-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "THE LAW OF THE HARVEST",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.",
+      "img": "short-provision2corinthians9v6-scene-04.jpg",
+      "kicker": "THE PROMISE",
+      "sub": "GIVING WITH A CHEERFUL HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, take this gift of trust and multiply it in the place where I am lacking.",
+      "img": "short-provision2corinthians9v6-scene-05.jpg",
+      "kicker": "MY PETITION",
+      "sub": "PRAYING FOR MULTIPLICATION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let my heart stay open to Your provision, finding peace in the seed I carry.",
+      "img": "short-provision2corinthians9v6-scene-06.jpg",
+      "kicker": "DAILY PROVISION",
+      "sub": "RESTING IN HIS SUPPLY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The seed in your hand feels heavier tonight."
+    ],
+    [
+      3,
+      8,
+      "You worry that the storehouse will not hold."
+    ],
+    [
+      8,
+      18,
+      "But this I say, He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully."
+    ],
+    [
+      18,
+      30,
+      "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver."
+    ],
+    [
+      30,
+      42,
+      "Father, take this gift of trust and multiply it in the place where I am lacking."
+    ],
+    [
+      42,
+      52,
+      "Let my heart stay open to Your provision, finding peace in the seed I carry."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE SEED",
+        "IN YOUR HAND",
+        "FEELS HEAVIER",
+        "TONIGHT"
+      ],
+      [
+        "HEAVIER"
+      ],
+      "2 CORINTHIANS 9:6"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU WORRY",
+        "THAT THE STOREHOUSE",
+        "WILL NOT HOLD"
+      ],
+      [
+        "WORRY"
+      ],
+      "2 CORINTHIANS 9:6"
+    ],
+    [
+      8,
+      18,
+      [
+        "HE WHICH SOWETH",
+        "SPARINGLY SHALL REAP",
+        "ALSO SPARINGLY",
+        "HE WHICH SOWETH",
+        "BOUNTIFULLY SHALL REAP"
+      ],
+      [
+        "BOUNTIFULLY"
+      ],
+      "2 CORINTHIANS 9:6"
+    ],
+    [
+      18,
+      30,
+      [
+        "NOT GRUDGINGLY",
+        "OR OF NECESSITY",
+        "GOD LOVETH",
+        "A CHEERFUL GIVER"
+      ],
+      [
+        "CHEERFUL"
+      ],
+      "2 CORINTHIANS 9:7"
+    ],
+    [
+      30,
+      42,
+      [
+        "TAKE THIS GIFT",
+        "OF TRUST",
+        "MULTIPLY IT",
+        "IN THE PLACE",
+        "I AM LACKING"
+      ],
+      [
+        "MULTIPLY"
+      ],
+      "PRAYER"
+    ],
+    [
+      42,
+      52,
+      [
+        "STAY OPEN",
+        "TO PROVISION",
+        "FINDING PEACE",
+        "IN THE SEED",
+        "I CARRY"
+      ],
+      [
+        "PEACE"
+      ],
+      "PRAYER"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The seed in your hand feels heavier tonight.",
+      "kind": "phrase",
+      "words": [
+        "SEED",
+        "HEAVIER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Corinthians 9:6-7"
+}
