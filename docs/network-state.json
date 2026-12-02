@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:53:24Z",
+  "generated_at": "2026-12-02T17:56:03Z",
   "monitor_generated_at": "2026-12-02T14:49:42.315532+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1093,
+    "published_total": 1094,
     "published_longform": 363,
-    "published_shorts": 730,
-    "public_total": 1091,
+    "published_shorts": 731,
+    "public_total": 1092,
     "queued_longform": 182,
-    "queued_shorts": 37,
+    "queued_shorts": 36,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 96,
+        "published_total": 97,
         "published_longform": 28,
-        "published_shorts": 68,
-        "thumbnail_pending": 96,
-        "public_total": 96,
+        "published_shorts": 69,
+        "thumbnail_pending": 97,
+        "public_total": 97,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM68V4",
-        "title": "Pray This Psalm 68:4 Prayer of Thanksgiving | Rejoice Before Him #Shorts",
+        "id": "SHORT-GARDENPSALM107V21",
+        "title": "Pray This Psalm 107:21-22 Prayer of Thanksgiving | Sacrifice Of Praise #Shorts",
         "format": "short",
-        "youtube_video_id": "NQrZrjyAUr4",
-        "watch_url": "https://www.youtube.com/shorts/NQrZrjyAUr4",
+        "youtube_video_id": "0HMiiLsN0mg",
+        "watch_url": "https://www.youtube.com/shorts/0HMiiLsN0mg",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T13:48:54Z"
+        "published_at": "2026-12-02T17:54:27Z"
       },
       "next_queued_longform": {
         "id": "0728",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm107v21",
-        "scripture": "Psalm 107:21-22",
+        "short": "short-gardenpsalm118v21",
+        "scripture": "Psalm 118:21-23",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM107V21",
+      "slug": "short-gardenpsalm107v21-thanksgiving-prayer",
+      "file": "short-gardenpsalm107v21-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 107:21-22 Prayer of Thanksgiving | Sacrifice Of Praise #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T17:54:27Z",
+      "youtube_video_id": "0HMiiLsN0mg",
+      "watch_url": "https://www.youtube.com/shorts/0HMiiLsN0mg",
+      "youtu_be_url": "https://youtu.be/0HMiiLsN0mg",
+      "shorts_url": "https://www.youtube.com/shorts/0HMiiLsN0mg",
+      "studio_url": "https://studio.youtube.com/video/0HMiiLsN0mg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0HMiiLsN0mg/hqdefault.jpg",
+      "thumb_text": "WHEN HEAVY HEARTS \u00b7 OFFER THANKSGIVING",
+      "thumbnail_pending": true,
+      "duration_label": "54s",
+      "words": 632
+    },
     {
       "id": "SHORT-HEALING2KINGS5V10",
       "slug": "short-healing2kings5v10-restoration-prayer",
@@ -29279,17 +29303,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-gardenpsalm107v21",
-        "file": "0000-short-gardenpsalm107v21.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 107:21-22",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
       {
         "short": "short-gardenpsalm118v21",
         "file": "0000-short-gardenpsalm118v21.yml",
