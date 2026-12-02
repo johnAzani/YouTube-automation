@@ -1,0 +1,237 @@
+{
+  "key": "short-gardenpsalm30v4",
+  "channel": "prayer9",
+  "psalm": 30,
+  "title": [
+    "GIVE THANKS",
+    "REMEMBER HOLINESS"
+  ],
+  "poster": [
+    "THE BURDENED MIND",
+    "A PRAYER OF",
+    "HONEST THANKS",
+    "FOR TODAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "soft morning light through forest trees",
+    "misty golden valley at sunrise",
+    "gentle flowing river in sunlight",
+    "sunbeams filtering through canopy",
+    "peaceful dew on green meadow grass",
+    "serene lake reflecting soft sky"
+  ],
+  "scenes": [
+    {
+      "a": "That sharp anxiety is lingering here again.",
+      "img": "short-gardenpsalm30v4-scene-01.jpg",
+      "kicker": "LINGERING ANXIETY",
+      "sub": "THE MIND IS RESTLESS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels like a heavy fog that just refuses to lift from your thoughts.",
+      "img": "short-gardenpsalm30v4-scene-02.jpg",
+      "kicker": "HEAVY FOG",
+      "sub": "IT REFUSES TO LIFT",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Sing unto the LORD, O ye saints of his, and give thanks at the remembrance of his holiness.",
+      "img": "short-gardenpsalm30v4-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "PSALM 30:4",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, even in this confusion, I choose to praise You because Your nature is pure.",
+      "img": "short-gardenpsalm30v4-scene-04.jpg",
+      "kicker": "CHOOSE PRAISE",
+      "sub": "YOU ARE PURE",
+      "cam": "pull_out",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Help me to stop staring at my own trouble and look toward Your perfect goodness instead.",
+      "img": "short-gardenpsalm30v4-scene-05.jpg",
+      "kicker": "LOOK UPWARD",
+      "sub": "YOUR PERFECT GOODNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Even if this feeling remains, You are steady, and I find my rest in You. Amen. That sharp anxiety is lingering here again.",
+      "img": "short-gardenpsalm30v4-scene-06.jpg",
+      "kicker": "STEADY FAITH",
+      "sub": "RESTING IN HIM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sharp anxiety is lingering here again."
+    ],
+    [
+      3,
+      7,
+      "It feels like a heavy fog that just refuses to lift from your thoughts."
+    ],
+    [
+      7,
+      14,
+      "Sing unto the LORD, O ye saints of his, and give thanks at the remembrance of his holiness."
+    ],
+    [
+      14,
+      19,
+      "Lord, even in this confusion, I choose to praise You because Your nature is pure."
+    ],
+    [
+      19,
+      24,
+      "Help me to stop staring at my own trouble and look toward Your perfect goodness instead."
+    ],
+    [
+      24,
+      30,
+      "Even if this feeling remains, You are steady, and I find my rest in You. Amen. That sharp anxiety is lingering here again."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SHARP",
+        "ANXIETY IS",
+        "LINGERING HERE AGAIN"
+      ],
+      [
+        "LINGERING",
+        "HERE"
+      ],
+      "PSALM 30:4"
+    ],
+    [
+      3,
+      7,
+      [
+        "A HEAVY FOG",
+        "REFUSES TO LIFT",
+        "FROM YOUR THOUGHTS"
+      ],
+      [
+        "HEAVY FOG",
+        "LIFT"
+      ],
+      "PSALM 30:4"
+    ],
+    [
+      7,
+      14,
+      [
+        "SING UNTO THE LORD",
+        "GIVE THANKS AT",
+        "HIS HOLINESS"
+      ],
+      [
+        "SING",
+        "THANKS",
+        "HOLINESS"
+      ],
+      "PSALM 30:4"
+    ],
+    [
+      14,
+      19,
+      [
+        "I CHOOSE TO PRAISE",
+        "BECAUSE YOUR NATURE",
+        "IS PURE"
+      ],
+      [
+        "PRAISE",
+        "PURE"
+      ],
+      "PSALM 30:4"
+    ],
+    [
+      19,
+      24,
+      [
+        "STOP STARING AT TROUBLE",
+        "LOOK TOWARD YOUR",
+        "PERFECT GOODNESS"
+      ],
+      [
+        "LOOK",
+        "GOODNESS"
+      ],
+      "PSALM 30:4"
+    ],
+    [
+      24,
+      30,
+      [
+        "YOU ARE STEADY",
+        "I FIND MY REST",
+        "IN YOU. AMEN"
+      ],
+      [
+        "STEADY",
+        "REST"
+      ],
+      "PSALM 30:4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sharp anxiety is lingering here again.",
+      "kind": "phrase",
+      "words": [
+        "SHARP",
+        "ANXIETY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Sing unto the LORD, O ye saints of his, and give thanks at the remembrance of his holiness.",
+      "kind": "phrase",
+      "words": [
+        "GIVE THANKS",
+        "HOLINESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 30:4"
+}
