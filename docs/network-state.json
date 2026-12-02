@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:45:15Z",
+  "generated_at": "2026-12-02T17:45:41Z",
   "monitor_generated_at": "2026-12-02T14:49:42.315532+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1090,
+    "published_total": 1091,
     "published_longform": 363,
-    "published_shorts": 727,
-    "public_total": 1088,
+    "published_shorts": 728,
+    "public_total": 1089,
     "queued_longform": 182,
-    "queued_shorts": 41,
+    "queued_shorts": 39,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 140,
+        "published_total": 141,
         "published_longform": 47,
-        "published_shorts": 93,
+        "published_shorts": 94,
         "thumbnail_pending": 0,
-        "public_total": 139,
+        "public_total": 140,
         "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM110V3",
-        "title": "Say This Psalm 110:3 Prayer for Fresh Start at Sunrise | Before The Day Begins #Shorts",
+        "id": "SHORT-MORNINGPSALM69V16",
+        "title": "Say This Psalm 69:16 Prayer for Fresh Start at Sunrise | Burdens Carried Overnight #Shorts",
         "format": "short",
-        "youtube_video_id": "_JKpy7ggXF0",
-        "watch_url": "https://www.youtube.com/shorts/_JKpy7ggXF0",
+        "youtube_video_id": "1vV29-p0Ifc",
+        "watch_url": "https://www.youtube.com/shorts/1vV29-p0Ifc",
         "published_on": "2026-12-02",
-        "published_at": "2026-12-02T13:36:13Z"
+        "published_at": "2026-12-02T17:44:12Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm69v16",
-        "scripture": "Psalm 69:16",
+        "short": "short-morningpsalm74v16",
+        "scripture": "Psalm 74:16",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGPSALM69V16",
+      "slug": "short-morningpsalm69v16-sunrise-prayer",
+      "file": "short-morningpsalm69v16-sunrise-prayer.md",
+      "title": "Say This Psalm 69:16 Prayer for Fresh Start at Sunrise | Burdens Carried Overnight #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-02",
+      "published_at": "2026-12-02T17:44:12Z",
+      "youtube_video_id": "1vV29-p0Ifc",
+      "watch_url": "https://www.youtube.com/shorts/1vV29-p0Ifc",
+      "youtu_be_url": "https://youtu.be/1vV29-p0Ifc",
+      "shorts_url": "https://www.youtube.com/shorts/1vV29-p0Ifc",
+      "studio_url": "https://studio.youtube.com/video/1vV29-p0Ifc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1vV29-p0Ifc/hqdefault.jpg",
+      "thumb_text": "WHEN HEAVY NEWS \u00b7 MEETS THE MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 626
+    },
     {
       "id": "SHORT-MIDNIGHTJEREMIAH42V11",
       "slug": "short-midnightjeremiah42v11-midnight-prayer",
@@ -29450,17 +29474,6 @@
         "target_window_utc": "23:14"
       },
       {
-        "short": "short-morningpsalm69v16",
-        "file": "0000-short-morningpsalm69v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 69:16",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
         "short": "short-morningpsalm74v16",
         "file": "0000-short-morningpsalm74v16.yml",
         "companion_longform_id": "",
@@ -29580,17 +29593,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-morning1samuel1v19",
-        "file": "1006-short-morning1samuel1v19.yml",
-        "companion_longform_id": "1006",
-        "scripture": "1 Samuel 1:19",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-middayzechariah10v12",
