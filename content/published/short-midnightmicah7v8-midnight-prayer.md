@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT WATCH", "MICAH 7:8 PRAYER", "LIGHT IN DARKNESS", "STAND IN PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-02T14:51:40Z"
+thumbnail_retry_after: "2026-12-10T02:43:18Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You fell tonight, but you will arise. In the quiet of this midnight hour, when defeat feels heavy in your hands, take heart from God's word in Micah chapter seven, verse eight: Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me. Lord, when the enemy mocks our weakness, be our strength. When darkness settles around this room, shine Your truth into our heavy heart. Lift us out of every shadow into Your holy presence tonight. Amen. You fell tonight, but you will arise.

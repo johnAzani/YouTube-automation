@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["PEACE OVER THE", "FLOODS", "PSALM 93:3-4", "BEDTIME PRAYER", "THE SECRET PLACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The roaring thoughts inside your head won't settle. Listen to Psalm ninety-three. The floods have lifted up, O LORD, the floods have lifted up their voice; the floods lift up their waves. The LORD on high is mightier than the noise of many waters, yea, than the mighty waves of the sea. Father, when the heavy waves of worry rise in the dark, pull this mind into your stillness. You are stronger than the loudest storm in this room. Anchor this heart in your peace and give rest to the weary tonight. Amen. Sleep safe while God reigns over your roaring thoughts.
