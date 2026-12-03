@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["REJOICE IN THE LORD", "GIVE THANKS TODAY", "REMEMBER HIS HOLINESS", "PSALM 97:12 PRAYER"]
 thumbnail_kicker: ""
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-10T14:25:07Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 This lingering worry still sits in your hands. You keep measuring today by what feels uncertain, forgetting the quiet strength of God's purity. Scripture speaks directly to our weary heart: Rejoice in the LORD, ye righteous; and give thanks at the remembrance of his holiness. Lord, when trouble clouds our view, turn our thoughts back to Your light. Your holiness never changes, and Your goodness does not fade. Teach us to praise You with honest hearts today, anchored in who You are rather than what we face. Amen. We thank You, Lord, even while this lingering worry still sits in your hands.
