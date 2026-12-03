@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:23:29Z",
+  "generated_at": "2026-12-03T07:24:44Z",
   "monitor_generated_at": "2026-12-03T07:12:05.409113+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1113,
+    "published_total": 1114,
     "published_longform": 367,
-    "published_shorts": 746,
-    "public_total": 1111,
+    "published_shorts": 747,
+    "public_total": 1112,
     "queued_longform": 185,
-    "queued_shorts": 82,
+    "queued_shorts": 77,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 104,
+        "published_total": 105,
         "published_longform": 36,
-        "published_shorts": 68,
-        "thumbnail_pending": 104,
-        "public_total": 104,
+        "published_shorts": 69,
+        "thumbnail_pending": 105,
+        "public_total": 105,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-FAMILYTITUS2V2",
-        "title": "Pray This Titus 2:2-6 Family Prayer Over Your Home | Finding Steady Peace At Home #Shorts",
+        "id": "SHORT-FAMILYCOLOSSIANS3V18",
+        "title": "Pray This Colossians 3:18-21 Family Prayer Over Your Home | A Short Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "sZsXYk620ww",
-        "watch_url": "https://www.youtube.com/shorts/sZsXYk620ww",
+        "youtube_video_id": "j9dP4vj4LXg",
+        "watch_url": "https://www.youtube.com/shorts/j9dP4vj4LXg",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T03:43:14Z"
+        "published_at": "2026-12-03T07:23:22Z"
       },
       "next_queued_longform": {
         "id": "0336",
@@ -330,8 +330,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familycolossians3v18",
-        "scripture": "Colossians 3:18-21",
+        "short": "short-familyjob1v5",
+        "scripture": "Job 1:5",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYCOLOSSIANS3V18",
+      "slug": "short-familycolossians3v18-household-prayer",
+      "file": "short-familycolossians3v18-household-prayer.md",
+      "title": "Pray This Colossians 3:18-21 Family Prayer Over Your Home | A Short Prayer #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T07:23:22Z",
+      "youtube_video_id": "j9dP4vj4LXg",
+      "watch_url": "https://www.youtube.com/shorts/j9dP4vj4LXg",
+      "youtu_be_url": "https://youtu.be/j9dP4vj4LXg",
+      "shorts_url": "https://www.youtube.com/shorts/j9dP4vj4LXg",
+      "studio_url": "https://studio.youtube.com/video/j9dP4vj4LXg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/j9dP4vj4LXg/hqdefault.jpg",
+      "thumb_text": "COLOSSIANS 3:18-21 \u00b7 PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "62s",
+      "words": 693
+    },
     {
       "id": "SHORT-MIDDAYDANIEL10V19",
       "slug": "short-middaydaniel10v19-midday-prayer",
@@ -29804,39 +29828,6 @@
     ],
     "shorts": [
       {
-        "short": "short-familycolossians3v18",
-        "file": "0000-short-familycolossians3v18.yml",
-        "companion_longform_id": "",
-        "scripture": "Colossians 3:18-21",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familydeuteronomy6v4",
-        "file": "0000-short-familydeuteronomy6v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 6:4-5",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyephesians5v22",
-        "file": "0000-short-familyephesians5v22.yml",
-        "companion_longform_id": "",
-        "scripture": "Ephesians 5:22-33",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
         "short": "short-familyjob1v5",
         "file": "0000-short-familyjob1v5.yml",
         "companion_longform_id": "",
@@ -29852,17 +29843,6 @@
         "file": "0000-short-familymatthew18v10.yml",
         "companion_longform_id": "",
         "scripture": "Matthew 18:10",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familymatthew19v13",
-        "file": "0000-short-familymatthew19v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 19:13-15",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -30627,17 +30607,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-familyjoel1v3",
-        "file": "1052-short-familyjoel1v3.yml",
-        "companion_longform_id": "1052",
-        "scripture": "Joel 1:3",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familygenesis17v7",
