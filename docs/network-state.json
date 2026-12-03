@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:18:49Z",
+  "generated_at": "2026-12-03T15:19:12Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1137,
-    "published_longform": 374,
+    "published_total": 1138,
+    "published_longform": 375,
     "published_shorts": 763,
-    "public_total": 1135,
+    "public_total": 1136,
     "queued_longform": 181,
     "queued_shorts": 39,
     "automations_ok": 15,
@@ -169,28 +169,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 121,
-        "published_longform": 43,
+        "published_total": 122,
+        "published_longform": 44,
         "published_shorts": 78,
         "thumbnail_pending": 0,
-        "public_total": 121,
+        "public_total": 122,
         "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYISAIAH30V19",
-        "title": "Say This Isaiah 30:19-20 Prayer for Strength at Noon | Work Day #Shorts",
-        "format": "short",
-        "youtube_video_id": "9hfCcfIlYwk",
-        "watch_url": "https://www.youtube.com/shorts/9hfCcfIlYwk",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T12:39:32Z"
-      },
-      "next_queued_longform": {
         "id": "0955",
         "title": "Strength to Walk on High Places: Habakkuk 3:19 | The Midday Watch",
-        "words": 859,
+        "format": "longform",
+        "youtube_video_id": "63fbpJJTS-4",
+        "watch_url": "https://youtu.be/63fbpJJTS-4",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T15:17:57Z"
+      },
+      "next_queued_longform": {
+        "id": "0956",
+        "title": "Carrying the Weight of the Day Alone: Psalm 71:16 | The Midday Watch",
+        "words": 1278,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0955",
+      "slug": "strength-to-walk-on-high-places-habakkuk-3-19",
+      "file": "0955-strength-to-walk-on-high-places-habakkuk-3-19.md",
+      "title": "Strength to Walk on High Places: Habakkuk 3:19 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T15:17:57Z",
+      "youtube_video_id": "63fbpJJTS-4",
+      "watch_url": "https://youtu.be/63fbpJJTS-4",
+      "youtu_be_url": "https://youtu.be/63fbpJJTS-4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/63fbpJJTS-4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/63fbpJJTS-4/hqdefault.jpg",
+      "thumb_text": "FEET LIKE HINDS FEET",
+      "thumbnail_pending": false,
+      "duration_label": "5m 47s",
+      "words": 859
+    },
     {
       "id": "0336",
       "slug": "when-your-children-ask-what-mean-these-stones-joshua-4-6-7",
@@ -29585,19 +29609,6 @@
         "words": 1332
       },
       {
-        "id": "0955",
-        "slug": "strength-to-walk-on-high-places-habakkuk-3-19",
-        "file": "0955-strength-to-walk-on-high-places-habakkuk-3-19.md",
-        "title": "Strength to Walk on High Places: Habakkuk 3:19 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 859
-      },
-      {
         "id": "0956",
         "slug": "strength-for-a-long-afternoon-psalm-71-16-the-midday-watch",
         "file": "0956-strength-for-a-long-afternoon-psalm-71-16-the-midday-watch.md",
@@ -30090,6 +30101,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1828
+      },
+      {
+        "id": "1022",
+        "slug": "when-your-labour-seems-to-yield-no-fruit-isaiah-49-4",
+        "file": "1022-when-your-labour-seems-to-yield-no-fruit-isaiah-49-4.md",
+        "title": "When Your Labour Seems to Yield No Fruit: Isaiah 49:4",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2101
       },
       {
         "id": "1036",

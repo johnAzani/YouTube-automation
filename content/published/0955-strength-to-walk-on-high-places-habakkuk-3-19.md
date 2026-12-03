@@ -2,7 +2,7 @@
 id: 0955
 title: 'Strength to Walk on High Places: Habakkuk 3:19 | The Midday Watch'
 slug: strength-to-walk-on-high-places-habakkuk-3-19
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-03"
+published_at: "2026-12-03T15:17:57Z"
+youtube_video_id: "63fbpJJTS-4"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 347.09
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Pause at Noon
