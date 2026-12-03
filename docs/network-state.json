@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:23:12Z",
+  "generated_at": "2026-12-03T07:23:29Z",
   "monitor_generated_at": "2026-12-03T07:12:05.409113+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1112,
+    "published_total": 1113,
     "published_longform": 367,
-    "published_shorts": 745,
-    "public_total": 1110,
+    "published_shorts": 746,
+    "public_total": 1111,
     "queued_longform": 185,
-    "queued_shorts": 88,
+    "queued_shorts": 82,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 119,
+        "published_total": 120,
         "published_longform": 43,
-        "published_shorts": 76,
+        "published_shorts": 77,
         "thumbnail_pending": 0,
-        "public_total": 119,
+        "public_total": 120,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYCOLOSSIANS1V11",
-        "title": "Say This Colossians 1:11 Prayer for Strength at Noon | When Your Strength Is Spent #Shorts",
+        "id": "SHORT-MIDDAYDANIEL10V19",
+        "title": "Say This Daniel 10:19 Prayer for Strength at Noon | Be Strong Today #Shorts",
         "format": "short",
-        "youtube_video_id": "IT_Cb_Bg7Y0",
-        "watch_url": "https://www.youtube.com/shorts/IT_Cb_Bg7Y0",
+        "youtube_video_id": "TDtSKXhm5Uo",
+        "watch_url": "https://www.youtube.com/shorts/TDtSKXhm5Uo",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T00:45:20Z"
+        "published_at": "2026-12-03T07:21:56Z"
       },
       "next_queued_longform": {
         "id": "0955",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaycolossians1v11",
-        "scripture": "Colossians 1:11",
+        "short": "short-middayisaiah30v19",
+        "scripture": "Isaiah 30:19-20",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYDANIEL10V19",
+      "slug": "short-middaydaniel10v19-midday-prayer",
+      "file": "short-middaydaniel10v19-midday-prayer.md",
+      "title": "Say This Daniel 10:19 Prayer for Strength at Noon | Be Strong Today #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T07:21:56Z",
+      "youtube_video_id": "TDtSKXhm5Uo",
+      "watch_url": "https://www.youtube.com/shorts/TDtSKXhm5Uo",
+      "youtu_be_url": "https://youtu.be/TDtSKXhm5Uo",
+      "shorts_url": "https://www.youtube.com/shorts/TDtSKXhm5Uo",
+      "studio_url": "https://studio.youtube.com/video/TDtSKXhm5Uo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TDtSKXhm5Uo/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR STRENGTH \u00b7 FAILS AT MIDDAY",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 631
+    },
     {
       "id": "SHORT-LEVITICUS26V6",
       "slug": "short-leviticus26v6-pre-sleep-prayer",
@@ -30143,76 +30167,10 @@
         "target_window_utc": "14:14"
       },
       {
-        "short": "short-middaycolossians1v11",
-        "file": "0000-short-middaycolossians1v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Colossians 1:11",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middaydaniel10v19",
-        "file": "0000-short-middaydaniel10v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Daniel 10:19",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
         "short": "short-middayisaiah30v19",
         "file": "0000-short-middayisaiah30v19.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 30:19-20",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middayisaiah49v4",
-        "file": "0000-short-middayisaiah49v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 49:4",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middayluke22v32",
-        "file": "0000-short-middayluke22v32.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 22:32",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middayluke22v43",
-        "file": "0000-short-middayluke22v43.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 22:43",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middaypsalm104v15",
-        "file": "0000-short-middaypsalm104v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 104:15",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
