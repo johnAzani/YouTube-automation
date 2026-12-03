@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:15:55Z",
+  "generated_at": "2026-12-03T15:18:49Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1136,
-    "published_longform": 373,
+    "published_total": 1137,
+    "published_longform": 374,
     "published_shorts": 763,
-    "public_total": 1134,
-    "queued_longform": 182,
+    "public_total": 1135,
+    "queued_longform": 181,
     "queued_shorts": 39,
     "automations_ok": 15,
     "automations_total": 15,
@@ -305,28 +305,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 106,
-        "published_longform": 36,
+        "published_total": 107,
+        "published_longform": 37,
         "published_shorts": 70,
-        "thumbnail_pending": 106,
-        "public_total": 106,
-        "queued_longform": 17,
+        "thumbnail_pending": 107,
+        "public_total": 107,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-FAMILYJOB1V5",
-        "title": "Pray This Job 1:5 Family Prayer Over Your Home | A Short Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "EXab7DzfmYM",
-        "watch_url": "https://www.youtube.com/shorts/EXab7DzfmYM",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T12:40:44Z"
-      },
-      "next_queued_longform": {
         "id": "0336",
         "title": "When Your Children Ask, What Mean These Stones: Joshua 4:6-7",
-        "words": 932,
+        "format": "longform",
+        "youtube_video_id": "hapOJpHXOvk",
+        "watch_url": "https://youtu.be/hapOJpHXOvk",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T15:17:30Z"
+      },
+      "next_queued_longform": {
+        "id": "0337",
+        "title": "When Your Family Needs Peace and Protection: Psalm 147:13-14",
+        "words": 1559,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0336",
+      "slug": "when-your-children-ask-what-mean-these-stones-joshua-4-6-7",
+      "file": "0336-when-your-children-ask-what-mean-these-stones-joshua-4-6-7.md",
+      "title": "When Your Children Ask, What Mean These Stones: Joshua 4:6-7",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T15:17:30Z",
+      "youtube_video_id": "hapOJpHXOvk",
+      "watch_url": "https://youtu.be/hapOJpHXOvk",
+      "youtu_be_url": "https://youtu.be/hapOJpHXOvk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hapOJpHXOvk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hapOJpHXOvk/hqdefault.jpg",
+      "thumb_text": "TELL THEM WHAT GOD",
+      "thumbnail_pending": true,
+      "duration_label": "5m 49s",
+      "words": 932
+    },
     {
       "id": "0828",
       "slug": "the-wisdom-that-is-from-above-james-3-17",
@@ -28350,19 +28374,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0336",
-        "slug": "when-your-children-ask-what-mean-these-stones-joshua-4-6-7",
-        "file": "0336-when-your-children-ask-what-mean-these-stones-joshua-4-6-7.md",
-        "title": "When Your Children Ask, What Mean These Stones: Joshua 4:6-7",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 932
       },
       {
         "id": "0337",
