@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T00:25:41.768820+00:00",
+  "generated_at": "2026-12-03T06:53:42.895889+00:00",
   "as_of": "2026-12-03",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 19,
+  "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 103,
+    "receipt_video_ids": 104,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 19,
+    "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 3,
     "minimum_views": 25,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 19,
+      "videos": 18,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -27,11 +27,11 @@
   ],
   "shorts": {
     "measured_shorts": 27,
-    "total_shorts": 31,
+    "total_shorts": 32,
     "sufficient_data": true,
     "avg_views": 13.9,
     "median_views": 6,
-    "total_views": 374,
+    "total_views": 375,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
@@ -57,7 +57,7 @@
       "ephesians": {
         "shorts": 1,
         "avg_views": 26.0,
-        "ratio": 1.292
+        "ratio": 1.291
       },
       "genesis": {
         "shorts": 2,
@@ -92,7 +92,7 @@
       "matthew": {
         "shorts": 2,
         "avg_views": 9.0,
-        "ratio": 0.825
+        "ratio": 0.824
       },
       "proverbs": {
         "shorts": 1,
@@ -101,8 +101,8 @@
       },
       "psalm": {
         "shorts": 8,
-        "avg_views": 32.8,
-        "ratio": 2.091
+        "avg_views": 32.9,
+        "ratio": 2.094
       },
       "romans": {
         "shorts": 1,
