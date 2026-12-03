@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:51:52Z",
+  "generated_at": "2026-12-03T16:55:29Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1144,
+    "published_total": 1145,
     "published_longform": 375,
-    "published_shorts": 769,
-    "public_total": 1142,
+    "published_shorts": 770,
+    "public_total": 1143,
     "queued_longform": 181,
-    "queued_shorts": 35,
+    "queued_shorts": 34,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 101,
+        "published_total": 102,
         "published_longform": 29,
-        "published_shorts": 72,
-        "thumbnail_pending": 101,
-        "public_total": 101,
+        "published_shorts": 73,
+        "thumbnail_pending": 102,
+        "public_total": 102,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM97V12",
-        "title": "Pray This Psalm 97:12 Prayer of Thanksgiving | The Weight Still In Your Hands #Shorts",
+        "id": "SHORT-GARDENPSALM148V1",
+        "title": "Pray This Psalm 148:1-14 Prayer of Thanksgiving | The Weight You Carry Today #Shorts",
         "format": "short",
-        "youtube_video_id": "t1aC92ViLKE",
-        "watch_url": "https://www.youtube.com/shorts/t1aC92ViLKE",
+        "youtube_video_id": "Tr4kqDUw7VU",
+        "watch_url": "https://www.youtube.com/shorts/Tr4kqDUw7VU",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T12:51:10Z"
+        "published_at": "2026-12-03T16:53:43Z"
       },
       "next_queued_longform": {
         "id": "0729",
@@ -582,8 +582,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm148v1",
-        "scripture": "Psalm 148:1-14",
+        "short": "short-gardenpsalm98v1",
+        "scripture": "Psalm 98:1-3",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM148V1",
+      "slug": "short-gardenpsalm148v1-thanksgiving-prayer",
+      "file": "short-gardenpsalm148v1-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 148:1-14 Prayer of Thanksgiving | The Weight You Carry Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T16:53:43Z",
+      "youtube_video_id": "Tr4kqDUw7VU",
+      "watch_url": "https://www.youtube.com/shorts/Tr4kqDUw7VU",
+      "youtu_be_url": "https://youtu.be/Tr4kqDUw7VU",
+      "shorts_url": "https://www.youtube.com/shorts/Tr4kqDUw7VU",
+      "studio_url": "https://studio.youtube.com/video/Tr4kqDUw7VU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Tr4kqDUw7VU/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR MIND \u00b7 WON'T SETTLE",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 647
+    },
     {
       "id": "SHORT-SHIELDPSALM56V8",
       "slug": "short-shieldpsalm56v8-protection-prayer",
@@ -30505,17 +30529,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm148v1",
-        "file": "0000-short-gardenpsalm148v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 148:1-14",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm98v1",
