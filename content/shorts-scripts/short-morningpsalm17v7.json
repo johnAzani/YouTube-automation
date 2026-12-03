@@ -1,0 +1,326 @@
+{
+  "key": "short-morningpsalm17v7",
+  "channel": "prayer2",
+  "psalm": 17,
+  "title": [
+    "YOUR SHIELD",
+    "AT DAYBREAK"
+  ],
+  "poster": [
+    "MORNING",
+    "PRAYER",
+    "PSALM",
+    "17"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dawn mist over quiet valley",
+    "golden morning light through window glass",
+    "first sun rays touching mountain ridge",
+    "early morning mist on forest path",
+    "sunrise glow on quiet river",
+    "morning light on empty wooden floor",
+    "sun breaking through trees at dawn",
+    "peaceful dawn sky over open field"
+  ],
+  "scenes": [
+    {
+      "a": "That sharp pressure in your chest",
+      "img": "short-morningpsalm17v7-scene-01.jpg",
+      "kicker": "HEAVY MORNING",
+      "sub": "THE TENSION IN YOUR CHEST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "has been waiting for you since the middle of the night.",
+      "img": "short-morningpsalm17v7-scene-02.jpg",
+      "kicker": "RESTLESS NIGHT",
+      "sub": "CARRIED INTO DAWN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "You pull the blanket higher",
+      "img": "short-morningpsalm17v7-scene-03.jpg",
+      "kicker": "SILENT ROOM",
+      "sub": "FACING THE HOURS AHEAD",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "wondering how you will face the noise waiting behind the door.",
+      "img": "short-morningpsalm17v7-scene-04.jpg",
+      "kicker": "DAWN LIGHT",
+      "sub": "THE DAY AWAITS",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, let your word steady this faltering heart as the light reaches my window.",
+      "img": "short-morningpsalm17v7-scene-05.jpg",
+      "kicker": "EARLY PRAYER",
+      "sub": "STEADY MY HEART",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Show thy marvelous lovingkindness, O thou that savest by thy right hand them which put their trust in thee from those that rise up against them.",
+      "img": "short-morningpsalm17v7-scene-06.jpg",
+      "kicker": "PSALM 17 SEVEN",
+      "sub": "MARVELOUS LOVINGKINDNESS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hide me under the shadow of your wings when the pressure grows too great.",
+      "img": "short-morningpsalm17v7-scene-07.jpg",
+      "kicker": "SAFE REFUGE",
+      "sub": "YOUR WINGS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. That sharp pressure in your chest.",
+      "img": "short-morningpsalm17v7-scene-08.jpg",
+      "kicker": "REST AGAIN",
+      "sub": "AMEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sharp pressure in your chest"
+    ],
+    [
+      3,
+      7,
+      "has been waiting for you since the middle of the night."
+    ],
+    [
+      7,
+      11,
+      "You pull the blanket higher"
+    ],
+    [
+      11,
+      16,
+      "wondering how you will face the noise waiting behind the door."
+    ],
+    [
+      16,
+      22,
+      "Father, let your word steady this faltering heart as the light reaches my window."
+    ],
+    [
+      22,
+      33,
+      "Show thy marvelous lovingkindness, O thou that savest by thy right hand them which put their trust in thee from those that rise up against them."
+    ],
+    [
+      33,
+      40,
+      "Hide me under the shadow of your wings when the pressure grows too great."
+    ],
+    [
+      40,
+      45,
+      "Amen. That sharp pressure in your chest."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SHARP PRESSURE",
+        "IN YOUR CHEST"
+      ],
+      "CHEST",
+      "PSALM 17 : 7"
+    ],
+    [
+      3,
+      7,
+      [
+        "HAS BEEN WAITING",
+        "SINCE MIDNIGHT"
+      ],
+      "WAITING",
+      "PSALM 17 : 7"
+    ],
+    [
+      7,
+      11,
+      [
+        "YOU PULL THE BLANKET",
+        "HIGHER"
+      ],
+      "HIGHER",
+      "PSALM 17 : 7"
+    ],
+    [
+      11,
+      16,
+      [
+        "WONDERING HOW YOU",
+        "WILL FACE THE NOISE"
+      ],
+      "NOISE",
+      "PSALM 17 : 7"
+    ],
+    [
+      16,
+      22,
+      [
+        "STEADY THIS FALTERING",
+        "HEART"
+      ],
+      "HEART",
+      "PSALM 17 : 7"
+    ],
+    [
+      22,
+      33,
+      [
+        "SHOW THY MARVELOUS",
+        "LOVINGKINDNESS"
+      ],
+      "LOVINGKINDNESS",
+      "PSALM 17 : 7"
+    ],
+    [
+      33,
+      40,
+      [
+        "HIDE ME UNDER",
+        "YOUR WINGS"
+      ],
+      "WINGS",
+      "PSALM 17 : 7"
+    ],
+    [
+      40,
+      45,
+      [
+        "AMEN. THAT SHARP",
+        "PRESSURE"
+      ],
+      "PRESSURE",
+      "PSALM 17 : 7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sharp pressure in your chest",
+      "kind": "phrase",
+      "words": [
+        "SHARP",
+        "PRESSURE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "has been waiting for you since the middle of the night.",
+      "kind": "phrase",
+      "words": [
+        "MIDDLE",
+        "NIGHT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You pull the blanket higher",
+      "kind": "phrase",
+      "words": [
+        "PULL",
+        "BLANKET"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "wondering how you will face the noise waiting behind the door.",
+      "kind": "phrase",
+      "words": [
+        "FACE",
+        "NOISE"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Father, let your word steady this faltering heart as the light reaches my window.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "HEART"
+      ],
+      "hi": 4,
+      "slot": "C"
+    },
+    {
+      "a": "Show thy marvelous lovingkindness, O thou that savest by thy right hand them which put their trust in thee from those that rise up against them.",
+      "kind": "phrase",
+      "words": [
+        "MARVELOUS",
+        "LOVINGKINDNESS"
+      ],
+      "hi": 5,
+      "slot": "C"
+    },
+    {
+      "a": "Hide me under the shadow of your wings when the pressure grows too great.",
+      "kind": "phrase",
+      "words": [
+        "SHADOW",
+        "WINGS"
+      ],
+      "hi": 6,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That sharp pressure in your chest.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "PRESSURE"
+      ],
+      "hi": 7,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 17:7"
+}
