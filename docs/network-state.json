@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:12:26Z",
+  "generated_at": "2026-12-03T20:18:38Z",
   "monitor_generated_at": "2026-12-03T19:48:40.054092+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1152,
+    "published_total": 1153,
     "published_longform": 375,
-    "published_shorts": 777,
-    "public_total": 1150,
+    "published_shorts": 778,
+    "public_total": 1151,
     "queued_longform": 183,
     "queued_shorts": 26,
     "automations_ok": 15,
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 102,
+        "published_total": 103,
         "published_longform": 29,
-        "published_shorts": 73,
-        "thumbnail_pending": 102,
-        "public_total": 102,
+        "published_shorts": 74,
+        "thumbnail_pending": 103,
+        "public_total": 103,
         "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM148V1",
-        "title": "Pray This Psalm 148:1-14 Prayer of Thanksgiving | The Weight You Carry Today #Shorts",
+        "id": "SHORT-GARDENPSALM150V1",
+        "title": "Pray This Psalm 150:1-5 Prayer of Thanksgiving | Empty Hands #Shorts",
         "format": "short",
-        "youtube_video_id": "Tr4kqDUw7VU",
-        "watch_url": "https://www.youtube.com/shorts/Tr4kqDUw7VU",
+        "youtube_video_id": "dA8XeuigJCM",
+        "watch_url": "https://www.youtube.com/shorts/dA8XeuigJCM",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T16:53:43Z"
+        "published_at": "2026-12-03T20:17:01Z"
       },
       "next_queued_longform": {
         "id": "0729",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM150V1",
+      "slug": "short-gardenpsalm150v1-thanksgiving-prayer",
+      "file": "short-gardenpsalm150v1-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 150:1-5 Prayer of Thanksgiving | Empty Hands #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T20:17:01Z",
+      "youtube_video_id": "dA8XeuigJCM",
+      "watch_url": "https://www.youtube.com/shorts/dA8XeuigJCM",
+      "youtu_be_url": "https://youtu.be/dA8XeuigJCM",
+      "shorts_url": "https://www.youtube.com/shorts/dA8XeuigJCM",
+      "studio_url": "https://studio.youtube.com/video/dA8XeuigJCM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dA8XeuigJCM/hqdefault.jpg",
+      "thumb_text": "PRAISE GOD IN \u00b7 HIS SANCTUARY",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 648
+    },
     {
       "id": "SHORT-SHIELDPSALM71V1",
       "slug": "short-shieldpsalm71v1-protection-prayer",

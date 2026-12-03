@@ -1,0 +1,276 @@
+{
+  "key": "short-gardenpsalm150v1",
+  "channel": "prayer9",
+  "psalm": 150,
+  "title": [
+    "WHEN PRAISE FEELS",
+    "TOO HEAVY TO GIVE"
+  ],
+  "poster": [
+    "PRAISE GOD IN",
+    "HIS SANCTUARY",
+    "EVEN WITH",
+    "EMPTY HANDS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest meadow golden morning light",
+    "sunbeams through tall pine trees soft glow",
+    "peaceful countryside river sunrise golden reflections",
+    "calm mountain lake sunlit glade morning",
+    "golden sunlight over calm forest path",
+    "soft morning light over quiet green hills"
+  ],
+  "scenes": [
+    {
+      "a": "Your hands feel too empty for praise today.",
+      "img": "short-gardenpsalm150v1-scene-01.jpg",
+      "kicker": "EMPTY HANDS",
+      "sub": "WHEN PRAISE FEELS HEAVY TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Yet God does not ask for what you lack, but receives your honest breath.",
+      "img": "short-gardenpsalm150v1-scene-02.jpg",
+      "kicker": "HONEST BREATH",
+      "sub": "GOD RECEIVES YOUR QUIET PRAISE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "His word says, Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power. Praise him for his mighty acts: praise him according to his excellent greatness.",
+      "img": "short-gardenpsalm150v1-scene-03.jpg",
+      "kicker": "PSALM 150:1-2",
+      "sub": "HIS EXCELLENT GREATNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, we bring our quiet breath to Your sanctuary and praise You for Your excellent greatness, even when our strength is small.",
+      "img": "short-gardenpsalm150v1-scene-04.jpg",
+      "kicker": "OUR SANCTUARY",
+      "sub": "PRAISE IN WEAKNESS AND STRENGTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Thank You for Your mighty acts that hold us steady through every quiet trial.",
+      "img": "short-gardenpsalm150v1-scene-05.jpg",
+      "kicker": "MIGHTY ACTS",
+      "sub": "HE HOLDS US STEADY TODAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Our hearts rest when your hands feel too empty for praise today.",
+      "img": "short-gardenpsalm150v1-scene-06.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "ENTER HIS GATES WITH THANKSGIVING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your hands feel too empty for praise today."
+    ],
+    [
+      3,
+      8,
+      "Yet God does not ask for what you lack, but receives your honest breath."
+    ],
+    [
+      8,
+      18,
+      "His word says, Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power. Praise him for his mighty acts: praise him according to his excellent greatness."
+    ],
+    [
+      18,
+      26,
+      "Lord, we bring our quiet breath to Your sanctuary and praise You for Your excellent greatness, even when our strength is small."
+    ],
+    [
+      26,
+      34,
+      "Thank You for Your mighty acts that hold us steady through every quiet trial."
+    ],
+    [
+      34,
+      40,
+      "Amen. Our hearts rest when your hands feel too empty for praise today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR HANDS FEEL",
+        "TOO EMPTY FOR PRAISE",
+        "TODAY."
+      ],
+      [
+        "EMPTY",
+        "PRAISE"
+      ],
+      "PSALM 150 : 1-5"
+    ],
+    [
+      3,
+      8,
+      [
+        "YET GOD RECEIVES",
+        "YOUR HONEST BREATH",
+        "WITHOUT DEMAND."
+      ],
+      [
+        "HONEST",
+        "BREATH"
+      ],
+      "PSALM 150 : 1-5"
+    ],
+    [
+      8,
+      18,
+      [
+        "PRAISE YE THE LORD",
+        "PRAISE GOD IN HIS SANCTUARY",
+        "FOR HIS MIGHTY ACTS."
+      ],
+      [
+        "SANCTUARY",
+        "GREATNESS"
+      ],
+      "PSALM 150 : 1-2"
+    ],
+    [
+      18,
+      26,
+      [
+        "LORD WE BRING OUR",
+        "QUIET BREATH TO YOU",
+        "EVEN IN WEAKNESS."
+      ],
+      [
+        "QUIET",
+        "BREATH"
+      ],
+      "PSALM 150 : 1-5"
+    ],
+    [
+      26,
+      34,
+      [
+        "THANK YOU FOR",
+        "YOUR MIGHTY ACTS THAT",
+        "HOLD US STEADY."
+      ],
+      [
+        "MIGHTY",
+        "STEADY"
+      ],
+      "PSALM 150 : 1-5"
+    ],
+    [
+      34,
+      40,
+      [
+        "OUR HEARTS REST",
+        "WHEN YOUR HANDS FEEL",
+        "TOO EMPTY TODAY."
+      ],
+      [
+        "HEARTS",
+        "REST"
+      ],
+      "PSALM 150 : 1-5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your hands feel too empty for praise today.",
+      "kind": "phrase",
+      "words": [
+        "TOO",
+        "EMPTY"
+      ],
+      "hi": 1,
+      "slot": "A"
+    },
+    {
+      "a": "Yet God does not ask for what you lack, but receives your honest breath.",
+      "kind": "phrase",
+      "words": [
+        "HONEST",
+        "BREATH"
+      ],
+      "hi": 1,
+      "slot": "B"
+    },
+    {
+      "a": "His word says, Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power. Praise him for his mighty acts: praise him according to his excellent greatness.",
+      "kind": "phrase",
+      "words": [
+        "SANCTUARY",
+        "GREATNESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we bring our quiet breath to Your sanctuary and praise You for Your excellent greatness, even when our strength is small.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "BREATH"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "Thank You for Your mighty acts that hold us steady through every quiet trial.",
+      "kind": "phrase",
+      "words": [
+        "MIGHTY",
+        "ACTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Our hearts rest when your hands feel too empty for praise today.",
+      "kind": "phrase",
+      "words": [
+        "HEARTS",
+        "REST"
+      ],
+      "hi": 1,
+      "slot": "D"
+    }
+  ],
+  "scripture": "Psalm 150:1-5"
+}
