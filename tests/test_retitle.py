@@ -201,4 +201,66 @@ def test_the_daily_growth_run_chooses_and_commits_new_titles():
     assert "GEMINI_API_KEY:" in workflow, "the title writer needs the channel's text model"
     choose_at = workflow.index("retitle_unwatched.py --channel")
     assert workflow.index("scripts/metrics_snapshot.py") < choose_at, "view counts come first"
-    assert "git checkout origin/main --" in workflow, "receipts are stamped on a fresh copy"
+    assert "git checkout-index -a -f" in workflow, "receipts are stamped on a fresh snapshot"
+
+
+def _ledger_for(path: Path, new=GOOD, **updates):
+    entry = {'file': str(path), 'video_id': 'AAAAAAAAAAA', 'channel': 'prayer7',
+             'old_title': OLD, 'new_title': new, 'date': '2026-11-14'}
+    entry.update(updates)
+    ledger = path.parent / 'ledger.json'
+    ledger.write_text(json.dumps([entry]), encoding='utf-8')
+    return ledger
+
+
+@pytest.mark.parametrize('changes', [
+    {'video_id': 'BBBBBBBBBBB'}, {'channel': 'prayer8'},
+    {'receipt_recovered_from_youtube': True}, {'youtube_status': 'deleted_or_missing'},
+    {'fmt': 'short'}, {'job_id': '0008'},
+])
+def test_apply_rechecks_receipt_identity_and_eligibility(tmp_path, changes):
+    pub, queue = tmp_path / 'pub', tmp_path / 'queue'
+    pub.mkdir(); queue.mkdir()
+    path = _receipt(pub, '0500-psalm-23-5', **changes)
+    ledger = _ledger_for(path)
+    original = path.read_bytes()
+    assert cli.apply(ledger, published_dir=pub, queue_dir=queue) == []
+    assert path.read_bytes() == original
+
+
+def test_apply_refuses_a_title_invalid_after_selection(tmp_path):
+    pub, queue = tmp_path / 'pub', tmp_path / 'queue'
+    pub.mkdir(); queue.mkdir()
+    path = _receipt(pub, '0500-psalm-23-5')
+    ledger = _ledger_for(path, new='Guaranteed Open Doors This Week: Psalm 23:5 | The Provision Table')
+    original = path.read_bytes()
+    assert cli.apply(ledger, published_dir=pub, queue_dir=queue) == []
+    assert path.read_bytes() == original
+
+
+def test_apply_refuses_a_new_cross_channel_title_collision(tmp_path):
+    pub, queue = tmp_path / 'pub', tmp_path / 'queue'
+    pub.mkdir(); queue.mkdir()
+    path = _receipt(pub, '0500-psalm-23-5')
+    ledger = _ledger_for(path)
+    _receipt(pub, '0400-collision', title='Prayer When Money Is Short: Psalm 91:1',
+             channel='prayer8', job_id='0400', video_id='BBBBBBBBBBB')
+    original = path.read_bytes()
+    assert cli.apply(ledger, published_dir=pub, queue_dir=queue) == []
+    assert path.read_bytes() == original
+
+
+def test_apply_two_proposals_rechecks_titles_after_each_stamp(tmp_path):
+    pub, queue = tmp_path / 'pub', tmp_path / 'queue'
+    pub.mkdir(); queue.mkdir()
+    first = _receipt(pub, '0500-psalm-23-5')
+    second = _receipt(pub, '0501-psalm-23-6', title=OLD.replace('23:5', '23:6'),
+                      job_id='0501', video_id='BBBBBBBBBBB')
+    ledger = _ledger_for(first)
+    entries = json.loads(ledger.read_text())
+    entries.append({'file': str(second), 'video_id': 'BBBBBBBBBBB', 'channel': 'prayer7',
+                    'old_title': OLD.replace('23:5', '23:6'),
+                    'new_title': GOOD.replace('23:5', '23:6'), 'date': '2026-11-14'})
+    ledger.write_text(json.dumps(entries))
+    assert cli.apply(ledger, published_dir=pub, queue_dir=queue) == [str(first)]
+    assert parse_script(second).title == OLD.replace('23:5', '23:6')
