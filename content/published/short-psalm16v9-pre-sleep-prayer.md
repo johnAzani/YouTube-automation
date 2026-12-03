@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["MY FLESH SHALL", "REST IN HOPE", "PSALM 16:9", "NIGHT PRAYER"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The worries of this day are heavy tonight. You carry a tired mind into the quiet, wondering if peace will ever come. Listen to the words of Psalm 16, verse 9: Therefore my heart is glad, and my glory rejoiceth: my flesh also shall rest in hope. Lord, as the room grows dark, quiet every anxious thought that keeps me awake. Settle my heart in Your unfailing presence, and loosen the tension I have held since morning. I surrender my burdens into Your faithful hands, trusting You to guard my sleep. In gladness and hope, I rest tonight. Amen. The worries of this day are heavy tonight.
