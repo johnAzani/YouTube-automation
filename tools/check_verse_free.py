@@ -1,7 +1,8 @@
 """Is this verse free to use for a roadmap row?
 
 "Free" means the verse is not already used by anything the repository holds:
-no roadmap row, no Short corpus passage, and no seasonal passage. The check is
+no roadmap row, corpus or seasonal passage, evergreen list, or named queued or
+published passage. The check is
 **verse by verse**, because a reference that names a range covers every verse
 in it — "Psalm 112:1-5" already holds "Psalm 112:4".
 
@@ -21,43 +22,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import seasonal as se  # noqa: E402
-from pipeline.channels import scheduled_channels  # noqa: E402
-from pipeline.evergreen_shorts import reference_parts, same_passage  # noqa: E402
-from pipeline.passage_supply import corpus  # noqa: E402
-from scripts.continuous_research import ROADMAPS  # noqa: E402
-
-
-def _groups() -> tuple[list[tuple[str, str, str]], ...]:
-    """Every reference the repository already holds, in three groups."""
-    rows = [
-        (channel, row["id"], row["scripture"])
-        for channel, rows_ in ROADMAPS.items()
-        for row in rows_
-    ]
-    curated = [
-        (channel, "corpus", reference)
-        for channel in scheduled_channels()
-        for reference in corpus(channel)
-    ]
-    seasonal = []
-    for season, table in se.PASSAGES.items():
-        for channel, references in table.items():
-            for reference in references:
-                seasonal.append((season, channel, reference))
-    return rows, curated, seasonal
+from pipeline.passage_supply import expanded_reference, index, prayed_anywhere  # noqa: E402
+from pipeline.scripture_text import exists  # noqa: E402
 
 
 def free(target: str) -> bool:
-    """True when nothing the repository holds already covers this verse."""
-    parts = reference_parts(target)
-    if parts is None:
+    """True only for a valid passage not covered by the recorded sources."""
+    parts = expanded_reference(target)
+    if not parts or not exists(target):
         return False
-    for group in _groups():
-        for _owner, _identifier, reference in group:
-            other = reference_parts(reference)
-            if other is not None and same_passage(parts, other):
-                return False
+    taken = index(prayed_anywhere())
+    for book, chapter, verse in parts:
+        used = taken.get((book, chapter), set())
+        if (verse is None and used) or None in used or verse in used:
+            return False
     return True
 
 

@@ -5483,6 +5483,131 @@ COVENANT_SHIELD_ROADMAP += [
              "Tier 1 (Far from the Thorns)"),
 ]
 
+# 3 December: The Guided Path — six distinct readings on wisdom in action.
+# References were checked verse by verse against recorded lists and scripts;
+# each surrounding passage was read before writing the intent below.
+GUIDED_PATH_ROADMAP += [
+    _planned("0868", "Exodus 35:31", "Wisdom for the Work of Our Hands", "WISDOM FOR THE WORK",
+             "Verse 31 (Exposition)", "Reflecting on the Spirit-given skill of the craftsman in the work of the sanctuary",
+             "Tier 2 (Wisdom in Work)"),
+    _planned("0869", "James 3:13", "Let Wisdom Be Seen in Gentle Deeds", "WISDOM IN OUR DEEDS",
+             "Verse 13 (Exposition)", "Asking for wisdom that shows itself through good conduct and meekness, rather than rivalry",
+             "Tier 2 (Gentle Wisdom)"),
+    _planned("0870", "Proverbs 11:12", "Understanding Holds Its Peace", "HOLD YOUR PEACE",
+             "Verse 12 (Exposition)", "Praying for restraint and respect when tempted to speak contemptuously of a neighbour",
+             "Tier 2 (Words and Understanding)"),
+    _planned("0871", "Job 38:36", "Who Gives Understanding to the Heart?", "WISDOM IN THE HEART",
+             "Verse 36 (Exposition)", "Listening humbly to God's question to Job about the source of wisdom and understanding",
+             "Tier 2 (The Source of Wisdom)"),
+    _planned("0872", "Proverbs 15:32", "The Ear That Learns from Correction", "LISTEN AND LEARN",
+             "Verse 32 (Exposition)", "Asking for the humility to hear correction and grow in understanding",
+             "Tier 2 (Receiving Instruction)"),
+    _planned("0873", "Isaiah 2:3", "Come, Let Us Learn His Ways", "LEARN HIS WAYS",
+             "Verse 3 (Exposition)", "Reflecting on the nations invited to learn the Lord's ways and walk in his paths",
+             "Tier 2 (Learning His Ways)"),
+]
+
+# 3 December: contextual readings to replenish the six low roadmaps.
+SCRIPTURE_ROADMAP += [
+    _planned('1173', '3 John 1:14', 'Peace to Friends Far Away', 'PEACE TO OUR FRIENDS',
+             'Verse 14 (Exposition)', 'A quiet evening prayer for friends, reflecting on the peace and greetings in the letter',
+             'Tier 2 (Evening Peace)'),
+    _planned('1174', 'Isaiah 4:6', 'A Shelter from Storm and Rain', 'SHELTER FROM THE STORM',
+             'Verse 6 (Exposition)', 'Reflecting on the shelter promised to Zion without treating it as a guarantee of safety from harm',
+             'Tier 2 (Shelter in Scripture)'),
+    _planned('1175', '1 Thessalonians 5:23', 'The God of Peace', 'THE GOD OF PEACE',
+             'Verse 23 (Exposition)', 'An evening reflection on the prayer for spirit, soul and body in the letter to the Thessalonians',
+             'Tier 2 (Prayer for Peace)'),
+    _planned('1176', 'Psalm 9:9', 'A Refuge in Times of Trouble', 'REFUGE IN TROUBLE',
+             'Verse 9 (Exposition)', 'Bringing the troubles of the oppressed to God in the words of the psalm',
+             'Tier 2 (Refuge in Trouble)'),
+    _planned('1177', 'Psalm 104:34', 'Let My Meditation Be Sweet', 'MY HEART IS GLAD',
+             'Verse 34 (Exposition)', 'Settling the mind on the psalmist’s glad meditation on God',
+             'Tier 2 (Evening Meditation)'),
+    _planned('1178', 'Psalm 73:28', 'It Is Good to Draw Near to God', 'DRAW NEAR TO GOD',
+             'Verse 28 (Exposition)', 'A quiet prayer of trust and nearness drawn from the conclusion of the psalm',
+             'Tier 2 (Drawing Near)'),
+]
+
+MIDDAY_WATCH_ROADMAP += [
+    _planned('1179', 'Hebrews 12:3', 'When the Mind Grows Weary', 'WHEN THE MIND IS WEARY',
+             'Verse 3 (Exposition)', 'Considering the endurance of Jesus when the heart is tired, without denying hardship',
+             'Tier 2 (Endurance)'),
+    _planned('1180', 'Hebrews 6:10', 'The Labour of Love', 'THE LABOUR OF LOVE',
+             'Verse 10 (Exposition)', 'Remembering the letter’s encouragement to people who serve others in love',
+             'Tier 2 (Serving with Love)'),
+    _planned('1181', 'Psalm 86:16', 'Give Thy Strength unto Thy Servant', 'GIVE THY STRENGTH',
+             'Verse 16 (Exposition)', 'A humble request for mercy and strength in the middle of the day',
+             'Tier 2 (A Prayer for Strength)'),
+    _planned('1182', 'Psalm 68:9', 'Rain upon a Weary Inheritance', 'RAIN FOR THE WEARY',
+             'Verse 9 (Exposition)', 'Reflecting on the psalm’s image of rain refreshing a weary inheritance',
+             'Tier 2 (Refreshing Rain)'),
+]
+
+HEALING_BALM_ROADMAP += [
+    _planned('1183', 'Luke 4:40', 'At Sunset They Brought the Sick to Jesus', 'AT THE SUNSET HOUR',
+             'Verse 40 (Exposition)', 'Remembering the people brought to Jesus at sunset, without promising recovery or replacing care',
+             'Tier 2 (Compassion at Sunset)'),
+    _planned('1184', 'Philippians 2:27', 'Mercy in a Season of Sickness', 'MERCY IN SICKNESS',
+             'Verse 27 (Exposition)', 'Reflecting on Paul’s account of a companion’s illness and mercy, without promising an outcome',
+             'Tier 2 (Companionship in Illness)'),
+    _planned('1185', 'Psalm 69:3', 'When Crying Makes Us Weary', 'WEARY OF CRYING',
+             'Verse 3 (Exposition)', 'Giving honest words to exhaustion and waiting, without demanding a quick resolution',
+             'Tier 2 (A Weary Lament)'),
+    _planned('1186', 'Lamentations 2:13', 'A Grief as Great as the Sea', 'GRIEF LIKE THE SEA',
+             'Verse 13 (Exposition)', 'Making room for the lament over Jerusalem’s deep wound without claiming grief is easily fixed',
+             'Tier 2 (A Prayer of Lament)'),
+]
+
+PROVISION_TABLE_ROADMAP += [
+    _planned('1187', 'Isaiah 58:7', 'Sharing Bread with the Hungry', 'BREAD FOR THE HUNGRY',
+             'Verse 7 (Exposition)', 'Reflecting prayerfully on the passage’s call to share bread and shelter with those in need',
+             'Tier 2 (Sharing Bread)'),
+    _planned('1188', 'John 6:33', 'The Bread of God', 'THE BREAD OF GOD',
+             'Verse 33 (Exposition)', 'Considering Jesus’s words about the bread that comes from heaven and gives life',
+             'Tier 2 (Bread from Heaven)'),
+    _planned('1189', 'Genesis 28:20', 'Bread and Clothing on the Journey', 'BREAD FOR THE JOURNEY',
+             'Verse 20 (Exposition)', 'Reflecting on Jacob’s vow and his request for bread and clothing along the way',
+             'Tier 2 (Needs on the Journey)'),
+    _planned('1190', '1 Timothy 4:4', 'Receiving Food with Thanksgiving', 'RECEIVE WITH THANKS',
+             'Verse 4 (Exposition)', 'Giving thanks in prayer for food, in the context of the letter’s discussion of receiving it',
+             'Tier 2 (Thanksgiving at the Table)'),
+    _planned('1191', '2 Corinthians 9:12', 'A Service That Supplies Need', 'SUPPLYING THE NEED',
+             'Verse 12 (Exposition)', 'Reflecting on the collection for the saints and the thanksgiving that accompanied it',
+             'Tier 2 (Generosity and Thanks)'),
+    _planned('1192', 'Psalm 104:24', 'The Earth Is Full of Thy Riches', 'THE EARTH IS FULL',
+             'Verse 24 (Exposition)', 'Praising the wisdom of God in the variety of creation, not promising material wealth',
+             'Tier 2 (Creation and Provision)'),
+]
+
+COVENANT_SHIELD_ROADMAP += [
+    _planned('0677', 'Isaiah 31:5', 'As Birds Flying over Jerusalem', 'AS BIRDS FLYING',
+             'Verse 5 (Exposition)', 'Reflecting on the image of the Lord defending Jerusalem without promising immunity from harm',
+             'Tier 2 (The Bird’s Shelter)'),
+    _planned('0678', 'Psalm 7:1', 'In Thee Do I Put My Trust', 'IN THEE I TRUST',
+             'Verse 1 (Exposition)', 'Praying the psalmist’s plea for refuge from persecution without promising an outcome',
+             'Tier 2 (A Plea for Refuge)'),
+]
+
+PRAISE_GARDEN_ROADMAP += [
+    _planned('0765', '2 Chronicles 29:30', 'They Sang Praises with Gladness', 'PRAISE WITH GLADNESS',
+             'Verse 30 (Exposition)', 'Reflecting on the assembly’s glad singing and worship in the temple',
+             'Tier 2 (Glad Worship)'),
+    _planned('0766', '1 Thessalonians 1:2', 'Giving Thanks for One Another', 'THANKS FOR ONE ANOTHER',
+             'Verse 2 (Exposition)', 'Giving thanks for others in prayer as the letter opens',
+             'Tier 2 (Thanks for Others)'),
+    _planned('0767', 'Psalm 67:4', 'Let the Nations Be Glad', 'LET THE NATIONS SING',
+             'Verse 4 (Exposition)', 'Joining the psalm’s prayer that the nations rejoice in God’s righteous rule',
+             'Tier 2 (Joy among the Nations)'),
+    _planned('0768', 'Isaiah 63:7', 'Remembering the Lovingkindnesses of the Lord', 'REMEMBER HIS MERCIES',
+             'Verse 7 (Exposition)', 'Recalling the prophet’s remembrance of God’s goodness and mercy toward Israel',
+             'Tier 2 (Remembering Mercy)'),
+    _planned('0769', 'Jonah 2:9', 'With the Voice of Thanksgiving', 'THE VOICE OF THANKS',
+             'Verse 9 (Exposition)', 'Reflecting on Jonah’s prayer of thanksgiving from the depths, without dismissing distress',
+             'Tier 2 (Thanksgiving in Distress)'),
+]
+
+
 ROADMAPS = {
     "secret-place": SCRIPTURE_ROADMAP,
     "prayer2": MORNING_ALTAR_ROADMAP,

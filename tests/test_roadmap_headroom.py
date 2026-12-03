@@ -13,7 +13,7 @@ import io
 import json
 import tempfile
 import unittest
-from contextlib import ExitStack, redirect_stdout
+from contextlib import ExitStack, redirect_stderr, redirect_stdout
 from datetime import datetime, timezone
 from pathlib import Path
 from types import SimpleNamespace
@@ -86,10 +86,14 @@ class TheWarningComesAWeekEarly(unittest.TestCase):
         self.assertIn("about 8 days", text)
         self.assertIn("24 November", text)
 
+    def test_forecast_date_uses_nigeria_day_after_midnight(self):
+        late_utc = datetime(2026, 11, 16, 23, 30, tzinfo=timezone.utc)
+        self.assertIn("18 November", rh.describe(row("a", 15), late_utc))
+
     def test_under_the_floor_it_says_the_tests_are_failing_now(self):
         text = rh.describe(row("prayer7", 14, name="The Provision Table"), NOW)
         self.assertIn("14 left, under the floor of 15", text)
-        self.assertIn("failing on main now", text)
+        self.assertIn("below the unit-test floor in this checkout", text)
 
 
 class TheIssueReadsPlainly(unittest.TestCase):
@@ -107,8 +111,8 @@ class TheIssueReadsPlainly(unittest.TestCase):
         # Shortest first.
         self.assertLess(section.index("Provision Table"), section.index("Midnight Watch"))
 
-    def test_it_says_nothing_has_stopped(self):
-        self.assertIn("Nothing has stopped", self.body)
+    def test_it_does_not_claim_to_check_publishing(self):
+        self.assertIn("does not check whether videos are being written or published", self.body)
 
     def test_it_says_what_to_do_and_where(self):
         self.assertIn("### What to do", self.body)
@@ -189,7 +193,7 @@ class TheIssueIsOpenedUpdatedAndClosed(unittest.TestCase):
         gh = FakeGitHub([self.existing([row("prayer4", 21), row("prayer2", 23)])])
         result = self.sync([row("prayer4", 20), row("prayer2", 22)], gh)
         self.assertEqual(result, "updated and commented")
-        self.assertEqual(gh.verbs(), ["issue list", "issue edit", "issue comment"])
+        self.assertEqual(gh.verbs(), ["issue list", "issue comment", "issue edit"])
         comment = gh.arg_after("issue comment", "--body")
         self.assertIn("prayer2", comment)
         self.assertNotIn("prayer4", comment)
@@ -197,7 +201,23 @@ class TheIssueIsOpenedUpdatedAndClosed(unittest.TestCase):
     def test_crossing_the_floor_gets_a_comment(self):
         gh = FakeGitHub([self.existing([row("prayer4", 15)])])
         self.assertEqual(self.sync([row("prayer4", 14)], gh), "updated and commented")
-        self.assertIn("failing on main now", gh.arg_after("issue comment", "--body"))
+        self.assertIn("below the unit-test floor", gh.arg_after("issue comment", "--body"))
+
+    def test_failed_notification_does_not_advance_marker_and_can_be_retried(self):
+        old = self.existing([row("prayer4", 15)])
+        gh = FakeGitHub([old], fail="issue comment")
+        with self.assertRaisesRegex(RuntimeError, "issue comment failed"):
+            self.sync([row("prayer4", 14)], gh)
+        self.assertEqual(gh.verbs(), ["issue list", "issue comment"])
+        retry = FakeGitHub([old])
+        self.assertEqual(self.sync([row("prayer4", 14)], retry), "updated and commented")
+        self.assertEqual(retry.verbs(), ["issue list", "issue comment", "issue edit"])
+
+    def test_failed_edit_is_reported_after_notification(self):
+        gh = FakeGitHub([self.existing([row("prayer4", 15)])], fail="issue edit")
+        with self.assertRaisesRegex(RuntimeError, "issue edit failed"):
+            self.sync([row("prayer4", 14)], gh)
+        self.assertEqual(gh.verbs(), ["issue list", "issue comment", "issue edit"])
 
     def test_it_closes_when_every_list_is_long_again(self):
         gh = FakeGitHub([self.existing([row("prayer4", 20)])])
@@ -294,6 +314,26 @@ class TheCommandReportsAndDoesNotCryWolf(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertIn("::warning title=The planned-passages issue could not be written::", out)
         self.assertIn("prayer4", out)
+
+    def test_json_stdout_is_parseable_even_with_warnings_and_issue_sync(self):
+        out, err = io.StringIO(), io.StringIO()
+        with mock.patch.object(rh, "headroom", return_value=[row("prayer4", 14)]), \
+             mock.patch.object(rh, "sync_issue", return_value="skipped"), \
+             redirect_stdout(out), redirect_stderr(err):
+            code = rh.main(["--json", "--sync-issue"])
+        self.assertEqual(code, 0)
+        self.assertEqual(json.loads(out.getvalue())[0]["left"], 14)
+        self.assertIn("Planned passages running low", err.getvalue())
+        self.assertIn("issue: skipped", err.getvalue())
+
+    def test_json_issue_failure_is_reported_on_stderr(self):
+        out, err = io.StringIO(), io.StringIO()
+        with mock.patch.object(rh, "headroom", return_value=[row("prayer4", 20)]), \
+             mock.patch.object(rh, "sync_issue", side_effect=RuntimeError("offline")), \
+             redirect_stdout(out), redirect_stderr(err):
+            self.assertEqual(rh.main(["--json", "--sync-issue"]), 0)
+        self.assertEqual(json.loads(out.getvalue())[0]["left"], 20)
+        self.assertIn("offline", err.getvalue())
 
     def test_no_channel_at_all_is_a_failure(self):
         code, out = self.run_main([], [])

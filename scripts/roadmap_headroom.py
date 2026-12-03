@@ -45,6 +45,7 @@ FLOOR = 15
 WARN_DAYS = 7
 #: Design rate: one long-form per channel per day.
 USED_PER_DAY = 1
+NIGERIA_TIME = timezone(timedelta(hours=1))
 
 ISSUE_TITLE = "📖 Planned passages are running low"
 #: The counts the open issue was last written with, so an unchanged table is not
@@ -98,13 +99,13 @@ def headroom(queue_dir: Path | None = None, published_dir: Path | None = None,
 
 
 def _when(now: datetime, days: int) -> str:
-    return (now + timedelta(days=days)).strftime("%-d %B")
+    return (now.astimezone(NIGERIA_TIME) + timedelta(days=days)).strftime("%-d %B")
 
 
 def describe(row: Row, now: datetime) -> str:
     if row.below_floor:
         return (f"{row.name} ({row.channel}): {row.left} left, under the floor of {FLOOR}. "
-                f"The unit tests are failing on main now.")
+                f"The roadmap count is below the unit-test floor in this checkout.")
     days = row.days_until_tests_fail
     return (f"{row.name} ({row.channel}): {row.left} left. At one a day the unit tests "
             f"start failing in about {days} day{'s' if days != 1 else ''} "
@@ -122,8 +123,8 @@ def issue_body(rows: list[Row], now: datetime) -> str:
         f"({(now + timedelta(hours=1)).strftime('%A %-d %B, %-I:%M%p')} Nigeria time).",
         "",
         "Each channel has a list of Bible passages planned for its future long-form "
-        "prayers. A channel uses about one a day. Nothing has stopped: videos are "
-        "still being written and published.",
+        "prayers. A channel uses about one a day. This report does not check "
+        "whether videos are being written or published.",
         "",
         f"### Running low ({FLOOR + WARN_DAYS * USED_PER_DAY} or fewer left)",
     ]
@@ -227,18 +228,20 @@ def sync_issue(rows: list[Row], now: datetime | None = None, dry_run: bool = Fal
     after = {r.channel: r.left for r in low}
     if before == after:
         return "unchanged"
-    proc = _gh(["issue", "edit", str(current["number"]), "--body", body])
-    if proc.returncode != 0:
-        raise RuntimeError(f"gh issue edit failed: {(proc.stderr or '').strip()[:200]}")
-    # Editing an issue sends no email. A channel that joins the list, or one that
-    # crosses the floor, is news: say it in a comment, which does.
+    # Send the notification before advancing the marker. If it fails, the old
+    # marker remains and the next run can retry instead of losing the alert.
     news = [r for r in low
             if r.channel not in before or (r.below_floor and before[r.channel] >= FLOOR)]
     if news:
-        _gh(["issue", "comment", str(current["number"]), "--body",
-             "\n".join(f"- {describe(r, now)}" for r in news)])
-        return "updated and commented"
-    return "updated"
+        proc = _gh(["issue", "comment", str(current["number"]), "--body",
+                    "\n".join(f"- {describe(r, now)}" for r in news)])
+        if proc.returncode != 0:
+            raise RuntimeError(f"gh issue comment failed: {(proc.stderr or '').strip()[:200]}")
+    proc = _gh(["issue", "edit", str(current["number"]), "--body", body])
+    if proc.returncode != 0:
+        raise RuntimeError(f"gh issue edit failed: {(proc.stderr or '').strip()[:200]}")
+    return "updated and commented" if news else "updated"
+
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -250,8 +253,10 @@ def main(argv: list[str] | None = None) -> int:
 
     now = datetime.now(timezone.utc)
     rows = headroom()
+    report_stream = sys.stderr if args.json else sys.stdout
     if not rows:
-        print("::error title=Planned passages could not be counted::no scheduled channel found")
+        print("::error title=Planned passages could not be counted::no scheduled channel found",
+              file=report_stream)
         return 1
     if args.json:
         print(json.dumps([{"channel": r.channel, "name": r.name, "planned": r.planned,
@@ -263,16 +268,17 @@ def main(argv: list[str] | None = None) -> int:
     for r in rows:
         if r.low:
             level = "error" if r.below_floor else "warning"
-            print(f"::{level} title=Planned passages running low ({r.channel})::{describe(r, now)}")
+            print(f"::{level} title=Planned passages running low ({r.channel})::{describe(r, now)}",
+                  file=report_stream)
 
     if args.sync_issue:
         try:
             action = sync_issue(rows, now)
         except Exception as exc:  # noqa: BLE001 - the table above is still the report
             print(f"::warning title=The planned-passages issue could not be written::"
-                  f"{type(exc).__name__}: {str(exc)[:300]}")
+                  f"{type(exc).__name__}: {str(exc)[:300]}", file=report_stream)
             action = "could not deliver"
-        print(f"[headroom] issue: {action}")
+        print(f"[headroom] issue: {action}", file=report_stream)
     return 0
 
 

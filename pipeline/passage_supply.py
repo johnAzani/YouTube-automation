@@ -405,10 +405,23 @@ def _front_field(text: str, name: str) -> str:
     return ""
 
 
+def expanded_reference(reference: str) -> set[tuple[str, int, int | None]]:
+    """Expand a named passage into its verses; a bare chapter stays whole.
+
+    Unlike split_reference, this retains every verse in a range or list. An
+    unparseable reference yields no entries, just as the old reader did.
+    """
+    from pipeline.scripture_text import UnknownReference, parse_reference
+
+    try:
+        book, chapter, verses = parse_reference(reference)
+    except (UnknownReference, ValueError, IndexError):
+        return set()
+    return {(book, chapter, verse) for verse in verses} if verses is not None else {(book, chapter, None)}
+
+
 def _longform_parts(folder: Path) -> set[tuple[str, int, int | None]]:
     """Passages named by the long-forms in `folder`: its `scripture`, else its title."""
-    from pipeline.books import BOOK_RE
-
     found: set[tuple[str, int, int | None]] = set()
     for path in sorted(folder.glob("*.md")):
         if path.name.startswith("short-"):
@@ -418,26 +431,17 @@ def _longform_parts(folder: Path) -> set[tuple[str, int, int | None]]:
         except OSError:
             continue
         named = _front_field(text, "scripture") or _front_field(text, "title")
-        parts = split_reference(named)
-        if parts is None:
-            # A title can name a reference the field does not: "... | The Morning Altar".
-            for match in BOOK_RE.finditer(named.replace("–", "-")):
-                parts = split_reference(match.group(0))
-                if parts is not None:
-                    break
-        if parts is not None:
-            found.add(parts)
+        found |= expanded_reference(named)
     return found
 
 
 def prayed_anywhere() -> set[tuple[str, int, int | None]]:
     """Every passage any channel has prayed, queued or planned, as `(book, chapter, verse)`.
 
-    Five places, because no one place holds them all: Short specs, Shorts queues
-    and published Shorts (`evergreen_shorts.used_references`, per channel);
-    long-form scripts and receipts (front matter); every channel's roadmap,
-    planned or not; and the hand-approved corpus. A verse of a chapter someone
-    has prayed whole is in here too, through `same_passage` at the call site.
+    Short specs, queues and receipts; long-form scripts and receipts; every
+    roadmap; hand-approved corpus; evergreen lists; and seasonal lists. Ranges
+    are expanded into individual verses, while a bare chapter reserves all of it.
+    Only references actually recorded in those sources can be counted.
 
     The corpus belongs here (1 December 2026): a passage a person read and
     approved for a channel is not "unused", and the search kept proposing it —
@@ -446,20 +450,22 @@ def prayed_anywhere() -> set[tuple[str, int, int | None]]:
     reading back over ground already covered.
     """
     from pipeline.channels import scheduled_channels
+    from pipeline.evergreen_shorts import EVERGREEN
+    from pipeline.seasonal import PASSAGES
     from scripts.continuous_research import roadmap_for_channel
 
     taken: set[tuple[str, int, int | None]] = set()
     channels = list(scheduled_channels())
     for channel in channels:
-        taken |= used_references(channel)
+        taken |= used_references(channel, expand_ranges=True)
         for row in roadmap_for_channel(channel):
-            parts = split_reference(str(row.get("scripture") or ""))
-            if parts is not None:
-                taken.add(parts)
-        for reference in CORPUS.get(channel, ()):
-            parts = split_reference(str(reference))
-            if parts is not None:
-                taken.add(parts)
+            taken |= expanded_reference(str(row.get("scripture") or ""))
+        for reference in (*CORPUS.get(channel, ()), *EVERGREEN.get(channel, ())):
+            taken |= expanded_reference(str(reference))
+    for table in PASSAGES.values():
+        for references in table.values():
+            for reference in references:
+                taken |= expanded_reference(reference)
     taken |= _longform_parts(QUEUE_DIR)
     taken |= _longform_parts(PUBLISHED_DIR)
     return taken
