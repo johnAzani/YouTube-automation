@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:52:41Z",
+  "generated_at": "2026-12-03T13:21:40Z",
   "monitor_generated_at": "2026-12-03T09:38:27.430068+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1128,
-    "published_longform": 369,
-    "published_shorts": 759,
-    "public_total": 1126,
-    "queued_longform": 183,
-    "queued_shorts": 43,
+    "published_total": 1130,
+    "published_longform": 370,
+    "published_shorts": 760,
+    "public_total": 1128,
+    "queued_longform": 182,
+    "queued_shorts": 42,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -431,33 +431,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 103,
-        "published_longform": 36,
-        "published_shorts": 67,
+        "published_total": 105,
+        "published_longform": 37,
+        "published_shorts": 68,
         "thumbnail_pending": 0,
-        "public_total": 103,
-        "queued_longform": 16,
+        "public_total": 105,
+        "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONJOEL2V19",
-        "title": "Pray This Joel 2:19 Prayer for Open Doors & Provision | A Short Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "LgLreyWOCJE",
-        "watch_url": "https://www.youtube.com/shorts/LgLreyWOCJE",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T07:30:26Z"
-      },
-      "next_queued_longform": {
         "id": "0536",
         "title": "Restoration of What Was Lost: Joel 2:25-26 | The Provision Table",
-        "words": 978,
+        "format": "longform",
+        "youtube_video_id": "S19UVfkyHts",
+        "watch_url": "https://youtu.be/S19UVfkyHts",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T13:20:28Z"
+      },
+      "next_queued_longform": {
+        "id": "0537",
+        "title": "Food on the Table and Bread for Tomorrow: Psalm 111:5",
+        "words": 1355,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionproverbs13v11",
-        "scripture": "Proverbs 13:11",
+        "short": "short-provisionproverbs22v4",
+        "scripture": "Proverbs 22:4",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0536",
+      "slug": "restoration-of-what-was-lost-joel-2-25-26",
+      "file": "0536-restoration-of-what-was-lost-joel-2-25-26.md",
+      "title": "Restoration of What Was Lost: Joel 2:25-26 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T13:20:28Z",
+      "youtube_video_id": "S19UVfkyHts",
+      "watch_url": "https://youtu.be/S19UVfkyHts",
+      "youtu_be_url": "https://youtu.be/S19UVfkyHts",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/S19UVfkyHts/edit",
+      "thumb_url": "https://i.ytimg.com/vi/S19UVfkyHts/hqdefault.jpg",
+      "thumb_text": "YEARS RESTORED",
+      "thumbnail_pending": false,
+      "duration_label": "6m 21s",
+      "words": 978
+    },
+    {
       "id": "SHORT-GARDENPSALM97V12",
       "slug": "short-gardenpsalm97v12-thanksgiving-prayer",
       "file": "short-gardenpsalm97v12-thanksgiving-prayer.md",
@@ -728,6 +752,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 626
+    },
+    {
+      "id": "SHORT-PROVISIONPROVERBS13V11",
+      "slug": "short-provisionproverbs13v11-stewardship-prayer",
+      "file": "short-provisionproverbs13v11-stewardship-prayer.md",
+      "title": "Pray This Proverbs 13:11 Prayer for Open Doors & Provision | A Short Prayer #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T12:47:36Z",
+      "youtube_video_id": "XlQaQiqeztQ",
+      "watch_url": "https://www.youtube.com/shorts/XlQaQiqeztQ",
+      "youtu_be_url": "https://youtu.be/XlQaQiqeztQ",
+      "shorts_url": "https://www.youtube.com/shorts/XlQaQiqeztQ",
+      "studio_url": "https://studio.youtube.com/video/XlQaQiqeztQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XlQaQiqeztQ/hqdefault.jpg",
+      "thumb_text": "PROVERBS 13:11 PRAYER \u00b7 PROVERBS 13:11",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 633
     },
     {
       "id": "SHORT-MORNINGPSALM19V1",
@@ -28459,19 +28507,6 @@
         "words": 1790
       },
       {
-        "id": "0536",
-        "slug": "restoration-of-what-was-lost-joel-2-25-26",
-        "file": "0536-restoration-of-what-was-lost-joel-2-25-26.md",
-        "title": "Restoration of What Was Lost: Joel 2:25-26 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 978
-      },
-      {
         "id": "0537",
         "slug": "food-on-the-table-and-bread-for-tomorrow-psalm-111-5",
         "file": "0537-food-on-the-table-and-bread-for-tomorrow-psalm-111-5.md",
@@ -30378,17 +30413,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionproverbs13v11",
-        "file": "0000-short-provisionproverbs13v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 13:11",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionproverbs22v4",
