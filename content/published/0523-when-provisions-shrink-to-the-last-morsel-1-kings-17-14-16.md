@@ -1,6 +1,6 @@
 ---
 id: '0523'
-title: 'When Provisions Shrink to the Last Morsel: 1 Kings 17:14-16'
+title: "When Household Stores Run Out: 1 Kings 17:14-16 | The Provision Table"
 slug: when-provisions-shrink-to-the-last-morsel-1-kings-17-14-16
 status: published
 channel: prayer7
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-11-26"
 published_at: "2026-11-26T12:28:02Z"
 youtube_video_id: "ImDsst_xyo0"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 692.06
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "When Provisions Shrink to the Last Morsel: 1 Kings 17:14-16"
+retitled_at: "2026-12-03"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
