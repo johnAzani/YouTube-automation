@@ -1,0 +1,276 @@
+{
+  "key": "short-morningrevelation22v16",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN SHADOWS",
+    "STILL LINGER"
+  ],
+  "poster": [
+    "WHEN THE NIGHT",
+    "FEELS TOO LONG",
+    "CHRIST IS THE",
+    "MORNING STAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dark room window dawn twilight blue hour",
+    "misty valley pre dawn mountain horizon silent",
+    "bright morning star shining over dark mountains pre dawn",
+    "first golden rays of dawn breaking through forest trees",
+    "calm lake at sunrise golden light glowing water",
+    "peaceful morning sunrise golden horizon sky"
+  ],
+  "scenes": [
+    {
+      "a": "The cold shadows have not left yet.",
+      "img": "short-morningrevelation22v16-scene-01.jpg",
+      "kicker": "COLD SHADOWS",
+      "sub": "BEFORE THE SUN RISES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Before the sun climbs above the horizon,",
+      "img": "short-morningrevelation22v16-scene-02.jpg",
+      "kicker": "WAITING FOR LIGHT",
+      "sub": "WONDERING IF HOPE WILL RISE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I Jesus have sent mine angel",
+      "img": "short-morningrevelation22v16-scene-03.jpg",
+      "kicker": "REVELATION 22:16",
+      "sub": "THE BRIGHT AND MORNING STAR",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord Jesus, rise like the morning star",
+      "img": "short-morningrevelation22v16-scene-04.jpg",
+      "kicker": "OVER EVERY FEAR",
+      "sub": "SHINING IN THE QUIET ROOM",
+      "cam": "pan_right",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "a": "Guide our feet into this new day,",
+      "img": "short-morningrevelation22v16-scene-05.jpg",
+      "kicker": "A CLEAR PATH",
+      "sub": "SCATTERING THE REMAINING DARK",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Amen. Shine right here,",
+      "img": "short-morningrevelation22v16-scene-06.jpg",
+      "kicker": "MORNING ALTAR",
+      "sub": "WHERE SHADOWS STILL LINGER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The cold shadows have not left yet."
+    ],
+    [
+      3,
+      11,
+      "Before the sun climbs above the horizon, you wonder if peace will actually meet you today."
+    ],
+    [
+      11,
+      26,
+      "Listen to Christ: I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star."
+    ],
+    [
+      26,
+      36,
+      "Lord Jesus, rise like the morning star over every lingering fear that kept sleep far from this quiet room."
+    ],
+    [
+      36,
+      47,
+      "Guide our feet into this new day, steady every uncertain thought, and let Your living light scatter all the remaining dark."
+    ],
+    [
+      47,
+      54,
+      "Amen. Shine right here, where the cold shadows have not left yet."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE COLD SHADOWS",
+        "HAVE NOT LEFT YET."
+      ],
+      [
+        "COLD SHADOWS"
+      ],
+      "REVELATION 22 : 16"
+    ],
+    [
+      3,
+      11,
+      [
+        "BEFORE THE SUN CLIMBS",
+        "ABOVE THE HORIZON,",
+        "YOU WONDER IF PEACE",
+        "WILL MEET YOU TODAY."
+      ],
+      [
+        "WONDER IF PEACE"
+      ],
+      "REVELATION 22 : 16"
+    ],
+    [
+      11,
+      26,
+      [
+        "I JESUS HAVE SENT MINE ANGEL",
+        "TO TESTIFY UNTO YOU THESE THINGS.",
+        "I AM THE ROOT OF DAVID,",
+        "AND THE BRIGHT AND MORNING STAR."
+      ],
+      [
+        "BRIGHT AND MORNING STAR"
+      ],
+      "REVELATION 22 : 16"
+    ],
+    [
+      26,
+      36,
+      [
+        "LORD JESUS, RISE",
+        "LIKE THE MORNING STAR",
+        "OVER EVERY LINGERING FEAR",
+        "IN THIS QUIET ROOM."
+      ],
+      [
+        "MORNING STAR"
+      ],
+      "REVELATION 22 : 16"
+    ],
+    [
+      36,
+      47,
+      [
+        "GUIDE OUR FEET TODAY,",
+        "STEADY EVERY UNCERTAIN THOUGHT,",
+        "AND SCATTER ALL",
+        "THE REMAINING DARK."
+      ],
+      [
+        "SCATTER ALL"
+      ],
+      "REVELATION 22 : 16"
+    ],
+    [
+      47,
+      54,
+      [
+        "AMEN. SHINE RIGHT HERE,",
+        "WHERE THE COLD SHADOWS",
+        "HAVE NOT LEFT YET."
+      ],
+      [
+        "SHINE RIGHT HERE"
+      ],
+      "REVELATION 22 : 16"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The cold shadows",
+      "kind": "phrase",
+      "words": [
+        "COLD",
+        "SHADOWS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Before the sun climbs",
+      "kind": "phrase",
+      "words": [
+        "BEFORE",
+        "SUN",
+        "CLIMBS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "bright and morning star",
+      "kind": "phrase",
+      "words": [
+        "BRIGHT",
+        "MORNING",
+        "STAR"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "over every lingering fear",
+      "kind": "phrase",
+      "words": [
+        "LINGERING",
+        "FEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "scatter all the remaining dark",
+      "kind": "phrase",
+      "words": [
+        "SCATTER",
+        "DARK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Shine right here",
+      "kind": "phrase",
+      "words": [
+        "SHINE",
+        "RIGHT",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Revelation 22:16"
+}
