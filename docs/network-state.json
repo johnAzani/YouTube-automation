@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:43:14Z",
+  "generated_at": "2026-12-03T12:52:03Z",
   "monitor_generated_at": "2026-12-03T09:38:27.430068+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1126,
+    "published_total": 1127,
     "published_longform": 369,
-    "published_shorts": 757,
-    "public_total": 1124,
+    "published_shorts": 758,
+    "public_total": 1125,
     "queued_longform": 183,
-    "queued_shorts": 45,
+    "queued_shorts": 44,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 100,
+        "published_total": 101,
         "published_longform": 34,
-        "published_shorts": 66,
+        "published_shorts": 67,
         "thumbnail_pending": 0,
-        "public_total": 100,
+        "public_total": 101,
         "queued_longform": 17,
         "queued_other": 6,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM142V4",
-        "title": "Pray This Psalm 142:4-6 Prayer for Divine Protection | When No One Cares #Shorts",
+        "id": "SHORT-SHIELDPSALM31V2",
+        "title": "Pray This Psalm 31:2 Prayer for Divine Protection | A Short Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "kxpvJro_FdA",
-        "watch_url": "https://www.youtube.com/shorts/kxpvJro_FdA",
+        "youtube_video_id": "YaS_Be4n9ok",
+        "watch_url": "https://www.youtube.com/shorts/YaS_Be4n9ok",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T07:31:27Z"
+        "published_at": "2026-12-03T12:50:30Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm31v2",
-        "scripture": "Psalm 31:2",
+        "short": "short-shieldpsalm56v8",
+        "scripture": "Psalm 56:8-11",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM31V2",
+      "slug": "short-shieldpsalm31v2-protection-prayer",
+      "file": "short-shieldpsalm31v2-protection-prayer.md",
+      "title": "Pray This Psalm 31:2 Prayer for Divine Protection | A Short Prayer #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T12:50:30Z",
+      "youtube_video_id": "YaS_Be4n9ok",
+      "watch_url": "https://www.youtube.com/shorts/YaS_Be4n9ok",
+      "youtu_be_url": "https://youtu.be/YaS_Be4n9ok",
+      "shorts_url": "https://www.youtube.com/shorts/YaS_Be4n9ok",
+      "studio_url": "https://studio.youtube.com/video/YaS_Be4n9ok/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YaS_Be4n9ok/hqdefault.jpg",
+      "thumb_text": "PSALM 31:2 PRAYER \u00b7 PSALM 31:2",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 626
+    },
     {
       "id": "SHORT-MORNINGPSALM19V1",
       "slug": "short-morningpsalm19v1-sunrise-prayer",
@@ -30374,17 +30398,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldpsalm31v2",
-        "file": "0000-short-shieldpsalm31v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 31:2",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm56v8",
