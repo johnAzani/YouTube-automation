@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:18:38Z",
+  "generated_at": "2026-12-03T20:22:35Z",
   "monitor_generated_at": "2026-12-03T19:48:40.054092+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1153,
+    "published_total": 1154,
     "published_longform": 375,
-    "published_shorts": 778,
-    "public_total": 1151,
-    "queued_longform": 183,
-    "queued_shorts": 26,
+    "published_shorts": 779,
+    "public_total": 1152,
+    "queued_longform": 184,
+    "queued_shorts": 25,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -625,23 +625,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 98,
+        "published_total": 99,
         "published_longform": 29,
-        "published_shorts": 69,
+        "published_shorts": 70,
         "thumbnail_pending": 0,
-        "public_total": 98,
-        "queued_longform": 22,
+        "public_total": 99,
+        "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPSALM119V27",
-        "title": "Pray This Psalm 119:27 Prayer for God's Guidance | When You Cannot See The Road #Shorts",
+        "id": "SHORT-GUIDEDPSALM85V13",
+        "title": "Pray This Psalm 85:13 Prayer for God's Guidance | When The Way Ahead Is Foggy #Shorts",
         "format": "short",
-        "youtube_video_id": "c5v1YJ4ENh4",
-        "watch_url": "https://www.youtube.com/shorts/c5v1YJ4ENh4",
+        "youtube_video_id": "Cc-tACUqk-I",
+        "watch_url": "https://www.youtube.com/shorts/Cc-tACUqk-I",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T16:54:53Z"
+        "published_at": "2026-12-03T20:21:17Z"
       },
       "next_queued_longform": {
         "id": "0829",
@@ -650,8 +650,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedpsalm85v13",
-        "scripture": "Psalm 85:13",
+        "short": "short-guidedpsalm18v32",
+        "scripture": "Psalm 18:32",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPSALM85V13",
+      "slug": "short-guidedpsalm85v13-guidance-prayer",
+      "file": "short-guidedpsalm85v13-guidance-prayer.md",
+      "title": "Pray This Psalm 85:13 Prayer for God's Guidance | When The Way Ahead Is Foggy #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T20:21:17Z",
+      "youtube_video_id": "Cc-tACUqk-I",
+      "watch_url": "https://www.youtube.com/shorts/Cc-tACUqk-I",
+      "youtu_be_url": "https://youtu.be/Cc-tACUqk-I",
+      "shorts_url": "https://www.youtube.com/shorts/Cc-tACUqk-I",
+      "studio_url": "https://studio.youtube.com/video/Cc-tACUqk-I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Cc-tACUqk-I/hqdefault.jpg",
+      "thumb_text": "RIGHTEOUSNESS \u00b7 GOES BEFORE YOU",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 633
+    },
     {
       "id": "SHORT-GARDENPSALM150V1",
       "slug": "short-gardenpsalm150v1-thanksgiving-prayer",
@@ -29865,6 +29889,19 @@
         "words": 792
       },
       {
+        "id": "0851",
+        "slug": "when-you-need-clarity-on-the-road-psalm-119-18",
+        "file": "0851-when-you-need-clarity-on-the-road-psalm-119-18.md",
+        "title": "When You Need Clarity on the Road: Psalm 119:18 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1369
+      },
+      {
         "id": "0910",
         "slug": "morning-light-of-prophecy-2-peter-1-19",
         "file": "0910-morning-light-of-prophecy-2-peter-1-19.md",
@@ -30901,17 +30938,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedpsalm85v13",
-        "file": "0849-short-guidedpsalm85v13.yml",
-        "companion_longform_id": "0849",
-        "scripture": "Psalm 85:13",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedpsalm18v32",
