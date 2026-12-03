@@ -9,27 +9,27 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 | Door | Hours, shared window |
 | :--- | ---: |
-| suggested | 57.9 |
-| Shorts feed — does not count | 24.4 |
-| yt search | 1.1 |
+| suggested | 58.3 |
+| Shorts feed — does not count | 19.8 |
+| yt search | 0.95 |
 | home subs | 1.4 |
 | other pages | 3.4 |
 | playlist | 0 |
 | notifications | 0.1 |
 | ext url | 1.1 |
 | direct unknown | 2 |
-| channel page | 0.37 |
+| channel page | 0.32 |
 | sound pages | 0 |
 
-**Counted: 58.9 hours (64.2% of all watch hours read).**
+**Counted: 59.2 hours (67.8% of all watch hours read).**
 
-The threshold asks 65.3 hours a day for the 60 days left before it doubles; the channels run at 3.4 a day.
+The threshold asks 66.4 hours a day for the 59 days left before it doubles; the channels run at 3.4 a day.
 
-**Release length: 12 minutes.** the median view of a measured video is 12.1 minutes (across 10 videos); a release is not built longer than that
+**Release length: 10 minutes.** the median view of a measured video is 10.6 minutes (across 11 videos); a release is not built longer than that
 
 Night tail: `hold` — kept.
 
-Long-form retention, median of videos with a reading: **10.5% watched**. A Short is excluded from this figure: a looping Short reports past 100%.
+Long-form retention, median of videos with a reading: **10.8% watched**. A Short is excluded from this figure: a looping Short reports past 100%.
 
 ### Which thumbnail concept earns the click
 
@@ -37,17 +37,17 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| poster | 24 | 627 | 1.6% |
-| quiet | 57 | 596 | 1.7% |
-| hook | 22 | 289 | 3.1% (too few impressions) |
+| quiet | 58 | 945 | 1.5% |
+| poster | 27 | 676 | 1.5% |
+| hook | 23 | 416 | 2.4% |
 
-Leader: **quiet** at 1.7% click rate.
+Leader: **hook** at 2.4% click rate.
 
 ### How long a release should be
 
-A view is watched for a median of **12.1 minutes** across 10 measured videos. A release is not built longer than that, so length outside the prayer is time nobody spends.
+A view is watched for a median of **10.6 minutes** across 11 measured videos. A release is not built longer than that, so length outside the prayer is time nobody spends.
 
-The night tail is the problem: `12` — 93.3% of every published minute is never watched.
+The night tail is the problem: `10` — 94.1% of every published minute is never watched.
 
 ### What is actually reachable
 
@@ -55,11 +55,11 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 
 | Lever | Hours a day |
 | :--- | ---: |
-| as it stands | 1.2 |
-| click rate to 4% | 3.7 |
-| watch time to 3 minutes and a 4% click rate | 3.7 |
+| as it stands | 1 |
+| click rate to 4% | 3.2 |
+| watch time to 3 minutes and a 4% click rate | 3.2 |
 
-The threshold asks 66.67 hours a day; the channels produce 1.175. With both format levers at their documented levels it would be 3.73. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 8,299 impressions a day where it serves 464. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 67.8 hours a day; the channels produce 1.012. With both format levers at their documented levels it would be 3.238. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 9,625 impressions a day where it serves 459. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
@@ -79,8 +79,8 @@ Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 3,979 | 19.8 |
-| YouTube search | 269 | 0.95 |
+| Shorts feed | 3,978 | 19.8 |
+| YouTube search | 270 | 0.95 |
 | Suggested videos | 266 | 58.3 |
 | Home and subscriptions | 118 | 1.4 |
 | Other YouTube pages | 53 | 3.4 |
@@ -176,7 +176,7 @@ Of 4,651 plays across the 37 most-viewed videos, **1,797 were engaged views** �
 | [fsnBaSiXhHY](https://youtu.be/fsnBaSiXhHY) | 123 | 59 | 0:37 (69.5%) |
 | [GQT7eKz9MAE](https://youtu.be/GQT7eKz9MAE) | 120 | 56 | 0:35 (81.3%) |
 
-Thumbnails, 2026-10-15 to 2026-12-01 (45 days of YouTube's daily reach files): shown 20,685 times, clicked 258 times, a click rate of 1.2%.
+Thumbnails, 2026-10-15 to 2026-12-01 (45 days of YouTube's daily reach files): shown 20,679 times, clicked 258 times, a click rate of 1.2%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -195,13 +195,13 @@ Videos by times shown (up to 25):
 | [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 583 | 18 | 3.1% |
 | [Resting in the Presence of God: Psalm 134:1-3 / The Secret Place](https://youtu.be/3b3lIx6_5rE) | 357 | 8 | 2.2% |
 | [When Your Soul Is Exhausted: Psalm 23 / The Secret Place](https://youtu.be/LFFs7Nwy_p0) | 231 | 1 | 0.43% |
-| [Psalm 91 Night Prayer for Protection While You Sleep (Full KJV)](https://youtu.be/n9-rm8KCtEk) | 212 | 8 | 3.8% |
+| [Psalm 91 Night Prayer for Protection While You Sleep (Full KJV)](https://youtu.be/n9-rm8KCtEk) | 213 | 8 | 3.8% |
 | [Psalm 37:7 Bedtime Prayer / Rest in the Lord & Fret Not](https://youtu.be/sAyMduXhoeQ) | 205 | 5 | 2.4% |
 | [Safe in the Shadow of His Wings: Psalm 17:8 / The Secret Place](https://youtu.be/cA1314itcP8) | 194 | 4 | 2.1% |
-| [Rest for the Mind at Midnight: Psalm 119:55 / The Secret Place](https://youtu.be/4EE5JSVJeCY) | 176 | 2 | 1.1% |
+| [Rest for the Mind at Midnight: Psalm 119:55 / The Secret Place](https://youtu.be/4EE5JSVJeCY) | 174 | 2 | 1.1% |
 | [pbpPdG7_DQk](https://youtu.be/pbpPdG7_DQk) | 167 | 3 | 1.8% |
 | [Say This Matthew 6:34 Prayer Before You Sleep / The Secret Place #Sho…](https://youtu.be/EiF_FNNAhCU) | 164 | 1 | 0.61% |
-| [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 162 | 0 | 0% |
+| [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 163 | 0 | 0% |
 | [Surrendering the Weight of This Day: Psalm 141:2 / The Secret Place](https://youtu.be/txHWEggQ_XY) | 160 | 1 | 0.62% |
 | [When Your Soul Refuses Comfort: Psalm 77:6 / The Secret Place](https://youtu.be/iloryqdQ3NY) | 156 | 6 | 3.9% |
 | [Say This Psalm 37:7 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/5ekShDmycic) | 142 | 1 | 0.7% |
