@@ -1,6 +1,6 @@
 ---
 id: '0107'
-title: 'Strength for the Hours That Remain: Philippians 4:13'
+title: "Power to Finish the Afternoon: Philippians 4:13 | The Midday Watch"
 slug: strength-for-the-hours-that-remain-philippians-4-13
 status: published
 channel: prayer3
@@ -78,13 +78,16 @@ originality:
 published_on: "2026-11-26"
 published_at: "2026-11-26T17:28:16Z"
 youtube_video_id: "EFtpDyIfqXI"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 474.92
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+title_before: "Strength for the Hours That Remain: Philippians 4:13"
+retitled_at: "2026-12-03"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause
