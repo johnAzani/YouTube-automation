@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:56:25Z",
+  "generated_at": "2026-12-03T01:50:24Z",
   "monitor_generated_at": "2026-12-02T19:11:10.324058+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1105,
-    "published_longform": 365,
-    "published_shorts": 740,
-    "public_total": 1103,
-    "queued_longform": 181,
-    "queued_shorts": 32,
+    "published_total": 1107,
+    "published_longform": 366,
+    "published_shorts": 741,
+    "public_total": 1105,
+    "queued_longform": 180,
+    "queued_shorts": 31,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -237,33 +237,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 115,
-        "published_longform": 40,
-        "published_shorts": 75,
-        "thumbnail_pending": 114,
-        "public_total": 115,
-        "queued_longform": 13,
+        "published_total": 117,
+        "published_longform": 41,
+        "published_shorts": 76,
+        "thumbnail_pending": 116,
+        "public_total": 117,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJEREMIAH42V11",
-        "title": "Pray This Jeremiah 42:11 Midnight Prayer | The Lord Saves #Shorts",
-        "format": "short",
-        "youtube_video_id": "_tSpIf6VYOM",
-        "watch_url": "https://www.youtube.com/shorts/_tSpIf6VYOM",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T17:44:01Z"
-      },
-      "next_queued_longform": {
         "id": "0240",
         "title": "When the Storm Hits the Fourth Watch: Matthew 14:25-27",
-        "words": 1581,
+        "format": "longform",
+        "youtube_video_id": "v0x5E8bOvlk",
+        "watch_url": "https://youtu.be/v0x5E8bOvlk",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T01:48:59Z"
+      },
+      "next_queued_longform": {
+        "id": "0241",
+        "title": "Finding Calm in Sudden Fear: Acts 27:23-25 | The Midnight Watch",
+        "words": 1640,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightluke21v36",
-        "scripture": "Luke 21:36",
+        "short": "short-midnightluke6v12",
+        "scripture": "Luke 6:12",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0240",
+      "slug": "when-the-storm-hits-the-fourth-watch-matthew-14-25-27",
+      "file": "0240-when-the-storm-hits-the-fourth-watch-matthew-14-25-27.md",
+      "title": "When the Storm Hits the Fourth Watch: Matthew 14:25-27",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T01:48:59Z",
+      "youtube_video_id": "v0x5E8bOvlk",
+      "watch_url": "https://youtu.be/v0x5E8bOvlk",
+      "youtu_be_url": "https://youtu.be/v0x5E8bOvlk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/v0x5E8bOvlk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/v0x5E8bOvlk/hqdefault.jpg",
+      "thumb_text": "BE OF GOOD CHEER",
+      "thumbnail_pending": true,
+      "duration_label": "10m 13s",
+      "words": 1581
+    },
+    {
       "id": "SHORT-GUIDEDISAIAH11V2",
       "slug": "short-guidedisaiah11v2-guidance-prayer",
       "file": "short-guidedisaiah11v2-guidance-prayer.md",
@@ -848,6 +872,30 @@
       "thumbnail_pending": false,
       "duration_label": "53s",
       "words": 623
+    },
+    {
+      "id": "SHORT-MIDNIGHTLUKE21V36",
+      "slug": "short-midnightluke21v36-midnight-prayer",
+      "file": "short-midnightluke21v36-midnight-prayer.md",
+      "title": "Pray This Luke 21:36 Midnight Prayer | The Quiet Midnight Hour #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T00:40:22Z",
+      "youtube_video_id": "D2h6YzlVNaY",
+      "watch_url": "https://www.youtube.com/shorts/D2h6YzlVNaY",
+      "youtu_be_url": "https://youtu.be/D2h6YzlVNaY",
+      "shorts_url": "https://www.youtube.com/shorts/D2h6YzlVNaY",
+      "studio_url": "https://studio.youtube.com/video/D2h6YzlVNaY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/D2h6YzlVNaY/hqdefault.jpg",
+      "thumb_text": "THE MIDNIGHT VIGIL \u00b7 STRENGTH TO STAND",
+      "thumbnail_pending": true,
+      "duration_label": "43s",
+      "words": 618
     },
     {
       "id": "0335",
@@ -27491,19 +27539,6 @@
         "words": 1264
       },
       {
-        "id": "0240",
-        "slug": "when-the-storm-hits-the-fourth-watch-matthew-14-25-27",
-        "file": "0240-when-the-storm-hits-the-fourth-watch-matthew-14-25-27.md",
-        "title": "When the Storm Hits the Fourth Watch: Matthew 14:25-27",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1581
-      },
-      {
         "id": "0241",
         "slug": "when-the-storm-hits-the-fourth-watch-acts-27-23-25",
         "file": "0241-when-the-storm-hits-the-fourth-watch-acts-27-23-25.md",
@@ -29712,17 +29747,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightluke21v36",
-        "file": "0000-short-midnightluke21v36.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 21:36",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightluke6v12",

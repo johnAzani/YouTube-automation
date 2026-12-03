@@ -2,7 +2,7 @@
 id: '0240'
 title: 'When the Storm Hits the Fourth Watch: Matthew 14:25-27'
 slug: when-the-storm-hits-the-fourth-watch-matthew-14-25-27
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-03"
+published_at: "2026-12-03T01:48:59Z"
+youtube_video_id: "v0x5E8bOvlk"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 612.87
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Long Hours Before Dawn
