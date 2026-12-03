@@ -1,6 +1,6 @@
 ---
 id: '0104'
-title: 'Planted by the Waters in the Heat: Jeremiah 17:7-8 | The Midday Watch'
+title: "Green in the Heat of the Day: Jeremiah 17:7-8 | The Midday Watch"
 slug: planted-by-the-waters-in-the-heat-jeremiah-17-7-8
 status: published
 channel: prayer3
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-11-25"
 published_at: "2026-11-25T15:55:45Z"
 youtube_video_id: "P1rxE2Qcq-c"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 519.9
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "Planted by the Waters in the Heat: Jeremiah 17:7-8 | The Midday Watch"
+retitled_at: "2026-12-03"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Pause at High Noon

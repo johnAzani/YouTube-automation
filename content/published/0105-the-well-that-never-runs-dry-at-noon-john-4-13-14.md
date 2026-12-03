@@ -1,6 +1,6 @@
 ---
 id: '0105'
-title: 'The Well That Never Runs Dry at Noon: John 4:13-14 | The Midday Watch'
+title: "Thirsting in the Middle of the Day: John 4:13-14 | The Midday Watch"
 slug: the-well-that-never-runs-dry-at-noon-john-4-13-14
 status: published
 channel: prayer3
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-11-26"
 published_at: "2026-11-26T12:06:15Z"
 youtube_video_id: "SI0vWNyAiy0"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 793.39
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "The Well That Never Runs Dry at Noon: John 4:13-14 | The Midday Watch"
+retitled_at: "2026-12-03"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Sixth Hour Heat and the Midday Thirst
