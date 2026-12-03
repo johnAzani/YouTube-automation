@@ -170,7 +170,8 @@ def same_passage(a: tuple[str, int, int | None] | None,
 
 def used_references(channel_id: str, *, spec_dir: Path | None = None,
                     queue_dir: Path | None = None,
-                    published_dir: Path | None = None) -> set[tuple[str, int, int | None]]:
+                    published_dir: Path | None = None,
+                    expand_ranges: bool = False) -> set[tuple[str, int, int | None]]:
     """Every passage this channel already has a Short of: written, queued or published.
 
     Read three ways because no single place holds them all. An old published
@@ -190,9 +191,13 @@ def used_references(channel_id: str, *, spec_dir: Path | None = None,
     found: set[tuple[str, int, int | None]] = set()
 
     def note(reference: str) -> None:
-        parts = reference_parts(reference)
-        if parts is not None:
-            found.add(parts)
+        if expand_ranges:
+            from .passage_supply import expanded_reference
+            found.update(expanded_reference(reference))
+        else:
+            parts = reference_parts(reference)
+            if parts is not None:
+                found.add(parts)
 
     for path in sorted(Path(spec_dir or SPEC_DIR).glob("short-*.json")):
         try:
