@@ -1,6 +1,6 @@
 ---
 id: '0035'
-title: "Psalm 23 Night Prayer to Fall Asleep in Peace (Full KJV)"
+title: "When Your Soul Is Exhausted: Psalm 23 | The Secret Place"
 slug: psalm-23-complete-night-prayer-restore-my-soul
 status: published
 privacy: public
@@ -94,7 +94,7 @@ category_id: '22'
 published_on: "2026-11-26"
 published_at: "2026-11-26T20:18:18Z"
 youtube_video_id: "LFFs7Nwy_p0"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -102,6 +102,9 @@ duration_seconds: 443.69
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
 live_handle: "@SecretPlaceSanctuary"
+title_before: "Psalm 23 Night Prayer to Fall Asleep in Peace (Full KJV)"
+retitled_at: "2026-12-03"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Good Shepherd and the End of Striving (Verse 1)
