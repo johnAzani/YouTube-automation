@@ -1,0 +1,256 @@
+{
+  "key": "short-shieldpsalm56v8",
+  "channel": "prayer8",
+  "psalm": 56,
+  "title": [
+    "GOD KEEPS YOUR TEARS",
+    "A PRAYER FOR REFUGE"
+  ],
+  "poster": [
+    "DIVINE PROTECTION",
+    "STRONG TOWER",
+    "SAFE KEEPING",
+    "THE COVENANT SHIELD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "ancient stone watchtower at dawn",
+    "sunlit mountain pass golden rays",
+    "peaceful river winding through hills",
+    "calm mountain lake at twilight",
+    "storm clouds parting for sunlight",
+    "tall fortress wall strong stone"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy tear falling",
+      "img": "short-shieldpsalm56v8-scene-01.jpg",
+      "kicker": "SILENT TEARS",
+      "sub": "NOT ONE IS LOST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Thou tellest my wanderings",
+      "img": "short-shieldpsalm56v8-scene-02.jpg",
+      "kicker": "DIVINE CARE",
+      "sub": "HE COUNTS EVERY STEP",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "put thou my tears into thy bottle",
+      "img": "short-shieldpsalm56v8-scene-03.jpg",
+      "kicker": "HOLY VESSEL",
+      "sub": "PRESERVED IN GRACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "When I cry unto thee",
+      "img": "short-shieldpsalm56v8-scene-04.jpg",
+      "kicker": "EARLY CRY",
+      "sub": "ENEMIES TURN BACK",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "In God will I praise his word",
+      "img": "short-shieldpsalm56v8-scene-05.jpg",
+      "kicker": "STEADFAST TRUTH",
+      "sub": "HIS PROMISE STANDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I will not be afraid",
+      "img": "short-shieldpsalm56v8-scene-06.jpg",
+      "kicker": "NO FEAR",
+      "sub": "SAFE IN HIS SHIELD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy tear falling in your quiet room."
+    ],
+    [
+      3,
+      7,
+      "Thou tellest my wanderings: put thou my tears into thy bottle: are they not in thy book?"
+    ],
+    [
+      7,
+      12,
+      "When I cry unto thee, then shall mine enemies turn back: this I know; for God is for me."
+    ],
+    [
+      12,
+      16,
+      "In God will I praise his word: in the LORD will I praise his word."
+    ],
+    [
+      16,
+      20,
+      "In God have I put my trust: I will not be afraid what man can do unto me."
+    ],
+    [
+      20,
+      24,
+      "Lord, keep that heavy tear falling and hold my wandering steps today. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY TEAR",
+        "FALLING IN YOUR ROOM"
+      ],
+      [
+        "TEAR"
+      ],
+      "PSALM 56 : 8"
+    ],
+    [
+      3,
+      7,
+      [
+        "THOU TELLEST MY WANDERINGS",
+        "PUT THOU MY TEARS",
+        "INTO THY BOTTLE"
+      ],
+      [
+        "WANDERINGS"
+      ],
+      "PSALM 56 : 8"
+    ],
+    [
+      7,
+      12,
+      [
+        "WHEN I CRY UNTO THEE",
+        "ENEMIES TURN BACK",
+        "FOR GOD IS FOR ME"
+      ],
+      [
+        "THEE"
+      ],
+      "PSALM 56 : 9"
+    ],
+    [
+      12,
+      16,
+      [
+        "IN GOD WILL I PRAISE",
+        "HIS HOLY WORD TODAY"
+      ],
+      [
+        "PRAISE"
+      ],
+      "PSALM 56 : 10"
+    ],
+    [
+      16,
+      20,
+      [
+        "IN GOD HAVE I TRUST",
+        "I WILL NOT BE AFRAID"
+      ],
+      [
+        "TRUST"
+      ],
+      "PSALM 56 : 11"
+    ],
+    [
+      20,
+      24,
+      [
+        "LORD KEEP THAT TEAR",
+        "AND HOLD MY STEPS AMEN"
+      ],
+      [
+        "LORD"
+      ],
+      "PRAYER"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy tear falling",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "TEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thou tellest my wanderings",
+      "kind": "phrase",
+      "words": [
+        "TELLST",
+        "WANDERINGS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When I cry unto thee",
+      "kind": "phrase",
+      "words": [
+        "CRY",
+        "UNTO"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In God will I praise his word",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "WORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I will not be afraid",
+      "kind": "phrase",
+      "words": [
+        "NOT",
+        "AFRAID"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 56:8-11"
+}

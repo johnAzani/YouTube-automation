@@ -1,0 +1,270 @@
+{
+  "key": "short-shieldpsalm142v4",
+  "channel": "prayer8",
+  "psalm": 142,
+  "title": [
+    "WHEN REFUGE FAILS",
+    "A PRAYER FOR THE LOWEST HOUR"
+  ],
+  "poster": [
+    "WHEN",
+    "REFUGE",
+    "FAILS",
+    "YOU"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "ancient stone watchtower at dawn with morning mist",
+    "strong stone fortress wall under heavy clouds",
+    "sunlight breaking through dark storm clouds over valley",
+    "calm deep river flowing past ancient rock walls",
+    "high mountain peak standing firm in sunlight",
+    "peaceful river at dusk with warm golden light"
+  ],
+  "scenes": [
+    {
+      "a": "That silent room where nobody answers",
+      "img": "short-shieldpsalm142v4-scene-01.jpg",
+      "kicker": "SILENT ROOM",
+      "sub": "WHEN NO ONE CARES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "I looked on my right hand, and beheld, but there was no man that would know me: refuge failed me; no man cared for my soul.",
+      "img": "short-shieldpsalm142v4-scene-02.jpg",
+      "kicker": "NO MAN",
+      "sub": "REFUGE FAILED ME",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I cried unto thee, O LORD: I said, Thou art my refuge and my portion in the land of the living.",
+      "img": "short-shieldpsalm142v4-scene-03.jpg",
+      "kicker": "I CRIED",
+      "sub": "THOU ART MY REFUGE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Attend unto my cry; for I am brought very low: deliver me from my persecutors; for they are stronger than I.",
+      "img": "short-shieldpsalm142v4-scene-04.jpg",
+      "kicker": "BROUGHT LOW",
+      "sub": "STRONGER THAN I",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Father, when human help is completely gone and every door is shut, you remain our strong tower.",
+      "img": "short-shieldpsalm142v4-scene-05.jpg",
+      "kicker": "STRONG TOWER",
+      "sub": "EVERY DOOR SHUT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Hold us fast in the land of the living, and let your shield be our defense today. Amen.",
+      "img": "short-shieldpsalm142v4-scene-06.jpg",
+      "kicker": "DEFENSE TODAY",
+      "sub": "THAT SILENT ROOM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That silent room where nobody answers."
+    ],
+    [
+      3,
+      12,
+      "I looked on my right hand, and beheld, but there was no man that would know me: refuge failed me; no man cared for my soul."
+    ],
+    [
+      12,
+      21,
+      "I cried unto thee, O LORD: I said, Thou art my refuge and my portion in the land of the living."
+    ],
+    [
+      21,
+      31,
+      "Attend unto my cry; for I am brought very low: deliver me from my persecutors; for they are stronger than I."
+    ],
+    [
+      31,
+      39,
+      "Father, when human help is completely gone and every door is shut, you remain our strong tower."
+    ],
+    [
+      39,
+      48,
+      "Hold us fast in the land of the living, and let your shield be our defense today. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SILENT ROOM",
+        "WHERE NOBODY ANSWERS"
+      ],
+      [
+        "SILENT",
+        "ROOM"
+      ],
+      "PSALM 142 : 4"
+    ],
+    [
+      3,
+      12,
+      [
+        "NO MAN",
+        "REFUGE FAILED ME"
+      ],
+      [
+        "REFUGE",
+        "FAILED"
+      ],
+      "PSALM 142 : 4"
+    ],
+    [
+      12,
+      21,
+      [
+        "I CRIED UNTO THEE",
+        "THOU ART MY REFUGE"
+      ],
+      [
+        "CRIED",
+        "REFUGE"
+      ],
+      "PSALM 142 : 5"
+    ],
+    [
+      21,
+      31,
+      [
+        "ATTEND UNTO MY CRY",
+        "I AM BROUGHT VERY LOW"
+      ],
+      [
+        "ATTEND",
+        "LOW"
+      ],
+      "PSALM 142 : 6"
+    ],
+    [
+      31,
+      39,
+      [
+        "HUMAN HELP GONE",
+        "OUR STRONG TOWER"
+      ],
+      [
+        "HELP",
+        "TOWER"
+      ],
+      "PSALM 142 : 5"
+    ],
+    [
+      39,
+      48,
+      [
+        "HOLD US FAST",
+        "YOUR SHIELD DEFENDS"
+      ],
+      [
+        "FAST",
+        "SHIELD"
+      ],
+      "PSALM 142 : 6"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That silent room where nobody answers",
+      "kind": "phrase",
+      "words": [
+        "silent",
+        "room"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I looked on my right hand, and beheld, but there was no man that would know me: refuge failed me; no man cared for my soul.",
+      "kind": "phrase",
+      "words": [
+        "refuge",
+        "failed"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "I cried unto thee, O LORD: I said, Thou art my refuge and my portion in the land of the living.",
+      "kind": "phrase",
+      "words": [
+        "cried",
+        "refuge"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Attend unto my cry; for I am brought very low: deliver me from my persecutors; for they are stronger than I.",
+      "kind": "phrase",
+      "words": [
+        "brought",
+        "low"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Father, when human help is completely gone and every door is shut, you remain our strong tower.",
+      "kind": "phrase",
+      "words": [
+        "strong",
+        "tower"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Hold us fast in the land of the living, and let your shield be our defense today. Amen.",
+      "kind": "phrase",
+      "words": [
+        "shield",
+        "defense"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 142:4-6"
+}

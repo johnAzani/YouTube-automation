@@ -1,0 +1,359 @@
+{
+  "key": "short-shieldpsalm141v8",
+  "channel": "prayer8",
+  "psalm": 141,
+  "title": [
+    "DIVINE REFUGE",
+    "PSALM 141 PRAYER"
+  ],
+  "poster": [
+    "THE",
+    "COVENANT",
+    "SHIELD",
+    "REFUGE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "ancient stone watchtower dusk",
+    "golden light rays through clouds",
+    "peaceful river mist morning",
+    "sunlit mountain pass peaks",
+    "quiet forest dawn light",
+    "storm clouds breaking into light",
+    "serene valley at twilight"
+  ],
+  "scenes": [
+    {
+      "a": "When hidden traps seem set around your path",
+      "img": "short-shieldpsalm141v8-scene-01.jpg",
+      "kicker": "HIDDEN TRAPS",
+      "sub": "WHEN YOUR PATH IS NARROW",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "and every step requires a quiet watch",
+      "img": "short-shieldpsalm141v8-scene-02.jpg",
+      "kicker": "QUIET WATCH",
+      "sub": "LOOKING UNTO THE LORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "lift your gaze to the Maker of heaven",
+      "img": "short-shieldpsalm141v8-scene-03.jpg",
+      "kicker": "LIFT YOUR GAZE",
+      "sub": "MAKER OF HEAVEN",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "and pray with the Psalmist today",
+      "img": "short-shieldpsalm141v8-scene-04.jpg",
+      "kicker": "THE PSALMIST",
+      "sub": "WORDS TO PRAY NOW",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "But mine eyes are unto thee, O GOD the Lord: in thee is my trust; leave not my soul destitute.",
+      "img": "short-shieldpsalm141v8-scene-05.jpg",
+      "kicker": "MY TRUST",
+      "sub": "PSALM 141 EIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Keep me from the snares which they have laid for me, and the gins of the workers of iniquity.",
+      "img": "short-shieldpsalm141v8-scene-06.jpg",
+      "kicker": "THE SNARES",
+      "sub": "PSALM 141 NINE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Let the wicked fall into their own nets, whilst that I withal escape.",
+      "img": "short-shieldpsalm141v8-scene-07.jpg",
+      "kicker": "THE ESCAPE",
+      "sub": "PSALM 141 TEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord God, keep our feet from every hidden snare and let us walk safely in your grace today. Amen.",
+      "img": "short-shieldpsalm141v8-scene-08.jpg",
+      "kicker": "WALK SAFELY",
+      "sub": "HIDDEN TRAPS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "When hidden traps seem set around your path,"
+    ],
+    [
+      3,
+      7,
+      "and every step requires a quiet watch,"
+    ],
+    [
+      7,
+      11,
+      "lift your gaze to the Maker of heaven,"
+    ],
+    [
+      11,
+      15,
+      "and pray with the Psalmist today."
+    ],
+    [
+      15,
+      23,
+      "But mine eyes are unto thee, O GOD the Lord: in thee is my trust; leave not my soul destitute."
+    ],
+    [
+      23,
+      31,
+      "Keep me from the snares which they have laid for me, and the gins of the workers of iniquity."
+    ],
+    [
+      31,
+      38,
+      "Let the wicked fall into their own nets, whilst that I withal escape."
+    ],
+    [
+      38,
+      46,
+      "Lord God, keep our feet from every hidden snare and let us walk safely in your grace today. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHEN HIDDEN TRAPS",
+        "SEEM SET AROUND",
+        "YOUR PATH"
+      ],
+      [
+        "HIDDEN TRAPS"
+      ],
+      "PSALM 141 : 8"
+    ],
+    [
+      3,
+      7,
+      [
+        "AND EVERY STEP",
+        "REQUIRES A QUIET",
+        "WATCH"
+      ],
+      [
+        "QUIET WATCH"
+      ],
+      "PSALM 141 : 8"
+    ],
+    [
+      7,
+      11,
+      [
+        "LIFT YOUR GAZE",
+        "TO THE MAKER",
+        "OF HEAVEN"
+      ],
+      [
+        "LIFT YOUR GAZE"
+      ],
+      "PSALM 141 : 8"
+    ],
+    [
+      11,
+      15,
+      [
+        "AND PRAY WITH",
+        "THE PSALMIST",
+        "TODAY"
+      ],
+      [
+        "THE PSALMIST"
+      ],
+      "PSALM 141 : 8"
+    ],
+    [
+      15,
+      23,
+      [
+        "MINE EYES ARE",
+        "UNTO THEE O GOD",
+        "IN THEE IS MY TRUST"
+      ],
+      [
+        "MY TRUST"
+      ],
+      "PSALM 141 : 8"
+    ],
+    [
+      23,
+      31,
+      [
+        "KEEP ME FROM",
+        "THE SNARES LAID",
+        "FOR ME"
+      ],
+      [
+        "THE SNARES"
+      ],
+      "PSALM 141 : 9"
+    ],
+    [
+      31,
+      38,
+      [
+        "LET THE WICKED",
+        "FALL INTO THEIR",
+        "OWN NETS"
+      ],
+      [
+        "WITHAL ESCAPE"
+      ],
+      "PSALM 141 : 10"
+    ],
+    [
+      38,
+      46,
+      [
+        "KEEP OUR FEET",
+        "FROM EVERY HIDDEN",
+        "SNARE TODAY AMEN"
+      ],
+      [
+        "WALK SAFELY"
+      ],
+      "PSALM 141 : 8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "When hidden traps seem set around your path",
+      "kind": "phrase",
+      "words": [
+        "hidden",
+        "traps"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "and every step requires a quiet watch",
+      "kind": "phrase",
+      "words": [
+        "quiet",
+        "watch"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "lift your gaze to the Maker of heaven",
+      "kind": "phrase",
+      "words": [
+        "lift",
+        "your",
+        "gaze"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and pray with the Psalmist today",
+      "kind": "phrase",
+      "words": [
+        "the",
+        "Psalmist"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "But mine eyes are unto thee, O GOD the Lord: in thee is my trust; leave not my soul destitute.",
+      "kind": "phrase",
+      "words": [
+        "unto",
+        "thee",
+        "my",
+        "trust"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Keep me from the snares which they have laid for me, and the gins of the workers of iniquity.",
+      "kind": "phrase",
+      "words": [
+        "Keep",
+        "me",
+        "from",
+        "the",
+        "snares"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let the wicked fall into their own nets, whilst that I withal escape.",
+      "kind": "phrase",
+      "words": [
+        "their",
+        "own",
+        "nets"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord God, keep our feet from every hidden snare and let us walk safely in your grace today. Amen.",
+      "kind": "phrase",
+      "words": [
+        "hidden",
+        "snare",
+        "walk",
+        "safely"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 141:8-10"
+}
