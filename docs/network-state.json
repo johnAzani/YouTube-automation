@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:50:24Z",
+  "generated_at": "2026-12-03T02:05:21Z",
   "monitor_generated_at": "2026-12-02T19:11:10.324058+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1107,
-    "published_longform": 366,
-    "published_shorts": 741,
-    "public_total": 1105,
+    "published_total": 1109,
+    "published_longform": 367,
+    "published_shorts": 742,
+    "public_total": 1107,
     "queued_longform": 180,
-    "queued_shorts": 31,
+    "queued_shorts": 30,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -489,33 +489,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 97,
-        "published_longform": 33,
-        "published_shorts": 64,
+        "published_total": 99,
+        "published_longform": 34,
+        "published_shorts": 65,
         "thumbnail_pending": 0,
-        "public_total": 97,
+        "public_total": 99,
         "queued_longform": 15,
-        "queued_other": 5,
-        "queued_shorts": 2
+        "queued_other": 6,
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0636",
-        "title": "Unshakable Stability in Uncertain Times: Psalm 16:8",
-        "format": "longform",
-        "youtube_video_id": "oT_Mf8IY_bc",
-        "watch_url": "https://youtu.be/oT_Mf8IY_bc",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T14:46:53Z"
-      },
-      "next_queued_longform": {
         "id": "0637",
         "title": "When You Need a Refuge in Trouble: Psalm 71:3 | The Covenant Shield",
-        "words": 1411,
+        "format": "longform",
+        "youtube_video_id": "2EF90G6Y0_o",
+        "watch_url": "https://youtu.be/2EF90G6Y0_o",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T02:04:00Z"
+      },
+      "next_queued_longform": {
+        "id": "0638",
+        "title": "Greater Is He That Is in You: 1 John 4:4 | The Covenant Shield",
+        "words": 1304,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm37v39",
-        "scripture": "Psalm 37:39-40",
+        "short": "short-shield2samuel22v3",
+        "scripture": "2 Samuel 22:3",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0637",
+      "slug": "when-you-need-a-safe-place-to-hide-psalm-71-3",
+      "file": "0637-when-you-need-a-safe-place-to-hide-psalm-71-3.md",
+      "title": "When You Need a Refuge in Trouble: Psalm 71:3 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T02:04:00Z",
+      "youtube_video_id": "2EF90G6Y0_o",
+      "watch_url": "https://youtu.be/2EF90G6Y0_o",
+      "youtu_be_url": "https://youtu.be/2EF90G6Y0_o",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/2EF90G6Y0_o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2EF90G6Y0_o/hqdefault.jpg",
+      "thumb_text": "MY STRONG HOME",
+      "thumbnail_pending": false,
+      "duration_label": "9m 35s",
+      "words": 1411
+    },
+    {
       "id": "0240",
       "slug": "when-the-storm-hits-the-fourth-watch-matthew-14-25-27",
       "file": "0240-when-the-storm-hits-the-fourth-watch-matthew-14-25-27.md",
@@ -704,6 +728,30 @@
       "thumbnail_pending": true,
       "duration_label": "10m 13s",
       "words": 1581
+    },
+    {
+      "id": "SHORT-SHIELDPSALM37V39",
+      "slug": "short-shieldpsalm37v39-protection-prayer",
+      "file": "short-shieldpsalm37v39-protection-prayer.md",
+      "title": "Pray This Psalm 37:39-40 Prayer for Divine Protection | God Is Your Strength #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T00:59:00Z",
+      "youtube_video_id": "_m_v53ErkgQ",
+      "watch_url": "https://www.youtube.com/shorts/_m_v53ErkgQ",
+      "youtu_be_url": "https://youtu.be/_m_v53ErkgQ",
+      "shorts_url": "https://www.youtube.com/shorts/_m_v53ErkgQ",
+      "studio_url": "https://studio.youtube.com/video/_m_v53ErkgQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_m_v53ErkgQ/hqdefault.jpg",
+      "thumb_text": "THE LORD IS YOUR \u00b7 STRENGTH",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 603
     },
     {
       "id": "SHORT-GUIDEDISAIAH11V2",
@@ -28072,19 +28120,6 @@
         "words": 1167
       },
       {
-        "id": "0637",
-        "slug": "when-you-need-a-safe-place-to-hide-psalm-71-3",
-        "file": "0637-when-you-need-a-safe-place-to-hide-psalm-71-3.md",
-        "title": "When You Need a Refuge in Trouble: Psalm 71:3 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1411
-      },
-      {
         "id": "0638",
         "slug": "greater-is-he-that-is-in-you-1-john-4-4",
         "file": "0638-greater-is-he-that-is-in-you-1-john-4-4.md",
@@ -28265,6 +28300,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1549
+      },
+      {
+        "id": "0653",
+        "slug": "god-remembers-every-tear-you-shed-psalm-56",
+        "file": "0653-god-remembers-every-tear-you-shed-psalm-56.md",
+        "title": "God Remembers Every Tear You Shed: Psalm 56:8-11 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1395
       },
       {
         "id": "0728",
@@ -29791,17 +29839,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-shieldpsalm37v39",
-        "file": "0648-short-shieldpsalm37v39.yml",
-        "companion_longform_id": "0648",
-        "scripture": "Psalm 37:39-40",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shield2samuel22v3",
