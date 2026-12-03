@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["COVENANT OF PEACE", "EZEKIEL 34:25", "SAFETY IN THE WILDERNESS", "THE SECRET PLACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The shadows in your room feel heavy. You lie awake guarding against troubles you cannot control. God promises, "And I will make with them a covenant of peace, and will cause the evil beasts to cease out of the land: and they shall dwell safely in the wilderness, and sleep in the woods." Lord, quiet every subtle threat surrounding this house tonight. Drive away the quiet fears that keep this mind watchful and restless. Let Your holy presence turn this dark space into a sanctuary of rest. Amen. Rest comes softly, even when the shadows in your room feel heavy.

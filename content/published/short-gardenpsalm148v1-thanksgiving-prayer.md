@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOUR MIND", "WON'T SETTLE", "A THANKSGIVING PRAYER", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-10T16:57:40Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The silent weight in your mind won't settle. Yet even here, all creation lifts its voice to the Creator. Let them praise the name of the LORD: for his name alone is excellent; his glory is above the earth and heaven. Lord, we thank You that Your glory towers above every burden we carry. When our hands are tired, remind us that all the heights and deeps belong to You. We offer our praise with an honest heart, trusting Your goodness in this very moment. Fill this room with Your peace, for You alone are worthy. Amen. The silent weight in your mind won't settle.
