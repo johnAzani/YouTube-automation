@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:45:01Z",
+  "generated_at": "2026-12-03T14:54:26Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 373,
     "published_shorts": 763,
     "public_total": 1134,
-    "queued_longform": 179,
+    "queued_longform": 180,
     "queued_shorts": 39,
     "automations_ok": 15,
     "automations_total": 15,
@@ -38,7 +38,7 @@
         "published_shorts": 93,
         "thumbnail_pending": 1,
         "public_total": 133,
-        "queued_longform": 25,
+        "queued_longform": 26,
         "queued_other": 5,
         "queued_shorts": 2
       },
@@ -29962,6 +29962,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1430
+      },
+      {
+        "id": "0993",
+        "slug": "rest-for-a-weary-heart-luke-2-29",
+        "file": "0993-rest-for-a-weary-heart-luke-2-29.md",
+        "title": "When Your Soul Is Tired: Luke 2:29 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1464
       },
       {
         "id": "1004",
