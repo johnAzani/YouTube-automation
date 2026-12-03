@@ -94,6 +94,12 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # hand" (Ecclesiastes 11:6) — morning work that trusts the Giver of the
         # harvest whatever it brings.
         "ecclesiastes 11:6",
+        # "As for me, I will behold thy face in righteousness: I shall be
+        # satisfied, when I awake, with thy likeness" (Psalm 17:15) — waking to
+        # be satisfied with God's likeness, which is why the title says "when I
+        # awake". Named by passage: the chapter on its own would claim Psalm
+        # 17:3 and 17:8, which are verses of accusation and protection.
+        "psalm 17:15",
     ],
     "daily_guidance_wisdom": [
         "psalm 25", "psalm 119", "psalm 118", "psalm 19", "proverbs 4",
@@ -150,6 +156,12 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # uses is not here.
         "vigil", "zerubbabel", "brass", "wrestle", "struggle", "flood",
         "whispers",
+        # "In the fourth watch of the night Jesus went unto them, walking on
+        # the sea" (Matthew 14:25) — the watch of the night named the way
+        # Scripture names it. Checked against the whole catalogue: no other
+        # channel's title carries the phrase, so it claims this channel's
+        # ministry and no other.
+        "fourth watch",
     ],
     "family_household": [
         "family prayer", "family altar", "the family altar",
@@ -165,12 +177,22 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # The Provision Table's own subject matter, exclusive to this channel.
         "affairs", "open hand", "generous", "wages", "money", "finances",
         "bread", "bills", "discretion", "blessings chase", "chase you down",
+        # "The LORD shall give that which is good" (Psalm 85:12) — the
+        # provision this channel prays for, in the words the channel's own
+        # titles already use. Checked against the whole catalogue: no other
+        # channel's title carries these phrases.
+        "that which is good", "goodness", "abundance",
     ],
     "thanksgiving_praise": [
         "prayer of thanksgiving", "thanksgiving prayer", "praise garden",
         "the praise garden", "give thanks", "giving thanks", "thanksgiving",
         # The Praise Garden's own subject matter, exclusive to this channel.
         "worship", "sacrifice of praise",
+        # "Unspeakable gift beyond all words" (2 Corinthians 9:15) — praise
+        # for a gift that cannot be said out loud, in the words the channel's
+        # own titles already use. Checked against the whole catalogue: no
+        # other channel's title carries these phrases.
+        "unspeakable gift", "gift beyond", "all words",
     ],
     "healing_recovery": [
         "healing prayer", "the healing balm", "healing balm",
