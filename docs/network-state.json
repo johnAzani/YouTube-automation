@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:13:40Z",
+  "generated_at": "2026-12-03T08:29:31Z",
   "monitor_generated_at": "2026-12-03T07:12:05.409113+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1120,
-    "published_longform": 368,
-    "published_shorts": 752,
-    "public_total": 1118,
-    "queued_longform": 184,
-    "queued_shorts": 55,
+    "published_total": 1122,
+    "published_longform": 369,
+    "published_shorts": 753,
+    "public_total": 1120,
+    "queued_longform": 183,
+    "queued_shorts": 49,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -557,33 +557,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 98,
-        "published_longform": 28,
-        "published_shorts": 70,
-        "thumbnail_pending": 98,
-        "public_total": 98,
-        "queued_longform": 19,
+        "published_total": 100,
+        "published_longform": 29,
+        "published_shorts": 71,
+        "thumbnail_pending": 100,
+        "public_total": 100,
+        "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM118V21",
-        "title": "Pray This Psalm 118:21-23 Prayer of Thanksgiving | The Sting Of Being Overlooked #Shorts",
-        "format": "short",
-        "youtube_video_id": "BO3VuW2xXsM",
-        "watch_url": "https://www.youtube.com/shorts/BO3VuW2xXsM",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T00:52:18Z"
-      },
-      "next_queued_longform": {
         "id": "0728",
         "title": "A New Song When Your Spirit Is Quiet: Psalm 96:1-4 | The Praise Garden",
-        "words": 1244,
+        "format": "longform",
+        "youtube_video_id": "XNg2fzPXoSg",
+        "watch_url": "https://youtu.be/XNg2fzPXoSg",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T08:28:13Z"
+      },
+      "next_queued_longform": {
+        "id": "0729",
+        "title": "Blessing, Glory, and Thanksgiving: Revelation 7:12 | The Praise Garden",
+        "words": 1596,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm107v21",
-        "scripture": "Psalm 107:21-22",
+        "short": "short-gardenpsalm97v12",
+        "scripture": "Psalm 97:12",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0728",
+      "slug": "a-new-song-when-your-spirit-is-quiet-psalm-96-1-4",
+      "file": "0728-a-new-song-when-your-spirit-is-quiet-psalm-96-1-4.md",
+      "title": "A New Song When Your Spirit Is Quiet: Psalm 96:1-4 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T08:28:13Z",
+      "youtube_video_id": "XNg2fzPXoSg",
+      "watch_url": "https://youtu.be/XNg2fzPXoSg",
+      "youtu_be_url": "https://youtu.be/XNg2fzPXoSg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/XNg2fzPXoSg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XNg2fzPXoSg/hqdefault.jpg",
+      "thumb_text": "A NEW SONG",
+      "thumbnail_pending": true,
+      "duration_label": "8m 34s",
+      "words": 1244
+    },
+    {
       "id": "0909",
       "slug": "more-than-they-that-watch-for-the-morning-psalm-130-5-6-the-morning-altar",
       "file": "0909-more-than-they-that-watch-for-the-morning-psalm-130-5-6-the-morning-altar.md",
@@ -728,6 +752,30 @@
       "thumbnail_pending": false,
       "duration_label": "47s",
       "words": 614
+    },
+    {
+      "id": "SHORT-GARDENPSALM71V14",
+      "slug": "short-gardenpsalm71v14-thanksgiving-prayer",
+      "file": "short-gardenpsalm71v14-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 71:14 Prayer of Thanksgiving | When The Hours Feel Heavy #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T07:33:32Z",
+      "youtube_video_id": "N1Xm5pE2HsU",
+      "watch_url": "https://www.youtube.com/shorts/N1Xm5pE2HsU",
+      "youtu_be_url": "https://youtu.be/N1Xm5pE2HsU",
+      "shorts_url": "https://www.youtube.com/shorts/N1Xm5pE2HsU",
+      "studio_url": "https://studio.youtube.com/video/N1Xm5pE2HsU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/N1Xm5pE2HsU/hqdefault.jpg",
+      "thumb_text": "CONTINUAL HOPE \u00b7 STRENGTH IN WAITING",
+      "thumbnail_pending": true,
+      "duration_label": "54s",
+      "words": 630
     },
     {
       "id": "SHORT-SHIELDPSALM142V4",
@@ -28605,19 +28653,6 @@
         "words": 1284
       },
       {
-        "id": "0728",
-        "slug": "a-new-song-when-your-spirit-is-quiet-psalm-96-1-4",
-        "file": "0728-a-new-song-when-your-spirit-is-quiet-psalm-96-1-4.md",
-        "title": "A New Song When Your Spirit Is Quiet: Psalm 96:1-4 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1244
-      },
-      {
         "id": "0729",
         "slug": "blessing-glory-and-thanksgiving-revelation-7-12",
         "file": "0729-blessing-glory-and-thanksgiving-revelation-7-12.md",
@@ -29979,72 +30014,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm107v21",
-        "file": "0000-short-gardenpsalm107v21.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 107:21-22",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm118v21",
-        "file": "0000-short-gardenpsalm118v21.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 118:21-23",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm144v9",
-        "file": "0000-short-gardenpsalm144v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 144:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm30v4",
-        "file": "0000-short-gardenpsalm30v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 30:4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm68v4",
-        "file": "0000-short-gardenpsalm68v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 68:4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm71v14",
-        "file": "0000-short-gardenpsalm71v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 71:14",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm97v12",
