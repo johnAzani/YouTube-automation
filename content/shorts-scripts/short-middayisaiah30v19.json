@@ -1,0 +1,234 @@
+{
+  "key": "short-middayisaiah30v19",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "ISAIAH 30:19",
+    "GRACIOUS ANSWER"
+  ],
+  "poster": [
+    "THE MIDDAY",
+    "SILENCE",
+    "IN THE",
+    "WORK DAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "sunlight streaming through wooden blinds",
+    "empty office desk at midday",
+    "still water reflecting midday sky",
+    "dust motes dancing in sunbeam",
+    "empty wooden chair in sunlight",
+    "soft focus garden at noon"
+  ],
+  "scenes": [
+    {
+      "a": "That sharp worry is pressing against your heart.",
+      "img": "short-middayisaiah30v19-scene-01.jpg",
+      "kicker": "SHARP WORRY",
+      "sub": "PRESSING AGAINST YOUR HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It stays there even now in the middle of your tasks.",
+      "img": "short-middayisaiah30v19-scene-02.jpg",
+      "kicker": "THE MIDDLE",
+      "sub": "OF YOUR TASKS",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "a": "Listen to the promise recorded in Isaiah 30:19-20.",
+      "img": "short-middayisaiah30v19-scene-03.jpg",
+      "kicker": "THE PROMISE",
+      "sub": "HEAR HIS WORD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "For the people shall dwell in Zion at Jerusalem: thou shalt weep no more: he will be very gracious unto thee at the voice of thy cry; when he shall hear it, he will answer thee.",
+      "img": "short-middayisaiah30v19-scene-04.jpg",
+      "kicker": "THE SCRIPTURE",
+      "sub": "ISAIAH 30:19",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, in this hour of struggle, we bring our honest cry to you.",
+      "img": "short-middayisaiah30v19-scene-05.jpg",
+      "kicker": "OUR CRY",
+      "sub": "WE BRING IT TO YOU",
+      "cam": "push_in",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Grant us the strength to trust that you hear, that you answer, and that this sharp worry is not the final word for us today. Amen.",
+      "img": "short-middayisaiah30v19-scene-06.jpg",
+      "kicker": "FINAL WORD",
+      "sub": "TRUST HIS ANSWER",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sharp worry is pressing against your heart."
+    ],
+    [
+      3,
+      8,
+      "It stays there even now in the middle of your tasks."
+    ],
+    [
+      8,
+      13,
+      "Listen to the promise recorded in Isaiah 30:19-20."
+    ],
+    [
+      13,
+      35,
+      "For the people shall dwell in Zion at Jerusalem: thou shalt weep no more: he will be very gracious unto thee at the voice of thy cry; when he shall hear it, he will answer thee."
+    ],
+    [
+      35,
+      45,
+      "Lord, in this hour of struggle, we bring our honest cry to you."
+    ],
+    [
+      45,
+      55,
+      "Grant us the strength to trust that you hear, that you answer, and that this sharp worry is not the final word for us today. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SHARP WORRY",
+        "IS PRESSING",
+        "AGAINST YOUR HEART"
+      ],
+      [
+        "SHARP WORRY"
+      ],
+      "ISAIAH 30 : 19"
+    ],
+    [
+      3,
+      8,
+      [
+        "IT STAYS THERE",
+        "IN THE MIDDLE",
+        "OF YOUR TASKS"
+      ],
+      [
+        "MIDDLE"
+      ],
+      "ISAIAH 30 : 19"
+    ],
+    [
+      8,
+      13,
+      [
+        "LISTEN TO",
+        "THE PROMISE",
+        "RECORDED IN",
+        "ISAIAH 30:19-20"
+      ],
+      [
+        "PROMISE"
+      ],
+      "ISAIAH 30 : 19"
+    ],
+    [
+      13,
+      35,
+      [
+        "HE WILL BE",
+        "VERY GRACIOUS",
+        "UNTO THEE",
+        "AT THE VOICE",
+        "OF THY CRY"
+      ],
+      [
+        "GRACIOUS",
+        "ANSWER"
+      ],
+      "ISAIAH 30 : 19"
+    ],
+    [
+      35,
+      45,
+      [
+        "LORD",
+        "WE BRING OUR",
+        "HONEST CRY",
+        "TO YOU"
+      ],
+      [
+        "HONEST CRY"
+      ],
+      "ISAIAH 30 : 19"
+    ],
+    [
+      45,
+      55,
+      [
+        "TRUST THAT YOU HEAR",
+        "YOU ANSWER",
+        "NOT THE FINAL WORD"
+      ],
+      [
+        "TRUST"
+      ],
+      "ISAIAH 30 : 19"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sharp worry is pressing against your heart.",
+      "kind": "phrase",
+      "words": [
+        "SHARP WORRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "For the people shall dwell in Zion at Jerusalem: thou shalt weep no more: he will be very gracious unto thee at the voice of thy cry; when he shall hear it, he will answer thee.",
+      "kind": "phrase",
+      "words": [
+        "GRACIOUS",
+        "ANSWER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 30:19-20"
+}
