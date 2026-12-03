@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:45:12Z",
+  "generated_at": "2026-12-03T03:44:43Z",
   "monitor_generated_at": "2026-12-03T02:43:40.015939+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1109,
+    "published_total": 1110,
     "published_longform": 367,
-    "published_shorts": 742,
-    "public_total": 1107,
-    "queued_longform": 181,
-    "queued_shorts": 35,
+    "published_shorts": 743,
+    "public_total": 1108,
+    "queued_longform": 184,
+    "queued_shorts": 42,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 103,
+        "published_total": 104,
         "published_longform": 36,
-        "published_shorts": 67,
-        "thumbnail_pending": 103,
-        "public_total": 103,
-        "queued_longform": 15,
+        "published_shorts": 68,
+        "thumbnail_pending": 104,
+        "public_total": 104,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0335",
-        "title": "The Legacy of Integrity: Proverbs 20:7 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "yJEGs4nLnwo",
-        "watch_url": "https://youtu.be/yJEGs4nLnwo",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T18:41:47Z"
+        "id": "SHORT-FAMILYTITUS2V2",
+        "title": "Pray This Titus 2:2-6 Family Prayer Over Your Home | Finding Steady Peace At Home #Shorts",
+        "format": "short",
+        "youtube_video_id": "sZsXYk620ww",
+        "watch_url": "https://www.youtube.com/shorts/sZsXYk620ww",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T03:43:14Z"
       },
       "next_queued_longform": {
         "id": "0336",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familytitus2v2",
-        "scripture": "Titus 2:2-6",
+        "short": "short-familygenesis17v7",
+        "scripture": "Genesis 17:7",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -365,7 +365,7 @@
         "public_total": 104,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-HEALINGISAIAH42V3",
@@ -433,7 +433,7 @@
         "public_total": 102,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 4
       },
       "latest_video": {
         "id": "SHORT-PROVISIONDEUTERONOMY30V9",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionproverbs22v4",
-        "scripture": "Proverbs 22:4",
+        "short": "short-provisionisaiah30v23",
+        "scripture": "Isaiah 30:23",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -494,9 +494,9 @@
         "published_shorts": 65,
         "thumbnail_pending": 0,
         "public_total": 99,
-        "queued_longform": 15,
+        "queued_longform": 16,
         "queued_other": 6,
-        "queued_shorts": 1
+        "queued_shorts": 4
       },
       "latest_video": {
         "id": "0637",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield2samuel22v3",
-        "scripture": "2 Samuel 22:3",
+        "short": "short-shieldpsalm142v4",
+        "scripture": "Psalm 142:4-6",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYTITUS2V2",
+      "slug": "short-familytitus2v2-household-prayer",
+      "file": "short-familytitus2v2-household-prayer.md",
+      "title": "Pray This Titus 2:2-6 Family Prayer Over Your Home | Finding Steady Peace At Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T03:43:14Z",
+      "youtube_video_id": "sZsXYk620ww",
+      "watch_url": "https://www.youtube.com/shorts/sZsXYk620ww",
+      "youtu_be_url": "https://youtu.be/sZsXYk620ww",
+      "shorts_url": "https://www.youtube.com/shorts/sZsXYk620ww",
+      "studio_url": "https://studio.youtube.com/video/sZsXYk620ww/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sZsXYk620ww/hqdefault.jpg",
+      "thumb_text": "TITUS 2:2-6 \u00b7 WISDOM & PEACE",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 642
+    },
     {
       "id": "0637",
       "slug": "when-you-need-a-safe-place-to-hide-psalm-71-3",
@@ -28315,6 +28339,19 @@
         "words": 1395
       },
       {
+        "id": "0655",
+        "slug": "eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield",
+        "file": "0655-eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield.md",
+        "title": "Eyes Unto the Lord: Psalm 141:8-10 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1284
+      },
+      {
         "id": "0728",
         "slug": "a-new-song-when-your-spirit-is-quiet-psalm-96-1-4",
         "file": "0728-a-new-song-when-your-spirit-is-quiet-psalm-96-1-4.md",
@@ -29550,6 +29587,32 @@
         "words": 1077
       },
       {
+        "id": "1058",
+        "slug": "honoring-a-godly-wife-and-mother-proverbs-31",
+        "file": "1058-honoring-a-godly-wife-and-mother-proverbs-31.md",
+        "title": "Honoring a Godly Wife and Mother: Proverbs 31:10-12 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1280
+      },
+      {
+        "id": "1059",
+        "slug": "covenant-love-in-marriage-ephesians-5-25",
+        "file": "1059-covenant-love-in-marriage-ephesians-5-25.md",
+        "title": "Covenant Love in Marriage: Ephesians 5:25 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1578
+      },
+      {
         "id": "1068",
         "slug": "the-nearness-of-god-in-sickness-acts-28-8-9",
         "file": "1068-the-nearness-of-god-in-sickness-acts-28-8-9.md",
@@ -29799,6 +29862,28 @@
         "target_window_utc": "15:44"
       },
       {
+        "short": "short-healingpsalm102v1",
+        "file": "0000-short-healingpsalm102v1.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 102:1-5",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingpsalm143v4",
+        "file": "0000-short-healingpsalm143v4.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 143:4-7",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
         "short": "short-matthew14v23",
         "file": "0000-short-matthew14v23.yml",
         "companion_longform_id": "",
@@ -29898,10 +29983,43 @@
         "target_window_utc": "06:14"
       },
       {
+        "short": "short-shieldpsalm142v4",
+        "file": "0000-short-shieldpsalm142v4.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 142:4-6",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
         "short": "short-shield2samuel22v3",
         "file": "0649-short-shield2samuel22v3.yml",
         "companion_longform_id": "0649",
         "scripture": "2 Samuel 22:3",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldpsalm56v8",
+        "file": "0653-short-shieldpsalm56v8.yml",
+        "companion_longform_id": "0653",
+        "scripture": "Psalm 56:8-11",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldpsalm141v8",
+        "file": "0655-short-shieldpsalm141v8.yml",
+        "companion_longform_id": "0655",
+        "scripture": "Psalm 141:8-10",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -29997,17 +30115,6 @@
         "target_window_utc": "23:14"
       },
       {
-        "short": "short-familytitus2v2",
-        "file": "1055-short-familytitus2v2.yml",
-        "companion_longform_id": "1055",
-        "scripture": "Titus 2:2-6",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
         "short": "short-familygenesis17v7",
         "file": "1056-short-familygenesis17v7.yml",
         "companion_longform_id": "1056",
@@ -30017,6 +30124,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-familyproverbs31v10",
+        "file": "1058-short-familyproverbs31v10.yml",
+        "companion_longform_id": "1058",
+        "scripture": "Proverbs 31:10-12",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-provisionisaiah30v23",
+        "file": "1089-short-provisionisaiah30v23.yml",
+        "companion_longform_id": "1089",
+        "scripture": "Isaiah 30:23",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionproverbs22v4",
@@ -30034,6 +30163,17 @@
         "file": "1093-short-provisionproverbs28v19.yml",
         "companion_longform_id": "1093",
         "scripture": "Proverbs 28:19-20",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-provisionecclesiastes5v18",
+        "file": "1094-short-provisionecclesiastes5v18.yml",
+        "companion_longform_id": "1094",
+        "scripture": "Ecclesiastes 5:18-19",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
