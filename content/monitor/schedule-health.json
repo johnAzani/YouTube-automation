@@ -58,16 +58,9 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-03T18:50:08.339191+00:00",
-  "last_run_at": "2026-12-03T18:49:15+00:00",
+  "generated_at": "2026-12-03T19:28:05.533707+00:00",
+  "last_run_at": "2026-12-03T19:27:00+00:00",
   "on_time": [
-    {
-      "late_minutes": 103,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-03T16:57:34+00:00",
-      "slot": "2026-12-03T15:14:00+00:00",
-      "workflow": "comments.yml"
-    },
     {
       "late_minutes": 116,
       "name": "Growth score (where the watch hours come from)",
@@ -81,13 +74,6 @@
       "ran_at": "2026-12-03T18:27:10+00:00",
       "slot": "2026-12-03T18:23:00+00:00",
       "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 32,
-      "name": "Produce video",
-      "ran_at": "2026-12-03T14:46:21+00:00",
-      "slot": "2026-12-03T14:14:00+00:00",
-      "workflow": "produce.yml"
     },
     {
       "late_minutes": 2,
@@ -111,6 +97,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
