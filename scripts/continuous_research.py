@@ -4888,6 +4888,33 @@ FAMILY_ALTAR_ROADMAP += [
     _planned("1067", "Isaiah 66:12", "I Will Extend Peace to Her Like a River", "PEACE LIKE A RIVER",
              "Verse 12 (Exposition)", "Resting in God's promise of peace like a river and glory like a flowing stream over the home",
              "Tier 2 (Peace Like a River)"),
+    # Read and added 1 December 2026, later the same day, when the channel fell
+    # to fourteen unqueued rows and the headroom floor is fifteen. Each one is a
+    # promise to a household, or a prayer for one.
+    _planned("1155", "1 Chronicles 17:27", "Let It Please Thee to Bless the House of Thy Servant", "BLESS THE HOUSE OF THY SERVANT",
+             "Verse 27 (Exposition)", "The prayer itself: asking God to bless the house, and to keep blessing it",
+             "Tier 1 (Bless the House)"),
+    _planned("1156", "1 Chronicles 13:14", "The LORD Blessed the House of Obededom, and All That He Had", "HE BLESSED THAT HOUSE",
+             "Verse 14 (Exposition)", "What happened to a household when the presence of God stayed in it",
+             "Tier 1 (He Blessed That House)"),
+    _planned("1157", "2 Samuel 6:12", "The LORD Hath Blessed the House of Obededom", "THE LORD HATH BLESSED THE HOUSE",
+             "Verse 12 (Exposition)", "The word that spread from one house to a whole city: this household was blessed",
+             "Tier 1 (The Lord Hath Blessed)"),
+    _planned("1158", "Psalm 84:4", "Blessed Are They That Dwell in Thy House", "BLESSED ARE THEY THAT DWELL",
+             "Verse 4 (Exposition)", "A home that never stops praising, and the promise that holds it",
+             "Tier 1 (They Dwell in Thy House)"),
+    _planned("1159", "Genesis 49:22", "Joseph Is a Fruitful Bough by a Well", "A FRUITFUL BOUGH BY A WELL",
+             "Verse 22 (Exposition)", "A family tree as a fruitful bough, whose branches run over the wall",
+             "Tier 1 (A Fruitful Bough)"),
+    _planned("1160", "Jeremiah 31:17", "There Is Hope in Thine End", "THERE IS HOPE IN THINE END",
+             "Verse 17 (Exposition)", "For a scattered household, the promise that the children come home",
+             "Tier 1 (They Shall Come Again)"),
+    _planned("1161", "Acts 3:25", "In Thy Seed Shall All the Kindreds of the Earth Be Blessed", "IN THY SEED SHALL ALL BE BLESSED",
+             "Verse 25 (Exposition)", "The covenant promise that reaches through one family to every family on earth",
+             "Tier 1 (In Thy Seed)"),
+    _planned("1162", "Deuteronomy 5:16", "Honour Thy Father and Thy Mother", "THY DAYS MAY BE PROLONGED",
+             "Verse 16 (Exposition)", "A commandment with a promise in it, and the first thing a home teaches",
+             "Tier 1 (Honour Thy Father and Mother)"),
 ]
 
 HEALING_BALM_ROADMAP += [
@@ -5208,6 +5235,215 @@ GUIDED_PATH_ROADMAP += [
     _planned("0864", "John 10:3-5", "the Sheep Hear His Voice: and He Leadeth Them Out", "THEY KNOW HIS VOICE",
              "Verses 3-5 (Exposition)", "Following the Shepherd's voice because His sheep know it, and fleeing from a stranger's",
              "Tier 1 (The Shepherd's Voice)"),
+    _planned("0865", "Psalm 119:133", "Order My Steps in Thy Word", "ORDER MY STEPS",
+             "Verse 133 (Exposition)", "Asking God to set the next step, so the wrong one cannot get a foothold",
+             "Tier 1 (Order My Steps)"),
+    _planned("0866", "Proverbs 3:4", "So Shalt Thou Find Favour and Good Understanding", "FIND FAVOUR",
+             "Verse 4 (Exposition)", "Walking in the way that brings favour with God and understanding with people",
+             "Tier 2 (Favour and Understanding)"),
+    _planned("0867", "Psalm 25:9", "The Meek Will He Guide in Judgment, and the Meek Will He Teach His Way", "HE WILL TEACH HIS WAY",
+             "Verse 9 (Exposition)", "God personally teaching the way to someone soft enough to be taught",
+             "Tier 1 (He Will Teach His Way)"),
+]
+
+# --------------------------------------------------------------------------- #
+# The second refill: 1 December 2026, later the same day.
+#
+# The roadmaps drain about one row per channel per publishing day, and by the
+# afternoon of 1 December four channels were at or under the headroom floor
+# of fifteen: The Secret Place 15, The Morning Altar 14, The Midday Watch 15
+# and The Midnight Watch 15. The Morning Altar was under it.
+#
+# The verses below were read one by one against the channel's need and then
+# checked against every list the repository holds — the Bible, the corpus,
+# every other channel's list, every roadmap row and every published or queued
+# script — with `tools/check_corpus_candidates.py`, which says which rule a
+# candidate breaks. The keyword search was not enough on its own: it offered
+# back five of The Secret Place's own corpus entries and, for The Morning
+# Altar, six verses of which none fitted (a curse on a false prophet, a
+# Levite leaving a house of violence, the eyelids of a leviathan). These came
+# from reading the whole Bible for the channel's words.
+#
+# Ids: channels one to seven continue from 1108; the Shield, the Garden and
+# the Path keep to their own hundreds, as their registration tests require.
+# Every id is unique across every roadmap and across content/queue +
+# content/published.
+# --------------------------------------------------------------------------- #
+SCRIPTURE_ROADMAP += [
+    # The Secret Place — rest, safety and peace at night.
+    _planned("1108", "Leviticus 26:6", "Ye Shall Lie Down, and None Shall Make You Afraid", "LIE DOWN IN PEACE",
+             "Verse 6 (Exposition)", "Settling into the night without fear, because God has promised peace in the land",
+             "Tier 1 (Peaceful Sleep)"),
+    _planned("1109", "Ezekiel 34:15", "I Will Cause Them to Lie Down", "HE MAKES THEM REST",
+             "Verse 15 (Exposition)", "The Shepherd feeding and resting his own, so the heart can stop guarding itself",
+             "Tier 1 (The Shepherd Rests)"),
+    _planned("1110", "Ezekiel 34:25", "A Covenant of Peace", "DWELL SAFELY",
+             "Verse 25 (Exposition)", "A covenant of peace, and nothing left to keep you awake",
+             "Tier 1 (Covenant of Peace)"),
+    _planned("1111", "Psalm 16:9", "My Flesh Shall Rest in Hope", "REST IN HOPE",
+             "Verse 9 (Exposition)", "The heart glad and the body able to rest because there is hope in God",
+             "Tier 1 (Rest in Hope)"),
+    _planned("1112", "Acts 2:26", "My Flesh Shall Rest in Hope", "MY HEART REJOICETH",
+             "Verse 26 (Exposition)", "A glad heart and a resting body: hope that holds through the night",
+             "Tier 2 (Glad and Resting)"),
+    _planned("1113", "Deuteronomy 24:13", "He May Sleep in His Own Raiment", "SLEEP IN YOUR OWN BED",
+             "Verse 13 (Exposition)", "Returning what was owed so a poor man can sleep in his own bed, and bless you for it",
+             "Tier 1 (Sleep in His Own Raiment)"),
+]
+
+MORNING_ALTAR_ROADMAP += [
+    # The Morning Altar — the first minutes of the day.
+    _planned("1114", "Job 38:7", "When the Morning Stars Sang Together", "THE MORNING STARS SANG",
+             "Verse 7 (Exposition)", "The morning itself called out for joy, and you are called into that song",
+             "Tier 1 (Morning Stars)"),
+    _planned("1115", "Acts 5:21", "They Entered into the Temple Early in the Morning", "THE FIRST THING WE DID",
+             "Verse 21 (Exposition)", "Coming to God first, before the day's business, as the first disciples did",
+             "Tier 1 (First in the Morning)"),
+    _planned("1116", "2 Samuel 22:7", "He Did Hear My Voice Out of His Temple", "HE HEARD ME",
+             "Verse 7 (Exposition)", "Calling out in the morning and hearing the answer come",
+             "Tier 1 (He Hears)"),
+    _planned("1117", "Genesis 21:14", "Abraham Rose Up Early in the Morning", "PROVIDED BEFORE DAWN",
+             "Verse 14 (Exposition)", "Bread and water taken up before the sun, because God had already been at work",
+             "Tier 1 (Provision Before Dawn)"),
+    _planned("1118", "Genesis 28:3", "God Almighty Bless Thee, and Make Thee Fruitful", "GOD ALMIGHTY BLESS THEE",
+             "Verse 3 (Exposition)", "The first word of the morning: God blesses, and makes the household fruitful",
+             "Tier 1 (God Blesses Thee)"),
+    _planned("1119", "1 Kings 17:6", "The Ravens Brought Him Bread and Flesh in the Morning", "PROVISION BEFORE DAWN",
+             "Verse 6 (Exposition)", "God feeding you before you have asked, at the hour the day begins",
+             "Tier 1 (Provision Before Dawn)"),
+    _planned("1120", "Exodus 24:4", "Moses Rose Up Early in the Morning and Builded an Altar", "AN ALTAR BEFORE DAWN",
+             "Verse 4 (Exposition)", "Building the altar first, before anything else the day asks for",
+             "Tier 2 (Altar First)"),
+    _planned("1121", "Deuteronomy 32:2", "My Doctrine Shall Drop as the Rain", "AS THE DEW",
+             "Verse 2 (Exposition)", "God's word falling like the morning dew, softly and without being forced",
+             "Tier 2 (Dew on the Word)"),
+    _planned("1122", "Psalm 141:1", "Make Haste Unto Me", "MAKE HASTE UNTO ME",
+             "Verse 1 (Exposition)", "A cry that asks God not to be slow in answering",
+             "Tier 1 (Make Haste)"),
+    _planned("1123", "Psalm 143:1", "Hear My Prayer, O LORD", "GIVE EAR TO MY CRY",
+             "Verse 1 (Exposition)", "Asking to be heard at the start of the day, in God's faithfulness",
+             "Tier 1 (Give Ear)"),
+    _planned("1124", "Psalm 25:1", "Unto Thee, O LORD, Do I Lift Up My Soul", "I LIFT UP MY SOUL",
+             "Verse 1 (Exposition)", "The very first movement of the day: the soul lifted to God before anything else",
+             "Tier 1 (Lift Up My Soul)"),
+    _planned("1125", "Genesis 35:1", "Arise, Go Up to Bethel, and Dwell There", "ARISE AND GO UP TO BETHEL",
+             "Verse 1 (Exposition)", "God's first instruction of the day: get up, and meet Him where He met you",
+             "Tier 1 (Arise and Go Up)"),
+    _planned("1126", "Psalm 90:1", "Lord, Thou Hast Been Our Dwelling Place in All Generations", "THOU HAST BEEN OUR DWELLING PLACE",
+             "Verse 1 (Exposition)", "The God who was our home before the morning began, and will be after it ends",
+             "Tier 1 (Our Dwelling Place)"),
+]
+
+MIDDAY_WATCH_ROADMAP += [
+    # The Midday Watch — strength for the work in front of you.
+    _planned("1127", "2 Samuel 16:14", "They Came Weary, and Refreshed Themselves There", "WEARY, AND REFRESHED",
+             "Verse 14 (Exposition)", "The middle of a hard day and the strength that comes back at a pause",
+             "Tier 1 (Refreshed)"),
+    _planned("1128", "Psalm 132:8", "Arise, O LORD, into Thy Rest", "THE ARK OF THY STRENGTH",
+             "Verse 8 (Exposition)", "God's strength resting in his own place, and yours resting because of it",
+             "Tier 1 (Arise into Rest)"),
+    _planned("1129", "Deuteronomy 3:28", "Charge Joshua, and Encourage Him, and Strengthen Him", "ENCOURAGE AND GIVE STRENGTH",
+             "Verse 28 (Exposition)", "Being strengthened for the work ahead by someone sent to do it",
+             "Tier 2 (Encouraged and Strengthened)"),
+    _planned("1130", "Isaiah 22:21", "I Will Clothe Him with Thy Robe, and Strengthen Him", "GIRDED WITH THY STRENGTH",
+             "Verse 21 (Exposition)", "God clothing and strengthening a person for the work he has been given",
+             "Tier 1 (Strengthened)"),
+    _planned("1131", "2 Chronicles 6:41", "Arise, O LORD God, into Thy Resting Place", "CLOTHED WITH SALVATION",
+             "Verse 41 (Exposition)", "God entering his rest, and his priests made strong for the work of the day",
+             "Tier 2 (Into His Resting Place)"),
+]
+
+MIDNIGHT_WATCH_ROADMAP += [
+    # The Midnight Watch — the Lord with you in the night.
+    _planned("1132", "1 Chronicles 19:13", "Be of Good Courage and Behave Ourselves Valiantly", "BE OF GOOD COURAGE",
+             "Verse 13 (Exposition)", "Courage given for the cities of God, at the hour the night is longest",
+             "Tier 1 (Good Courage)"),
+    _planned("1133", "Joshua 1:5", "As I Was with Moses, So Will I Be with Thee", "I WILL NOT FAIL THEE",
+             "Verse 5 (Exposition)", "The promise that holds the whole night: He will not fail thee, nor forsake thee",
+             "Tier 1 (I Will Not Fail Thee)"),
+    _planned("1134", "Joshua 10:25", "Fear Not, nor Be Dismayed", "THE LORD WILL DO TO ALL YOUR ENEMIES",
+             "Verse 25 (Exposition)", "The enemy's end is already spoken for, so the night need not be feared",
+             "Tier 1 (Fear Not)"),
+    _planned("1135", "Haggai 2:4", "Be Strong, O Zerubbabel", "BE STRONG, ALL YE PEOPLE",
+             "Verse 4 (Exposition)", "God speaking strength to the people doing the hard work",
+             "Tier 2 (Be Strong)"),
+    _planned("1136", "Isaiah 8:17", "And I Will Wait Upon the LORD, That Hideth His Face", "I WILL WAIT UPON THE LORD",
+             "Verse 17 (Exposition)", "Waiting through the dark, when God's face is hidden, and looking for him anyway",
+             "Tier 1 (Wait Upon the LORD)"),
+    _planned("1137", "Jeremiah 31:6", "The Watchmen Shall Cry, Arise Ye", "ARISE YE, AND LET US GO UP",
+             "Verse 6 (Exposition)", "Watchmen on the mountain calling the people to God before the day is over",
+             "Tier 1 (The Watchmen Cry)"),
+    _planned("1138", "Psalm 6:6", "All the Night Make I My Bed to Swim", "I WATER MY COUCH WITH MY TEARS",
+             "Verse 6 (Exposition)", "The honest midnight lament: the bed that will not settle, brought to God anyway",
+             "Tier 1 (The Night Lament)"),
+    _planned("1139", "Psalm 132:4", "I Will Not Give Sleep to Mine Eyes", "NO SLEEP TO MINE EYES",
+             "Verse 4 (Exposition)", "Choosing to stay awake for God in the middle of the night",
+             "Tier 2 (The Night Watch)"),
+    _planned("1152", "1 Corinthians 16:13", "Watch Ye, Stand Fast in the Faith, Quit You Like Men, Be Strong", "STAND FAST IN THE FAITH",
+             "Verse 13 (Exposition)", "Holding your ground through the long watch, not on your own strength",
+             "Tier 1 (Stand Fast)"),
+    _planned("1153", "1 John 5:4", "For Whatsoever Is Born of God Overcometh the World", "FAITH IS THE VICTORY",
+             "Verse 4 (Exposition)", "The fight is already won by faith, even in the darkest hour",
+             "Tier 1 (The Victory)"),
+    _planned("1154", "1 Chronicles 28:10", "Take Heed Now: Be Strong, and Do It", "BE STRONG AND DO IT",
+             "Verse 10 (Exposition)", "God choosing you for the work, so you will not go into it alone",
+             "Tier 2 (Chosen For The Work)"),
+]
+
+PROVISION_TABLE_ROADMAP += [
+    # The Provision Table — God's supply.
+    _planned("1140", "1 Samuel 10:4", "They Will Give Thee Two Loaves of Bread", "TWO LOAVES OF BREAD",
+             "Verse 4 (Exposition)", "Provision handed to you on the way by people who had no reason to give it",
+             "Tier 1 (Provision on the Way)"),
+    _planned("1141", "Deuteronomy 8:10", "When Thou Hast Eaten and Art Full, Then Thou Shalt Bless the LORD", "THOU SHALT BLESS THE LORD",
+             "Verse 10 (Exposition)", "God blessing the harvest, and the household it feeds",
+             "Tier 1 (Blessed Harvest)"),
+    _planned("1142", "1 Kings 4:22", "Solomon's Provision for One Day", "THIRTY MEASURES OF FLOUR",
+             "Verse 22 (Exposition)", "Provision counted out for the day, so the household knows what is coming",
+             "Tier 1 (Daily Provision)"),
+    _planned("1143", "Ezra 6:22", "The LORD Had Made Them Joyful", "MADE THEM JOYFUL",
+             "Verse 22 (Exposition)", "Provision turning into joy, and the heart of the king turned",
+             "Tier 2 (Provision as Joy)"),
+]
+
+COVENANT_SHIELD_ROADMAP += [
+    # The Covenant Shield — protection and fearlessness. Ids stay in the 06xx.
+    _planned("0665", "2 Samuel 22:2", "The LORD Is My Rock, and My Fortress, and My Deliverer", "MY ROCK AND MY FORTRESS",
+             "Verse 2 (Exposition)", "The three names God carries for you: the rock, the fortress, the one who delivers",
+             "Tier 1 (Rock and Fortress)"),
+    _planned("0666", "1 Samuel 17:37", "He Will Deliver Me Out of the Hand of My Enemy", "HE WILL DELIVER ME",
+             "Verse 37 (Exposition)", "The lion and the bear already behind him, and the same hand still open for you",
+             "Tier 1 (Out of the Paw)"),
+    _planned("0667", "Daniel 6:16", "Thy God Whom Thou Servest Continually, He Will Deliver Thee", "HE WILL DELIVER THEE",
+             "Verse 16 (Exposition)", "A promise made over the den of lions, by the king who put him there",
+             "Tier 1 (He Will Deliver Thee)"),
+    _planned("0668", "Deuteronomy 3:22", "Ye Shall Not Fear Them", "HE SHALL FIGHT FOR YOU",
+             "Verse 22 (Exposition)", "The fight is not yours, so the fear is not yours either",
+             "Tier 1 (He Shall Fight for You)"),
+    _planned("0669", "Ezekiel 3:9", "Fear Them Not, Neither Be Dismayed at Their Looks", "FEAR THEM NOT",
+             "Verse 9 (Exposition)", "A face that tries to frighten you, and a God who says do not be",
+             "Tier 1 (Fear Them Not)"),
+    _planned("0670", "1 Samuel 24:15", "Deliver Me Out of Thine Hand", "PLEAD MY CAUSE",
+             "Verse 15 (Exposition)", "Asking God to judge between you and the hand that is against you",
+             "Tier 2 (Plead My Cause)"),
+    _planned("0671", "1 Samuel 26:24", "Let Him Deliver Me", "LET HIM DELIVER ME",
+             "Verse 24 (Exposition)", "Your life precious in God's sight, and his arm around you",
+             "Tier 2 (Let Him Deliver)"),
+    _planned("0672", "1 Chronicles 16:35", "Save Us, O God of Our Salvation", "SAVE US AND GATHER US",
+             "Verse 35 (Exposition)", "Asking to be gathered, not scattered, and kept from the nations",
+             "Tier 2 (Gather Us)"),
+    _planned("0673", "2 Chronicles 32:11", "The LORD Our God Shall Deliver Us", "HE SHALL DELIVER US",
+             "Verse 11 (Exposition)", "Saying out loud, in the middle of the siege, who is holding you",
+             "Tier 1 (He Shall Deliver Us)"),
+    _planned("0674", "1 Chronicles 18:6", "Thus the LORD Preserved David Whithersoever He Went", "PRESERVED WHEREVER HE WENT",
+             "Verse 6 (Exposition)", "The record of a man kept on every road he walked",
+             "Tier 2 (Preserved Whithersoever)"),
+    _planned("0675", "Psalm 118:6", "The LORD Is on My Side; I Will Not Fear", "THE LORD IS ON MY SIDE",
+             "Verse 6 (Exposition)", "The plainest words anyone has ever prayed for protection",
+             "Tier 1 (The LORD Is on My Side)"),
+    _planned("0676", "Proverbs 22:5", "He That Doth Keep His Soul Shall Be Far from Them", "FAR FROM THE THORNS",
+             "Verse 5 (Exposition)", "The thorns on the road are real, and the one who keeps his soul is kept far from them",
+             "Tier 1 (Far from the Thorns)"),
 ]
 
 ROADMAPS = {

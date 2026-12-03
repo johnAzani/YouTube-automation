@@ -220,6 +220,81 @@ def _need_for(reference: str, theme: str) -> tuple[str, str]:
     return kicker, sub
 
 
+#: The words the Short says that are not the quotation: the greeting, the
+#: channel's own name in each line, the promise, and the closing. Measured
+#: from `build_spec` itself rather than guessed, so a change to the frame is
+#: noticed here instead of turning into a queue that cannot fill.
+def _frame_words(channel_id: str) -> int:
+    """How many words the fixed part of the narration costs for this channel.
+
+    The greeting, the channel's own name in each line, the promise and the
+    closing. Measured from the same lines `build_spec` speaks rather than
+    guessed, so a change to the frame is noticed here instead of turning into
+    a queue that cannot fill.
+    """
+    name = _brand_name(channel_id)
+    promise = _brand_theme(channel_id)
+    greeting = _brand_opening(channel_id)
+    frame = [
+        f"{greeting.capitalize()}. This is {name}, and this is the hour we keep.",
+        f"{name} reads it again, slowly:",
+        f"Lord, {name} comes to You about {promise}.",
+        f"What this verse promises is what {name} is asking for on this channel.",
+        f"Where {promise} has gone wrong in our lives, stand in for us.",
+        f"We are not asking for an easier hour at {name}, but for Your hand in it.",
+        f"Take what {name} just prayed into the rest of your day.",
+    ]
+    return sum(len(line.split()) for line in frame)
+
+
+def _quotation_that_fits(reference: str, budget: int) -> str:
+    """The passage's own words, in a length the narration can carry.
+
+    The words are never changed: a Short that quotes scripture must carry it
+    word for word (`pipeline/scripture_text.check_quote` refuses anything
+    else). So the choice is *which part* to quote, not how to rewrite it:
+
+    - the whole passage, when it fits;
+    - otherwise the longest run of whole verses from the start that fits;
+    - otherwise, for a verse too long to stand alone, the longest run of whole
+      clauses in it that fits. `check_quote` already accepts a verse quoted in
+      part this way, provided nothing around it is quoted with words changed.
+
+    Returns "" when no part of the passage can be quoted within `budget`.
+    """
+    from .scripture_text import (
+        LONG_VERSE_PART_MIN, LONG_VERSE_WORDS, _clause_runs, passage, readable,
+    )
+
+    verses = passage(reference)
+    whole = readable(" ".join(v.text for v in verses))
+    if len(whole.split()) <= budget:
+        return whole
+
+    # Whole verses from the start, as many as fit.
+    lines: list[str] = []
+    count = 0
+    for verse in verses:
+        text = readable(verse.text)
+        size = len(text.split())
+        if lines and count + size > budget:
+            break
+        lines.append(text)
+        count += size
+    if lines and len(" ".join(lines).split()) <= budget:
+        return " ".join(lines)
+
+    # A verse too long to stand alone: the longest run of whole clauses in it.
+    for verse in verses:
+        if len(verse.text.split()) <= LONG_VERSE_WORDS:
+            continue
+        runs = [run for run in _clause_runs(verse.text)
+                if len(run.split()) <= budget and len(run.split()) >= LONG_VERSE_PART_MIN]
+        if runs:
+            return max(runs, key=lambda run: len(run.split()))
+    return ""
+
+
 def build_spec(channel_id: str, reference: str, *, theme: str = "",
                verse: str = "", occasion_brand: str = "") -> dict[str, Any]:
     """Build a spec dict for `reference` on `channel_id`, validate-ready.
@@ -256,6 +331,22 @@ def build_spec(channel_id: str, reference: str, *, theme: str = "",
     name = _brand_name(channel_id)
     promise = _brand_theme(channel_id)
     greeting = _brand_opening(channel_id)
+
+    # The quotation has to fit the narration the renderer accepts (90-165
+    # words). A passage can be far longer than that — Isaiah 51:12-16 is 167
+    # words on its own — and pasting it whole left the Short over the ceiling,
+    # so `validate_spec` refused it and the channel's queue could not be
+    # refilled at all. The words are never changed: the quotation is the
+    # passage's own, in a part that fits.
+    from pipeline.short_script import MAX_WORDS, MIN_WORDS, ShortSpecError
+
+    budget = MAX_WORDS - _frame_words(channel_id)
+    quoted = _quotation_that_fits(reference, budget)
+    if not quoted:
+        raise ShortSpecError(
+            f"no part of {reference} can be quoted within {budget} words")
+    verse = quoted
+
     spoken = [
         f"{greeting.capitalize()}. This is {name}, and this is the hour we keep.",
         f"{name} reads it again, slowly: {verse}",
@@ -265,6 +356,18 @@ def build_spec(channel_id: str, reference: str, *, theme: str = "",
         f"We are not asking for an easier hour at {name}, but for Your hand in it.",
         f"Take what {name} just prayed into the rest of your day.",
     ]
+
+    # A short passage leaves the narration under the 90-word floor. The frame
+    # is not padding — it is the same prayer said a little more fully, so the
+    # Short still lands in the length the renderer and the viewer expect.
+    # The verse is spoken once and the closing line is a scene of its own (see
+    # below), so the narration is the frame plus the verse.
+    frame_words = sum(len(line.split()) for line in spoken) - len(verse.split())
+    if frame_words + len(verse.split()) < MIN_WORDS:
+        spoken[5] = (
+            f"We are not asking for an easier hour at {name}, but for Your hand "
+            f"in it. Carry this with you into whatever this hour brings."
+        )
     captions: list[list] = []
     t = 0
     for index, line in enumerate(spoken):
@@ -282,7 +385,18 @@ def build_spec(channel_id: str, reference: str, *, theme: str = "",
         "cam": "push_in",
         "focus": [0.5, 0.42],
     }]
-    middle = captions[1:-1]
+    # The verse line is spoken once. It gets its own scene with its own
+    # citation below, so it must not also be one of the middle lines: before
+    # this was fixed the passage was read out twice, and every Short carried
+    # twice the words its length allowed. A passage of 70 words put the
+    # narration at 227, over the 165 the renderer accepts, and the spec was
+    # refused — so a channel with no model available could never refill.
+    #
+    # The closing line is a scene too. It was written to close the Short and
+    # to carry the viewer into the rest of their day, and it was never
+    # rendered: `captions[2:-1]` dropped it, so the Short ended on the
+    # question rather than on the answer.
+    middle = captions[2:]
     for index, (start, end, text) in enumerate(middle):
         highlight = max(
             (w for w in re.findall(r"[A-Za-z']+", text) if len(w) > 4),

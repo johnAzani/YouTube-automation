@@ -108,9 +108,12 @@ def test_the_candidate_list_is_ordered_by_what_is_watched(monkeypatch):
     monkeypatch.setattr(pf, "load_feedback_report", lambda path=None, channel_id=None: _report())
     monkeypatch.setattr(pf, "network_shorts_signal", lambda research_dir=None: None)
     got = ev.candidates("prayer2", used=set())
-    assert got == [("Psalm 46:5", "evergreen"), ("Isaiah 43:18-19", "evergreen"),
-                   ("Proverbs 3:6", "evergreen"), ("Psalm 5:3", "roadmap"),
-                   ("Proverbs 16:9", "roadmap")], "evergreen still comes before the roadmap"
+    # The corpus is offered behind a thin roadmap, so only the curated lists
+    # are compared here — their order is what this test is about.
+    curated = [(ref, source) for ref, source in got if source != "corpus"]
+    assert curated == [("Psalm 46:5", "evergreen"), ("Isaiah 43:18-19", "evergreen"),
+                       ("Proverbs 3:6", "evergreen"), ("Psalm 5:3", "roadmap"),
+                       ("Proverbs 16:9", "roadmap")], "evergreen still comes before the roadmap"
 
 
 def test_a_broken_feedback_file_never_stops_authoring(monkeypatch):
@@ -121,7 +124,8 @@ def test_a_broken_feedback_file_never_stops_authoring(monkeypatch):
         raise RuntimeError("unreadable")
 
     monkeypatch.setattr(pf, "load_feedback_report", boom)
-    assert [ref for ref, _ in ev.candidates("prayer2", used=set())] == ["Proverbs 3:6", "Psalm 46:5"]
+    got = [ref for ref, source in ev.candidates("prayer2", used=set()) if source != "corpus"]
+    assert got == ["Proverbs 3:6", "Psalm 46:5"]
 
 
 def test_committed_feedback_files_without_a_shorts_section_are_tolerated():
