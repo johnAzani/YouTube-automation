@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:03:51Z",
+  "generated_at": "2026-12-03T20:09:56Z",
   "monitor_generated_at": "2026-12-03T19:48:40.054092+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1150,
+    "published_total": 1151,
     "published_longform": 375,
-    "published_shorts": 775,
-    "public_total": 1148,
+    "published_shorts": 776,
+    "public_total": 1149,
     "queued_longform": 183,
-    "queued_shorts": 30,
+    "queued_shorts": 28,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 106,
+        "published_total": 107,
         "published_longform": 37,
-        "published_shorts": 69,
+        "published_shorts": 70,
         "thumbnail_pending": 0,
-        "public_total": 106,
+        "public_total": 107,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPROVERBS22V4",
-        "title": "Pray This Proverbs 22:4 Prayer for Open Doors & Provision | When Effort Yields Nothing #Shorts",
+        "id": "SHORT-PROVISIONPSALM65V9",
+        "title": "Pray This Psalm 65:9-10 Prayer for Open Doors & Provision | That Dry Field Before You #Shorts",
         "format": "short",
-        "youtube_video_id": "7NyFEF6pDBA",
-        "watch_url": "https://www.youtube.com/shorts/7NyFEF6pDBA",
+        "youtube_video_id": "FhY6GS6N1I8",
+        "watch_url": "https://www.youtube.com/shorts/FhY6GS6N1I8",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T16:41:40Z"
+        "published_at": "2026-12-03T20:08:32Z"
       },
       "next_queued_longform": {
         "id": "0537",
@@ -456,8 +456,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionpsalm65v9",
-        "scripture": "Psalm 65:9-10",
+        "short": "short-provisionisaiah30v23",
+        "scripture": "Isaiah 30:23",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONPSALM65V9",
+      "slug": "short-provisionpsalm65v9-stewardship-prayer",
+      "file": "short-provisionpsalm65v9-stewardship-prayer.md",
+      "title": "Pray This Psalm 65:9-10 Prayer for Open Doors & Provision | That Dry Field Before You #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T20:08:32Z",
+      "youtube_video_id": "FhY6GS6N1I8",
+      "watch_url": "https://www.youtube.com/shorts/FhY6GS6N1I8",
+      "youtu_be_url": "https://youtu.be/FhY6GS6N1I8",
+      "shorts_url": "https://www.youtube.com/shorts/FhY6GS6N1I8",
+      "studio_url": "https://studio.youtube.com/video/FhY6GS6N1I8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FhY6GS6N1I8/hqdefault.jpg",
+      "thumb_text": "RIVER OF GOD \u00b7 PSALM 65:9-10",
+      "thumbnail_pending": false,
+      "duration_label": "62s",
+      "words": 643
+    },
     {
       "id": "SHORT-MORNINGPSALM74V16",
       "slug": "short-morningpsalm74v16-sunrise-prayer",
@@ -30798,17 +30822,6 @@
         "target_window_utc": "06:14"
       },
       {
-        "short": "short-provisionpsalm65v9",
-        "file": "0000-short-provisionpsalm65v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 65:9-10",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
         "short": "short-shieldpsalm71v1",
         "file": "0000-short-shieldpsalm71v1.yml",
         "companion_longform_id": "",
@@ -30956,17 +30969,6 @@
         "file": "1089-short-provisionisaiah30v23.yml",
         "companion_longform_id": "1089",
         "scripture": "Isaiah 30:23",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionproverbs22v4",
-        "file": "1090-short-provisionproverbs22v4.yml",
-        "companion_longform_id": "1090",
-        "scripture": "Proverbs 22:4",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
