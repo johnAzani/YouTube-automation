@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:46:36Z",
+  "generated_at": "2026-12-03T00:48:21Z",
   "monitor_generated_at": "2026-12-02T19:11:10.324058+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1101,
+    "published_total": 1102,
     "published_longform": 365,
-    "published_shorts": 736,
-    "public_total": 1099,
+    "published_shorts": 737,
+    "public_total": 1100,
     "queued_longform": 181,
-    "queued_shorts": 36,
+    "queued_shorts": 35,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 103,
+        "published_total": 104,
         "published_longform": 34,
-        "published_shorts": 69,
+        "published_shorts": 70,
         "thumbnail_pending": 0,
-        "public_total": 103,
+        "public_total": 104,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-HEALING2KINGS5V10",
-        "title": "Pray This 2 Kings 5:10-14 Healing Prayer for Peace & Strength | Surrender Your Burden #Shorts",
+        "id": "SHORT-HEALINGISAIAH42V3",
+        "title": "Pray This Isaiah 42:3 Healing Prayer for Peace & Strength | God's Mercy #Shorts",
         "format": "short",
-        "youtube_video_id": "J4QT1Bp4j-k",
-        "watch_url": "https://www.youtube.com/shorts/J4QT1Bp4j-k",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T17:52:02Z"
+        "youtube_video_id": "SJb9t8ngNO8",
+        "watch_url": "https://www.youtube.com/shorts/SJb9t8ngNO8",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T00:46:58Z"
       },
       "next_queued_longform": {
         "id": "0434",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingisaiah42v3",
-        "scripture": "Isaiah 42:3",
+        "short": "short-healingjohn5v1",
+        "scripture": "John 5:1-9",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGISAIAH42V3",
+      "slug": "short-healingisaiah42v3-restoration-prayer",
+      "file": "short-healingisaiah42v3-restoration-prayer.md",
+      "title": "Pray This Isaiah 42:3 Healing Prayer for Peace & Strength | God's Mercy #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T00:46:58Z",
+      "youtube_video_id": "SJb9t8ngNO8",
+      "watch_url": "https://www.youtube.com/shorts/SJb9t8ngNO8",
+      "youtu_be_url": "https://youtu.be/SJb9t8ngNO8",
+      "shorts_url": "https://www.youtube.com/shorts/SJb9t8ngNO8",
+      "studio_url": "https://studio.youtube.com/video/SJb9t8ngNO8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SJb9t8ngNO8/hqdefault.jpg",
+      "thumb_text": "THE HEALING BALM \u00b7 ISAIAH 42:3",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 635
+    },
     {
       "id": "SHORT-MIDDAYCOLOSSIANS1V11",
       "slug": "short-middaycolossians1v11-midday-prayer",
@@ -29539,17 +29563,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingisaiah42v3",
-        "file": "0000-short-healingisaiah42v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 42:3",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingjohn5v1",
