@@ -1,0 +1,232 @@
+{
+  "key": "short-healingpsalm143v4",
+  "channel": "prayer6",
+  "psalm": 143,
+  "title": [
+    "SPIRIT OVERWHELMED",
+    "FINDING RESTORATION"
+  ],
+  "poster": [
+    "THE HEALING BALM",
+    "PSALM 143:4-7",
+    "PRAYER FOR RELIEF",
+    "FINDING STILLNESS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise mountain lake ripples",
+    "golden warm sanctuary light soft shadows",
+    "white dove flying over peaceful horizon",
+    "close up of water pouring into basin",
+    "ancient stone prayer corner soft focus",
+    "rippling stream bed under moonlight"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy fog of doubt still lingers.",
+      "img": "short-healingpsalm143v4-scene-01.jpg",
+      "kicker": "DOUBT LINGERS",
+      "sub": "THAT HEAVY FOG OF DOUBT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Therefore is my spirit overwhelmed within me; my heart within me is desolate.",
+      "img": "short-healingpsalm143v4-scene-02.jpg",
+      "kicker": "GOD HEARS YOU",
+      "sub": "SPIRIT OVERWHELMED",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I remember the days of old; I meditate on all thy works; I muse on the work of thy hands.",
+      "img": "short-healingpsalm143v4-scene-03.jpg",
+      "kicker": "HIS WORKS REMAIN",
+      "sub": "MEDITATE ON HIS WORKS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "I stretch forth my hands unto thee: my soul thirsteth after thee, as a thirsty land.",
+      "img": "short-healingpsalm143v4-scene-04.jpg",
+      "kicker": "SOUL THIRSTS",
+      "sub": "STRETCH FORTH HANDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Hear me speedily, O LORD: my spirit faileth: hide not thy face from me, lest I be like unto them that go down into the pit.",
+      "img": "short-healingpsalm143v4-scene-05.jpg",
+      "kicker": "HEAR ME LORD",
+      "sub": "HIDE NOT THY FACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, pull me from this place of weariness into your light. Amen, that heavy fog.",
+      "img": "short-healingpsalm143v4-scene-06.jpg",
+      "kicker": "RESTORED PEACE",
+      "sub": "PULL ME INTO LIGHT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy fog of doubt still lingers."
+    ],
+    [
+      3,
+      15,
+      "Therefore is my spirit overwhelmed within me; my heart within me is desolate."
+    ],
+    [
+      15,
+      27,
+      "I remember the days of old; I meditate on all thy works; I muse on the work of thy hands."
+    ],
+    [
+      27,
+      40,
+      "I stretch forth my hands unto thee: my soul thirsteth after thee, as a thirsty land."
+    ],
+    [
+      40,
+      55,
+      "Hear me speedily, O LORD: my spirit faileth: hide not thy face from me, lest I be like unto them that go down into the pit."
+    ],
+    [
+      55,
+      65,
+      "Lord, pull me from this place of weariness into your light. Amen, that heavy fog."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY FOG",
+        "OF DOUBT",
+        "STILL LINGERS"
+      ],
+      [
+        "HEAVY FOG"
+      ],
+      "PSALM 143:4"
+    ],
+    [
+      3,
+      15,
+      [
+        "SPIRIT OVERWHELMED",
+        "HEART DESOLATE"
+      ],
+      [
+        "OVERWHELMED"
+      ],
+      "PSALM 143:4"
+    ],
+    [
+      15,
+      27,
+      [
+        "MEDITATE ON",
+        "ALL THY WORKS",
+        "THE WORK OF",
+        "THY HANDS"
+      ],
+      [
+        "MEDITATE"
+      ],
+      "PSALM 143:5"
+    ],
+    [
+      27,
+      40,
+      [
+        "STRETCH FORTH",
+        "MY HANDS",
+        "SOUL THIRSTETH",
+        "AS A THIRSTY LAND"
+      ],
+      [
+        "THIRSTETH"
+      ],
+      "PSALM 143:6"
+    ],
+    [
+      40,
+      55,
+      [
+        "HEAR ME SPEEDILY",
+        "MY SPIRIT FAILETH",
+        "HIDE NOT",
+        "THY FACE"
+      ],
+      [
+        "HEAR ME"
+      ],
+      "PSALM 143:7"
+    ],
+    [
+      55,
+      65,
+      [
+        "PULL ME",
+        "FROM WEARINESS",
+        "INTO YOUR LIGHT",
+        "AMEN"
+      ],
+      [
+        "LIGHT"
+      ],
+      "PSALM 143:4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy fog of doubt still lingers.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY FOG"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, pull me from this place of weariness into your light. Amen, that heavy fog.",
+      "kind": "phrase",
+      "words": [
+        "LIGHT",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 143:4-7"
+}
