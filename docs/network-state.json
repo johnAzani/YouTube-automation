@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:56:09Z",
+  "generated_at": "2026-12-03T19:58:25Z",
   "monitor_generated_at": "2026-12-03T19:48:40.054092+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1147,
+    "published_total": 1148,
     "published_longform": 375,
-    "published_shorts": 772,
-    "public_total": 1145,
+    "published_shorts": 773,
+    "public_total": 1146,
     "queued_longform": 181,
-    "queued_shorts": 32,
+    "queued_shorts": 31,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 120,
+        "published_total": 121,
         "published_longform": 41,
-        "published_shorts": 79,
-        "thumbnail_pending": 119,
-        "public_total": 120,
+        "published_shorts": 80,
+        "thumbnail_pending": 120,
+        "public_total": 121,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJOSHUA10V25",
-        "title": "Pray This Joshua 10:25 Midnight Prayer | A Short Prayer #Shorts",
+        "id": "SHORT-MIDNIGHTJOSHUA1V6",
+        "title": "Pray This Joshua 1:6 Midnight Prayer | A Short Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "9aTyFRVvgJ0",
-        "watch_url": "https://www.youtube.com/shorts/9aTyFRVvgJ0",
+        "youtube_video_id": "m7rt7xBliTg",
+        "watch_url": "https://www.youtube.com/shorts/m7rt7xBliTg",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T16:43:41Z"
+        "published_at": "2026-12-03T19:57:05Z"
       },
       "next_queued_longform": {
         "id": "0241",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightjoshua1v6",
-        "scripture": "Joshua 1:6",
+        "short": "short-midnightluke6v12",
+        "scripture": "Luke 6:12",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJOSHUA1V6",
+      "slug": "short-midnightjoshua1v6-midnight-prayer",
+      "file": "short-midnightjoshua1v6-midnight-prayer.md",
+      "title": "Pray This Joshua 1:6 Midnight Prayer | A Short Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T19:57:05Z",
+      "youtube_video_id": "m7rt7xBliTg",
+      "watch_url": "https://www.youtube.com/shorts/m7rt7xBliTg",
+      "youtu_be_url": "https://youtu.be/m7rt7xBliTg",
+      "shorts_url": "https://www.youtube.com/shorts/m7rt7xBliTg",
+      "studio_url": "https://studio.youtube.com/video/m7rt7xBliTg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/m7rt7xBliTg/hqdefault.jpg",
+      "thumb_text": "JOSHUA 1:6 PRAYER \u00b7 JOSHUA 1:6",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 651
+    },
     {
       "id": "SHORT-FAMILYMATTHEW18V10",
       "slug": "short-familymatthew18v10-household-prayer",
@@ -30665,17 +30689,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightjoshua1v6",
-        "file": "0000-short-midnightjoshua1v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Joshua 1:6",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightluke6v12",
