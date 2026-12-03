@@ -58,9 +58,16 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-03T08:34:24.116774+00:00",
-  "last_run_at": "2026-12-03T08:33:25+00:00",
+  "generated_at": "2026-12-03T09:05:57.099656+00:00",
+  "last_run_at": "2026-12-03T09:05:00+00:00",
   "on_time": [
+    {
+      "late_minutes": 102,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-03T08:56:51+00:00",
+      "slot": "2026-12-03T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 116,
       "name": "Growth score (where the watch hours come from)",
