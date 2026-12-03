@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:31:53Z",
+  "generated_at": "2026-12-03T07:32:49Z",
   "monitor_generated_at": "2026-12-03T07:12:05.409113+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1115,
+    "published_total": 1116,
     "published_longform": 367,
-    "published_shorts": 748,
-    "public_total": 1113,
+    "published_shorts": 749,
+    "public_total": 1114,
     "queued_longform": 185,
-    "queued_shorts": 74,
+    "queued_shorts": 70,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 99,
+        "published_total": 100,
         "published_longform": 34,
-        "published_shorts": 65,
+        "published_shorts": 66,
         "thumbnail_pending": 0,
-        "public_total": 99,
+        "public_total": 100,
         "queued_longform": 17,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "0637",
-        "title": "When You Need a Refuge in Trouble: Psalm 71:3 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "2EF90G6Y0_o",
-        "watch_url": "https://youtu.be/2EF90G6Y0_o",
+        "id": "SHORT-SHIELDPSALM142V4",
+        "title": "Pray This Psalm 142:4-6 Prayer for Divine Protection | When No One Cares #Shorts",
+        "format": "short",
+        "youtube_video_id": "kxpvJro_FdA",
+        "watch_url": "https://www.youtube.com/shorts/kxpvJro_FdA",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T02:04:00Z"
+        "published_at": "2026-12-03T07:31:27Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldluke12v4",
-        "scripture": "Luke 12:4-7",
+        "short": "short-shieldpsalm31v2",
+        "scripture": "Psalm 31:2",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM142V4",
+      "slug": "short-shieldpsalm142v4-protection-prayer",
+      "file": "short-shieldpsalm142v4-protection-prayer.md",
+      "title": "Pray This Psalm 142:4-6 Prayer for Divine Protection | When No One Cares #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T07:31:27Z",
+      "youtube_video_id": "kxpvJro_FdA",
+      "watch_url": "https://www.youtube.com/shorts/kxpvJro_FdA",
+      "youtu_be_url": "https://youtu.be/kxpvJro_FdA",
+      "shorts_url": "https://www.youtube.com/shorts/kxpvJro_FdA",
+      "studio_url": "https://studio.youtube.com/video/kxpvJro_FdA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kxpvJro_FdA/hqdefault.jpg",
+      "thumb_text": "WHEN \u00b7 REFUGE",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 610
+    },
     {
       "id": "SHORT-PROVISIONJOEL2V19",
       "slug": "short-provisionjoel2v19-stewardship-prayer",
@@ -30369,28 +30393,6 @@
         "target_window_utc": "10:44"
       },
       {
-        "short": "short-shieldluke12v4",
-        "file": "0000-short-shieldluke12v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 12:4-7",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldpsalm142v4",
-        "file": "0000-short-shieldpsalm142v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 142:4-6",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
         "short": "short-shieldpsalm31v2",
         "file": "0000-short-shieldpsalm31v2.yml",
         "companion_longform_id": "",
@@ -30417,28 +30419,6 @@
         "file": "0000-short-shieldpsalm71v1.yml",
         "companion_longform_id": "",
         "scripture": "Psalm 71:1-2",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldisaiah51v12",
-        "file": "0646-short-shieldisaiah51v12.yml",
-        "companion_longform_id": "0646",
-        "scripture": "Isaiah 51:12-16",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldpsalm37v39",
-        "file": "0648-short-shieldpsalm37v39.yml",
-        "companion_longform_id": "0648",
-        "scripture": "Psalm 37:39-40",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
