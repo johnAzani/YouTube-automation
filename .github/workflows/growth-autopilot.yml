@@ -299,15 +299,35 @@ jobs:
           fi
           git config user.name "growth-autopilot"
           git config user.email "actions@users.noreply.github.com"
+          SNAPSHOT=""
+          trap '[ -z "$SNAPSHOT" ] || rm -rf -- "$SNAPSHOT"' EXIT
           for attempt in 1 2 3; do
             git fetch --quiet origin main
             git reset --mixed origin/main
-            CHANGED="$(python scripts/retitle_queue.py --apply-ledger /tmp/queue-titles.json)"
+            # A mixed reset refreshes the index, not the working tree. Apply and
+            # recheck against the exact fetched tree, including current receipts,
+            # scripts, title history and code. Never use stale runner files.
+            SNAPSHOT="$(mktemp -d)"
+            git checkout-index -a -f --prefix="$SNAPSHOT/"
+            CHANGED="$(cd "$SNAPSHOT" && PYTHONPATH="$SNAPSHOT${PYTHONPATH:+:$PYTHONPATH}" python scripts/retitle_queue.py --apply-ledger /tmp/queue-titles.json)"
             if [ -z "$CHANGED" ]; then
               echo "no queued script needed a new title after refreshing from main"
               exit 0
             fi
-            for f in $CHANGED; do git add "$f"; done
+            while IFS= read -r f; do
+              [ -n "$f" ] || continue
+              case "$f" in
+                *..*|/*) echo "::error::unsafe queued-title output path: $f"; exit 1 ;;
+                content/queue/*.md|content/factcheck/*.md) ;;
+                *) echo "::error::unexpected queued-title output path: $f"; exit 1 ;;
+              esac
+              [ -f "$SNAPSHOT/$f" ] || { echo "::error::missing snapshot output: $f"; exit 1; }
+              mkdir -p "$(dirname "$f")"
+              cp -- "$SNAPSHOT/$f" "$f"
+              git add -- "$f"
+            done <<< "$CHANGED"
+            rm -rf -- "$SNAPSHOT"
+            SNAPSHOT=""
             if git diff --cached --quiet; then
               exit 0
             fi
