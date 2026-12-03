@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:24:44Z",
+  "generated_at": "2026-12-03T07:31:53Z",
   "monitor_generated_at": "2026-12-03T07:12:05.409113+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1114,
+    "published_total": 1115,
     "published_longform": 367,
-    "published_shorts": 747,
-    "public_total": 1112,
+    "published_shorts": 748,
+    "public_total": 1113,
     "queued_longform": 185,
-    "queued_shorts": 77,
+    "queued_shorts": 74,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 102,
+        "published_total": 103,
         "published_longform": 36,
-        "published_shorts": 66,
+        "published_shorts": 67,
         "thumbnail_pending": 0,
-        "public_total": 102,
+        "public_total": 103,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONDEUTERONOMY30V9",
-        "title": "Pray This Deuteronomy 30:9 Prayer for Open Doors & Provision | Walk In God's Abundance #Shorts",
+        "id": "SHORT-PROVISIONJOEL2V19",
+        "title": "Pray This Joel 2:19 Prayer for Open Doors & Provision | A Short Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "8tPSw3kgVlM",
-        "watch_url": "https://www.youtube.com/shorts/8tPSw3kgVlM",
+        "youtube_video_id": "LgLreyWOCJE",
+        "watch_url": "https://www.youtube.com/shorts/LgLreyWOCJE",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T00:51:23Z"
+        "published_at": "2026-12-03T07:30:26Z"
       },
       "next_queued_longform": {
         "id": "0536",
@@ -456,8 +456,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionisaiah62v8",
-        "scripture": "Isaiah 62:8-9",
+        "short": "short-provisionproverbs13v11",
+        "scripture": "Proverbs 13:11",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONJOEL2V19",
+      "slug": "short-provisionjoel2v19-stewardship-prayer",
+      "file": "short-provisionjoel2v19-stewardship-prayer.md",
+      "title": "Pray This Joel 2:19 Prayer for Open Doors & Provision | A Short Prayer #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T07:30:26Z",
+      "youtube_video_id": "LgLreyWOCJE",
+      "watch_url": "https://www.youtube.com/shorts/LgLreyWOCJE",
+      "youtu_be_url": "https://youtu.be/LgLreyWOCJE",
+      "shorts_url": "https://www.youtube.com/shorts/LgLreyWOCJE",
+      "studio_url": "https://studio.youtube.com/video/LgLreyWOCJE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LgLreyWOCJE/hqdefault.jpg",
+      "thumb_text": "JOEL 2:19 PRAYER \u00b7 JOEL 2:19",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 650
+    },
     {
       "id": "SHORT-FAMILYCOLOSSIANS3V18",
       "slug": "short-familycolossians3v18-household-prayer",
@@ -30312,43 +30336,10 @@
         "target_window_utc": "06:14"
       },
       {
-        "short": "short-provisionisaiah62v8",
-        "file": "0000-short-provisionisaiah62v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 62:8-9",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionjoel2v19",
-        "file": "0000-short-provisionjoel2v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Joel 2:19",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
         "short": "short-provisionproverbs13v11",
         "file": "0000-short-provisionproverbs13v11.yml",
         "companion_longform_id": "",
         "scripture": "Proverbs 13:11",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionproverbs21v5",
-        "file": "0000-short-provisionproverbs21v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 21:5",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
