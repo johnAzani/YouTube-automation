@@ -1,0 +1,285 @@
+{
+  "key": "short-matthew14v23",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "WHEN THE DAY IS OVER",
+    "FIND REST IN GOD"
+  ],
+  "poster": [
+    "MATTHEW 14:23",
+    "EVENING PRAYER",
+    "LEAVE THE NOISE BEHIND",
+    "SLEEP IN PEACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake night mist",
+    "silent mountain silhouette dusk stars",
+    "warm dimly lit quiet room candle glow",
+    "peaceful dark pine forest night landscape",
+    "serene nighttime sky starry calm horizon",
+    "soft candle flickering in quiet night room"
+  ],
+  "scenes": [
+    {
+      "a": "Every demand on your time has ended.",
+      "img": "short-matthew14v23-scene-01.jpg",
+      "kicker": "TIME HAS ENDED",
+      "sub": "EVERY DEMAND OF THE DAY IS OVER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "he went up into a mountain apart to pray",
+      "img": "short-matthew14v23-scene-02.jpg",
+      "kicker": "MATTHEW 14:23",
+      "sub": "HE WAS THERE ALONE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "a": "as this quiet room grows still",
+      "img": "short-matthew14v23-scene-03.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "STEPPING AWAY FROM EXPECTATIONS",
+      "cam": "tilt_up",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "leaving all the noise behind",
+      "img": "short-matthew14v23-scene-04.jpg",
+      "kicker": "PEACEFUL PRESENCE",
+      "sub": "LEAVING ALL THE NOISE BEHIND",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "guard my sleep tonight",
+      "img": "short-matthew14v23-scene-05.jpg",
+      "kicker": "GUARD MY SLEEP",
+      "sub": "REST FOR YOUR RACING MIND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Every demand on your time has ended.",
+      "img": "short-matthew14v23-scene-06.jpg",
+      "kicker": "REST TONIGHT",
+      "sub": "THE SECRET PLACE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Every demand on your time has ended."
+    ],
+    [
+      3,
+      7,
+      "Jesus also stepped away from the crowd into the quiet night."
+    ],
+    [
+      7,
+      16,
+      "And when he had sent the multitudes away, he went up into a mountain apart to pray: and when the evening was come, he was there alone."
+    ],
+    [
+      16,
+      22,
+      "Father, as this quiet room grows still, I step away from every heavy expectation."
+    ],
+    [
+      22,
+      28,
+      "I bring my tired spirit into your peaceful presence, leaving all the noise behind."
+    ],
+    [
+      28,
+      34,
+      "Quiet my racing thoughts, cover my heart with your rest, and guard my sleep tonight."
+    ],
+    [
+      34,
+      39,
+      "In Jesus' name, Amen. Every demand on your time has ended."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "EVERY DEMAND",
+        "ON YOUR TIME",
+        "HAS ENDED"
+      ],
+      [
+        "DEMAND",
+        "ENDED"
+      ],
+      "MATTHEW 14 : 23"
+    ],
+    [
+      3,
+      7,
+      [
+        "JESUS STEPPED AWAY",
+        "FROM THE CROWD",
+        "INTO THE QUIET NIGHT"
+      ],
+      [
+        "QUIET",
+        "NIGHT"
+      ],
+      "MATTHEW 14 : 23"
+    ],
+    [
+      7,
+      16,
+      [
+        "HE WENT UP INTO",
+        "A MOUNTAIN APART TO PRAY",
+        "HE WAS THERE ALONE"
+      ],
+      [
+        "MOUNTAIN",
+        "ALONE"
+      ],
+      "MATTHEW 14 : 23"
+    ],
+    [
+      16,
+      22,
+      [
+        "AS THIS ROOM GROWS STILL",
+        "I STEP AWAY FROM",
+        "EVERY HEAVY EXPECTATION"
+      ],
+      [
+        "QUIET",
+        "STILL"
+      ],
+      "MATTHEW 14 : 23"
+    ],
+    [
+      22,
+      28,
+      [
+        "BRING MY TIRED SPIRIT",
+        "INTO YOUR PEACEFUL PRESENCE",
+        "LEAVING NOISE BEHIND"
+      ],
+      [
+        "PEACEFUL",
+        "PRESENCE"
+      ],
+      "MATTHEW 14 : 23"
+    ],
+    [
+      28,
+      34,
+      [
+        "QUIET MY RACING THOUGHTS",
+        "COVER MY HEART WITH REST",
+        "GUARD MY SLEEP TONIGHT"
+      ],
+      [
+        "REST",
+        "GUARD"
+      ],
+      "MATTHEW 14 : 23"
+    ],
+    [
+      34,
+      39,
+      [
+        "IN JESUS NAME AMEN",
+        "EVERY DEMAND ON YOUR TIME",
+        "HAS ENDED"
+      ],
+      [
+        "AMEN",
+        "ENDED"
+      ],
+      "MATTHEW 14 : 23"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Every demand on your time has ended.",
+      "kind": "phrase",
+      "words": [
+        "DEMAND",
+        "ENDED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "he went up into a mountain apart to pray",
+      "kind": "phrase",
+      "words": [
+        "MOUNTAIN",
+        "PRAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "he was there alone",
+      "kind": "phrase",
+      "words": [
+        "THERE",
+        "ALONE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "leaving all the noise behind",
+      "kind": "phrase",
+      "words": [
+        "NOISE",
+        "BEHIND"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "guard my sleep tonight",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "SLEEP"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 14:23"
+}
