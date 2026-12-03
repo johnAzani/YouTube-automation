@@ -58,8 +58,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-03T09:05:57.099656+00:00",
-  "last_run_at": "2026-12-03T09:05:00+00:00",
+  "generated_at": "2026-12-03T09:25:20.848547+00:00",
+  "last_run_at": "2026-12-03T09:24:41+00:00",
   "on_time": [
     {
       "late_minutes": 102,
@@ -76,10 +76,10 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 12,
+      "late_minutes": 1,
       "name": "Automation monitor",
-      "ran_at": "2026-12-03T06:35:05+00:00",
-      "slot": "2026-12-03T06:23:00+00:00",
+      "ran_at": "2026-12-03T09:24:13+00:00",
+      "slot": "2026-12-03T09:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
