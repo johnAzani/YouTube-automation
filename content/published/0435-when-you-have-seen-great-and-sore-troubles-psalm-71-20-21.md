@@ -2,7 +2,7 @@
 id: '0435'
 title: 'When You Have Seen Great and Sore Troubles: Psalm 71:20-21'
 slug: when-you-have-seen-great-and-sore-troubles-psalm-71-20-21
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -77,6 +77,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-03"
+published_at: "2026-12-03T21:25:00Z"
+youtube_video_id: "5u5-P7dNF4A"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 746.23
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:22:35Z",
+  "generated_at": "2026-12-03T21:26:15Z",
   "monitor_generated_at": "2026-12-03T19:48:40.054092+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1154,
-    "published_longform": 375,
-    "published_shorts": 779,
-    "public_total": 1152,
-    "queued_longform": 184,
-    "queued_shorts": 25,
+    "published_total": 1156,
+    "published_longform": 376,
+    "published_shorts": 780,
+    "public_total": 1154,
+    "queued_longform": 183,
+    "queued_shorts": 24,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -363,33 +363,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 108,
-        "published_longform": 35,
-        "published_shorts": 73,
+        "published_total": 110,
+        "published_longform": 36,
+        "published_shorts": 74,
         "thumbnail_pending": 0,
-        "public_total": 108,
-        "queued_longform": 13,
+        "public_total": 110,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-HEALINGLUKE7V13",
-        "title": "Pray This Luke 7:13-15 Healing Prayer for Peace & Strength | He Had Compassion On Her #Shorts",
-        "format": "short",
-        "youtube_video_id": "RbrYDjAfffc",
-        "watch_url": "https://www.youtube.com/shorts/RbrYDjAfffc",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T16:45:46Z"
-      },
-      "next_queued_longform": {
         "id": "0435",
         "title": "When You Have Seen Great and Sore Troubles: Psalm 71:20-21",
-        "words": 1846,
+        "format": "longform",
+        "youtube_video_id": "5u5-P7dNF4A",
+        "watch_url": "https://youtu.be/5u5-P7dNF4A",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T21:25:00Z"
+      },
+      "next_queued_longform": {
+        "id": "0436",
+        "title": "When You Have Carried Long Infirmity: Luke 13:11-13 | The Healing Balm",
+        "words": 1319,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingluke8v43",
-        "scripture": "Luke 8:43-48",
+        "short": "short-healingluke9v11",
+        "scripture": "Luke 9:11",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0435",
+      "slug": "when-you-have-seen-great-and-sore-troubles-psalm-71-20-21",
+      "file": "0435-when-you-have-seen-great-and-sore-troubles-psalm-71-20-21.md",
+      "title": "When You Have Seen Great and Sore Troubles: Psalm 71:20-21",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T21:25:00Z",
+      "youtube_video_id": "5u5-P7dNF4A",
+      "watch_url": "https://youtu.be/5u5-P7dNF4A",
+      "youtu_be_url": "https://youtu.be/5u5-P7dNF4A",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5u5-P7dNF4A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5u5-P7dNF4A/hqdefault.jpg",
+      "thumb_text": "QUICKEN ME AGAIN",
+      "thumbnail_pending": false,
+      "duration_label": "12m 26s",
+      "words": 1846
+    },
+    {
       "id": "SHORT-GUIDEDPSALM85V13",
       "slug": "short-guidedpsalm85v13-guidance-prayer",
       "file": "short-guidedpsalm85v13-guidance-prayer.md",
@@ -776,6 +800,30 @@
       "thumbnail_pending": false,
       "duration_label": "62s",
       "words": 643
+    },
+    {
+      "id": "SHORT-HEALINGLUKE8V43",
+      "slug": "short-healingluke8v43-restoration-prayer",
+      "file": "short-healingluke8v43-restoration-prayer.md",
+      "title": "Pray This Luke 8:43-48 Healing Prayer for Peace & Strength | When Years Of Pain Exhaus #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T20:04:19Z",
+      "youtube_video_id": "M-Gl-OgJeTA",
+      "watch_url": "https://www.youtube.com/shorts/M-Gl-OgJeTA",
+      "youtu_be_url": "https://youtu.be/M-Gl-OgJeTA",
+      "shorts_url": "https://www.youtube.com/shorts/M-Gl-OgJeTA",
+      "studio_url": "https://studio.youtube.com/video/M-Gl-OgJeTA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/M-Gl-OgJeTA/hqdefault.jpg",
+      "thumb_text": "YEARS OF PAIN \u00b7 CAN END IN A MOMENT",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 642
     },
     {
       "id": "SHORT-MORNINGPSALM74V16",
@@ -28888,19 +28936,6 @@
         "words": 1487
       },
       {
-        "id": "0435",
-        "slug": "when-you-have-seen-great-and-sore-troubles-psalm-71-20-21",
-        "file": "0435-when-you-have-seen-great-and-sore-troubles-psalm-71-20-21.md",
-        "title": "When You Have Seen Great and Sore Troubles: Psalm 71:20-21",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1846
-      },
-      {
         "id": "0436",
         "slug": "when-you-have-carried-long-infirmity-luke-13-11-13",
         "file": "0436-when-you-have-carried-long-infirmity-luke-13-11-13.md",
@@ -30784,17 +30819,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-healingluke8v43",
-        "file": "0000-short-healingluke8v43.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 8:43-48",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingluke9v11",
