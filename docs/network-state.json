@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:39:16Z",
+  "generated_at": "2026-12-03T08:13:40Z",
   "monitor_generated_at": "2026-12-03T07:12:05.409113+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1118,
-    "published_longform": 367,
-    "published_shorts": 751,
-    "public_total": 1116,
-    "queued_longform": 185,
-    "queued_shorts": 60,
+    "published_total": 1120,
+    "published_longform": 368,
+    "published_shorts": 752,
+    "public_total": 1118,
+    "queued_longform": 184,
+    "queued_shorts": 55,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 142,
-        "published_longform": 47,
-        "published_shorts": 95,
+        "published_total": 144,
+        "published_longform": 48,
+        "published_shorts": 96,
         "thumbnail_pending": 0,
-        "public_total": 141,
-        "queued_longform": 29,
+        "public_total": 143,
+        "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MORNINGLUKE21V38",
-        "title": "Say This Luke 21:38 Prayer for Fresh Start at Sunrise | Before The Day Becomes Noisy #Shorts",
-        "format": "short",
-        "youtube_video_id": "mbIxGbqzWQA",
-        "watch_url": "https://www.youtube.com/shorts/mbIxGbqzWQA",
+        "id": "0909",
+        "title": "More Than They That Watch for the Morning: Psalm 130:5-6",
+        "format": "longform",
+        "youtube_video_id": "nCTKFVhzsGs",
+        "watch_url": "https://youtu.be/nCTKFVhzsGs",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T00:43:42Z"
+        "published_at": "2026-12-03T08:12:06Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningexodus34v4",
-        "scripture": "Exodus 34:4",
+        "short": "short-morningpsalm19v1",
+        "scripture": "Psalm 19:1-2",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0909",
+      "slug": "more-than-they-that-watch-for-the-morning-psalm-130-5-6-the-morning-altar",
+      "file": "0909-more-than-they-that-watch-for-the-morning-psalm-130-5-6-the-morning-altar.md",
+      "title": "More Than They That Watch for the Morning: Psalm 130:5-6",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T08:12:06Z",
+      "youtube_video_id": "nCTKFVhzsGs",
+      "watch_url": "https://youtu.be/nCTKFVhzsGs",
+      "youtu_be_url": "https://youtu.be/nCTKFVhzsGs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/nCTKFVhzsGs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nCTKFVhzsGs/hqdefault.jpg",
+      "thumb_text": "WAITING FOR GOD",
+      "thumbnail_pending": false,
+      "duration_label": "7m 30s",
+      "words": 1231
+    },
+    {
       "id": "SHORT-GUIDEDPROVERBS2V3",
       "slug": "short-guidedproverbs2v3-guidance-prayer",
       "file": "short-guidedproverbs2v3-guidance-prayer.md",
@@ -872,6 +896,30 @@
       "thumbnail_pending": true,
       "duration_label": "52s",
       "words": 640
+    },
+    {
+      "id": "SHORT-MORNINGJONAH1V6",
+      "slug": "short-morningjonah1v6-sunrise-prayer",
+      "file": "short-morningjonah1v6-sunrise-prayer.md",
+      "title": "Say This Jonah 1:6 Prayer for Fresh Start at Sunrise | Call Upon Thy God #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T07:21:03Z",
+      "youtube_video_id": "g8dGg5YjWuQ",
+      "watch_url": "https://www.youtube.com/shorts/g8dGg5YjWuQ",
+      "youtu_be_url": "https://youtu.be/g8dGg5YjWuQ",
+      "shorts_url": "https://www.youtube.com/shorts/g8dGg5YjWuQ",
+      "studio_url": "https://studio.youtube.com/video/g8dGg5YjWuQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/g8dGg5YjWuQ/hqdefault.jpg",
+      "thumb_text": "THE SHIPMASTER CAME \u00b7 WHAT MEANEST THOU",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 624
     },
     {
       "id": "SHORT-FAMILYTITUS2V2",
@@ -29103,19 +29151,6 @@
         "words": 792
       },
       {
-        "id": "0909",
-        "slug": "more-than-they-that-watch-for-the-morning-psalm-130-5-6-the-morning-altar",
-        "file": "0909-more-than-they-that-watch-for-the-morning-psalm-130-5-6-the-morning-altar.md",
-        "title": "More Than They That Watch for the Morning: Psalm 130:5-6",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1231
-      },
-      {
         "id": "0910",
         "slug": "morning-light-of-prophecy-2-peter-1-19",
         "file": "0910-morning-light-of-prophecy-2-peter-1-19.md",
@@ -30254,54 +30289,10 @@
         "target_window_utc": "23:14"
       },
       {
-        "short": "short-morningexodus34v4",
-        "file": "0000-short-morningexodus34v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 34:4",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningjonah1v6",
-        "file": "0000-short-morningjonah1v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Jonah 1:6",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningpsalm110v3",
-        "file": "0000-short-morningpsalm110v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 110:3",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
         "short": "short-morningpsalm19v1",
         "file": "0000-short-morningpsalm19v1.yml",
         "companion_longform_id": "",
         "scripture": "Psalm 19:1-2",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningpsalm69v16",
-        "file": "0000-short-morningpsalm69v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 69:16",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
@@ -30483,17 +30474,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-morningluke21v38",
-        "file": "1007-short-morningluke21v38.yml",
-        "companion_longform_id": "1007",
-        "scripture": "Luke 21:38",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-middayzechariah10v12",
