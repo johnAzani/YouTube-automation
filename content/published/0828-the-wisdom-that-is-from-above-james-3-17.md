@@ -2,7 +2,7 @@
 id: 0828
 title: 'The Wisdom That Is From Above: James 3:17 | The Guided Path'
 slug: the-wisdom-that-is-from-above-james-3-17
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-03"
+published_at: "2026-12-03T14:08:00Z"
+youtube_video_id: "hTLgzfyS2XA"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 594.75
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
