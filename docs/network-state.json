@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:48:21Z",
+  "generated_at": "2026-12-03T00:53:01Z",
   "monitor_generated_at": "2026-12-02T19:11:10.324058+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1102,
+    "published_total": 1103,
     "published_longform": 365,
-    "published_shorts": 737,
-    "public_total": 1100,
+    "published_shorts": 738,
+    "public_total": 1101,
     "queued_longform": 181,
-    "queued_shorts": 35,
+    "queued_shorts": 34,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 101,
+        "published_total": 102,
         "published_longform": 36,
-        "published_shorts": 65,
+        "published_shorts": 66,
         "thumbnail_pending": 0,
-        "public_total": 101,
+        "public_total": 102,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0535",
-        "title": "The Lord Shall Give That Which Is Good: Psalm 85:12",
-        "format": "longform",
-        "youtube_video_id": "hB55921RQq8",
-        "watch_url": "https://youtu.be/hB55921RQq8",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T14:40:23Z"
+        "id": "SHORT-PROVISIONDEUTERONOMY30V9",
+        "title": "Pray This Deuteronomy 30:9 Prayer for Open Doors & Provision | Walk In God's Abundance #Shorts",
+        "format": "short",
+        "youtube_video_id": "8tPSw3kgVlM",
+        "watch_url": "https://www.youtube.com/shorts/8tPSw3kgVlM",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T00:51:23Z"
       },
       "next_queued_longform": {
         "id": "0536",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisiondeuteronomy30v9",
-        "scripture": "Deuteronomy 30:9",
+        "short": "short-provisionproverbs22v4",
+        "scripture": "Proverbs 22:4",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONDEUTERONOMY30V9",
+      "slug": "short-provisiondeuteronomy30v9-stewardship-prayer",
+      "file": "short-provisiondeuteronomy30v9-stewardship-prayer.md",
+      "title": "Pray This Deuteronomy 30:9 Prayer for Open Doors & Provision | Walk In God's Abundance #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T00:51:23Z",
+      "youtube_video_id": "8tPSw3kgVlM",
+      "watch_url": "https://www.youtube.com/shorts/8tPSw3kgVlM",
+      "youtu_be_url": "https://youtu.be/8tPSw3kgVlM",
+      "shorts_url": "https://www.youtube.com/shorts/8tPSw3kgVlM",
+      "studio_url": "https://studio.youtube.com/video/8tPSw3kgVlM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8tPSw3kgVlM/hqdefault.jpg",
+      "thumb_text": "DEUTERONOMY 30:9 \u00b7 THE PROVISION TABLE",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 638
+    },
     {
       "id": "SHORT-HEALINGISAIAH42V3",
       "slug": "short-healingisaiah42v3-restoration-prayer",
@@ -29717,17 +29741,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisiondeuteronomy30v9",
-        "file": "0000-short-provisiondeuteronomy30v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 30:9",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-shieldpsalm37v39",
