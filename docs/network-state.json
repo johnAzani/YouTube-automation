@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:54:26Z",
+  "generated_at": "2026-12-03T14:54:59Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 373,
     "published_shorts": 763,
     "public_total": 1134,
-    "queued_longform": 180,
+    "queued_longform": 182,
     "queued_shorts": 39,
     "automations_ok": 15,
     "automations_total": 15,
@@ -106,7 +106,7 @@
         "published_shorts": 97,
         "thumbnail_pending": 0,
         "public_total": 144,
-        "queued_longform": 28,
+        "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 2
       },
@@ -30027,6 +30027,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1474
+      },
+      {
+        "id": "1008",
+        "slug": "the-day-is-thine-psalm-74-16",
+        "file": "1008-the-day-is-thine-psalm-74-16.md",
+        "title": "The Day Is Thine: Psalm 74:16 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1360
+      },
+      {
+        "id": "1009",
+        "slug": "when-your-soul-cries-out-for-mercy-first-thing",
+        "file": "1009-when-your-soul-cries-out-for-mercy-first-thing.md",
+        "title": "When Your Soul Cries Out For Mercy First Thing: Psalm 69:16",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1238
       },
       {
         "id": "1020",
