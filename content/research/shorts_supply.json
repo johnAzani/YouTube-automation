@@ -4,118 +4,120 @@
    "binding": "enough ready Shorts",
    "channel": "secret-place",
    "companion_longforms": 0,
-   "ready": 3,
-   "sources": 6,
+   "ready": 4,
+   "sources": 10,
    "standalone_examples": [
+    "Ezekiel 34:25",
+    "Psalm 16:9",
+    "Deuteronomy 24:13",
     "2 Corinthians 13:11",
-    "Job 5:24",
-    "Deuteronomy 12:10",
-    "Isaiah 52:12",
-    "2 Peter 3:14"
-   ],
-   "standalone_passages": 6,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer2",
-   "companion_longforms": 0,
-   "ready": 4,
-   "sources": 6,
-   "standalone_examples": [
-    "Psalm 19:1-2",
-    "Psalm 17:7",
-    "Revelation 2:28",
-    "Psalm 113:1-2",
-    "Psalm 59:9-10"
-   ],
-   "standalone_passages": 6,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer3",
-   "companion_longforms": 0,
-   "ready": 4,
-   "sources": 5,
-   "standalone_examples": [
-    "1 Thessalonians 1:3",
-    "Proverbs 11:28",
-    "Psalm 68:28",
-    "Job 4:4",
-    "Proverbs 24:10"
-   ],
-   "standalone_passages": 5,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer4",
-   "companion_longforms": 0,
-   "ready": 3,
-   "sources": 7,
-   "standalone_examples": [
-    "Matthew 25:6",
-    "Psalm 33:20",
-    "1 Timothy 6:12",
-    "Psalm 136:9",
-    "Psalm 22:2"
-   ],
-   "standalone_passages": 7,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer5",
-   "companion_longforms": 1,
-   "ready": 2,
-   "sources": 8,
-   "standalone_examples": [
-    "Colossians 3:18-21",
-    "Matthew 18:10",
-    "Job 1:5",
-    "Job 42:12-15",
-    "Zechariah 8:4-5"
-   ],
-   "standalone_passages": 7,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer6",
-   "companion_longforms": 0,
-   "ready": 10,
-   "sources": 3,
-   "standalone_examples": [
-    "Psalm 30:8-10",
-    "Psalm 105:37",
-    "Psalm 38:1-10"
-   ],
-   "standalone_passages": 3,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer7",
-   "companion_longforms": 1,
-   "ready": 4,
-   "sources": 11,
-   "standalone_examples": [
-    "Psalm 65:9-10",
-    "Joel 2:19",
-    "Proverbs 22:9",
-    "Leviticus 26:3-5",
-    "Zechariah 8:12"
+    "Job 5:24"
    ],
    "standalone_passages": 10,
    "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
-   "channel": "prayer8",
-   "companion_longforms": 2,
-   "ready": 4,
+   "channel": "prayer2",
+   "companion_longforms": 0,
+   "ready": 8,
+   "sources": 18,
+   "standalone_examples": [
+    "Job 38:7",
+    "Acts 5:21",
+    "2 Samuel 22:7",
+    "1 Kings 17:6",
+    "Psalm 141:1"
+   ],
+   "standalone_passages": 18,
+   "verdict": "enough"
+  },
+  {
+   "binding": "enough ready Shorts",
+   "channel": "prayer3",
+   "companion_longforms": 0,
+   "ready": 9,
    "sources": 10,
+   "standalone_examples": [
+    "1 Thessalonians 1:3",
+    "2 Samuel 16:14",
+    "Psalm 132:8",
+    "Isaiah 22:21",
+    "Proverbs 11:28"
+   ],
+   "standalone_passages": 10,
+   "verdict": "enough"
+  },
+  {
+   "binding": "enough ready Shorts",
+   "channel": "prayer4",
+   "companion_longforms": 0,
+   "ready": 10,
+   "sources": 16,
+   "standalone_examples": [
+    "Matthew 25:6",
+    "Psalm 33:20",
+    "1 Timothy 6:12",
+    "1 Chronicles 19:13",
+    "Joshua 1:5"
+   ],
+   "standalone_passages": 16,
+   "verdict": "enough"
+  },
+  {
+   "binding": "enough ready Shorts",
+   "channel": "prayer5",
+   "companion_longforms": 1,
+   "ready": 9,
+   "sources": 13,
+   "standalone_examples": [
+    "Psalm 84:4",
+    "1 Chronicles 17:27",
+    "1 Chronicles 13:14",
+    "2 Samuel 6:12",
+    "Jeremiah 31:17"
+   ],
+   "standalone_passages": 12,
+   "verdict": "enough"
+  },
+  {
+   "binding": "enough ready Shorts",
+   "channel": "prayer6",
+   "companion_longforms": 0,
+   "ready": 12,
+   "sources": 15,
+   "standalone_examples": [
+    "Psalm 30:8-10",
+    "Psalm 105:37",
+    "Psalm 38:1-10",
+    "John 11:41-44",
+    "Luke 18:43"
+   ],
+   "standalone_passages": 15,
+   "verdict": "enough"
+  },
+  {
+   "binding": "enough ready Shorts",
+   "channel": "prayer7",
+   "companion_longforms": 0,
+   "ready": 9,
+   "sources": 13,
+   "standalone_examples": [
+    "Psalm 65:9-10",
+    "1 Samuel 10:4",
+    "Deuteronomy 8:10",
+    "1 Kings 4:22",
+    "Proverbs 22:9"
+   ],
+   "standalone_passages": 13,
+   "verdict": "enough"
+  },
+  {
+   "binding": "enough ready Shorts",
+   "channel": "prayer8",
+   "companion_longforms": 1,
+   "ready": 10,
+   "sources": 20,
    "standalone_examples": [
     "Psalm 145:19-20",
     "Jeremiah 39:17-18",
@@ -123,14 +125,14 @@
     "Matthew 8:23-27",
     "Luke 12:32"
    ],
-   "standalone_passages": 8,
+   "standalone_passages": 19,
    "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer9",
    "companion_longforms": 0,
-   "ready": 4,
+   "ready": 9,
    "sources": 9,
    "standalone_examples": [
     "Psalm 57:7",
@@ -146,14 +148,14 @@
    "binding": "enough ready Shorts",
    "channel": "prayer10",
    "companion_longforms": 0,
-   "ready": 4,
+   "ready": 11,
    "sources": 11,
    "standalone_examples": [
-    "Psalm 119:18",
     "Proverbs 9:10",
     "Jeremiah 42:3",
     "Ephesians 1:17-18",
-    "1 Samuel 30:7-8"
+    "1 Samuel 30:7-8",
+    "Psalm 119:59"
    ],
    "standalone_passages": 11,
    "verdict": "enough"
@@ -161,13 +163,13 @@
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "dry": [],
- "generated_at": "2026-12-03T04:17:31.323389+00:00",
+ "generated_at": "2026-12-03T06:55:44.891434+00:00",
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "schema": 1,
  "sentence": "Every channel holds at least 2 ready Shorts.",
- "total_sources": 76,
+ "total_sources": 135,
  "under_floor": []
 }

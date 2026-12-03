@@ -7,58 +7,58 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-03T04:17:31.443414+00:00",
+   "stamp": "2026-12-03T06:55:45.028488+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-03T04:17:29.781130+00:00",
+   "stamp": "2026-12-03T06:55:42.932235+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 18.4,
+   "age_hours": 2.6,
    "stale": false,
-   "stamp": "2026-12-02T09:50:46.161464+00:00",
+   "stamp": "2026-12-03T04:17:31.686195+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 3.9,
+   "age_hours": 0.2,
    "stale": false,
-   "stamp": "2026-12-03T00:21:54.418309+00:00",
+   "stamp": "2026-12-03T06:42:49.778420+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-03T04:17:31.323389+00:00",
+   "stamp": "2026-12-03T06:55:44.891434+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 28.3,
+   "age_hours": 6.9,
    "stale": false,
-   "stamp": "2026-12-02",
+   "stamp": "2026-12-03",
    "why": ""
   }
  },
- "generated_at": "2026-12-03T04:17:31.686195+00:00",
+ "generated_at": "2026-12-03T06:55:45.358690+00:00",
  "loops": [
   {
    "channels_reordered": 0,
    "evidence": "Shorts are measured but no book or theme has enough of them to reorder",
    "loop": "shorts_steering",
-   "measured_shorts": 28,
+   "measured_shorts": 27,
    "owner": "pipeline/performance_feedback.py: rank_candidates",
    "state": "measuring",
    "what": "which passages and books the brain writes Shorts on next"
   },
   {
-   "evidence": "quiet leads, the release path can adopt it, and no release has gone out on it yet",
-   "leader": "quiet",
+   "evidence": "hook leads, the release path can adopt it, and no release has gone out on it yet",
+   "leader": "hook",
    "loop": "thumbnail_choice",
    "owner": "pipeline/thumbnail_campaign.py: live_concept",
    "state": "measuring",
-   "videos_assigned": 103,
+   "videos_assigned": 108,
    "what": "which of the three thumbnail concepts goes live"
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "compositions": 1,
-   "evidence": "one composition across 782 Shorts, but 434 of them (55%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
+   "evidence": "one composition across 797 Shorts, but 434 of them (54%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
    "loop": "first_frame_composition",
    "owner": "pipeline/first_frame.py + pipeline/first_frame_repair.py",
    "state": "measuring",
