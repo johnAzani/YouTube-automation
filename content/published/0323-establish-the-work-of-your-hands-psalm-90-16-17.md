@@ -1,6 +1,6 @@
 ---
 id: '0323'
-title: 'Establish the Work of Your Hands: Psalm 90:16-17 | The Family Altar'
+title: "Praying Over Your Daily Labor: Psalm 90:16-17 | The Family Altar"
 slug: establish-the-work-of-your-hands-psalm-90-16-17
 status: published
 channel: prayer5
@@ -80,7 +80,7 @@ originality:
 published_on: "2026-11-26"
 published_at: "2026-11-26T17:33:47Z"
 youtube_video_id: "cEU1AX2ulcQ"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -89,6 +89,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-03T18:11:24Z"
 thumbnail_retry_reason: "permission"
+title_before: "Establish the Work of Your Hands: Psalm 90:16-17 | The Family Altar"
+retitled_at: "2026-12-03"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
