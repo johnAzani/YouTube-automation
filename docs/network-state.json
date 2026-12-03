@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:55:29Z",
+  "generated_at": "2026-12-03T16:56:16Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1145,
+    "published_total": 1146,
     "published_longform": 375,
-    "published_shorts": 770,
-    "public_total": 1143,
+    "published_shorts": 771,
+    "public_total": 1144,
     "queued_longform": 181,
-    "queued_shorts": 34,
+    "queued_shorts": 33,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -625,23 +625,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 97,
+        "published_total": 98,
         "published_longform": 29,
-        "published_shorts": 68,
+        "published_shorts": 69,
         "thumbnail_pending": 0,
-        "public_total": 97,
+        "public_total": 98,
         "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0828",
-        "title": "The Wisdom That Is From Above: James 3:17 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "hTLgzfyS2XA",
-        "watch_url": "https://youtu.be/hTLgzfyS2XA",
+        "id": "SHORT-GUIDEDPSALM119V27",
+        "title": "Pray This Psalm 119:27 Prayer for God's Guidance | When You Cannot See The Road #Shorts",
+        "format": "short",
+        "youtube_video_id": "c5v1YJ4ENh4",
+        "watch_url": "https://www.youtube.com/shorts/c5v1YJ4ENh4",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T14:08:00Z"
+        "published_at": "2026-12-03T16:54:53Z"
       },
       "next_queued_longform": {
         "id": "0829",
@@ -650,8 +650,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedpsalm119v27",
-        "scripture": "Psalm 119:27",
+        "short": "short-guidedpsalm85v13",
+        "scripture": "Psalm 85:13",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPSALM119V27",
+      "slug": "short-guidedpsalm119v27-guidance-prayer",
+      "file": "short-guidedpsalm119v27-guidance-prayer.md",
+      "title": "Pray This Psalm 119:27 Prayer for God's Guidance | When You Cannot See The Road #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T16:54:53Z",
+      "youtube_video_id": "c5v1YJ4ENh4",
+      "watch_url": "https://www.youtube.com/shorts/c5v1YJ4ENh4",
+      "youtu_be_url": "https://youtu.be/c5v1YJ4ENh4",
+      "shorts_url": "https://www.youtube.com/shorts/c5v1YJ4ENh4",
+      "studio_url": "https://studio.youtube.com/video/c5v1YJ4ENh4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/c5v1YJ4ENh4/hqdefault.jpg",
+      "thumb_text": "SEEK \u00b7 HIS",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 613
+    },
     {
       "id": "SHORT-GARDENPSALM148V1",
       "slug": "short-gardenpsalm148v1-thanksgiving-prayer",
@@ -30540,17 +30564,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedpsalm119v27",
-        "file": "0000-short-guidedpsalm119v27.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 119:27",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-healingluke8v43",
