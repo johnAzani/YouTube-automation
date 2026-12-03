@@ -58,9 +58,16 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-03T16:57:28.766278+00:00",
-  "last_run_at": "2026-12-03T16:56:39+00:00",
+  "generated_at": "2026-12-03T17:01:28.559879+00:00",
+  "last_run_at": "2026-12-03T17:00:20+00:00",
   "on_time": [
+    {
+      "late_minutes": 103,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-03T16:57:34+00:00",
+      "slot": "2026-12-03T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 116,
       "name": "Growth score (where the watch hours come from)",
@@ -104,6 +111,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
