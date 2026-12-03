@@ -100,6 +100,11 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # awake". Named by passage: the chapter on its own would claim Psalm
         # 17:3 and 17:8, which are verses of accusation and protection.
         "psalm 17:15",
+        # "My soul waiteth for the Lord more than they that watch for the
+        # morning" (Psalm 130:5) — the verse the morning is named after.
+        # Named by passage: the chapter on its own would claim Psalm 130:1-4,
+        # which are a cry out of the darkness rather than a watch for dawn.
+        "psalm 130:5",
     ],
     "daily_guidance_wisdom": [
         "psalm 25", "psalm 119", "psalm 118", "psalm 19", "proverbs 4",

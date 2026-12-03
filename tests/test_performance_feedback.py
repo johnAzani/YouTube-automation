@@ -116,6 +116,13 @@ class TestVerseLevelClassification:
             "Satisfied When I Awake: Psalm 17:15 | The Morning Altar"
         ) == "morning_mercy_renewal"
 
+    def test_psalm_130_5_is_a_morning_verse(self):
+        # "My soul waiteth for the Lord more than they that watch for the
+        # morning" (Psalm 130:5) — the verse the morning is named after.
+        assert classify_theme(
+            "More Than They That Watch for the Morning: Psalm 130:5-6 | The Morning Altar"
+        ) == "morning_mercy_renewal"
+
     def test_psalm_17_3_is_not_swept_into_that_theme(self):
         # Psalm 17:3 is a verse of accusation ("The adversary of my soul"), not
         # a prayer of satisfaction on waking. It must keep its own bucket.
