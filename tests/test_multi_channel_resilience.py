@@ -709,6 +709,60 @@ goes before you until evening falls and brings your labor to peaceful completion
             self.skipTest("no free passage left, which is a content wall, not a code "
                           "fault: " + "; ".join(exhausted))
 
+    def test_every_channel_has_passages_free_to_author_a_short_from(self):
+        """The supply side must never be the reason a channel has no Short.
+
+        `test_every_scheduled_channel_has_ready_shorts_runway` above cannot tell
+        a supply failure from an authoring failure: both show as "fewer than
+        two ready Shorts". This test pins the half it *can* name. If every
+        channel has passages free to author from, then a red runway test is
+        the model not running — the Gemini workflow, which only runs in CI
+        with the API key — and not a shortage of read, approved passages.
+
+        It was added on 1 December 2026, the day the roadmaps were refilled,
+        for exactly that reason: six channels sat at zero ready Shorts and the
+        question "is this supply or is this the model?" had no answer in the
+        repository.
+        """
+        from pipeline.channels import scheduled_channels
+        from pipeline.evergreen_shorts import candidates
+
+        thin = []
+        for cid in scheduled_channels():
+            free = len(candidates(cid))
+            if free < 2:
+                thin.append(f"{cid} ({free} passage(s) free)")
+        self.assertEqual(
+            thin, [],
+            "these channels have fewer than two passages free to author a Short "
+            "from, so the runway test below cannot be a model problem: "
+            + "; ".join(thin),
+        )
+
+    def test_the_corpus_is_reachable_when_the_roadmap_is_thin(self):
+        """The rule the corpus fix changed, held against the live repository.
+
+        Before 1 December 2026 the corpus was offered only when a channel's
+        evergreen list and roadmap-ahead were *both* empty. A channel with a
+        handful of roadmap rows could not reach the passages a person had
+        read and approved for it. The corpus is now offered behind a thin
+        roadmap, and the roadmap keeps its order.
+        """
+        from pipeline.channels import scheduled_channels
+        from pipeline.evergreen_shorts import LOW_POOL, candidates
+
+        for cid in scheduled_channels():
+            offered = candidates(cid)
+            sources = [source for _reference, source in offered]
+            roadmap = sources.count("roadmap")
+            if roadmap >= LOW_POOL:
+                self.assertNotIn("corpus", sources, cid)
+            else:
+                self.assertIn("corpus", sources, cid)
+            # The roadmap is never re-ordered by the corpus: it comes first.
+            if "roadmap" in sources and "corpus" in sources:
+                self.assertLess(sources.index("roadmap"), sources.index("corpus"), cid)
+
     def test_thumbnail_rate_limit_stamps_cooldown_and_skips_until_expiry(self):
         """PIPx_odfiag uploadRateLimitExceeded regression: back off 6h instead of burning 50 units/pass."""
         from scripts import sync_published_thumbnails as spt

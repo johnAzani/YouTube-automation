@@ -195,11 +195,16 @@ class PrayerPipelineTests(unittest.TestCase):
             self.assertEqual(pack.call_args.kwargs['channel_id'], doc.channel)
             self.assertIsNotNone(pack.call_args.kwargs['channel_id'])
             self.assertIsNone(pack.call_args.kwargs['hero_override'])
-            # Which of the three concepts goes live is this release's turn in the
-            # rotation (pipeline/thumbnail_campaign.py), not always the first one:
-            # uploading `hook` every time left the other two untested forever.
-            from pipeline.thumbnail_campaign import concept_for
-            expected = f"thumbnail_{concept_for(doc.id)}.jpg"
+            # Which of the three concepts goes live is decided by
+            # pipeline/thumbnail_campaign.py, not always the first one: uploading
+            # `hook` every time left the other two untested forever. The decision
+            # itself has two sources — the rotation, until a concept has enough
+            # measured impressions to compare, and then the measured winner — so
+            # the assertion follows `concept_decision`, which is what the live
+            # path actually calls. Asserting against `concept_for` alone would
+            # have failed as soon as a concept cleared the impression floor.
+            from pipeline.thumbnail_campaign import concept_decision
+            expected = f"thumbnail_{concept_decision(doc.id)['concept']}.jpg"
             self.assertTrue(result['thumbnail'].endswith(expected),
                             f"thumbnail came from {result['thumbnail']}, expected {expected}")
             mark.assert_called_once()

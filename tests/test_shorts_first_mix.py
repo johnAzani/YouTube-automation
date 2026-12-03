@@ -27,6 +27,7 @@ sys.path.insert(0, str(ROOT))
 
 from pipeline import evergreen_shorts as ev  # noqa: E402
 from pipeline import gemini_brain as gb  # noqa: E402
+from pipeline import passage_supply as ps  # noqa: E402
 from pipeline import seasonal as se  # noqa: E402
 from pipeline import short_release as sr  # noqa: E402
 from pipeline import short_script as ss  # noqa: E402
@@ -370,8 +371,11 @@ def test_candidates_leave_out_what_the_channel_already_has(monkeypatch):
     got = ev.candidates("prayer8", used=used)
     # Psalm 91:4 is already made. The roadmap's whole Psalm 23 is the evergreen
     # Psalm 23:4 again, so it is not offered a second time.
-    assert got == [("Psalm 23:4", "evergreen"), ("Psalm 91:7", "evergreen"),
-                   ("Nahum 1:7", "roadmap")]
+    assert got[:3] == [("Psalm 23:4", "evergreen"), ("Psalm 91:7", "evergreen"),
+                       ("Nahum 1:7", "roadmap")]
+    # This roadmap is thin, so the corpus is offered behind it.
+    assert [source for _reference, source in got].count("corpus") == len(ps.corpus("prayer8"))
+    assert "Psalm 91:4" not in [reference for reference, _source in got]
 
 
 def test_the_roadmap_offers_only_passages_with_no_long_form_yet(monkeypatch):
@@ -584,11 +588,25 @@ def test_two_refusals_in_a_row_end_the_pass(brain):
     assert not list(queue.glob("*psalm23v4*")) and not list(queue.glob("*psalm91v4*"))
 
 
-def test_a_low_pool_is_said_out_loud(brain, capsys):
+def test_a_low_pool_is_said_out_loud(brain, capsys, monkeypatch):
+    # The corpus is offered behind a thin roadmap, so the pool only runs low
+    # when there is nothing left in the corpus either.
+    monkeypatch.setattr(ps, "corpus", lambda channel: ())
     brain.replenish_shorts_queue(min_ready=2)
     printed = capsys.readouterr().out
     assert "::warning title=Short passages running low (prayer8)::" in printed
     assert "pipeline/evergreen_shorts.py" in printed
+
+
+def test_a_healthy_corpus_keeps_the_low_pool_warning_quiet(brain, capsys):
+    """The corpus is the last resort, and it is a real one.
+
+    When the corpus is full the pool is not low and the run must not say it
+    is: a warning that fires on a healthy channel is a warning nobody reads.
+    """
+    brain.replenish_shorts_queue(min_ready=2)
+    printed = capsys.readouterr().out
+    assert "Short passages running low" not in printed
 
 
 def test_a_standalone_manifest_that_lost_its_spec_is_written_again(brain):

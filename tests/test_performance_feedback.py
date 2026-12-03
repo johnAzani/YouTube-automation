@@ -110,6 +110,19 @@ class TestVerseLevelClassification:
             "The Presence of God in Your Morning: Genesis 28:16-18"
         ) == "morning_mercy_renewal"
 
+    def test_psalm_17_15_is_a_morning_verse(self):
+        # "I shall be satisfied, when I awake, with thy likeness" (Psalm 17:15)
+        assert classify_theme(
+            "Satisfied When I Awake: Psalm 17:15 | The Morning Altar"
+        ) == "morning_mercy_renewal"
+
+    def test_psalm_17_3_is_not_swept_into_that_theme(self):
+        # Psalm 17:3 is a verse of accusation ("The adversary of my soul"), not
+        # a prayer of satisfaction on waking. It must keep its own bucket.
+        assert classify_theme(
+            "Cleared of Accusation at Midnight: Psalm 17:3 | The Midnight Watch"
+        ) != "morning_mercy_renewal"
+
     def test_a_chapter_reference_does_not_match_a_verse_keyword(self):
         # A title that names only the chapter must not be claimed by a theme
         # that was written for one verse of it.
@@ -160,6 +173,26 @@ class TestMinistryBuckets:
             for cid in ("secret-place", "prayer2", "prayer3", "prayer4", "prayer5",
                         "prayer6", "prayer7", "prayer8", "prayer9", "prayer10")
         }
+
+    def test_the_fourth_watch_belongs_to_the_midnight_watch(self):
+        # "In the fourth watch of the night Jesus went unto them, walking on
+        # the sea" (Matthew 14:25). The phrase is this channel's own: checked
+        # against the whole catalogue, no other channel's title carries it.
+        assert classify_theme(
+            "When the Storm Hits the Fourth Watch: Matthew 14:25-27"
+        ) == "midnight_vigil"
+
+    def test_that_which_is_good_belongs_to_the_provision_table(self):
+        # "The LORD shall give that which is good" (Psalm 85:12).
+        assert classify_theme(
+            "The Lord Shall Give That Which Is Good: Psalm 85:12"
+        ) == "provision_work"
+
+    def test_an_unspeakable_gift_belongs_to_the_praise_garden(self):
+        # "Unspeakable gift beyond all words" (2 Corinthians 9:15).
+        assert classify_theme(
+            "Unspeakable Gift Beyond All Words: 2 Corinthians 9:15"
+        ) == "thanksgiving_praise"
 
     def test_a_ministry_bucket_never_holds_another_channels_videos(self):
         index = self._index()

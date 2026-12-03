@@ -304,6 +304,8 @@ CORPUS: dict[str, tuple[str, ...]] = {
         "2 Timothy 4:17", "Mark 11:25", "Colossians 1:3", "Jeremiah 32:16",
         # Read and added 1 December 2026.
         "2 Chronicles 20:17", "Ezra 10:4", "Genesis 26:24", "Luke 2:8",
+        # Read and added 1 December 2026, later the same day.
+        "1 Samuel 4:13", "1 Kings 3:20", "1 Samuel 14:16", "Ezekiel 7:6",
     ),
     # The Family Altar: the household and its children.
     "prayer5": (
@@ -327,6 +329,11 @@ CORPUS: dict[str, tuple[str, ...]] = {
         "Nehemiah 9:20-21", "2 Kings 4:43-44", "Psalm 37:16",
         # Read and added 1 December 2026.
         "Genesis 27:28", "Isaiah 45:3", "Proverbs 22:16",
+        # Read and added 1 December 2026, later the same day, when the
+        # channel was left with four Short passages.
+        "Deuteronomy 11:14", "2 Corinthians 8:15", "Acts 17:25",
+        "1 Samuel 30:19", "2 Samuel 9:7", "1 Samuel 1:11",
+        "1 Kings 18:41", "1 Kings 18:44",
     ),
     # The Covenant Shield: protection and fearlessness.
     "prayer8": (
@@ -336,6 +343,9 @@ CORPUS: dict[str, tuple[str, ...]] = {
         # Read and added 1 December 2026.
         "Psalm 115:11", "Psalm 18:30", "Psalm 25:20", "Job 5:19",
         "Jeremiah 16:19",
+        # Read and added 1 December 2026, later the same day.
+        "1 Peter 3:14", "1 Samuel 24:18", "1 Samuel 30:23",
+        "1 Samuel 23:12", "1 Samuel 14:10",
     ),
     # The Praise Garden: thanks and praise.
     "prayer9": (
@@ -423,11 +433,17 @@ def _longform_parts(folder: Path) -> set[tuple[str, int, int | None]]:
 def prayed_anywhere() -> set[tuple[str, int, int | None]]:
     """Every passage any channel has prayed, queued or planned, as `(book, chapter, verse)`.
 
-    Four places, because no one place holds them all: Short specs, Shorts queues
+    Five places, because no one place holds them all: Short specs, Shorts queues
     and published Shorts (`evergreen_shorts.used_references`, per channel);
-    long-form scripts and receipts (front matter); and every channel's roadmap,
-    planned or not. A verse of a chapter someone has prayed whole is in here too,
-    through `same_passage` at the call site.
+    long-form scripts and receipts (front matter); every channel's roadmap,
+    planned or not; and the hand-approved corpus. A verse of a chapter someone
+    has prayed whole is in here too, through `same_passage` at the call site.
+
+    The corpus belongs here (1 December 2026): a passage a person read and
+    approved for a channel is not "unused", and the search kept proposing it —
+    on 1 December it offered five of The Secret Place's own corpus entries back
+    to that channel, which made the supply look larger than it was and sent the
+    reading back over ground already covered.
     """
     from pipeline.channels import scheduled_channels
     from scripts.continuous_research import roadmap_for_channel
@@ -438,6 +454,10 @@ def prayed_anywhere() -> set[tuple[str, int, int | None]]:
         taken |= used_references(channel)
         for row in roadmap_for_channel(channel):
             parts = split_reference(str(row.get("scripture") or ""))
+            if parts is not None:
+                taken.add(parts)
+        for reference in CORPUS.get(channel, ()):
+            parts = split_reference(str(reference))
             if parts is not None:
                 taken.add(parts)
     taken |= _longform_parts(QUEUE_DIR)

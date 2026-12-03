@@ -47,7 +47,7 @@ from pipeline.config import CONFIG, QUEUE_DIR, PUBLISHED_DIR
 from pipeline.gemini_tts import gemini_key_names, get_gemini_api_key
 from pipeline.script_doc import ScriptDoc, parse_script
 from pipeline.short_release import SHORTS_QUEUE_DIR
-from pipeline.short_script import SPEC_DIR
+from pipeline.short_script import SPEC_DIR, ShortSpecError
 from scripts.auto_scheduler import build_schedule_audit, ScheduleAudit
 from scripts.continuous_research import SCRIPTURE_ROADMAP, roadmap_for_channel
 
@@ -92,6 +92,25 @@ def short_key_for_reference(channel_id: str | None, reference: str) -> str:
     doc = SimpleNamespace(title=str(reference), slug="", id="",
                           channel=normalize_channel_id(channel_id))
     return short_key(doc.channel, _base_short_key_for_doc(doc))
+
+
+def _is_passage_defect(exc: Exception) -> bool:
+    """Is this failure about the passage, rather than about the service?
+
+    A passage that cannot be quoted within the length the renderer accepts is a
+    fact about that passage: the next candidate may fit, so the pass carries on
+    to it. A model that is down, a quota that is spent, a request that timed
+    out — those are about the service, and two in a row end the pass so the
+    requests are kept for the long-form.
+    """
+    text = str(exc).lower()
+    if isinstance(exc, ShortSpecError):
+        return True
+    markers = (
+        "narration words", "keep within", "scene", "scenes", "spec for",
+        "cannot be quoted", "no part of", "could not be generated",
+    )
+    return any(marker in text for marker in markers)
 
 
 def _base_short_key_for_doc(doc: ScriptDoc) -> str:
@@ -2048,7 +2067,13 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
                     print(f"[gemini-brain] {spec_key} authored from the passage "
                           f"(no model available): {spec_path.name}", flush=True)
                 except Exception as exc:  # noqa: BLE001
-                    failures += 1
+                    # A passage that will not fit is a fact about the passage, not
+                    # about the service: the next one may fit, so it is tried.
+                    # Two failures in a row end the pass only when the service
+                    # itself is failing — then the requests are better kept for
+                    # the long-form.
+                    if not _is_passage_defect(exc):
+                        failures += 1
                     rows.append({"file": f"{STANDALONE_PREFIX}-{key}.yml", "key": key,
                                  "verdict": "failed",
                                  "reason": f"spec for {reference} could not be generated: "
@@ -2075,15 +2100,17 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
             print(f"::warning title=Short passages running low ({self.channel_id})::"
                   f"{left} passage(s) left for standalone Shorts on "
                   f"{self.channel.display_name}. Add passages to EVERGREEN in "
-                  f"pipeline/evergreen_shorts.py or extend the channel's roadmap.", flush=True)
+                  f"pipeline/evergreen_shorts.py, extend the channel's roadmap, "
+                  f"or add a passage read and approved in "
+                  f"pipeline/passage_supply.py.", flush=True)
 
     def replenish_shorts_queue(self, min_ready: int = 6) -> list[dict[str, Any]]:
         """Top this channel's ready Shorts up to `min_ready`.
 
         In order: standalone Shorts on the channel's evergreen passages, then
         companions of its queued and published long-forms, then standalone Shorts
-        on roadmap passages that have no long-form yet, and — only when both of
-        those lists are empty — on the passages a person approved for the channel
+        on roadmap passages that have no long-form yet, and — when the roadmap
+        is empty or thin — on the passages a person approved for the channel
         (`pipeline/evergreen_shorts.py`, `pipeline/passage_supply.py`). A channel
         publishes five Shorts a day and one long-form, so companions alone can no
         longer keep the queue fed.

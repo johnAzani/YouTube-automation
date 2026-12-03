@@ -129,3 +129,82 @@ def test_the_arc_is_the_size_the_renderer_requires():
     spec = ps.build_spec("prayer2", "Psalm 19:14")
     assert len(spec["scenes"]) == len(spec["captions"]) == len(spec["stock_queries"])
     assert 6 <= len(spec["scenes"]) <= 10
+
+
+# --------------------------------------------------------------------------- #
+# The narration has to fit the renderer, and the passage is read out once.
+#
+# On 1 December 2026 four channels (The Midnight Watch, The Provision Table,
+# The Covenant Shield and The Guided Path) had a manifest count of zero while
+# their roadmaps held 16-20 unused passages each. The cause was not supply and
+# not a missing key: the spec generator pasted the whole passage into a fixed
+# frame, and the passage was also one of the middle lines, so it was spoken
+# twice. A 70-word passage put the narration at 227 words against a ceiling of
+# 165, `validate_spec` refused it, and a channel with no model available could
+# never refill its queue at all.
+# --------------------------------------------------------------------------- #
+def test_the_passage_is_read_out_once_and_not_twice():
+    data = ps.build_spec("prayer8", "Isaiah 51:12-16")
+    spoken = [str(scene["a"]) for scene in data["scenes"]]
+    verse_lines = [line for line in spoken if "reads it again, slowly" in line]
+    assert len(verse_lines) == 1, "the passage is read out more than once"
+
+
+def test_a_long_passage_still_fits_the_length_the_renderer_accepts():
+    """The whole passage does not fit; a part of it does, and it is exact."""
+    from pipeline.short_script import MAX_WORDS, MIN_WORDS
+
+    data = ps.build_spec("prayer8", "Isaiah 51:12-16")
+    words = len(" ".join(str(s["a"]) for s in data["scenes"]).split())
+    assert MIN_WORDS <= words <= MAX_WORDS, f"{words} narration words"
+
+
+def test_a_passage_that_is_too_long_is_quoted_exactly_and_not_changed():
+    """The words are the passage's own: `check_quote` refuses a paraphrase."""
+    from pipeline.scripture_text import quote_problems
+
+    for reference in ("Isaiah 51:12-16", "Luke 12:4-7", "Genesis 45:5-11"):
+        data = ps.build_spec("prayer8", reference)
+        narration = " ".join(str(s["a"]) for s in data["scenes"])
+        assert quote_problems(narration, reference) == [], reference
+
+
+def test_every_channel_can_author_from_the_passages_it_has_left():
+    """The defect that emptied four channels: no candidate could be built."""
+    from pipeline.evergreen_shorts import candidates
+
+    for channel in ("prayer4", "prayer7", "prayer8", "prayer10"):
+        pool = candidates(channel)
+        assert pool, f"{channel} has no passage to author from"
+        built = 0
+        for reference, _source in pool:
+            try:
+                ps.build_spec(channel, reference)
+                built += 1
+            except ShortSpecError:
+                pass
+        assert built >= 2, (
+            f"{channel} could author from {built} of {len(pool)} passages; "
+            "the queue cannot be refilled from what is left")
+
+
+def test_the_closing_line_is_rendered_and_not_dropped():
+    """The line that closes the Short used to never become a scene."""
+    data = ps.build_spec("prayer2", "Psalm 19:14")
+    spoken = " ".join(str(scene["a"]) for scene in data["scenes"])
+    assert "into the rest of your day" in spoken
+
+
+def test_a_failing_passage_does_not_stop_the_pass():
+    """A passage that will not fit is a fact about the passage, not the model.
+
+    Two failures in a row must end the pass only when the service is failing;
+    otherwise the next candidate — which may fit — is never tried, and the
+    channel's queue stays empty.
+    """
+    from pipeline.gemini_brain import _is_passage_defect
+
+    assert _is_passage_defect(
+        ShortSpecError("176 narration words; keep within 90-165")) is True
+    assert _is_passage_defect(RuntimeError("429 RESOURCE_EXHAUSTED")) is False
+    assert _is_passage_defect(TimeoutError("timed out")) is False

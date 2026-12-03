@@ -279,6 +279,14 @@ def candidates(channel_id: str, *, taken_longform_ids: Iterable[str] = (),
     keyword search is offered without that reading. The list is only consulted
     when the two curated lists are empty, so a channel that still has an evergreen
     or roadmap passage keeps its order and its low-pool warning as before.
+
+    One change on 1 December 2026: the corpus is also consulted when the
+    roadmap is *thin* — fewer passages than `LOW_POOL`, the point at which the
+    run says out loud that the lists need more. The Provision Table was left
+    with four roadmap passages and twenty-two approved verses it could not
+    reach, because four is not zero and the rule only opened at zero. The
+    roadmap keeps its order and its priority; the corpus is what is left over
+    when the roadmap cannot keep up.
     """
     from .channels import normalize_channel_id
 
@@ -296,7 +304,7 @@ def candidates(channel_id: str, *, taken_longform_ids: Iterable[str] = (),
                 continue
             seen.add(parts)
             out.append((reference, source))
-    if not out:
+    if not out or sum(1 for _reference, source in out if source == "roadmap") < LOW_POOL:
         from .passage_supply import corpus
 
         for reference in corpus(channel):
