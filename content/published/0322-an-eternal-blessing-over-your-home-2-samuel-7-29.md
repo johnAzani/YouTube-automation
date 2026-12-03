@@ -1,6 +1,6 @@
 ---
 id: '0322'
-title: 'An Eternal Blessing Over Your Home: 2 Samuel 7:29 | The Family Altar'
+title: "Covenant Blessings Over Your Home: 2 Samuel 7:29 | The Family Altar"
 slug: an-eternal-blessing-over-your-home-2-samuel-7-29
 status: published
 channel: prayer5
@@ -84,7 +84,7 @@ originality:
 published_on: "2026-11-25"
 published_at: "2026-11-25T15:46:24Z"
 youtube_video_id: "xFQeWrkg7kU"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -93,6 +93,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-09T19:05:58Z"
 thumbnail_retry_reason: "permission"
+title_before: "An Eternal Blessing Over Your Home: 2 Samuel 7:29 | The Family Altar"
+retitled_at: "2026-12-03"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
