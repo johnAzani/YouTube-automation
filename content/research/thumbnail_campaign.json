@@ -1,37 +1,37 @@
 {
   "schema": 1,
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "concepts": [
     {
-      "concept": "poster",
-      "videos": 24,
-      "impressions": 627,
-      "clicks": 10,
-      "click_rate_percent": 1.59,
+      "concept": "quiet",
+      "videos": 58,
+      "impressions": 945,
+      "clicks": 14,
+      "click_rate_percent": 1.48,
       "measurable": true
     },
     {
-      "concept": "quiet",
-      "videos": 57,
-      "impressions": 596,
+      "concept": "poster",
+      "videos": 27,
+      "impressions": 676,
       "clicks": 10,
-      "click_rate_percent": 1.68,
+      "click_rate_percent": 1.48,
       "measurable": true
     },
     {
       "concept": "hook",
-      "videos": 22,
-      "impressions": 289,
-      "clicks": 9,
-      "click_rate_percent": 3.11,
-      "measurable": false
+      "videos": 23,
+      "impressions": 416,
+      "clicks": 10,
+      "click_rate_percent": 2.4,
+      "measurable": true
     }
   ],
-  "leader": "quiet",
-  "leader_click_rate_percent": 1.68,
+  "leader": "hook",
+  "leader_click_rate_percent": 2.4,
   "min_impressions": 300,
-  "videos_assigned": 103,
-  "videos_in_reach": 11,
+  "videos_assigned": 108,
+  "videos_in_reach": 14,
   "channels_with_reach": [
     "secret-place"
   ],
@@ -44,7 +44,7 @@
     "prayer8",
     "secret-place"
   ],
-  "network_impressions_in_reach_files": 19966,
+  "network_impressions_in_reach_files": 20685,
   "note": "A per-video Test & Compare cannot be opened or read by the Data API; this compares the concepts the rotation put live on different videos of the same channel. A concept under the impression floor is shown and not trusted.",
   "privacy": "Impressions, clicks and a click rate. No revenue, no viewer.",
   "cost_lock": "$0.00 \u2014 reads committed reach files; no API call."
