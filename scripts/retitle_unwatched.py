@@ -85,8 +85,8 @@ def choose(channel_id: str, ledger: Path, *, ask=None, snapshots=None, today=Non
             continue
         entries.append({"file": str(target.path.relative_to(ROOT)) if target.path.is_relative_to(ROOT)
                         else str(target.path),
-                        "video_id": target.video_id, "old_title": target.title,
-                        "new_title": title, "date": stamp})
+                        "video_id": target.video_id, "channel": target.channel,
+                        "old_title": target.title, "new_title": title, "date": stamp})
         print(f"::notice title=New title ({channel_id})::{target.video_id} "
               f"({target.views} views in {target.age_days} days): "
               f"'{target.title}' -> '{title}'")
@@ -94,7 +94,14 @@ def choose(channel_id: str, ledger: Path, *, ask=None, snapshots=None, today=Non
     return entries
 
 
-def apply(ledger: Path, root: Path = ROOT) -> list[str]:
+def apply(ledger: Path, root: Path = ROOT, *, published_dir: Path | None = None,
+          queue_dir: Path | None = None) -> list[str]:
+    """Recheck identity and title rules against the tree being committed."""
+    from pipeline.gemini_brain import extract_scripture_reference
+    from pipeline.queue_titles import variety_without
+    from pipeline.script_doc import parse_script
+    from pipeline.scripture_text import exists as scripture_exists
+
     try:
         entries = json.loads(ledger.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
@@ -103,6 +110,38 @@ def apply(ledger: Path, root: Path = ROOT) -> list[str]:
     for entry in entries:
         path = Path(entry["file"])
         path = path if path.is_absolute() else root / path
+        try:
+            doc = parse_script(path)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[retitle] {path.name}: unreadable receipt ({exc})", file=sys.stderr)
+            continue
+        channel = normalize_channel_id(doc.channel)
+        if (not entry.get("video_id") or not entry.get("channel")
+                or str(doc.meta.get("youtube_video_id") or "").strip() != str(entry["video_id"])
+                or channel != entry["channel"]):
+            print(f"[retitle] {path.name}: video or channel changed since selection", file=sys.stderr)
+            continue
+        if (str(doc.status).lower() != "published" or doc.format == "short"
+                or "faith" not in str(doc.meta.get("niche") or "").lower()
+                or doc.meta.get("receipt_recovered_from_youtube")
+                or str(doc.meta.get("youtube_status") or "") == "deleted_or_missing"
+                or str(doc.id) in retitle._pinned_title_ids()):
+            print(f"[retitle] {path.name}: receipt is no longer eligible", file=sys.stderr)
+            continue
+        reference = extract_scripture_reference(doc)
+        if (not reference or not scripture_exists(reference)
+                or reference.lower() not in str(doc.title).lower().replace("–", "-")):
+            print(f"[retitle] {path.name}: no verifiable reference in the current title", file=sys.stderr)
+            continue
+        name = get_channel(channel).display_name
+        variety = variety_without(doc.title, channel, published_dir=published_dir,
+                                  queue_dir=queue_dir)
+        problems = retitle.title_problems(entry["new_title"], reference, name,
+                                          doc.title, variety)
+        if problems:
+            print(f"[retitle] {path.name}: refused on re-check: {'; '.join(problems[:3])}",
+                  file=sys.stderr)
+            continue
         outcome = retitle.apply_ledger_entry(path, entry)
         print(f"[retitle] {path.name}: {outcome}", file=sys.stderr)
         if outcome == "stamped":
