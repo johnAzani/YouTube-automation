@@ -119,10 +119,10 @@ def test_only_this_channels_queued_titles_are_audited(tmp_path):
         _published(published, f"007{number}-live", f"{need}: Psalm 4:{number + 1}",
                    channel="prayer2", day=f"2026-11-0{number + 1}")
     _queued(queue, "0810-q", "Prayer for a Quiet Heart: Psalm 4:8")
-    _queued(queue, "0072-q", "When the Day Begins Wrong: Psalm 4:8", channel="prayer2")
+    _queued(queue, "0073-q", "When the Day Begins Wrong: Psalm 4:8", channel="prayer2")
 
     assert [f.job_id for f in queue_titles.failing("prayer2", published_dir=published,
-                                                   queue_dir=queue)] == ["0072"]
+                                                   queue_dir=queue)] == ["0073"]
     assert queue_titles.failing("prayer10", published_dir=published, queue_dir=queue) == []
 
 
@@ -285,7 +285,7 @@ def test_the_command_prints_the_paths_it_changed(tmp_path, monkeypatch, capsys):
     assert len(entries) == 1
     capsys.readouterr()
 
-    changed = cli.apply(ledger)
+    changed = cli.apply(ledger, published_dir=published, queue_dir=queue)
     assert len(changed) == 2, "the script and the worksheet it is bound to"
     assert changed[0].endswith("0810-q.md") and changed[1].endswith("0810-q.md")
     # The queue is clean afterwards.
@@ -322,7 +322,7 @@ def test_the_measure_shows_zero_once_the_backlog_is_cleared(tmp_path, monkeypatc
     ledger = tmp_path / "ledger.json"
     cli.choose("prayer10", ledger, ask=lambda prompt: "Prayer for a Heavy Night: Psalm 4:8",
                published_dir=published, queue_dir=queue)
-    cli.apply(ledger)
+    cli.apply(ledger, published_dir=published, queue_dir=queue)
     rows = cp.measure(today=None, published_dir=published, queue_dir=queue)
     guided = next(row for row in rows if row.channel == "prayer10")
     assert guided.queued_refused == 0
@@ -342,3 +342,25 @@ def test_the_gate_still_refuses_a_title_that_reads_like_the_others(tmp_path):
     ok = retitle.title_problems("Prayer for a Heavy Night: Psalm 4:8", "Psalm 4:8", PATH,
                                 "When the Dark Feels Heavy: Psalm 4:8", variety)
     assert ok == []
+
+
+def test_already_published_queue_copy_is_not_offered_for_retitle(tmp_path):
+    published, queue = _tired_channel(tmp_path)
+    # A receipt with the same globally unique job id blocks even under a new
+    # filename and even if the receipt cannot be parsed.
+    (published / '0810-renamed.md').write_text('unreadable')
+    assert queue_titles.failing('prayer10', published_dir=published, queue_dir=queue) == []
+    assert queue_titles.published_collision(queue / '0810-q.md', published).name == '0810-renamed.md'
+
+
+def test_receipt_arriving_between_choose_and_apply_blocks_retitle(tmp_path, capsys):
+    published, queue = _tired_channel(tmp_path)
+    ledger = tmp_path / 'ledger.json'
+    cli.choose('prayer10', ledger, ask=lambda prompt: 'Prayer for a Heavy Night: Psalm 4:8',
+               published_dir=published, queue_dir=queue)
+    path = queue / '0810-q.md'
+    before = path.read_text()
+    (published / '0810-renamed.md').write_text('unreadable')
+    assert cli.apply(ledger, published_dir=published, queue_dir=queue) == []
+    assert path.read_text() == before
+    assert 'published receipt' in capsys.readouterr().err

@@ -151,6 +151,11 @@ def apply(ledger: Path, root: Path = ROOT, *, today: datetime | None = None,
         if not path.is_file():
             print(f"[queue-titles] {path.name}: queued script not found", file=sys.stderr)
             continue
+        collision = queue_titles.published_collision(path, published_dir)
+        if collision is not None:
+            print(f"[queue-titles] {path.name}: published receipt {collision.name} exists; "
+                  "not retitling the queue copy", file=sys.stderr)
+            continue
         try:
             doc = parse_script(path)
         except Exception as exc:  # noqa: BLE001

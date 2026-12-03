@@ -1,6 +1,6 @@
 ---
 id: '0133'
-title: 'When Exhaustion Pulls You Under: Jeremiah 31:25-26 | The Secret Place'
+title: "Prayer for a Weary Soul at Night: Jeremiah 31:25-26 | The Secret Place"
 slug: when-exhaustion-pulls-you-under-jeremiah-31-25-26
 status: approved
 channel: secret-place
@@ -71,6 +71,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Exhaustion Pulls You Under: Jeremiah 31:25-26 | The Secret Place"
+queue_title_fixed_at: "2026-12-03"
 ---
 
 ## Scene 1 — The Room at Night and the Weight of the Day
