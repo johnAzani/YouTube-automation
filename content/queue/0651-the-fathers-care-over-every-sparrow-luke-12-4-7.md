@@ -1,6 +1,6 @@
 ---
 id: '0651'
-title: 'The Father''s Care Over Every Sparrow: Luke 12:4-7'
+title: "When Opposition Tests Your Faith: Luke 12:4-7 | The Covenant Shield"
 slug: the-fathers-care-over-every-sparrow-luke-12-4-7
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "The Father's Care Over Every Sparrow: Luke 12:4-7"
+queue_title_fixed_at: "2026-12-03"
 ---
 
 ## Scene 1 — The Strong Tower Against Every Shadow
