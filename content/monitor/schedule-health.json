@@ -51,8 +51,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-03T21:31:36.370751+00:00",
-  "last_run_at": "2026-12-03T21:30:42+00:00",
+  "generated_at": "2026-12-03T21:35:56.170293+00:00",
+  "last_run_at": "2026-12-03T21:35:01+00:00",
   "on_time": [
     {
       "late_minutes": 18,
@@ -90,9 +90,9 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 7,
+      "late_minutes": 10,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-03T18:54:50+00:00",
+      "ran_at": "2026-12-03T18:57:26+00:00",
       "slot": "2026-12-03T18:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
