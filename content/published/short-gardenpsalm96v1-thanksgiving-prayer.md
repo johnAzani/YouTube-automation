@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE WONDER OF GOD", "A PRAYER OF PRAISE", "PSALM 96:1-4", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-03T02:19:57Z"
+thumbnail_retry_after: "2026-12-10T06:36:16Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The confusion in your heart is still here. O sing unto the LORD a new song: sing unto the LORD, all the earth. Sing unto the LORD, bless his name; show forth his salvation from day to day. Declare his glory among the heathen, his wonders among all people. For the LORD is great, and greatly to be praised: he is to be feared above all gods. Lord, help me trust Your greatness when my own path remains hidden and unclear. Amen, even when the confusion in your heart is still here.

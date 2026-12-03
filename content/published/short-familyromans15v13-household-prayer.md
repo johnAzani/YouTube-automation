@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["ROMANS 15:13", "FILL YOUR HOME WITH", "JOY AND PEACE", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-03T02:19:49Z"
+thumbnail_retry_after: "2026-12-10T06:36:09Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Weariness sits beside you at this table. Hear God's Word from Romans chapter fifteen verse thirteen. Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost. Heavenly Father, fill this home with your joy when our strength feels small. Grant our household deep peace in believing, removing every quiet fear tonight. Let your Holy Spirit pour fresh hope into every room of this home. Guard our loved ones and anchor our hearts in your steady grace. Amen. Weariness sits beside you at this table.
