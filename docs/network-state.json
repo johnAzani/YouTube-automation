@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:43:06Z",
+  "generated_at": "2026-12-03T16:45:14Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1139,
+    "published_total": 1140,
     "published_longform": 375,
-    "published_shorts": 764,
-    "public_total": 1137,
+    "published_shorts": 765,
+    "public_total": 1138,
     "queued_longform": 181,
-    "queued_shorts": 38,
+    "queued_shorts": 37,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 119,
+        "published_total": 120,
         "published_longform": 41,
-        "published_shorts": 78,
-        "thumbnail_pending": 118,
-        "public_total": 119,
+        "published_shorts": 79,
+        "thumbnail_pending": 119,
+        "public_total": 120,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJEREMIAH1V19",
-        "title": "Pray This Jeremiah 1:19 Midnight Prayer | When Battles Follow You In #Shorts",
+        "id": "SHORT-MIDNIGHTJOSHUA10V25",
+        "title": "Pray This Joshua 10:25 Midnight Prayer | A Short Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "0YJd136w72o",
-        "watch_url": "https://www.youtube.com/shorts/0YJd136w72o",
+        "youtube_video_id": "9aTyFRVvgJ0",
+        "watch_url": "https://www.youtube.com/shorts/9aTyFRVvgJ0",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T12:39:23Z"
+        "published_at": "2026-12-03T16:43:41Z"
       },
       "next_queued_longform": {
         "id": "0241",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightjoshua10v25",
-        "scripture": "Joshua 10:25",
+        "short": "short-midnightjoshua1v6",
+        "scripture": "Joshua 1:6",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJOSHUA10V25",
+      "slug": "short-midnightjoshua10v25-midnight-prayer",
+      "file": "short-midnightjoshua10v25-midnight-prayer.md",
+      "title": "Pray This Joshua 10:25 Midnight Prayer | A Short Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T16:43:41Z",
+      "youtube_video_id": "9aTyFRVvgJ0",
+      "watch_url": "https://www.youtube.com/shorts/9aTyFRVvgJ0",
+      "youtu_be_url": "https://youtu.be/9aTyFRVvgJ0",
+      "shorts_url": "https://www.youtube.com/shorts/9aTyFRVvgJ0",
+      "studio_url": "https://studio.youtube.com/video/9aTyFRVvgJ0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9aTyFRVvgJ0/hqdefault.jpg",
+      "thumb_text": "JOSHUA 10:25 PRAYER \u00b7 JOSHUA 10:25",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 654
+    },
     {
       "id": "SHORT-PROVISIONPROVERBS22V4",
       "slug": "short-provisionproverbs22v4-stewardship-prayer",
@@ -30517,17 +30541,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightjoshua10v25",
-        "file": "0000-short-midnightjoshua10v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Joshua 10:25",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightjoshua1v6",
