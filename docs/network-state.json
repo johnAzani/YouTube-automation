@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:13:54Z",
+  "generated_at": "2026-12-03T07:22:24Z",
   "monitor_generated_at": "2026-12-03T07:12:05.409113+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1110,
+    "published_total": 1111,
     "published_longform": 367,
-    "published_shorts": 743,
-    "public_total": 1108,
+    "published_shorts": 744,
+    "public_total": 1109,
     "queued_longform": 185,
-    "queued_shorts": 92,
+    "queued_shorts": 89,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 117,
+        "published_total": 118,
         "published_longform": 41,
-        "published_shorts": 76,
-        "thumbnail_pending": 116,
-        "public_total": 117,
+        "published_shorts": 77,
+        "thumbnail_pending": 117,
+        "public_total": 118,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "0240",
-        "title": "When the Storm Hits the Fourth Watch: Matthew 14:25-27",
-        "format": "longform",
-        "youtube_video_id": "v0x5E8bOvlk",
-        "watch_url": "https://youtu.be/v0x5E8bOvlk",
+        "id": "SHORT-MIDNIGHTEPHESIANS6V18",
+        "title": "Pray This Ephesians 6:18 Midnight Prayer | A Short Prayer #Shorts",
+        "format": "short",
+        "youtube_video_id": "XPRCFmLRHXU",
+        "watch_url": "https://www.youtube.com/shorts/XPRCFmLRHXU",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T01:48:59Z"
+        "published_at": "2026-12-03T07:21:05Z"
       },
       "next_queued_longform": {
         "id": "0241",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnight1chronicles28v20",
-        "scripture": "1 Chronicles 28:20",
+        "short": "short-midnightjeremiah1v19",
+        "scripture": "Jeremiah 1:19",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTEPHESIANS6V18",
+      "slug": "short-midnightephesians6v18-midnight-prayer",
+      "file": "short-midnightephesians6v18-midnight-prayer.md",
+      "title": "Pray This Ephesians 6:18 Midnight Prayer | A Short Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T07:21:05Z",
+      "youtube_video_id": "XPRCFmLRHXU",
+      "watch_url": "https://www.youtube.com/shorts/XPRCFmLRHXU",
+      "youtu_be_url": "https://youtu.be/XPRCFmLRHXU",
+      "shorts_url": "https://www.youtube.com/shorts/XPRCFmLRHXU",
+      "studio_url": "https://studio.youtube.com/video/XPRCFmLRHXU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XPRCFmLRHXU/hqdefault.jpg",
+      "thumb_text": "EPHESIANS 6:18 \u00b7 PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 640
+    },
     {
       "id": "SHORT-FAMILYTITUS2V2",
       "slug": "short-familytitus2v2-household-prayer",
@@ -30192,39 +30216,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnight1chronicles28v20",
-        "file": "0000-short-midnight1chronicles28v20.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 28:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightephesians6v18",
-        "file": "0000-short-midnightephesians6v18.yml",
-        "companion_longform_id": "",
-        "scripture": "Ephesians 6:18",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightjeremiah15v20",
-        "file": "0000-short-midnightjeremiah15v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 15:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightjeremiah1v19",
