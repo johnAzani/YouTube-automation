@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:19:12Z",
+  "generated_at": "2026-12-03T16:43:06Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1138,
+    "published_total": 1139,
     "published_longform": 375,
-    "published_shorts": 763,
-    "public_total": 1136,
+    "published_shorts": 764,
+    "public_total": 1137,
     "queued_longform": 181,
-    "queued_shorts": 39,
+    "queued_shorts": 38,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 105,
+        "published_total": 106,
         "published_longform": 37,
-        "published_shorts": 68,
+        "published_shorts": 69,
         "thumbnail_pending": 0,
-        "public_total": 105,
+        "public_total": 106,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0536",
-        "title": "Restoration of What Was Lost: Joel 2:25-26 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "S19UVfkyHts",
-        "watch_url": "https://youtu.be/S19UVfkyHts",
+        "id": "SHORT-PROVISIONPROVERBS22V4",
+        "title": "Pray This Proverbs 22:4 Prayer for Open Doors & Provision | When Effort Yields Nothing #Shorts",
+        "format": "short",
+        "youtube_video_id": "7NyFEF6pDBA",
+        "watch_url": "https://www.youtube.com/shorts/7NyFEF6pDBA",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T13:20:28Z"
+        "published_at": "2026-12-03T16:41:40Z"
       },
       "next_queued_longform": {
         "id": "0537",
@@ -456,8 +456,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionproverbs22v4",
-        "scripture": "Proverbs 22:4",
+        "short": "short-provisionpsalm65v9",
+        "scripture": "Psalm 65:9-10",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONPROVERBS22V4",
+      "slug": "short-provisionproverbs22v4-stewardship-prayer",
+      "file": "short-provisionproverbs22v4-stewardship-prayer.md",
+      "title": "Pray This Proverbs 22:4 Prayer for Open Doors & Provision | When Effort Yields Nothing #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T16:41:40Z",
+      "youtube_video_id": "7NyFEF6pDBA",
+      "watch_url": "https://www.youtube.com/shorts/7NyFEF6pDBA",
+      "youtu_be_url": "https://youtu.be/7NyFEF6pDBA",
+      "shorts_url": "https://www.youtube.com/shorts/7NyFEF6pDBA",
+      "studio_url": "https://studio.youtube.com/video/7NyFEF6pDBA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7NyFEF6pDBA/hqdefault.jpg",
+      "thumb_text": "PROVERBS 22:4 \u00b7 BY HUMILITY AND FEAR",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 627
+    },
     {
       "id": "0955",
       "slug": "strength-to-walk-on-high-places-habakkuk-3-19",
@@ -30570,17 +30594,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionproverbs22v4",
-        "file": "0000-short-provisionproverbs22v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 22:4",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionpsalm65v9",
