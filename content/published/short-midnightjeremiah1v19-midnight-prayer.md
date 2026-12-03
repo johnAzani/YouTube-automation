@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THEY SHALL NOT", "PREVAIL OVER YOU", "JEREMIAH 1:19", "MIDNIGHT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-10T14:10:30Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The battle followed you into this quiet room. You carried the opposition past midnight, waiting for your racing thoughts to yield. Receive the steadfast word written for your defense: And they shall fight against thee; but they shall not prevail against thee; for I am with thee, saith the LORD, to deliver thee. Lord, stand guard around this weary heart in the dark watch. Silence the voices that threaten to overwhelm us before dawn. You see every pressure contending against our faith tonight; break its grip and prove Your deliverance. We rest inside Your unshakeable peace, Amen. The battle followed you into this quiet room.

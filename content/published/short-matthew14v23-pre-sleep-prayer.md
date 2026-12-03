@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["MATTHEW 14:23", "EVENING PRAYER", "LEAVE THE NOISE BEHIND", "SLEEP IN PEACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Every demand on your time has ended. Jesus also stepped away from the crowd into the quiet night. And when he had sent the multitudes away, he went up into a mountain apart to pray: and when the evening was come, he was there alone. Father, as this quiet room grows still, I step away from every heavy expectation. I bring my tired spirit into your peaceful presence, leaving all the noise behind. Quiet my racing thoughts, cover my heart with your rest, and guard my sleep tonight. In Jesus' name, Amen. Every demand on your time has ended.

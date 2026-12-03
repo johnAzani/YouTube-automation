@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MIDNIGHT WATCH", "PSALM 46:10", "BE STILL", "AND KNOW"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-03T11:47:52Z"
+thumbnail_retry_after: "2026-12-10T14:10:30Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your racing thoughts demand an answer tonight. Yet God speaks into the quiet of this late hour. His holy word declares: Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth. Father, as midnight settles, we surrender the heavy urge to fix everything ourselves. Quiet the relentless storm within our minds. Help us lay down our striving, knowing You reign over every circumstance beyond our control. Establish Your perfect peace in this silent room right now. Lord, we trust Your sovereignty when our strength gives out. Amen. Your racing thoughts can rest.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["STRENGTHEN", "YOUR HOME", "EPHESIANS 3:14", "FAMILY PRAYER"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-03T11:47:54Z"
+thumbnail_retry_after: "2026-12-10T14:10:33Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Sitting at your kitchen table worrying if your household will weather this storm, listen. For this cause I bow my knees unto the Father of our Lord Jesus Christ, Of whom the whole family in heaven and earth is named, That he would grant you, according to the riches of his glory, to be strengthened with might by his Spirit in the inner man; Lord God, fortify this home with Your Holy Spirit. Strengthen each heart under this roof, Root our family deeply in Your endless love, and grant us Your heavenly peace today. Amen. Subscribe to cover your home in prayer.
