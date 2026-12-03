@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:26:15Z",
+  "generated_at": "2026-12-03T21:27:16Z",
   "monitor_generated_at": "2026-12-03T19:48:40.054092+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1156,
-    "published_longform": 376,
-    "published_shorts": 780,
-    "public_total": 1154,
-    "queued_longform": 183,
+    "published_total": 1158,
+    "published_longform": 377,
+    "published_shorts": 781,
+    "public_total": 1156,
+    "queued_longform": 182,
     "queued_shorts": 24,
     "automations_ok": 15,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
-        "published_longform": 41,
-        "published_shorts": 94,
+        "published_total": 137,
+        "published_longform": 42,
+        "published_shorts": 95,
         "thumbnail_pending": 1,
-        "public_total": 134,
-        "queued_longform": 26,
+        "public_total": 136,
+        "queued_longform": 25,
         "queued_other": 5,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-EZEKIEL34V25",
-        "title": "Say This Ezekiel 34:25 Prayer Before You Sleep | When Night Feels Unsafe #Shorts",
-        "format": "short",
-        "youtube_video_id": "DYZReyR8S6M",
-        "watch_url": "https://www.youtube.com/shorts/DYZReyR8S6M",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T16:47:25Z"
-      },
-      "next_queued_longform": {
         "id": "0126",
         "title": "Counting Your Blessings Before You Sleep: Psalm 103:1-5",
-        "words": 1686,
+        "format": "longform",
+        "youtube_video_id": "KD-wvpqKaD4",
+        "watch_url": "https://youtu.be/KD-wvpqKaD4",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T21:26:00Z"
+      },
+      "next_queued_longform": {
+        "id": "0127",
+        "title": "Return Unto Thy Rest: Psalm 116:7 | The Secret Place",
+        "words": 1152,
         "status": "approved"
       },
       "next_queued_short": {
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0126",
+      "slug": "counting-your-blessings-before-you-sleep-psalm-103-1-5",
+      "file": "0126-counting-your-blessings-before-you-sleep-psalm-103-1-5.md",
+      "title": "Counting Your Blessings Before You Sleep: Psalm 103:1-5",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T21:26:00Z",
+      "youtube_video_id": "KD-wvpqKaD4",
+      "watch_url": "https://youtu.be/KD-wvpqKaD4",
+      "youtu_be_url": "https://youtu.be/KD-wvpqKaD4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/KD-wvpqKaD4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/KD-wvpqKaD4/hqdefault.jpg",
+      "thumb_text": "CROWNED WITH MERCY",
+      "thumbnail_pending": false,
+      "duration_label": "11m 06s",
+      "words": 1686
+    },
+    {
       "id": "0435",
       "slug": "when-you-have-seen-great-and-sore-troubles-psalm-71-20-21",
       "file": "0435-when-you-have-seen-great-and-sore-troubles-psalm-71-20-21.md",
@@ -752,6 +776,30 @@
       "thumbnail_pending": true,
       "duration_label": "46s",
       "words": 648
+    },
+    {
+      "id": "SHORT-PSALM16V9",
+      "slug": "short-psalm16v9-pre-sleep-prayer",
+      "file": "short-psalm16v9-pre-sleep-prayer.md",
+      "title": "Say This Psalm 16:9 Prayer Before You Sleep | Night Prayer #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T20:10:50Z",
+      "youtube_video_id": "XWHT0VMYfCI",
+      "watch_url": "https://www.youtube.com/shorts/XWHT0VMYfCI",
+      "youtu_be_url": "https://youtu.be/XWHT0VMYfCI",
+      "shorts_url": "https://www.youtube.com/shorts/XWHT0VMYfCI",
+      "studio_url": "https://studio.youtube.com/video/XWHT0VMYfCI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XWHT0VMYfCI/hqdefault.jpg",
+      "thumb_text": "MY FLESH SHALL \u00b7 REST IN HOPE",
+      "thumbnail_pending": false,
+      "duration_label": "60s",
+      "words": 629
     },
     {
       "id": "SHORT-SHIELDPSALM71V1",
@@ -28440,19 +28488,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0126",
-        "slug": "counting-your-blessings-before-you-sleep-psalm-103-1-5",
-        "file": "0126-counting-your-blessings-before-you-sleep-psalm-103-1-5.md",
-        "title": "Counting Your Blessings Before You Sleep: Psalm 103:1-5",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1686
       },
       {
         "id": "0127",

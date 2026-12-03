@@ -1,0 +1,343 @@
+{
+  "key": "short-psalm16v9",
+  "channel": "secret-place",
+  "psalm": 16,
+  "title": [
+    "REST IN HOPE",
+    "A BEDTIME PRAYER"
+  ],
+  "poster": [
+    "MY FLESH SHALL",
+    "REST IN HOPE",
+    "PSALM 16:9",
+    "NIGHT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm lake night moonlight subtle dark",
+    "cozy warm dimly lit room night lantern",
+    "quiet night sky stars soft dark woods",
+    "gentle glowing candle dark peaceful room",
+    "peaceful evening forest dim moonlight canopy",
+    "still waters night reflections peaceful",
+    "calm candle light dark quiet background",
+    "night sky peaceful horizon soft twilight"
+  ],
+  "scenes": [
+    {
+      "a": "The worries of this day are heavy tonight.",
+      "img": "short-psalm16v9-scene-01.jpg",
+      "kicker": "HEAVY TONIGHT",
+      "sub": "THE WORRIES OF THIS DAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You carry a tired mind into the quiet, wondering if peace will ever come.",
+      "img": "short-psalm16v9-scene-02.jpg",
+      "kicker": "TIRED MIND",
+      "sub": "SEEKING PEACE IN THE QUIET",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the words of Psalm 16, verse 9:",
+      "img": "short-psalm16v9-scene-03.jpg",
+      "kicker": "GOD SPEAKS",
+      "sub": "PSALM 16 VERSE 9",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Therefore my heart is glad, and my glory rejoiceth: my flesh also shall rest in hope.",
+      "img": "short-psalm16v9-scene-04.jpg",
+      "kicker": "REST IN HOPE",
+      "sub": "MY FLESH SHALL REST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, as the room grows dark, quiet every anxious thought that keeps me awake.",
+      "img": "short-psalm16v9-scene-05.jpg",
+      "kicker": "QUIET THOUGHTS",
+      "sub": "AS THE ROOM GROWS DARK",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Settle my heart in Your unfailing presence, and loosen the tension I have held since morning.",
+      "img": "short-psalm16v9-scene-06.jpg",
+      "kicker": "UNFAILING PRESENCE",
+      "sub": "LOOSEN THE DAY'S TENSION",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "I surrender my burdens into Your faithful hands, trusting You to guard my sleep.",
+      "img": "short-psalm16v9-scene-07.jpg",
+      "kicker": "FAITHFUL HANDS",
+      "sub": "GUARD MY SLEEP TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "In gladness and hope, I rest tonight. Amen. The worries of this day are heavy tonight.",
+      "img": "short-psalm16v9-scene-08.jpg",
+      "kicker": "GLADNESS AND HOPE",
+      "sub": "RESTING IN HIS CARE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The worries of this day are heavy tonight."
+    ],
+    [
+      3,
+      8,
+      "You carry a tired mind into the quiet, wondering if peace will ever come."
+    ],
+    [
+      8,
+      14,
+      "Listen to the words of Psalm 16, verse 9:"
+    ],
+    [
+      14,
+      22,
+      "Therefore my heart is glad, and my glory rejoiceth: my flesh also shall rest in hope."
+    ],
+    [
+      22,
+      28,
+      "Lord, as the room grows dark, quiet every anxious thought that keeps me awake."
+    ],
+    [
+      28,
+      35,
+      "Settle my heart in Your unfailing presence, and loosen the tension I have held since morning."
+    ],
+    [
+      35,
+      42,
+      "I surrender my burdens into Your faithful hands, trusting You to guard my sleep."
+    ],
+    [
+      42,
+      48,
+      "In gladness and hope, I rest tonight. Amen. The worries of this day are heavy tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE WORRIES OF THIS DAY",
+        "ARE HEAVY TONIGHT"
+      ],
+      [
+        "HEAVY",
+        "TONIGHT"
+      ],
+      "PSALM 16 : 9"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU CARRY A TIRED MIND",
+        "INTO THE QUIET"
+      ],
+      [
+        "TIRED",
+        "QUIET"
+      ],
+      "PSALM 16 : 9"
+    ],
+    [
+      8,
+      14,
+      [
+        "LISTEN TO THE WORDS OF",
+        "PSALM 16 VERSE 9"
+      ],
+      [
+        "WORDS",
+        "PSALM"
+      ],
+      "PSALM 16 : 9"
+    ],
+    [
+      14,
+      22,
+      [
+        "MY HEART IS GLAD",
+        "AND MY GLORY REJOICETH",
+        "MY FLESH SHALL REST IN HOPE"
+      ],
+      [
+        "GLAD",
+        "REST",
+        "HOPE"
+      ],
+      "PSALM 16 : 9"
+    ],
+    [
+      22,
+      28,
+      [
+        "QUIET EVERY ANXIOUS THOUGHT",
+        "THAT KEEPS ME AWAKE"
+      ],
+      [
+        "QUIET",
+        "ANXIOUS"
+      ],
+      "PSALM 16 : 9"
+    ],
+    [
+      28,
+      35,
+      [
+        "SETTLE MY HEART IN YOUR",
+        "UNFAILING PRESENCE"
+      ],
+      [
+        "SETTLE",
+        "PRESENCE"
+      ],
+      "PSALM 16 : 9"
+    ],
+    [
+      35,
+      42,
+      [
+        "I SURRENDER MY BURDENS",
+        "INTO YOUR FAITHFUL HANDS"
+      ],
+      [
+        "SURRENDER",
+        "FAITHFUL"
+      ],
+      "PSALM 16 : 9"
+    ],
+    [
+      42,
+      48,
+      [
+        "IN GLADNESS AND HOPE",
+        "I REST TONIGHT"
+      ],
+      [
+        "GLADNESS",
+        "HOPE"
+      ],
+      "PSALM 16 : 9"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The worries of this day are heavy tonight.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "TONIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You carry a tired mind into the quiet, wondering if peace will ever come.",
+      "kind": "phrase",
+      "words": [
+        "TIRED",
+        "MIND"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Therefore my heart is glad, and my glory rejoiceth: my flesh also shall rest in hope.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "IN",
+        "HOPE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, as the room grows dark, quiet every anxious thought that keeps me awake.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "THOUGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Settle my heart in Your unfailing presence, and loosen the tension I have held since morning.",
+      "kind": "phrase",
+      "words": [
+        "UNFAILING",
+        "PRESENCE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "I surrender my burdens into Your faithful hands, trusting You to guard my sleep.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "HANDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In gladness and hope, I rest tonight. Amen. The worries of this day are heavy tonight.",
+      "kind": "phrase",
+      "words": [
+        "GLADNESS",
+        "HOPE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 16:9"
+}

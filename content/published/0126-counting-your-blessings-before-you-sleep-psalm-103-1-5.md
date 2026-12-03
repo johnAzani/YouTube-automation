@@ -2,7 +2,7 @@
 id: '0126'
 title: 'Counting Your Blessings Before You Sleep: Psalm 103:1-5'
 slug: counting-your-blessings-before-you-sleep-psalm-103-1-5
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-03"
+published_at: "2026-12-03T21:26:00Z"
+youtube_video_id: "KD-wvpqKaD4"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 665.88
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Call
