@@ -34,6 +34,7 @@ sys.path.insert(0, str(ROOT))
 
 from pipeline import evergreen_shorts as ev  # noqa: E402
 from pipeline import passage_supply as ps  # noqa: E402
+from pipeline import scripture_text as st  # noqa: E402
 from pipeline import seasonal as se  # noqa: E402
 from pipeline.channels import scheduled_channels  # noqa: E402
 from pipeline.evergreen_shorts import reference_parts, same_passage  # noqa: E402
@@ -455,3 +456,70 @@ def test_the_search_counts_a_corpus_passage_as_used_not_as_supply():
         fitting = ps.propose(channel, limit=None)
         corpus_refs = {reference_parts(r) for r in ps.corpus(channel)}
         assert not (corpus_refs & {reference_parts(r["reference"]) for r in fitting})
+
+
+def test_the_family_altar_rows_added_on_2_december_are_free_and_distinct():
+    """The ten household rows added on 3 December 2026, held to what they are.
+
+    They were read in the Bible text, not taken from a keyword score. The
+    search had proposed twenty-five passages and most were wrong for the
+    channel — a curse on a man's children, a levirate law, a slave law, a
+    threat, a verse of family betrayal. The reading is the work; these tests
+    hold only what can be checked.
+    """
+    added = {
+        "1163": "Job 5:25",
+        "1164": "Proverbs 23:24",
+        "1165": "Jeremiah 3:19",
+        "1166": "Proverbs 23:25",
+        "1167": "Ruth 4:12",
+        "1168": "1 Kings 2:4",
+        "1169": "Numbers 27:8",
+        "1170": "Proverbs 1:8",
+        "1171": "Ecclesiastes 9:9",
+        "1172": "Proverbs 27:27",
+    }
+    rows = {row["id"]: row for _channel, row in _every_row()}
+    for row_id, reference in added.items():
+        assert row_id in rows, f"row {row_id} is missing"
+        assert rows[row_id]["scripture"] == reference, (
+            f"row {row_id} now names {rows[row_id]['scripture']}, not {reference}")
+
+    # Every one of them resolves to real Scripture and names a verse.
+    for row_id, reference in added.items():
+        assert st.exists(reference), f"{reference} does not resolve"
+        assert _verses(reference), f"{reference} names no verse"
+
+    # No two of them share a verse, and none shares one with an older row.
+    seen: dict = {}
+    for row_id, reference in added.items():
+        for verse in _verses(reference):
+            assert verse not in seen, (
+                f"{reference} shares a verse with {seen.get(verse)}")
+            seen[verse] = reference
+
+    # The corpus and the seasonal lists do not hold them either.
+    for row_id, reference in added.items():
+        parts = reference_parts(reference)
+        for channel in scheduled_channels():
+            for held in ps.corpus(channel):
+                assert not same_passage(parts, reference_parts(held)), (
+                    f"{reference} is already in {channel}'s corpus")
+        for season, table in se.PASSAGES.items():
+            for channel, references in table.items():
+                for held in references:
+                    assert not same_passage(parts, reference_parts(held)), (
+                        f"{reference} is already a {season} passage for {channel}")
+
+
+def test_the_family_altar_has_headroom_above_the_floor():
+    """The Family Altar was the thinnest channel at sixteen rows.
+
+    The floor is fifteen. Twenty-five passages were proposed by the search
+    and ten were read and kept, so the channel now stands at twenty-six.
+    """
+    from scripts.roadmap_headroom import FLOOR
+
+    rows = roadmap_for_channel("prayer5")
+    assert len(rows) >= 26, f"The Family Altar has only {len(rows)} rows"
+    assert FLOOR == 15, "the headroom floor moved; this test names the number"

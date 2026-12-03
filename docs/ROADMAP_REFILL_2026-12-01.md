@@ -364,3 +364,76 @@ the floor with margin: 1 Chronicles 17:27, 1 Chronicles 13:14, 2 Samuel
 
 - Publish. Nothing here reaches YouTube without the channels' own keys.
 - Say if a channel's videos-per-day should change. None was changed.
+
+---
+
+# Third round — The Family Altar, and what a search score is worth (3 December 2026)
+
+The Family Altar stood at **16** unqueued rows against the headroom floor of
+fifteen. The supply search proposed **25** passages from **385** unused verses
+that fit the channel's need, so the shortage was never supply. It was reading.
+
+## What the search proposed, and why most of it was wrong
+
+Twenty-five passages came back. A keyword match is not a fit, and the channel
+already said so:
+
+| Proposed | What it actually is |
+|---|---|
+| Psalm 109:9, Psalm 109:12 | a curse on a man's children |
+| Deuteronomy 25:5 | a levirate law |
+| Exodus 21:4 | a slave law |
+| Judges 18:25 | a threat |
+| Mark 13:12 | family betrayal |
+| Deuteronomy 5:9, Exodus 20:5, Numbers 14:18 | verses about visiting iniquity on the third and fourth generation |
+| Lamentations 5:3 | grief |
+| Ezekiel 16:45 | a complaint about unfaithfulness |
+| Judges 9:1 | a political conspiracy |
+
+None is a prayer a household would pray. **Ten were read in the Bible text
+and kept** (1163–1172): Job 5:25, Proverbs 23:24, Jeremiah 3:19,
+Proverbs 23:25, Ruth 4:12, 1 Kings 2:4, Numbers 27:8, Proverbs 1:8,
+Ecclesiastes 9:9, Proverbs 27:27.
+
+## The audit caught six of my own first choices
+
+A book-and-chapter check would have passed them. Read **verse by verse**,
+two clashed with rows the channel already had — Psalm 127:3 with row 0302's
+Psalm 127:1-5, and Psalm 112:2 with row 0312's Psalm 112:1-3.
+
+Four more repeated a theme the channel already covers: Psalm 128:6 against
+Proverbs 17:6, Psalm 45:16 against Malachi 4:6, Psalm 92:13 against Psalm
+144:12-15, and Proverbs 6:20 against Proverbs 1:8, which are the same
+sentence. All six were replaced.
+
+**A free verse can still be a repeated one.** The reading must check what the
+channel already *says*, not only what it has not said.
+
+## The tool
+
+`tools/check_verse_free.py` answers one question — is this verse free of every
+roadmap row, every corpus passage and every seasonal passage — in the
+verse-level way the book-and-chapter check could not. It is a reading aid, not
+a decision: a verse can be free and still be wrong for the channel.
+
+## After
+
+- **Headroom** — every channel above the floor of fifteen; the lowest is 17.
+  The Family Altar 16 → **26**.
+- **Audit of the ten new rows** — 0 seasonal collisions, 0 corpus collisions,
+  0 verse clashes, 0 clashes among themselves, 0 hooks that lose a word, 0
+  duplicate ids.
+- **Published catalogue** — 0 long-forms left in `general_prayer` across all
+  ten channels; 0 ministry buckets hold another channel's videos.
+- **Protection** — `scripts.channel_protection` **24 warnings, unchanged**.
+- **Tests** — 2642 passed, 0 failed, 14594 subtests passed.
+
+## What was not proven
+
+- That any of these passages will be watched. A row written is not a view.
+- That the buckets are right. A bucket is a reading of a title.
+
+## What only the owner can do
+
+- Publish. Nothing here reaches YouTube without the channels' own keys.
+- Say if a channel's videos-per-day should change. None was changed.

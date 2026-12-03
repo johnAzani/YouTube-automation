@@ -4915,6 +4915,43 @@ FAMILY_ALTAR_ROADMAP += [
     _planned("1162", "Deuteronomy 5:16", "Honour Thy Father and Thy Mother", "THY DAYS MAY BE PROLONGED",
              "Verse 16 (Exposition)", "A commandment with a promise in it, and the first thing a home teaches",
              "Tier 1 (Honour Thy Father and Mother)"),
+    # Read and added 3 December 2026, when the channel fell to sixteen
+    # unqueued rows and the headroom floor is fifteen. The search proposed
+    # twenty-five passages; most were a keyword match and not a fit — a curse
+    # on a man's children, a levirate law, a slave law, a threat, a verse of
+    # family betrayal. These ten were read in the Bible text and kept because
+    # each one is about a household, is prayable, and does not contradict the
+    # channel's own voice. Every one is free at the verse level.
+    _planned("1163", "Job 5:25", "Thou Shalt Know Also That Thy Seed Shall Be Great", "THY SEED SHALL BE GREAT",
+             "Verse 25 (Exposition)", "A prayer for the line to continue, and for it to be more than the one who prays",
+             "Tier 1 (Thy Seed Shall Be Great)"),
+    _planned("1164", "Proverbs 23:24", "The Father of the Righteous Shall Greatly Rejoice", "THE FATHER SHALL GREATLY REJOICE",
+             "Verse 24 (Exposition)", "A father who has been praying for his children, and the day he sees the answer",
+             "Tier 1 (The Father Shall Rejoice)"),
+    _planned("1165", "Jeremiah 3:19", "Thou Shalt Call Me, My Father; and Shalt Not Turn Away from Me", "CALL ME MY FATHER",
+             "Verse 19 (Exposition)", "A household learning to call on God as Father, and not turning away when the year is hard",
+             "Tier 1 (Call Me My Father)"),
+    _planned("1166", "Proverbs 23:25", "Thy Father and Thy Mother Shall Be Glad, and She That Bare Thee Shall Rejoice", "THY FATHER SHALL BE GLAD",
+             "Verse 25 (Exposition)", "The parents' joy, which is the one prayer of a home nobody thinks to pray",
+             "Tier 2 (Thy Father Shall Be Glad)"),
+    _planned("1167", "Ruth 4:12", "Let Thy House Be Like the House of Pharez", "LET THY HOUSE BE LIKE THE HOUSE",
+             "Verse 12 (Exposition)", "A household built on a promise that was not the family's own doing",
+             "Tier 2 (A House Like the House)"),
+    _planned("1168", "1 Kings 2:4", "If Thy Children Take Heed to Their Way, to Walk Before Me in Truth", "SHALL KEEP MY COVENANT",
+             "Verse 4 (Exposition)", "A father asking God about the children he cannot control, and the whole heart they would need",
+             "Tier 1 (Take Heed to Their Way)"),
+    _planned("1169", "Numbers 27:8", "If a Man Die, and Have No Son, Then His Inheritance Shall Pass unto His Daughter", "PASS UNTO HIS DAUGHTER",
+             "Verse 8 (Exposition)", "A household's inheritance kept in the family, and a daughter not left outside it",
+             "Tier 2 (The Inheritance)"),
+    _planned("1170", "Proverbs 1:8", "My Son, Hear the Instruction of Thy Father, and Forsake Not the Law of Thy Mother", "FORSAKE NOT THE LAW OF THY MOTHER",
+             "Verse 8 (Exposition)", "The law of the house handed down, in the words a father actually says to a son",
+             "Tier 1 (Hear the Instruction)"),
+    _planned("1171", "Ecclesiastes 9:9", "Live Joyfully with the Wife Whom Thou Lovest", "LIVE JOYFULLY WITH THE WIFE",
+             "Verse 9 (Exposition)", "The one verse of Scripture that tells a husband to enjoy the wife he has, and to do it today",
+             "Tier 2 (Live Joyfully)"),
+    _planned("1172", "Proverbs 27:27", "Goats' Milk Enough for Thy Food, for the Food of Thy Household", "FOR THE FOOD OF THY HOUSEHOLD",
+             "Verse 27 (Exposition)", "The daily feeding of a household, and the provision that covers the people in it",
+             "Tier 2 (The Food of Thy Household)"),
 ]
 
 HEALING_BALM_ROADMAP += [
