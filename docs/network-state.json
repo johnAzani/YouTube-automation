@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:58:25Z",
+  "generated_at": "2026-12-03T20:00:44Z",
   "monitor_generated_at": "2026-12-03T19:48:40.054092+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1148,
+    "published_total": 1149,
     "published_longform": 375,
-    "published_shorts": 773,
-    "public_total": 1146,
-    "queued_longform": 181,
-    "queued_shorts": 31,
+    "published_shorts": 774,
+    "public_total": 1147,
+    "queued_longform": 182,
+    "queued_shorts": 30,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 122,
+        "published_total": 123,
         "published_longform": 44,
-        "published_shorts": 78,
+        "published_shorts": 79,
         "thumbnail_pending": 0,
-        "public_total": 122,
-        "queued_longform": 12,
+        "public_total": 123,
+        "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0955",
-        "title": "Strength to Walk on High Places: Habakkuk 3:19 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "63fbpJJTS-4",
-        "watch_url": "https://youtu.be/63fbpJJTS-4",
+        "id": "SHORT-MIDDAYPSALM68V35",
+        "title": "Say This Psalm 68:35 Prayer for Strength at Noon | When Your Own Strength Fails #Shorts",
+        "format": "short",
+        "youtube_video_id": "j5JbO3YIuJw",
+        "watch_url": "https://www.youtube.com/shorts/j5JbO3YIuJw",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T15:17:57Z"
+        "published_at": "2026-12-03T19:59:29Z"
       },
       "next_queued_longform": {
         "id": "0956",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaypsalm68v35",
-        "scripture": "Psalm 68:35",
+        "short": "short-middayzechariah10v12",
+        "scripture": "Zechariah 10:12",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPSALM68V35",
+      "slug": "short-middaypsalm68v35-midday-prayer",
+      "file": "short-middaypsalm68v35-midday-prayer.md",
+      "title": "Say This Psalm 68:35 Prayer for Strength at Noon | When Your Own Strength Fails #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T19:59:29Z",
+      "youtube_video_id": "j5JbO3YIuJw",
+      "watch_url": "https://www.youtube.com/shorts/j5JbO3YIuJw",
+      "youtu_be_url": "https://youtu.be/j5JbO3YIuJw",
+      "shorts_url": "https://www.youtube.com/shorts/j5JbO3YIuJw",
+      "studio_url": "https://studio.youtube.com/video/j5JbO3YIuJw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/j5JbO3YIuJw/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR \u00b7 STRENGTH IS SPENT",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 641
+    },
     {
       "id": "SHORT-MIDNIGHTJOSHUA1V6",
       "slug": "short-midnightjoshua1v6-midnight-prayer",
@@ -30356,6 +30380,19 @@
         "words": 2101
       },
       {
+        "id": "1023",
+        "slug": "bread-which-strengtheneth-mans-heart-psalm-104-15",
+        "file": "1023-bread-which-strengtheneth-mans-heart-psalm-104-15.md",
+        "title": "Bread Which Strengtheneth Man's Heart: Psalm 104:15 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1279
+      },
+      {
         "id": "1036",
         "slug": "strength-for-the-fourth-watch-mark-6-47-48",
         "file": "1036-strength-for-the-fourth-watch-mark-6-47-48.md",
@@ -30678,17 +30715,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middaypsalm68v35",
-        "file": "0000-short-middaypsalm68v35.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 68:35",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-midnightluke6v12",
