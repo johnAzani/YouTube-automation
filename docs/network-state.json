@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:52:03Z",
+  "generated_at": "2026-12-03T12:52:41Z",
   "monitor_generated_at": "2026-12-03T09:38:27.430068+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1127,
+    "published_total": 1128,
     "published_longform": 369,
-    "published_shorts": 758,
-    "public_total": 1125,
+    "published_shorts": 759,
+    "public_total": 1126,
     "queued_longform": 183,
-    "queued_shorts": 44,
+    "queued_shorts": 43,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 100,
+        "published_total": 101,
         "published_longform": 29,
-        "published_shorts": 71,
-        "thumbnail_pending": 100,
-        "public_total": 100,
+        "published_shorts": 72,
+        "thumbnail_pending": 101,
+        "public_total": 101,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0728",
-        "title": "A New Song When Your Spirit Is Quiet: Psalm 96:1-4 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "XNg2fzPXoSg",
-        "watch_url": "https://youtu.be/XNg2fzPXoSg",
+        "id": "SHORT-GARDENPSALM97V12",
+        "title": "Pray This Psalm 97:12 Prayer of Thanksgiving | The Weight Still In Your Hands #Shorts",
+        "format": "short",
+        "youtube_video_id": "t1aC92ViLKE",
+        "watch_url": "https://www.youtube.com/shorts/t1aC92ViLKE",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T08:28:13Z"
+        "published_at": "2026-12-03T12:51:10Z"
       },
       "next_queued_longform": {
         "id": "0729",
@@ -582,8 +582,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm97v12",
-        "scripture": "Psalm 97:12",
+        "short": "short-gardenpsalm98v1",
+        "scripture": "Psalm 98:1-3",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM97V12",
+      "slug": "short-gardenpsalm97v12-thanksgiving-prayer",
+      "file": "short-gardenpsalm97v12-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 97:12 Prayer of Thanksgiving | The Weight Still In Your Hands #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T12:51:10Z",
+      "youtube_video_id": "t1aC92ViLKE",
+      "watch_url": "https://www.youtube.com/shorts/t1aC92ViLKE",
+      "youtu_be_url": "https://youtu.be/t1aC92ViLKE",
+      "shorts_url": "https://www.youtube.com/shorts/t1aC92ViLKE",
+      "studio_url": "https://studio.youtube.com/video/t1aC92ViLKE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/t1aC92ViLKE/hqdefault.jpg",
+      "thumb_text": "REJOICE IN THE LORD \u00b7 GIVE THANKS TODAY",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 641
+    },
     {
       "id": "SHORT-SHIELDPSALM31V2",
       "slug": "short-shieldpsalm31v2-protection-prayer",
@@ -30123,17 +30147,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm97v12",
-        "file": "0000-short-gardenpsalm97v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 97:12",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm98v1",
