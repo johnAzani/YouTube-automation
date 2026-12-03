@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:48:30Z",
+  "generated_at": "2026-12-03T16:49:06Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1142,
+    "published_total": 1143,
     "published_longform": 375,
-    "published_shorts": 767,
-    "public_total": 1140,
+    "published_shorts": 768,
+    "public_total": 1141,
     "queued_longform": 181,
     "queued_shorts": 36,
     "automations_ok": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 134,
+        "published_total": 135,
         "published_longform": 41,
-        "published_shorts": 93,
+        "published_shorts": 94,
         "thumbnail_pending": 1,
-        "public_total": 133,
+        "public_total": 134,
         "queued_longform": 26,
         "queued_other": 5,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0125",
-        "title": "Peace in the Stillness of Midnight: Psalm 85:8 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "NvKWQ8vxPbc",
-        "watch_url": "https://youtu.be/NvKWQ8vxPbc",
+        "id": "SHORT-EZEKIEL34V25",
+        "title": "Say This Ezekiel 34:25 Prayer Before You Sleep | When Night Feels Unsafe #Shorts",
+        "format": "short",
+        "youtube_video_id": "DYZReyR8S6M",
+        "watch_url": "https://www.youtube.com/shorts/DYZReyR8S6M",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T13:46:46Z"
+        "published_at": "2026-12-03T16:47:25Z"
       },
       "next_queued_longform": {
         "id": "0126",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-EZEKIEL34V25",
+      "slug": "short-ezekiel34v25-pre-sleep-prayer",
+      "file": "short-ezekiel34v25-pre-sleep-prayer.md",
+      "title": "Say This Ezekiel 34:25 Prayer Before You Sleep | When Night Feels Unsafe #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T16:47:25Z",
+      "youtube_video_id": "DYZReyR8S6M",
+      "watch_url": "https://www.youtube.com/shorts/DYZReyR8S6M",
+      "youtu_be_url": "https://youtu.be/DYZReyR8S6M",
+      "shorts_url": "https://www.youtube.com/shorts/DYZReyR8S6M",
+      "studio_url": "https://studio.youtube.com/video/DYZReyR8S6M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DYZReyR8S6M/hqdefault.jpg",
+      "thumb_text": "COVENANT OF PEACE \u00b7 EZEKIEL 34:25",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 623
+    },
     {
       "id": "SHORT-MORNINGJOB38V7",
       "slug": "short-morningjob38v7-sunrise-prayer",
