@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:13:08Z",
+  "generated_at": "2026-12-03T00:38:53Z",
   "monitor_generated_at": "2026-12-02T19:11:10.324058+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 365,
     "published_shorts": 733,
     "public_total": 1096,
-    "queued_longform": 180,
+    "queued_longform": 181,
     "queued_shorts": 35,
     "automations_ok": 12,
     "automations_total": 15,
@@ -65,7 +65,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 1,
         "total_longform_videos": 18,
         "top_themes": [
@@ -133,23 +133,23 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 1,
         "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 8,
+            "videos": 7,
             "top_scripture": "James 1"
+          },
+          {
+            "theme": "general_prayer",
+            "videos": 1,
+            "top_scripture": ""
           },
           {
             "theme": "morning_mercy_renewal",
             "videos": 7,
-            "top_scripture": ""
-          },
-          {
-            "theme": "protection",
-            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -201,18 +201,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 0,
         "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 13,
+            "videos": 14,
             "top_scripture": ""
           },
           {
             "theme": "stillness_refuge",
-            "videos": 2,
+            "videos": 1,
             "top_scripture": ""
           },
           {
@@ -269,13 +269,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 0,
-        "total_longform_videos": 20,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 19,
+            "videos": 18,
             "top_scripture": ""
           },
           {
@@ -305,7 +305,7 @@
         "published_shorts": 67,
         "thumbnail_pending": 103,
         "public_total": 103,
-        "queued_longform": 14,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 2
       },
@@ -332,13 +332,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 18,
+            "videos": 19,
             "top_scripture": ""
           }
         ]
@@ -390,22 +390,22 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 1,
         "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 16,
+            "videos": 15,
             "top_scripture": "Revelation 21"
           },
           {
-            "theme": "anxiety_peace",
-            "videos": 1,
+            "theme": "midday_strength_endurance",
+            "videos": 2,
             "top_scripture": ""
           },
           {
-            "theme": "midday_strength_endurance",
+            "theme": "anxiety_peace",
             "videos": 1,
             "top_scripture": ""
           }
@@ -458,13 +458,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 0,
         "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 20,
+            "videos": 19,
+            "top_scripture": ""
+          },
+          {
+            "theme": "general_prayer",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -516,13 +521,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 0,
         "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 15,
+            "videos": 14,
             "top_scripture": ""
           },
           {
@@ -584,13 +589,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 0,
         "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 14,
+            "videos": 13,
             "top_scripture": ""
           },
           {
@@ -599,7 +604,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "peace_rest",
+            "theme": "general_prayer",
             "videos": 1,
             "top_scripture": ""
           }
@@ -652,13 +657,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 7,
+            "videos": 8,
             "top_scripture": ""
           },
           {
@@ -6056,7 +6061,7 @@
       "id": "0035",
       "slug": "psalm-23-complete-night-prayer-restore-my-soul",
       "file": "0035-psalm-23-complete-night-prayer-restore-my-soul.md",
-      "title": "Psalm 23 Night Prayer to Fall Asleep in Peace (Full KJV)",
+      "title": "When Your Soul Is Exhausted: Psalm 23 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -6152,7 +6157,7 @@
       "id": "0323",
       "slug": "establish-the-work-of-your-hands-psalm-90-16-17",
       "file": "0323-establish-the-work-of-your-hands-psalm-90-16-17.md",
-      "title": "Establish the Work of Your Hands: Psalm 90:16-17 | The Family Altar",
+      "title": "Praying Over Your Daily Labor: Psalm 90:16-17 | The Family Altar",
       "channel": "prayer5",
       "channel_name": "The Family Altar",
       "channel_handle": "@TheFamilyAltarDaily",
@@ -6416,7 +6421,7 @@
       "id": "0105",
       "slug": "the-well-that-never-runs-dry-at-noon-john-4-13-14",
       "file": "0105-the-well-that-never-runs-dry-at-noon-john-4-13-14.md",
-      "title": "The Well That Never Runs Dry at Noon: John 4:13-14 | The Midday Watch",
+      "title": "Thirsting in the Middle of the Day: John 4:13-14 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -7016,7 +7021,7 @@
       "id": "0226",
       "slug": "when-accusation-whispers-in-the-dark-revelation-12-11",
       "file": "0226-when-accusation-whispers-in-the-dark-revelation-12-11.md",
-      "title": "When Accusation Whispers in the Dark: Revelation 12:11",
+      "title": "When Accusations Won't Stop: Revelation 12:11 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -7592,7 +7597,7 @@
       "id": "0104",
       "slug": "planted-by-the-waters-in-the-heat-jeremiah-17-7-8",
       "file": "0104-planted-by-the-waters-in-the-heat-jeremiah-17-7-8.md",
-      "title": "Planted by the Waters in the Heat: Jeremiah 17:7-8 | The Midday Watch",
+      "title": "Green in the Heat of the Day: Jeremiah 17:7-8 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -28036,7 +28041,7 @@
         "id": "0651",
         "slug": "the-fathers-care-over-every-sparrow-luke-12-4-7",
         "file": "0651-the-fathers-care-over-every-sparrow-luke-12-4-7.md",
-        "title": "The Father's Care Over Every Sparrow: Luke 12:4-7",
+        "title": "When Opposition Tests Your Faith: Luke 12:4-7 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -29266,6 +29271,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1364
+      },
+      {
+        "id": "1057",
+        "slug": "the-promise-for-your-generations-psalm-102-28",
+        "file": "1057-the-promise-for-your-generations-psalm-102-28.md",
+        "title": "When Your Children Walk in Truth: Psalm 102:28 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1077
       },
       {
         "id": "1068",

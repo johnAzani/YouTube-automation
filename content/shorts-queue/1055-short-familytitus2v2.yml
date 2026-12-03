@@ -10,3 +10,8 @@ replace: false
 target_window_utc: '17:14'
 notes: "Companion Short for Generations Anchored in Truth: Titus 2:2-6 | The Family\
   \ Altar \u2014 spec authored by the brain (100 narration words)"
+alignment_failures: 1
+last_alignment_error: 'cannot prepare Charon narration for short-familytitus2v2 (Short
+  speech alignment unavailable or incomplete; refusing to render [ValueError: Uncertain
+  alignment at word 93: confidence=0.000; the script says "When your household feels
+  pulled in every direction." (8 words), the recogniser heard "Amen."'
