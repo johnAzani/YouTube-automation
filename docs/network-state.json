@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:40:21Z",
+  "generated_at": "2026-12-03T13:48:15Z",
   "monitor_generated_at": "2026-12-03T09:38:27.430068+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1132,
-    "published_longform": 371,
-    "published_shorts": 761,
-    "public_total": 1130,
-    "queued_longform": 181,
-    "queued_shorts": 41,
+    "published_total": 1134,
+    "published_longform": 372,
+    "published_shorts": 762,
+    "public_total": 1132,
+    "queued_longform": 180,
+    "queued_shorts": 40,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -33,33 +33,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 132,
-        "published_longform": 40,
-        "published_shorts": 92,
+        "published_total": 134,
+        "published_longform": 41,
+        "published_shorts": 93,
         "thumbnail_pending": 1,
-        "public_total": 131,
-        "queued_longform": 26,
+        "public_total": 133,
+        "queued_longform": 25,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-LEVITICUS26V6",
-        "title": "Say This Leviticus 26:6 Prayer Before You Sleep | A Short Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "c4EVIjtAmxo",
-        "watch_url": "https://www.youtube.com/shorts/c4EVIjtAmxo",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T07:21:43Z"
-      },
-      "next_queued_longform": {
         "id": "0125",
         "title": "Peace in the Stillness of Midnight: Psalm 85:8 | The Secret Place",
-        "words": 1542,
+        "format": "longform",
+        "youtube_video_id": "NvKWQ8vxPbc",
+        "watch_url": "https://youtu.be/NvKWQ8vxPbc",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T13:46:46Z"
+      },
+      "next_queued_longform": {
+        "id": "0126",
+        "title": "Counting Your Blessings Before You Sleep: Psalm 103:1-5",
+        "words": 1686,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-matthew14v23",
-        "scripture": "Matthew 14:23",
+        "short": "short-psalm112v7",
+        "scripture": "Psalm 112:7",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0125",
+      "slug": "peace-in-the-stillness-of-midnight-psalm-85-8",
+      "file": "0125-peace-in-the-stillness-of-midnight-psalm-85-8.md",
+      "title": "Peace in the Stillness of Midnight: Psalm 85:8 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T13:46:46Z",
+      "youtube_video_id": "NvKWQ8vxPbc",
+      "watch_url": "https://youtu.be/NvKWQ8vxPbc",
+      "youtu_be_url": "https://youtu.be/NvKWQ8vxPbc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/NvKWQ8vxPbc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NvKWQ8vxPbc/hqdefault.jpg",
+      "thumb_text": "HE SPEAKS PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "9m 50s",
+      "words": 1542
+    },
+    {
       "id": "0434",
       "slug": "health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8",
       "file": "0434-health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8.md",
@@ -848,6 +872,30 @@
       "thumbnail_pending": false,
       "duration_label": "55s",
       "words": 645
+    },
+    {
+      "id": "SHORT-MATTHEW14V23",
+      "slug": "short-matthew14v23-pre-sleep-prayer",
+      "file": "short-matthew14v23-pre-sleep-prayer.md",
+      "title": "Say This Matthew 14:23 Prayer Before You Sleep | Sleep In Peace #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T12:41:10Z",
+      "youtube_video_id": "XePg14eJEss",
+      "watch_url": "https://www.youtube.com/shorts/XePg14eJEss",
+      "youtu_be_url": "https://youtu.be/XePg14eJEss",
+      "shorts_url": "https://www.youtube.com/shorts/XePg14eJEss",
+      "studio_url": "https://studio.youtube.com/video/XePg14eJEss/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XePg14eJEss/hqdefault.jpg",
+      "thumb_text": "MATTHEW 14:23 \u00b7 EVENING PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 619
     },
     {
       "id": "SHORT-FAMILYJOB1V5",
@@ -27866,19 +27914,6 @@
         "words": 780
       },
       {
-        "id": "0125",
-        "slug": "peace-in-the-stillness-of-midnight-psalm-85-8",
-        "file": "0125-peace-in-the-stillness-of-midnight-psalm-85-8.md",
-        "title": "Peace in the Stillness of Midnight: Psalm 85:8 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1542
-      },
-      {
         "id": "0126",
         "slug": "counting-your-blessings-before-you-sleep-psalm-103-1-5",
         "file": "0126-counting-your-blessings-before-you-sleep-psalm-103-1-5.md",
@@ -30338,17 +30373,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-matthew14v23",
-        "file": "0000-short-matthew14v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 14:23",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-middaypsalm68v35",

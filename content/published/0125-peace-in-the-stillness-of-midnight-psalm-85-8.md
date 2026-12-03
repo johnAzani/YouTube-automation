@@ -2,7 +2,7 @@
 id: '0125'
 title: 'Peace in the Stillness of Midnight: Psalm 85:8 | The Secret Place'
 slug: peace-in-the-stillness-of-midnight-psalm-85-8
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-03"
+published_at: "2026-12-03T13:46:46Z"
+youtube_video_id: "NvKWQ8vxPbc"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 590.39
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Turning Away from the Day
