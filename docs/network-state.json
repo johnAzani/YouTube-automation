@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:09:56Z",
+  "generated_at": "2026-12-03T20:12:26Z",
   "monitor_generated_at": "2026-12-03T19:48:40.054092+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1151,
+    "published_total": 1152,
     "published_longform": 375,
-    "published_shorts": 776,
-    "public_total": 1149,
+    "published_shorts": 777,
+    "public_total": 1150,
     "queued_longform": 183,
-    "queued_shorts": 28,
+    "queued_shorts": 26,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 102,
+        "published_total": 103,
         "published_longform": 34,
-        "published_shorts": 68,
+        "published_shorts": 69,
         "thumbnail_pending": 0,
-        "public_total": 102,
+        "public_total": 103,
         "queued_longform": 17,
         "queued_other": 6,
-        "queued_shorts": 4
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM56V8",
-        "title": "Pray This Psalm 56:8-11 Prayer for Divine Protection | Not One Is Lost #Shorts",
+        "id": "SHORT-SHIELDPSALM71V1",
+        "title": "Pray This Psalm 71:1-2 Prayer for Divine Protection | A Short Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "raXN5GqBHwI",
-        "watch_url": "https://www.youtube.com/shorts/raXN5GqBHwI",
+        "youtube_video_id": "fpY_vFDgm0s",
+        "watch_url": "https://www.youtube.com/shorts/fpY_vFDgm0s",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T16:50:21Z"
+        "published_at": "2026-12-03T20:10:47Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm71v1",
-        "scripture": "Psalm 71:1-2",
+        "short": "short-shield2samuel22v3",
+        "scripture": "2 Samuel 22:3",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM71V1",
+      "slug": "short-shieldpsalm71v1-protection-prayer",
+      "file": "short-shieldpsalm71v1-protection-prayer.md",
+      "title": "Pray This Psalm 71:1-2 Prayer for Divine Protection | A Short Prayer #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T20:10:47Z",
+      "youtube_video_id": "fpY_vFDgm0s",
+      "watch_url": "https://www.youtube.com/shorts/fpY_vFDgm0s",
+      "youtu_be_url": "https://youtu.be/fpY_vFDgm0s",
+      "shorts_url": "https://www.youtube.com/shorts/fpY_vFDgm0s",
+      "studio_url": "https://studio.youtube.com/video/fpY_vFDgm0s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fpY_vFDgm0s/hqdefault.jpg",
+      "thumb_text": "PSALM 71:1-2 PRAYER \u00b7 PSALM 71:1-2",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 645
+    },
     {
       "id": "SHORT-PROVISIONPSALM65V9",
       "slug": "short-provisionpsalm65v9-stewardship-prayer",
@@ -30822,32 +30846,10 @@
         "target_window_utc": "06:14"
       },
       {
-        "short": "short-shieldpsalm71v1",
-        "file": "0000-short-shieldpsalm71v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 71:1-2",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
         "short": "short-shield2samuel22v3",
         "file": "0649-short-shield2samuel22v3.yml",
         "companion_longform_id": "0649",
         "scripture": "2 Samuel 22:3",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldpsalm56v8",
-        "file": "0653-short-shieldpsalm56v8.yml",
-        "companion_longform_id": "0653",
-        "scripture": "Psalm 56:8-11",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
