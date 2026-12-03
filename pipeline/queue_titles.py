@@ -104,6 +104,24 @@ def variety_without(title: str, channel_id: str, *, published_dir: Path | None =
     return replace(wanted, own=tuple(n for n in own if n and not names_no_need(n)))
 
 
+def published_collision(path: Path, published_dir: Path | None = None) -> Path | None:
+    """Mirror the upload selector: any receipt for the filename or job ID blocks.
+
+    Even an unreadable receipt is a collision. Do not retitle a stale queue copy
+    or treat it as a video that can still publish.
+    """
+    from .config import PUBLISHED_DIR
+
+    folder = Path(PUBLISHED_DIR if published_dir is None else published_dir)
+    path = Path(path)
+    exact = folder / path.name
+    if exact.is_file():
+        return exact
+    if re.match(r"^\d{4}-.*\.md$", path.name):
+        return next(iter(sorted(folder.glob(f"{path.name[:4]}-*.md"))), None)
+    return None
+
+
 def failing(channel_id: str, *, published_dir: Path | None = None,
             queue_dir: Path | None = None, rows: list | None = None) -> list[QueuedTitle]:
     """This channel's queued long-forms whose titles the gate would refuse now.
@@ -128,6 +146,8 @@ def failing(channel_id: str, *, published_dir: Path | None = None,
         return found
     for path in sorted(folder.glob("*.md")):
         if path.name.startswith("short-"):
+            continue
+        if published_collision(path, published_dir) is not None:
             continue
         try:
             doc = parse_script(path)

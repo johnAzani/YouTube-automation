@@ -1,6 +1,6 @@
 ---
 id: '0134'
-title: 'When Your Soul Cannot Quiet Down: Zephaniah 3:17 | The Secret Place'
+title: "Resting in the Love That Sings: Zephaniah 3:17 | The Secret Place"
 slug: when-your-soul-cannot-quiet-down-zephaniah-3-17
 status: approved
 channel: secret-place
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Your Soul Cannot Quiet Down: Zephaniah 3:17 | The Secret Place"
+queue_title_fixed_at: "2026-12-03"
 ---
 
 ## Scene 1 — The Quiet Room and the Racing Mind
