@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T03:57:36.923266+00:00",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03T00:30:38.547915+00:00",
+  "as_of": "2026-12-03",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 16,
+  "total_longform_videos": 17,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 90,
+    "receipt_video_ids": 93,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 16,
+    "longform_below_view_threshold": 17,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 3,
     "minimum_views": 25,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "daily_guidance_wisdom",
-      "videos": 7,
+      "videos": 8,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -66,58 +66,58 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 32,
-    "total_shorts": 34,
+    "measured_shorts": 30,
+    "total_shorts": 33,
     "sufficient_data": true,
-    "avg_views": 11.3,
-    "median_views": 10,
-    "total_views": 362,
+    "avg_views": 11.1,
+    "median_views": 9,
+    "total_views": 333,
     "minimum_age_days": 2,
     "by_book": {
       "1 kings": {
         "shorts": 1,
         "avg_views": 15.0,
-        "ratio": 1.109
+        "ratio": 1.117
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 14.0,
-        "ratio": 1.079
+        "ratio": 1.087
       },
       "ephesians": {
         "shorts": 1,
         "avg_views": 4.0,
-        "ratio": 0.785
+        "ratio": 0.787
       },
       "exodus": {
         "shorts": 2,
         "avg_views": 9.0,
-        "ratio": 0.898
+        "ratio": 0.905
       },
       "genesis": {
         "shorts": 1,
         "avg_views": 15.0,
-        "ratio": 1.109
+        "ratio": 1.117
       },
       "hosea": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.696
+        "ratio": 0.697
       },
       "isaiah": {
-        "shorts": 4,
-        "avg_views": 16.8,
-        "ratio": 1.32
+        "shorts": 3,
+        "avg_views": 14.3,
+        "ratio": 1.175
       },
       "james": {
         "shorts": 1,
         "avg_views": 35.0,
-        "ratio": 1.698
+        "ratio": 1.718
       },
       "jeremiah": {
         "shorts": 3,
         "avg_views": 6.3,
-        "ratio": 0.736
+        "ratio": 0.742
       },
       "john": {
         "shorts": 1,
@@ -127,54 +127,57 @@
       "luke": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.873
+        "ratio": 0.877
       },
       "philippians": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.755
+        "ratio": 0.757
       },
       "proverbs": {
-        "shorts": 5,
-        "avg_views": 11.8,
-        "ratio": 1.031
+        "shorts": 4,
+        "avg_views": 8.8,
+        "ratio": 0.859
       },
       "psalm": {
-        "shorts": 7,
-        "avg_views": 10.4,
-        "ratio": 0.939
+        "shorts": 8,
+        "avg_views": 13.5,
+        "ratio": 1.173
       },
       "romans": {
-        "shorts": 2,
+        "shorts": 1,
         "avg_views": 16.0,
-        "ratio": 1.207
+        "ratio": 1.147
       }
     },
     "by_theme": {
       "daily_guidance_wisdom": {
-        "shorts": 25,
-        "avg_views": 10.2,
-        "ratio": 0.909
+        "shorts": 23,
+        "avg_views": 9.3,
+        "ratio": 0.855
       },
       "midday_strength_endurance": {
         "shorts": 3,
         "avg_views": 13.3,
-        "ratio": 1.107
+        "ratio": 1.121
       },
       "morning_mercy_renewal": {
         "shorts": 2,
         "avg_views": 16.0,
-        "ratio": 1.207
+        "ratio": 1.221
+      },
+      "peace_rest": {
+        "shorts": 1,
+        "avg_views": 35.0,
+        "ratio": 1.718
       },
       "trust_surrender": {
-        "shorts": 2,
-        "avg_views": 17.5,
-        "ratio": 1.273
+        "shorts": 1,
+        "avg_views": 11.0,
+        "ratio": 0.997
       }
     },
-    "guidance": [
-      "Shorts: Isaiah runs 1.3x this channel's average Short (11 views over 32 Shorts); its passages are written first."
-    ]
+    "guidance": []
   },
   "guidance": [
     "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real."
@@ -188,13 +191,13 @@
       "opened": "2026-11-24",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-11-28",
+      "counted_through": "2026-11-29",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 7,
-      "without_views": 54,
+      "without_videos": 10,
+      "without_views": 65,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 7 without it drew 54, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 10 without it drew 65, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
