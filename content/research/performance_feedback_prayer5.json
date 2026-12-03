@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T03:53:07.603742+00:00",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03T00:25:41.768820+00:00",
+  "as_of": "2026-12-03",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 18,
+  "total_longform_videos": 19,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 99,
+    "receipt_video_ids": 103,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 18,
+    "longform_below_view_threshold": 19,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 5,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 18,
+      "videos": 19,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -26,119 +26,104 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 29,
-    "total_shorts": 32,
+    "measured_shorts": 27,
+    "total_shorts": 31,
     "sufficient_data": true,
-    "avg_views": 11.9,
-    "median_views": 5,
-    "total_views": 345,
+    "avg_views": 13.9,
+    "median_views": 6,
+    "total_views": 374,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
         "shorts": 1,
         "avg_views": 4.0,
-        "ratio": 0.779
+        "ratio": 0.763
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.751
+        "ratio": 0.739
       },
       "2 timothy": {
         "shorts": 1,
-        "avg_views": 2.0,
-        "ratio": 0.723
-      },
-      "colossians": {
-        "shorts": 1,
-        "avg_views": 5.0,
-        "ratio": 0.807
+        "avg_views": 3.0,
+        "ratio": 0.739
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 11.0,
-        "ratio": 0.975
-      },
-      "ecclesiastes": {
-        "shorts": 1,
-        "avg_views": 4.0,
-        "ratio": 0.779
+        "ratio": 0.931
       },
       "ephesians": {
         "shorts": 1,
         "avg_views": 26.0,
-        "ratio": 1.395
+        "ratio": 1.292
       },
       "genesis": {
         "shorts": 2,
         "avg_views": 3.0,
-        "ratio": 0.626
+        "ratio": 0.608
       },
       "hebrews": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.863
+        "ratio": 0.835
       },
       "isaiah": {
         "shorts": 3,
         "avg_views": 4.0,
-        "ratio": 0.602
+        "ratio": 0.573
       },
       "joshua": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.695
+        "ratio": 0.691
       },
       "jude": {
         "shorts": 1,
         "avg_views": 6.0,
-        "ratio": 0.835
-      },
-      "luke": {
-        "shorts": 1,
-        "avg_views": 1.0,
-        "ratio": 0.695
+        "ratio": 0.811
       },
       "malachi": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.751
+        "ratio": 0.739
       },
       "matthew": {
-        "shorts": 1,
-        "avg_views": 10.0,
-        "ratio": 0.947
+        "shorts": 2,
+        "avg_views": 9.0,
+        "ratio": 0.825
       },
       "proverbs": {
-        "shorts": 2,
-        "avg_views": 2.5,
-        "ratio": 0.605
+        "shorts": 1,
+        "avg_views": 2.0,
+        "ratio": 0.715
       },
       "psalm": {
-        "shorts": 7,
-        "avg_views": 32.7,
-        "ratio": 2.361
+        "shorts": 8,
+        "avg_views": 32.8,
+        "ratio": 2.091
       },
       "romans": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.751
+        "ratio": 0.739
       },
       "ruth": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.863
+        "ratio": 0.835
       }
     },
     "by_theme": {
       "family_household": {
-        "shorts": 29,
-        "avg_views": 11.9,
+        "shorts": 27,
+        "avg_views": 13.9,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Psalm runs 2.4x this channel's average Short (12 views over 29 Shorts); its passages are written first."
+      "Shorts: Psalm runs 2.1x this channel's average Short (14 views over 27 Shorts); its passages are written first."
     ]
   },
   "guidance": [
