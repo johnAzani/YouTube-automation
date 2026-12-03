@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:49:06Z",
+  "generated_at": "2026-12-03T16:51:52Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1143,
+    "published_total": 1144,
     "published_longform": 375,
-    "published_shorts": 768,
-    "public_total": 1141,
+    "published_shorts": 769,
+    "public_total": 1142,
     "queued_longform": 181,
-    "queued_shorts": 36,
+    "queued_shorts": 35,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 101,
+        "published_total": 102,
         "published_longform": 34,
-        "published_shorts": 67,
+        "published_shorts": 68,
         "thumbnail_pending": 0,
-        "public_total": 101,
+        "public_total": 102,
         "queued_longform": 17,
         "queued_other": 6,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM31V2",
-        "title": "Pray This Psalm 31:2 Prayer for Divine Protection | A Short Prayer #Shorts",
+        "id": "SHORT-SHIELDPSALM56V8",
+        "title": "Pray This Psalm 56:8-11 Prayer for Divine Protection | Not One Is Lost #Shorts",
         "format": "short",
-        "youtube_video_id": "YaS_Be4n9ok",
-        "watch_url": "https://www.youtube.com/shorts/YaS_Be4n9ok",
+        "youtube_video_id": "raXN5GqBHwI",
+        "watch_url": "https://www.youtube.com/shorts/raXN5GqBHwI",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T12:50:30Z"
+        "published_at": "2026-12-03T16:50:21Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm56v8",
-        "scripture": "Psalm 56:8-11",
+        "short": "short-shieldpsalm71v1",
+        "scripture": "Psalm 71:1-2",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM56V8",
+      "slug": "short-shieldpsalm56v8-protection-prayer",
+      "file": "short-shieldpsalm56v8-protection-prayer.md",
+      "title": "Pray This Psalm 56:8-11 Prayer for Divine Protection | Not One Is Lost #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T16:50:21Z",
+      "youtube_video_id": "raXN5GqBHwI",
+      "watch_url": "https://www.youtube.com/shorts/raXN5GqBHwI",
+      "youtu_be_url": "https://youtu.be/raXN5GqBHwI",
+      "shorts_url": "https://www.youtube.com/shorts/raXN5GqBHwI",
+      "studio_url": "https://studio.youtube.com/video/raXN5GqBHwI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/raXN5GqBHwI/hqdefault.jpg",
+      "thumb_text": "DIVINE PROTECTION \u00b7 STRONG TOWER",
+      "thumbnail_pending": false,
+      "duration_label": "38s",
+      "words": 597
+    },
     {
       "id": "SHORT-EZEKIEL34V25",
       "slug": "short-ezekiel34v25-pre-sleep-prayer",
@@ -30679,17 +30703,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldpsalm56v8",
-        "file": "0000-short-shieldpsalm56v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 56:8-11",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm71v1",
