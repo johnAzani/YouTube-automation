@@ -1,0 +1,379 @@
+{
+  "key": "short-gardenpsalm148v1",
+  "channel": "prayer9",
+  "psalm": 148,
+  "title": [
+    "PRAISE ABOVE THE BURDEN",
+    "A PSALM 148 PRAYER"
+  ],
+  "poster": [
+    "WHEN YOUR MIND",
+    "WON'T SETTLE",
+    "A THANKSGIVING PRAYER",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit forest glade soft atmosphere",
+    "misty countryside sunrise warm light",
+    "golden light over calm lake landscape",
+    "peaceful river flowing through sunlit meadow",
+    "majestic mountain valley golden hour",
+    "quiet woodland trail sunbeams glowing",
+    "calm stream soft golden sunlight",
+    "serene meadow mist early sun rays"
+  ],
+  "scenes": [
+    {
+      "a": "The silent weight in your mind won't settle.",
+      "img": "short-gardenpsalm148v1-scene-01.jpg",
+      "kicker": "RESTLESS MIND",
+      "sub": "THE WEIGHT YOU CARRY TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Yet even here, all creation lifts its voice to the Creator.",
+      "img": "short-gardenpsalm148v1-scene-02.jpg",
+      "kicker": "ALL CREATION PRAISES",
+      "sub": "LIFTING PRAISE IN THE QUIET",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let them praise the name of the LORD: for his name alone is excellent; his glory is above the earth and heaven.",
+      "img": "short-gardenpsalm148v1-scene-03.jpg",
+      "kicker": "PSALM 148:13",
+      "sub": "HIS GLORY IS ABOVE ALL HEAVEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, we thank You that Your glory towers above every burden we carry.",
+      "img": "short-gardenpsalm148v1-scene-04.jpg",
+      "kicker": "ABOVE EVERY BURDEN",
+      "sub": "YOUR GLORY TOWERS OVER US",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When our hands are tired, remind us that all the heights and deeps belong to You.",
+      "img": "short-gardenpsalm148v1-scene-05.jpg",
+      "kicker": "HEIGHTS AND DEEPS",
+      "sub": "ALL CREATION BELONGS TO GOD",
+      "cam": "push_in",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "We offer our praise with an honest heart, trusting Your goodness in this very moment.",
+      "img": "short-gardenpsalm148v1-scene-06.jpg",
+      "kicker": "AN HONEST HEART",
+      "sub": "TRUSTING HIS GOODNESS TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Fill this room with Your peace, for You alone are worthy.",
+      "img": "short-gardenpsalm148v1-scene-07.jpg",
+      "kicker": "FILLED WITH PEACE",
+      "sub": "YOU ALONE ARE WORTHY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. The silent weight in your mind won't settle.",
+      "img": "short-gardenpsalm148v1-scene-08.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "ENTER HIS GATES WITH THANKS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The silent weight in your mind won't settle."
+    ],
+    [
+      3,
+      8,
+      "Yet even here, all creation lifts its voice to the Creator."
+    ],
+    [
+      8,
+      18,
+      "Let them praise the name of the LORD: for his name alone is excellent; his glory is above the earth and heaven."
+    ],
+    [
+      18,
+      25,
+      "Lord, we thank You that Your glory towers above every burden we carry."
+    ],
+    [
+      25,
+      33,
+      "When our hands are tired, remind us that all the heights and deeps belong to You."
+    ],
+    [
+      33,
+      41,
+      "We offer our praise with an honest heart, trusting Your goodness in this very moment."
+    ],
+    [
+      41,
+      47,
+      "Fill this room with Your peace, for You alone are worthy."
+    ],
+    [
+      47,
+      54,
+      "Amen. The silent weight in your mind won't settle."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE SILENT WEIGHT",
+        "IN YOUR MIND",
+        "WON'T SETTLE"
+      ],
+      [
+        "SILENT",
+        "WEIGHT"
+      ],
+      "PSALM 148 : 13"
+    ],
+    [
+      3,
+      8,
+      [
+        "YET EVEN HERE",
+        "ALL CREATION LIFTS ITS VOICE",
+        "TO THE CREATOR"
+      ],
+      [
+        "CREATION",
+        "CREATOR"
+      ],
+      "PSALM 148 : 13"
+    ],
+    [
+      8,
+      18,
+      [
+        "LET THEM PRAISE THE NAME",
+        "OF THE LORD FOR HIS NAME",
+        "ALONE IS EXCELLENT HIS GLORY IS",
+        "ABOVE THE EARTH AND HEAVEN"
+      ],
+      [
+        "PRAISE",
+        "LORD",
+        "EXCELLENT"
+      ],
+      "PSALM 148 : 13"
+    ],
+    [
+      18,
+      25,
+      [
+        "LORD WE THANK YOU",
+        "THAT YOUR GLORY TOWERS",
+        "ABOVE EVERY BURDEN WE CARRY"
+      ],
+      [
+        "THANK",
+        "GLORY",
+        "BURDEN"
+      ],
+      "PSALM 148 : 13"
+    ],
+    [
+      25,
+      33,
+      [
+        "WHEN OUR HANDS ARE TIRED",
+        "REMIND US THAT ALL HEIGHTS",
+        "AND DEEPS BELONG TO YOU"
+      ],
+      [
+        "REMIND",
+        "HEIGHTS",
+        "BELONG"
+      ],
+      "PSALM 148 : 13"
+    ],
+    [
+      33,
+      41,
+      [
+        "WE OFFER OUR PRAISE",
+        "WITH AN HONEST HEART",
+        "TRUSTING YOUR GOODNESS TODAY"
+      ],
+      [
+        "PRAISE",
+        "HONEST",
+        "GOODNESS"
+      ],
+      "PSALM 148 : 13"
+    ],
+    [
+      41,
+      47,
+      [
+        "FILL THIS ROOM WITH PEACE",
+        "FOR YOU ALONE ARE WORTHY"
+      ],
+      [
+        "ROOM",
+        "PEACE",
+        "WORTHY"
+      ],
+      "PSALM 148 : 13"
+    ],
+    [
+      47,
+      54,
+      [
+        "AMEN THE SILENT WEIGHT",
+        "IN YOUR MIND WON'T SETTLE"
+      ],
+      [
+        "AMEN",
+        "WEIGHT",
+        "SETTLE"
+      ],
+      "PSALM 148 : 13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The silent weight in your mind won't settle.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "WEIGHT"
+      ],
+      "hi": 1,
+      "slot": "A"
+    },
+    {
+      "a": "all creation lifts its voice to the Creator.",
+      "kind": "phrase",
+      "words": [
+        "CREATION",
+        "LIFTS"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "Let them praise the name of the LORD:",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "LORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "for his name alone is excellent;",
+      "kind": "phrase",
+      "words": [
+        "EXCELLENT"
+      ],
+      "hi": 0,
+      "slot": "D"
+    },
+    {
+      "a": "his glory is above the earth and heaven.",
+      "kind": "phrase",
+      "words": [
+        "GLORY",
+        "HEAVEN"
+      ],
+      "hi": 0,
+      "slot": "A"
+    },
+    {
+      "a": "Lord, we thank You that Your glory towers above every burden we carry.",
+      "kind": "phrase",
+      "words": [
+        "BURDEN"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "When our hands are tired, remind us that all the heights and deeps belong to You.",
+      "kind": "phrase",
+      "words": [
+        "HEIGHTS",
+        "DEEPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We offer our praise with an honest heart, trusting Your goodness in this very moment.",
+      "kind": "phrase",
+      "words": [
+        "HONEST",
+        "HEART"
+      ],
+      "hi": 1,
+      "slot": "D"
+    },
+    {
+      "a": "Fill this room with Your peace, for You alone are worthy.",
+      "kind": "phrase",
+      "words": [
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "A"
+    },
+    {
+      "a": "Amen. The silent weight in your mind won't settle.",
+      "kind": "phrase",
+      "words": [
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "B"
+    }
+  ],
+  "scripture": "Psalm 148:1-14"
+}
