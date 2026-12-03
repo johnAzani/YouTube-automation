@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 1981,
+      "late_minutes": 2752,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-11-29T03:42:42+00:00",
+      "ran_at": "2026-11-29T16:33:39+00:00",
       "slot": "2026-11-27T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -51,8 +51,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-03T21:35:56.170293+00:00",
-  "last_run_at": "2026-12-03T21:35:01+00:00",
+  "generated_at": "2026-12-03T22:07:10.973650+00:00",
+  "last_run_at": "2026-12-03T22:05:47+00:00",
   "on_time": [
     {
       "late_minutes": 18,
@@ -90,10 +90,10 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 10,
+      "late_minutes": 18,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-03T18:57:26+00:00",
-      "slot": "2026-12-03T18:47:00+00:00",
+      "ran_at": "2026-12-03T22:05:47+00:00",
+      "slot": "2026-12-03T21:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
@@ -111,6 +111,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
