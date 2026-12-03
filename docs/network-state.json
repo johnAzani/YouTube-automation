@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:21:40Z",
+  "generated_at": "2026-12-03T13:40:21Z",
   "monitor_generated_at": "2026-12-03T09:38:27.430068+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1130,
-    "published_longform": 370,
-    "published_shorts": 760,
-    "public_total": 1128,
-    "queued_longform": 182,
-    "queued_shorts": 42,
+    "published_total": 1132,
+    "published_longform": 371,
+    "published_shorts": 761,
+    "public_total": 1130,
+    "queued_longform": 181,
+    "queued_shorts": 41,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -363,33 +363,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 105,
-        "published_longform": 34,
-        "published_shorts": 71,
+        "published_total": 107,
+        "published_longform": 35,
+        "published_shorts": 72,
         "thumbnail_pending": 0,
-        "public_total": 105,
-        "queued_longform": 14,
+        "public_total": 107,
+        "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-HEALINGJOHN5V1",
-        "title": "Pray This John 5:1-9 Healing Prayer for Peace & Strength | When Waiting Feels Too Long #Shorts",
-        "format": "short",
-        "youtube_video_id": "zTG7F0Kd12Q",
-        "watch_url": "https://www.youtube.com/shorts/zTG7F0Kd12Q",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T07:31:22Z"
-      },
-      "next_queued_longform": {
         "id": "0434",
         "title": "Health to Your Body and Strength to Your Bones: Proverbs 3:7-8",
-        "words": 1089,
+        "format": "longform",
+        "youtube_video_id": "Z2hJMG_-32w",
+        "watch_url": "https://youtu.be/Z2hJMG_-32w",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T13:38:43Z"
+      },
+      "next_queued_longform": {
+        "id": "0435",
+        "title": "When You Have Seen Great and Sore Troubles: Psalm 71:20-21",
+        "words": 1846,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingjohn9v1",
-        "scripture": "John 9:1-7",
+        "short": "short-healingluke7v13",
+        "scripture": "Luke 7:13-15",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0434",
+      "slug": "health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8",
+      "file": "0434-health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8.md",
+      "title": "Health to Your Body and Strength to Your Bones: Proverbs 3:7-8",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T13:38:43Z",
+      "youtube_video_id": "Z2hJMG_-32w",
+      "watch_url": "https://youtu.be/Z2hJMG_-32w",
+      "youtu_be_url": "https://youtu.be/Z2hJMG_-32w",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Z2hJMG_-32w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Z2hJMG_-32w/hqdefault.jpg",
+      "thumb_text": "MARROW TO MY BONES",
+      "thumbnail_pending": false,
+      "duration_label": "7m 22s",
+      "words": 1089
+    },
+    {
       "id": "0536",
       "slug": "restoration-of-what-was-lost-joel-2-25-26",
       "file": "0536-restoration-of-what-was-lost-joel-2-25-26.md",
@@ -752,6 +776,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 626
+    },
+    {
+      "id": "SHORT-HEALINGJOHN9V1",
+      "slug": "short-healingjohn9v1-restoration-prayer",
+      "file": "short-healingjohn9v1-restoration-prayer.md",
+      "title": "Pray This John 9:1-7 Healing Prayer for Peace & Strength | Manifested In Your Weakness #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T12:49:06Z",
+      "youtube_video_id": "4TWE-lQ09-Q",
+      "watch_url": "https://www.youtube.com/shorts/4TWE-lQ09-Q",
+      "youtu_be_url": "https://youtu.be/4TWE-lQ09-Q",
+      "shorts_url": "https://www.youtube.com/shorts/4TWE-lQ09-Q",
+      "studio_url": "https://studio.youtube.com/video/4TWE-lQ09-Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4TWE-lQ09-Q/hqdefault.jpg",
+      "thumb_text": "HEALED BY HIS LIGHT \u00b7 JOHN 9:1-7",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 639
     },
     {
       "id": "SHORT-PROVISIONPROVERBS13V11",
@@ -28338,19 +28386,6 @@
         "words": 1487
       },
       {
-        "id": "0434",
-        "slug": "health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8",
-        "file": "0434-health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8.md",
-        "title": "Health to Your Body and Strength to Your Bones: Proverbs 3:7-8",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1089
-      },
-      {
         "id": "0435",
         "slug": "when-you-have-seen-great-and-sore-troubles-psalm-71-20-21",
         "file": "0435-when-you-have-seen-great-and-sore-troubles-psalm-71-20-21.md",
@@ -30215,17 +30250,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingjohn9v1",
-        "file": "0000-short-healingjohn9v1.yml",
-        "companion_longform_id": "",
-        "scripture": "John 9:1-7",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingluke7v13",
