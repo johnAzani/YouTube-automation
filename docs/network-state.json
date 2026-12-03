@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:42:14Z",
+  "generated_at": "2026-12-03T12:43:14Z",
   "monitor_generated_at": "2026-12-03T09:38:27.430068+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1125,
+    "published_total": 1126,
     "published_longform": 369,
-    "published_shorts": 756,
-    "public_total": 1123,
+    "published_shorts": 757,
+    "public_total": 1124,
     "queued_longform": 183,
-    "queued_shorts": 46,
+    "queued_shorts": 45,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 144,
+        "published_total": 145,
         "published_longform": 48,
-        "published_shorts": 96,
+        "published_shorts": 97,
         "thumbnail_pending": 0,
-        "public_total": 143,
+        "public_total": 144,
         "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0909",
-        "title": "More Than They That Watch for the Morning: Psalm 130:5-6",
-        "format": "longform",
-        "youtube_video_id": "nCTKFVhzsGs",
-        "watch_url": "https://youtu.be/nCTKFVhzsGs",
+        "id": "SHORT-MORNINGPSALM19V1",
+        "title": "Say This Psalm 19:1-2 Prayer for Fresh Start at Sunrise | A Short Prayer #Shorts",
+        "format": "short",
+        "youtube_video_id": "3KchMf-fkWg",
+        "watch_url": "https://www.youtube.com/shorts/3KchMf-fkWg",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T08:12:06Z"
+        "published_at": "2026-12-03T12:41:26Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm19v1",
-        "scripture": "Psalm 19:1-2",
+        "short": "short-morningpsalm74v16",
+        "scripture": "Psalm 74:16",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGPSALM19V1",
+      "slug": "short-morningpsalm19v1-sunrise-prayer",
+      "file": "short-morningpsalm19v1-sunrise-prayer.md",
+      "title": "Say This Psalm 19:1-2 Prayer for Fresh Start at Sunrise | A Short Prayer #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T12:41:26Z",
+      "youtube_video_id": "3KchMf-fkWg",
+      "watch_url": "https://www.youtube.com/shorts/3KchMf-fkWg",
+      "youtu_be_url": "https://youtu.be/3KchMf-fkWg",
+      "shorts_url": "https://www.youtube.com/shorts/3KchMf-fkWg",
+      "studio_url": "https://studio.youtube.com/video/3KchMf-fkWg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3KchMf-fkWg/hqdefault.jpg",
+      "thumb_text": "PSALM 19:1-2 PRAYER \u00b7 PSALM 19:1-2",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 645
+    },
     {
       "id": "SHORT-FAMILYJOB1V5",
       "slug": "short-familyjob1v5-household-prayer",
@@ -30295,17 +30319,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningpsalm19v1",
-        "file": "0000-short-morningpsalm19v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 19:1-2",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm74v16",
