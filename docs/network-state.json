@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:47:57Z",
+  "generated_at": "2026-12-03T16:48:30Z",
   "monitor_generated_at": "2026-12-03T14:43:16.240822+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1141,
+    "published_total": 1142,
     "published_longform": 375,
-    "published_shorts": 766,
-    "public_total": 1139,
+    "published_shorts": 767,
+    "public_total": 1140,
     "queued_longform": 181,
     "queued_shorts": 36,
     "automations_ok": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
+        "published_total": 146,
         "published_longform": 48,
-        "published_shorts": 97,
+        "published_shorts": 98,
         "thumbnail_pending": 0,
-        "public_total": 144,
+        "public_total": 145,
         "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM19V1",
-        "title": "Say This Psalm 19:1-2 Prayer for Fresh Start at Sunrise | A Short Prayer #Shorts",
+        "id": "SHORT-MORNINGJOB38V7",
+        "title": "Say This Job 38:7 Prayer for Fresh Start at Sunrise | Begin In Sunrise #Shorts",
         "format": "short",
-        "youtube_video_id": "3KchMf-fkWg",
-        "watch_url": "https://www.youtube.com/shorts/3KchMf-fkWg",
+        "youtube_video_id": "Lkk8Pw7wNN0",
+        "watch_url": "https://www.youtube.com/shorts/Lkk8Pw7wNN0",
         "published_on": "2026-12-03",
-        "published_at": "2026-12-03T12:41:26Z"
+        "published_at": "2026-12-03T16:46:50Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGJOB38V7",
+      "slug": "short-morningjob38v7-sunrise-prayer",
+      "file": "short-morningjob38v7-sunrise-prayer.md",
+      "title": "Say This Job 38:7 Prayer for Fresh Start at Sunrise | Begin In Sunrise #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T16:46:50Z",
+      "youtube_video_id": "Lkk8Pw7wNN0",
+      "watch_url": "https://www.youtube.com/shorts/Lkk8Pw7wNN0",
+      "youtu_be_url": "https://youtu.be/Lkk8Pw7wNN0",
+      "shorts_url": "https://www.youtube.com/shorts/Lkk8Pw7wNN0",
+      "studio_url": "https://studio.youtube.com/video/Lkk8Pw7wNN0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Lkk8Pw7wNN0/hqdefault.jpg",
+      "thumb_text": "THE MORNING ALTAR \u00b7 JOB 38:7 PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 630
+    },
     {
       "id": "SHORT-HEALINGLUKE7V13",
       "slug": "short-healingluke7v13-restoration-prayer",

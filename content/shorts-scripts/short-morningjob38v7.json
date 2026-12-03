@@ -1,0 +1,334 @@
+{
+  "key": "short-morningjob38v7",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN STARS SANG",
+    "A MORNING PRAYER"
+  ],
+  "poster": [
+    "THE MORNING ALTAR",
+    "JOB 38:7 PRAYER",
+    "WHEN CREATION AWOKE",
+    "BEGIN IN SUNRISE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "quiet dimly lit room morning window dawn light",
+    "misty lake soft sunrise horizon golden light",
+    "early morning stars fade soft dawn sky mountain",
+    "first sunlight over misty forest horizon silent",
+    "golden morning sky pink blue soft clouds dawn",
+    "sunlight entering quiet room window soft shadows",
+    "calm valley sunrise light mist gentle morning",
+    "soft morning light stream room window dawn"
+  ],
+  "scenes": [
+    {
+      "a": "You feel small in this quiet room.",
+      "img": "short-morningjob38v7-scene-01.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "WHEN YOU FEEL SMALL IN THE DAWN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Before the rush of this morning begins, remember how the world was made.",
+      "img": "short-morningjob38v7-scene-02.jpg",
+      "kicker": "CREATION AWAKES",
+      "sub": "BEFORE THE RUSH OF THE DAY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When the morning stars sang together, and all the sons of God shouted for joy?",
+      "img": "short-morningjob38v7-scene-03.jpg",
+      "kicker": "MORNING STARS",
+      "sub": "JOB 38:7",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, before any human voice spoke, your creation began with praise and gladness.",
+      "img": "short-morningjob38v7-scene-04.jpg",
+      "kicker": "FIRST PRAISE",
+      "sub": "CREATION BEGAN WITH GLADNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "When quiet moments feel lonely or heavy, remind us that joy laid the foundation of earth.",
+      "img": "short-morningjob38v7-scene-05.jpg",
+      "kicker": "FOUNDATION OF JOY",
+      "sub": "WHEN MOMENTS FEEL HEAVY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let the gentle dawn breaking outside this window awaken peace within our spirit.",
+      "img": "short-morningjob38v7-scene-06.jpg",
+      "kicker": "GENTLE DAWN",
+      "sub": "AWAKEN PEACE WITHIN",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Help us step into this day anchored in your beauty and sovereign care.",
+      "img": "short-morningjob38v7-scene-07.jpg",
+      "kicker": "ANCHORED",
+      "sub": "STEP INTO THIS DAY IN CARE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Amen. You feel small in this quiet room.",
+      "img": "short-morningjob38v7-scene-08.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "YOU FEEL SMALL IN THIS ROOM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You feel small in this quiet room."
+    ],
+    [
+      3,
+      8,
+      "Before the rush of this morning begins, remember how the world was made."
+    ],
+    [
+      8,
+      17,
+      "When the morning stars sang together, and all the sons of God shouted for joy?"
+    ],
+    [
+      17,
+      24,
+      "Lord, before any human voice spoke, your creation began with praise and gladness."
+    ],
+    [
+      24,
+      31,
+      "When quiet moments feel lonely or heavy, remind us that joy laid the foundation of earth."
+    ],
+    [
+      31,
+      38,
+      "Let the gentle dawn breaking outside this window awaken peace within our spirit."
+    ],
+    [
+      38,
+      44,
+      "Help us step into this day anchored in your beauty and sovereign care."
+    ],
+    [
+      44,
+      48,
+      "Amen. You feel small in this quiet room."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU FEEL SMALL",
+        "IN THIS QUIET ROOM"
+      ],
+      [
+        "SMALL",
+        "QUIET"
+      ],
+      "JOB 38 : 7"
+    ],
+    [
+      3,
+      8,
+      [
+        "BEFORE THE RUSH",
+        "OF THIS MORNING BEGINS",
+        "REMEMBER HOW THE WORLD WAS MADE"
+      ],
+      [
+        "BEFORE",
+        "REMEMBER",
+        "MADE"
+      ],
+      "JOB 38 : 7"
+    ],
+    [
+      8,
+      17,
+      [
+        "WHEN THE MORNING STARS",
+        "SANG TOGETHER AND ALL THE",
+        "SONS OF GOD SHOUTED FOR JOY"
+      ],
+      [
+        "MORNING",
+        "STARS",
+        "JOY"
+      ],
+      "JOB 38 : 7"
+    ],
+    [
+      17,
+      24,
+      [
+        "LORD BEFORE ANY HUMAN",
+        "VOICE SPOKE YOUR CREATION",
+        "BEGAN WITH PRAISE AND GLADNESS"
+      ],
+      [
+        "VOICE",
+        "PRAISE",
+        "GLADNESS"
+      ],
+      "JOB 38 : 7"
+    ],
+    [
+      24,
+      31,
+      [
+        "WHEN QUIET MOMENTS FEEL",
+        "LONELY OR HEAVY REMIND US THAT",
+        "JOY LAID THE FOUNDATION OF EARTH"
+      ],
+      [
+        "LONELY",
+        "JOY",
+        "FOUNDATION"
+      ],
+      "JOB 38 : 7"
+    ],
+    [
+      31,
+      38,
+      [
+        "LET THE GENTLE DAWN",
+        "BREAKING OUTSIDE THIS WINDOW",
+        "AWAKEN PEACE WITHIN OUR SPIRIT"
+      ],
+      [
+        "GENTLE",
+        "DAWN",
+        "PEACE"
+      ],
+      "JOB 38 : 7"
+    ],
+    [
+      38,
+      44,
+      [
+        "HELP US STEP INTO THIS DAY",
+        "ANCHORED IN YOUR BEAUTY",
+        "AND SOVEREIGN CARE"
+      ],
+      [
+        "ANCHORED",
+        "BEAUTY",
+        "CARE"
+      ],
+      "JOB 38 : 7"
+    ],
+    [
+      44,
+      48,
+      [
+        "AMEN YOU FEEL SMALL",
+        "IN THIS QUIET ROOM"
+      ],
+      [
+        "AMEN",
+        "SMALL",
+        "ROOM"
+      ],
+      "JOB 38 : 7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You feel small in this quiet room.",
+      "kind": "phrase",
+      "words": [
+        "SMALL",
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When the morning stars sang together, and all the sons of God shouted for joy?",
+      "kind": "quote",
+      "words": [
+        "MORNING",
+        "STARS",
+        "JOY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, before any human voice spoke, your creation began with praise and gladness.",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "GLADNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When quiet moments feel lonely or heavy, remind us that joy laid the foundation of earth.",
+      "kind": "phrase",
+      "words": [
+        "JOY",
+        "FOUNDATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let the gentle dawn breaking outside this window awaken peace within our spirit.",
+      "kind": "phrase",
+      "words": [
+        "DAWN",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Job 38:7"
+}
