@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:53:01Z",
+  "generated_at": "2026-12-03T00:53:47Z",
   "monitor_generated_at": "2026-12-02T19:11:10.324058+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1103,
+    "published_total": 1104,
     "published_longform": 365,
-    "published_shorts": 738,
-    "public_total": 1101,
+    "published_shorts": 739,
+    "public_total": 1102,
     "queued_longform": 181,
-    "queued_shorts": 34,
+    "queued_shorts": 33,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 97,
+        "published_total": 98,
         "published_longform": 28,
-        "published_shorts": 69,
-        "thumbnail_pending": 97,
-        "public_total": 97,
+        "published_shorts": 70,
+        "thumbnail_pending": 98,
+        "public_total": 98,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM107V21",
-        "title": "Pray This Psalm 107:21-22 Prayer of Thanksgiving | Sacrifice Of Praise #Shorts",
+        "id": "SHORT-GARDENPSALM118V21",
+        "title": "Pray This Psalm 118:21-23 Prayer of Thanksgiving | The Sting Of Being Overlooked #Shorts",
         "format": "short",
-        "youtube_video_id": "0HMiiLsN0mg",
-        "watch_url": "https://www.youtube.com/shorts/0HMiiLsN0mg",
-        "published_on": "2026-12-02",
-        "published_at": "2026-12-02T17:54:27Z"
+        "youtube_video_id": "BO3VuW2xXsM",
+        "watch_url": "https://www.youtube.com/shorts/BO3VuW2xXsM",
+        "published_on": "2026-12-03",
+        "published_at": "2026-12-03T00:52:18Z"
       },
       "next_queued_longform": {
         "id": "0728",
@@ -582,8 +582,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm118v21",
-        "scripture": "Psalm 118:21-23",
+        "short": "short-gardenpsalm71v14",
+        "scripture": "Psalm 71:14",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM118V21",
+      "slug": "short-gardenpsalm118v21-thanksgiving-prayer",
+      "file": "short-gardenpsalm118v21-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 118:21-23 Prayer of Thanksgiving | The Sting Of Being Overlooked #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-03",
+      "published_at": "2026-12-03T00:52:18Z",
+      "youtube_video_id": "BO3VuW2xXsM",
+      "watch_url": "https://www.youtube.com/shorts/BO3VuW2xXsM",
+      "youtu_be_url": "https://youtu.be/BO3VuW2xXsM",
+      "shorts_url": "https://www.youtube.com/shorts/BO3VuW2xXsM",
+      "studio_url": "https://studio.youtube.com/video/BO3VuW2xXsM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BO3VuW2xXsM/hqdefault.jpg",
+      "thumb_text": "GOD BUILDS WITH \u00b7 WHAT OTHERS REFUSED",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 628
+    },
     {
       "id": "SHORT-PROVISIONDEUTERONOMY30V9",
       "slug": "short-provisiondeuteronomy30v9-stewardship-prayer",
@@ -29511,17 +29535,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-gardenpsalm118v21",
-        "file": "0000-short-gardenpsalm118v21.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 118:21-23",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
       {
         "short": "short-gardenpsalm71v14",
         "file": "0000-short-gardenpsalm71v14.yml",
