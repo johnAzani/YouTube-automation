@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["WHEN YOU CARRY", "TOO MUCH ALONE", "BEDTIME PRAYER", "EXODUS 18:23"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You were not meant to carry tonight alone. The weight of managing every detail can wear your spirit thin before rest ever comes. Listen to God's word in Exodus 18:23: If thou shalt do this thing, and God command thee so, then thou shalt be able to endure, and all this people shall also go to their place in peace. Lord, ease the quiet pressure to sustain everything in my own strength. Teach me to release what belongs in your hands, so my heart can find rest and those I love may walk in peace. Amen. You were not meant to carry tonight alone.

@@ -82,6 +82,7 @@ narration_voice: "Charon"
 duration_seconds: 486.83
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room at Night
