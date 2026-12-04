@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:10:13Z",
+  "generated_at": "2026-12-04T07:17:26Z",
   "monitor_generated_at": "2026-12-04T04:35:38.929198+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1176,
+    "published_total": 1177,
     "published_longform": 379,
-    "published_shorts": 797,
-    "public_total": 1174,
+    "published_shorts": 798,
+    "public_total": 1175,
     "queued_longform": 180,
-    "queued_shorts": 74,
+    "queued_shorts": 73,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 100,
+        "published_total": 101,
         "published_longform": 29,
-        "published_shorts": 71,
+        "published_shorts": 72,
         "thumbnail_pending": 0,
-        "public_total": 100,
+        "public_total": 101,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDJAMES3V13",
-        "title": "Pray This James 3:13 Prayer for God's Guidance | The Urge To Win The Argument #Shorts",
+        "id": "SHORT-GUIDED1SAMUEL30V7",
+        "title": "Pray This 1 Samuel 30:7-8 Prayer for God's Guidance | The Weight You Carry #Shorts",
         "format": "short",
-        "youtube_video_id": "TlZYm0HRgsY",
-        "watch_url": "https://www.youtube.com/shorts/TlZYm0HRgsY",
+        "youtube_video_id": "cqWpqB9bjT8",
+        "watch_url": "https://www.youtube.com/shorts/cqWpqB9bjT8",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T02:51:40Z"
+        "published_at": "2026-12-04T07:16:01Z"
       },
       "next_queued_longform": {
         "id": "0829",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guided1samuel30v7",
-        "scripture": "1 Samuel 30:7-8",
+        "short": "short-guidedephesians1v17",
+        "scripture": "Ephesians 1:17-18",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDED1SAMUEL30V7",
+      "slug": "short-guided1samuel30v7-guidance-prayer",
+      "file": "short-guided1samuel30v7-guidance-prayer.md",
+      "title": "Pray This 1 Samuel 30:7-8 Prayer for God's Guidance | The Weight You Carry #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T07:16:01Z",
+      "youtube_video_id": "cqWpqB9bjT8",
+      "watch_url": "https://www.youtube.com/shorts/cqWpqB9bjT8",
+      "youtu_be_url": "https://youtu.be/cqWpqB9bjT8",
+      "shorts_url": "https://www.youtube.com/shorts/cqWpqB9bjT8",
+      "studio_url": "https://studio.youtube.com/video/cqWpqB9bjT8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cqWpqB9bjT8/hqdefault.jpg",
+      "thumb_text": "THE EPHOD OF \u00b7 GUIDANCE",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 635
+    },
     {
       "id": "SHORT-PROVISION1KINGS4V22",
       "slug": "short-provision1kings4v22-stewardship-prayer",
@@ -31404,17 +31428,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guided1samuel30v7",
-        "file": "0000-short-guided1samuel30v7.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 30:7-8",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedephesians1v17",
