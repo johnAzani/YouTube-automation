@@ -1,0 +1,315 @@
+{
+  "key": "short-shieldmatthew8v23",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "WHEN THE WAVES",
+    "COVER THE BOAT"
+  ],
+  "poster": [
+    "THE STORM",
+    "THE SLEEPING LORD",
+    "THE REBUKE",
+    "THE GREAT CALM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "raging sea storm waves at night",
+    "ancient wooden ship tossed on dark ocean",
+    "peaceful figure asleep in a storm",
+    "dramatic stormy sky over dark water",
+    "strong winds blowing over stormy sea waves",
+    "sudden calm flat water after a storm",
+    "serene calm ocean under quiet moonlight"
+  ],
+  "scenes": [
+    {
+      "a": "When the wind",
+      "img": "short-shieldmatthew8v23-scene-01.jpg",
+      "kicker": "THE SWELLING SEA",
+      "sub": "WHEN THE WATER RISES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "And when he was",
+      "img": "short-shieldmatthew8v23-scene-02.jpg",
+      "kicker": "INTO THE SHIP",
+      "sub": "FOLLOWING THE MASTER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And behold there",
+      "img": "short-shieldmatthew8v23-scene-03.jpg",
+      "kicker": "GREAT TEMPEST",
+      "sub": "WAVES COVER THE VESSEL",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord save us",
+      "img": "short-shieldmatthew8v23-scene-04.jpg",
+      "kicker": "THE CRY",
+      "sub": "CALLING OUT IN FEAR",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Why are ye",
+      "img": "short-shieldmatthew8v23-scene-05.jpg",
+      "kicker": "HIS VOICE",
+      "sub": "STILLING THE FEAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And there was",
+      "img": "short-shieldmatthew8v23-scene-06.jpg",
+      "kicker": "THE REBUKE",
+      "sub": "WINDS AND SEA OBEY",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "What manner of",
+      "img": "short-shieldmatthew8v23-scene-07.jpg",
+      "kicker": "GREAT CALM",
+      "sub": "MARVELING AT HIS POWER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "When the wind rises around you today."
+    ],
+    [
+      3,
+      9,
+      "And when he was entered into a ship, his disciples followed him."
+    ],
+    [
+      9,
+      17,
+      "And, behold, there arose a great tempest in the sea, insomuch that the ship was covered with the waves: but he was asleep."
+    ],
+    [
+      17,
+      23,
+      "And his disciples came to him, and awoke him, saying, Lord, save us: we perish."
+    ],
+    [
+      23,
+      31,
+      "And he saith unto them, Why are ye fearful, O ye of little faith? Then he arose, and rebuked the winds and the sea; and there was a great calm."
+    ],
+    [
+      31,
+      36,
+      "But the men marvelled, saying, What manner of man is this, that even the winds and the sea obey him!"
+    ],
+    [
+      36,
+      42,
+      "Father, keep our hearts steady when the storm covers the boat, until the calm returns."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHEN THE WIND",
+        "RISES AROUND YOU"
+      ],
+      [
+        "WIND"
+      ],
+      "MATTHEW 8 : 23"
+    ],
+    [
+      3,
+      9,
+      [
+        "ENTERED INTO",
+        "A SHIP HIS",
+        "DISCIPLES FOLLOWED"
+      ],
+      [
+        "SHIP"
+      ],
+      "MATTHEW 8 : 23"
+    ],
+    [
+      9,
+      17,
+      [
+        "GREAT TEMPEST",
+        "IN THE SEA",
+        "HE WAS ASLEEP"
+      ],
+      [
+        "TEMPEST"
+      ],
+      "MATTHEW 8 : 24"
+    ],
+    [
+      17,
+      23,
+      [
+        "LORD SAVE US",
+        "WE PERISH"
+      ],
+      [
+        "SAVE"
+      ],
+      "MATTHEW 8 : 25"
+    ],
+    [
+      23,
+      31,
+      [
+        "WHY ARE YE",
+        "FEARFUL",
+        "AND GREAT CALM"
+      ],
+      [
+        "CALM"
+      ],
+      "MATTHEW 8 : 26"
+    ],
+    [
+      31,
+      36,
+      [
+        "WHAT MANNER",
+        "OF MAN",
+        "WINDS AND SEA"
+      ],
+      [
+        "MANNER"
+      ],
+      "MATTHEW 8 : 27"
+    ],
+    [
+      36,
+      42,
+      [
+        "FATHER KEEP",
+        "OUR HEARTS",
+        "STEADY TODAY"
+      ],
+      [
+        "STEADY"
+      ],
+      "MATTHEW 8 : 23"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "When the wind",
+      "kind": "phrase",
+      "words": [
+        "When",
+        "the",
+        "wind"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And when he was",
+      "kind": "phrase",
+      "words": [
+        "And",
+        "when",
+        "he"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And behold there",
+      "kind": "phrase",
+      "words": [
+        "And",
+        "behold",
+        "there"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord save us",
+      "kind": "phrase",
+      "words": [
+        "Lord",
+        "save",
+        "us"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Why are ye",
+      "kind": "phrase",
+      "words": [
+        "Why",
+        "are",
+        "ye"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And there was",
+      "kind": "phrase",
+      "words": [
+        "And",
+        "there",
+        "was"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "What manner of",
+      "kind": "phrase",
+      "words": [
+        "What",
+        "manner",
+        "of"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 8:23-27"
+}
