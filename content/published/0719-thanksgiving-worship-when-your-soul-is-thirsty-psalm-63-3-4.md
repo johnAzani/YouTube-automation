@@ -81,7 +81,7 @@ narration_voice: "Charon"
 duration_seconds: 630.99
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-04T12:48:35Z"
+thumbnail_retry_after: "2026-12-11T15:06:37Z"
 thumbnail_retry_reason: "permission"
 title_before: "Thanksgiving Worship When Your Soul Is Thirsty: Psalm 63:3-4"
 retitled_at: "2026-12-04"

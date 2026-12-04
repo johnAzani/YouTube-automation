@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["SETTLED", "IN THE LAND", "GIVEN", "REST"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 When the day's noise fades and the house finally settles into stillness, you can lay down the burdens you carried across the threshold. Scripture reminds us of the quiet promise given to your people: But when ye go over Jordan, and dwell in the land which the LORD your God giveth you to inherit, and when he giveth you rest from all your enemies round about, so that ye dwell in safety; Lord, grant this weary heart the rest only You provide tonight, surrounding our home with Your enduring peace as we sleep.
