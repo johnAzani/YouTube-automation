@@ -1,0 +1,276 @@
+{
+  "key": "short-deuteronomy24v13",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "WHEN THE SUN GOES DOWN",
+    "A BEDTIME PRAYER"
+  ],
+  "poster": [
+    "RETURN THE PLEDGE",
+    "REST TONIGHT IN PEACE",
+    "DEUTERONOMY 24:13",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake evening twilight",
+    "sunset glowing over quiet field night",
+    "cozy dim room candle light soft flame",
+    "starry night sky soft clouds peaceful",
+    "calm still water dark evening reflection",
+    "warm lantern light soft dark ambient"
+  ],
+  "scenes": [
+    {
+      "a": "You carry a heavy debt into this night.",
+      "img": "short-deuteronomy24v13-scene-01.jpg",
+      "kicker": "HEAVY DEBT TONIGHT",
+      "sub": "LEAVE WHAT WAS BORROWED AT PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Deuteronomy twenty-four thirteen promises: In any case thou shalt deliver him the pledge again when the sun goeth down,",
+      "img": "short-deuteronomy24v13-scene-02.jpg",
+      "kicker": "WHEN THE SUN GOES DOWN",
+      "sub": "DEUTERONOMY 24:13",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "that he may sleep in his own raiment, and bless thee: and it shall be righteousness unto thee before the LORD thy God.",
+      "img": "short-deuteronomy24v13-scene-03.jpg",
+      "kicker": "SLEEP IN PEACE",
+      "sub": "REST UNDER HIS RIGHTEOUSNESS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Father, as the sun has set, return what was borrowed or lost today.",
+      "img": "short-deuteronomy24v13-scene-04.jpg",
+      "kicker": "RETURN THE PEACE",
+      "sub": "HANDING THE DAY TO GOD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Release every lingering anxiety into your care, so this quiet room becomes a place of rest.",
+      "img": "short-deuteronomy24v13-scene-05.jpg",
+      "kicker": "QUIET THIS ROOM",
+      "sub": "LET ANXIETY FALL AWAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let sleep come under the shelter of your grace. Amen. You carry a heavy debt into this night.",
+      "img": "short-deuteronomy24v13-scene-06.jpg",
+      "kicker": "REST IN GRACE",
+      "sub": "THE SECRET PLACE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You carry a heavy debt into this night."
+    ],
+    [
+      3,
+      10,
+      "Deuteronomy twenty-four thirteen promises: In any case thou shalt deliver him the pledge again when the sun goeth down,"
+    ],
+    [
+      10,
+      18,
+      "that he may sleep in his own raiment, and bless thee: and it shall be righteousness unto thee before the LORD thy God."
+    ],
+    [
+      18,
+      25,
+      "Father, as the sun has set, return what was borrowed or lost today."
+    ],
+    [
+      25,
+      33,
+      "Release every lingering anxiety into your care, so this quiet room becomes a place of rest."
+    ],
+    [
+      33,
+      40,
+      "Let sleep come under the shelter of your grace. Amen. You carry a heavy debt into this night."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU CARRY A",
+        "HEAVY DEBT",
+        "INTO THIS NIGHT"
+      ],
+      [
+        "HEAVY",
+        "DEBT"
+      ],
+      "DEUTERONOMY 24 : 13"
+    ],
+    [
+      3,
+      10,
+      [
+        "DELIVER THE PLEDGE",
+        "WHEN THE SUN",
+        "GOETH DOWN"
+      ],
+      [
+        "DELIVER",
+        "PLEDGE"
+      ],
+      "DEUTERONOMY 24 : 13"
+    ],
+    [
+      10,
+      18,
+      [
+        "SLEEP IN HIS",
+        "OWN RAIMENT",
+        "BEFORE THE LORD"
+      ],
+      [
+        "SLEEP",
+        "RIGHTEOUSNESS"
+      ],
+      "DEUTERONOMY 24 : 13"
+    ],
+    [
+      18,
+      25,
+      [
+        "AS THE SUN HAS SET",
+        "RETURN WHAT WAS",
+        "LOST TODAY"
+      ],
+      [
+        "RETURN",
+        "SET"
+      ],
+      "DEUTERONOMY 24 : 13"
+    ],
+    [
+      25,
+      33,
+      [
+        "RELEASE EVERY ANXIETY",
+        "THIS QUIET ROOM",
+        "BECOMES A PLACE OF REST"
+      ],
+      [
+        "RELEASE",
+        "REST"
+      ],
+      "DEUTERONOMY 24 : 13"
+    ],
+    [
+      33,
+      40,
+      [
+        "SHELTER OF YOUR GRACE",
+        "YOU CARRY A HEAVY DEBT",
+        "INTO THIS NIGHT"
+      ],
+      [
+        "SHELTER",
+        "GRACE"
+      ],
+      "DEUTERONOMY 24 : 13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You carry a heavy debt into this night.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "DEBT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Deuteronomy twenty-four thirteen promises: In any case thou shalt deliver him the pledge again when the sun goeth down,",
+      "kind": "phrase",
+      "words": [
+        "DELIVER",
+        "SUN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "that he may sleep in his own raiment, and bless thee: and it shall be righteousness unto thee before the LORD thy God.",
+      "kind": "phrase",
+      "words": [
+        "SLEEP",
+        "LORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, as the sun has set, return what was borrowed or lost today.",
+      "kind": "phrase",
+      "words": [
+        "RETURN",
+        "LOST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Release every lingering anxiety into your care, so this quiet room becomes a place of rest.",
+      "kind": "phrase",
+      "words": [
+        "RELEASE",
+        "REST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let sleep come under the shelter of your grace. Amen. You carry a heavy debt into this night.",
+      "kind": "phrase",
+      "words": [
+        "SHELTER",
+        "GRACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 24:13"
+}

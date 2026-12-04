@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:29:36Z",
+  "generated_at": "2026-12-04T02:31:30Z",
   "monitor_generated_at": "2026-12-04T02:24:26.882648+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1159,
+    "published_total": 1160,
     "published_longform": 377,
-    "published_shorts": 782,
-    "public_total": 1157,
+    "published_shorts": 783,
+    "public_total": 1158,
     "queued_longform": 182,
     "queued_shorts": 24,
     "automations_ok": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 137,
+        "published_total": 138,
         "published_longform": 42,
-        "published_shorts": 95,
+        "published_shorts": 96,
         "thumbnail_pending": 1,
-        "public_total": 136,
+        "public_total": 137,
         "queued_longform": 25,
         "queued_other": 5,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0126",
-        "title": "Counting Your Blessings Before You Sleep: Psalm 103:1-5",
-        "format": "longform",
-        "youtube_video_id": "KD-wvpqKaD4",
-        "watch_url": "https://youtu.be/KD-wvpqKaD4",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T21:26:00Z"
+        "id": "SHORT-DEUTERONOMY24V13",
+        "title": "Say This Deuteronomy 24:13 Prayer Before You Sleep | Leave What Was Borrowed At Peace #Shorts",
+        "format": "short",
+        "youtube_video_id": "WSdd3RieIvU",
+        "watch_url": "https://www.youtube.com/shorts/WSdd3RieIvU",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T02:30:12Z"
       },
       "next_queued_longform": {
         "id": "0127",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-DEUTERONOMY24V13",
+      "slug": "short-deuteronomy24v13-pre-sleep-prayer",
+      "file": "short-deuteronomy24v13-pre-sleep-prayer.md",
+      "title": "Say This Deuteronomy 24:13 Prayer Before You Sleep | Leave What Was Borrowed At Peace #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T02:30:12Z",
+      "youtube_video_id": "WSdd3RieIvU",
+      "watch_url": "https://www.youtube.com/shorts/WSdd3RieIvU",
+      "youtu_be_url": "https://youtu.be/WSdd3RieIvU",
+      "shorts_url": "https://www.youtube.com/shorts/WSdd3RieIvU",
+      "studio_url": "https://studio.youtube.com/video/WSdd3RieIvU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/WSdd3RieIvU/hqdefault.jpg",
+      "thumb_text": "RETURN THE PLEDGE \u00b7 REST TONIGHT IN PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "42s",
+      "words": 621
+    },
     {
       "id": "SHORT-MORNINGACTS5V21",
       "slug": "short-morningacts5v21-sunrise-prayer",
