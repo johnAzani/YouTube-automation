@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "JEREMIAH 31:6", "STAND IN PRAYER", "MIDNIGHT BREAKTHROUGH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-11T22:37:36Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The midnight silence weighs heavy on your mind. You lie awake in the dark, searching for a sign that help is near. Hear the word of the Lord from Jeremiah: For there shall be a day, that the watchmen upon the mount Ephraim shall cry, Arise ye, and let us go up to Zion unto the LORD our God. Lord, sound Your call within our quiet hearts tonight. Stand watch over us when fatigue sets in. Lift our weary eyes above this dark hill, and lead us straight into Your holy presence. Amen. The midnight silence weighs heavy on your mind.
