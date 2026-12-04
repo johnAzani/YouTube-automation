@@ -16,13 +16,6 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 216,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-04T10:50:52+00:00",
-      "slot": "2026-12-04T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 171,
       "name": "Keepalive",
       "ran_at": "2026-11-30T06:14:16+00:00",
@@ -44,8 +37,8 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-04T15:09:29.145998+00:00",
-  "last_run_at": "2026-12-04T15:08:33+00:00",
+  "generated_at": "2026-12-04T15:22:13.423451+00:00",
+  "last_run_at": "2026-12-04T15:21:19+00:00",
   "on_time": [
     {
       "late_minutes": 18,
