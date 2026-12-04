@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:09:25Z",
+  "generated_at": "2026-12-04T22:09:40Z",
   "monitor_generated_at": "2026-12-04T19:01:49.081740+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1208,
+    "published_total": 1209,
     "published_longform": 386,
-    "published_shorts": 822,
-    "public_total": 1206,
+    "published_shorts": 823,
+    "public_total": 1207,
     "queued_longform": 173,
-    "queued_shorts": 49,
+    "queued_shorts": 48,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 113,
+        "published_total": 114,
         "published_longform": 38,
-        "published_shorts": 75,
-        "thumbnail_pending": 113,
-        "public_total": 113,
+        "published_shorts": 76,
+        "thumbnail_pending": 114,
+        "public_total": 114,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "0337",
-        "title": "When Your Family Needs Peace and Protection: Psalm 147:13-14",
-        "format": "longform",
-        "youtube_video_id": "LtdBD7jPH8c",
-        "watch_url": "https://youtu.be/LtdBD7jPH8c",
+        "id": "SHORT-FAMILYDEUTERONOMY5V16",
+        "title": "Pray This Deuteronomy 5:16 Family Prayer Over Your Home | Family Grace #Shorts",
+        "format": "short",
+        "youtube_video_id": "0XGQ-ToQjFA",
+        "watch_url": "https://www.youtube.com/shorts/0XGQ-ToQjFA",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T15:49:00Z"
+        "published_at": "2026-12-04T22:07:49Z"
       },
       "next_queued_longform": {
         "id": "0338",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familydeuteronomy5v16",
-        "scripture": "Deuteronomy 5:16",
+        "short": "short-familypsalm84v4",
+        "scripture": "Psalm 84:4",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -694,6 +694,30 @@
       "thumbnail_pending": true,
       "duration_label": "48s",
       "words": 626
+    },
+    {
+      "id": "SHORT-FAMILYDEUTERONOMY5V16",
+      "slug": "short-familydeuteronomy5v16-household-prayer",
+      "file": "short-familydeuteronomy5v16-household-prayer.md",
+      "title": "Pray This Deuteronomy 5:16 Family Prayer Over Your Home | Family Grace #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T22:07:49Z",
+      "youtube_video_id": "0XGQ-ToQjFA",
+      "watch_url": "https://www.youtube.com/shorts/0XGQ-ToQjFA",
+      "youtu_be_url": "https://youtu.be/0XGQ-ToQjFA",
+      "shorts_url": "https://www.youtube.com/shorts/0XGQ-ToQjFA",
+      "studio_url": "https://studio.youtube.com/video/0XGQ-ToQjFA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0XGQ-ToQjFA/hqdefault.jpg",
+      "thumb_text": "HONOR THY FATHER \u00b7 AND MOTHER",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 666
     },
     {
       "id": "SHORT-MORNINGPSALM143V1",
@@ -31927,17 +31951,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-familydeuteronomy5v16",
-        "file": "0000-short-familydeuteronomy5v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 5:16",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familypsalm84v4",
