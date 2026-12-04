@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:45:42Z",
+  "generated_at": "2026-12-04T02:51:18Z",
   "monitor_generated_at": "2026-12-04T02:43:52.106583+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1164,
+    "published_total": 1165,
     "published_longform": 377,
-    "published_shorts": 787,
-    "public_total": 1162,
+    "published_shorts": 788,
+    "public_total": 1163,
     "queued_longform": 182,
     "queued_shorts": 23,
     "automations_ok": 15,
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 103,
+        "published_total": 104,
         "published_longform": 29,
-        "published_shorts": 74,
-        "thumbnail_pending": 103,
-        "public_total": 103,
+        "published_shorts": 75,
+        "thumbnail_pending": 104,
+        "public_total": 104,
         "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM150V1",
-        "title": "Pray This Psalm 150:1-5 Prayer of Thanksgiving | Empty Hands #Shorts",
+        "id": "SHORT-GARDENPSALM57V7",
+        "title": "Pray This Psalm 57:7 Prayer of Thanksgiving | When Everything Feels Unsteady #Shorts",
         "format": "short",
-        "youtube_video_id": "dA8XeuigJCM",
-        "watch_url": "https://www.youtube.com/shorts/dA8XeuigJCM",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T20:17:01Z"
+        "youtube_video_id": "3txJ8rOFkcs",
+        "watch_url": "https://www.youtube.com/shorts/3txJ8rOFkcs",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T02:50:06Z"
       },
       "next_queued_longform": {
         "id": "0729",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM57V7",
+      "slug": "short-gardenpsalm57v7-thanksgiving-prayer",
+      "file": "short-gardenpsalm57v7-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 57:7 Prayer of Thanksgiving | When Everything Feels Unsteady #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T02:50:06Z",
+      "youtube_video_id": "3txJ8rOFkcs",
+      "watch_url": "https://www.youtube.com/shorts/3txJ8rOFkcs",
+      "youtu_be_url": "https://youtu.be/3txJ8rOFkcs",
+      "shorts_url": "https://www.youtube.com/shorts/3txJ8rOFkcs",
+      "studio_url": "https://studio.youtube.com/video/3txJ8rOFkcs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3txJ8rOFkcs/hqdefault.jpg",
+      "thumb_text": "MY HEART IS FIXED \u00b7 A PRAYER OF PRAISE",
+      "thumbnail_pending": true,
+      "duration_label": "62s",
+      "words": 654
+    },
     {
       "id": "SHORT-HEALINGLUKE9V11",
       "slug": "short-healingluke9v11-restoration-prayer",
