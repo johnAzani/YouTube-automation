@@ -1,6 +1,6 @@
 ---
 id: '1023'
-title: 'Bread Which Strengtheneth Man''s Heart: Psalm 104:15 | The Midday Watch'
+title: "Nourishment for a Fainting Heart: Psalm 104:15 | The Midday Watch"
 slug: bread-which-strengtheneth-mans-heart-psalm-104-15
 status: approved
 channel: prayer3
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Bread Which Strengtheneth Man's Heart: Psalm 104:15 | The Midday Watch"
+queue_title_fixed_at: "2026-12-04"
 ---
 
 ## Scene 1 — The Noonday Pause and the Burden of the Hours
