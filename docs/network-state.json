@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:01:01Z",
+  "generated_at": "2026-12-04T11:07:18Z",
   "monitor_generated_at": "2026-12-04T10:59:37.172893+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1187,
+    "published_total": 1188,
     "published_longform": 382,
-    "published_shorts": 805,
-    "public_total": 1185,
+    "published_shorts": 806,
+    "public_total": 1186,
     "queued_longform": 177,
-    "queued_shorts": 66,
+    "queued_shorts": 65,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 106,
+        "published_total": 107,
         "published_longform": 30,
-        "published_shorts": 76,
-        "thumbnail_pending": 106,
-        "public_total": 106,
+        "published_shorts": 77,
+        "thumbnail_pending": 107,
+        "public_total": 107,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "0729",
-        "title": "Blessing, Glory, and Thanksgiving: Revelation 7:12 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "DEiiCbtvNiI",
-        "watch_url": "https://youtu.be/DEiiCbtvNiI",
+        "id": "SHORT-GARDEN2CHRONICLES29V30",
+        "title": "Pray This 2 Chronicles 29:30 Prayer of Thanksgiving | When Words Fail In Worship #Shorts",
+        "format": "short",
+        "youtube_video_id": "P_Y74_o1LaA",
+        "watch_url": "https://www.youtube.com/shorts/P_Y74_o1LaA",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T08:21:56Z"
+        "published_at": "2026-12-04T11:06:05Z"
       },
       "next_queued_longform": {
         "id": "0730",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden2chronicles29v30",
-        "scripture": "2 Chronicles 29:30",
+        "short": "short-gardenisaiah61v10",
+        "scripture": "Isaiah 61:10-11",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN2CHRONICLES29V30",
+      "slug": "short-garden2chronicles29v30-thanksgiving-prayer",
+      "file": "short-garden2chronicles29v30-thanksgiving-prayer.md",
+      "title": "Pray This 2 Chronicles 29:30 Prayer of Thanksgiving | When Words Fail In Worship #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T11:06:05Z",
+      "youtube_video_id": "P_Y74_o1LaA",
+      "watch_url": "https://www.youtube.com/shorts/P_Y74_o1LaA",
+      "youtu_be_url": "https://youtu.be/P_Y74_o1LaA",
+      "shorts_url": "https://www.youtube.com/shorts/P_Y74_o1LaA",
+      "studio_url": "https://studio.youtube.com/video/P_Y74_o1LaA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/P_Y74_o1LaA/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR VOICE \u00b7 FEELS TOO HEAVY",
+      "thumbnail_pending": true,
+      "duration_label": "45s",
+      "words": 652
+    },
     {
       "id": "SHORT-MIDNIGHT1CHRONICLES28V10",
       "slug": "short-midnight1chronicles28v10-midnight-prayer",
@@ -31519,17 +31543,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden2chronicles29v30",
-        "file": "0000-short-garden2chronicles29v30.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 29:30",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenisaiah61v10",
