@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:39:37Z",
+  "generated_at": "2026-12-04T22:57:15Z",
   "monitor_generated_at": "2026-12-04T22:37:58.157177+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1214,
-    "published_longform": 386,
-    "published_shorts": 828,
-    "public_total": 1212,
-    "queued_longform": 173,
-    "queued_shorts": 44,
+    "published_total": 1216,
+    "published_longform": 387,
+    "published_shorts": 829,
+    "public_total": 1214,
+    "queued_longform": 172,
+    "queued_shorts": 43,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,33 +358,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 114,
-        "published_longform": 37,
-        "published_shorts": 77,
+        "published_total": 116,
+        "published_longform": 38,
+        "published_shorts": 78,
         "thumbnail_pending": 0,
-        "public_total": 114,
-        "queued_longform": 11,
+        "public_total": 116,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-HEALINGLUKE4V40",
-        "title": "Pray This Luke 4:40 Healing Prayer for Peace & Strength | God's Gentle Healing #Shorts",
-        "format": "short",
-        "youtube_video_id": "SCuFhKBoa0s",
-        "watch_url": "https://www.youtube.com/shorts/SCuFhKBoa0s",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T15:06:21Z"
-      },
-      "next_queued_longform": {
         "id": "0437",
         "title": "When Your Spirit Is Bruised and Worn: Ezekiel 34:16 | The Healing Balm",
-        "words": 856,
+        "format": "longform",
+        "youtube_video_id": "X8W1Gq_AsA0",
+        "watch_url": "https://youtu.be/X8W1Gq_AsA0",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T22:55:57Z"
+      },
+      "next_queued_longform": {
+        "id": "0438",
+        "title": "When Tears Flow and Strength Gives Way: Psalm 116:8-9",
+        "words": 1732,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmark1v40",
-        "scripture": "Mark 1:40-42",
+        "short": "short-healingmatthew14v34",
+        "scripture": "Matthew 14:34-36",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0437",
+      "slug": "when-your-spirit-is-bruised-and-worn-ezekiel-34-16",
+      "file": "0437-when-your-spirit-is-bruised-and-worn-ezekiel-34-16.md",
+      "title": "When Your Spirit Is Bruised and Worn: Ezekiel 34:16 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T22:55:57Z",
+      "youtube_video_id": "X8W1Gq_AsA0",
+      "watch_url": "https://youtu.be/X8W1Gq_AsA0",
+      "youtu_be_url": "https://youtu.be/X8W1Gq_AsA0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/X8W1Gq_AsA0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/X8W1Gq_AsA0/hqdefault.jpg",
+      "thumb_text": "HE BINDS THE BROKEN",
+      "thumbnail_pending": false,
+      "duration_label": "5m 44s",
+      "words": 856
+    },
+    {
       "id": "SHORT-GUIDEDISAIAH2V3",
       "slug": "short-guidedisaiah2v3-guidance-prayer",
       "file": "short-guidedisaiah2v3-guidance-prayer.md",
@@ -766,6 +790,30 @@
       "thumbnail_pending": false,
       "duration_label": "40s",
       "words": 647
+    },
+    {
+      "id": "SHORT-HEALINGMARK1V40",
+      "slug": "short-healingmark1v40-restoration-prayer",
+      "file": "short-healingmark1v40-restoration-prayer.md",
+      "title": "Pray This Mark 1:40-42 Healing Prayer for Peace & Strength | A Voice In The Silence #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T22:16:39Z",
+      "youtube_video_id": "knqzNL4jUXk",
+      "watch_url": "https://www.youtube.com/shorts/knqzNL4jUXk",
+      "youtu_be_url": "https://youtu.be/knqzNL4jUXk",
+      "shorts_url": "https://www.youtube.com/shorts/knqzNL4jUXk",
+      "studio_url": "https://studio.youtube.com/video/knqzNL4jUXk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/knqzNL4jUXk/hqdefault.jpg",
+      "thumb_text": "MARK \u00b7 ONE",
+      "thumbnail_pending": false,
+      "duration_label": "42s",
+      "words": 638
     },
     {
       "id": "SHORT-MIDDAYPSALM132V8",
@@ -30279,19 +30327,6 @@
         "words": 1487
       },
       {
-        "id": "0437",
-        "slug": "when-your-spirit-is-bruised-and-worn-ezekiel-34-16",
-        "file": "0437-when-your-spirit-is-bruised-and-worn-ezekiel-34-16.md",
-        "title": "When Your Spirit Is Bruised and Worn: Ezekiel 34:16 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 856
-      },
-      {
         "id": "0438",
         "slug": "when-tears-flow-and-strength-gives-way-psalm-116-8-9",
         "file": "0438-when-tears-flow-and-strength-gives-way-psalm-116-8-9.md",
@@ -32170,17 +32205,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmark1v40",
-        "file": "0000-short-healingmark1v40.yml",
-        "companion_longform_id": "",
-        "scripture": "Mark 1:40-42",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmatthew14v34",
