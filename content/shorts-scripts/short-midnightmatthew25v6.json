@@ -1,0 +1,276 @@
+{
+  "key": "short-midnightmatthew25v6",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "WHEN MIDNIGHT CALLS",
+    "TRIM YOUR LAMP IN PRAYER"
+  ],
+  "poster": [
+    "MIDNIGHT WATCH",
+    "MATTHEW 25:6",
+    "THE CRY IN THE DARK",
+    "STAND READY TONIGHT"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "single antique oil lamp glowing softly night window starry sky",
+    "dark quiet sanctuary interior warm flickering candle glow midnight",
+    "deep midnight starry sky watchtower silhouette glowing lamp",
+    "quiet misty mountain path lit by lantern light dark night",
+    "warm gold light shining through wooden door in darkness midnight",
+    "calm night lake reflection glowing lantern on stone shore"
+  ],
+  "scenes": [
+    {
+      "a": "Your lamp is still burning tonight.",
+      "img": "short-midnightmatthew25v6-scene-01.jpg",
+      "kicker": "STILL BURNING",
+      "sub": "THE LAMP IN YOUR MIDNIGHT ROOM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "In this quiet room, when exhaustion tells you that nothing will ever change, your faithful waiting is not in vain.",
+      "img": "short-midnightmatthew25v6-scene-02.jpg",
+      "kicker": "FAITHFUL VIGIL",
+      "sub": "WHEN EXHAUSTION TAKES HOLD",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the words of Scripture: And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him.",
+      "img": "short-midnightmatthew25v6-scene-03.jpg",
+      "kicker": "THE MIDNIGHT CRY",
+      "sub": "BEHOLD THE BRIDEGROOM COMETH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, when the darkness feels long and our eyes grow heavy, wake our spirits to your sudden arrival.",
+      "img": "short-midnightmatthew25v6-scene-04.jpg",
+      "kicker": "WAKE OUR SPIRITS",
+      "sub": "IN THE HEAVY DARKNESS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Trim the flickering wicks of our faith, quiet our restless doubts, and give us boldness to step out into your presence.",
+      "img": "short-midnightmatthew25v6-scene-05.jpg",
+      "kicker": "TRIM THE LAMP",
+      "sub": "STEP INTO HIS LIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You are moving even in the midnight silence. Amen. Your lamp is still burning tonight.",
+      "img": "short-midnightmatthew25v6-scene-06.jpg",
+      "kicker": "STILL BURNING",
+      "sub": "HE MOVES IN THE SILENCE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your lamp is still burning tonight."
+    ],
+    [
+      3,
+      11,
+      "In this quiet room, when exhaustion tells you that nothing will ever change, your faithful waiting is not in vain."
+    ],
+    [
+      11,
+      20,
+      "Hear the words of Scripture: And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him."
+    ],
+    [
+      20,
+      29,
+      "Lord, when the darkness feels long and our eyes grow heavy, wake our spirits to your sudden arrival."
+    ],
+    [
+      29,
+      39,
+      "Trim the flickering wicks of our faith, quiet our restless doubts, and give us boldness to step out into your presence."
+    ],
+    [
+      39,
+      48,
+      "You are moving even in the midnight silence. Amen. Your lamp is still burning tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR LAMP IS",
+        "STILL BURNING TONIGHT."
+      ],
+      [
+        "BURNING"
+      ],
+      "THE MIDNIGHT WATCH"
+    ],
+    [
+      3,
+      11,
+      [
+        "IN THIS QUIET ROOM",
+        "WHEN EXHAUSTION TELLS YOU",
+        "NOTHING WILL CHANGE",
+        "YOUR WAITING IS NOT IN VAIN"
+      ],
+      [
+        "WAITING"
+      ],
+      "THE MIDNIGHT WATCH"
+    ],
+    [
+      11,
+      20,
+      [
+        "AND AT MIDNIGHT",
+        "THERE WAS A CRY MADE",
+        "BEHOLD THE BRIDEGROOM COMETH",
+        "GO YE OUT TO MEET HIM"
+      ],
+      [
+        "MIDNIGHT",
+        "CRY"
+      ],
+      "MATTHEW 25 : 6"
+    ],
+    [
+      20,
+      29,
+      [
+        "WHEN DARKNESS FEELS LONG",
+        "AND EYES GROW HEAVY",
+        "WAKE OUR SPIRITS",
+        "TO YOUR ARRIVAL"
+      ],
+      [
+        "WAKE"
+      ],
+      "THE MIDNIGHT WATCH"
+    ],
+    [
+      29,
+      39,
+      [
+        "TRIM THE FLICKERING WICKS",
+        "QUIET RESTLESS DOUBTS",
+        "GIVE US BOLDNESS",
+        "TO STEP INTO YOUR PRESENCE"
+      ],
+      [
+        "BOLDNESS"
+      ],
+      "THE MIDNIGHT WATCH"
+    ],
+    [
+      39,
+      48,
+      [
+        "YOU ARE MOVING",
+        "IN MIDNIGHT SILENCE",
+        "YOUR LAMP IS STILL BURNING"
+      ],
+      [
+        "BURNING"
+      ],
+      "MATTHEW 25 : 6"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your lamp is still burning tonight.",
+      "kind": "phrase",
+      "words": [
+        "BURNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In this quiet room, when exhaustion tells you that nothing will ever change, your faithful waiting is not in vain.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "WAITING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the words of Scripture: And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him.",
+      "kind": "phrase",
+      "words": [
+        "MIDNIGHT",
+        "CRY",
+        "BRIDEGROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when the darkness feels long and our eyes grow heavy, wake our spirits to your sudden arrival.",
+      "kind": "phrase",
+      "words": [
+        "WAKE",
+        "SPIRITS",
+        "ARRIVAL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Trim the flickering wicks of our faith, quiet our restless doubts, and give us boldness to step out into your presence.",
+      "kind": "phrase",
+      "words": [
+        "FLICKERING",
+        "BOLDNESS",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You are moving even in the midnight silence. Amen. Your lamp is still burning tonight.",
+      "kind": "phrase",
+      "words": [
+        "SILENCE",
+        "BURNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 25:6"
+}

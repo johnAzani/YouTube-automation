@@ -1,0 +1,359 @@
+{
+  "key": "short-midnightpsalm33v20",
+  "channel": "prayer4",
+  "psalm": 33,
+  "title": [
+    "HE IS OUR HELP",
+    "AND OUR SHIELD"
+  ],
+  "poster": [
+    "WHEN STRENGTH FAILS",
+    "WAIT UPON THE LORD",
+    "HE IS YOUR SHIELD",
+    "MIDNIGHT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "midnight watchtower silhouette starry sky",
+    "dark tranquil lake under stars night",
+    "ancient sanctuary oil lamp candle night",
+    "starry night sky over quiet valley",
+    "ancient stone fortress at night moonlight",
+    "glowing lantern on stone wall midnight",
+    "mountain silhouette starry night sky deep blue",
+    "calm night waters reflecting stars midnight"
+  ],
+  "scenes": [
+    {
+      "a": "You ran out of strength hours ago.",
+      "img": "short-midnightpsalm33v20-scene-01.jpg",
+      "kicker": "EMPTY OF STRENGTH",
+      "sub": "WHEN TOMORROW FEELS TOO HEAVY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Now, in this deep midnight stillness, you are trying to hold tomorrow together all alone.",
+      "img": "short-midnightpsalm33v20-scene-02.jpg",
+      "kicker": "ALONE AT MIDNIGHT",
+      "sub": "TRYING TO HOLD IT ALL",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear what the psalmist proclaimed: Our soul waiteth for the LORD: he is our help and our shield.",
+      "img": "short-midnightpsalm33v20-scene-03.jpg",
+      "kicker": "PSALM 33:20",
+      "sub": "OUR HELP AND OUR SHIELD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, we cease fighting battles that belong only in your sovereign hands.",
+      "img": "short-midnightpsalm33v20-scene-04.jpg",
+      "kicker": "HAND IT OVER",
+      "sub": "CEASE THE MIDNIGHT FIGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Stand watch over this restless mind while these quiet hours pass.",
+      "img": "short-midnightpsalm33v20-scene-05.jpg",
+      "kicker": "HE STANDS WATCH",
+      "sub": "PEACE FOR THE RESTLESS MIND",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be our impenetrable shield against every creeping anxiety that knocks at the door tonight.",
+      "img": "short-midnightpsalm33v20-scene-06.jpg",
+      "kicker": "DIVINE PROTECTION",
+      "sub": "A SHIELD IN THE DARK",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "We lay down our exhausting striving and wait patiently upon your promised deliverance.",
+      "img": "short-midnightpsalm33v20-scene-07.jpg",
+      "kicker": "WAIT PATIENTLY",
+      "sub": "DELIVERANCE IS AT HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Rest secure, even when you ran out of strength hours ago.",
+      "img": "short-midnightpsalm33v20-scene-08.jpg",
+      "kicker": "REST SECURE",
+      "sub": "WHEN YOUR STRENGTH IS GONE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You ran out of strength hours ago."
+    ],
+    [
+      3,
+      8,
+      "Now, in this deep midnight stillness, you are trying to hold tomorrow together all alone."
+    ],
+    [
+      8,
+      15,
+      "Hear what the psalmist proclaimed: Our soul waiteth for the LORD: he is our help and our shield."
+    ],
+    [
+      15,
+      20,
+      "Lord, we cease fighting battles that belong only in your sovereign hands."
+    ],
+    [
+      20,
+      25,
+      "Stand watch over this restless mind while these quiet hours pass."
+    ],
+    [
+      25,
+      30,
+      "Be our impenetrable shield against every creeping anxiety that knocks at the door tonight."
+    ],
+    [
+      30,
+      35,
+      "We lay down our exhausting striving and wait patiently upon your promised deliverance."
+    ],
+    [
+      35,
+      40,
+      "Amen. Rest secure, even when you ran out of strength hours ago."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU RAN OUT",
+        "OF STRENGTH",
+        "HOURS AGO"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "MIDNIGHT WATCH"
+    ],
+    [
+      3,
+      8,
+      [
+        "NOW IN THIS STILLNESS",
+        "TRYING TO HOLD TOMORROW",
+        "TOGETHER ALL ALONE"
+      ],
+      [
+        "ALONE"
+      ],
+      "PSALM 33 : 20"
+    ],
+    [
+      8,
+      15,
+      [
+        "OUR SOUL WAITETH",
+        "FOR THE LORD",
+        "HE IS OUR HELP",
+        "AND OUR SHIELD"
+      ],
+      [
+        "HELP",
+        "SHIELD"
+      ],
+      "PSALM 33 : 20"
+    ],
+    [
+      15,
+      20,
+      [
+        "WE CEASE FIGHTING",
+        "BATTLES THAT BELONG",
+        "IN YOUR HANDS"
+      ],
+      [
+        "BATTLES"
+      ],
+      "MIDNIGHT PRAYER"
+    ],
+    [
+      20,
+      25,
+      [
+        "STAND WATCH OVER",
+        "THIS RESTLESS MIND",
+        "AS HOURS PASS"
+      ],
+      [
+        "STAND WATCH"
+      ],
+      "MIDNIGHT PRAYER"
+    ],
+    [
+      25,
+      30,
+      [
+        "BE OUR SHIELD",
+        "AGAINST EVERY ANXIETY",
+        "AT THE DOOR"
+      ],
+      [
+        "SHIELD"
+      ],
+      "MIDNIGHT PRAYER"
+    ],
+    [
+      30,
+      35,
+      [
+        "WE LAY DOWN STRIVING",
+        "AND WAIT PATIENTLY",
+        "FOR DELIVERANCE"
+      ],
+      [
+        "DELIVERANCE"
+      ],
+      "MIDNIGHT PRAYER"
+    ],
+    [
+      35,
+      40,
+      [
+        "REST SECURE EVEN",
+        "WHEN YOUR STRENGTH",
+        "RAN OUT HOURS AGO"
+      ],
+      [
+        "REST SECURE"
+      ],
+      "PSALM 33 : 20"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You ran out of strength hours ago.",
+      "kind": "phrase",
+      "words": [
+        "RAN",
+        "OUT",
+        "STRENGTH"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Now, in this deep midnight stillness, you are trying to hold tomorrow together all alone.",
+      "kind": "phrase",
+      "words": [
+        "HOLD",
+        "TOMORROW",
+        "ALONE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Hear what the psalmist proclaimed: Our soul waiteth for the LORD: he is our help and our shield.",
+      "kind": "quote",
+      "words": [
+        "HELP",
+        "SHIELD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we cease fighting battles that belong only in your sovereign hands.",
+      "kind": "phrase",
+      "words": [
+        "CEASE",
+        "FIGHTING",
+        "BATTLES"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Stand watch over this restless mind while these quiet hours pass.",
+      "kind": "phrase",
+      "words": [
+        "STAND",
+        "WATCH",
+        "MIND"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Be our impenetrable shield against every creeping anxiety that knocks at the door tonight.",
+      "kind": "phrase",
+      "words": [
+        "SHIELD",
+        "CREEPING",
+        "ANXIETY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We lay down our exhausting striving and wait patiently upon your promised deliverance.",
+      "kind": "phrase",
+      "words": [
+        "LAY",
+        "DOWN",
+        "DELIVERANCE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Rest secure, even when you ran out of strength hours ago.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "SECURE",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 33:20"
+}

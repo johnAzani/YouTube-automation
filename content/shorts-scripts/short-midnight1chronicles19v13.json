@@ -1,0 +1,246 @@
+{
+  "key": "short-midnight1chronicles19v13",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "COURAGE IN THE WATCH",
+    "VALIANT FOR GOD"
+  ],
+  "poster": [
+    "MIDNIGHT WATCH",
+    "1 CHRONICLES 19:13",
+    "VALIANT FOR CITIES",
+    "THE LORD IS GOOD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "midnight watchtower silhouette deep starry heavens",
+    "lamp-lit sanctuary vigil imagery dark night",
+    "calm mountain lake night under stars",
+    "ancient stone walls quiet night prayer",
+    "starlight over dark valley midnight watch",
+    "deep starry night sky peaceful atmosphere"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy ledger on the desk.",
+      "img": "short-midnight1chronicles19v13-scene-01.jpg",
+      "kicker": "THE HEAVY LEDGER",
+      "sub": "CARRIED INTO THE NIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "That heavy ledger on the desk, weighing down your thoughts at this silent hour, invites a deeper strength.",
+      "img": "short-midnight1chronicles19v13-scene-02.jpg",
+      "kicker": "SILENT HOUR",
+      "sub": "SEEKING DEEPER STRENGTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be of good courage, and let us behave ourselves valiantly for our people, and for the cities of our God: and let the LORD do that which is good in his sight.",
+      "img": "short-midnight1chronicles19v13-scene-03.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "1 CHRONICLES 19:13",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when the burden of our cities and our families presses hard against our rest, grant us true courage.",
+      "img": "short-midnight1chronicles19v13-scene-04.jpg",
+      "kicker": "PRAYER",
+      "sub": "GRANT US COURAGE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Help us to stand valiantly where You have placed us, trusting your sovereign goodness to prevail in every trial.",
+      "img": "short-midnight1chronicles19v13-scene-05.jpg",
+      "kicker": "TRUSTING GOD",
+      "sub": "SOVEREIGN GOODNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That heavy ledger.",
+      "img": "short-midnight1chronicles19v13-scene-06.jpg",
+      "kicker": "THE MIDNIGHT WATCH",
+      "sub": "STANDING FIRM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy ledger on the desk."
+    ],
+    [
+      3,
+      10,
+      "That heavy ledger on the desk, weighing down your thoughts at this silent hour, invites a deeper strength."
+    ],
+    [
+      10,
+      24,
+      "Be of good courage, and let us behave ourselves valiantly for our people, and for the cities of our God: and let the LORD do that which is good in his sight."
+    ],
+    [
+      24,
+      34,
+      "Lord, when the burden of our cities and our families presses hard against our rest, grant us true courage."
+    ],
+    [
+      34,
+      44,
+      "Help us to stand valiantly where You have placed us, trusting your sovereign goodness to prevail in every trial."
+    ],
+    [
+      44,
+      48,
+      "Amen. That heavy ledger."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY",
+        "LEDGER ON THE",
+        "DESK"
+      ],
+      [
+        "HEAVY",
+        "LEDGER"
+      ],
+      "1 CHRONICLES 19:13"
+    ],
+    [
+      3,
+      10,
+      [
+        "WEIGHING DOWN",
+        "YOUR THOUGHTS",
+        "AT THIS HOUR"
+      ],
+      [
+        "WEIGHING",
+        "DOWN"
+      ],
+      "1 CHRONICLES 19:13"
+    ],
+    [
+      10,
+      24,
+      [
+        "BE OF GOOD",
+        "COURAGE",
+        "VALIANTLY"
+      ],
+      [
+        "COURAGE",
+        "VALIANTLY"
+      ],
+      "1 CHRONICLES 19:13"
+    ],
+    [
+      24,
+      34,
+      [
+        "GRANT US",
+        "TRUE COURAGE",
+        "OH LORD"
+      ],
+      [
+        "TRUE",
+        "COURAGE"
+      ],
+      "1 CHRONICLES 19:13"
+    ],
+    [
+      34,
+      44,
+      [
+        "STAND VALIANTLY",
+        "WHERE YOU",
+        "PLACED US"
+      ],
+      [
+        "STAND",
+        "VALIANTLY"
+      ],
+      "1 CHRONICLES 19:13"
+    ],
+    [
+      44,
+      48,
+      [
+        "AMEN",
+        "THAT HEAVY",
+        "LEDGER"
+      ],
+      [
+        "AMEN",
+        "LEDGER"
+      ],
+      "1 CHRONICLES 19:13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy ledger on the desk.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "LEDGER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Be of good courage, and let us behave ourselves valiantly for our people, and for the cities of our God: and let the LORD do that which is good in his sight.",
+      "kind": "phrase",
+      "words": [
+        "GOOD",
+        "COURAGE"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That heavy ledger.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "LEDGER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Chronicles 19:13"
+}
