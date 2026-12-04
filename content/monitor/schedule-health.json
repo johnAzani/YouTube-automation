@@ -37,8 +37,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-04T04:38:07.665461+00:00",
-  "last_run_at": "2026-12-04T04:37:17+00:00",
+  "generated_at": "2026-12-04T04:49:30.624210+00:00",
+  "last_run_at": "2026-12-04T04:48:38+00:00",
   "on_time": [
     {
       "late_minutes": 18,
@@ -46,6 +46,13 @@
       "ran_at": "2026-12-03T20:32:13+00:00",
       "slot": "2026-12-03T20:14:00+00:00",
       "workflow": "automation-health.yml"
+    },
+    {
+      "late_minutes": 66,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2026-12-04T04:43:56+00:00",
+      "slot": "2026-12-04T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
     },
     {
       "late_minutes": 56,
