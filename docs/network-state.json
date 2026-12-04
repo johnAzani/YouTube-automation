@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:57:15Z",
+  "generated_at": "2026-12-04T23:03:29Z",
   "monitor_generated_at": "2026-12-04T22:37:58.157177+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1216,
-    "published_longform": 387,
-    "published_shorts": 829,
-    "public_total": 1214,
-    "queued_longform": 172,
-    "queued_shorts": 43,
+    "published_total": 1218,
+    "published_longform": 388,
+    "published_shorts": 830,
+    "public_total": 1216,
+    "queued_longform": 171,
+    "queued_shorts": 42,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,33 +33,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 141,
-        "published_longform": 42,
-        "published_shorts": 99,
+        "published_total": 143,
+        "published_longform": 43,
+        "published_shorts": 100,
         "thumbnail_pending": 1,
-        "public_total": 140,
-        "queued_longform": 25,
+        "public_total": 142,
+        "queued_longform": 24,
         "queued_other": 5,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-DEUTERONOMY12V10",
-        "title": "Say This Deuteronomy 12:10 Prayer Before You Sleep | When The Noise Fades #Shorts",
-        "format": "short",
-        "youtube_video_id": "y7AnyoE8ZpU",
-        "watch_url": "https://www.youtube.com/shorts/y7AnyoE8ZpU",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T14:57:36Z"
-      },
-      "next_queued_longform": {
         "id": "0127",
         "title": "Return Unto Thy Rest: Psalm 116:7 | The Secret Place",
-        "words": 1152,
+        "format": "longform",
+        "youtube_video_id": "x5k-dNPB00A",
+        "watch_url": "https://youtu.be/x5k-dNPB00A",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T23:02:09Z"
+      },
+      "next_queued_longform": {
+        "id": "0128",
+        "title": "The Gift of Rest When You Cannot Switch Off: Psalm 127:2",
+        "words": 1396,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-exodus18v23",
-        "scripture": "Exodus 18:23",
+        "short": "short-isaiah52v12",
+        "scripture": "Isaiah 52:12",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0127",
+      "slug": "return-unto-thy-rest-psalm-116-7",
+      "file": "0127-return-unto-thy-rest-psalm-116-7.md",
+      "title": "Return Unto Thy Rest: Psalm 116:7 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T23:02:09Z",
+      "youtube_video_id": "x5k-dNPB00A",
+      "watch_url": "https://youtu.be/x5k-dNPB00A",
+      "youtu_be_url": "https://youtu.be/x5k-dNPB00A",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/x5k-dNPB00A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/x5k-dNPB00A/hqdefault.jpg",
+      "thumb_text": "RETURN UNTO THY REST",
+      "thumbnail_pending": false,
+      "duration_label": "8m 07s",
+      "words": 1152
+    },
+    {
       "id": "0437",
       "slug": "when-your-spirit-is-bruised-and-worn-ezekiel-34-16",
       "file": "0437-when-your-spirit-is-bruised-and-worn-ezekiel-34-16.md",
@@ -886,6 +910,30 @@
       "thumbnail_pending": true,
       "duration_label": "46s",
       "words": 666
+    },
+    {
+      "id": "SHORT-EXODUS18V23",
+      "slug": "short-exodus18v23-pre-sleep-prayer",
+      "file": "short-exodus18v23-pre-sleep-prayer.md",
+      "title": "Say This Exodus 18:23 Prayer Before You Sleep | Release The Weight Tonight #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T22:07:38Z",
+      "youtube_video_id": "2Cwr_lTZF10",
+      "watch_url": "https://www.youtube.com/shorts/2Cwr_lTZF10",
+      "youtu_be_url": "https://youtu.be/2Cwr_lTZF10",
+      "shorts_url": "https://www.youtube.com/shorts/2Cwr_lTZF10",
+      "studio_url": "https://studio.youtube.com/video/2Cwr_lTZF10/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2Cwr_lTZF10/hqdefault.jpg",
+      "thumb_text": "WHEN YOU CARRY \u00b7 TOO MUCH ALONE",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 628
     },
     {
       "id": "SHORT-MORNINGPSALM143V1",
@@ -29872,19 +29920,6 @@
         "words": 780
       },
       {
-        "id": "0127",
-        "slug": "return-unto-thy-rest-psalm-116-7",
-        "file": "0127-return-unto-thy-rest-psalm-116-7.md",
-        "title": "Return Unto Thy Rest: Psalm 116:7 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1152
-      },
-      {
         "id": "0128",
         "slug": "the-gift-of-rest-when-you-cannot-switch-off-psalm-127-2",
         "file": "0128-the-gift-of-rest-when-you-cannot-switch-off-psalm-127-2.md",
@@ -32096,17 +32131,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-exodus18v23",
-        "file": "0000-short-exodus18v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 18:23",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-familypsalm84v4",
         "file": "0000-short-familypsalm84v4.yml",
