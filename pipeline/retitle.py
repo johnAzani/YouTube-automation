@@ -19,7 +19,7 @@ Rules:
 
 * long-forms only; a Short's title is not the reason it is or is not watched;
 * at least ``MIN_AGE_DAYS`` old and at most ``MAX_VIEWS`` views in the latest
-  public snapshot: a video with an audience keeps the title that found it;
+  current-day public snapshot: missing or conflicting counts are not treated as zero;
 * once per video, ever (``retitled_at`` in the receipt);
 * at most ``MAX_PER_RUN`` per channel per day (a title change costs about 50
   units of YouTube quota when the monitor pushes it);
@@ -93,18 +93,27 @@ def _pinned_title_ids() -> set[str]:
         return set()
 
 
-def latest_views(snapshots: list[dict]) -> dict[str, int]:
-    """``{video_id: views}`` from each video's most recent snapshot row that has a view count."""
-    latest: dict[str, tuple[str, int]] = {}
+def latest_views(snapshots: list[dict], *, today: date | None = None) -> dict[str, int]:
+    """Use only today's reading; missing or ambiguous counts are never zero."""
+    today = today or datetime.now(timezone.utc).date()
+    latest: dict[str, list[int | None]] = {}
     for row in snapshots:
-        vid = str(row.get("video_id") or "")
-        views = row.get("views")
-        if not vid or views in (None, ""):
+        if str(row.get("snapshot_date") or "") != today.isoformat():
             continue
-        stamp = str(row.get("snapshot_date") or "")
-        if vid not in latest or stamp >= latest[vid][0]:
-            latest[vid] = (stamp, int(views))
-    return {vid: views for vid, (_, views) in latest.items()}
+        vid = str(row.get("video_id") or "").strip()
+        if not vid:
+            continue
+        value = row.get("views")
+        if isinstance(value, int) and not isinstance(value, bool) and value >= 0:
+            count = value
+        elif isinstance(value, str) and len(value) <= 20 and value.isascii() and value.isdigit():
+            count = int(value)
+        else:
+            count = None
+        latest.setdefault(vid, []).append(count)
+    # Conflicting/missing duplicate readings are unknown; do not pick a low one.
+    return {vid: counts[0] for vid, counts in latest.items()
+            if counts and counts[0] is not None and all(v == counts[0] for v in counts)}
 
 
 def find_targets(channel_id: str, snapshots: list[dict], *, published_dir: Path | None = None,
@@ -118,7 +127,7 @@ def find_targets(channel_id: str, snapshots: list[dict], *, published_dir: Path 
 
     wanted = normalize_channel_id(channel_id)
     today = today or datetime.now(timezone.utc).date()
-    views = latest_views(snapshots)
+    views = latest_views(snapshots, today=today)
     found: list[Target] = []
     for path in sorted(Path(published_dir or PUBLISHED_DIR).glob("*.md")):
         if path.name.startswith("short-"):

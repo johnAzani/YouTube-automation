@@ -159,3 +159,50 @@ class MetricsRunsOftenEnoughToNotice(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_retitle_batch_uses_only_rows_from_this_successful_snapshot(tmp_path, monkeypatch):
+    from unittest import mock
+    from scripts import metrics_snapshot as ms
+    from scripts.retitle_unwatched import current_snapshot
+    youtube = mock.MagicMock()
+    youtube.channels().list().execute.return_value = {'items': [{'id': 'UC-right',
+        'contentDetails': {'relatedPlaylists': {'uploads': 'playlist'}}, 'statistics': {}}]}
+    youtube.playlistItems().list().execute.return_value = {'items': [
+        {'contentDetails': {'videoId': 'AAAAAAAAAAA'}}, {'contentDetails': {'videoId': 'BBBBBBBBBBB'}}]}
+    youtube.videos().list().execute.return_value = {'items': [
+        {'id': 'AAAAAAAAAAA', 'status': {'privacyStatus': 'public'},
+         'snippet': {'title': 'A prayer', 'publishedAt': '2026-11-01T00:00:00Z'},
+         'statistics': {'viewCount': '1'}},
+        {'id': 'BBBBBBBBBBB', 'status': {'privacyStatus': 'private'},
+         'snippet': {'title': 'private', 'publishedAt': '2026-11-01T00:00:00Z'}, 'statistics': {}}]}
+    monkeypatch.setattr(ms, 'CSV_PATH', tmp_path / 'metrics.csv')
+    monkeypatch.setattr(ms, '_credentials', lambda: object())
+    monkeypatch.setattr('pipeline.channels.apply_channel_env', lambda _: 'prayer2')
+    monkeypatch.setenv('METRICS_POST_ISSUE', '0')
+    (tmp_path / 'metrics.csv').write_text(
+        'snapshot_date,video_id,title,published_at,views,likes,comments,observed_at,channel_key\n'
+        '2026-11-01,CCCCCCCCCCC,old,2026-10-01,0,0,0,,prayer2\n')
+    out = tmp_path / 'retitle.json'
+    with mock.patch.multiple(ms.CONFIG, youtube_refresh_token='token', youtube_client_id='id',
+                             youtube_client_secret='secret', expected_youtube_channel_id='UC-right'), \
+         mock.patch('googleapiclient.discovery.build', return_value=youtube):
+        assert ms.main(['--retitle-snapshot', str(out)]) == 0
+    rows = current_snapshot(out, 'prayer2')
+    assert [r['video_id'] for r in rows] == ['AAAAAAAAAAA']
+    assert rows[0]['views'] == '1'
+
+
+def test_failed_snapshot_removes_old_retitle_batch(tmp_path, monkeypatch):
+    from unittest import mock
+    from scripts import metrics_snapshot as ms
+    youtube = mock.MagicMock()
+    youtube.channels().list().execute.return_value = {'items': [{'id': 'UC-wrong'}]}
+    monkeypatch.setattr(ms, '_credentials', lambda: object())
+    monkeypatch.setattr('pipeline.channels.apply_channel_env', lambda _: 'prayer2')
+    out = tmp_path / 'retitle.json'; out.write_text('old')
+    with mock.patch.multiple(ms.CONFIG, youtube_refresh_token='token', youtube_client_id='id',
+                             youtube_client_secret='secret', expected_youtube_channel_id='UC-right'), \
+         mock.patch('googleapiclient.discovery.build', return_value=youtube):
+        assert ms.main(['--retitle-snapshot', str(out)]) == 1
+    assert not out.exists()

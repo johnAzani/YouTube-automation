@@ -3,8 +3,9 @@
 
 Two steps, because the receipt must be edited on the tree it is committed on:
 
-    python scripts/retitle_unwatched.py --channel prayer7 --ledger /tmp/retitles.json
-        reads content/metrics.csv (the public snapshot this job just took),
+    python scripts/retitle_unwatched.py --channel prayer7 --ledger /tmp/retitles.json \
+        --snapshot /tmp/retitle-snapshot.json
+        reads the public snapshot this job just took,
         chooses at most two long-forms, asks the model for a title for each and
         writes the accepted ones to the ledger. Changes nothing else.
 
@@ -18,7 +19,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,7 +27,6 @@ sys.path.insert(0, str(ROOT))
 
 from pipeline import lessons, retitle, title_variety  # noqa: E402
 from pipeline.channels import get_channel, normalize_channel_id  # noqa: E402
-from pipeline.performance_feedback import load_metric_snapshots  # noqa: E402
 
 
 def _model_asker(channel_id: str):
@@ -47,10 +47,30 @@ def _model_asker(channel_id: str):
     return ask
 
 
+def current_snapshot(path: Path, channel_id: str, *, now: datetime | None = None) -> list[dict]:
+    """Read this run's channel-specific snapshot; never fall back to old CSV rows."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        stamp = datetime.fromisoformat(str(data["observed_at"]).replace("Z", "+00:00"))
+        now = now or datetime.now(timezone.utc)
+        if stamp.tzinfo is None or stamp > now or now - stamp > timedelta(hours=24):
+            raise ValueError("snapshot time is invalid or older than 24 hours")
+        if data["channel"] != normalize_channel_id(channel_id) or not isinstance(data["rows"], list):
+            raise ValueError("snapshot channel or rows are invalid")
+        if any(not isinstance(row, dict) or row.get("channel_key") != data["channel"]
+               or row.get("observed_at") != data["observed_at"]
+               or row.get("snapshot_date") != stamp.date().isoformat() for row in data["rows"]):
+            raise ValueError("snapshot rows do not match their batch")
+        return data["rows"]
+    except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+        print(f"::warning title=Retitle snapshot unavailable::{exc}; no titles will be chosen")
+        return []
+
+
 def choose(channel_id: str, ledger: Path, *, ask=None, snapshots=None, today=None,
            published_dir: Path | None = None, queue_dir: Path | None = None) -> list[dict]:
     channel_id = normalize_channel_id(channel_id)
-    snapshots = load_metric_snapshots() if snapshots is None else snapshots
+    snapshots = [] if snapshots is None else snapshots
     ledger.write_text("[]", encoding="utf-8")
     if not snapshots:
         print("[retitle] no metrics snapshot in this run; nothing is changed without view counts")
@@ -155,6 +175,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--channel")
     parser.add_argument("--ledger", type=Path)
     parser.add_argument("--apply-ledger", type=Path)
+    parser.add_argument("--snapshot", type=Path, help="this run's channel-specific public metrics")
     args = parser.parse_args(argv)
     if args.apply_ledger:
         for path in apply(args.apply_ledger):
@@ -162,7 +183,8 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if not (args.channel and args.ledger):
         parser.error("--channel and --ledger, or --apply-ledger")
-    choose(args.channel, args.ledger)
+    snapshots = current_snapshot(args.snapshot, args.channel) if args.snapshot else []
+    choose(args.channel, args.ledger, snapshots=snapshots)
     return 0
 
 

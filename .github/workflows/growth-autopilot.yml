@@ -149,7 +149,7 @@ jobs:
       - name: Snapshot public channel metrics (${{ matrix.channel }})
         id: metrics
         continue-on-error: true
-        run: python -u scripts/metrics_snapshot.py --channel "${{ matrix.channel }}"
+        run: python -u scripts/metrics_snapshot.py --channel "${{ matrix.channel }}" --retitle-snapshot /tmp/retitle-snapshot.json
 
       - name: Read how the most-watched videos of this kind are titled, once a week (${{ matrix.channel }})
         # scripts/niche_reading.py: two searches and one length lookup, once in seven
@@ -239,7 +239,7 @@ jobs:
         id: retitle
         if: ${{ steps.metrics.outcome == 'success' }}
         continue-on-error: true
-        run: python -u scripts/retitle_unwatched.py --channel "${{ matrix.channel }}" --ledger /tmp/retitles.json
+        run: python -u scripts/retitle_unwatched.py --channel "${{ matrix.channel }}" --ledger /tmp/retitles.json --snapshot /tmp/retitle-snapshot.json
 
       - name: Commit the new titles (${{ matrix.channel }})
         # The receipt is stamped on a fresh copy from main, never on this
