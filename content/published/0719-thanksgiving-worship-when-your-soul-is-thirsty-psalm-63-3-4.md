@@ -1,6 +1,6 @@
 ---
 id: 0719
-title: 'Thanksgiving Worship When Your Soul Is Thirsty: Psalm 63:3-4'
+title: "When Your Soul Is Dry: Psalm 63:3-4 | The Praise Garden"
 slug: thanksgiving-worship-when-your-soul-is-thirsty-psalm-63-3-4
 status: published
 channel: prayer9
@@ -74,7 +74,7 @@ originality:
 published_on: "2026-11-27"
 published_at: "2026-11-27T10:22:50Z"
 youtube_video_id: "cdlvGSm4K14"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -83,6 +83,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-04T12:48:35Z"
 thumbnail_retry_reason: "permission"
+title_before: "Thanksgiving Worship When Your Soul Is Thirsty: Psalm 63:3-4"
+retitled_at: "2026-12-04"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
