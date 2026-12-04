@@ -1,0 +1,246 @@
+{
+  "key": "short-provision2corinthians9v12",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "GOD'S ABUNDANT",
+    "PROVISION"
+  ],
+  "poster": [
+    "THE BURDEN",
+    "OF UNMET",
+    "NEEDS IS",
+    "LIFTED NOW"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "morning mist over rolling hills",
+    "sunlight breaking over stone mountain",
+    "slow river flowing through calm valley",
+    "empty wooden table in soft morning light",
+    "dust motes dancing in sunbeam through window",
+    "golden light on ancient stone pillars",
+    "calm path leading into mountain pass"
+  ],
+  "scenes": [
+    {
+      "a": "That ledger balance is keeping you awake.",
+      "img": "short-provision2corinthians9v12-scene-01.jpg",
+      "kicker": "THE LEDGER WEIGHT",
+      "sub": "BALANCES THAT KEEP YOU AWAKE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels as though the resources simply will not arrive in time for tomorrow.",
+      "img": "short-provision2corinthians9v12-scene-02.jpg",
+      "kicker": "THE UNSEEN SUPPLY",
+      "sub": "RESOURCES YET TO ARRIVE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Listen to the promise of the Apostle Paul regarding the nature of your service.",
+      "img": "short-provision2corinthians9v12-scene-03.jpg",
+      "kicker": "THE SCRIPTURE",
+      "sub": "A PROMISE FOR YOUR WORK",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "For the administration of this service not only supplieth the want of the saints, but is abundant also by many thanksgivings unto God;",
+      "img": "short-provision2corinthians9v12-scene-04.jpg",
+      "kicker": "GOD'S PROMISE",
+      "sub": "ABUNDANT PROVISION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, help me trust that my labor is part of a greater, divine order.",
+      "img": "short-provision2corinthians9v12-scene-05.jpg",
+      "kicker": "A HUMBLE PETITION",
+      "sub": "ALIGNING LABOR WITH GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let every need be met so that my heart overflows with genuine gratitude tonight.",
+      "img": "short-provision2corinthians9v12-scene-06.jpg",
+      "kicker": "GRATITUDE",
+      "sub": "HEARTS OVERFLOWING",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That ledger balance is keeping you awake.",
+      "img": "short-provision2corinthians9v12-scene-07.jpg",
+      "kicker": "THE LEDGER WEIGHT",
+      "sub": "WALK IN PROVISION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That ledger balance is keeping you awake."
+    ],
+    [
+      3,
+      10,
+      "It feels as though the resources simply will not arrive in time for tomorrow."
+    ],
+    [
+      10,
+      16,
+      "Listen to the promise of the Apostle Paul regarding the nature of your service."
+    ],
+    [
+      16,
+      32,
+      "For the administration of this service not only supplieth the want of the saints, but is abundant also by many thanksgivings unto God;"
+    ],
+    [
+      32,
+      40,
+      "Lord, help me trust that my labor is part of a greater, divine order."
+    ],
+    [
+      40,
+      48,
+      "Let every need be met so that my heart overflows with genuine gratitude tonight."
+    ],
+    [
+      48,
+      52,
+      "Amen. That ledger balance is keeping you awake."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT LEDGER",
+        "BALANCE IS",
+        "KEEPING YOU",
+        "AWAKE"
+      ],
+      [
+        "LEDGER",
+        "BALANCE"
+      ],
+      "2 CORINTHIANS 9:12"
+    ],
+    [
+      3,
+      10,
+      [
+        "RESOURCES WILL NOT",
+        "ARRIVE IN TIME"
+      ],
+      [
+        "RESOURCES"
+      ],
+      "2 CORINTHIANS 9:12"
+    ],
+    [
+      10,
+      16,
+      [
+        "LISTEN TO THE",
+        "PROMISE OF PAUL"
+      ],
+      [
+        "PROMISE"
+      ],
+      "2 CORINTHIANS 9:12"
+    ],
+    [
+      16,
+      32,
+      [
+        "ADMINISTRATION SUPPLIETH THE",
+        "WANT OF SAINTS",
+        "ABUNDANT THANKSGIVINGS"
+      ],
+      [
+        "ABUNDANT"
+      ],
+      "2 CORINTHIANS 9:12"
+    ],
+    [
+      32,
+      40,
+      [
+        "TRUST MY LABOR",
+        "IS DIVINE ORDER"
+      ],
+      [
+        "TRUST"
+      ],
+      "2 CORINTHIANS 9:12"
+    ],
+    [
+      40,
+      48,
+      [
+        "HEARTS OVERFLOWING",
+        "WITH GRATITUDE"
+      ],
+      [
+        "GRATITUDE"
+      ],
+      "2 CORINTHIANS 9:12"
+    ],
+    [
+      48,
+      52,
+      [
+        "AMEN"
+      ],
+      [
+        "AMEN"
+      ],
+      "2 CORINTHIANS 9:12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That ledger balance is keeping you awake.",
+      "kind": "phrase",
+      "words": [
+        "LEDGER",
+        "BALANCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Corinthians 9:12"
+}

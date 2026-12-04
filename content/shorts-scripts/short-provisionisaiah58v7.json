@@ -1,0 +1,283 @@
+{
+  "key": "short-provisionisaiah58v7",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "WHEN RESOURCES",
+    "FEEL TOO SMALL"
+  ],
+  "poster": [
+    "THE PROVISION TABLE",
+    "ISAIAH 58:7",
+    "DEAL THY BREAD",
+    "DAILY STEWARDSHIP PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit wooden table in warm golden light quiet room",
+    "golden sunbeams through sanctuary window stone table",
+    "peaceful river flowing through golden sunlit valley",
+    "calm sunlit mountain pass at sunrise dawn",
+    "warm sunlight on rustic bread stone hearth empty quiet room",
+    "golden sunlight glowing over peaceful river valley"
+  ],
+  "scenes": [
+    {
+      "a": "You are counting what is left to share.",
+      "img": "short-provisionisaiah58v7-scene-01.jpg",
+      "kicker": "WHAT IS LEFT",
+      "sub": "COUNTING WHAT IS LEFT TO SHARE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Hear the word of the Lord.",
+      "img": "short-provisionisaiah58v7-scene-02.jpg",
+      "kicker": "THE HOLY WORD",
+      "sub": "HEAR THE WORD OF THE LORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house?",
+      "img": "short-provisionisaiah58v7-scene-03.jpg",
+      "kicker": "DEAL THY BREAD",
+      "sub": "BRING THE POOR TO THY HOUSE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "when thou seest the naked, that thou cover him; and that thou hide not thyself from thine own flesh?",
+      "img": "short-provisionisaiah58v7-scene-04.jpg",
+      "kicker": "COVER THE NEEDY",
+      "sub": "HIDE NOT FROM THINE OWN FLESH",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, teach us to open our tables without fear. Give us willing hearts to feed the hungry and cover the needy, trusting Your daily supply.",
+      "img": "short-provisionisaiah58v7-scene-05.jpg",
+      "kicker": "DAILY SUPPLY",
+      "sub": "TRUSTING GOD FOR DAILY PROVISION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Open doors of heavenly provision as we yield our work and daily bread to You. Amen. You are counting what is left to share.",
+      "img": "short-provisionisaiah58v7-scene-06.jpg",
+      "kicker": "OPEN DOORS",
+      "sub": "YIELD YOUR DAILY BREAD TO GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You are counting what is left to share."
+    ],
+    [
+      3,
+      7,
+      "Hear the word of the Lord."
+    ],
+    [
+      7,
+      20,
+      "Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house?"
+    ],
+    [
+      20,
+      32,
+      "when thou seest the naked, that thou cover him; and that thou hide not thyself from thine own flesh?"
+    ],
+    [
+      32,
+      46,
+      "Lord, teach us to open our tables without fear. Give us willing hearts to feed the hungry and cover the needy, trusting Your daily supply."
+    ],
+    [
+      46,
+      58,
+      "Open doors of heavenly provision as we yield our work and daily bread to You. Amen. You are counting what is left to share."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU ARE COUNTING",
+        "WHAT IS LEFT",
+        "TO SHARE"
+      ],
+      [
+        "COUNTING",
+        "SHARE"
+      ],
+      "ISAIAH 58 : 7"
+    ],
+    [
+      3,
+      7,
+      [
+        "HEAR THE WORD",
+        "OF THE LORD"
+      ],
+      [
+        "WORD",
+        "LORD"
+      ],
+      "ISAIAH 58 : 7"
+    ],
+    [
+      7,
+      20,
+      [
+        "DEAL THY BREAD",
+        "TO THE HUNGRY",
+        "BRING THE POOR",
+        "TO THY HOUSE"
+      ],
+      [
+        "BREAD",
+        "HUNGRY",
+        "POOR",
+        "HOUSE"
+      ],
+      "ISAIAH 58 : 7"
+    ],
+    [
+      20,
+      32,
+      [
+        "COVER THE NAKED",
+        "HIDE NOT THYSELF",
+        "FROM THINE OWN FLESH"
+      ],
+      [
+        "COVER",
+        "HIDE",
+        "FLESH"
+      ],
+      "ISAIAH 58 : 7"
+    ],
+    [
+      32,
+      46,
+      [
+        "OPEN OUR TABLES",
+        "WITHOUT FEAR",
+        "TRUSTING YOUR",
+        "DAILY SUPPLY"
+      ],
+      [
+        "OPEN",
+        "TABLES",
+        "SUPPLY"
+      ],
+      "ISAIAH 58 : 7"
+    ],
+    [
+      46,
+      58,
+      [
+        "OPEN DOORS OF",
+        "HEAVENLY PROVISION",
+        "YIELD OUR BREAD",
+        "TO YOU"
+      ],
+      [
+        "OPEN",
+        "DOORS",
+        "PROVISION"
+      ],
+      "ISAIAH 58 : 7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You are counting what is left to share.",
+      "kind": "phrase",
+      "words": [
+        "COUNTING",
+        "SHARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the word of the Lord.",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "LORD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Is it not to deal thy bread to the hungry,",
+      "kind": "phrase",
+      "words": [
+        "DEAL",
+        "BREAD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "when thou seest the naked, that thou cover him;",
+      "kind": "phrase",
+      "words": [
+        "COVER",
+        "HIM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, teach us to open our tables without fear.",
+      "kind": "phrase",
+      "words": [
+        "OPEN",
+        "TABLES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Open doors of heavenly provision",
+      "kind": "phrase",
+      "words": [
+        "OPEN",
+        "DOORS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 58:7"
+}

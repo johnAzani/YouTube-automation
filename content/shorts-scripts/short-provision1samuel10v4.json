@@ -1,0 +1,282 @@
+{
+  "key": "short-provision1samuel10v4",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "TWO LOAVES IN THE WAY",
+    "DAILY PROVISION"
+  ],
+  "poster": [
+    "DAILY PROVISION",
+    "UNEXPECTED BREAD",
+    "1 SAMUEL 10:4",
+    "THE PROVISION TABLE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit mountain pass golden dawn path",
+    "peaceful river winding through sunlit valley",
+    "sunlit sanctuary stone table bread wheat morning light",
+    "calm sunlit mountain trail morning mist",
+    "open sunlit valley road golden sunlight morning",
+    "peaceful mountain lake morning sunlight calm water"
+  ],
+  "scenes": [
+    {
+      "a": "You wonder how today's simple labor will suffice.",
+      "img": "short-provision1samuel10v4-scene-01.jpg",
+      "kicker": "SIMPLE LABOR",
+      "sub": "WHEN YOUR RESERVES FEEL SMALL",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "unexpected sustenance carried by the hands of strangers.",
+      "img": "short-provision1samuel10v4-scene-02.jpg",
+      "kicker": "UNEXPECTED HELP",
+      "sub": "GOD SENDS PROVISION AHEAD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And they will salute thee, and give thee two loaves of bread; which thou shalt receive of their hands.",
+      "img": "short-provision1samuel10v4-scene-03.jpg",
+      "kicker": "1 SAMUEL 10:4",
+      "sub": "TWO LOAVES OF BREAD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, we commit our daily work, our small reserves,",
+      "img": "short-provision1samuel10v4-scene-04.jpg",
+      "kicker": "COMMIT YOUR WORK",
+      "sub": "PLACING ALL IN HIS HANDS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Open unexpected doors of supply today,",
+      "img": "short-provision1samuel10v4-scene-05.jpg",
+      "kicker": "OPEN DOORS",
+      "sub": "RECEIVING HIS DAILY MERCY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Establish the work of our hands and steady our hearts.",
+      "img": "short-provision1samuel10v4-scene-06.jpg",
+      "kicker": "STEADY HEARTS",
+      "sub": "GOD PROVIDES TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You wonder how today's simple labor will suffice."
+    ],
+    [
+      3,
+      9,
+      "God met Saul on a quiet road with unexpected sustenance carried by the hands of strangers."
+    ],
+    [
+      9,
+      18,
+      "His word says, And they will salute thee, and give thee two loaves of bread; which thou shalt receive of their hands."
+    ],
+    [
+      18,
+      27,
+      "Father, we commit our daily work, our small reserves, and every pressing decision into Your faithful hands."
+    ],
+    [
+      27,
+      36,
+      "Open unexpected doors of supply today, send wise counsel along our path, and grant us humility to receive Your daily provision."
+    ],
+    [
+      36,
+      45,
+      "Establish the work of our hands and steady our hearts. Amen. You wonder how today's simple labor will suffice."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU WONDER HOW TODAY'S",
+        "SIMPLE LABOR WILL SUFFICE"
+      ],
+      [
+        "SIMPLE",
+        "LABOR"
+      ],
+      "1 SAMUEL 10 : 4"
+    ],
+    [
+      3,
+      9,
+      [
+        "GOD MET SAUL ON A QUIET ROAD",
+        "WITH UNEXPECTED SUSTENANCE",
+        "CARRIED BY STRANGERS"
+      ],
+      [
+        "UNEXPECTED",
+        "SUSTENANCE"
+      ],
+      "1 SAMUEL 10 : 4"
+    ],
+    [
+      9,
+      18,
+      [
+        "AND THEY WILL SALUTE THEE",
+        "AND GIVE THEE TWO LOAVES OF BREAD",
+        "WHICH THOU SHALT RECEIVE",
+        "OF THEIR HANDS"
+      ],
+      [
+        "TWO",
+        "LOAVES",
+        "BREAD"
+      ],
+      "1 SAMUEL 10 : 4"
+    ],
+    [
+      18,
+      27,
+      [
+        "FATHER WE COMMIT OUR DAILY WORK",
+        "OUR SMALL RESERVES",
+        "AND PRESSING DECISIONS",
+        "INTO YOUR HANDS"
+      ],
+      [
+        "COMMIT",
+        "FAITHFUL"
+      ],
+      "1 SAMUEL 10 : 4"
+    ],
+    [
+      27,
+      36,
+      [
+        "OPEN UNEXPECTED DOORS",
+        "SEND WISE COUNSEL",
+        "GRANT US HUMILITY TO RECEIVE",
+        "YOUR DAILY PROVISION"
+      ],
+      [
+        "OPEN",
+        "UNEXPECTED",
+        "PROVISION"
+      ],
+      "1 SAMUEL 10 : 4"
+    ],
+    [
+      36,
+      45,
+      [
+        "ESTABLISH THE WORK OF OUR HANDS",
+        "AND STEADY OUR HEARTS",
+        "AMEN",
+        "SIMPLE LABOR WILL SUFFICE"
+      ],
+      [
+        "ESTABLISH",
+        "STEADY",
+        "AMEN"
+      ],
+      "1 SAMUEL 10 : 4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You wonder how today's simple labor will suffice.",
+      "kind": "phrase",
+      "words": [
+        "SIMPLE",
+        "LABOR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "unexpected sustenance carried by the hands of strangers.",
+      "kind": "phrase",
+      "words": [
+        "UNEXPECTED",
+        "SUSTENANCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And they will salute thee, and give thee two loaves of bread; which thou shalt receive of their hands.",
+      "kind": "phrase",
+      "words": [
+        "TWO",
+        "LOAVES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, we commit our daily work, our small reserves,",
+      "kind": "phrase",
+      "words": [
+        "COMMIT",
+        "WORK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Open unexpected doors of supply today,",
+      "kind": "phrase",
+      "words": [
+        "UNEXPECTED",
+        "DOORS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Establish the work of our hands and steady our hearts.",
+      "kind": "phrase",
+      "words": [
+        "ESTABLISH",
+        "STEADY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Samuel 10:4"
+}

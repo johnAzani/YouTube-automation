@@ -1,0 +1,309 @@
+{
+  "key": "short-provision1timothy4v4",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "RECEIVED WITH",
+    "THANKSGIVING"
+  ],
+  "poster": [
+    "EVERY CREATURE",
+    "OF GOD IS GOOD",
+    "DAILY PROVISION",
+    "PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "golden sunlit stone table outdoors calm morning",
+    "sunbeam shining on quiet ancient stone table",
+    "peaceful golden sunlit valley mountain stream",
+    "calm sunlit mountain pass morning fog",
+    "peaceful river sunset golden reflection",
+    "warm sunlight on rustic stone table wheat field"
+  ],
+  "scenes": [
+    {
+      "a": "You set aside a simple gift today.",
+      "img": "short-provision1timothy4v4-scene-01.jpg",
+      "kicker": "HESITANT HANDS",
+      "sub": "RECEIVING SMALL PROVISION TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Hear the scripture in 1 Timothy 4:4.",
+      "img": "short-provision1timothy4v4-scene-02.jpg",
+      "kicker": "GOD'S PROMISE",
+      "sub": "THE TRUTH OF DAILY BREAD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "For every creature of God is good, and nothing to be refused, if it be received with thanksgiving:",
+      "img": "short-provision1timothy4v4-scene-03.jpg",
+      "kicker": "EVERY CREATURE",
+      "sub": "RECEIVED WITH THANKSGIVING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, teach us to receive every small mercy from Your hand without fear or hesitation.",
+      "img": "short-provision1timothy4v4-scene-04.jpg",
+      "kicker": "DAILY MERCIES",
+      "sub": "OPEN HANDS WITHOUT GUILT",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "We sanctify our daily work and table with praise, trusting Your goodness in what we have.",
+      "img": "short-provision1timothy4v4-scene-05.jpg",
+      "kicker": "SANCTIFIED TABLE",
+      "sub": "HONORING GOD IN SMALL THINGS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. You set aside a simple gift today.",
+      "img": "short-provision1timothy4v4-scene-06.jpg",
+      "kicker": "STEADY CARE",
+      "sub": "WALK IN DAILY PROVISION",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You set aside a simple gift today."
+    ],
+    [
+      3,
+      9,
+      "You wondered if such modest daily bread could carry true heavenly favor."
+    ],
+    [
+      9,
+      14,
+      "Hear the scripture in 1 Timothy 4:4."
+    ],
+    [
+      14,
+      25,
+      "For every creature of God is good, and nothing to be refused, if it be received with thanksgiving:"
+    ],
+    [
+      25,
+      34,
+      "Lord, teach us to receive every small mercy from Your hand without fear or hesitation."
+    ],
+    [
+      34,
+      43,
+      "We sanctify our daily work and table with praise, trusting Your goodness in what we have."
+    ],
+    [
+      43,
+      52,
+      "Fill our home with contentment and grant us faith to honor Your steady care."
+    ],
+    [
+      52,
+      59,
+      "Amen. You set aside a simple gift today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU SET ASIDE",
+        "A SIMPLE GIFT TODAY"
+      ],
+      [
+        "SIMPLE",
+        "GIFT"
+      ],
+      "1 TIMOTHY 4:4"
+    ],
+    [
+      3,
+      9,
+      [
+        "YOU WONDERED IF MODEST",
+        "DAILY BREAD CARRIES FAVOR"
+      ],
+      [
+        "DAILY",
+        "BREAD"
+      ],
+      "1 TIMOTHY 4:4"
+    ],
+    [
+      9,
+      14,
+      [
+        "HEAR THE SCRIPTURE",
+        "IN 1 TIMOTHY 4:4"
+      ],
+      [
+        "1 TIMOTHY",
+        "4:4"
+      ],
+      "1 TIMOTHY 4:4"
+    ],
+    [
+      14,
+      25,
+      [
+        "FOR EVERY CREATURE",
+        "OF GOD IS GOOD",
+        "AND NOTHING REFUSED"
+      ],
+      [
+        "GOD",
+        "IS",
+        "GOOD"
+      ],
+      "1 TIMOTHY 4:4"
+    ],
+    [
+      25,
+      34,
+      [
+        "LORD TEACH US TO RECEIVE",
+        "EVERY SMALL MERCY"
+      ],
+      [
+        "SMALL",
+        "MERCY"
+      ],
+      "1 TIMOTHY 4:4"
+    ],
+    [
+      34,
+      43,
+      [
+        "WE SANCTIFY OUR WORK",
+        "AND TABLE WITH PRAISE"
+      ],
+      [
+        "SANCTIFY"
+      ],
+      "1 TIMOTHY 4:4"
+    ],
+    [
+      43,
+      52,
+      [
+        "FILL OUR HOME WITH CONTENTMENT",
+        "AND STEADY CARE"
+      ],
+      [
+        "CONTENTMENT"
+      ],
+      "1 TIMOTHY 4:4"
+    ],
+    [
+      52,
+      59,
+      [
+        "AMEN YOU SET ASIDE",
+        "A SIMPLE GIFT TODAY"
+      ],
+      [
+        "SIMPLE",
+        "GIFT"
+      ],
+      "1 TIMOTHY 4:4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You set aside a simple gift today.",
+      "kind": "phrase",
+      "words": [
+        "SIMPLE",
+        "GIFT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the scripture in 1 Timothy 4:4.",
+      "kind": "phrase",
+      "words": [
+        "1 TIMOTHY",
+        "4:4"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "For every creature of God is good, and nothing to be refused, if it be received with thanksgiving:",
+      "kind": "quote",
+      "words": [
+        "RECEIVED",
+        "WITH",
+        "THANKSGIVING"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, teach us to receive every small mercy from Your hand without fear or hesitation.",
+      "kind": "phrase",
+      "words": [
+        "EVERY",
+        "SMALL",
+        "MERCY"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "We sanctify our daily work and table with praise, trusting Your goodness in what we have.",
+      "kind": "phrase",
+      "words": [
+        "SANCTIFY",
+        "OUR",
+        "WORK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. You set aside a simple gift today.",
+      "kind": "phrase",
+      "words": [
+        "SIMPLE",
+        "GIFT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Timothy 4:4"
+}
