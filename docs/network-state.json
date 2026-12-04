@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:59:39Z",
+  "generated_at": "2026-12-04T15:07:38Z",
   "monitor_generated_at": "2026-12-04T12:00:59.630969+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1197,
+    "published_total": 1198,
     "published_longform": 384,
-    "published_shorts": 813,
-    "public_total": 1195,
+    "published_shorts": 814,
+    "public_total": 1196,
     "queued_longform": 175,
-    "queued_shorts": 58,
+    "queued_shorts": 57,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 111,
+        "published_total": 112,
         "published_longform": 38,
-        "published_shorts": 73,
+        "published_shorts": 74,
         "thumbnail_pending": 0,
-        "public_total": 111,
+        "public_total": 112,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "0537",
-        "title": "Food on the Table and Bread for Tomorrow: Psalm 111:5",
-        "format": "longform",
-        "youtube_video_id": "5mNlRIlHUd0",
-        "watch_url": "https://youtu.be/5mNlRIlHUd0",
+        "id": "SHORT-PROVISION1TIMOTHY4V4",
+        "title": "Pray This 1 Timothy 4:4 Prayer for Open Doors & Provision | The Truth Of Daily Bread #Shorts",
+        "format": "short",
+        "youtube_video_id": "OEAZx2boiD8",
+        "watch_url": "https://www.youtube.com/shorts/OEAZx2boiD8",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T11:57:29Z"
+        "published_at": "2026-12-04T15:06:04Z"
       },
       "next_queued_longform": {
         "id": "0538",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision1timothy4v4",
-        "scripture": "1 Timothy 4:4",
+        "short": "short-provision2corinthians9v12",
+        "scripture": "2 Corinthians 9:12",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION1TIMOTHY4V4",
+      "slug": "short-provision1timothy4v4-stewardship-prayer",
+      "file": "short-provision1timothy4v4-stewardship-prayer.md",
+      "title": "Pray This 1 Timothy 4:4 Prayer for Open Doors & Provision | The Truth Of Daily Bread #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T15:06:04Z",
+      "youtube_video_id": "OEAZx2boiD8",
+      "watch_url": "https://www.youtube.com/shorts/OEAZx2boiD8",
+      "youtu_be_url": "https://youtu.be/OEAZx2boiD8",
+      "shorts_url": "https://www.youtube.com/shorts/OEAZx2boiD8",
+      "studio_url": "https://studio.youtube.com/video/OEAZx2boiD8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/OEAZx2boiD8/hqdefault.jpg",
+      "thumb_text": "EVERY CREATURE \u00b7 OF GOD IS GOOD",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 649
+    },
     {
       "id": "SHORT-MIDNIGHT1TIMOTHY6V12",
       "slug": "short-midnight1timothy6v12-midnight-prayer",
@@ -32096,17 +32120,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision1timothy4v4",
-        "file": "0000-short-provision1timothy4v4.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Timothy 4:4",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision2corinthians9v12",
