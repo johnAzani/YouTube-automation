@@ -1,0 +1,390 @@
+{
+  "key": "short-healingpsalm30v8",
+  "channel": "prayer6",
+  "psalm": 30,
+  "title": [
+    "HEAR O LORD AND HAVE MERCY",
+    "PRAYER FOR HEALING AND STRENGTH"
+  ],
+  "poster": [
+    "HEAR O LORD",
+    "AND HAVE MERCY",
+    "GOD IS YOUR HELPER",
+    "THE HEALING BALM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living water flowing softly sunset",
+    "warm golden sanctuary light glowing through wooden cathedral arches",
+    "soft white dove soaring above calm turquoise lake glow",
+    "peaceful golden sunlight resting on still turquoise waters",
+    "warm amber candle glowing softly in peaceful sacred sanctuary",
+    "soft golden light shining on calm turquoise stream reflection",
+    "gentle white dove resting near warm golden sanctuary window",
+    "tranquil turquoise waters reflecting warm golden twilight sky",
+    "warm golden light over serene turquoise lake peaceful horizon"
+  ],
+  "scenes": [
+    {
+      "a": "Your silent tears carry a heavy question.",
+      "img": "short-healingpsalm30v8-scene-01.jpg",
+      "kicker": "SILENT TEARS",
+      "sub": "WHEN BURDENS FEEL UNBEARABLE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When pain presses hard, you ask if hope remains.",
+      "img": "short-healingpsalm30v8-scene-02.jpg",
+      "kicker": "SEARCHING FOR HOPE",
+      "sub": "IN THE MIDST OF PHYSICAL STRAIN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "In Psalm 30, the psalmist prayed:",
+      "img": "short-healingpsalm30v8-scene-03.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "PSALM 30:8-10",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "I cried to thee, O LORD; and unto the LORD I made supplication. Hear, O LORD, and have mercy upon me: LORD, be thou my helper.",
+      "img": "short-healingpsalm30v8-scene-04.jpg",
+      "kicker": "PSALM 30:8,10",
+      "sub": "CRYING OUT TO GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, reach into this quiet room and touch every hidden ache.",
+      "img": "short-healingpsalm30v8-scene-05.jpg",
+      "kicker": "HEALING TOUCH",
+      "sub": "BRINGING PAIN BEFORE THE LORD",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lift the strain from this body and quiet the fearful mind.",
+      "img": "short-healingpsalm30v8-scene-06.jpg",
+      "kicker": "REST FOR BODY",
+      "sub": "RELEASING FEAR AND WEARINESS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be our helper today, restoring strength where weariness has taken root.",
+      "img": "short-healingpsalm30v8-scene-07.jpg",
+      "kicker": "DIVINE HELP",
+      "sub": "GOD RESTORES YOUR STRENGTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Grant peace to this heart, for your mercy is our anchor.",
+      "img": "short-healingpsalm30v8-scene-08.jpg",
+      "kicker": "ANCHOR OF MERCY",
+      "sub": "RECEIVE GOD'S HEALING PEACE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your silent tears carry a heavy question.",
+      "img": "short-healingpsalm30v8-scene-09.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "THE LORD HEARS YOUR CRY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your silent tears carry a heavy question."
+    ],
+    [
+      3,
+      8,
+      "When pain presses hard, you ask if hope remains."
+    ],
+    [
+      8,
+      14,
+      "In Psalm 30, the psalmist prayed:"
+    ],
+    [
+      14,
+      26,
+      "I cried to thee, O LORD; and unto the LORD I made supplication. Hear, O LORD, and have mercy upon me: LORD, be thou my helper."
+    ],
+    [
+      26,
+      33,
+      "Lord, reach into this quiet room and touch every hidden ache."
+    ],
+    [
+      33,
+      40,
+      "Lift the strain from this body and quiet the fearful mind."
+    ],
+    [
+      40,
+      47,
+      "Be our helper today, restoring strength where weariness has taken root."
+    ],
+    [
+      47,
+      54,
+      "Grant peace to this heart, for your mercy is our anchor."
+    ],
+    [
+      54,
+      60,
+      "Amen. Your silent tears carry a heavy question."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR SILENT TEARS",
+        "CARRY A HEAVY QUESTION"
+      ],
+      [
+        "SILENT",
+        "TEARS"
+      ],
+      "PSALM 30:8-10"
+    ],
+    [
+      3,
+      8,
+      [
+        "WHEN PAIN PRESSES HARD",
+        "YOU ASK IF HOPE REMAINS"
+      ],
+      [
+        "HOPE",
+        "REMAINS"
+      ],
+      "PSALM 30:8-10"
+    ],
+    [
+      8,
+      14,
+      [
+        "IN PSALM 30",
+        "THE PSALMIST PRAYED"
+      ],
+      [
+        "PSALM 30",
+        "PRAYED"
+      ],
+      "PSALM 30:8-10"
+    ],
+    [
+      14,
+      26,
+      [
+        "I CRIED TO THEE O LORD",
+        "BE THOU MY HELPER"
+      ],
+      [
+        "LORD",
+        "HELPER"
+      ],
+      "PSALM 30:8,10"
+    ],
+    [
+      26,
+      33,
+      [
+        "REACH INTO THIS QUIET ROOM",
+        "TOUCH EVERY HIDDEN ACHE"
+      ],
+      [
+        "TOUCH",
+        "ACHE"
+      ],
+      "PSALM 30:8-10"
+    ],
+    [
+      33,
+      40,
+      [
+        "LIFT THE STRAIN",
+        "QUIET THE FEARFUL MIND"
+      ],
+      [
+        "LIFT",
+        "STRAIN"
+      ],
+      "PSALM 30:8-10"
+    ],
+    [
+      40,
+      47,
+      [
+        "BE OUR HELPER TODAY",
+        "RESTORING STRENGTH"
+      ],
+      [
+        "RESTORING",
+        "STRENGTH"
+      ],
+      "PSALM 30:8-10"
+    ],
+    [
+      47,
+      54,
+      [
+        "GRANT PEACE TO THIS HEART",
+        "YOUR MERCY IS OUR ANCHOR"
+      ],
+      [
+        "MERCY",
+        "ANCHOR"
+      ],
+      "PSALM 30:8-10"
+    ],
+    [
+      54,
+      60,
+      [
+        "AMEN YOUR SILENT TEARS",
+        "CARRY A HEAVY QUESTION"
+      ],
+      [
+        "AMEN",
+        "TEARS"
+      ],
+      "PSALM 30:8-10"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your silent tears carry a heavy question.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "TEARS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "When pain presses hard, you ask if hope remains.",
+      "kind": "phrase",
+      "words": [
+        "HOPE",
+        "REMAINS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In Psalm 30, the psalmist prayed:",
+      "kind": "phrase",
+      "words": [
+        "PSALM",
+        "PRAYED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I cried to thee, O LORD; and unto the LORD I made supplication. Hear, O LORD, and have mercy upon me: LORD, be thou my helper.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "HELPER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, reach into this quiet room and touch every hidden ache.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "ROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lift the strain from this body and quiet the fearful mind.",
+      "kind": "phrase",
+      "words": [
+        "LIFT",
+        "STRAIN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Be our helper today, restoring strength where weariness has taken root.",
+      "kind": "phrase",
+      "words": [
+        "RESTORING",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Grant peace to this heart, for your mercy is our anchor.",
+      "kind": "phrase",
+      "words": [
+        "MERCY",
+        "ANCHOR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your silent tears carry a heavy question.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "TEARS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 30:8-10"
+}

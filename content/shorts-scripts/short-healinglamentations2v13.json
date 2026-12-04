@@ -1,0 +1,399 @@
+{
+  "key": "short-healinglamentations2v13",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "HEALING IN",
+    "THE RUIN"
+  ],
+  "poster": [
+    "DEEP SORROW",
+    "THE BROKEN WALL",
+    "WHO CAN HEAL",
+    "REST IN GOD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters at dawn",
+    "warm golden sanctuary light through tall windows",
+    "white dove peace imagery against soft morning sky",
+    "calm mountain lake reflection at dusk",
+    "gentle rippling stream in green valley",
+    "soft morning mist over quiet forest",
+    "peaceful candlelight in an empty chapel",
+    "golden sunbeams breaking through dark clouds",
+    "serene azure ocean waves on a quiet shore"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy grief sits on your chest tonight.",
+      "img": "short-healinglamentations2v13-scene-01.jpg",
+      "kicker": "HEAVY GRIEF",
+      "sub": "SITS ON YOUR CHEST TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When the breach in your life feels wide as the sea.",
+      "img": "short-healinglamentations2v13-scene-02.jpg",
+      "kicker": "WIDE AS THE SEA",
+      "sub": "THE BREACH IN YOUR LIFE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the word of the Lord from Lamentations.",
+      "img": "short-healinglamentations2v13-scene-03.jpg",
+      "kicker": "HIS WORD",
+      "sub": "LAMENTATIONS TWO THIRTEEN",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "What thing shall I take to witness for thee?",
+      "img": "short-healinglamentations2v13-scene-04.jpg",
+      "kicker": "WITNESS",
+      "sub": "WHAT SHALL I TAKE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "What thing shall I liken to thee, O daughter of Jerusalem?",
+      "img": "short-healinglamentations2v13-scene-05.jpg",
+      "kicker": "JERUSALEM",
+      "sub": "WHAT SHALL I LIKEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "What shall I equal to thee, that I may comfort thee, O virgin daughter of Zion?",
+      "img": "short-healinglamentations2v13-scene-06.jpg",
+      "kicker": "DAUGHTER OF ZION",
+      "sub": "THAT I MAY COMFORT",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "For thy breach is great like the sea: who can heal thee?",
+      "img": "short-healinglamentations2v13-scene-07.jpg",
+      "kicker": "GREAT LIKE THE SEA",
+      "sub": "WHO CAN HEAL THEE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, when our wounds run deep and no human hand can reach.",
+      "img": "short-healinglamentations2v13-scene-08.jpg",
+      "kicker": "NO HUMAN HAND",
+      "sub": "OUR WOUNDS RUN DEEP",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Be our comfort in the quiet, Amen. That heavy grief sits on your chest tonight.",
+      "img": "short-healinglamentations2v13-scene-09.jpg",
+      "kicker": "BE OUR COMFORT",
+      "sub": "IN THE QUIET AMEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy grief sits on your chest tonight."
+    ],
+    [
+      3,
+      7,
+      "When the breach in your life feels wide as the sea."
+    ],
+    [
+      7,
+      11,
+      "Listen to the word of the Lord from Lamentations."
+    ],
+    [
+      11,
+      16,
+      "What thing shall I take to witness for thee?"
+    ],
+    [
+      16,
+      22,
+      "What thing shall I liken to thee, O daughter of Jerusalem?"
+    ],
+    [
+      22,
+      29,
+      "What shall I equal to thee, that I may comfort thee, O virgin daughter of Zion?"
+    ],
+    [
+      29,
+      36,
+      "For thy breach is great like the sea: who can heal thee?"
+    ],
+    [
+      36,
+      43,
+      "Lord, when our wounds run deep and no human hand can reach."
+    ],
+    [
+      43,
+      50,
+      "Be our comfort in the quiet, Amen. That heavy grief sits on your chest tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY",
+        "GRIEF SITS ON",
+        "YOUR CHEST TONIGHT"
+      ],
+      [
+        "HEAVY",
+        "CHEST"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ],
+    [
+      3,
+      7,
+      [
+        "WHEN THE BREACH",
+        "IN YOUR LIFE",
+        "WIDE AS THE SEA"
+      ],
+      [
+        "BREACH",
+        "SEA"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ],
+    [
+      7,
+      11,
+      [
+        "LISTEN TO THE",
+        "WORD OF THE",
+        "LORE LAMENTATIONS"
+      ],
+      [
+        "LISTEN",
+        "WORD"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ],
+    [
+      11,
+      16,
+      [
+        "WHAT THING SHALL",
+        "I TAKE TO",
+        "WITNESS FOR THEE"
+      ],
+      [
+        "THING",
+        "WITNESS"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ],
+    [
+      16,
+      22,
+      [
+        "WHAT SHALL I",
+        "LIKEN TO THEE",
+        "DAUGHTER JERUSALEM"
+      ],
+      [
+        "LIKEN",
+        "JERUSALEM"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ],
+    [
+      22,
+      29,
+      [
+        "WHAT SHALL EQUAL",
+        "THAT I MAY",
+        "COMFORT VIRGIN ZION"
+      ],
+      [
+        "EQUAL",
+        "COMFORT"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ],
+    [
+      29,
+      36,
+      [
+        "FOR THY BREACH",
+        "GREAT LIKE SEA",
+        "WHO CAN HEAL"
+      ],
+      [
+        "BREACH",
+        "HEAL"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ],
+    [
+      36,
+      43,
+      [
+        "LORD WHEN OUR",
+        "WOUNDS RUN DEEP",
+        "NO HUMAN HAND"
+      ],
+      [
+        "LORD",
+        "WOUNDS"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ],
+    [
+      43,
+      50,
+      [
+        "BE OUR COMFORT",
+        "IN THE QUIET",
+        "HEAVY GRIEF TONIGHT"
+      ],
+      [
+        "COMFORT",
+        "QUIET"
+      ],
+      "LAMENTATIONS 2 : 13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy grief sits on your chest tonight.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "GRIEF"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When the breach in your life feels wide as the sea.",
+      "kind": "phrase",
+      "words": [
+        "BREACH",
+        "SEA"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to the word of the Lord from Lamentations.",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "LAMENTATIONS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "What thing shall I take to witness for thee?",
+      "kind": "phrase",
+      "words": [
+        "THING",
+        "WITNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "What thing shall I liken to thee, O daughter of Jerusalem?",
+      "kind": "phrase",
+      "words": [
+        "LIKEN",
+        "JERUSALEM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "What shall I equal to thee, that I may comfort thee, O virgin daughter of Zion?",
+      "kind": "phrase",
+      "words": [
+        "EQUAL",
+        "COMFORT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "For thy breach is great like the sea: who can heal thee?",
+      "kind": "phrase",
+      "words": [
+        "BREACH",
+        "HEAL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when our wounds run deep and no human hand can reach.",
+      "kind": "phrase",
+      "words": [
+        "WOUNDS",
+        "REACH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Be our comfort in the quiet, Amen. That heavy grief sits on your chest tonight.",
+      "kind": "phrase",
+      "words": [
+        "COMFORT",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Lamentations 2:13"
+}
