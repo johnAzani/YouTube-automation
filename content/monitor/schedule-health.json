@@ -16,13 +16,6 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 267,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-03T06:41:22+00:00",
-      "slot": "2026-12-03T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
-    {
       "late_minutes": 207,
       "name": "Gemini Brain Autonomous Queue Replenishment",
       "ran_at": "2026-12-03T06:41:24+00:00",
@@ -51,8 +44,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-03T22:07:10.973650+00:00",
-  "last_run_at": "2026-12-03T22:05:47+00:00",
+  "generated_at": "2026-12-04T02:21:07.115730+00:00",
+  "last_run_at": "2026-12-04T02:20:17+00:00",
   "on_time": [
     {
       "late_minutes": 18,
@@ -76,24 +69,17 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 5,
+      "late_minutes": 117,
       "name": "Automation monitor",
-      "ran_at": "2026-12-03T21:28:00+00:00",
-      "slot": "2026-12-03T21:23:00+00:00",
+      "ran_at": "2026-12-04T02:20:12+00:00",
+      "slot": "2026-12-04T00:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 34,
-      "name": "Produce video",
-      "ran_at": "2026-12-03T19:48:40+00:00",
-      "slot": "2026-12-03T19:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 18,
+      "late_minutes": 93,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-03T22:05:47+00:00",
-      "slot": "2026-12-03T21:47:00+00:00",
+      "ran_at": "2026-12-04T02:20:12+00:00",
+      "slot": "2026-12-04T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
@@ -111,6 +97,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
