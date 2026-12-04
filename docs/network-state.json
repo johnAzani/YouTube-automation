@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:17:52Z",
+  "generated_at": "2026-12-04T22:18:10Z",
   "monitor_generated_at": "2026-12-04T19:01:49.081740+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1211,
+    "published_total": 1212,
     "published_longform": 386,
-    "published_shorts": 825,
-    "public_total": 1209,
+    "published_shorts": 826,
+    "public_total": 1210,
     "queued_longform": 173,
-    "queued_shorts": 47,
+    "queued_shorts": 46,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 112,
+        "published_total": 113,
         "published_longform": 38,
-        "published_shorts": 74,
+        "published_shorts": 75,
         "thumbnail_pending": 0,
-        "public_total": 112,
+        "public_total": 113,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1TIMOTHY4V4",
-        "title": "Pray This 1 Timothy 4:4 Prayer for Open Doors & Provision | The Truth Of Daily Bread #Shorts",
+        "id": "SHORT-PROVISION2CORINTHIANS9V12",
+        "title": "Pray This 2 Corinthians 9:12 Prayer for Open Doors & Provision | Lifted Now #Shorts",
         "format": "short",
-        "youtube_video_id": "OEAZx2boiD8",
-        "watch_url": "https://www.youtube.com/shorts/OEAZx2boiD8",
+        "youtube_video_id": "zYeljbJ5cUk",
+        "watch_url": "https://www.youtube.com/shorts/zYeljbJ5cUk",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T15:06:04Z"
+        "published_at": "2026-12-04T22:16:44Z"
       },
       "next_queued_longform": {
         "id": "0538",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2corinthians9v12",
-        "scripture": "2 Corinthians 9:12",
+        "short": "short-provisiondeuteronomy8v10",
+        "scripture": "Deuteronomy 8:10",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -694,6 +694,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 619
+    },
+    {
+      "id": "SHORT-PROVISION2CORINTHIANS9V12",
+      "slug": "short-provision2corinthians9v12-stewardship-prayer",
+      "file": "short-provision2corinthians9v12-stewardship-prayer.md",
+      "title": "Pray This 2 Corinthians 9:12 Prayer for Open Doors & Provision | Lifted Now #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T22:16:44Z",
+      "youtube_video_id": "zYeljbJ5cUk",
+      "watch_url": "https://www.youtube.com/shorts/zYeljbJ5cUk",
+      "youtu_be_url": "https://youtu.be/zYeljbJ5cUk",
+      "shorts_url": "https://www.youtube.com/shorts/zYeljbJ5cUk",
+      "studio_url": "https://studio.youtube.com/video/zYeljbJ5cUk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zYeljbJ5cUk/hqdefault.jpg",
+      "thumb_text": "THE BURDEN \u00b7 OF UNMET",
+      "thumbnail_pending": false,
+      "duration_label": "40s",
+      "words": 647
     },
     {
       "id": "SHORT-MIDDAYPSALM132V8",
@@ -32318,17 +32342,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision2corinthians9v12",
-        "file": "0000-short-provision2corinthians9v12.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 9:12",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisiondeuteronomy8v10",
