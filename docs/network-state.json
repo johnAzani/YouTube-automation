@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:08:24Z",
+  "generated_at": "2026-12-04T15:08:42Z",
   "monitor_generated_at": "2026-12-04T15:06:48.859263+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1199,
+    "published_total": 1200,
     "published_longform": 384,
-    "published_shorts": 815,
-    "public_total": 1197,
+    "published_shorts": 816,
+    "public_total": 1198,
     "queued_longform": 175,
-    "queued_shorts": 56,
+    "queued_shorts": 55,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 107,
+        "published_total": 108,
         "published_longform": 35,
-        "published_shorts": 72,
+        "published_shorts": 73,
         "thumbnail_pending": 0,
-        "public_total": 107,
+        "public_total": 108,
         "queued_longform": 16,
         "queued_other": 6,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-SHIELDISAIAH31V5",
-        "title": "Pray This Isaiah 31:5 Prayer for Divine Protection | Your Home #Shorts",
+        "id": "SHORT-SHIELDJEREMIAH39V17",
+        "title": "Pray This Jeremiah 39:17-18 Prayer for Divine Protection | Strength For Today #Shorts",
         "format": "short",
-        "youtube_video_id": "zeter-yimaY",
-        "watch_url": "https://www.youtube.com/shorts/zeter-yimaY",
+        "youtube_video_id": "gWcBD9uv6TA",
+        "watch_url": "https://www.youtube.com/shorts/gWcBD9uv6TA",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T11:08:00Z"
+        "published_at": "2026-12-04T15:07:13Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldjeremiah39v17",
-        "scripture": "Jeremiah 39:17-18",
+        "short": "short-shieldluke12v32",
+        "scripture": "Luke 12:32",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDJEREMIAH39V17",
+      "slug": "short-shieldjeremiah39v17-protection-prayer",
+      "file": "short-shieldjeremiah39v17-protection-prayer.md",
+      "title": "Pray This Jeremiah 39:17-18 Prayer for Divine Protection | Strength For Today #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T15:07:13Z",
+      "youtube_video_id": "gWcBD9uv6TA",
+      "watch_url": "https://www.youtube.com/shorts/gWcBD9uv6TA",
+      "youtu_be_url": "https://youtu.be/gWcBD9uv6TA",
+      "shorts_url": "https://www.youtube.com/shorts/gWcBD9uv6TA",
+      "studio_url": "https://studio.youtube.com/video/gWcBD9uv6TA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/gWcBD9uv6TA/hqdefault.jpg",
+      "thumb_text": "A SHIELD IN DANGER \u00b7 GOD IS YOUR REFUGE",
+      "thumbnail_pending": false,
+      "duration_label": "41s",
+      "words": 620
+    },
     {
       "id": "SHORT-HEALINGLUKE4V40",
       "slug": "short-healingluke4v40-restoration-prayer",
@@ -32177,17 +32201,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldjeremiah39v17",
-        "file": "0000-short-shieldjeremiah39v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 39:17-18",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldluke12v32",
