@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:09:13Z",
+  "generated_at": "2026-12-04T11:33:43Z",
   "monitor_generated_at": "2026-12-04T10:59:37.172893+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1190,
-    "published_longform": 382,
-    "published_shorts": 808,
-    "public_total": 1188,
-    "queued_longform": 177,
-    "queued_shorts": 63,
+    "published_total": 1192,
+    "published_longform": 383,
+    "published_shorts": 809,
+    "public_total": 1190,
+    "queued_longform": 176,
+    "queued_shorts": 62,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -615,33 +615,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 101,
-        "published_longform": 29,
-        "published_shorts": 72,
+        "published_total": 103,
+        "published_longform": 30,
+        "published_shorts": 73,
         "thumbnail_pending": 0,
-        "public_total": 101,
-        "queued_longform": 23,
+        "public_total": 103,
+        "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GUIDED1SAMUEL30V7",
-        "title": "Pray This 1 Samuel 30:7-8 Prayer for God's Guidance | The Weight You Carry #Shorts",
-        "format": "short",
-        "youtube_video_id": "cqWpqB9bjT8",
-        "watch_url": "https://www.youtube.com/shorts/cqWpqB9bjT8",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T07:16:01Z"
-      },
-      "next_queued_longform": {
         "id": "0829",
         "title": "Rest For a Weary Household: Exodus 33:14 | The Guided Path",
-        "words": 1076,
+        "format": "longform",
+        "youtube_video_id": "NUbADkKdoLA",
+        "watch_url": "https://youtu.be/NUbADkKdoLA",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T11:32:01Z"
+      },
+      "next_queued_longform": {
+        "id": "0830",
+        "title": "Led Step by Step in the Way: Genesis 24:27 | The Guided Path",
+        "words": 1468,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedephesians1v17",
-        "scripture": "Ephesians 1:17-18",
+        "short": "short-guidedexodus35v31",
+        "scripture": "Exodus 35:31",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0829",
+      "slug": "peace-over-a-troubled-home-exodus-33-14-the-guided-path",
+      "file": "0829-peace-over-a-troubled-home-exodus-33-14-the-guided-path.md",
+      "title": "Rest For a Weary Household: Exodus 33:14 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T11:32:01Z",
+      "youtube_video_id": "NUbADkKdoLA",
+      "watch_url": "https://youtu.be/NUbADkKdoLA",
+      "youtu_be_url": "https://youtu.be/NUbADkKdoLA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/NUbADkKdoLA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NUbADkKdoLA/hqdefault.jpg",
+      "thumb_text": "HIS PRESENCE GIVES REST",
+      "thumbnail_pending": false,
+      "duration_label": "6m 59s",
+      "words": 1076
+    },
     {
       "id": "SHORT-SHIELDISAIAH31V5",
       "slug": "short-shieldisaiah31v5-protection-prayer",
@@ -742,6 +766,30 @@
       "thumbnail_pending": true,
       "duration_label": "45s",
       "words": 652
+    },
+    {
+      "id": "SHORT-GUIDEDEPHESIANS1V17",
+      "slug": "short-guidedephesians1v17-guidance-prayer",
+      "file": "short-guidedephesians1v17-guidance-prayer.md",
+      "title": "Pray This Ephesians 1:17-18 Prayer for God's Guidance | The Paperwork Waits #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T11:05:48Z",
+      "youtube_video_id": "Yk3HcPP1DzU",
+      "watch_url": "https://www.youtube.com/shorts/Yk3HcPP1DzU",
+      "youtu_be_url": "https://youtu.be/Yk3HcPP1DzU",
+      "shorts_url": "https://www.youtube.com/shorts/Yk3HcPP1DzU",
+      "studio_url": "https://studio.youtube.com/video/Yk3HcPP1DzU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Yk3HcPP1DzU/hqdefault.jpg",
+      "thumb_text": "THE GUIDED PATH \u00b7 EPHESIANS 1:17-18",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 646
     },
     {
       "id": "SHORT-MIDNIGHT1CHRONICLES28V10",
@@ -30379,19 +30427,6 @@
         "words": 1204
       },
       {
-        "id": "0829",
-        "slug": "peace-over-a-troubled-home-exodus-33-14-the-guided-path",
-        "file": "0829-peace-over-a-troubled-home-exodus-33-14-the-guided-path.md",
-        "title": "Rest For a Weary Household: Exodus 33:14 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1076
-      },
-      {
         "id": "0830",
         "slug": "led-step-by-step-in-the-way-genesis-24-27",
         "file": "0830-led-step-by-step-in-the-way-genesis-24-27.md",
@@ -31657,17 +31692,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedephesians1v17",
-        "file": "0000-short-guidedephesians1v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Ephesians 1:17-18",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedexodus35v31",
