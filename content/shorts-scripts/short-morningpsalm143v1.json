@@ -1,0 +1,322 @@
+{
+  "key": "short-morningpsalm143v1",
+  "channel": "prayer2",
+  "psalm": 143,
+  "title": [
+    "HEAR MY PRAYER",
+    "IN THE HALF-DARK"
+  ],
+  "poster": [
+    "WHEN MORNING COMES",
+    "AND WORRY WAITS",
+    "HEAR MY CRY",
+    "PSALM 143:1"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "early dawn soft blue light entering dark kitchen window",
+    "steaming mug on wooden kitchen counter dim morning light",
+    "golden sunrise light touching quiet misty mountain horizon",
+    "sun rising through window illuminating quiet empty room",
+    "first golden rays of dawn breaking over calm mountain ridge",
+    "warm morning sunbeam streaming across kitchen table",
+    "open window morning breeze first golden light of dawn"
+  ],
+  "scenes": [
+    {
+      "a": "Your kitchen is still half dark.",
+      "img": "short-morningpsalm143v1-scene-01.jpg",
+      "kicker": "HALF DARK KITCHEN",
+      "sub": "THE WORRY WAITING AT DAWN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The worry waiting by the kettle did not leave while you were sleeping.",
+      "img": "short-morningpsalm143v1-scene-02.jpg",
+      "kicker": "BEFORE THE HOUSE WAKES",
+      "sub": "THE THOUGHT STILL WAITING",
+      "cam": "pan_right",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, and in thy righteousness.",
+      "img": "short-morningpsalm143v1-scene-03.jpg",
+      "kicker": "PSALM 143:1",
+      "sub": "IN THY FAITHFULNESS ANSWER ME",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, before this house stirs, listen to the quiet cry I cannot dress up in smooth words.",
+      "img": "short-morningpsalm143v1-scene-04.jpg",
+      "kicker": "UNSPOKEN NEED",
+      "sub": "A CRY WITHOUT POLISHED WORDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Answer me not because I have earned it, but because You are faithful to Your promises.",
+      "img": "short-morningpsalm143v1-scene-05.jpg",
+      "kicker": "STEADFAST TRUTH",
+      "sub": "FAITHFUL TO YOUR PROMISES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Steady my racing thoughts as morning light crosses the counter, and meet me in this early hour.",
+      "img": "short-morningpsalm143v1-scene-06.jpg",
+      "kicker": "MORNING LIGHT",
+      "sub": "MEET ME IN THIS EARLY HOUR",
+      "cam": "pan_left",
+      "focus": [
+        0.55,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Step into the dawn where your kitchen is still half dark.",
+      "img": "short-morningpsalm143v1-scene-07.jpg",
+      "kicker": "STEPPING FORWARD",
+      "sub": "INTO THE RISING DAWN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your kitchen is still half dark."
+    ],
+    [
+      3,
+      8,
+      "The worry waiting by the kettle did not leave while you were sleeping."
+    ],
+    [
+      8,
+      17,
+      "Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, and in thy righteousness."
+    ],
+    [
+      17,
+      25,
+      "Lord, before this house stirs, listen to the quiet cry I cannot dress up in smooth words."
+    ],
+    [
+      25,
+      33,
+      "Answer me not because I have earned it, but because You are faithful to Your promises."
+    ],
+    [
+      33,
+      42,
+      "Steady my racing thoughts as morning light crosses the counter, and meet me in this early hour."
+    ],
+    [
+      42,
+      49,
+      "Amen. Step into the dawn where your kitchen is still half dark."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR KITCHEN IS",
+        "STILL HALF DARK"
+      ],
+      [
+        "HALF DARK"
+      ],
+      "PSALM 143 : 1"
+    ],
+    [
+      3,
+      8,
+      [
+        "THE WORRY WAITING",
+        "BY THE KETTLE",
+        "DID NOT LEAVE WHILE",
+        "YOU WERE SLEEPING"
+      ],
+      [
+        "THE WORRY",
+        "WAITING"
+      ],
+      "PSALM 143 : 1"
+    ],
+    [
+      8,
+      17,
+      [
+        "HEAR MY PRAYER O LORD",
+        "GIVE EAR TO MY SUPPLICATIONS",
+        "IN THY FAITHFULNESS",
+        "ANSWER ME IN THY RIGHTEOUSNESS"
+      ],
+      [
+        "HEAR MY PRAYER",
+        "ANSWER ME"
+      ],
+      "PSALM 143 : 1"
+    ],
+    [
+      17,
+      25,
+      [
+        "LORD BEFORE THIS HOUSE STIRS",
+        "LISTEN TO THE QUIET CRY",
+        "I CANNOT DRESS UP",
+        "IN SMOOTH WORDS"
+      ],
+      [
+        "QUIET CRY",
+        "SMOOTH WORDS"
+      ],
+      "PSALM 143 : 1"
+    ],
+    [
+      25,
+      33,
+      [
+        "ANSWER ME NOT BECAUSE",
+        "I HAVE EARNED IT",
+        "BUT BECAUSE YOU ARE",
+        "FAITHFUL TO YOUR PROMISES"
+      ],
+      [
+        "ANSWER ME",
+        "FAITHFUL"
+      ],
+      "PSALM 143 : 1"
+    ],
+    [
+      33,
+      42,
+      [
+        "STEADY MY RACING THOUGHTS",
+        "AS MORNING LIGHT CROSSES",
+        "THE COUNTER AND MEET ME",
+        "IN THIS EARLY HOUR"
+      ],
+      [
+        "STEADY",
+        "EARLY HOUR"
+      ],
+      "PSALM 143 : 1"
+    ],
+    [
+      42,
+      49,
+      [
+        "AMEN STEP INTO THE DAWN",
+        "WHERE YOUR KITCHEN",
+        "IS STILL HALF DARK"
+      ],
+      [
+        "DAWN",
+        "HALF DARK"
+      ],
+      "PSALM 143 : 1"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your kitchen is still half dark.",
+      "kind": "phrase",
+      "words": [
+        "HALF",
+        "DARK"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "The worry waiting by the kettle did not leave while you were sleeping.",
+      "kind": "phrase",
+      "words": [
+        "BY",
+        "THE",
+        "KETTLE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, and in thy righteousness.",
+      "kind": "phrase",
+      "words": [
+        "HEAR",
+        "MY",
+        "PRAYER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, before this house stirs, listen to the quiet cry I cannot dress up in smooth words.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "CRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Answer me not because I have earned it, but because You are faithful to Your promises.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "PROMISES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Steady my racing thoughts as morning light crosses the counter, and meet me in this early hour.",
+      "kind": "phrase",
+      "words": [
+        "MORNING",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Step into the dawn where your kitchen is still half dark.",
+      "kind": "phrase",
+      "words": [
+        "STEP",
+        "DAWN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 143:1"
+}
