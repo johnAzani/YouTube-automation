@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["STILL HERE", "THE UNFINISHED", "THOUGHT", "BEFORE YOU REST", "2 PETER 3:14"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The unfinished thought is still here. You worry that the day's mistakes will follow you into the silence of your dreams. The word of God offers a different path for your weary soul this evening. Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless. Lord, grant this heart the grace to let go of what I could not fix. May your presence settle the unfinished thought so I can rest in your peace tonight. Amen.

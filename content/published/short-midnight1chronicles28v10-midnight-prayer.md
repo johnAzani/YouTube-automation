@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["BE STRONG", "AND DO IT", "1 CHRONICLES 28:10", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-11T12:00:43Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The task placed before you feels too heavy. First Chronicles twenty-eight verse ten says, Take heed now; for the LORD hath chosen thee to build an house for the sanctuary: be strong, and do it. Lord, when the assignment before us seems greater than our strength, remind us that You chose us for this work. Give this quiet heart the courage to obey, the focus to build, and the faith to take the next step tonight. Grant us endurance to finish what You have started. Amen. Step forward in courage, even when the task placed before you feels too heavy.
