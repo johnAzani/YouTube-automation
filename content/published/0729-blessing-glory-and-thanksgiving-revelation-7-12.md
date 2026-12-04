@@ -2,7 +2,7 @@
 id: 0729
 title: 'Blessing, Glory, and Thanksgiving: Revelation 7:12 | The Praise Garden'
 slug: blessing-glory-and-thanksgiving-revelation-7-12
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-04"
+published_at: "2026-12-04T08:21:56Z"
+youtube_video_id: "DEiiCbtvNiI"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 624.17
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

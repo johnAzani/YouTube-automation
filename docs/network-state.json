@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:04:35Z",
+  "generated_at": "2026-12-04T08:23:12Z",
   "monitor_generated_at": "2026-12-04T04:35:38.929198+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1180,
-    "published_longform": 381,
-    "published_shorts": 799,
-    "public_total": 1178,
-    "queued_longform": 178,
-    "queued_shorts": 72,
+    "published_total": 1182,
+    "published_longform": 382,
+    "published_shorts": 800,
+    "public_total": 1180,
+    "queued_longform": 177,
+    "queued_shorts": 71,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -552,33 +552,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 104,
-        "published_longform": 29,
-        "published_shorts": 75,
-        "thumbnail_pending": 104,
-        "public_total": 104,
-        "queued_longform": 18,
+        "published_total": 106,
+        "published_longform": 30,
+        "published_shorts": 76,
+        "thumbnail_pending": 106,
+        "public_total": 106,
+        "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM57V7",
-        "title": "Pray This Psalm 57:7 Prayer of Thanksgiving | When Everything Feels Unsteady #Shorts",
-        "format": "short",
-        "youtube_video_id": "3txJ8rOFkcs",
-        "watch_url": "https://www.youtube.com/shorts/3txJ8rOFkcs",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T02:50:06Z"
-      },
-      "next_queued_longform": {
         "id": "0729",
         "title": "Blessing, Glory, and Thanksgiving: Revelation 7:12 | The Praise Garden",
-        "words": 1596,
+        "format": "longform",
+        "youtube_video_id": "DEiiCbtvNiI",
+        "watch_url": "https://youtu.be/DEiiCbtvNiI",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T08:21:56Z"
+      },
+      "next_queued_longform": {
+        "id": "0730",
+        "title": "Praise All Day in Ordinary Hours: Psalm 113:3 | The Praise Garden",
+        "words": 2059,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden1peter2v9",
-        "scripture": "1 Peter 2:9",
+        "short": "short-garden2chronicles29v30",
+        "scripture": "2 Chronicles 29:30",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0729",
+      "slug": "blessing-glory-and-thanksgiving-revelation-7-12",
+      "file": "0729-blessing-glory-and-thanksgiving-revelation-7-12.md",
+      "title": "Blessing, Glory, and Thanksgiving: Revelation 7:12 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T08:21:56Z",
+      "youtube_video_id": "DEiiCbtvNiI",
+      "watch_url": "https://youtu.be/DEiiCbtvNiI",
+      "youtu_be_url": "https://youtu.be/DEiiCbtvNiI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/DEiiCbtvNiI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DEiiCbtvNiI/hqdefault.jpg",
+      "thumb_text": "GLORY TO GOD",
+      "thumbnail_pending": true,
+      "duration_label": "10m 24s",
+      "words": 1596
+    },
+    {
       "id": "0436",
       "slug": "when-you-have-carried-long-infirmity-luke-13-11-13",
       "file": "0436-when-you-have-carried-long-infirmity-luke-13-11-13.md",
@@ -742,6 +766,30 @@
       "thumbnail_pending": false,
       "duration_label": "55s",
       "words": 635
+    },
+    {
+      "id": "SHORT-GARDEN1PETER2V9",
+      "slug": "short-garden1peter2v9-thanksgiving-prayer",
+      "file": "short-garden1peter2v9-thanksgiving-prayer.md",
+      "title": "Pray This 1 Peter 2:9 Prayer of Thanksgiving | Lingering In The Quiet #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T07:10:27Z",
+      "youtube_video_id": "10tL7c9ADC4",
+      "watch_url": "https://www.youtube.com/shorts/10tL7c9ADC4",
+      "youtu_be_url": "https://youtu.be/10tL7c9ADC4",
+      "shorts_url": "https://www.youtube.com/shorts/10tL7c9ADC4",
+      "studio_url": "https://studio.youtube.com/video/10tL7c9ADC4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/10tL7c9ADC4/hqdefault.jpg",
+      "thumb_text": "YOU ARE CHOSEN \u00b7 1 PETER 2:9",
+      "thumbnail_pending": true,
+      "duration_label": "54s",
+      "words": 656
     },
     {
       "id": "SHORT-PROVISION1KINGS4V22",
@@ -29918,19 +29966,6 @@
         "words": 1284
       },
       {
-        "id": "0729",
-        "slug": "blessing-glory-and-thanksgiving-revelation-7-12",
-        "file": "0729-blessing-glory-and-thanksgiving-revelation-7-12.md",
-        "title": "Blessing, Glory, and Thanksgiving: Revelation 7:12 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1596
-      },
-      {
         "id": "0730",
         "slug": "praise-all-day-in-ordinary-hours-psalm-113-3",
         "file": "0730-praise-all-day-in-ordinary-hours-psalm-113-3.md",
@@ -31386,17 +31421,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden1peter2v9",
-        "file": "0000-short-garden1peter2v9.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Peter 2:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-garden2chronicles29v30",
