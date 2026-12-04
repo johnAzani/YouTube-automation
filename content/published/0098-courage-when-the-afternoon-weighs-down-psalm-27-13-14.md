@@ -1,6 +1,6 @@
 ---
 id: 0098
-title: 'Courage When the Afternoon Weighs Down: Psalm 27:13-14'
+title: "Faint Heart in the Midday Hours: Psalm 27:13-14 | The Midday Watch"
 slug: courage-when-the-afternoon-weighs-down-psalm-27-13-14
 status: published
 channel: prayer3
@@ -76,13 +76,16 @@ originality:
 published_on: "2026-11-27"
 published_at: "2026-11-27T02:59:02Z"
 youtube_video_id: "YbF5Jz89rUc"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 572.13
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "Courage When the Afternoon Weighs Down: Psalm 27:13-14"
+retitled_at: "2026-12-04"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause and the Mid-Shift Weight

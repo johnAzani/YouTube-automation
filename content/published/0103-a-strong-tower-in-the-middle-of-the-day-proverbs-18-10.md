@@ -1,6 +1,6 @@
 ---
 id: '0103'
-title: 'A Strong Tower in the Middle of the Day: Proverbs 18:10'
+title: "A Safe Refuge at Midday: Proverbs 18:10 | The Midday Watch"
 slug: a-strong-tower-in-the-middle-of-the-day-proverbs-18-10
 status: published
 channel: prayer3
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-11-27"
 published_at: "2026-11-27T17:34:19Z"
 youtube_video_id: "tgBjuDcBXIc"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 767.11
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "A Strong Tower in the Middle of the Day: Proverbs 18:10"
+retitled_at: "2026-12-04"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause
