@@ -23,6 +23,13 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 187,
+      "name": "Produce video",
+      "ran_at": "2026-12-04T02:21:23+00:00",
+      "slot": "2026-12-03T23:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 184,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-03T06:41:26+00:00",
@@ -44,8 +51,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-04T02:21:07.115730+00:00",
-  "last_run_at": "2026-12-04T02:20:17+00:00",
+  "generated_at": "2026-12-04T02:22:26.525449+00:00",
+  "last_run_at": "2026-12-04T02:21:23+00:00",
   "on_time": [
     {
       "late_minutes": 18,
@@ -97,6 +104,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
