@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT WATCH", "PSALM 88:1-2", "GOD HEARS YOUR CRY", "MIDNIGHT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-04T01:49:32Z"
+thumbnail_retry_after: "2026-12-11T02:21:05Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your tears fell silently into the dark tonight. You wondered if anyone heard the grief you could not name. Hear the scripture of Psalm 88: O LORD God of my salvation, I have cried day and night before thee: Let my prayer come before thee: incline thine ear unto my cry. Lord, in this quiet midnight hour, reach into the room where strength ran out. Receive the groan that has no words, and hold the heart that spent all day pretending. Let your presence anchor this weary space until peace arrives. Amen. Your tears fell silently into the dark tonight.
