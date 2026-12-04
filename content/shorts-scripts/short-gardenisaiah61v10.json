@@ -1,0 +1,222 @@
+{
+  "key": "short-gardenisaiah61v10",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "CLOTHED IN HIS",
+    "RIGHTEOUSNESS"
+  ],
+  "poster": [
+    "THE GARMENTS",
+    "OF SALVATION",
+    "STILL HERE",
+    "ISAIAH 61"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "soft morning light on dew covered garden",
+    "golden sun rays through leaves",
+    "calm garden path in early spring",
+    "blooming flowers in soft morning fog",
+    "dew on petals close up",
+    "peaceful sunlit garden meadow"
+  ],
+  "scenes": [
+    {
+      "a": "The weariness in your hands is still here.",
+      "img": "short-gardenisaiah61v10-scene-01.jpg",
+      "kicker": "WEARY HANDS",
+      "sub": "THE THING YOU CARRIED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I will greatly rejoice in the LORD, my soul shall be joyful in my God; for he hath clothed me with the garments of salvation, he hath covered me with the robe of righteousness, as a bridegroom decketh himself with ornaments, and as a bride adorneth herself with her jewels.",
+      "img": "short-gardenisaiah61v10-scene-02.jpg",
+      "kicker": "HIS ROBE",
+      "sub": "CLOTHED IN SALVATION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "For as the earth bringeth forth her bud, and as the garden causeth the things that are sown in it to spring forth; so the Lord GOD will cause righteousness and praise to spring forth before all the nations.",
+      "img": "short-gardenisaiah61v10-scene-03.jpg",
+      "kicker": "SPRING FORTH",
+      "sub": "HIS RIGHTEOUSNESS",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "Lord, replace this heavy burden with your joy.",
+      "img": "short-gardenisaiah61v10-scene-04.jpg",
+      "kicker": "HONEST PRAYER",
+      "sub": "MAY WE TRUST YOUR GROWTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let your righteousness bloom within my heart today.",
+      "img": "short-gardenisaiah61v10-scene-05.jpg",
+      "kicker": "BLOOMING GRACE",
+      "sub": "ROOTED IN YOUR WORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "I thank you for covering my weakness with your strength, even when I am still weary.",
+      "img": "short-gardenisaiah61v10-scene-06.jpg",
+      "kicker": "THANKFUL HEART",
+      "sub": "YOUR STRENGTH REMAINS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The weariness in your hands is still here."
+    ],
+    [
+      3,
+      14,
+      "I will greatly rejoice in the LORD, my soul shall be joyful in my God; for he hath clothed me with the garments of salvation."
+    ],
+    [
+      14,
+      25,
+      "He hath covered me with the robe of righteousness, as a bridegroom decketh himself with ornaments, and as a bride adorneth herself with her jewels."
+    ],
+    [
+      25,
+      38,
+      "For as the earth bringeth forth her bud, and as the garden causeth the things that are sown in it to spring forth; so the Lord GOD will cause righteousness and praise to spring forth before all the nations."
+    ],
+    [
+      38,
+      48,
+      "Lord, replace this heavy burden with your joy. Let your righteousness bloom within my heart today."
+    ],
+    [
+      48,
+      58,
+      "I thank you for covering my weakness with your strength, even when I am still weary. Amen. The weariness is here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WEARY",
+        "HANDS",
+        "STILL HERE"
+      ],
+      [
+        "STILL",
+        "HERE"
+      ],
+      "ISAIAH 61:10"
+    ],
+    [
+      3,
+      14,
+      [
+        "GREATLY REJOICE",
+        "CLOTHED IN",
+        "SALVATION"
+      ],
+      [
+        "REJOICE",
+        "SALVATION"
+      ],
+      "ISAIAH 61:10"
+    ],
+    [
+      14,
+      25,
+      [
+        "ROBE OF",
+        "RIGHTEOUSNESS",
+        "ADORNED WITH JEWELS"
+      ],
+      [
+        "RIGHTEOUSNESS"
+      ],
+      "ISAIAH 61:10"
+    ],
+    [
+      25,
+      38,
+      [
+        "EARTH BRINGS FORTH",
+        "GARDEN SOWS",
+        "RIGHTEOUSNESS AND PRAISE"
+      ],
+      [
+        "RIGHTEOUSNESS"
+      ],
+      "ISAIAH 61:11"
+    ],
+    [
+      38,
+      48,
+      [
+        "REPLACE BURDEN",
+        "WITH JOY",
+        "BLOOM WITHIN"
+      ],
+      [
+        "JOY"
+      ],
+      "PRAYER"
+    ],
+    [
+      48,
+      58,
+      [
+        "COVERING WEAKNESS",
+        "WITH STRENGTH",
+        "STILL WEARY"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "AMEN"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The weariness in your hands is still here.",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 61:10-11"
+}

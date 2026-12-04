@@ -1,0 +1,273 @@
+{
+  "key": "short-gardenpsalm105v1",
+  "channel": "prayer9",
+  "psalm": 105,
+  "title": [
+    "A HEART REJOICING",
+    "THE PATH OF THANKS"
+  ],
+  "poster": [
+    "GIVE THANKS",
+    "SEEK HIS STRENGTH",
+    "REMEMBER HIS WONDERS",
+    "PRAYER OF THE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "golden sunrise over calm lake",
+    "misty forest path at dawn",
+    "soft sunlight through green leaves",
+    "flowing river over smooth stones",
+    "quiet meadow in early light",
+    "dew on petals in soft focus"
+  ],
+  "scenes": [
+    {
+      "a": "That sharp bitterness lingering",
+      "img": "short-gardenpsalm105v1-scene-01.jpg",
+      "kicker": "LINGERING DOUBT",
+      "sub": "THE BITTERNESS IN YOUR MIND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "O give thanks unto the LORD; call upon his name: make known his deeds among the people. Sing unto him, sing psalms unto him: talk ye of all his wondrous works. Glory ye in his holy name: let the heart of them rejoice that seek the LORD. Seek the LORD, and his strength: seek his face evermore. Remember his marvelous works that he hath done; his wonders, and the judgments of his mouth;",
+      "img": "short-gardenpsalm105v1-scene-02.jpg",
+      "kicker": "HIS WORD",
+      "sub": "THE PROMISE OF PSALM 105",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me to hold onto this truth when my own memory fades.",
+      "img": "short-gardenpsalm105v1-scene-03.jpg",
+      "kicker": "PRAYER",
+      "sub": "SEEKING HIS STRENGTH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Let my spirit find rest in Your judgments and my heart turn toward Your face.",
+      "img": "short-gardenpsalm105v1-scene-04.jpg",
+      "kicker": "REST",
+      "sub": "THE CALM OF HIS PRESENCE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Even if this day stays hard, I choose to praise You for Your goodness.",
+      "img": "short-gardenpsalm105v1-scene-05.jpg",
+      "kicker": "CHOOSING PRAISE",
+      "sub": "THROUGH EVERY CHALLENGE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That sharp bitterness lingering.",
+      "img": "short-gardenpsalm105v1-scene-06.jpg",
+      "kicker": "RENEWAL",
+      "sub": "THE GARDEN OF THANKS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sharp bitterness lingering is still here."
+    ],
+    [
+      3,
+      15,
+      "O give thanks unto the LORD; call upon his name: make known his deeds among the people. Sing unto him, sing psalms unto him: talk ye of all his wondrous works."
+    ],
+    [
+      15,
+      27,
+      "Glory ye in his holy name: let the heart of them rejoice that seek the LORD. Seek the LORD, and his strength: seek his face evermore."
+    ],
+    [
+      27,
+      36,
+      "Remember his marvelous works that he hath done; his wonders, and the judgments of his mouth; Lord, help me to hold onto this truth when my own memory fades."
+    ],
+    [
+      36,
+      45,
+      "Let my spirit find rest in Your judgments and my heart turn toward Your face. Even if this day stays hard, I choose to praise You for Your goodness."
+    ],
+    [
+      45,
+      50,
+      "Amen. That sharp bitterness lingering."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SHARP BITTERNESS",
+        "LINGERING",
+        "IS STILL HERE"
+      ],
+      [
+        "BITTERNESS",
+        "STILL HERE"
+      ],
+      "PSALM 105 : 1"
+    ],
+    [
+      3,
+      15,
+      [
+        "GIVE THANKS",
+        "CALL HIS NAME",
+        "TALK OF WONDROUS WORKS"
+      ],
+      [
+        "GIVE THANKS",
+        "WONDROUS WORKS"
+      ],
+      "PSALM 105 : 1-2"
+    ],
+    [
+      15,
+      27,
+      [
+        "GLORY IN HIS NAME",
+        "SEEK HIS STRENGTH",
+        "SEEK HIS FACE"
+      ],
+      [
+        "SEEK HIS STRENGTH",
+        "SEEK HIS FACE"
+      ],
+      "PSALM 105 : 3-4"
+    ],
+    [
+      27,
+      36,
+      [
+        "REMEMBER HIS WORKS",
+        "HIS WONDERS",
+        "HELP MY MEMORY"
+      ],
+      [
+        "REMEMBER",
+        "WORKS"
+      ],
+      "PSALM 105 : 5"
+    ],
+    [
+      36,
+      45,
+      [
+        "REST IN JUDGMENTS",
+        "TURN TO HIS FACE",
+        "I CHOOSE PRAISE"
+      ],
+      [
+        "REST",
+        "PRAISE"
+      ],
+      "PSALM 105 : 5"
+    ],
+    [
+      45,
+      50,
+      [
+        "AMEN",
+        "STILL LINGERING"
+      ],
+      [
+        "AMEN"
+      ],
+      "PSALM 105"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sharp bitterness lingering",
+      "kind": "phrase",
+      "words": [
+        "BITTERNESS",
+        "STILL HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "O give thanks unto the LORD; call upon his name: make known his deeds among the people. Sing unto him, sing psalms unto him: talk ye of all his wondrous works. Glory ye in his holy name: let the heart of them rejoice that seek the LORD. Seek the LORD, and his strength: seek his face evermore. Remember his marvelous works that he hath done; his wonders, and the judgments of his mouth;",
+      "kind": "phrase",
+      "words": [
+        "GIVE THANKS",
+        "SEEK HIS FACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, help me to hold onto this truth when my own memory fades.",
+      "kind": "phrase",
+      "words": [
+        "HOLD ONTO",
+        "TRUTH"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Let my spirit find rest in Your judgments and my heart turn toward Your face.",
+      "kind": "phrase",
+      "words": [
+        "FIND REST",
+        "HIS FACE"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Even if this day stays hard, I choose to praise You for Your goodness.",
+      "kind": "phrase",
+      "words": [
+        "CHOOSE TO PRAISE",
+        "GOODNESS"
+      ],
+      "hi": 4,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That sharp bitterness lingering.",
+      "kind": "phrase",
+      "words": [
+        "AMEN"
+      ],
+      "hi": 5,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 105:1-5"
+}

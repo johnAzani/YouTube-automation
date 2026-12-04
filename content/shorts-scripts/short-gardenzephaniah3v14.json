@@ -1,0 +1,324 @@
+{
+  "key": "short-gardenzephaniah3v14",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "SING WITH ALL THE HEART",
+    "THE LORD IS IN THE MIDST OF THEE"
+  ],
+  "poster": [
+    "THE PRAISE GARDEN",
+    "ZEPHANIAH 3:14-15",
+    "A PRAYER OF THANKSGIVING",
+    "THE LORD IS NEAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "golden morning light over calm river",
+    "sunlit misty forest glade peaceful",
+    "soft golden light on quiet meadow",
+    "peaceful morning mist over gentle hills",
+    "sunlight filtering through tranquil trees",
+    "serene riverbank in early morning light"
+  ],
+  "scenes": [
+    {
+      "a": "That sudden knot in your chest",
+      "img": "short-gardenzephaniah3v14-scene-01.jpg",
+      "kicker": "THE HEAVY HOUR",
+      "sub": "THAT SUDDEN KNOT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Sing, O daughter of Zion",
+      "img": "short-gardenzephaniah3v14-scene-02.jpg",
+      "kicker": "HIS COMMAND",
+      "sub": "SING O DAUGHTER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The LORD hath taken away thy judgments",
+      "img": "short-gardenzephaniah3v14-scene-03.jpg",
+      "kicker": "GRACE REMOVES FEAR",
+      "sub": "TAKEN AWAY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, when our thoughts turn inward",
+      "img": "short-gardenzephaniah3v14-scene-04.jpg",
+      "kicker": "OUR PRAYER",
+      "sub": "TURNING INWARD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Help us to rest in the quiet truth",
+      "img": "short-gardenzephaniah3v14-scene-05.jpg",
+      "kicker": "RESTING IN TRUTH",
+      "sub": "QUIET TRUTH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen.",
+      "img": "short-gardenzephaniah3v14-scene-06.jpg",
+      "kicker": "STILL HERE",
+      "sub": "THAT SUDDEN KNOT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sudden knot in your chest."
+    ],
+    [
+      3,
+      7,
+      "Sing, O daughter of Zion; shout, O Israel;"
+    ],
+    [
+      7,
+      12,
+      "be glad and rejoice with all the heart, O daughter of Jerusalem."
+    ],
+    [
+      12,
+      18,
+      "The LORD hath taken away thy judgments, he hath cast out thine enemy:"
+    ],
+    [
+      18,
+      24,
+      "the king of Israel, even the LORD, is in the midst of thee: thou shalt not see evil any more."
+    ],
+    [
+      24,
+      31,
+      "Father, when our thoughts turn inward and burdens feel too close, we turn our eyes to You."
+    ],
+    [
+      31,
+      38,
+      "Help us to rest in the quiet truth that Your mercy surrounds this very hour."
+    ],
+    [
+      38,
+      43,
+      "Amen. That sudden knot in your chest."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SUDDEN KNOT",
+        "IN YOUR CHEST"
+      ],
+      [
+        "KNOT"
+      ],
+      "ZEPHANIAH 3 : 14"
+    ],
+    [
+      3,
+      7,
+      [
+        "SING, O DAUGHTER",
+        "OF ZION;",
+        "SHOUT, O ISRAEL;"
+      ],
+      [
+        "ZION"
+      ],
+      "ZEPHANIAH 3 : 14"
+    ],
+    [
+      7,
+      12,
+      [
+        "BE GLAD AND REJOICE",
+        "WITH ALL THE HEART,",
+        "O DAUGHTER OF JERUSALEM."
+      ],
+      [
+        "HEART"
+      ],
+      "ZEPHANIAH 3 : 14"
+    ],
+    [
+      12,
+      18,
+      [
+        "THE LORD HATH TAKEN",
+        "AWAY THY JUDGMENTS,",
+        "HE HATH CAST OUT THINE ENEMY:"
+      ],
+      [
+        "JUDGMENTS"
+      ],
+      "ZEPHANIAH 3 : 15"
+    ],
+    [
+      18,
+      24,
+      [
+        "THE KING OF ISRAEL,",
+        "EVEN THE LORD,",
+        "IS IN THE MIDST OF THEE:"
+      ],
+      [
+        "MIDST"
+      ],
+      "ZEPHANIAH 3 : 15"
+    ],
+    [
+      24,
+      31,
+      [
+        "FATHER, WHEN OUR",
+        "THOUGHTS TURN INWARD",
+        "AND BURDENS FEEL CLOSE"
+      ],
+      [
+        "FATHER"
+      ],
+      "PRAYER"
+    ],
+    [
+      31,
+      38,
+      [
+        "HELP US TO REST",
+        "IN THE QUIET TRUTH",
+        "OF YOUR MERCY"
+      ],
+      [
+        "TRUTH"
+      ],
+      "PRAYER"
+    ],
+    [
+      38,
+      43,
+      [
+        "AMEN.",
+        "THAT SUDDEN KNOT",
+        "IN YOUR CHEST."
+      ],
+      [
+        "AMEN"
+      ],
+      "ZEPHANIAH 3 : 14"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sudden knot in your chest",
+      "kind": "phrase",
+      "words": [
+        "SUDDEN",
+        "KNOT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Sing, O daughter of Zion",
+      "kind": "phrase",
+      "words": [
+        "DAUGHTER",
+        "ZION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "be glad and rejoice with all the heart",
+      "kind": "phrase",
+      "words": [
+        "REJOICE",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The LORD hath taken away thy judgments",
+      "kind": "phrase",
+      "words": [
+        "TAKEN",
+        "AWAY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "the king of Israel, even the LORD, is in the midst of thee",
+      "kind": "phrase",
+      "words": [
+        "KING",
+        "MIDST"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Father, when our thoughts turn inward",
+      "kind": "phrase",
+      "words": [
+        "FATHER",
+        "INWARD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help us to rest in the quiet truth",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "TRUTH"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Amen.",
+      "kind": "phrase",
+      "words": [
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Zephaniah 3:14-15"
+}
