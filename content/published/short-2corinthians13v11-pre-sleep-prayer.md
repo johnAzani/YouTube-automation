@@ -26,11 +26,13 @@ short_visual_fingerprints: ["sha256:4811b33826d75ca54d7fd85dc7e38e3c26aefff12f1f
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
-thumbnail_pending: true
-thumbnail_error: "unverified: thumbnails=default,high,medium"
-thumbnail_poster: ["UNREST STILL", "LINGERING", "FIND GOD'S PEACE", "BEDTIME PRAYER", "2 CORINTHIANS 13:11"]
+thumbnail_pending: false
+thumbnail_poster: ["UNREST STILL", "LINGERING", "FIND GOD'S PEACE", "BEDTIME PRAYER"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_revision: "shorts-poster-v1"
+thumbnail_attempts: 0
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Unrest still lingering in your quiet room. You tried to settle every conflict before lying down, yet tension stays. Hear what God speaks to you tonight: Finally, brethren, farewell. Be perfect, be of good comfort, be of one mind, live in peace; and the God of love and peace shall be with you. Lord, we bring every restless thought into Your presence. Soften our hearts, heal what broke today, and calm our divided minds. Fill this dark space with Your gentle presence until we rest. May Your comfort cover us as we lay our troubles down. Amen. Rest for the unrest still lingering in your quiet room.
