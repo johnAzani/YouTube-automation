@@ -1,0 +1,262 @@
+{
+  "key": "short-guided1samuel30v7",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "SEEKING HIS DIRECTION",
+    "IN TIMES OF LOSS"
+  ],
+  "poster": [
+    "THE EPHOD OF GUIDANCE",
+    "DIVINE CLARITY",
+    "1 SAMUEL 30:7-8",
+    "THE GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty mountain valley at sunrise",
+    "winding path through dense pine forest",
+    "still river reflecting early morning light",
+    "narrow rocky pass at dawn",
+    "soft light over a quiet valley",
+    "distant mountains in blue morning haze"
+  ],
+  "scenes": [
+    {
+      "a": "That lingering weight of",
+      "img": "short-guided1samuel30v7-scene-01.jpg",
+      "kicker": "LINGERING WEIGHT",
+      "sub": "THE WEIGHT YOU CARRY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "unsolved loss is heavy",
+      "img": "short-guided1samuel30v7-scene-02.jpg",
+      "kicker": "UNSOLVED LOSS",
+      "sub": "SEEKING GOD'S DIRECTION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And David said to",
+      "img": "short-guided1samuel30v7-scene-03.jpg",
+      "kicker": "DAVID'S INQUIRY",
+      "sub": "THE EPHOD OF WISDOM",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "And he answered him,",
+      "img": "short-guided1samuel30v7-scene-04.jpg",
+      "kicker": "DIVINE ANSWER",
+      "sub": "PURSUE AND RECOVER",
+      "cam": "push_in",
+      "focus": [
+        0.7,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, grant me that",
+      "img": "short-guided1samuel30v7-scene-05.jpg",
+      "kicker": "HUMBLE PETITION",
+      "sub": "PRAYER FOR GUIDANCE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Amen. That lingering weight",
+      "img": "short-guided1samuel30v7-scene-06.jpg",
+      "kicker": "HIS FAITHFULNESS",
+      "sub": "RESTING IN HIS WILL",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That lingering weight of loss is heavy."
+    ],
+    [
+      3,
+      8,
+      "Turn your eyes to the Lord today."
+    ],
+    [
+      8,
+      16,
+      "And David said to Abiathar the priest, Ahimelech’s son, I pray thee, bring me hither the ephod."
+    ],
+    [
+      16,
+      26,
+      "And Abiathar brought thither the ephod to David. And David enquired at the LORD, saying, Shall I pursue after this troop? shall I overtake them?"
+    ],
+    [
+      26,
+      35,
+      "And he answered him, Pursue: for thou shalt surely overtake them, and without fail recover all."
+    ],
+    [
+      35,
+      45,
+      "Lord, grant me that same resolve to seek Your voice before I act. Help me discern Your path when the way is hidden. Amen. That lingering weight."
+    ],
+    [
+      45,
+      48,
+      "remains under Your sovereign care."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT LINGERING WEIGHT",
+        "OF LOSS",
+        "IS HEAVY"
+      ],
+      [
+        "WEIGHT"
+      ],
+      "1 SAMUEL 30:7-8"
+    ],
+    [
+      3,
+      8,
+      [
+        "TURN YOUR EYES",
+        "TO THE LORD",
+        "TODAY"
+      ],
+      [
+        "LORD"
+      ],
+      "1 SAMUEL 30:7-8"
+    ],
+    [
+      8,
+      16,
+      [
+        "AND DAVID SAID",
+        "TO ABIATHAR",
+        "BRING THE EPHOD"
+      ],
+      [
+        "EPHOD"
+      ],
+      "1 SAMUEL 30:7-8"
+    ],
+    [
+      16,
+      26,
+      [
+        "SHALL I PURSUE",
+        "SHALL I OVERTAKE",
+        "THIS TROOP"
+      ],
+      [
+        "PURSUE"
+      ],
+      "1 SAMUEL 30:7-8"
+    ],
+    [
+      26,
+      35,
+      [
+        "PURSUE FOR THOU",
+        "SHALT SURELY",
+        "OVERTAKE THEM"
+      ],
+      [
+        "OVERTAKE"
+      ],
+      "1 SAMUEL 30:7-8"
+    ],
+    [
+      35,
+      45,
+      [
+        "LORD GRANT ME",
+        "YOUR VOICE",
+        "BEFORE I ACT"
+      ],
+      [
+        "VOICE"
+      ],
+      "1 SAMUEL 30:7-8"
+    ],
+    [
+      45,
+      48,
+      [
+        "REMAINS UNDER",
+        "YOUR SOVEREIGN",
+        "CARE"
+      ],
+      [
+        "CARE"
+      ],
+      "1 SAMUEL 30:7-8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That lingering weight of",
+      "kind": "phrase",
+      "words": [
+        "LINGERING",
+        "WEIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And David said to",
+      "kind": "phrase",
+      "words": [
+        "BRING",
+        "ME",
+        "THE",
+        "EPHOD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And he answered him,",
+      "kind": "phrase",
+      "words": [
+        "WITHOUT",
+        "FAIL",
+        "RECOVER",
+        "ALL"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Samuel 30:7-8"
+}

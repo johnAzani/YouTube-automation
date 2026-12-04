@@ -1,0 +1,326 @@
+{
+  "key": "short-guidedisaiah2v3",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "SEEK HIS WAYS",
+    "A PRAYER FOR GUIDANCE"
+  ],
+  "poster": [
+    "SEEK HIS WAYS",
+    "THE GUIDED PATH",
+    "ISAIAH 2:3",
+    "WISDOM FOR EVERY STEP"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty alpine valley early morning light",
+    "quiet mountain pass peaceful river",
+    "sunlit mountain trail serene landscape",
+    "calm mountain lake morning mist",
+    "peaceful mountain peaks quiet valley",
+    "dawn light over mountain ridge"
+  ],
+  "scenes": [
+    {
+      "a": "That quiet road ahead",
+      "img": "short-guidedisaiah2v3-scene-01.jpg",
+      "kicker": "THE QUIET ROAD",
+      "sub": "SEEKING HIS GUIDANCE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "And many people shall go and say",
+      "img": "short-guidedisaiah2v3-scene-02.jpg",
+      "kicker": "HIS HOLY MOUNTAIN",
+      "sub": "WALKING IN HIS PATHS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Come ye, and let us go up to the mountain of the LORD",
+      "img": "short-guidedisaiah2v3-scene-03.jpg",
+      "kicker": "THE HOUSE OF GOD",
+      "sub": "TAUGHT OF HIS WAYS",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "to the house of the God of Jacob",
+      "img": "short-guidedisaiah2v3-scene-04.jpg",
+      "kicker": "THE GOD OF JACOB",
+      "sub": "HIS LAW FROM ZION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "and he will teach us of his ways",
+      "img": "short-guidedisaiah2v3-scene-05.jpg",
+      "kicker": "HIS HOLY WORD",
+      "sub": "GUIDING EVERY STEP",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Lord, grant us the humble heart",
+      "img": "short-guidedisaiah2v3-scene-06.jpg",
+      "kicker": "HUMBLE HEART",
+      "sub": "THE QUIET ROAD AHEAD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That quiet road ahead."
+    ],
+    [
+      3,
+      8,
+      "And many people shall go and say, Come ye, and let us go up to the mountain of the LORD,"
+    ],
+    [
+      8,
+      14,
+      "to the house of the God of Jacob; and he will teach us of his ways,"
+    ],
+    [
+      14,
+      20,
+      "and we will walk in his paths: for out of Zion shall go forth the law,"
+    ],
+    [
+      20,
+      26,
+      "and the word of the LORD from Jerusalem."
+    ],
+    [
+      26,
+      32,
+      "Lord, grant us the humble heart to seek your instruction today."
+    ],
+    [
+      32,
+      38,
+      "Teach us your paths when the next step is hidden from our eyes."
+    ],
+    [
+      38,
+      44,
+      "Direct our steps back to that quiet road ahead."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT QUIET",
+        "ROAD AHEAD"
+      ],
+      [
+        "ROAD"
+      ],
+      "ISAIAH 2 : 3"
+    ],
+    [
+      3,
+      8,
+      [
+        "AND MANY PEOPLE",
+        "SHALL GO AND SAY"
+      ],
+      [
+        "SAY"
+      ],
+      "ISAIAH 2 : 3"
+    ],
+    [
+      8,
+      14,
+      [
+        "TO THE HOUSE",
+        "OF THE GOD"
+      ],
+      [
+        "HOUSE"
+      ],
+      "ISAIAH 2 : 3"
+    ],
+    [
+      14,
+      20,
+      [
+        "AND WE WILL WALK",
+        "IN HIS PATHS"
+      ],
+      [
+        "PATHS"
+      ],
+      "ISAIAH 2 : 3"
+    ],
+    [
+      20,
+      26,
+      [
+        "AND THE WORD",
+        "OF THE LORD"
+      ],
+      [
+        "WORD"
+      ],
+      "ISAIAH 2 : 3"
+    ],
+    [
+      26,
+      32,
+      [
+        "LORD GRANT US",
+        "THE HUMBLE HEART"
+      ],
+      [
+        "HEART"
+      ],
+      "ISAIAH 2 : 3"
+    ],
+    [
+      32,
+      38,
+      [
+        "TEACH US YOUR PATHS",
+        "WHEN HIDDEN"
+      ],
+      [
+        "PATHS"
+      ],
+      "ISAIAH 2 : 3"
+    ],
+    [
+      38,
+      44,
+      [
+        "DIRECT OUR STEPS",
+        "THAT QUIET ROAD"
+      ],
+      [
+        "STEPS"
+      ],
+      "ISAIAH 2 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That quiet road ahead",
+      "kind": "phrase",
+      "words": [
+        "THAT",
+        "QUIET",
+        "ROAD"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "And many people shall go and say",
+      "kind": "phrase",
+      "words": [
+        "PEOPLE",
+        "SHALL",
+        "GO"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "to the house of the God of Jacob",
+      "kind": "phrase",
+      "words": [
+        "HOUSE",
+        "GOD",
+        "JACOB"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and we will walk in his paths",
+      "kind": "phrase",
+      "words": [
+        "WALK",
+        "HIS",
+        "PATHS"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "and the word of the LORD from Jerusalem",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "LORD",
+        "JERUSALEM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, grant us the humble heart",
+      "kind": "phrase",
+      "words": [
+        "GRANT",
+        "HUMBLE",
+        "HEART"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Teach us your paths when the next step is hidden",
+      "kind": "phrase",
+      "words": [
+        "TEACH",
+        "PATHS",
+        "HIDDEN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Direct our steps back to that quiet road ahead",
+      "kind": "phrase",
+      "words": [
+        "DIRECT",
+        "STEPS",
+        "ROAD"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 2:3"
+}
