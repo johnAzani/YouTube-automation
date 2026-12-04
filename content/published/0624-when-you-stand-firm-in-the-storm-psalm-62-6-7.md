@@ -1,6 +1,6 @@
 ---
 id: '0624'
-title: 'When You Stand Firm in the Storm: Psalm 62:6-7 | The Covenant Shield'
+title: "Solid Footing in Sudden Storms: Psalm 62:6-7 | The Covenant Shield"
 slug: when-you-stand-firm-in-the-storm-psalm-62-6-7
 status: published
 channel: prayer8
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-11-26"
 published_at: "2026-11-26T00:59:01Z"
 youtube_video_id: "yOYG5lUPqw0"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 582.04
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "When You Stand Firm in the Storm: Psalm 62:6-7 | The Covenant Shield"
+retitled_at: "2026-12-04"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Unshakeable Rock of Our Refuge
