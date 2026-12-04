@@ -2,7 +2,7 @@
 id: 0956
 title: "Carrying the Weight of the Day Alone: Psalm 71:16 | The Midday Watch"
 slug: strength-for-a-long-afternoon-psalm-71-16-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -73,6 +73,16 @@ originality:
   source_notes: true
 title_before: "Strength for a Long Afternoon: Psalm 71:16 | The Midday Watch"
 queue_title_fixed_at: "2026-11-27"
+published_on: "2026-12-04"
+published_at: "2026-12-04T15:53:40Z"
+youtube_video_id: "HinKJMmZDqY"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 487.86
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Noonday Pause

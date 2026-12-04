@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:50:26Z",
+  "generated_at": "2026-12-04T15:55:13Z",
   "monitor_generated_at": "2026-12-04T15:06:48.859263+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1204,
-    "published_longform": 385,
-    "published_shorts": 819,
-    "public_total": 1202,
-    "queued_longform": 174,
-    "queued_shorts": 52,
+    "published_total": 1206,
+    "published_longform": 386,
+    "published_shorts": 820,
+    "public_total": 1204,
+    "queued_longform": 173,
+    "queued_shorts": 51,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -169,33 +169,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 126,
-        "published_longform": 44,
-        "published_shorts": 82,
+        "published_total": 128,
+        "published_longform": 45,
+        "published_shorts": 83,
         "thumbnail_pending": 0,
-        "public_total": 126,
-        "queued_longform": 13,
+        "public_total": 128,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYISAIAH22V21",
-        "title": "Say This Isaiah 22:21 Prayer for Strength at Noon | The Weight You Carry #Shorts",
-        "format": "short",
-        "youtube_video_id": "pRC1L1WZIWI",
-        "watch_url": "https://www.youtube.com/shorts/pRC1L1WZIWI",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T10:57:50Z"
-      },
-      "next_queued_longform": {
         "id": "0956",
         "title": "Carrying the Weight of the Day Alone: Psalm 71:16 | The Midday Watch",
-        "words": 1278,
+        "format": "longform",
+        "youtube_video_id": "HinKJMmZDqY",
+        "watch_url": "https://youtu.be/HinKJMmZDqY",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T15:53:40Z"
+      },
+      "next_queued_longform": {
+        "id": "0957",
+        "title": "Strength for the Midday Mountain: Joshua 14:11-12 | The Midday Watch",
+        "words": 910,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayproverbs11v28",
-        "scripture": "Proverbs 11:28",
+        "short": "short-middaypsalm132v8",
+        "scripture": "Psalm 132:8",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0956",
+      "slug": "strength-for-a-long-afternoon-psalm-71-16-the-midday-watch",
+      "file": "0956-strength-for-a-long-afternoon-psalm-71-16-the-midday-watch.md",
+      "title": "Carrying the Weight of the Day Alone: Psalm 71:16 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T15:53:40Z",
+      "youtube_video_id": "HinKJMmZDqY",
+      "watch_url": "https://youtu.be/HinKJMmZDqY",
+      "youtu_be_url": "https://youtu.be/HinKJMmZDqY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/HinKJMmZDqY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HinKJMmZDqY/hqdefault.jpg",
+      "thumb_text": "GO IN HIS STRENGTH",
+      "thumbnail_pending": false,
+      "duration_label": "8m 08s",
+      "words": 1278
+    },
+    {
       "id": "0337",
       "slug": "when-your-family-needs-peace-and-protection-psalm-147-13-14",
       "file": "0337-when-your-family-needs-peace-and-protection-psalm-147-13-14.md",
@@ -814,6 +838,30 @@
       "thumbnail_pending": false,
       "duration_label": "48s",
       "words": 649
+    },
+    {
+      "id": "SHORT-MIDDAYPROVERBS11V28",
+      "slug": "short-middayproverbs11v28-midday-prayer",
+      "file": "short-middayproverbs11v28-midday-prayer.md",
+      "title": "Say This Proverbs 11:28 Prayer for Strength at Noon | Pause And Pray #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T14:58:29Z",
+      "youtube_video_id": "2crd2jwGVOQ",
+      "watch_url": "https://www.youtube.com/shorts/2crd2jwGVOQ",
+      "youtu_be_url": "https://youtu.be/2crd2jwGVOQ",
+      "shorts_url": "https://www.youtube.com/shorts/2crd2jwGVOQ",
+      "studio_url": "https://studio.youtube.com/video/2crd2jwGVOQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2crd2jwGVOQ/hqdefault.jpg",
+      "thumb_text": "THE MIDDAY WATCH \u00b7 PROVERBS 11:28",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 646
     },
     {
       "id": "SHORT-MIDNIGHT1TIMOTHY6V12",
@@ -31066,19 +31114,6 @@
         "words": 1332
       },
       {
-        "id": "0956",
-        "slug": "strength-for-a-long-afternoon-psalm-71-16-the-midday-watch",
-        "file": "0956-strength-for-a-long-afternoon-psalm-71-16-the-midday-watch.md",
-        "title": "Carrying the Weight of the Day Alone: Psalm 71:16 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1278
-      },
-      {
         "id": "0957",
         "slug": "strength-for-the-midday-mountain-joshua-14-11-12",
         "file": "0957-strength-for-the-midday-mountain-joshua-14-11-12.md",
@@ -32086,17 +32121,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayproverbs11v28",
-        "file": "0000-short-middayproverbs11v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 11:28",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaypsalm132v8",
