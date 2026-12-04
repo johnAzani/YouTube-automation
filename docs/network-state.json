@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:52:55Z",
+  "generated_at": "2026-12-04T03:13:48Z",
   "monitor_generated_at": "2026-12-04T02:43:52.106583+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1166,
-    "published_longform": 377,
-    "published_shorts": 789,
-    "public_total": 1164,
-    "queued_longform": 182,
+    "published_total": 1168,
+    "published_longform": 378,
+    "published_shorts": 790,
+    "public_total": 1166,
+    "queued_longform": 181,
     "queued_shorts": 24,
     "automations_ok": 15,
     "automations_total": 15,
@@ -65,23 +65,23 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
-        "measured_longform_videos": 1,
+        "as_of": "2026-12-04",
+        "measured_longform_videos": 0,
         "total_longform_videos": 18,
         "top_themes": [
           {
-            "theme": "midday_strength_endurance",
-            "videos": 1,
-            "top_scripture": "Isaiah 40"
-          },
-          {
-            "theme": "anxiety_peace",
-            "videos": 3,
+            "theme": "peace_rest",
+            "videos": 8,
             "top_scripture": ""
           },
           {
-            "theme": "peace_rest",
-            "videos": 6,
+            "theme": "anxiety_peace",
+            "videos": 2,
+            "top_scripture": ""
+          },
+          {
+            "theme": "protection",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -133,23 +133,23 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 1,
         "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 7,
+            "videos": 6,
             "top_scripture": "James 1"
           },
           {
-            "theme": "general_prayer",
-            "videos": 1,
+            "theme": "morning_mercy_renewal",
+            "videos": 9,
             "top_scripture": ""
           },
           {
-            "theme": "morning_mercy_renewal",
-            "videos": 7,
+            "theme": "protection",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -201,18 +201,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 0,
         "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 14,
+            "videos": 13,
             "top_scripture": ""
           },
           {
             "theme": "stillness_refuge",
-            "videos": 1,
+            "videos": 2,
             "top_scripture": ""
           },
           {
@@ -269,22 +269,17 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 17,
+            "videos": 16,
             "top_scripture": ""
           },
           {
             "theme": "peace_rest",
-            "videos": 1,
-            "top_scripture": ""
-          },
-          {
-            "theme": "general_prayer",
             "videos": 1,
             "top_scripture": ""
           }
@@ -337,7 +332,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 0,
         "total_longform_videos": 18,
         "top_themes": [
@@ -395,13 +390,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 1,
-        "total_longform_videos": 19,
+        "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 15,
+            "videos": 14,
             "top_scripture": "Revelation 21"
           },
           {
@@ -411,7 +406,7 @@
           },
           {
             "theme": "anxiety_peace",
-            "videos": 1,
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -489,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 103,
-        "published_longform": 34,
-        "published_shorts": 69,
+        "published_total": 105,
+        "published_longform": 35,
+        "published_shorts": 70,
         "thumbnail_pending": 0,
-        "public_total": 103,
-        "queued_longform": 17,
+        "public_total": 105,
+        "queued_longform": 16,
         "queued_other": 6,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM71V1",
-        "title": "Pray This Psalm 71:1-2 Prayer for Divine Protection | A Short Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "fpY_vFDgm0s",
-        "watch_url": "https://www.youtube.com/shorts/fpY_vFDgm0s",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T20:10:47Z"
+        "id": "0638",
+        "title": "Greater Is He That Is in You: 1 John 4:4 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "QySFImBWXO4",
+        "watch_url": "https://youtu.be/QySFImBWXO4",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T03:12:44Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -682,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0638",
+      "slug": "greater-is-he-that-is-in-you-1-john-4-4",
+      "file": "0638-greater-is-he-that-is-in-you-1-john-4-4.md",
+      "title": "Greater Is He That Is in You: 1 John 4:4 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T03:12:44Z",
+      "youtube_video_id": "QySFImBWXO4",
+      "watch_url": "https://youtu.be/QySFImBWXO4",
+      "youtu_be_url": "https://youtu.be/QySFImBWXO4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/QySFImBWXO4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/QySFImBWXO4/hqdefault.jpg",
+      "thumb_text": "GREATER IS HE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 37s",
+      "words": 1304
+    },
+    {
       "id": "SHORT-GUIDEDJAMES3V13",
       "slug": "short-guidedjames3v13-guidance-prayer",
       "file": "short-guidedjames3v13-guidance-prayer.md",
@@ -752,6 +771,30 @@
       "thumbnail_pending": false,
       "duration_label": "50s",
       "words": 651
+    },
+    {
+      "id": "SHORT-SHIELDPROVERBS29V25",
+      "slug": "short-shieldproverbs29v25-protection-prayer",
+      "file": "short-shieldproverbs29v25-protection-prayer.md",
+      "title": "Pray This Proverbs 29:25 Prayer for Divine Protection | Trapped By Human Opinion #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T02:39:33Z",
+      "youtube_video_id": "6rcZSrktNsM",
+      "watch_url": "https://www.youtube.com/shorts/6rcZSrktNsM",
+      "youtu_be_url": "https://youtu.be/6rcZSrktNsM",
+      "shorts_url": "https://www.youtube.com/shorts/6rcZSrktNsM",
+      "studio_url": "https://studio.youtube.com/video/6rcZSrktNsM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6rcZSrktNsM/hqdefault.jpg",
+      "thumb_text": "SAFE FROM \u00b7 HUMAN DREAD",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 609
     },
     {
       "id": "SHORT-MIDDAY1THESSALONIANS1V3",
@@ -6661,7 +6704,7 @@
       "id": "0103",
       "slug": "a-strong-tower-in-the-middle-of-the-day-proverbs-18-10",
       "file": "0103-a-strong-tower-in-the-middle-of-the-day-proverbs-18-10.md",
-      "title": "A Strong Tower in the Middle of the Day: Proverbs 18:10",
+      "title": "A Safe Refuge at Midday: Proverbs 18:10 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -6829,7 +6872,7 @@
       "id": "0113",
       "slug": "when-the-dark-hours-wont-let-you-rest-psalm-42-8",
       "file": "0113-when-the-dark-hours-wont-let-you-rest-psalm-42-8.md",
-      "title": "When Sleep Will Not Come: Psalm 42:8 | The Secret Place",
+      "title": "Singing in the Dark Hours: Psalm 42:8 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -7285,7 +7328,7 @@
       "id": "0098",
       "slug": "courage-when-the-afternoon-weighs-down-psalm-27-13-14",
       "file": "0098-courage-when-the-afternoon-weighs-down-psalm-27-13-14.md",
-      "title": "Courage When the Afternoon Weighs Down: Psalm 27:13-14",
+      "title": "Faint Heart in the Midday Hours: Psalm 27:13-14 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -7333,7 +7376,7 @@
       "id": "0228",
       "slug": "the-watchmans-midnight-vigil-colossians-42",
       "file": "0228-the-watchmans-midnight-vigil-colossians-42.md",
-      "title": "The Watchman's Midnight Vigil: Colossians 4:2 | The Midnight Watch",
+      "title": "When You Cannot Sleep to Pray: Colossians 4:2 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -29423,19 +29466,6 @@
         "words": 1090
       },
       {
-        "id": "0638",
-        "slug": "greater-is-he-that-is-in-you-1-john-4-4",
-        "file": "0638-greater-is-he-that-is-in-you-1-john-4-4.md",
-        "title": "Greater Is He That Is in You: 1 John 4:4 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1304
-      },
-      {
         "id": "0639",
         "slug": "when-fear-grips-your-heart-psalm-56-3-4",
         "file": "0639-when-fear-grips-your-heart-psalm-56-3-4.md",
@@ -30791,7 +30821,7 @@
         "id": "1023",
         "slug": "bread-which-strengtheneth-mans-heart-psalm-104-15",
         "file": "1023-bread-which-strengtheneth-mans-heart-psalm-104-15.md",
-        "title": "Bread Which Strengtheneth Man's Heart: Psalm 104:15 | The Midday Watch",
+        "title": "Nourishment for a Fainting Heart: Psalm 104:15 | The Midday Watch",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",

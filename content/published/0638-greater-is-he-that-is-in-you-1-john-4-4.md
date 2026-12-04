@@ -2,7 +2,7 @@
 id: 0638
 title: 'Greater Is He That Is in You: 1 John 4:4 | The Covenant Shield'
 slug: greater-is-he-that-is-in-you-1-john-4-4
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -73,6 +73,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-04"
+published_at: "2026-12-04T03:12:44Z"
+youtube_video_id: "QySFImBWXO4"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 516.73
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Indwelling Strong Tower of Divine Presence
