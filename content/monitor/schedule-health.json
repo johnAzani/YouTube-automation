@@ -16,13 +16,6 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 207,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-03T06:41:24+00:00",
-      "slot": "2026-12-03T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
       "late_minutes": 187,
       "name": "Produce video",
       "ran_at": "2026-12-04T02:21:23+00:00",
@@ -51,8 +44,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-04T02:22:26.525449+00:00",
-  "last_run_at": "2026-12-04T02:21:23+00:00",
+  "generated_at": "2026-12-04T03:18:45.260802+00:00",
+  "last_run_at": "2026-12-04T03:17:57+00:00",
   "on_time": [
     {
       "late_minutes": 18,
@@ -67,6 +60,13 @@
       "ran_at": "2026-12-03T20:10:26+00:00",
       "slot": "2026-12-03T19:14:00+00:00",
       "workflow": "comments.yml"
+    },
+    {
+      "late_minutes": 52,
+      "name": "Growth autopilot",
+      "ran_at": "2026-12-04T03:06:18+00:00",
+      "slot": "2026-12-04T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
     },
     {
       "late_minutes": 116,
@@ -104,6 +104,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
