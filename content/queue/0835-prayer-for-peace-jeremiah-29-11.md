@@ -1,6 +1,6 @@
 ---
 id: 0835
-title: "When You Fear the Future: Jeremiah 29:11 | The Guided Path"
+title: "Peace for an Uncertain Tomorrow: Jeremiah 29:11 | The Guided Path"
 slug: prayer-for-peace-jeremiah-29-11
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Fear the Future: Jeremiah 29:11 | The Guided Path"
+queue_title_fixed_at: "2026-12-04"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
