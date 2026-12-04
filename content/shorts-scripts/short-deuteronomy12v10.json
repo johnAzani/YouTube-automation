@@ -1,0 +1,303 @@
+{
+  "key": "short-deuteronomy12v10",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "REST",
+    "IN SAFETY"
+  ],
+  "poster": [
+    "SETTLED",
+    "IN THE LAND",
+    "GIVEN",
+    "REST"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm river at dusk winding through green fields",
+    "soft evening light over a quiet valley",
+    "gentle hills under a still twilight sky",
+    "peaceful meadow at dusk with soft shadows",
+    "quiet winding path through calm evening fields",
+    "distant mountains under a calm evening sky",
+    "still waters reflecting the fading twilight"
+  ],
+  "scenes": [
+    {
+      "a": "When the day's noise fades",
+      "img": "short-deuteronomy12v10-scene-01.jpg",
+      "kicker": "QUIET HOURS",
+      "sub": "WHEN THE NOISE FADES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "and the house finally settles into stillness,",
+      "img": "short-deuteronomy12v10-scene-02.jpg",
+      "kicker": "STILLNESS",
+      "sub": "THE HOUSE SETTLES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "you can lay down the burdens you carried across the threshold.",
+      "img": "short-deuteronomy12v10-scene-03.jpg",
+      "kicker": "BURDENS",
+      "sub": "LAY DOWN THE WEIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Scripture reminds us of the quiet promise given to your people:",
+      "img": "short-deuteronomy12v10-scene-04.jpg",
+      "kicker": "PROMISE",
+      "sub": "SCRIPTURE REMINDS US",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But when ye go over Jordan, and dwell in the land which the LORD your God giveth you to inherit, and when he giveth you rest from all your enemies round about, so that ye dwell in safety;",
+      "img": "short-deuteronomy12v10-scene-05.jpg",
+      "kicker": "DEUTERONOMY 12:10",
+      "sub": "SO THAT YE DWELL IN SAFETY",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, grant this weary heart the rest only You provide tonight,",
+      "img": "short-deuteronomy12v10-scene-06.jpg",
+      "kicker": "PRAYER",
+      "sub": "GRANT THIS REST",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "surrounding our home with Your enduring peace as we sleep.",
+      "img": "short-deuteronomy12v10-scene-07.jpg",
+      "kicker": "PEACE",
+      "sub": "SURROUNDING OUR HOME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "When the day's noise fades"
+    ],
+    [
+      3,
+      7,
+      "and the house finally settles into stillness,"
+    ],
+    [
+      7,
+      13,
+      "you can lay down the burdens you carried across the threshold."
+    ],
+    [
+      13,
+      17,
+      "Scripture reminds us of the quiet promise given to your people:"
+    ],
+    [
+      17,
+      28,
+      "But when ye go over Jordan, and dwell in the land which the LORD your God giveth you to inherit, and when he giveth you rest from all your enemies round about, so that ye dwell in safety;"
+    ],
+    [
+      28,
+      35,
+      "Lord, grant this weary heart the rest only You provide tonight,"
+    ],
+    [
+      35,
+      42,
+      "surrounding our home with Your enduring peace as we sleep."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHEN",
+        "THE DAY'S NOISE",
+        "FADES"
+      ],
+      "FADES",
+      "DEUTERONOMY 12:10"
+    ],
+    [
+      3,
+      7,
+      [
+        "HOUSE",
+        "SETTLES INTO",
+        "STILLNESS"
+      ],
+      "STILLNESS",
+      "DEUTERONOMY 12:10"
+    ],
+    [
+      7,
+      13,
+      [
+        "LAY",
+        "DOWN THE",
+        "BURDENS"
+      ],
+      "BURDENS",
+      "DEUTERONOMY 12:10"
+    ],
+    [
+      13,
+      17,
+      [
+        "SCRIPTURE",
+        "REMINDS",
+        "US"
+      ],
+      "PROMISE",
+      "DEUTERONOMY 12:10"
+    ],
+    [
+      17,
+      28,
+      [
+        "DWELL IN",
+        "THE LAND",
+        "IN SAFETY"
+      ],
+      "SAFETY",
+      "DEUTERONOMY 12:10"
+    ],
+    [
+      28,
+      35,
+      [
+        "GRANT",
+        "THIS WEARY",
+        "HEART REST"
+      ],
+      "REST",
+      "DEUTERONOMY 12:10"
+    ],
+    [
+      35,
+      42,
+      [
+        "SURROUNDING",
+        "OUR HOME",
+        "WITH PEACE"
+      ],
+      "PEACE",
+      "DEUTERONOMY 12:10"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "When the day's noise fades",
+      "kind": "phrase",
+      "words": [
+        "DAY'S",
+        "NOISE",
+        "FADES"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "and the house finally settles into stillness,",
+      "kind": "phrase",
+      "words": [
+        "HOUSE",
+        "SETTLES",
+        "STILLNESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "you can lay down the burdens you carried across the threshold.",
+      "kind": "phrase",
+      "words": [
+        "LAY",
+        "DOWN",
+        "BURDENS"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture reminds us of the quiet promise given to your people:",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "REMINDS",
+        "PROMISE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "But when ye go over Jordan, and dwell in the land which the LORD your God giveth you to inherit, and when he giveth you rest from all your enemies round about, so that ye dwell in safety;",
+      "kind": "phrase",
+      "words": [
+        "DWELL",
+        "IN",
+        "SAFETY"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, grant this weary heart the rest only You provide tonight,",
+      "kind": "phrase",
+      "words": [
+        "GRANT",
+        "WEARY",
+        "HEART"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "surrounding our home with Your enduring peace as we sleep.",
+      "kind": "phrase",
+      "words": [
+        "SURROUNDING",
+        "HOME",
+        "PEACE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 12:10"
+}

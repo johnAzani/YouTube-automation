@@ -1,0 +1,246 @@
+{
+  "key": "short-2peter3v14",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "FOUND IN PEACE",
+    "WITHOUT SPOT AND BLAMELESS"
+  ],
+  "poster": [
+    "STILL HERE",
+    "THE UNFINISHED THOUGHT",
+    "BEFORE YOU REST",
+    "2 PETER 3:14"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "glowing ember in dark fireplace",
+    "soft moonlight on still water",
+    "mist over a quiet forest",
+    "flickering candle shadow",
+    "serene starlight sky"
+  ],
+  "scenes": [
+    {
+      "a": "The unfinished thought is still here.",
+      "img": "short-2peter3v14-scene-01.jpg",
+      "kicker": "THE UNFINISHED",
+      "sub": "THE THOUGHT THAT REMAINS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You worry that the day's mistakes will follow you into the silence of your dreams.",
+      "img": "short-2peter3v14-scene-02.jpg",
+      "kicker": "DAY'S MISTAKES",
+      "sub": "THE WEIGHT OF LATE NIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The word of God offers a different path for your weary soul this evening.",
+      "img": "short-2peter3v14-scene-03.jpg",
+      "kicker": "A DIFFERENT PATH",
+      "sub": "GRACE IN THE DARKNESS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless.",
+      "img": "short-2peter3v14-scene-04.jpg",
+      "kicker": "2 PETER 3:14",
+      "sub": "A PROMISE FOR THE WEARY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, grant this heart the grace to let go of what I could not fix.",
+      "img": "short-2peter3v14-scene-05.jpg",
+      "kicker": "A HUMBLE PRAYER",
+      "sub": "FINDING REST IN HIM",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "May your presence settle the unfinished thought so I can rest in your peace tonight. Amen.",
+      "img": "short-2peter3v14-scene-06.jpg",
+      "kicker": "FINAL REST",
+      "sub": "THE UNFINISHED THOUGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The unfinished thought is still here."
+    ],
+    [
+      3,
+      10,
+      "You worry that the day's mistakes will follow you into the silence of your dreams."
+    ],
+    [
+      10,
+      17,
+      "The word of God offers a different path for your weary soul this evening."
+    ],
+    [
+      17,
+      35,
+      "Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless."
+    ],
+    [
+      35,
+      45,
+      "Lord, grant this heart the grace to let go of what I could not fix."
+    ],
+    [
+      45,
+      55,
+      "May your presence settle the unfinished thought so I can rest in your peace tonight. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE UNFINISHED",
+        "THOUGHT IS",
+        "STILL HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "2 PETER 3 : 14"
+    ],
+    [
+      3,
+      10,
+      [
+        "DAY'S MISTAKES",
+        "FOLLOW YOU",
+        "INTO THE",
+        "SILENCE"
+      ],
+      [
+        "MISTAKES"
+      ],
+      "2 PETER 3 : 14"
+    ],
+    [
+      10,
+      17,
+      [
+        "A DIFFERENT",
+        "PATH FOR",
+        "YOUR WEARY",
+        "SOUL"
+      ],
+      [
+        "DIFFERENT PATH"
+      ],
+      "2 PETER 3 : 14"
+    ],
+    [
+      17,
+      35,
+      [
+        "FOUND OF HIM",
+        "IN PEACE",
+        "WITHOUT SPOT",
+        "AND BLAMELESS"
+      ],
+      [
+        "IN PEACE"
+      ],
+      "2 PETER 3 : 14"
+    ],
+    [
+      35,
+      45,
+      [
+        "LET GO",
+        "OF WHAT I",
+        "COULD NOT",
+        "FIX"
+      ],
+      [
+        "LET GO"
+      ],
+      "2 PETER 3 : 14"
+    ],
+    [
+      45,
+      55,
+      [
+        "SETTLE THE",
+        "UNFINISHED THOUGHT",
+        "REST IN",
+        "HIS PEACE"
+      ],
+      [
+        "PEACE"
+      ],
+      "2 PETER 3 : 14"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The unfinished thought is still here.",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless.",
+      "kind": "phrase",
+      "words": [
+        "FOUND",
+        "IN",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "May your presence settle the unfinished thought so I can rest in your peace tonight. Amen.",
+      "kind": "phrase",
+      "words": [
+        "UNFINISHED",
+        "THOUGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Peter 3:14"
+}
