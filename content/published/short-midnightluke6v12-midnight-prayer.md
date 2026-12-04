@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A QUIET MOUNTAIN", "A LONELY VIGIL", "THE ALL-NIGHT PRAYER", "HEARING HIS VOICE"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-11T04:35:17Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That restless thought won't leave you alone tonight. And it came to pass in those days, that he went out into a mountain to pray, and continued all night in prayer to God. Lord, give me that same strength to stay in the silence and wait for Your direction. My mind feels scattered by the weight of tomorrow, but I surrender this hour now. Help me trust the outcome even if the answer remains hidden in this deep darkness. May this stillness settle my heart, for that restless thought finds its peace in You, Amen.
