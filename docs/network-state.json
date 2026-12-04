@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:18:10Z",
+  "generated_at": "2026-12-04T22:22:53Z",
   "monitor_generated_at": "2026-12-04T19:01:49.081740+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1212,
+    "published_total": 1213,
     "published_longform": 386,
-    "published_shorts": 826,
-    "public_total": 1210,
+    "published_shorts": 827,
+    "public_total": 1211,
     "queued_longform": 173,
-    "queued_shorts": 46,
+    "queued_shorts": 45,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 108,
+        "published_total": 109,
         "published_longform": 30,
-        "published_shorts": 78,
-        "thumbnail_pending": 108,
-        "public_total": 108,
+        "published_shorts": 79,
+        "thumbnail_pending": 109,
+        "public_total": 109,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GARDENISAIAH61V10",
-        "title": "Pray This Isaiah 61:10-11 Prayer of Thanksgiving | The Thing You Carried #Shorts",
+        "id": "SHORT-GARDENPSALM103V20",
+        "title": "Pray This Psalm 103:20-22 Prayer of Thanksgiving | KJV Worship #Shorts",
         "format": "short",
-        "youtube_video_id": "wJDC6v4m_mk",
-        "watch_url": "https://www.youtube.com/shorts/wJDC6v4m_mk",
+        "youtube_video_id": "U79XjLkHXQg",
+        "watch_url": "https://www.youtube.com/shorts/U79XjLkHXQg",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T15:16:24Z"
+        "published_at": "2026-12-04T22:21:34Z"
       },
       "next_queued_longform": {
         "id": "0730",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm103v20",
-        "scripture": "Psalm 103:20-22",
+        "short": "short-gardenpsalm105v1",
+        "scripture": "Psalm 105:1-5",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM103V20",
+      "slug": "short-gardenpsalm103v20-thanksgiving-prayer",
+      "file": "short-gardenpsalm103v20-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 103:20-22 Prayer of Thanksgiving | KJV Worship #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T22:21:34Z",
+      "youtube_video_id": "U79XjLkHXQg",
+      "watch_url": "https://www.youtube.com/shorts/U79XjLkHXQg",
+      "youtu_be_url": "https://youtu.be/U79XjLkHXQg",
+      "shorts_url": "https://www.youtube.com/shorts/U79XjLkHXQg",
+      "studio_url": "https://studio.youtube.com/video/U79XjLkHXQg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/U79XjLkHXQg/hqdefault.jpg",
+      "thumb_text": "THE PRAISE GARDEN \u00b7 PSALM 103:20-22",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 649
+    },
     {
       "id": "SHORT-SHIELDLUKE12V32",
       "slug": "short-shieldluke12v32-protection-prayer",
@@ -32034,17 +32058,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm103v20",
-        "file": "0000-short-gardenpsalm103v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 103:20-22",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm105v1",
