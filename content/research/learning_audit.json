@@ -1,5 +1,6 @@
 {
  "acting": [
+  "overlay_lessons",
   "night_tail_length"
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
@@ -7,47 +8,47 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-03T14:28:12.535496+00:00",
+   "stamp": "2026-12-04T05:33:41.898340+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-03T14:28:10.369631+00:00",
+   "stamp": "2026-12-04T05:33:40.620719+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 7.5,
+   "age_hours": 15.1,
    "stale": false,
-   "stamp": "2026-12-03T06:55:45.358690+00:00",
+   "stamp": "2026-12-03T14:28:12.878915+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 7.8,
+   "age_hours": 2.4,
    "stale": false,
-   "stamp": "2026-12-03T06:42:49.778420+00:00",
+   "stamp": "2026-12-04T03:07:16.307307+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-03T14:28:12.380469+00:00",
+   "stamp": "2026-12-04T05:33:41.803738+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 14.5,
+   "age_hours": 29.6,
    "stale": false,
    "stamp": "2026-12-03",
    "why": ""
   }
  },
- "generated_at": "2026-12-03T14:28:12.878915+00:00",
+ "generated_at": "2026-12-04T05:33:42.114015+00:00",
  "loops": [
   {
    "channels_reordered": 0,
    "evidence": "Shorts are measured but no book or theme has enough of them to reorder",
    "loop": "shorts_steering",
-   "measured_shorts": 27,
+   "measured_shorts": 26,
    "owner": "pipeline/performance_feedback.py: rank_candidates",
    "state": "measuring",
    "what": "which passages and books the brain writes Shorts on next"
@@ -62,11 +63,11 @@
    "what": "which of the three thumbnail concepts goes live"
   },
   {
-   "decided": 0,
-   "evidence": "14 phrase(s) are under test on 10 channel(s) and none has a verdict yet: a verdict needs 5 videos on each side with 100 views",
+   "decided": 1,
+   "evidence": "1 phrase(s) judged, 14 still under test",
    "loop": "overlay_lessons",
    "owner": "pipeline/lessons.py: update / judge",
-   "state": "waiting",
+   "state": "acting",
    "under_test": 14,
    "what": "wording offered to the title and overlay writers"
   },
@@ -91,7 +92,7 @@
   },
   {
    "compositions": 1,
-   "evidence": "one composition across 798 Shorts, but 434 of them (54%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
+   "evidence": "one composition across 827 Shorts, but 434 of them (52%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
    "loop": "first_frame_composition",
    "owner": "pipeline/first_frame.py + pipeline/first_frame_repair.py",
    "state": "measuring",
@@ -107,9 +108,7 @@
   "that a loop which is acting is improving anything. Acting means the measurement changes the next build; whether that build does better is what the next reading is for."
  ],
  "schema": 1,
- "sentence": "1 of 5 loops act on their own measurement; shorts_steering, thumbnail_choice, first_frame_composition measure and change nothing yet; overlay_lessons have too few videos to conclude.",
+ "sentence": "2 of 5 loops act on their own measurement; shorts_steering, thumbnail_choice, first_frame_composition measure and change nothing yet.",
  "stale_evidence": [],
- "waiting": [
-  "overlay_lessons"
- ]
+ "waiting": []
 }
