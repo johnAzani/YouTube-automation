@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:38:16Z",
+  "generated_at": "2026-12-04T02:40:26Z",
   "monitor_generated_at": "2026-12-04T02:34:43.287281+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1162,
+    "published_total": 1163,
     "published_longform": 377,
-    "published_shorts": 785,
-    "public_total": 1160,
+    "published_shorts": 786,
+    "public_total": 1161,
     "queued_longform": 182,
-    "queued_shorts": 23,
+    "queued_shorts": 24,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 123,
+        "published_total": 124,
         "published_longform": 44,
-        "published_shorts": 79,
+        "published_shorts": 80,
         "thumbnail_pending": 0,
-        "public_total": 123,
+        "public_total": 124,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM68V35",
-        "title": "Say This Psalm 68:35 Prayer for Strength at Noon | When Your Own Strength Fails #Shorts",
+        "id": "SHORT-MIDDAY1THESSALONIANS1V3",
+        "title": "Say This 1 Thessalonians 1:3 Prayer for Strength at Noon | Praying For Weary Hands #Shorts",
         "format": "short",
-        "youtube_video_id": "j5JbO3YIuJw",
-        "watch_url": "https://www.youtube.com/shorts/j5JbO3YIuJw",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T19:59:29Z"
+        "youtube_video_id": "ByW-H2M61Og",
+        "watch_url": "https://www.youtube.com/shorts/ByW-H2M61Og",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T02:39:01Z"
       },
       "next_queued_longform": {
         "id": "0956",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayzechariah10v12",
-        "scripture": "Zechariah 10:12",
+        "short": "short-midday2samuel16v14",
+        "scripture": "2 Samuel 16:14",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY1THESSALONIANS1V3",
+      "slug": "short-midday1thessalonians1v3-midday-prayer",
+      "file": "short-midday1thessalonians1v3-midday-prayer.md",
+      "title": "Say This 1 Thessalonians 1:3 Prayer for Strength at Noon | Praying For Weary Hands #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T02:39:01Z",
+      "youtube_video_id": "ByW-H2M61Og",
+      "watch_url": "https://www.youtube.com/shorts/ByW-H2M61Og",
+      "youtu_be_url": "https://youtu.be/ByW-H2M61Og",
+      "shorts_url": "https://www.youtube.com/shorts/ByW-H2M61Og",
+      "studio_url": "https://studio.youtube.com/video/ByW-H2M61Og/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ByW-H2M61Og/hqdefault.jpg",
+      "thumb_text": "WORK OF FAITH \u00b7 LABOR OF LOVE",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 637
+    },
     {
       "id": "SHORT-PROVISIONISAIAH30V23",
       "slug": "short-provisionisaiah30v23-stewardship-prayer",
@@ -31016,6 +31040,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-midday2samuel16v14",
+        "file": "0000-short-midday2samuel16v14.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Samuel 16:14",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
       },
       {
         "short": "short-midnightluke6v12",
