@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:09:31Z",
+  "generated_at": "2026-12-04T07:10:13Z",
   "monitor_generated_at": "2026-12-04T04:35:38.929198+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1175,
+    "published_total": 1176,
     "published_longform": 379,
-    "published_shorts": 796,
-    "public_total": 1173,
+    "published_shorts": 797,
+    "public_total": 1174,
     "queued_longform": 180,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 108,
+        "published_total": 109,
         "published_longform": 37,
-        "published_shorts": 71,
+        "published_shorts": 72,
         "thumbnail_pending": 0,
-        "public_total": 108,
+        "public_total": 109,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONISAIAH30V23",
-        "title": "Pray This Isaiah 30:23 Prayer for Open Doors & Provision | Still Here In The Waiting #Shorts",
+        "id": "SHORT-PROVISION1KINGS4V22",
+        "title": "Pray This 1 Kings 4:22 Prayer for Open Doors & Provision | Weighing Tomorrow's Supply #Shorts",
         "format": "short",
-        "youtube_video_id": "4nlg-yTucAY",
-        "watch_url": "https://www.youtube.com/shorts/4nlg-yTucAY",
+        "youtube_video_id": "vpDgGfJi0RE",
+        "watch_url": "https://www.youtube.com/shorts/vpDgGfJi0RE",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T02:37:01Z"
+        "published_at": "2026-12-04T07:08:58Z"
       },
       "next_queued_longform": {
         "id": "0537",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision1kings4v22",
-        "scripture": "1 Kings 4:22",
+        "short": "short-provision1samuel10v4",
+        "scripture": "1 Samuel 10:4",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION1KINGS4V22",
+      "slug": "short-provision1kings4v22-stewardship-prayer",
+      "file": "short-provision1kings4v22-stewardship-prayer.md",
+      "title": "Pray This 1 Kings 4:22 Prayer for Open Doors & Provision | Weighing Tomorrow's Supply #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T07:08:58Z",
+      "youtube_video_id": "vpDgGfJi0RE",
+      "watch_url": "https://www.youtube.com/shorts/vpDgGfJi0RE",
+      "youtu_be_url": "https://youtu.be/vpDgGfJi0RE",
+      "shorts_url": "https://www.youtube.com/shorts/vpDgGfJi0RE",
+      "studio_url": "https://studio.youtube.com/video/vpDgGfJi0RE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vpDgGfJi0RE/hqdefault.jpg",
+      "thumb_text": "SOLOMON'S \u00b7 DAILY",
+      "thumbnail_pending": false,
+      "duration_label": "58s",
+      "words": 659
+    },
     {
       "id": "SHORT-SHIELDDANIEL3V16",
       "slug": "short-shielddaniel3v16-protection-prayer",
@@ -31787,17 +31811,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision1kings4v22",
-        "file": "0000-short-provision1kings4v22.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Kings 4:22",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision1samuel10v4",
