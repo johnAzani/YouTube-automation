@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["RETURN THE PLEDGE", "REST TONIGHT IN PEACE", "DEUTERONOMY 24:13", "THE SECRET PLACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You carry a heavy debt into this night. Deuteronomy twenty-four thirteen promises: In any case thou shalt deliver him the pledge again when the sun goeth down, that he may sleep in his own raiment, and bless thee: and it shall be righteousness unto thee before the LORD thy God. Father, as the sun has set, return what was borrowed or lost today. Release every lingering anxiety into your care, so this quiet room becomes a place of rest. Let sleep come under the shelter of your grace. Amen. You carry a heavy debt into this night.
