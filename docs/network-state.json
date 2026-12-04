@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:18:07Z",
+  "generated_at": "2026-12-04T15:50:26Z",
   "monitor_generated_at": "2026-12-04T15:06:48.859263+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1202,
-    "published_longform": 384,
-    "published_shorts": 818,
-    "public_total": 1200,
-    "queued_longform": 175,
-    "queued_shorts": 53,
+    "published_total": 1204,
+    "published_longform": 385,
+    "published_shorts": 819,
+    "public_total": 1202,
+    "queued_longform": 174,
+    "queued_shorts": 52,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -300,33 +300,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 111,
-        "published_longform": 37,
-        "published_shorts": 74,
-        "thumbnail_pending": 111,
-        "public_total": 111,
-        "queued_longform": 16,
+        "published_total": 113,
+        "published_longform": 38,
+        "published_shorts": 75,
+        "thumbnail_pending": 113,
+        "public_total": 113,
+        "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-FAMILY1CHRONICLES17V27",
-        "title": "Pray This 1 Chronicles 17:27 Family Prayer Over Your Home | Worry In The Household #Shorts",
-        "format": "short",
-        "youtube_video_id": "KT-oXHuQEaE",
-        "watch_url": "https://www.youtube.com/shorts/KT-oXHuQEaE",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T10:57:22Z"
-      },
-      "next_queued_longform": {
         "id": "0337",
         "title": "When Your Family Needs Peace and Protection: Psalm 147:13-14",
-        "words": 1559,
+        "format": "longform",
+        "youtube_video_id": "LtdBD7jPH8c",
+        "watch_url": "https://youtu.be/LtdBD7jPH8c",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T15:49:00Z"
+      },
+      "next_queued_longform": {
+        "id": "0338",
+        "title": "God Saves My Children: Isaiah 49:25 | The Family Altar",
+        "words": 936,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family2samuel6v12",
-        "scripture": "2 Samuel 6:12",
+        "short": "short-familydeuteronomy5v16",
+        "scripture": "Deuteronomy 5:16",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0337",
+      "slug": "when-your-family-needs-peace-and-protection-psalm-147-13-14",
+      "file": "0337-when-your-family-needs-peace-and-protection-psalm-147-13-14.md",
+      "title": "When Your Family Needs Peace and Protection: Psalm 147:13-14",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T15:49:00Z",
+      "youtube_video_id": "LtdBD7jPH8c",
+      "watch_url": "https://youtu.be/LtdBD7jPH8c",
+      "youtu_be_url": "https://youtu.be/LtdBD7jPH8c",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/LtdBD7jPH8c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LtdBD7jPH8c/hqdefault.jpg",
+      "thumb_text": "PEACE IN OUR BORDERS",
+      "thumbnail_pending": true,
+      "duration_label": "10m 07s",
+      "words": 1559
+    },
+    {
       "id": "SHORT-GARDENISAIAH61V10",
       "slug": "short-gardenisaiah61v10-thanksgiving-prayer",
       "file": "short-gardenisaiah61v10-thanksgiving-prayer.md",
@@ -862,6 +886,30 @@
       "thumbnail_pending": false,
       "duration_label": "45s",
       "words": 650
+    },
+    {
+      "id": "SHORT-FAMILY2SAMUEL6V12",
+      "slug": "short-family2samuel6v12-household-prayer",
+      "file": "short-family2samuel6v12-household-prayer.md",
+      "title": "Pray This 2 Samuel 6:12 Family Prayer Over Your Home | Your Home Needs His Blessing #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T14:56:04Z",
+      "youtube_video_id": "nwkC88xRn2g",
+      "watch_url": "https://www.youtube.com/shorts/nwkC88xRn2g",
+      "youtu_be_url": "https://youtu.be/nwkC88xRn2g",
+      "shorts_url": "https://www.youtube.com/shorts/nwkC88xRn2g",
+      "studio_url": "https://studio.youtube.com/video/nwkC88xRn2g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nwkC88xRn2g/hqdefault.jpg",
+      "thumb_text": "BLESSINGS UPON \u00b7 YOUR HOUSEHOLD",
+      "thumbnail_pending": true,
+      "duration_label": "40s",
+      "words": 662
     },
     {
       "id": "0537",
@@ -29900,19 +29948,6 @@
         "words": 1796
       },
       {
-        "id": "0337",
-        "slug": "when-your-family-needs-peace-and-protection-psalm-147-13-14",
-        "file": "0337-when-your-family-needs-peace-and-protection-psalm-147-13-14.md",
-        "title": "When Your Family Needs Peace and Protection: Psalm 147:13-14",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1559
-      },
-      {
         "id": "0338",
         "slug": "god-saves-my-children-isaiah-49-25",
         "file": "0338-god-saves-my-children-isaiah-49-25.md",
@@ -31809,17 +31844,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-family2samuel6v12",
-        "file": "0000-short-family2samuel6v12.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Samuel 6:12",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familydeuteronomy5v16",
