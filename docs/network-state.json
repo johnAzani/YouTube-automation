@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:02:25Z",
+  "generated_at": "2026-12-04T07:09:31Z",
   "monitor_generated_at": "2026-12-04T04:35:38.929198+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1174,
+    "published_total": 1175,
     "published_longform": 379,
-    "published_shorts": 795,
-    "public_total": 1172,
+    "published_shorts": 796,
+    "public_total": 1173,
     "queued_longform": 180,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 105,
+        "published_total": 106,
         "published_longform": 35,
-        "published_shorts": 70,
+        "published_shorts": 71,
         "thumbnail_pending": 0,
-        "public_total": 105,
+        "public_total": 106,
         "queued_longform": 16,
         "queued_other": 6,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "0638",
-        "title": "Greater Is He That Is in You: 1 John 4:4 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "QySFImBWXO4",
-        "watch_url": "https://youtu.be/QySFImBWXO4",
+        "id": "SHORT-SHIELDDANIEL3V16",
+        "title": "Pray This Daniel 3:16-18 Prayer for Divine Protection | Delivered From Threats #Shorts",
+        "format": "short",
+        "youtube_video_id": "zLG8_iIOnlg",
+        "watch_url": "https://www.youtube.com/shorts/zLG8_iIOnlg",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T03:12:44Z"
+        "published_at": "2026-12-04T07:08:20Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shielddaniel3v16",
-        "scripture": "Daniel 3:16-18",
+        "short": "short-shieldisaiah31v5",
+        "scripture": "Isaiah 31:5",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDDANIEL3V16",
+      "slug": "short-shielddaniel3v16-protection-prayer",
+      "file": "short-shielddaniel3v16-protection-prayer.md",
+      "title": "Pray This Daniel 3:16-18 Prayer for Divine Protection | Delivered From Threats #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T07:08:20Z",
+      "youtube_video_id": "zLG8_iIOnlg",
+      "watch_url": "https://www.youtube.com/shorts/zLG8_iIOnlg",
+      "youtu_be_url": "https://youtu.be/zLG8_iIOnlg",
+      "shorts_url": "https://www.youtube.com/shorts/zLG8_iIOnlg",
+      "studio_url": "https://studio.youtube.com/video/zLG8_iIOnlg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zLG8_iIOnlg/hqdefault.jpg",
+      "thumb_text": "WHEN PRESSURE \u00b7 DEMANDS",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 622
+    },
     {
       "id": "SHORT-FAMILY1CHRONICLES13V14",
       "slug": "short-family1chronicles13v14-household-prayer",
@@ -31840,17 +31864,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shielddaniel3v16",
-        "file": "0000-short-shielddaniel3v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Daniel 3:16-18",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldisaiah31v5",
