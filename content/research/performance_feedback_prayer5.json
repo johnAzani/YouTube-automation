@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T06:53:42.895889+00:00",
-  "as_of": "2026-12-03",
+  "generated_at": "2026-12-04T03:12:14.290987+00:00",
+  "as_of": "2026-12-04",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 104,
+    "receipt_video_ids": 109,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 3,
+    "longform_too_young_or_undated": 2,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -29,101 +29,106 @@
     "measured_shorts": 27,
     "total_shorts": 32,
     "sufficient_data": true,
-    "avg_views": 13.9,
-    "median_views": 6,
-    "total_views": 375,
+    "avg_views": 18.3,
+    "median_views": 7,
+    "total_views": 494,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
         "shorts": 1,
         "avg_views": 4.0,
-        "ratio": 0.763
+        "ratio": 0.74
       },
       "2 samuel": {
         "shorts": 1,
-        "avg_views": 3.0,
-        "ratio": 0.739
+        "avg_views": 4.0,
+        "ratio": 0.74
       },
       "2 timothy": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.739
+        "ratio": 0.721
       },
       "deuteronomy": {
-        "shorts": 1,
-        "avg_views": 11.0,
-        "ratio": 0.931
+        "shorts": 2,
+        "avg_views": 31.5,
+        "ratio": 1.361
       },
       "ephesians": {
-        "shorts": 1,
-        "avg_views": 26.0,
-        "ratio": 1.291
+        "shorts": 2,
+        "avg_views": 22.5,
+        "ratio": 1.115
       },
       "genesis": {
         "shorts": 2,
-        "avg_views": 3.0,
-        "ratio": 0.608
+        "avg_views": 3.5,
+        "ratio": 0.596
       },
       "hebrews": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.835
+        "ratio": 0.794
       },
       "isaiah": {
-        "shorts": 3,
-        "avg_views": 4.0,
-        "ratio": 0.573
+        "shorts": 2,
+        "avg_views": 3.0,
+        "ratio": 0.582
+      },
+      "joel": {
+        "shorts": 1,
+        "avg_views": 18.0,
+        "ratio": 0.995
       },
       "joshua": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.691
+        "ratio": 0.685
       },
       "jude": {
         "shorts": 1,
         "avg_views": 6.0,
-        "ratio": 0.811
+        "ratio": 0.776
       },
       "malachi": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.739
+        "ratio": 0.721
       },
       "matthew": {
-        "shorts": 2,
-        "avg_views": 9.0,
-        "ratio": 0.824
+        "shorts": 3,
+        "avg_views": 25.3,
+        "ratio": 1.231
       },
       "proverbs": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.715
+        "ratio": 0.703
       },
       "psalm": {
-        "shorts": 8,
-        "avg_views": 32.9,
-        "ratio": 2.094
+        "shorts": 5,
+        "avg_views": 47.8,
+        "ratio": 2.152
       },
       "romans": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.739
+        "ratio": 0.721
       },
       "ruth": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.835
+        "ratio": 0.794
       }
     },
     "by_theme": {
       "family_household": {
         "shorts": 27,
-        "avg_views": 13.9,
+        "avg_views": 18.3,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Psalm runs 2.1x this channel's average Short (14 views over 27 Shorts); its passages are written first."
+      "Shorts: Psalm runs 2.2x this channel's average Short (18 views over 27 Shorts); its passages are written first."
     ]
   },
   "guidance": [
