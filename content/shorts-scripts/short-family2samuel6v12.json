@@ -1,0 +1,280 @@
+{
+  "key": "short-family2samuel6v12",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "BLESSINGS UPON",
+    "YOUR HOUSEHOLD"
+  ],
+  "poster": [
+    "BLESSINGS UPON",
+    "YOUR HOUSEHOLD",
+    "A PRAYER FOR YOUR HOME",
+    "2 SAMUEL 6:12"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp lit Bible on wooden table peaceful home",
+    "sunlight streaming into rustic living room quiet morning",
+    "peaceful countryside home garden olive branches sunlight",
+    "cozy family dining table warm candlelight evening",
+    "open Bible on wooden windowsill looking out to green hills",
+    "warm glowing home window exterior dusk peaceful garden"
+  ],
+  "scenes": [
+    {
+      "a": "Your home needs God's presence today.",
+      "img": "short-family2samuel6v12-scene-01.jpg",
+      "kicker": "GOD'S PRESENCE",
+      "sub": "YOUR HOME NEEDS HIS BLESSING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "In Scripture we read: And it was told king David, saying, The LORD hath blessed the house of Obededom, and all that pertaineth unto him, because of the ark of God.",
+      "img": "short-family2samuel6v12-scene-02.jpg",
+      "kicker": "2 SAMUEL 6:12",
+      "sub": "THE LORD BLESSED THE HOUSE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "So David went and brought up the ark of God from the house of Obededom into the city of David with gladness.",
+      "img": "short-family2samuel6v12-scene-03.jpg",
+      "kicker": "JOY IN HIS PRESENCE",
+      "sub": "BROUGHT UP WITH GLADNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, come and dwell within our walls just as You did in that humble household.",
+      "img": "short-family2samuel6v12-scene-04.jpg",
+      "kicker": "DWELL WITH US",
+      "sub": "A PRAYER FOR YOUR HOUSEHOLD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Bless every room, protect our children, and fill our daily lives with Your quiet joy.",
+      "img": "short-family2samuel6v12-scene-05.jpg",
+      "kicker": "PROTECT OUR ROOMS",
+      "sub": "FILL OUR HOME WITH PEACE",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. Remember that your home needs God's presence today.",
+      "img": "short-family2samuel6v12-scene-06.jpg",
+      "kicker": "STAY IN FAITH",
+      "sub": "YOUR HOME IS BLESSED TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your home needs God's presence today."
+    ],
+    [
+      3,
+      14,
+      "In Scripture we read: And it was told king David, saying, The LORD hath blessed the house of Obededom, and all that pertaineth unto him, because of the ark of God."
+    ],
+    [
+      14,
+      22,
+      "So David went and brought up the ark of God from the house of Obededom into the city of David with gladness."
+    ],
+    [
+      22,
+      28,
+      "Lord, come and dwell within our walls just as You did in that humble household."
+    ],
+    [
+      28,
+      34,
+      "Bless every room, protect our children, and fill our daily lives with Your quiet joy."
+    ],
+    [
+      34,
+      39,
+      "Amen. Remember that your home needs God's presence today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR HOME NEEDS",
+        "GOD'S PRESENCE TODAY"
+      ],
+      [
+        "PRESENCE"
+      ],
+      "2 SAMUEL 6:12"
+    ],
+    [
+      3,
+      14,
+      [
+        "THE LORD HATH BLESSED",
+        "THE HOUSE OF OBEDEDOM"
+      ],
+      [
+        "BLESSED"
+      ],
+      "2 SAMUEL 6:12"
+    ],
+    [
+      14,
+      22,
+      [
+        "DAVID BROUGHT UP",
+        "THE ARK WITH GLADNESS"
+      ],
+      [
+        "GLADNESS"
+      ],
+      "2 SAMUEL 6:12"
+    ],
+    [
+      22,
+      28,
+      [
+        "LORD COME AND DWELL",
+        "WITHIN OUR WALLS"
+      ],
+      [
+        "DWELL"
+      ],
+      "2 SAMUEL 6:12"
+    ],
+    [
+      28,
+      34,
+      [
+        "BLESS EVERY ROOM",
+        "FILL US WITH JOY"
+      ],
+      [
+        "JOY"
+      ],
+      "2 SAMUEL 6:12"
+    ],
+    [
+      34,
+      39,
+      [
+        "AMEN REMEMBER YOUR HOME",
+        "NEEDS GOD'S PRESENCE"
+      ],
+      [
+        "PRESENCE"
+      ],
+      "2 SAMUEL 6:12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your home needs God's presence today.",
+      "kind": "phrase",
+      "words": [
+        "YOUR",
+        "HOME",
+        "NEEDS",
+        "GOD'S",
+        "PRESENCE",
+        "TODAY"
+      ],
+      "hi": 4,
+      "slot": "C"
+    },
+    {
+      "a": "In Scripture we read: And it was told king David, saying, The LORD hath blessed the house of Obededom, and all that pertaineth unto him, because of the ark of God.",
+      "kind": "phrase",
+      "words": [
+        "THE",
+        "LORD",
+        "HATH",
+        "BLESSED"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "So David went and brought up the ark of God from the house of Obededom into the city of David with gladness.",
+      "kind": "phrase",
+      "words": [
+        "CITY",
+        "OF",
+        "DAVID",
+        "WITH",
+        "GLADNESS"
+      ],
+      "hi": 4,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, come and dwell within our walls just as You did in that humble household.",
+      "kind": "phrase",
+      "words": [
+        "DWELL",
+        "WITHIN",
+        "OUR",
+        "WALLS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Bless every room, protect our children, and fill our daily lives with Your quiet joy.",
+      "kind": "phrase",
+      "words": [
+        "FILL",
+        "OUR",
+        "DAILY",
+        "LIVES"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Remember that your home needs God's presence today.",
+      "kind": "phrase",
+      "words": [
+        "YOUR",
+        "HOME",
+        "NEEDS",
+        "GOD'S",
+        "PRESENCE"
+      ],
+      "hi": 4,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Samuel 6:12"
+}

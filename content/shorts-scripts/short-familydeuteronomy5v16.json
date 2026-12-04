@@ -1,0 +1,318 @@
+{
+  "key": "short-familydeuteronomy5v16",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "HONORING PARENTS",
+    "WHEN IT IS HARD"
+  ],
+  "poster": [
+    "HONOR THY FATHER",
+    "AND MOTHER",
+    "PRAYER FOR",
+    "FAMILY GRACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm wooden dining table lit by soft lamp light at night empty room",
+    "open bible on rustic table next to olive branches soft warm lighting",
+    "peaceful old countryside stone house at golden hour dusk quiet",
+    "sunlight streaming through window onto open bible on warm wooden table",
+    "cozy living room with warm lamp fire place soft light evening",
+    "olive branch resting on open scripture rustic wooden desk dusk",
+    "calm countryside home at twilight peaceful soft lighting warm windows"
+  ],
+  "scenes": [
+    {
+      "a": "A painful silence hangs between generations tonight.",
+      "img": "short-familydeuteronomy5v16-scene-01.jpg",
+      "kicker": "PAINFUL SILENCE",
+      "sub": "BETWEEN GENERATIONS TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When honoring a parent feels hard or heavy, scripture reminds us:",
+      "img": "short-familydeuteronomy5v16-scene-02.jpg",
+      "kicker": "HARD TO HONOR",
+      "sub": "WHEN WOUNDS RUN DEEP",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Honor thy father and thy mother, as the LORD thy God hath commanded thee;",
+      "img": "short-familydeuteronomy5v16-scene-03.jpg",
+      "kicker": "FIFTH COMMANDMENT",
+      "sub": "HONOR THY FATHER AND MOTHER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "that thy days may be prolonged, and that it may go well with thee, in the land which the LORD thy God giveth thee.",
+      "img": "short-familydeuteronomy5v16-scene-04.jpg",
+      "kicker": "GOD'S PROMISE",
+      "sub": "THAT IT MAY GO WELL WITH THEE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, give our home the grace to show quiet honor, even when old wounds run deep.",
+      "img": "short-familydeuteronomy5v16-scene-05.jpg",
+      "kicker": "PRAYER FOR GRACE",
+      "sub": "SHOW QUIET HONOR AT HOME",
+      "cam": "push_in",
+      "focus": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "a": "Help us speak with patience, forgive past bitterness, and cover our parents with mercy.",
+      "img": "short-familydeuteronomy5v16-scene-06.jpg",
+      "kicker": "FAMILY MERCY",
+      "sub": "FORGIVE PAST BITTERNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.55,
+        0.5
+      ]
+    },
+    {
+      "a": "Protect our household, heal strained ties, and grant us peace under this roof. Amen. Let grace break the painful silence.",
+      "img": "short-familydeuteronomy5v16-scene-07.jpg",
+      "kicker": "HEAL STRAINED TIES",
+      "sub": "PEACE UNDER THIS ROOF",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A painful silence hangs between generations tonight."
+    ],
+    [
+      3,
+      7,
+      "When honoring a parent feels hard or heavy, scripture reminds us:"
+    ],
+    [
+      7,
+      14,
+      "Honor thy father and thy mother, as the LORD thy God hath commanded thee;"
+    ],
+    [
+      14,
+      21,
+      "that thy days may be prolonged, and that it may go well with thee, in the land which the LORD thy God giveth thee."
+    ],
+    [
+      21,
+      27,
+      "Lord, give our home the grace to show quiet honor, even when old wounds run deep."
+    ],
+    [
+      27,
+      33,
+      "Help us speak with patience, forgive past bitterness, and cover our parents with mercy."
+    ],
+    [
+      33,
+      42,
+      "Protect our household, heal strained ties, and grant us peace under this roof. Amen. Let grace break the painful silence."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A PAINFUL SILENCE",
+        "HANGS BETWEEN",
+        "GENERATIONS TONIGHT"
+      ],
+      [
+        "PAINFUL",
+        "SILENCE"
+      ],
+      "DEUTERONOMY 5 : 16"
+    ],
+    [
+      3,
+      7,
+      [
+        "WHEN HONORING A PARENT",
+        "FEELS HARD OR HEAVY",
+        "SCRIPTURE REMINDS US"
+      ],
+      [
+        "HONORING",
+        "HEAVY"
+      ],
+      "DEUTERONOMY 5 : 16"
+    ],
+    [
+      7,
+      14,
+      [
+        "HONOR THY FATHER",
+        "AND THY MOTHER AS THE LORD",
+        "THY GOD HATH COMMANDED"
+      ],
+      [
+        "HONOR",
+        "COMMANDED"
+      ],
+      "DEUTERONOMY 5 : 16"
+    ],
+    [
+      14,
+      21,
+      [
+        "THAT THY DAYS MAY BE PROLONGED",
+        "AND GO WELL WITH THEE",
+        "IN THE LAND HE GIVETH THEE"
+      ],
+      [
+        "PROLONGED",
+        "WELL"
+      ],
+      "DEUTERONOMY 5 : 16"
+    ],
+    [
+      21,
+      27,
+      [
+        "LORD GIVE OUR HOME THE GRACE",
+        "TO SHOW QUIET HONOR EVEN WHEN",
+        "OLD WOUNDS RUN DEEP"
+      ],
+      [
+        "GRACE",
+        "HONOR"
+      ],
+      "DEUTERONOMY 5 : 16"
+    ],
+    [
+      27,
+      33,
+      [
+        "HELP US SPEAK WITH PATIENCE",
+        "FORGIVE PAST BITTERNESS",
+        "COVER OUR PARENTS WITH MERCY"
+      ],
+      [
+        "PATIENCE",
+        "MERCY"
+      ],
+      "DEUTERONOMY 5 : 16"
+    ],
+    [
+      33,
+      42,
+      [
+        "PROTECT OUR HOUSEHOLD HEAL",
+        "STRAINED TIES GRANT US PEACE",
+        "LET GRACE BREAK SILENCE"
+      ],
+      [
+        "PEACE",
+        "GRACE"
+      ],
+      "DEUTERONOMY 5 : 16"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "A painful silence hangs between generations tonight.",
+      "kind": "phrase",
+      "words": [
+        "PAINFUL",
+        "SILENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When honoring a parent feels hard or heavy, scripture reminds us:",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "REMINDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Honor thy father and thy mother, as the LORD thy God hath commanded thee;",
+      "kind": "phrase",
+      "words": [
+        "HONOR",
+        "FATHER",
+        "MOTHER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "that thy days may be prolonged, and that it may go well with thee, in the land which the LORD thy God giveth thee.",
+      "kind": "phrase",
+      "words": [
+        "GO",
+        "WELL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, give our home the grace to show quiet honor, even when old wounds run deep.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "HONOR"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Help us speak with patience, forgive past bitterness, and cover our parents with mercy.",
+      "kind": "phrase",
+      "words": [
+        "FORGIVE",
+        "BITTERNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Protect our household, heal strained ties, and grant us peace under this roof. Amen. Let grace break the painful silence.",
+      "kind": "phrase",
+      "words": [
+        "GRACE",
+        "BREAK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 5:16"
+}

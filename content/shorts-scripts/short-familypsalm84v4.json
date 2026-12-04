@@ -1,0 +1,268 @@
+{
+  "key": "short-familypsalm84v4",
+  "channel": "prayer5",
+  "psalm": 84,
+  "title": [
+    "DWELL IN HIS HOUSE",
+    "A PRAYER FOR PEACE AT HOME"
+  ],
+  "poster": [
+    "THE FAMILY ALTAR",
+    "PSALM 84:4",
+    "PEACE WITHIN",
+    "THESE WALLS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm cozy living room table lamp open bible quiet home peaceful dusk",
+    "rustic wooden dining table morning light open scripture olive branch",
+    "peaceful cottage window soft sunlight open bible on table",
+    "warm lamp light open scripture book on wooden table quiet room",
+    "cozy country hallway warm lighting peaceful home indoor plant",
+    "calm evening home window sunset warm indoor lamp light"
+  ],
+  "scenes": [
+    {
+      "a": "You long for quiet inside these walls.",
+      "img": "short-familypsalm84v4-scene-01.jpg",
+      "kicker": "QUIET HOME",
+      "sub": "REST FOR YOUR HOUSEHOLD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When daily noise fills every room, your heart searches for a steady place to rest.",
+      "img": "short-familypsalm84v4-scene-02.jpg",
+      "kicker": "RESTFUL HABITATION",
+      "sub": "SEARCHING FOR A STEADY REST",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "God offers an abiding refuge for your household. Psalm 84 verse 4 promises, Blessed are they that dwell in thy house: they will be still praising thee.",
+      "img": "short-familypsalm84v4-scene-03.jpg",
+      "kicker": "PSALM 84:4",
+      "sub": "THEY WILL BE STILL PRAISING THEE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, anchor our family in Your presence today. Make our home a sanctuary where Your peace remains, and where soft praise rises above every heavy worry.",
+      "img": "short-familypsalm84v4-scene-04.jpg",
+      "kicker": "HOUSEHOLD ALTAR",
+      "sub": "A SANCTUARY OF PEACE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Guard our hallways with Your grace, and let Your spirit rest upon everyone under this roof.",
+      "img": "short-familypsalm84v4-scene-05.jpg",
+      "kicker": "ABIDING COMFORT",
+      "sub": "UNDER THIS ROOF",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. Peace inside these walls.",
+      "img": "short-familypsalm84v4-scene-06.jpg",
+      "kicker": "EVERLASTING PEACE",
+      "sub": "REST IN HIS PRESENCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You long for quiet inside these walls."
+    ],
+    [
+      3,
+      10,
+      "When daily noise fills every room, your heart searches for a steady place to rest."
+    ],
+    [
+      10,
+      18,
+      "God offers an abiding refuge for your household. Psalm 84 verse 4 promises, Blessed are they that dwell in thy house: they will be still praising thee."
+    ],
+    [
+      18,
+      27,
+      "Lord, anchor our family in Your presence today. Make our home a sanctuary where Your peace remains, and where soft praise rises above every heavy worry."
+    ],
+    [
+      27,
+      35,
+      "Guard our hallways with Your grace, and let Your spirit rest upon everyone under this roof."
+    ],
+    [
+      35,
+      40,
+      "Amen. Peace inside these walls."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU LONG FOR QUIET",
+        "INSIDE THESE WALLS"
+      ],
+      [
+        "QUIET",
+        "WALLS"
+      ],
+      "PSALM 84 : 4"
+    ],
+    [
+      3,
+      10,
+      [
+        "WHEN DAILY NOISE FILLS EVERY ROOM",
+        "SEARCHES FOR A STEADY REST"
+      ],
+      [
+        "NOISE",
+        "STEADY",
+        "REST"
+      ],
+      "PSALM 84 : 4"
+    ],
+    [
+      10,
+      18,
+      [
+        "BLESSED ARE THEY THAT DWELL IN THY HOUSE",
+        "THEY WILL BE STILL PRAISING THEE"
+      ],
+      [
+        "BLESSED",
+        "DWELL",
+        "PRAISING"
+      ],
+      "PSALM 84 : 4"
+    ],
+    [
+      18,
+      27,
+      [
+        "LORD ANCHOR OUR FAMILY TODAY",
+        "MAKE OUR HOME A SANCTUARY"
+      ],
+      [
+        "ANCHOR",
+        "SANCTUARY",
+        "PEACE"
+      ],
+      "PSALM 84 : 4"
+    ],
+    [
+      27,
+      35,
+      [
+        "GUARD OUR HALLWAYS WITH YOUR GRACE",
+        "REST UPON EVERYONE UNDER THIS ROOF"
+      ],
+      [
+        "GUARD",
+        "GRACE",
+        "REST"
+      ],
+      "PSALM 84 : 4"
+    ],
+    [
+      35,
+      40,
+      [
+        "AMEN",
+        "PEACE INSIDE THESE WALLS"
+      ],
+      [
+        "AMEN",
+        "PEACE"
+      ],
+      "PSALM 84 : 4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You long for quiet inside these walls.",
+      "kind": "phrase",
+      "words": [
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When daily noise fills every room, your heart searches for a steady place to rest.",
+      "kind": "phrase",
+      "words": [
+        "STEADY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "God offers an abiding refuge for your household. Psalm 84 verse 4 promises, Blessed are they that dwell in thy house: they will be still praising thee.",
+      "kind": "phrase",
+      "words": [
+        "DWELL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, anchor our family in Your presence today. Make our home a sanctuary where Your peace remains, and where soft praise rises above every heavy worry.",
+      "kind": "phrase",
+      "words": [
+        "SANCTUARY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Guard our hallways with Your grace, and let Your spirit rest upon everyone under this roof.",
+      "kind": "phrase",
+      "words": [
+        "GRACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Peace inside these walls.",
+      "kind": "phrase",
+      "words": [
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 84:4"
+}
