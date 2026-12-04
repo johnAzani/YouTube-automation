@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:17:26Z",
+  "generated_at": "2026-12-04T07:34:41Z",
   "monitor_generated_at": "2026-12-04T04:35:38.929198+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1177,
-    "published_longform": 379,
-    "published_shorts": 798,
-    "public_total": 1175,
-    "queued_longform": 180,
-    "queued_shorts": 73,
+    "published_total": 1179,
+    "published_longform": 380,
+    "published_shorts": 799,
+    "public_total": 1177,
+    "queued_longform": 179,
+    "queued_shorts": 72,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 148,
-        "published_longform": 48,
-        "published_shorts": 100,
+        "published_total": 150,
+        "published_longform": 49,
+        "published_shorts": 101,
         "thumbnail_pending": 0,
-        "public_total": 147,
-        "queued_longform": 31,
+        "public_total": 149,
+        "queued_longform": 30,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MORNINGACTS5V21",
-        "title": "Say This Acts 5:21 Prayer for Fresh Start at Sunrise | Standing At The Threshold #Shorts",
-        "format": "short",
-        "youtube_video_id": "cZJZt4gnOec",
-        "watch_url": "https://www.youtube.com/shorts/cZJZt4gnOec",
+        "id": "0910",
+        "title": "The Morning Light of Prophecy: 2 Peter 1:19 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "nWCoz89-riI",
+        "watch_url": "https://youtu.be/nWCoz89-riI",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T02:28:08Z"
+        "published_at": "2026-12-04T07:33:31Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningexodus24v4",
-        "scripture": "Exodus 24:4",
+        "short": "short-morningpsalm113v1",
+        "scripture": "Psalm 113:1-2",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0910",
+      "slug": "morning-light-of-prophecy-2-peter-1-19",
+      "file": "0910-morning-light-of-prophecy-2-peter-1-19.md",
+      "title": "The Morning Light of Prophecy: 2 Peter 1:19 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T07:33:31Z",
+      "youtube_video_id": "nWCoz89-riI",
+      "watch_url": "https://youtu.be/nWCoz89-riI",
+      "youtu_be_url": "https://youtu.be/nWCoz89-riI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/nWCoz89-riI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nWCoz89-riI/hqdefault.jpg",
+      "thumb_text": "DAY STAR ARISE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 41s",
+      "words": 1401
+    },
+    {
       "id": "SHORT-GUIDED1SAMUEL30V7",
       "slug": "short-guided1samuel30v7-guidance-prayer",
       "file": "short-guided1samuel30v7-guidance-prayer.md",
@@ -814,6 +838,30 @@
       "thumbnail_pending": true,
       "duration_label": "44s",
       "words": 624
+    },
+    {
+      "id": "SHORT-MORNINGEXODUS24V4",
+      "slug": "short-morningexodus24v4-sunrise-prayer",
+      "file": "short-morningexodus24v4-sunrise-prayer.md",
+      "title": "Say This Exodus 24:4 Prayer for Fresh Start at Sunrise | The Day Begins #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T06:59:23Z",
+      "youtube_video_id": "YksIhhPn2yg",
+      "watch_url": "https://www.youtube.com/shorts/YksIhhPn2yg",
+      "youtu_be_url": "https://youtu.be/YksIhhPn2yg",
+      "shorts_url": "https://www.youtube.com/shorts/YksIhhPn2yg",
+      "studio_url": "https://studio.youtube.com/video/YksIhhPn2yg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YksIhhPn2yg/hqdefault.jpg",
+      "thumb_text": "EARLY MORNING ALTAR \u00b7 EXODUS 24:4",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 651
     },
     {
       "id": "SHORT-MIDDAY2SAMUEL16V14",
@@ -30392,19 +30440,6 @@
         "words": 1369
       },
       {
-        "id": "0910",
-        "slug": "morning-light-of-prophecy-2-peter-1-19",
-        "file": "0910-morning-light-of-prophecy-2-peter-1-19.md",
-        "title": "The Morning Light of Prophecy: 2 Peter 1:19 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1401
-      },
-      {
         "id": "0911",
         "slug": "the-promise-to-those-who-seek-him-first-proverbs-8-17",
         "file": "0911-the-promise-to-those-who-seek-him-first-proverbs-8-17.md",
@@ -31758,17 +31793,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningexodus24v4",
-        "file": "0000-short-morningexodus24v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 24:4",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm113v1",
