@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:33:43Z",
+  "generated_at": "2026-12-04T11:58:51Z",
   "monitor_generated_at": "2026-12-04T10:59:37.172893+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1192,
-    "published_longform": 383,
-    "published_shorts": 809,
-    "public_total": 1190,
-    "queued_longform": 176,
-    "queued_shorts": 62,
+    "published_total": 1194,
+    "published_longform": 384,
+    "published_shorts": 810,
+    "public_total": 1192,
+    "queued_longform": 175,
+    "queued_shorts": 61,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -426,33 +426,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 109,
-        "published_longform": 37,
-        "published_shorts": 72,
+        "published_total": 111,
+        "published_longform": 38,
+        "published_shorts": 73,
         "thumbnail_pending": 0,
-        "public_total": 109,
-        "queued_longform": 15,
+        "public_total": 111,
+        "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1KINGS4V22",
-        "title": "Pray This 1 Kings 4:22 Prayer for Open Doors & Provision | Weighing Tomorrow's Supply #Shorts",
-        "format": "short",
-        "youtube_video_id": "vpDgGfJi0RE",
-        "watch_url": "https://www.youtube.com/shorts/vpDgGfJi0RE",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T07:08:58Z"
-      },
-      "next_queued_longform": {
         "id": "0537",
         "title": "Food on the Table and Bread for Tomorrow: Psalm 111:5",
-        "words": 1355,
+        "format": "longform",
+        "youtube_video_id": "5mNlRIlHUd0",
+        "watch_url": "https://youtu.be/5mNlRIlHUd0",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T11:57:29Z"
+      },
+      "next_queued_longform": {
+        "id": "0538",
+        "title": "Trusting God When Supplies Are Low: Psalm 37:3-5 | The Provision Table",
+        "words": 1636,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision1samuel10v4",
-        "scripture": "1 Samuel 10:4",
+        "short": "short-provision1timothy4v4",
+        "scripture": "1 Timothy 4:4",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0537",
+      "slug": "food-on-the-table-and-bread-for-tomorrow-psalm-111-5",
+      "file": "0537-food-on-the-table-and-bread-for-tomorrow-psalm-111-5.md",
+      "title": "Food on the Table and Bread for Tomorrow: Psalm 111:5",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T11:57:29Z",
+      "youtube_video_id": "5mNlRIlHUd0",
+      "watch_url": "https://youtu.be/5mNlRIlHUd0",
+      "youtu_be_url": "https://youtu.be/5mNlRIlHUd0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5mNlRIlHUd0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5mNlRIlHUd0/hqdefault.jpg",
+      "thumb_text": "EVER MINDFUL",
+      "thumbnail_pending": false,
+      "duration_label": "9m 14s",
+      "words": 1355
+    },
+    {
       "id": "0829",
       "slug": "peace-over-a-troubled-home-exodus-33-14-the-guided-path",
       "file": "0829-peace-over-a-troubled-home-exodus-33-14-the-guided-path.md",
@@ -742,6 +766,30 @@
       "thumbnail_pending": false,
       "duration_label": "46s",
       "words": 642
+    },
+    {
+      "id": "SHORT-PROVISION1SAMUEL10V4",
+      "slug": "short-provision1samuel10v4-stewardship-prayer",
+      "file": "short-provision1samuel10v4-stewardship-prayer.md",
+      "title": "Pray This 1 Samuel 10:4 Prayer for Open Doors & Provision | God Sends Provision Ahead #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T11:06:21Z",
+      "youtube_video_id": "xeM-CS4qRPE",
+      "watch_url": "https://www.youtube.com/shorts/xeM-CS4qRPE",
+      "youtu_be_url": "https://youtu.be/xeM-CS4qRPE",
+      "shorts_url": "https://www.youtube.com/shorts/xeM-CS4qRPE",
+      "studio_url": "https://studio.youtube.com/video/xeM-CS4qRPE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xeM-CS4qRPE/hqdefault.jpg",
+      "thumb_text": "DAILY PROVISION \u00b7 UNEXPECTED BREAD",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 655
     },
     {
       "id": "SHORT-GARDEN2CHRONICLES29V30",
@@ -29894,19 +29942,6 @@
         "words": 1790
       },
       {
-        "id": "0537",
-        "slug": "food-on-the-table-and-bread-for-tomorrow-psalm-111-5",
-        "file": "0537-food-on-the-table-and-bread-for-tomorrow-psalm-111-5.md",
-        "title": "Food on the Table and Bread for Tomorrow: Psalm 111:5",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1355
-      },
-      {
         "id": "0538",
         "slug": "trusting-god-when-supplies-are-low-psalm-37-3-5",
         "file": "0538-trusting-god-when-supplies-are-low-psalm-37-3-5.md",
@@ -32022,17 +32057,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision1samuel10v4",
-        "file": "0000-short-provision1samuel10v4.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 10:4",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision1timothy4v4",
