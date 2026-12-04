@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:58:41Z",
+  "generated_at": "2026-12-04T14:59:19Z",
   "monitor_generated_at": "2026-12-04T12:00:59.630969+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1195,
+    "published_total": 1196,
     "published_longform": 384,
-    "published_shorts": 811,
-    "public_total": 1193,
+    "published_shorts": 812,
+    "public_total": 1194,
     "queued_longform": 175,
-    "queued_shorts": 60,
+    "queued_shorts": 59,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 140,
+        "published_total": 141,
         "published_longform": 42,
-        "published_shorts": 98,
+        "published_shorts": 99,
         "thumbnail_pending": 1,
-        "public_total": 139,
+        "public_total": 140,
         "queued_longform": 25,
         "queued_other": 5,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-2PETER3V14",
-        "title": "Say This 2 Peter 3:14 Prayer Before You Sleep | The Thought That Remains #Shorts",
+        "id": "SHORT-DEUTERONOMY12V10",
+        "title": "Say This Deuteronomy 12:10 Prayer Before You Sleep | When The Noise Fades #Shorts",
         "format": "short",
-        "youtube_video_id": "aqotxKO3bF8",
-        "watch_url": "https://www.youtube.com/shorts/aqotxKO3bF8",
+        "youtube_video_id": "y7AnyoE8ZpU",
+        "watch_url": "https://www.youtube.com/shorts/y7AnyoE8ZpU",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T10:57:40Z"
+        "published_at": "2026-12-04T14:57:36Z"
       },
       "next_queued_longform": {
         "id": "0127",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-deuteronomy12v10",
-        "scripture": "Deuteronomy 12:10",
+        "short": "short-exodus18v23",
+        "scripture": "Exodus 18:23",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-DEUTERONOMY12V10",
+      "slug": "short-deuteronomy12v10-pre-sleep-prayer",
+      "file": "short-deuteronomy12v10-pre-sleep-prayer.md",
+      "title": "Say This Deuteronomy 12:10 Prayer Before You Sleep | When The Noise Fades #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T14:57:36Z",
+      "youtube_video_id": "y7AnyoE8ZpU",
+      "watch_url": "https://www.youtube.com/shorts/y7AnyoE8ZpU",
+      "youtu_be_url": "https://youtu.be/y7AnyoE8ZpU",
+      "shorts_url": "https://www.youtube.com/shorts/y7AnyoE8ZpU",
+      "studio_url": "https://studio.youtube.com/video/y7AnyoE8ZpU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/y7AnyoE8ZpU/hqdefault.jpg",
+      "thumb_text": "SETTLED \u00b7 IN THE LAND",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 619
+    },
     {
       "id": "SHORT-MORNINGPSALM141V1",
       "slug": "short-morningpsalm141v1-sunrise-prayer",
@@ -31631,17 +31655,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-deuteronomy12v10",
-        "file": "0000-short-deuteronomy12v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 12:10",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-exodus18v23",
         "file": "0000-short-exodus18v23.yml",
