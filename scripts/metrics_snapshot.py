@@ -233,10 +233,15 @@ def main(argv: list[str] | None = None) -> int:
 
     parser = argparse.ArgumentParser(description=__doc__)
     add_channel_arg(parser)
+    parser.add_argument("--retitle-snapshot", type=Path,
+                        help="write this run's public-video rows for title selection")
     eff_argv = argv if argv is not None else (
         sys.argv[1:] if sys.argv and "metrics_snapshot" in sys.argv[0] else []
     )
     args = parser.parse_args(eff_argv)
+    if args.retitle_snapshot:
+        # A failed run must never leave a previous run's evidence available.
+        args.retitle_snapshot.unlink(missing_ok=True)
     channel_key = apply_channel_env(args.channel)
     if args.channel:
         CONFIG.refresh()
@@ -331,6 +336,11 @@ def main(argv: list[str] | None = None) -> int:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(combined)
+    if args.retitle_snapshot:
+        args.retitle_snapshot.write_text(json.dumps({
+            "channel": channel_key, "observed_at": observed_at.isoformat(timespec="seconds"),
+            "rows": rows,
+        }), encoding="utf-8")
     print(f"stored {len(rows)} public-video rows; retained {len(combined)} rows (30-day window)")
 
     if os.environ.get("GITHUB_STEP_SUMMARY"):

@@ -264,3 +264,47 @@ def test_apply_two_proposals_rechecks_titles_after_each_stamp(tmp_path):
     ledger.write_text(json.dumps(entries))
     assert cli.apply(ledger, published_dir=pub, queue_dir=queue) == [str(first)]
     assert parse_script(second).title == OLD.replace('23:5', '23:6')
+
+
+def test_old_reading_is_not_evidence_of_current_low_views(tmp_path):
+    _receipt(tmp_path, '0500-psalm-23-5')
+    assert _targets(tmp_path, [{'video_id': 'AAAAAAAAAAA', 'snapshot_date': '2026-11-13', 'views': 0}]) == []
+
+
+def test_missing_or_conflicting_current_reading_does_not_fall_back(tmp_path):
+    _receipt(tmp_path, '0500-psalm-23-5')
+    old = {'video_id': 'AAAAAAAAAAA', 'snapshot_date': '2026-11-13', 'views': 0}
+    for current in (None, '', 'bad', -1, 0.5, True):
+        assert _targets(tmp_path, [old, {'video_id': 'AAAAAAAAAAA', 'snapshot_date': TODAY.isoformat(), 'views': current}]) == []
+    rows = _views(AAAAAAAAAAA=0) + _views(AAAAAAAAAAA=10)
+    assert _targets(tmp_path, rows) == []
+
+
+def test_current_run_snapshot_validates_channel_batch_and_age(tmp_path):
+    from datetime import datetime, timezone, timedelta
+    now = datetime(2026, 11, 14, 12, 0, tzinfo=timezone.utc)
+    stamp = now.isoformat(timespec='seconds')
+    row = {'video_id': 'AAAAAAAAAAA', 'snapshot_date': '2026-11-14',
+           'views': 1, 'channel_key': 'prayer7', 'observed_at': stamp}
+    path = tmp_path / 'batch.json'
+    def write(channel='prayer7', observed_at=stamp, rows=None):
+        path.write_text(json.dumps({'channel': channel, 'observed_at': observed_at,
+                                    'rows': [row] if rows is None else rows}))
+    write()
+    assert cli.current_snapshot(path, 'prayer7', now=now) == [row]
+    write(channel='prayer8')
+    assert cli.current_snapshot(path, 'prayer7', now=now) == []
+    write(observed_at=(now-timedelta(days=2)).isoformat())
+    assert cli.current_snapshot(path, 'prayer7', now=now) == []
+    write(rows=[{**row, 'channel_key': 'prayer8'}])
+    assert cli.current_snapshot(path, 'prayer7', now=now) == []
+    write(rows=[])
+    assert cli.current_snapshot(path, 'prayer7', now=now) == []
+    path.unlink()
+    assert cli.current_snapshot(path, 'prayer7', now=now) == []
+
+
+def test_workflow_passes_this_runs_snapshot_to_retitle():
+    workflow = (REPO / '.github/workflows/growth-autopilot.yml').read_text()
+    assert 'scripts/metrics_snapshot.py --channel "${{ matrix.channel }}" --retitle-snapshot /tmp/retitle-snapshot.json' in workflow
+    assert 'scripts/retitle_unwatched.py --channel "${{ matrix.channel }}" --ledger /tmp/retitles.json --snapshot /tmp/retitle-snapshot.json' in workflow

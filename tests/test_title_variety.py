@@ -258,7 +258,7 @@ def test_the_command_reads_the_channels_titles(tmp_path):
                    extra='youtube_video_id: "AAAAAAAAAAA"\nscripture: "Psalm 32:8"\n')
     for number, need in enumerate(WHENS):
         _doc(queue, f"081{number}-q", f"{need}: Psalm 1:{number + 1}", "prayer10", day="")
-    snapshots = [{"video_id": "AAAAAAAAAAA", "views": 0, "snapshot_date": "2026-11-13"}]
+    snapshots = [{"video_id": "AAAAAAAAAAA", "views": 0, "snapshot_date": "2026-11-16"}]
     prompts: list[str] = []
 
     def ask(prompt):
