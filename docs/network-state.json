@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:22:53Z",
+  "generated_at": "2026-12-04T22:24:22Z",
   "monitor_generated_at": "2026-12-04T19:01:49.081740+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1213,
+    "published_total": 1214,
     "published_longform": 386,
-    "published_shorts": 827,
-    "public_total": 1211,
+    "published_shorts": 828,
+    "public_total": 1212,
     "queued_longform": 173,
-    "queued_shorts": 45,
+    "queued_shorts": 44,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 104,
+        "published_total": 105,
         "published_longform": 30,
-        "published_shorts": 74,
+        "published_shorts": 75,
         "thumbnail_pending": 0,
-        "public_total": 104,
+        "public_total": 105,
         "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDEXODUS35V31",
-        "title": "Pray This Exodus 35:31 Prayer for God's Guidance | A Quiet Prayer #Shorts",
+        "id": "SHORT-GUIDEDISAIAH2V3",
+        "title": "Pray This Isaiah 2:3 Prayer for God's Guidance | Wisdom For Every Step #Shorts",
         "format": "short",
-        "youtube_video_id": "OXX_MkKswc4",
-        "watch_url": "https://www.youtube.com/shorts/OXX_MkKswc4",
+        "youtube_video_id": "dE9jmH_hI3g",
+        "watch_url": "https://www.youtube.com/shorts/dE9jmH_hI3g",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T15:14:43Z"
+        "published_at": "2026-12-04T22:23:00Z"
       },
       "next_queued_longform": {
         "id": "0830",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedisaiah2v3",
-        "scripture": "Isaiah 2:3",
+        "short": "short-guidedjeremiah42v3",
+        "scripture": "Jeremiah 42:3",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDISAIAH2V3",
+      "slug": "short-guidedisaiah2v3-guidance-prayer",
+      "file": "short-guidedisaiah2v3-guidance-prayer.md",
+      "title": "Pray This Isaiah 2:3 Prayer for God's Guidance | Wisdom For Every Step #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T22:23:00Z",
+      "youtube_video_id": "dE9jmH_hI3g",
+      "watch_url": "https://www.youtube.com/shorts/dE9jmH_hI3g",
+      "youtu_be_url": "https://youtu.be/dE9jmH_hI3g",
+      "shorts_url": "https://www.youtube.com/shorts/dE9jmH_hI3g",
+      "studio_url": "https://studio.youtube.com/video/dE9jmH_hI3g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dE9jmH_hI3g/hqdefault.jpg",
+      "thumb_text": "SEEK HIS WAYS \u00b7 THE GUIDED PATH",
+      "thumbnail_pending": false,
+      "duration_label": "38s",
+      "words": 629
+    },
     {
       "id": "SHORT-GARDENPSALM103V20",
       "slug": "short-gardenpsalm103v20-thanksgiving-prayer",
@@ -32102,17 +32126,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedisaiah2v3",
-        "file": "0000-short-guidedisaiah2v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 2:3",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedjeremiah42v3",
