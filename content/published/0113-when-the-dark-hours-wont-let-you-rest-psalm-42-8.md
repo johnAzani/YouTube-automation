@@ -1,6 +1,6 @@
 ---
 id: '0113'
-title: "When Sleep Will Not Come: Psalm 42:8 | The Secret Place"
+title: "Singing in the Dark Hours: Psalm 42:8 | The Secret Place"
 slug: when-the-dark-hours-wont-let-you-rest-psalm-42-8
 status: published
 channel: secret-place
@@ -71,12 +71,12 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "When the Dark Hours Won't Let You Rest: Psalm 42:8 | The Secret Place"
+title_before: "When Sleep Will Not Come: Psalm 42:8 | The Secret Place"
 queue_title_fixed_at: "2026-11-23"
 published_on: "2026-11-27"
 published_at: "2026-11-27T13:14:28Z"
 youtube_video_id: "RwGDy-gekEw"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -84,6 +84,8 @@ duration_seconds: 546.89
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
 live_handle: "@SecretPlaceSanctuary"
+retitled_at: "2026-12-04"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Quiet Room and the Midnight Hour
