@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:09:10Z",
+  "generated_at": "2026-12-04T22:09:25Z",
   "monitor_generated_at": "2026-12-04T19:01:49.081740+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1207,
+    "published_total": 1208,
     "published_longform": 386,
-    "published_shorts": 821,
-    "public_total": 1205,
+    "published_shorts": 822,
+    "public_total": 1206,
     "queued_longform": 173,
-    "queued_shorts": 50,
+    "queued_shorts": 49,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 152,
+        "published_total": 153,
         "published_longform": 49,
-        "published_shorts": 103,
+        "published_shorts": 104,
         "thumbnail_pending": 0,
-        "public_total": 151,
+        "public_total": 152,
         "queued_longform": 30,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM141V1",
-        "title": "Say This Psalm 141:1 Prayer for Fresh Start at Sunrise | He Inclines His Ear To You #Shorts",
+        "id": "SHORT-MORNINGPSALM143V1",
+        "title": "Say This Psalm 143:1 Prayer for Fresh Start at Sunrise | The Worry Waiting At Dawn #Shorts",
         "format": "short",
-        "youtube_video_id": "-FekUqAy7rQ",
-        "watch_url": "https://www.youtube.com/shorts/-FekUqAy7rQ",
+        "youtube_video_id": "PVCH4ogPC5Q",
+        "watch_url": "https://www.youtube.com/shorts/PVCH4ogPC5Q",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T14:56:50Z"
+        "published_at": "2026-12-04T22:07:37Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm143v1",
-        "scripture": "Psalm 143:1",
+        "short": "short-morningpsalm59v9",
+        "scripture": "Psalm 59:9-10",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -694,6 +694,30 @@
       "thumbnail_pending": true,
       "duration_label": "48s",
       "words": 626
+    },
+    {
+      "id": "SHORT-MORNINGPSALM143V1",
+      "slug": "short-morningpsalm143v1-sunrise-prayer",
+      "file": "short-morningpsalm143v1-sunrise-prayer.md",
+      "title": "Say This Psalm 143:1 Prayer for Fresh Start at Sunrise | The Worry Waiting At Dawn #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T22:07:37Z",
+      "youtube_video_id": "PVCH4ogPC5Q",
+      "watch_url": "https://www.youtube.com/shorts/PVCH4ogPC5Q",
+      "youtu_be_url": "https://youtu.be/PVCH4ogPC5Q",
+      "shorts_url": "https://www.youtube.com/shorts/PVCH4ogPC5Q",
+      "studio_url": "https://studio.youtube.com/video/PVCH4ogPC5Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PVCH4ogPC5Q/hqdefault.jpg",
+      "thumb_text": "WHEN MORNING COMES \u00b7 AND WORRY WAITS",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 648
     },
     {
       "id": "0956",
@@ -32211,17 +32235,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningpsalm143v1",
-        "file": "0000-short-morningpsalm143v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 143:1",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm59v9",
