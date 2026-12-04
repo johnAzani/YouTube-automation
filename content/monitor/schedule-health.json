@@ -16,6 +16,13 @@
       "workflow": "community.yml"
     },
     {
+      "late_minutes": 216,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-04T10:50:52+00:00",
+      "slot": "2026-12-04T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 171,
       "name": "Keepalive",
       "ran_at": "2026-11-30T06:14:16+00:00",
@@ -23,8 +30,8 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-04T10:50:42.779703+00:00",
-  "last_run_at": "2026-12-04T10:49:50+00:00",
+  "generated_at": "2026-12-04T10:53:36.299397+00:00",
+  "last_run_at": "2026-12-04T10:52:47+00:00",
   "on_time": [
     {
       "late_minutes": 18,
@@ -67,6 +74,13 @@
       "ran_at": "2026-12-04T10:49:50+00:00",
       "slot": "2026-12-04T09:23:00+00:00",
       "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 36,
+      "name": "Produce video",
+      "ran_at": "2026-12-04T10:50:59+00:00",
+      "slot": "2026-12-04T10:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 34,
