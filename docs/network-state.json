@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:16:17Z",
+  "generated_at": "2026-12-04T15:18:07Z",
   "monitor_generated_at": "2026-12-04T15:06:48.859263+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1201,
+    "published_total": 1202,
     "published_longform": 384,
-    "published_shorts": 817,
-    "public_total": 1199,
+    "published_shorts": 818,
+    "public_total": 1200,
     "queued_longform": 175,
-    "queued_shorts": 54,
+    "queued_shorts": 53,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 107,
+        "published_total": 108,
         "published_longform": 30,
-        "published_shorts": 77,
-        "thumbnail_pending": 107,
-        "public_total": 107,
+        "published_shorts": 78,
+        "thumbnail_pending": 108,
+        "public_total": 108,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GARDEN2CHRONICLES29V30",
-        "title": "Pray This 2 Chronicles 29:30 Prayer of Thanksgiving | When Words Fail In Worship #Shorts",
+        "id": "SHORT-GARDENISAIAH61V10",
+        "title": "Pray This Isaiah 61:10-11 Prayer of Thanksgiving | The Thing You Carried #Shorts",
         "format": "short",
-        "youtube_video_id": "P_Y74_o1LaA",
-        "watch_url": "https://www.youtube.com/shorts/P_Y74_o1LaA",
+        "youtube_video_id": "wJDC6v4m_mk",
+        "watch_url": "https://www.youtube.com/shorts/wJDC6v4m_mk",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T11:06:05Z"
+        "published_at": "2026-12-04T15:16:24Z"
       },
       "next_queued_longform": {
         "id": "0730",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenisaiah61v10",
-        "scripture": "Isaiah 61:10-11",
+        "short": "short-gardenpsalm103v20",
+        "scripture": "Psalm 103:20-22",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENISAIAH61V10",
+      "slug": "short-gardenisaiah61v10-thanksgiving-prayer",
+      "file": "short-gardenisaiah61v10-thanksgiving-prayer.md",
+      "title": "Pray This Isaiah 61:10-11 Prayer of Thanksgiving | The Thing You Carried #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T15:16:24Z",
+      "youtube_video_id": "wJDC6v4m_mk",
+      "watch_url": "https://www.youtube.com/shorts/wJDC6v4m_mk",
+      "youtu_be_url": "https://youtu.be/wJDC6v4m_mk",
+      "shorts_url": "https://www.youtube.com/shorts/wJDC6v4m_mk",
+      "studio_url": "https://studio.youtube.com/video/wJDC6v4m_mk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wJDC6v4m_mk/hqdefault.jpg",
+      "thumb_text": "THE GARMENTS \u00b7 OF SALVATION",
+      "thumbnail_pending": true,
+      "duration_label": "58s",
+      "words": 679
+    },
     {
       "id": "SHORT-GUIDEDEXODUS35V31",
       "slug": "short-guidedexodus35v31-guidance-prayer",
@@ -31818,17 +31842,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenisaiah61v10",
-        "file": "0000-short-gardenisaiah61v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 61:10-11",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm103v20",
