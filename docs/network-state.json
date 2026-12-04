@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:51:18Z",
+  "generated_at": "2026-12-04T02:52:55Z",
   "monitor_generated_at": "2026-12-04T02:43:52.106583+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1165,
+    "published_total": 1166,
     "published_longform": 377,
-    "published_shorts": 788,
-    "public_total": 1163,
+    "published_shorts": 789,
+    "public_total": 1164,
     "queued_longform": 182,
-    "queued_shorts": 23,
+    "queued_shorts": 24,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -625,23 +625,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 99,
+        "published_total": 100,
         "published_longform": 29,
-        "published_shorts": 70,
+        "published_shorts": 71,
         "thumbnail_pending": 0,
-        "public_total": 99,
+        "public_total": 100,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPSALM85V13",
-        "title": "Pray This Psalm 85:13 Prayer for God's Guidance | When The Way Ahead Is Foggy #Shorts",
+        "id": "SHORT-GUIDEDJAMES3V13",
+        "title": "Pray This James 3:13 Prayer for God's Guidance | The Urge To Win The Argument #Shorts",
         "format": "short",
-        "youtube_video_id": "Cc-tACUqk-I",
-        "watch_url": "https://www.youtube.com/shorts/Cc-tACUqk-I",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T20:21:17Z"
+        "youtube_video_id": "TlZYm0HRgsY",
+        "watch_url": "https://www.youtube.com/shorts/TlZYm0HRgsY",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T02:51:40Z"
       },
       "next_queued_longform": {
         "id": "0829",
@@ -650,8 +650,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedpsalm18v32",
-        "scripture": "Psalm 18:32",
+        "short": "short-guidedproverbs9v10",
+        "scripture": "Proverbs 9:10",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDJAMES3V13",
+      "slug": "short-guidedjames3v13-guidance-prayer",
+      "file": "short-guidedjames3v13-guidance-prayer.md",
+      "title": "Pray This James 3:13 Prayer for God's Guidance | The Urge To Win The Argument #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T02:51:40Z",
+      "youtube_video_id": "TlZYm0HRgsY",
+      "watch_url": "https://www.youtube.com/shorts/TlZYm0HRgsY",
+      "youtu_be_url": "https://youtu.be/TlZYm0HRgsY",
+      "shorts_url": "https://www.youtube.com/shorts/TlZYm0HRgsY",
+      "studio_url": "https://studio.youtube.com/video/TlZYm0HRgsY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TlZYm0HRgsY/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FEEL URGE \u00b7 TO WIN EVERY",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 625
+    },
     {
       "id": "SHORT-GARDENPSALM57V7",
       "slug": "short-gardenpsalm57v7-thanksgiving-prayer",
@@ -31022,6 +31046,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-guidedproverbs9v10",
+        "file": "0000-short-guidedproverbs9v10.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 9:10",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
       },
       {
         "short": "short-healingmark1v40",
