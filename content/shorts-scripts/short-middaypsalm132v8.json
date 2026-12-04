@@ -1,0 +1,334 @@
+{
+  "key": "short-middaypsalm132v8",
+  "channel": "prayer3",
+  "psalm": 132,
+  "title": [
+    "ARISE O LORD",
+    "INTO THY REST"
+  ],
+  "poster": [
+    "THE WEIGHT OF THIS HOUR",
+    "A QUIET MIDDAY PRAYER",
+    "SEEKING HIS PRESENCE",
+    "THE MIDDAY WATCH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "sunlight streaming through quiet office window noon",
+    "open book on wooden desk warm midday light",
+    "calm empty church pew shaft of light",
+    "peaceful desert landscape under high midday sun",
+    "quiet empty room with shadow from window blinds",
+    "high noon sun over still countryside field",
+    "dust motes dancing in warm midday beam indoors",
+    "gentle breeze moving tall grass at noon"
+  ],
+  "scenes": [
+    {
+      "a": "That sharp pressure in your chest",
+      "img": "short-middaypsalm132v8-scene-01.jpg",
+      "kicker": "THE HEAVY HOUR",
+      "sub": "THAT SHARP PRESSURE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "needs somewhere to go before the afternoon wears you down any further.",
+      "img": "short-middaypsalm132v8-scene-02.jpg",
+      "kicker": "RELEASE THE WEIGHT",
+      "sub": "BEFORE THE DAY WEARS ON",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "You have tried to steady yourself all morning, carrying things you were never meant to hold alone.",
+      "img": "short-middaypsalm132v8-scene-03.jpg",
+      "kicker": "STEADY YOURSELF",
+      "sub": "CARRYING TOO MUCH ALONE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let us bring that weariness straight to the Lord right now in the middle of this busy day.",
+      "img": "short-middaypsalm132v8-scene-04.jpg",
+      "kicker": "BRING YOUR WEARINESS",
+      "sub": "RIGHT IN THE MIDDLE OF TODAY",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Arise, O LORD, into thy rest; thou, and the ark of thy strength.",
+      "img": "short-middaypsalm132v8-scene-05.jpg",
+      "kicker": "PSALM 132 EIGHT",
+      "sub": "HIS STRENGTH AND REST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, enter this room where I sit and settle the anxious racing in my mind.",
+      "img": "short-middaypsalm132v8-scene-06.jpg",
+      "kicker": "SETTLE THE ANXIETY",
+      "sub": "ENTER THIS QUIET ROOM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Bring your holy quiet into the noise of my afternoon and be my dwelling place.",
+      "img": "short-middaypsalm132v8-scene-07.jpg",
+      "kicker": "HOLY QUIET",
+      "sub": "BE MY DWELLING PLACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. That sharp pressure in your chest.",
+      "img": "short-middaypsalm132v8-scene-08.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "AMEN AND PAUSE AGAIN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sharp pressure in your chest"
+    ],
+    [
+      3,
+      8,
+      "needs somewhere to go before the afternoon wears you down any further."
+    ],
+    [
+      8,
+      17,
+      "You have tried to steady yourself all morning, carrying things you were never meant to hold alone."
+    ],
+    [
+      17,
+      25,
+      "Let us bring that weariness straight to the Lord right now in the middle of this busy day."
+    ],
+    [
+      25,
+      34,
+      "Arise, O LORD, into thy rest; thou, and the ark of thy strength."
+    ],
+    [
+      34,
+      43,
+      "Lord, enter this room where I sit and settle the anxious racing in my mind."
+    ],
+    [
+      43,
+      52,
+      "Bring your holy quiet into the noise of my afternoon and be my dwelling place."
+    ],
+    [
+      52,
+      58,
+      "Amen. That sharp pressure in your chest."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SHARP",
+        "PRESSURE IN",
+        "YOUR CHEST"
+      ],
+      "CHEST",
+      "PSALM 132 : 8"
+    ],
+    [
+      3,
+      8,
+      [
+        "NEEDS SOMEWHERE TO GO",
+        "BEFORE THE AFTERNOON",
+        "WEARS YOU DOWN"
+      ],
+      "WEARS",
+      "PSALM 132 : 8"
+    ],
+    [
+      8,
+      17,
+      [
+        "YOU TRIED TO STEADY",
+        "YOURSELF ALL MORNING",
+        "CARRYING TOO MUCH ALONE"
+      ],
+      "ALONE",
+      "PSALM 132 : 8"
+    ],
+    [
+      17,
+      25,
+      [
+        "BRING THAT WEARINESS",
+        "STRAIGHT TO THE LORD",
+        "IN THIS BUSY DAY"
+      ],
+      "LORD",
+      "PSALM 132 : 8"
+    ],
+    [
+      25,
+      34,
+      [
+        "ARISE O LORD",
+        "INTO THY REST",
+        "ARK OF THY STRENGTH"
+      ],
+      "REST",
+      "PSALM 132 : 8"
+    ],
+    [
+      34,
+      43,
+      [
+        "ENTER THIS ROOM",
+        "AND SETTLE THE",
+        "ANXIOUS RACING"
+      ],
+      "SETTLE",
+      "PSALM 132 : 8"
+    ],
+    [
+      43,
+      52,
+      [
+        "BRING YOUR HOLY QUIET",
+        "INTO THE NOISE",
+        "BE MY DWELLING PLACE"
+      ],
+      "QUIET",
+      "PSALM 132 : 8"
+    ],
+    [
+      52,
+      58,
+      [
+        "AMEN",
+        "THAT SHARP PRESSURE",
+        "IN YOUR CHEST"
+      ],
+      "AMEN",
+      "PSALM 132 : 8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sharp pressure in your chest",
+      "kind": "phrase",
+      "words": [
+        "SHARP",
+        "PRESSURE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "needs somewhere to go before the afternoon wears you down any further.",
+      "kind": "phrase",
+      "words": [
+        "SOMEWHERE",
+        "TO GO"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You have tried to steady yourself all morning, carrying things you were never meant to hold alone.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "YOURSELF"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let us bring that weariness straight to the Lord right now in the middle of this busy day.",
+      "kind": "phrase",
+      "words": [
+        "BRING",
+        "WEARINESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Arise, O LORD, into thy rest; thou, and the ark of thy strength.",
+      "kind": "phrase",
+      "words": [
+        "ARISE",
+        "REST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, enter this room where I sit and settle the anxious racing in my mind.",
+      "kind": "phrase",
+      "words": [
+        "ENTER",
+        "THIS ROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Bring your holy quiet into the noise of my afternoon and be my dwelling place.",
+      "kind": "phrase",
+      "words": [
+        "HOLY",
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That sharp pressure in your chest.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "PRESSURE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 132:8"
+}

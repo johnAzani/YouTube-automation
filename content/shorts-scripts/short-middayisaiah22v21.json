@@ -1,0 +1,258 @@
+{
+  "key": "short-middayisaiah22v21",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "CLOTHED IN STRENGTH",
+    "THE MIDDAY WATCH"
+  ],
+  "poster": [
+    "MIDDAY PRAYER",
+    "ISAIAH 22:21",
+    "REST IN HIS STRENGTH",
+    "THE MIDDAY WATCH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "midday sun shining through a high chapel window",
+    "quiet wooden desk with warm afternoon light",
+    "vast open landscape under a bright noon sky",
+    "sunlight streaming across an empty stone hallway",
+    "peaceful shadows lengthening on a quiet room wall",
+    "golden midday light resting on a simple chair"
+  ],
+  "scenes": [
+    {
+      "a": "That sudden weight on your shoulders.",
+      "img": "short-middayisaiah22v21-scene-01.jpg",
+      "kicker": "THE HEAVY HOUR",
+      "sub": "THE WEIGHT YOU CARRY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It can make the middle of the day feel entirely too long.",
+      "img": "short-middayisaiah22v21-scene-02.jpg",
+      "kicker": "MIDDAY BURDEN",
+      "sub": "WHEN STRENGTH FADES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Yet Scripture turns our eyes toward an unshakeable provision in Isaiah twenty-two twenty-one:",
+      "img": "short-middayisaiah22v21-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "ISAIAH 22:21",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And I will clothe him with thy robe, and strengthen him with thy girdle, and I will commit thy government into his hand: and he shall be a father to the inhabitants of Jerusalem, and to the house of Judah.",
+      "img": "short-middayisaiah22v21-scene-04.jpg",
+      "kicker": "HIS ROBE",
+      "sub": "STRENGTHENED AT NOON",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, when our own capability ends, clothe us in your enduring strength today.",
+      "img": "short-middayisaiah22v21-scene-05.jpg",
+      "kicker": "OUR PRAYER",
+      "sub": "ENDURING GRACE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Let Your steadfast care sustain us until this weary day is done.",
+      "img": "short-middayisaiah22v21-scene-06.jpg",
+      "kicker": "REST NOW",
+      "sub": "THAT SUDDEN WEIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sudden weight on your shoulders."
+    ],
+    [
+      3,
+      7,
+      "It can make the middle of the day feel entirely too long."
+    ],
+    [
+      7,
+      12,
+      "Yet Scripture turns our eyes toward an unshakeable provision in Isaiah twenty-two twenty-one:"
+    ],
+    [
+      12,
+      25,
+      "And I will clothe him with thy robe, and strengthen him with thy girdle, and I will commit thy government into his hand: and he shall be a father to the inhabitants of Jerusalem, and to the house of Judah."
+    ],
+    [
+      25,
+      32,
+      "Father, when our own capability ends, clothe us in your enduring strength today."
+    ],
+    [
+      32,
+      38,
+      "Let Your steadfast care sustain us until this weary day is done."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SUDDEN",
+        "WEIGHT ON",
+        "YOUR SHOULDERS."
+      ],
+      "WEIGHT",
+      "ISAIAH 22:21"
+    ],
+    [
+      3,
+      7,
+      [
+        "IT CAN MAKE",
+        "THE MIDDLE",
+        "OF THE DAY"
+      ],
+      "MIDDLE",
+      "ISAIAH 22:21"
+    ],
+    [
+      7,
+      12,
+      [
+        "YET SCRIPTURE TURNS",
+        "OUR EYES TOWARD",
+        "AN UNSHAKEABLE PROVISION"
+      ],
+      "PROVISION",
+      "ISAIAH 22:21"
+    ],
+    [
+      12,
+      25,
+      [
+        "I WILL CLOTHE",
+        "HIM WITH THY",
+        "ROBE AND STRENGTHEN"
+      ],
+      "ROBE",
+      "ISAIAH 22:21"
+    ],
+    [
+      25,
+      32,
+      [
+        "FATHER WHEN OUR",
+        "OWN CAPABILITY ENDS",
+        "CLOTHE US TODAY"
+      ],
+      "STRENGTH",
+      "ISAIAH 22:21"
+    ],
+    [
+      32,
+      38,
+      [
+        "LET YOUR CARE",
+        "SUSTAIN US UNTIL",
+        "THIS WEARY DAY"
+      ],
+      "SUSTAIN",
+      "ISAIAH 22:21"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sudden weight on your shoulders.",
+      "kind": "phrase",
+      "words": [
+        "SUDDEN",
+        "WEIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "It can make the middle of the day feel entirely too long.",
+      "kind": "phrase",
+      "words": [
+        "MIDDLE",
+        "LONG"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Yet Scripture turns our eyes toward an unshakeable provision in Isaiah twenty-two twenty-one:",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "PROVISION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And I will clothe him with thy robe, and strengthen him with thy girdle, and I will commit thy government into his hand: and he shall be a father to the inhabitants of Jerusalem, and to the house of Judah.",
+      "kind": "phrase",
+      "words": [
+        "CLOTHE",
+        "STRENGTHEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, when our own capability ends, clothe us in your enduring strength today.",
+      "kind": "phrase",
+      "words": [
+        "CAPABILITY",
+        "STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let Your steadfast care sustain us until this weary day is done.",
+      "kind": "phrase",
+      "words": [
+        "STEADFAST",
+        "CARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 22:21"
+}

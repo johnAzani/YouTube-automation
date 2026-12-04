@@ -1,0 +1,264 @@
+{
+  "key": "short-middayproverbs11v28",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "HOLDING TIGHT",
+    "TO WEALTH"
+  ],
+  "poster": [
+    "THE MIDDAY WATCH",
+    "PROVERBS 11:28",
+    "WHEN RICHES FAIL",
+    "PAUSE AND PRAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "midday sun shining through office window onto wooden desk",
+    "hand holding ledger paper next to calculator at desk",
+    "bright sun shining on green tree branches against clear sky",
+    "dry autumn leaf falling in midday light",
+    "vibrant green leafy branch bathed in warm sunlight",
+    "quiet room bathed in bright noon sunlight"
+  ],
+  "scenes": [
+    {
+      "a": "You are checking your numbers again this noon.",
+      "img": "short-middayproverbs11v28-scene-01.jpg",
+      "kicker": "CHECKING NUMBERS",
+      "sub": "THE WEIGHT OF MIDDAY BALANCES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You clutch what you have earned, holding tightly to balance sheets and bank accounts for safety.",
+      "img": "short-middayproverbs11v28-scene-02.jpg",
+      "kicker": "HOLDING TIGHT",
+      "sub": "TRUSTING IN TEMPORARY GAIN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear God's word: He that trusteth in his riches shall fall; but the righteous shall flourish as a branch.",
+      "img": "short-middayproverbs11v28-scene-03.jpg",
+      "kicker": "PROVERBS 11:28",
+      "sub": "THE WORD OF TRUTH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, we confess how quickly we rely on what we accumulate. When our security rests on money, our spirit grows dry and frail.",
+      "img": "short-middayproverbs11v28-scene-04.jpg",
+      "kicker": "DRY CONFIDENCE",
+      "sub": "CONFESSING OUR FRAGILE SECURITY",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Root us today in your unfailing grace. Teach us to loosen our grip on earthly gain and plant our heart in your steady care.",
+      "img": "short-middayproverbs11v28-scene-05.jpg",
+      "kicker": "UNFAILING GRACE",
+      "sub": "LOOSENING OUR GRIP",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "May we bloom like a living branch under your noon sun. Amen. You are checking your numbers again.",
+      "img": "short-middayproverbs11v28-scene-06.jpg",
+      "kicker": "FLOURISHING BRANCH",
+      "sub": "PLANTED IN HIS PROMISE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You are checking your numbers again this noon."
+    ],
+    [
+      3,
+      9,
+      "You clutch what you have earned, holding tightly to balance sheets and bank accounts for safety."
+    ],
+    [
+      9,
+      16,
+      "Hear God's word: He that trusteth in his riches shall fall; but the righteous shall flourish as a branch."
+    ],
+    [
+      16,
+      24,
+      "Lord, we confess how quickly we rely on what we accumulate. When our security rests on money, our spirit grows dry and frail."
+    ],
+    [
+      24,
+      32,
+      "Root us today in your unfailing grace. Teach us to loosen our grip on earthly gain and plant our heart in your steady care."
+    ],
+    [
+      32,
+      40,
+      "May we bloom like a living branch under your noon sun. Amen. You are checking your numbers again."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU ARE CHECKING",
+        "YOUR NUMBERS AGAIN"
+      ],
+      [
+        "NUMBERS"
+      ],
+      "PROVERBS 11:28"
+    ],
+    [
+      3,
+      9,
+      [
+        "HOLDING TIGHTLY TO",
+        "BANK ACCOUNTS"
+      ],
+      [
+        "ACCOUNTS"
+      ],
+      "PROVERBS 11:28"
+    ],
+    [
+      9,
+      16,
+      [
+        "RICHES SHALL FALL",
+        "RIGHTEOUS SHALL FLOURISH"
+      ],
+      [
+        "FLOURISH"
+      ],
+      "PROVERBS 11:28"
+    ],
+    [
+      16,
+      24,
+      [
+        "RELYING ON ACCUMULATION",
+        "SPIRIT GROWS DRY"
+      ],
+      [
+        "ACCUMULATE"
+      ],
+      "PROVERBS 11:28"
+    ],
+    [
+      24,
+      32,
+      [
+        "LOOSEN OUR GRIP ON",
+        "EARTHLY GAIN"
+      ],
+      [
+        "LOOSEN"
+      ],
+      "PROVERBS 11:28"
+    ],
+    [
+      32,
+      40,
+      [
+        "BLOOM LIKE A",
+        "LIVING BRANCH"
+      ],
+      [
+        "BRANCH"
+      ],
+      "PROVERBS 11:28"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You are checking your numbers again this noon.",
+      "kind": "phrase",
+      "words": [
+        "CHECKING",
+        "NUMBERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You clutch what you have earned, holding tightly to balance sheets and bank accounts for safety.",
+      "kind": "phrase",
+      "words": [
+        "BALANCE",
+        "SAFETY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear God's word: He that trusteth in his riches shall fall; but the righteous shall flourish as a branch.",
+      "kind": "phrase",
+      "words": [
+        "RICHES",
+        "FLOURISH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we confess how quickly we rely on what we accumulate. When our security rests on money, our spirit grows dry and frail.",
+      "kind": "phrase",
+      "words": [
+        "SECURITY",
+        "DRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Root us today in your unfailing grace. Teach us to loosen our grip on earthly gain and plant our heart in your steady care.",
+      "kind": "phrase",
+      "words": [
+        "LOOSEN",
+        "STEADY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "May we bloom like a living branch under your noon sun. Amen. You are checking your numbers again.",
+      "kind": "phrase",
+      "words": [
+        "BLOOM",
+        "BRANCH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Proverbs 11:28"
+}
