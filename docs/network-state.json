@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:13:48Z",
+  "generated_at": "2026-12-04T03:46:59Z",
   "monitor_generated_at": "2026-12-04T02:43:52.106583+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1168,
-    "published_longform": 378,
-    "published_shorts": 790,
-    "public_total": 1166,
-    "queued_longform": 181,
-    "queued_shorts": 24,
+    "published_total": 1170,
+    "published_longform": 379,
+    "published_shorts": 791,
+    "public_total": 1168,
+    "queued_longform": 180,
+    "queued_shorts": 23,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -237,33 +237,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 121,
-        "published_longform": 41,
-        "published_shorts": 80,
-        "thumbnail_pending": 120,
-        "public_total": 121,
-        "queued_longform": 12,
+        "published_total": 123,
+        "published_longform": 42,
+        "published_shorts": 81,
+        "thumbnail_pending": 122,
+        "public_total": 123,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJOSHUA1V6",
-        "title": "Pray This Joshua 1:6 Midnight Prayer | A Short Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "m7rt7xBliTg",
-        "watch_url": "https://www.youtube.com/shorts/m7rt7xBliTg",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T19:57:05Z"
-      },
-      "next_queued_longform": {
         "id": "0241",
         "title": "Finding Calm in Sudden Fear: Acts 27:23-25 | The Midnight Watch",
-        "words": 1640,
+        "format": "longform",
+        "youtube_video_id": "qMQJDtg3_cw",
+        "watch_url": "https://youtu.be/qMQJDtg3_cw",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T03:45:41Z"
+      },
+      "next_queued_longform": {
+        "id": "0242",
+        "title": "When Unseen Dangers Surround You: Daniel 6:19-22 | The Midnight Watch",
+        "words": 1536,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightluke6v12",
-        "scripture": "Luke 6:12",
+        "short": "short-midnightpsalm90v4",
+        "scripture": "Psalm 90:4",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -458,7 +458,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 0,
         "total_longform_videos": 20,
         "top_themes": [
@@ -516,13 +516,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 0,
         "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 15,
+            "videos": 14,
             "top_scripture": ""
           },
           {
@@ -584,18 +584,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 0,
         "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 14,
-            "top_scripture": ""
-          },
-          {
-            "theme": "daily_guidance_wisdom",
-            "videos": 1,
+            "videos": 15,
             "top_scripture": ""
           },
           {
@@ -652,7 +647,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "measured_longform_videos": 0,
         "total_longform_videos": 16,
         "top_themes": [
@@ -676,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0241",
+      "slug": "when-the-storm-hits-the-fourth-watch-acts-27-23-25",
+      "file": "0241-when-the-storm-hits-the-fourth-watch-acts-27-23-25.md",
+      "title": "Finding Calm in Sudden Fear: Acts 27:23-25 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T03:45:41Z",
+      "youtube_video_id": "qMQJDtg3_cw",
+      "watch_url": "https://youtu.be/qMQJDtg3_cw",
+      "youtu_be_url": "https://youtu.be/qMQJDtg3_cw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qMQJDtg3_cw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qMQJDtg3_cw/hqdefault.jpg",
+      "thumb_text": "FEAR NOT TONIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "10m 45s",
+      "words": 1640
+    },
     {
       "id": "0638",
       "slug": "greater-is-he-that-is-in-you-1-john-4-4",
@@ -843,6 +862,30 @@
       "thumbnail_pending": false,
       "duration_label": "53s",
       "words": 656
+    },
+    {
+      "id": "SHORT-MIDNIGHTLUKE6V12",
+      "slug": "short-midnightluke6v12-midnight-prayer",
+      "file": "short-midnightluke6v12-midnight-prayer.md",
+      "title": "Pray This Luke 6:12 Midnight Prayer | Hearing His Voice #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T02:33:47Z",
+      "youtube_video_id": "FoUy2K5N9Uc",
+      "watch_url": "https://www.youtube.com/shorts/FoUy2K5N9Uc",
+      "youtu_be_url": "https://youtu.be/FoUy2K5N9Uc",
+      "shorts_url": "https://www.youtube.com/shorts/FoUy2K5N9Uc",
+      "studio_url": "https://studio.youtube.com/video/FoUy2K5N9Uc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FoUy2K5N9Uc/hqdefault.jpg",
+      "thumb_text": "A QUIET MOUNTAIN \u00b7 A LONELY VIGIL",
+      "thumbnail_pending": true,
+      "duration_label": "44s",
+      "words": 621
     },
     {
       "id": "SHORT-FAMILYGENESIS17V7",
@@ -7088,7 +7131,7 @@
       "id": "0719",
       "slug": "thanksgiving-worship-when-your-soul-is-thirsty-psalm-63-3-4",
       "file": "0719-thanksgiving-worship-when-your-soul-is-thirsty-psalm-63-3-4.md",
-      "title": "Thanksgiving Worship When Your Soul Is Thirsty: Psalm 63:3-4",
+      "title": "When Your Soul Is Dry: Psalm 63:3-4 | The Praise Garden",
       "channel": "prayer9",
       "channel_name": "The Praise Garden",
       "channel_handle": "@ThePraiseGardenDaily",
@@ -8672,7 +8715,7 @@
       "id": "0624",
       "slug": "when-you-stand-firm-in-the-storm-psalm-62-6-7",
       "file": "0624-when-you-stand-firm-in-the-storm-psalm-62-6-7.md",
-      "title": "When You Stand Firm in the Storm: Psalm 62:6-7 | The Covenant Shield",
+      "title": "Solid Footing in Sudden Storms: Psalm 62:6-7 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -28972,19 +29015,6 @@
         "words": 1264
       },
       {
-        "id": "0241",
-        "slug": "when-the-storm-hits-the-fourth-watch-acts-27-23-25",
-        "file": "0241-when-the-storm-hits-the-fourth-watch-acts-27-23-25.md",
-        "title": "Finding Calm in Sudden Fear: Acts 27:23-25 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1640
-      },
-      {
         "id": "0242",
         "slug": "when-unseen-dangers-surround-you-daniel-6-19-22",
         "file": "0242-when-unseen-dangers-surround-you-daniel-6-19-22.md",
@@ -29976,7 +30006,7 @@
         "id": "0835",
         "slug": "prayer-for-peace-jeremiah-29-11",
         "file": "0835-prayer-for-peace-jeremiah-29-11.md",
-        "title": "When You Fear the Future: Jeremiah 29:11 | The Guided Path",
+        "title": "Peace for an Uncertain Tomorrow: Jeremiah 29:11 | The Guided Path",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
@@ -31153,17 +31183,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightluke6v12",
-        "file": "0000-short-midnightluke6v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 6:12",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightpsalm90v4",
