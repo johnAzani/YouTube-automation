@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:02:10Z",
+  "generated_at": "2026-12-04T07:02:25Z",
   "monitor_generated_at": "2026-12-04T04:35:38.929198+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1173,
+    "published_total": 1174,
     "published_longform": 379,
-    "published_shorts": 794,
-    "public_total": 1171,
+    "published_shorts": 795,
+    "public_total": 1172,
     "queued_longform": 180,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 109,
+        "published_total": 110,
         "published_longform": 37,
-        "published_shorts": 72,
-        "thumbnail_pending": 109,
-        "public_total": 109,
+        "published_shorts": 73,
+        "thumbnail_pending": 110,
+        "public_total": 110,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-FAMILYGENESIS17V7",
-        "title": "Pray This Genesis 17:7 Family Prayer Over Your Home | Across Every Generation #Shorts",
+        "id": "SHORT-FAMILY1CHRONICLES13V14",
+        "title": "Pray This 1 Chronicles 13:14 Family Prayer Over Your Home | Quiet Worries Tonight #Shorts",
         "format": "short",
-        "youtube_video_id": "XjzrpDLLhik",
-        "watch_url": "https://www.youtube.com/shorts/XjzrpDLLhik",
+        "youtube_video_id": "lkkIe7yhMLM",
+        "watch_url": "https://www.youtube.com/shorts/lkkIe7yhMLM",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T02:30:29Z"
+        "published_at": "2026-12-04T07:00:51Z"
       },
       "next_queued_longform": {
         "id": "0337",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family1chronicles13v14",
-        "scripture": "1 Chronicles 13:14",
+        "short": "short-family1chronicles17v27",
+        "scripture": "1 Chronicles 17:27",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILY1CHRONICLES13V14",
+      "slug": "short-family1chronicles13v14-household-prayer",
+      "file": "short-family1chronicles13v14-household-prayer.md",
+      "title": "Pray This 1 Chronicles 13:14 Family Prayer Over Your Home | Quiet Worries Tonight #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T07:00:51Z",
+      "youtube_video_id": "lkkIe7yhMLM",
+      "watch_url": "https://www.youtube.com/shorts/lkkIe7yhMLM",
+      "youtu_be_url": "https://youtu.be/lkkIe7yhMLM",
+      "shorts_url": "https://www.youtube.com/shorts/lkkIe7yhMLM",
+      "studio_url": "https://studio.youtube.com/video/lkkIe7yhMLM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lkkIe7yhMLM/hqdefault.jpg",
+      "thumb_text": "BLESSING THE \u00b7 HOUSEHOLD",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 661
+    },
     {
       "id": "SHORT-2CORINTHIANS13V11",
       "slug": "short-2corinthians13v11-pre-sleep-prayer",
@@ -31200,17 +31224,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-family1chronicles13v14",
-        "file": "0000-short-family1chronicles13v14.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 13:14",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-family1chronicles17v27",
