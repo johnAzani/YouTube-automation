@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:08:00Z",
+  "generated_at": "2026-12-04T11:09:13Z",
   "monitor_generated_at": "2026-12-04T10:59:37.172893+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1189,
+    "published_total": 1190,
     "published_longform": 382,
-    "published_shorts": 807,
-    "public_total": 1187,
+    "published_shorts": 808,
+    "public_total": 1188,
     "queued_longform": 177,
-    "queued_shorts": 64,
+    "queued_shorts": 63,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 106,
+        "published_total": 107,
         "published_longform": 35,
-        "published_shorts": 71,
+        "published_shorts": 72,
         "thumbnail_pending": 0,
-        "public_total": 106,
+        "public_total": 107,
         "queued_longform": 16,
         "queued_other": 6,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-SHIELDDANIEL3V16",
-        "title": "Pray This Daniel 3:16-18 Prayer for Divine Protection | Delivered From Threats #Shorts",
+        "id": "SHORT-SHIELDISAIAH31V5",
+        "title": "Pray This Isaiah 31:5 Prayer for Divine Protection | Your Home #Shorts",
         "format": "short",
-        "youtube_video_id": "zLG8_iIOnlg",
-        "watch_url": "https://www.youtube.com/shorts/zLG8_iIOnlg",
+        "youtube_video_id": "zeter-yimaY",
+        "watch_url": "https://www.youtube.com/shorts/zeter-yimaY",
         "published_on": "2026-12-04",
-        "published_at": "2026-12-04T07:08:20Z"
+        "published_at": "2026-12-04T11:08:00Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldisaiah31v5",
-        "scripture": "Isaiah 31:5",
+        "short": "short-shieldjeremiah39v17",
+        "scripture": "Jeremiah 39:17-18",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDISAIAH31V5",
+      "slug": "short-shieldisaiah31v5-protection-prayer",
+      "file": "short-shieldisaiah31v5-protection-prayer.md",
+      "title": "Pray This Isaiah 31:5 Prayer for Divine Protection | Your Home #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T11:08:00Z",
+      "youtube_video_id": "zeter-yimaY",
+      "watch_url": "https://www.youtube.com/shorts/zeter-yimaY",
+      "youtu_be_url": "https://youtu.be/zeter-yimaY",
+      "shorts_url": "https://www.youtube.com/shorts/zeter-yimaY",
+      "studio_url": "https://studio.youtube.com/video/zeter-yimaY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zeter-yimaY/hqdefault.jpg",
+      "thumb_text": "AS BIRDS FLYING \u00b7 GOD WILL DEFEND",
+      "thumbnail_pending": false,
+      "duration_label": "58s",
+      "words": 625
+    },
     {
       "id": "SHORT-HEALINGLAMENTATIONS2V13",
       "slug": "short-healinglamentations2v13-restoration-prayer",
@@ -32040,17 +32064,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldisaiah31v5",
-        "file": "0000-short-shieldisaiah31v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 31:5",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldjeremiah39v17",
