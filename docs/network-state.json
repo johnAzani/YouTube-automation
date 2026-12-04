@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:36:10Z",
+  "generated_at": "2026-12-04T02:38:16Z",
   "monitor_generated_at": "2026-12-04T02:34:43.287281+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1161,
+    "published_total": 1162,
     "published_longform": 377,
-    "published_shorts": 784,
-    "public_total": 1159,
+    "published_shorts": 785,
+    "public_total": 1160,
     "queued_longform": 182,
-    "queued_shorts": 24,
+    "queued_shorts": 23,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 107,
+        "published_total": 108,
         "published_longform": 37,
-        "published_shorts": 70,
+        "published_shorts": 71,
         "thumbnail_pending": 0,
-        "public_total": 107,
+        "public_total": 108,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPSALM65V9",
-        "title": "Pray This Psalm 65:9-10 Prayer for Open Doors & Provision | That Dry Field Before You #Shorts",
+        "id": "SHORT-PROVISIONISAIAH30V23",
+        "title": "Pray This Isaiah 30:23 Prayer for Open Doors & Provision | Still Here In The Waiting #Shorts",
         "format": "short",
-        "youtube_video_id": "FhY6GS6N1I8",
-        "watch_url": "https://www.youtube.com/shorts/FhY6GS6N1I8",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T20:08:32Z"
+        "youtube_video_id": "4nlg-yTucAY",
+        "watch_url": "https://www.youtube.com/shorts/4nlg-yTucAY",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T02:37:01Z"
       },
       "next_queued_longform": {
         "id": "0537",
@@ -456,8 +456,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionisaiah30v23",
-        "scripture": "Isaiah 30:23",
+        "short": "short-provisionproverbs28v19",
+        "scripture": "Proverbs 28:19-20",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONISAIAH30V23",
+      "slug": "short-provisionisaiah30v23-stewardship-prayer",
+      "file": "short-provisionisaiah30v23-stewardship-prayer.md",
+      "title": "Pray This Isaiah 30:23 Prayer for Open Doors & Provision | Still Here In The Waiting #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T02:37:01Z",
+      "youtube_video_id": "4nlg-yTucAY",
+      "watch_url": "https://www.youtube.com/shorts/4nlg-yTucAY",
+      "youtu_be_url": "https://youtu.be/4nlg-yTucAY",
+      "shorts_url": "https://www.youtube.com/shorts/4nlg-yTucAY",
+      "studio_url": "https://studio.youtube.com/video/4nlg-yTucAY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4nlg-yTucAY/hqdefault.jpg",
+      "thumb_text": "THE RAIN OF THY SEED \u00b7 FAT AND PLENTEOUS",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 656
+    },
     {
       "id": "SHORT-FAMILYGENESIS17V7",
       "slug": "short-familygenesis17v7-household-prayer",
@@ -31146,17 +31170,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-provisionisaiah30v23",
-        "file": "1089-short-provisionisaiah30v23.yml",
-        "companion_longform_id": "1089",
-        "scripture": "Isaiah 30:23",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionproverbs28v19",
