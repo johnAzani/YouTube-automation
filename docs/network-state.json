@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:31:30Z",
+  "generated_at": "2026-12-04T02:31:39Z",
   "monitor_generated_at": "2026-12-04T02:24:26.882648+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1160,
+    "published_total": 1161,
     "published_longform": 377,
-    "published_shorts": 783,
-    "public_total": 1158,
+    "published_shorts": 784,
+    "public_total": 1159,
     "queued_longform": 182,
     "queued_shorts": 24,
     "automations_ok": 15,
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 108,
+        "published_total": 109,
         "published_longform": 37,
-        "published_shorts": 71,
-        "thumbnail_pending": 108,
-        "public_total": 108,
+        "published_shorts": 72,
+        "thumbnail_pending": 109,
+        "public_total": 109,
         "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-FAMILYMATTHEW18V10",
-        "title": "Pray This Matthew 18:10 Family Prayer Over Your Home | A Short Prayer #Shorts",
+        "id": "SHORT-FAMILYGENESIS17V7",
+        "title": "Pray This Genesis 17:7 Family Prayer Over Your Home | Across Every Generation #Shorts",
         "format": "short",
-        "youtube_video_id": "TtnQrH-G2Ks",
-        "watch_url": "https://www.youtube.com/shorts/TtnQrH-G2Ks",
-        "published_on": "2026-12-03",
-        "published_at": "2026-12-03T19:54:40Z"
+        "youtube_video_id": "XjzrpDLLhik",
+        "watch_url": "https://www.youtube.com/shorts/XjzrpDLLhik",
+        "published_on": "2026-12-04",
+        "published_at": "2026-12-04T02:30:29Z"
       },
       "next_queued_longform": {
         "id": "0337",
@@ -330,8 +330,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familygenesis17v7",
-        "scripture": "Genesis 17:7",
+        "short": "short-familyproverbs31v10",
+        "scripture": "Proverbs 31:10-12",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYGENESIS17V7",
+      "slug": "short-familygenesis17v7-household-prayer",
+      "file": "short-familygenesis17v7-household-prayer.md",
+      "title": "Pray This Genesis 17:7 Family Prayer Over Your Home | Across Every Generation #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-04",
+      "published_at": "2026-12-04T02:30:29Z",
+      "youtube_video_id": "XjzrpDLLhik",
+      "watch_url": "https://www.youtube.com/shorts/XjzrpDLLhik",
+      "youtu_be_url": "https://youtu.be/XjzrpDLLhik",
+      "shorts_url": "https://www.youtube.com/shorts/XjzrpDLLhik",
+      "studio_url": "https://studio.youtube.com/video/XjzrpDLLhik/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XjzrpDLLhik/hqdefault.jpg",
+      "thumb_text": "AN EVERLASTING \u00b7 COVENANT",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 660
+    },
     {
       "id": "SHORT-DEUTERONOMY24V13",
       "slug": "short-deuteronomy24v13-pre-sleep-prayer",
@@ -31102,10 +31126,10 @@
         "target_window_utc": "12:14"
       },
       {
-        "short": "short-familygenesis17v7",
-        "file": "1056-short-familygenesis17v7.yml",
-        "companion_longform_id": "1056",
-        "scripture": "Genesis 17:7",
+        "short": "short-familyproverbs31v10",
+        "file": "1058-short-familyproverbs31v10.yml",
+        "companion_longform_id": "1058",
+        "scripture": "Proverbs 31:10-12",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -31113,10 +31137,10 @@
         "target_window_utc": "17:14"
       },
       {
-        "short": "short-familyproverbs31v10",
-        "file": "1058-short-familyproverbs31v10.yml",
-        "companion_longform_id": "1058",
-        "scripture": "Proverbs 31:10-12",
+        "short": "short-familyephesians5v25",
+        "file": "1059-short-familyephesians5v25.yml",
+        "companion_longform_id": "1059",
+        "scripture": "Ephesians 5:25",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
