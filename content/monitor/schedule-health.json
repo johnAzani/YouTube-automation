@@ -23,13 +23,6 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 184,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-03T06:41:26+00:00",
-      "slot": "2026-12-03T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
-    },
-    {
       "late_minutes": 171,
       "name": "Keepalive",
       "ran_at": "2026-11-30T06:14:16+00:00",
@@ -44,8 +37,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-04T03:18:45.260802+00:00",
-  "last_run_at": "2026-12-04T03:17:57+00:00",
+  "generated_at": "2026-12-04T04:38:07.665461+00:00",
+  "last_run_at": "2026-12-04T04:37:17+00:00",
   "on_time": [
     {
       "late_minutes": 18,
@@ -62,6 +55,13 @@
       "workflow": "comments.yml"
     },
     {
+      "late_minutes": 60,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-12-04T04:14:43+00:00",
+      "slot": "2026-12-04T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
       "late_minutes": 52,
       "name": "Growth autopilot",
       "ran_at": "2026-12-04T03:06:18+00:00",
@@ -69,24 +69,17 @@
       "workflow": "growth-autopilot.yml"
     },
     {
-      "late_minutes": 116,
-      "name": "Growth score (where the watch hours come from)",
-      "ran_at": "2026-12-03T06:33:35+00:00",
-      "slot": "2026-12-03T04:37:00+00:00",
-      "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 117,
+      "late_minutes": 71,
       "name": "Automation monitor",
-      "ran_at": "2026-12-04T02:20:12+00:00",
-      "slot": "2026-12-04T00:23:00+00:00",
+      "ran_at": "2026-12-04T04:34:18+00:00",
+      "slot": "2026-12-04T03:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 93,
+      "late_minutes": 50,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-04T02:20:12+00:00",
-      "slot": "2026-12-04T00:47:00+00:00",
+      "ran_at": "2026-12-04T04:37:17+00:00",
+      "slot": "2026-12-04T03:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
