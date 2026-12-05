@@ -1,0 +1,263 @@
+{
+  "key": "short-familyzechariah8v4",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "STREETS OF PEACE",
+    "A Household Prayer"
+  ],
+  "poster": [
+    "ZECHARIAH 8",
+    "A PRAYER FOR THE HOME",
+    "STREETS OF PEACE",
+    "THE FAMILY ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp lit table with open bible",
+    "peaceful countryside home evening glow",
+    "olive branches on wooden table window light",
+    "quiet family hearth warm fire glow",
+    "sunlit morning countryside peaceful road",
+    "gentle evening light on rustic wooden table"
+  ],
+  "scenes": [
+    {
+      "a": "Empty sidewalks outside your window tonight.",
+      "img": "short-familyzechariah8v4-scene-01.jpg",
+      "kicker": "QUIET STREETS",
+      "sub": "THE HOURS OF WAITING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You listen for the sound of life returning to this neighborhood.",
+      "img": "short-familyzechariah8v4-scene-02.jpg",
+      "kicker": "HOMESCAPES",
+      "sub": "LONGING FOR REST",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Thus saith the LORD of hosts; There shall yet old men and old women dwell in the streets of Jerusalem, and every man with his staff in his hand for very age.",
+      "img": "short-familyzechariah8v4-scene-03.jpg",
+      "kicker": "HIS PROMISE",
+      "sub": "THE AGED IN THE STREETS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And the streets of the city shall be full of boys and girls playing in the streets thereof.",
+      "img": "short-familyzechariah8v4-scene-04.jpg",
+      "kicker": "CHILDREN PLAYING",
+      "sub": "FULL OF LIFE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Father, let this household see your steadfast preservation in our own day.",
+      "img": "short-familyzechariah8v4-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "PRESERVE OUR HOUSE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Grant us quiet confidence in your unchanging word. Amen. Empty sidewalks outside your window tonight.",
+      "img": "short-familyzechariah8v4-scene-06.jpg",
+      "kicker": "AMEN",
+      "sub": "STREETS OF PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Empty sidewalks outside your window tonight."
+    ],
+    [
+      3,
+      7,
+      "You listen for the sound of life returning to this neighborhood."
+    ],
+    [
+      7,
+      17,
+      "Thus saith the LORD of hosts; There shall yet old men and old women dwell in the streets of Jerusalem, and every man with his staff in his hand for very age."
+    ],
+    [
+      17,
+      26,
+      "And the streets of the city shall be full of boys and girls playing in the streets thereof."
+    ],
+    [
+      26,
+      33,
+      "Father, let this household see your steadfast preservation in our own day."
+    ],
+    [
+      33,
+      40,
+      "Grant us quiet confidence in your unchanging word. Amen. Empty sidewalks outside your window tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "EMPTY SIDEWALKS",
+        "OUTSIDE YOUR WINDOW",
+        "TONIGHT"
+      ],
+      "EMPTY",
+      "ZECHARIAH 8 : 4"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU LISTEN",
+        "FOR THE SOUND",
+        "OF LIFE"
+      ],
+      "LISTEN",
+      "ZECHARIAH 8 : 4"
+    ],
+    [
+      7,
+      17,
+      [
+        "OLD MEN AND WOMEN",
+        "DWELL IN THE STREETS",
+        "OF JERUSALEM"
+      ],
+      "DWELL",
+      "ZECHARIAH 8 : 4"
+    ],
+    [
+      17,
+      26,
+      [
+        "STREETS OF THE CITY",
+        "FULL OF BOYS",
+        "AND GIRLS PLAYING"
+      ],
+      "PLAYING",
+      "ZECHARIAH 8 : 5"
+    ],
+    [
+      26,
+      33,
+      [
+        "FATHER LET US",
+        "SEE YOUR STEADFAST",
+        "PRESERVATION"
+      ],
+      "FATHER",
+      "PRAYER"
+    ],
+    [
+      33,
+      40,
+      [
+        "GRANT US",
+        "QUIET CONFIDENCE",
+        "AMEN"
+      ],
+      "AMEN",
+      "THE FAMILY ALTAR"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Empty sidewalks outside your window tonight.",
+      "kind": "phrase",
+      "words": [
+        "EMPTY",
+        "SIDEWALKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You listen for the sound of life returning to this neighborhood.",
+      "kind": "phrase",
+      "words": [
+        "LISTEN",
+        "FOR",
+        "LIFE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thus saith the LORD of hosts; There shall yet old men and old women dwell in the streets of Jerusalem, and every man with his staff in his hand for very age.",
+      "kind": "phrase",
+      "words": [
+        "OLD",
+        "MEN",
+        "DWELL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And the streets of the city shall be full of boys and girls playing in the streets thereof.",
+      "kind": "phrase",
+      "words": [
+        "BOYS",
+        "AND",
+        "GIRLS",
+        "PLAYING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, let this household see your steadfast preservation in our own day.",
+      "kind": "phrase",
+      "words": [
+        "STEADFAST",
+        "PRESERVATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us quiet confidence in your unchanging word. Amen. Empty sidewalks outside your window tonight.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "CONFIDENCE",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Zechariah 8:4-5"
+}
