@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:12:10Z",
+  "generated_at": "2026-12-05T22:13:26Z",
   "monitor_generated_at": "2026-12-05T18:46:49.501312+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1266,
+    "published_total": 1267,
     "published_longform": 397,
-    "published_shorts": 869,
-    "public_total": 1264,
+    "published_shorts": 870,
+    "public_total": 1265,
     "queued_longform": 162,
-    "queued_shorts": 80,
+    "queued_shorts": 79,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 117,
+        "published_total": 118,
         "published_longform": 39,
-        "published_shorts": 78,
+        "published_shorts": 79,
         "thumbnail_pending": 0,
-        "public_total": 117,
+        "public_total": 118,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-PROVISION2CHRONICLES32V29",
-        "title": "Pray This 2 Chronicles 32:29 Prayer for Open Doors & Provision | Weighing The Work Ahe #Shorts",
+        "id": "SHORT-PROVISIONEPHESIANS4V28",
+        "title": "Pray This Ephesians 4:28 Prayer for Open Doors & Provision | Daily Provision #Shorts",
         "format": "short",
-        "youtube_video_id": "ucb0acHpPYE",
-        "watch_url": "https://www.youtube.com/shorts/ucb0acHpPYE",
+        "youtube_video_id": "Y4nVjt2McMk",
+        "watch_url": "https://www.youtube.com/shorts/Y4nVjt2McMk",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T15:50:04Z"
+        "published_at": "2026-12-05T22:12:04Z"
       },
       "next_queued_longform": {
         "id": "0539",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionephesians4v28",
-        "scripture": "Ephesians 4:28",
+        "short": "short-provisionezra6v22",
+        "scripture": "Ezra 6:22",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONEPHESIANS4V28",
+      "slug": "short-provisionephesians4v28-stewardship-prayer",
+      "file": "short-provisionephesians4v28-stewardship-prayer.md",
+      "title": "Pray This Ephesians 4:28 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T22:12:04Z",
+      "youtube_video_id": "Y4nVjt2McMk",
+      "watch_url": "https://www.youtube.com/shorts/Y4nVjt2McMk",
+      "youtu_be_url": "https://youtu.be/Y4nVjt2McMk",
+      "shorts_url": "https://www.youtube.com/shorts/Y4nVjt2McMk",
+      "studio_url": "https://studio.youtube.com/video/Y4nVjt2McMk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Y4nVjt2McMk/hqdefault.jpg",
+      "thumb_text": "TIRED HANDS \u00b7 HONEST WORK",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 661
+    },
     {
       "id": "SHORT-GARDENJONAH2V9",
       "slug": "short-gardenjonah2v9-thanksgiving-prayer",
@@ -33726,17 +33750,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionephesians4v28",
-        "file": "0000-short-provisionephesians4v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Ephesians 4:28",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionezra6v22",
