@@ -1,0 +1,224 @@
+{
+  "key": "short-shield2chronicles32v11",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "DIVINE DELIVERANCE",
+    "FROM OPPRESSION"
+  ],
+  "poster": [
+    "THE FEAR OF FAMINE",
+    "THE THIRST OF THE SOUL",
+    "GOD IS OUR DEFENSE",
+    "A REFUGE UNMOVABLE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "ancient stone watchtower sunrise",
+    "golden light rays through clouds",
+    "peaceful river flowing at twilight",
+    "shadow of a tall rock",
+    "tranquil forest path in fog"
+  ],
+  "scenes": [
+    {
+      "a": "This looming pressure suggests you might be abandoned.",
+      "img": "short-shield2chronicles32v11-scene-01.jpg",
+      "kicker": "LOOMING PRESSURE",
+      "sub": "FEELING ABANDONED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The enemy whispers that your resources are gone.",
+      "img": "short-shield2chronicles32v11-scene-02.jpg",
+      "kicker": "WHISPERS OF DEFEAT",
+      "sub": "RESOURCES RUNNING DRY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Doth not Hezekiah persuade you to give over yourselves to die by famine and by thirst, saying, The LORD our God shall deliver us out of the hand of the king of Assyria?",
+      "img": "short-shield2chronicles32v11-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "2 CHRONICLES 32:11",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when the threat of starvation presses against my spirit, quiet those lies.",
+      "img": "short-shield2chronicles32v11-scene-04.jpg",
+      "kicker": "THE PETITION",
+      "sub": "SILENCING THE LIES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "Grant me the courage to trust your hand, even when the valley is dark.",
+      "img": "short-shield2chronicles32v11-scene-05.jpg",
+      "kicker": "COURAGE TO TRUST",
+      "sub": "THE VALLEY OF SHADOW",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Deliver my heart from this fear, Amen. This looming pressure suggests you might be abandoned.",
+      "img": "short-shield2chronicles32v11-scene-06.jpg",
+      "kicker": "RESTING IN HIM",
+      "sub": "THE LOOP BEGINS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "This looming pressure suggests you might be abandoned."
+    ],
+    [
+      3,
+      7,
+      "The enemy whispers that your resources are gone."
+    ],
+    [
+      7,
+      18,
+      "Doth not Hezekiah persuade you to give over yourselves to die by famine and by thirst, saying, The LORD our God shall deliver us out of the hand of the king of Assyria?"
+    ],
+    [
+      18,
+      24,
+      "Lord, when the threat of starvation presses against my spirit, quiet those lies."
+    ],
+    [
+      24,
+      29,
+      "Grant me the courage to trust your hand, even when the valley is dark."
+    ],
+    [
+      29,
+      34,
+      "Deliver my heart from this fear, Amen. This looming pressure suggests you might be abandoned."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THIS LOOMING",
+        "PRESSURE SUGGESTS",
+        "YOU MIGHT BE",
+        "ABANDONED"
+      ],
+      [
+        "LOOMING",
+        "ABANDONED"
+      ],
+      "2 CHRONICLES 32:11"
+    ],
+    [
+      3,
+      7,
+      [
+        "ENEMY WHISPERS",
+        "YOUR RESOURCES",
+        "ARE GONE"
+      ],
+      [
+        "WHISPERS",
+        "GONE"
+      ],
+      "2 CHRONICLES 32:11"
+    ],
+    [
+      7,
+      18,
+      [
+        "THE LORD OUR GOD",
+        "SHALL DELIVER US",
+        "OUT OF THE HAND"
+      ],
+      [
+        "DELIVER",
+        "HAND"
+      ],
+      "2 CHRONICLES 32:11"
+    ],
+    [
+      18,
+      24,
+      [
+        "QUIET THOSE LIES",
+        "LORD OF ALL"
+      ],
+      [
+        "QUIET",
+        "LIES"
+      ],
+      "2 CHRONICLES 32:11"
+    ],
+    [
+      24,
+      29,
+      [
+        "COURAGE TO TRUST",
+        "THY HAND"
+      ],
+      [
+        "COURAGE",
+        "TRUST"
+      ],
+      "2 CHRONICLES 32:11"
+    ],
+    [
+      29,
+      34,
+      [
+        "DELIVER MY HEART",
+        "LOOMING PRESSURE"
+      ],
+      [
+        "DELIVER",
+        "HEART"
+      ],
+      "2 CHRONICLES 32:11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "This looming pressure suggests you might be abandoned.",
+      "kind": "phrase",
+      "words": [
+        "LOOMING",
+        "PRESSURE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Chronicles 32:11"
+}
