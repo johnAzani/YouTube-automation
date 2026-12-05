@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:51:57Z",
+  "generated_at": "2026-12-05T23:07:49Z",
   "monitor_generated_at": "2026-12-05T18:46:49.501312+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1270,
-    "published_longform": 398,
-    "published_shorts": 872,
-    "public_total": 1268,
-    "queued_longform": 161,
-    "queued_shorts": 77,
+    "published_total": 1272,
+    "published_longform": 399,
+    "published_shorts": 873,
+    "public_total": 1270,
+    "queued_longform": 160,
+    "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,33 +33,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 147,
-        "published_longform": 43,
-        "published_shorts": 104,
+        "published_total": 149,
+        "published_longform": 44,
+        "published_shorts": 105,
         "thumbnail_pending": 1,
-        "public_total": 146,
-        "queued_longform": 24,
+        "public_total": 148,
+        "queued_longform": 23,
         "queued_other": 5,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-ACTS2V26",
-        "title": "Say This Acts 2:26 Prayer Before You Sleep | Heavy Thoughts In The Dark #Shorts",
-        "format": "short",
-        "youtube_video_id": "PbEKgjBSaNs",
-        "watch_url": "https://www.youtube.com/shorts/PbEKgjBSaNs",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T16:13:07Z"
-      },
-      "next_queued_longform": {
         "id": "0128",
         "title": "The Gift of Rest When You Cannot Switch Off: Psalm 127:2",
-        "words": 1396,
+        "format": "longform",
+        "youtube_video_id": "Xm-rzQ701_4",
+        "watch_url": "https://youtu.be/Xm-rzQ701_4",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T23:06:30Z"
+      },
+      "next_queued_longform": {
+        "id": "0129",
+        "title": "Quietness When Exhausted: Psalm 131:2 | The Secret Place",
+        "words": 1392,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-isaiah4v6",
-        "scripture": "Isaiah 4:6",
+        "short": "short-job5v24",
+        "scripture": "Job 5:24",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0128",
+      "slug": "the-gift-of-rest-when-you-cannot-switch-off-psalm-127-2",
+      "file": "0128-the-gift-of-rest-when-you-cannot-switch-off-psalm-127-2.md",
+      "title": "The Gift of Rest When You Cannot Switch Off: Psalm 127:2",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T23:06:30Z",
+      "youtube_video_id": "Xm-rzQ701_4",
+      "watch_url": "https://youtu.be/Xm-rzQ701_4",
+      "youtu_be_url": "https://youtu.be/Xm-rzQ701_4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Xm-rzQ701_4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Xm-rzQ701_4/hqdefault.jpg",
+      "thumb_text": "HIS BELOVED SLEEP",
+      "thumbnail_pending": false,
+      "duration_label": "9m 28s",
+      "words": 1396
+    },
+    {
       "id": "0438",
       "slug": "when-tears-flow-and-strength-gives-way-psalm-116-8-9",
       "file": "0438-when-tears-flow-and-strength-gives-way-psalm-116-8-9.md",
@@ -886,6 +910,30 @@
       "thumbnail_pending": true,
       "duration_label": "54s",
       "words": 628
+    },
+    {
+      "id": "SHORT-ISAIAH4V6",
+      "slug": "short-isaiah4v6-pre-sleep-prayer",
+      "file": "short-isaiah4v6-pre-sleep-prayer.md",
+      "title": "Say This Isaiah 4:6 Prayer Before You Sleep | Still Lingers Tonight #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T22:01:56Z",
+      "youtube_video_id": "1F8xzDrq99s",
+      "watch_url": "https://www.youtube.com/shorts/1F8xzDrq99s",
+      "youtu_be_url": "https://youtu.be/1F8xzDrq99s",
+      "shorts_url": "https://www.youtube.com/shorts/1F8xzDrq99s",
+      "studio_url": "https://studio.youtube.com/video/1F8xzDrq99s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1F8xzDrq99s/hqdefault.jpg",
+      "thumb_text": "WHEN THE DAY \u00b7 FEELS TOO HEAVY",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 631
     },
     {
       "id": "SHORT-MIDDAYDEUTERONOMY3V28",
@@ -31168,19 +31216,6 @@
         "words": 780
       },
       {
-        "id": "0128",
-        "slug": "the-gift-of-rest-when-you-cannot-switch-off-psalm-127-2",
-        "file": "0128-the-gift-of-rest-when-you-cannot-switch-off-psalm-127-2.md",
-        "title": "The Gift of Rest When You Cannot Switch Off: Psalm 127:2",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1396
-      },
-      {
         "id": "0129",
         "slug": "when-your-soul-refuses-comfort-psalm-131-2",
         "file": "0129-when-your-soul-refuses-comfort-psalm-131-2.md",
@@ -33545,17 +33580,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-isaiah4v6",
-        "file": "0000-short-isaiah4v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 4:6",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-job5v24",
