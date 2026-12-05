@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:21:55Z",
+  "generated_at": "2026-12-05T09:44:14Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1237,
-    "published_longform": 391,
-    "published_shorts": 846,
-    "public_total": 1235,
-    "queued_longform": 168,
-    "queued_shorts": 88,
+    "published_total": 1239,
+    "published_longform": 392,
+    "published_shorts": 847,
+    "public_total": 1237,
+    "queued_longform": 167,
+    "queued_shorts": 87,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 154,
-        "published_longform": 49,
-        "published_shorts": 105,
+        "published_total": 156,
+        "published_longform": 50,
+        "published_shorts": 106,
         "thumbnail_pending": 0,
-        "public_total": 153,
-        "queued_longform": 30,
+        "public_total": 155,
+        "queued_longform": 29,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM59V9",
-        "title": "Say This Psalm 59:9 Prayer for Fresh Start at Sunrise | Your Morning #Shorts",
-        "format": "short",
-        "youtube_video_id": "vR3CGBlzsNM",
-        "watch_url": "https://www.youtube.com/shorts/vR3CGBlzsNM",
+        "id": "0911",
+        "title": "The Promise to Those Who Seek Him First: Proverbs 8:17",
+        "format": "longform",
+        "youtube_video_id": "nvbRQQTLEaU",
+        "watch_url": "https://youtu.be/nvbRQQTLEaU",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T01:33:31Z"
+        "published_at": "2026-12-05T09:43:02Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morning1kings17v6",
-        "scripture": "1 Kings 17:6",
+        "short": "short-morning2samuel22v7",
+        "scripture": "2 Samuel 22:7",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0911",
+      "slug": "the-promise-to-those-who-seek-him-first-proverbs-8-17",
+      "file": "0911-the-promise-to-those-who-seek-him-first-proverbs-8-17.md",
+      "title": "The Promise to Those Who Seek Him First: Proverbs 8:17",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T09:43:02Z",
+      "youtube_video_id": "nvbRQQTLEaU",
+      "watch_url": "https://youtu.be/nvbRQQTLEaU",
+      "youtu_be_url": "https://youtu.be/nvbRQQTLEaU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/nvbRQQTLEaU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nvbRQQTLEaU/hqdefault.jpg",
+      "thumb_text": "SEEK HIM FIRST",
+      "thumbnail_pending": false,
+      "duration_label": "9m 24s",
+      "words": 1426
+    },
+    {
       "id": "SHORT-GUIDEDJOB38V36",
       "slug": "short-guidedjob38v36-guidance-prayer",
       "file": "short-guidedjob38v36-guidance-prayer.md",
@@ -838,6 +862,30 @@
       "thumbnail_pending": true,
       "duration_label": "47s",
       "words": 663
+    },
+    {
+      "id": "SHORT-MORNING1KINGS17V6",
+      "slug": "short-morning1kings17v6-sunrise-prayer",
+      "file": "short-morning1kings17v6-sunrise-prayer.md",
+      "title": "Say This 1 Kings 17:6 Prayer for Fresh Start at Sunrise | He Meets Us In Lonely Places #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T09:05:45Z",
+      "youtube_video_id": "ZtPlkqLO7ZI",
+      "watch_url": "https://www.youtube.com/shorts/ZtPlkqLO7ZI",
+      "youtu_be_url": "https://youtu.be/ZtPlkqLO7ZI",
+      "shorts_url": "https://www.youtube.com/shorts/ZtPlkqLO7ZI",
+      "studio_url": "https://studio.youtube.com/video/ZtPlkqLO7ZI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZtPlkqLO7ZI/hqdefault.jpg",
+      "thumb_text": "DAILY PROVISION \u00b7 IN DRY SEASONS",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 656
     },
     {
       "id": "0730",
@@ -31702,19 +31750,6 @@
         "words": 1369
       },
       {
-        "id": "0911",
-        "slug": "the-promise-to-those-who-seek-him-first-proverbs-8-17",
-        "file": "0911-the-promise-to-those-who-seek-him-first-proverbs-8-17.md",
-        "title": "The Promise to Those Who Seek Him First: Proverbs 8:17",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1426
-      },
-      {
         "id": "0912",
         "slug": "man-goeth-forth-unto-his-work-psalm-104-22-23",
         "file": "0912-man-goeth-forth-unto-his-work-psalm-104-22-23.md",
@@ -33108,17 +33143,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morning1kings17v6",
-        "file": "0000-short-morning1kings17v6.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Kings 17:6",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morning2samuel22v7",
