@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:51:29Z",
+  "generated_at": "2026-12-05T02:31:13Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1225,
-    "published_longform": 388,
-    "published_shorts": 837,
-    "public_total": 1223,
-    "queued_longform": 171,
-    "queued_shorts": 36,
+    "published_total": 1227,
+    "published_longform": 389,
+    "published_shorts": 838,
+    "public_total": 1225,
+    "queued_longform": 170,
+    "queued_shorts": 35,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -237,33 +237,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 127,
-        "published_longform": 42,
-        "published_shorts": 85,
-        "thumbnail_pending": 126,
-        "public_total": 127,
-        "queued_longform": 11,
+        "published_total": 129,
+        "published_longform": 43,
+        "published_shorts": 86,
+        "thumbnail_pending": 128,
+        "public_total": 129,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJEREMIAH31V6",
-        "title": "Pray This Jeremiah 31:6 Midnight Prayer | Midnight Breakthrough #Shorts",
-        "format": "short",
-        "youtube_video_id": "odM7Nlk20gI",
-        "watch_url": "https://www.youtube.com/shorts/odM7Nlk20gI",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:08:01Z"
-      },
-      "next_queued_longform": {
         "id": "0242",
         "title": "When Unseen Dangers Surround You: Daniel 6:19-22 | The Midnight Watch",
-        "words": 1536,
+        "format": "longform",
+        "youtube_video_id": "MCmfSe3eBN8",
+        "watch_url": "https://youtu.be/MCmfSe3eBN8",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T02:30:10Z"
+      },
+      "next_queued_longform": {
+        "id": "0243",
+        "title": "When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch",
+        "words": 1159,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightjoshua1v5",
-        "scripture": "Joshua 1:5",
+        "short": "short-midnightmatthew25v6",
+        "scripture": "Matthew 25:6",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0242",
+      "slug": "when-unseen-dangers-surround-you-daniel-6-19-22",
+      "file": "0242-when-unseen-dangers-surround-you-daniel-6-19-22.md",
+      "title": "When Unseen Dangers Surround You: Daniel 6:19-22 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T02:30:10Z",
+      "youtube_video_id": "MCmfSe3eBN8",
+      "watch_url": "https://youtu.be/MCmfSe3eBN8",
+      "youtu_be_url": "https://youtu.be/MCmfSe3eBN8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/MCmfSe3eBN8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MCmfSe3eBN8/hqdefault.jpg",
+      "thumb_text": "LIONS' MOUTHS SHUT",
+      "thumbnail_pending": true,
+      "duration_label": "9m 59s",
+      "words": 1536
+    },
+    {
       "id": "SHORT-GUIDEDJEREMIAH42V3",
       "slug": "short-guidedjeremiah42v3-guidance-prayer",
       "file": "short-guidedjeremiah42v3-guidance-prayer.md",
@@ -766,6 +790,30 @@
       "thumbnail_pending": false,
       "duration_label": "44s",
       "words": 634
+    },
+    {
+      "id": "SHORT-MIDNIGHTJOSHUA1V5",
+      "slug": "short-midnightjoshua1v5-midnight-prayer",
+      "file": "short-midnightjoshua1v5-midnight-prayer.md",
+      "title": "Pray This Joshua 1:5 Midnight Prayer | Stand Firm Tonight #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:36:01Z",
+      "youtube_video_id": "q97MPpCYmKA",
+      "watch_url": "https://www.youtube.com/shorts/q97MPpCYmKA",
+      "youtu_be_url": "https://youtu.be/q97MPpCYmKA",
+      "shorts_url": "https://www.youtube.com/shorts/q97MPpCYmKA",
+      "studio_url": "https://studio.youtube.com/video/q97MPpCYmKA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/q97MPpCYmKA/hqdefault.jpg",
+      "thumb_text": "JOSHUA 1:5 \u00b7 MIDNIGHT PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 625
     },
     {
       "id": "SHORT-FAMILYPSALM84V4",
@@ -30322,19 +30370,6 @@
         "words": 1264
       },
       {
-        "id": "0242",
-        "slug": "when-unseen-dangers-surround-you-daniel-6-19-22",
-        "file": "0242-when-unseen-dangers-surround-you-daniel-6-19-22.md",
-        "title": "When Unseen Dangers Surround You: Daniel 6:19-22 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1536
-      },
-      {
         "id": "0243",
         "slug": "when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch",
         "file": "0243-when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch.md",
@@ -32463,17 +32498,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightjoshua1v5",
-        "file": "0000-short-midnightjoshua1v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Joshua 1:5",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightmatthew25v6",
