@@ -1,6 +1,6 @@
 ---
 id: '0227'
-title: 'Light in the Darkness: Micah 7:7-8 | The Midnight Watch'
+title: "When Darkness Feels Overwhelming: Micah 7:7-8 | The Midnight Watch"
 slug: light-in-the-darkness-micah-7-7-8
 status: published
 channel: prayer4
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-11-28"
 published_at: "2026-11-28T22:00:46Z"
 youtube_video_id: "_X0JcxkbrwA"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -85,6 +85,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-05T22:21:49Z"
 thumbnail_retry_reason: "permission"
+title_before: "Light in the Darkness: Micah 7:7-8 | The Midnight Watch"
+retitled_at: "2026-12-05"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Midnight Hour of Waiting
