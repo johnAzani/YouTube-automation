@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:16:42Z",
+  "generated_at": "2026-12-05T09:18:38Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1235,
+    "published_total": 1236,
     "published_longform": 391,
-    "published_shorts": 844,
-    "public_total": 1233,
+    "published_shorts": 845,
+    "public_total": 1234,
     "queued_longform": 168,
-    "queued_shorts": 90,
+    "queued_shorts": 89,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 114,
+        "published_total": 115,
         "published_longform": 38,
-        "published_shorts": 76,
+        "published_shorts": 77,
         "thumbnail_pending": 0,
-        "public_total": 114,
+        "public_total": 115,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONDEUTERONOMY8V10",
-        "title": "Pray This Deuteronomy 8:10 Prayer for Open Doors & Provision | An Unfilled Space #Shorts",
+        "id": "SHORT-PROVISION2CHRONICLES1V12",
+        "title": "Pray This 2 Chronicles 1:12 Prayer for Open Doors & Provision | A Steward's Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "d-Tn3H3ntgo",
-        "watch_url": "https://www.youtube.com/shorts/d-Tn3H3ntgo",
+        "youtube_video_id": "aaiDzp-bZS8",
+        "watch_url": "https://www.youtube.com/shorts/aaiDzp-bZS8",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T01:44:28Z"
+        "published_at": "2026-12-05T09:17:10Z"
       },
       "next_queued_longform": {
         "id": "0538",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2chronicles1v12",
-        "scripture": "2 Chronicles 1:12",
+        "short": "short-provision2chronicles32v29",
+        "scripture": "2 Chronicles 32:29",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION2CHRONICLES1V12",
+      "slug": "short-provision2chronicles1v12-stewardship-prayer",
+      "file": "short-provision2chronicles1v12-stewardship-prayer.md",
+      "title": "Pray This 2 Chronicles 1:12 Prayer for Open Doors & Provision | A Steward's Prayer #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T09:17:10Z",
+      "youtube_video_id": "aaiDzp-bZS8",
+      "watch_url": "https://www.youtube.com/shorts/aaiDzp-bZS8",
+      "youtu_be_url": "https://youtu.be/aaiDzp-bZS8",
+      "shorts_url": "https://www.youtube.com/shorts/aaiDzp-bZS8",
+      "studio_url": "https://studio.youtube.com/video/aaiDzp-bZS8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aaiDzp-bZS8/hqdefault.jpg",
+      "thumb_text": "THE BURDEN OF CHOICE \u00b7 SEEKING DIVINE",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 663
+    },
     {
       "id": "SHORT-HEALINGJOHN11V41",
       "slug": "short-healingjohn11v41-restoration-prayer",
@@ -33159,17 +33183,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision2chronicles1v12",
-        "file": "0000-short-provision2chronicles1v12.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 1:12",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision2chronicles32v29",
