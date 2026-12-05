@@ -1,6 +1,6 @@
 ---
 id: '0615'
-title: 'Protected by a Wall of Fire: Zechariah 2:5 | The Covenant Shield'
+title: "Surrounded by a Wall of Fire: Zechariah 2:5 | The Covenant Shield"
 slug: protected-by-a-wall-of-fire-zechariah-2-5
 status: published
 channel: prayer8
@@ -76,13 +76,16 @@ originality:
 published_on: "2026-11-28"
 published_at: "2026-11-28T02:42:48Z"
 youtube_video_id: "0xvHsHu050A"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 642.83
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "Protected by a Wall of Fire: Zechariah 2:5 | The Covenant Shield"
+retitled_at: "2026-12-05"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Presence
