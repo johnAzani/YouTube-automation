@@ -333,9 +333,13 @@ class TestTheFrameIsTheVideosOwnFootage(unittest.TestCase):
         from pathlib import Path
         source = (Path(__file__).resolve().parents[1]
                   / "pipeline" / "prayer_pipeline.py").read_text(encoding="utf-8")
-        self.assertIn("backdrop=pick_backdrop(assets)", source)
+        self.assertIn("pick_backdrop_choice(", source)
+        self.assertIn("_resolve_longform_backdrop(", source)
+        self.assertIn("recent_longform_backdrops", source)
+        self.assertIn("recent_longform_visuals", source)
         self.assertIn("curated_backdrop_for", source)
         self.assertIn("fetch_scene_assets", source)
+        self.assertIn("fetch_thumbnail_backdrop", source)
 
     def test_mp4_asset_is_extracted_to_real_frame_for_backdrop(self):
         import subprocess

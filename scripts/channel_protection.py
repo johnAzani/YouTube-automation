@@ -365,7 +365,8 @@ def backdrop_plates(*, published_dir: Path | None = None) -> dict:
     from pipeline.channels import normalize_channel_id
 
     folder = PUBLISHED_DIR if published_dir is None else published_dir
-    rows: list[tuple[str, str, str]] = []
+    rows: list[tuple[str, str, str, str, str]] = []
+    stamped_videos = 0
     for path in sorted(folder.glob("*.md")):
         match = _FRONT.match(path.read_text(encoding="utf-8", errors="replace"))
         if not match:
@@ -379,27 +380,52 @@ def backdrop_plates(*, published_dir: Path | None = None) -> dict:
         if not key:
             continue
         channel = normalize_channel_id(_field(head, "channel") or None)
+        stamp = _field(head, "published_at", "uploaded_at", "published_on")
         plate = thumbnail_ctr.curated_backdrop_for(key, channel_id=channel)
-        rows.append((path.name, channel, plate.name if plate else ""))
+        plate_name = plate.name if plate else ""
+        raw_backdrop = _field(head, "thumbnail_backdrop").strip()
+        if raw_backdrop and raw_backdrop.lower() != "procedural":
+            stamped_videos += 1
+            effective = thumbnail_ctr.normalize_backdrop_key(raw_backdrop) or plate_name
+        else:
+            effective = thumbnail_ctr.normalize_backdrop_key(plate_name)
+        rows.append((stamp, path.name, channel, plate_name, effective))
 
-    used = Counter(plate for _name, _ch, plate in rows if plate)
+    used = Counter(plate for _st, _name, _ch, plate, _eff in rows if plate)
+    effective_used = Counter(eff for _st, _name, _ch, _plate, eff in rows if eff)
     channels_of: dict[str, set[str]] = defaultdict(set)
-    for _name, channel, plate in rows:
+    for _st, _name, channel, plate, _eff in rows:
         if plate:
             channels_of[plate].add(channel)
     pairs = shared_pairs = 0
     by_plate = defaultdict(list)
-    for _name, channel, plate in rows:
+    for _st, _name, channel, plate, _eff in rows:
         by_plate[plate].append(channel)
     for plate, chans in by_plate.items():
         n = len(chans)
         pairs += n * (n - 1) // 2
         for i, a in enumerate(chans):
             shared_pairs += sum(1 for b in chans[i + 1:] if a != b)
+
+    by_channel: dict[str, list[tuple[str, str, str]]] = defaultdict(list)
+    for stamp, name, channel, _plate, eff in rows:
+        by_channel[channel].append((stamp, name, eff))
+    adjacent_repeats = adjacent_pairs = 0
+    for items in by_channel.values():
+        items.sort(key=lambda it: (it[0], it[1]))
+        for prev, cur in zip(items, items[1:]):
+            adjacent_pairs += 1
+            if prev[2] and prev[2] == cur[2]:
+                adjacent_repeats += 1
+
     top, top_videos = used.most_common(1)[0] if used else ("", 0)
     return {
         "videos": len(rows),
         "plates": len(used),
+        "stamped_videos": stamped_videos,
+        "distinct_backdrops": len(effective_used),
+        "adjacent_repeats": adjacent_repeats,
+        "adjacent_pairs": adjacent_pairs,
         "pool_nocturnal": len(thumbnail_ctr._ALL_CURATED_PLATES),
         "pool_daylight": len(thumbnail_ctr._DAYLIGHT_CURATED_PLATES),
         "top_plate": top,
@@ -407,6 +433,57 @@ def backdrop_plates(*, published_dir: Path | None = None) -> dict:
         "top_channels": sorted(channels_of.get(top, set())),
         "pairs": pairs,
         "shared_pairs": shared_pairs,
+    }
+
+
+def short_backdrop_plates(*, published_dir: Path | None = None) -> dict:
+    """Count Shorts poster backdrop diversity and adjacent same-channel repeats."""
+    from pipeline import shorts_poster, thumbnail_ctr
+    from pipeline.channels import normalize_channel_id
+
+    folder = PUBLISHED_DIR if published_dir is None else published_dir
+    by_channel: dict[str, list[tuple[str, str, str]]] = defaultdict(list)
+    used: Counter[str] = Counter()
+    legacy_default = 0
+    total = 0
+    default_norm = thumbnail_ctr.normalize_backdrop_key(shorts_poster.DEFAULT_PLATE)
+    for path in sorted(folder.glob("*.md")):
+        match = _FRONT.match(path.read_text(encoding="utf-8", errors="replace"))
+        if not match:
+            continue
+        head = match.group(1)
+        if "faith" not in _field(head, "niche").lower():
+            continue
+        if _field(head, "format").lower() != "short" and not path.name.startswith("short-"):
+            continue
+        total += 1
+        channel = normalize_channel_id(_field(head, "channel") or None)
+        stamp = _field(head, "published_at", "uploaded_at", "published_on")
+        raw_plate = _field(head, "thumbnail_plate").strip()
+        norm = thumbnail_ctr.normalize_backdrop_key(raw_plate)
+        if raw_plate:
+            used[raw_plate] += 1
+        if norm == default_norm:
+            legacy_default += 1
+        by_channel[channel].append((stamp, path.name, norm))
+
+    adjacent_repeats = adjacent_pairs = 0
+    for items in by_channel.values():
+        items.sort(key=lambda it: (it[0], it[1]))
+        for prev, cur in zip(items, items[1:]):
+            adjacent_pairs += 1
+            if prev[2] and prev[2] == cur[2]:
+                adjacent_repeats += 1
+    top, top_shorts = used.most_common(1)[0] if used else ("", 0)
+    return {
+        "shorts": total,
+        "pool_curated": len(shorts_poster.CURATED_SHORT_PLATES),
+        "distinct_plates": len(used),
+        "legacy_default_count": legacy_default,
+        "top_plate": top,
+        "top_shorts": top_shorts,
+        "adjacent_repeats": adjacent_repeats,
+        "adjacent_pairs": adjacent_pairs,
     }
 
 
@@ -669,9 +746,30 @@ def render(rows: list[Row], network: dict | None = None) -> str:
                 f"video(s) on {len(plates['top_channels'])} channel(s) ({names}{more}) |",
                 f"| Video pairs sharing a plate | {plates['pairs']} "
                 f"({plates['shared_pairs']} of them cross-channel) |",
+                f"| Receipts with stamped backdrop | {plates.get('stamped_videos', 0)} "
+                f"({plates.get('distinct_backdrops', plates['plates'])} distinct) |",
+                f"| Adjacent same-channel repeats | {plates.get('adjacent_repeats', 0)} / "
+                f"{plates.get('adjacent_pairs', 0)} |",
                 "",
-                "This is the fallback's worst case, not a count of shipped plates: a "
-                "job with usable footage of its own never reaches it.",
+                "New uploads and thumbnail syncs now exclude recent per-channel backdrops "
+                "and rotate via least-recently-used ordering (`pipeline/thumbnail_ctr.py`).",
+            ]
+    if network and network.get("short_plates"):
+        sp = network["short_plates"]
+        if sp.get("shorts"):
+            top_label = f"`{sp['top_plate']}` — {sp['top_shorts']} Short(s)" if sp.get("top_plate") else "none"
+            lines += [
+                "",
+                "#### Short poster backdrops",
+                "",
+                "| | Reading |",
+                "|---|---|",
+                f"| Published Shorts | {sp['shorts']} |",
+                f"| Cleared portrait rotation pool | {sp['pool_curated']} plates |",
+                f"| Distinct stamped backdrops | {sp['distinct_plates']} |",
+                f"| Legacy default plate (`short-prayer-cover-poster.jpg`) | {sp['legacy_default_count']} |",
+                f"| Most-used stamped backdrop | {top_label} |",
+                f"| Adjacent same-channel repeats | {sp['adjacent_repeats']} / {sp['adjacent_pairs']} |",
             ]
     total_sanctuary = sum(row.scene_sanctuary for row in rows)
     total_scenes = sum(row.scene_sanctuary + row.scene_blue for row in rows)
@@ -788,6 +886,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     network = network_openers()
     network["plates"] = backdrop_plates()
+    network["short_plates"] = short_backdrop_plates()
     report = render(rows, network)
     print(report)
     for row in rows:

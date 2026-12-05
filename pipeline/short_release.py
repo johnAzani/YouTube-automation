@@ -943,6 +943,8 @@ def _write_published_record(
                          + json.dumps(list(poster.get("lines") or [])) + "\n")
         thumb_fields += f'thumbnail_kicker: {json.dumps(str(poster.get("kicker") or ""))}\n'
         thumb_fields += f'thumbnail_plate: {json.dumps(str(poster.get("plate") or ""))}\n'
+        if poster.get("backdrop_id"):
+            thumb_fields += f'thumbnail_backdrop_id: {json.dumps(str(poster.get("backdrop_id")))}\n'
     audit_block = ""
     if channel_audit:
         audit_block = f"\n\n## Channel Video Status Audit\n\n```json\n{json.dumps(channel_audit, indent=2)}\n```\n"
@@ -1024,6 +1026,8 @@ def _write_recovered_short_record(dest: Path, edition: ShortEdition, video: dict
         frontmatter += "thumbnail_poster: " + json.dumps(list(poster.get("lines") or [])) + "\n"
         frontmatter += "thumbnail_kicker: " + json.dumps(str(poster.get("kicker") or "")) + "\n"
         frontmatter += "thumbnail_plate: " + json.dumps(str(poster.get("plate") or "")) + "\n"
+        if poster.get("backdrop_id"):
+            frontmatter += "thumbnail_backdrop_id: " + json.dumps(str(poster.get("backdrop_id"))) + "\n"
     dest.parent.mkdir(parents=True, exist_ok=True)
     content = "---\n" + frontmatter + "---\n\n"
     content += ("This receipt was recovered from an existing YouTube video. "
@@ -1555,8 +1559,15 @@ def run_short_release(
         render_env = dict(os.environ)
         prayer_production = not dry_run and 'prayer' in str(doc.meta.get('niche', '')).lower()
         if prayer_production:
+            from .shorts_poster import recent_short_backdrops as _recent_short_backdrops
+
+            _, _recent_thumb_ids = _recent_short_backdrops(edition.channel, limit=12)
+            _exclude_clips = set(_recent_short_visuals(edition.channel, limit=6))
+            _exclude_clips.update(
+                x for x in _recent_thumb_ids if str(x).startswith(("url:", "sha256:"))
+            )
             render_env['SHORT_REQUIRE_VARIED_VIDEO'] = '1'
-            render_env['SHORT_RECENT_CLIP_IDS'] = json.dumps(sorted(_recent_short_visuals(edition.channel)))
+            render_env['SHORT_RECENT_CLIP_IDS'] = json.dumps(sorted(_exclude_clips))
         if render_env.get("SHORT_DISABLE_STOCK_BROLL", "").strip().lower() in {"1", "true", "yes", "on"}:
             render_env["ENABLE_STOCK_BROLL"] = "0"
             render_env["ENABLE_KEYLESS_SOURCES"] = "0"
@@ -1586,15 +1597,20 @@ def run_short_release(
     # would crop to a 405px strip (see pipeline/shorts_poster.py). It is measured
     # before it is written: contrast >= 7.0 behind the hero, every word inside the
     # Shorts UI safe zone, or it refuses.
+    from .assets import asset_fingerprints, fetch_thumbnail_backdrop
     from .channel_capabilities import brand_for
     from .shorts_poster import (
         POSTER_REVISION,
         PosterRefused,
+        curated_short_plate_for,
         kicker_for,
         lines_from_title,
+        pick_short_backdrop,
         poster_for_spec,
+        recent_short_backdrops,
         render_shorts_poster,
     )
+    from .thumbnail_ctr import _exclude_recency_map, _preferred_backdrop_id, normalize_backdrop_key
 
     brand = brand_for(edition.channel)
     spec_payload: dict | None = None
@@ -1607,20 +1623,126 @@ def run_short_release(
     except Exception as spec_exc:  # noqa: BLE001
         print(f"[short-release] Notice: spec poster unavailable for {edition.key}: {spec_exc}")
 
+    def _resolve_short_backdrop():
+        recent_plates, recent_ids = recent_short_backdrops(edition.channel, limit=12)
+        exclude_order = [*recent_plates, *recent_ids]
+        ranks = _exclude_recency_map(exclude_order)
+
+        choice = pick_short_backdrop(
+            scenes,
+            exclude=exclude_order,
+            doc_key=f"{edition.channel}:{edition.key}",
+        )
+        if choice is not None and choice.is_fresh:
+            return (choice.path, choice.label, choice.backdrop_id, exclude_order)
+
+        queries: list[str] = []
+        for row in scenes or ():
+            if isinstance(row, dict) and row.get("query"):
+                queries.append(str(row["query"]))
+        if isinstance(spec_payload, dict):
+            for q in spec_payload.get("asset_queries") or ():
+                if q:
+                    queries.append(str(q))
+            for sc in spec_payload.get("scenes") or ():
+                if isinstance(sc, dict):
+                    q = sc.get("query") or sc.get("asset_query")
+                    if q:
+                        queries.append(str(q))
+        stock_exclude = set(_recent_short_visuals(edition.channel, limit=6))
+        stock_exclude.update(x for x in recent_ids if str(x).startswith(("url:", "sha256:")))
+        fresh_photo = fetch_thumbnail_backdrop(
+            queries,
+            stage_dir / "assets",
+            target_width=1080,
+            target_height=1920,
+            exclude_sources=stock_exclude,
+            selection_seed=f"{edition.channel}:{edition.key}:short-thumb",
+        )
+        if fresh_photo is not None:
+            fps = asset_fingerprints(fresh_photo)
+            return (
+                fresh_photo.path,
+                f"photo:{fresh_photo.path.name}",
+                _preferred_backdrop_id(fresh_photo.path, fps),
+                exclude_order,
+            )
+
+        plate_path = curated_short_plate_for(
+            edition.key, channel_id=edition.channel, exclude=exclude_order
+        )
+        if plate_path is not None and choice is not None:
+            plate_key = normalize_backdrop_key(plate_path.name)
+            if plate_key not in ranks:
+                return (plate_path.name, plate_path.name, f"plate:{plate_path.name}", exclude_order)
+            choice_hits = [
+                ranks[k]
+                for k in (
+                    normalize_backdrop_key(choice.source_path.name),
+                    normalize_backdrop_key(choice.label),
+                    normalize_backdrop_key(choice.backdrop_id),
+                )
+                if k and k in ranks
+            ]
+            choice_rank = min(choice_hits) if choice_hits else len(exclude_order) + 1
+            if choice_rank > ranks[plate_key]:
+                return (choice.path, choice.label, choice.backdrop_id, exclude_order)
+            return (plate_path.name, plate_path.name, f"plate:{plate_path.name}", exclude_order)
+        if plate_path is not None:
+            return (plate_path.name, plate_path.name, f"plate:{plate_path.name}", exclude_order)
+        if choice is not None:
+            return (choice.path, choice.label, choice.backdrop_id, exclude_order)
+        return (None, None, "", exclude_order)
+
+    def _render_poster_with(plate_src, plate_lbl, b_id, exclude_order):
+        if spec_payload:
+            return poster_for_spec(
+                spec_payload,
+                staged_thumb,
+                channel_id=edition.channel,
+                plate=plate_src,
+                doc_key=edition.key,
+                exclude_plates=exclude_order,
+                plate_label=plate_lbl,
+                backdrop_id=b_id,
+            )
+        h1, h2, sub, tag = lines_from_title(edition.title, brand.display_name.upper())
+        return render_shorts_poster(
+            staged_thumb,
+            lines=(h1, h2, sub, tag),
+            kicker=kicker_for(edition.channel),
+            channel_id=edition.channel,
+            plate=plate_src,
+            doc_key=edition.key,
+            exclude_plates=exclude_order,
+            plate_label=plate_lbl,
+            backdrop_id=b_id,
+        )
+
     staged_thumb: Path | None = stage_dir / "thumbnail.jpg"
     poster_report = None
     try:
-        if spec_payload:
-            poster_report = poster_for_spec(spec_payload, staged_thumb,
-                                            channel_id=edition.channel)
-        else:
-            h1, h2, sub, tag = lines_from_title(edition.title, brand.display_name.upper())
-            poster_report = render_shorts_poster(
-                staged_thumb, lines=(h1, h2, sub, tag),
-                kicker=kicker_for(edition.channel), channel_id=edition.channel)
+        plate_src, plate_lbl, b_id, exclude_order = _resolve_short_backdrop()
+        try:
+            poster_report = _render_poster_with(plate_src, plate_lbl, b_id, exclude_order)
+        except PosterRefused as contrast_exc:
+            if isinstance(plate_src, Path) and "contrast" in str(contrast_exc).lower():
+                fallback_plate = curated_short_plate_for(
+                    edition.key, channel_id=edition.channel, exclude=exclude_order
+                )
+                if fallback_plate is None:
+                    raise
+                poster_report = _render_poster_with(
+                    fallback_plate.name,
+                    fallback_plate.name,
+                    f"plate:{fallback_plate.name}",
+                    exclude_order,
+                )
+            else:
+                raise
         print(f"[short-release] poster {poster_report.width}x{poster_report.height} "
               f"contrast={poster_report.contrast:.1f} hero={poster_report.hero_px}px "
-              f"grade={poster_report.grade}")
+              f"grade={poster_report.grade} plate={poster_report.plate}")
     except (PosterRefused, Exception) as refused:  # noqa: BLE001 - never block a release
         # A Short is the ride-along, never the release: publish it, but say out
         # loud that its poster was refused and leave the receipt marked so the

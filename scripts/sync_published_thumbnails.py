@@ -11,6 +11,7 @@ the YouTube Data API, so subsequent monitor runs spend 0 API quota units.
 from __future__ import annotations
 
 import argparse
+import inspect
 import json
 import os
 import re
@@ -18,19 +19,29 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+from pipeline.assets import asset_fingerprints, fetch_thumbnail_backdrop
 from pipeline.channels import CHANNELS, channel_for_doc, get_channel
 from pipeline.config import CONFIG, OUTPUT_DIR, PUBLISHED_DIR
 from pipeline.script_doc import parse_script
 from pipeline.shorts_poster import (
+    DEFAULT_PLATE as SHORTS_DEFAULT_PLATE,
+    PLATE_DIR as SHORTS_PLATE_DIR,
     POSTER_REVISION as SHORTS_POSTER_REVISION,
     PosterRefused,
+    curated_short_plate_for,
     poster_for_slug,
+    recent_short_backdrops,
     render_shorts_poster,
+    spec_path_for_slug,
 )
 from pipeline.thumbnail_ctr import (
     THUMBNAIL_REVISION,
+    _preferred_backdrop_id,
     curated_backdrop_for,
     generate_ctr_pack,
+    normalize_backdrop_key,
+    recent_longform_backdrops,
+    recent_longform_visuals,
 )
 from pipeline.upload import apply_shorts_thumbnail, set_video_thumbnail
 
@@ -256,34 +267,166 @@ def collect_pending_short_receipts(
     return pending
 
 
-def _shorts_poster_for(doc, out_path: Path, channel_id: str):
+def _longform_doc_queries(doc) -> list[str]:
+    queries: list[str] = []
+    meta_q = doc.meta.get("asset_queries")
+    if isinstance(meta_q, list):
+        queries.extend(str(q) for q in meta_q if q)
+    for sc in getattr(doc, "scenes", ()) or ():
+        q = getattr(sc, "asset_query", "") or ""
+        if q:
+            queries.append(str(q))
+    return queries
+
+
+def _short_doc_queries(doc) -> list[str]:
+    queries: list[str] = []
+    meta_q = doc.meta.get("asset_queries")
+    if isinstance(meta_q, list):
+        queries.extend(str(q) for q in meta_q if q)
+    slug = str(doc.slug or doc.id or "").strip()
+    sp_path = spec_path_for_slug(slug) if slug else None
+    if sp_path is not None and sp_path.is_file():
+        try:
+            spec = json.loads(sp_path.read_text(encoding="utf-8"))
+        except Exception:
+            spec = {}
+        if isinstance(spec, dict):
+            for q in spec.get("asset_queries") or ():
+                if q:
+                    queries.append(str(q))
+            for sc in spec.get("scenes") or ():
+                if isinstance(sc, dict):
+                    q = sc.get("query") or sc.get("asset_query")
+                    if q:
+                        queries.append(str(q))
+    return queries
+
+
+def _shorts_poster_for(
+    doc,
+    out_path: Path,
+    channel_id: str,
+    *,
+    exclude_plates=(),
+    exclude_ids=(),
+    force: bool = False,
+):
     """Rebuild a live Short's poster: receipt copy first, then its spec.
 
     Receipts from 2026-11-07 onward carry the authored lockup, so a repair never
     depends on the queue still holding the manifest. Older receipts fall back to
     the spec the slug names, which every published Short in this repo still has.
+    Backdrop selection tries a fresh portrait stock photo when API keys are set,
+    otherwise rotates across the cleared 9:16 sanctuary plates (ignoring the
+    legacy hardcoded `short-prayer-cover-poster.jpg` and recently used plates).
     """
-    lines = doc.meta.get("thumbnail_poster")
-    if isinstance(lines, str) and lines.strip().startswith("["):
-        try:
-            lines = json.loads(lines)
-        except ValueError:
-            lines = None
-    if isinstance(lines, (list, tuple)) and len(lines) >= 2:
+    doc_key = str(doc.id or doc.slug or "").strip()
+    exclude_order = [*exclude_plates, *exclude_ids]
+    raw_prev = str(doc.meta.get("thumbnail_plate") or "").strip()
+    if force and raw_prev:
+        exclude_order = [raw_prev, *exclude_order]
+    seen_norm = {normalize_backdrop_key(x) for x in exclude_order}
+    seen_norm.discard("")
+
+    stock_exclude = {str(x) for x in exclude_ids if str(x).startswith(("url:", "sha256:"))}
+    raw_fps = doc.meta.get("short_visual_fingerprints")
+    if force and isinstance(raw_fps, list):
+        stock_exclude.update(str(x) for x in raw_fps if str(x).startswith(("url:", "sha256:")))
+    prev_bid = str(doc.meta.get("thumbnail_backdrop_id") or "").strip()
+    if force and prev_bid.startswith(("url:", "sha256:")):
+        stock_exclude.add(prev_bid)
+
+    plate_src: str | Path | None = None
+    plate_label: str | None = None
+    backdrop_id = ""
+
+    fresh_photo = fetch_thumbnail_backdrop(
+        _short_doc_queries(doc),
+        out_path.parent / "assets",
+        target_width=1080,
+        target_height=1920,
+        exclude_sources=stock_exclude,
+        selection_seed=f"{channel_id}:{doc_key}:short-sync",
+    )
+    if fresh_photo is not None:
+        plate_src = fresh_photo.path
+        plate_label = f"photo:{fresh_photo.path.name}"
+        backdrop_id = _preferred_backdrop_id(fresh_photo.path, asset_fingerprints(fresh_photo))
+    else:
+        safe_stamped = (
+            not force
+            and bool(raw_prev)
+            and Path(raw_prev).name == raw_prev
+            and not raw_prev.lower().startswith(("video:", "photo:"))
+            and raw_prev != SHORTS_DEFAULT_PLATE
+            and (SHORTS_PLATE_DIR / raw_prev).is_file()
+            and normalize_backdrop_key(raw_prev) not in seen_norm
+        )
+        if safe_stamped:
+            plate_src = raw_prev
+            plate_label = raw_prev
+            backdrop_id = f"plate:{raw_prev}"
+        else:
+            picked = curated_short_plate_for(doc_key, channel_id=channel_id, exclude=exclude_order)
+            if picked is not None:
+                plate_src = picked.name
+                plate_label = picked.name
+                backdrop_id = f"plate:{picked.name}"
+
+    def _render_with(p_src, p_lbl, b_id):
+        lines = doc.meta.get("thumbnail_poster")
+        if isinstance(lines, str) and lines.strip().startswith("["):
+            try:
+                lines = json.loads(lines)
+            except ValueError:
+                lines = None
+        if isinstance(lines, (list, tuple)) and len(lines) >= 2:
+            return render_shorts_poster(
+                out_path,
+                lines=[str(x) for x in lines][:4],
+                kicker=str(doc.meta.get("thumbnail_kicker") or "") or None,
+                channel_id=channel_id,
+                plate=p_src,
+                doc_key=doc_key,
+                exclude_plates=exclude_order,
+                plate_label=p_lbl,
+                backdrop_id=b_id,
+            )
+        report = poster_for_slug(
+            str(doc.slug or doc.id or ""),
+            out_path,
+            channel_id=channel_id,
+            plate=p_src,
+            doc_key=doc_key,
+            exclude_plates=exclude_order,
+            plate_label=p_lbl,
+            backdrop_id=b_id,
+        )
+        if report is not None:
+            return report
+        from pipeline.shorts_poster import lines_from_title
+
+        h1, h2, sub, tag = lines_from_title(str(doc.title or ""), "")
         return render_shorts_poster(
             out_path,
-            lines=[str(x) for x in lines][:4],
-            kicker=str(doc.meta.get("thumbnail_kicker") or "") or None,
+            lines=(h1, h2, sub, tag),
             channel_id=channel_id,
-            plate=str(doc.meta.get("thumbnail_plate") or "") or None,
+            plate=p_src,
+            doc_key=doc_key,
+            exclude_plates=exclude_order,
+            plate_label=p_lbl,
+            backdrop_id=b_id,
         )
-    report = poster_for_slug(str(doc.slug or doc.id or ""), out_path, channel_id=channel_id)
-    if report is not None:
-        return report
-    from pipeline.shorts_poster import lines_from_title
 
-    h1, h2, sub, tag = lines_from_title(str(doc.title or ""), "")
-    return render_shorts_poster(out_path, lines=(h1, h2, sub, tag), channel_id=channel_id)
+    try:
+        return _render_with(plate_src, plate_label, backdrop_id)
+    except PosterRefused as exc:
+        if isinstance(plate_src, Path) and "contrast" in str(exc).lower():
+            picked = curated_short_plate_for(doc_key, channel_id=channel_id, exclude=exclude_order)
+            if picked is not None:
+                return _render_with(picked.name, picked.name, f"plate:{picked.name}")
+        raise
 
 
 def _channel_credentials(profile) -> tuple[str, str, str]:
@@ -432,6 +575,14 @@ def sync_published_thumbnails(
 
     results: list[dict[str, Any]] = []
     channel_rate_limited_until = ""
+    recent_lf_labels, recent_lf_ids = recent_longform_backdrops(
+        profile.id, published_dir=published_dir, limit=18
+    )
+    recent_lf_visuals = recent_longform_visuals(
+        profile.id, published_dir=published_dir, limit=12
+    )
+    used_lf_labels: list[str] = []
+    used_lf_ids: list[str] = []
     for path, doc in pending:
         vid = str(doc.meta.get("youtube_video_id")).strip()
         doc_key = str(doc.id or doc.slug)
@@ -448,22 +599,55 @@ def sync_published_thumbnails(
             })
             continue
         hero = LIVE_HERO_OVERRIDES.get(doc_key) or str(doc.meta.get("thumb_text") or "").strip() or doc.title
-        plate = curated_backdrop_for(doc_key, channel_id=profile.id)
+        exclude_lf = [*used_lf_labels, *recent_lf_labels, *used_lf_ids, *recent_lf_ids]
+        prev_lf_label = str(doc.meta.get("thumbnail_backdrop") or "").strip()
+        if force and prev_lf_label:
+            exclude_lf = [prev_lf_label, *exclude_lf]
+        stock_exclude_lf = set(recent_lf_visuals)
+        stock_exclude_lf.update(
+            str(x) for x in (*used_lf_ids, *recent_lf_ids) if str(x).startswith(("url:", "sha256:"))
+        )
+        prev_lf_id = str(doc.meta.get("thumbnail_backdrop_id") or "").strip()
+        if force and prev_lf_id.startswith(("url:", "sha256:")):
+            stock_exclude_lf.add(prev_lf_id)
+
+        fresh_lf = fetch_thumbnail_backdrop(
+            _longform_doc_queries(doc),
+            out_root / doc_key / "assets",
+            target_width=1280,
+            target_height=720,
+            exclude_sources=stock_exclude_lf,
+            selection_seed=f"{profile.id}:{doc_key}:sync",
+        )
+        if fresh_lf is not None:
+            backdrop_path = fresh_lf.path
+            backdrop_label = f"photo:{fresh_lf.path.name}"
+            backdrop_id = _preferred_backdrop_id(fresh_lf.path, asset_fingerprints(fresh_lf))
+        else:
+            plate = curated_backdrop_for(doc_key, channel_id=profile.id, exclude=exclude_lf)
+            backdrop_path = plate
+            backdrop_label = f"plate:{plate.name}" if plate is not None else None
+            backdrop_id = f"plate:{plate.name}" if plate is not None else ""
         reports = generate_ctr_pack(
             out_root / doc_key,
             hero_override=hero,
             doc_key=doc_key,
-            backdrop=plate,
+            backdrop=backdrop_path,
             channel_id=profile.id,
+            backdrop_label=backdrop_label,
+            backdrop_id=backdrop_id,
         )
         primary = reports[0]
+        primary_backdrop = str(getattr(primary, "backdrop", "") or "")
+        primary_backdrop_id = str(getattr(primary, "backdrop_id", "") or "")
         row: dict[str, Any] = {
             "id": doc_key,
             "video_id": vid,
             "hero": primary.hero,
             "hero_px": primary.hero_px,
             "contrast": round(primary.contrast, 2),
-            "backdrop": primary.backdrop,
+            "backdrop": primary_backdrop,
+            "backdrop_id": primary_backdrop_id,
             "thumbnail_status": "dry_run" if dry_run else "pending",
             "privacy_updated": False,
             "title_updated": False,
@@ -576,6 +760,12 @@ def sync_published_thumbnails(
                     clear_frontmatter_field(path, "thumbnail_retry_reason")
                     stamp_frontmatter_field(path, "thumbnail_revision", THUMBNAIL_REVISION)
                     stamp_frontmatter_field(path, "thumbnail_pending", False)
+                    if primary_backdrop and primary_backdrop != "procedural":
+                        stamp_frontmatter_field(path, "thumbnail_backdrop", primary_backdrop)
+                        used_lf_labels.insert(0, primary_backdrop)
+                    if primary_backdrop_id:
+                        stamp_frontmatter_field(path, "thumbnail_backdrop_id", primary_backdrop_id)
+                        used_lf_ids.insert(0, primary_backdrop_id)
                 elif "HttpError 404" in str(status):
                     clear_frontmatter_field(path, "thumbnail_retry_after")
                     clear_frontmatter_field(path, "thumbnail_retry_reason")
@@ -615,10 +805,20 @@ def sync_published_thumbnails(
                               f"({profile.id})::{vid} — {status}. The receipt keeps "
                               f"thumbnail_pending: true; later monitor passes can retry "
                               f"it (50 quota units per attempt).")
+        else:
+            if primary_backdrop and primary_backdrop != "procedural":
+                used_lf_labels.insert(0, primary_backdrop)
+            if primary_backdrop_id:
+                used_lf_ids.insert(0, primary_backdrop_id)
         print(f"::notice title=Live thumbnail sync::{json.dumps(row)}")
         results.append(row)
 
     # ---- Shorts: the same contract, at 9:16 ------------------------------- #
+    recent_sh_plates, recent_sh_ids = recent_short_backdrops(
+        profile.id, published_dir=published_dir, limit=18
+    )
+    used_sh_plates: list[str] = []
+    used_sh_ids: list[str] = []
     for path, doc in pending_shorts:
         vid = str(doc.meta.get("youtube_video_id", "")).strip()
         doc_key = str(doc.id or doc.slug)
@@ -637,8 +837,26 @@ def sync_published_thumbnails(
                                "thumbnail_status": "dry_run" if dry_run else "pending"}
         poster = None
         try:
-            poster = _shorts_poster_for(doc, out_root / "shorts" / doc_key / "poster.jpg",
-                                        profile.id)
+            _sp_params = inspect.signature(_shorts_poster_for).parameters
+            _sp_accepts_kw = (
+                "exclude_plates" in _sp_params
+                or any(p.kind == inspect.Parameter.VAR_KEYWORD for p in _sp_params.values())
+            )
+            if _sp_accepts_kw:
+                poster = _shorts_poster_for(
+                    doc,
+                    out_root / "shorts" / doc_key / "poster.jpg",
+                    profile.id,
+                    exclude_plates=[*used_sh_plates, *recent_sh_plates],
+                    exclude_ids=[*used_sh_ids, *recent_sh_ids],
+                    force=force,
+                )
+            else:
+                poster = _shorts_poster_for(
+                    doc,
+                    out_root / "shorts" / doc_key / "poster.jpg",
+                    profile.id,
+                )
             row["poster"] = poster.as_dict()
             row["contrast"] = round(poster.contrast, 2)
             row["hero_px"] = poster.hero_px
@@ -651,6 +869,7 @@ def sync_published_thumbnails(
             results.append(row)
             continue
 
+        poster_backdrop_id = str(getattr(poster, "backdrop_id", "") or "").strip() if poster is not None else ""
         if not dry_run and poster is not None:
             status = apply_shorts_thumbnail(vid, poster.path, youtube=yt)
             row["thumbnail_status"] = status
@@ -667,6 +886,11 @@ def sync_published_thumbnails(
                     raw=True)
                 stamp_frontmatter_field(path, "thumbnail_kicker", poster.kicker)
                 stamp_frontmatter_field(path, "thumbnail_plate", poster.plate)
+                if poster_backdrop_id:
+                    stamp_frontmatter_field(path, "thumbnail_backdrop_id", poster_backdrop_id)
+                used_sh_plates.insert(0, poster.plate)
+                if poster_backdrop_id:
+                    used_sh_ids.insert(0, poster_backdrop_id)
             else:
                 try:
                     seen = int(doc.meta.get("thumbnail_attempts") or 0)
@@ -697,6 +921,10 @@ def sync_published_thumbnails(
                       f"({profile.id})::{vid} — {status}. The receipt keeps "
                       f"thumbnail_pending: true; later eligible monitor passes may retry it "
                       f"(50 quota units per attempt).")
+        elif dry_run and poster is not None:
+            used_sh_plates.insert(0, poster.plate)
+            if poster_backdrop_id:
+                used_sh_ids.insert(0, poster_backdrop_id)
         print(f"::notice title=Shorts thumbnail sync::{json.dumps(row)}")
         results.append(row)
 

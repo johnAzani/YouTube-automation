@@ -74,8 +74,15 @@ jobs:
           import json, os, sys
           from pathlib import Path
           sys.path.insert(0, '.')
+          from pipeline.assets import asset_fingerprints, fetch_thumbnail_backdrop
           from pipeline.script_doc import parse_script
-          from pipeline.thumbnail_ctr import curated_backdrop_for, generate_ctr_pack
+          from pipeline.thumbnail_ctr import (
+              _preferred_backdrop_id,
+              curated_backdrop_for,
+              generate_ctr_pack,
+              recent_longform_backdrops,
+              recent_longform_visuals,
+          )
           from pipeline.thumbnail_studio import choose_hero, generate_style_pack, mobile_preview
 
           job = Path('content/published') / os.environ['JOB']
@@ -85,14 +92,45 @@ jobs:
           doc_key = str(doc.id or doc.slug)
           resolved_hero = hero or str(doc.meta.get('thumb_text') or '').strip() or choose_hero(doc)
 
+          recent_labels, recent_ids = recent_longform_backdrops(doc.channel, limit=18, exclude_path=job)
+          recent_visuals = recent_longform_visuals(doc.channel, limit=12, exclude_path=job)
+          exclude_order = [*recent_labels, *recent_ids]
+          prev_label = str(doc.meta.get('thumbnail_backdrop') or '').strip()
+          if prev_label:
+              exclude_order = [prev_label, *exclude_order]
+          queries = [str(q) for q in (doc.meta.get('asset_queries') or []) if q]
+          queries.extend(str(s.asset_query) for s in doc.scenes if getattr(s, 'asset_query', ''))
+          stock_exclude = set(recent_visuals) | {
+              x for x in recent_ids if str(x).startswith(('url:', 'sha256:'))
+          }
+          fresh = fetch_thumbnail_backdrop(
+              queries,
+              out / 'assets',
+              target_width=1280,
+              target_height=720,
+              exclude_sources=stock_exclude,
+              selection_seed=f"{doc.channel}:{doc_key}:manual-thumb",
+          )
+          if fresh is not None:
+              backdrop_path = fresh.path
+              backdrop_label = f"photo:{fresh.path.name}"
+              backdrop_id = _preferred_backdrop_id(fresh.path, asset_fingerprints(fresh))
+          else:
+              plate = curated_backdrop_for(doc_key, channel_id=doc.channel, exclude=exclude_order)
+              backdrop_path = plate
+              backdrop_label = f"plate:{plate.name}" if plate is not None else None
+              backdrop_id = f"plate:{plate.name}" if plate is not None else ""
+
           # CTR pack first: three concepts that never restate the title, sized and
           # graded to survive a dark-mode phone feed in the channel's own daypart.
           ctr = generate_ctr_pack(
               out,
               hero_override=resolved_hero or None,
               doc_key=doc_key,
-              backdrop=curated_backdrop_for(doc_key, channel_id=doc.channel),
+              backdrop=backdrop_path,
               channel_id=doc.channel,
+              backdrop_label=backdrop_label,
+              backdrop_id=backdrop_id,
           )
           # The studio pack is kept as a control and for the older variants.
           studio = generate_style_pack(resolved_hero, out)
@@ -116,6 +154,8 @@ jobs:
         env:
           JOB: ${{ inputs.job }}
           HERO: ${{ inputs.hero }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
 
       - name: Upload pack (review artifact)
         uses: actions/upload-artifact@v4
