@@ -1,0 +1,359 @@
+{
+  "key": "short-middaypsalm89v21",
+  "channel": "prayer3",
+  "psalm": 89,
+  "title": [
+    "STRENGTH AT MIDDAY",
+    "PSALM 89:21 PRAYER"
+  ],
+  "poster": [
+    "STRENGTH FOR WEARY HANDS",
+    "MIDDAY PRAYER",
+    "PSALM 89:21",
+    "THE MIDDAY WATCH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "sunlight through window quiet desk noon",
+    "heavy wooden table warm sunlight midday",
+    "sunbeams over calm open valley midday",
+    "bright sunlight on quiet wooden workbench",
+    "soft midday sun on quiet room interior",
+    "warm sunlight streaming on calm stone path",
+    "sun rays through trees calm midday landscape",
+    "sunlit quiet desk noon light peaceful"
+  ],
+  "scenes": [
+    {
+      "a": "Your weary hands feel empty this midday hour.",
+      "img": "short-middaypsalm89v21-scene-01.jpg",
+      "kicker": "WEARY HANDS",
+      "sub": "EMPTY THIS MIDDAY HOUR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You carry a heavy task that your own strength cannot hold.",
+      "img": "short-middaypsalm89v21-scene-02.jpg",
+      "kicker": "HEAVY TASK",
+      "sub": "BEYOND YOUR OWN STRENGTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the quiet promise of God in Psalm 89:21: With whom my hand shall be established: mine arm also shall strengthen him.",
+      "img": "short-middaypsalm89v21-scene-03.jpg",
+      "kicker": "HIS PROMISE",
+      "sub": "MINE ARM SHALL STRENGTHEN HIM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, establishing our labor is your work, not ours alone.",
+      "img": "short-middaypsalm89v21-scene-04.jpg",
+      "kicker": "YOUR LABOR",
+      "sub": "ESTABLISHED BY HIS HAND",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When our arms grow tired at noon, hold us steady in your peace.",
+      "img": "short-middaypsalm89v21-scene-05.jpg",
+      "kicker": "MIDDAY PEACE",
+      "sub": "HOLD US STEADY AT NOON",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Strengthen what is weak inside this quiet room today.",
+      "img": "short-middaypsalm89v21-scene-06.jpg",
+      "kicker": "QUIET STRENGTH",
+      "sub": "IN THIS ROOM TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give us your steady grip for every task ahead of us. Let your strong arm carry what our weary shoulders cannot lift.",
+      "img": "short-middaypsalm89v21-scene-07.jpg",
+      "kicker": "STEADY GRIP",
+      "sub": "HIS STRONG ARM CARRIES YOU",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your weary hands feel empty this midday hour.",
+      "img": "short-middaypsalm89v21-scene-08.jpg",
+      "kicker": "MIDDAY PRAYER",
+      "sub": "PAUSE AND REST IN HIM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your weary hands feel empty this midday hour."
+    ],
+    [
+      3,
+      7,
+      "You carry a heavy task that your own strength cannot hold."
+    ],
+    [
+      7,
+      15,
+      "Hear the quiet promise of God in Psalm 89:21: With whom my hand shall be established: mine arm also shall strengthen him."
+    ],
+    [
+      15,
+      20,
+      "Lord, establishing our labor is your work, not ours alone."
+    ],
+    [
+      20,
+      26,
+      "When our arms grow tired at noon, hold us steady in your peace."
+    ],
+    [
+      26,
+      31,
+      "Strengthen what is weak inside this quiet room today."
+    ],
+    [
+      31,
+      36,
+      "Give us your steady grip for every task ahead of us. Let your strong arm carry what our weary shoulders cannot lift."
+    ],
+    [
+      36,
+      41,
+      "Amen. Your weary hands feel empty this midday hour."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR WEARY HANDS",
+        "FEEL EMPTY THIS",
+        "MIDDAY HOUR."
+      ],
+      [
+        "WEARY",
+        "EMPTY"
+      ],
+      "PSALM 89:21"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU CARRY A HEAVY TASK",
+        "THAT YOUR OWN STRENGTH",
+        "CANNOT HOLD."
+      ],
+      [
+        "HEAVY",
+        "STRENGTH"
+      ],
+      "PSALM 89:21"
+    ],
+    [
+      7,
+      15,
+      [
+        "WITH WHOM MY HAND",
+        "SHALL BE ESTABLISHED:",
+        "MINE ARM ALSO",
+        "SHALL STRENGTHEN HIM."
+      ],
+      [
+        "ESTABLISHED",
+        "STRENGTHEN"
+      ],
+      "PSALM 89:21"
+    ],
+    [
+      15,
+      20,
+      [
+        "ESTABLISHING OUR LABOR",
+        "IS YOUR WORK,",
+        "NOT OURS ALONE."
+      ],
+      [
+        "LABOR",
+        "WORK"
+      ],
+      "PSALM 89:21"
+    ],
+    [
+      20,
+      26,
+      [
+        "WHEN OUR ARMS",
+        "GROW TIRED AT NOON,",
+        "HOLD US STEADY."
+      ],
+      [
+        "TIRED",
+        "STEADY"
+      ],
+      "PSALM 89:21"
+    ],
+    [
+      26,
+      31,
+      [
+        "STRENGTHEN WHAT IS WEAK",
+        "INSIDE THIS QUIET",
+        "ROOM TODAY."
+      ],
+      [
+        "STRENGTHEN",
+        "WEAK"
+      ],
+      "PSALM 89:21"
+    ],
+    [
+      31,
+      36,
+      [
+        "LET YOUR STRONG ARM CARRY",
+        "WHAT OUR WEARY SHOULDERS",
+        "CANNOT LIFT."
+      ],
+      [
+        "STRONG ARM",
+        "CARRY"
+      ],
+      "PSALM 89:21"
+    ],
+    [
+      36,
+      41,
+      [
+        "AMEN. YOUR WEARY HANDS",
+        "FEEL EMPTY THIS",
+        "MIDDAY HOUR."
+      ],
+      [
+        "AMEN",
+        "HANDS"
+      ],
+      "PSALM 89:21"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your weary hands feel empty this midday hour.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "EMPTY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You carry a heavy task that your own strength cannot hold.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "TASK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "With whom my hand shall be established: mine arm also shall strengthen him.",
+      "kind": "quote",
+      "words": [
+        "ESTABLISHED",
+        "STRENGTHEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, establishing our labor is your work, not ours alone.",
+      "kind": "phrase",
+      "words": [
+        "LABOR",
+        "WORK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When our arms grow tired at noon, hold us steady in your peace.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Strengthen what is weak inside this quiet room today.",
+      "kind": "phrase",
+      "words": [
+        "STRENGTHEN",
+        "WEAK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let your strong arm carry what our weary shoulders cannot lift.",
+      "kind": "phrase",
+      "words": [
+        "STRONG",
+        "ARM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your weary hands feel empty this midday hour.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "MIDDAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 89:21"
+}
