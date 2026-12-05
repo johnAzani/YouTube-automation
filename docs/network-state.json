@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:57:04Z",
+  "generated_at": "2026-12-05T12:08:27Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1243,
-    "published_longform": 394,
+    "published_total": 1244,
+    "published_longform": 395,
     "published_shorts": 849,
-    "public_total": 1241,
-    "queued_longform": 165,
+    "public_total": 1242,
+    "queued_longform": 164,
     "queued_shorts": 85,
     "automations_ok": 13,
     "automations_total": 15,
@@ -426,28 +426,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 115,
-        "published_longform": 38,
+        "published_total": 116,
+        "published_longform": 39,
         "published_shorts": 77,
         "thumbnail_pending": 0,
-        "public_total": 115,
-        "queued_longform": 14,
+        "public_total": 116,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISION2CHRONICLES1V12",
-        "title": "Pray This 2 Chronicles 1:12 Prayer for Open Doors & Provision | A Steward's Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "aaiDzp-bZS8",
-        "watch_url": "https://www.youtube.com/shorts/aaiDzp-bZS8",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T09:17:10Z"
-      },
-      "next_queued_longform": {
         "id": "0538",
         "title": "Trusting God When Supplies Are Low: Psalm 37:3-5 | The Provision Table",
-        "words": 1636,
+        "format": "longform",
+        "youtube_video_id": "qHlFTc1z2Oc",
+        "watch_url": "https://youtu.be/qHlFTc1z2Oc",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T12:07:07Z"
+      },
+      "next_queued_longform": {
+        "id": "0539",
+        "title": "Gathering the Fragments of Honest Labour: John 6:11-13",
+        "words": 1404,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0538",
+      "slug": "trusting-god-when-supplies-are-low-psalm-37-3-5",
+      "file": "0538-trusting-god-when-supplies-are-low-psalm-37-3-5.md",
+      "title": "Trusting God When Supplies Are Low: Psalm 37:3-5 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T12:07:07Z",
+      "youtube_video_id": "qHlFTc1z2Oc",
+      "watch_url": "https://youtu.be/qHlFTc1z2Oc",
+      "youtu_be_url": "https://youtu.be/qHlFTc1z2Oc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qHlFTc1z2Oc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qHlFTc1z2Oc/hqdefault.jpg",
+      "thumb_text": "VERILY THOU SHALT BE",
+      "thumbnail_pending": false,
+      "duration_label": "10m 52s",
+      "words": 1636
+    },
     {
       "id": "0830",
       "slug": "led-step-by-step-in-the-way-genesis-24-27",
@@ -31064,19 +31088,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1790
-      },
-      {
-        "id": "0538",
-        "slug": "trusting-god-when-supplies-are-low-psalm-37-3-5",
-        "file": "0538-trusting-god-when-supplies-are-low-psalm-37-3-5.md",
-        "title": "Trusting God When Supplies Are Low: Psalm 37:3-5 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1636
       },
       {
         "id": "0539",
