@@ -1,0 +1,271 @@
+{
+  "key": "short-familyjob42v12",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "THE LATTER END",
+    "OF YOUR SEASON"
+  ],
+  "poster": [
+    "THE LATE HARVEST",
+    "FAITH IN THE WAIT",
+    "PRAYING THROUGH LACK",
+    "GOD RESTORES ALL"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp light on an open leather bible",
+    "wooden table with olive branches in a ceramic vase",
+    "soft morning light hitting a kitchen window",
+    "golden hour light over a quiet garden",
+    "peaceful countryside home porch",
+    "close up of a hand resting on an old bible"
+  ],
+  "scenes": [
+    {
+      "a": "The long season of waiting feels endless.",
+      "img": "short-familyjob42v12-scene-01.jpg",
+      "kicker": "LONG SEASON",
+      "sub": "WAITING FEELS ENDLESS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "So the LORD blessed the latter end of Job more than his beginning: for he had fourteen thousand sheep, and six thousand camels, and a thousand yoke of oxen, and a thousand she asses.",
+      "img": "short-familyjob42v12-scene-02.jpg",
+      "kicker": "JOB FORTY TWO",
+      "sub": "THE LATTER END",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "He had also seven sons and three daughters.",
+      "img": "short-familyjob42v12-scene-03.jpg",
+      "kicker": "HIS PROVISION",
+      "sub": "SEVEN SONS THREE DAUGHTERS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "And he called the name of the first, Jemima; and the name of the second, Kezia; and the name of the third, Kerenhappuch.",
+      "img": "short-familyjob42v12-scene-04.jpg",
+      "kicker": "HIS FAMILY",
+      "sub": "NAMES OF HIS CHILDREN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And in all the land were no women found so fair as the daughters of Job: and their father gave them inheritance among their brethren.",
+      "img": "short-familyjob42v12-scene-05.jpg",
+      "kicker": "THE INHERITANCE",
+      "sub": "NONE SO FAIR",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, help us trust your timing when our hands feel empty. Restore what was lost in your way, and guide our children toward their inheritance in you. Amen. The long season of waiting feels endless.",
+      "img": "short-familyjob42v12-scene-06.jpg",
+      "kicker": "TRUSTING GOD",
+      "sub": "RESTORE WHAT WAS LOST",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The long season of waiting feels endless."
+    ],
+    [
+      3,
+      18,
+      "So the LORD blessed the latter end of Job more than his beginning: for he had fourteen thousand sheep, and six thousand camels, and a thousand yoke of oxen, and a thousand she asses."
+    ],
+    [
+      18,
+      25,
+      "He had also seven sons and three daughters."
+    ],
+    [
+      25,
+      34,
+      "And he called the name of the first, Jemima; and the name of the second, Kezia; and the name of the third, Kerenhappuch."
+    ],
+    [
+      34,
+      45,
+      "And in all the land were no women found so fair as the daughters of Job: and their father gave them inheritance among their brethren."
+    ],
+    [
+      45,
+      60,
+      "Lord, help us trust your timing when our hands feel empty. Restore what was lost in your way, and guide our children toward their inheritance in you. Amen. The long season of waiting feels endless."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE LONG SEASON",
+        "OF WAITING",
+        "FEELS ENDLESS"
+      ],
+      [
+        "ENDLESS"
+      ],
+      "JOB 42 : 12"
+    ],
+    [
+      3,
+      18,
+      [
+        "THE LORD BLESSED",
+        "THE LATTER END",
+        "MORE THAN HIS",
+        "BEGINNING"
+      ],
+      [
+        "BLESSED",
+        "LATTER END"
+      ],
+      "JOB 42 : 12"
+    ],
+    [
+      18,
+      25,
+      [
+        "HE HAD ALSO",
+        "SEVEN SONS AND",
+        "THREE DAUGHTERS"
+      ],
+      [
+        "SEVEN SONS"
+      ],
+      "JOB 42 : 13"
+    ],
+    [
+      25,
+      34,
+      [
+        "JEMIMA KEZIA",
+        "AND KERENHAPPUCH"
+      ],
+      [
+        "NAMES"
+      ],
+      "JOB 42 : 14"
+    ],
+    [
+      34,
+      45,
+      [
+        "THEIR FATHER GAVE",
+        "THEM INHERITANCE",
+        "AMONG THEIR BRETHREN"
+      ],
+      [
+        "INHERITANCE"
+      ],
+      "JOB 42 : 15"
+    ],
+    [
+      45,
+      60,
+      [
+        "HELP US TRUST",
+        "YOUR TIMING",
+        "RESTORE WHAT",
+        "WAS LOST"
+      ],
+      [
+        "TRUST",
+        "RESTORE"
+      ],
+      "JOB 42 : 12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The long season of waiting feels endless.",
+      "kind": "phrase",
+      "words": [
+        "LONG SEASON",
+        "WAITING"
+      ],
+      "hi": 0,
+      "slot": "A"
+    },
+    {
+      "a": "So the LORD blessed the latter end of Job more than his beginning: for he had fourteen thousand sheep, and six thousand camels, and a thousand yoke of oxen, and a thousand she asses.",
+      "kind": "phrase",
+      "words": [
+        "LORD BLESSED",
+        "LATTER END"
+      ],
+      "hi": 1,
+      "slot": "B"
+    },
+    {
+      "a": "He had also seven sons and three daughters.",
+      "kind": "phrase",
+      "words": [
+        "SEVEN SONS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And he called the name of the first, Jemima; and the name of the second, Kezia; and the name of the third, Kerenhappuch.",
+      "kind": "phrase",
+      "words": [
+        "JEMIMA",
+        "KEZIA"
+      ],
+      "hi": 0,
+      "slot": "D"
+    },
+    {
+      "a": "And in all the land were no women found so fair as the daughters of Job: and their father gave them inheritance among their brethren.",
+      "kind": "phrase",
+      "words": [
+        "INHERITANCE"
+      ],
+      "hi": 0,
+      "slot": "E"
+    },
+    {
+      "a": "Lord, help us trust your timing when our hands feel empty. Restore what was lost in your way, and guide our children toward their inheritance in you. Amen. The long season of waiting feels endless.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "RESTORE"
+      ],
+      "hi": 0,
+      "slot": "F"
+    }
+  ],
+  "scripture": "Job 42:12-15"
+}
