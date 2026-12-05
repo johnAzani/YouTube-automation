@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["WHEN YOU FEEL", "HURRIED IN THE DARK", "GOD GOES BEFORE YOU", "ISAIAH 52:12"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You do not have to run tonight. Release the pressure to solve tomorrow before your head touches the pillow. For ye shall not go out with haste, nor go by flight: for the LORD will go before you; and the God of Israel will be your rereward. Lord, quiet my racing mind when the dark feels hurried and uncertain. You already stand in the morning ahead of me, and You guard my back from every fear I left behind. Settle my breathing in Your care, and shelter this quiet room with Your peace. I rest secure knowing You watch over me. Amen. You do not have to run.

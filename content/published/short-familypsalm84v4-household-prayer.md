@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE FAMILY ALTAR", "PSALM 84:4", "PEACE WITHIN", "THESE WALLS"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-12T03:00:09Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You long for quiet inside these walls. When daily noise fills every room, your heart searches for a steady place to rest. God offers an abiding refuge for your household. Psalm 84 verse 4 promises, Blessed are they that dwell in thy house: they will be still praising thee. Lord, anchor our family in Your presence today. Make our home a sanctuary where Your peace remains, and where soft praise rises above every heavy worry. Guard our hallways with Your grace, and let Your spirit rest upon everyone under this roof. Amen. Peace inside these walls.

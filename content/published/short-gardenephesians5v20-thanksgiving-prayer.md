@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["GIVING THANKS", "ALWAYS", "FOR ALL THINGS", "UNTO GOD THE FATHER", "EPHESIANS 5:20"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-05T02:49:20Z"
+thumbnail_retry_after: "2026-12-12T03:00:18Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 When unexpected hard news reaches your hands today, remember that praise still belongs to God. Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ; Heavenly Father, when hard news breaks our day, give us an honest heart to give You thanks anyway. We offer gratitude not for the pain, but for Your unchanging grace holding us steady inside it. Teach us to trust Your goodness in every circumstance and honor You in all things. In Christ's holy name we pray, Amen. When unexpected hard news reaches your hands today.

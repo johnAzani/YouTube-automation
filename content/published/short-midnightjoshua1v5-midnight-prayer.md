@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["JOSHUA 1:5", "MIDNIGHT PRAYER", "GOD IS WITH YOU", "STAND FIRM TONIGHT"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-12T03:00:04Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The standing assignment ahead feels too heavy tonight. You face tomorrow wondering if you have what it takes. Hear the word spoken to Joshua: There shall not any man be able to stand before thee all the days of thy life: as I was with Moses, so I will be with thee: I will not fail thee, nor forsake thee. Lord, when mountain-sized tasks demand more than our weak strength, remind us that Your presence goes before every step. Hold our trembling hands and anchor our hearts in Your promise. You will not fail us tonight. Amen. The standing assignment ahead.
