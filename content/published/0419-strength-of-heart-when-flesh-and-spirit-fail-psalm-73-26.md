@@ -1,6 +1,6 @@
 ---
 id: 0419
-title: 'Strength of Heart When Flesh and Spirit Fail: Psalm 73:26'
+title: "Failing Strength and a Heavy Heart: Psalm 73:26 | The Healing Balm"
 slug: strength-of-heart-when-flesh-and-spirit-fail-psalm-73-26
 status: published
 channel: prayer6
@@ -80,13 +80,16 @@ originality:
 published_on: "2026-11-27"
 published_at: "2026-11-27T20:16:57Z"
 youtube_video_id: "wgC4NF7DbiY"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 487.26
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+title_before: "Strength of Heart When Flesh and Spirit Fail: Psalm 73:26"
+retitled_at: "2026-12-05"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
