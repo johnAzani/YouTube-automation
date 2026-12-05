@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:56:51Z",
+  "generated_at": "2026-12-05T16:04:41Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1254,
-    "published_longform": 395,
+    "published_total": 1255,
+    "published_longform": 396,
     "published_shorts": 859,
-    "public_total": 1252,
-    "queued_longform": 164,
+    "public_total": 1253,
+    "queued_longform": 163,
     "queued_shorts": 90,
     "automations_ok": 13,
     "automations_total": 15,
@@ -300,28 +300,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 117,
-        "published_longform": 38,
+        "published_total": 118,
+        "published_longform": 39,
         "published_shorts": 79,
-        "thumbnail_pending": 117,
-        "public_total": 117,
-        "queued_longform": 15,
+        "thumbnail_pending": 118,
+        "public_total": 118,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYACTS3V25",
-        "title": "Pray This Acts 3:25 Family Prayer Over Your Home | When Wonder Turns To Worry #Shorts",
-        "format": "short",
-        "youtube_video_id": "5KMoI9vtqMw",
-        "watch_url": "https://www.youtube.com/shorts/5KMoI9vtqMw",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T12:41:13Z"
-      },
-      "next_queued_longform": {
         "id": "0338",
         "title": "God Saves My Children: Isaiah 49:25 | The Family Altar",
-        "words": 936,
+        "format": "longform",
+        "youtube_video_id": "MFFxHc5N76g",
+        "watch_url": "https://youtu.be/MFFxHc5N76g",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T16:03:32Z"
+      },
+      "next_queued_longform": {
+        "id": "0339",
+        "title": "Exhausted by Daily Provision: Isaiah 65:23 | The Family Altar",
+        "words": 1149,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0338",
+      "slug": "god-saves-my-children-isaiah-49-25",
+      "file": "0338-god-saves-my-children-isaiah-49-25.md",
+      "title": "God Saves My Children: Isaiah 49:25 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T16:03:32Z",
+      "youtube_video_id": "MFFxHc5N76g",
+      "watch_url": "https://youtu.be/MFFxHc5N76g",
+      "youtu_be_url": "https://youtu.be/MFFxHc5N76g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/MFFxHc5N76g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MFFxHc5N76g/hqdefault.jpg",
+      "thumb_text": "GOD SAVES MY CHILDREN",
+      "thumbnail_pending": true,
+      "duration_label": "5m 55s",
+      "words": 936
+    },
     {
       "id": "SHORT-GUIDEDJOHN10V3",
       "slug": "short-guidedjohn10v3-guidance-prayer",
@@ -31120,19 +31144,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0338",
-        "slug": "god-saves-my-children-isaiah-49-25",
-        "file": "0338-god-saves-my-children-isaiah-49-25.md",
-        "title": "God Saves My Children: Isaiah 49:25 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 936
       },
       {
         "id": "0339",

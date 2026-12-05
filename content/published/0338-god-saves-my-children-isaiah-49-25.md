@@ -2,7 +2,7 @@
 id: 0338
 title: 'God Saves My Children: Isaiah 49:25 | The Family Altar'
 slug: god-saves-my-children-isaiah-49-25
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-05"
+published_at: "2026-12-05T16:03:32Z"
+youtube_video_id: "MFFxHc5N76g"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 354.75
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
