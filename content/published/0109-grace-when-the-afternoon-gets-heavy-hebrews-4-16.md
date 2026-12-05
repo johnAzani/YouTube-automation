@@ -1,6 +1,6 @@
 ---
 id: 0109
-title: 'Grace When the Afternoon Gets Heavy: Hebrews 4:16 | The Midday Watch'
+title: "Grace to Finish the Afternoon: Hebrews 4:16 | The Midday Watch"
 slug: grace-when-the-afternoon-gets-heavy-hebrews-4-16
 status: published
 channel: prayer3
@@ -76,13 +76,16 @@ originality:
 published_on: "2026-11-28"
 published_at: "2026-11-28T16:30:21Z"
 youtube_video_id: "22f3vRsQwRM"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 501.26
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+title_before: "Grace When the Afternoon Gets Heavy: Hebrews 4:16 | The Midday Watch"
+retitled_at: "2026-12-05"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause
