@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T03:11:10.913717+00:00",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-05T04:21:30.563473+00:00",
+  "as_of": "2026-12-05",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 17,
+  "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 121,
-    "matched_video_ids": 49,
-    "longform_below_view_threshold": 17,
+    "receipt_video_ids": 129,
+    "matched_video_ids": 50,
+    "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "midnight_vigil",
-      "videos": 16,
+      "videos": 17,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,99 +34,104 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 27,
+    "measured_shorts": 26,
     "total_shorts": 32,
     "sufficient_data": true,
-    "avg_views": 12.9,
-    "median_views": 8,
-    "total_views": 349,
+    "avg_views": 19.5,
+    "median_views": 10,
+    "total_views": 506,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 1,
-        "avg_views": 46.0,
-        "ratio": 1.853
+        "avg_views": 48.0,
+        "ratio": 1.489
       },
       "1 thessalonians": {
         "shorts": 1,
         "avg_views": 30.0,
-        "ratio": 1.44
+        "ratio": 1.181
       },
       "acts": {
-        "shorts": 2,
-        "avg_views": 2.0,
-        "ratio": 0.577
+        "shorts": 1,
+        "avg_views": 0.0,
+        "ratio": 0.667
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.718
+        "ratio": 0.701
       },
       "daniel": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.796
+        "ratio": 0.752
+      },
+      "ephesians": {
+        "shorts": 1,
+        "avg_views": 59.0,
+        "ratio": 1.677
       },
       "hebrews": {
         "shorts": 1,
         "avg_views": 8.0,
-        "ratio": 0.873
+        "ratio": 0.804
       },
       "isaiah": {
-        "shorts": 3,
-        "avg_views": 8.7,
-        "ratio": 0.802
+        "shorts": 1,
+        "avg_views": 10.0,
+        "ratio": 0.838
       },
       "jeremiah": {
         "shorts": 3,
-        "avg_views": 37.0,
-        "ratio": 2.117
+        "avg_views": 43.0,
+        "ratio": 1.726
       },
-      "job": {
-        "shorts": 1,
-        "avg_views": 1.0,
-        "ratio": 0.692
+      "joshua": {
+        "shorts": 2,
+        "avg_views": 38.5,
+        "ratio": 1.489
       },
       "judges": {
         "shorts": 1,
         "avg_views": 4.0,
-        "ratio": 0.77
+        "ratio": 0.735
       },
       "luke": {
-        "shorts": 1,
-        "avg_views": 3.0,
-        "ratio": 0.744
+        "shorts": 2,
+        "avg_views": 16.0,
+        "ratio": 0.911
       },
       "mark": {
         "shorts": 1,
         "avg_views": 15.0,
-        "ratio": 1.053
+        "ratio": 0.924
       },
       "micah": {
-        "shorts": 2,
-        "avg_views": 18.0,
-        "ratio": 1.196
+        "shorts": 1,
+        "avg_views": 29.0,
+        "ratio": 1.163
       },
       "nehemiah": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.718
+        "ratio": 0.701
       },
       "psalm": {
         "shorts": 7,
         "avg_views": 8.0,
-        "ratio": 0.704
+        "ratio": 0.542
       }
     },
     "by_theme": {
       "midnight_vigil": {
-        "shorts": 27,
-        "avg_views": 12.9,
+        "shorts": 26,
+        "avg_views": 19.5,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Jeremiah runs 2.1x this channel's average Short (13 views over 27 Shorts); its passages are written first."
+      "Shorts: Jeremiah runs 1.7x this channel's average Short (20 views over 26 Shorts); its passages are written first."
     ]
   },
   "guidance": [
