@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:14:37Z",
+  "generated_at": "2026-12-05T16:14:50Z",
   "monitor_generated_at": "2026-12-05T16:06:24.501104+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1257,
+    "published_total": 1258,
     "published_longform": 397,
-    "published_shorts": 860,
-    "public_total": 1255,
+    "published_shorts": 861,
+    "public_total": 1256,
     "queued_longform": 162,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
+        "published_total": 158,
         "published_longform": 50,
-        "published_shorts": 107,
+        "published_shorts": 108,
         "thumbnail_pending": 0,
-        "public_total": 156,
+        "public_total": 157,
         "queued_longform": 29,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MORNING2SAMUEL22V7",
-        "title": "Say This 2 Samuel 22:7 Prayer for Fresh Start at Sunrise | Before The Sun Rises #Shorts",
+        "id": "SHORT-MORNINGDEUTERONOMY32V2",
+        "title": "Say This Deuteronomy 32:2 Prayer for Fresh Start at Sunrise | Before The Rush Begins #Shorts",
         "format": "short",
-        "youtube_video_id": "3gB4BpP8LmY",
-        "watch_url": "https://www.youtube.com/shorts/3gB4BpP8LmY",
+        "youtube_video_id": "D8ui9omQh1w",
+        "watch_url": "https://www.youtube.com/shorts/D8ui9omQh1w",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T12:41:33Z"
+        "published_at": "2026-12-05T16:13:21Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningdeuteronomy32v2",
-        "scripture": "Deuteronomy 32:2",
+        "short": "short-morninggenesis21v14",
+        "scripture": "Genesis 21:14",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGDEUTERONOMY32V2",
+      "slug": "short-morningdeuteronomy32v2-sunrise-prayer",
+      "file": "short-morningdeuteronomy32v2-sunrise-prayer.md",
+      "title": "Say This Deuteronomy 32:2 Prayer for Fresh Start at Sunrise | Before The Rush Begins #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T16:13:21Z",
+      "youtube_video_id": "D8ui9omQh1w",
+      "watch_url": "https://www.youtube.com/shorts/D8ui9omQh1w",
+      "youtu_be_url": "https://youtu.be/D8ui9omQh1w",
+      "shorts_url": "https://www.youtube.com/shorts/D8ui9omQh1w",
+      "studio_url": "https://studio.youtube.com/video/D8ui9omQh1w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/D8ui9omQh1w/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR SOUL \u00b7 FEELS PARCHED",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 651
+    },
     {
       "id": "SHORT-ACTS2V26",
       "slug": "short-acts2v26-pre-sleep-prayer",
@@ -33510,17 +33534,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningdeuteronomy32v2",
-        "file": "0000-short-morningdeuteronomy32v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 32:2",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morninggenesis21v14",
