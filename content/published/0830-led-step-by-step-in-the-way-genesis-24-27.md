@@ -2,7 +2,7 @@
 id: 0830
 title: 'Led Step by Step in the Way: Genesis 24:27 | The Guided Path'
 slug: led-step-by-step-in-the-way-genesis-24-27
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-05"
+published_at: "2026-12-05T11:55:45Z"
+youtube_video_id: "5p0fcmuqPb4"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 545.28
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Faithful Servant at the Well

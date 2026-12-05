@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:01:13Z",
+  "generated_at": "2026-12-05T11:57:04Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1242,
-    "published_longform": 393,
+    "published_total": 1243,
+    "published_longform": 394,
     "published_shorts": 849,
-    "public_total": 1240,
-    "queued_longform": 166,
+    "public_total": 1241,
+    "queued_longform": 165,
     "queued_shorts": 85,
     "automations_ok": 13,
     "automations_total": 15,
@@ -615,28 +615,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 107,
-        "published_longform": 30,
+        "published_total": 108,
+        "published_longform": 31,
         "published_shorts": 77,
         "thumbnail_pending": 0,
-        "public_total": 107,
-        "queued_longform": 22,
+        "public_total": 108,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDJOB38V36",
-        "title": "Pray This Job 38:36 Prayer for God's Guidance | When Decisions Feel Overwhelming #Shorts",
-        "format": "short",
-        "youtube_video_id": "DGPyexmYEiM",
-        "watch_url": "https://www.youtube.com/shorts/DGPyexmYEiM",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T09:20:43Z"
-      },
-      "next_queued_longform": {
         "id": "0830",
         "title": "Led Step by Step in the Way: Genesis 24:27 | The Guided Path",
-        "words": 1468,
+        "format": "longform",
+        "youtube_video_id": "5p0fcmuqPb4",
+        "watch_url": "https://youtu.be/5p0fcmuqPb4",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T11:55:45Z"
+      },
+      "next_queued_longform": {
+        "id": "0831",
+        "title": "Wisdom to Choose the Right Path: 1 Kings 3:9 | The Guided Path",
+        "words": 1395,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0830",
+      "slug": "led-step-by-step-in-the-way-genesis-24-27",
+      "file": "0830-led-step-by-step-in-the-way-genesis-24-27.md",
+      "title": "Led Step by Step in the Way: Genesis 24:27 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T11:55:45Z",
+      "youtube_video_id": "5p0fcmuqPb4",
+      "watch_url": "https://youtu.be/5p0fcmuqPb4",
+      "youtu_be_url": "https://youtu.be/5p0fcmuqPb4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5p0fcmuqPb4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5p0fcmuqPb4/hqdefault.jpg",
+      "thumb_text": "THE LORD LED ME",
+      "thumbnail_pending": false,
+      "duration_label": "9m 05s",
+      "words": 1468
+    },
     {
       "id": "SHORT-SHIELD1PETER3V13",
       "slug": "short-shield1peter3v13-protection-prayer",
@@ -31521,19 +31545,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1204
-      },
-      {
-        "id": "0830",
-        "slug": "led-step-by-step-in-the-way-genesis-24-27",
-        "file": "0830-led-step-by-step-in-the-way-genesis-24-27.md",
-        "title": "Led Step by Step in the Way: Genesis 24:27 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1468
       },
       {
         "id": "0831",
