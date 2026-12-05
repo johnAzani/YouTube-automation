@@ -1,0 +1,255 @@
+{
+  "key": "short-gardenrevelation5v9",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "WORTHY IS THE LAMB",
+    "KINGS AND PRIESTS"
+  ],
+  "poster": [
+    "THE UNFINISHED TASK",
+    "THE COST OF GRACE",
+    "CALLED TO REIGN",
+    "GOD IS WORTHY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "golden hour light over calm mountain lake",
+    "soft morning mist over mountain forest",
+    "slow motion river reflection at sunrise",
+    "gentle breeze moving tall green grass",
+    "soft light through ancient forest trees",
+    "dappled sunlight on forest floor"
+  ],
+  "scenes": [
+    {
+      "a": "The unfinished task remains on your mind.",
+      "img": "short-gardenrevelation5v9-scene-01.jpg",
+      "kicker": "UNFINISHED TASK",
+      "sub": "IT REMAINS ON YOUR MIND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation;",
+      "img": "short-gardenrevelation5v9-scene-02.jpg",
+      "kicker": "THE NEW SONG",
+      "sub": "WORTHY IS THE LAMB",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "And hast made us unto our God kings and priests: and we shall reign on the earth.",
+      "img": "short-gardenrevelation5v9-scene-03.jpg",
+      "kicker": "KINGS AND PRIESTS",
+      "sub": "CALLED TO REIGN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, remind me that my identity is not found in what I complete today.",
+      "img": "short-gardenrevelation5v9-scene-04.jpg",
+      "kicker": "DIVINE IDENTITY",
+      "sub": "FOUND IN HIS BLOOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You redeemed me to be Yours, and that grace is enough for this hour.",
+      "img": "short-gardenrevelation5v9-scene-05.jpg",
+      "kicker": "HIS GRACE IS ENOUGH",
+      "sub": "ENOUGH FOR THIS HOUR",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant me peace as I set aside the unfinished task.",
+      "img": "short-gardenrevelation5v9-scene-06.jpg",
+      "kicker": "PEACE",
+      "sub": "SET ASIDE THE BURDEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The unfinished task remains on your mind."
+    ],
+    [
+      3,
+      10,
+      "And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation;"
+    ],
+    [
+      10,
+      16,
+      "And hast made us unto our God kings and priests: and we shall reign on the earth."
+    ],
+    [
+      16,
+      23,
+      "Lord, remind me that my identity is not found in what I complete today."
+    ],
+    [
+      23,
+      30,
+      "You redeemed me to be Yours, and that grace is enough for this hour."
+    ],
+    [
+      30,
+      36,
+      "Grant me peace as I set aside the unfinished task."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE UNFINISHED TASK",
+        "REMAINS ON YOUR MIND"
+      ],
+      [
+        "UNFINISHED",
+        "MIND"
+      ],
+      "REV 5 : 9"
+    ],
+    [
+      3,
+      10,
+      [
+        "THOU ART WORTHY",
+        "FOR THOU WAST SLAIN",
+        "REDEEMED BY BLOOD"
+      ],
+      [
+        "WORTHY",
+        "SLAIN",
+        "REDEEMED"
+      ],
+      "REV 5 : 9"
+    ],
+    [
+      10,
+      16,
+      [
+        "KINGS AND PRIESTS",
+        "WE SHALL REIGN"
+      ],
+      [
+        "KINGS",
+        "PRIESTS",
+        "REIGN"
+      ],
+      "REV 5 : 10"
+    ],
+    [
+      16,
+      23,
+      [
+        "MY IDENTITY",
+        "IS NOT IN TASKS"
+      ],
+      [
+        "IDENTITY",
+        "TASKS"
+      ],
+      "PRAYER"
+    ],
+    [
+      23,
+      30,
+      [
+        "YOU REDEEMED ME",
+        "GRACE IS ENOUGH"
+      ],
+      [
+        "REDEEMED",
+        "GRACE",
+        "ENOUGH"
+      ],
+      "PRAYER"
+    ],
+    [
+      30,
+      36,
+      [
+        "PEACE AS I",
+        "SET ASIDE THE",
+        "UNFINISHED TASK"
+      ],
+      [
+        "PEACE",
+        "SET ASIDE"
+      ],
+      "PRAYER"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The unfinished task remains on your mind.",
+      "kind": "phrase",
+      "words": [
+        "UNFINISHED",
+        "TASK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thou art worthy",
+      "kind": "phrase",
+      "words": [
+        "WORTHY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "kings and priests",
+      "kind": "phrase",
+      "words": [
+        "KINGS",
+        "PRIESTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant me peace as I set aside the unfinished task.",
+      "kind": "phrase",
+      "words": [
+        "PEACE",
+        "UNFINISHED",
+        "TASK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Revelation 5:9-10"
+}

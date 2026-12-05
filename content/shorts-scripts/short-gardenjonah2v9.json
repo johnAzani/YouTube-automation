@@ -1,0 +1,243 @@
+{
+  "key": "short-gardenjonah2v9",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "SACRIFICE OF",
+    "THANKSGIVING"
+  ],
+  "poster": [
+    "THE VOICE OF",
+    "THANKSGIVING",
+    "JONAH 2:9",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest at dawn",
+    "sunlight filtering through ancient oak trees",
+    "golden light over a calm mountain lake",
+    "soft shadows in a quiet field",
+    "morning dew on meadow grass",
+    "peaceful river flowing through a valley"
+  ],
+  "scenes": [
+    {
+      "a": "That bitter doubt is lingering still.",
+      "img": "short-gardenjonah2v9-scene-01.jpg",
+      "kicker": "BITTER DOUBT",
+      "sub": "THE DOUBT LINGERING STILL",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You look at the path ahead and wonder if the light will ever truly reach this place.",
+      "img": "short-gardenjonah2v9-scene-02.jpg",
+      "kicker": "WONDERING PATH",
+      "sub": "WAITING FOR THE LIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "In the middle of the trial, hear these words from Jonah two verse nine:",
+      "img": "short-gardenjonah2v9-scene-03.jpg",
+      "kicker": "JONAH 2:9",
+      "sub": "HEARING THE WORD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD.",
+      "img": "short-gardenjonah2v9-scene-04.jpg",
+      "kicker": "THE PROMISE",
+      "sub": "SALVATION IS OF THE LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me to offer a sacrifice of praise even when my heart feels heavy and small.",
+      "img": "short-gardenjonah2v9-scene-05.jpg",
+      "kicker": "OFFERING PRAISE",
+      "sub": "A SACRIFICE OF THANKS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let my voice rise to You, trusting that You hold my life and my future in Your hands, amen, even when that bitter doubt is lingering still.",
+      "img": "short-gardenjonah2v9-scene-06.jpg",
+      "kicker": "AMEN",
+      "sub": "TRUSTING YOUR HANDS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That bitter doubt is lingering still."
+    ],
+    [
+      3,
+      10,
+      "You look at the path ahead and wonder if the light will ever truly reach this place."
+    ],
+    [
+      10,
+      15,
+      "In the middle of the trial, hear these words from Jonah two verse nine:"
+    ],
+    [
+      15,
+      30,
+      "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD."
+    ],
+    [
+      30,
+      40,
+      "Lord, help me to offer a sacrifice of praise even when my heart feels heavy and small."
+    ],
+    [
+      40,
+      52,
+      "Let my voice rise to You, trusting that You hold my life and my future in Your hands, amen, even when that bitter doubt is lingering still."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT",
+        "BITTER DOUBT",
+        "IS",
+        "LINGERING",
+        "STILL"
+      ],
+      [
+        "BITTER",
+        "DOUBT"
+      ],
+      "JONAH 2:9"
+    ],
+    [
+      3,
+      10,
+      [
+        "THE PATH",
+        "AHEAD",
+        "WONDERING",
+        "IF",
+        "LIGHT REACHES"
+      ],
+      [
+        "LIGHT"
+      ],
+      "JONAH 2:9"
+    ],
+    [
+      10,
+      15,
+      [
+        "HEAR",
+        "THESE",
+        "WORDS"
+      ],
+      [
+        "WORDS"
+      ],
+      "JONAH 2:9"
+    ],
+    [
+      15,
+      30,
+      [
+        "SACRIFICE",
+        "THANKSGIVING",
+        "I WILL PAY",
+        "SALVATION",
+        "OF THE LORD"
+      ],
+      [
+        "THANKSGIVING",
+        "SALVATION"
+      ],
+      "JONAH 2:9"
+    ],
+    [
+      30,
+      40,
+      [
+        "OFFER",
+        "SACRIFICE",
+        "HEAVY",
+        "AND",
+        "SMALL"
+      ],
+      [
+        "SACRIFICE"
+      ],
+      "JONAH 2:9"
+    ],
+    [
+      40,
+      52,
+      [
+        "VOICE",
+        "TRUSTING",
+        "FUTURE",
+        "IN YOUR HANDS",
+        "AMEN"
+      ],
+      [
+        "TRUSTING",
+        "AMEN"
+      ],
+      "JONAH 2:9"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That bitter doubt is lingering still.",
+      "kind": "phrase",
+      "words": [
+        "BITTER",
+        "DOUBT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Salvation is of the LORD.",
+      "kind": "phrase",
+      "words": [
+        "SALVATION",
+        "OF THE LORD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Jonah 2:9"
+}

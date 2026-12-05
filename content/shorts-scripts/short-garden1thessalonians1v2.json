@@ -1,0 +1,301 @@
+{
+  "key": "short-garden1thessalonians1v2",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "SOMEONE PRAYED FOR",
+    "YOU IN SECRET TODAY"
+  ],
+  "poster": [
+    "SOMEONE PRAYED",
+    "FOR YOU TODAY",
+    "1 THESSALONIANS 1:2",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit misty forest path at dawn golden light",
+    "calm peaceful river through green meadow soft light",
+    "golden sunlight filtering through quiet mountain pine woods",
+    "peaceful scenic countryside lake at sunrise clear water",
+    "soft sunlight glowing over quiet autumn forest valley",
+    "calm valley lake with gentle morning mist sunbeam"
+  ],
+  "scenes": [
+    {
+      "a": "Someone held your name before the Lord today.",
+      "img": "short-garden1thessalonians1v2-scene-01.jpg",
+      "kicker": "HELD IN PRAYER",
+      "sub": "SOMEONE REMEMBERED YOU TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When the day ends without notice or praise,",
+      "img": "short-garden1thessalonians1v2-scene-02.jpg",
+      "kicker": "QUIET GRACE",
+      "sub": "UNSEEN MOMENTS OF THANKSGIVING",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "The apostle writes in First Thessalonians chapter one, verse two:",
+      "img": "short-garden1thessalonians1v2-scene-03.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "1 THESSALONIANS 1:2",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We give thanks to God always for you all, making mention of you in our prayers;",
+      "img": "short-garden1thessalonians1v2-scene-04.jpg",
+      "kicker": "ALWAYS WITH THANKS",
+      "sub": "MAKING MENTION IN PRAYER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, we thank You for the people who pray for us in secret,",
+      "img": "short-garden1thessalonians1v2-scene-05.jpg",
+      "kicker": "HEART OF GRATITUDE",
+      "sub": "THANKFUL FOR UNSEEN PRAYERS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach us to offer thanks for those You have placed in our lives,",
+      "img": "short-garden1thessalonians1v2-scene-06.jpg",
+      "kicker": "PEACEFUL REST",
+      "sub": "SOMEONE HELD YOUR NAME TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Someone held your name before the Lord today."
+    ],
+    [
+      3,
+      8,
+      "When the day ends without notice or praise, remember that grace still surrounds your quiet room."
+    ],
+    [
+      8,
+      14,
+      "The apostle writes in First Thessalonians chapter one, verse two:"
+    ],
+    [
+      14,
+      20,
+      "We give thanks to God always for you all, making mention of you in our prayers;"
+    ],
+    [
+      20,
+      27,
+      "Father, we thank You for the people who pray for us in secret, and for Your watchful care over our unseen labors."
+    ],
+    [
+      27,
+      32,
+      "Teach us to offer thanks for those You have placed in our lives, and fill this heart with quiet gratitude today."
+    ],
+    [
+      32,
+      36,
+      "Amen. Someone held your name before the Lord today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "SOMEONE HELD YOUR NAME",
+        "BEFORE THE LORD TODAY"
+      ],
+      [
+        "HELD",
+        "LORD"
+      ],
+      "1 THESSALONIANS 1:2"
+    ],
+    [
+      3,
+      8,
+      [
+        "WHEN THE DAY ENDS",
+        "GRACE SURROUNDS YOUR ROOM"
+      ],
+      [
+        "GRACE",
+        "ROOM"
+      ],
+      "1 THESSALONIANS 1:2"
+    ],
+    [
+      8,
+      14,
+      [
+        "THE APOSTLE WRITES IN",
+        "FIRST THESSALONIANS 1:2"
+      ],
+      [
+        "THESSALONIANS"
+      ],
+      "1 THESSALONIANS 1:2"
+    ],
+    [
+      14,
+      20,
+      [
+        "WE GIVE THANKS TO GOD",
+        "ALWAYS FOR YOU ALL",
+        "MAKING MENTION OF YOU"
+      ],
+      [
+        "THANKS",
+        "PRAYERS"
+      ],
+      "1 THESSALONIANS 1:2"
+    ],
+    [
+      20,
+      27,
+      [
+        "FATHER WE THANK YOU",
+        "FOR THOSE WHO PRAY",
+        "OVER UNSEEN LABORS"
+      ],
+      [
+        "PRAY",
+        "LABORS"
+      ],
+      "1 THESSALONIANS 1:2"
+    ],
+    [
+      27,
+      32,
+      [
+        "TEACH US TO OFFER THANKS",
+        "FILL THIS HEART WITH",
+        "QUIET GRATITUDE TODAY"
+      ],
+      [
+        "THANKS",
+        "GRATITUDE"
+      ],
+      "1 THESSALONIANS 1:2"
+    ],
+    [
+      32,
+      36,
+      [
+        "AMEN",
+        "SOMEONE HELD YOUR NAME",
+        "BEFORE THE LORD TODAY"
+      ],
+      [
+        "AMEN",
+        "LORD"
+      ],
+      "1 THESSALONIANS 1:2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Someone held your name before the Lord today.",
+      "kind": "phrase",
+      "words": [
+        "HELD",
+        "NAME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When the day ends without notice or praise,",
+      "kind": "phrase",
+      "words": [
+        "WITHOUT",
+        "NOTICE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We give thanks to God always for you all,",
+      "kind": "phrase",
+      "words": [
+        "THANKS",
+        "ALWAYS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "making mention of you in our prayers;",
+      "kind": "phrase",
+      "words": [
+        "MENTION",
+        "PRAYERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, we thank You for the people who pray for us in secret,",
+      "kind": "phrase",
+      "words": [
+        "THANK",
+        "SECRET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Teach us to offer thanks for those You have placed in our lives,",
+      "kind": "phrase",
+      "words": [
+        "OFFER",
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Someone held your name before the Lord today.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "LORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Thessalonians 1:2"
+}
