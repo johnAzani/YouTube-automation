@@ -134,6 +134,8 @@ jobs:
           PRAYER8_YOUTUBE_CHANNEL_ID: ${{ vars.PRAYER8_YOUTUBE_CHANNEL_ID || secrets.PRAYER8_YOUTUBE_CHANNEL_ID }}
           PRAYER9_YOUTUBE_CHANNEL_ID: ${{ vars.PRAYER9_YOUTUBE_CHANNEL_ID || secrets.PRAYER9_YOUTUBE_CHANNEL_ID }}
           PRAYER10_YOUTUBE_CHANNEL_ID: ${{ vars.PRAYER10_YOUTUBE_CHANNEL_ID || secrets.PRAYER10_YOUTUBE_CHANNEL_ID }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           if [ "$THUMBNAIL_EVENT" = "repository_dispatch" ]; then
             # Payload is an env var, never interpolated as shell code. The CLI

@@ -49,6 +49,8 @@ import hashlib
 import json
 import math
 import random
+import re
+from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -528,29 +530,339 @@ _DAYLIGHT_CURATED_PLATES: tuple[str, ...] = (
 )
 
 
+_FINGERPRINT_RE = re.compile(r"^(?:url|sha256):[0-9a-f]{64}$")
+_BACKDROP_PREFIXES = ("photo:", "plate:", "video:")
+
+
+def normalize_backdrop_key(value: str | Path | None) -> str:
+    """Canonical key for comparing thumbnail backdrops across formats.
+
+    Strips display prefixes (`photo:`, `plate:`, `video:`), keeps validated
+    `url:` / `sha256:` fingerprints intact, and collapses file paths to their
+    lowercased basename so a receipt stamped `photo:long-prayer-scene-02.jpg`,
+    `plate:long-prayer-scene-02.jpg`, or `long-prayer-scene-02.jpg` all match.
+    """
+    if value is None:
+        return ""
+    text = str(value).strip()
+    if not text:
+        return ""
+    lower = text.lower()
+    for prefix in _BACKDROP_PREFIXES:
+        if lower.startswith(prefix):
+            text = text[len(prefix):].strip()
+            lower = text.lower()
+            break
+    if not text or lower == "procedural":
+        return ""
+    if lower.startswith(("url:", "sha256:")):
+        return lower
+    return Path(text).name.lower()
+
+
+def _exclude_recency_map(exclude: Iterable[str | Path] | None) -> dict[str, int]:
+    """Map normalized excluded keys to recency rank (0 = most recent)."""
+    ranks: dict[str, int] = {}
+    if not exclude:
+        return ranks
+    ordered = isinstance(exclude, Sequence) and not isinstance(exclude, (str, bytes))
+    for idx, raw in enumerate(exclude):
+        key = normalize_backdrop_key(raw)
+        if not key:
+            continue
+        rank = idx if ordered else 0
+        if key not in ranks or rank < ranks[key]:
+            ranks[key] = rank
+    return ranks
+
+
+def select_lru_plate(
+    available: Sequence[Path],
+    seed_key: str,
+    exclude: Iterable[str | Path] | None = (),
+) -> "Path | None":
+    """Pick a plate deterministically, preferring unseen items and then least-recently-used.
+
+    When `exclude` is an ordered sequence (most-recent-first), consecutive videos
+    cycle cleanly through every plate in `available` before any plate can repeat.
+    """
+    plates = [Path(p) for p in (available or ())]
+    if not plates:
+        return None
+    seed = (seed_key or "default").strip() or "default"
+    ranks = _exclude_recency_map(exclude)
+
+    def _tie_key(path: Path) -> bytes:
+        return hashlib.sha1(f"{seed}:{path.name}".encode("utf-8")).digest()
+
+    if not ranks:
+        digest = hashlib.sha1(seed.encode("utf-8")).hexdigest()
+        return plates[int(digest[:8], 16) % len(plates)]
+
+    unseen = [p for p in plates if normalize_backdrop_key(p.name) not in ranks]
+    if unseen:
+        return min(unseen, key=_tie_key)
+
+    max_rank = max(ranks[normalize_backdrop_key(p.name)] for p in plates)
+    oldest = [p for p in plates if ranks[normalize_backdrop_key(p.name)] == max_rank]
+    return min(oldest, key=_tie_key)
+
+
+_FM_KEY_RE = re.compile(r"^([A-Za-z0-9_]+)\s*:\s*(.*)$")
+
+
+def _parse_scalar_or_inline(raw: str):
+    val = raw.strip()
+    if not val:
+        return ""
+    if val[0] in ('"', "'", "["):
+        if val[0] == "'" and val.endswith("'") and len(val) >= 2:
+            return val[1:-1].replace("''", "'")
+        try:
+            return json.loads(val)
+        except ValueError:
+            pass
+    low = val.lower()
+    if low == "true":
+        return True
+    if low == "false":
+        return False
+    if low in ("null", "~"):
+        return None
+    return val
+
+
+def _read_receipt_meta(path: Path, *, want_keys: frozenset[str] | None = None) -> dict:
+    """Fast frontmatter reader for published receipt markdown files.
+
+    Avoids running pure-Python `yaml.safe_load` across 1,000+ receipts when
+    only top-level inline keys are needed (~100x faster). Falls back to
+    `yaml.safe_load` only when a requested key uses block YAML syntax.
+    """
+    try:
+        with path.open("r", encoding="utf-8", errors="ignore") as fh:
+            head = fh.read(16384)
+    except OSError:
+        return {}
+    if not head.startswith("---"):
+        return {}
+    end = head.find("\n---", 3)
+    if end == -1:
+        try:
+            full = path.read_text(encoding="utf-8", errors="ignore")
+        except OSError:
+            return {}
+        m = re.match(r"\A---\s*\n(.*?)\n---(?:\s*\n|\Z)", full, re.S)
+        if not m:
+            return {}
+        block = m.group(1)
+    else:
+        first_nl = head.find("\n")
+        if first_nl == -1 or first_nl >= end:
+            return {}
+        block = head[first_nl + 1 : end]
+
+    out: dict = {}
+    need_yaml = False
+    for line in block.splitlines():
+        if not line or line[0] in (" ", "\t", "#"):
+            continue
+        km = _FM_KEY_RE.match(line)
+        if not km:
+            continue
+        key, raw_val = km.group(1), km.group(2)
+        if want_keys is not None and key not in want_keys:
+            continue
+        stripped = raw_val.strip()
+        if stripped == "" or (stripped.startswith("[") and not stripped.endswith("]")) or stripped in ("|", ">", "|-", ">-"):
+            need_yaml = True
+            break
+        out[key] = _parse_scalar_or_inline(stripped)
+    if need_yaml:
+        try:
+            import yaml  # type: ignore
+
+            data = yaml.safe_load(block)
+            return data if isinstance(data, dict) else {}
+        except Exception:
+            return out
+    return out
+
+
+_LF_BACKDROP_KEYS = frozenset({
+    "id", "slug", "format", "channel",
+    "published_at", "uploaded_at", "updated_at",
+    "thumbnail_backdrop", "thumbnail_backdrop_id",
+    "thumbnail_revision", "thumbnail_pending",
+})
+_LF_VISUAL_KEYS = frozenset({
+    "format", "channel",
+    "published_at", "uploaded_at", "updated_at",
+    "longform_visual_fingerprints", "thumbnail_backdrop_id",
+})
+_SHORT_BACKDROP_KEYS = frozenset({
+    "format", "channel",
+    "published_at", "uploaded_at", "updated_at",
+    "thumbnail_plate", "thumbnail_backdrop_id",
+})
+
+
+def _is_short_receipt(path: Path, meta: dict) -> bool:
+    fmt = str(meta.get("format") or "").strip().lower()
+    if fmt == "short":
+        return True
+    return path.name.lower().startswith("short-")
+
+
+def _receipt_sort_key(path: Path, meta: dict) -> tuple[str, str]:
+    stamp = str(
+        meta.get("published_at")
+        or meta.get("uploaded_at")
+        or meta.get("updated_at")
+        or ""
+    ).strip()
+    return (stamp, path.name)
+
+
+def recent_longform_backdrops(
+    channel_id: str | None = None,
+    *,
+    published_dir: Path | None = None,
+    limit: int = 12,
+    exclude_path: Path | None = None,
+) -> tuple[list[str], list[str]]:
+    """Return `(recent_labels, recent_ids)` most-recent-first for published long-form videos.
+
+    For legacy receipts synced before `thumbnail_backdrop` was stamped, falls
+    back to inferring the deterministic curated plate so the very next release
+    on that channel immediately rotates away from it.
+    """
+    pub = Path(published_dir) if published_dir is not None else (
+        Path(__file__).resolve().parent.parent / "content" / "published"
+    )
+    if not pub.is_dir():
+        return ([], [])
+    target_ch = (channel_id or "").strip().lower() or None
+    skip_resolved = exclude_path.resolve() if exclude_path is not None else None
+    rows: list[tuple[tuple[str, str], Path, dict]] = []
+    for md in pub.glob("*.md"):
+        if md.name.lower().startswith("short-"):
+            continue
+        if skip_resolved is not None:
+            try:
+                if md.resolve() == skip_resolved:
+                    continue
+            except OSError:
+                pass
+        meta = _read_receipt_meta(md, want_keys=_LF_BACKDROP_KEYS)
+        if not meta or _is_short_receipt(md, meta):
+            continue
+        ch = (str(meta.get("channel") or "secret-place")).strip().lower() or "secret-place"
+        if target_ch and ch != target_ch:
+            continue
+        rows.append((_receipt_sort_key(md, meta), md, meta))
+    rows.sort(key=lambda item: item[0], reverse=True)
+
+    labels: list[str] = []
+    ids: list[str] = []
+    for _, md, meta in rows[: max(0, int(limit))]:
+        raw_label = str(meta.get("thumbnail_backdrop") or "").strip()
+        if raw_label and raw_label.lower() != "procedural":
+            labels.append(raw_label)
+        elif (
+            meta.get("thumbnail_revision") == THUMBNAIL_REVISION
+            and not meta.get("thumbnail_pending")
+        ):
+            doc_key = str(meta.get("id") or meta.get("slug") or md.stem).strip()
+            ch = str(meta.get("channel") or "secret-place").strip() or "secret-place"
+            inferred = curated_backdrop_for(doc_key, channel_id=ch)
+            if inferred is not None:
+                labels.append(f"plate:{inferred.name}")
+        raw_id = str(meta.get("thumbnail_backdrop_id") or "").strip()
+        if raw_id:
+            ids.append(raw_id)
+    return (labels, ids)
+
+
+def recent_longform_visuals(
+    channel_id: str | None = None,
+    *,
+    published_dir: Path | None = None,
+    limit: int = 8,
+    exclude_path: Path | None = None,
+) -> set[str]:
+    """Return validated `url:` / `sha256:` visual fingerprints from recent long-form receipts."""
+    pub = Path(published_dir) if published_dir is not None else (
+        Path(__file__).resolve().parent.parent / "content" / "published"
+    )
+    if not pub.is_dir():
+        return set()
+    target_ch = (channel_id or "").strip().lower() or None
+    skip_resolved = exclude_path.resolve() if exclude_path is not None else None
+    rows: list[tuple[tuple[str, str], dict]] = []
+    for md in pub.glob("*.md"):
+        if md.name.lower().startswith("short-"):
+            continue
+        if skip_resolved is not None:
+            try:
+                if md.resolve() == skip_resolved:
+                    continue
+            except OSError:
+                pass
+        meta = _read_receipt_meta(md, want_keys=_LF_VISUAL_KEYS)
+        if not meta or _is_short_receipt(md, meta):
+            continue
+        ch = (str(meta.get("channel") or "secret-place")).strip().lower() or "secret-place"
+        if target_ch and ch != target_ch:
+            continue
+        rows.append((_receipt_sort_key(md, meta), meta))
+    rows.sort(key=lambda item: item[0], reverse=True)
+
+    seen: set[str] = set()
+    for _, meta in rows[: max(0, int(limit))]:
+        raw_list = meta.get("longform_visual_fingerprints")
+        if isinstance(raw_list, list):
+            for entry in raw_list:
+                s = str(entry or "").strip().lower()
+                if _FINGERPRINT_RE.match(s):
+                    seen.add(s)
+        bid = str(meta.get("thumbnail_backdrop_id") or "").strip().lower()
+        if _FINGERPRINT_RE.match(bid):
+            seen.add(bid)
+    return seen
+
+
 def curated_backdrop_for(
     doc_key: str | None = None,
     channel_id: str | None = None,
+    *,
+    exclude: Iterable[str | Path] | None = (),
 ) -> "Path | None":
-    """Deterministic cleared 16:9 sanctuary plate when stock clips yield no bright still."""
+    """Deterministic cleared 16:9 sanctuary plate when stock clips yield no bright still.
+
+    Hashes `channel_id:doc_key` when `channel_id` is supplied so two channels
+    never converge on the same default plate for the same key, and cycles via
+    `select_lru_plate` against `exclude` (most-recent-first) to prevent repeats.
+    """
     plate_dir = Path(__file__).resolve().parent.parent / "image-search"
     clean_key = (doc_key or "").strip()
+    clean_ch = (channel_id or "").strip()
     grade = "night"
-    if channel_id:
+    if clean_ch:
         from .channel_capabilities import brand_for
 
-        grade = (brand_for(channel_id).ctr_grade or "night").strip().lower()
+        grade = (brand_for(clean_ch).ctr_grade or "night").strip().lower()
+    excluded_ranks = _exclude_recency_map(exclude)
     if grade in _NOCTURNAL_GRADES and clean_key in CURATED_SANCTUARY_PLATES:
         candidate = plate_dir / CURATED_SANCTUARY_PLATES[clean_key]
-        if candidate.is_file():
+        if candidate.is_file() and normalize_backdrop_key(candidate.name) not in excluded_ranks:
             return candidate
     pool = _ALL_CURATED_PLATES if grade in _NOCTURNAL_GRADES else _DAYLIGHT_CURATED_PLATES
     available = [plate_dir / name for name in pool if (plate_dir / name).is_file()]
     if not available:
         return None
-    digest = hashlib.sha1((clean_key or "default").encode("utf-8")).hexdigest()
-    idx = int(digest[:8], 16) % len(available)
-    return available[idx]
+    seed_key = f"{clean_ch}:{clean_key or 'default'}" if clean_ch else (clean_key or "default")
+    return select_lru_plate(available, seed_key, exclude=exclude)
 
 
 def _ffmpeg_exe() -> str | None:
@@ -575,8 +887,18 @@ def _ffmpeg_exe() -> str | None:
     return shutil.which("ffmpeg")
 
 
-def _extract_video_frames(video_path: Path) -> list[Path]:
-    """Sample up to 4 candidate stills from a video asset so .mp4 B-roll can be scored."""
+def _extract_video_frames(
+    video_path: Path,
+    *,
+    doc_key: str = "",
+    scale: str = "1280:-2",
+) -> list[Path]:
+    """Sample up to 4 candidate stills from a video asset so .mp4 B-roll can be scored.
+
+    When `doc_key` is supplied, shifts sample timestamps by a deterministic
+    0.0–1.8 s offset so two videos that ever share a stock clip still sample
+    distinct compositions.
+    """
     import subprocess
 
     ffmpeg = _ffmpeg_exe()
@@ -588,15 +910,21 @@ def _extract_video_frames(video_path: Path) -> list[Path]:
     except OSError:
         return []
 
-    stamps = (0.4, 1.5, 4.0, 7.5)
+    offset_slot = 0
+    if doc_key:
+        offset_slot = int(hashlib.sha1(doc_key.encode("utf-8")).hexdigest()[:6], 16) % 5
+    offset = offset_slot * 0.45
+    stamps = tuple(round(base + offset, 2) for base in (0.4, 1.5, 4.0, 7.5))
+    scale_tag = "" if scale == "1280:-2" else f"_s{re.sub(r'[^0-9a-z]+', '', scale.lower())}"
+    off_tag = f"_o{offset_slot}" if offset_slot else ""
     frames: list[Path] = []
     for idx, sec in enumerate(stamps):
-        dest = cache_dir / f"{video_path.stem}_f{idx}.jpg"
+        dest = cache_dir / f"{video_path.stem}{scale_tag}{off_tag}_f{idx}.jpg"
         if not dest.is_file() or dest.stat().st_size < 1024:
             cmd = [
                 ffmpeg, "-y", "-loglevel", "error",
                 "-ss", f"{sec:.2f}", "-i", str(video_path),
-                "-frames:v", "1", "-vf", "scale=1280:-2",
+                "-frames:v", "1", "-vf", f"scale={scale}",
                 "-q:v", "3", str(dest),
             ]
             try:
@@ -649,40 +977,176 @@ def _score_backdrop_image(path: Path) -> tuple[float, float] | None:
     return (score, float(p95))
 
 
-def pick_backdrop(paths) -> "Path | None":
+@dataclass(frozen=True)
+class BackdropChoice:
+    """Selected thumbnail backdrop still together with its source provenance."""
+
+    path: Path
+    source_path: Path
+    label: str
+    backdrop_id: str
+    score: float
+    p95: float
+    is_fresh: bool = True
+
+
+def _preferred_backdrop_id(source_path: Path, fingerprints: Iterable[str] = ()) -> str:
+    url_id = ""
+    sha_id = ""
+    for fp in fingerprints or ():
+        norm = str(fp or "").strip().lower()
+        if norm.startswith("url:") and not url_id:
+            url_id = norm
+        elif norm.startswith("sha256:") and not sha_id:
+            sha_id = norm
+    if url_id:
+        return url_id
+    if sha_id:
+        return sha_id
+    from .assets import file_sha256_id
+
+    computed = file_sha256_id(source_path)
+    return computed or f"plate:{source_path.name}"
+
+
+def pick_backdrop_choice(
+    paths,
+    *,
+    exclude: Iterable[str | Path] | None = (),
+    doc_key: str = "",
+    fingerprints_by_path: Mapping[Path | str, Iterable[str]] | None = None,
+    scale: str = "1280:-2",
+) -> "BackdropChoice | None":
+    """Pick a compelling backdrop still, preferring fresh (unexcluded) sources.
+
+    Groups extracted video frames by their source `.mp4` so each scene asset is
+    judged by its best frame. Fresh assets always beat previously used ones;
+    among strong fresh sources (`score >= max(24.0, top * 0.72)` and `p95 >= 55`),
+    `doc_key` breaks symmetry deterministically so two videos sharing a bright
+    scene pool do not always crown the exact same clip. If every asset was used
+    before, returns the least-recently-used source with `is_fresh=False`.
+    """
+    from .assets import file_sha256_id
+
+    ranks = _exclude_recency_map(exclude)
+    has_sha_exclude = any(k.startswith("sha256:") for k in ranks)
+    fp_lookup: dict[str, list[str]] = {}
+    if fingerprints_by_path:
+        for k, vals in fingerprints_by_path.items():
+            p = Path(k)
+            items = [str(v).strip().lower() for v in (vals or ()) if str(v).strip()]
+            fp_lookup[str(p)] = items
+            try:
+                fp_lookup[str(p.resolve())] = items
+            except OSError:
+                pass
+
+    fresh: list[BackdropChoice] = []
+    used: list[tuple[int, BackdropChoice]] = []
+    seen_sources: set[str] = set()
+
+    for raw in paths or ():
+        src = Path(raw)
+        if not src.is_file():
+            continue
+        try:
+            src_key = str(src.resolve())
+        except OSError:
+            src_key = str(src)
+        if src_key in seen_sources:
+            continue
+        seen_sources.add(src_key)
+
+        is_video = src.suffix.lower() in _VIDEO_EXTS
+        frames = _extract_video_frames(src, doc_key=doc_key, scale=scale) if is_video else [src]
+        best_frame: tuple[float, float, Path] | None = None
+        for cand in frames:
+            scored = _score_backdrop_image(cand)
+            if scored is None:
+                continue
+            score, p95 = scored
+            if best_frame is None or score > best_frame[0]:
+                best_frame = (score, p95, cand)
+        if best_frame is None:
+            continue
+        score, p95, frame_path = best_frame
+        # Reject pitch-black mud frames from live video extraction so a curated
+        # plate can step in, while still allowing synthetic stills in unit tests.
+        if p95 < 28.0 and "_backdrop_frames" in str(frame_path):
+            continue
+
+        fps = list(fp_lookup.get(src_key) or fp_lookup.get(str(src)) or ())
+        if has_sha_exclude and not any(f.startswith("sha256:") for f in fps):
+            sha_id = file_sha256_id(src)
+            if sha_id:
+                fps.append(sha_id)
+
+        match_keys = {normalize_backdrop_key(src.name)}
+        match_keys.update(normalize_backdrop_key(f) for f in fps)
+        match_keys.discard("")
+        hit_ranks = [ranks[k] for k in match_keys if k in ranks]
+
+        prefix = "video" if is_video else "photo"
+        choice = BackdropChoice(
+            path=frame_path,
+            source_path=src,
+            label=f"{prefix}:{src.name}",
+            backdrop_id=_preferred_backdrop_id(src, fps),
+            score=score,
+            p95=p95,
+            is_fresh=not hit_ranks,
+        )
+        if hit_ranks:
+            used.append((min(hit_ranks), choice))
+        else:
+            fresh.append(choice)
+
+    seed = (doc_key or "").strip()
+    if fresh:
+        if seed and len(fresh) > 1:
+            top = max(c.score for c in fresh)
+            floor = max(24.0, top * 0.72)
+            strong = [c for c in fresh if c.score >= floor and c.p95 >= 55.0]
+            if strong:
+                return min(
+                    strong,
+                    key=lambda c: hashlib.sha1(f"{seed}:{c.source_path.name}".encode("utf-8")).digest(),
+                )
+        return max(fresh, key=lambda c: c.score)
+
+    if used:
+        oldest_rank = max(r for r, _ in used)
+        oldest = [c for r, c in used if r == oldest_rank]
+        if seed and len(oldest) > 1:
+            return min(
+                oldest,
+                key=lambda c: hashlib.sha1(f"{seed}:{c.source_path.name}".encode("utf-8")).digest(),
+            )
+        return max(oldest, key=lambda c: c.score)
+
+    return None
+
+
+def pick_backdrop(
+    paths,
+    *,
+    exclude: Iterable[str | Path] | None = (),
+    doc_key: str = "",
+    fingerprints_by_path: Mapping[Path | str, Iterable[str]] | None = None,
+) -> "Path | None":
     """The most visually compelling of the job's own assets (photos AND .mp4 clips).
 
     Scores both contrast and right-side focal illumination so a pitch-black night
     sky cannot beat a mountain dawn clip, and extracts candidate frames from .mp4
     video B-roll automatically. Deterministic, so a retried run picks the same frame.
     """
-    from pathlib import Path as _Path
-
-    candidates: list[Path] = []
-    for raw in paths or ():
-        path = _Path(raw)
-        if not path.is_file():
-            continue
-        if path.suffix.lower() in _VIDEO_EXTS:
-            candidates.extend(_extract_video_frames(path))
-        else:
-            candidates.append(path)
-
-    best: tuple[float, float, Path] | None = None
-    for cand in candidates:
-        scored = _score_backdrop_image(cand)
-        if scored is None:
-            continue
-        score, p95 = scored
-        if best is None or score > best[0]:
-            best = (score, p95, cand)
-    if best is None:
-        return None
-    # Reject pitch-black mud frames from live video extraction so a curated plate can step in,
-    # while still allowing synthetic greyscale/colour stills passed in unit tests.
-    if best[1] < 28.0 and "_backdrop_frames" in str(best[2]):
-        return None
-    return best[2]
+    choice = pick_backdrop_choice(
+        paths,
+        exclude=exclude,
+        doc_key=doc_key,
+        fingerprints_by_path=fingerprints_by_path,
+    )
+    return choice.path if choice is not None else None
 
 
 def _night_grade(img: Image.Image, palette: Palette) -> Image.Image:
@@ -1445,7 +1909,8 @@ class CtrReport:
     safe_zone_ok: bool
     badge_zone_ok: bool
     edge_visible: bool
-    backdrop: str = "procedural"     # "procedural" or "photo:<file>"
+    backdrop: str = "procedural"     # "procedural", "photo:<file>", "video:<file>", or "plate:<file>"
+    backdrop_id: str = ""            # stable provenance ID (`url:...`, `sha256:...`, or `plate:<file>`)
     notes: list[str] = field(default_factory=list)
 
     def as_dict(self) -> dict:
@@ -1457,7 +1922,8 @@ class CtrReport:
             "bright_share": round(self.bright_share, 3),
             "border_dark": round(self.border_dark, 4), "file_kb": self.file_kb,
             "safe_zone_ok": self.safe_zone_ok, "badge_zone_ok": self.badge_zone_ok,
-            "edge_visible": self.edge_visible, "notes": self.notes,
+            "edge_visible": self.edge_visible, "backdrop": self.backdrop,
+            "backdrop_id": self.backdrop_id, "notes": self.notes,
         }
 
 
@@ -1490,7 +1956,8 @@ def bright_share(img: Image.Image, threshold: int = INK_THRESHOLD) -> float:
 
 
 def render_ctr(variant: CtrVariant, out_path: Path, size=CANVAS,
-               backdrop=None) -> CtrReport:
+               backdrop=None, backdrop_label: str | None = None,
+               backdrop_id: str = "") -> CtrReport:
     active = variant
     if backdrop and variant.hero and variant.text_box[2] > variant.text_box[0]:
         active = dataclasses.replace(variant, text_box=(86, 76, 746, 568))
@@ -1548,7 +2015,8 @@ def render_ctr(variant: CtrVariant, out_path: Path, size=CANVAS,
         file_kb=out_path.stat().st_size // 1024,
         safe_zone_ok=box_within_safe(active.text_box) if active.hero else True,
         badge_zone_ok=badge_zone_clear(img), edge_visible=el >= EDGE_LUMA_MIN,
-        backdrop=f"photo:{Path(backdrop).name}" if backdrop else "procedural",
+        backdrop=(backdrop_label or (f"photo:{Path(backdrop).name}" if backdrop else "procedural")),
+        backdrop_id=backdrop_id,
         notes=notes,
     )
 
@@ -1557,7 +2025,9 @@ def generate_ctr_pack(out_dir: Path, variants=CTR_VARIANTS,
                       hero_override: str | None = None,
                       doc_key: str | None = None,
                       backdrop=None,
-                      channel_id: str | None = None) -> list[CtrReport]:
+                      channel_id: str | None = None,
+                      backdrop_label: str | None = None,
+                      backdrop_id: str = "") -> list[CtrReport]:
     """Render the pack for one job.
 
     `hero_override` replaces the copy on the text variants with the script's own
@@ -1579,7 +2049,8 @@ def generate_ctr_pack(out_dir: Path, variants=CTR_VARIANTS,
         if hero_override and variant.hero:
             render = dataclasses.replace(variant, hero=hero_override.upper().strip())
         reports.append(render_ctr(render, out_dir / f"thumbnail_{variant.label}.jpg",
-                                  backdrop=backdrop))
+                                  backdrop=backdrop, backdrop_label=backdrop_label,
+                                  backdrop_id=backdrop_id))
     return reports
 
 

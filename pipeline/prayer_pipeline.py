@@ -21,7 +21,107 @@ from .prayer_visuals import brand_hud, render
 from .tts import _probe_duration
 
 
-def _refresh_live_thumbnail(doc, video_id: str, out_dir: Path) -> str | None:
+def _resolve_longform_backdrop(
+    doc,
+    assets: list[Path],
+    out_dir: Path,
+    *,
+    asset_fp_map: dict[Path, list[str]] | None = None,
+    recent_labels: list[str] | None = None,
+    recent_ids: list[str] | None = None,
+    recent_visuals: set[str] | None = None,
+) -> tuple[Path | None, str | None, str]:
+    """Select a non-repeating 16:9 thumbnail backdrop for a long-form prayer video.
+
+    Preference order (every step avoids recent thumbnails on the same channel):
+    1. Fresh bright still or `.mp4` frame from THIS video's own scenes.
+    2. Fresh dedicated stock photo (`fetch_thumbnail_backdrop`, when API keys are set).
+    3. Unseen cleared 16:9 sanctuary plate for this channel's daypart grade.
+    4. Least-recently-used scene asset (with `doc_key`-offset `.mp4` frame) or LRU plate.
+    """
+    from .assets import asset_fingerprints, fetch_thumbnail_backdrop
+    from .thumbnail_ctr import (
+        _exclude_recency_map,
+        _preferred_backdrop_id,
+        curated_backdrop_for,
+        normalize_backdrop_key,
+        pick_backdrop_choice,
+        recent_longform_backdrops,
+    )
+
+    doc_key = str(doc.id or doc.slug or "").strip()
+    ch = str(doc.channel or CONFIG.channel_id or "secret-place").strip() or "secret-place"
+    if recent_labels is None or recent_ids is None:
+        recent_labels, recent_ids = recent_longform_backdrops(ch, limit=12)
+    exclude_order = [*recent_labels, *recent_ids]
+    ranks = _exclude_recency_map(exclude_order)
+
+    choice = pick_backdrop_choice(
+        assets,
+        exclude=exclude_order,
+        doc_key=f"{ch}:{doc_key}",
+        fingerprints_by_path=asset_fp_map,
+    )
+    if choice is not None and choice.is_fresh:
+        return (choice.path, choice.label, choice.backdrop_id)
+
+    queries: list[str] = []
+    meta_queries = doc.meta.get("asset_queries") if isinstance(getattr(doc, "meta", None), dict) else None
+    if isinstance(meta_queries, list):
+        queries.extend(str(q) for q in meta_queries if q)
+    for scene in getattr(doc, "scenes", ()) or ():
+        q = getattr(scene, "asset_query", "") or getattr(scene, "heading", "")
+        if q:
+            queries.append(str(q))
+    stock_exclude = set(recent_visuals or ())
+    stock_exclude.update(x for x in recent_ids if str(x).startswith(("url:", "sha256:")))
+    if asset_fp_map:
+        for fps in asset_fp_map.values():
+            stock_exclude.update(fps)
+
+    fresh_photo = fetch_thumbnail_backdrop(
+        queries,
+        out_dir / "assets",
+        target_width=1280,
+        target_height=720,
+        exclude_sources=stock_exclude,
+        selection_seed=f"{ch}:{doc_key}:thumb",
+    )
+    if fresh_photo is not None:
+        fps = asset_fingerprints(fresh_photo)
+        return (
+            fresh_photo.path,
+            f"photo:{fresh_photo.path.name}",
+            _preferred_backdrop_id(fresh_photo.path, fps),
+        )
+
+    plate = curated_backdrop_for(doc_key, channel_id=ch, exclude=exclude_order)
+    if plate is not None and choice is not None:
+        plate_key = normalize_backdrop_key(plate.name)
+        if plate_key not in ranks:
+            return (plate, f"plate:{plate.name}", f"plate:{plate.name}")
+        choice_hits = [
+            ranks[k]
+            for k in (
+                normalize_backdrop_key(choice.source_path.name),
+                normalize_backdrop_key(choice.label),
+                normalize_backdrop_key(choice.backdrop_id),
+            )
+            if k and k in ranks
+        ]
+        choice_rank = min(choice_hits) if choice_hits else len(exclude_order) + 1
+        plate_rank = ranks[plate_key]
+        if choice_rank > plate_rank:
+            return (choice.path, choice.label, choice.backdrop_id)
+        return (plate, f"plate:{plate.name}", f"plate:{plate.name}")
+    if plate is not None:
+        return (plate, f"plate:{plate.name}", f"plate:{plate.name}")
+    if choice is not None:
+        return (choice.path, choice.label, choice.backdrop_id)
+    return (None, None, "")
+
+
+def _refresh_live_thumbnail(doc, video_id: str, out_dir: Path, receipt_path: Path | None = None) -> str | None:
     """Put this script's own thumbnail on a video that is already live.
 
     A video published by a run that died before recording itself went out wearing
@@ -31,28 +131,90 @@ def _refresh_live_thumbnail(doc, video_id: str, out_dir: Path) -> str | None:
     receipt. Failure is logged and swallowed: the receipt matters more.
     """
     try:
-        from .assets import fetch_scene_assets
-        from .thumbnail_ctr import curated_backdrop_for, generate_ctr_pack, pick_backdrop
+        import hashlib
+        from .assets import asset_fingerprints, fetch_scene_assets
+        from .thumbnail_ctr import (
+            THUMBNAIL_REVISION,
+            generate_ctr_pack,
+            recent_longform_backdrops,
+            recent_longform_visuals,
+        )
+        from .config import PUBLISHED_DIR as _PUBLISHED_DIR
         from .upload import set_video_thumbnail
 
-        backdrop = None
-        if doc.scenes:
-            scene = doc.scenes[0]
-            matches = fetch_scene_assets(scene.asset_query or scene.heading, scene.index,
-                                         out_dir / "assets", count=1,
-                                         target_width=1280, target_height=720,
-                                         allow_generated=False)
-            backdrop = pick_backdrop([m.path for m in matches])
-        backdrop = backdrop or curated_backdrop_for(doc.id or doc.slug, channel_id=doc.channel)
+        if receipt_path is None and getattr(doc, "path", None):
+            candidate = _PUBLISHED_DIR / Path(doc.path).name
+            if candidate.is_file():
+                receipt_path = candidate
+        doc_key = str(doc.id or doc.slug or "").strip()
+        ch = str(doc.channel or CONFIG.channel_id or "secret-place").strip() or "secret-place"
+        recent_labels, recent_ids = recent_longform_backdrops(ch, limit=12, exclude_path=receipt_path)
+        recent_visuals = recent_longform_visuals(ch, limit=8, exclude_path=receipt_path)
+        exclude_stock = set(recent_visuals) | {
+            x for x in recent_ids if str(x).startswith(("url:", "sha256:"))
+        }
+        fetched_paths: list[Path] = []
+        fp_map: dict[Path, list[str]] = {}
+        scenes = list(getattr(doc, "scenes", ()) or ())
+        if scenes:
+            offset = int(hashlib.sha1(f"{ch}:{doc_key}".encode("utf-8")).hexdigest()[:6], 16) % len(scenes)
+            ordered = scenes[offset:] + scenes[:offset]
+            for scene in ordered[:3]:
+                matches = fetch_scene_assets(
+                    scene.asset_query or scene.heading,
+                    scene.index,
+                    out_dir / "assets",
+                    count=1,
+                    target_width=1280,
+                    target_height=720,
+                    allow_generated=False,
+                    exclude_sources=sorted(exclude_stock),
+                    selection_seed=f"{ch}:{doc_key}:refresh-{scene.index}",
+                )
+                if matches:
+                    m = matches[0]
+                    fps = asset_fingerprints(m)
+                    fetched_paths.append(m.path)
+                    fp_map[m.path] = sorted(fps)
+                    if not (fps & exclude_stock):
+                        break
+                    exclude_stock.update(fps)
+
+        backdrop, backdrop_label, backdrop_id = _resolve_longform_backdrop(
+            doc,
+            fetched_paths,
+            out_dir,
+            asset_fp_map=fp_map,
+            recent_labels=recent_labels,
+            recent_ids=recent_ids,
+            recent_visuals=recent_visuals,
+        )
         reports = generate_ctr_pack(out_dir / "thumbnails",
                                     hero_override=doc.meta.get("thumb_text"),
-                                    doc_key=doc.id or doc.slug,
+                                    doc_key=doc_key,
                                     backdrop=backdrop,
-                                    channel_id=doc.channel)
+                                    channel_id=doc.channel,
+                                    backdrop_label=backdrop_label,
+                                    backdrop_id=backdrop_id)
         if not reports:
             return None
         status = set_video_thumbnail(video_id, reports[0].path)
         print(f"[prayer] refreshed the thumbnail on {video_id}: {status}")
+        if str(status).strip().lower() == "ok" and receipt_path is not None and receipt_path.is_file():
+            try:
+                from scripts.sync_published_thumbnails import clear_frontmatter_field, stamp_frontmatter_field
+
+                live_label = getattr(reports[0], "backdrop", None) or backdrop_label or ""
+                live_id = getattr(reports[0], "backdrop_id", None) or backdrop_id or ""
+                stamp_frontmatter_field(receipt_path, "thumbnail_revision", THUMBNAIL_REVISION)
+                if live_label:
+                    stamp_frontmatter_field(receipt_path, "thumbnail_backdrop", str(live_label))
+                if live_id:
+                    stamp_frontmatter_field(receipt_path, "thumbnail_backdrop_id", str(live_id))
+                clear_frontmatter_field(receipt_path, "thumbnail_pending")
+                clear_frontmatter_field(receipt_path, "thumbnail_error")
+            except Exception as stamp_exc:  # noqa: BLE001
+                print(f"[prayer] could not stamp refreshed thumbnail receipt: {stamp_exc!r}")
         return status
     except Exception as exc:  # noqa: BLE001 - a picture is never worth a failed run
         print(f"[prayer] could not refresh the thumbnail on {video_id}: {exc!r}")
@@ -324,6 +486,18 @@ def produce(path: Path, dry_run: bool, model_dir: Path) -> dict:
         durations = [b - a for a, b in zip(boundaries, boundaries[1:])]
         if any(d <= 0 for d in durations):
             raise RuntimeError('Invalid scene duration')
+        from .assets import asset_fingerprints
+        from .thumbnail_ctr import recent_longform_backdrops, recent_longform_visuals
+
+        doc_key = str(doc.id or doc.slug or "").strip()
+        channel_id = str(doc.channel or CONFIG.channel_id or "secret-place").strip() or "secret-place"
+        recent_labels, recent_ids = recent_longform_backdrops(channel_id, limit=12)
+        recent_visuals = recent_longform_visuals(channel_id, limit=8)
+        used_scene_fps: set[str] = set(recent_visuals) | {
+            x for x in recent_ids if str(x).startswith(("url:", "sha256:"))
+        }
+        asset_fp_map: dict[Path, list[str]] = {}
+        video_fingerprints: set[str] = set()
         assets = []
         # A budget for the whole asset stage, not just per provider call. Eight
         # scenes x (search + download + licence scan) is normally a few minutes;
@@ -337,13 +511,26 @@ def produce(path: Path, dry_run: bool, model_dir: Path) -> dict:
                 # count=1 on purpose: this path renders exactly matches[0], so asking
                 # for CONFIG.clips_per_scene (2) doubled both the provider searches
                 # and the downloads for a second clip that was thrown away.
-                matches = fetch_scene_assets(scene.asset_query or scene.heading, scene.index,
-                                             out / 'assets', count=1,
-                                             target_width=1280, target_height=720,
-                                             allow_generated=False)
+                matches = fetch_scene_assets(
+                    scene.asset_query or scene.heading,
+                    scene.index,
+                    out / 'assets',
+                    count=1,
+                    target_width=1280,
+                    target_height=720,
+                    allow_generated=False,
+                    exclude_sources=sorted(used_scene_fps),
+                    selection_seed=f"{channel_id}:{doc_key}:scene-{scene.index}",
+                )
             if not matches:
                 raise RuntimeError(f'No licensed asset for scene {scene.index}')
-            assets.append(matches[0].path)
+            picked_asset = matches[0]
+            fps = asset_fingerprints(picked_asset)
+            if fps:
+                asset_fp_map[picked_asset.path] = sorted(fps)
+                used_scene_fps.update(fps)
+                video_fingerprints.update(fps)
+            assets.append(picked_asset.path)
         with stage("encode", f"{duration / 60:.1f} min, {len(doc.scenes)} scenes"):
             heartbeat = Heartbeat("encode", int(duration * 24))
             final = render(audio, list(zip(assets, durations)), words, duration,
@@ -360,14 +547,23 @@ def produce(path: Path, dry_run: bool, model_dir: Path) -> dict:
         # mobile legibility, contrast, safe zones and visibility against YouTube's
         # dark-mode page, and writes a report so the run page shows the numbers.
         # See docs/THUMBNAIL_RESEARCH.md.
-        from .thumbnail_ctr import curated_backdrop_for, pick_backdrop
-
         with stage("thumbnail pack", "3 concepts"):
+            backdrop_path, backdrop_label, backdrop_id = _resolve_longform_backdrop(
+                doc,
+                assets,
+                out,
+                asset_fp_map=asset_fp_map,
+                recent_labels=recent_labels,
+                recent_ids=recent_ids,
+                recent_visuals=recent_visuals,
+            )
             thumb_reports = generate_ctr_pack(out / "thumbnails",
                                               hero_override=doc.meta.get("thumb_text"),
                                               doc_key=doc.id or doc.slug,
-                                              backdrop=pick_backdrop(assets) or curated_backdrop_for(doc.id or doc.slug, channel_id=doc.channel),
-                                              channel_id=doc.channel)
+                                              backdrop=backdrop_path,
+                                              channel_id=doc.channel,
+                                              backdrop_label=backdrop_label,
+                                              backdrop_id=backdrop_id)
         for report in thumb_reports:
             mobile_preview(report.path, report.path.with_name(report.path.stem + "_mobile.png"))
         # The pack has always rendered three different concepts and uploaded the
@@ -390,8 +586,11 @@ def produce(path: Path, dry_run: bool, model_dir: Path) -> dict:
         chosen = next((r for r in thumb_reports
                        if str(getattr(r, "variant", "")) == concept), thumb_reports[0])
         live_concept = str(getattr(chosen, "variant", "") or concept)
+        live_backdrop = str(getattr(chosen, "backdrop", None) or backdrop_label or "").strip() or None
+        live_backdrop_id = str(getattr(chosen, "backdrop_id", None) or backdrop_id or "").strip() or None
         print(f"[thumbnail] {doc.id or doc.slug}: concept '{live_concept}' goes live "
-              f"({decision['source']}) {rotation_report(doc.id or doc.slug)['sequence']}")
+              f"({decision['source']}) backdrop={live_backdrop or 'procedural'} "
+              f"{rotation_report(doc.id or doc.slug)['sequence']}")
         (out / "thumbnails" / "report.json").write_text(
             json.dumps([r.as_dict() for r in thumb_reports], indent=2), encoding="utf-8")
         thumbs = [chosen.path] + [r.path for r in thumb_reports if r is not chosen]
@@ -426,12 +625,22 @@ def produce(path: Path, dry_run: bool, model_dir: Path) -> dict:
             if not is_new_upload:
                 from .upload import inspect_existing_longform
                 recovered_video = inspect_existing_longform(up.video_id, doc.title)
+            extra: dict = {}
+            if night and is_new_upload:
+                extra.update({
+                    'prayer_seconds': round(duration, 1),
+                    'duration_seconds': round(night['total_seconds'], 1),
+                })
+            if is_new_upload and video_fingerprints:
+                extra['longform_visual_fingerprints'] = sorted(video_fingerprints)
             _mark_job_uploaded(path, doc, up.video_id,
                                getattr(up, 'thumbnail_status', 'not_requested') if is_new_upload else 'not_requested',
                                # Which of the pack's three concepts went live, so the
                                # click rate that follows can be read per concept
                                # (pipeline/thumbnail_campaign.py).
                                thumbnail_concept=live_concept if is_new_upload else None,
+                               thumbnail_backdrop=live_backdrop if is_new_upload else None,
+                               thumbnail_backdrop_id=live_backdrop_id if is_new_upload else None,
                                # The real length of the file that was uploaded, so a
                                # receipt says what the video is and not what the
                                # script was planned at (pipeline/growth_score.py).
@@ -443,10 +652,9 @@ def produce(path: Path, dry_run: bool, model_dir: Path) -> dict:
                                scheduled_for=(getattr(up, 'scheduled_for', '') or None) if is_new_upload else None,
                                pinned_comment=getattr(up, 'pinned_comment', None) if is_new_upload else None,
                                # Kept so a later metadata sync (a retitle) still says
-                               # what follows the prayer.
-                               extra_fields=({'prayer_seconds': round(duration, 1),
-                                              'duration_seconds': round(night['total_seconds'], 1)}
-                                             if night and is_new_upload else None))
+                               # what follows the prayer, plus visual fingerprints for
+                               # thumbnail and B-roll diversity on later videos.
+                               extra_fields=(extra or None))
             result.update(video_id=up.video_id, watch_url=up.watch_url,
                           privacy_status=up.privacy_status, uploaded=up.privacy_status != 'duplicate_prevented')
             if is_new_upload and getattr(up, 'scheduled_for', ''):

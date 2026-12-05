@@ -2150,13 +2150,13 @@ def _acquire_short_asset(query, scene_no, stock_dir, *, exclude_sources=(), sele
     ]
     if CONFIG.enable_keyless_sources:
         video_fns += [
-            ('Wikimedia video', lambda: A._wikimedia(q, True, W, H)),
-            ('Internet Archive video', lambda: A._internet_archive(q, True, W, H)),
-            ('NASA video', lambda: A._nasa(q, True, W, H)),
+            ('Wikimedia video', lambda: A._wikimedia(q, True, W, H, exclude_sources=excluded, selection_seed=selection_seed)),
+            ('Internet Archive video', lambda: A._internet_archive(q, True, W, H, exclude_sources=excluded, selection_seed=selection_seed)),
+            ('NASA video', lambda: A._nasa(q, True, W, H, exclude_sources=excluded, selection_seed=selection_seed)),
         ]
         photo_fns += [
-            ('Wikimedia photo', lambda: A._wikimedia(q, False, W, H)),
-            ('Openverse photo', lambda: A._openverse(q, False, W, H)),
+            ('Wikimedia photo', lambda: A._wikimedia(q, False, W, H, exclude_sources=excluded, selection_seed=selection_seed)),
+            ('Openverse photo', lambda: A._openverse(q, False, W, H, exclude_sources=excluded, selection_seed=selection_seed)),
         ]
 
     for name, fn in video_fns:
@@ -2189,7 +2189,8 @@ def _acquire_short_asset(query, scene_no, stock_dir, *, exclude_sources=(), sele
             print(f'[shorts] {name} errored on scene {scene_no}: {exc!r}', flush=True)
             got = None
         if got and (got.source in ('pexels', 'pixabay') or (got.width >= 900 and got.height >= 700)):
-            if _asset_fingerprints(got) & set(exclude_sources):
+            fps = _asset_fingerprints(got)
+            if fps & excluded:
                 continue
             # Verify downloaded photo is photographic (not flat white chart/page scan)
             try:
@@ -2197,6 +2198,7 @@ def _acquire_short_asset(query, scene_no, stock_dir, *, exclude_sources=(), sele
                 white_frac = sum(1 for r, g, b in sample.getdata() if r > 235 and g > 235 and b > 235) / 4096.0
                 if white_frac > 0.35:
                     print(f'[shorts] skipping flat white scan {got.path.name} ({white_frac:.0%} white); keeping full-bleed documentary plate', flush=True)
+                    excluded.update(fps)
                     continue
             except Exception:
                 continue
