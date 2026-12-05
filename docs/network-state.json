@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:09:12Z",
+  "generated_at": "2026-12-05T09:10:38Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1233,
+    "published_total": 1234,
     "published_longform": 391,
-    "published_shorts": 842,
-    "public_total": 1231,
+    "published_shorts": 843,
+    "public_total": 1232,
     "queued_longform": 168,
-    "queued_shorts": 92,
+    "queued_shorts": 91,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 144,
+        "published_total": 145,
         "published_longform": 43,
-        "published_shorts": 101,
+        "published_shorts": 102,
         "thumbnail_pending": 1,
-        "public_total": 143,
+        "public_total": 144,
         "queued_longform": 24,
         "queued_other": 5,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-ISAIAH52V12",
-        "title": "Say This Isaiah 52:12 Prayer Before You Sleep | Lay Down The Racing Thoughts #Shorts",
+        "id": "SHORT-1THESSALONIANS5V23",
+        "title": "Say This 1 Thessalonians 5:23 Prayer Before You Sleep | When Your Heart Cannot Rest #Shorts",
         "format": "short",
-        "youtube_video_id": "DOQWdVgp6CU",
-        "watch_url": "https://www.youtube.com/shorts/DOQWdVgp6CU",
+        "youtube_video_id": "oGH9GnU6VW8",
+        "watch_url": "https://www.youtube.com/shorts/oGH9GnU6VW8",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T01:36:07Z"
+        "published_at": "2026-12-05T09:08:58Z"
       },
       "next_queued_longform": {
         "id": "0128",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-1thessalonians5v23",
-        "scripture": "1 Thessalonians 5:23",
+        "short": "short-3john1v14",
+        "scripture": "3 John 1:14",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-1THESSALONIANS5V23",
+      "slug": "short-1thessalonians5v23-pre-sleep-prayer",
+      "file": "short-1thessalonians5v23-pre-sleep-prayer.md",
+      "title": "Say This 1 Thessalonians 5:23 Prayer Before You Sleep | When Your Heart Cannot Rest #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T09:08:58Z",
+      "youtube_video_id": "oGH9GnU6VW8",
+      "watch_url": "https://www.youtube.com/shorts/oGH9GnU6VW8",
+      "youtu_be_url": "https://youtu.be/oGH9GnU6VW8",
+      "shorts_url": "https://www.youtube.com/shorts/oGH9GnU6VW8",
+      "studio_url": "https://studio.youtube.com/video/oGH9GnU6VW8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/oGH9GnU6VW8/hqdefault.jpg",
+      "thumb_text": "PRESERVED IN \u00b7 HIS PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 632
+    },
     {
       "id": "SHORT-MIDNIGHT1CORINTHIANS16V13",
       "slug": "short-midnight1corinthians16v13-midnight-prayer",
@@ -32452,17 +32476,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-1thessalonians5v23",
-        "file": "0000-short-1thessalonians5v23.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Thessalonians 5:23",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-3john1v14",
         "file": "0000-short-3john1v14.yml",
