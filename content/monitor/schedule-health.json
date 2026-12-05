@@ -9,6 +9,20 @@
       "workflow": "community.yml"
     },
     {
+      "late_minutes": 238,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-12-05T07:12:11+00:00",
+      "slot": "2026-12-05T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 215,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2026-12-05T07:12:13+00:00",
+      "slot": "2026-12-05T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
+    },
+    {
       "late_minutes": 197,
       "name": "Autonomous Comment Replies",
       "ran_at": "2026-12-04T22:31:18+00:00",
@@ -30,6 +44,27 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 155,
+      "name": "Growth score (where the watch hours come from)",
+      "ran_at": "2026-12-05T07:12:14+00:00",
+      "slot": "2026-12-05T04:37:00+00:00",
+      "workflow": "growth-score.yml"
+    },
+    {
+      "late_minutes": 140,
+      "name": "Tests on main (daily)",
+      "ran_at": "2026-12-05T07:12:16+00:00",
+      "slot": "2026-12-05T04:52:00+00:00",
+      "workflow": "tests-on-main.yml"
+    },
+    {
+      "late_minutes": 125,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2026-12-05T07:12:17+00:00",
+      "slot": "2026-12-05T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
+    },
+    {
       "late_minutes": 123,
       "name": "Growth autopilot",
       "ran_at": "2026-12-05T04:17:26+00:00",
@@ -37,8 +72,8 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-05T07:11:57.385581+00:00",
-  "last_run_at": "2026-12-05T07:11:45+00:00",
+  "generated_at": "2026-12-05T07:13:21.170847+00:00",
+  "last_run_at": "2026-12-05T07:12:26+00:00",
   "on_time": [
     {
       "late_minutes": 19,
@@ -53,6 +88,13 @@
       "ran_at": "2026-12-05T07:11:09+00:00",
       "slot": "2026-12-05T06:23:00+00:00",
       "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 58,
+      "name": "Produce video",
+      "ran_at": "2026-12-05T07:12:26+00:00",
+      "slot": "2026-12-05T06:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 24,
