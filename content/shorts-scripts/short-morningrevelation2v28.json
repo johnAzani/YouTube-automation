@@ -1,0 +1,370 @@
+{
+  "key": "short-morningrevelation2v28",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN NIGHT LINGERS",
+    "THE MORNING STAR"
+  ],
+  "poster": [
+    "THE DARKNESS",
+    "STILL LINGERS",
+    "RECEIVE HIS",
+    "MORNING STAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dark misty forest early morning sky",
+    "calm horizon before sunrise soft pink fog",
+    "single morning star over mountain silhouette",
+    "golden sunrise light breaking through clouds",
+    "quiet foggy meadow at early dawn",
+    "soft sunlight filling open misty valley",
+    "peaceful dawn sky over calm water"
+  ],
+  "scenes": [
+    {
+      "a": "The darkness of this night still lingers.",
+      "img": "short-morningrevelation2v28-scene-01.jpg",
+      "kicker": "STILL LINGERS",
+      "sub": "THE DARKNESS OF THIS NIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Before the morning sun rises high, your heart carries a quiet ache for hope.",
+      "img": "short-morningrevelation2v28-scene-02.jpg",
+      "kicker": "QUIET ACHE",
+      "sub": "WAITING FOR THE MORNING LIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the promise written in Revelation 2:28:",
+      "img": "short-morningrevelation2v28-scene-03.jpg",
+      "kicker": "REVELATION 2:28",
+      "sub": "THE PROMISE OF THE STAR",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And I will give him the morning star.",
+      "img": "short-morningrevelation2v28-scene-04.jpg",
+      "kicker": "THE MORNING STAR",
+      "sub": "AND I WILL GIVE HIM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, into the cold and quiet shadows of my morning, bring the brightness of Your presence.",
+      "img": "short-morningrevelation2v28-scene-05.jpg",
+      "kicker": "BRIGHT PRESENCE",
+      "sub": "INTO THE QUIET SHADOWS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When the heavy weight of yesterday makes me doubt the dawn, grant me Jesus, the true Morning Star.",
+      "img": "short-morningrevelation2v28-scene-06.jpg",
+      "kicker": "TRUE DAWN",
+      "sub": "GRANT ME JESUS TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. The darkness of this night still lingers.",
+      "img": "short-morningrevelation2v28-scene-07.jpg",
+      "kicker": "STEADY LIGHT",
+      "sub": "ANCHOR MY WEARY SOUL",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The darkness of this night still lingers."
+    ],
+    [
+      3,
+      8,
+      "Before the morning sun rises high, your heart carries a quiet ache for hope."
+    ],
+    [
+      8,
+      12,
+      "Hear the promise written in Revelation 2:28:"
+    ],
+    [
+      12,
+      16,
+      "And I will give him the morning star."
+    ],
+    [
+      16,
+      23,
+      "Lord, into the cold and quiet shadows of my morning, bring the brightness of Your presence."
+    ],
+    [
+      23,
+      31,
+      "When the heavy weight of yesterday makes me doubt the dawn, grant me Jesus, the true Morning Star."
+    ],
+    [
+      31,
+      38,
+      "Lead my steps before the world wakes, and fill this hour with Your unfailing hope."
+    ],
+    [
+      38,
+      42,
+      "Anchor my weary soul in Your steady light today."
+    ],
+    [
+      42,
+      46,
+      "Amen. The darkness of this night still lingers."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE DARKNESS OF THIS NIGHT",
+        "STILL LINGERS"
+      ],
+      [
+        "DARKNESS",
+        "LINGERS"
+      ],
+      "REVELATION 2 : 28"
+    ],
+    [
+      3,
+      8,
+      [
+        "BEFORE THE MORNING SUN RISES HIGH",
+        "YOUR HEART CARRIES A QUIET ACHE FOR HOPE"
+      ],
+      [
+        "QUIET",
+        "ACHE",
+        "HOPE"
+      ],
+      "REVELATION 2 : 28"
+    ],
+    [
+      8,
+      12,
+      [
+        "HEAR THE PROMISE WRITTEN",
+        "IN REVELATION 2 28"
+      ],
+      [
+        "PROMISE"
+      ],
+      "REVELATION 2 : 28"
+    ],
+    [
+      12,
+      16,
+      [
+        "AND I WILL GIVE HIM",
+        "THE MORNING STAR"
+      ],
+      [
+        "MORNING",
+        "STAR"
+      ],
+      "REVELATION 2 : 28"
+    ],
+    [
+      16,
+      23,
+      [
+        "LORD INTO THE COLD AND QUIET SHADOWS",
+        "BRING THE BRIGHTNESS OF YOUR PRESENCE"
+      ],
+      [
+        "BRIGHTNESS",
+        "PRESENCE"
+      ],
+      "REVELATION 2 : 28"
+    ],
+    [
+      23,
+      31,
+      [
+        "WHEN THE HEAVY WEIGHT OF YESTERDAY",
+        "GRANT ME JESUS THE TRUE MORNING STAR"
+      ],
+      [
+        "HEAVY",
+        "WEIGHT",
+        "JESUS"
+      ],
+      "REVELATION 2 : 28"
+    ],
+    [
+      31,
+      38,
+      [
+        "LEAD MY STEPS BEFORE THE WORLD WAKES",
+        "FILL THIS HOUR WITH UNFAILING HOPE"
+      ],
+      [
+        "STEPS",
+        "UNFAILING",
+        "HOPE"
+      ],
+      "REVELATION 2 : 28"
+    ],
+    [
+      38,
+      42,
+      [
+        "ANCHOR MY WEARY SOUL",
+        "IN YOUR STEADY LIGHT TODAY"
+      ],
+      [
+        "ANCHOR",
+        "STEADY",
+        "LIGHT"
+      ],
+      "REVELATION 2 : 28"
+    ],
+    [
+      42,
+      46,
+      [
+        "AMEN THE DARKNESS OF THIS NIGHT",
+        "STILL LINGERS"
+      ],
+      [
+        "AMEN",
+        "DARKNESS",
+        "LINGERS"
+      ],
+      "REVELATION 2 : 28"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The darkness of this night still lingers.",
+      "kind": "phrase",
+      "words": [
+        "DARKNESS",
+        "LINGERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Before the morning sun rises high, your heart carries a quiet ache for hope.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "ACHE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the promise written in Revelation 2:28:",
+      "kind": "phrase",
+      "words": [
+        "REVELATION",
+        "PROMISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And I will give him the morning star.",
+      "kind": "phrase",
+      "words": [
+        "MORNING",
+        "STAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, into the cold and quiet shadows of my morning, bring the brightness of Your presence.",
+      "kind": "phrase",
+      "words": [
+        "BRIGHTNESS",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When the heavy weight of yesterday makes me doubt the dawn, grant me Jesus, the true Morning Star.",
+      "kind": "phrase",
+      "words": [
+        "JESUS",
+        "DAWN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lead my steps before the world wakes, and fill this hour with Your unfailing hope.",
+      "kind": "phrase",
+      "words": [
+        "UNFAILING",
+        "HOPE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Anchor my weary soul in Your steady light today.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. The darkness of this night still lingers.",
+      "kind": "phrase",
+      "words": [
+        "DARKNESS",
+        "LINGERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Revelation 2:28"
+}

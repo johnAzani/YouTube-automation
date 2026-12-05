@@ -1,0 +1,318 @@
+{
+  "key": "short-morningpsalm25v1",
+  "channel": "prayer2",
+  "psalm": 25,
+  "title": [
+    "LIFT UP YOUR SOUL",
+    "MORNING PRAYER"
+  ],
+  "poster": [
+    "THE MORNING ALTAR",
+    "PSALM 25:1",
+    "LIFT UP YOUR SOUL",
+    "A SUNRISE PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "foggy mountain sunrise silent sky",
+    "sun rays filtering through morning trees misty landscape",
+    "calm lake at dawn golden horizon",
+    "sunrise over tranquil meadow light breaking",
+    "soft morning light window quiet room",
+    "scenic mountain ridge early morning sunrise horizon"
+  ],
+  "scenes": [
+    {
+      "a": "Your mind is heavy before dawn breaks.",
+      "img": "short-morningpsalm25v1-scene-01.jpg",
+      "kicker": "HEAVY THOUGHTS",
+      "sub": "BEFORE DAWN BREAKS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Unto thee, O LORD, do I lift up my soul.",
+      "img": "short-morningpsalm25v1-scene-02.jpg",
+      "kicker": "PSALM 25:1",
+      "sub": "LIFT UP YOUR SOUL",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, before the morning carries us away",
+      "img": "short-morningpsalm25v1-scene-03.jpg",
+      "kicker": "QUIET FEARS",
+      "sub": "BRING THEM TO GOD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "We choose not to carry this weight alone",
+      "img": "short-morningpsalm25v1-scene-04.jpg",
+      "kicker": "HAND IT OVER",
+      "sub": "INTO HIS CARE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Fill this room with Your steady peace",
+      "img": "short-morningpsalm25v1-scene-05.jpg",
+      "kicker": "STEADY PEACE",
+      "sub": "AS THE SUN RISES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Give us grace to walk through this day",
+      "img": "short-morningpsalm25v1-scene-06.jpg",
+      "kicker": "WALK IN TRUST",
+      "sub": "HE GOES BEFORE YOU",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your mind is heavy before dawn breaks."
+    ],
+    [
+      3,
+      9,
+      "Before the demands of this new day claim your thoughts, turn your heart upward."
+    ],
+    [
+      9,
+      16,
+      "In Psalm twenty-five verse one, God's Word says: Unto thee, O LORD, do I lift up my soul."
+    ],
+    [
+      16,
+      23,
+      "Lord, before the morning carries us away, we bring our heavy thoughts and quiet fears to You."
+    ],
+    [
+      23,
+      30,
+      "We choose not to carry this weight alone, but to place our entire life into Your hands."
+    ],
+    [
+      30,
+      36,
+      "Fill this room with Your steady peace, and anchor our hearts as the sun rises."
+    ],
+    [
+      36,
+      43,
+      "Give us grace to walk through this day in complete trust, knowing You go before us."
+    ],
+    [
+      43,
+      46,
+      "Amen. Your mind is heavy before dawn breaks."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR MIND IS HEAVY",
+        "BEFORE DAWN BREAKS"
+      ],
+      [
+        "HEAVY"
+      ],
+      "PSALM 25 : 1"
+    ],
+    [
+      3,
+      9,
+      [
+        "BEFORE THE DEMANDS OF THIS DAY",
+        "TURN YOUR HEART UPWARD"
+      ],
+      [
+        "UPWARD"
+      ],
+      "PSALM 25 : 1"
+    ],
+    [
+      9,
+      16,
+      [
+        "UNTO THEE O LORD",
+        "DO I LIFT UP MY SOUL"
+      ],
+      [
+        "SOUL"
+      ],
+      "PSALM 25 : 1"
+    ],
+    [
+      16,
+      23,
+      [
+        "WE BRING OUR HEAVY THOUGHTS",
+        "AND QUIET FEARS TO YOU"
+      ],
+      [
+        "FEARS"
+      ],
+      "PSALM 25 : 1"
+    ],
+    [
+      23,
+      30,
+      [
+        "WE CHOOSE NOT TO CARRY THIS",
+        "PLACE YOUR LIFE IN HIS HANDS"
+      ],
+      [
+        "HANDS"
+      ],
+      "PSALM 25 : 1"
+    ],
+    [
+      30,
+      36,
+      [
+        "FILL THIS ROOM WITH PEACE",
+        "ANCHOR OUR HEARTS TODAY"
+      ],
+      [
+        "PEACE"
+      ],
+      "PSALM 25 : 1"
+    ],
+    [
+      36,
+      43,
+      [
+        "GIVE US GRACE TO WALK",
+        "KNOWING YOU GO BEFORE US"
+      ],
+      [
+        "GRACE"
+      ],
+      "PSALM 25 : 1"
+    ],
+    [
+      43,
+      46,
+      [
+        "AMEN",
+        "YOUR MIND IS HEAVY BEFORE DAWN"
+      ],
+      [
+        "AMEN"
+      ],
+      "PSALM 25 : 1"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your mind is heavy before dawn breaks.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "DAWN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Before the demands of this new day claim your thoughts, turn your heart upward.",
+      "kind": "phrase",
+      "words": [
+        "HEART",
+        "UPWARD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In Psalm twenty-five verse one, God's Word says: Unto thee, O LORD, do I lift up my soul.",
+      "kind": "phrase",
+      "words": [
+        "LIFT",
+        "SOUL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, before the morning carries us away, we bring our heavy thoughts and quiet fears to You.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "FEARS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We choose not to carry this weight alone, but to place our entire life into Your hands.",
+      "kind": "phrase",
+      "words": [
+        "HANDS",
+        "CARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Fill this room with Your steady peace, and anchor our hearts as the sun rises.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Give us grace to walk through this day in complete trust, knowing You go before us.",
+      "kind": "phrase",
+      "words": [
+        "WALK",
+        "TRUST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your mind is heavy before dawn breaks.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 25:1"
+}

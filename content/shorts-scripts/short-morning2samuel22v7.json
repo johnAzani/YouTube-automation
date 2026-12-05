@@ -1,0 +1,299 @@
+{
+  "key": "short-morning2samuel22v7",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN YOUR CRY IS SILENT",
+    "GOD HEARS IN THE DAWN"
+  ],
+  "poster": [
+    "YOUR SILENT CRY",
+    "IS HEARD AT DAWN",
+    "2 SAMUEL 22:7",
+    "THE MORNING ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dim room warm morning light window single shadow",
+    "misty mountain lake dawn calm soft horizon",
+    "golden sunrise over quiet valley golden light",
+    "soft morning sunlight entering empty serene room",
+    "gentle dawn over calm ocean waters quiet sky",
+    "first rays of sun through mountain fog peaceful",
+    "serene sunrise light glowing over gentle hills"
+  ],
+  "scenes": [
+    {
+      "a": "Your quiet trouble woke up before the sun.",
+      "img": "short-morning2samuel22v7-scene-01.jpg",
+      "kicker": "QUIET TROUBLE",
+      "sub": "BEFORE THE SUN RISES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You lie awake in the morning stillness",
+      "img": "short-morning2samuel22v7-scene-02.jpg",
+      "kicker": "MORNING STILLNESS",
+      "sub": "HEARING YOUR SILENT PRAYER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "In my distress I called upon the LORD",
+      "img": "short-morning2samuel22v7-scene-03.jpg",
+      "kicker": "2 SAMUEL 22:7",
+      "sub": "HE DID HEAR MY VOICE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, step into this early room today.",
+      "img": "short-morning2samuel22v7-scene-04.jpg",
+      "kicker": "EARLY ROOM",
+      "sub": "GOD STEPPING IN",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the quiet cry we cannot fully put into words.",
+      "img": "short-morning2samuel22v7-scene-05.jpg",
+      "kicker": "UNSPOKEN CRY",
+      "sub": "HEARS BEYOND WORDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Reach past our deepest fear",
+      "img": "short-morning2samuel22v7-scene-06.jpg",
+      "kicker": "NOT UNNOTICED",
+      "sub": "BEFORE HIS THRONE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Even here, your quiet trouble is heard.",
+      "img": "short-morning2samuel22v7-scene-07.jpg",
+      "kicker": "EVEN HERE",
+      "sub": "YOUR CRY IS HEARD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your quiet trouble woke up before the sun."
+    ],
+    [
+      3,
+      8,
+      "You lie awake in the morning stillness, wondering if anyone truly hears your silent prayer."
+    ],
+    [
+      8,
+      17,
+      "In my distress I called upon the LORD, and cried to my God: and he did hear my voice out of his temple, and my cry did enter into his ears."
+    ],
+    [
+      17,
+      21,
+      "Lord, step into this early room today."
+    ],
+    [
+      21,
+      26,
+      "Hear the quiet cry we cannot fully put into words."
+    ],
+    [
+      26,
+      33,
+      "Reach past our deepest fear, quiet our trembling hands, and assure us that no hidden tear falls unnoticed by your throne."
+    ],
+    [
+      33,
+      38,
+      "Amen. Even here, your quiet trouble is heard."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR QUIET TROUBLE",
+        "WOKE UP BEFORE THE SUN"
+      ],
+      [
+        "TROUBLE",
+        "SUN"
+      ],
+      "2 SAMUEL 22:7"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU LIE AWAKE IN STILLNESS",
+        "WONDERING IF ANYONE",
+        "HEARS YOUR SILENT PRAYER"
+      ],
+      [
+        "AWAKE",
+        "HEARS",
+        "PRAYER"
+      ],
+      "2 SAMUEL 22:7"
+    ],
+    [
+      8,
+      17,
+      [
+        "IN MY DISTRESS I CALLED",
+        "UPON THE LORD AND CRIED",
+        "HE DID HEAR MY VOICE",
+        "MY CRY ENTERED HIS EARS"
+      ],
+      [
+        "DISTRESS",
+        "LORD",
+        "HEAR",
+        "EARS"
+      ],
+      "2 SAMUEL 22:7"
+    ],
+    [
+      17,
+      21,
+      [
+        "LORD STEP INTO THIS",
+        "EARLY ROOM TODAY"
+      ],
+      [
+        "LORD",
+        "STEP"
+      ],
+      "2 SAMUEL 22:7"
+    ],
+    [
+      21,
+      26,
+      [
+        "HEAR THE QUIET CRY",
+        "WE CANNOT FULLY PUT INTO WORDS"
+      ],
+      [
+        "HEAR",
+        "WORDS"
+      ],
+      "2 SAMUEL 22:7"
+    ],
+    [
+      26,
+      33,
+      [
+        "REACH PAST OUR DEEPEST FEAR",
+        "QUIET OUR TREMBLING HANDS",
+        "NO HIDDEN TEAR FALLS",
+        "UNNOTICED BY YOUR THRONE"
+      ],
+      [
+        "FEAR",
+        "HANDS",
+        "UNNOTICED"
+      ],
+      "2 SAMUEL 22:7"
+    ],
+    [
+      33,
+      38,
+      [
+        "AMEN EVEN HERE",
+        "YOUR QUIET TROUBLE IS HEARD"
+      ],
+      [
+        "AMEN",
+        "HEARD"
+      ],
+      "2 SAMUEL 22:7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your quiet trouble woke up before the sun.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "TROUBLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You lie awake in the morning stillness, wondering if anyone truly hears your silent prayer.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "PRAYER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "In my distress I called upon the LORD, and cried to my God: and he did hear my voice out of his temple, and my cry did enter into his ears.",
+      "kind": "phrase",
+      "words": [
+        "HEAR",
+        "VOICE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, step into this early room today.",
+      "kind": "phrase",
+      "words": [
+        "STEP",
+        "EARLY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Even here, your quiet trouble is heard.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "HEARD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Samuel 22:7"
+}

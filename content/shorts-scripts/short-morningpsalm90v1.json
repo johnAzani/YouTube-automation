@@ -1,0 +1,355 @@
+{
+  "key": "short-morningpsalm90v1",
+  "channel": "prayer2",
+  "psalm": 90,
+  "title": [
+    "WHEN EVERYTHING SHIFTS",
+    "A PRAYER TO FIND REST"
+  ],
+  "poster": [
+    "WHEN GROUND",
+    "FEELS SHAKY",
+    "AN UNMOVING",
+    "HOME"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "morning sunrise mist over calm mountain valley",
+    "sunlight shining through open bedroom window dawn",
+    "golden sunrise over tranquil ancient stone hills",
+    "soft morning dawn glowing over still pine forest",
+    "sunrise light breaking through morning cloud cover",
+    "gentle sunrise illumination on quiet wooden porch",
+    "warm sun rays rising over silent meadow grasses",
+    "golden morning horizon peaceful dawn landscape"
+  ],
+  "scenes": [
+    {
+      "a": "Everything around you keeps shifting today.",
+      "img": "short-morningpsalm90v1-scene-01.jpg",
+      "kicker": "SHIFTING GROUND",
+      "sub": "WHEN EVERYTHING FEELS UNSTEADY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Plans crumble, rooms change, and familiar ground feels uncertain in this quiet morning.",
+      "img": "short-morningpsalm90v1-scene-02.jpg",
+      "kicker": "QUIET UNCERTAINTY",
+      "sub": "PLANS CRUMBLE IN SILENCE",
+      "cam": "tilt_up",
+      "focus": [
+        0.48,
+        0.5
+      ]
+    },
+    {
+      "a": "Yet the ancient prayer still holds you: Lord, thou hast been our dwelling place in all generations.",
+      "img": "short-morningpsalm90v1-scene-03.jpg",
+      "kicker": "PSALM 90:1",
+      "sub": "OUR DWELLING PLACE ALWAYS",
+      "cam": "pan_right",
+      "focus": [
+        0.52,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, before our feet touch the floor, remind our anxious hearts that You never move.",
+      "img": "short-morningpsalm90v1-scene-04.jpg",
+      "kicker": "AN UNMOVING GOD",
+      "sub": "BEFORE YOUR FEET TOUCH THE FLOOR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When the hours ahead shake our confidence, shelter our spirit under Your everlasting faithfulness.",
+      "img": "short-morningpsalm90v1-scene-05.jpg",
+      "kicker": "EVERLASTING SHELTER",
+      "sub": "STRENGTH WHEN CONFIDENCE SHAKES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Be the steady home where our thoughts return when everything around us feels unmoored.",
+      "img": "short-morningpsalm90v1-scene-06.jpg",
+      "kicker": "A STEADY HOME",
+      "sub": "WHERE ANXIOUS THOUGHTS REST",
+      "cam": "pan_left",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "Give us quiet confidence to step into this dawn held safely inside Your eternal peace.",
+      "img": "short-morningpsalm90v1-scene-07.jpg",
+      "kicker": "MORNING CONFIDENCE",
+      "sub": "HELD IN ETERNAL PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "Amen. Step forward peacefully, even when everything around you keeps shifting today.",
+      "img": "short-morningpsalm90v1-scene-08.jpg",
+      "kicker": "STEP FORWARD",
+      "sub": "HELD THROUGH EVERY SHIFT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Everything around you keeps shifting today."
+    ],
+    [
+      3,
+      9,
+      "Plans crumble, rooms change, and familiar ground feels uncertain in this quiet morning."
+    ],
+    [
+      9,
+      17,
+      "Yet the ancient prayer still holds you: Lord, thou hast been our dwelling place in all generations."
+    ],
+    [
+      17,
+      24,
+      "Father, before our feet touch the floor, remind our anxious hearts that You never move."
+    ],
+    [
+      24,
+      32,
+      "When the hours ahead shake our confidence, shelter our spirit under Your everlasting faithfulness."
+    ],
+    [
+      32,
+      40,
+      "Be the steady home where our thoughts return when everything around us feels unmoored."
+    ],
+    [
+      40,
+      48,
+      "Give us quiet confidence to step into this dawn held safely inside Your eternal peace."
+    ],
+    [
+      48,
+      55,
+      "Amen. Step forward peacefully, even when everything around you keeps shifting today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "EVERYTHING AROUND YOU",
+        "KEEPS SHIFTING TODAY."
+      ],
+      [
+        "SHIFTING"
+      ],
+      "PSALM 90 : 1"
+    ],
+    [
+      3,
+      9,
+      [
+        "PLANS CRUMBLE ROOMS CHANGE",
+        "AND FAMILIAR GROUND FEELS",
+        "UNCERTAIN IN THIS QUIET MORNING."
+      ],
+      [
+        "FAMILIAR GROUND"
+      ],
+      "PSALM 90 : 1"
+    ],
+    [
+      9,
+      17,
+      [
+        "YET THE ANCIENT PRAYER",
+        "STILL HOLDS YOU",
+        "LORD THOU HAST BEEN",
+        "OUR DWELLING PLACE",
+        "IN ALL GENERATIONS."
+      ],
+      [
+        "DWELLING PLACE"
+      ],
+      "PSALM 90 : 1"
+    ],
+    [
+      17,
+      24,
+      [
+        "FATHER BEFORE OUR FEET",
+        "TOUCH THE FLOOR REMIND",
+        "OUR ANXIOUS HEARTS",
+        "THAT YOU NEVER MOVE."
+      ],
+      [
+        "NEVER MOVE"
+      ],
+      "PSALM 90 : 1"
+    ],
+    [
+      24,
+      32,
+      [
+        "WHEN THE HOURS AHEAD",
+        "SHAKE OUR CONFIDENCE",
+        "SHELTER OUR SPIRIT UNDER",
+        "YOUR EVERLASTING FAITHFULNESS."
+      ],
+      [
+        "EVERLASTING FAITHFULNESS"
+      ],
+      "PSALM 90 : 1"
+    ],
+    [
+      32,
+      40,
+      [
+        "BE THE STEADY HOME",
+        "WHERE OUR THOUGHTS RETURN",
+        "WHEN EVERYTHING AROUND",
+        "US FEELS UNMOORED."
+      ],
+      [
+        "STEADY HOME"
+      ],
+      "PSALM 90 : 1"
+    ],
+    [
+      40,
+      48,
+      [
+        "GIVE US QUIET CONFIDENCE",
+        "TO STEP INTO THIS DAWN",
+        "HELD SAFELY INSIDE",
+        "YOUR ETERNAL PEACE."
+      ],
+      [
+        "ETERNAL PEACE"
+      ],
+      "PSALM 90 : 1"
+    ],
+    [
+      48,
+      55,
+      [
+        "AMEN STEP FORWARD PEACEFULLY",
+        "EVEN WHEN EVERYTHING AROUND",
+        "YOU KEEPS SHIFTING TODAY."
+      ],
+      [
+        "STEP FORWARD PEACEFULLY"
+      ],
+      "PSALM 90 : 1"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "keeps shifting today",
+      "kind": "phrase",
+      "words": [
+        "SHIFTING",
+        "TODAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "in this quiet morning",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "MORNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "our dwelling place",
+      "kind": "phrase",
+      "words": [
+        "DWELLING",
+        "PLACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "that You never move",
+      "kind": "phrase",
+      "words": [
+        "NEVER",
+        "MOVE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "everlasting faithfulness",
+      "kind": "phrase",
+      "words": [
+        "EVERLASTING",
+        "FAITHFULNESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "the steady home",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "HOME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your eternal peace",
+      "kind": "phrase",
+      "words": [
+        "ETERNAL",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Step forward peacefully",
+      "kind": "phrase",
+      "words": [
+        "STEP",
+        "FORWARD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 90:1"
+}
