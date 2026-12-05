@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:42:52Z",
+  "generated_at": "2026-12-05T12:43:04Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1246,
+    "published_total": 1247,
     "published_longform": 395,
-    "published_shorts": 851,
-    "public_total": 1244,
+    "published_shorts": 852,
+    "public_total": 1245,
     "queued_longform": 164,
-    "queued_shorts": 98,
+    "queued_shorts": 97,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 131,
+        "published_total": 132,
         "published_longform": 45,
-        "published_shorts": 86,
+        "published_shorts": 87,
         "thumbnail_pending": 0,
-        "public_total": 131,
+        "public_total": 132,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY2CHRONICLES6V41",
-        "title": "Say This 2 Chronicles 6:41 Prayer for Strength at Noon | Waiting In The Silence #Shorts",
+        "id": "SHORT-MIDDAY2CHRONICLES24V13",
+        "title": "Say This 2 Chronicles 24:13 Prayer for Strength at Noon | Strength To Rebuild #Shorts",
         "format": "short",
-        "youtube_video_id": "8-2P3r4Jm-s",
-        "watch_url": "https://www.youtube.com/shorts/8-2P3r4Jm-s",
+        "youtube_video_id": "Zna2Hy_nenI",
+        "watch_url": "https://www.youtube.com/shorts/Zna2Hy_nenI",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T09:07:27Z"
+        "published_at": "2026-12-05T12:41:43Z"
       },
       "next_queued_longform": {
         "id": "0957",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midday2chronicles24v13",
-        "scripture": "2 Chronicles 24:13",
+        "short": "short-middaydeuteronomy3v28",
+        "scripture": "Deuteronomy 3:28",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY2CHRONICLES24V13",
+      "slug": "short-midday2chronicles24v13-midday-prayer",
+      "file": "short-midday2chronicles24v13-midday-prayer.md",
+      "title": "Say This 2 Chronicles 24:13 Prayer for Strength at Noon | Strength To Rebuild #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T12:41:43Z",
+      "youtube_video_id": "Zna2Hy_nenI",
+      "watch_url": "https://www.youtube.com/shorts/Zna2Hy_nenI",
+      "youtu_be_url": "https://youtu.be/Zna2Hy_nenI",
+      "shorts_url": "https://www.youtube.com/shorts/Zna2Hy_nenI",
+      "studio_url": "https://studio.youtube.com/video/Zna2Hy_nenI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Zna2Hy_nenI/hqdefault.jpg",
+      "thumb_text": "MIDDAY WATCH \u00b7 PRAYER FOR",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 638
+    },
     {
       "id": "SHORT-MORNING2SAMUEL22V7",
       "slug": "short-morning2samuel22v7-sunrise-prayer",
@@ -33140,17 +33164,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midday2chronicles24v13",
-        "file": "0000-short-midday2chronicles24v13.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 24:13",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaydeuteronomy3v28",
