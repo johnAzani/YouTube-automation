@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:13:30Z",
+  "generated_at": "2026-12-05T09:16:42Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1234,
+    "published_total": 1235,
     "published_longform": 391,
-    "published_shorts": 843,
-    "public_total": 1232,
+    "published_shorts": 844,
+    "public_total": 1233,
     "queued_longform": 168,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 117,
+        "published_total": 118,
         "published_longform": 38,
-        "published_shorts": 79,
+        "published_shorts": 80,
         "thumbnail_pending": 0,
-        "public_total": 117,
+        "public_total": 118,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMATTHEW14V34",
-        "title": "Pray This Matthew 14:34-36 Healing Prayer for Peace & Strength | Faith In His Presence #Shorts",
+        "id": "SHORT-HEALINGJOHN11V41",
+        "title": "Pray This John 11:41-44 Healing Prayer for Peace & Strength | Restored By His Word #Shorts",
         "format": "short",
-        "youtube_video_id": "UrAymUHnzxQ",
-        "watch_url": "https://www.youtube.com/shorts/UrAymUHnzxQ",
+        "youtube_video_id": "NPrQlHtcGr0",
+        "watch_url": "https://www.youtube.com/shorts/NPrQlHtcGr0",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T01:42:05Z"
+        "published_at": "2026-12-05T09:15:28Z"
       },
       "next_queued_longform": {
         "id": "0438",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingjohn11v41",
-        "scripture": "John 11:41-44",
+        "short": "short-healingluke18v43",
+        "scripture": "Luke 18:43",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGJOHN11V41",
+      "slug": "short-healingjohn11v41-restoration-prayer",
+      "file": "short-healingjohn11v41-restoration-prayer.md",
+      "title": "Pray This John 11:41-44 Healing Prayer for Peace & Strength | Restored By His Word #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T09:15:28Z",
+      "youtube_video_id": "NPrQlHtcGr0",
+      "watch_url": "https://www.youtube.com/shorts/NPrQlHtcGr0",
+      "youtu_be_url": "https://youtu.be/NPrQlHtcGr0",
+      "shorts_url": "https://www.youtube.com/shorts/NPrQlHtcGr0",
+      "studio_url": "https://studio.youtube.com/video/NPrQlHtcGr0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NPrQlHtcGr0/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FEEL \u00b7 TRAPPED",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 647
+    },
     {
       "id": "SHORT-1THESSALONIANS5V23",
       "slug": "short-1thessalonians5v23-pre-sleep-prayer",
@@ -32761,17 +32785,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingjohn11v41",
-        "file": "0000-short-healingjohn11v41.yml",
-        "companion_longform_id": "",
-        "scripture": "John 11:41-44",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingluke18v43",
