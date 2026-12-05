@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:43:17Z",
+  "generated_at": "2026-12-05T01:45:54Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1223,
+    "published_total": 1224,
     "published_longform": 388,
-    "published_shorts": 835,
-    "public_total": 1221,
+    "published_shorts": 836,
+    "public_total": 1222,
     "queued_longform": 171,
-    "queued_shorts": 38,
+    "queued_shorts": 37,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 113,
+        "published_total": 114,
         "published_longform": 38,
-        "published_shorts": 75,
+        "published_shorts": 76,
         "thumbnail_pending": 0,
-        "public_total": 113,
+        "public_total": 114,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-PROVISION2CORINTHIANS9V12",
-        "title": "Pray This 2 Corinthians 9:12 Prayer for Open Doors & Provision | Lifted Now #Shorts",
+        "id": "SHORT-PROVISIONDEUTERONOMY8V10",
+        "title": "Pray This Deuteronomy 8:10 Prayer for Open Doors & Provision | An Unfilled Space #Shorts",
         "format": "short",
-        "youtube_video_id": "zYeljbJ5cUk",
-        "watch_url": "https://www.youtube.com/shorts/zYeljbJ5cUk",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:16:44Z"
+        "youtube_video_id": "d-Tn3H3ntgo",
+        "watch_url": "https://www.youtube.com/shorts/d-Tn3H3ntgo",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T01:44:28Z"
       },
       "next_queued_longform": {
         "id": "0538",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisiondeuteronomy8v10",
-        "scripture": "Deuteronomy 8:10",
+        "short": "short-provisionisaiah3v10",
+        "scripture": "Isaiah 3:10",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONDEUTERONOMY8V10",
+      "slug": "short-provisiondeuteronomy8v10-stewardship-prayer",
+      "file": "short-provisiondeuteronomy8v10-stewardship-prayer.md",
+      "title": "Pray This Deuteronomy 8:10 Prayer for Open Doors & Provision | An Unfilled Space #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:44:28Z",
+      "youtube_video_id": "d-Tn3H3ntgo",
+      "watch_url": "https://www.youtube.com/shorts/d-Tn3H3ntgo",
+      "youtu_be_url": "https://youtu.be/d-Tn3H3ntgo",
+      "shorts_url": "https://www.youtube.com/shorts/d-Tn3H3ntgo",
+      "studio_url": "https://studio.youtube.com/video/d-Tn3H3ntgo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/d-Tn3H3ntgo/hqdefault.jpg",
+      "thumb_text": "THE PROVISION TABLE \u00b7 A QUIET STEWARDSHIP",
+      "thumbnail_pending": false,
+      "duration_label": "58s",
+      "words": 690
+    },
     {
       "id": "SHORT-HEALINGMATTHEW14V34",
       "slug": "short-healingmatthew14v34-restoration-prayer",
@@ -32492,17 +32516,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisiondeuteronomy8v10",
-        "file": "0000-short-provisiondeuteronomy8v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 8:10",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionisaiah3v10",
