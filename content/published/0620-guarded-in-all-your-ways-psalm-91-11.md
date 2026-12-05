@@ -1,6 +1,6 @@
 ---
 id: '0620'
-title: 'Guarded in All Your Ways: Psalm 91:11 | The Covenant Shield'
+title: "Angels Watching Over Every Step: Psalm 91:11 | The Covenant Shield"
 slug: guarded-in-all-your-ways-psalm-91-11
 status: published
 channel: prayer8
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-11-28"
 published_at: "2026-11-28T12:56:02Z"
 youtube_video_id: "7BA0hLf9T5Q"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 482.64
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "Guarded in All Your Ways: Psalm 91:11 | The Covenant Shield"
+retitled_at: "2026-12-05"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Keeping
