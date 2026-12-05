@@ -83,6 +83,7 @@ narration_voice: "Charon"
 duration_seconds: 567.74
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Weight of the Unfinished Day

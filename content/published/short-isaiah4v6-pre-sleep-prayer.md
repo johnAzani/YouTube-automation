@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["WHEN THE DAY", "FEELS TOO HEAVY", "FIND SHADE AND REST", "ISAIAH 4:6"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The heat of this day still lingers tonight. Isaiah recorded this sweet promise for the weary: And there shall be a tabernacle for a shadow in the day time from the heat, and for a place of refuge, and for a covert from storm and from rain. Lord, cover this quiet room with your peace tonight. Where hard words, sudden fears, or heavy burdens burned today, be our shadow and place of rest. Protect us from every storm that tries to disturb our mind, and guard our sleep until morning comes. Amen. Rest now while the heat of this day fades.
