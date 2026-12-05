@@ -1,0 +1,261 @@
+{
+  "key": "short-provisionmatthew17v24",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "TAXES DUE TODAY",
+    "GOD SENDS THE FISH"
+  ],
+  "poster": [
+    "THE PROVISION TABLE",
+    "MATTHEW 17:24-27",
+    "UNEXPECTED PROVISION",
+    "WALK IN DAILY GRACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "peaceful river at sunrise",
+    "golden morning light on calm water",
+    "sunlit mountain stream rippling",
+    "tranquil lake at dawn",
+    "morning light on stone table",
+    "quiet forest path in early light"
+  ],
+  "scenes": [
+    {
+      "a": "That urgent demand arrived today.",
+      "img": "short-provisionmatthew17v24-scene-01.jpg",
+      "kicker": "THE DEMAND",
+      "sub": "THE TRIBUTE MONEY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You wonder how the account will clear before the deadline.",
+      "img": "short-provisionmatthew17v24-scene-02.jpg",
+      "kicker": "THE ACCOUNT",
+      "sub": "CALCULATING THE DEFICIT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Listen to how the Lord answers Peter in Matthew 17:27.",
+      "img": "short-provisionmatthew17v24-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "MATTHEW 17:27",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Notwithstanding, lest we should offend them, go thou to the sea, and cast an hook, and take up the fish that first cometh up; and when thou hast opened his mouth, thou shalt find a piece of money: that take, and give unto them for me and thee.",
+      "img": "short-provisionmatthew17v24-scene-04.jpg",
+      "kicker": "THE CATCH",
+      "sub": "EXACT PROVISION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Lord, you know every financial obligation facing us this hour.",
+      "img": "short-provisionmatthew17v24-scene-05.jpg",
+      "kicker": "THE PRAYER",
+      "sub": "EVERY OBLIGATION KNOWN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Provide in unexpected places just as you did at the sea of Galilee, until our minds rest in your constant care. Amen.",
+      "img": "short-provisionmatthew17v24-scene-06.jpg",
+      "kicker": "RESTING",
+      "sub": "CONSTANT CARE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That urgent demand arrived today."
+    ],
+    [
+      3,
+      7,
+      "You wonder how the account will clear before the deadline."
+    ],
+    [
+      7,
+      12,
+      "Listen to how the Lord answers Peter in Matthew 17:27."
+    ],
+    [
+      12,
+      24,
+      "Notwithstanding, lest we should offend them, go thou to the sea, and cast an hook, and take up the fish that first cometh up; and when thou hast opened his mouth, thou shalt find a piece of money: that take, and give unto them for me and thee."
+    ],
+    [
+      24,
+      31,
+      "Lord, you know every financial obligation facing us this hour."
+    ],
+    [
+      31,
+      38,
+      "Provide in unexpected places just as you did at the sea of Galilee, until our minds rest in your constant care. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT",
+        "URGENT",
+        "DEMAND"
+      ],
+      "DEMAND",
+      "MATTHEW 17 : 24"
+    ],
+    [
+      3,
+      7,
+      [
+        "ACCOUNT",
+        "WILL",
+        "CLEAR"
+      ],
+      "CLEAR",
+      "MATTHEW 17 : 25"
+    ],
+    [
+      7,
+      12,
+      [
+        "LISTEN",
+        "TO THE",
+        "LORD"
+      ],
+      "LORD",
+      "MATTHEW 17 : 26"
+    ],
+    [
+      12,
+      24,
+      [
+        "GO THOU",
+        "TO THE SEA",
+        "CAST AN HOOK",
+        "FIND A COIN"
+      ],
+      "HOOK",
+      "MATTHEW 17 : 27"
+    ],
+    [
+      24,
+      31,
+      [
+        "EVERY",
+        "OBLIGATION",
+        "FACING US"
+      ],
+      "OBLIGATION",
+      "PROVISION PRAYER"
+    ],
+    [
+      31,
+      38,
+      [
+        "UNEXPECTED",
+        "PLACES",
+        "CONSTANT CARE"
+      ],
+      "CARE",
+      "DAILY GRACE"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That urgent demand arrived today.",
+      "kind": "phrase",
+      "words": [
+        "URGENT",
+        "DEMAND"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You wonder how the account will clear before the deadline.",
+      "kind": "phrase",
+      "words": [
+        "ACCOUNT",
+        "CLEAR"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to how the Lord answers Peter in Matthew 17:27.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "ANSWERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Notwithstanding, lest we should offend them, go thou to the sea, and cast an hook, and take up the fish that first cometh up; and when thou hast opened his mouth, thou shalt find a piece of money: that take, and give unto them for me and thee.",
+      "kind": "phrase",
+      "words": [
+        "CAST",
+        "HOOK",
+        "PIECE OF MONEY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, you know every financial obligation facing us this hour.",
+      "kind": "phrase",
+      "words": [
+        "FINANCIAL",
+        "OBLIGATION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Provide in unexpected places just as you did at the sea of Galilee, until our minds rest in your constant care. Amen.",
+      "kind": "phrase",
+      "words": [
+        "UNEXPECTED",
+        "PLACES",
+        "CONSTANT CARE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 17:24-27"
+}

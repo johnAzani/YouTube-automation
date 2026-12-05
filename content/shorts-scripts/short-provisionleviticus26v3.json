@@ -1,0 +1,286 @@
+{
+  "key": "short-provisionleviticus26v3",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "WALK IN MY STATUTES",
+    "THE PROVISION TABLE"
+  ],
+  "poster": [
+    "THE PROVISION TABLE",
+    "LEVITICUS 26:3-5",
+    "DAILY PROVISION",
+    "WALK IN OBEDIENCE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "golden sunlit valley early morning mist",
+    "peaceful river flowing through green pasture",
+    "sunlit sanctuary stone table harvest wheat",
+    "warm morning light on fertile mountain soil",
+    "calm riverbank under bright morning sun",
+    "open field under golden harvest sky"
+  ],
+  "scenes": [
+    {
+      "a": "That unfinished ledger",
+      "img": "short-provisionleviticus26v3-scene-01.jpg",
+      "kicker": "THE LEDGER",
+      "sub": "THAT UNFINISHED LEDGER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "If ye walk in my statutes",
+      "img": "short-provisionleviticus26v3-scene-02.jpg",
+      "kicker": "HIS STATUTES",
+      "sub": "HEAR THE COVENANT PROMISE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Then I will give you rain in due season",
+      "img": "short-provisionleviticus26v3-scene-03.jpg",
+      "kicker": "DUE SEASON",
+      "sub": "RAIN UPON THE DRY LAND",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "and your threshing shall reach unto the vintage",
+      "img": "short-provisionleviticus26v3-scene-04.jpg",
+      "kicker": "HARVEST",
+      "sub": "BOUNDLESS PROVISION AHEAD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Lord we bring our labor",
+      "img": "short-provisionleviticus26v3-scene-05.jpg",
+      "kicker": "OUR LABOR",
+      "sub": "COMMIT THE WORK TO GOD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Grant us grace to walk",
+      "img": "short-provisionleviticus26v3-scene-06.jpg",
+      "kicker": "GRACE TO WALK",
+      "sub": "DWELL IN SAFETY TODAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That unfinished ledger sits before you."
+    ],
+    [
+      3,
+      8,
+      "If ye walk in my statutes, and keep my commandments, and do them;"
+    ],
+    [
+      8,
+      13,
+      "Then I will give you rain in due season, and the land shall yield her increase, and the trees of the field shall yield their fruit."
+    ],
+    [
+      13,
+      18,
+      "And your threshing shall reach unto the vintage, and the vintage shall reach unto the sowing time: and ye shall eat your bread to the full, and dwell in your land safely."
+    ],
+    [
+      18,
+      23,
+      "Lord we bring our labor into Your light today."
+    ],
+    [
+      23,
+      27,
+      "Grant us grace to walk uprightly and dwell safely."
+    ],
+    [
+      27,
+      30,
+      "Amen. That unfinished ledger."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT UNFINISHED LEDGER",
+        "SITS BEFORE YOU"
+      ],
+      [
+        "LEDGER"
+      ],
+      "LEVITICUS 26 : 3"
+    ],
+    [
+      3,
+      8,
+      [
+        "IF YE WALK",
+        "IN MY STATUTES",
+        "AND KEEP MY COMMANDMENTS"
+      ],
+      [
+        "STATUTES"
+      ],
+      "LEVITICUS 26 : 3"
+    ],
+    [
+      8,
+      13,
+      [
+        "RAIN IN DUE SEASON",
+        "THE LAND SHALL YIELD",
+        "HER INCREASE"
+      ],
+      [
+        "SEASON"
+      ],
+      "LEVITICUS 26 : 4"
+    ],
+    [
+      13,
+      18,
+      [
+        "THRESHING UNTO VINTAGE",
+        "EAT YOUR BREAD TO THE FULL",
+        "DWELL SAFELY"
+      ],
+      [
+        "FULL"
+      ],
+      "LEVITICUS 26 : 5"
+    ],
+    [
+      18,
+      23,
+      [
+        "LORD WE BRING",
+        "OUR LABOR INTO",
+        "YOUR LIGHT TODAY"
+      ],
+      [
+        "LABOR"
+      ],
+      "PRAYER"
+    ],
+    [
+      23,
+      27,
+      [
+        "GRANT US GRACE",
+        "TO WALK UPRIGHTLY",
+        "AND DWELL SAFELY"
+      ],
+      [
+        "GRACE"
+      ],
+      "PRAYER"
+    ],
+    [
+      27,
+      30,
+      [
+        "AMEN",
+        "THAT UNFINISHED LEDGER"
+      ],
+      [
+        "AMEN"
+      ],
+      "PRAYER"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That unfinished ledger",
+      "kind": "phrase",
+      "words": [
+        "LEDGER",
+        "SITS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "If ye walk in my statutes",
+      "kind": "phrase",
+      "words": [
+        "WALK",
+        "STATUTES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Then I will give you rain in due season",
+      "kind": "phrase",
+      "words": [
+        "RAIN",
+        "SEASON"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and your threshing shall reach unto the vintage",
+      "kind": "phrase",
+      "words": [
+        "THRESHING",
+        "VINTAGE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord we bring our labor",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "LABOR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us grace to walk",
+      "kind": "phrase",
+      "words": [
+        "GRACE",
+        "WALK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Leviticus 26:3-5"
+}
