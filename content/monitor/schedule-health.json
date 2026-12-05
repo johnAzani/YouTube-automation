@@ -65,8 +65,8 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-05T18:25:36.378773+00:00",
-  "last_run_at": "2026-12-05T18:24:35+00:00",
+  "generated_at": "2026-12-05T18:46:42.842794+00:00",
+  "last_run_at": "2026-12-05T18:45:37+00:00",
   "on_time": [
     {
       "late_minutes": 64,
@@ -81,6 +81,13 @@
       "ran_at": "2026-12-04T19:00:30+00:00",
       "slot": "2026-12-04T18:41:00+00:00",
       "workflow": "metrics.yml"
+    },
+    {
+      "late_minutes": 22,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-05T18:45:37+00:00",
+      "slot": "2026-12-05T18:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 83,
