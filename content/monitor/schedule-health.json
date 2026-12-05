@@ -35,10 +35,17 @@
       "ran_at": "2026-12-05T01:28:05+00:00",
       "slot": "2026-12-04T23:14:00+00:00",
       "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 123,
+      "name": "Growth autopilot",
+      "ran_at": "2026-12-05T04:17:26+00:00",
+      "slot": "2026-12-05T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-05T04:17:21.215692+00:00",
-  "last_run_at": "2026-12-05T04:16:17+00:00",
+  "generated_at": "2026-12-05T04:19:40.923135+00:00",
+  "last_run_at": "2026-12-05T04:18:50+00:00",
   "on_time": [
     {
       "late_minutes": 56,
@@ -90,6 +97,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
