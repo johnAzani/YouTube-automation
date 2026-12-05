@@ -1,0 +1,228 @@
+{
+  "key": "short-shieldacts23v11",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "DIVINE CHEER",
+    "FOR THE JOURNEY"
+  ],
+  "poster": [
+    "THE LORD STANDS",
+    "BY YOUR SIDE",
+    "IN EVERY DARK",
+    "WAITING ROOM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "glowing golden light through storm clouds",
+    "ancient stone lighthouse structure",
+    "serene mountain path at dawn",
+    "still morning mist over valley",
+    "warm light illuminating dark corridor",
+    "sun rays breaking through heavy clouds"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy expectation",
+      "img": "short-shieldacts23v11-scene-01.jpg",
+      "kicker": "THAT HEAVY EXPECTATION",
+      "sub": "KNOW YOU ARE NOT ALONE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "is resting upon you",
+      "img": "short-shieldacts23v11-scene-02.jpg",
+      "kicker": "STEADY YOUR HEART",
+      "sub": "THE LORD IS NEAR",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "And the night following",
+      "img": "short-shieldacts23v11-scene-03.jpg",
+      "kicker": "ACTS 23:11",
+      "sub": "HE STANDS BY YOU",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be of good cheer",
+      "img": "short-shieldacts23v11-scene-04.jpg",
+      "kicker": "DIVINE ASSURANCE",
+      "sub": "HE SPEAKS TO YOUR SOUL",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "Lord, help me trust",
+      "img": "short-shieldacts23v11-scene-05.jpg",
+      "kicker": "PRAYER FOR STRENGTH",
+      "sub": "YOUR PURPOSE IS SECURE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "that heavy expectation",
+      "img": "short-shieldacts23v11-scene-06.jpg",
+      "kicker": "STILL STANDING",
+      "sub": "HIS PROTECTION IS SUFFICIENT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy expectation is resting upon you."
+    ],
+    [
+      3,
+      10,
+      "And the night following the Lord stood by him, and said, Be of good cheer, Paul: for as thou hast testified of me in Jerusalem, so must thou bear witness also at Rome."
+    ],
+    [
+      10,
+      16,
+      "Lord, help me trust that your purpose remains fixed despite the pressures I face today."
+    ],
+    [
+      16,
+      21,
+      "Grant me the courage to walk where you lead, knowing you are my refuge."
+    ],
+    [
+      21,
+      26,
+      "Keep me shielded, that I may testify to your goodness, even when things feel heavy."
+    ],
+    [
+      26,
+      30,
+      "Amen. That heavy expectation is resting upon you."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY",
+        "EXPECTATION IS",
+        "RESTING UPON YOU"
+      ],
+      [
+        "HEAVY",
+        "EXPECTATION"
+      ],
+      "ACTS 23:11"
+    ],
+    [
+      3,
+      10,
+      [
+        "AND THE NIGHT",
+        "FOLLOWING THE LORD",
+        "STOOD BY HIM",
+        "BE OF GOOD CHEER"
+      ],
+      [
+        "LORD",
+        "STOOD",
+        "CHEER"
+      ],
+      "ACTS 23:11"
+    ],
+    [
+      10,
+      16,
+      [
+        "LORD HELP ME",
+        "TRUST YOUR PURPOSE",
+        "REMAINS FIXED"
+      ],
+      [
+        "TRUST",
+        "FIXED"
+      ],
+      "ACTS 23:11"
+    ],
+    [
+      16,
+      21,
+      [
+        "GRANT ME COURAGE",
+        "TO WALK",
+        "WHERE YOU LEAD"
+      ],
+      [
+        "COURAGE",
+        "LEAD"
+      ],
+      "ACTS 23:11"
+    ],
+    [
+      21,
+      26,
+      [
+        "KEEP ME SHIELDED",
+        "TO TESTIFY",
+        "TO YOUR GOODNESS"
+      ],
+      [
+        "SHIELDED",
+        "TESTIFY"
+      ],
+      "ACTS 23:11"
+    ],
+    [
+      26,
+      30,
+      [
+        "AMEN",
+        "THAT HEAVY",
+        "EXPECTATION IS HERE"
+      ],
+      [
+        "AMEN",
+        "HERE"
+      ],
+      "ACTS 23:11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy expectation",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "EXPECTATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 23:11"
+}

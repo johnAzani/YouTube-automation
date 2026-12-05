@@ -1,0 +1,292 @@
+{
+  "key": "short-shieldpsalm145v19",
+  "channel": "prayer8",
+  "psalm": 145,
+  "title": [
+    "WHEN NO ONE SEES",
+    "GOD HEARS YOUR CRY"
+  ],
+  "poster": [
+    "THE LORD",
+    "PRESERVETH",
+    "ALL THEM THAT",
+    "LOVE HIM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "golden light rays through dramatic mountain clouds",
+    "ancient stone watchtower on rugged cliff at sunrise",
+    "peaceful river flowing through majestic pine valley",
+    "sunlit mountain pass with fortress rocks",
+    "golden morning light over calm mountain lake",
+    "ancient stone refuge overlooking peaceful sunrise valley"
+  ],
+  "scenes": [
+    {
+      "a": "Your silent cry is heard",
+      "img": "short-shieldpsalm145v19-scene-01.jpg",
+      "kicker": "SILENT CRY",
+      "sub": "HE HEARS YOUR HEART TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "hear their cry, and will save them",
+      "img": "short-shieldpsalm145v19-scene-02.jpg",
+      "kicker": "PSALM 145:19",
+      "sub": "HE WILL HEAR AND SAVE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The LORD preserveth all them that love him",
+      "img": "short-shieldpsalm145v19-scene-03.jpg",
+      "kicker": "PSALM 145:20",
+      "sub": "THE LORD PRESERVETH YOU",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Be my shield and strong defense",
+      "img": "short-shieldpsalm145v19-scene-04.jpg",
+      "kicker": "STRONG DEFENSE",
+      "sub": "SHIELD FROM EVERY LURKING SNARE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "answer my faint whisper",
+      "img": "short-shieldpsalm145v19-scene-05.jpg",
+      "kicker": "DIVINE COVERING",
+      "sub": "FEET KEPT FROM SLIPPING",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Cover my home under Your wings",
+      "img": "short-shieldpsalm145v19-scene-06.jpg",
+      "kicker": "SAFE IN HIS CARE",
+      "sub": "DELIVERED AND PRESERVED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your silent cry is heard today."
+    ],
+    [
+      3,
+      15,
+      "As it is written: He will fulfil the desire of them that fear him: he also will hear their cry, and will save them."
+    ],
+    [
+      15,
+      23,
+      "The LORD preserveth all them that love him: but all the wicked will he destroy."
+    ],
+    [
+      23,
+      31,
+      "Father, You know the hidden weight pressing against my chest. Be my shield and strong defense against every lurking snare."
+    ],
+    [
+      31,
+      42,
+      "Preserve my soul through the shadows, keep my footsteps from slipping, and answer my faint whisper with Your mighty salvation."
+    ],
+    [
+      42,
+      51,
+      "Cover my home under Your wings, and bring me through unharmed. Amen. Your silent cry is heard."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR SILENT CRY",
+        "IS HEARD TODAY"
+      ],
+      [
+        "SILENT CRY",
+        "HEARD"
+      ],
+      "PSALM 145 : 19"
+    ],
+    [
+      3,
+      15,
+      [
+        "AS IT IS WRITTEN",
+        "HE WILL FULFIL THE DESIRE",
+        "OF THEM THAT FEAR HIM",
+        "HE ALSO WILL HEAR THEIR CRY",
+        "AND WILL SAVE THEM"
+      ],
+      [
+        "FULFIL",
+        "HEAR THEIR CRY",
+        "SAVE THEM"
+      ],
+      "PSALM 145 : 19"
+    ],
+    [
+      15,
+      23,
+      [
+        "THE LORD PRESERVETH ALL THEM",
+        "THAT LOVE HIM BUT ALL",
+        "THE WICKED WILL HE DESTROY"
+      ],
+      [
+        "PRESERVETH",
+        "LOVE HIM"
+      ],
+      "PSALM 145 : 20"
+    ],
+    [
+      23,
+      31,
+      [
+        "FATHER YOU KNOW THE HIDDEN WEIGHT",
+        "PRESSING AGAINST MY CHEST",
+        "BE MY SHIELD AND STRONG DEFENSE",
+        "AGAINST EVERY LURKING SNARE"
+      ],
+      [
+        "HIDDEN WEIGHT",
+        "SHIELD",
+        "STRONG DEFENSE"
+      ],
+      "THE COVENANT SHIELD"
+    ],
+    [
+      31,
+      42,
+      [
+        "PRESERVE MY SOUL THROUGH THE SHADOWS",
+        "KEEP MY FOOTSTEPS FROM SLIPPING",
+        "AND ANSWER MY FAINT WHISPER",
+        "WITH YOUR MIGHTY SALVATION"
+      ],
+      [
+        "PRESERVE",
+        "FROM SLIPPING",
+        "MIGHTY SALVATION"
+      ],
+      "THE COVENANT SHIELD"
+    ],
+    [
+      42,
+      51,
+      [
+        "COVER MY HOME UNDER YOUR WINGS",
+        "AND BRING ME THROUGH UNHARMED",
+        "AMEN YOUR SILENT CRY IS HEARD"
+      ],
+      [
+        "COVER",
+        "UNHARMED",
+        "HEARD"
+      ],
+      "THE COVENANT SHIELD"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your silent cry is heard",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "CRY",
+        "HEARD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "hear their cry, and will save them",
+      "kind": "phrase",
+      "words": [
+        "HEAR",
+        "THEIR",
+        "CRY",
+        "SAVE"
+      ],
+      "hi": 3,
+      "slot": "B"
+    },
+    {
+      "a": "The LORD preserveth all them that love him",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "PRESERVETH",
+        "ALL",
+        "LOVE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Be my shield and strong defense",
+      "kind": "phrase",
+      "words": [
+        "SHIELD",
+        "STRONG",
+        "DEFENSE"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "answer my faint whisper",
+      "kind": "phrase",
+      "words": [
+        "ANSWER",
+        "FAINT",
+        "WHISPER",
+        "SALVATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Cover my home under Your wings",
+      "kind": "phrase",
+      "words": [
+        "COVER",
+        "WINGS",
+        "UNHARMED"
+      ],
+      "hi": 0,
+      "slot": "B"
+    }
+  ],
+  "scripture": "Psalm 145:19-20"
+}

@@ -1,0 +1,276 @@
+{
+  "key": "short-shield1peter3v13",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "SAFE FROM TERROR",
+    "1 PETER 3:13-14"
+  ],
+  "poster": [
+    "UNFAIR OPPOSITION",
+    "GOD IS YOUR REFUGE",
+    "DO NOT FEAR THEIR TERROR",
+    "THE COVENANT SHIELD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "ancient stone watchtower misty mountains",
+    "sunbeams shining through dramatic sky",
+    "calm mountain lake reflecting sunset",
+    "peaceful river flowing through canyon",
+    "golden light on mountain pass",
+    "fortress wall overlooking valley at dawn"
+  ],
+  "scenes": [
+    {
+      "a": "When doing right brings unfair opposition, stay still.",
+      "img": "short-shield1peter3v13-scene-01.jpg",
+      "kicker": "UNFAIR OPPOSITION",
+      "sub": "WHEN DOING RIGHT BRINGS HOSTILITY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "First Peter three, verses thirteen and fourteen says: And who is he that will harm you, if ye be followers of that which is good?",
+      "img": "short-shield1peter3v13-scene-02.jpg",
+      "kicker": "SCRIPTURE OF SHIELD",
+      "sub": "1 PETER 3:13-14 KJV",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But and if ye suffer for righteousness’ sake, happy are ye: and be not afraid of their terror, neither be troubled;",
+      "img": "short-shield1peter3v13-scene-03.jpg",
+      "kicker": "BE NOT AFRAID",
+      "sub": "NEITHER BE TROUBLED",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Lord, cover us when standing in truth brings hostility. Quiet the fear that rises when others threaten or oppose.",
+      "img": "short-shield1peter3v13-scene-04.jpg",
+      "kicker": "DIVINE COVERING",
+      "sub": "QUIET THE RISING FEAR",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Remind our hearts that under Your shield, no intimidation can strip away Your peace. Guard our step and keep us steadfast.",
+      "img": "short-shield1peter3v13-scene-05.jpg",
+      "kicker": "UNSHAKEABLE PEACE",
+      "sub": "STEADFAST UNDER HIS SHADOW",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. When doing right brings unfair opposition, stay still.",
+      "img": "short-shield1peter3v13-scene-06.jpg",
+      "kicker": "THE COVENANT SHIELD",
+      "sub": "WALK UNDER GOD'S DAILY COVERING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "When doing right brings unfair opposition, stay still."
+    ],
+    [
+      3,
+      11,
+      "First Peter three, verses thirteen and fourteen says: And who is he that will harm you, if ye be followers of that which is good?"
+    ],
+    [
+      11,
+      20,
+      "But and if ye suffer for righteousness’ sake, happy are ye: and be not afraid of their terror, neither be troubled;"
+    ],
+    [
+      20,
+      29,
+      "Lord, cover us when standing in truth brings hostility. Quiet the fear that rises when others threaten or oppose."
+    ],
+    [
+      29,
+      39,
+      "Remind our hearts that under Your shield, no intimidation can strip away Your peace. Guard our step and keep us steadfast."
+    ],
+    [
+      39,
+      46,
+      "Amen. When doing right brings unfair opposition, stay still."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHEN DOING RIGHT BRINGS",
+        "UNFAIR OPPOSITION",
+        "STAY STILL"
+      ],
+      [
+        "UNFAIR",
+        "OPPOSITION"
+      ],
+      "1 PETER 3 : 13-14"
+    ],
+    [
+      3,
+      11,
+      [
+        "WHO IS HE THAT WILL HARM YOU",
+        "IF YE BE FOLLOWERS",
+        "OF THAT WHICH IS GOOD"
+      ],
+      [
+        "HARM",
+        "YOU"
+      ],
+      "1 PETER 3 : 13"
+    ],
+    [
+      11,
+      20,
+      [
+        "IF YE SUFFER FOR RIGHTEOUSNESS",
+        "BE NOT AFRAID OF THEIR TERROR",
+        "NEITHER BE TROUBLED"
+      ],
+      [
+        "NOT",
+        "AFRAID"
+      ],
+      "1 PETER 3 : 14"
+    ],
+    [
+      20,
+      29,
+      [
+        "LORD COVER US IN TRUTH",
+        "QUIET THE FEAR THAT RISES",
+        "WHEN OTHERS THREATEN"
+      ],
+      [
+        "QUIET",
+        "FEAR"
+      ],
+      "COVENANT PRAYER"
+    ],
+    [
+      29,
+      39,
+      [
+        "UNDER YOUR SHIELD",
+        "NO INTIMIDATION STRIPS PEACE",
+        "KEEP US STEADFAST"
+      ],
+      [
+        "YOUR",
+        "SHIELD"
+      ],
+      "DIVINE PROTECTION"
+    ],
+    [
+      39,
+      46,
+      [
+        "AMEN",
+        "WHEN DOING RIGHT BRINGS",
+        "UNFAIR OPPOSITION STAY STILL"
+      ],
+      [
+        "STAY",
+        "STILL"
+      ],
+      "THE COVENANT SHIELD"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "When doing right brings unfair opposition, stay still.",
+      "kind": "phrase",
+      "words": [
+        "UNFAIR",
+        "OPPOSITION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "First Peter three, verses thirteen and fourteen says: And who is he that will harm you, if ye be followers of that which is good?",
+      "kind": "phrase",
+      "words": [
+        "HARM",
+        "YOU"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "But and if ye suffer for righteousness’ sake, happy are ye: and be not afraid of their terror, neither be troubled;",
+      "kind": "phrase",
+      "words": [
+        "NOT",
+        "AFRAID"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, cover us when standing in truth brings hostility. Quiet the fear that rises when others threaten or oppose.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "FEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Remind our hearts that under Your shield, no intimidation can strip away Your peace. Guard our step and keep us steadfast.",
+      "kind": "phrase",
+      "words": [
+        "YOUR",
+        "SHIELD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. When doing right brings unfair opposition, stay still.",
+      "kind": "phrase",
+      "words": [
+        "STAY",
+        "STILL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Peter 3:13-14"
+}
