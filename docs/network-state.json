@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:08:22Z",
+  "generated_at": "2026-12-05T09:08:57Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1231,
+    "published_total": 1232,
     "published_longform": 391,
-    "published_shorts": 840,
-    "public_total": 1229,
+    "published_shorts": 841,
+    "public_total": 1230,
     "queued_longform": 168,
-    "queued_shorts": 94,
+    "queued_shorts": 93,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 130,
+        "published_total": 131,
         "published_longform": 45,
-        "published_shorts": 85,
+        "published_shorts": 86,
         "thumbnail_pending": 0,
-        "public_total": 130,
+        "public_total": 131,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYJOB4V4",
-        "title": "Say This Job 4:4 Prayer for Strength at Noon | Heavy Pressure At Midday #Shorts",
+        "id": "SHORT-MIDDAY2CHRONICLES6V41",
+        "title": "Say This 2 Chronicles 6:41 Prayer for Strength at Noon | Waiting In The Silence #Shorts",
         "format": "short",
-        "youtube_video_id": "TZoTLlGg6ig",
-        "watch_url": "https://www.youtube.com/shorts/TZoTLlGg6ig",
+        "youtube_video_id": "8-2P3r4Jm-s",
+        "watch_url": "https://www.youtube.com/shorts/8-2P3r4Jm-s",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T01:34:10Z"
+        "published_at": "2026-12-05T09:07:27Z"
       },
       "next_queued_longform": {
         "id": "0957",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midday2chronicles6v41",
-        "scripture": "2 Chronicles 6:41",
+        "short": "short-middaydeuteronomy3v28",
+        "scripture": "Deuteronomy 3:28",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY2CHRONICLES6V41",
+      "slug": "short-midday2chronicles6v41-midday-prayer",
+      "file": "short-midday2chronicles6v41-midday-prayer.md",
+      "title": "Say This 2 Chronicles 6:41 Prayer for Strength at Noon | Waiting In The Silence #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T09:07:27Z",
+      "youtube_video_id": "8-2P3r4Jm-s",
+      "watch_url": "https://www.youtube.com/shorts/8-2P3r4Jm-s",
+      "youtu_be_url": "https://youtu.be/8-2P3r4Jm-s",
+      "shorts_url": "https://www.youtube.com/shorts/8-2P3r4Jm-s",
+      "studio_url": "https://studio.youtube.com/video/8-2P3r4Jm-s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8-2P3r4Jm-s/hqdefault.jpg",
+      "thumb_text": "THE MIDDAY WATCH \u00b7 SEEKING HIS PRESENCE",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 632
+    },
     {
       "id": "SHORT-FAMILY1KINGS2V4",
       "slug": "short-family1kings2v4-household-prayer",
@@ -32821,17 +32845,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midday2chronicles6v41",
-        "file": "0000-short-midday2chronicles6v41.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 6:41",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaydeuteronomy3v28",
