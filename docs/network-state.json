@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:48:19Z",
+  "generated_at": "2026-12-05T15:51:27Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1251,
+    "published_total": 1252,
     "published_longform": 395,
-    "published_shorts": 856,
-    "public_total": 1249,
+    "published_shorts": 857,
+    "public_total": 1250,
     "queued_longform": 164,
-    "queued_shorts": 93,
+    "queued_shorts": 92,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 112,
+        "published_total": 113,
         "published_longform": 32,
-        "published_shorts": 80,
-        "thumbnail_pending": 112,
-        "public_total": 112,
+        "published_shorts": 81,
+        "thumbnail_pending": 113,
+        "public_total": 113,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0731",
-        "title": "Magnify Him With Thanksgiving: Psalm 69:30 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "fyB6cbhA9S0",
-        "watch_url": "https://youtu.be/fyB6cbhA9S0",
+        "id": "SHORT-GARDENISAIAH63V7",
+        "title": "Pray This Isaiah 63:7 Prayer of Thanksgiving | When Restless Thoughts Return #Shorts",
+        "format": "short",
+        "youtube_video_id": "8XZVkkERvzY",
+        "watch_url": "https://www.youtube.com/shorts/8XZVkkERvzY",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T10:25:06Z"
+        "published_at": "2026-12-05T15:50:20Z"
       },
       "next_queued_longform": {
         "id": "0732",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenisaiah63v7",
-        "scripture": "Isaiah 63:7",
+        "short": "short-gardenjonah2v9",
+        "scripture": "Jonah 2:9",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENISAIAH63V7",
+      "slug": "short-gardenisaiah63v7-thanksgiving-prayer",
+      "file": "short-gardenisaiah63v7-thanksgiving-prayer.md",
+      "title": "Pray This Isaiah 63:7 Prayer of Thanksgiving | When Restless Thoughts Return #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T15:50:20Z",
+      "youtube_video_id": "8XZVkkERvzY",
+      "watch_url": "https://www.youtube.com/shorts/8XZVkkERvzY",
+      "youtu_be_url": "https://youtu.be/8XZVkkERvzY",
+      "shorts_url": "https://www.youtube.com/shorts/8XZVkkERvzY",
+      "studio_url": "https://studio.youtube.com/video/8XZVkkERvzY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8XZVkkERvzY/hqdefault.jpg",
+      "thumb_text": "WHEN MEMORY FEELS \u00b7 HEAVY",
+      "thumbnail_pending": true,
+      "duration_label": "45s",
+      "words": 644
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL17V37",
       "slug": "short-shield1samuel17v37-protection-prayer",
@@ -32919,17 +32943,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenisaiah63v7",
-        "file": "0000-short-gardenisaiah63v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 63:7",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenjonah2v9",
