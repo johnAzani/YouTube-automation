@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:42:23Z",
+  "generated_at": "2026-12-05T02:58:21Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1229,
-    "published_longform": 390,
+    "published_total": 1230,
+    "published_longform": 391,
     "published_shorts": 839,
-    "public_total": 1227,
-    "queued_longform": 169,
+    "public_total": 1228,
+    "queued_longform": 168,
     "queued_shorts": 34,
     "automations_ok": 12,
     "automations_total": 15,
@@ -552,28 +552,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 109,
-        "published_longform": 30,
+        "published_total": 110,
+        "published_longform": 31,
         "published_shorts": 79,
-        "thumbnail_pending": 109,
-        "public_total": 109,
-        "queued_longform": 17,
+        "thumbnail_pending": 110,
+        "public_total": 110,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM103V20",
-        "title": "Pray This Psalm 103:20-22 Prayer of Thanksgiving | KJV Worship #Shorts",
-        "format": "short",
-        "youtube_video_id": "U79XjLkHXQg",
-        "watch_url": "https://www.youtube.com/shorts/U79XjLkHXQg",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:21:34Z"
-      },
-      "next_queued_longform": {
         "id": "0730",
         "title": "Praise All Day in Ordinary Hours: Psalm 113:3 | The Praise Garden",
-        "words": 2059,
+        "format": "longform",
+        "youtube_video_id": "t4bPgQXJBA4",
+        "watch_url": "https://youtu.be/t4bPgQXJBA4",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T02:57:07Z"
+      },
+      "next_queued_longform": {
+        "id": "0731",
+        "title": "Magnify Him With Thanksgiving: Psalm 69:30 | The Praise Garden",
+        "words": 1448,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0730",
+      "slug": "praise-all-day-in-ordinary-hours-psalm-113-3",
+      "file": "0730-praise-all-day-in-ordinary-hours-psalm-113-3.md",
+      "title": "Praise All Day in Ordinary Hours: Psalm 113:3 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T02:57:07Z",
+      "youtube_video_id": "t4bPgQXJBA4",
+      "watch_url": "https://youtu.be/t4bPgQXJBA4",
+      "youtu_be_url": "https://youtu.be/t4bPgQXJBA4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/t4bPgQXJBA4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/t4bPgQXJBA4/hqdefault.jpg",
+      "thumb_text": "PRAISE ALL DAY",
+      "thumbnail_pending": true,
+      "duration_label": "14m 03s",
+      "words": 2059
+    },
     {
       "id": "0639",
       "slug": "when-fear-grips-your-heart-psalm-56-3-4",
@@ -31014,19 +31038,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1284
-      },
-      {
-        "id": "0730",
-        "slug": "praise-all-day-in-ordinary-hours-psalm-113-3",
-        "file": "0730-praise-all-day-in-ordinary-hours-psalm-113-3.md",
-        "title": "Praise All Day in Ordinary Hours: Psalm 113:3 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2059
       },
       {
         "id": "0731",
