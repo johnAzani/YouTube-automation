@@ -28,17 +28,10 @@
       "ran_at": "2026-12-04T23:03:55+00:00",
       "slot": "2026-12-04T20:14:00+00:00",
       "workflow": "automation-health.yml"
-    },
-    {
-      "late_minutes": 165,
-      "name": "Produce video",
-      "ran_at": "2026-12-04T21:59:55+00:00",
-      "slot": "2026-12-04T19:14:00+00:00",
-      "workflow": "produce.yml"
     }
   ],
-  "generated_at": "2026-12-04T23:04:45.393401+00:00",
-  "last_run_at": "2026-12-04T23:03:55+00:00",
+  "generated_at": "2026-12-05T01:27:52.931987+00:00",
+  "last_run_at": "2026-12-05T01:27:03+00:00",
   "on_time": [
     {
       "late_minutes": 66,
@@ -76,13 +69,6 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 73,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-04T22:36:49+00:00",
-      "slot": "2026-12-04T21:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
       "late_minutes": 34,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-04T06:21:55+00:00",
@@ -90,10 +76,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 51,
+      "late_minutes": 40,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-04T22:38:45+00:00",
-      "slot": "2026-12-04T21:47:00+00:00",
+      "ran_at": "2026-12-05T01:27:03+00:00",
+      "slot": "2026-12-05T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
