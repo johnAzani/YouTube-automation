@@ -1,0 +1,323 @@
+{
+  "key": "short-healingpsalm38v1",
+  "channel": "prayer6",
+  "psalm": 38,
+  "title": [
+    "WHEN BODY AND SOUL ACHE",
+    "PRAYER FOR RESTORATION"
+  ],
+  "poster": [
+    "YOUR BODY ACHES",
+    "IN THE QUIET DARK",
+    "PSALM 38 HEALING PRAYER",
+    "GOD HEARS YOUR GROANING"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise waters in soft glowing fog morning",
+    "warm golden light sanctuary quiet altar rays",
+    "white dove soaring over serene calm turquoise lake",
+    "soft light through leaves onto peaceful calm stream",
+    "warm golden candlelight glowing in peaceful stillness",
+    "turquoise living water flowing over smooth stones soft sunlight",
+    "peaceful golden twilight over calm quiet lake water"
+  ],
+  "scenes": [
+    {
+      "a": "Your body aches in the quiet dark.",
+      "img": "short-healingpsalm38v1-scene-01.jpg",
+      "kicker": "QUIET DARK",
+      "sub": "WHEN BODY AND SOUL ARE WEARY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "you don't have to hide your deepest distress.",
+      "img": "short-healingpsalm38v1-scene-02.jpg",
+      "kicker": "HEAVY BURDEN",
+      "sub": "YOU DO NOT HAVE TO HIDE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God knows the heavy sorrow of every heart",
+      "img": "short-healingpsalm38v1-scene-03.jpg",
+      "kicker": "GOD KNOWS",
+      "sub": "HE HEARS EVERY SILENT CRY",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, all my desire is before thee; and my groaning is not hid from thee.",
+      "img": "short-healingpsalm38v1-scene-04.jpg",
+      "kicker": "PSALM 38:9",
+      "sub": "ALL MY DESIRE IS BEFORE THEE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "hear every silent groan in this heavy room.",
+      "img": "short-healingpsalm38v1-scene-05.jpg",
+      "kicker": "HEALING PEACE",
+      "sub": "EVERY HIDDEN TEAR IS SEEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "pour Your soothing peace into every broken, aching place.",
+      "img": "short-healingpsalm38v1-scene-06.jpg",
+      "kicker": "RESTORE STRENGTH",
+      "sub": "SOOTHING PEACE IN ACHING PLACES",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be near us now with Your quiet, restorative mercy.",
+      "img": "short-healingpsalm38v1-scene-07.jpg",
+      "kicker": "RESTORATIVE MERCY",
+      "sub": "GOD IS NEAR IN THE QUIET",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your body aches in the quiet dark."
+    ],
+    [
+      3,
+      8,
+      "When pain presses down hard and your strength feels entirely gone, you don't have to hide your deepest distress."
+    ],
+    [
+      8,
+      12,
+      "God knows the heavy sorrow of every heart that cries out in the shadows."
+    ],
+    [
+      12,
+      17,
+      "Lord, all my desire is before thee; and my groaning is not hid from thee."
+    ],
+    [
+      17,
+      22,
+      "Father, You see every hidden tear and hear every silent groan in this heavy room."
+    ],
+    [
+      22,
+      28,
+      "Lift this crushing burden from our soul, restore our failing strength, and pour Your soothing peace into every broken, aching place."
+    ],
+    [
+      28,
+      34,
+      "Be near us now with Your quiet, restorative mercy. Amen. Your body aches in the quiet dark."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR BODY ACHES",
+        "IN THE QUIET DARK"
+      ],
+      [
+        "ACHES",
+        "QUIET"
+      ],
+      "REST IN GOD"
+    ],
+    [
+      3,
+      8,
+      [
+        "WHEN PAIN PRESSES DOWN",
+        "YOUR STRENGTH FEELS GONE",
+        "YOU NEED NOT HIDE"
+      ],
+      [
+        "PAIN",
+        "STRENGTH",
+        "HIDE"
+      ],
+      "PSALM 38 : 1-10"
+    ],
+    [
+      8,
+      12,
+      [
+        "GOD KNOWS THE SORROW",
+        "OF EVERY HEART",
+        "IN THE SHADOWS"
+      ],
+      [
+        "GOD",
+        "KNOWS",
+        "HEART"
+      ],
+      "PSALM 38 : 1-10"
+    ],
+    [
+      12,
+      17,
+      [
+        "LORD ALL MY DESIRE",
+        "IS BEFORE THEE",
+        "AND MY GROANING",
+        "IS NOT HID FROM THEE"
+      ],
+      [
+        "DESIRE",
+        "BEFORE",
+        "GROANING",
+        "NOT HID"
+      ],
+      "PSALM 38 : 9"
+    ],
+    [
+      17,
+      22,
+      [
+        "YOU SEE EVERY TEAR",
+        "AND HEAR EVERY GROAN",
+        "IN THIS HEAVY ROOM"
+      ],
+      [
+        "TEAR",
+        "HEAR",
+        "GROAN"
+      ],
+      "PSALM 38 : 1-10"
+    ],
+    [
+      22,
+      28,
+      [
+        "LIFT THIS BURDEN",
+        "RESTORE OUR STRENGTH",
+        "POUR SOOTHING PEACE"
+      ],
+      [
+        "LIFT",
+        "RESTORE",
+        "PEACE"
+      ],
+      "PSALM 38 : 1-10"
+    ],
+    [
+      28,
+      34,
+      [
+        "BE NEAR US NOW",
+        "WITH RESTORATIVE MERCY",
+        "AMEN"
+      ],
+      [
+        "NEAR",
+        "RESTORATIVE",
+        "MERCY"
+      ],
+      "THE HEALING BALM"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your body aches in the quiet dark.",
+      "kind": "phrase",
+      "words": [
+        "ACHES",
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "hide your deepest distress.",
+      "kind": "phrase",
+      "words": [
+        "DEEPEST",
+        "DISTRESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "cries out in the shadows.",
+      "kind": "phrase",
+      "words": [
+        "SHADOWS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, all my desire is before thee; and my groaning is not hid from thee.",
+      "kind": "phrase",
+      "words": [
+        "DESIRE",
+        "GROANING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "hear every silent groan in this heavy room.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "GROAN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "pour Your soothing peace into every broken, aching place.",
+      "kind": "phrase",
+      "words": [
+        "SOOTHING",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Be near us now with Your quiet, restorative mercy.",
+      "kind": "phrase",
+      "words": [
+        "RESTORATIVE",
+        "MERCY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 38:1-10"
+}

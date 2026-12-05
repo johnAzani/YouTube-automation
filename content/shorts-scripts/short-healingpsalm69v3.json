@@ -1,0 +1,318 @@
+{
+  "key": "short-healingpsalm69v3",
+  "channel": "prayer6",
+  "psalm": 69,
+  "title": [
+    "WHEN TEARS RUN DRY",
+    "PRAYER FOR THE WEARY"
+  ],
+  "poster": [
+    "THE HEALING BALM",
+    "PSALM 69:3",
+    "WHEN TEARS RUN DRY",
+    "GOD HEARS YOUR CRY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters soft light",
+    "warm golden candle light peaceful sanctuary",
+    "calm turquoise lake misty morning peace",
+    "warm golden sunset rays through quiet window",
+    "gentle white dove flying soft golden sky",
+    "tranquil turquoise river glowing golden sunlight",
+    "serene turquoise waters golden dusk light"
+  ],
+  "scenes": [
+    {
+      "a": "Your eyes are sore from weeping tonight.",
+      "img": "short-healingpsalm69v3-scene-01.jpg",
+      "kicker": "SORE FROM WEEPING",
+      "sub": "THE NIGHT TEARS RUN DRY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You have prayed until your voice feels paper-thin, yet the silent room stays still.",
+      "img": "short-healingpsalm69v3-scene-02.jpg",
+      "kicker": "SILENT ROOM",
+      "sub": "WHEN YOUR VOICE FEELS THIN",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture remembers this place: I am weary of my crying: my throat is dried: mine eyes fail while I wait for my God.",
+      "img": "short-healingpsalm69v3-scene-03.jpg",
+      "kicker": "PSALM 69:3",
+      "sub": "WEARY OF MY CRYING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, look upon this weary heart in the quiet hour.",
+      "img": "short-healingpsalm69v3-scene-04.jpg",
+      "kicker": "QUIET HOUR",
+      "sub": "LORD LOOK UPON THIS HEART",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "When tears run dry and strength is spent, anchor this soul in Your unfailing presence.",
+      "img": "short-healingpsalm69v3-scene-05.jpg",
+      "kicker": "UNFAILING PRESENCE",
+      "sub": "ANCHOR THIS SOUL IN PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "a": "Grant tender rest where exhaustion lingers, and lift the heavy shadow over this room.",
+      "img": "short-healingpsalm69v3-scene-06.jpg",
+      "kicker": "TENDER REST",
+      "sub": "WHERE EXHAUSTION LINGERS",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Surround this tired spirit with Your peace and living waters.",
+      "img": "short-healingpsalm69v3-scene-07.jpg",
+      "kicker": "LIVING WATERS",
+      "sub": "EVEN WHEN EYES ARE SORE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your eyes are sore from weeping tonight."
+    ],
+    [
+      3,
+      8,
+      "You have prayed until your voice feels paper-thin, yet the silent room stays still."
+    ],
+    [
+      8,
+      17,
+      "Scripture remembers this place: I am weary of my crying: my throat is dried: mine eyes fail while I wait for my God."
+    ],
+    [
+      17,
+      23,
+      "Lord, look upon this weary heart in the quiet hour."
+    ],
+    [
+      23,
+      29,
+      "When tears run dry and strength is spent, anchor this soul in Your unfailing presence."
+    ],
+    [
+      29,
+      35,
+      "Grant tender rest where exhaustion lingers, and lift the heavy shadow over this room."
+    ],
+    [
+      35,
+      39,
+      "Surround this tired spirit with Your peace and living waters."
+    ],
+    [
+      39,
+      42,
+      "Amen. Even when your eyes are sore from weeping."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR EYES ARE SORE",
+        "FROM WEEPING TONIGHT"
+      ],
+      [
+        "SORE",
+        "WEEPING"
+      ],
+      "PSALM 69 : 3"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU HAVE PRAYED UNTIL YOUR VOICE",
+        "FEELS PAPER THIN YET STILL"
+      ],
+      [
+        "VOICE",
+        "PAPER-THIN"
+      ],
+      "PSALM 69 : 3"
+    ],
+    [
+      8,
+      17,
+      [
+        "WEARY OF MY CRYING MY THROAT IS DRIED",
+        "MINE EYES FAIL WHILE I WAIT FOR MY GOD"
+      ],
+      [
+        "WEARY",
+        "WAIT"
+      ],
+      "PSALM 69 : 3"
+    ],
+    [
+      17,
+      23,
+      [
+        "LORD LOOK UPON THIS WEARY HEART",
+        "IN THE QUIET HOUR"
+      ],
+      [
+        "WEARY",
+        "HEART"
+      ],
+      "PSALM 69 : 3"
+    ],
+    [
+      23,
+      29,
+      [
+        "WHEN TEARS RUN DRY AND STRENGTH IS SPENT",
+        "ANCHOR THIS SOUL IN YOUR PRESENCE"
+      ],
+      [
+        "ANCHOR",
+        "PRESENCE"
+      ],
+      "PSALM 69 : 3"
+    ],
+    [
+      29,
+      35,
+      [
+        "GRANT TENDER REST WHERE EXHAUSTION LINGERS",
+        "AND LIFT THE HEAVY SHADOW"
+      ],
+      [
+        "TENDER",
+        "REST"
+      ],
+      "PSALM 69 : 3"
+    ],
+    [
+      35,
+      39,
+      [
+        "SURROUND THIS TIRED SPIRIT",
+        "WITH YOUR PEACE AND LIVING WATERS"
+      ],
+      [
+        "PEACE",
+        "LIVING"
+      ],
+      "PSALM 69 : 3"
+    ],
+    [
+      39,
+      42,
+      [
+        "AMEN EVEN WHEN YOUR EYES",
+        "ARE SORE FROM WEEPING"
+      ],
+      [
+        "AMEN",
+        "WEEPING"
+      ],
+      "PSALM 69 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your eyes are sore from weeping tonight.",
+      "kind": "phrase",
+      "words": [
+        "SORE",
+        "WEEPING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I am weary of my crying: my throat is dried: mine eyes fail while I wait for my God.",
+      "kind": "quote",
+      "words": [
+        "WEARY",
+        "CRYING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, look upon this weary heart in the quiet hour.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "anchor this soul in Your unfailing presence.",
+      "kind": "phrase",
+      "words": [
+        "ANCHOR",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant tender rest where exhaustion lingers",
+      "kind": "phrase",
+      "words": [
+        "TENDER",
+        "REST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Surround this tired spirit with Your peace and living waters.",
+      "kind": "phrase",
+      "words": [
+        "PEACE",
+        "WATERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 69:3"
+}
