@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:42:26Z",
+  "generated_at": "2026-12-05T12:42:52Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1245,
+    "published_total": 1246,
     "published_longform": 395,
-    "published_shorts": 850,
-    "public_total": 1243,
+    "published_shorts": 851,
+    "public_total": 1244,
     "queued_longform": 164,
-    "queued_shorts": 99,
+    "queued_shorts": 98,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
+        "published_total": 157,
         "published_longform": 50,
-        "published_shorts": 106,
+        "published_shorts": 107,
         "thumbnail_pending": 0,
-        "public_total": 155,
+        "public_total": 156,
         "queued_longform": 29,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0911",
-        "title": "The Promise to Those Who Seek Him First: Proverbs 8:17",
-        "format": "longform",
-        "youtube_video_id": "nvbRQQTLEaU",
-        "watch_url": "https://youtu.be/nvbRQQTLEaU",
+        "id": "SHORT-MORNING2SAMUEL22V7",
+        "title": "Say This 2 Samuel 22:7 Prayer for Fresh Start at Sunrise | Before The Sun Rises #Shorts",
+        "format": "short",
+        "youtube_video_id": "3gB4BpP8LmY",
+        "watch_url": "https://www.youtube.com/shorts/3gB4BpP8LmY",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T09:43:02Z"
+        "published_at": "2026-12-05T12:41:33Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morning2samuel22v7",
-        "scripture": "2 Samuel 22:7",
+        "short": "short-morningdeuteronomy32v2",
+        "scripture": "Deuteronomy 32:2",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNING2SAMUEL22V7",
+      "slug": "short-morning2samuel22v7-sunrise-prayer",
+      "file": "short-morning2samuel22v7-sunrise-prayer.md",
+      "title": "Say This 2 Samuel 22:7 Prayer for Fresh Start at Sunrise | Before The Sun Rises #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T12:41:33Z",
+      "youtube_video_id": "3gB4BpP8LmY",
+      "watch_url": "https://www.youtube.com/shorts/3gB4BpP8LmY",
+      "youtu_be_url": "https://youtu.be/3gB4BpP8LmY",
+      "shorts_url": "https://www.youtube.com/shorts/3gB4BpP8LmY",
+      "studio_url": "https://studio.youtube.com/video/3gB4BpP8LmY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3gB4BpP8LmY/hqdefault.jpg",
+      "thumb_text": "YOUR SILENT CRY \u00b7 IS HEARD AT DAWN",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 651
+    },
     {
       "id": "SHORT-FAMILYACTS3V25",
       "slug": "short-familyacts3v25-household-prayer",
@@ -33325,17 +33349,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morning2samuel22v7",
-        "file": "0000-short-morning2samuel22v7.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Samuel 22:7",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningdeuteronomy32v2",
