@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:50:39Z",
+  "generated_at": "2026-12-05T15:48:19Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1250,
+    "published_total": 1251,
     "published_longform": 395,
-    "published_shorts": 855,
-    "public_total": 1248,
+    "published_shorts": 856,
+    "public_total": 1249,
     "queued_longform": 164,
-    "queued_shorts": 94,
+    "queued_shorts": 93,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 112,
+        "published_total": 113,
         "published_longform": 36,
-        "published_shorts": 76,
+        "published_shorts": 77,
         "thumbnail_pending": 0,
-        "public_total": 112,
+        "public_total": 113,
         "queued_longform": 15,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1PETER3V13",
-        "title": "Pray This 1 Peter 3:13-14 Prayer for Divine Protection | Neither Be Troubled #Shorts",
+        "id": "SHORT-SHIELD1SAMUEL17V37",
+        "title": "Pray This 1 Samuel 17:37 Prayer for Divine Protection | Facing The Giant #Shorts",
         "format": "short",
-        "youtube_video_id": "fMUXBdUIw4U",
-        "watch_url": "https://www.youtube.com/shorts/fMUXBdUIw4U",
+        "youtube_video_id": "J7A4Ac2ms7s",
+        "watch_url": "https://www.youtube.com/shorts/J7A4Ac2ms7s",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T10:59:54Z"
+        "published_at": "2026-12-05T15:47:00Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield1samuel17v37",
-        "scripture": "1 Samuel 17:37",
+        "short": "short-shield2chronicles32v11",
+        "scripture": "2 Chronicles 32:11",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD1SAMUEL17V37",
+      "slug": "short-shield1samuel17v37-protection-prayer",
+      "file": "short-shield1samuel17v37-protection-prayer.md",
+      "title": "Pray This 1 Samuel 17:37 Prayer for Divine Protection | Facing The Giant #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T15:47:00Z",
+      "youtube_video_id": "J7A4Ac2ms7s",
+      "watch_url": "https://www.youtube.com/shorts/J7A4Ac2ms7s",
+      "youtu_be_url": "https://youtu.be/J7A4Ac2ms7s",
+      "shorts_url": "https://www.youtube.com/shorts/J7A4Ac2ms7s",
+      "studio_url": "https://studio.youtube.com/video/J7A4Ac2ms7s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/J7A4Ac2ms7s/hqdefault.jpg",
+      "thumb_text": "GOD IS MY REFUGE \u00b7 STRENGTH IN BATTLE",
+      "thumbnail_pending": false,
+      "duration_label": "38s",
+      "words": 615
+    },
     {
       "id": "SHORT-HEALINGLUKE18V43",
       "slug": "short-healingluke18v43-restoration-prayer",
@@ -33621,17 +33645,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield1samuel17v37",
-        "file": "0000-short-shield1samuel17v37.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 17:37",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shield2chronicles32v11",
