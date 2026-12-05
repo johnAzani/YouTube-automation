@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:35:22Z",
+  "generated_at": "2026-12-05T01:37:02Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1220,
+    "published_total": 1221,
     "published_longform": 388,
-    "published_shorts": 832,
-    "public_total": 1218,
+    "published_shorts": 833,
+    "public_total": 1219,
     "queued_longform": 171,
-    "queued_shorts": 41,
+    "queued_shorts": 40,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 114,
+        "published_total": 115,
         "published_longform": 38,
-        "published_shorts": 76,
-        "thumbnail_pending": 114,
-        "public_total": 114,
+        "published_shorts": 77,
+        "thumbnail_pending": 115,
+        "public_total": 115,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-FAMILYDEUTERONOMY5V16",
-        "title": "Pray This Deuteronomy 5:16 Family Prayer Over Your Home | Family Grace #Shorts",
+        "id": "SHORT-FAMILYPSALM84V4",
+        "title": "Pray This Psalm 84:4 Family Prayer Over Your Home | These Walls #Shorts",
         "format": "short",
-        "youtube_video_id": "0XGQ-ToQjFA",
-        "watch_url": "https://www.youtube.com/shorts/0XGQ-ToQjFA",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:07:49Z"
+        "youtube_video_id": "sPatnwr_Yps",
+        "watch_url": "https://www.youtube.com/shorts/sPatnwr_Yps",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T01:35:32Z"
       },
       "next_queued_longform": {
         "id": "0338",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familypsalm84v4",
-        "scripture": "Psalm 84:4",
+        "short": "short-familyproverbs31v10",
+        "scripture": "Proverbs 31:10-12",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYPSALM84V4",
+      "slug": "short-familypsalm84v4-household-prayer",
+      "file": "short-familypsalm84v4-household-prayer.md",
+      "title": "Pray This Psalm 84:4 Family Prayer Over Your Home | These Walls #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:35:32Z",
+      "youtube_video_id": "sPatnwr_Yps",
+      "watch_url": "https://www.youtube.com/shorts/sPatnwr_Yps",
+      "youtu_be_url": "https://youtu.be/sPatnwr_Yps",
+      "shorts_url": "https://www.youtube.com/shorts/sPatnwr_Yps",
+      "studio_url": "https://studio.youtube.com/video/sPatnwr_Yps/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sPatnwr_Yps/hqdefault.jpg",
+      "thumb_text": "THE FAMILY ALTAR \u00b7 PSALM 84:4",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 653
+    },
     {
       "id": "SHORT-MIDDAYJOB4V4",
       "slug": "short-middayjob4v4-midday-prayer",
@@ -32179,17 +32203,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familypsalm84v4",
-        "file": "0000-short-familypsalm84v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 84:4",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-gardenpsalm105v1",
         "file": "0000-short-gardenpsalm105v1.yml",
