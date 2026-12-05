@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:06:16Z",
+  "generated_at": "2026-12-05T01:34:58Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1218,
+    "published_total": 1219,
     "published_longform": 388,
-    "published_shorts": 830,
-    "public_total": 1216,
+    "published_shorts": 831,
+    "public_total": 1217,
     "queued_longform": 171,
-    "queued_shorts": 42,
+    "queued_shorts": 41,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
+        "published_total": 154,
         "published_longform": 49,
-        "published_shorts": 104,
+        "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 152,
+        "public_total": 153,
         "queued_longform": 30,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM143V1",
-        "title": "Say This Psalm 143:1 Prayer for Fresh Start at Sunrise | The Worry Waiting At Dawn #Shorts",
+        "id": "SHORT-MORNINGPSALM59V9",
+        "title": "Say This Psalm 59:9 Prayer for Fresh Start at Sunrise | Your Morning #Shorts",
         "format": "short",
-        "youtube_video_id": "PVCH4ogPC5Q",
-        "watch_url": "https://www.youtube.com/shorts/PVCH4ogPC5Q",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:07:37Z"
+        "youtube_video_id": "vR3CGBlzsNM",
+        "watch_url": "https://www.youtube.com/shorts/vR3CGBlzsNM",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T01:33:31Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm59v9",
-        "scripture": "Psalm 59:9-10",
+        "short": "short-morningrevelation22v16",
+        "scripture": "Revelation 22:16",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGPSALM59V9",
+      "slug": "short-morningpsalm59v9-sunrise-prayer",
+      "file": "short-morningpsalm59v9-sunrise-prayer.md",
+      "title": "Say This Psalm 59:9 Prayer for Fresh Start at Sunrise | Your Morning #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:33:31Z",
+      "youtube_video_id": "vR3CGBlzsNM",
+      "watch_url": "https://www.youtube.com/shorts/vR3CGBlzsNM",
+      "youtu_be_url": "https://youtu.be/vR3CGBlzsNM",
+      "shorts_url": "https://www.youtube.com/shorts/vR3CGBlzsNM",
+      "studio_url": "https://studio.youtube.com/video/vR3CGBlzsNM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vR3CGBlzsNM/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR OWN \u00b7 STRENGTH IS GONE",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 663
+    },
     {
       "id": "0127",
       "slug": "return-unto-thy-rest-psalm-116-7",
@@ -32394,17 +32418,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningpsalm59v9",
-        "file": "0000-short-morningpsalm59v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 59:9-10",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningrevelation22v16",
