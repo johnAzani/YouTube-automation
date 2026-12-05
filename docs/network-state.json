@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:34:58Z",
+  "generated_at": "2026-12-05T01:35:22Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1219,
+    "published_total": 1220,
     "published_longform": 388,
-    "published_shorts": 831,
-    "public_total": 1217,
+    "published_shorts": 832,
+    "public_total": 1218,
     "queued_longform": 171,
     "queued_shorts": 41,
     "automations_ok": 12,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 129,
+        "published_total": 130,
         "published_longform": 45,
-        "published_shorts": 84,
+        "published_shorts": 85,
         "thumbnail_pending": 0,
-        "public_total": 129,
+        "public_total": 130,
         "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM132V8",
-        "title": "Say This Psalm 132:8 Prayer for Strength at Noon | That Sharp Pressure #Shorts",
+        "id": "SHORT-MIDDAYJOB4V4",
+        "title": "Say This Job 4:4 Prayer for Strength at Noon | Heavy Pressure At Midday #Shorts",
         "format": "short",
-        "youtube_video_id": "7CKWHHAsHl4",
-        "watch_url": "https://www.youtube.com/shorts/7CKWHHAsHl4",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:13:42Z"
+        "youtube_video_id": "TZoTLlGg6ig",
+        "watch_url": "https://www.youtube.com/shorts/TZoTLlGg6ig",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T01:34:10Z"
       },
       "next_queued_longform": {
         "id": "0957",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYJOB4V4",
+      "slug": "short-middayjob4v4-midday-prayer",
+      "file": "short-middayjob4v4-midday-prayer.md",
+      "title": "Say This Job 4:4 Prayer for Strength at Noon | Heavy Pressure At Midday #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:34:10Z",
+      "youtube_video_id": "TZoTLlGg6ig",
+      "watch_url": "https://www.youtube.com/shorts/TZoTLlGg6ig",
+      "youtu_be_url": "https://youtu.be/TZoTLlGg6ig",
+      "shorts_url": "https://www.youtube.com/shorts/TZoTLlGg6ig",
+      "studio_url": "https://studio.youtube.com/video/TZoTLlGg6ig/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TZoTLlGg6ig/hqdefault.jpg",
+      "thumb_text": "FEELING UNSTEADY \u00b7 THIS NOON?",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 639
+    },
     {
       "id": "SHORT-MORNINGPSALM59V9",
       "slug": "short-morningpsalm59v9-sunrise-prayer",
