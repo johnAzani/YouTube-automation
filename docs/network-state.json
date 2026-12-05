@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:43:50Z",
+  "generated_at": "2026-12-05T12:50:39Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1249,
+    "published_total": 1250,
     "published_longform": 395,
-    "published_shorts": 854,
-    "public_total": 1247,
+    "published_shorts": 855,
+    "public_total": 1248,
     "queued_longform": 164,
-    "queued_shorts": 95,
+    "queued_shorts": 94,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 118,
+        "published_total": 119,
         "published_longform": 38,
-        "published_shorts": 80,
+        "published_shorts": 81,
         "thumbnail_pending": 0,
-        "public_total": 118,
+        "public_total": 119,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-HEALINGJOHN11V41",
-        "title": "Pray This John 11:41-44 Healing Prayer for Peace & Strength | Restored By His Word #Shorts",
+        "id": "SHORT-HEALINGLUKE18V43",
+        "title": "Pray This Luke 18:43 Healing Prayer for Peace & Strength | Healing The Quiet Weariness #Shorts",
         "format": "short",
-        "youtube_video_id": "NPrQlHtcGr0",
-        "watch_url": "https://www.youtube.com/shorts/NPrQlHtcGr0",
+        "youtube_video_id": "tG-RX_sMB1I",
+        "watch_url": "https://www.youtube.com/shorts/tG-RX_sMB1I",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T09:15:28Z"
+        "published_at": "2026-12-05T12:49:29Z"
       },
       "next_queued_longform": {
         "id": "0438",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingluke18v43",
-        "scripture": "Luke 18:43",
+        "short": "short-healingmatthew15v30",
+        "scripture": "Matthew 15:30-31",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGLUKE18V43",
+      "slug": "short-healingluke18v43-restoration-prayer",
+      "file": "short-healingluke18v43-restoration-prayer.md",
+      "title": "Pray This Luke 18:43 Healing Prayer for Peace & Strength | Healing The Quiet Weariness #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T12:49:29Z",
+      "youtube_video_id": "tG-RX_sMB1I",
+      "watch_url": "https://www.youtube.com/shorts/tG-RX_sMB1I",
+      "youtu_be_url": "https://youtu.be/tG-RX_sMB1I",
+      "shorts_url": "https://www.youtube.com/shorts/tG-RX_sMB1I",
+      "studio_url": "https://studio.youtube.com/video/tG-RX_sMB1I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tG-RX_sMB1I/hqdefault.jpg",
+      "thumb_text": "IN THE DARK \u00b7 HE RESTORES",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 656
+    },
     {
       "id": "SHORT-MIDNIGHT1JOHN5V4",
       "slug": "short-midnight1john5v4-midnight-prayer",
@@ -33069,17 +33093,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingluke18v43",
-        "file": "0000-short-healingluke18v43.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 18:43",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmatthew15v30",
