@@ -1,0 +1,411 @@
+{
+  "key": "short-psalm73v28",
+  "channel": "secret-place",
+  "psalm": 73,
+  "title": [
+    "THE DARK ROOM",
+    "PSALM 73:28 PRAYER"
+  ],
+  "poster": [
+    "THE DARK ROOM",
+    "HOLDS YOUR THOUGHTS",
+    "BEDTIME PRAYER",
+    "PSALM 73:28"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm dim bedroom moonlight window night",
+    "peaceful night sky pine forest stars",
+    "calm lake night moonlight reflection",
+    "single lit candle glowing softly in dark quiet room",
+    "misty mountain valley night serene atmosphere",
+    "still dark water calm ocean night moonlight",
+    "soft glowing lantern in dark woodland night"
+  ],
+  "scenes": [
+    {
+      "a": "The dark room holds all your unsaid thoughts.",
+      "img": "short-psalm73v28-scene-01.jpg",
+      "kicker": "UNSAID THOUGHTS",
+      "sub": "THE DARK ROOM HOLDS THEM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You carried so much today, searching for a place to rest.",
+      "img": "short-psalm73v28-scene-02.jpg",
+      "kicker": "SEARCHING FOR REST",
+      "sub": "LAYING DOWN THE DAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But it is good for me to draw near to God:",
+      "img": "short-psalm73v28-scene-03.jpg",
+      "kicker": "DRAWING NEAR",
+      "sub": "PSALM 73:28",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "I have put my trust in the Lord GOD,",
+      "img": "short-psalm73v28-scene-04.jpg",
+      "kicker": "TRUST IN GOD",
+      "sub": "PSALM 73:28",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, tonight I turn away from the noise and come close to You.",
+      "img": "short-psalm73v28-scene-05.jpg",
+      "kicker": "SAFE REFUGE",
+      "sub": "TURNING TO HIS PEACE",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "I place every heavy burden, every unanswered question, and every fear into Your hands.",
+      "img": "short-psalm73v28-scene-06.jpg",
+      "kicker": "HANDING IT OVER",
+      "sub": "EVERY BURDEN AND FEAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Fill this room with peace, and guard my heart until morning.",
+      "img": "short-psalm73v28-scene-07.jpg",
+      "kicker": "PEACE UNTIL MORNING",
+      "sub": "HE HOLDS YOU TONIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The dark room holds all your unsaid thoughts."
+    ],
+    [
+      3,
+      7,
+      "You carried so much today, searching for a place to rest."
+    ],
+    [
+      7,
+      12,
+      "But it is good for me to draw near to God:"
+    ],
+    [
+      12,
+      16,
+      "I have put my trust in the Lord GOD,"
+    ],
+    [
+      16,
+      20,
+      "that I may declare all thy works."
+    ],
+    [
+      20,
+      26,
+      "Lord, tonight I turn away from the noise and come close to You."
+    ],
+    [
+      26,
+      31,
+      "You are my refuge when my own strength falls quiet."
+    ],
+    [
+      31,
+      38,
+      "I place every heavy burden, every unanswered question, and every fear into Your hands."
+    ],
+    [
+      38,
+      44,
+      "Fill this room with peace, and guard my heart until morning."
+    ],
+    [
+      44,
+      49,
+      "Amen. The dark room holds your thoughts."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE DARK ROOM HOLDS",
+        "ALL YOUR UNSAID THOUGHTS"
+      ],
+      [
+        "UNSAID",
+        "THOUGHTS"
+      ],
+      "THE SECRET PLACE"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU CARRIED SO MUCH",
+        "SEARCHING FOR REST"
+      ],
+      [
+        "CARRIED",
+        "REST"
+      ],
+      "THE SECRET PLACE"
+    ],
+    [
+      7,
+      12,
+      [
+        "BUT IT IS GOOD FOR ME",
+        "TO DRAW NEAR TO GOD"
+      ],
+      [
+        "DRAW",
+        "NEAR"
+      ],
+      "PSALM 73 : 28"
+    ],
+    [
+      12,
+      16,
+      [
+        "I HAVE PUT MY TRUST",
+        "IN THE LORD GOD"
+      ],
+      [
+        "TRUST",
+        "LORD"
+      ],
+      "PSALM 73 : 28"
+    ],
+    [
+      16,
+      20,
+      [
+        "THAT I MAY DECLARE",
+        "ALL THY WORKS"
+      ],
+      [
+        "DECLARE",
+        "WORKS"
+      ],
+      "PSALM 73 : 28"
+    ],
+    [
+      20,
+      26,
+      [
+        "LORD TONIGHT I TURN",
+        "COME CLOSE TO YOU"
+      ],
+      [
+        "CLOSE",
+        "YOU"
+      ],
+      "PRAYER FOR TONIGHT"
+    ],
+    [
+      26,
+      31,
+      [
+        "YOU ARE MY REFUGE",
+        "WHEN STRENGTH FALLS QUIET"
+      ],
+      [
+        "REFUGE",
+        "QUIET"
+      ],
+      "PRAYER FOR TONIGHT"
+    ],
+    [
+      31,
+      38,
+      [
+        "I PLACE EVERY BURDEN",
+        "INTO YOUR HANDS"
+      ],
+      [
+        "BURDEN",
+        "HANDS"
+      ],
+      "PRAYER FOR TONIGHT"
+    ],
+    [
+      38,
+      44,
+      [
+        "FILL THIS ROOM WITH PEACE",
+        "GUARD MY HEART"
+      ],
+      [
+        "PEACE",
+        "GUARD"
+      ],
+      "PRAYER FOR TONIGHT"
+    ],
+    [
+      44,
+      49,
+      [
+        "AMEN THE DARK ROOM",
+        "HOLDS YOUR THOUGHTS"
+      ],
+      [
+        "DARK",
+        "THOUGHTS"
+      ],
+      "THE SECRET PLACE"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The dark room holds all your unsaid thoughts.",
+      "kind": "phrase",
+      "words": [
+        "DARK",
+        "ROOM",
+        "UNSAID",
+        "THOUGHTS"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "You carried so much today, searching for a place to rest.",
+      "kind": "phrase",
+      "words": [
+        "CARRIED",
+        "SEARCHING",
+        "PLACE",
+        "REST"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "But it is good for me to draw near to God:",
+      "kind": "phrase",
+      "words": [
+        "GOOD",
+        "DRAW",
+        "NEAR",
+        "GOD"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "I have put my trust in the Lord GOD,",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "LORD",
+        "GOD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "that I may declare all thy works.",
+      "kind": "phrase",
+      "words": [
+        "DECLARE",
+        "ALL",
+        "WORKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, tonight I turn away from the noise and come close to You.",
+      "kind": "phrase",
+      "words": [
+        "TONIGHT",
+        "NOISE",
+        "CLOSE",
+        "YOU"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "You are my refuge when my own strength falls quiet.",
+      "kind": "phrase",
+      "words": [
+        "REFUGE",
+        "STRENGTH",
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I place every heavy burden, every unanswered question, and every fear into Your hands.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "BURDEN",
+        "QUESTION",
+        "HANDS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Fill this room with peace, and guard my heart until morning.",
+      "kind": "phrase",
+      "words": [
+        "ROOM",
+        "PEACE",
+        "GUARD",
+        "HEART"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. The dark room holds your thoughts.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "DARK",
+        "ROOM",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 73:28"
+}

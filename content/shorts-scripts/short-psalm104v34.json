@@ -1,0 +1,295 @@
+{
+  "key": "short-psalm104v34",
+  "channel": "secret-place",
+  "psalm": 104,
+  "title": [
+    "SWEET MEDITATION",
+    "IN THE QUIET NIGHT"
+  ],
+  "poster": [
+    "THE WEIGHT",
+    "OF THE DAY",
+    "FADES IN",
+    "HIS PEACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake moonlit night",
+    "gentle river flowing under stars",
+    "quiet forest under starlight",
+    "mist over a still dark lake",
+    "peaceful night sky with slow clouds",
+    "soft moonlight on still water",
+    "calm dark horizon at night"
+  ],
+  "scenes": [
+    {
+      "a": "The ceiling holds your gaze tonight.",
+      "img": "short-psalm104v34-scene-01.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "THE CEILING HOLDS YOUR GAZE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When the mind refuses to settle down and every unfinished detail of tomorrow crowds into the dark, you can turn right here.",
+      "img": "short-psalm104v34-scene-02.jpg",
+      "kicker": "RESTLESS THOUGHTS",
+      "sub": "TURN RIGHT HERE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture gives us words to quiet the soul when weariness takes over.",
+      "img": "short-psalm104v34-scene-03.jpg",
+      "kicker": "HOLY WORD",
+      "sub": "QUIET THE SOUL",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "My meditation of him shall be sweet: I will be glad in the LORD.",
+      "img": "short-psalm104v34-scene-04.jpg",
+      "kicker": "PSALM 104:34",
+      "sub": "MEDITATION OF HIM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, let your goodness soften the hard edges of what happened today.",
+      "img": "short-psalm104v34-scene-05.jpg",
+      "kicker": "A PRAYER",
+      "sub": "SOFTEN THE EDGES",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Replace our anxious counting with the quiet warmth of your presence.",
+      "img": "short-psalm104v34-scene-06.jpg",
+      "kicker": "YOUR PRESENCE",
+      "sub": "QUIET WARMTH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Grant us deep sleep and a heart at peace until the morning comes. Amen.",
+      "img": "short-psalm104v34-scene-07.jpg",
+      "kicker": "DEEP SLEEP",
+      "sub": "HEART AT PEACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The ceiling holds your gaze tonight."
+    ],
+    [
+      3,
+      13,
+      "When the mind refuses to settle down and every unfinished detail of tomorrow crowds into the dark, you can turn right here."
+    ],
+    [
+      13,
+      21,
+      "Scripture gives us words to quiet the soul when weariness takes over."
+    ],
+    [
+      21,
+      28,
+      "My meditation of him shall be sweet: I will be glad in the LORD."
+    ],
+    [
+      28,
+      37,
+      "Father, let your goodness soften the hard edges of what happened today."
+    ],
+    [
+      37,
+      46,
+      "Replace our anxious counting with the quiet warmth of your presence."
+    ],
+    [
+      46,
+      56,
+      "Grant us deep sleep and a heart at peace until the morning comes. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CEILING HOLDS",
+        "YOUR GAZE TONIGHT"
+      ],
+      "TONIGHT",
+      "PSALM 104 : 34"
+    ],
+    [
+      3,
+      13,
+      [
+        "WHEN THE MIND",
+        "REFUSES TO SETTLE",
+        "IN THE DARK"
+      ],
+      "DARK",
+      "PSALM 104 : 34"
+    ],
+    [
+      13,
+      21,
+      [
+        "SCRIPTURE GIVES US",
+        "WORDS TO QUIET",
+        "THE SOUL"
+      ],
+      "SOUL",
+      "PSALM 104 : 34"
+    ],
+    [
+      21,
+      28,
+      [
+        "MY MEDITATION OF HIM",
+        "SHALL BE SWEET",
+        "GLAD IN THE LORD"
+      ],
+      "SWEET",
+      "PSALM 104 : 34"
+    ],
+    [
+      28,
+      37,
+      [
+        "FATHER LET YOUR",
+        "GOODNESS SOFTEN",
+        "TODAY"
+      ],
+      "TODAY",
+      "PSALM 104 : 34"
+    ],
+    [
+      37,
+      46,
+      [
+        "REPLACE ANXIOUS",
+        "COUNTING WITH",
+        "YOUR PRESENCE"
+      ],
+      "PRESENCE",
+      "PSALM 104 : 34"
+    ],
+    [
+      46,
+      56,
+      [
+        "GRANT US DEEP",
+        "SLEEP AND PEACE",
+        "UNTIL MORNING AMEN"
+      ],
+      "AMEN",
+      "PSALM 104 : 34"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The ceiling holds your gaze tonight.",
+      "kind": "phrase",
+      "words": [
+        "CEILING",
+        "GAZE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When the mind refuses to settle down and every unfinished detail of tomorrow crowds into the dark, you can turn right here.",
+      "kind": "phrase",
+      "words": [
+        "MIND",
+        "DARK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture gives us words to quiet the soul when weariness takes over.",
+      "kind": "phrase",
+      "words": [
+        "WORDS",
+        "SOUL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "My meditation of him shall be sweet: I will be glad in the LORD.",
+      "kind": "phrase",
+      "words": [
+        "SWEET",
+        "LORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, let your goodness soften the hard edges of what happened today.",
+      "kind": "phrase",
+      "words": [
+        "GOODNESS",
+        "EDGES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Replace our anxious counting with the quiet warmth of your presence.",
+      "kind": "phrase",
+      "words": [
+        "ANXIOUS",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us deep sleep and a heart at peace until the morning comes. Amen.",
+      "kind": "phrase",
+      "words": [
+        "SLEEP",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 104:34"
+}

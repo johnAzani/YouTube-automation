@@ -1,0 +1,310 @@
+{
+  "key": "short-acts2v26",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "REST IN HOPE",
+    "BEDTIME PRAYER"
+  ],
+  "poster": [
+    "ACTS 2:26",
+    "REST IN HOPE",
+    "BEDTIME PRAYER",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "dim candle light warm bedroom night",
+    "calm night sky stars over quiet forest",
+    "peaceful calm mountain lake night reflection",
+    "soft lantern light calm dark room",
+    "quiet moonlight over calm ocean water",
+    "gentle breeze moving quiet leaves night",
+    "misty calm river night starlight",
+    "cozy bedroom warm glow night rain"
+  ],
+  "scenes": [
+    {
+      "a": "Heavy thoughts still linger in your quiet room.",
+      "img": "short-acts2v26-scene-01.jpg",
+      "kicker": "RESTLESS NIGHT",
+      "sub": "HEAVY THOUGHTS IN THE DARK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You lay down weary, waiting for peace to calm your restless heart.",
+      "img": "short-acts2v26-scene-02.jpg",
+      "kicker": "WEARY HEART",
+      "sub": "WAITING FOR PEACE TO COME",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God's word promises, Therefore did my heart rejoice, and my tongue was glad; moreover also my flesh shall rest in hope:",
+      "img": "short-acts2v26-scene-03.jpg",
+      "kicker": "ACTS 2:26",
+      "sub": "MY FLESH SHALL REST IN HOPE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, ease the quiet ache carried into this dark hour.",
+      "img": "short-acts2v26-scene-04.jpg",
+      "kicker": "EVENING PRAYER",
+      "sub": "EASE THE QUIET ACHE TONIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Quiet every anxious thought and let weary muscles soften in your presence.",
+      "img": "short-acts2v26-scene-05.jpg",
+      "kicker": "FIND STILLNESS",
+      "sub": "SOFTEN IN GOD'S PRESENCE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Give this tired mind total stillness, knowing tomorrow remains safe within your hands.",
+      "img": "short-acts2v26-scene-06.jpg",
+      "kicker": "SAFE HANDS",
+      "sub": "TOMORROW RESTS WITH GOD",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Fill this room with steady hope so true sleep can come at last.",
+      "img": "short-acts2v26-scene-07.jpg",
+      "kicker": "STEADY HOPE",
+      "sub": "SLEEP PEACEFULLY TONIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Heavy thoughts still linger in your quiet room.",
+      "img": "short-acts2v26-scene-08.jpg",
+      "kicker": "REST IN PEACE",
+      "sub": "THE SECRET PLACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Heavy thoughts still linger in your quiet room."
+    ],
+    [
+      3,
+      7,
+      "You lay down weary, waiting for peace to calm your restless heart."
+    ],
+    [
+      7,
+      14,
+      "God's word promises, Therefore did my heart rejoice, and my tongue was glad; moreover also my flesh shall rest in hope:"
+    ],
+    [
+      14,
+      18,
+      "Lord, ease the quiet ache carried into this dark hour."
+    ],
+    [
+      18,
+      22,
+      "Quiet every anxious thought and let weary muscles soften in your presence."
+    ],
+    [
+      22,
+      27,
+      "Give this tired mind total stillness, knowing tomorrow remains safe within your hands."
+    ],
+    [
+      27,
+      31,
+      "Fill this room with steady hope so true sleep can come at last."
+    ],
+    [
+      31,
+      35,
+      "Amen. Heavy thoughts still linger in your quiet room."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "HEAVY THOUGHTS",
+        "STILL LINGER",
+        "IN YOUR QUIET ROOM"
+      ],
+      [
+        "LINGER"
+      ],
+      "ACTS 2 : 26"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU LAY DOWN WEARY",
+        "WAITING FOR PEACE",
+        "TO CALM YOUR HEART"
+      ],
+      [
+        "PEACE"
+      ],
+      "ACTS 2 : 26"
+    ],
+    [
+      7,
+      14,
+      [
+        "MY HEART REJOICED",
+        "MY TONGUE WAS GLAD",
+        "FLESH RESTS IN HOPE"
+      ],
+      [
+        "HOPE"
+      ],
+      "ACTS 2 : 26"
+    ],
+    [
+      14,
+      18,
+      [
+        "LORD EASE THE ACHE",
+        "CARRIED INTO THIS",
+        "DARK HOUR TONIGHT"
+      ],
+      [
+        "EASE"
+      ],
+      "ACTS 2 : 26"
+    ],
+    [
+      18,
+      22,
+      [
+        "QUIET ANXIOUS THOUGHTS",
+        "LET WEARY MUSCLES",
+        "SOFTEN IN PRESENCE"
+      ],
+      [
+        "SOFTEN"
+      ],
+      "ACTS 2 : 26"
+    ],
+    [
+      22,
+      27,
+      [
+        "GIVE THIS TIRED MIND",
+        "TOTAL STILLNESS",
+        "TOMORROW IS SAFE"
+      ],
+      [
+        "STILLNESS"
+      ],
+      "ACTS 2 : 26"
+    ],
+    [
+      27,
+      31,
+      [
+        "FILL THIS ROOM",
+        "WITH STEADY HOPE",
+        "TRUE SLEEP COMES"
+      ],
+      [
+        "HOPE"
+      ],
+      "ACTS 2 : 26"
+    ],
+    [
+      31,
+      35,
+      [
+        "AMEN HEAVY THOUGHTS",
+        "STILL LINGER IN",
+        "YOUR QUIET ROOM"
+      ],
+      [
+        "AMEN"
+      ],
+      "ACTS 2 : 26"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Heavy thoughts still linger in your quiet room.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "God's word promises, Therefore did my heart rejoice, and my tongue was glad; moreover also my flesh shall rest in hope:",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "IN",
+        "HOPE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Quiet every anxious thought and let weary muscles soften in your presence.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "ANXIOUS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Heavy thoughts still linger in your quiet room.",
+      "kind": "phrase",
+      "words": [
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 2:26"
+}
