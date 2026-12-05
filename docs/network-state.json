@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:48:50Z",
+  "generated_at": "2026-12-05T22:01:24Z",
   "monitor_generated_at": "2026-12-05T18:46:49.501312+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1260,
+    "published_total": 1261,
     "published_longform": 397,
-    "published_shorts": 863,
-    "public_total": 1258,
+    "published_shorts": 864,
+    "public_total": 1259,
     "queued_longform": 162,
-    "queued_shorts": 86,
+    "queued_shorts": 85,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 133,
+        "published_total": 134,
         "published_longform": 46,
-        "published_shorts": 87,
+        "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 133,
+        "public_total": 134,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0957",
-        "title": "Strength for the Midday Mountain: Joshua 14:11-12 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "7uM_ZdwoyPQ",
-        "watch_url": "https://youtu.be/7uM_ZdwoyPQ",
+        "id": "SHORT-MIDDAYDEUTERONOMY3V28",
+        "title": "Say This Deuteronomy 3:28 Prayer for Strength at Noon | When The Work Seems Too Great #Shorts",
+        "format": "short",
+        "youtube_video_id": "the_0PG7JUk",
+        "watch_url": "https://www.youtube.com/shorts/the_0PG7JUk",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T16:03:32Z"
+        "published_at": "2026-12-05T22:00:10Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaydeuteronomy3v28",
-        "scripture": "Deuteronomy 3:28",
+        "short": "short-middayhebrews12v3",
+        "scripture": "Hebrews 12:3",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYDEUTERONOMY3V28",
+      "slug": "short-middaydeuteronomy3v28-midday-prayer",
+      "file": "short-middaydeuteronomy3v28-midday-prayer.md",
+      "title": "Say This Deuteronomy 3:28 Prayer for Strength at Noon | When The Work Seems Too Great #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T22:00:10Z",
+      "youtube_video_id": "the_0PG7JUk",
+      "watch_url": "https://www.youtube.com/shorts/the_0PG7JUk",
+      "youtu_be_url": "https://youtu.be/the_0PG7JUk",
+      "shorts_url": "https://www.youtube.com/shorts/the_0PG7JUk",
+      "studio_url": "https://studio.youtube.com/video/the_0PG7JUk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/the_0PG7JUk/hqdefault.jpg",
+      "thumb_text": "ENCOURAGE \u00b7 AND",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 643
+    },
     {
       "id": "SHORT-MIDNIGHTACTS16V9",
       "slug": "short-midnightacts16v9-midnight-prayer",
@@ -33384,17 +33408,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middaydeuteronomy3v28",
-        "file": "0000-short-middaydeuteronomy3v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 3:28",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayhebrews12v3",
