@@ -1,6 +1,6 @@
 ---
 id: '0421'
-title: 'Power and Peace For Anxious Days: 2 Timothy 1:7 | The Healing Balm'
+title: "Quiet Calm for an Anxious Mind: 2 Timothy 1:7 | The Healing Balm"
 slug: power-and-peace-for-anxious-days-2-timothy-1-7-the-healing-balm
 status: published
 channel: prayer6
@@ -69,13 +69,16 @@ originality:
 published_on: "2026-11-28"
 published_at: "2026-11-28T16:47:40Z"
 youtube_video_id: "J1H4_Md7gNo"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 627.56
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+title_before: "Power and Peace For Anxious Days: 2 Timothy 1:7 | The Healing Balm"
+retitled_at: "2026-12-05"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
