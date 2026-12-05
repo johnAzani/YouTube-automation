@@ -10,20 +10,20 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 | Door | Hours, shared window |
 | :--- | ---: |
 | suggested | 58.3 |
-| Shorts feed — does not count | 19.8 |
+| Shorts feed — does not count | 19.7 |
 | yt search | 0.95 |
-| home subs | 1.4 |
+| home subs | 1.5 |
 | other pages | 3.4 |
 | playlist | 0 |
 | notifications | 0.1 |
-| ext url | 1.1 |
+| ext url | 1.3 |
 | direct unknown | 2 |
-| channel page | 0.32 |
+| channel page | 0.4 |
 | sound pages | 0 |
 
-**Counted: 59.2 hours (67.8% of all watch hours read).**
+**Counted: 59.3 hours (67.6% of all watch hours read).**
 
-The threshold asks 66.4 hours a day for the 59 days left before it doubles; the channels run at 3.4 a day.
+The threshold asks 67.6 hours a day for the 58 days left before it doubles; the channels run at 3.4 a day.
 
 **Release length: 10 minutes.** the median view of a measured video is 10.6 minutes (across 11 videos); a release is not built longer than that
 
@@ -37,11 +37,11 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| quiet | 58 | 945 | 1.5% |
-| poster | 27 | 676 | 1.5% |
-| hook | 23 | 416 | 2.4% |
+| quiet | 58 | 995 | 1.4% |
+| poster | 27 | 678 | 1.5% |
+| hook | 32 | 570 | 2.5% |
 
-Leader: **hook** at 2.4% click rate.
+Leader: **hook** at 2.5% click rate.
 
 ### How long a release should be
 
@@ -59,13 +59,13 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | click rate to 4% | 3.2 |
 | watch time to 3 minutes and a 4% click rate | 3.2 |
 
-The threshold asks 67.8 hours a day; the channels produce 1.012. With both format levers at their documented levels it would be 3.237. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 9,625 impressions a day where it serves 459. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 68.97 hours a day; the channels produce 1.007. With both format levers at their documented levels it would be 3.222. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 9,791 impressions a day where it serves 457. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
 | Channel | Subscribers (need 1,000) | Watch hours, 365 days (need 4,000) | Shorts views, 90 days (need 10,000,000) | Long-form hours a day, last 28 days (need 11) | Read |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| The Secret Place | 1,270 | 81.3 | 5,796 | 2.4 | 2026-12-04 |
+| The Secret Place | 1,270 | 81.4 | 6,376 | 2.4 | 2026-12-05 |
 
 Ads need the subscribers and either the watch hours or the Shorts views. Watch hours counted here are long-form and live only: time watched in the Shorts feed does not count. A year of the daily figure in the last column is what the 365-day total becomes. YouTube Studio's Earn page holds the official count.
 
@@ -73,21 +73,21 @@ Not granted Analytics access yet: The Morning Altar, The Midday Watch, The Midni
 
 ## The Secret Place
 
-Last 28 days (2026-11-06 to 2026-12-04): 4,690 views, 87.7 watch hours (66.5 long-form and live, 21.2 Shorts). Over 365 days: 81.3 hours long-form and live, 77.6 hours Shorts.
+Last 28 days (2026-11-07 to 2026-12-05): 5,127 views, 89.3 watch hours (66.6 long-form and live, 22.7 Shorts). Over 365 days: 81.4 hours long-form and live, 79.5 hours Shorts.
 
 Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 3,915 | 19.7 |
-| YouTube search | 269 | 0.95 |
-| Suggested videos | 267 | 58.3 |
-| Home and subscriptions | 119 | 1.5 |
-| Other YouTube pages | 52 | 3.4 |
+| Shorts feed | 4,344 | 21.2 |
+| YouTube search | 277 | 0.97 |
+| Suggested videos | 272 | 58.4 |
+| Home and subscriptions | 120 | 1.5 |
+| Other YouTube pages | 48 | 3.4 |
 | Other sites and apps | 24 | 1.3 |
-| Channel page | 23 | 0.4 |
+| Channel page | 22 | 0.4 |
 | Notifications | 10 | 0.1 |
-| Direct or unknown | 7 | 2 |
+| Direct or unknown | 6 | 2 |
 | Playlists | 3 | 0 |
 | Shorts sound pages | 1 | 0 |
 
@@ -129,6 +129,7 @@ Videos by watch time, 365 days (up to 50):
 | [Say This Psalm 16:7-8 Prayer Before You Sleep / Never Be Moved #Shorts](https://youtu.be/d0Et8L_6y1o) | 1.8 | 139 | 1:52 (191%) |
 | [Night Prayer When You Feel Afraid: Isaiah 41:10 / The Secret Place](https://youtu.be/nBujp4zoTCk) | 1.6 | 37 | 4:42 (2.5%) |
 | [Say This John 14:27 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/dmwIvRt6Ve8) | 1.5 | 177 | 1:04 (109%) |
+| [Say This Psalm 93:3-4 Prayer Before You Sleep / When Waves Of Worry R…](https://youtu.be/O4uINX96Gfg) | 1.5 | 477 | 0:31 (58%) |
 | [Say This Psalm 42:8 Prayer Before You Sleep / He Is With You #Shorts](https://youtu.be/D4SsfbWpMK4) | 1.3 | 118 | 1:47 (238%) |
 | [Say This John 14:1-3 Prayer Before You Sleep / Your Tired Soul #Shorts](https://youtu.be/SAA1fLyeNgo) | 0.97 | 239 | 0:32 (73.2%) |
 | [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 0.92 | 26 | 2:30 (39.5%) |
@@ -153,13 +154,15 @@ Videos by watch time, 365 days (up to 50):
 | [Say This Psalm 91:11-12 Prayer Before You Sleep / Angelic Night Guard…](https://youtu.be/dqKjQaJbU0c) | 0.38 | 151 | 0:23 (46.2%) |
 | [Say This Psalm 139:7-10 Prayer Before You Sleep / The Secret Place #S…](https://youtu.be/6Y9d1w6Cvzg) | 0.37 | 175 | 0:24 (58.1%) |
 | [Say This 2 Timothy 1:7 Prayer Before You Sleep / Mind #Shorts](https://youtu.be/XyFODtqpNkU) | 0.37 | 78 | 0:34 (69%) |
+| [Say This Matthew 11:28-30 Prayer Before You Sleep / The Secret Place…](https://youtu.be/GBNCiP8UTS8) | 0.33 | 69 | 0:47 (81.3%) |
 
 #### What was started, and what was actually watched
 
-Of 4,651 plays across the 37 most-viewed videos, **1,797 were engaged views** — plays that lasted rather than started. That 38.6% is the nearest thing the Analytics API offers to YouTube Studio's "viewed vs swiped away"; Studio does not expose that figure to any API, so it is a proxy, not the number itself.
+Of 5,184 plays across the 39 most-viewed videos, **1,970 were engaged views** — plays that lasted rather than started. That 38% is the nearest thing the Analytics API offers to YouTube Studio's "viewed vs swiped away"; Studio does not expose that figure to any API, so it is a proxy, not the number itself.
 
 | Video | Views | Engaged | Average watched |
 | :--- | ---: | ---: | ---: |
+| [O4uINX96Gfg](https://youtu.be/O4uINX96Gfg) | 477 | 155 | 0:31 (58%) |
 | [KkPAtMLoGf4](https://youtu.be/KkPAtMLoGf4) | 394 | 146 | 0:46 (75.4%) |
 | [SG69BbNlfRw](https://youtu.be/SG69BbNlfRw) | 267 | 108 | 0:25 (64.9%) |
 | [kLgHN57fb1w](https://youtu.be/kLgHN57fb1w) | 260 | 96 | 1:17 (146%) |
@@ -174,40 +177,39 @@ Of 4,651 plays across the 37 most-viewed videos, **1,797 were engaged views** �
 | [fTYu1V5GHUE](https://youtu.be/fTYu1V5GHUE) | 129 | 38 | 0:49 (91.9%) |
 | [jhOlEJvNg-0](https://youtu.be/jhOlEJvNg-0) | 126 | 47 | 0:54 (98.8%) |
 | [fsnBaSiXhHY](https://youtu.be/fsnBaSiXhHY) | 123 | 59 | 0:37 (69.5%) |
-| [GQT7eKz9MAE](https://youtu.be/GQT7eKz9MAE) | 120 | 56 | 0:35 (81.3%) |
 
-Thumbnails, 2026-10-15 to 2026-12-02 (46 days of YouTube's daily reach files): shown 21,042 times, clicked 263 times, a click rate of 1.2%.
+Thumbnails, 2026-10-15 to 2026-12-03 (47 days of YouTube's daily reach files): shown 21,639 times, clicked 265 times, a click rate of 1.2%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
 
 | Video | Thumbnail shown | Clicks | Click rate |
 | :--- | ---: | ---: | ---: |
-| [Night Prayer to Quiet a Racing Mind: Isaiah 26:3-4 / The Secret Place](https://youtu.be/t00bsmMtC-s) | 1,867 | 19 | 1% |
+| [Night Prayer to Quiet a Racing Mind: Isaiah 26:3-4 / The Secret Place](https://youtu.be/t00bsmMtC-s) | 1,865 | 19 | 1% |
 | [Bedtime Prayer When You Are Worn Out: Matthew 11:28-30](https://youtu.be/EmLY_qhrc7c) | 1,796 | 14 | 0.78% |
 | [Night Prayer When Dread Keeps You Awake: 2 Timothy 1:7](https://youtu.be/IhL8prNsgaU) | 1,749 | 7 | 0.4% |
-| [When Exhaustion Weighs on Your Soul: Isaiah 40:28-31](https://youtu.be/XLXi986WZ_k) | 1,445 | 37 | 2.6% |
+| [When Exhaustion Weighs on Your Soul: Isaiah 40:28-31](https://youtu.be/XLXi986WZ_k) | 1,446 | 37 | 2.6% |
 | [Bedtime Prayer for a Troubled Heart: John 14:27 / The Secret Place](https://youtu.be/uGkV42GvplM) | 1,422 | 36 | 2.5% |
 | [When the Night Feels Too Dark: Psalm 139:11-12 / The Secret Place](https://youtu.be/VPAFfGNkCGs) | 1,352 | 10 | 0.74% |
 | [Bedtime Prayer for Anxiety and Overthinking: Philippians 4:6-7](https://youtu.be/YsHGDAO8uRE) | 1,220 | 5 | 0.41% |
-| [Night Prayer When You Feel Afraid: Isaiah 41:10 / The Secret Place](https://youtu.be/nBujp4zoTCk) | 1,103 | 18 | 1.6% |
+| [Night Prayer When You Feel Afraid: Isaiah 41:10 / The Secret Place](https://youtu.be/nBujp4zoTCk) | 1,104 | 18 | 1.6% |
 | [Bedtime Prayer to Let Go of Worry: 1 Peter 5:7 / The Secret Place](https://youtu.be/mzA1qTbk1Kc) | 752 | 9 | 1.2% |
-| [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 585 | 18 | 3.1% |
+| [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 588 | 18 | 3.1% |
 | [Resting in the Presence of God: Psalm 134:1-3 / The Secret Place](https://youtu.be/3b3lIx6_5rE) | 360 | 8 | 2.2% |
 | [When Your Soul Is Exhausted: Psalm 23 / The Secret Place](https://youtu.be/LFFs7Nwy_p0) | 236 | 1 | 0.42% |
+| [Overwhelmed and Weary at Night: Psalm 61:2-4 / The Secret Place](https://youtu.be/srqA20HQhko) | 218 | 1 | 0.46% |
 | [Psalm 91 Night Prayer for Protection While You Sleep (Full KJV)](https://youtu.be/n9-rm8KCtEk) | 215 | 8 | 3.7% |
 | [Psalm 37:7 Bedtime Prayer / Rest in the Lord & Fret Not](https://youtu.be/sAyMduXhoeQ) | 205 | 5 | 2.4% |
-| [Safe in the Shadow of His Wings: Psalm 17:8 / The Secret Place](https://youtu.be/cA1314itcP8) | 196 | 4 | 2% |
+| [Safe in the Shadow of His Wings: Psalm 17:8 / The Secret Place](https://youtu.be/cA1314itcP8) | 198 | 4 | 2% |
+| [Counting Your Blessings Before You Sleep: Psalm 103:1-5](https://youtu.be/KD-wvpqKaD4) | 186 | 0 | 0% |
 | [Rest for the Mind at Midnight: Psalm 119:55 / The Secret Place](https://youtu.be/4EE5JSVJeCY) | 174 | 2 | 1.1% |
 | [Say This Matthew 6:34 Prayer Before You Sleep / The Secret Place #Sho…](https://youtu.be/EiF_FNNAhCU) | 169 | 1 | 0.59% |
 | [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 168 | 0 | 0% |
 | [pbpPdG7_DQk](https://youtu.be/pbpPdG7_DQk) | 167 | 3 | 1.8% |
-| [Surrendering the Weight of This Day: Psalm 141:2 / The Secret Place](https://youtu.be/txHWEggQ_XY) | 162 | 1 | 0.62% |
-| [Under the Shadow of His Wings: Psalm 36:7 / The Secret Place](https://youtu.be/EtCssATiyHE) | 156 | 4 | 2.6% |
+| [Surrendering the Weight of This Day: Psalm 141:2 / The Secret Place](https://youtu.be/txHWEggQ_XY) | 167 | 2 | 1.2% |
+| [Under the Shadow of His Wings: Psalm 36:7 / The Secret Place](https://youtu.be/EtCssATiyHE) | 157 | 4 | 2.5% |
 | [When Your Soul Refuses Comfort: Psalm 77:6 / The Secret Place](https://youtu.be/iloryqdQ3NY) | 156 | 6 | 3.9% |
-| [Say This Psalm 37:7 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/5ekShDmycic) | 142 | 1 | 0.7% |
-| [Psalm 91:5-6 Night Prayer / Deliverance From Terror by Night](https://youtu.be/rb6X37vQt7o) | 137 | 1 | 0.73% |
-| [Zw0pjLM5hEI](https://youtu.be/Zw0pjLM5hEI) | 131 | 3 | 2.3% |
+| [Say This Psalm 37:7 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/5ekShDmycic) | 143 | 1 | 0.7% |
 
 ## What each channel is trying in its titles
 
@@ -215,18 +217,18 @@ A phrase comes from the words viewers typed into YouTube search, or from wording
 
 | Channel | Phrase | Where it came from | Now | Long prayers with / without | Views with / without | Since |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- |
-| The Morning Altar | day with god | titles of the most-watched videos of this kind | being tried | 2 / 17 | 30 / 100 | 2026-11-17 |
-| The Morning Altar | morning worship | titles of the most-watched videos of this kind | being tried | 0 / 19 | 0 / 130 | 2026-11-17 |
-| The Morning Altar | worship songs | titles of the most-watched videos of this kind | being tried | 0 / 0 | 0 / 0 | 2026-12-01 |
-| The Midday Watch | morning prayer | titles of the most-watched videos of this kind | being tried | 0 / 22 | 0 / 78 | 2026-11-17 |
-| The Midday Watch | start your day | titles of the most-watched videos of this kind | being tried | 0 / 22 | 0 / 78 | 2026-11-17 |
-| The Midday Watch | blessed morning | titles of the most-watched videos of this kind | being tried | 0 / 15 | 0 / 37 | 2026-11-24 |
-| The Provision Table | financial breakthrough | titles of the most-watched videos of this kind | being tried | 0 / 21 | 0 / 112 | 2026-11-17 |
-| The Provision Table | carry this scripture | titles of the most-watched videos of this kind | being tried | 0 / 21 | 0 / 112 | 2026-11-17 |
-| The Provision Table | breakthrough comes | titles of the most-watched videos of this kind | being tried | 0 / 21 | 0 / 112 | 2026-11-17 |
-| The Covenant Shield | holy spirit | titles of the most-watched videos of this kind | being tried | 0 / 11 | 0 / 39 | 2026-11-24 |
-| The Praise Garden | thanksgiving worship | titles of the most-watched videos of this kind | kept | 5 / 13 | 38 / 67 | 2026-11-17 |
-| The Praise Garden | day with jesus | titles of the most-watched videos of this kind | being tried | 0 / 0 | 0 / 0 | 2026-12-01 |
-| The Praise Garden | music for prayer | titles of the most-watched videos of this kind | being tried | 0 / 0 | 0 / 0 | 2026-12-01 |
+| The Morning Altar | day with god | titles of the most-watched videos of this kind | being tried | 2 / 19 | 30 / 113 | 2026-11-17 |
+| The Morning Altar | morning worship | titles of the most-watched videos of this kind | being tried | 0 / 21 | 0 / 143 | 2026-11-17 |
+| The Morning Altar | worship songs | titles of the most-watched videos of this kind | being tried | 0 / 2 | 0 / 13 | 2026-12-01 |
+| The Midday Watch | morning prayer | titles of the most-watched videos of this kind | being tried | 0 / 24 | 0 / 88 | 2026-11-17 |
+| The Midday Watch | start your day | titles of the most-watched videos of this kind | being tried | 0 / 24 | 0 / 88 | 2026-11-17 |
+| The Midday Watch | blessed morning | titles of the most-watched videos of this kind | being tried | 0 / 17 | 0 / 47 | 2026-11-24 |
+| The Provision Table | financial breakthrough | titles of the most-watched videos of this kind | being tried | 0 / 23 | 0 / 127 | 2026-11-17 |
+| The Provision Table | carry this scripture | titles of the most-watched videos of this kind | being tried | 0 / 23 | 0 / 127 | 2026-11-17 |
+| The Provision Table | breakthrough comes | titles of the most-watched videos of this kind | being tried | 0 / 23 | 0 / 127 | 2026-11-17 |
+| The Covenant Shield | holy spirit | titles of the most-watched videos of this kind | being tried | 0 / 14 | 0 / 49 | 2026-11-24 |
+| The Praise Garden | thanksgiving worship | titles of the most-watched videos of this kind | kept | 5 / 15 | 38 / 83 | 2026-11-17 |
+| The Praise Garden | day with jesus | titles of the most-watched videos of this kind | being tried | 0 / 2 | 0 / 16 | 2026-12-01 |
+| The Praise Garden | music for prayer | titles of the most-watched videos of this kind | being tried | 0 / 2 | 0 / 16 | 2026-12-01 |
 | The Praise Garden | bible study | titles of the most-watched videos of this kind | being tried | 0 / 0 | 0 / 0 | 2026-12-04 |
-| The Guided Path | prayer for peace | titles of the most-watched videos of this kind | being tried | 0 / 11 | 0 / 69 | 2026-11-24 |
+| The Guided Path | prayer for peace | titles of the most-watched videos of this kind | being tried | 0 / 13 | 0 / 83 | 2026-11-24 |
