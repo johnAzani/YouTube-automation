@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:37:02Z",
+  "generated_at": "2026-12-05T01:37:33Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1221,
+    "published_total": 1222,
     "published_longform": 388,
-    "published_shorts": 833,
-    "public_total": 1219,
+    "published_shorts": 834,
+    "public_total": 1220,
     "queued_longform": 171,
-    "queued_shorts": 40,
+    "queued_shorts": 39,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 143,
+        "published_total": 144,
         "published_longform": 43,
-        "published_shorts": 100,
+        "published_shorts": 101,
         "thumbnail_pending": 1,
-        "public_total": 142,
+        "public_total": 143,
         "queued_longform": 24,
         "queued_other": 5,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "0127",
-        "title": "Return Unto Thy Rest: Psalm 116:7 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "x5k-dNPB00A",
-        "watch_url": "https://youtu.be/x5k-dNPB00A",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T23:02:09Z"
+        "id": "SHORT-ISAIAH52V12",
+        "title": "Say This Isaiah 52:12 Prayer Before You Sleep | Lay Down The Racing Thoughts #Shorts",
+        "format": "short",
+        "youtube_video_id": "DOQWdVgp6CU",
+        "watch_url": "https://www.youtube.com/shorts/DOQWdVgp6CU",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T01:36:07Z"
       },
       "next_queued_longform": {
         "id": "0128",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-isaiah52v12",
-        "scripture": "Isaiah 52:12",
+        "short": "short-job5v24",
+        "scripture": "Job 5:24",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-ISAIAH52V12",
+      "slug": "short-isaiah52v12-pre-sleep-prayer",
+      "file": "short-isaiah52v12-pre-sleep-prayer.md",
+      "title": "Say This Isaiah 52:12 Prayer Before You Sleep | Lay Down The Racing Thoughts #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:36:07Z",
+      "youtube_video_id": "DOQWdVgp6CU",
+      "watch_url": "https://www.youtube.com/shorts/DOQWdVgp6CU",
+      "youtu_be_url": "https://youtu.be/DOQWdVgp6CU",
+      "shorts_url": "https://www.youtube.com/shorts/DOQWdVgp6CU",
+      "studio_url": "https://studio.youtube.com/video/DOQWdVgp6CU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DOQWdVgp6CU/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FEEL \u00b7 HURRIED IN THE DARK",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 634
+    },
     {
       "id": "SHORT-FAMILYPSALM84V4",
       "slug": "short-familypsalm84v4-household-prayer",
@@ -32367,17 +32391,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-isaiah52v12",
-        "file": "0000-short-isaiah52v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 52:12",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-job5v24",
