@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:31:13Z",
+  "generated_at": "2026-12-05T02:42:23Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1227,
-    "published_longform": 389,
-    "published_shorts": 838,
-    "public_total": 1225,
-    "queued_longform": 170,
-    "queued_shorts": 35,
+    "published_total": 1229,
+    "published_longform": 390,
+    "published_shorts": 839,
+    "public_total": 1227,
+    "queued_longform": 169,
+    "queued_shorts": 34,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 109,
-        "published_longform": 35,
-        "published_shorts": 74,
+        "published_total": 111,
+        "published_longform": 36,
+        "published_shorts": 75,
         "thumbnail_pending": 0,
-        "public_total": 109,
-        "queued_longform": 16,
+        "public_total": 111,
+        "queued_longform": 15,
         "queued_other": 6,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-SHIELDLUKE12V32",
-        "title": "Pray This Luke 12:32 Prayer for Divine Protection | His Whole Kingdom #Shorts",
-        "format": "short",
-        "youtube_video_id": "ohL7BT5u02k",
-        "watch_url": "https://www.youtube.com/shorts/ohL7BT5u02k",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:16:46Z"
+        "id": "0639",
+        "title": "Peace When Anxiety Surrounds You: Psalm 56:3-4 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "DiJsdLfLE_w",
+        "watch_url": "https://youtu.be/DiJsdLfLE_w",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T02:41:05Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldmatthew8v23",
-        "scripture": "Matthew 8:23-27",
+        "short": "short-shield2samuel22v3",
+        "scripture": "2 Samuel 22:3",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0639",
+      "slug": "when-fear-grips-your-heart-psalm-56-3-4",
+      "file": "0639-when-fear-grips-your-heart-psalm-56-3-4.md",
+      "title": "Peace When Anxiety Surrounds You: Psalm 56:3-4 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T02:41:05Z",
+      "youtube_video_id": "DiJsdLfLE_w",
+      "watch_url": "https://youtu.be/DiJsdLfLE_w",
+      "youtu_be_url": "https://youtu.be/DiJsdLfLE_w",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/DiJsdLfLE_w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DiJsdLfLE_w/hqdefault.jpg",
+      "thumb_text": "TRUST IN THEE",
+      "thumbnail_pending": false,
+      "duration_label": "10m 13s",
+      "words": 1497
+    },
+    {
       "id": "0242",
       "slug": "when-unseen-dangers-surround-you-daniel-6-19-22",
       "file": "0242-when-unseen-dangers-surround-you-daniel-6-19-22.md",
@@ -742,6 +766,30 @@
       "thumbnail_pending": false,
       "duration_label": "58s",
       "words": 690
+    },
+    {
+      "id": "SHORT-SHIELDMATTHEW8V23",
+      "slug": "short-shieldmatthew8v23-protection-prayer",
+      "file": "short-shieldmatthew8v23-protection-prayer.md",
+      "title": "Pray This Matthew 8:23-27 Prayer for Divine Protection | The Great Calm #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:44:09Z",
+      "youtube_video_id": "39OX1UPhccg",
+      "watch_url": "https://www.youtube.com/shorts/39OX1UPhccg",
+      "youtu_be_url": "https://youtu.be/39OX1UPhccg",
+      "shorts_url": "https://www.youtube.com/shorts/39OX1UPhccg",
+      "studio_url": "https://studio.youtube.com/video/39OX1UPhccg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/39OX1UPhccg/hqdefault.jpg",
+      "thumb_text": "THE STORM \u00b7 THE SLEEPING LORD",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 643
     },
     {
       "id": "SHORT-HEALINGMATTHEW14V34",
@@ -30786,19 +30834,6 @@
         "words": 1090
       },
       {
-        "id": "0639",
-        "slug": "when-fear-grips-your-heart-psalm-56-3-4",
-        "file": "0639-when-fear-grips-your-heart-psalm-56-3-4.md",
-        "title": "Peace When Anxiety Surrounds You: Psalm 56:3-4 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1497
-      },
-      {
         "id": "0640",
         "slug": "nothing-shall-by-any-means-hurt-you-luke-10-19-the-covenant-shield",
         "file": "0640-nothing-shall-by-any-means-hurt-you-luke-10-19-the-covenant-shield.md",
@@ -32575,17 +32610,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldmatthew8v23",
-        "file": "0000-short-shieldmatthew8v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 8:23-27",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shield2samuel22v3",
