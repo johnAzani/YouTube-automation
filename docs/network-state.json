@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:44:14Z",
+  "generated_at": "2026-12-05T10:26:23Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1239,
-    "published_longform": 392,
-    "published_shorts": 847,
-    "public_total": 1237,
-    "queued_longform": 167,
-    "queued_shorts": 87,
+    "published_total": 1241,
+    "published_longform": 393,
+    "published_shorts": 848,
+    "public_total": 1239,
+    "queued_longform": 166,
+    "queued_shorts": 86,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -552,33 +552,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 110,
-        "published_longform": 31,
-        "published_shorts": 79,
-        "thumbnail_pending": 110,
-        "public_total": 110,
-        "queued_longform": 16,
+        "published_total": 112,
+        "published_longform": 32,
+        "published_shorts": 80,
+        "thumbnail_pending": 112,
+        "public_total": 112,
+        "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0730",
-        "title": "Praise All Day in Ordinary Hours: Psalm 113:3 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "t4bPgQXJBA4",
-        "watch_url": "https://youtu.be/t4bPgQXJBA4",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T02:57:07Z"
-      },
-      "next_queued_longform": {
         "id": "0731",
         "title": "Magnify Him With Thanksgiving: Psalm 69:30 | The Praise Garden",
-        "words": 1448,
+        "format": "longform",
+        "youtube_video_id": "fyB6cbhA9S0",
+        "watch_url": "https://youtu.be/fyB6cbhA9S0",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T10:25:06Z"
+      },
+      "next_queued_longform": {
+        "id": "0732",
+        "title": "Joy That Breaks Through the Silence: Psalm 98:4 | The Praise Garden",
+        "words": 1159,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden1thessalonians1v2",
-        "scripture": "1 Thessalonians 1:2",
+        "short": "short-gardenisaiah63v7",
+        "scripture": "Isaiah 63:7",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0731",
+      "slug": "magnify-him-with-thanksgiving-psalm-69-30",
+      "file": "0731-magnify-him-with-thanksgiving-psalm-69-30.md",
+      "title": "Magnify Him With Thanksgiving: Psalm 69:30 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T10:25:06Z",
+      "youtube_video_id": "fyB6cbhA9S0",
+      "watch_url": "https://youtu.be/fyB6cbhA9S0",
+      "youtu_be_url": "https://youtu.be/fyB6cbhA9S0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/fyB6cbhA9S0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fyB6cbhA9S0/hqdefault.jpg",
+      "thumb_text": "MAGNIFY HIM",
+      "thumbnail_pending": true,
+      "duration_label": "9m 41s",
+      "words": 1448
+    },
+    {
       "id": "0911",
       "slug": "the-promise-to-those-who-seek-him-first-proverbs-8-17",
       "file": "0911-the-promise-to-those-who-seek-him-first-proverbs-8-17.md",
@@ -718,6 +742,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 637
+    },
+    {
+      "id": "SHORT-GARDEN1THESSALONIANS1V2",
+      "slug": "short-garden1thessalonians1v2-thanksgiving-prayer",
+      "file": "short-garden1thessalonians1v2-thanksgiving-prayer.md",
+      "title": "Pray This 1 Thessalonians 1:2 Prayer of Thanksgiving | Someone Remembered You Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T09:18:02Z",
+      "youtube_video_id": "YqP86wmDQOY",
+      "watch_url": "https://www.youtube.com/shorts/YqP86wmDQOY",
+      "youtu_be_url": "https://youtu.be/YqP86wmDQOY",
+      "shorts_url": "https://www.youtube.com/shorts/YqP86wmDQOY",
+      "studio_url": "https://studio.youtube.com/video/YqP86wmDQOY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YqP86wmDQOY/hqdefault.jpg",
+      "thumb_text": "SOMEONE PRAYED \u00b7 FOR YOU TODAY",
+      "thumbnail_pending": true,
+      "duration_label": "44s",
+      "words": 652
     },
     {
       "id": "SHORT-PROVISION2CHRONICLES1V12",
@@ -31256,19 +31304,6 @@
         "words": 1284
       },
       {
-        "id": "0731",
-        "slug": "magnify-him-with-thanksgiving-psalm-69-30",
-        "file": "0731-magnify-him-with-thanksgiving-psalm-69-30.md",
-        "title": "Magnify Him With Thanksgiving: Psalm 69:30 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1448
-      },
-      {
         "id": "0732",
         "slug": "joy-that-breaks-through-the-silence-psalm-98-4",
         "file": "0732-joy-that-breaks-through-the-silence-psalm-98-4.md",
@@ -32670,17 +32705,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden1thessalonians1v2",
-        "file": "0000-short-garden1thessalonians1v2.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Thessalonians 1:2",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenisaiah63v7",
