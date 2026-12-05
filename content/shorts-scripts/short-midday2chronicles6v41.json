@@ -1,0 +1,235 @@
+{
+  "key": "short-midday2chronicles6v41",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "RISE O LORD",
+    "INTO THIS REST"
+  ],
+  "poster": [
+    "THE MIDDAY WATCH",
+    "SEEKING HIS PRESENCE",
+    "A QUIET PRAYER",
+    "FOR YOUR NOON"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "midday sun through window blinds",
+    "empty wooden desk with warm light",
+    "stilled dust motes in sunbeams",
+    "shadows shifting on a white wall",
+    "quiet garden at high noon",
+    "lone chair in soft sunlight"
+  ],
+  "scenes": [
+    {
+      "a": "That restlessness in your heart is waiting here.",
+      "img": "scene-01.jpg",
+      "kicker": "QUIET HEART",
+      "sub": "WAITING IN THE SILENCE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "There is a place where every burden may finally be set down.",
+      "img": "scene-02.jpg",
+      "kicker": "SET DOWN BURDENS",
+      "sub": "FINDING YOUR REST",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Now therefore arise, O LORD God, into thy resting place, thou, and the ark of thy strength: let thy priests, O LORD God, be clothed with salvation, and let thy saints rejoice in goodness.",
+      "img": "scene-03.jpg",
+      "kicker": "HIS PRESENCE",
+      "sub": "THE SCRIPTURE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Come into this middle hour and occupy the space where my worries usually sit.",
+      "img": "scene-04.jpg",
+      "kicker": "INVITE HIM IN",
+      "sub": "PRAYER OF SURRENDER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Clothe my spirit in your salvation so that I might find a genuine goodness today.",
+      "img": "scene-05.jpg",
+      "kicker": "CLOTHED IN GRACE",
+      "sub": "WALKING IN GOODNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That restlessness in your heart is waiting here.",
+      "img": "scene-06.jpg",
+      "kicker": "STILL RESTING",
+      "sub": "STILL WAITING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That restlessness in your heart is waiting here."
+    ],
+    [
+      3,
+      10,
+      "There is a place where every burden may finally be set down."
+    ],
+    [
+      10,
+      25,
+      "Now therefore arise, O LORD God, into thy resting place, thou, and the ark of thy strength: let thy priests, O LORD God, be clothed with salvation, and let thy saints rejoice in goodness."
+    ],
+    [
+      25,
+      35,
+      "Come into this middle hour and occupy the space where my worries usually sit."
+    ],
+    [
+      35,
+      45,
+      "Clothe my spirit in your salvation so that I might find a genuine goodness today."
+    ],
+    [
+      45,
+      52,
+      "Amen. That restlessness in your heart is waiting here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT RESTLESSNESS",
+        "IN YOUR HEART",
+        "IS WAITING HERE"
+      ],
+      [
+        "RESTLESSNESS",
+        "WAITING"
+      ],
+      "2 CHRONICLES 6:41"
+    ],
+    [
+      3,
+      10,
+      [
+        "A PLACE",
+        "TO SET DOWN",
+        "EVERY BURDEN"
+      ],
+      [
+        "BURDEN"
+      ],
+      "2 CHRONICLES 6:41"
+    ],
+    [
+      10,
+      25,
+      [
+        "ARISE O LORD",
+        "INTO THY",
+        "RESTING PLACE"
+      ],
+      [
+        "ARISE",
+        "RESTING"
+      ],
+      "2 CHRONICLES 6:41"
+    ],
+    [
+      25,
+      35,
+      [
+        "OCCUPY THE SPACE",
+        "WHERE WORRIES",
+        "USUALLY SIT"
+      ],
+      [
+        "OCCUPY",
+        "WORRIES"
+      ],
+      "2 CHRONICLES 6:41"
+    ],
+    [
+      35,
+      45,
+      [
+        "CLOTHE MY SPIRIT",
+        "IN YOUR",
+        "SALVATION"
+      ],
+      [
+        "CLOTHE",
+        "SALVATION"
+      ],
+      "2 CHRONICLES 6:41"
+    ],
+    [
+      45,
+      52,
+      [
+        "AMEN",
+        "THAT RESTLESSNESS",
+        "IS WAITING HERE"
+      ],
+      [
+        "AMEN",
+        "WAITING"
+      ],
+      "2 CHRONICLES 6:41"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That restlessness in your heart is waiting here.",
+      "kind": "phrase",
+      "words": [
+        "RESTLESSNESS",
+        "WAITING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Now therefore arise, O LORD God, into thy resting place, thou, and the ark of thy strength: let thy priests, O LORD God, be clothed with salvation, and let thy saints rejoice in goodness.",
+      "kind": "phrase",
+      "words": [
+        "ARISE",
+        "SALVATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Chronicles 6:41"
+}

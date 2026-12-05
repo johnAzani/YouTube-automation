@@ -1,0 +1,228 @@
+{
+  "key": "short-middayhebrews12v3",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "CONSIDER THE",
+    "ENDURANCE"
+  ],
+  "poster": [
+    "THE BURDEN",
+    "OF SILENCE",
+    "HEBREWS 12:3",
+    "MIDDAY PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "midday sun rays through wooden blinds",
+    "empty workspace with desk lamp",
+    "open field under bright noon sun",
+    "dust motes dancing in sunbeams",
+    "close up of a pen on notebook",
+    "calm shadows moving across wall"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy resentment is lingering in your thoughts.",
+      "img": "short-middayhebrews12v3-scene-01.jpg",
+      "kicker": "LINGERING THOUGHTS",
+      "sub": "THAT HEAVY RESENTMENT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It keeps cycling through your mind, asking for a verdict that you cannot provide.",
+      "img": "short-middayhebrews12v3-scene-02.jpg",
+      "kicker": "NO VERDICT",
+      "sub": "UNRESOLVED CYCLES",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to these words: For consider him that endured such contradiction of sinners against himself, lest ye be wearied and faint in your minds.",
+      "img": "short-middayhebrews12v3-scene-03.jpg",
+      "kicker": "HEBREWS 12:3",
+      "sub": "THE WORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me look away from the friction of this afternoon and toward Your steadiness.",
+      "img": "short-middayhebrews12v3-scene-04.jpg",
+      "kicker": "STEADY FOCUS",
+      "sub": "PRAYING FOR GRACE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I am weary and my mind feels thin from the opposition I face today, Savior.",
+      "img": "short-middayhebrews12v3-scene-05.jpg",
+      "kicker": "WEARY SPIRIT",
+      "sub": "FINDING REST",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Anchor my heart in Your endurance so I do not grow faint in this hour.",
+      "img": "short-middayhebrews12v3-scene-06.jpg",
+      "kicker": "STRENGTH RENEWED",
+      "sub": "THE MIDDAY WATCH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy resentment is lingering in your thoughts."
+    ],
+    [
+      3,
+      8,
+      "It keeps cycling through your mind, asking for a verdict that you cannot provide."
+    ],
+    [
+      8,
+      22,
+      "Listen to these words: For consider him that endured such contradiction of sinners against himself, lest ye be wearied and faint in your minds."
+    ],
+    [
+      22,
+      35,
+      "Lord, help me look away from the friction of this afternoon and toward Your steadiness."
+    ],
+    [
+      35,
+      45,
+      "I am weary and my mind feels thin from the opposition I face today, Savior."
+    ],
+    [
+      45,
+      55,
+      "Anchor my heart in Your endurance so I do not grow faint in this hour. That heavy resentment remains."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY",
+        "RESENTMENT IS",
+        "LINGERING IN",
+        "YOUR THOUGHTS"
+      ],
+      [
+        "RESENTMENT"
+      ],
+      "HEBREWS 12 : 3"
+    ],
+    [
+      3,
+      8,
+      [
+        "IT KEEPS",
+        "CYCLING THROUGH",
+        "YOUR MIND",
+        "NO VERDICT"
+      ],
+      [
+        "CYCLING"
+      ],
+      "HEBREWS 12 : 3"
+    ],
+    [
+      8,
+      22,
+      [
+        "CONSIDER HIM",
+        "WHO ENDURED",
+        "SUCH CONTRADICTION",
+        "LEST YE BE",
+        "WEARIED AND FAINT"
+      ],
+      [
+        "ENDURED"
+      ],
+      "HEBREWS 12 : 3"
+    ],
+    [
+      22,
+      35,
+      [
+        "LOOK AWAY",
+        "FROM FRICTION",
+        "TOWARD YOUR",
+        "STEADINESS"
+      ],
+      [
+        "STEADINESS"
+      ],
+      "HEBREWS 12 : 3"
+    ],
+    [
+      35,
+      45,
+      [
+        "WEARY AND",
+        "MIND FEELS",
+        "THIN FROM",
+        "OPPOSITION"
+      ],
+      [
+        "WEARY"
+      ],
+      "HEBREWS 12 : 3"
+    ],
+    [
+      45,
+      55,
+      [
+        "ANCHOR MY",
+        "HEART IN",
+        "YOUR ENDURANCE",
+        "STILL LINGERING"
+      ],
+      [
+        "ANCHOR"
+      ],
+      "HEBREWS 12 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy resentment is lingering in your thoughts.",
+      "kind": "phrase",
+      "words": [
+        "THAT",
+        "HEAVY",
+        "RESENTMENT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Hebrews 12:3"
+}
