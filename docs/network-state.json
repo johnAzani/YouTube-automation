@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:51:27Z",
+  "generated_at": "2026-12-05T15:51:45Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1252,
+    "published_total": 1253,
     "published_longform": 395,
-    "published_shorts": 857,
-    "public_total": 1250,
+    "published_shorts": 858,
+    "public_total": 1251,
     "queued_longform": 164,
-    "queued_shorts": 92,
+    "queued_shorts": 91,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 116,
+        "published_total": 117,
         "published_longform": 39,
-        "published_shorts": 77,
+        "published_shorts": 78,
         "thumbnail_pending": 0,
-        "public_total": 116,
+        "public_total": 117,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0538",
-        "title": "Trusting God When Supplies Are Low: Psalm 37:3-5 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "qHlFTc1z2Oc",
-        "watch_url": "https://youtu.be/qHlFTc1z2Oc",
+        "id": "SHORT-PROVISION2CHRONICLES32V29",
+        "title": "Pray This 2 Chronicles 32:29 Prayer for Open Doors & Provision | Weighing The Work Ahe #Shorts",
+        "format": "short",
+        "youtube_video_id": "ucb0acHpPYE",
+        "watch_url": "https://www.youtube.com/shorts/ucb0acHpPYE",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T12:07:07Z"
+        "published_at": "2026-12-05T15:50:04Z"
       },
       "next_queued_longform": {
         "id": "0539",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2chronicles32v29",
-        "scripture": "2 Chronicles 32:29",
+        "short": "short-provisionephesians4v28",
+        "scripture": "Ephesians 4:28",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -694,6 +694,30 @@
       "thumbnail_pending": true,
       "duration_label": "45s",
       "words": 644
+    },
+    {
+      "id": "SHORT-PROVISION2CHRONICLES32V29",
+      "slug": "short-provision2chronicles32v29-stewardship-prayer",
+      "file": "short-provision2chronicles32v29-stewardship-prayer.md",
+      "title": "Pray This 2 Chronicles 32:29 Prayer for Open Doors & Provision | Weighing The Work Ahe #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T15:50:04Z",
+      "youtube_video_id": "ucb0acHpPYE",
+      "watch_url": "https://www.youtube.com/shorts/ucb0acHpPYE",
+      "youtu_be_url": "https://youtu.be/ucb0acHpPYE",
+      "shorts_url": "https://www.youtube.com/shorts/ucb0acHpPYE",
+      "studio_url": "https://studio.youtube.com/video/ucb0acHpPYE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ucb0acHpPYE/hqdefault.jpg",
+      "thumb_text": "GOD GIVES SUBSTANCE \u00b7 FOR THE WORK AHEAD",
+      "thumbnail_pending": false,
+      "duration_label": "57s",
+      "words": 658
     },
     {
       "id": "SHORT-SHIELD1SAMUEL17V37",
@@ -33526,17 +33550,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision2chronicles32v29",
-        "file": "0000-short-provision2chronicles32v29.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 32:29",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionephesians4v28",
