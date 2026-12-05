@@ -23,7 +23,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 **Counted: 59.3 hours (67.6% of all watch hours read).**
 
-The threshold asks 67.6 hours a day for the 58 days left before it doubles; the channels run at 3.4 a day.
+The threshold asks 68.8 hours a day for the 57 days left before it doubles; the channels run at 3.4 a day.
 
 **Release length: 10 minutes.** the median view of a measured video is 10.6 minutes (across 11 videos); a release is not built longer than that
 
@@ -39,7 +39,7 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 | :--- | ---: | ---: | ---: |
 | quiet | 58 | 995 | 1.4% |
 | poster | 27 | 678 | 1.5% |
-| hook | 32 | 570 | 2.5% |
+| hook | 40 | 570 | 2.5% |
 
 Leader: **hook** at 2.5% click rate.
 
@@ -59,13 +59,13 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | click rate to 4% | 3.2 |
 | watch time to 3 minutes and a 4% click rate | 3.2 |
 
-The threshold asks 68.97 hours a day; the channels produce 1.007. With both format levers at their documented levels it would be 3.222. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 9,791 impressions a day where it serves 457. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 70.18 hours a day; the channels produce 1.007. With both format levers at their documented levels it would be 3.222. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 9,962 impressions a day where it serves 457. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
 | Channel | Subscribers (need 1,000) | Watch hours, 365 days (need 4,000) | Shorts views, 90 days (need 10,000,000) | Long-form hours a day, last 28 days (need 11) | Read |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| The Secret Place | 1,270 | 81.4 | 6,376 | 2.4 | 2026-12-05 |
+| The Secret Place | 1,280 | 81.4 | 6,376 | 2.4 | 2026-12-05 |
 
 Ads need the subscribers and either the watch hours or the Shorts views. Watch hours counted here are long-form and live only: time watched in the Shorts feed does not count. A year of the daily figure in the last column is what the 365-day total becomes. YouTube Studio's Earn page holds the official count.
 
@@ -178,7 +178,7 @@ Of 5,184 plays across the 39 most-viewed videos, **1,970 were engaged views** â€
 | [jhOlEJvNg-0](https://youtu.be/jhOlEJvNg-0) | 126 | 47 | 0:54 (98.8%) |
 | [fsnBaSiXhHY](https://youtu.be/fsnBaSiXhHY) | 123 | 59 | 0:37 (69.5%) |
 
-Thumbnails, 2026-10-15 to 2026-12-03 (47 days of YouTube's daily reach files): shown 21,639 times, clicked 265 times, a click rate of 1.2%.
+Thumbnails, 2026-10-15 to 2026-12-03 (47 days of YouTube's daily reach files): shown 21,613 times, clicked 265 times, a click rate of 1.2%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -205,10 +205,10 @@ Videos by times shown (up to 25):
 | [Rest for the Mind at Midnight: Psalm 119:55 / The Secret Place](https://youtu.be/4EE5JSVJeCY) | 174 | 2 | 1.1% |
 | [Say This Matthew 6:34 Prayer Before You Sleep / The Secret Place #Shoâ€¦](https://youtu.be/EiF_FNNAhCU) | 169 | 1 | 0.59% |
 | [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 168 | 0 | 0% |
-| [pbpPdG7_DQk](https://youtu.be/pbpPdG7_DQk) | 167 | 3 | 1.8% |
 | [Surrendering the Weight of This Day: Psalm 141:2 / The Secret Place](https://youtu.be/txHWEggQ_XY) | 167 | 2 | 1.2% |
 | [Under the Shadow of His Wings: Psalm 36:7 / The Secret Place](https://youtu.be/EtCssATiyHE) | 157 | 4 | 2.5% |
 | [When Your Soul Refuses Comfort: Psalm 77:6 / The Secret Place](https://youtu.be/iloryqdQ3NY) | 156 | 6 | 3.9% |
+| [pbpPdG7_DQk](https://youtu.be/pbpPdG7_DQk) | 153 | 3 | 2% |
 | [Say This Psalm 37:7 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/5ekShDmycic) | 143 | 1 | 0.7% |
 
 ## What each channel is trying in its titles
