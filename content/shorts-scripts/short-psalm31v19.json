@@ -1,0 +1,314 @@
+{
+  "key": "short-psalm31v19",
+  "channel": "secret-place",
+  "psalm": 31,
+  "title": [
+    "GOD HAS LAID UP",
+    "GOODNESS FOR YOU"
+  ],
+  "poster": [
+    "PSALM 31:19",
+    "BEDTIME PRAYER FOR",
+    "THE WEARY HEART",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm dark room night lantern glowing",
+    "quiet night sky mist over mountain lake",
+    "soft candlelight in quiet dimly lit room",
+    "peaceful starlit night sky over calm ocean",
+    "gentle pine forest moonlight night",
+    "tranquil night river reflection stars",
+    "cozy dark room window warm soft light"
+  ],
+  "scenes": [
+    {
+      "a": "Your heart is burdened",
+      "img": "short-psalm31v19-scene-01.jpg",
+      "kicker": "BURDENED HEART",
+      "sub": "TOMORROW'S TROUBLES IN THE DARK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "forgotten your faithful work",
+      "img": "short-psalm31v19-scene-02.jpg",
+      "kicker": "QUIET DARKNESS",
+      "sub": "GOD HAS NOT FORGOTTEN YOU",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture reminds us",
+      "img": "short-psalm31v19-scene-03.jpg",
+      "kicker": "PSALM 31:19",
+      "sub": "GOD'S STORED GOODNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Oh how great is thy goodness",
+      "img": "short-psalm31v19-scene-04.jpg",
+      "kicker": "GREAT IS THY GOODNESS",
+      "sub": "LAID UP FOR THEM THAT TRUST",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "remind this tired heart",
+      "img": "short-psalm31v19-scene-05.jpg",
+      "kicker": "HEAVENLY FATHER",
+      "sub": "HIDDEN GOODNESS PREPARED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "rest safely in your care",
+      "img": "short-psalm31v19-scene-06.jpg",
+      "kicker": "REST SAFELY",
+      "sub": "PREPARED FOR THE MORNING",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Your heart is burdened by tomorrow's troubles",
+      "img": "short-psalm31v19-scene-07.jpg",
+      "kicker": "PEACEFUL SLEEP",
+      "sub": "YOUR HEART IS BURDENED",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your heart is burdened by tomorrow's troubles."
+    ],
+    [
+      3,
+      9,
+      "In the quiet darkness of your room, you wonder if God has forgotten your faithful work."
+    ],
+    [
+      9,
+      13,
+      "Scripture reminds us in Psalm thirty-one, nineteen:"
+    ],
+    [
+      13,
+      27,
+      "Oh how great is thy goodness, which thou hast laid up for them that fear thee; which thou hast wrought for them that trust in thee before the sons of men!"
+    ],
+    [
+      27,
+      37,
+      "Heavenly Father, when fear whispers that our strength is spent, remind this tired heart of the hidden goodness prepared for those who place their hope in you."
+    ],
+    [
+      37,
+      44,
+      "You have already laid up what we need for the morning. We rest safely in your care."
+    ],
+    [
+      44,
+      49,
+      "Amen. Your heart is burdened by tomorrow's troubles."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR HEART IS BURDENED",
+        "BY TOMORROW'S TROUBLES"
+      ],
+      [
+        "BURDENED",
+        "TROUBLES"
+      ],
+      "PSALM 31:19"
+    ],
+    [
+      3,
+      9,
+      [
+        "IN THE QUIET DARKNESS",
+        "YOU WONDER IF GOD HAS FORGOTTEN",
+        "YOUR FAITHFUL WORK"
+      ],
+      [
+        "DARKNESS",
+        "FAITHFUL"
+      ],
+      "PSALM 31:19"
+    ],
+    [
+      9,
+      13,
+      [
+        "SCRIPTURE REMINDS US",
+        "IN PSALM THIRTY-ONE"
+      ],
+      [
+        "SCRIPTURE",
+        "PSALM"
+      ],
+      "PSALM 31:19"
+    ],
+    [
+      13,
+      27,
+      [
+        "OH HOW GREAT IS THY GOODNESS",
+        "LAID UP FOR THEM THAT FEAR THEE",
+        "WROUGHT FOR THEM THAT TRUST"
+      ],
+      [
+        "GOODNESS",
+        "TRUST"
+      ],
+      "PSALM 31:19"
+    ],
+    [
+      27,
+      37,
+      [
+        "WHEN FEAR WHISPERS",
+        "REMIND THIS TIRED HEART",
+        "OF YOUR HIDDEN GOODNESS"
+      ],
+      [
+        "REMIND",
+        "GOODNESS"
+      ],
+      "PSALM 31:19"
+    ],
+    [
+      37,
+      44,
+      [
+        "YOU HAVE ALREADY LAID UP",
+        "WHAT WE NEED FOR THE MORNING"
+      ],
+      [
+        "LAID UP",
+        "MORNING"
+      ],
+      "PSALM 31:19"
+    ],
+    [
+      44,
+      49,
+      [
+        "AMEN",
+        "YOUR HEART IS BURDENED",
+        "BY TOMORROW'S TROUBLES"
+      ],
+      [
+        "AMEN",
+        "BURDENED"
+      ],
+      "PSALM 31:19"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your heart is burdened",
+      "kind": "phrase",
+      "words": [
+        "BURDENED",
+        "TROUBLES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "forgotten your faithful work",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "WORK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture reminds us",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "REMINDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Oh how great is thy goodness",
+      "kind": "phrase",
+      "words": [
+        "GREAT",
+        "GOODNESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "remind this tired heart",
+      "kind": "phrase",
+      "words": [
+        "TIRED",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "rest safely in your care",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "SAFELY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your heart is burdened by tomorrow's troubles",
+      "kind": "phrase",
+      "words": [
+        "BURDENED",
+        "TROUBLES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 31:19"
+}
