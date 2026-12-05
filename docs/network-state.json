@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:26:23Z",
+  "generated_at": "2026-12-05T11:01:13Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1241,
+    "published_total": 1242,
     "published_longform": 393,
-    "published_shorts": 848,
-    "public_total": 1239,
+    "published_shorts": 849,
+    "public_total": 1240,
     "queued_longform": 166,
-    "queued_shorts": 86,
+    "queued_shorts": 85,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -139,7 +139,7 @@
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 9,
+            "videos": 8,
             "top_scripture": "Psalm 17"
           },
           {
@@ -396,7 +396,7 @@
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 14,
+            "videos": 15,
             "top_scripture": "Revelation 21"
           },
           {
@@ -406,7 +406,7 @@
           },
           {
             "theme": "midday_strength_endurance",
-            "videos": 2,
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -460,11 +460,11 @@
         "available": true,
         "as_of": "2026-12-05",
         "measured_longform_videos": 0,
-        "total_longform_videos": 20,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 20,
+            "videos": 19,
             "top_scripture": ""
           }
         ]
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 111,
+        "published_total": 112,
         "published_longform": 36,
-        "published_shorts": 75,
+        "published_shorts": 76,
         "thumbnail_pending": 0,
-        "public_total": 111,
+        "public_total": 112,
         "queued_longform": 15,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0639",
-        "title": "Peace When Anxiety Surrounds You: Psalm 56:3-4 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "DiJsdLfLE_w",
-        "watch_url": "https://youtu.be/DiJsdLfLE_w",
+        "id": "SHORT-SHIELD1PETER3V13",
+        "title": "Pray This 1 Peter 3:13-14 Prayer for Divine Protection | Neither Be Troubled #Shorts",
+        "format": "short",
+        "youtube_video_id": "fMUXBdUIw4U",
+        "watch_url": "https://www.youtube.com/shorts/fMUXBdUIw4U",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T02:41:05Z"
+        "published_at": "2026-12-05T10:59:54Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield1peter3v13",
-        "scripture": "1 Peter 3:13-14",
+        "short": "short-shield1samuel17v37",
+        "scripture": "1 Samuel 17:37",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD1PETER3V13",
+      "slug": "short-shield1peter3v13-protection-prayer",
+      "file": "short-shield1peter3v13-protection-prayer.md",
+      "title": "Pray This 1 Peter 3:13-14 Prayer for Divine Protection | Neither Be Troubled #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T10:59:54Z",
+      "youtube_video_id": "fMUXBdUIw4U",
+      "watch_url": "https://www.youtube.com/shorts/fMUXBdUIw4U",
+      "youtu_be_url": "https://youtu.be/fMUXBdUIw4U",
+      "shorts_url": "https://www.youtube.com/shorts/fMUXBdUIw4U",
+      "studio_url": "https://studio.youtube.com/video/fMUXBdUIw4U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fMUXBdUIw4U/hqdefault.jpg",
+      "thumb_text": "UNFAIR OPPOSITION \u00b7 GOD IS YOUR REFUGE",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 628
+    },
     {
       "id": "0731",
       "slug": "magnify-him-with-thanksgiving-psalm-69-30",
@@ -7659,7 +7683,7 @@
       "id": "0421",
       "slug": "power-and-peace-for-anxious-days-2-timothy-1-7-the-healing-balm",
       "file": "0421-power-and-peace-for-anxious-days-2-timothy-1-7-the-healing-balm.md",
-      "title": "Power and Peace For Anxious Days: 2 Timothy 1:7 | The Healing Balm",
+      "title": "Quiet Calm for an Anxious Mind: 2 Timothy 1:7 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -7683,7 +7707,7 @@
       "id": "0109",
       "slug": "grace-when-the-afternoon-gets-heavy-hebrews-4-16",
       "file": "0109-grace-when-the-afternoon-gets-heavy-hebrews-4-16.md",
-      "title": "Grace When the Afternoon Gets Heavy: Hebrews 4:16 | The Midday Watch",
+      "title": "Grace to Finish the Afternoon: Hebrews 4:16 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -7827,7 +7851,7 @@
       "id": "0620",
       "slug": "guarded-in-all-your-ways-psalm-91-11",
       "file": "0620-guarded-in-all-your-ways-psalm-91-11.md",
-      "title": "Guarded in All Your Ways: Psalm 91:11 | The Covenant Shield",
+      "title": "Angels Watching Over Every Step: Psalm 91:11 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -33354,17 +33378,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield1peter3v13",
-        "file": "0000-short-shield1peter3v13.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Peter 3:13-14",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shield1samuel17v37",
