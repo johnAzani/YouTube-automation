@@ -65,9 +65,16 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-05T16:05:59.999831+00:00",
-  "last_run_at": "2026-12-05T16:05:10+00:00",
+  "generated_at": "2026-12-05T16:27:56.451612+00:00",
+  "last_run_at": "2026-12-05T16:26:56+00:00",
   "on_time": [
+    {
+      "late_minutes": 64,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-05T16:18:23+00:00",
+      "slot": "2026-12-05T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 19,
       "name": "Weekly metrics snapshot",
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
