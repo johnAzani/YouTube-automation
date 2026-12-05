@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:18:38Z",
+  "generated_at": "2026-12-05T09:21:55Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1236,
+    "published_total": 1237,
     "published_longform": 391,
-    "published_shorts": 845,
-    "public_total": 1234,
+    "published_shorts": 846,
+    "public_total": 1235,
     "queued_longform": 168,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 106,
+        "published_total": 107,
         "published_longform": 30,
-        "published_shorts": 76,
+        "published_shorts": 77,
         "thumbnail_pending": 0,
-        "public_total": 106,
+        "public_total": 107,
         "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDJEREMIAH42V3",
-        "title": "Pray This Jeremiah 42:3 Prayer for God's Guidance | When You Cannot See The Way #Shorts",
+        "id": "SHORT-GUIDEDJOB38V36",
+        "title": "Pray This Job 38:36 Prayer for God's Guidance | When Decisions Feel Overwhelming #Shorts",
         "format": "short",
-        "youtube_video_id": "iy19CxXnV3c",
-        "watch_url": "https://www.youtube.com/shorts/iy19CxXnV3c",
+        "youtube_video_id": "DGPyexmYEiM",
+        "watch_url": "https://www.youtube.com/shorts/DGPyexmYEiM",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T01:50:11Z"
+        "published_at": "2026-12-05T09:20:43Z"
       },
       "next_queued_longform": {
         "id": "0830",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedjob38v36",
-        "scripture": "Job 38:36",
+        "short": "short-guidedjohn10v3",
+        "scripture": "John 10:3-5",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDJOB38V36",
+      "slug": "short-guidedjob38v36-guidance-prayer",
+      "file": "short-guidedjob38v36-guidance-prayer.md",
+      "title": "Pray This Job 38:36 Prayer for God's Guidance | When Decisions Feel Overwhelming #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T09:20:43Z",
+      "youtube_video_id": "DGPyexmYEiM",
+      "watch_url": "https://www.youtube.com/shorts/DGPyexmYEiM",
+      "youtu_be_url": "https://youtu.be/DGPyexmYEiM",
+      "shorts_url": "https://www.youtube.com/shorts/DGPyexmYEiM",
+      "studio_url": "https://studio.youtube.com/video/DGPyexmYEiM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DGPyexmYEiM/hqdefault.jpg",
+      "thumb_text": "JOB 38:36 \u00b7 INWARD WISDOM",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 637
+    },
     {
       "id": "SHORT-PROVISION2CHRONICLES1V12",
       "slug": "short-provision2chronicles1v12-stewardship-prayer",
@@ -32710,17 +32734,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedjob38v36",
-        "file": "0000-short-guidedjob38v36.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 38:36",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedjohn10v3",
