@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:43:04Z",
+  "generated_at": "2026-12-05T12:43:25Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1247,
+    "published_total": 1248,
     "published_longform": 395,
-    "published_shorts": 852,
-    "public_total": 1245,
+    "published_shorts": 853,
+    "public_total": 1246,
     "queued_longform": 164,
-    "queued_shorts": 97,
+    "queued_shorts": 96,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
+        "published_total": 146,
         "published_longform": 43,
-        "published_shorts": 102,
+        "published_shorts": 103,
         "thumbnail_pending": 1,
-        "public_total": 144,
+        "public_total": 145,
         "queued_longform": 24,
         "queued_other": 5,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-1THESSALONIANS5V23",
-        "title": "Say This 1 Thessalonians 5:23 Prayer Before You Sleep | When Your Heart Cannot Rest #Shorts",
+        "id": "SHORT-3JOHN1V14",
+        "title": "Say This 3 John 1:14 Prayer Before You Sleep | The Distance You Carry Tonight #Shorts",
         "format": "short",
-        "youtube_video_id": "oGH9GnU6VW8",
-        "watch_url": "https://www.youtube.com/shorts/oGH9GnU6VW8",
+        "youtube_video_id": "Xb3vGFMg8oo",
+        "watch_url": "https://www.youtube.com/shorts/Xb3vGFMg8oo",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T09:08:58Z"
+        "published_at": "2026-12-05T12:42:08Z"
       },
       "next_queued_longform": {
         "id": "0128",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-3john1v14",
-        "scripture": "3 John 1:14",
+        "short": "short-acts2v26",
+        "scripture": "Acts 2:26",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-3JOHN1V14",
+      "slug": "short-3john1v14-pre-sleep-prayer",
+      "file": "short-3john1v14-pre-sleep-prayer.md",
+      "title": "Say This 3 John 1:14 Prayer Before You Sleep | The Distance You Carry Tonight #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T12:42:08Z",
+      "youtube_video_id": "Xb3vGFMg8oo",
+      "watch_url": "https://www.youtube.com/shorts/Xb3vGFMg8oo",
+      "youtu_be_url": "https://youtu.be/Xb3vGFMg8oo",
+      "shorts_url": "https://www.youtube.com/shorts/Xb3vGFMg8oo",
+      "studio_url": "https://studio.youtube.com/video/Xb3vGFMg8oo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Xb3vGFMg8oo/hqdefault.jpg",
+      "thumb_text": "A BEDTIME PRAYER \u00b7 FOR LONGING",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 634
+    },
     {
       "id": "SHORT-MIDDAY2CHRONICLES24V13",
       "slug": "short-midday2chronicles24v13-midday-prayer",
@@ -32736,17 +32760,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-3john1v14",
-        "file": "0000-short-3john1v14.yml",
-        "companion_longform_id": "",
-        "scripture": "3 John 1:14",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-acts2v26",
         "file": "0000-short-acts2v26.yml",
