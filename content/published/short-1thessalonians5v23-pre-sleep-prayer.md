@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["PRESERVED IN", "HIS PEACE", "BEDTIME PRAYER", "1 THESSALONIANS 5:23"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Tonight your heart still tries to fix everything. As you lay in the dark, let your hands unclamp and rest. Listen to the word of God in 1 Thessalonians 5:23: And the very God of peace sanctify you wholly; and I pray God your whole spirit and soul and body be preserved blameless unto the coming of our Lord Jesus Christ. Lord, we bring You the restless thoughts that keep us awake. Sanctify our spirit, soul, and body with Your quiet presence tonight. Keep us blameless and guarded in Your safe keeping as we sleep. Amen. Tonight your heart still tries to fix everything.

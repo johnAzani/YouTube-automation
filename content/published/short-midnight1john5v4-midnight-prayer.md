@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "VICTORY IN PRAYER", "1 JOHN 5:4", "FAITH OVERCOMES ALL"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-12T16:05:59Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The heavy weight of tonight feels overwhelming. You sit in the quiet room, wondering how to overcome what stands against you right now. Hear the word of God in First John chapter five verse four. For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith. Heavenly Father, at this midnight watch, we bring every crushing strain into your holy presence. Give us strength to trust your unshakeable promises, so that living faith quietens every fear tonight. We rest secure in your victory tonight, knowing the heavy weight of tonight feels overwhelming.

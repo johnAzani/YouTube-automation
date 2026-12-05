@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["A BEDTIME PRAYER", "FOR LONGING", "AND PEACE", "3 JOHN 1:14"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Someone you love feels far away tonight. Distance can make the heart quiet and heavy. In Third John chapter one, verse fourteen, scripture says, But I trust I shall shortly see thee, and we shall speak face to face. Peace be to thee. Our friends salute thee. Greet the friends by name. Lord, cover every distance between us with your quiet peace. Ease the worry of separation and hold our loved ones in your care. Rest their spirits and quiet our minds as we sleep tonight. Bring us safely to tomorrow to speak face to face again. Amen. Someone you love feels far away tonight.
