@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:04:41Z",
+  "generated_at": "2026-12-05T16:04:52Z",
   "monitor_generated_at": "2026-12-05T08:04:38.766087+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1255,
-    "published_longform": 396,
+    "published_total": 1256,
+    "published_longform": 397,
     "published_shorts": 859,
-    "public_total": 1253,
-    "queued_longform": 163,
+    "public_total": 1254,
+    "queued_longform": 162,
     "queued_shorts": 90,
     "automations_ok": 13,
     "automations_total": 15,
@@ -169,28 +169,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 132,
-        "published_longform": 45,
+        "published_total": 133,
+        "published_longform": 46,
         "published_shorts": 87,
         "thumbnail_pending": 0,
-        "public_total": 132,
-        "queued_longform": 12,
+        "public_total": 133,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY2CHRONICLES24V13",
-        "title": "Say This 2 Chronicles 24:13 Prayer for Strength at Noon | Strength To Rebuild #Shorts",
-        "format": "short",
-        "youtube_video_id": "Zna2Hy_nenI",
-        "watch_url": "https://www.youtube.com/shorts/Zna2Hy_nenI",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T12:41:43Z"
-      },
-      "next_queued_longform": {
         "id": "0957",
         "title": "Strength for the Midday Mountain: Joshua 14:11-12 | The Midday Watch",
-        "words": 910,
+        "format": "longform",
+        "youtube_video_id": "7uM_ZdwoyPQ",
+        "watch_url": "https://youtu.be/7uM_ZdwoyPQ",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T16:03:32Z"
+      },
+      "next_queued_longform": {
+        "id": "0958",
+        "title": "When Words Slip and Sting: Psalm 141:3 | The Midday Watch",
+        "words": 833,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0957",
+      "slug": "strength-for-the-midday-mountain-joshua-14-11-12",
+      "file": "0957-strength-for-the-midday-mountain-joshua-14-11-12.md",
+      "title": "Strength for the Midday Mountain: Joshua 14:11-12 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T16:03:32Z",
+      "youtube_video_id": "7uM_ZdwoyPQ",
+      "watch_url": "https://youtu.be/7uM_ZdwoyPQ",
+      "youtu_be_url": "https://youtu.be/7uM_ZdwoyPQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7uM_ZdwoyPQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7uM_ZdwoyPQ/hqdefault.jpg",
+      "thumb_text": "GIVE ME THIS MOUNTAIN",
+      "thumbnail_pending": false,
+      "duration_label": "5m 47s",
+      "words": 910
+    },
     {
       "id": "0338",
       "slug": "god-saves-my-children-isaiah-49-25",
@@ -32158,19 +32182,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1332
-      },
-      {
-        "id": "0957",
-        "slug": "strength-for-the-midday-mountain-joshua-14-11-12",
-        "file": "0957-strength-for-the-midday-mountain-joshua-14-11-12.md",
-        "title": "Strength for the Midday Mountain: Joshua 14:11-12 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 910
       },
       {
         "id": "0958",
