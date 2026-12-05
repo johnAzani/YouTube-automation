@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "ACTS 16:9", "A PRAYER FOR DIRECTION TONIGHT", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-12T18:12:36Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That quiet call keeping you awake tonight will not be ignored. In Acts 16 verse 9 we read: And a vision appeared to Paul in the night; There stood a man of Macedonia, and prayed him, saying, Come over into Macedonia, and help us. Lord, when an unseen need cries out in the dark, give us courage to respond. Open paths where we see only closed doors. Send clear direction to every weary heart searching in quiet hours. Lead us across every divide to serve your holy purpose in peace. Strengthen those who stand watch right now. Amen. Hear that quiet call keeping you awake tonight.

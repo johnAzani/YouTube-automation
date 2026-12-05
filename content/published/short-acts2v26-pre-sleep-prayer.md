@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["ACTS 2:26", "REST IN HOPE", "BEDTIME PRAYER", "THE SECRET PLACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Heavy thoughts still linger in your quiet room. You lay down weary, waiting for peace to calm your restless heart. God's word promises, Therefore did my heart rejoice, and my tongue was glad; moreover also my flesh shall rest in hope: Lord, ease the quiet ache carried into this dark hour. Quiet every anxious thought and let weary muscles soften in your presence. Give this tired mind total stillness, knowing tomorrow remains safe within your hands. Fill this room with steady hope so true sleep can come at last. Amen. Heavy thoughts still linger in your quiet room.
