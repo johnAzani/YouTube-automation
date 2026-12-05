@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:20:08Z",
+  "generated_at": "2026-12-05T22:51:57Z",
   "monitor_generated_at": "2026-12-05T18:46:49.501312+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1268,
-    "published_longform": 397,
-    "published_shorts": 871,
-    "public_total": 1266,
-    "queued_longform": 162,
-    "queued_shorts": 78,
+    "published_total": 1270,
+    "published_longform": 398,
+    "published_shorts": 872,
+    "public_total": 1268,
+    "queued_longform": 161,
+    "queued_shorts": 77,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,33 +358,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 120,
-        "published_longform": 38,
-        "published_shorts": 82,
+        "published_total": 122,
+        "published_longform": 39,
+        "published_shorts": 83,
         "thumbnail_pending": 0,
-        "public_total": 120,
-        "queued_longform": 10,
+        "public_total": 122,
+        "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMATTHEW15V30",
-        "title": "Pray This Matthew 15:30-31 Healing Prayer for Peace & Strength | Your Body #Shorts",
-        "format": "short",
-        "youtube_video_id": "MnUpJJ6tM_U",
-        "watch_url": "https://www.youtube.com/shorts/MnUpJJ6tM_U",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T16:13:59Z"
-      },
-      "next_queued_longform": {
         "id": "0438",
         "title": "When Tears Flow and Strength Gives Way: Psalm 116:8-9",
-        "words": 1732,
+        "format": "longform",
+        "youtube_video_id": "B0-w2uV8m9E",
+        "watch_url": "https://youtu.be/B0-w2uV8m9E",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T22:50:51Z"
+      },
+      "next_queued_longform": {
+        "id": "0439",
+        "title": "Tender Comfort in Deep Sorrow: Isaiah 66:13 | The Healing Balm",
+        "words": 1231,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingphilippians2v27",
-        "scripture": "Philippians 2:27",
+        "short": "short-healingpsalm102v1",
+        "scripture": "Psalm 102:1-5",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0438",
+      "slug": "when-tears-flow-and-strength-gives-way-psalm-116-8-9",
+      "file": "0438-when-tears-flow-and-strength-gives-way-psalm-116-8-9.md",
+      "title": "When Tears Flow and Strength Gives Way: Psalm 116:8-9",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T22:50:51Z",
+      "youtube_video_id": "B0-w2uV8m9E",
+      "watch_url": "https://youtu.be/B0-w2uV8m9E",
+      "youtu_be_url": "https://youtu.be/B0-w2uV8m9E",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/B0-w2uV8m9E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/B0-w2uV8m9E/hqdefault.jpg",
+      "thumb_text": "EYES FROM TEARS",
+      "thumbnail_pending": false,
+      "duration_label": "11m 06s",
+      "words": 1732
+    },
+    {
       "id": "SHORT-GUIDEDJOHN14V26",
       "slug": "short-guidedjohn14v26-guidance-prayer",
       "file": "short-guidedjohn14v26-guidance-prayer.md",
@@ -766,6 +790,30 @@
       "thumbnail_pending": false,
       "duration_label": "40s",
       "words": 617
+    },
+    {
+      "id": "SHORT-HEALINGPHILIPPIANS2V27",
+      "slug": "short-healingphilippians2v27-restoration-prayer",
+      "file": "short-healingphilippians2v27-restoration-prayer.md",
+      "title": "Pray This Philippians 2:27 Healing Prayer for Peace & Strength | Sorrow Upon Sorrow #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T22:08:01Z",
+      "youtube_video_id": "7hkiXC3quwU",
+      "watch_url": "https://www.youtube.com/shorts/7hkiXC3quwU",
+      "youtu_be_url": "https://youtu.be/7hkiXC3quwU",
+      "shorts_url": "https://www.youtube.com/shorts/7hkiXC3quwU",
+      "studio_url": "https://studio.youtube.com/video/7hkiXC3quwU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7hkiXC3quwU/hqdefault.jpg",
+      "thumb_text": "PRAYER FOR HEALING \u00b7 PHILIPPIANS 2:27",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 652
     },
     {
       "id": "SHORT-MORNINGGENESIS21V14",
@@ -31536,19 +31584,6 @@
         "words": 1487
       },
       {
-        "id": "0438",
-        "slug": "when-tears-flow-and-strength-gives-way-psalm-116-8-9",
-        "file": "0438-when-tears-flow-and-strength-gives-way-psalm-116-8-9.md",
-        "title": "When Tears Flow and Strength Gives Way: Psalm 116:8-9",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1732
-      },
-      {
         "id": "0439",
         "slug": "tender-comfort-in-deep-sorrow-isaiah-66-13",
         "file": "0439-tender-comfort-in-deep-sorrow-isaiah-66-13.md",
@@ -33433,17 +33468,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingphilippians2v27",
-        "file": "0000-short-healingphilippians2v27.yml",
-        "companion_longform_id": "",
-        "scripture": "Philippians 2:27",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm102v1",

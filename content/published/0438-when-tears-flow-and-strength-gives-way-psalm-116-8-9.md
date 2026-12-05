@@ -2,7 +2,7 @@
 id: 0438
 title: 'When Tears Flow and Strength Gives Way: Psalm 116:8-9'
 slug: when-tears-flow-and-strength-gives-way-psalm-116-8-9
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -72,6 +72,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-05"
+published_at: "2026-12-05T22:50:51Z"
+youtube_video_id: "B0-w2uV8m9E"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 665.85
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
