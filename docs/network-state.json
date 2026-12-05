@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:13:26Z",
+  "generated_at": "2026-12-05T22:20:08Z",
   "monitor_generated_at": "2026-12-05T18:46:49.501312+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1267,
+    "published_total": 1268,
     "published_longform": 397,
-    "published_shorts": 870,
-    "public_total": 1265,
+    "published_shorts": 871,
+    "public_total": 1266,
     "queued_longform": 162,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 109,
+        "published_total": 110,
         "published_longform": 31,
-        "published_shorts": 78,
+        "published_shorts": 79,
         "thumbnail_pending": 0,
-        "public_total": 109,
+        "public_total": 110,
         "queued_longform": 21,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDJOHN10V3",
-        "title": "Pray This John 10:3-5 Prayer for God's Guidance | Surrounded By Noise #Shorts",
+        "id": "SHORT-GUIDEDJOHN14V26",
+        "title": "Pray This John 14:26 Prayer for God's Guidance | When Replaying What Was Said #Shorts",
         "format": "short",
-        "youtube_video_id": "3AjWdBr5LPs",
-        "watch_url": "https://www.youtube.com/shorts/3AjWdBr5LPs",
+        "youtube_video_id": "RCRG3AbTxEs",
+        "watch_url": "https://www.youtube.com/shorts/RCRG3AbTxEs",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T15:55:38Z"
+        "published_at": "2026-12-05T22:18:34Z"
       },
       "next_queued_longform": {
         "id": "0831",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedjohn14v26",
-        "scripture": "John 14:26",
+        "short": "short-guidedproverbs14v8",
+        "scripture": "Proverbs 14:8",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDJOHN14V26",
+      "slug": "short-guidedjohn14v26-guidance-prayer",
+      "file": "short-guidedjohn14v26-guidance-prayer.md",
+      "title": "Pray This John 14:26 Prayer for God's Guidance | When Replaying What Was Said #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T22:18:34Z",
+      "youtube_video_id": "RCRG3AbTxEs",
+      "watch_url": "https://www.youtube.com/shorts/RCRG3AbTxEs",
+      "youtu_be_url": "https://youtu.be/RCRG3AbTxEs",
+      "shorts_url": "https://www.youtube.com/shorts/RCRG3AbTxEs",
+      "studio_url": "https://studio.youtube.com/video/RCRG3AbTxEs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/RCRG3AbTxEs/hqdefault.jpg",
+      "thumb_text": "WHEN YOU CANNOT \u00b7 REMEMBER",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 648
+    },
     {
       "id": "SHORT-PROVISIONEPHESIANS4V28",
       "slug": "short-provisionephesians4v28-stewardship-prayer",
@@ -33332,17 +33356,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedjohn14v26",
-        "file": "0000-short-guidedjohn14v26.yml",
-        "companion_longform_id": "",
-        "scripture": "John 14:26",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs14v8",
