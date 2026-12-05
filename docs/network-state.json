@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:37:33Z",
+  "generated_at": "2026-12-05T01:43:17Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1222,
+    "published_total": 1223,
     "published_longform": 388,
-    "published_shorts": 834,
-    "public_total": 1220,
+    "published_shorts": 835,
+    "public_total": 1221,
     "queued_longform": 171,
-    "queued_shorts": 39,
+    "queued_shorts": 38,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 116,
+        "published_total": 117,
         "published_longform": 38,
-        "published_shorts": 78,
+        "published_shorts": 79,
         "thumbnail_pending": 0,
-        "public_total": 116,
+        "public_total": 117,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "0437",
-        "title": "When Your Spirit Is Bruised and Worn: Ezekiel 34:16 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "X8W1Gq_AsA0",
-        "watch_url": "https://youtu.be/X8W1Gq_AsA0",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:55:57Z"
+        "id": "SHORT-HEALINGMATTHEW14V34",
+        "title": "Pray This Matthew 14:34-36 Healing Prayer for Peace & Strength | Faith In His Presence #Shorts",
+        "format": "short",
+        "youtube_video_id": "UrAymUHnzxQ",
+        "watch_url": "https://www.youtube.com/shorts/UrAymUHnzxQ",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T01:42:05Z"
       },
       "next_queued_longform": {
         "id": "0438",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmatthew14v34",
-        "scripture": "Matthew 14:34-36",
+        "short": "short-healingmatthew15v30",
+        "scripture": "Matthew 15:30-31",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGMATTHEW14V34",
+      "slug": "short-healingmatthew14v34-restoration-prayer",
+      "file": "short-healingmatthew14v34-restoration-prayer.md",
+      "title": "Pray This Matthew 14:34-36 Healing Prayer for Peace & Strength | Faith In His Presence #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:42:05Z",
+      "youtube_video_id": "UrAymUHnzxQ",
+      "watch_url": "https://www.youtube.com/shorts/UrAymUHnzxQ",
+      "youtu_be_url": "https://youtu.be/UrAymUHnzxQ",
+      "shorts_url": "https://www.youtube.com/shorts/UrAymUHnzxQ",
+      "studio_url": "https://studio.youtube.com/video/UrAymUHnzxQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UrAymUHnzxQ/hqdefault.jpg",
+      "thumb_text": "A QUIET NEED \u00b7 THE HEM OF HIS",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 658
+    },
     {
       "id": "SHORT-ISAIAH52V12",
       "slug": "short-isaiah52v12-pre-sleep-prayer",
@@ -32314,17 +32338,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmatthew14v34",
-        "file": "0000-short-healingmatthew14v34.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 14:34-36",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmatthew15v30",
