@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:10:20Z",
+  "generated_at": "2026-12-05T22:12:10Z",
   "monitor_generated_at": "2026-12-05T18:46:49.501312+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1265,
+    "published_total": 1266,
     "published_longform": 397,
-    "published_shorts": 868,
-    "public_total": 1263,
+    "published_shorts": 869,
+    "public_total": 1264,
     "queued_longform": 162,
-    "queued_shorts": 81,
+    "queued_shorts": 80,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 113,
+        "published_total": 114,
         "published_longform": 32,
-        "published_shorts": 81,
-        "thumbnail_pending": 113,
-        "public_total": 113,
+        "published_shorts": 82,
+        "thumbnail_pending": 114,
+        "public_total": 114,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENISAIAH63V7",
-        "title": "Pray This Isaiah 63:7 Prayer of Thanksgiving | When Restless Thoughts Return #Shorts",
+        "id": "SHORT-GARDENJONAH2V9",
+        "title": "Pray This Jonah 2:9 Prayer of Thanksgiving | The Doubt Lingering Still #Shorts",
         "format": "short",
-        "youtube_video_id": "8XZVkkERvzY",
-        "watch_url": "https://www.youtube.com/shorts/8XZVkkERvzY",
+        "youtube_video_id": "J2upcg1gErA",
+        "watch_url": "https://www.youtube.com/shorts/J2upcg1gErA",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T15:50:20Z"
+        "published_at": "2026-12-05T22:10:55Z"
       },
       "next_queued_longform": {
         "id": "0732",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenjonah2v9",
-        "scripture": "Jonah 2:9",
+        "short": "short-gardenpsalm105v1",
+        "scripture": "Psalm 105:1-5",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENJONAH2V9",
+      "slug": "short-gardenjonah2v9-thanksgiving-prayer",
+      "file": "short-gardenjonah2v9-thanksgiving-prayer.md",
+      "title": "Pray This Jonah 2:9 Prayer of Thanksgiving | The Doubt Lingering Still #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T22:10:55Z",
+      "youtube_video_id": "J2upcg1gErA",
+      "watch_url": "https://www.youtube.com/shorts/J2upcg1gErA",
+      "youtu_be_url": "https://youtu.be/J2upcg1gErA",
+      "shorts_url": "https://www.youtube.com/shorts/J2upcg1gErA",
+      "studio_url": "https://studio.youtube.com/video/J2upcg1gErA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/J2upcg1gErA/hqdefault.jpg",
+      "thumb_text": "THE VOICE OF \u00b7 THANKSGIVING",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 650
+    },
     {
       "id": "SHORT-SHIELD2CHRONICLES32V11",
       "slug": "short-shield2chronicles32v11-protection-prayer",
@@ -33207,17 +33231,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenjonah2v9",
-        "file": "0000-short-gardenjonah2v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Jonah 2:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm105v1",
