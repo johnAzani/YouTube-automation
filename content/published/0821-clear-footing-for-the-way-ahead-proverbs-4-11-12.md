@@ -1,6 +1,6 @@
 ---
 id: 0821
-title: 'Clear Footing for the Way Ahead: Proverbs 4:11-12 | The Guided Path'
+title: "Sure Footing for the Road Ahead: Proverbs 4:11-12 | The Guided Path"
 slug: clear-footing-for-the-way-ahead-proverbs-4-11-12
 status: published
 channel: prayer10
@@ -81,13 +81,16 @@ originality:
 published_on: "2026-11-28"
 published_at: "2026-11-28T13:33:44Z"
 youtube_video_id: "db34RynQvkY"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 543.1
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+title_before: "Clear Footing for the Way Ahead: Proverbs 4:11-12 | The Guided Path"
+retitled_at: "2026-12-05"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
