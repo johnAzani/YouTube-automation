@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:45:54Z",
+  "generated_at": "2026-12-05T01:51:29Z",
   "monitor_generated_at": "2026-12-04T23:04:50.591712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1224,
+    "published_total": 1225,
     "published_longform": 388,
-    "published_shorts": 836,
-    "public_total": 1222,
+    "published_shorts": 837,
+    "public_total": 1223,
     "queued_longform": 171,
-    "queued_shorts": 37,
+    "queued_shorts": 36,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 105,
+        "published_total": 106,
         "published_longform": 30,
-        "published_shorts": 75,
+        "published_shorts": 76,
         "thumbnail_pending": 0,
-        "public_total": 105,
+        "public_total": 106,
         "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDISAIAH2V3",
-        "title": "Pray This Isaiah 2:3 Prayer for God's Guidance | Wisdom For Every Step #Shorts",
+        "id": "SHORT-GUIDEDJEREMIAH42V3",
+        "title": "Pray This Jeremiah 42:3 Prayer for God's Guidance | When You Cannot See The Way #Shorts",
         "format": "short",
-        "youtube_video_id": "dE9jmH_hI3g",
-        "watch_url": "https://www.youtube.com/shorts/dE9jmH_hI3g",
-        "published_on": "2026-12-04",
-        "published_at": "2026-12-04T22:23:00Z"
+        "youtube_video_id": "iy19CxXnV3c",
+        "watch_url": "https://www.youtube.com/shorts/iy19CxXnV3c",
+        "published_on": "2026-12-05",
+        "published_at": "2026-12-05T01:50:11Z"
       },
       "next_queued_longform": {
         "id": "0830",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedjeremiah42v3",
-        "scripture": "Jeremiah 42:3",
+        "short": "short-guidedjob38v36",
+        "scripture": "Job 38:36",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDJEREMIAH42V3",
+      "slug": "short-guidedjeremiah42v3-guidance-prayer",
+      "file": "short-guidedjeremiah42v3-guidance-prayer.md",
+      "title": "Pray This Jeremiah 42:3 Prayer for God's Guidance | When You Cannot See The Way #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T01:50:11Z",
+      "youtube_video_id": "iy19CxXnV3c",
+      "watch_url": "https://www.youtube.com/shorts/iy19CxXnV3c",
+      "youtu_be_url": "https://youtu.be/iy19CxXnV3c",
+      "shorts_url": "https://www.youtube.com/shorts/iy19CxXnV3c",
+      "studio_url": "https://studio.youtube.com/video/iy19CxXnV3c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iy19CxXnV3c/hqdefault.jpg",
+      "thumb_text": "JEREMIAH 42:3 \u00b7 SEEKING GOD'S",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 647
+    },
     {
       "id": "SHORT-PROVISIONDEUTERONOMY8V10",
       "slug": "short-provisiondeuteronomy8v10-stewardship-prayer",
@@ -32318,17 +32342,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedjeremiah42v3",
-        "file": "0000-short-guidedjeremiah42v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 42:3",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedjob38v36",
