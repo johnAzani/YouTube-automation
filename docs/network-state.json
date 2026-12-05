@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T03:01:51Z",
-  "monitor_generated_at": "2026-12-05T03:00:25.535792+00:00",
+  "generated_at": "2026-12-05T07:14:06Z",
+  "monitor_generated_at": "2026-12-05T07:12:14.583192+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
     "paid_tiers": 0,
@@ -14,9 +14,9 @@
     "public_total": 1228,
     "queued_longform": 168,
     "queued_shorts": 34,
-    "automations_ok": 12,
+    "automations_ok": 13,
     "automations_total": 15,
-    "network_healthy": false
+    "network_healthy": true
   },
   "channels": [
     {
@@ -65,23 +65,23 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 0,
         "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 8,
-            "top_scripture": ""
-          },
-          {
-            "theme": "anxiety_peace",
-            "videos": 2,
+            "videos": 9,
             "top_scripture": ""
           },
           {
             "theme": "protection",
             "videos": 2,
+            "top_scripture": ""
+          },
+          {
+            "theme": "daily_guidance_wisdom",
+            "videos": 3,
             "top_scripture": ""
           }
         ]
@@ -133,22 +133,22 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
-        "measured_longform_videos": 1,
-        "total_longform_videos": 17,
+        "as_of": "2026-12-05",
+        "measured_longform_videos": 2,
+        "total_longform_videos": 16,
         "top_themes": [
-          {
-            "theme": "daily_guidance_wisdom",
-            "videos": 6,
-            "top_scripture": "James 1"
-          },
           {
             "theme": "morning_mercy_renewal",
             "videos": 9,
-            "top_scripture": ""
+            "top_scripture": "Psalm 17"
           },
           {
-            "theme": "protection",
+            "theme": "daily_guidance_wisdom",
+            "videos": 4,
+            "top_scripture": "James 1"
+          },
+          {
+            "theme": "light_courage",
             "videos": 1,
             "top_scripture": ""
           }
@@ -201,7 +201,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 0,
         "total_longform_videos": 21,
         "top_themes": [
@@ -269,13 +269,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 0,
-        "total_longform_videos": 17,
+        "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 16,
+            "videos": 17,
             "top_scripture": ""
           },
           {
@@ -332,7 +332,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 0,
         "total_longform_videos": 18,
         "top_themes": [
@@ -390,7 +390,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 1,
         "total_longform_videos": 20,
         "top_themes": [
@@ -400,12 +400,12 @@
             "top_scripture": "Revelation 21"
           },
           {
-            "theme": "midday_strength_endurance",
+            "theme": "anxiety_peace",
             "videos": 2,
             "top_scripture": ""
           },
           {
-            "theme": "anxiety_peace",
+            "theme": "midday_strength_endurance",
             "videos": 2,
             "top_scripture": ""
           }
@@ -458,7 +458,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 0,
         "total_longform_videos": 20,
         "top_themes": [
@@ -516,13 +516,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 0,
-        "total_longform_videos": 20,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 14,
+            "videos": 13,
             "top_scripture": ""
           },
           {
@@ -531,8 +531,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "daily_guidance_wisdom",
-            "videos": 1,
+            "theme": "midday_strength_endurance",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -584,13 +584,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 15,
+            "videos": 16,
             "top_scripture": ""
           },
           {
@@ -647,7 +647,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-05",
         "measured_longform_videos": 0,
         "total_longform_videos": 16,
         "top_themes": [
@@ -7275,7 +7275,7 @@
       "id": "0227",
       "slug": "light-in-the-darkness-micah-7-7-8",
       "file": "0227-light-in-the-darkness-micah-7-7-8.md",
-      "title": "Light in the Darkness: Micah 7:7-8 | The Midnight Watch",
+      "title": "When Darkness Feels Overwhelming: Micah 7:7-8 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -7323,7 +7323,7 @@
       "id": "0117",
       "slug": "before-you-sleep-tonight-psalm-119-148",
       "file": "0117-before-you-sleep-tonight-psalm-119-148.md",
-      "title": "Before You Sleep Tonight: Psalm 119:148 | The Secret Place",
+      "title": "Awake in the Silent Hours of Night: Psalm 119:148 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -7491,7 +7491,7 @@
       "id": "0821",
       "slug": "clear-footing-for-the-way-ahead-proverbs-4-11-12",
       "file": "0821-clear-footing-for-the-way-ahead-proverbs-4-11-12.md",
-      "title": "Clear Footing for the Way Ahead: Proverbs 4:11-12 | The Guided Path",
+      "title": "Sure Footing for the Road Ahead: Proverbs 4:11-12 | The Guided Path",
       "channel": "prayer10",
       "channel_name": "The Guided Path",
       "channel_handle": "@TheGuidedPathPrayer",
@@ -7539,7 +7539,7 @@
       "id": "0108",
       "slug": "ceaseless-communion-through-every-hour",
       "file": "0108-ceaseless-communion-through-every-hour.md",
-      "title": "Ceaseless Communion Through Every Hour: 1 Thessalonians 5:16-18",
+      "title": "Finding Calm in a Busy Day: 1 Thessalonians 5:16-18 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -7827,7 +7827,7 @@
       "id": "0615",
       "slug": "protected-by-a-wall-of-fire-zechariah-2-5",
       "file": "0615-protected-by-a-wall-of-fire-zechariah-2-5.md",
-      "title": "Protected by a Wall of Fire: Zechariah 2:5 | The Covenant Shield",
+      "title": "Surrounded by a Wall of Fire: Zechariah 2:5 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -8115,7 +8115,7 @@
       "id": "0419",
       "slug": "strength-of-heart-when-flesh-and-spirit-fail-psalm-73-26",
       "file": "0419-strength-of-heart-when-flesh-and-spirit-fail-psalm-73-26.md",
-      "title": "Strength of Heart When Flesh and Spirit Fail: Psalm 73:26",
+      "title": "Failing Strength and a Heavy Heart: Psalm 73:26 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -32762,13 +32762,13 @@
       "name": "automation-health",
       "verdict": "SELF-REPORT",
       "severity": "info",
-      "detail": "its red runs are the verdicts below, not failures of it",
-      "last_conclusion": "",
-      "last_run": "2026-12-05T02:59:06+00:00",
+      "detail": "this is the check itself; its previous run ended failure 2.9h ago, which is its own verdict and not independent evidence",
+      "last_conclusion": "failure",
+      "last_run": "2026-12-05T04:16:17+00:00",
       "last_success": "2026-12-04T10:49:50+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
-      "failures_5": 4,
+      "failures_5": 5,
       "effect": "reports and files stalls"
     },
     {
@@ -32776,9 +32776,9 @@
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 22.3h ago",
-      "last_conclusion": "success",
-      "last_run": "2026-12-04T04:43:56+00:00",
+      "detail": "last success 26.5h ago",
+      "last_conclusion": "",
+      "last_run": "2026-12-05T07:12:13+00:00",
       "last_success": "2026-12-04T04:43:56+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -32790,7 +32790,7 @@
       "name": "Autonomous Comment Replies",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 1.2h ago",
+      "detail": "last success 5.4h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-05T01:46:47+00:00",
       "last_success": "2026-12-05T01:46:47+00:00",
@@ -32804,7 +32804,7 @@
       "name": "Autonomous Community Tab Automation",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 30.8h ago",
+      "detail": "last success 35.0h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-03T20:10:54+00:00",
       "last_success": "2026-12-03T20:10:54+00:00",
@@ -32818,9 +32818,9 @@
       "name": "Gemini Brain Autonomous Queue Replenishment",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 22.8h ago",
-      "last_conclusion": "success",
-      "last_run": "2026-12-04T04:14:43+00:00",
+      "detail": "last success 27.0h ago",
+      "last_conclusion": "",
+      "last_run": "2026-12-05T07:12:11+00:00",
       "last_success": "2026-12-04T04:14:43+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -32832,10 +32832,10 @@
       "name": "Growth autopilot",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 23.9h ago",
+      "detail": "last success 2.9h ago",
       "last_conclusion": "success",
-      "last_run": "2026-12-04T03:06:18+00:00",
-      "last_success": "2026-12-04T03:06:18+00:00",
+      "last_run": "2026-12-05T04:17:26+00:00",
+      "last_success": "2026-12-05T04:17:26+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -32846,9 +32846,9 @@
       "name": "Growth score (where the watch hours come from)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 21.5h ago",
-      "last_conclusion": "success",
-      "last_run": "2026-12-04T05:33:08+00:00",
+      "detail": "last success 25.7h ago",
+      "last_conclusion": "",
+      "last_run": "2026-12-05T07:12:14+00:00",
       "last_success": "2026-12-04T05:33:08+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -32860,7 +32860,7 @@
       "name": "Keepalive",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 109.0h ago",
+      "detail": "last success 113.2h ago",
       "last_conclusion": "success",
       "last_run": "2026-11-30T13:59:14+00:00",
       "last_success": "2026-11-30T13:59:14+00:00",
@@ -32874,10 +32874,10 @@
       "name": "Weekly metrics snapshot",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 1.7h ago",
-      "last_conclusion": "",
-      "last_run": "2026-12-05T02:59:06+00:00",
-      "last_success": "2026-12-05T01:19:19+00:00",
+      "detail": "last success 2.9h ago",
+      "last_conclusion": "success",
+      "last_run": "2026-12-05T04:16:17+00:00",
+      "last_success": "2026-12-05T04:16:17+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -32890,11 +32890,11 @@
       "severity": "info",
       "detail": "its red runs are the verdicts below, not failures of it",
       "last_conclusion": "",
-      "last_run": "2026-12-05T02:59:06+00:00",
+      "last_run": "2026-12-05T07:11:45+00:00",
       "last_success": "2026-12-04T10:58:53+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
-      "failures_5": 4,
+      "failures_5": 3,
       "effect": "this report"
     },
     {
@@ -32902,10 +32902,10 @@
       "name": "Produce video",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 1.2h ago",
+      "detail": "last success 2.9h ago",
       "last_conclusion": "success",
-      "last_run": "2026-12-05T01:45:57+00:00",
-      "last_success": "2026-12-05T01:45:57+00:00",
+      "last_run": "2026-12-05T04:15:52+00:00",
+      "last_success": "2026-12-05T04:15:52+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -32916,7 +32916,7 @@
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 20.6h ago",
+      "detail": "last success 24.8h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-04T06:21:55+00:00",
       "last_success": "2026-12-04T06:21:55+00:00",
@@ -32930,10 +32930,10 @@
       "name": "Scheduler supervisor",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 0.0h ago",
-      "last_conclusion": "success",
-      "last_run": "2026-12-05T02:59:06+00:00",
-      "last_success": "2026-12-05T02:59:06+00:00",
+      "detail": "last success 2.8h ago",
+      "last_conclusion": "",
+      "last_run": "2026-12-05T07:11:45+00:00",
+      "last_success": "2026-12-05T04:23:39+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -32942,11 +32942,11 @@
     {
       "workflow": "tests-on-main.yml",
       "name": "Tests on main (daily)",
-      "verdict": "FAILING",
-      "severity": "blocking",
-      "detail": "failed 16.2h ago and nothing was changed since; the next slot will fail the same way",
-      "last_conclusion": "failure",
-      "last_run": "2026-12-04T10:49:50+00:00",
+      "verdict": "OK",
+      "severity": "ok",
+      "detail": "last success 35.7h ago",
+      "last_conclusion": "",
+      "last_run": "2026-12-05T07:12:16+00:00",
       "last_success": "2026-12-03T19:31:12+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -32958,9 +32958,9 @@
       "name": "Thumbnail campaign (which concept earns the click)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 21.1h ago",
-      "last_conclusion": "success",
-      "last_run": "2026-12-04T05:51:40+00:00",
+      "detail": "last success 25.3h ago",
+      "last_conclusion": "",
+      "last_run": "2026-12-05T07:12:17+00:00",
       "last_success": "2026-12-04T05:51:40+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
