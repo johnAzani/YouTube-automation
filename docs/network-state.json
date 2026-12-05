@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:08:01Z",
+  "generated_at": "2026-12-05T16:14:37Z",
   "monitor_generated_at": "2026-12-05T16:06:24.501104+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1256,
+    "published_total": 1257,
     "published_longform": 397,
-    "published_shorts": 859,
-    "public_total": 1254,
+    "published_shorts": 860,
+    "public_total": 1255,
     "queued_longform": 162,
-    "queued_shorts": 90,
+    "queued_shorts": 89,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 146,
+        "published_total": 147,
         "published_longform": 43,
-        "published_shorts": 103,
+        "published_shorts": 104,
         "thumbnail_pending": 1,
-        "public_total": 145,
+        "public_total": 146,
         "queued_longform": 24,
         "queued_other": 5,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-3JOHN1V14",
-        "title": "Say This 3 John 1:14 Prayer Before You Sleep | The Distance You Carry Tonight #Shorts",
+        "id": "SHORT-ACTS2V26",
+        "title": "Say This Acts 2:26 Prayer Before You Sleep | Heavy Thoughts In The Dark #Shorts",
         "format": "short",
-        "youtube_video_id": "Xb3vGFMg8oo",
-        "watch_url": "https://www.youtube.com/shorts/Xb3vGFMg8oo",
+        "youtube_video_id": "PbEKgjBSaNs",
+        "watch_url": "https://www.youtube.com/shorts/PbEKgjBSaNs",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T12:42:08Z"
+        "published_at": "2026-12-05T16:13:07Z"
       },
       "next_queued_longform": {
         "id": "0128",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-acts2v26",
-        "scripture": "Acts 2:26",
+        "short": "short-isaiah4v6",
+        "scripture": "Isaiah 4:6",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-ACTS2V26",
+      "slug": "short-acts2v26-pre-sleep-prayer",
+      "file": "short-acts2v26-pre-sleep-prayer.md",
+      "title": "Say This Acts 2:26 Prayer Before You Sleep | Heavy Thoughts In The Dark #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T16:13:07Z",
+      "youtube_video_id": "PbEKgjBSaNs",
+      "watch_url": "https://www.youtube.com/shorts/PbEKgjBSaNs",
+      "youtu_be_url": "https://youtu.be/PbEKgjBSaNs",
+      "shorts_url": "https://www.youtube.com/shorts/PbEKgjBSaNs",
+      "studio_url": "https://studio.youtube.com/video/PbEKgjBSaNs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PbEKgjBSaNs/hqdefault.jpg",
+      "thumb_text": "ACTS 2:26 \u00b7 REST IN HOPE",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 628
+    },
     {
       "id": "0957",
       "slug": "strength-for-the-midday-mountain-joshua-14-11-12",
@@ -32926,17 +32950,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-acts2v26",
-        "file": "0000-short-acts2v26.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 2:26",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-familyisaiah49v22",
         "file": "0000-short-familyisaiah49v22.yml",
