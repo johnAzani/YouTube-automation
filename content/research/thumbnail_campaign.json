@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "concepts": [
     {
       "concept": "quiet",
@@ -20,7 +20,7 @@
     },
     {
       "concept": "hook",
-      "videos": 32,
+      "videos": 40,
       "impressions": 570,
       "clicks": 14,
       "click_rate_percent": 2.46,
@@ -30,7 +30,7 @@
   "leader": "hook",
   "leader_click_rate_percent": 2.46,
   "min_impressions": 300,
-  "videos_assigned": 117,
+  "videos_assigned": 125,
   "videos_in_reach": 15,
   "channels_with_reach": [
     "secret-place"
