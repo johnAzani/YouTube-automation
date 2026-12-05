@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:04:03Z",
+  "generated_at": "2026-12-05T22:10:20Z",
   "monitor_generated_at": "2026-12-05T18:46:49.501312+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1264,
+    "published_total": 1265,
     "published_longform": 397,
-    "published_shorts": 867,
-    "public_total": 1262,
+    "published_shorts": 868,
+    "public_total": 1263,
     "queued_longform": 162,
-    "queued_shorts": 82,
+    "queued_shorts": 81,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 113,
+        "published_total": 114,
         "published_longform": 36,
-        "published_shorts": 77,
+        "published_shorts": 78,
         "thumbnail_pending": 0,
-        "public_total": 113,
+        "public_total": 114,
         "queued_longform": 15,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1SAMUEL17V37",
-        "title": "Pray This 1 Samuel 17:37 Prayer for Divine Protection | Facing The Giant #Shorts",
+        "id": "SHORT-SHIELD2CHRONICLES32V11",
+        "title": "Pray This 2 Chronicles 32:11 Prayer for Divine Protection | A Refuge Unmovable #Shorts",
         "format": "short",
-        "youtube_video_id": "J7A4Ac2ms7s",
-        "watch_url": "https://www.youtube.com/shorts/J7A4Ac2ms7s",
+        "youtube_video_id": "fI4c3a9QeQM",
+        "watch_url": "https://www.youtube.com/shorts/fI4c3a9QeQM",
         "published_on": "2026-12-05",
-        "published_at": "2026-12-05T15:47:00Z"
+        "published_at": "2026-12-05T22:09:02Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield2chronicles32v11",
-        "scripture": "2 Chronicles 32:11",
+        "short": "short-shield2samuel22v2",
+        "scripture": "2 Samuel 22:2",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD2CHRONICLES32V11",
+      "slug": "short-shield2chronicles32v11-protection-prayer",
+      "file": "short-shield2chronicles32v11-protection-prayer.md",
+      "title": "Pray This 2 Chronicles 32:11 Prayer for Divine Protection | A Refuge Unmovable #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-05",
+      "published_at": "2026-12-05T22:09:02Z",
+      "youtube_video_id": "fI4c3a9QeQM",
+      "watch_url": "https://www.youtube.com/shorts/fI4c3a9QeQM",
+      "youtu_be_url": "https://youtu.be/fI4c3a9QeQM",
+      "shorts_url": "https://www.youtube.com/shorts/fI4c3a9QeQM",
+      "studio_url": "https://studio.youtube.com/video/fI4c3a9QeQM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fI4c3a9QeQM/hqdefault.jpg",
+      "thumb_text": "THE FEAR OF FAMINE \u00b7 THE THIRST OF THE",
+      "thumbnail_pending": false,
+      "duration_label": "40s",
+      "words": 617
+    },
     {
       "id": "SHORT-MORNINGGENESIS21V14",
       "slug": "short-morninggenesis21v14-sunrise-prayer",
@@ -33810,17 +33834,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield2chronicles32v11",
-        "file": "0000-short-shield2chronicles32v11.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 32:11",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shield2samuel22v2",
