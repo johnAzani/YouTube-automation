@@ -1,0 +1,362 @@
+{
+  "key": "short-midnightpsalm6v6",
+  "channel": "prayer4",
+  "psalm": 6,
+  "title": [
+    "WHEN MIDNIGHT TEARS FALL",
+    "A PRAYER IN EXHAUSTION"
+  ],
+  "poster": [
+    "WHEN TEARS FALL",
+    "AT MIDNIGHT",
+    "PSALM 6:6",
+    "FIND REST IN GOD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "dim lamp solitary bedroom night rain outside window",
+    "dark quiet stone room lantern solitary midnight",
+    "ancient prayer vigil candle tears night solitary sanctuary",
+    "midnight watchtower silhouette deep starry sky vast cosmos",
+    "warm glowing lamp in dark stone watchtower midnight horizon",
+    "solitary oil lamp soft golden light sanctuary prayer night",
+    "calm dark water reflecting distant stars night horizon",
+    "gentle midnight lamp glow solitary chapel window darkness"
+  ],
+  "scenes": [
+    {
+      "a": "Your pillow holds every unspoken tear tonight.",
+      "img": "short-midnightpsalm6v6-scene-01.jpg",
+      "kicker": "WEEPING IN SILENCE",
+      "sub": "UNSPOKEN TEARS AT MIDNIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When grief refuses to sleep, the quiet walls can feel entirely overwhelming.",
+      "img": "short-midnightpsalm6v6-scene-02.jpg",
+      "kicker": "OVERWHELMING DARK",
+      "sub": "WHEN GRIEF REFUSES TO SLEEP",
+      "cam": "pan_right",
+      "focus": [
+        0.48,
+        0.52
+      ]
+    },
+    {
+      "a": "I am weary with my groaning; all the night make I my bed to swim; I water my couch with my tears.",
+      "img": "short-midnightpsalm6v6-scene-03.jpg",
+      "kicker": "PSALM 6:6",
+      "sub": "WEARY WITH GROANING",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, You count each weeping breath and know the ache no one else sees.",
+      "img": "short-midnightpsalm6v6-scene-04.jpg",
+      "kicker": "HE HEARS EVERY CRY",
+      "sub": "NO SECRET PAIN IS HIDDEN",
+      "cam": "pull_out",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "Draw close to this tired heart right now, lifting the heavy weight that drained all strength.",
+      "img": "short-midnightpsalm6v6-scene-05.jpg",
+      "kicker": "DRAW NEAR O LORD",
+      "sub": "LIFTING THE HEAVY EXHAUSTION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Pour Your tender mercy into this dark hour, transforming secret groans into gentle assurance.",
+      "img": "short-midnightpsalm6v6-scene-06.jpg",
+      "kicker": "TENDER MERCY",
+      "sub": "COMFORT IN THE MIDNIGHT HOUR",
+      "cam": "pan_left",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "a": "Give quiet rest where sorrow once overflowed, and guard this fragile soul until dawn arrives.",
+      "img": "short-midnightpsalm6v6-scene-07.jpg",
+      "kicker": "QUIET REST",
+      "sub": "GUARDING THE FRAGILE SOUL",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. Your pillow holds every unspoken tear tonight.",
+      "img": "short-midnightpsalm6v6-scene-08.jpg",
+      "kicker": "HE HOLDS YOU",
+      "sub": "EVERY TEAR IS NOTICED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your pillow holds every unspoken tear tonight."
+    ],
+    [
+      3,
+      9,
+      "When grief refuses to sleep, the quiet walls can feel entirely overwhelming."
+    ],
+    [
+      9,
+      21,
+      "I am weary with my groaning; all the night make I my bed to swim; I water my couch with my tears."
+    ],
+    [
+      21,
+      28,
+      "Lord, You count each weeping breath and know the ache no one else sees."
+    ],
+    [
+      28,
+      36,
+      "Draw close to this tired heart right now, lifting the heavy weight that drained all strength."
+    ],
+    [
+      36,
+      43,
+      "Pour Your tender mercy into this dark hour, transforming secret groans into gentle assurance."
+    ],
+    [
+      43,
+      51,
+      "Give quiet rest where sorrow once overflowed, and guard this fragile soul until dawn arrives."
+    ],
+    [
+      51,
+      56,
+      "Amen. Your pillow holds every unspoken tear tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR PILLOW HOLDS",
+        "EVERY UNSPOKEN TEAR TONIGHT"
+      ],
+      [
+        "UNSPOKEN",
+        "TEAR"
+      ],
+      "PSALM 6 : 6"
+    ],
+    [
+      3,
+      9,
+      [
+        "WHEN GRIEF REFUSES TO SLEEP",
+        "THE QUIET WALLS CAN FEEL",
+        "ENTIRELY OVERWHELMING"
+      ],
+      [
+        "GRIEF",
+        "OVERWHELMING"
+      ],
+      "PSALM 6 : 6"
+    ],
+    [
+      9,
+      21,
+      [
+        "I AM WEARY WITH MY GROANING",
+        "ALL THE NIGHT MAKE I",
+        "MY BED TO SWIM",
+        "I WATER MY COUCH",
+        "WITH MY TEARS"
+      ],
+      [
+        "WEARY",
+        "GROANING",
+        "TEARS"
+      ],
+      "PSALM 6 : 6"
+    ],
+    [
+      21,
+      28,
+      [
+        "LORD YOU COUNT EACH",
+        "WEEPING BREATH AND KNOW",
+        "THE ACHE NO ONE SEES"
+      ],
+      [
+        "COUNT",
+        "ACHE"
+      ],
+      "PSALM 6 : 6"
+    ],
+    [
+      28,
+      36,
+      [
+        "DRAW CLOSE TO THIS TIRED HEART",
+        "LIFTING THE HEAVY WEIGHT",
+        "THAT DRAINED ALL STRENGTH"
+      ],
+      [
+        "DRAW CLOSE",
+        "STRENGTH"
+      ],
+      "PSALM 6 : 6"
+    ],
+    [
+      36,
+      43,
+      [
+        "POUR YOUR TENDER MERCY",
+        "INTO THIS DARK HOUR",
+        "TRANSFORMING SECRET GROANS",
+        "INTO GENTLE ASSURANCE"
+      ],
+      [
+        "TENDER MERCY",
+        "ASSURANCE"
+      ],
+      "PSALM 6 : 6"
+    ],
+    [
+      43,
+      51,
+      [
+        "GIVE QUIET REST WHERE",
+        "SORROW ONCE OVERFLOWED",
+        "AND GUARD THIS FRAGILE SOUL",
+        "UNTIL DAWN ARRIVES"
+      ],
+      [
+        "QUIET REST",
+        "GUARD"
+      ],
+      "PSALM 6 : 6"
+    ],
+    [
+      51,
+      56,
+      [
+        "AMEN YOUR PILLOW HOLDS",
+        "EVERY UNSPOKEN TEAR TONIGHT"
+      ],
+      [
+        "AMEN",
+        "TEAR"
+      ],
+      "PSALM 6 : 6"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your pillow holds every unspoken tear tonight.",
+      "kind": "phrase",
+      "words": [
+        "UNSPOKEN",
+        "TEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When grief refuses to sleep, the quiet walls can feel entirely overwhelming.",
+      "kind": "phrase",
+      "words": [
+        "GRIEF",
+        "OVERWHELMING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I am weary with my groaning; all the night make I my bed to swim; I water my couch with my tears.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "GROANING",
+        "TEARS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, You count each weeping breath and know the ache no one else sees.",
+      "kind": "phrase",
+      "words": [
+        "WEEPING",
+        "BREATH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Draw close to this tired heart right now, lifting the heavy weight that drained all strength.",
+      "kind": "phrase",
+      "words": [
+        "TIRED",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Pour Your tender mercy into this dark hour, transforming secret groans into gentle assurance.",
+      "kind": "phrase",
+      "words": [
+        "TENDER",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Give quiet rest where sorrow once overflowed, and guard this fragile soul until dawn arrives.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "REST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your pillow holds every unspoken tear tonight.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "TEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 6:6"
+}
