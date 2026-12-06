@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:10:08Z",
+  "generated_at": "2026-12-06T22:10:54Z",
   "monitor_generated_at": "2026-12-06T18:44:51.549737+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1321,
+    "published_total": 1322,
     "published_longform": 408,
-    "published_shorts": 913,
-    "public_total": 1319,
+    "published_shorts": 914,
+    "public_total": 1320,
     "queued_longform": 151,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 118,
+        "published_total": 119,
         "published_longform": 37,
-        "published_shorts": 81,
+        "published_shorts": 82,
         "thumbnail_pending": 0,
-        "public_total": 118,
+        "public_total": 119,
         "queued_longform": 14,
         "queued_other": 6,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-SHIELD2SAMUEL22V2",
-        "title": "Pray This 2 Samuel 22:2 Prayer for Divine Protection | Stand In God's Highest Defense #Shorts",
+        "id": "SHORT-SHIELDACTS23V11",
+        "title": "Pray This Acts 23:11 Prayer for Divine Protection | Waiting Room #Shorts",
         "format": "short",
-        "youtube_video_id": "bOpZximGmsM",
-        "watch_url": "https://www.youtube.com/shorts/bOpZximGmsM",
+        "youtube_video_id": "uz2hqu_6wBs",
+        "watch_url": "https://www.youtube.com/shorts/uz2hqu_6wBs",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T16:47:33Z"
+        "published_at": "2026-12-06T22:09:32Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldacts23v11",
-        "scripture": "Acts 23:11",
+        "short": "short-shielddaniel6v16",
+        "scripture": "Daniel 6:16",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDACTS23V11",
+      "slug": "short-shieldacts23v11-protection-prayer",
+      "file": "short-shieldacts23v11-protection-prayer.md",
+      "title": "Pray This Acts 23:11 Prayer for Divine Protection | Waiting Room #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T22:09:32Z",
+      "youtube_video_id": "uz2hqu_6wBs",
+      "watch_url": "https://www.youtube.com/shorts/uz2hqu_6wBs",
+      "youtu_be_url": "https://youtu.be/uz2hqu_6wBs",
+      "shorts_url": "https://www.youtube.com/shorts/uz2hqu_6wBs",
+      "studio_url": "https://studio.youtube.com/video/uz2hqu_6wBs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uz2hqu_6wBs/hqdefault.jpg",
+      "thumb_text": "THE LORD STANDS \u00b7 BY YOUR SIDE",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 623
+    },
     {
       "id": "SHORT-PROVISIONJOHN6V33",
       "slug": "short-provisionjohn6v33-stewardship-prayer",
@@ -34991,17 +35015,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldacts23v11",
-        "file": "0000-short-shieldacts23v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 23:11",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shielddaniel6v16",
