@@ -1,0 +1,321 @@
+{
+  "key": "short-morningpsalm28v2",
+  "channel": "prayer2",
+  "psalm": 28,
+  "title": [
+    "WHEN YOU LIFT YOUR HANDS",
+    "IN THE QUIET DAWN"
+  ],
+  "poster": [
+    "A SILENT CRY",
+    "BEFORE THE DAY BEGINS",
+    "PSALM 28:2",
+    "THE MORNING ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "golden sunrise over foggy mountain ridge",
+    "soft morning light through misty forest trees",
+    "quiet sunrise over calm lake horizon",
+    "early dawn glow above valley clouds",
+    "sunbeams breaking through morning mist",
+    "peaceful golden sunrise over open field",
+    "warm morning sky over still water horizon"
+  ],
+  "scenes": [
+    {
+      "a": "Your quiet cry still seeks an open heaven.",
+      "img": "short-morningpsalm28v2-scene-01.jpg",
+      "kicker": "A SILENT CRY",
+      "sub": "BEFORE THE HOUSE WAKES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Before the house wakes, you reach out with empty, lifted hands.",
+      "img": "short-morningpsalm28v2-scene-02.jpg",
+      "kicker": "LIFTED HANDS",
+      "sub": "STANDING IN THE MORNING LIGHT",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Psalm 28 verse 2 says, 'Hear the voice of my supplications, when I cry unto thee, when I lift up my hands toward thy holy oracle.'",
+      "img": "short-morningpsalm28v2-scene-03.jpg",
+      "kicker": "PSALM 28:2",
+      "sub": "HEAR THE VOICE OF MY SUPPLICATIONS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, listen to the silent plea behind every heavy breath in this dawn.",
+      "img": "short-morningpsalm28v2-scene-04.jpg",
+      "kicker": "SILENT PLEA",
+      "sub": "GOD HEARS EVERY HEAVY BREATH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "a": "Reach down into this quiet room, steady these weary hands, and let your unfailing mercy meet us right where we stand.",
+      "img": "short-morningpsalm28v2-scene-05.jpg",
+      "kicker": "STEADY HANDS",
+      "sub": "UNFAILING MERCY AT SUNRISE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Anchor our souls in your peace before the demands of today rush in.",
+      "img": "short-morningpsalm28v2-scene-06.jpg",
+      "kicker": "ANCHORED SOUL",
+      "sub": "RESTING IN GODS MORNING PEACE",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. Go forward knowing your quiet cry still seeks an open heaven.",
+      "img": "short-morningpsalm28v2-scene-07.jpg",
+      "kicker": "AN OPEN HEAVEN",
+      "sub": "THE MORNING ALTAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your quiet cry still seeks an open heaven."
+    ],
+    [
+      3,
+      9,
+      "Before the house wakes, you reach out with empty, lifted hands."
+    ],
+    [
+      9,
+      19,
+      "Psalm 28 verse 2 says, 'Hear the voice of my supplications, when I cry unto thee, when I lift up my hands toward thy holy oracle.'"
+    ],
+    [
+      19,
+      27,
+      "Lord, listen to the silent plea behind every heavy breath in this dawn."
+    ],
+    [
+      27,
+      36,
+      "Reach down into this quiet room, steady these weary hands, and let your unfailing mercy meet us right where we stand."
+    ],
+    [
+      36,
+      43,
+      "Anchor our souls in your peace before the demands of today rush in."
+    ],
+    [
+      43,
+      50,
+      "Amen. Go forward knowing your quiet cry still seeks an open heaven."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR QUIET CRY",
+        "STILL SEEKS AN",
+        "OPEN HEAVEN"
+      ],
+      [
+        "OPEN",
+        "HEAVEN"
+      ],
+      "PSALM 28 : 2"
+    ],
+    [
+      3,
+      9,
+      [
+        "BEFORE THE HOUSE WAKES",
+        "REACH OUT WITH",
+        "EMPTY LIFTED HANDS"
+      ],
+      [
+        "LIFTED",
+        "HANDS"
+      ],
+      "PSALM 28 : 2"
+    ],
+    [
+      9,
+      19,
+      [
+        "HEAR THE VOICE OF MY",
+        "SUPPLICATIONS WHEN I CRY",
+        "UNTO THEE WHEN I LIFT UP",
+        "MY HANDS TOWARD THY",
+        "HOLY ORACLE"
+      ],
+      [
+        "SUPPLICATIONS",
+        "HOLY",
+        "ORACLE"
+      ],
+      "PSALM 28 : 2"
+    ],
+    [
+      19,
+      27,
+      [
+        "LORD LISTEN TO THE",
+        "SILENT PLEA BEHIND",
+        "EVERY HEAVY BREATH"
+      ],
+      [
+        "SILENT",
+        "PLEA"
+      ],
+      "PSALM 28 : 2"
+    ],
+    [
+      27,
+      36,
+      [
+        "REACH INTO THIS QUIET ROOM",
+        "STEADY THESE WEARY HANDS",
+        "LET YOUR UNFAILING MERCY",
+        "MEET US WHERE WE STAND"
+      ],
+      [
+        "UNFAILING",
+        "MERCY"
+      ],
+      "PSALM 28 : 2"
+    ],
+    [
+      36,
+      43,
+      [
+        "ANCHOR OUR SOULS IN PEACE",
+        "BEFORE THE DEMANDS OF TODAY",
+        "RUSH IN UPON US"
+      ],
+      [
+        "ANCHOR",
+        "PEACE"
+      ],
+      "PSALM 28 : 2"
+    ],
+    [
+      43,
+      50,
+      [
+        "AMEN GO FORWARD KNOWING",
+        "YOUR QUIET CRY STILL SEEKS",
+        "AN OPEN HEAVEN"
+      ],
+      [
+        "OPEN",
+        "HEAVEN"
+      ],
+      "PSALM 28 : 2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your quiet cry still seeks an open heaven.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "CRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Before the house wakes, you reach out with empty, lifted hands.",
+      "kind": "phrase",
+      "words": [
+        "LIFTED",
+        "HANDS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Psalm 28 verse 2 says, 'Hear the voice of my supplications, when I cry unto thee, when I lift up my hands toward thy holy oracle.'",
+      "kind": "phrase",
+      "words": [
+        "SUPPLICATIONS",
+        "ORACLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, listen to the silent plea behind every heavy breath in this dawn.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "PLEA"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Reach down into this quiet room, steady these weary hands, and let your unfailing mercy meet us right where we stand.",
+      "kind": "phrase",
+      "words": [
+        "UNFAILING",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Anchor our souls in your peace before the demands of today rush in.",
+      "kind": "phrase",
+      "words": [
+        "ANCHOR",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Go forward knowing your quiet cry still seeks an open heaven.",
+      "kind": "phrase",
+      "words": [
+        "OPEN",
+        "HEAVEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 28:2"
+}
