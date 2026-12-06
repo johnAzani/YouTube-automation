@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T04:05:29.867839+00:00",
+  "generated_at": "2026-12-06T10:26:37.098561+00:00",
   "as_of": "2026-12-06",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 115,
+    "receipt_video_ids": 117,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 4,
+    "longform_too_young_or_undated": 5,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -34,28 +34,23 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 29,
+    "measured_shorts": 28,
     "total_shorts": 32,
     "sufficient_data": true,
-    "avg_views": 88.7,
-    "median_views": 33,
-    "total_views": 2571,
+    "avg_views": 91.1,
+    "median_views": 35,
+    "total_views": 2552,
     "minimum_age_days": 2,
     "by_book": {
       "1 peter": {
         "shorts": 1,
         "avg_views": 56.0,
-        "ratio": 0.877
+        "ratio": 0.871
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 874.0,
-        "ratio": 3.953
-      },
-      "2 corinthians": {
-        "shorts": 1,
-        "avg_views": 25.0,
-        "ratio": 0.761
+        "ratio": 3.863
       },
       "colossians": {
         "shorts": 1,
@@ -65,28 +60,28 @@
       "ephesians": {
         "shorts": 1,
         "avg_views": 10.0,
-        "ratio": 0.704
+        "ratio": 0.703
       },
       "hebrews": {
         "shorts": 1,
         "avg_views": 17.0,
-        "ratio": 0.731
+        "ratio": 0.729
       },
       "isaiah": {
         "shorts": 2,
-        "avg_views": 118.5,
-        "ratio": 1.168
+        "avg_views": 120.0,
+        "ratio": 1.158
       },
       "psalm": {
         "shorts": 21,
-        "avg_views": 64.2,
-        "ratio": 0.749
+        "avg_views": 64.4,
+        "ratio": 0.732
       }
     },
     "by_theme": {
       "thanksgiving_praise": {
-        "shorts": 29,
-        "avg_views": 88.7,
+        "shorts": 28,
+        "avg_views": 91.1,
         "ratio": 1.0
       }
     },
