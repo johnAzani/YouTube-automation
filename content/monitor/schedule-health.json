@@ -17,6 +17,13 @@
     },
     {
       "late_minutes": 197,
+      "name": "Autonomous Community Tab Automation",
+      "ran_at": "2026-12-06T22:31:58+00:00",
+      "slot": "2026-12-06T19:14:00+00:00",
+      "workflow": "community.yml"
+    },
+    {
+      "late_minutes": 197,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-12-06T07:54:57+00:00",
       "slot": "2026-12-06T04:37:00+00:00",
@@ -37,6 +44,13 @@
       "workflow": "tests-on-main.yml"
     },
     {
+      "late_minutes": 176,
+      "name": "automation-health",
+      "ran_at": "2026-12-06T23:10:36+00:00",
+      "slot": "2026-12-06T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
+    {
       "late_minutes": 171,
       "name": "Keepalive",
       "ran_at": "2026-11-30T06:14:16+00:00",
@@ -51,6 +65,13 @@
       "workflow": "thumbnail-campaign.yml"
     },
     {
+      "late_minutes": 159,
+      "name": "Produce video",
+      "ran_at": "2026-12-06T21:53:22+00:00",
+      "slot": "2026-12-06T19:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 128,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-06T07:55:02+00:00",
@@ -58,8 +79,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-06T22:31:51.864519+00:00",
-  "last_run_at": "2026-12-06T22:31:04+00:00",
+  "generated_at": "2026-12-06T23:11:29.838014+00:00",
+  "last_run_at": "2026-12-06T23:10:36+00:00",
   "on_time": [
     {
       "late_minutes": 101,
@@ -74,6 +95,13 @@
       "ran_at": "2026-12-04T19:00:30+00:00",
       "slot": "2026-12-04T18:41:00+00:00",
       "workflow": "metrics.yml"
+    },
+    {
+      "late_minutes": 107,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-06T23:10:36+00:00",
+      "slot": "2026-12-06T21:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 44,
