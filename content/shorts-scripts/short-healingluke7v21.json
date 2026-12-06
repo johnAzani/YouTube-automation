@@ -1,0 +1,283 @@
+{
+  "key": "short-healingluke7v21",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "IN THAT SAME HOUR",
+    "CHRIST HEALS YOUR PAIN"
+  ],
+  "poster": [
+    "IN THAT",
+    "SAME HOUR",
+    "CHRIST HEALS",
+    "YOUR PAIN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living water floating softly",
+    "warm golden sanctuary light glowing through cathedral glass",
+    "sunlight filtering through serene green forest leaves",
+    "peaceful white dove in golden sunlight",
+    "calm turquoise stream reflecting warm sunlight",
+    "warm morning light over tranquil calm water"
+  ],
+  "scenes": [
+    {
+      "a": "That quiet pain in your body still lingers.",
+      "img": "short-healingluke7v21-scene-01.jpg",
+      "kicker": "STILL LINGERS",
+      "sub": "THAT QUIET PAIN IN YOUR BODY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Luke seven twenty-one says, 'And in that same hour he cured many of their infirmities and plagues, and of evil spirits; and unto many that were blind he gave sight.'",
+      "img": "short-healingluke7v21-scene-02.jpg",
+      "kicker": "THAT SAME HOUR",
+      "sub": "HE CURED MANY INFIRMITIES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord Jesus, you met suffering people in their hardest hour and brought sudden restoration.",
+      "img": "short-healingluke7v21-scene-03.jpg",
+      "kicker": "HARDEST HOUR",
+      "sub": "YOU BRING SUDDEN RESTORATION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "We bring this lingering affliction into your holy presence today.",
+      "img": "short-healingluke7v21-scene-04.jpg",
+      "kicker": "HOLY PRESENCE",
+      "sub": "BRINGING THIS LINGERING ACHE",
+      "cam": "pan_right",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "a": "Touch the hidden ache, restore weary strength, and grant your clear vision where darkness has settled.",
+      "img": "short-healingluke7v21-scene-05.jpg",
+      "kicker": "WEARY STRENGTH",
+      "sub": "TOUCH THE HIDDEN AFFLICTION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We trust your healing power above every diagnosis or heavy burden. In your holy name we pray, Amen. That quiet pain in your body lingers no more.",
+      "img": "short-healingluke7v21-scene-06.jpg",
+      "kicker": "HEALING POWER",
+      "sub": "THAT QUIET PAIN LINGERS NO MORE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That quiet pain in your body still lingers."
+    ],
+    [
+      3,
+      14,
+      "Luke seven twenty-one says, 'And in that same hour he cured many of their infirmities and plagues, and of evil spirits; and unto many that were blind he gave sight.'"
+    ],
+    [
+      14,
+      20,
+      "Lord Jesus, you met suffering people in their hardest hour and brought sudden restoration."
+    ],
+    [
+      20,
+      25,
+      "We bring this lingering affliction into your holy presence today."
+    ],
+    [
+      25,
+      31,
+      "Touch the hidden ache, restore weary strength, and grant your clear vision where darkness has settled."
+    ],
+    [
+      31,
+      38,
+      "We trust your healing power above every diagnosis or heavy burden. In your holy name we pray, Amen. That quiet pain in your body lingers no more."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT QUIET PAIN",
+        "IN YOUR BODY",
+        "STILL LINGERS"
+      ],
+      [
+        "QUIET",
+        "PAIN",
+        "LINGERS"
+      ],
+      "LUKE 7:21"
+    ],
+    [
+      3,
+      14,
+      [
+        "IN THAT SAME HOUR",
+        "HE CURED MANY",
+        "OF THEIR INFIRMITIES",
+        "AND GAVE SIGHT"
+      ],
+      [
+        "CURED",
+        "INFIRMITIES",
+        "SIGHT"
+      ],
+      "LUKE 7:21"
+    ],
+    [
+      14,
+      20,
+      [
+        "YOU MET SUFFERING",
+        "IN THEIR HARDEST HOUR",
+        "AND BROUGHT RESTORATION"
+      ],
+      [
+        "HARDEST",
+        "HOUR",
+        "RESTORATION"
+      ],
+      "LUKE 7:21"
+    ],
+    [
+      20,
+      25,
+      [
+        "WE BRING THIS",
+        "LINGERING AFFLICTION",
+        "INTO YOUR PRESENCE"
+      ],
+      [
+        "LINGERING",
+        "AFFLICTION",
+        "PRESENCE"
+      ],
+      "LUKE 7:21"
+    ],
+    [
+      25,
+      31,
+      [
+        "TOUCH THE HIDDEN ACHE",
+        "RESTORE WEARY STRENGTH",
+        "GRANT CLEAR VISION"
+      ],
+      [
+        "HIDDEN",
+        "STRENGTH",
+        "VISION"
+      ],
+      "LUKE 7:21"
+    ],
+    [
+      31,
+      38,
+      [
+        "WE TRUST YOUR HEALING",
+        "ABOVE EVERY DIAGNOSIS",
+        "PAIN LINGERS NO MORE"
+      ],
+      [
+        "TRUST",
+        "HEALING",
+        "NO MORE"
+      ],
+      "LUKE 7:21"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That quiet pain in your body still lingers.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "PAIN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Luke seven twenty-one says, 'And in that same hour he cured many of their infirmities and plagues, and of evil spirits; and unto many that were blind he gave sight.'",
+      "kind": "phrase",
+      "words": [
+        "CURED",
+        "INFIRMITIES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord Jesus, you met suffering people in their hardest hour and brought sudden restoration.",
+      "kind": "phrase",
+      "words": [
+        "HARDEST",
+        "HOUR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We bring this lingering affliction into your holy presence today.",
+      "kind": "phrase",
+      "words": [
+        "LINGERING",
+        "AFFLICTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Touch the hidden ache, restore weary strength, and grant your clear vision where darkness has settled.",
+      "kind": "phrase",
+      "words": [
+        "RESTORE",
+        "STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We trust your healing power above every diagnosis or heavy burden. In your holy name we pray, Amen. That quiet pain in your body lingers no more.",
+      "kind": "phrase",
+      "words": [
+        "LINGERS",
+        "NO MORE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 7:21"
+}
