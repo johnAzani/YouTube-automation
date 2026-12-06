@@ -2,7 +2,7 @@
 id: 0912
 title: 'Man Goeth Forth Unto His Work: Psalm 104:22-23 | The Morning Altar'
 slug: man-goeth-forth-unto-his-work-psalm-104-22-23
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -72,6 +72,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-06"
+published_at: "2026-12-06T09:52:16Z"
+youtube_video_id: "vqN7rbOflzA"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 732.61
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Awakening Light and the Call to Labour
