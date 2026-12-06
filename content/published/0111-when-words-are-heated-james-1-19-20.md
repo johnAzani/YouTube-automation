@@ -1,6 +1,6 @@
 ---
 id: '0111'
-title: "Grace to Quiet a Quick Temper: James 1:19-20 | The Midday Watch"
+title: "Patience in a Heated Conversation: James 1:19-20 | The Midday Watch"
 slug: when-words-are-heated-james-1-19-20
 status: published
 channel: prayer3
@@ -78,13 +78,16 @@ originality:
 published_on: "2026-11-29"
 published_at: "2026-11-29T16:04:13Z"
 youtube_video_id: "b9Hya6L3iqI"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 444.09
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
+title_before: "Grace to Quiet a Quick Temper: James 1:19-20 | The Midday Watch"
+retitled_at: "2026-12-06"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause
