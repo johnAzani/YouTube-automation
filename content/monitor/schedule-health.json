@@ -9,20 +9,6 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 238,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-05T07:12:11+00:00",
-      "slot": "2026-12-05T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
-      "late_minutes": 215,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-05T07:12:13+00:00",
-      "slot": "2026-12-05T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
-    },
-    {
       "late_minutes": 185,
       "name": "Autonomous Comment Replies",
       "ran_at": "2026-12-05T22:19:23+00:00",
@@ -58,13 +44,6 @@
       "workflow": "tests-on-main.yml"
     },
     {
-      "late_minutes": 128,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-06T02:31:09+00:00",
-      "slot": "2026-12-06T00:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
       "late_minutes": 125,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-05T07:12:17+00:00",
@@ -72,8 +51,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-06T02:31:58.127101+00:00",
-  "last_run_at": "2026-12-06T02:31:09+00:00",
+  "generated_at": "2026-12-06T03:55:35.819104+00:00",
+  "last_run_at": "2026-12-06T03:54:44+00:00",
   "on_time": [
     {
       "late_minutes": 19,
@@ -81,6 +60,13 @@
       "ran_at": "2026-12-04T19:00:30+00:00",
       "slot": "2026-12-04T18:41:00+00:00",
       "workflow": "metrics.yml"
+    },
+    {
+      "late_minutes": 31,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-06T03:54:44+00:00",
+      "slot": "2026-12-06T03:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 66,
@@ -97,10 +83,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 17,
+      "late_minutes": 7,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-06T01:04:57+00:00",
-      "slot": "2026-12-06T00:47:00+00:00",
+      "ran_at": "2026-12-06T03:54:44+00:00",
+      "slot": "2026-12-06T03:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
