@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:19:19Z",
+  "generated_at": "2026-12-06T01:23:00Z",
   "monitor_generated_at": "2026-12-06T00:17:36.812398+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1273,
-    "published_longform": 400,
+    "published_total": 1274,
+    "published_longform": 401,
     "published_shorts": 873,
-    "public_total": 1271,
-    "queued_longform": 159,
+    "public_total": 1272,
+    "queued_longform": 158,
     "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 133,
-        "published_longform": 43,
+        "published_total": 134,
+        "published_longform": 44,
         "published_shorts": 90,
-        "thumbnail_pending": 132,
-        "public_total": 133,
-        "queued_longform": 10,
+        "thumbnail_pending": 133,
+        "public_total": 134,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTHAGGAI2V4",
-        "title": "Pray This Haggai 2:4 Midnight Prayer | The Lord Is With You #Shorts",
-        "format": "short",
-        "youtube_video_id": "gYnzXJaCB_w",
-        "watch_url": "https://www.youtube.com/shorts/gYnzXJaCB_w",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T22:02:10Z"
-      },
-      "next_queued_longform": {
         "id": "0243",
         "title": "When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch",
-        "words": 1159,
+        "format": "longform",
+        "youtube_video_id": "U09ptWcHvD8",
+        "watch_url": "https://youtu.be/U09ptWcHvD8",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T01:21:46Z"
+      },
+      "next_queued_longform": {
+        "id": "0244",
+        "title": "Strength for the Midnight Watch: Nehemiah 4:9 | The Midnight Watch",
+        "words": 1207,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0243",
+      "slug": "when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch",
+      "file": "0243-when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch.md",
+      "title": "When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T01:21:46Z",
+      "youtube_video_id": "U09ptWcHvD8",
+      "watch_url": "https://youtu.be/U09ptWcHvD8",
+      "youtu_be_url": "https://youtu.be/U09ptWcHvD8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/U09ptWcHvD8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/U09ptWcHvD8/hqdefault.jpg",
+      "thumb_text": "THE BATTLE",
+      "thumbnail_pending": true,
+      "duration_label": "7m 51s",
+      "words": 1159
+    },
     {
       "id": "0640",
       "slug": "nothing-shall-by-any-means-hurt-you-luke-10-19-the-covenant-shield",
@@ -31459,19 +31483,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0243",
-        "slug": "when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch",
-        "file": "0243-when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch.md",
-        "title": "When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1159
       },
       {
         "id": "0244",

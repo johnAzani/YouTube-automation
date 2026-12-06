@@ -2,7 +2,7 @@
 id: '0243'
 title: 'When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch'
 slug: when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -75,6 +75,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-06"
+published_at: "2026-12-06T01:21:46Z"
+youtube_video_id: "U09ptWcHvD8"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 470.51
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
