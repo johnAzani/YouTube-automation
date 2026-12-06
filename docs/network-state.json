@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:17:58Z",
+  "generated_at": "2026-12-06T09:23:21Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1289,
+    "published_total": 1290,
     "published_longform": 402,
-    "published_shorts": 887,
-    "public_total": 1287,
+    "published_shorts": 888,
+    "public_total": 1288,
     "queued_longform": 157,
-    "queued_shorts": 93,
+    "queued_shorts": 92,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 111,
+        "published_total": 112,
         "published_longform": 31,
-        "published_shorts": 80,
+        "published_shorts": 81,
         "thumbnail_pending": 0,
-        "public_total": 111,
+        "public_total": 112,
         "queued_longform": 21,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPROVERBS14V8",
-        "title": "Pray This Proverbs 14:8 Prayer for God's Guidance | Prayer For Wisdom #Shorts",
+        "id": "SHORT-GUIDEDLUKE11V9",
+        "title": "Pray This Luke 11:9-10 Prayer for God's Guidance | When The Way Forward Is Blocked #Shorts",
         "format": "short",
-        "youtube_video_id": "degw4hH-vp8",
-        "watch_url": "https://www.youtube.com/shorts/degw4hH-vp8",
+        "youtube_video_id": "DLKGRxjjk9g",
+        "watch_url": "https://www.youtube.com/shorts/DLKGRxjjk9g",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T01:37:44Z"
+        "published_at": "2026-12-06T09:22:07Z"
       },
       "next_queued_longform": {
         "id": "0831",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedluke11v9",
-        "scripture": "Luke 11:9-10",
+        "short": "short-guidedproverbs11v12",
+        "scripture": "Proverbs 11:12",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDLUKE11V9",
+      "slug": "short-guidedluke11v9-guidance-prayer",
+      "file": "short-guidedluke11v9-guidance-prayer.md",
+      "title": "Pray This Luke 11:9-10 Prayer for God's Guidance | When The Way Forward Is Blocked #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T09:22:07Z",
+      "youtube_video_id": "DLKGRxjjk9g",
+      "watch_url": "https://www.youtube.com/shorts/DLKGRxjjk9g",
+      "youtu_be_url": "https://youtu.be/DLKGRxjjk9g",
+      "shorts_url": "https://www.youtube.com/shorts/DLKGRxjjk9g",
+      "studio_url": "https://studio.youtube.com/video/DLKGRxjjk9g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DLKGRxjjk9g/hqdefault.jpg",
+      "thumb_text": "WHEN EVERY DOOR \u00b7 LOOKS FIRMLY SHUT",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 650
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL24V15",
       "slug": "short-shield1samuel24v15-protection-prayer",
@@ -33839,17 +33863,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-guidedluke11v9",
-        "file": "0000-short-guidedluke11v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 11:9-10",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs11v12",
