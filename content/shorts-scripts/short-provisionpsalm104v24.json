@@ -1,0 +1,345 @@
+{
+  "key": "short-provisionpsalm104v24",
+  "channel": "prayer7",
+  "psalm": 104,
+  "title": [
+    "DAILY PROVISION",
+    "IN GOD'S WISDOM"
+  ],
+  "poster": [
+    "WHEN RESOURCES",
+    "FEEL SMALL",
+    "GOD STORES",
+    "HIS RICHES"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit golden valley forest morning river",
+    "peaceful sunlit mountain ridge stream",
+    "golden hour forest canopy morning light",
+    "sunbeams through mountain pines quiet river",
+    "calm sunlit valley meadow golden light",
+    "peaceful sanctuary courtyard sunlit stone"
+  ],
+  "scenes": [
+    {
+      "a": "Your hands are weary from stretching meager resources.",
+      "img": "short-provisionpsalm104v24-scene-01.jpg",
+      "kicker": "MEAGER STORES",
+      "sub": "WHEN RESOURCES RUN LOW",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You wonder if there is enough wisdom left for tomorrow's decisions.",
+      "img": "short-provisionpsalm104v24-scene-02.jpg",
+      "kicker": "DECISIONS AHEAD",
+      "sub": "SEEKING DIRECTION IN THE QUIET",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear what the Psalmist declares:",
+      "img": "short-provisionpsalm104v24-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "PSALM 104:24",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "O LORD, how manifold are thy works! in wisdom hast thou made them all: the earth is full of thy riches.",
+      "img": "short-provisionpsalm104v24-scene-04.jpg",
+      "kicker": "MANIFOLD WORKS",
+      "sub": "MADE IN PERFECT WISDOM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, when our stores look small and our strength runs low, remind us of Your abundant creation.",
+      "img": "short-provisionpsalm104v24-scene-05.jpg",
+      "kicker": "LOOK TO HIM",
+      "sub": "CREATOR OF ALL RICHES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Provide for our daily needs, guide our practical decisions, and help us rest trusting Your provision.",
+      "img": "short-provisionpsalm104v24-scene-06.jpg",
+      "kicker": "DAILY PROVISION",
+      "sub": "RESTING IN HIS CARE",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your hands are weary from stretching meager resources."
+    ],
+    [
+      3,
+      7,
+      "You wonder if there is enough wisdom left for tomorrow's decisions."
+    ],
+    [
+      7,
+      9,
+      "Hear what the Psalmist declares:"
+    ],
+    [
+      9,
+      17,
+      "O LORD, how manifold are thy works! in wisdom hast thou made them all: the earth is full of thy riches."
+    ],
+    [
+      17,
+      23,
+      "Father, when our stores look small and our strength runs low, remind us of Your abundant creation."
+    ],
+    [
+      23,
+      28,
+      "You built this world with wisdom, filling every corner with Your richness and care."
+    ],
+    [
+      28,
+      34,
+      "Provide for our daily needs, guide our practical decisions, and help us rest trusting Your provision."
+    ],
+    [
+      34,
+      39,
+      "Amen. Turn back to Him when your hands are weary from stretching meager resources."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR HANDS ARE WEARY",
+        "FROM STRETCHING",
+        "MEAGER RESOURCES"
+      ],
+      [
+        "WEARY",
+        "RESOURCES"
+      ],
+      "PSALM 104 : 24"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU WONDER IF THERE IS",
+        "ENOUGH WISDOM LEFT",
+        "FOR TOMORROW'S DECISIONS"
+      ],
+      [
+        "WISDOM",
+        "DECISIONS"
+      ],
+      "PSALM 104 : 24"
+    ],
+    [
+      7,
+      9,
+      [
+        "HEAR WHAT THE",
+        "PSALMIST DECLARES"
+      ],
+      [
+        "PSALMIST"
+      ],
+      "PSALM 104 : 24"
+    ],
+    [
+      9,
+      17,
+      [
+        "O LORD HOW MANIFOLD",
+        "ARE THY WORKS",
+        "IN WISDOM HAST THOU MADE THEM ALL",
+        "THE EARTH IS FULL OF THY RICHES"
+      ],
+      [
+        "MANIFOLD",
+        "WISDOM",
+        "RICHES"
+      ],
+      "PSALM 104 : 24"
+    ],
+    [
+      17,
+      23,
+      [
+        "FATHER WHEN OUR STORES",
+        "LOOK SMALL AND STRENGTH",
+        "RUNS LOW REMIND US"
+      ],
+      [
+        "STORES",
+        "STRENGTH"
+      ],
+      "PSALM 104 : 24"
+    ],
+    [
+      23,
+      28,
+      [
+        "YOU BUILT THIS WORLD",
+        "WITH WISDOM FILLING",
+        "EVERY CORNER WITH RICHNESS"
+      ],
+      [
+        "WISDOM",
+        "RICHNESS"
+      ],
+      "PSALM 104 : 24"
+    ],
+    [
+      28,
+      34,
+      [
+        "PROVIDE FOR OUR DAILY NEEDS",
+        "GUIDE OUR DECISIONS AND",
+        "HELP US REST TRUSTING YOU"
+      ],
+      [
+        "DAILY",
+        "NEEDS",
+        "PROVISION"
+      ],
+      "PSALM 104 : 24"
+    ],
+    [
+      34,
+      39,
+      [
+        "AMEN TURN BACK TO HIM",
+        "WHEN YOUR HANDS ARE WEARY",
+        "FROM STRETCHING MEAGER RESOURCES"
+      ],
+      [
+        "WEARY",
+        "RESOURCES"
+      ],
+      "PSALM 104 : 24"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your hands are weary from stretching meager resources.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "RESOURCES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You wonder if there is enough wisdom left for tomorrow's decisions.",
+      "kind": "phrase",
+      "words": [
+        "ENOUGH",
+        "WISDOM"
+      ],
+      "hi": 1,
+      "slot": "L"
+    },
+    {
+      "a": "Hear what the Psalmist declares:",
+      "kind": "phrase",
+      "words": [
+        "PSALMIST",
+        "DECLARES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "O LORD, how manifold are thy works!",
+      "kind": "quote",
+      "words": [
+        "MANIFOLD",
+        "WORKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "in wisdom hast thou made them all:",
+      "kind": "quote",
+      "words": [
+        "WISDOM",
+        "MADE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "the earth is full of thy riches.",
+      "kind": "quote",
+      "words": [
+        "EARTH",
+        "RICHES"
+      ],
+      "hi": 1,
+      "slot": "R"
+    },
+    {
+      "a": "Father, when our stores look small and our strength runs low, remind us of Your abundant creation.",
+      "kind": "phrase",
+      "words": [
+        "STORES",
+        "SMALL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Provide for our daily needs, guide our practical decisions, and help us rest trusting Your provision.",
+      "kind": "phrase",
+      "words": [
+        "DAILY",
+        "NEEDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Turn back to Him when your hands are weary from stretching meager resources.",
+      "kind": "phrase",
+      "words": [
+        "MEAGER",
+        "RESOURCES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 104:24"
+}
