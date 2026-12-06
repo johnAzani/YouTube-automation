@@ -1,0 +1,320 @@
+{
+  "key": "short-morninggenesis1v5",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "BEFORE THE DAY RACES",
+    "A DAWN PRAYER ON GENESIS 1:5"
+  ],
+  "poster": [
+    "THE MORNING ALTAR",
+    "BEFORE DAYLIGHT RACES",
+    "GENESIS 1:5",
+    "ORDER AND PEACE AT DAWN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dark calm lake at dawn before sunrise",
+    "early morning mist over calm golden valley",
+    "first rays of sunrise breaking over misty mountain horizon",
+    "sun rising over quiet tranquil meadow",
+    "golden sunrise light filtering through morning pine trees",
+    "calm still ocean water at sunrise sky",
+    "peaceful morning light over misty field"
+  ],
+  "scenes": [
+    {
+      "a": "Your mind is already racing before daylight.",
+      "img": "short-morninggenesis1v5-scene-01.jpg",
+      "kicker": "BEFORE DAYLIGHT",
+      "sub": "WHEN YOUR MIND IS RACING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You carry yesterday's shadows into this hour, wondering if you'll have strength for what comes.",
+      "img": "short-morninggenesis1v5-scene-02.jpg",
+      "kicker": "YESTERDAY'S SHADOW",
+      "sub": "CARRYING THE WEIGHT INTO DAWN",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear God's word this morning:",
+      "img": "short-morninggenesis1v5-scene-03.jpg",
+      "kicker": "GENESIS 1:5",
+      "sub": "GOD CALLED THE LIGHT DAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.",
+      "img": "short-morninggenesis1v5-scene-04.jpg",
+      "kicker": "FIRST DAY",
+      "sub": "EVENING AND MORNING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, You separated light from dark before the world began. You marked the dawn and set boundaries for the shadow.",
+      "img": "short-morninggenesis1v5-scene-05.jpg",
+      "kicker": "SET BOUNDARIES",
+      "sub": "LIGHT SEPARATED FROM DARK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Rule over my thoughts right now, bring divine order to my mind, and speak peace into this hour.",
+      "img": "short-morninggenesis1v5-scene-06.jpg",
+      "kicker": "DIVINE ORDER",
+      "sub": "SPEAK PEACE INTO THIS HOUR",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach me to trust Your care as dawn breaks. Amen. Even when your mind is already racing before daylight.",
+      "img": "short-morninggenesis1v5-scene-07.jpg",
+      "kicker": "SUNRISE PEACE",
+      "sub": "TRUST HIS CARE AS DAWN BREAKS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your mind is already racing before daylight."
+    ],
+    [
+      3,
+      8,
+      "You carry yesterday's shadows into this hour, wondering if you'll have strength for what comes."
+    ],
+    [
+      8,
+      12,
+      "Hear God's word this morning:"
+    ],
+    [
+      12,
+      22,
+      "And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day."
+    ],
+    [
+      22,
+      28,
+      "Lord, You separated light from dark before the world began. You marked the dawn and set boundaries for the shadow."
+    ],
+    [
+      28,
+      36,
+      "Rule over my thoughts right now, bring divine order to my mind, and speak peace into this hour."
+    ],
+    [
+      36,
+      44,
+      "Teach me to trust Your care as dawn breaks. Amen. Even when your mind is already racing before daylight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR MIND IS ALREADY",
+        "RACING BEFORE DAYLIGHT"
+      ],
+      [
+        "RACING",
+        "DAYLIGHT"
+      ],
+      "GENESIS 1 : 5"
+    ],
+    [
+      3,
+      8,
+      [
+        "CARRYING YESTERDAY'S SHADOWS",
+        "INTO THIS NEW HOUR",
+        "SEEKING HIS STRENGTH"
+      ],
+      [
+        "SHADOWS",
+        "STRENGTH"
+      ],
+      "GENESIS 1 : 5"
+    ],
+    [
+      8,
+      12,
+      [
+        "HEAR GOD'S WORD",
+        "THIS MORNING"
+      ],
+      [
+        "WORD",
+        "MORNING"
+      ],
+      "GENESIS 1 : 5"
+    ],
+    [
+      12,
+      22,
+      [
+        "GOD CALLED THE LIGHT DAY",
+        "AND DARKNESS NIGHT",
+        "THE FIRST DAY"
+      ],
+      [
+        "LIGHT",
+        "DAY",
+        "NIGHT"
+      ],
+      "GENESIS 1 : 5"
+    ],
+    [
+      22,
+      28,
+      [
+        "YOU SEPARATED LIGHT",
+        "FROM THE DARKNESS",
+        "SETTING BOUNDARIES"
+      ],
+      [
+        "LIGHT",
+        "BOUNDARIES"
+      ],
+      "GENESIS 1 : 5"
+    ],
+    [
+      28,
+      36,
+      [
+        "RULE OVER MY THOUGHTS",
+        "BRING DIVINE ORDER",
+        "SPEAK HIS PEACE"
+      ],
+      [
+        "ORDER",
+        "PEACE"
+      ],
+      "GENESIS 1 : 5"
+    ],
+    [
+      36,
+      44,
+      [
+        "TRUST YOUR CARE",
+        "AS DAWN BREAKS",
+        "AMEN"
+      ],
+      [
+        "TRUST",
+        "DAWN",
+        "AMEN"
+      ],
+      "GENESIS 1 : 5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your mind is already racing before daylight.",
+      "kind": "phrase",
+      "words": [
+        "RACING",
+        "DAYLIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You carry yesterday's shadows into this hour, wondering if you'll have strength for what comes.",
+      "kind": "phrase",
+      "words": [
+        "SHADOWS",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear God's word this morning:",
+      "kind": "phrase",
+      "words": [
+        "HEAR",
+        "WORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.",
+      "kind": "phrase",
+      "words": [
+        "LIGHT",
+        "DAY",
+        "NIGHT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, You separated light from dark before the world began. You marked the dawn and set boundaries for the shadow.",
+      "kind": "phrase",
+      "words": [
+        "LIGHT",
+        "BOUNDARIES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Rule over my thoughts right now, bring divine order to my mind, and speak peace into this hour.",
+      "kind": "phrase",
+      "words": [
+        "DIVINE",
+        "ORDER",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Teach me to trust Your care as dawn breaks. Amen. Even when your mind is already racing before daylight.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "DAWN",
+        "AMEN"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Genesis 1:5"
+}
