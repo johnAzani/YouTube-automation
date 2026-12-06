@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:46:30Z",
+  "generated_at": "2026-12-06T22:00:56Z",
   "monitor_generated_at": "2026-12-06T18:44:51.549737+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1315,
+    "published_total": 1316,
     "published_longform": 408,
-    "published_shorts": 907,
-    "public_total": 1313,
+    "published_shorts": 908,
+    "public_total": 1314,
     "queued_longform": 151,
-    "queued_shorts": 83,
+    "queued_shorts": 82,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 138,
+        "published_total": 139,
         "published_longform": 47,
-        "published_shorts": 91,
+        "published_shorts": 92,
         "thumbnail_pending": 0,
-        "public_total": 138,
+        "public_total": 139,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0959",
-        "title": "When the Journey Is Too Great: 1 Kings 19:5-8 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "rQ6O84sJoWc",
-        "watch_url": "https://youtu.be/rQ6O84sJoWc",
+        "id": "SHORT-MIDDAYHEBREWS6V10",
+        "title": "Say This Hebrews 6:10 Prayer for Strength at Noon | The Labors No One Notices #Shorts",
+        "format": "short",
+        "youtube_video_id": "jq-EO1jg4uU",
+        "watch_url": "https://www.youtube.com/shorts/jq-EO1jg4uU",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T16:24:00Z"
+        "published_at": "2026-12-06T21:59:40Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayhebrews6v10",
-        "scripture": "Hebrews 6:10",
+        "short": "short-middayproverbs24v10",
+        "scripture": "Proverbs 24:10",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYHEBREWS6V10",
+      "slug": "short-middayhebrews6v10-midday-prayer",
+      "file": "short-middayhebrews6v10-midday-prayer.md",
+      "title": "Say This Hebrews 6:10 Prayer for Strength at Noon | The Labors No One Notices #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T21:59:40Z",
+      "youtube_video_id": "jq-EO1jg4uU",
+      "watch_url": "https://www.youtube.com/shorts/jq-EO1jg4uU",
+      "youtu_be_url": "https://youtu.be/jq-EO1jg4uU",
+      "shorts_url": "https://www.youtube.com/shorts/jq-EO1jg4uU",
+      "studio_url": "https://studio.youtube.com/video/jq-EO1jg4uU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jq-EO1jg4uU/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR WORK \u00b7 FEELS UNSEEN",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 646
+    },
     {
       "id": "SHORT-GUIDEDPROVERBS11V12",
       "slug": "short-guidedproverbs11v12-guidance-prayer",
@@ -34539,17 +34563,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayhebrews6v10",
-        "file": "0000-short-middayhebrews6v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Hebrews 6:10",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayproverbs24v10",
