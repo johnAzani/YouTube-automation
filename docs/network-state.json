@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:58:03Z",
+  "generated_at": "2026-12-06T12:58:14Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1296,
+    "published_total": 1297,
     "published_longform": 404,
-    "published_shorts": 892,
-    "public_total": 1294,
+    "published_shorts": 893,
+    "public_total": 1295,
     "queued_longform": 155,
-    "queued_shorts": 98,
+    "queued_shorts": 97,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 151,
+        "published_total": 152,
         "published_longform": 44,
-        "published_shorts": 107,
+        "published_shorts": 108,
         "thumbnail_pending": 1,
-        "public_total": 150,
+        "public_total": 151,
         "queued_longform": 23,
         "queued_other": 5,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-DEUTERONOMY33V28",
-        "title": "Say This Deuteronomy 33:28 Prayer Before You Sleep | You Carry Tomorrow Into The Dark #Shorts",
+        "id": "SHORT-1TIMOTHY2V2",
+        "title": "Say This 1 Timothy 2:2 Prayer Before You Sleep | When News Follows You To Bed #Shorts",
         "format": "short",
-        "youtube_video_id": "EBZ8jTjLydE",
-        "watch_url": "https://www.youtube.com/shorts/EBZ8jTjLydE",
+        "youtube_video_id": "NrJwywc5hI0",
+        "watch_url": "https://www.youtube.com/shorts/NrJwywc5hI0",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T09:04:58Z"
+        "published_at": "2026-12-06T12:56:47Z"
       },
       "next_queued_longform": {
         "id": "0129",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-1timothy2v2",
-        "scripture": "1 Timothy 2:2",
+        "short": "short-genesis28v11",
+        "scripture": "Genesis 28:11",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-1TIMOTHY2V2",
+      "slug": "short-1timothy2v2-pre-sleep-prayer",
+      "file": "short-1timothy2v2-pre-sleep-prayer.md",
+      "title": "Say This 1 Timothy 2:2 Prayer Before You Sleep | When News Follows You To Bed #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T12:56:47Z",
+      "youtube_video_id": "NrJwywc5hI0",
+      "watch_url": "https://www.youtube.com/shorts/NrJwywc5hI0",
+      "youtu_be_url": "https://youtu.be/NrJwywc5hI0",
+      "shorts_url": "https://www.youtube.com/shorts/NrJwywc5hI0",
+      "studio_url": "https://studio.youtube.com/video/NrJwywc5hI0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NrJwywc5hI0/hqdefault.jpg",
+      "thumb_text": "BEDTIME PRAYER \u00b7 FOR PEACE & LEADERS",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 649
+    },
     {
       "id": "SHORT-MORNINGGENESIS1V5",
       "slug": "short-morninggenesis1v5-sunrise-prayer",
@@ -33795,17 +33819,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-1timothy2v2",
-        "file": "0000-short-1timothy2v2.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Timothy 2:2",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-familyecclesiastes9v9",
         "file": "0000-short-familyecclesiastes9v9.yml",
