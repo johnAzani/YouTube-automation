@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:23:00Z",
+  "generated_at": "2026-12-06T01:30:32Z",
   "monitor_generated_at": "2026-12-06T00:17:36.812398+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1274,
+    "published_total": 1275,
     "published_longform": 401,
-    "published_shorts": 873,
-    "public_total": 1272,
+    "published_shorts": 874,
+    "public_total": 1273,
     "queued_longform": 158,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 159,
+        "published_total": 160,
         "published_longform": 50,
-        "published_shorts": 109,
+        "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 158,
+        "public_total": 159,
         "queued_longform": 29,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MORNINGGENESIS21V14",
-        "title": "Say This Genesis 21:14 Prayer for Fresh Start at Sunrise | Carried Into The Morning #Shorts",
+        "id": "SHORT-MORNINGGENESIS28V3",
+        "title": "Say This Genesis 28:3 Prayer for Fresh Start at Sunrise | Facing An Uncertain Road #Shorts",
         "format": "short",
-        "youtube_video_id": "9coix28dYHY",
-        "watch_url": "https://www.youtube.com/shorts/9coix28dYHY",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T22:02:29Z"
+        "youtube_video_id": "uh3nErcdA1E",
+        "watch_url": "https://www.youtube.com/shorts/uh3nErcdA1E",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T01:29:10Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morninggenesis28v3",
-        "scripture": "Genesis 28:3",
+        "short": "short-morningmark13v35",
+        "scripture": "Mark 13:35",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGGENESIS28V3",
+      "slug": "short-morninggenesis28v3-sunrise-prayer",
+      "file": "short-morninggenesis28v3-sunrise-prayer.md",
+      "title": "Say This Genesis 28:3 Prayer for Fresh Start at Sunrise | Facing An Uncertain Road #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T01:29:10Z",
+      "youtube_video_id": "uh3nErcdA1E",
+      "watch_url": "https://www.youtube.com/shorts/uh3nErcdA1E",
+      "youtu_be_url": "https://youtu.be/uh3nErcdA1E",
+      "shorts_url": "https://www.youtube.com/shorts/uh3nErcdA1E",
+      "studio_url": "https://studio.youtube.com/video/uh3nErcdA1E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uh3nErcdA1E/hqdefault.jpg",
+      "thumb_text": "WHEN YOU \u00b7 START OUT",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 658
+    },
     {
       "id": "0243",
       "slug": "when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch",
@@ -33767,17 +33791,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morninggenesis28v3",
-        "file": "0000-short-morninggenesis28v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 28:3",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningmark13v35",
