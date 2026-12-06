@@ -8,47 +8,47 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-05T13:44:07.559513+00:00",
+   "stamp": "2026-12-06T07:55:29.114658+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-05T13:44:05.262961+00:00",
+   "stamp": "2026-12-06T07:55:26.826913+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 6.5,
+   "age_hours": 18.2,
    "stale": false,
-   "stamp": "2026-12-05T07:12:53.221750+00:00",
+   "stamp": "2026-12-05T13:44:07.928420+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 3.1,
+   "age_hours": 4.0,
    "stale": false,
-   "stamp": "2026-12-05T10:38:11.058347+00:00",
+   "stamp": "2026-12-06T03:57:01.969929+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-05T13:44:07.394442+00:00",
+   "stamp": "2026-12-06T07:55:28.952782+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 13.7,
+   "age_hours": 31.9,
    "stale": false,
    "stamp": "2026-12-05",
    "why": ""
   }
  },
- "generated_at": "2026-12-05T13:44:07.928420+00:00",
+ "generated_at": "2026-12-06T07:55:29.486998+00:00",
  "loops": [
   {
    "channels_reordered": 0,
    "evidence": "Shorts are measured but no book or theme has enough of them to reorder",
    "loop": "shorts_steering",
-   "measured_shorts": 25,
+   "measured_shorts": 26,
    "owner": "pipeline/performance_feedback.py: rank_candidates",
    "state": "measuring",
    "what": "which passages and books the brain writes Shorts on next"
@@ -59,7 +59,7 @@
    "loop": "thumbnail_choice",
    "owner": "pipeline/thumbnail_campaign.py: live_concept",
    "state": "measuring",
-   "videos_assigned": 125,
+   "videos_assigned": 128,
    "what": "which of the three thumbnail concepts goes live"
   },
   {
