@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:18:55Z",
+  "generated_at": "2026-12-06T23:03:53Z",
   "monitor_generated_at": "2026-12-06T18:44:51.549737+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1323,
-    "published_longform": 408,
-    "published_shorts": 915,
-    "public_total": 1321,
-    "queued_longform": 151,
-    "queued_shorts": 75,
+    "published_total": 1325,
+    "published_longform": 409,
+    "published_shorts": 916,
+    "public_total": 1323,
+    "queued_longform": 150,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,33 +33,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
-        "published_longform": 44,
-        "published_shorts": 109,
+        "published_total": 155,
+        "published_longform": 45,
+        "published_shorts": 110,
         "thumbnail_pending": 1,
-        "public_total": 152,
-        "queued_longform": 23,
+        "public_total": 154,
+        "queued_longform": 22,
         "queued_other": 5,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GENESIS28V11",
-        "title": "Say This Genesis 28:11 Prayer Before You Sleep | Here Tonight #Shorts",
-        "format": "short",
-        "youtube_video_id": "orkXpLk7M1o",
-        "watch_url": "https://www.youtube.com/shorts/orkXpLk7M1o",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T16:37:14Z"
-      },
-      "next_queued_longform": {
         "id": "0129",
         "title": "Quietness When Exhausted: Psalm 131:2 | The Secret Place",
-        "words": 1392,
+        "format": "longform",
+        "youtube_video_id": "r6qFlvdqkwc",
+        "watch_url": "https://youtu.be/r6qFlvdqkwc",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T23:02:32Z"
+      },
+      "next_queued_longform": {
+        "id": "0130",
+        "title": "Dwelling in Safety When You Feel Exposed: Deuteronomy 33:12",
+        "words": 1237,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-isaiah7v4",
-        "scripture": "Isaiah 7:4",
+        "short": "short-psalm104v34",
+        "scripture": "Psalm 104:34",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0129",
+      "slug": "when-your-soul-refuses-comfort-psalm-131-2",
+      "file": "0129-when-your-soul-refuses-comfort-psalm-131-2.md",
+      "title": "Quietness When Exhausted: Psalm 131:2 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T23:02:32Z",
+      "youtube_video_id": "r6qFlvdqkwc",
+      "watch_url": "https://youtu.be/r6qFlvdqkwc",
+      "youtu_be_url": "https://youtu.be/r6qFlvdqkwc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/r6qFlvdqkwc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/r6qFlvdqkwc/hqdefault.jpg",
+      "thumb_text": "A QUIETED SOUL",
+      "thumbnail_pending": false,
+      "duration_label": "9m 35s",
+      "words": 1392
+    },
+    {
       "id": "SHORT-GUIDEDPROVERBS15V32",
       "slug": "short-guidedproverbs15v32-guidance-prayer",
       "file": "short-guidedproverbs15v32-guidance-prayer.md",
@@ -766,6 +790,30 @@
       "thumbnail_pending": true,
       "duration_label": "51s",
       "words": 644
+    },
+    {
+      "id": "SHORT-ISAIAH7V4",
+      "slug": "short-isaiah7v4-pre-sleep-prayer",
+      "file": "short-isaiah7v4-pre-sleep-prayer.md",
+      "title": "Say This Isaiah 7:4 Prayer Before You Sleep | Bedtime Prayer #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T22:01:30Z",
+      "youtube_video_id": "aqq1qWs-7BI",
+      "watch_url": "https://www.youtube.com/shorts/aqq1qWs-7BI",
+      "youtu_be_url": "https://youtu.be/aqq1qWs-7BI",
+      "shorts_url": "https://www.youtube.com/shorts/aqq1qWs-7BI",
+      "studio_url": "https://studio.youtube.com/video/aqq1qWs-7BI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aqq1qWs-7BI/hqdefault.jpg",
+      "thumb_text": "BE QUIET \u00b7 FEAR NOT",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 645
     },
     {
       "id": "SHORT-MIDNIGHTMATTHEW25V6",
@@ -32440,19 +32488,6 @@
         "words": 780
       },
       {
-        "id": "0129",
-        "slug": "when-your-soul-refuses-comfort-psalm-131-2",
-        "file": "0129-when-your-soul-refuses-comfort-psalm-131-2.md",
-        "title": "Quietness When Exhausted: Psalm 131:2 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1392
-      },
-      {
         "id": "0130",
         "slug": "dwelling-in-safety-when-you-feel-exposed-deuteronomy-3312",
         "file": "0130-dwelling-in-safety-when-you-feel-exposed-deuteronomy-3312.md",
@@ -34687,17 +34722,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-isaiah7v4",
-        "file": "0000-short-isaiah7v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 7:4",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-middayproverbs24v10",
