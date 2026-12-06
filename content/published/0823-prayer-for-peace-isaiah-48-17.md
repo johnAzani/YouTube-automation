@@ -1,6 +1,6 @@
 ---
 id: 0823
-title: "Quiet Rest for a Weary Heart: Isaiah 48:17 | The Guided Path"
+title: "Peace for a Weary Heart: Isaiah 48:17 | The Guided Path"
 slug: prayer-for-peace-isaiah-48-17
 status: published
 channel: prayer10
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-11-29"
 published_at: "2026-11-29T22:11:18Z"
 youtube_video_id: "Mmh0hFKzaAQ"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 414.42
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+title_before: "Quiet Rest for a Weary Heart: Isaiah 48:17 | The Guided Path"
+retitled_at: "2026-12-06"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
