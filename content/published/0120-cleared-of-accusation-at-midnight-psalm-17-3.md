@@ -1,6 +1,6 @@
 ---
 id: '0120'
-title: 'Cleared of Accusation at Midnight: Psalm 17:3 | The Secret Place'
+title: "Peace When Your Conscience Accuses You: Psalm 17:3 | The Secret Place"
 slug: cleared-of-accusation-at-midnight-psalm-17-3
 status: published
 channel: secret-place
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-11-29"
 published_at: "2026-11-29T21:41:03Z"
 youtube_video_id: "6OmM2THPads"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -84,6 +84,9 @@ duration_seconds: 509.44
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
 live_handle: "@SecretPlaceSanctuary"
+title_before: "Cleared of Accusation at Midnight: Psalm 17:3 | The Secret Place"
+retitled_at: "2026-12-06"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Midnight Audit
