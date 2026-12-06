@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:53:23Z",
+  "generated_at": "2026-12-06T10:16:40Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1292,
-    "published_longform": 403,
-    "published_shorts": 889,
-    "public_total": 1290,
-    "queued_longform": 156,
-    "queued_shorts": 91,
+    "published_total": 1294,
+    "published_longform": 404,
+    "published_shorts": 890,
+    "public_total": 1292,
+    "queued_longform": 155,
+    "queued_shorts": 90,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -552,33 +552,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 115,
-        "published_longform": 33,
-        "published_shorts": 82,
-        "thumbnail_pending": 115,
-        "public_total": 115,
-        "queued_longform": 14,
+        "published_total": 117,
+        "published_longform": 34,
+        "published_shorts": 83,
+        "thumbnail_pending": 117,
+        "public_total": 117,
+        "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0732",
-        "title": "Joy That Breaks Through the Silence: Psalm 98:4 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "ImgBZCsRa7I",
-        "watch_url": "https://youtu.be/ImgBZCsRa7I",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T02:29:38Z"
-      },
-      "next_queued_longform": {
         "id": "0733",
         "title": "When Your Mind Is Distracted: Psalm 86:12 | The Praise Garden",
-        "words": 1621,
+        "format": "longform",
+        "youtube_video_id": "od0BqHKxgiU",
+        "watch_url": "https://youtu.be/od0BqHKxgiU",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T10:15:34Z"
+      },
+      "next_queued_longform": {
+        "id": "0734",
+        "title": "Thanksgiving Worship When Breath Remains: Psalm 146:1-2",
+        "words": 2023,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm105v1",
-        "scripture": "Psalm 105:1-5",
+        "short": "short-gardenpsalm111v1",
+        "scripture": "Psalm 111:1-4",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0733",
+      "slug": "thanksgiving-worship-when-your-heart-is-divided-psalm-86-12",
+      "file": "0733-thanksgiving-worship-when-your-heart-is-divided-psalm-86-12.md",
+      "title": "When Your Mind Is Distracted: Psalm 86:12 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T10:15:34Z",
+      "youtube_video_id": "od0BqHKxgiU",
+      "watch_url": "https://youtu.be/od0BqHKxgiU",
+      "youtu_be_url": "https://youtu.be/od0BqHKxgiU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/od0BqHKxgiU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/od0BqHKxgiU/hqdefault.jpg",
+      "thumb_text": "ALL MY HEART",
+      "thumbnail_pending": true,
+      "duration_label": "10m 54s",
+      "words": 1621
+    },
+    {
       "id": "0912",
       "slug": "man-goeth-forth-unto-his-work-psalm-104-22-23",
       "file": "0912-man-goeth-forth-unto-his-work-psalm-104-22-23.md",
@@ -742,6 +766,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 633
+    },
+    {
+      "id": "SHORT-GARDENPSALM105V1",
+      "slug": "short-gardenpsalm105v1-thanksgiving-prayer",
+      "file": "short-gardenpsalm105v1-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 105:1-5 Prayer of Thanksgiving | The Bitterness In Your Mind #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T09:15:43Z",
+      "youtube_video_id": "D4qp7uEDqbw",
+      "watch_url": "https://www.youtube.com/shorts/D4qp7uEDqbw",
+      "youtu_be_url": "https://youtu.be/D4qp7uEDqbw",
+      "shorts_url": "https://www.youtube.com/shorts/D4qp7uEDqbw",
+      "studio_url": "https://studio.youtube.com/video/D4qp7uEDqbw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/D4qp7uEDqbw/hqdefault.jpg",
+      "thumb_text": "GIVE THANKS \u00b7 SEEK HIS STRENGTH",
+      "thumbnail_pending": true,
+      "duration_label": "61s",
+      "words": 669
     },
     {
       "id": "SHORT-PROVISIONGENESIS28V20",
@@ -32450,19 +32498,6 @@
         "words": 1284
       },
       {
-        "id": "0733",
-        "slug": "thanksgiving-worship-when-your-heart-is-divided-psalm-86-12",
-        "file": "0733-thanksgiving-worship-when-your-heart-is-divided-psalm-86-12.md",
-        "title": "When Your Mind Is Distracted: Psalm 86:12 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1621
-      },
-      {
         "id": "0734",
         "slug": "thanksgiving-worship-when-breath-remains-psalm-146-1-2",
         "file": "0734-thanksgiving-worship-when-breath-remains-psalm-146-1-2.md",
@@ -33788,17 +33823,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm105v1",
-        "file": "0000-short-gardenpsalm105v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 105:1-5",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm111v1",

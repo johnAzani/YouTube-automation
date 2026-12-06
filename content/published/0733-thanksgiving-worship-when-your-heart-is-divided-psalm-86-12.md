@@ -2,7 +2,7 @@
 id: '0733'
 title: "When Your Mind Is Distracted: Psalm 86:12 | The Praise Garden"
 slug: thanksgiving-worship-when-your-heart-is-divided-psalm-86-12
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-06"
+published_at: "2026-12-06T10:15:34Z"
+youtube_video_id: "od0BqHKxgiU"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 653.93
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
