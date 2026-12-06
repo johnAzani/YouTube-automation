@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:06:02Z",
+  "generated_at": "2026-12-06T13:06:52Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1300,
+    "published_total": 1301,
     "published_longform": 404,
-    "published_shorts": 896,
-    "public_total": 1298,
+    "published_shorts": 897,
+    "public_total": 1299,
     "queued_longform": 155,
-    "queued_shorts": 94,
+    "queued_shorts": 93,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 116,
+        "published_total": 117,
         "published_longform": 37,
-        "published_shorts": 79,
+        "published_shorts": 80,
         "thumbnail_pending": 0,
-        "public_total": 116,
+        "public_total": 117,
         "queued_longform": 14,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1SAMUEL24V15",
-        "title": "Pray This 1 Samuel 24:15 Prayer for Divine Protection | When Words Threaten Your Peace #Shorts",
+        "id": "SHORT-SHIELD1SAMUEL26V24",
+        "title": "Pray This 1 Samuel 26:24 Prayer for Divine Protection | Set Much By In His Eyes #Shorts",
         "format": "short",
-        "youtube_video_id": "aICWsaoqH2M",
-        "watch_url": "https://www.youtube.com/shorts/aICWsaoqH2M",
+        "youtube_video_id": "HhWKF2nnBuA",
+        "watch_url": "https://www.youtube.com/shorts/HhWKF2nnBuA",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T09:16:25Z"
+        "published_at": "2026-12-06T13:05:39Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield1samuel26v24",
-        "scripture": "1 Samuel 26:24",
+        "short": "short-shield2samuel22v2",
+        "scripture": "2 Samuel 22:2",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD1SAMUEL26V24",
+      "slug": "short-shield1samuel26v24-protection-prayer",
+      "file": "short-shield1samuel26v24-protection-prayer.md",
+      "title": "Pray This 1 Samuel 26:24 Prayer for Divine Protection | Set Much By In His Eyes #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T13:05:39Z",
+      "youtube_video_id": "HhWKF2nnBuA",
+      "watch_url": "https://www.youtube.com/shorts/HhWKF2nnBuA",
+      "youtu_be_url": "https://youtu.be/HhWKF2nnBuA",
+      "shorts_url": "https://www.youtube.com/shorts/HhWKF2nnBuA",
+      "studio_url": "https://studio.youtube.com/video/HhWKF2nnBuA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HhWKF2nnBuA/hqdefault.jpg",
+      "thumb_text": "UNSEEN CARE \u00b7 VALUED BY GOD",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 642
+    },
     {
       "id": "SHORT-HEALINGLUKE7V21",
       "slug": "short-healingluke7v21-restoration-prayer",
@@ -34704,17 +34728,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield1samuel26v24",
-        "file": "0000-short-shield1samuel26v24.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 26:24",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shield2samuel22v2",
