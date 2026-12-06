@@ -72,8 +72,8 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-06T00:33:59.197473+00:00",
-  "last_run_at": "2026-12-06T00:33:14+00:00",
+  "generated_at": "2026-12-06T01:05:46.683669+00:00",
+  "last_run_at": "2026-12-06T01:04:57+00:00",
   "on_time": [
     {
       "late_minutes": 19,
@@ -97,10 +97,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 39,
+      "late_minutes": 17,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-05T22:26:46+00:00",
-      "slot": "2026-12-05T21:47:00+00:00",
+      "ran_at": "2026-12-06T01:04:57+00:00",
+      "slot": "2026-12-06T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
