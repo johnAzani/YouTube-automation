@@ -1,6 +1,6 @@
 ---
 id: 0329
-title: 'When You Worry Your Family Will Stray: Jude 1:24-25 | The Family Altar'
+title: "When Children Turn Away From God: Jude 1:24-25 | The Family Altar"
 slug: when-you-worry-your-family-will-stray-jude-1-24-25-the-family-altar
 status: published
 channel: prayer5
@@ -75,7 +75,7 @@ originality:
 published_on: "2026-11-29"
 published_at: "2026-11-29T16:32:17Z"
 youtube_video_id: "PYYn6Gyi9fg"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -84,6 +84,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-06T16:34:27Z"
 thumbnail_retry_reason: "permission"
+title_before: "When You Worry Your Family Will Stray: Jude 1:24-25 | The Family Altar"
+retitled_at: "2026-12-06"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

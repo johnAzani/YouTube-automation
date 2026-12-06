@@ -1,6 +1,6 @@
 ---
 id: 0328
-title: 'When Your Household Needs Hope and Peace: Romans 15:13'
+title: "When Your Home Feels Heavy With Worry: Romans 15:13 | The Family Altar"
 slug: when-your-household-needs-hope-and-peace-romans-15-13-the-family-altar
 status: published
 channel: prayer5
@@ -79,7 +79,7 @@ originality:
 published_on: "2026-11-29"
 published_at: "2026-11-29T08:37:43Z"
 youtube_video_id: "KL8uwP7Wlro"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -88,6 +88,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-06T16:34:25Z"
 thumbnail_retry_reason: "permission"
+title_before: "When Your Household Needs Hope and Peace: Romans 15:13"
+retitled_at: "2026-12-06"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
