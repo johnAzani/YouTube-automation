@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:13:44Z",
+  "generated_at": "2026-12-06T23:46:15Z",
   "monitor_generated_at": "2026-12-06T23:11:57.301616+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1327,
-    "published_longform": 410,
+    "published_total": 1328,
+    "published_longform": 411,
     "published_shorts": 917,
-    "public_total": 1325,
-    "queued_longform": 149,
+    "public_total": 1326,
+    "queued_longform": 148,
     "queued_shorts": 73,
     "automations_ok": 12,
     "automations_total": 15,
@@ -358,28 +358,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 128,
-        "published_longform": 40,
+        "published_total": 129,
+        "published_longform": 41,
         "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 128,
-        "queued_longform": 8,
+        "public_total": 129,
+        "queued_longform": 7,
         "queued_other": 0,
         "queued_shorts": 7
       },
       "latest_video": {
-        "id": "0439",
-        "title": "Tender Comfort in Deep Sorrow: Isaiah 66:13 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "GpaFXNeHJ64",
-        "watch_url": "https://youtu.be/GpaFXNeHJ64",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T23:08:49Z"
-      },
-      "next_queued_longform": {
         "id": "0440",
         "title": "Healing Every Sickness and Every Disease: Matthew 9:35",
-        "words": 1247,
+        "format": "longform",
+        "youtube_video_id": "6MFCkg-oYFg",
+        "watch_url": "https://youtu.be/6MFCkg-oYFg",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T23:45:10Z"
+      },
+      "next_queued_longform": {
+        "id": "0441",
+        "title": "Recovery and Life For the Weary Body: Isaiah 38:16-17",
+        "words": 1544,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0440",
+      "slug": "healing-every-sickness-and-every-disease-matthew-9-35",
+      "file": "0440-healing-every-sickness-and-every-disease-matthew-9-35.md",
+      "title": "Healing Every Sickness and Every Disease: Matthew 9:35",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T23:45:10Z",
+      "youtube_video_id": "6MFCkg-oYFg",
+      "watch_url": "https://youtu.be/6MFCkg-oYFg",
+      "youtu_be_url": "https://youtu.be/6MFCkg-oYFg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6MFCkg-oYFg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6MFCkg-oYFg/hqdefault.jpg",
+      "thumb_text": "EVERY SICKNESS AND DISEASE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 32s",
+      "words": 1247
+    },
     {
       "id": "0439",
       "slug": "tender-comfort-in-deep-sorrow-isaiah-66-13",
@@ -32898,19 +32922,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "0440",
-        "slug": "healing-every-sickness-and-every-disease-matthew-9-35",
-        "file": "0440-healing-every-sickness-and-every-disease-matthew-9-35.md",
-        "title": "Healing Every Sickness and Every Disease: Matthew 9:35",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1247
       },
       {
         "id": "0441",

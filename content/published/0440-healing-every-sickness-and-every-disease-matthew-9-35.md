@@ -2,7 +2,7 @@
 id: '0440'
 title: 'Healing Every Sickness and Every Disease: Matthew 9:35'
 slug: healing-every-sickness-and-every-disease-matthew-9-35
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-06"
+published_at: "2026-12-06T23:45:10Z"
+youtube_video_id: "6MFCkg-oYFg"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 512.28
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Approach to the Great Physician
