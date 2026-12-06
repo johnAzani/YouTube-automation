@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:08:19Z",
+  "generated_at": "2026-12-06T09:15:06Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1286,
+    "published_total": 1287,
     "published_longform": 402,
-    "published_shorts": 884,
-    "public_total": 1284,
+    "published_shorts": 885,
+    "public_total": 1285,
     "queued_longform": 157,
-    "queued_shorts": 96,
+    "queued_shorts": 95,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 123,
+        "published_total": 124,
         "published_longform": 39,
-        "published_shorts": 84,
+        "published_shorts": 85,
         "thumbnail_pending": 0,
-        "public_total": 123,
+        "public_total": 124,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPSALM102V1",
-        "title": "Pray This Psalm 102:1-5 Healing Prayer for Peace & Strength | Rest In God #Shorts",
+        "id": "SHORT-HEALINGJOHN4V50",
+        "title": "Pray This John 4:50-53 Healing Prayer for Peace & Strength | Resting On His Word #Shorts",
         "format": "short",
-        "youtube_video_id": "XUjx7PHadjM",
-        "watch_url": "https://www.youtube.com/shorts/XUjx7PHadjM",
+        "youtube_video_id": "e5oYTRihATQ",
+        "watch_url": "https://www.youtube.com/shorts/e5oYTRihATQ",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T01:32:05Z"
+        "published_at": "2026-12-06T09:13:59Z"
       },
       "next_queued_longform": {
         "id": "0439",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingjohn4v50",
-        "scripture": "John 4:50-53",
+        "short": "short-healingmatthew12v13",
+        "scripture": "Matthew 12:13",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGJOHN4V50",
+      "slug": "short-healingjohn4v50-restoration-prayer",
+      "file": "short-healingjohn4v50-restoration-prayer.md",
+      "title": "Pray This John 4:50-53 Healing Prayer for Peace & Strength | Resting On His Word #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T09:13:59Z",
+      "youtube_video_id": "e5oYTRihATQ",
+      "watch_url": "https://www.youtube.com/shorts/e5oYTRihATQ",
+      "youtu_be_url": "https://youtu.be/e5oYTRihATQ",
+      "shorts_url": "https://www.youtube.com/shorts/e5oYTRihATQ",
+      "studio_url": "https://studio.youtube.com/video/e5oYTRihATQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/e5oYTRihATQ/hqdefault.jpg",
+      "thumb_text": "WHEN DISTANCE FEARS \u00b7 GOD SPEAKS HEALING",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 645
+    },
     {
       "id": "SHORT-MIDDAY2CHRONICLES1V1",
       "slug": "short-midday2chronicles1v1-midday-prayer",
@@ -33866,17 +33890,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingjohn4v50",
-        "file": "0000-short-healingjohn4v50.yml",
-        "companion_longform_id": "",
-        "scripture": "John 4:50-53",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmatthew12v13",
