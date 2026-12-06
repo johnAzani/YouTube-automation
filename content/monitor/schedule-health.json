@@ -30,6 +30,13 @@
       "workflow": "growth-score.yml"
     },
     {
+      "late_minutes": 194,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-06T10:28:53+00:00",
+      "slot": "2026-12-06T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 182,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-06T07:54:58+00:00",
@@ -65,8 +72,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-06T10:28:45.947028+00:00",
-  "last_run_at": "2026-12-06T10:27:53+00:00",
+  "generated_at": "2026-12-06T12:49:23.201526+00:00",
+  "last_run_at": "2026-12-06T12:48:36+00:00",
   "on_time": [
     {
       "late_minutes": 101,
@@ -83,10 +90,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 40,
+      "late_minutes": 1,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-06T10:27:53+00:00",
-      "slot": "2026-12-06T09:47:00+00:00",
+      "ran_at": "2026-12-06T12:48:36+00:00",
+      "slot": "2026-12-06T12:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
