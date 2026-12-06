@@ -1,6 +1,6 @@
 ---
 id: '0232'
-title: 'The Midnight Wrestle at Jabbok: Genesis 32:24-28 | The Midnight Watch'
+title: "When You Are Wrestling Alone: Genesis 32:24-28 | The Midnight Watch"
 slug: the-midnight-wrestle-at-jabbok-genesis-32-24-28-the-midnight-watch
 status: published
 channel: prayer4
@@ -75,7 +75,7 @@ originality:
 published_on: "2026-11-29"
 published_at: "2026-11-29T12:59:43Z"
 youtube_video_id: "88KuZW2Y-BM"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -84,6 +84,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-06T16:34:21Z"
 thumbnail_retry_reason: "permission"
+title_before: "The Midnight Wrestle at Jabbok: Genesis 32:24-28 | The Midnight Watch"
+retitled_at: "2026-12-06"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
