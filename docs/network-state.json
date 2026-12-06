@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:40:18Z",
+  "generated_at": "2026-12-06T13:43:22Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1303,
-    "published_longform": 405,
-    "published_shorts": 898,
-    "public_total": 1301,
-    "queued_longform": 154,
-    "queued_shorts": 92,
+    "published_total": 1305,
+    "published_longform": 406,
+    "published_shorts": 899,
+    "public_total": 1303,
+    "queued_longform": 153,
+    "queued_shorts": 91,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -426,33 +426,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 120,
-        "published_longform": 39,
-        "published_shorts": 81,
+        "published_total": 122,
+        "published_longform": 40,
+        "published_shorts": 82,
         "thumbnail_pending": 0,
-        "public_total": 120,
-        "queued_longform": 13,
+        "public_total": 122,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONGENESIS28V20",
-        "title": "Pray This Genesis 28:20 Prayer for Open Doors & Provision | God Goes Before Your Steps #Shorts",
-        "format": "short",
-        "youtube_video_id": "kmqlRXk923E",
-        "watch_url": "https://www.youtube.com/shorts/kmqlRXk923E",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T09:14:16Z"
-      },
-      "next_queued_longform": {
         "id": "0539",
         "title": "Gathering the Fragments of Honest Labour: John 6:11-13",
-        "words": 1404,
+        "format": "longform",
+        "youtube_video_id": "bt81QpP7IFM",
+        "watch_url": "https://youtu.be/bt81QpP7IFM",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T13:42:05Z"
+      },
+      "next_queued_longform": {
+        "id": "0540",
+        "title": "The God Who Sustains You in the Wilderness: Deuteronomy 2:7",
+        "words": 1243,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionisaiah3v10",
-        "scripture": "Isaiah 3:10",
+        "short": "short-provisionisaiah58v7",
+        "scripture": "Isaiah 58:7",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0539",
+      "slug": "gathering-the-fragments-of-honest-labour-john-6-11-13",
+      "file": "0539-gathering-the-fragments-of-honest-labour-john-6-11-13.md",
+      "title": "Gathering the Fragments of Honest Labour: John 6:11-13",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T13:42:05Z",
+      "youtube_video_id": "bt81QpP7IFM",
+      "watch_url": "https://youtu.be/bt81QpP7IFM",
+      "youtu_be_url": "https://youtu.be/bt81QpP7IFM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/bt81QpP7IFM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bt81QpP7IFM/hqdefault.jpg",
+      "thumb_text": "NOTHING IS LOST",
+      "thumbnail_pending": false,
+      "duration_label": "9m 26s",
+      "words": 1404
+    },
+    {
       "id": "0831",
       "slug": "when-you-need-an-understanding-heart-1-kings-3-9-the-guided-path",
       "file": "0831-when-you-need-an-understanding-heart-1-kings-3-9-the-guided-path.md",
@@ -742,6 +766,30 @@
       "thumbnail_pending": false,
       "duration_label": "52s",
       "words": 651
+    },
+    {
+      "id": "SHORT-PROVISIONISAIAH3V10",
+      "slug": "short-provisionisaiah3v10-stewardship-prayer",
+      "file": "short-provisionisaiah3v10-stewardship-prayer.md",
+      "title": "Pray This Isaiah 3:10 Prayer for Open Doors & Provision | Waiting Upon Gods Increase #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T13:04:23Z",
+      "youtube_video_id": "_0TCZ0sMw90",
+      "watch_url": "https://www.youtube.com/shorts/_0TCZ0sMw90",
+      "youtu_be_url": "https://youtu.be/_0TCZ0sMw90",
+      "shorts_url": "https://www.youtube.com/shorts/_0TCZ0sMw90",
+      "studio_url": "https://studio.youtube.com/video/_0TCZ0sMw90/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_0TCZ0sMw90/hqdefault.jpg",
+      "thumb_text": "WHEN LABOR \u00b7 FEELS UNSEEN",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 665
     },
     {
       "id": "SHORT-GUIDEDMATTHEW10V19",
@@ -32454,19 +32502,6 @@
         "words": 1790
       },
       {
-        "id": "0539",
-        "slug": "gathering-the-fragments-of-honest-labour-john-6-11-13",
-        "file": "0539-gathering-the-fragments-of-honest-labour-john-6-11-13.md",
-        "title": "Gathering the Fragments of Honest Labour: John 6:11-13",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1404
-      },
-      {
         "id": "0540",
         "slug": "the-god-who-sustains-you-in-the-wilderness-deuteronomy-2-7-the-provision-table",
         "file": "0540-the-god-who-sustains-you-in-the-wilderness-deuteronomy-2-7-the-provision-table.md",
@@ -34609,17 +34644,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionisaiah3v10",
-        "file": "0000-short-provisionisaiah3v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 3:10",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionisaiah58v7",

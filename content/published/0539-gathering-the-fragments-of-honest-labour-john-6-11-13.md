@@ -2,7 +2,7 @@
 id: 0539
 title: 'Gathering the Fragments of Honest Labour: John 6:11-13'
 slug: gathering-the-fragments-of-honest-labour-john-6-11-13
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-06"
+published_at: "2026-12-06T13:42:05Z"
+youtube_video_id: "bt81QpP7IFM"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 565.7
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Table Prepared in the Wilderness
