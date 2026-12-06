@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:58:14Z",
+  "generated_at": "2026-12-06T12:58:30Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1297,
+    "published_total": 1298,
     "published_longform": 404,
-    "published_shorts": 893,
-    "public_total": 1295,
+    "published_shorts": 894,
+    "public_total": 1296,
     "queued_longform": 155,
-    "queued_shorts": 97,
+    "queued_shorts": 96,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
+        "published_total": 136,
         "published_longform": 44,
-        "published_shorts": 91,
-        "thumbnail_pending": 134,
-        "public_total": 135,
+        "published_shorts": 92,
+        "thumbnail_pending": 135,
+        "public_total": 136,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTISAIAH8V17",
-        "title": "Pray This Isaiah 8:17 Midnight Prayer | Waiting In The Dark #Shorts",
+        "id": "SHORT-MIDNIGHTISAIAH43V5",
+        "title": "Pray This Isaiah 43:5 Midnight Prayer | When Distance Aches #Shorts",
         "format": "short",
-        "youtube_video_id": "tkctvnZ5RxM",
-        "watch_url": "https://www.youtube.com/shorts/tkctvnZ5RxM",
+        "youtube_video_id": "sQbOsMVz6Ps",
+        "watch_url": "https://www.youtube.com/shorts/sQbOsMVz6Ps",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T09:05:04Z"
+        "published_at": "2026-12-06T12:57:13Z"
       },
       "next_queued_longform": {
         "id": "0244",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightisaiah43v5",
-        "scripture": "Isaiah 43:5",
+        "short": "short-midnightjeremiah1v8",
+        "scripture": "Jeremiah 1:8",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTISAIAH43V5",
+      "slug": "short-midnightisaiah43v5-midnight-prayer",
+      "file": "short-midnightisaiah43v5-midnight-prayer.md",
+      "title": "Pray This Isaiah 43:5 Midnight Prayer | When Distance Aches #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T12:57:13Z",
+      "youtube_video_id": "sQbOsMVz6Ps",
+      "watch_url": "https://www.youtube.com/shorts/sQbOsMVz6Ps",
+      "youtu_be_url": "https://youtu.be/sQbOsMVz6Ps",
+      "shorts_url": "https://www.youtube.com/shorts/sQbOsMVz6Ps",
+      "studio_url": "https://studio.youtube.com/video/sQbOsMVz6Ps/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sQbOsMVz6Ps/hqdefault.jpg",
+      "thumb_text": "WHEN SOMEONE IS FAR \u00b7 GOD'S GATHERING",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 629
+    },
     {
       "id": "SHORT-1TIMOTHY2V2",
       "slug": "short-1timothy2v2-pre-sleep-prayer",
@@ -34324,17 +34348,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightisaiah43v5",
-        "file": "0000-short-midnightisaiah43v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 43:5",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightjeremiah1v8",
