@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:40:33Z",
+  "generated_at": "2026-12-06T16:41:01Z",
   "monitor_generated_at": "2026-12-06T16:32:57.842060+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1311,
+    "published_total": 1312,
     "published_longform": 408,
-    "published_shorts": 903,
-    "public_total": 1309,
+    "published_shorts": 904,
+    "public_total": 1310,
     "queued_longform": 151,
-    "queued_shorts": 87,
+    "queued_shorts": 86,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 122,
+        "published_total": 123,
         "published_longform": 40,
-        "published_shorts": 82,
+        "published_shorts": 83,
         "thumbnail_pending": 0,
-        "public_total": 122,
+        "public_total": 123,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0539",
-        "title": "Gathering the Fragments of Honest Labour: John 6:11-13",
-        "format": "longform",
-        "youtube_video_id": "bt81QpP7IFM",
-        "watch_url": "https://youtu.be/bt81QpP7IFM",
+        "id": "SHORT-PROVISIONISAIAH58V7",
+        "title": "Pray This Isaiah 58:7 Prayer for Open Doors & Provision | Daily Stewardship Prayer #Shorts",
+        "format": "short",
+        "youtube_video_id": "Yozb5RFXWA0",
+        "watch_url": "https://www.youtube.com/shorts/Yozb5RFXWA0",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T13:42:05Z"
+        "published_at": "2026-12-06T16:39:34Z"
       },
       "next_queued_longform": {
         "id": "0540",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionisaiah58v7",
-        "scripture": "Isaiah 58:7",
+        "short": "short-provisionjohn6v33",
+        "scripture": "John 6:33",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONISAIAH58V7",
+      "slug": "short-provisionisaiah58v7-stewardship-prayer",
+      "file": "short-provisionisaiah58v7-stewardship-prayer.md",
+      "title": "Pray This Isaiah 58:7 Prayer for Open Doors & Provision | Daily Stewardship Prayer #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T16:39:34Z",
+      "youtube_video_id": "Yozb5RFXWA0",
+      "watch_url": "https://www.youtube.com/shorts/Yozb5RFXWA0",
+      "youtu_be_url": "https://youtu.be/Yozb5RFXWA0",
+      "shorts_url": "https://www.youtube.com/shorts/Yozb5RFXWA0",
+      "studio_url": "https://studio.youtube.com/video/Yozb5RFXWA0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Yozb5RFXWA0/hqdefault.jpg",
+      "thumb_text": "THE PROVISION TABLE \u00b7 ISAIAH 58:7",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 652
+    },
     {
       "id": "SHORT-HEALINGMATTHEW12V13",
       "slug": "short-healingmatthew12v13-restoration-prayer",
@@ -34718,17 +34742,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionisaiah58v7",
-        "file": "0000-short-provisionisaiah58v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 58:7",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionjohn6v33",
