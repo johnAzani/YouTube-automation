@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:25:01Z",
+  "generated_at": "2026-12-06T16:30:44Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1307,
-    "published_longform": 407,
+    "published_total": 1308,
+    "published_longform": 408,
     "published_shorts": 900,
-    "public_total": 1305,
-    "queued_longform": 152,
+    "public_total": 1306,
+    "queued_longform": 151,
     "queued_shorts": 90,
     "automations_ok": 9,
     "automations_total": 15,
@@ -300,28 +300,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 122,
-        "published_longform": 39,
+        "published_total": 123,
+        "published_longform": 40,
         "published_shorts": 83,
-        "thumbnail_pending": 122,
-        "public_total": 122,
-        "queued_longform": 14,
+        "thumbnail_pending": 123,
+        "public_total": 123,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYECCLESIASTES9V9",
-        "title": "Pray This Ecclesiastes 9:9 Family Prayer Over Your Home | When Marriage Feels Weary #Shorts",
-        "format": "short",
-        "youtube_video_id": "q8lOpXpxFA4",
-        "watch_url": "https://www.youtube.com/shorts/q8lOpXpxFA4",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T12:56:35Z"
-      },
-      "next_queued_longform": {
         "id": "0339",
         "title": "Exhausted by Daily Provision: Isaiah 65:23 | The Family Altar",
-        "words": 1149,
+        "format": "longform",
+        "youtube_video_id": "rk7dY0-3mOY",
+        "watch_url": "https://youtu.be/rk7dY0-3mOY",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T16:29:15Z"
+      },
+      "next_queued_longform": {
+        "id": "0340",
+        "title": "The Faith of Those Who Came Before Us: 2 Timothy 1:5",
+        "words": 1134,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0339",
+      "slug": "when-your-hard-work-feels-unseen-isaiah-65-23",
+      "file": "0339-when-your-hard-work-feels-unseen-isaiah-65-23.md",
+      "title": "Exhausted by Daily Provision: Isaiah 65:23 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T16:29:15Z",
+      "youtube_video_id": "rk7dY0-3mOY",
+      "watch_url": "https://youtu.be/rk7dY0-3mOY",
+      "youtu_be_url": "https://youtu.be/rk7dY0-3mOY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/rk7dY0-3mOY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rk7dY0-3mOY/hqdefault.jpg",
+      "thumb_text": "LABOR IS SEEN",
+      "thumbnail_pending": true,
+      "duration_label": "7m 11s",
+      "words": 1149
+    },
     {
       "id": "0959",
       "slug": "when-the-journey-is-too-great-1-kings-19-5-8",
@@ -32366,19 +32390,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0339",
-        "slug": "when-your-hard-work-feels-unseen-isaiah-65-23",
-        "file": "0339-when-your-hard-work-feels-unseen-isaiah-65-23.md",
-        "title": "Exhausted by Daily Provision: Isaiah 65:23 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1149
       },
       {
         "id": "0340",
