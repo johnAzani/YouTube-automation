@@ -1,0 +1,271 @@
+{
+  "key": "short-guidedmatthew10v19",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "WHEN YOU HAVE NO WORDS",
+    "MATTHEW 10:19 PRAYER"
+  ],
+  "poster": [
+    "WHEN YOU MUST SPEAK",
+    "GOD GIVES THE WORDS",
+    "MATTHEW 10:19-20",
+    "THE GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty mountain valley early morning",
+    "calm river in morning fog",
+    "alpine lake surrounded by mountains",
+    "quiet pine forest trail light mist",
+    "peaceful mountain stream sunrise",
+    "misty valley mountain pass dawn"
+  ],
+  "scenes": [
+    {
+      "a": "You must speak today, yet carry no words.",
+      "img": "short-guidedmatthew10v19-scene-01.jpg",
+      "kicker": "WHEN WORDS FAIL",
+      "sub": "BRING YOUR ANXIETY TO GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Before you step into that room, bring your anxiety to the Lord and seek His guidance.",
+      "img": "short-guidedmatthew10v19-scene-02.jpg",
+      "kicker": "SEEK HIS GUIDANCE",
+      "sub": "HE KNOWS THE HOUR AHEAD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But when they deliver you up, take no thought how or what ye shall speak: for it shall be given you in that same hour what ye shall speak.",
+      "img": "short-guidedmatthew10v19-scene-03.jpg",
+      "kicker": "MATTHEW 10:19",
+      "sub": "IT SHALL BE GIVEN YOU",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "For it is not ye that speak, but the Spirit of your Father which speaketh in you.",
+      "img": "short-guidedmatthew10v19-scene-04.jpg",
+      "kicker": "MATTHEW 10:20",
+      "sub": "THE SPIRIT SPEAKETH IN YOU",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Father, quiet my anxious heart and grant me divine wisdom today, for I cannot lean upon my own speech or understanding.",
+      "img": "short-guidedmatthew10v19-scene-05.jpg",
+      "kicker": "PRAY FOR WISDOM",
+      "sub": "LEAN NOT ON YOUR OWN WORDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Fill my mouth with Your truth, and let Your Holy Spirit give peace when you must speak.",
+      "img": "short-guidedmatthew10v19-scene-06.jpg",
+      "kicker": "REST IN HIS PEACE",
+      "sub": "GOD WILL GIVE THE WORDS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You must speak today, yet carry no words."
+    ],
+    [
+      3,
+      9,
+      "Before you step into that room, bring your anxiety to the Lord and seek His guidance."
+    ],
+    [
+      9,
+      23,
+      "But when they deliver you up, take no thought how or what ye shall speak: for it shall be given you in that same hour what ye shall speak."
+    ],
+    [
+      23,
+      31,
+      "For it is not ye that speak, but the Spirit of your Father which speaketh in you."
+    ],
+    [
+      31,
+      39,
+      "Father, quiet my anxious heart and grant me divine wisdom today, for I cannot lean upon my own speech or understanding."
+    ],
+    [
+      39,
+      45,
+      "Fill my mouth with Your truth, and let Your Holy Spirit give peace when you must speak."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU MUST SPEAK TODAY",
+        "YET CARRY NO WORDS"
+      ],
+      [
+        "SPEAK",
+        "WORDS"
+      ],
+      "MATTHEW 10:19-20"
+    ],
+    [
+      3,
+      9,
+      [
+        "BEFORE YOU STEP INTO THAT ROOM",
+        "BRING YOUR ANXIETY TO THE LORD",
+        "AND SEEK HIS GUIDANCE"
+      ],
+      [
+        "ANXIETY",
+        "GUIDANCE"
+      ],
+      "MATTHEW 10:19-20"
+    ],
+    [
+      9,
+      23,
+      [
+        "TAKE NO THOUGHT HOW OR WHAT YE SHALL SPEAK",
+        "IT SHALL BE GIVEN YOU IN THAT SAME HOUR"
+      ],
+      [
+        "GIVEN",
+        "HOUR"
+      ],
+      "MATTHEW 10:19"
+    ],
+    [
+      23,
+      31,
+      [
+        "IT IS NOT YE THAT SPEAK",
+        "BUT THE SPIRIT OF YOUR FATHER WHICH SPEAKETH"
+      ],
+      [
+        "SPIRIT",
+        "FATHER"
+      ],
+      "MATTHEW 10:20"
+    ],
+    [
+      31,
+      39,
+      [
+        "QUIET MY ANXIOUS HEART",
+        "GRANT ME DIVINE WISDOM TODAY"
+      ],
+      [
+        "WISDOM",
+        "QUIET"
+      ],
+      "MATTHEW 10:19-20"
+    ],
+    [
+      39,
+      45,
+      [
+        "FILL MY MOUTH WITH YOUR TRUTH",
+        "LET YOUR HOLY SPIRIT GIVE PEACE"
+      ],
+      [
+        "TRUTH",
+        "PEACE"
+      ],
+      "MATTHEW 10:19-20"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You must speak today, yet carry no words.",
+      "kind": "phrase",
+      "words": [
+        "SPEAK",
+        "WORDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Before you step into that room, bring your anxiety to the Lord and seek His guidance.",
+      "kind": "phrase",
+      "words": [
+        "ANXIETY",
+        "GUIDANCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "But when they deliver you up, take no thought how or what ye shall speak: for it shall be given you in that same hour what ye shall speak.",
+      "kind": "phrase",
+      "words": [
+        "GIVEN",
+        "HOUR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "For it is not ye that speak, but the Spirit of your Father which speaketh in you.",
+      "kind": "phrase",
+      "words": [
+        "SPIRIT",
+        "FATHER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, quiet my anxious heart and grant me divine wisdom today, for I cannot lean upon my own speech or understanding.",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Fill my mouth with Your truth, and let Your Holy Spirit give peace when you must speak.",
+      "kind": "phrase",
+      "words": [
+        "TRUTH",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 10:19-20"
+}
