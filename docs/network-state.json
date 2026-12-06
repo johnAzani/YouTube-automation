@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:38:42Z",
+  "generated_at": "2026-12-06T16:39:21Z",
   "monitor_generated_at": "2026-12-06T16:32:57.842060+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1309,
+    "published_total": 1310,
     "published_longform": 408,
-    "published_shorts": 901,
-    "public_total": 1307,
+    "published_shorts": 902,
+    "public_total": 1308,
     "queued_longform": 151,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 163,
+        "published_total": 164,
         "published_longform": 51,
-        "published_shorts": 112,
+        "published_shorts": 113,
         "thumbnail_pending": 0,
-        "public_total": 162,
+        "public_total": 163,
         "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MORNINGGENESIS1V5",
-        "title": "Say This Genesis 1:5 Prayer for Fresh Start at Sunrise | Order And Peace At Dawn #Shorts",
+        "id": "SHORT-MORNINGGENESIS22V3",
+        "title": "Say This Genesis 22:3 Prayer for Fresh Start at Sunrise | Readying For The Journey #Shorts",
         "format": "short",
-        "youtube_video_id": "ZqMtHIVu6iE",
-        "watch_url": "https://www.youtube.com/shorts/ZqMtHIVu6iE",
+        "youtube_video_id": "iJxU2kpdb74",
+        "watch_url": "https://www.youtube.com/shorts/iJxU2kpdb74",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T12:56:41Z"
+        "published_at": "2026-12-06T16:37:44Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morninggenesis22v3",
-        "scripture": "Genesis 22:3",
+        "short": "short-morninggenesis35v1",
+        "scripture": "Genesis 35:1",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGGENESIS22V3",
+      "slug": "short-morninggenesis22v3-sunrise-prayer",
+      "file": "short-morninggenesis22v3-sunrise-prayer.md",
+      "title": "Say This Genesis 22:3 Prayer for Fresh Start at Sunrise | Readying For The Journey #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T16:37:44Z",
+      "youtube_video_id": "iJxU2kpdb74",
+      "watch_url": "https://www.youtube.com/shorts/iJxU2kpdb74",
+      "youtu_be_url": "https://youtu.be/iJxU2kpdb74",
+      "shorts_url": "https://www.youtube.com/shorts/iJxU2kpdb74",
+      "studio_url": "https://studio.youtube.com/video/iJxU2kpdb74/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iJxU2kpdb74/hqdefault.jpg",
+      "thumb_text": "GENESIS 22:3 \u00b7 EARLY OBEDIENCE",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 664
+    },
     {
       "id": "SHORT-GENESIS28V11",
       "slug": "short-genesis28v11-pre-sleep-prayer",
@@ -34604,17 +34628,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morninggenesis22v3",
-        "file": "0000-short-morninggenesis22v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 22:3",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morninggenesis35v1",
