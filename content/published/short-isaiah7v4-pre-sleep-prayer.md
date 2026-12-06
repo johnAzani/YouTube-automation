@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["BE QUIET", "FEAR NOT", "GOD STILL PROTECTS", "BEDTIME PRAYER"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Smoke from an old threat fills your dark. What felt like a raging fire has burnt down to smoldering ash. The scripture speaks into this quiet: And say unto him, Take heed, and be quiet; fear not, neither be fainthearted for the two tails of these smoking firebrands, for the fierce anger of Rezin with Syria, and of the son of Remaliah. Lord, quiet my heart when loud dangers turn out to be nothing more than leftover smoke. Guard my mind from fearing what has already lost its power to harm me. Give me rest tonight, knowing you hold my tomorrow. Amen. Smoke from an old threat fills your dark.

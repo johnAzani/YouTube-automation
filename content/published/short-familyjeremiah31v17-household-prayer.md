@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["HOPE FOR YOUR", "WANDERING CHILD", "JEREMIAH 31:17", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-13T23:11:34Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your wandering child is not beyond God's reach. You look into an empty bedroom tonight and wonder if they will ever turn back toward home. Hear this promise of comfort from the Lord in scripture: And there is hope in thine end, saith the LORD, that thy children shall come again to their own border. Lord, we place our sons and daughters into Your strong and merciful hands today. Quiet the anxious fears in our hearts and guard their steps through every distance. Soften their spirit, draw them back to Your truth, and restore peace under this roof. Amen. Remember that your wandering child is not beyond God's reach.

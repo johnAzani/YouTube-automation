@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["MIDNIGHT WATCH", "MATTHEW 25:6", "THE CRY IN THE DARK", "STAND READY TONIGHT"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-13T23:11:31Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your lamp is still burning tonight. In this quiet room, when exhaustion tells you that nothing will ever change, your faithful waiting is not in vain. Hear the words of Scripture: And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him. Lord, when the darkness feels long and our eyes grow heavy, wake our spirits to your sudden arrival. Trim the flickering wicks of our faith, quiet our restless doubts, and give us boldness to step out into your presence. You are moving even in the midnight silence. Amen. Your lamp is still burning tonight.
