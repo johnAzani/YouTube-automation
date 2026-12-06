@@ -82,7 +82,7 @@ narration_voice: "Charon"
 duration_seconds: 391.52
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-06T16:34:21Z"
+thumbnail_retry_after: "2026-12-13T18:00:58Z"
 thumbnail_retry_reason: "permission"
 title_before: "The Midnight Wrestle at Jabbok: Genesis 32:24-28 | The Midnight Watch"
 retitled_at: "2026-12-06"

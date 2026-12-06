@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["REST WHERE", "YOU ARE", "GOD IS", "HERE TONIGHT"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The hard ground where you stopped is enough. You do not need to seek a better place tonight, Lord. And he lighted upon a certain place, and tarried there all night, because the sun was set; and he took of the stones of that place, and put them for his pillows, and lay down in that place to sleep. God, take the heavy stones of this day and make them a place of safe repose for me. Guard my quiet thoughts, cover my resting space, and let your presence meet me right where I am. In your care I sleep tonight. Amen. The hard ground where you stopped is enough.
