@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:43:22Z",
+  "generated_at": "2026-12-06T15:54:11Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1305,
+    "published_total": 1306,
     "published_longform": 406,
-    "published_shorts": 899,
-    "public_total": 1303,
+    "published_shorts": 900,
+    "public_total": 1304,
     "queued_longform": 153,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 117,
+        "published_total": 118,
         "published_longform": 34,
-        "published_shorts": 83,
-        "thumbnail_pending": 117,
-        "public_total": 117,
+        "published_shorts": 84,
+        "thumbnail_pending": 118,
+        "public_total": 118,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0733",
-        "title": "When Your Mind Is Distracted: Psalm 86:12 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "od0BqHKxgiU",
-        "watch_url": "https://youtu.be/od0BqHKxgiU",
+        "id": "SHORT-GARDENPSALM111V1",
+        "title": "Pray This Psalm 111:1-4 Prayer of Thanksgiving | God Hears Your Hidden Thanks #Shorts",
+        "format": "short",
+        "youtube_video_id": "c6TnoHlQGF0",
+        "watch_url": "https://www.youtube.com/shorts/c6TnoHlQGF0",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T10:15:34Z"
+        "published_at": "2026-12-06T15:52:59Z"
       },
       "next_queued_longform": {
         "id": "0734",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm111v1",
-        "scripture": "Psalm 111:1-4",
+        "short": "short-gardenpsalm115v17",
+        "scripture": "Psalm 115:17-18",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM111V1",
+      "slug": "short-gardenpsalm111v1-thanksgiving-prayer",
+      "file": "short-gardenpsalm111v1-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 111:1-4 Prayer of Thanksgiving | God Hears Your Hidden Thanks #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T15:52:59Z",
+      "youtube_video_id": "c6TnoHlQGF0",
+      "watch_url": "https://www.youtube.com/shorts/c6TnoHlQGF0",
+      "youtu_be_url": "https://youtu.be/c6TnoHlQGF0",
+      "shorts_url": "https://www.youtube.com/shorts/c6TnoHlQGF0",
+      "studio_url": "https://studio.youtube.com/video/c6TnoHlQGF0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/c6TnoHlQGF0/hqdefault.jpg",
+      "thumb_text": "PRAISE THE LORD \u00b7 WITH YOUR WHOLE",
+      "thumbnail_pending": true,
+      "duration_label": "54s",
+      "words": 654
+    },
     {
       "id": "0539",
       "slug": "gathering-the-fragments-of-honest-labour-john-6-11-13",
@@ -34061,17 +34085,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm111v1",
-        "file": "0000-short-gardenpsalm111v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 111:1-4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm115v17",
