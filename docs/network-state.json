@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:54:11Z",
+  "generated_at": "2026-12-06T16:25:01Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1306,
-    "published_longform": 406,
+    "published_total": 1307,
+    "published_longform": 407,
     "published_shorts": 900,
-    "public_total": 1304,
-    "queued_longform": 153,
+    "public_total": 1305,
+    "queued_longform": 152,
     "queued_shorts": 90,
     "automations_ok": 9,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 137,
-        "published_longform": 46,
+        "published_total": 138,
+        "published_longform": 47,
         "published_shorts": 91,
         "thumbnail_pending": 0,
-        "public_total": 137,
-        "queued_longform": 11,
+        "public_total": 138,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYEZRA7V28",
-        "title": "Say This Ezra 7:28 Prayer for Strength at Noon | Facing Demands At Your Desk #Shorts",
-        "format": "short",
-        "youtube_video_id": "ppJo8G0MIks",
-        "watch_url": "https://www.youtube.com/shorts/ppJo8G0MIks",
+        "id": "0959",
+        "title": "When the Journey Is Too Great: 1 Kings 19:5-8 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "rQ6O84sJoWc",
+        "watch_url": "https://youtu.be/rQ6O84sJoWc",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T12:56:37Z"
+        "published_at": "2026-12-06T16:24:00Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0959",
+      "slug": "when-the-journey-is-too-great-1-kings-19-5-8",
+      "file": "0959-when-the-journey-is-too-great-1-kings-19-5-8.md",
+      "title": "When the Journey Is Too Great: 1 Kings 19:5-8 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T16:24:00Z",
+      "youtube_video_id": "rQ6O84sJoWc",
+      "watch_url": "https://youtu.be/rQ6O84sJoWc",
+      "youtu_be_url": "https://youtu.be/rQ6O84sJoWc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/rQ6O84sJoWc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rQ6O84sJoWc/hqdefault.jpg",
+      "thumb_text": "STRENGTH TO GO",
+      "thumbnail_pending": false,
+      "duration_label": "11m 13s",
+      "words": 1730
+    },
     {
       "id": "SHORT-GARDENPSALM111V1",
       "slug": "short-gardenpsalm111v1-thanksgiving-prayer",
@@ -33278,19 +33302,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0959",
-        "slug": "when-the-journey-is-too-great-1-kings-19-5-8",
-        "file": "0959-when-the-journey-is-too-great-1-kings-19-5-8.md",
-        "title": "When the Journey Is Too Great: 1 Kings 19:5-8 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1730
       },
       {
         "id": "0960",
