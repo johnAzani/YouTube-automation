@@ -1,6 +1,6 @@
 ---
 id: '0420'
-title: "Quiet Confidence in Troubled Times: Isaiah 26:3-4 | The Healing Balm"
+title: "Peace for an Anxious Mind: Isaiah 26:3-4 | The Healing Balm"
 slug: peace-when-your-mind-wont-rest-isaiah-26-3-4
 status: published
 channel: prayer6
@@ -76,13 +76,16 @@ originality:
 published_on: "2026-11-28"
 published_at: "2026-11-28T05:35:36Z"
 youtube_video_id: "zLZyqzkWKsk"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 590.21
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+title_before: "Quiet Confidence in Troubled Times: Isaiah 26:3-4 | The Healing Balm"
+retitled_at: "2026-12-06"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
