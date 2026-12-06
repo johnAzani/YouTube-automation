@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:02:49Z",
+  "generated_at": "2026-12-06T22:09:36Z",
   "monitor_generated_at": "2026-12-06T18:44:51.549737+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1319,
+    "published_total": 1320,
     "published_longform": 408,
-    "published_shorts": 911,
-    "public_total": 1317,
+    "published_shorts": 912,
+    "public_total": 1318,
     "queued_longform": 151,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 118,
+        "published_total": 119,
         "published_longform": 34,
-        "published_shorts": 84,
-        "thumbnail_pending": 118,
-        "public_total": 118,
+        "published_shorts": 85,
+        "thumbnail_pending": 119,
+        "public_total": 119,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM111V1",
-        "title": "Pray This Psalm 111:1-4 Prayer of Thanksgiving | God Hears Your Hidden Thanks #Shorts",
+        "id": "SHORT-GARDENPSALM115V17",
+        "title": "Pray This Psalm 115:17-18 Prayer of Thanksgiving | When The Room Feels Overwhelming #Shorts",
         "format": "short",
-        "youtube_video_id": "c6TnoHlQGF0",
-        "watch_url": "https://www.youtube.com/shorts/c6TnoHlQGF0",
+        "youtube_video_id": "1LwPHWJsbSo",
+        "watch_url": "https://www.youtube.com/shorts/1LwPHWJsbSo",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T15:52:59Z"
+        "published_at": "2026-12-06T22:08:24Z"
       },
       "next_queued_longform": {
         "id": "0734",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm115v17",
-        "scripture": "Psalm 115:17-18",
+        "short": "short-gardenpsalm116v17",
+        "scripture": "Psalm 116:17-19",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM115V17",
+      "slug": "short-gardenpsalm115v17-thanksgiving-prayer",
+      "file": "short-gardenpsalm115v17-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 115:17-18 Prayer of Thanksgiving | When The Room Feels Overwhelming #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T22:08:24Z",
+      "youtube_video_id": "1LwPHWJsbSo",
+      "watch_url": "https://www.youtube.com/shorts/1LwPHWJsbSo",
+      "youtu_be_url": "https://youtu.be/1LwPHWJsbSo",
+      "shorts_url": "https://www.youtube.com/shorts/1LwPHWJsbSo",
+      "studio_url": "https://studio.youtube.com/video/1LwPHWJsbSo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1LwPHWJsbSo/hqdefault.jpg",
+      "thumb_text": "THE DEAD PRAISE NOT \u00b7 THE LORD",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 644
+    },
     {
       "id": "SHORT-MIDNIGHTMATTHEW25V6",
       "slug": "short-midnightmatthew25v6-midnight-prayer",
@@ -34360,17 +34384,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm115v17",
-        "file": "0000-short-gardenpsalm115v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 115:17-18",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm116v17",
