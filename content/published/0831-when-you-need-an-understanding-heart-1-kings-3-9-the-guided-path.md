@@ -2,7 +2,7 @@
 id: 0831
 title: "Wisdom to Choose the Right Path: 1 Kings 3:9 | The Guided Path"
 slug: when-you-need-an-understanding-heart-1-kings-3-9-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -77,6 +77,16 @@ originality:
   source_notes: true
 title_before: "When You Need an Understanding Heart: 1 Kings 3:9 | The Guided Path"
 queue_title_fixed_at: "2026-12-02"
+published_on: "2026-12-06"
+published_at: "2026-12-06T13:39:10Z"
+youtube_video_id: "qbdxNFBq0mk"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 515.1
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Weight of the Choice

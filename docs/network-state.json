@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:06:52Z",
+  "generated_at": "2026-12-06T13:40:18Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1301,
-    "published_longform": 404,
-    "published_shorts": 897,
-    "public_total": 1299,
-    "queued_longform": 155,
-    "queued_shorts": 93,
+    "published_total": 1303,
+    "published_longform": 405,
+    "published_shorts": 898,
+    "public_total": 1301,
+    "queued_longform": 154,
+    "queued_shorts": 92,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -615,33 +615,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 112,
-        "published_longform": 31,
-        "published_shorts": 81,
+        "published_total": 114,
+        "published_longform": 32,
+        "published_shorts": 82,
         "thumbnail_pending": 0,
-        "public_total": 112,
-        "queued_longform": 21,
+        "public_total": 114,
+        "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDLUKE11V9",
-        "title": "Pray This Luke 11:9-10 Prayer for God's Guidance | When The Way Forward Is Blocked #Shorts",
-        "format": "short",
-        "youtube_video_id": "DLKGRxjjk9g",
-        "watch_url": "https://www.youtube.com/shorts/DLKGRxjjk9g",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T09:22:07Z"
-      },
-      "next_queued_longform": {
         "id": "0831",
         "title": "Wisdom to Choose the Right Path: 1 Kings 3:9 | The Guided Path",
-        "words": 1395,
+        "format": "longform",
+        "youtube_video_id": "qbdxNFBq0mk",
+        "watch_url": "https://youtu.be/qbdxNFBq0mk",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T13:39:10Z"
+      },
+      "next_queued_longform": {
+        "id": "0832",
+        "title": "Led By the Spirit: Romans 8:14 | The Guided Path",
+        "words": 1272,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedmatthew10v19",
-        "scripture": "Matthew 10:19-20",
+        "short": "short-guidedproverbs11v12",
+        "scripture": "Proverbs 11:12",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0831",
+      "slug": "when-you-need-an-understanding-heart-1-kings-3-9-the-guided-path",
+      "file": "0831-when-you-need-an-understanding-heart-1-kings-3-9-the-guided-path.md",
+      "title": "Wisdom to Choose the Right Path: 1 Kings 3:9 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T13:39:10Z",
+      "youtube_video_id": "qbdxNFBq0mk",
+      "watch_url": "https://youtu.be/qbdxNFBq0mk",
+      "youtu_be_url": "https://youtu.be/qbdxNFBq0mk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qbdxNFBq0mk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qbdxNFBq0mk/hqdefault.jpg",
+      "thumb_text": "HEART TO DISCERN",
+      "thumbnail_pending": false,
+      "duration_label": "8m 35s",
+      "words": 1395
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL26V24",
       "slug": "short-shield1samuel26v24-protection-prayer",
@@ -718,6 +742,30 @@
       "thumbnail_pending": false,
       "duration_label": "52s",
       "words": 651
+    },
+    {
+      "id": "SHORT-GUIDEDMATTHEW10V19",
+      "slug": "short-guidedmatthew10v19-guidance-prayer",
+      "file": "short-guidedmatthew10v19-guidance-prayer.md",
+      "title": "Pray This Matthew 10:19-20 Prayer for God's Guidance | Bring Your Anxiety To God #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T13:04:02Z",
+      "youtube_video_id": "UcUV9ZVCok4",
+      "watch_url": "https://www.youtube.com/shorts/UcUV9ZVCok4",
+      "youtu_be_url": "https://youtu.be/UcUV9ZVCok4",
+      "shorts_url": "https://www.youtube.com/shorts/UcUV9ZVCok4",
+      "studio_url": "https://studio.youtube.com/video/UcUV9ZVCok4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UcUV9ZVCok4/hqdefault.jpg",
+      "thumb_text": "WHEN YOU MUST \u00b7 SPEAK",
+      "thumbnail_pending": false,
+      "duration_label": "42s",
+      "words": 648
     },
     {
       "id": "SHORT-MIDNIGHTISAIAH43V5",
@@ -32835,19 +32883,6 @@
         "words": 1204
       },
       {
-        "id": "0831",
-        "slug": "when-you-need-an-understanding-heart-1-kings-3-9-the-guided-path",
-        "file": "0831-when-you-need-an-understanding-heart-1-kings-3-9-the-guided-path.md",
-        "title": "Wisdom to Choose the Right Path: 1 Kings 3:9 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1395
-      },
-      {
         "id": "0832",
         "slug": "when-you-need-to-know-you-are-on-the-right-path-romans-8-14",
         "file": "0832-when-you-need-to-know-you-are-on-the-right-path-romans-8-14.md",
@@ -34101,17 +34136,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-guidedmatthew10v19",
-        "file": "0000-short-guidedmatthew10v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 10:19-20",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs11v12",
