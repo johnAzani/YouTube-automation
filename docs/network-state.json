@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:39:08Z",
+  "generated_at": "2026-12-06T02:30:52Z",
   "monitor_generated_at": "2026-12-06T00:17:36.812398+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1281,
-    "published_longform": 401,
+    "published_total": 1282,
+    "published_longform": 402,
     "published_shorts": 880,
-    "public_total": 1279,
-    "queued_longform": 158,
+    "public_total": 1280,
+    "queued_longform": 157,
     "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
@@ -552,28 +552,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 114,
-        "published_longform": 32,
+        "published_total": 115,
+        "published_longform": 33,
         "published_shorts": 82,
-        "thumbnail_pending": 114,
-        "public_total": 114,
-        "queued_longform": 15,
+        "thumbnail_pending": 115,
+        "public_total": 115,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENJONAH2V9",
-        "title": "Pray This Jonah 2:9 Prayer of Thanksgiving | The Doubt Lingering Still #Shorts",
-        "format": "short",
-        "youtube_video_id": "J2upcg1gErA",
-        "watch_url": "https://www.youtube.com/shorts/J2upcg1gErA",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T22:10:55Z"
-      },
-      "next_queued_longform": {
         "id": "0732",
         "title": "Joy That Breaks Through the Silence: Psalm 98:4 | The Praise Garden",
-        "words": 1159,
+        "format": "longform",
+        "youtube_video_id": "ImgBZCsRa7I",
+        "watch_url": "https://youtu.be/ImgBZCsRa7I",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T02:29:38Z"
+      },
+      "next_queued_longform": {
+        "id": "0733",
+        "title": "When Your Mind Is Distracted: Psalm 86:12 | The Praise Garden",
+        "words": 1621,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0732",
+      "slug": "joy-that-breaks-through-the-silence-psalm-98-4",
+      "file": "0732-joy-that-breaks-through-the-silence-psalm-98-4.md",
+      "title": "Joy That Breaks Through the Silence: Psalm 98:4 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T02:29:38Z",
+      "youtube_video_id": "ImgBZCsRa7I",
+      "watch_url": "https://youtu.be/ImgBZCsRa7I",
+      "youtu_be_url": "https://youtu.be/ImgBZCsRa7I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ImgBZCsRa7I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ImgBZCsRa7I/hqdefault.jpg",
+      "thumb_text": "REJOICE AND SING",
+      "thumbnail_pending": true,
+      "duration_label": "7m 56s",
+      "words": 1159
+    },
     {
       "id": "SHORT-GUIDEDPROVERBS14V8",
       "slug": "short-guidedproverbs14v8-guidance-prayer",
@@ -32184,19 +32208,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1284
-      },
-      {
-        "id": "0732",
-        "slug": "joy-that-breaks-through-the-silence-psalm-98-4",
-        "file": "0732-joy-that-breaks-through-the-silence-psalm-98-4.md",
-        "title": "Joy That Breaks Through the Silence: Psalm 98:4 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1159
       },
       {
         "id": "0733",
