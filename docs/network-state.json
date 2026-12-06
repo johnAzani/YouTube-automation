@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:30:32Z",
+  "generated_at": "2026-12-06T01:30:45Z",
   "monitor_generated_at": "2026-12-06T00:17:36.812398+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1275,
+    "published_total": 1276,
     "published_longform": 401,
-    "published_shorts": 874,
-    "public_total": 1273,
+    "published_shorts": 875,
+    "public_total": 1274,
     "queued_longform": 158,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 134,
+        "published_total": 135,
         "published_longform": 46,
-        "published_shorts": 88,
+        "published_shorts": 89,
         "thumbnail_pending": 0,
-        "public_total": 134,
+        "public_total": 135,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYDEUTERONOMY3V28",
-        "title": "Say This Deuteronomy 3:28 Prayer for Strength at Noon | When The Work Seems Too Great #Shorts",
+        "id": "SHORT-MIDDAYHEBREWS12V3",
+        "title": "Say This Hebrews 12:3 Prayer for Strength at Noon | That Heavy Resentment #Shorts",
         "format": "short",
-        "youtube_video_id": "the_0PG7JUk",
-        "watch_url": "https://www.youtube.com/shorts/the_0PG7JUk",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T22:00:10Z"
+        "youtube_video_id": "2PswpO_OiP8",
+        "watch_url": "https://www.youtube.com/shorts/2PswpO_OiP8",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T01:29:34Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayhebrews12v3",
-        "scripture": "Hebrews 12:3",
+        "short": "short-middayhebrews6v10",
+        "scripture": "Hebrews 6:10",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYHEBREWS12V3",
+      "slug": "short-middayhebrews12v3-midday-prayer",
+      "file": "short-middayhebrews12v3-midday-prayer.md",
+      "title": "Say This Hebrews 12:3 Prayer for Strength at Noon | That Heavy Resentment #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T01:29:34Z",
+      "youtube_video_id": "2PswpO_OiP8",
+      "watch_url": "https://www.youtube.com/shorts/2PswpO_OiP8",
+      "youtu_be_url": "https://youtu.be/2PswpO_OiP8",
+      "shorts_url": "https://www.youtube.com/shorts/2PswpO_OiP8",
+      "studio_url": "https://studio.youtube.com/video/2PswpO_OiP8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2PswpO_OiP8/hqdefault.jpg",
+      "thumb_text": "THE BURDEN \u00b7 OF SILENCE",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 635
+    },
     {
       "id": "SHORT-MORNINGGENESIS28V3",
       "slug": "short-morninggenesis28v3-sunrise-prayer",
@@ -33637,17 +33661,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayhebrews12v3",
-        "file": "0000-short-middayhebrews12v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Hebrews 12:3",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayhebrews6v10",
