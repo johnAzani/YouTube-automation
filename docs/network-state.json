@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:38:53Z",
+  "generated_at": "2026-12-06T01:39:08Z",
   "monitor_generated_at": "2026-12-06T00:17:36.812398+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1280,
+    "published_total": 1281,
     "published_longform": 401,
-    "published_shorts": 879,
-    "public_total": 1278,
+    "published_shorts": 880,
+    "public_total": 1279,
     "queued_longform": 158,
-    "queued_shorts": 70,
+    "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 110,
+        "published_total": 111,
         "published_longform": 31,
-        "published_shorts": 79,
+        "published_shorts": 80,
         "thumbnail_pending": 0,
-        "public_total": 110,
+        "public_total": 111,
         "queued_longform": 21,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDJOHN14V26",
-        "title": "Pray This John 14:26 Prayer for God's Guidance | When Replaying What Was Said #Shorts",
+        "id": "SHORT-GUIDEDPROVERBS14V8",
+        "title": "Pray This Proverbs 14:8 Prayer for God's Guidance | Prayer For Wisdom #Shorts",
         "format": "short",
-        "youtube_video_id": "RCRG3AbTxEs",
-        "watch_url": "https://www.youtube.com/shorts/RCRG3AbTxEs",
-        "published_on": "2026-12-05",
-        "published_at": "2026-12-05T22:18:34Z"
+        "youtube_video_id": "degw4hH-vp8",
+        "watch_url": "https://www.youtube.com/shorts/degw4hH-vp8",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T01:37:44Z"
       },
       "next_queued_longform": {
         "id": "0831",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs14v8",
-        "scripture": "Proverbs 14:8",
+        "short": "short-guidedproverbs15v32",
+        "scripture": "Proverbs 15:32",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPROVERBS14V8",
+      "slug": "short-guidedproverbs14v8-guidance-prayer",
+      "file": "short-guidedproverbs14v8-guidance-prayer.md",
+      "title": "Pray This Proverbs 14:8 Prayer for God's Guidance | Prayer For Wisdom #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T01:37:44Z",
+      "youtube_video_id": "degw4hH-vp8",
+      "watch_url": "https://www.youtube.com/shorts/degw4hH-vp8",
+      "youtu_be_url": "https://youtu.be/degw4hH-vp8",
+      "shorts_url": "https://www.youtube.com/shorts/degw4hH-vp8",
+      "studio_url": "https://studio.youtube.com/video/degw4hH-vp8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/degw4hH-vp8/hqdefault.jpg",
+      "thumb_text": "PROVERBS 14:8 \u00b7 UNDERSTAND",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 647
+    },
     {
       "id": "SHORT-PROVISIONEZRA6V22",
       "slug": "short-provisionezra6v22-stewardship-prayer",
@@ -33581,17 +33605,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedproverbs14v8",
-        "file": "0000-short-guidedproverbs14v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 14:8",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs15v32",
