@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:07:42Z",
+  "generated_at": "2026-12-06T09:08:19Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1285,
+    "published_total": 1286,
     "published_longform": 402,
-    "published_shorts": 883,
-    "public_total": 1283,
+    "published_shorts": 884,
+    "public_total": 1284,
     "queued_longform": 157,
-    "queued_shorts": 97,
+    "queued_shorts": 96,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
+        "published_total": 136,
         "published_longform": 46,
-        "published_shorts": 89,
+        "published_shorts": 90,
         "thumbnail_pending": 0,
-        "public_total": 135,
+        "public_total": 136,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYHEBREWS12V3",
-        "title": "Say This Hebrews 12:3 Prayer for Strength at Noon | That Heavy Resentment #Shorts",
+        "id": "SHORT-MIDDAY2CHRONICLES1V1",
+        "title": "Say This 2 Chronicles 1:1 Prayer for Strength at Noon | When The Work Feels Too Great #Shorts",
         "format": "short",
-        "youtube_video_id": "2PswpO_OiP8",
-        "watch_url": "https://www.youtube.com/shorts/2PswpO_OiP8",
+        "youtube_video_id": "3PytxR4VLqU",
+        "watch_url": "https://www.youtube.com/shorts/3PytxR4VLqU",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T01:29:34Z"
+        "published_at": "2026-12-06T09:06:50Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midday2chronicles1v1",
-        "scripture": "2 Chronicles 1:1",
+        "short": "short-middayezra7v28",
+        "scripture": "Ezra 7:28",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY2CHRONICLES1V1",
+      "slug": "short-midday2chronicles1v1-midday-prayer",
+      "file": "short-midday2chronicles1v1-midday-prayer.md",
+      "title": "Say This 2 Chronicles 1:1 Prayer for Strength at Noon | When The Work Feels Too Great #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T09:06:50Z",
+      "youtube_video_id": "3PytxR4VLqU",
+      "watch_url": "https://www.youtube.com/shorts/3PytxR4VLqU",
+      "youtu_be_url": "https://youtu.be/3PytxR4VLqU",
+      "shorts_url": "https://www.youtube.com/shorts/3PytxR4VLqU",
+      "studio_url": "https://studio.youtube.com/video/3PytxR4VLqU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3PytxR4VLqU/hqdefault.jpg",
+      "thumb_text": "WHEN RESPONSIBILITY \u00b7 PRESSES HEAVY TODAY",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 655
+    },
     {
       "id": "SHORT-FAMILYGENESIS49V22",
       "slug": "short-familygenesis49v22-household-prayer",
@@ -33963,17 +33987,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midday2chronicles1v1",
-        "file": "0000-short-midday2chronicles1v1.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 1:1",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayezra7v28",
