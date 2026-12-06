@@ -65,8 +65,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-06T16:32:08.781340+00:00",
-  "last_run_at": "2026-12-06T16:31:10+00:00",
+  "generated_at": "2026-12-06T18:44:53.715605+00:00",
+  "last_run_at": "2026-12-06T18:43:44+00:00",
   "on_time": [
     {
       "late_minutes": 65,
@@ -90,10 +90,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 68,
+      "late_minutes": 20,
       "name": "Automation monitor",
-      "ran_at": "2026-12-06T16:31:10+00:00",
-      "slot": "2026-12-06T15:23:00+00:00",
+      "ran_at": "2026-12-06T18:43:44+00:00",
+      "slot": "2026-12-06T18:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
@@ -111,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
