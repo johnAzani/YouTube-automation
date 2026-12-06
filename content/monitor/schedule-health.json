@@ -58,22 +58,22 @@
       "workflow": "tests-on-main.yml"
     },
     {
+      "late_minutes": 128,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-06T02:31:09+00:00",
+      "slot": "2026-12-06T00:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 125,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-05T07:12:17+00:00",
       "slot": "2026-12-05T05:07:00+00:00",
       "workflow": "thumbnail-campaign.yml"
-    },
-    {
-      "late_minutes": 123,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-05T04:17:26+00:00",
-      "slot": "2026-12-05T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-06T01:05:46.683669+00:00",
-  "last_run_at": "2026-12-06T01:04:57+00:00",
+  "generated_at": "2026-12-06T02:31:58.127101+00:00",
+  "last_run_at": "2026-12-06T02:31:09+00:00",
   "on_time": [
     {
       "late_minutes": 19,
