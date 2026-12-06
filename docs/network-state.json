@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:06:43Z",
+  "generated_at": "2026-12-06T09:07:42Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1284,
+    "published_total": 1285,
     "published_longform": 402,
-    "published_shorts": 882,
-    "public_total": 1282,
+    "published_shorts": 883,
+    "public_total": 1283,
     "queued_longform": 157,
-    "queued_shorts": 98,
+    "queued_shorts": 97,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 120,
+        "published_total": 121,
         "published_longform": 39,
-        "published_shorts": 81,
-        "thumbnail_pending": 120,
-        "public_total": 120,
+        "published_shorts": 82,
+        "thumbnail_pending": 121,
+        "public_total": 121,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYISAIAH66V12",
-        "title": "Pray This Isaiah 66:12 Family Prayer Over Your Home | A Prayer For Your Home #Shorts",
+        "id": "SHORT-FAMILYGENESIS49V22",
+        "title": "Pray This Genesis 49:22 Family Prayer Over Your Home | Your Household #Shorts",
         "format": "short",
-        "youtube_video_id": "2tVVGcMBHlA",
-        "watch_url": "https://www.youtube.com/shorts/2tVVGcMBHlA",
+        "youtube_video_id": "3bndLUMf2QE",
+        "watch_url": "https://www.youtube.com/shorts/3bndLUMf2QE",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T01:30:35Z"
+        "published_at": "2026-12-06T09:06:26Z"
       },
       "next_queued_longform": {
         "id": "0339",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familygenesis49v22",
-        "scripture": "Genesis 49:22",
+        "short": "short-familyjeremiah31v17",
+        "scripture": "Jeremiah 31:17",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYGENESIS49V22",
+      "slug": "short-familygenesis49v22-household-prayer",
+      "file": "short-familygenesis49v22-household-prayer.md",
+      "title": "Pray This Genesis 49:22 Family Prayer Over Your Home | Your Household #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T09:06:26Z",
+      "youtube_video_id": "3bndLUMf2QE",
+      "watch_url": "https://www.youtube.com/shorts/3bndLUMf2QE",
+      "youtu_be_url": "https://youtu.be/3bndLUMf2QE",
+      "shorts_url": "https://www.youtube.com/shorts/3bndLUMf2QE",
+      "studio_url": "https://studio.youtube.com/video/3bndLUMf2QE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3bndLUMf2QE/hqdefault.jpg",
+      "thumb_text": "A FRUITFUL BOUGH \u00b7 BY A WELL",
+      "thumbnail_pending": true,
+      "duration_label": "56s",
+      "words": 660
+    },
     {
       "id": "SHORT-MIDNIGHTISAIAH8V17",
       "slug": "short-midnightisaiah8v17-midnight-prayer",
@@ -33533,17 +33557,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familygenesis49v22",
-        "file": "0000-short-familygenesis49v22.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 49:22",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyjeremiah31v17",
         "file": "0000-short-familyjeremiah31v17.yml",
