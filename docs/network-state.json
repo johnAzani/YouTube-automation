@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:03:53Z",
+  "generated_at": "2026-12-06T23:10:11Z",
   "monitor_generated_at": "2026-12-06T18:44:51.549737+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1325,
-    "published_longform": 409,
-    "published_shorts": 916,
-    "public_total": 1323,
-    "queued_longform": 150,
-    "queued_shorts": 74,
+    "published_total": 1327,
+    "published_longform": 410,
+    "published_shorts": 917,
+    "public_total": 1325,
+    "queued_longform": 149,
+    "queued_shorts": 73,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,33 +358,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 126,
-        "published_longform": 39,
-        "published_shorts": 87,
+        "published_total": 128,
+        "published_longform": 40,
+        "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 126,
-        "queued_longform": 9,
+        "public_total": 128,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMATTHEW12V13",
-        "title": "Pray This Matthew 12:13 Healing Prayer for Peace & Strength | Like As The Other #Shorts",
-        "format": "short",
-        "youtube_video_id": "GoGkHwPirk8",
-        "watch_url": "https://www.youtube.com/shorts/GoGkHwPirk8",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T16:39:15Z"
-      },
-      "next_queued_longform": {
         "id": "0439",
         "title": "Tender Comfort in Deep Sorrow: Isaiah 66:13 | The Healing Balm",
-        "words": 1231,
+        "format": "longform",
+        "youtube_video_id": "GpaFXNeHJ64",
+        "watch_url": "https://youtu.be/GpaFXNeHJ64",
+        "published_on": "2026-12-06",
+        "published_at": "2026-12-06T23:08:49Z"
+      },
+      "next_queued_longform": {
+        "id": "0440",
+        "title": "Healing Every Sickness and Every Disease: Matthew 9:35",
+        "words": 1247,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmatthew8v13",
-        "scripture": "Matthew 8:13",
+        "short": "short-healingmatthew9v28",
+        "scripture": "Matthew 9:28-30",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0439",
+      "slug": "tender-comfort-in-deep-sorrow-isaiah-66-13",
+      "file": "0439-tender-comfort-in-deep-sorrow-isaiah-66-13.md",
+      "title": "Tender Comfort in Deep Sorrow: Isaiah 66:13 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T23:08:49Z",
+      "youtube_video_id": "GpaFXNeHJ64",
+      "watch_url": "https://youtu.be/GpaFXNeHJ64",
+      "youtu_be_url": "https://youtu.be/GpaFXNeHJ64",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GpaFXNeHJ64/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GpaFXNeHJ64/hqdefault.jpg",
+      "thumb_text": "GOD WILL COMFORT",
+      "thumbnail_pending": false,
+      "duration_label": "8m 52s",
+      "words": 1231
+    },
+    {
       "id": "0129",
       "slug": "when-your-soul-refuses-comfort-psalm-131-2",
       "file": "0129-when-your-soul-refuses-comfort-psalm-131-2.md",
@@ -766,6 +790,30 @@
       "thumbnail_pending": false,
       "duration_label": "59s",
       "words": 649
+    },
+    {
+      "id": "SHORT-HEALINGMATTHEW8V13",
+      "slug": "short-healingmatthew8v13-restoration-prayer",
+      "file": "short-healingmatthew8v13-restoration-prayer.md",
+      "title": "Pray This Matthew 8:13 Healing Prayer for Peace & Strength | His Power Abides With You #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T22:08:33Z",
+      "youtube_video_id": "OvCIE9BBoqY",
+      "watch_url": "https://www.youtube.com/shorts/OvCIE9BBoqY",
+      "youtu_be_url": "https://youtu.be/OvCIE9BBoqY",
+      "shorts_url": "https://www.youtube.com/shorts/OvCIE9BBoqY",
+      "studio_url": "https://studio.youtube.com/video/OvCIE9BBoqY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/OvCIE9BBoqY/hqdefault.jpg",
+      "thumb_text": "HEALING PEACE \u00b7 MATTHEW 8:13",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 648
     },
     {
       "id": "SHORT-GARDENPSALM115V17",
@@ -32852,19 +32900,6 @@
         "words": 1487
       },
       {
-        "id": "0439",
-        "slug": "tender-comfort-in-deep-sorrow-isaiah-66-13",
-        "file": "0439-tender-comfort-in-deep-sorrow-isaiah-66-13.md",
-        "title": "Tender Comfort in Deep Sorrow: Isaiah 66:13 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1231
-      },
-      {
         "id": "0440",
         "slug": "healing-every-sickness-and-every-disease-matthew-9-35",
         "file": "0440-healing-every-sickness-and-every-disease-matthew-9-35.md",
@@ -34634,17 +34669,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmatthew8v13",
-        "file": "0000-short-healingmatthew8v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 8:13",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmatthew9v28",
