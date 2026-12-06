@@ -1,0 +1,220 @@
+{
+  "key": "short-healingmatthew9v28",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "HEALING THE SIGHT",
+    "FAITH IN THE HOUSE"
+  ],
+  "poster": [
+    "THE BLIND MEN",
+    "FAITH ACCORDINGLY",
+    "JESUS TOUCHES",
+    "EYES OPENED"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters",
+    "warm golden sanctuary light",
+    "white dove in flight",
+    "sunlight through stained glass",
+    "soft dust motes in golden light",
+    "gentle flowing river"
+  ],
+  "scenes": [
+    {
+      "a": "That blurring fog hides the path ahead.",
+      "img": "short-healingmatthew9v28-scene-01.jpg",
+      "kicker": "THE BLURRING FOG",
+      "sub": "THE PATH AHEAD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And when he was come into the house, the blind men came to him: and Jesus saith unto them, Believe ye that I am able to do this? They said unto him, Yea, Lord.",
+      "img": "short-healingmatthew9v28-scene-02.jpg",
+      "kicker": "THE LORD'S HOUSE",
+      "sub": "BELIEVING IN HIS POWER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Then touched he their eyes, saying, According to your faith be it unto you.",
+      "img": "short-healingmatthew9v28-scene-03.jpg",
+      "kicker": "THE HOLY TOUCH",
+      "sub": "FAITH REVEALED",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "And their eyes were opened; and Jesus straitly charged them, saying, See that no man know it.",
+      "img": "short-healingmatthew9v28-scene-04.jpg",
+      "kicker": "EYES OPENED",
+      "sub": "THE QUIET MIRACLE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, clear the mist from my own weary vision today.",
+      "img": "short-healingmatthew9v28-scene-05.jpg",
+      "kicker": "CLEAR VISION",
+      "sub": "PRAYER FOR SIGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Let me trust your touch in the silence, Amen, the blurring fog.",
+      "img": "short-healingmatthew9v28-scene-06.jpg",
+      "kicker": "STILL TRUSTING",
+      "sub": "HIS PEACE REMAINS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That blurring fog hides the path ahead."
+    ],
+    [
+      3,
+      20,
+      "And when he was come into the house, the blind men came to him: and Jesus saith unto them, Believe ye that I am able to do this? They said unto him, Yea, Lord."
+    ],
+    [
+      20,
+      32,
+      "Then touched he their eyes, saying, According to your faith be it unto you."
+    ],
+    [
+      32,
+      45,
+      "And their eyes were opened; and Jesus straitly charged them, saying, See that no man know it."
+    ],
+    [
+      45,
+      55,
+      "Lord, clear the mist from my own weary vision today."
+    ],
+    [
+      55,
+      65,
+      "Let me trust your touch in the silence, Amen, the blurring fog."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT BLURRING FOG",
+        "HIDES THE PATH",
+        "AHEAD"
+      ],
+      [
+        "BLURRING",
+        "FOG"
+      ],
+      "MATTHEW 9 : 28"
+    ],
+    [
+      3,
+      20,
+      [
+        "BELIEVE YE THAT",
+        "I AM ABLE",
+        "TO DO THIS"
+      ],
+      [
+        "BELIEVE",
+        "ABLE"
+      ],
+      "MATTHEW 9 : 28"
+    ],
+    [
+      20,
+      32,
+      [
+        "ACCORDING TO YOUR",
+        "FAITH BE IT",
+        "UNTO YOU"
+      ],
+      [
+        "FAITH"
+      ],
+      "MATTHEW 9 : 29"
+    ],
+    [
+      32,
+      45,
+      [
+        "AND THEIR EYES",
+        "WERE OPENED"
+      ],
+      [
+        "OPENED"
+      ],
+      "MATTHEW 9 : 30"
+    ],
+    [
+      45,
+      55,
+      [
+        "CLEAR THE MIST",
+        "WEARY VISION"
+      ],
+      [
+        "CLEAR"
+      ],
+      "PRAYER"
+    ],
+    [
+      55,
+      65,
+      [
+        "TRUST YOUR TOUCH",
+        "IN THE SILENCE",
+        "AMEN"
+      ],
+      [
+        "TRUST"
+      ],
+      "RESTORE"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That blurring fog hides the path ahead.",
+      "kind": "phrase",
+      "words": [
+        "BLURRING",
+        "FOG"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 9:28-30"
+}
