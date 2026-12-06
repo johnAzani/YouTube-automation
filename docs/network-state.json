@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:39:21Z",
+  "generated_at": "2026-12-06T16:40:33Z",
   "monitor_generated_at": "2026-12-06T16:32:57.842060+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1310,
+    "published_total": 1311,
     "published_longform": 408,
-    "published_shorts": 902,
-    "public_total": 1308,
+    "published_shorts": 903,
+    "public_total": 1309,
     "queued_longform": 151,
-    "queued_shorts": 88,
+    "queued_shorts": 87,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 125,
+        "published_total": 126,
         "published_longform": 39,
-        "published_shorts": 86,
+        "published_shorts": 87,
         "thumbnail_pending": 0,
-        "public_total": 125,
+        "public_total": 126,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-HEALINGLUKE7V21",
-        "title": "Pray This Luke 7:21 Healing Prayer for Peace & Strength | Your Pain #Shorts",
+        "id": "SHORT-HEALINGMATTHEW12V13",
+        "title": "Pray This Matthew 12:13 Healing Prayer for Peace & Strength | Like As The Other #Shorts",
         "format": "short",
-        "youtube_video_id": "zy9bEWcvjtg",
-        "watch_url": "https://www.youtube.com/shorts/zy9bEWcvjtg",
+        "youtube_video_id": "GoGkHwPirk8",
+        "watch_url": "https://www.youtube.com/shorts/GoGkHwPirk8",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T13:04:54Z"
+        "published_at": "2026-12-06T16:39:15Z"
       },
       "next_queued_longform": {
         "id": "0439",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmatthew12v13",
-        "scripture": "Matthew 12:13",
+        "short": "short-healingmatthew8v13",
+        "scripture": "Matthew 8:13",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGMATTHEW12V13",
+      "slug": "short-healingmatthew12v13-restoration-prayer",
+      "file": "short-healingmatthew12v13-restoration-prayer.md",
+      "title": "Pray This Matthew 12:13 Healing Prayer for Peace & Strength | Like As The Other #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T16:39:15Z",
+      "youtube_video_id": "GoGkHwPirk8",
+      "watch_url": "https://www.youtube.com/shorts/GoGkHwPirk8",
+      "youtu_be_url": "https://youtu.be/GoGkHwPirk8",
+      "shorts_url": "https://www.youtube.com/shorts/GoGkHwPirk8",
+      "studio_url": "https://studio.youtube.com/video/GoGkHwPirk8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GoGkHwPirk8/hqdefault.jpg",
+      "thumb_text": "MATTHEW 12:13 \u00b7 STRETCH FORTH YOUR",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 646
+    },
     {
       "id": "SHORT-MORNINGGENESIS22V3",
       "slug": "short-morninggenesis22v3-sunrise-prayer",
@@ -34331,17 +34355,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmatthew12v13",
-        "file": "0000-short-healingmatthew12v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 12:13",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmatthew8v13",
