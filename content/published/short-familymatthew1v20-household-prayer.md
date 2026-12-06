@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MATTHEW 1:20-21", "FEAR NOT THIS SEASON", "A HOUSEHOLD PRAYER", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-06T00:56:53Z"
+thumbnail_retry_after: "2026-12-13T02:32:30Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your silent worry this Advent has an answer. But while he thought on these things, behold, the angel of the LORD appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost. And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins. Lord, in this season of waiting, quiet the doubts that trouble our home. Cover our family with Your promise, and remind us that You came to save. Amen. Your silent worry this Advent has an answer.

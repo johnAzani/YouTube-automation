@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["WHEN YOUR HOUSE", "FEELS UNGUARDED", "JOB 5:24 BEDTIME PRAYER", "THE SECRET PLACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Tonight your home still feels unguarded. You walk through quiet rooms wondering if safety will truly hold. Receive the ancient promise God gave in Job: And thou shalt know that thy tabernacle shall be in peace; and thou shalt visit thy habitation, and shalt not sin. Lord, settle over this roof and quiet every racing thought. Guard every doorway, every open window, and every sleeping heart. Remove the silent dread carried through this long day. Let Your gentle presence fill each corner until morning light. We surrender this dwelling into Your faithful keeping. Amen. Lay down your fear, even if tonight your home felt unguarded.
