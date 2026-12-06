@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:15:46Z",
+  "generated_at": "2026-12-06T09:17:58Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1288,
+    "published_total": 1289,
     "published_longform": 402,
-    "published_shorts": 886,
-    "public_total": 1286,
+    "published_shorts": 887,
+    "public_total": 1287,
     "queued_longform": 157,
-    "queued_shorts": 94,
+    "queued_shorts": 93,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 115,
+        "published_total": 116,
         "published_longform": 37,
-        "published_shorts": 78,
+        "published_shorts": 79,
         "thumbnail_pending": 0,
-        "public_total": 115,
+        "public_total": 116,
         "queued_longform": 14,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0640",
-        "title": "Nothing Shall by Any Means Hurt You: Luke 10:19 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "qZwgawXX_Wo",
-        "watch_url": "https://youtu.be/qZwgawXX_Wo",
+        "id": "SHORT-SHIELD1SAMUEL24V15",
+        "title": "Pray This 1 Samuel 24:15 Prayer for Divine Protection | When Words Threaten Your Peace #Shorts",
+        "format": "short",
+        "youtube_video_id": "aICWsaoqH2M",
+        "watch_url": "https://www.youtube.com/shorts/aICWsaoqH2M",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T01:18:07Z"
+        "published_at": "2026-12-06T09:16:25Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield1samuel24v15",
-        "scripture": "1 Samuel 24:15",
+        "short": "short-shield2samuel22v2",
+        "scripture": "2 Samuel 22:2",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD1SAMUEL24V15",
+      "slug": "short-shield1samuel24v15-protection-prayer",
+      "file": "short-shield1samuel24v15-protection-prayer.md",
+      "title": "Pray This 1 Samuel 24:15 Prayer for Divine Protection | When Words Threaten Your Peace #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T09:16:25Z",
+      "youtube_video_id": "aICWsaoqH2M",
+      "watch_url": "https://www.youtube.com/shorts/aICWsaoqH2M",
+      "youtu_be_url": "https://youtu.be/aICWsaoqH2M",
+      "shorts_url": "https://www.youtube.com/shorts/aICWsaoqH2M",
+      "studio_url": "https://studio.youtube.com/video/aICWsaoqH2M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aICWsaoqH2M/hqdefault.jpg",
+      "thumb_text": "WHEN YOU ARE \u00b7 ACCUSED",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 633
+    },
     {
       "id": "SHORT-PROVISIONGENESIS28V20",
       "slug": "short-provisiongenesis28v20-stewardship-prayer",
@@ -34442,17 +34466,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield1samuel24v15",
-        "file": "0000-short-shield1samuel24v15.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 24:15",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shield2samuel22v2",
