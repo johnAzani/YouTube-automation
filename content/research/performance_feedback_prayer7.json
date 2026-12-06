@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T04:03:25.199139+00:00",
+  "generated_at": "2026-12-06T10:24:35.542772+00:00",
   "as_of": "2026-12-06",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 20,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 119,
+    "receipt_video_ids": 120,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 20,
     "longform_missing_view_count": 0,
@@ -26,74 +26,74 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 25,
+    "measured_shorts": 24,
     "total_shorts": 30,
     "sufficient_data": true,
-    "avg_views": 20.6,
-    "median_views": 13,
-    "total_views": 514,
+    "avg_views": 21.0,
+    "median_views": 14,
+    "total_views": 504,
     "minimum_age_days": 2,
     "by_book": {
       "1 kings": {
         "shorts": 1,
         "avg_views": 19.0,
-        "ratio": 0.975
+        "ratio": 0.968
       },
       "1 samuel": {
         "shorts": 1,
         "avg_views": 14.0,
-        "ratio": 0.894
+        "ratio": 0.889
       },
       "1 timothy": {
         "shorts": 2,
         "avg_views": 18.5,
-        "ratio": 0.95
+        "ratio": 0.94
       },
       "2 corinthians": {
         "shorts": 2,
         "avg_views": 45.0,
-        "ratio": 1.594
+        "ratio": 1.571
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 13.0,
-        "ratio": 0.877
+        "ratio": 0.873
       },
       "isaiah": {
         "shorts": 4,
         "avg_views": 41.0,
-        "ratio": 1.663
+        "ratio": 1.635
       },
       "joel": {
         "shorts": 1,
-        "avg_views": 25.0,
-        "ratio": 1.072
+        "avg_views": 23.0,
+        "ratio": 1.032
       },
       "luke": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.78
+        "ratio": 0.778
       },
       "proverbs": {
         "shorts": 5,
         "avg_views": 11.4,
-        "ratio": 0.682
+        "ratio": 0.673
       },
       "psalm": {
-        "shorts": 7,
-        "avg_views": 12.6,
-        "ratio": 0.698
+        "shorts": 6,
+        "avg_views": 13.3,
+        "ratio": 0.726
       }
     },
     "by_theme": {
       "provision_work": {
-        "shorts": 25,
-        "avg_views": 20.6,
+        "shorts": 24,
+        "avg_views": 21.0,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Isaiah runs 1.7x this channel's average Short (21 views over 25 Shorts); its passages are written first."
+      "Shorts: Isaiah runs 1.6x this channel's average Short (21 views over 24 Shorts); its passages are written first."
     ]
   },
   "guidance": [
