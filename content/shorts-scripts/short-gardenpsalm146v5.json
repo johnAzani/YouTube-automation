@@ -1,0 +1,222 @@
+{
+  "key": "short-gardenpsalm146v5",
+  "channel": "prayer9",
+  "psalm": 146,
+  "title": [
+    "GOD IS OUR HOPE",
+    "IN THE QUIET"
+  ],
+  "poster": [
+    "THE GOD OF JACOB",
+    "IS YOUR HELP",
+    "HIS WORD STANDS",
+    "FOREVER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty morning forest",
+    "sunlight through oak trees",
+    "golden field at dawn",
+    "gentle flowing creek",
+    "soft light over meadow",
+    "dew on morning leaves"
+  ],
+  "scenes": [
+    {
+      "a": "That stubborn doubt you harbor is waiting here.",
+      "img": "short-gardenpsalm146v5-scene-01.jpg",
+      "kicker": "DOUBT LINGERS",
+      "sub": "HEAR HIS PROMISE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Happy is he that hath the God of Jacob for his help, whose hope is in the LORD his God:",
+      "img": "short-gardenpsalm146v5-scene-02.jpg",
+      "kicker": "PSALM 146:5",
+      "sub": "FIND YOUR REST",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Which made heaven, and earth, the sea, and all that therein is: which keepeth truth for ever:",
+      "img": "short-gardenpsalm146v5-scene-03.jpg",
+      "kicker": "HIS CREATION",
+      "sub": "TRUTH ENDURES",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "The LORD openeth the eyes of the blind: the LORD raiseth them that are bowed down: the LORD loveth the righteous:",
+      "img": "short-gardenpsalm146v5-scene-04.jpg",
+      "kicker": "HIS COMPASSION",
+      "sub": "HE LIFTS YOU",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, may this truth settle deep within my restless soul while the world rushes past.",
+      "img": "short-gardenpsalm146v5-scene-05.jpg",
+      "kicker": "HEAR ME LORD",
+      "sub": "STILL THE HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, in the hope of the God of Jacob, that stubborn doubt is silenced.",
+      "img": "short-gardenpsalm146v5-scene-06.jpg",
+      "kicker": "GRACE REMAINS",
+      "sub": "DOUBT IS SILENCED",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That stubborn doubt you harbor is waiting here."
+    ],
+    [
+      3,
+      14,
+      "Happy is he that hath the God of Jacob for his help, whose hope is in the LORD his God:"
+    ],
+    [
+      14,
+      25,
+      "Which made heaven, and earth, the sea, and all that therein is: which keepeth truth for ever:"
+    ],
+    [
+      25,
+      42,
+      "The LORD openeth the eyes of the blind: the LORD raiseth them that are bowed down: the LORD loveth the righteous:"
+    ],
+    [
+      42,
+      54,
+      "Lord, may this truth settle deep within my restless soul while the world rushes past."
+    ],
+    [
+      54,
+      60,
+      "Amen, in the hope of the God of Jacob, that stubborn doubt is silenced."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT STUBBORN",
+        "DOUBT IS",
+        "WAITING HERE"
+      ],
+      [
+        "STUBBORN",
+        "DOUBT"
+      ],
+      "PSALM 146:5"
+    ],
+    [
+      3,
+      14,
+      [
+        "HAPPY IS HE",
+        "GOD OF JACOB",
+        "FOR HIS HELP"
+      ],
+      [
+        "HAPPY",
+        "HELP"
+      ],
+      "PSALM 146:5"
+    ],
+    [
+      14,
+      25,
+      [
+        "HEAVEN AND EARTH",
+        "KEEPETH TRUTH",
+        "FOR EVER"
+      ],
+      [
+        "TRUTH"
+      ],
+      "PSALM 146:6"
+    ],
+    [
+      25,
+      42,
+      [
+        "LORD OPENETH EYES",
+        "RAISETH THEM",
+        "BOWED DOWN"
+      ],
+      [
+        "RAISETH"
+      ],
+      "PSALM 146:8"
+    ],
+    [
+      42,
+      54,
+      [
+        "TRUTH SETTLE DEEP",
+        "RESTLESS SOUL",
+        "WORLD RUSHES"
+      ],
+      [
+        "TRUTH"
+      ],
+      "PRAYER"
+    ],
+    [
+      54,
+      60,
+      [
+        "AMEN",
+        "STUBBORN DOUBT",
+        "SILENCED"
+      ],
+      [
+        "SILENCED"
+      ],
+      "PRAYER"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That stubborn doubt you harbor is waiting here.",
+      "kind": "phrase",
+      "words": [
+        "STUBBORN",
+        "DOUBT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 146:5-10"
+}

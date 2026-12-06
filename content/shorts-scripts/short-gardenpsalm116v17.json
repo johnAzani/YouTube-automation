@@ -1,0 +1,321 @@
+{
+  "key": "short-gardenpsalm116v17",
+  "channel": "prayer9",
+  "psalm": 116,
+  "title": [
+    "A SACRIFICE OF THANKS",
+    "WHEN THE DAY WAS HARD"
+  ],
+  "poster": [
+    "WHEN GRATITUDE FEELS COSTLY",
+    "OFFER THE SACRIFICE",
+    "OF THANKSGIVING",
+    "PSALM 116:17"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest glade morning golden rays",
+    "peaceful river winding through autumn trees dawn",
+    "warm golden sunlight streaming through mountain valley",
+    "quiet lake water reflection misty pine forest",
+    "gentle creek flowing through sunlit mossy stones",
+    "sunbeam illuminating peaceful woodland path morning",
+    "calm golden sunrise over still countryside river"
+  ],
+  "scenes": [
+    {
+      "a": "You made it through the hardest hour.",
+      "img": "short-gardenpsalm116v17-scene-01.jpg",
+      "kicker": "THE HARDEST HOUR",
+      "sub": "GOD CARRIED YOU THROUGH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Maybe your strength is spent, yet God held you gently when everything seemed shaken.",
+      "img": "short-gardenpsalm116v17-scene-02.jpg",
+      "kicker": "GENTLE MERCIES",
+      "sub": "HELD WHEN SHAKEN",
+      "cam": "pan_right",
+      "focus": [
+        0.48,
+        0.52
+      ]
+    },
+    {
+      "a": "Hear His holy Word: I will offer to thee the sacrifice of thanksgiving, and will call upon the name of the LORD.",
+      "img": "short-gardenpsalm116v17-scene-03.jpg",
+      "kicker": "PSALM 116:17",
+      "sub": "A SACRIFICE OF PRAISE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, when thanksgiving is a sacrifice, we still choose to bless Your faithful name today.",
+      "img": "short-gardenpsalm116v17-scene-04.jpg",
+      "kicker": "HONEST PRAISE",
+      "sub": "BLESSING HIS FAITHFUL NAME",
+      "cam": "tilt_up",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "We thank You for unseen mercies, for sustaining breath, and for never letting us go.",
+      "img": "short-gardenpsalm116v17-scene-05.jpg",
+      "kicker": "UNSEEN MERCIES",
+      "sub": "NEVER LETTING GO",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Anchor our weary hearts in Your tender love, and remind us that You are near.",
+      "img": "short-gardenpsalm116v17-scene-06.jpg",
+      "kicker": "TENDER LOVE",
+      "sub": "THE LORD IS NEAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "Amen. Give thanks, for you made it through the hardest hour.",
+      "img": "short-gardenpsalm116v17-scene-07.jpg",
+      "kicker": "GIVE THANKS",
+      "sub": "REST IN HIS PEACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You made it through the hardest hour."
+    ],
+    [
+      3,
+      10,
+      "Maybe your strength is spent, yet God held you gently when everything seemed shaken."
+    ],
+    [
+      10,
+      22,
+      "Hear His holy Word: I will offer to thee the sacrifice of thanksgiving, and will call upon the name of the LORD."
+    ],
+    [
+      22,
+      32,
+      "Father, when thanksgiving is a sacrifice, we still choose to bless Your faithful name today."
+    ],
+    [
+      32,
+      42,
+      "We thank You for unseen mercies, for sustaining breath, and for never letting us go."
+    ],
+    [
+      42,
+      52,
+      "Anchor our weary hearts in Your tender love, and remind us that You are near."
+    ],
+    [
+      52,
+      60,
+      "Amen. Give thanks, for you made it through the hardest hour."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU MADE IT THROUGH",
+        "THE HARDEST HOUR"
+      ],
+      [
+        "HARDEST",
+        "HOUR"
+      ],
+      "PSALM 116:17"
+    ],
+    [
+      3,
+      10,
+      [
+        "MAYBE YOUR STRENGTH IS SPENT",
+        "YET GOD HELD YOU GENTLY",
+        "WHEN EVERYTHING SEEMED SHAKEN"
+      ],
+      [
+        "GOD",
+        "HELD",
+        "YOU"
+      ],
+      "PSALM 116:17"
+    ],
+    [
+      10,
+      22,
+      [
+        "I WILL OFFER TO THEE",
+        "THE SACRIFICE OF THANKSGIVING",
+        "AND WILL CALL UPON",
+        "THE NAME OF THE LORD"
+      ],
+      [
+        "SACRIFICE",
+        "THANKSGIVING",
+        "LORD"
+      ],
+      "PSALM 116:17"
+    ],
+    [
+      22,
+      32,
+      [
+        "WHEN THANKSGIVING IS A SACRIFICE",
+        "WE STILL CHOOSE TO BLESS",
+        "YOUR FAITHFUL NAME TODAY"
+      ],
+      [
+        "BLESS",
+        "FAITHFUL",
+        "NAME"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      32,
+      42,
+      [
+        "WE THANK YOU FOR UNSEEN MERCIES",
+        "FOR SUSTAINING BREATH",
+        "AND FOR NEVER LETTING US GO"
+      ],
+      [
+        "UNSEEN",
+        "MERCIES"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      42,
+      52,
+      [
+        "ANCHOR OUR WEARY HEARTS",
+        "IN YOUR TENDER LOVE",
+        "AND REMIND US YOU ARE NEAR"
+      ],
+      [
+        "TENDER",
+        "LOVE",
+        "NEAR"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      52,
+      60,
+      [
+        "AMEN GIVE THANKS",
+        "FOR YOU MADE IT THROUGH",
+        "THE HARDEST HOUR"
+      ],
+      [
+        "GIVE",
+        "THANKS"
+      ],
+      "PSALM 116:17"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You made it through the hardest hour.",
+      "kind": "phrase",
+      "words": [
+        "HARDEST",
+        "HOUR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "God held you gently when everything seemed shaken.",
+      "kind": "phrase",
+      "words": [
+        "HELD",
+        "GENTLY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "I will offer to thee the sacrifice of thanksgiving,",
+      "kind": "phrase",
+      "words": [
+        "SACRIFICE",
+        "THANKSGIVING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "we still choose to bless Your faithful name today.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "NAME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We thank You for unseen mercies,",
+      "kind": "phrase",
+      "words": [
+        "UNSEEN",
+        "MERCIES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Anchor our weary hearts in Your tender love,",
+      "kind": "phrase",
+      "words": [
+        "TENDER",
+        "LOVE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Give thanks, for you made it through the hardest hour.",
+      "kind": "phrase",
+      "words": [
+        "GIVE",
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 116:17-19"
+}
