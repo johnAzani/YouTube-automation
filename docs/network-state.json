@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:41:15Z",
+  "generated_at": "2026-12-06T16:48:53Z",
   "monitor_generated_at": "2026-12-06T16:32:57.842060+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1313,
+    "published_total": 1314,
     "published_longform": 408,
-    "published_shorts": 905,
-    "public_total": 1311,
+    "published_shorts": 906,
+    "public_total": 1312,
     "queued_longform": 151,
-    "queued_shorts": 85,
+    "queued_shorts": 84,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 117,
+        "published_total": 118,
         "published_longform": 37,
-        "published_shorts": 80,
+        "published_shorts": 81,
         "thumbnail_pending": 0,
-        "public_total": 117,
+        "public_total": 118,
         "queued_longform": 14,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1SAMUEL26V24",
-        "title": "Pray This 1 Samuel 26:24 Prayer for Divine Protection | Set Much By In His Eyes #Shorts",
+        "id": "SHORT-SHIELD2SAMUEL22V2",
+        "title": "Pray This 2 Samuel 22:2 Prayer for Divine Protection | Stand In God's Highest Defense #Shorts",
         "format": "short",
-        "youtube_video_id": "HhWKF2nnBuA",
-        "watch_url": "https://www.youtube.com/shorts/HhWKF2nnBuA",
+        "youtube_video_id": "bOpZximGmsM",
+        "watch_url": "https://www.youtube.com/shorts/bOpZximGmsM",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T13:05:39Z"
+        "published_at": "2026-12-06T16:47:33Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield2samuel22v2",
-        "scripture": "2 Samuel 22:2",
+        "short": "short-shieldacts23v11",
+        "scripture": "Acts 23:11",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD2SAMUEL22V2",
+      "slug": "short-shield2samuel22v2-protection-prayer",
+      "file": "short-shield2samuel22v2-protection-prayer.md",
+      "title": "Pray This 2 Samuel 22:2 Prayer for Divine Protection | Stand In God's Highest Defense #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T16:47:33Z",
+      "youtube_video_id": "bOpZximGmsM",
+      "watch_url": "https://www.youtube.com/shorts/bOpZximGmsM",
+      "youtu_be_url": "https://youtu.be/bOpZximGmsM",
+      "shorts_url": "https://www.youtube.com/shorts/bOpZximGmsM",
+      "studio_url": "https://studio.youtube.com/video/bOpZximGmsM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bOpZximGmsM/hqdefault.jpg",
+      "thumb_text": "WHEN TROUBLE \u00b7 STRIKES",
+      "thumbnail_pending": false,
+      "duration_label": "62s",
+      "words": 641
+    },
     {
       "id": "SHORT-MIDNIGHTJEREMIAH1V8",
       "slug": "short-midnightjeremiah1v8-midnight-prayer",
@@ -34876,17 +34900,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield2samuel22v2",
-        "file": "0000-short-shield2samuel22v2.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Samuel 22:2",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldacts23v11",
