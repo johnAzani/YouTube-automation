@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A FRUITFUL BOUGH", "BY A WELL", "PRAYER FOR YOUR HOUSEHOLD", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-13T16:32:36Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Walls feel too high around your home. Genesis declares, Joseph is a fruitful bough, even a fruitful bough by a well; whose branches run over the wall: Lord, plant this family beside Your deep and living waters. When limits press close, nourish our children in secret so their faith outgrows every hardship. Let Your gentle grace stretch past our limitations, extending peace and hope far beyond our doorway. Shelter our loved ones under Your hand and keep their hearts tender toward You. Teach our home to rest in Your unfailing supply. Amen. His life overflows, whenever walls feel too high around your home.

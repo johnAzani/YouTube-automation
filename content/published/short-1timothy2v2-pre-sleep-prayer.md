@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["BEDTIME PRAYER", "FOR PEACE & LEADERS", "1 TIMOTHY 2:2", "THE SECRET PLACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 When heavy news follows you into the dark. You carry the weight of world leaders, rising tensions, and an uncertain tomorrow. Yet God calls us to place even nations into His hands. His Word reminds us, For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty. Father, we pray tonight for those who govern and rule. Calm the strivings of earth so your people may rest in safety. Grant us peace within our borders and stillness in this quiet room. Amen. Rest now, even when heavy news follows you into the dark.

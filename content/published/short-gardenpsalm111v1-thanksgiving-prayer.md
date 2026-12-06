@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PRAISE THE LORD", "WITH YOUR WHOLE", "HEART", "HIS WORKS ARE GREAT", "PSALM 111:1-4 PRAYER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-13T16:32:45Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You wonder if your quiet gratitude still matters. Even when no one else notices your hidden thanks, God hears. Praise ye the LORD. I will praise the LORD with my whole heart, in the assembly of the upright, and in the congregation. The works of the LORD are great, sought out of all them that have pleasure therein. His work is honorable and glorious: and his righteousness endureth for ever. He hath made his wonderful works to be remembered: the LORD is gracious and full of compassion. Lord, we give You praise today for Your everlasting goodness and tender mercy toward us. Amen. Whenever you wonder if your quiet gratitude still matters.

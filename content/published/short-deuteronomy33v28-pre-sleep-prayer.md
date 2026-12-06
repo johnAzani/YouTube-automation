@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["HEAVEN'S DEW", "OVER YOUR HOME", "BEDTIME PRAYER", "DEUTERONOMY 33:28"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You carry tomorrow's heavy weight into the dark. Hear the promise spoken over God's people in Deuteronomy 33 verse 28: Israel then shall dwell in safety alone: the fountain of Jacob shall be upon a land of corn and wine; also his heavens shall drop down dew. Lord, in this stillness, let your peace cover this home. Where quiet fields rest under gentle skies, drop your quiet dew upon this weary mind. Guard this room, soften every lingering fear, and surround this night with your constant safety. Rest here tonight, for your heart is safe in His hands. Amen. You carry tomorrow's heavy weight no more.

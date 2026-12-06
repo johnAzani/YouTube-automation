@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN SOMEONE IS FAR", "GOD'S GATHERING", "HAND", "AT MIDNIGHT", "ISAIAH 43:5"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-13T16:32:29Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your heart carries someone far away tonight. In this quiet watch, hear what the Lord declares: Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west; Father, meet this restless midnight with Your gathering hand. Where distance, silence, or stubborn pride has scattered our loved ones, speak peace into the shadow. Remind us that no corner of the earth lies beyond Your reach, and no soul is forgotten. Draw home what was lost, steady our trembling hearts, and hold us through the dark. Amen. Your heart carries someone far away.
