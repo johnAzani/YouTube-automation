@@ -1,0 +1,272 @@
+{
+  "key": "short-familynumbers27v8",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "HERITAGE FOR",
+    "EVERY DAUGHTER"
+  ],
+  "poster": [
+    "NUMBERS 27:8",
+    "A PORTION FOR",
+    "YOUR FAMILY",
+    "PRAYER FOR HOME"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm rustic wooden table lamp open bible peaceful morning room",
+    "olive branch on open scripture holy Bible soft window light",
+    "ancient bible vintage page sunlight morning window serene",
+    "peaceful living room sunbeam cozy Christian home background",
+    "warm golden candle light glowing beside bible open quiet room",
+    "calm rustic wooden table open scripture soft evening lamp glow"
+  ],
+  "scenes": [
+    {
+      "a": "You wonder what legacy your daughters will carry.",
+      "img": "short-familynumbers27v8-scene-01.jpg",
+      "kicker": "DAUGHTER'S LEGACY",
+      "sub": "A PORTION FOR EVERY CHILD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "In God's household, every child has a holy portion and a name that endures.",
+      "img": "short-familynumbers27v8-scene-02.jpg",
+      "kicker": "GOD'S HOUSEHOLD",
+      "sub": "AN ENDURING NAME",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Numbers 27:8 reminds us: And thou shalt speak unto the children of Israel, saying, If a man die, and have no son, then ye shall cause his inheritance to pass unto his daughter.",
+      "img": "short-familynumbers27v8-scene-03.jpg",
+      "kicker": "NUMBERS 27:8",
+      "sub": "CAUSE HIS INHERITANCE TO PASS",
+      "cam": "tilt_up",
+      "focus": [
+        0.48,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, cover our daughters today and guide our home.",
+      "img": "short-familynumbers27v8-scene-04.jpg",
+      "kicker": "COVER OUR HOME",
+      "sub": "GUIDE OUR DAUGHTERS TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.52,
+        0.5
+      ]
+    },
+    {
+      "a": "Protect their inheritance in your divine truth, and let no child in this family be forgotten or left without your blessing.",
+      "img": "short-familynumbers27v8-scene-05.jpg",
+      "kicker": "NEVER FORGOTTEN",
+      "sub": "HELD IN HIS BLESSING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Keep our household steadfast in your grace, Amen. You wonder what legacy your daughters will carry.",
+      "img": "short-familynumbers27v8-scene-06.jpg",
+      "kicker": "STEADFAST GRACE",
+      "sub": "YOUR HOUSEHOLD SECURE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You wonder what legacy your daughters will carry."
+    ],
+    [
+      3,
+      8,
+      "In God's household, every child has a holy portion and a name that endures."
+    ],
+    [
+      8,
+      17,
+      "Numbers 27:8 reminds us: And thou shalt speak unto the children of Israel, saying, If a man die, and have no son, then ye shall cause his inheritance to pass unto his daughter."
+    ],
+    [
+      17,
+      22,
+      "Lord, cover our daughters today and guide our home."
+    ],
+    [
+      22,
+      29,
+      "Protect their inheritance in your divine truth, and let no child in this family be forgotten or left without your blessing."
+    ],
+    [
+      29,
+      35,
+      "Keep our household steadfast in your grace, Amen. You wonder what legacy your daughters will carry."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU WONDER WHAT LEGACY",
+        "YOUR DAUGHTERS WILL CARRY"
+      ],
+      [
+        "LEGACY",
+        "DAUGHTERS"
+      ],
+      "NUMBERS 27 : 8"
+    ],
+    [
+      3,
+      8,
+      [
+        "IN GOD'S HOUSEHOLD",
+        "EVERY CHILD HAS A PORTION",
+        "THAT ENDURES"
+      ],
+      [
+        "HOUSEHOLD",
+        "PORTION"
+      ],
+      "NUMBERS 27 : 8"
+    ],
+    [
+      8,
+      17,
+      [
+        "CAUSE HIS INHERITANCE",
+        "TO PASS UNTO HIS DAUGHTER"
+      ],
+      [
+        "INHERITANCE",
+        "DAUGHTER"
+      ],
+      "NUMBERS 27 : 8"
+    ],
+    [
+      17,
+      22,
+      [
+        "LORD COVER OUR DAUGHTERS",
+        "AND GUIDE OUR HOME"
+      ],
+      [
+        "COVER",
+        "GUIDE"
+      ],
+      "NUMBERS 27 : 8"
+    ],
+    [
+      22,
+      29,
+      [
+        "PROTECT THEIR INHERITANCE",
+        "NO CHILD FORGOTTEN"
+      ],
+      [
+        "PROTECT",
+        "BLESSING"
+      ],
+      "NUMBERS 27 : 8"
+    ],
+    [
+      29,
+      35,
+      [
+        "KEEP OUR HOUSEHOLD STEADFAST",
+        "AMEN"
+      ],
+      [
+        "STEADFAST",
+        "AMEN"
+      ],
+      "NUMBERS 27 : 8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You wonder what legacy your daughters will carry.",
+      "kind": "phrase",
+      "words": [
+        "LEGACY",
+        "DAUGHTERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In God's household, every child has a holy portion and a name that endures.",
+      "kind": "phrase",
+      "words": [
+        "HOLY",
+        "PORTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Numbers 27:8 reminds us: And thou shalt speak unto the children of Israel, saying, If a man die, and have no son, then ye shall cause his inheritance to pass unto his daughter.",
+      "kind": "phrase",
+      "words": [
+        "INHERITANCE",
+        "DAUGHTER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, cover our daughters today and guide our home.",
+      "kind": "phrase",
+      "words": [
+        "COVER",
+        "DAUGHTERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Protect their inheritance in your divine truth, and let no child in this family be forgotten or left without your blessing.",
+      "kind": "phrase",
+      "words": [
+        "NO",
+        "CHILD",
+        "FORGOTTEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Keep our household steadfast in your grace, Amen. You wonder what legacy your daughters will carry.",
+      "kind": "phrase",
+      "words": [
+        "STEADFAST",
+        "GRACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Numbers 27:8"
+}
