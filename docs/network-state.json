@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:48:53Z",
+  "generated_at": "2026-12-06T16:49:41Z",
   "monitor_generated_at": "2026-12-06T16:32:57.842060+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1314,
+    "published_total": 1315,
     "published_longform": 408,
-    "published_shorts": 906,
-    "public_total": 1312,
+    "published_shorts": 907,
+    "public_total": 1313,
     "queued_longform": 151,
-    "queued_shorts": 84,
+    "queued_shorts": 83,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 114,
+        "published_total": 115,
         "published_longform": 32,
-        "published_shorts": 82,
+        "published_shorts": 83,
         "thumbnail_pending": 0,
-        "public_total": 114,
+        "public_total": 115,
         "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0831",
-        "title": "Wisdom to Choose the Right Path: 1 Kings 3:9 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "qbdxNFBq0mk",
-        "watch_url": "https://youtu.be/qbdxNFBq0mk",
+        "id": "SHORT-GUIDEDPROVERBS11V12",
+        "title": "Pray This Proverbs 11:12 Prayer for God's Guidance | When You Feel The Urge To Reply #Shorts",
+        "format": "short",
+        "youtube_video_id": "0FPypj6upGg",
+        "watch_url": "https://www.youtube.com/shorts/0FPypj6upGg",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T13:39:10Z"
+        "published_at": "2026-12-06T16:47:58Z"
       },
       "next_queued_longform": {
         "id": "0832",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs11v12",
-        "scripture": "Proverbs 11:12",
+        "short": "short-guidedproverbs15v32",
+        "scripture": "Proverbs 15:32",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPROVERBS11V12",
+      "slug": "short-guidedproverbs11v12-guidance-prayer",
+      "file": "short-guidedproverbs11v12-guidance-prayer.md",
+      "title": "Pray This Proverbs 11:12 Prayer for God's Guidance | When You Feel The Urge To Reply #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T16:47:58Z",
+      "youtube_video_id": "0FPypj6upGg",
+      "watch_url": "https://www.youtube.com/shorts/0FPypj6upGg",
+      "youtu_be_url": "https://youtu.be/0FPypj6upGg",
+      "shorts_url": "https://www.youtube.com/shorts/0FPypj6upGg",
+      "studio_url": "https://studio.youtube.com/video/0FPypj6upGg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0FPypj6upGg/hqdefault.jpg",
+      "thumb_text": "PROVERBS 11:12 \u00b7 WHEN HARSH WORDS",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 643
+    },
     {
       "id": "SHORT-SHIELD2SAMUEL22V2",
       "slug": "short-shield2samuel22v2-protection-prayer",
@@ -34339,17 +34363,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedproverbs11v12",
-        "file": "0000-short-guidedproverbs11v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 11:12",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs15v32",
