@@ -1,0 +1,281 @@
+{
+  "key": "short-guidedproverbs2v9",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "WHEN DECEIT SOUNDS RIGHT",
+    "SEEK DISCRETION IN PROVERBS 2"
+  ],
+  "poster": [
+    "A SUBTLE VOICE",
+    "PUSHES COMPROMISE",
+    "PRAY FOR DISCRETION",
+    "PROVERBS 2:9-12"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty alpine valley early morning light",
+    "calm mountain lake reflection dawn",
+    "quiet forest path shrouded in fog",
+    "peaceful river flowing through mountain pass",
+    "sunlight breaking through mountain pines",
+    "still mountain tarn under soft dawn sky"
+  ],
+  "scenes": [
+    {
+      "a": "A subtle voice is pushing you toward compromise.",
+      "img": "short-guidedproverbs2v9-scene-01.jpg",
+      "kicker": "SUBTLE PRESSURE",
+      "sub": "A VOICE PUSHING COMPROMISE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Proverbs declares, When wisdom entereth into thine heart",
+      "img": "short-guidedproverbs2v9-scene-02.jpg",
+      "kicker": "GOD'S WISDOM",
+      "sub": "KNOWLEDGE PLEASANT TO SOUL",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Discretion shall preserve thee, understanding shall keep thee:",
+      "img": "short-guidedproverbs2v9-scene-03.jpg",
+      "kicker": "DISCRETION PRESERVES",
+      "sub": "DELIVERED FROM FROWARD PATHS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, guard my steps when deceptive words sound convincing.",
+      "img": "short-guidedproverbs2v9-scene-04.jpg",
+      "kicker": "GUARD MY STEPS",
+      "sub": "QUIET DISCRETION IN TRUTH",
+      "cam": "tilt_up",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Fill my heart with Your truth, so that every path I choose honors righteousness.",
+      "img": "short-guidedproverbs2v9-scene-05.jpg",
+      "kicker": "RIGHTEOUS PATHS",
+      "sub": "CHOOSING TRUTH AND PEACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Deliver me from crooked counsel that leads away from Your peace",
+      "img": "short-guidedproverbs2v9-scene-06.jpg",
+      "kicker": "DELIVER US",
+      "sub": "WISDOM PLEASANT TO THE SOUL",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A subtle voice is pushing you toward compromise."
+    ],
+    [
+      3,
+      10,
+      "Proverbs declares, When wisdom entereth into thine heart, and knowledge is pleasant unto thy soul;"
+    ],
+    [
+      10,
+      18,
+      "Discretion shall preserve thee, understanding shall keep thee: To deliver thee from the way of the evil man, from the man that speaketh froward things;"
+    ],
+    [
+      18,
+      25,
+      "Lord, guard my steps when deceptive words sound convincing. Grant me the quiet discretion that sees past smooth speech."
+    ],
+    [
+      25,
+      33,
+      "Fill my heart with Your truth, so that every path I choose honors righteousness."
+    ],
+    [
+      33,
+      42,
+      "Deliver me from crooked counsel that leads away from Your peace, and make wisdom pleasant to my soul. Amen. A subtle voice is pushing you toward compromise."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "SUBTLE VOICE",
+        "PUSHING TOWARD",
+        "COMPROMISE"
+      ],
+      [
+        "SUBTLE",
+        "COMPROMISE"
+      ],
+      "PROVERBS 2 : 10 - 12"
+    ],
+    [
+      3,
+      10,
+      [
+        "WHEN WISDOM",
+        "ENTERETH HEART",
+        "KNOWLEDGE IS",
+        "PLEASANT"
+      ],
+      [
+        "WISDOM",
+        "HEART"
+      ],
+      "PROVERBS 2 : 10"
+    ],
+    [
+      10,
+      18,
+      [
+        "DISCRETION SHALL",
+        "PRESERVE THEE",
+        "DELIVER FROM",
+        "FROWARD THINGS"
+      ],
+      [
+        "DISCRETION",
+        "PRESERVE"
+      ],
+      "PROVERBS 2 : 11 - 12"
+    ],
+    [
+      18,
+      25,
+      [
+        "GUARD MY STEPS",
+        "WHEN DECEPTIVE",
+        "WORDS SOUND",
+        "CONVINCING"
+      ],
+      [
+        "GUARD",
+        "STEPS"
+      ],
+      "PROVERBS 2 : 10 - 12"
+    ],
+    [
+      25,
+      33,
+      [
+        "FILL MY HEART",
+        "WITH YOUR TRUTH",
+        "EVERY PATH",
+        "HONORS RIGHTEOUSNESS"
+      ],
+      [
+        "TRUTH",
+        "RIGHTEOUSNESS"
+      ],
+      "PROVERBS 2 : 10 - 12"
+    ],
+    [
+      33,
+      42,
+      [
+        "DELIVER ME FROM",
+        "CROOKED COUNSEL",
+        "WISDOM PLEASANT",
+        "TO MY SOUL"
+      ],
+      [
+        "DELIVER",
+        "SOUL"
+      ],
+      "PROVERBS 2 : 10 - 12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "A subtle voice is pushing you toward compromise.",
+      "kind": "phrase",
+      "words": [
+        "SUBTLE",
+        "COMPROMISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When wisdom entereth into thine heart, and knowledge is pleasant unto thy soul;",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Discretion shall preserve thee, understanding shall keep thee:",
+      "kind": "phrase",
+      "words": [
+        "DISCRETION",
+        "PRESERVE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, guard my steps when deceptive words sound convincing.",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "DECEPTIVE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Fill my heart with Your truth, so that every path I choose honors righteousness.",
+      "kind": "phrase",
+      "words": [
+        "TRUTH",
+        "RIGHTEOUSNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Deliver me from crooked counsel that leads away from Your peace, and make wisdom pleasant to my soul.",
+      "kind": "phrase",
+      "words": [
+        "DELIVER",
+        "WISDOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Proverbs 2:9-12"
+}
