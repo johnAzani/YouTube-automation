@@ -1,6 +1,6 @@
 ---
 id: '0626'
-title: 'When Your Head Is Bowed by Trouble: Psalm 3:3 | The Covenant Shield'
+title: "Lifting Up a Heavy Heart: Psalm 3:3 | The Covenant Shield"
 slug: when-your-head-is-bowed-by-trouble-psalm-3-3
 status: published
 channel: prayer8
@@ -78,13 +78,16 @@ originality:
 published_on: "2026-11-29"
 published_at: "2026-11-29T00:53:58Z"
 youtube_video_id: "K8K132X8aJg"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 607.03
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+title_before: "When Your Head Is Bowed by Trouble: Psalm 3:3 | The Covenant Shield"
+retitled_at: "2026-12-06"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Strong Tower in the Morning Hours
