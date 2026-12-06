@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:58:30Z",
+  "generated_at": "2026-12-06T12:58:49Z",
   "monitor_generated_at": "2026-12-06T07:51:55.513452+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1298,
+    "published_total": 1299,
     "published_longform": 404,
-    "published_shorts": 894,
-    "public_total": 1296,
+    "published_shorts": 895,
+    "public_total": 1297,
     "queued_longform": 155,
-    "queued_shorts": 96,
+    "queued_shorts": 95,
     "automations_ok": 9,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 121,
+        "published_total": 122,
         "published_longform": 39,
-        "published_shorts": 82,
-        "thumbnail_pending": 121,
-        "public_total": 121,
+        "published_shorts": 83,
+        "thumbnail_pending": 122,
+        "public_total": 122,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYGENESIS49V22",
-        "title": "Pray This Genesis 49:22 Family Prayer Over Your Home | Your Household #Shorts",
+        "id": "SHORT-FAMILYECCLESIASTES9V9",
+        "title": "Pray This Ecclesiastes 9:9 Family Prayer Over Your Home | When Marriage Feels Weary #Shorts",
         "format": "short",
-        "youtube_video_id": "3bndLUMf2QE",
-        "watch_url": "https://www.youtube.com/shorts/3bndLUMf2QE",
+        "youtube_video_id": "q8lOpXpxFA4",
+        "watch_url": "https://www.youtube.com/shorts/q8lOpXpxFA4",
         "published_on": "2026-12-06",
-        "published_at": "2026-12-06T09:06:26Z"
+        "published_at": "2026-12-06T12:56:35Z"
       },
       "next_queued_longform": {
         "id": "0339",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyecclesiastes9v9",
-        "scripture": "Ecclesiastes 9:9",
+        "short": "short-familyjeremiah31v17",
+        "scripture": "Jeremiah 31:17",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -766,6 +766,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 656
+    },
+    {
+      "id": "SHORT-FAMILYECCLESIASTES9V9",
+      "slug": "short-familyecclesiastes9v9-household-prayer",
+      "file": "short-familyecclesiastes9v9-household-prayer.md",
+      "title": "Pray This Ecclesiastes 9:9 Family Prayer Over Your Home | When Marriage Feels Weary #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T12:56:35Z",
+      "youtube_video_id": "q8lOpXpxFA4",
+      "watch_url": "https://www.youtube.com/shorts/q8lOpXpxFA4",
+      "youtu_be_url": "https://youtu.be/q8lOpXpxFA4",
+      "shorts_url": "https://www.youtube.com/shorts/q8lOpXpxFA4",
+      "studio_url": "https://studio.youtube.com/video/q8lOpXpxFA4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/q8lOpXpxFA4/hqdefault.jpg",
+      "thumb_text": "LIVE JOYFULLY \u00b7 WITH YOUR SPOUSE",
+      "thumbnail_pending": true,
+      "duration_label": "43s",
+      "words": 665
     },
     {
       "id": "0733",
@@ -33843,17 +33867,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyecclesiastes9v9",
-        "file": "0000-short-familyecclesiastes9v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Ecclesiastes 9:9",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyjeremiah31v17",
         "file": "0000-short-familyjeremiah31v17.yml",
