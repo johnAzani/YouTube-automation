@@ -1,0 +1,381 @@
+{
+  "key": "short-midnightpsalm22v2",
+  "channel": "prayer4",
+  "psalm": 22,
+  "title": [
+    "WHEN GOD SEEMS SILENT",
+    "MIDNIGHT WATCH PRAYER"
+  ],
+  "poster": [
+    "THE MIDNIGHT WATCH",
+    "PSALM 22:2",
+    "WHEN GOD SEEMS SILENT",
+    "MIDNIGHT BREAKTHROUGH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "midnight watchtower silhouette deep starry sky",
+    "lamp lit sanctuary window night",
+    "ancient parchment scripture candle flame dark",
+    "open bible lit by candle night vigil",
+    "starry heavens night sky dark mountain silhouette",
+    "glowing altar candle dark cathedral sanctuary",
+    "calm lake night sky stars reflection",
+    "dim candle flame flickering dark night room",
+    "midnight sky deep blue stars calm night horizon"
+  ],
+  "scenes": [
+    {
+      "a": "You prayed all day and silence met you.",
+      "img": "short-midnightpsalm22v2-scene-01.jpg",
+      "kicker": "UNANSWERED PRAYER",
+      "sub": "WHEN SILENCE FOLLOWS YOUR CRY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "The night season has arrived, yet your heavy heart remains awake.",
+      "img": "short-midnightpsalm22v2-scene-02.jpg",
+      "kicker": "THE LATE HOUR",
+      "sub": "STILL SEEKING HIS FACE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "In the scriptures it is written:",
+      "img": "short-midnightpsalm22v2-scene-03.jpg",
+      "kicker": "THE HOLY WORD",
+      "sub": "ANCIENT TRUTH AT MIDNIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "O my God, I cry in the day time, but thou hearest not;",
+      "img": "short-midnightpsalm22v2-scene-04.jpg",
+      "kicker": "PSALM 22:2",
+      "sub": "CRYING IN THE DAYTIME",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "and in the night season, and am not silent.",
+      "img": "short-midnightpsalm22v2-scene-05.jpg",
+      "kicker": "NIGHT SEASON",
+      "sub": "NOT SILENT IN THE DARK",
+      "cam": "push_in",
+      "focus": [
+        0.55,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord God, you hear the quiet tears poured out when answers do not come.",
+      "img": "short-midnightpsalm22v2-scene-06.jpg",
+      "kicker": "HEAR OUR CRY",
+      "sub": "YOU HEAR EVERY TEAR",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Though daylight brought no reply, we continue calling to you in the dark.",
+      "img": "short-midnightpsalm22v2-scene-07.jpg",
+      "kicker": "FAITHFUL WATCH",
+      "sub": "CALLING THROUGH THE NIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "a": "Strengthen this weary soul tonight, and let your presence assure us that our crying is never wasted.",
+      "img": "short-midnightpsalm22v2-scene-08.jpg",
+      "kicker": "MIDNIGHT STRENGTH",
+      "sub": "NO CRY IS EVER WASTED",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "We trust your unfailing love in the darkness. Amen. You prayed all day and silence met you.",
+      "img": "short-midnightpsalm22v2-scene-09.jpg",
+      "kicker": "EVERLASTING LOVE",
+      "sub": "TRUSTING HIM IN THE DARK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You prayed all day and silence met you."
+    ],
+    [
+      3,
+      7,
+      "The night season has arrived, yet your heavy heart remains awake."
+    ],
+    [
+      7,
+      11,
+      "In the scriptures it is written:"
+    ],
+    [
+      11,
+      16,
+      "O my God, I cry in the day time, but thou hearest not;"
+    ],
+    [
+      16,
+      21,
+      "and in the night season, and am not silent."
+    ],
+    [
+      21,
+      26,
+      "Lord God, you hear the quiet tears poured out when answers do not come."
+    ],
+    [
+      26,
+      31,
+      "Though daylight brought no reply, we continue calling to you in the dark."
+    ],
+    [
+      31,
+      37,
+      "Strengthen this weary soul tonight, and let your presence assure us that our crying is never wasted."
+    ],
+    [
+      37,
+      44,
+      "We trust your unfailing love in the darkness. Amen. You prayed all day and silence met you."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU PRAYED ALL DAY",
+        "AND SILENCE MET YOU"
+      ],
+      [
+        "SILENCE"
+      ],
+      "MIDNIGHT WATCH"
+    ],
+    [
+      3,
+      7,
+      [
+        "THE NIGHT SEASON HAS ARRIVED",
+        "YOUR HEAVY HEART REMAINS AWAKE"
+      ],
+      [
+        "AWAKE"
+      ],
+      "MIDNIGHT WATCH"
+    ],
+    [
+      7,
+      11,
+      [
+        "IN THE SCRIPTURES",
+        "IT IS WRITTEN"
+      ],
+      [
+        "WRITTEN"
+      ],
+      "PSALM 22 : 2"
+    ],
+    [
+      11,
+      16,
+      [
+        "O MY GOD I CRY IN THE DAY TIME",
+        "BUT THOU HEAREST NOT"
+      ],
+      [
+        "HEAREST"
+      ],
+      "PSALM 22 : 2"
+    ],
+    [
+      16,
+      21,
+      [
+        "AND IN THE NIGHT SEASON",
+        "AND AM NOT SILENT"
+      ],
+      [
+        "NOT SILENT"
+      ],
+      "PSALM 22 : 2"
+    ],
+    [
+      21,
+      26,
+      [
+        "LORD GOD YOU HEAR THE TEARS",
+        "WHEN ANSWERS DO NOT COME"
+      ],
+      [
+        "HEAR"
+      ],
+      "THE PRAYER"
+    ],
+    [
+      26,
+      31,
+      [
+        "WE CONTINUE CALLING TO YOU",
+        "IN THE DARK"
+      ],
+      [
+        "CALLING"
+      ],
+      "THE PRAYER"
+    ],
+    [
+      31,
+      37,
+      [
+        "OUR CRYING IS NEVER WASTED",
+        "STRENGTHEN THIS WEARY SOUL"
+      ],
+      [
+        "NEVER WASTED"
+      ],
+      "THE PRAYER"
+    ],
+    [
+      37,
+      44,
+      [
+        "WE TRUST YOUR UNFAILING LOVE",
+        "YOU PRAYED ALL DAY"
+      ],
+      [
+        "UNFAILING"
+      ],
+      "THE MIDNIGHT WATCH"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You prayed all day and silence met you.",
+      "kind": "phrase",
+      "words": [
+        "SILENCE",
+        "YOU"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The night season has arrived, yet your heavy heart remains awake.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "AWAKE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "In the scriptures it is written:",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURES",
+        "WRITTEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "O my God, I cry in the day time, but thou hearest not;",
+      "kind": "phrase",
+      "words": [
+        "GOD",
+        "CRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and in the night season, and am not silent.",
+      "kind": "phrase",
+      "words": [
+        "NIGHT",
+        "SILENT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord God, you hear the quiet tears poured out when answers do not come.",
+      "kind": "phrase",
+      "words": [
+        "TEARS",
+        "ANSWERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Though daylight brought no reply, we continue calling to you in the dark.",
+      "kind": "phrase",
+      "words": [
+        "CALLING",
+        "DARK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Strengthen this weary soul tonight, and let your presence assure us that our crying is never wasted.",
+      "kind": "phrase",
+      "words": [
+        "STRENGTHEN",
+        "WASTED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "We trust your unfailing love in the darkness. Amen. You prayed all day and silence met you.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 22:2"
+}

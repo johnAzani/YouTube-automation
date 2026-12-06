@@ -1,0 +1,344 @@
+{
+  "key": "short-midnightpsalm132v4",
+  "channel": "prayer4",
+  "psalm": 132,
+  "title": [
+    "SLEEPLESS NIGHT",
+    "ALTAR OF PRAYER"
+  ],
+  "poster": [
+    "WHEN SLEEP",
+    "WILL NOT COME",
+    "STAND VIGIL",
+    "PSALM 132:4"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "dark room window moonlit night silent silhouette",
+    "alone looking at night sky midnight stars",
+    "ancient parchment candle flickering dark sanctuary",
+    "midnight watchtower lantern dark starry sky",
+    "quiet bedroom window night moon shadow calm",
+    "calm night lake reflection starry sky silent",
+    "soft light dark chapel sanctuary quiet night",
+    "starry midnight sky dramatic dark horizon"
+  ],
+  "scenes": [
+    {
+      "a": "Your eyes remain wide open in the dark.",
+      "img": "short-midnightpsalm132v4-scene-01.jpg",
+      "kicker": "WIDE AWAKE",
+      "sub": "THE SLEEPLESS HOUR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You lie awake tonight, refusing to surrender to sleep until God meets you here.",
+      "img": "short-midnightpsalm132v4-scene-02.jpg",
+      "kicker": "MIDNIGHT VIGIL",
+      "sub": "WAITING FOR PEACE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Holy Scripture records, I will not give sleep to mine eyes, or slumber to mine eyelids,",
+      "img": "short-midnightpsalm132v4-scene-03.jpg",
+      "kicker": "PSALM 132:4",
+      "sub": "THE HOLY WORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when quiet rest feels impossible tonight, we turn this midnight sleeplessness into an altar of prayer.",
+      "img": "short-midnightpsalm132v4-scene-04.jpg",
+      "kicker": "HOLY ALTAR",
+      "sub": "TURNING AWAKE TO PRAYER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Take this relentless burden from our thoughts and quiet every racing fear.",
+      "img": "short-midnightpsalm132v4-scene-05.jpg",
+      "kicker": "QUIET THE FEAR",
+      "sub": "RELEASE THE HEAVY MIND",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Build a sanctuary of peace within our weary heart before the morning light breaks.",
+      "img": "short-midnightpsalm132v4-scene-06.jpg",
+      "kicker": "SANCTUARY WITHIN",
+      "sub": "PEACE BEFORE DAYBREAK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We place our full trust in Your unyielding presence tonight, Amen.",
+      "img": "short-midnightpsalm132v4-scene-07.jpg",
+      "kicker": "UNYIELDING TRUST",
+      "sub": "STAYING IN GOD'S CARE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Your eyes remain wide open in the dark.",
+      "img": "short-midnightpsalm132v4-scene-08.jpg",
+      "kicker": "STILL WATCHING",
+      "sub": "THE HOUR CONTINUES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your eyes remain wide open in the dark."
+    ],
+    [
+      3,
+      8,
+      "You lie awake tonight, refusing to surrender to sleep until God meets you here."
+    ],
+    [
+      8,
+      14,
+      "Holy Scripture records, I will not give sleep to mine eyes, or slumber to mine eyelids,"
+    ],
+    [
+      14,
+      21,
+      "Lord, when quiet rest feels impossible tonight, we turn this midnight sleeplessness into an altar of prayer."
+    ],
+    [
+      21,
+      27,
+      "Take this relentless burden from our thoughts and quiet every racing fear."
+    ],
+    [
+      27,
+      34,
+      "Build a sanctuary of peace within our weary heart before the morning light breaks."
+    ],
+    [
+      34,
+      40,
+      "We place our full trust in Your unyielding presence tonight, Amen."
+    ],
+    [
+      40,
+      44,
+      "Your eyes remain wide open in the dark."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR EYES REMAIN",
+        "WIDE OPEN IN DARK"
+      ],
+      [
+        "DARK"
+      ],
+      "THE WATCH"
+    ],
+    [
+      3,
+      8,
+      [
+        "REFUSING TO SLEEP",
+        "UNTIL GOD MEETS YOU"
+      ],
+      [
+        "MEETS"
+      ],
+      "THE WATCH"
+    ],
+    [
+      8,
+      14,
+      [
+        "I WILL NOT GIVE SLEEP",
+        "TO MINE EYES",
+        "OR SLUMBER TO EYELIDS"
+      ],
+      [
+        "SLEEP",
+        "EYELIDS"
+      ],
+      "PSALM 132 : 4"
+    ],
+    [
+      14,
+      21,
+      [
+        "WE TURN SLEEPLESSNESS",
+        "INTO AN ALTAR"
+      ],
+      [
+        "ALTAR"
+      ],
+      "PRAYER"
+    ],
+    [
+      21,
+      27,
+      [
+        "TAKE THIS BURDEN",
+        "QUIET RACING FEAR"
+      ],
+      [
+        "QUIET"
+      ],
+      "PETITION"
+    ],
+    [
+      27,
+      34,
+      [
+        "BUILD SANCTUARY",
+        "OF PEACE WITHIN"
+      ],
+      [
+        "PEACE"
+      ],
+      "SANCTUARY"
+    ],
+    [
+      34,
+      40,
+      [
+        "FULL TRUST IN YOUR",
+        "UNYIELDING PRESENCE"
+      ],
+      [
+        "TRUST"
+      ],
+      "AMEN"
+    ],
+    [
+      40,
+      44,
+      [
+        "YOUR EYES REMAIN",
+        "WIDE OPEN IN DARK"
+      ],
+      [
+        "OPEN"
+      ],
+      "PSALM 132 : 4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your eyes remain wide open in the dark.",
+      "kind": "phrase",
+      "words": [
+        "WIDE",
+        "OPEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You lie awake tonight, refusing to surrender to sleep until God meets you here.",
+      "kind": "phrase",
+      "words": [
+        "GOD",
+        "MEETS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Holy Scripture records, I will not give sleep to mine eyes, or slumber to mine eyelids,",
+      "kind": "phrase",
+      "words": [
+        "MINE",
+        "EYES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when quiet rest feels impossible tonight, we turn this midnight sleeplessness into an altar of prayer.",
+      "kind": "phrase",
+      "words": [
+        "ALTAR",
+        "PRAYER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Take this relentless burden from our thoughts and quiet every racing fear.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "FEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Build a sanctuary of peace within our weary heart before the morning light breaks.",
+      "kind": "phrase",
+      "words": [
+        "SANCTUARY",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We place our full trust in Your unyielding presence tonight, Amen.",
+      "kind": "phrase",
+      "words": [
+        "UNYIELDING",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your eyes remain wide open in the dark.",
+      "kind": "phrase",
+      "words": [
+        "WIDE",
+        "OPEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 132:4"
+}
