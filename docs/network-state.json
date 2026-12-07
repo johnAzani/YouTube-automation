@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:11:56Z",
+  "generated_at": "2026-12-07T21:12:22Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1368,
+    "published_total": 1369,
     "published_longform": 420,
-    "published_shorts": 948,
-    "public_total": 1366,
+    "published_shorts": 949,
+    "public_total": 1367,
     "queued_longform": 139,
-    "queued_shorts": 80,
+    "queued_shorts": 79,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 128,
+        "published_total": 129,
         "published_longform": 41,
-        "published_shorts": 87,
+        "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 128,
+        "public_total": 129,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONEZEKIEL34V26",
-        "title": "Pray This Ezekiel 34:26-27 Prayer for Open Doors & Provision | God's Daily Provision #Shorts",
+        "id": "SHORT-PROVISIONGENESIS45V5",
+        "title": "Pray This Genesis 45:5-11 Prayer for Open Doors & Provision | That Past Mistake Still #Shorts",
         "format": "short",
-        "youtube_video_id": "E4HrAUlFIKI",
-        "watch_url": "https://www.youtube.com/shorts/E4HrAUlFIKI",
+        "youtube_video_id": "wms-E2ygAiE",
+        "watch_url": "https://www.youtube.com/shorts/wms-E2ygAiE",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T17:23:53Z"
+        "published_at": "2026-12-07T21:11:01Z"
       },
       "next_queued_longform": {
         "id": "0541",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisiongenesis45v5",
-        "scripture": "Genesis 45:5-11",
+        "short": "short-provisionjeremiah31v14",
+        "scripture": "Jeremiah 31:14",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONGENESIS45V5",
+      "slug": "short-provisiongenesis45v5-stewardship-prayer",
+      "file": "short-provisiongenesis45v5-stewardship-prayer.md",
+      "title": "Pray This Genesis 45:5-11 Prayer for Open Doors & Provision | That Past Mistake Still #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T21:11:01Z",
+      "youtube_video_id": "wms-E2ygAiE",
+      "watch_url": "https://www.youtube.com/shorts/wms-E2ygAiE",
+      "youtu_be_url": "https://youtu.be/wms-E2ygAiE",
+      "shorts_url": "https://www.youtube.com/shorts/wms-E2ygAiE",
+      "studio_url": "https://studio.youtube.com/video/wms-E2ygAiE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wms-E2ygAiE/hqdefault.jpg",
+      "thumb_text": "WHEN PAST DETOURS \u00b7 WEIGH HEAVY",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 638
+    },
     {
       "id": "SHORT-GARDENPSALM146V5",
       "slug": "short-gardenpsalm146v5-thanksgiving-prayer",
@@ -35880,17 +35904,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisiongenesis45v5",
-        "file": "0000-short-provisiongenesis45v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 45:5-11",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionjeremiah31v14",
