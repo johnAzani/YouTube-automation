@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:31:04Z",
+  "generated_at": "2026-12-07T12:25:08Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1345,
-    "published_longform": 414,
-    "published_shorts": 931,
-    "public_total": 1343,
-    "queued_longform": 145,
-    "queued_shorts": 78,
+    "published_total": 1347,
+    "published_longform": 415,
+    "published_shorts": 932,
+    "public_total": 1345,
+    "queued_longform": 144,
+    "queued_shorts": 77,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,33 +426,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 125,
-        "published_longform": 40,
-        "published_shorts": 85,
+        "published_total": 127,
+        "published_longform": 41,
+        "published_shorts": 86,
         "thumbnail_pending": 0,
-        "public_total": 125,
-        "queued_longform": 12,
+        "public_total": 127,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONLEVITICUS26V3",
-        "title": "Pray This Leviticus 26:3-5 Prayer for Open Doors & Provision | Walk In Obedience #Shorts",
-        "format": "short",
-        "youtube_video_id": "pPBGnLcw8GU",
-        "watch_url": "https://www.youtube.com/shorts/pPBGnLcw8GU",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T01:23:34Z"
-      },
-      "next_queued_longform": {
         "id": "0540",
         "title": "The God Who Sustains You in the Wilderness: Deuteronomy 2:7",
-        "words": 1243,
+        "format": "longform",
+        "youtube_video_id": "6pvkVjkteag",
+        "watch_url": "https://youtu.be/6pvkVjkteag",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T12:23:28Z"
+      },
+      "next_queued_longform": {
+        "id": "0541",
+        "title": "Earth Yield Her Increase: Psalm 67:5-7 | The Provision Table",
+        "words": 1434,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionmatthew17v24",
-        "scripture": "Matthew 17:24-27",
+        "short": "short-provisionproverbs22v9",
+        "scripture": "Proverbs 22:9",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -460,11 +460,11 @@
         "available": true,
         "as_of": "2026-12-07",
         "measured_longform_videos": 0,
-        "total_longform_videos": 20,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 19,
+            "videos": 18,
             "top_scripture": ""
           },
           {
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0540",
+      "slug": "the-god-who-sustains-you-in-the-wilderness-deuteronomy-2-7-the-provision-table",
+      "file": "0540-the-god-who-sustains-you-in-the-wilderness-deuteronomy-2-7-the-provision-table.md",
+      "title": "The God Who Sustains You in the Wilderness: Deuteronomy 2:7",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T12:23:28Z",
+      "youtube_video_id": "6pvkVjkteag",
+      "watch_url": "https://youtu.be/6pvkVjkteag",
+      "youtu_be_url": "https://youtu.be/6pvkVjkteag",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6pvkVjkteag/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6pvkVjkteag/hqdefault.jpg",
+      "thumb_text": "LACKED NOTHING",
+      "thumbnail_pending": false,
+      "duration_label": "7m 56s",
+      "words": 1243
+    },
+    {
       "id": "SHORT-GARDENPSALM118V1",
       "slug": "short-gardenpsalm118v1-thanksgiving-prayer",
       "file": "short-gardenpsalm118v1-thanksgiving-prayer.md",
@@ -699,6 +723,30 @@
       "thumbnail_pending": true,
       "duration_label": "56s",
       "words": 652
+    },
+    {
+      "id": "SHORT-PROVISIONMATTHEW17V24",
+      "slug": "short-provisionmatthew17v24-stewardship-prayer",
+      "file": "short-provisionmatthew17v24-stewardship-prayer.md",
+      "title": "Pray This Matthew 17:24-27 Prayer for Open Doors & Provision | Walk In Daily Grace #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:28:58Z",
+      "youtube_video_id": "wTcWcbmSKdc",
+      "watch_url": "https://www.youtube.com/shorts/wTcWcbmSKdc",
+      "youtu_be_url": "https://youtu.be/wTcWcbmSKdc",
+      "shorts_url": "https://www.youtube.com/shorts/wTcWcbmSKdc",
+      "studio_url": "https://studio.youtube.com/video/wTcWcbmSKdc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wTcWcbmSKdc/hqdefault.jpg",
+      "thumb_text": "THE PROVISION TABLE \u00b7 MATTHEW 17:24-27",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 655
     },
     {
       "id": "SHORT-SHIELDDANIEL6V16",
@@ -8936,7 +8984,7 @@
       "id": "0331",
       "slug": "the-words-we-leave-our-children-deuteronomy-11-18-21",
       "file": "0331-the-words-we-leave-our-children-deuteronomy-11-18-21.md",
-      "title": "The Words We Leave Our Children: Deuteronomy 11:18-21",
+      "title": "Passing Down God's Word: Deuteronomy 11:18-21 | The Family Altar",
       "channel": "prayer5",
       "channel_name": "The Family Altar",
       "channel_handle": "@TheFamilyAltarDaily",
@@ -33389,19 +33437,6 @@
         "words": 1790
       },
       {
-        "id": "0540",
-        "slug": "the-god-who-sustains-you-in-the-wilderness-deuteronomy-2-7-the-provision-table",
-        "file": "0540-the-god-who-sustains-you-in-the-wilderness-deuteronomy-2-7-the-provision-table.md",
-        "title": "The God Who Sustains You in the Wilderness: Deuteronomy 2:7",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1243
-      },
-      {
         "id": "0541",
         "slug": "earth-yield-her-increase-psalm-67-psalm-67-5-7",
         "file": "0541-earth-yield-her-increase-psalm-67-psalm-67-5-7.md",
@@ -35428,17 +35463,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionmatthew17v24",
-        "file": "0000-short-provisionmatthew17v24.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 17:24-27",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionproverbs22v9",
