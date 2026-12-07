@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:21:35Z",
+  "generated_at": "2026-12-07T11:27:28Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1342,
+    "published_total": 1343,
     "published_longform": 414,
-    "published_shorts": 928,
-    "public_total": 1340,
+    "published_shorts": 929,
+    "public_total": 1341,
     "queued_longform": 145,
-    "queued_shorts": 81,
+    "queued_shorts": 80,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 129,
+        "published_total": 130,
         "published_longform": 41,
-        "published_shorts": 88,
+        "published_shorts": 89,
         "thumbnail_pending": 0,
-        "public_total": 129,
+        "public_total": 130,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "0440",
-        "title": "Healing Every Sickness and Every Disease: Matthew 9:35",
-        "format": "longform",
-        "youtube_video_id": "6MFCkg-oYFg",
-        "watch_url": "https://youtu.be/6MFCkg-oYFg",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T23:45:10Z"
+        "id": "SHORT-HEALINGMATTHEW9V28",
+        "title": "Pray This Matthew 9:28-30 Healing Prayer for Peace & Strength | Eyes Opened #Shorts",
+        "format": "short",
+        "youtube_video_id": "SHeDe_gWt1U",
+        "watch_url": "https://www.youtube.com/shorts/SHeDe_gWt1U",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T11:26:13Z"
       },
       "next_queued_longform": {
         "id": "0441",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmatthew9v28",
-        "scripture": "Matthew 9:28-30",
+        "short": "short-healingpsalm105v37",
+        "scripture": "Psalm 105:37",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGMATTHEW9V28",
+      "slug": "short-healingmatthew9v28-restoration-prayer",
+      "file": "short-healingmatthew9v28-restoration-prayer.md",
+      "title": "Pray This Matthew 9:28-30 Healing Prayer for Peace & Strength | Eyes Opened #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:26:13Z",
+      "youtube_video_id": "SHeDe_gWt1U",
+      "watch_url": "https://www.youtube.com/shorts/SHeDe_gWt1U",
+      "youtu_be_url": "https://youtu.be/SHeDe_gWt1U",
+      "shorts_url": "https://www.youtube.com/shorts/SHeDe_gWt1U",
+      "studio_url": "https://studio.youtube.com/video/SHeDe_gWt1U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SHeDe_gWt1U/hqdefault.jpg",
+      "thumb_text": "THE BLIND MEN \u00b7 FAITH ACCORDINGLY",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 629
+    },
     {
       "id": "SHORT-MIDDAYEPHESIANS3V16",
       "slug": "short-middayephesians3v16-midday-prayer",
@@ -35015,17 +35039,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmatthew9v28",
-        "file": "0000-short-healingmatthew9v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 9:28-30",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm105v37",
