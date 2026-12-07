@@ -2,7 +2,7 @@
 id: '0641'
 title: "When Outward Resources Fail: Psalm 20:7 | The Covenant Shield"
 slug: remembering-gods-name-when-tested-psalm-20-7
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -77,6 +77,16 @@ originality:
   source_notes: true
 title_before: "Remembering God's Name When Tested: Psalm 20:7 | The Covenant Shield"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-07"
+published_at: "2026-12-07T01:13:47Z"
+youtube_video_id: "nzTHbH8ThQs"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 345.54
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
 ---
 
 ## Scene 1 — The Strong Tower of the Almighty

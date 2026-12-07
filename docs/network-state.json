@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:01:45Z",
+  "generated_at": "2026-12-07T01:15:21Z",
   "monitor_generated_at": "2026-12-07T00:25:01.386299+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1330,
-    "published_longform": 413,
+    "published_total": 1331,
+    "published_longform": 414,
     "published_shorts": 917,
-    "public_total": 1328,
-    "queued_longform": 146,
+    "public_total": 1329,
+    "queued_longform": 145,
     "queued_shorts": 73,
     "automations_ok": 12,
     "automations_total": 15,
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 119,
-        "published_longform": 37,
+        "published_total": 120,
+        "published_longform": 38,
         "published_shorts": 82,
         "thumbnail_pending": 0,
-        "public_total": 119,
-        "queued_longform": 14,
+        "public_total": 120,
+        "queued_longform": 13,
         "queued_other": 6,
         "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-SHIELDACTS23V11",
-        "title": "Pray This Acts 23:11 Prayer for Divine Protection | Waiting Room #Shorts",
-        "format": "short",
-        "youtube_video_id": "uz2hqu_6wBs",
-        "watch_url": "https://www.youtube.com/shorts/uz2hqu_6wBs",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T22:09:32Z"
+        "id": "0641",
+        "title": "When Outward Resources Fail: Psalm 20:7 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "nzTHbH8ThQs",
+        "watch_url": "https://youtu.be/nzTHbH8ThQs",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T01:13:47Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0641",
+      "slug": "remembering-gods-name-when-tested-psalm-20-7",
+      "file": "0641-remembering-gods-name-when-tested-psalm-20-7.md",
+      "title": "When Outward Resources Fail: Psalm 20:7 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T01:13:47Z",
+      "youtube_video_id": "nzTHbH8ThQs",
+      "watch_url": "https://youtu.be/nzTHbH8ThQs",
+      "youtu_be_url": "https://youtu.be/nzTHbH8ThQs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/nzTHbH8ThQs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nzTHbH8ThQs/hqdefault.jpg",
+      "thumb_text": "HIS NAME",
+      "thumbnail_pending": false,
+      "duration_label": "5m 46s",
+      "words": 864
+    },
     {
       "id": "0244",
       "slug": "strength-for-the-midnight-watch-nehemiah-4-9",
@@ -33100,19 +33124,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1090
-      },
-      {
-        "id": "0641",
-        "slug": "remembering-gods-name-when-tested-psalm-20-7",
-        "file": "0641-remembering-gods-name-when-tested-psalm-20-7.md",
-        "title": "When Outward Resources Fail: Psalm 20:7 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 864
       },
       {
         "id": "0642",
