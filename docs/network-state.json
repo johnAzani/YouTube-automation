@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:21:04Z",
+  "generated_at": "2026-12-07T11:21:18Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1340,
+    "published_total": 1341,
     "published_longform": 414,
-    "published_shorts": 926,
-    "public_total": 1338,
+    "published_shorts": 927,
+    "public_total": 1339,
     "queued_longform": 145,
-    "queued_shorts": 83,
+    "queued_shorts": 82,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
+        "published_total": 167,
         "published_longform": 51,
-        "published_shorts": 115,
+        "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 165,
+        "public_total": 166,
         "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MORNINGMARK13V35",
-        "title": "Say This Mark 13:35 Prayer for Fresh Start at Sunrise | Carried Through The Dark #Shorts",
+        "id": "SHORT-MORNINGMARK16V9",
+        "title": "Say This Mark 16:9 Prayer for Fresh Start at Sunrise | When Shame Still Whispers #Shorts",
         "format": "short",
-        "youtube_video_id": "EQeJmefGJ7o",
-        "watch_url": "https://www.youtube.com/shorts/EQeJmefGJ7o",
+        "youtube_video_id": "5JNcsZPTWE8",
+        "watch_url": "https://www.youtube.com/shorts/5JNcsZPTWE8",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T01:22:54Z"
+        "published_at": "2026-12-07T11:19:23Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningmark16v9",
-        "scripture": "Mark 16:9",
+        "short": "short-morningpsalm119v149",
+        "scripture": "Psalm 119:149",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -723,6 +723,30 @@
       "thumbnail_pending": false,
       "duration_label": "52s",
       "words": 632
+    },
+    {
+      "id": "SHORT-MORNINGMARK16V9",
+      "slug": "short-morningmark16v9-sunrise-prayer",
+      "file": "short-morningmark16v9-sunrise-prayer.md",
+      "title": "Say This Mark 16:9 Prayer for Fresh Start at Sunrise | When Shame Still Whispers #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:19:23Z",
+      "youtube_video_id": "5JNcsZPTWE8",
+      "watch_url": "https://www.youtube.com/shorts/5JNcsZPTWE8",
+      "youtu_be_url": "https://youtu.be/5JNcsZPTWE8",
+      "shorts_url": "https://www.youtube.com/shorts/5JNcsZPTWE8",
+      "studio_url": "https://studio.youtube.com/video/5JNcsZPTWE8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5JNcsZPTWE8/hqdefault.jpg",
+      "thumb_text": "WHEN SHAME \u00b7 WHISPERS AT DAWN",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 657
     },
     {
       "id": "SHORT-FAMILYJOB42V12",
@@ -35253,17 +35277,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningmark16v9",
-        "file": "0000-short-morningmark16v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Mark 16:9",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm119v149",
