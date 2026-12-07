@@ -23,6 +23,13 @@
       "workflow": "channel-analytics.yml"
     },
     {
+      "late_minutes": 266,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-07T11:40:09+00:00",
+      "slot": "2026-12-07T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 260,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-12-07T08:57:37+00:00",
@@ -72,8 +79,8 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-07T11:40:02.638538+00:00",
-  "last_run_at": "2026-12-07T11:39:05+00:00",
+  "generated_at": "2026-12-07T12:59:32.974758+00:00",
+  "last_run_at": "2026-12-07T12:58:39+00:00",
   "on_time": [
     {
       "late_minutes": 19,
@@ -83,10 +90,17 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 112,
+      "late_minutes": 35,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-07T12:58:39+00:00",
+      "slot": "2026-12-07T12:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 11,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-07T11:39:05+00:00",
-      "slot": "2026-12-07T09:47:00+00:00",
+      "ran_at": "2026-12-07T12:58:39+00:00",
+      "slot": "2026-12-07T12:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
