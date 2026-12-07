@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:21:18Z",
+  "generated_at": "2026-12-07T11:21:35Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1341,
+    "published_total": 1342,
     "published_longform": 414,
-    "published_shorts": 927,
-    "public_total": 1339,
+    "published_shorts": 928,
+    "public_total": 1340,
     "queued_longform": 145,
-    "queued_shorts": 82,
+    "queued_shorts": 81,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 140,
+        "published_total": 141,
         "published_longform": 47,
-        "published_shorts": 93,
+        "published_shorts": 94,
         "thumbnail_pending": 0,
-        "public_total": 140,
+        "public_total": 141,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPROVERBS24V10",
-        "title": "Say This Proverbs 24:10 Prayer for Strength at Noon | When Resolve Fails At Noon #Shorts",
+        "id": "SHORT-MIDDAYEPHESIANS3V16",
+        "title": "Say This Ephesians 3:16 Prayer for Strength at Noon | Inner Strength #Shorts",
         "format": "short",
-        "youtube_video_id": "gtM1tCxtOIc",
-        "watch_url": "https://www.youtube.com/shorts/gtM1tCxtOIc",
+        "youtube_video_id": "UVZBIB34NE8",
+        "watch_url": "https://www.youtube.com/shorts/UVZBIB34NE8",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T01:24:04Z"
+        "published_at": "2026-12-07T11:20:12Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayephesians3v16",
-        "scripture": "Ephesians 3:16",
+        "short": "short-middayisaiah54v2",
+        "scripture": "Isaiah 54:2",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYEPHESIANS3V16",
+      "slug": "short-middayephesians3v16-midday-prayer",
+      "file": "short-middayephesians3v16-midday-prayer.md",
+      "title": "Say This Ephesians 3:16 Prayer for Strength at Noon | Inner Strength #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:20:12Z",
+      "youtube_video_id": "UVZBIB34NE8",
+      "watch_url": "https://www.youtube.com/shorts/UVZBIB34NE8",
+      "youtu_be_url": "https://youtu.be/UVZBIB34NE8",
+      "shorts_url": "https://www.youtube.com/shorts/UVZBIB34NE8",
+      "studio_url": "https://studio.youtube.com/video/UVZBIB34NE8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UVZBIB34NE8/hqdefault.jpg",
+      "thumb_text": "THE MIDDAY WATCH \u00b7 PAUSE AND PRAY",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 649
+    },
     {
       "id": "SHORT-MIDNIGHT2TIMOTHY4V17",
       "slug": "short-midnight2timothy4v17-midnight-prayer",
@@ -35079,17 +35103,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayephesians3v16",
-        "file": "0000-short-middayephesians3v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Ephesians 3:16",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayisaiah54v2",
