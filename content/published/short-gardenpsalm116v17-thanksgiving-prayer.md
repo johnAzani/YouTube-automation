@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN GRATITUDE", "FEELS COSTLY", "OFFER THE SACRIFICE", "OF THANKSGIVING", "PSALM 116:17"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-14T01:32:52Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You made it through the hardest hour. Maybe your strength is spent, yet God held you gently when everything seemed shaken. Hear His holy Word: I will offer to thee the sacrifice of thanksgiving, and will call upon the name of the LORD. Father, when thanksgiving is a sacrifice, we still choose to bless Your faithful name today. We thank You for unseen mercies, for sustaining breath, and for never letting us go. Anchor our weary hearts in Your tender love, and remind us that You are near. Amen. Give thanks, for you made it through the hardest hour.
