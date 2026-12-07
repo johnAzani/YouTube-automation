@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:25:08Z",
+  "generated_at": "2026-12-07T12:25:26Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1347,
-    "published_longform": 415,
-    "published_shorts": 932,
-    "public_total": 1345,
-    "queued_longform": 144,
-    "queued_shorts": 77,
+    "published_total": 1349,
+    "published_longform": 416,
+    "published_shorts": 933,
+    "public_total": 1347,
+    "queued_longform": 143,
+    "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -620,33 +620,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 117,
-        "published_longform": 32,
-        "published_shorts": 85,
+        "published_total": 119,
+        "published_longform": 33,
+        "published_shorts": 86,
         "thumbnail_pending": 0,
-        "public_total": 117,
-        "queued_longform": 20,
+        "public_total": 119,
+        "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPROVERBS20V18",
-        "title": "Pray This Proverbs 20:18 Prayer for God's Guidance | Weighing Your Next Move In Faith #Shorts",
-        "format": "short",
-        "youtube_video_id": "4iisKsdAykc",
-        "watch_url": "https://www.youtube.com/shorts/4iisKsdAykc",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T01:30:10Z"
-      },
-      "next_queued_longform": {
         "id": "0832",
         "title": "Led By the Spirit: Romans 8:14 | The Guided Path",
-        "words": 1272,
+        "format": "longform",
+        "youtube_video_id": "hdCbV7dTqOo",
+        "watch_url": "https://youtu.be/hdCbV7dTqOo",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T12:23:40Z"
+      },
+      "next_queued_longform": {
+        "id": "0833",
+        "title": "Prayer for Peace in a Shaken Season: Luke 1:79 | The Guided Path",
+        "words": 1261,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guided1samuel16v7",
-        "scripture": "1 Samuel 16:7",
+        "short": "short-guided2samuel5v19",
+        "scripture": "2 Samuel 5:19-25",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0832",
+      "slug": "when-you-need-to-know-you-are-on-the-right-path-romans-8-14",
+      "file": "0832-when-you-need-to-know-you-are-on-the-right-path-romans-8-14.md",
+      "title": "Led By the Spirit: Romans 8:14 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T12:23:40Z",
+      "youtube_video_id": "hdCbV7dTqOo",
+      "watch_url": "https://youtu.be/hdCbV7dTqOo",
+      "youtu_be_url": "https://youtu.be/hdCbV7dTqOo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hdCbV7dTqOo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hdCbV7dTqOo/hqdefault.jpg",
+      "thumb_text": "LED BY THE SPIRIT",
+      "thumbnail_pending": false,
+      "duration_label": "8m 04s",
+      "words": 1272
+    },
     {
       "id": "0540",
       "slug": "the-god-who-sustains-you-in-the-wilderness-deuteronomy-2-7-the-provision-table",
@@ -722,6 +746,30 @@
       "thumb_text": "GIVE THANKS \u00b7 WHEN WEARY",
       "thumbnail_pending": true,
       "duration_label": "56s",
+      "words": 652
+    },
+    {
+      "id": "SHORT-GUIDED1SAMUEL16V7",
+      "slug": "short-guided1samuel16v7-guidance-prayer",
+      "file": "short-guided1samuel16v7-guidance-prayer.md",
+      "title": "Pray This 1 Samuel 16:7 Prayer for God's Guidance | Look Past What Seems Impressive #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:29:28Z",
+      "youtube_video_id": "GLDHuKHRQ3o",
+      "watch_url": "https://www.youtube.com/shorts/GLDHuKHRQ3o",
+      "youtu_be_url": "https://youtu.be/GLDHuKHRQ3o",
+      "shorts_url": "https://www.youtube.com/shorts/GLDHuKHRQ3o",
+      "studio_url": "https://studio.youtube.com/video/GLDHuKHRQ3o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GLDHuKHRQ3o/hqdefault.jpg",
+      "thumb_text": "THE LORD SEETH \u00b7 NOT AS MAN SEETH",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
       "words": 652
     },
     {
@@ -33827,19 +33875,6 @@
         "words": 1204
       },
       {
-        "id": "0832",
-        "slug": "when-you-need-to-know-you-are-on-the-right-path-romans-8-14",
-        "file": "0832-when-you-need-to-know-you-are-on-the-right-path-romans-8-14.md",
-        "title": "Led By the Spirit: Romans 8:14 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1272
-      },
-      {
         "id": "0833",
         "slug": "prayer-for-peace-in-a-shaken-season-luke-1-79",
         "file": "0833-prayer-for-peace-in-a-shaken-season-luke-1-79.md",
@@ -35012,17 +35047,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-guided1samuel16v7",
-        "file": "0000-short-guided1samuel16v7.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 16:7",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guided2samuel5v19",
