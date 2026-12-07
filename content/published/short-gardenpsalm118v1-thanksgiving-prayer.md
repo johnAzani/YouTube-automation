@@ -27,10 +27,13 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GIVE THANKS", "WHEN WEARY", "HIS MERCY", "ENDURES"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+thumbnail_retry_after: "2026-12-14T12:59:55Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Unopened mail sits heavy beside your keys. Set down the worry of this demanding afternoon, and hear God speak. O give thanks unto the LORD; for he is good: because his mercy endureth for ever. Lord, we bring our genuine thanksgiving to You in this quiet room. Thank You that Your constant goodness outlasts every demand pressed upon us. When our resources run low, Your tender mercy never runs dry. Teach our weary hearts to lean fully upon Your unchanging strength. We release every outcome into Your care, knowing You are faithful. In Jesus' name, Amen. Rest securely, even while unopened mail sits heavy beside your keys.

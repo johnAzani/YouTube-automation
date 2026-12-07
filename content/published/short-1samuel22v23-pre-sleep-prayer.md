@@ -31,6 +31,7 @@ thumbnail_channel_grade: "night"
 thumbnail_poster: ["SAFEGUARD", "IN THE", "DARK", "1 SAMUEL 22:23"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Fear makes this quiet night feel unsafe. You carry a heavy threat into the dark, wondering where you can turn. God promises real shelter to everyone who draws near to Him. Hear His holy word: Abide thou with me, fear not: for he that seeketh my life seeketh thy life: but with me thou shalt be in safeguard. Lord, we rest under the cover of Your steady presence tonight. Shield our heart from every threat that seeks to disturb our peace. Keep us secure in Your shadow until the morning light breaks. In Your care we are whole. Amen. Fear makes this quiet night feel unsafe.
