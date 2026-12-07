@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T04:24:47.119551+00:00",
+  "generated_at": "2026-12-07T11:37:51.850389+00:00",
   "as_of": "2026-12-07",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 120,
+    "receipt_video_ids": 121,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
@@ -34,28 +34,28 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 28,
+    "measured_shorts": 27,
     "total_shorts": 32,
     "sufficient_data": true,
-    "avg_views": 113.6,
+    "avg_views": 118.0,
     "median_views": 56,
-    "total_views": 3182,
+    "total_views": 3186,
     "minimum_age_days": 2,
     "by_book": {
       "1 peter": {
         "shorts": 1,
         "avg_views": 56.0,
-        "ratio": 0.831
+        "ratio": 0.825
       },
       "1 thessalonians": {
         "shorts": 1,
         "avg_views": 467.0,
-        "ratio": 2.036
+        "ratio": 1.986
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 873.0,
-        "ratio": 3.227
+        "ratio": 3.133
       },
       "colossians": {
         "shorts": 1,
@@ -65,33 +65,33 @@
       "ephesians": {
         "shorts": 1,
         "avg_views": 10.0,
-        "ratio": 0.696
+        "ratio": 0.695
       },
       "hebrews": {
         "shorts": 1,
         "avg_views": 17.0,
-        "ratio": 0.717
+        "ratio": 0.715
       },
       "isaiah": {
         "shorts": 3,
-        "avg_views": 129.3,
-        "ratio": 1.083
+        "avg_views": 131.3,
+        "ratio": 1.068
       },
       "jonah": {
         "shorts": 1,
         "avg_views": 98.0,
-        "ratio": 0.954
+        "ratio": 0.944
       },
       "psalm": {
-        "shorts": 18,
-        "avg_views": 70.6,
-        "ratio": 0.659
+        "shorts": 17,
+        "avg_views": 74.6,
+        "ratio": 0.671
       }
     },
     "by_theme": {
       "thanksgiving_praise": {
-        "shorts": 28,
-        "avg_views": 113.6,
+        "shorts": 27,
+        "avg_views": 118.0,
         "ratio": 1.0
       }
     },
