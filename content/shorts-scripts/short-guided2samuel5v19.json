@@ -1,0 +1,257 @@
+{
+  "key": "short-guided2samuel5v19",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "ASKING FOR THE PATH",
+    "A PRAYER FOR GUIDANCE"
+  ],
+  "poster": [
+    "WAITING FOR THE SIGN",
+    "SEEKING GOD'S DIRECTION",
+    "THE VALLEY OF DECISION",
+    "TRUSTING HIS TIMING"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty valley at dawn",
+    "wind rustling through tall trees",
+    "mountain pass under stormy sky",
+    "sunlight breaking through dark clouds",
+    "quiet river at twilight",
+    "ancient mulberry tree silhouette",
+    "serene valley during golden hour"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy question remains resting in your mind.",
+      "img": "short-guided2samuel5v19-scene-01.jpg",
+      "kicker": "THE HEAVY QUESTION",
+      "sub": "WAITING FOR AN ANSWER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You are seeking clear direction for your next step.",
+      "img": "short-guided2samuel5v19-scene-02.jpg",
+      "kicker": "SEEKING DIRECTION",
+      "sub": "ASKING FOR GOD'S WILL",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And David enquired of the LORD, saying, Shall I go up to the Philistines? wilt thou deliver them into mine hand? And the LORD said unto David, Go up: for I will doubtless deliver the Philistines into thine hand.",
+      "img": "short-guided2samuel5v19-scene-03.jpg",
+      "kicker": "2 SAMUEL 5:19",
+      "sub": "HEAR HIS ANSWER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Lord, help me wait for the sound in the mulberry trees.",
+      "img": "short-guided2samuel5v19-scene-04.jpg",
+      "kicker": "HEARING THE SOUND",
+      "sub": "WAITING FOR HIS SIGN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "Grant me the grace to move only when you move.",
+      "img": "short-guided2samuel5v19-scene-05.jpg",
+      "kicker": "MOVING WITH HIM",
+      "sub": "RESTING IN HIS TIMING",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let your timing be my peace, and let your word be my lamp in this valley.",
+      "img": "short-guided2samuel5v19-scene-06.jpg",
+      "kicker": "HIS LAMP",
+      "sub": "TRUSTING THE WAY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That heavy question remains resting in your mind.",
+      "img": "short-guided2samuel5v19-scene-07.jpg",
+      "kicker": "HIS PEACE",
+      "sub": "WALKING THE PATH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy question remains resting in your mind."
+    ],
+    [
+      3,
+      8,
+      "You are seeking clear direction for your next step."
+    ],
+    [
+      8,
+      28,
+      "And David enquired of the LORD, saying, Shall I go up to the Philistines? wilt thou deliver them into mine hand? And the LORD said unto David, Go up: for I will doubtless deliver the Philistines into thine hand."
+    ],
+    [
+      28,
+      38,
+      "Lord, help me wait for the sound in the mulberry trees."
+    ],
+    [
+      38,
+      48,
+      "Grant me the grace to move only when you move."
+    ],
+    [
+      48,
+      58,
+      "Let your timing be my peace, and let your word be my lamp in this valley."
+    ],
+    [
+      58,
+      62,
+      "Amen. That heavy question remains resting in your mind."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY QUESTION",
+        "REMAINS RESTING",
+        "IN YOUR MIND"
+      ],
+      [
+        "HEAVY QUESTION"
+      ],
+      "2 SAMUEL 5:19"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU ARE SEEKING",
+        "CLEAR DIRECTION",
+        "FOR YOUR NEXT STEP"
+      ],
+      [
+        "SEEKING"
+      ],
+      "2 SAMUEL 5:19"
+    ],
+    [
+      8,
+      28,
+      [
+        "DAVID ENQUIRED",
+        "OF THE LORD",
+        "SHALL I GO UP"
+      ],
+      [
+        "ENQUIRED"
+      ],
+      "2 SAMUEL 5:19"
+    ],
+    [
+      28,
+      38,
+      [
+        "WAIT FOR",
+        "THE SOUND",
+        "IN THE TREES"
+      ],
+      [
+        "WAIT"
+      ],
+      "2 SAMUEL 5:19"
+    ],
+    [
+      38,
+      48,
+      [
+        "MOVE ONLY",
+        "WHEN YOU MOVE"
+      ],
+      [
+        "MOVE"
+      ],
+      "2 SAMUEL 5:19"
+    ],
+    [
+      48,
+      58,
+      [
+        "LET YOUR WORD",
+        "BE MY LAMP"
+      ],
+      [
+        "LAMP"
+      ],
+      "2 SAMUEL 5:19"
+    ],
+    [
+      58,
+      62,
+      [
+        "AMEN",
+        "THAT HEAVY QUESTION"
+      ],
+      [
+        "AMEN"
+      ],
+      "2 SAMUEL 5:19"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy question remains resting in your mind.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "QUESTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And David enquired of the LORD, saying, Shall I go up to the Philistines? wilt thou deliver them into mine hand? And the LORD said unto David, Go up: for I will doubtless deliver the Philistines into thine hand.",
+      "kind": "phrase",
+      "words": [
+        "DAVID",
+        "ENQUIRED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Samuel 5:19-25"
+}
