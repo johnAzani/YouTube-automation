@@ -65,6 +65,13 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 166,
+      "name": "Produce video",
+      "ran_at": "2026-12-07T17:00:48+00:00",
+      "slot": "2026-12-07T14:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 120,
       "name": "Growth autopilot",
       "ran_at": "2026-12-07T04:14:47+00:00",
@@ -72,9 +79,16 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-07T17:00:25.032545+00:00",
-  "last_run_at": "2026-12-07T16:59:32+00:00",
+  "generated_at": "2026-12-07T17:02:56.560232+00:00",
+  "last_run_at": "2026-12-07T17:02:04+00:00",
   "on_time": [
+    {
+      "late_minutes": 106,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-07T17:00:50+00:00",
+      "slot": "2026-12-07T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 19,
       "name": "Weekly metrics snapshot",
