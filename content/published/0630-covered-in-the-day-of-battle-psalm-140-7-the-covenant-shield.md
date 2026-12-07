@@ -1,6 +1,6 @@
 ---
 id: '0630'
-title: 'Covered in the Day of Battle: Psalm 140:7 | The Covenant Shield'
+title: "When You Are Exhausted by Conflict: Psalm 140:7 | The Covenant Shield"
 slug: covered-in-the-day-of-battle-psalm-140-7-the-covenant-shield
 status: published
 channel: prayer8
@@ -80,13 +80,16 @@ originality:
 published_on: "2026-11-30"
 published_at: "2026-11-30T13:29:44Z"
 youtube_video_id: "lXNSGjUfGxs"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 455.08
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+title_before: "Covered in the Day of Battle: Psalm 140:7 | The Covenant Shield"
+retitled_at: "2026-12-07"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Helmet of Salvation in the Press of the Day
