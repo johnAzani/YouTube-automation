@@ -112,6 +112,8 @@ def _mark_job_uploaded(
     extra_fields: dict | None = None,
     duration_seconds: float | None = None,
     thumbnail_concept: str | None = None,
+    thumbnail_backdrop: str | None = None,
+    thumbnail_backdrop_id: str | None = None,
 ) -> Path:
     """Move and stamp a queue job only after YouTube confirms an uploaded video ID.
 
@@ -209,7 +211,15 @@ def _mark_job_uploaded(
     if recovered_video is not None:
         # Remove claims copied from a queue job that have not been verified for
         # this remote video, including a possible stale thumbnail revision.
-        for key in ("narration_engine", "narration_voice", "thumbnail_revision", "metadata_revision"):
+        for key in (
+            "narration_engine",
+            "narration_voice",
+            "thumbnail_revision",
+            "thumbnail_backdrop",
+            "thumbnail_backdrop_id",
+            "longform_visual_fingerprints",
+            "metadata_revision",
+        ):
             metadata = re.sub(rf"(?m)^{re.escape(key)}\s*:.*(?:\n|$)", "", metadata)
             doc.meta.pop(key, None)
         stamped.extend((("privacy", recovered_video["privacy_status"]),
@@ -250,6 +260,10 @@ def _mark_job_uploaded(
         # campaign has nothing to compare (pipeline/thumbnail_campaign.py).
         if thumbnail_concept:
             stamped.append(("thumbnail_concept", thumbnail_concept))
+        if thumbnail_backdrop:
+            stamped.append(("thumbnail_backdrop", str(thumbnail_backdrop)))
+        if thumbnail_backdrop_id:
+            stamped.append(("thumbnail_backdrop_id", str(thumbnail_backdrop_id)))
     else:
         # Honest state: the repair pass in the monitor is what fixes this, so
         # leave a marker it can see rather than a revision it can trust.
@@ -299,6 +313,10 @@ def _mark_job_uploaded(
         doc.meta["thumbnail_revision"] = THUMBNAIL_REVISION
         if thumbnail_concept:
             doc.meta["thumbnail_concept"] = thumbnail_concept
+        if thumbnail_backdrop:
+            doc.meta["thumbnail_backdrop"] = str(thumbnail_backdrop)
+        if thumbnail_backdrop_id:
+            doc.meta["thumbnail_backdrop_id"] = str(thumbnail_backdrop_id)
     else:
         doc.meta["thumbnail_pending"] = True
         doc.meta["thumbnail_error"] = thumb_note

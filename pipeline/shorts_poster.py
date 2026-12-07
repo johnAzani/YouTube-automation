@@ -48,6 +48,16 @@ SAFE_BOX = (72, 200, 1008, 1500)
 
 PLATE_DIR = REPO_ROOT / "image-search"
 DEFAULT_PLATE = "short-prayer-cover-poster.jpg"
+#: Cleared 9:16 sanctuary plates used for automatic rotation (replaces the
+#: single legacy DEFAULT_PLATE so consecutive Shorts do not share a backdrop).
+CURATED_SHORT_PLATES: tuple[str, ...] = (
+    "short-prayer-scene-01.jpg",
+    "short-prayer-scene-02.jpg",
+    "short-prayer-scene-03.jpg",
+    "short-prayer-scene-04.jpg",
+    "short-prayer-scene-05.jpg",
+    "short-prayer-scene-06.jpg",
+)
 SPECS_DIR = REPO_ROOT / "content" / "shorts-scripts"
 
 CARD_FILL = (8, 22, 52, 216)
@@ -73,6 +83,7 @@ class PosterReport:
     grade: str
     safe_zone_ok: bool
     notes: list[str] = field(default_factory=list)
+    backdrop_id: str = ""
 
     @property
     def revision(self) -> str:
@@ -87,6 +98,7 @@ class PosterReport:
             "kicker": self.kicker,
             "lines": list(self.lines),
             "plate": self.plate,
+            "backdrop_id": self.backdrop_id,
             "grade": self.grade,
             "safe_zone_ok": self.safe_zone_ok,
             "revision": POSTER_REVISION,
@@ -212,14 +224,170 @@ def spec_path_for_slug(slug: str) -> Optional[Path]:
     return best
 
 
-def _plate_image(plate: Optional[str]):
+def curated_short_plate_for(
+    doc_key: Optional[str] = None,
+    channel_id: Optional[str] = None,
+    *,
+    exclude: Iterable[str | Path] = (),
+) -> Optional[Path]:
+    """Pick a cleared 9:16 sanctuary plate using recency-aware LRU rotation.
+
+    Rotates exclusively across `CURATED_SHORT_PLATES` (`short-prayer-scene-01`
+    through `06`), keeping `DEFAULT_PLATE` only as an emergency fallback if none
+    of the six plates exist on disk.
+    """
+    from .thumbnail_ctr import select_lru_plate
+
+    available = [PLATE_DIR / name for name in CURATED_SHORT_PLATES if (PLATE_DIR / name).is_file()]
+    if not available:
+        fallback = PLATE_DIR / DEFAULT_PLATE
+        return fallback if fallback.is_file() else None
+    clean_key = (doc_key or "").strip()
+    clean_ch = (channel_id or "").strip()
+    seed_key = f"{clean_ch}:{clean_key or 'default'}" if clean_ch else (clean_key or "default")
+    return select_lru_plate(available, seed_key, exclude=exclude)
+
+
+def recent_short_backdrops(
+    channel_id: Optional[str] = None,
+    *,
+    published_dir: Optional[Path] = None,
+    limit: int = 12,
+    exclude_path: Optional[Path] = None,
+) -> tuple[list[str], list[str]]:
+    """Return `(recent_plates, recent_ids)` most-recent-first for published Shorts."""
+    from .thumbnail_ctr import (
+        _SHORT_BACKDROP_KEYS,
+        _is_short_receipt,
+        _read_receipt_meta,
+        _receipt_sort_key,
+    )
+
+    pub = Path(published_dir) if published_dir is not None else (REPO_ROOT / "content" / "published")
+    if not pub.is_dir():
+        return ([], [])
+    target_ch = (channel_id or "").strip().lower() or None
+    skip_resolved = exclude_path.resolve() if exclude_path is not None else None
+    rows: list[tuple[tuple[str, str], dict]] = []
+    for md in pub.glob("*.md"):
+        if skip_resolved is not None:
+            try:
+                if md.resolve() == skip_resolved:
+                    continue
+            except OSError:
+                pass
+        meta = _read_receipt_meta(md, want_keys=_SHORT_BACKDROP_KEYS)
+        if not meta or not _is_short_receipt(md, meta):
+            continue
+        ch = (str(meta.get("channel") or "secret-place")).strip().lower() or "secret-place"
+        if target_ch and ch != target_ch:
+            continue
+        rows.append((_receipt_sort_key(md, meta), meta))
+    rows.sort(key=lambda item: item[0], reverse=True)
+
+    plates: list[str] = []
+    ids: list[str] = []
+    for _, meta in rows[: max(0, int(limit))]:
+        raw_plate = str(meta.get("thumbnail_plate") or "").strip()
+        if raw_plate and raw_plate.lower() != "procedural":
+            plates.append(raw_plate)
+        raw_id = str(meta.get("thumbnail_backdrop_id") or "").strip()
+        if raw_id:
+            ids.append(raw_id)
+    return (plates, ids)
+
+
+def pick_short_backdrop(
+    candidates,
+    *,
+    exclude: Iterable[str | Path] = (),
+    doc_key: str = "",
+    fingerprints_by_path=None,
+):
+    """Pick the best fresh frame from a Short's own non-fallback stock scenes.
+
+    Accepts either plain file paths (`str | Path`) or `scene-sources.json` entry
+    dicts (filtering out fallback plates and extracting recorded fingerprints).
+    """
+    from .assets import _visual_source_id
+    from .thumbnail_ctr import _FINGERPRINT_RE, pick_backdrop_choice
+
+    paths: list[Path] = []
+    fp_map: dict[Path, list[str]] = {}
+    if fingerprints_by_path:
+        for k, vals in fingerprints_by_path.items():
+            fp_map[Path(k)] = [str(v).strip().lower() for v in (vals or ()) if str(v).strip()]
+
+    for item in candidates or ():
+        if isinstance(item, dict):
+            if item.get("fallback"):
+                continue
+            media = str(item.get("media") or "").strip().lower()
+            if media not in {"video", "image", "photo"}:
+                continue
+            raw_file = str(item.get("file") or "").strip()
+            if not raw_file:
+                continue
+            p = Path(raw_file)
+            if not p.is_absolute():
+                p = (REPO_ROOT / p).resolve()
+            if not p.is_file():
+                continue
+            fps = list(fp_map.get(p, ()))
+            for raw_fp in item.get("source_fingerprints") or ():
+                norm = str(raw_fp or "").strip().lower()
+                if _FINGERPRINT_RE.match(norm) and norm not in fps:
+                    fps.append(norm)
+            origin = str(item.get("origin_url") or item.get("url") or "").strip()
+            if origin:
+                uid = _visual_source_id(origin)
+                if uid and uid not in fps:
+                    fps.append(uid)
+            if fps:
+                fp_map[p] = fps
+            paths.append(p)
+        else:
+            p = Path(item)
+            if p.is_file():
+                paths.append(p)
+
+    if not paths:
+        return None
+    return pick_backdrop_choice(
+        paths,
+        exclude=exclude,
+        doc_key=doc_key,
+        fingerprints_by_path=fp_map or None,
+        scale="1080:-2",
+    )
+
+
+def _plate_image(plate: Optional[str | Path]):
     from PIL import Image
 
-    name = (plate or DEFAULT_PLATE).strip()
+    if isinstance(plate, Path):
+        if plate.is_file():
+            with Image.open(plate) as im:
+                return im.convert("RGB")
+        name = plate.name
+    else:
+        name = (plate or DEFAULT_PLATE).strip()
+        lower = name.lower()
+        if lower.startswith(("video:", "photo:")):
+            return None
+        if lower.startswith("plate:"):
+            name = name[6:].strip()
+        if name and ("/" in name or "\\" in name):
+            candidate = Path(name)
+            if candidate.is_file():
+                with Image.open(candidate) as im:
+                    return im.convert("RGB")
+            return None
     for base in (PLATE_DIR, REPO_ROOT / "assets"):
         path = base / name if name else None
         if path and path.is_file():
-            return Image.open(path).convert("RGB")
+            with Image.open(path) as im:
+                return im.convert("RGB")
     return None
 
 
@@ -287,7 +455,7 @@ _GRADES = {
 }
 
 
-def _background(size: tuple[int, int], plate: Optional[str], grade: str):
+def _background(size: tuple[int, int], plate: Optional[str | Path], grade: str):
     from PIL import Image, ImageEnhance
 
     spec = _GRADES.get(grade, _GRADES["night"])
@@ -382,8 +550,12 @@ def render_shorts_poster(
     lines: Sequence[str],
     kicker: Optional[str] = None,
     channel_id: Optional[str] = None,
-    plate: Optional[str] = None,
+    plate: Optional[str | Path] = None,
     grade: Optional[str] = None,
+    doc_key: Optional[str] = None,
+    exclude_plates: Iterable[str | Path] = (),
+    plate_label: Optional[str] = None,
+    backdrop_id: str = "",
 ) -> PosterReport:
     """Render and measure a 1080x1920 Shorts poster. Raises if it is not legible."""
     from PIL import Image, ImageDraw, ImageFilter
@@ -397,12 +569,29 @@ def render_shorts_poster(
         tag = (brand_for(channel_id).display_name or "").strip().upper()
     grade_name = grade or grade_for(channel_id)
     kicker = (kicker or "").strip() or kicker_for(channel_id)
+    resolved_plate: Optional[str | Path] = plate
+    resolved_backdrop_id = (backdrop_id or "").strip()
+    if resolved_plate is None and doc_key:
+        picked = curated_short_plate_for(doc_key, channel_id=channel_id, exclude=exclude_plates)
+        if picked is not None:
+            resolved_plate = picked.name
+            if not resolved_backdrop_id:
+                resolved_backdrop_id = f"plate:{picked.name}"
+    report_plate = (
+        (plate_label or "").strip()
+        or (resolved_plate.name if isinstance(resolved_plate, Path) else str(resolved_plate or "").strip())
+        or DEFAULT_PLATE
+    )
+    if not resolved_backdrop_id and report_plate and not report_plate.lower().startswith(("video:", "photo:")):
+        bare = report_plate[6:] if report_plate.lower().startswith("plate:") else Path(report_plate).name
+        if (PLATE_DIR / bare).is_file():
+            resolved_backdrop_id = f"plate:{bare}"
     if kicker and kicker_is_redundant(kicker, (hero1, hero2, sub, tag)):
         notes.append(f"kicker {kicker!r} echoed the hero lockup; ribbon dropped")
         kicker = ""
     width, height = CANVAS
 
-    canvas = _background(CANVAS, plate, grade_name)
+    canvas = _background(CANVAS, resolved_plate, grade_name)
     measure = ImageDraw.Draw(canvas)
 
     inner = (SAFE_BOX[2] - SAFE_BOX[0]) - 140
@@ -459,7 +648,7 @@ def render_shorts_poster(
     if contrast < MIN_CONTRAST:
         raise PosterRefused(
             f"shorts poster contrast {contrast:.2f} < floor {MIN_CONTRAST} behind the hero "
-            f"(plate {plate or DEFAULT_PLATE!r}, grade {grade_name}); darken the card or the plate"
+            f"(plate {report_plate!r}, grade {grade_name}); darken the card or the plate"
         )
 
     boxes = []
@@ -526,10 +715,11 @@ def render_shorts_poster(
         hero_px=(hero_fonts[0].size if hero_fonts else 0),
         kicker=kicker,
         lines=(*hero_lines, sub, tag),
-        plate=plate or DEFAULT_PLATE,
+        plate=report_plate,
         grade=grade_name,
         safe_zone_ok=safe_ok,
         notes=notes,
+        backdrop_id=resolved_backdrop_id,
     )
 
 
@@ -554,7 +744,11 @@ def poster_for_spec(
     out_path: Path,
     *,
     channel_id: Optional[str] = None,
-    plate: Optional[str] = None,
+    plate: Optional[str | Path] = None,
+    doc_key: Optional[str] = None,
+    exclude_plates: Iterable[str | Path] = (),
+    plate_label: Optional[str] = None,
+    backdrop_id: str = "",
 ) -> PosterReport:
     """Render the poster for one Short spec, in its channel's voice.
 
@@ -566,6 +760,7 @@ def poster_for_spec(
     # A spec states the channel it belongs to; trusting the caller instead is how
     # a Short on the morning channel gets the pre-sleep ribbon.
     channel_id = channel_id or str(spec.get("channel") or "").strip() or None
+    effective_key = doc_key or str(spec.get("key") or spec.get("slug") or spec.get("id") or "").strip() or None
     h1, h2, sub, tag = poster_lines(spec)
     return render_shorts_poster(
         out_path,
@@ -573,6 +768,10 @@ def poster_for_spec(
         kicker=kicker_for(channel_id),
         channel_id=channel_id,
         plate=plate,
+        doc_key=effective_key,
+        exclude_plates=exclude_plates,
+        plate_label=plate_label,
+        backdrop_id=backdrop_id,
     )
 
 
@@ -581,13 +780,26 @@ def poster_for_slug(
     out_path: Path,
     *,
     channel_id: Optional[str] = None,
-    plate: Optional[str] = None,
+    plate: Optional[str | Path] = None,
+    doc_key: Optional[str] = None,
+    exclude_plates: Iterable[str | Path] = (),
+    plate_label: Optional[str] = None,
+    backdrop_id: str = "",
 ) -> Optional[PosterReport]:
     """Repair path: rebuild a live Short's poster from its spec, if it still exists."""
     path = spec_path_for_slug(slug)
     if path is None:
         return None
-    return poster_for_spec(path, out_path, channel_id=channel_id, plate=plate)
+    return poster_for_spec(
+        path,
+        out_path,
+        channel_id=channel_id,
+        plate=plate,
+        doc_key=doc_key or slug,
+        exclude_plates=exclude_plates,
+        plate_label=plate_label,
+        backdrop_id=backdrop_id,
+    )
 
 
 def lines_from_title(title: str, tag: str) -> tuple[str, str, str, str]:
