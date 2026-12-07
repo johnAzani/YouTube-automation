@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:03:11Z",
+  "generated_at": "2026-12-07T21:11:56Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1367,
+    "published_total": 1368,
     "published_longform": 420,
-    "published_shorts": 947,
-    "public_total": 1365,
+    "published_shorts": 948,
+    "public_total": 1366,
     "queued_longform": 139,
-    "queued_shorts": 81,
+    "queued_shorts": 80,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 123,
+        "published_total": 124,
         "published_longform": 35,
-        "published_shorts": 88,
-        "thumbnail_pending": 123,
-        "public_total": 123,
+        "published_shorts": 89,
+        "thumbnail_pending": 124,
+        "public_total": 124,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "0734",
-        "title": "Thanksgiving Worship When Breath Remains: Psalm 146:1-2",
-        "format": "longform",
-        "youtube_video_id": "ydVTSA_x16Q",
-        "watch_url": "https://youtu.be/ydVTSA_x16Q",
+        "id": "SHORT-GARDENPSALM146V5",
+        "title": "Pray This Psalm 146:5-10 Prayer of Thanksgiving | Hear His Promise #Shorts",
+        "format": "short",
+        "youtube_video_id": "EnNyhpxwE_g",
+        "watch_url": "https://www.youtube.com/shorts/EnNyhpxwE_g",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T18:44:17Z"
+        "published_at": "2026-12-07T21:10:31Z"
       },
       "next_queued_longform": {
         "id": "0735",
@@ -582,8 +582,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm146v5",
-        "scripture": "Psalm 146:5-10",
+        "short": "short-gardenpsalm67v4",
+        "scripture": "Psalm 67:4",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM146V5",
+      "slug": "short-gardenpsalm146v5-thanksgiving-prayer",
+      "file": "short-gardenpsalm146v5-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 146:5-10 Prayer of Thanksgiving | Hear His Promise #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T21:10:31Z",
+      "youtube_video_id": "EnNyhpxwE_g",
+      "watch_url": "https://www.youtube.com/shorts/EnNyhpxwE_g",
+      "youtu_be_url": "https://youtu.be/EnNyhpxwE_g",
+      "shorts_url": "https://www.youtube.com/shorts/EnNyhpxwE_g",
+      "studio_url": "https://studio.youtube.com/video/EnNyhpxwE_g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EnNyhpxwE_g/hqdefault.jpg",
+      "thumb_text": "THE GOD OF JACOB \u00b7 IS YOUR HELP",
+      "thumbnail_pending": true,
+      "duration_label": "40s",
+      "words": 634
+    },
     {
       "id": "SHORT-MORNINGPSALM119V149",
       "slug": "short-morningpsalm119v149-sunrise-prayer",
@@ -35361,17 +35385,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm146v5",
-        "file": "0000-short-gardenpsalm146v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 146:5-10",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm67v4",
