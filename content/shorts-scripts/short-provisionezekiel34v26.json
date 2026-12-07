@@ -1,0 +1,266 @@
+{
+  "key": "short-provisionezekiel34v26",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "EZEKIEL 34 PROVISION",
+    "WALK IN GOD'S BLESSING"
+  ],
+  "poster": [
+    "THE PROVISION TABLE",
+    "DAILY PRAYER",
+    "EZEKIEL 34:26-27",
+    "GOD'S DAILY PROVISION"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit mountain valley river peaceful morning",
+    "golden wheat field gentle wind summer sun",
+    "peaceful forest stream morning light trees",
+    "calm riverbank sunrise quiet nature landscape",
+    "sunlit stone table outdoors peaceful mountain view",
+    "golden meadow morning dew quiet landscape"
+  ],
+  "scenes": [
+    {
+      "a": "That quiet kitchen table",
+      "img": "short-provisionezekiel34v26-scene-01.jpg",
+      "kicker": "THE QUIET TABLE",
+      "sub": "THE PENDING DEBT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "And I will make them",
+      "img": "short-provisionezekiel34v26-scene-02.jpg",
+      "kicker": "HIS PROMISE",
+      "sub": "SHOWERS OF BLESSING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And the tree of the field",
+      "img": "short-provisionezekiel34v26-scene-03.jpg",
+      "kicker": "EARTH'S INCREASE",
+      "sub": "YIELDED FRUIT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord we bring this heavy ledger",
+      "img": "short-provisionezekiel34v26-scene-04.jpg",
+      "kicker": "OUR PETITION",
+      "sub": "BREAK EVERY YOKE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Grant us daily stewardship",
+      "img": "short-provisionezekiel34v26-scene-05.jpg",
+      "kicker": "DAILY BREAD",
+      "sub": "WALK IN SAFETY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "That quiet kitchen table.",
+      "img": "short-provisionezekiel34v26-scene-06.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "AMEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That quiet kitchen table holds your worry."
+    ],
+    [
+      3,
+      13,
+      "And I will make them and the places round about my hill a blessing; and I will cause the shower to come down in his season; there shall be showers of blessing."
+    ],
+    [
+      13,
+      24,
+      "And the tree of the field shall yield her fruit, and the earth shall yield her increase, and they shall be safe in their land"
+    ],
+    [
+      24,
+      35,
+      "Lord we bring this heavy ledger to Your throne and ask for Your appointed provision today."
+    ],
+    [
+      35,
+      45,
+      "Grant us daily stewardship over the work of our hands and break every financial yoke."
+    ],
+    [
+      45,
+      52,
+      "Amen. That quiet kitchen table."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT QUIET",
+        "KITCHEN TABLE",
+        "HOLDS YOUR WORRY"
+      ],
+      "WORRY",
+      "EZEKIEL 34 : 26"
+    ],
+    [
+      3,
+      13,
+      [
+        "AND I WILL MAKE THEM",
+        "AND THE PLACES",
+        "ROUND ABOUT MY HILL",
+        "SHOWERS OF BLESSING"
+      ],
+      "BLESSING",
+      "EZEKIEL 34 : 26"
+    ],
+    [
+      13,
+      24,
+      [
+        "AND THE TREE OF THE FIELD",
+        "SHALL YIELD HER FRUIT",
+        "AND THE EARTH",
+        "SHALL YIELD HER INCREASE"
+      ],
+      "INCREASE",
+      "EZEKIEL 34 : 27"
+    ],
+    [
+      24,
+      35,
+      [
+        "LORD WE BRING",
+        "THIS HEAVY LEDGER",
+        "TO YOUR THRONE",
+        "APPOINTED PROVISION"
+      ],
+      "PROVISION",
+      "PRAYER"
+    ],
+    [
+      35,
+      45,
+      [
+        "GRANT US DAILY STEWARDSHIP",
+        "OVER OUR HANDS",
+        "BREAK EVERY YOKE"
+      ],
+      "YOKE",
+      "PRAYER"
+    ],
+    [
+      45,
+      52,
+      [
+        "AMEN",
+        "THAT QUIET",
+        "KITCHEN TABLE"
+      ],
+      "TABLE",
+      "EZEKIEL 34"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That quiet kitchen table",
+      "kind": "phrase",
+      "words": [
+        "THAT",
+        "KITCHEN",
+        "TABLE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And I will make them",
+      "kind": "phrase",
+      "words": [
+        "MAKE",
+        "THEM",
+        "BLESSING"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "And the tree of the field",
+      "kind": "phrase",
+      "words": [
+        "TREE",
+        "FIELD",
+        "FRUIT"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord we bring this heavy ledger",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "HEAVY",
+        "LEDGER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us daily stewardship",
+      "kind": "phrase",
+      "words": [
+        "GRANT",
+        "STEWARDSHIP",
+        "YOKE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "That quiet kitchen table.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "TABLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ezekiel 34:26-27"
+}
