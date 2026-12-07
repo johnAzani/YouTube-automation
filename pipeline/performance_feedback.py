@@ -105,6 +105,9 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # Named by passage: the chapter on its own would claim Psalm 130:1-4,
         # which are a cry out of the darkness rather than a watch for dawn.
         "psalm 130:5",
+        # Seeking early (Proverbs 8:17) and going out to work in the morning
+        # (Psalm 104:22-23). Do not claim their entire chapters.
+        "proverbs 8:17", "psalm 104:22",
     ],
     "daily_guidance_wisdom": [
         "psalm 25", "psalm 119", "psalm 118", "psalm 19", "proverbs 4",
@@ -160,7 +163,6 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # the whole published catalogue, so a word that another channel also
         # uses is not here.
         "vigil", "zerubbabel", "brass", "wrestle", "struggle", "flood",
-        "whispers",
         # "In the fourth watch of the night Jesus went unto them, walking on
         # the sea" (Matthew 14:25) — the watch of the night named the way
         # Scripture names it. Checked against the whole catalogue: no other
@@ -182,6 +184,9 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # The Provision Table's own subject matter, exclusive to this channel.
         "affairs", "open hand", "generous", "wages", "money", "finances",
         "bread", "bills", "discretion", "blessings chase", "chase you down",
+        # Specific published titles, not their passages or broad shared words.
+        "gathering the fragments of honest labour",
+        "the god who sustains you in the wilderness",
         # "The LORD shall give that which is good" (Psalm 85:12) — the
         # provision this channel prays for, in the words the channel's own
         # titles already use. Checked against the whole catalogue: no other
@@ -203,6 +208,10 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "healing prayer", "the healing balm", "healing balm",
         "prayer of faith for healing", "for healing", "healing when",
         "healing prayer for peace", "healing prayer for strength",
+        # Specific published titles: avoid assigning the shared passages to
+        # this ministry when another channel uses them.
+        "when you have seen great and sore troubles",
+        "healing every sickness and every disease",
     ],
 }
 
