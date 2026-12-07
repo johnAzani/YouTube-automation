@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:02:45Z",
+  "generated_at": "2026-12-07T21:03:11Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1366,
+    "published_total": 1367,
     "published_longform": 420,
-    "published_shorts": 946,
-    "public_total": 1364,
+    "published_shorts": 947,
+    "public_total": 1365,
     "queued_longform": 139,
-    "queued_shorts": 82,
+    "queued_shorts": 81,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 169,
+        "published_total": 170,
         "published_longform": 52,
-        "published_shorts": 117,
+        "published_shorts": 118,
         "thumbnail_pending": 0,
-        "public_total": 168,
+        "public_total": 169,
         "queued_longform": 27,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0913",
-        "title": "Trusting God to Complete His Work: Philippians 1:6 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "Oa7tIPxSshI",
-        "watch_url": "https://youtu.be/Oa7tIPxSshI",
+        "id": "SHORT-MORNINGPSALM119V149",
+        "title": "Say This Psalm 119:149 Prayer for Fresh Start at Sunrise | What You Carried Into Dawn #Shorts",
+        "format": "short",
+        "youtube_video_id": "w9BWd1qHf-M",
+        "watch_url": "https://www.youtube.com/shorts/w9BWd1qHf-M",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T18:02:02Z"
+        "published_at": "2026-12-07T21:01:30Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm119v149",
-        "scripture": "Psalm 119:149",
+        "short": "short-morningpsalm25v1",
+        "scripture": "Psalm 25:1",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGPSALM119V149",
+      "slug": "short-morningpsalm119v149-sunrise-prayer",
+      "file": "short-morningpsalm119v149-sunrise-prayer.md",
+      "title": "Say This Psalm 119:149 Prayer for Fresh Start at Sunrise | What You Carried Into Dawn #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T21:01:30Z",
+      "youtube_video_id": "w9BWd1qHf-M",
+      "watch_url": "https://www.youtube.com/shorts/w9BWd1qHf-M",
+      "youtu_be_url": "https://youtu.be/w9BWd1qHf-M",
+      "shorts_url": "https://www.youtube.com/shorts/w9BWd1qHf-M",
+      "studio_url": "https://studio.youtube.com/video/w9BWd1qHf-M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/w9BWd1qHf-M/hqdefault.jpg",
+      "thumb_text": "BEFORE DAYBREAK \u00b7 BRING YOUR REQUEST",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 657
+    },
     {
       "id": "SHORT-MIDNIGHTCOLOSSIANS1V3",
       "slug": "short-midnightcolossians1v3-midnight-prayer",
@@ -35766,17 +35790,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningpsalm119v149",
-        "file": "0000-short-morningpsalm119v149.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 119:149",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm25v1",
