@@ -2,7 +2,7 @@
 id: '0244'
 title: 'Strength for the Midnight Watch: Nehemiah 4:9 | The Midnight Watch'
 slug: strength-for-the-midnight-watch-nehemiah-4-9
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,16 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-07"
+published_at: "2026-12-07T01:00:38Z"
+youtube_video_id: "h0zD1GZIrW0"
+metadata_revision: "selar-seo-v1"
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 486.69
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour

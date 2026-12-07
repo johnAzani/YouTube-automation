@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:26:49Z",
+  "generated_at": "2026-12-07T01:01:45Z",
   "monitor_generated_at": "2026-12-07T00:25:01.386299+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1329,
-    "published_longform": 412,
+    "published_total": 1330,
+    "published_longform": 413,
     "published_shorts": 917,
-    "public_total": 1327,
-    "queued_longform": 147,
+    "public_total": 1328,
+    "queued_longform": 146,
     "queued_shorts": 73,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 138,
-        "published_longform": 44,
+        "published_total": 139,
+        "published_longform": 45,
         "published_shorts": 94,
-        "thumbnail_pending": 137,
-        "public_total": 138,
-        "queued_longform": 9,
+        "thumbnail_pending": 138,
+        "public_total": 139,
+        "queued_longform": 8,
         "queued_other": 0,
         "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTMATTHEW25V6",
-        "title": "Pray This Matthew 25:6 Midnight Prayer | Stand Ready Tonight #Shorts",
-        "format": "short",
-        "youtube_video_id": "8LB6Cz7n2EI",
-        "watch_url": "https://www.youtube.com/shorts/8LB6Cz7n2EI",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T22:01:18Z"
-      },
-      "next_queued_longform": {
         "id": "0244",
         "title": "Strength for the Midnight Watch: Nehemiah 4:9 | The Midnight Watch",
-        "words": 1207,
+        "format": "longform",
+        "youtube_video_id": "h0zD1GZIrW0",
+        "watch_url": "https://youtu.be/h0zD1GZIrW0",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T01:00:38Z"
+      },
+      "next_queued_longform": {
+        "id": "0245",
+        "title": "Unto Thee Have I Cried: Psalm 88:1-2 | The Midnight Watch",
+        "words": 1029,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0244",
+      "slug": "strength-for-the-midnight-watch-nehemiah-4-9",
+      "file": "0244-strength-for-the-midnight-watch-nehemiah-4-9.md",
+      "title": "Strength for the Midnight Watch: Nehemiah 4:9 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T01:00:38Z",
+      "youtube_video_id": "h0zD1GZIrW0",
+      "watch_url": "https://youtu.be/h0zD1GZIrW0",
+      "youtu_be_url": "https://youtu.be/h0zD1GZIrW0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/h0zD1GZIrW0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/h0zD1GZIrW0/hqdefault.jpg",
+      "thumb_text": "PRAY AND SET",
+      "thumbnail_pending": true,
+      "duration_label": "8m 07s",
+      "words": 1207
+    },
     {
       "id": "0130",
       "slug": "dwelling-in-safety-when-you-feel-exposed-deuteronomy-3312",
@@ -32777,19 +32801,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0244",
-        "slug": "strength-for-the-midnight-watch-nehemiah-4-9",
-        "file": "0244-strength-for-the-midnight-watch-nehemiah-4-9.md",
-        "title": "Strength for the Midnight Watch: Nehemiah 4:9 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1207
       },
       {
         "id": "0245",
