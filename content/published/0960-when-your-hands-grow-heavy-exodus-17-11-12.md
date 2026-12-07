@@ -2,7 +2,7 @@
 id: 0960
 title: 'When Your Hands Grow Heavy: Exodus 17:11-12 | The Midday Watch'
 slug: when-your-hands-grow-heavy-exodus-17-11-12
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-07"
+published_at: "2026-12-07T17:43:00Z"
+youtube_video_id: "lRltP43-hgs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ec7e0ce0a55b30abc5317cb020c2bbcf3f9cb66a02eec5996faa61fde1426fd", "sha256:9e0dd233094ef2f01d3df9413c3b006117e06c4696700ecf26eb2ed7fb4e1958", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:dc2453ce6e4e7c3866bb0c9732e6924b1d57588b4e5fe071d7e6fa0eb8ec5bb5", "sha256:dd85cf3bb337c5bce3243de37d6a37ba7584316d005e0c42851e50f219284d9d", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:321fe48974381819784fe7c4dee6a07ed4b57779fd37b481eead3282e6f382bf", "url:459e48a2022eb787bb2187c077f58f9c847792efda0615f594a54fec68664984", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:8f05a298d5610a3b6075a83ddaae9ba61d782f3f9cda6497bd78da9fec536319", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9", "url:ee915600fd58d2ea657c507d43ebf7fad4c2b05c66f75009ef37676bc7d36a87"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 383.11
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_ec93e32c29d93c1e.mp4"
+thumbnail_backdrop_id: "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"
 ---
 
 ## Scene 1 — The Weight of the Midday Hour

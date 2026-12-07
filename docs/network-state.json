@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:37:41Z",
+  "generated_at": "2026-12-07T17:44:16Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1357,
-    "published_longform": 417,
-    "published_shorts": 940,
-    "public_total": 1355,
-    "queued_longform": 142,
-    "queued_shorts": 88,
+    "published_total": 1359,
+    "published_longform": 418,
+    "published_shorts": 941,
+    "public_total": 1357,
+    "queued_longform": 141,
+    "queued_shorts": 87,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 141,
-        "published_longform": 47,
-        "published_shorts": 94,
+        "published_total": 143,
+        "published_longform": 48,
+        "published_shorts": 95,
         "thumbnail_pending": 0,
-        "public_total": 141,
-        "queued_longform": 10,
+        "public_total": 143,
+        "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYEPHESIANS3V16",
-        "title": "Say This Ephesians 3:16 Prayer for Strength at Noon | Inner Strength #Shorts",
-        "format": "short",
-        "youtube_video_id": "UVZBIB34NE8",
-        "watch_url": "https://www.youtube.com/shorts/UVZBIB34NE8",
+        "id": "0960",
+        "title": "When Your Hands Grow Heavy: Exodus 17:11-12 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "lRltP43-hgs",
+        "watch_url": "https://youtu.be/lRltP43-hgs",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T11:20:12Z"
+        "published_at": "2026-12-07T17:43:00Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayisaiah54v2",
-        "scripture": "Isaiah 54:2",
+        "short": "short-middaypsalm1v3",
+        "scripture": "Psalm 1:3",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0960",
+      "slug": "when-your-hands-grow-heavy-exodus-17-11-12",
+      "file": "0960-when-your-hands-grow-heavy-exodus-17-11-12.md",
+      "title": "When Your Hands Grow Heavy: Exodus 17:11-12 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:43:00Z",
+      "youtube_video_id": "lRltP43-hgs",
+      "watch_url": "https://youtu.be/lRltP43-hgs",
+      "youtu_be_url": "https://youtu.be/lRltP43-hgs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/lRltP43-hgs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lRltP43-hgs/hqdefault.jpg",
+      "thumb_text": "HANDS HELD UP",
+      "thumbnail_pending": false,
+      "duration_label": "6m 23s",
+      "words": 1033
+    },
+    {
       "id": "0340",
       "slug": "the-faith-of-those-who-came-before-us-2-timothy-1-5-the-family-altar",
       "file": "0340-the-faith-of-those-who-came-before-us-2-timothy-1-5-the-family-altar.md",
@@ -819,6 +843,30 @@
       "thumbnail_pending": false,
       "duration_label": "55s",
       "words": 631
+    },
+    {
+      "id": "SHORT-MIDDAYISAIAH54V2",
+      "slug": "short-middayisaiah54v2-midday-prayer",
+      "file": "short-middayisaiah54v2-midday-prayer.md",
+      "title": "Say This Isaiah 54:2 Prayer for Strength at Noon | Strength To Hold #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:08:02Z",
+      "youtube_video_id": "_dNqJce0_YA",
+      "watch_url": "https://www.youtube.com/shorts/_dNqJce0_YA",
+      "youtu_be_url": "https://youtu.be/_dNqJce0_YA",
+      "shorts_url": "https://www.youtube.com/shorts/_dNqJce0_YA",
+      "studio_url": "https://studio.youtube.com/video/_dNqJce0_YA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_dNqJce0_YA/hqdefault.jpg",
+      "thumb_text": "MIDDAY PRAYER \u00b7 ISAIAH 54:2",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 641
     },
     {
       "id": "SHORT-FAMILYJOB5V25",
@@ -34379,19 +34427,6 @@
         "words": 833
       },
       {
-        "id": "0960",
-        "slug": "when-your-hands-grow-heavy-exodus-17-11-12",
-        "file": "0960-when-your-hands-grow-heavy-exodus-17-11-12.md",
-        "title": "When Your Hands Grow Heavy: Exodus 17:11-12 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1033
-      },
-      {
         "id": "0961",
         "slug": "peace-in-the-midday-storm-mark-4-38-40-the-midday-watch",
         "file": "0961-peace-in-the-midday-storm-mark-4-38-40-the-midday-watch.md",
@@ -35446,17 +35481,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayisaiah54v2",
-        "file": "0000-short-middayisaiah54v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 54:2",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaypsalm1v3",
