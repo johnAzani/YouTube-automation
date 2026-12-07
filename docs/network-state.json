@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:51:31Z",
+  "generated_at": "2026-12-07T22:09:26Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1373,
-    "published_longform": 421,
-    "published_shorts": 952,
-    "public_total": 1371,
-    "queued_longform": 138,
-    "queued_shorts": 76,
+    "published_total": 1375,
+    "published_longform": 422,
+    "published_shorts": 953,
+    "public_total": 1373,
+    "queued_longform": 137,
+    "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,33 +358,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 131,
-        "published_longform": 41,
-        "published_shorts": 90,
+        "published_total": 133,
+        "published_longform": 42,
+        "published_shorts": 91,
         "thumbnail_pending": 0,
-        "public_total": 131,
-        "queued_longform": 7,
+        "public_total": 133,
+        "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMATTHEW4V23",
-        "title": "Pray This Matthew 4:23-24 Healing Prayer for Peace & Strength | The Medicine Bottle #Shorts",
-        "format": "short",
-        "youtube_video_id": "ozzF5FXfya0",
-        "watch_url": "https://www.youtube.com/shorts/ozzF5FXfya0",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T17:15:51Z"
-      },
-      "next_queued_longform": {
         "id": "0441",
         "title": "Recovery and Life For the Weary Body: Isaiah 38:16-17",
-        "words": 1544,
+        "format": "longform",
+        "youtube_video_id": "QzK2tbXKdqc",
+        "watch_url": "https://youtu.be/QzK2tbXKdqc",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T22:08:15Z"
+      },
+      "next_queued_longform": {
+        "id": "0442",
+        "title": "The Great Physician and the Balm of Gilead: Jeremiah 8:22",
+        "words": 1168,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingproverbs3v8",
-        "scripture": "Proverbs 3:8",
+        "short": "short-healingpsalm105v37",
+        "scripture": "Psalm 105:37",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0441",
+      "slug": "recovery-and-life-for-the-weary-body-isaiah-38-16-17",
+      "file": "0441-recovery-and-life-for-the-weary-body-isaiah-38-16-17.md",
+      "title": "Recovery and Life For the Weary Body: Isaiah 38:16-17",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T22:08:15Z",
+      "youtube_video_id": "QzK2tbXKdqc",
+      "watch_url": "https://youtu.be/QzK2tbXKdqc",
+      "youtu_be_url": "https://youtu.be/QzK2tbXKdqc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/QzK2tbXKdqc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/QzK2tbXKdqc/hqdefault.jpg",
+      "thumb_text": "RECOVER ME LORD",
+      "thumbnail_pending": false,
+      "duration_label": "10m 44s",
+      "words": 1544
+    },
+    {
       "id": "0131",
       "slug": "everlasting-arms-beneath-your-rest-deuteronomy-33-27",
       "file": "0131-everlasting-arms-beneath-your-rest-deuteronomy-33-27.md",
@@ -795,6 +819,30 @@
       "thumbnail_pending": true,
       "duration_label": "40s",
       "words": 634
+    },
+    {
+      "id": "SHORT-HEALINGPROVERBS3V8",
+      "slug": "short-healingproverbs3v8-restoration-prayer",
+      "file": "short-healingproverbs3v8-restoration-prayer.md",
+      "title": "Pray This Proverbs 3:8 Healing Prayer for Peace & Strength | Restore Your Body #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T21:09:42Z",
+      "youtube_video_id": "fgs-UfjLSJk",
+      "watch_url": "https://www.youtube.com/shorts/fgs-UfjLSJk",
+      "youtu_be_url": "https://youtu.be/fgs-UfjLSJk",
+      "shorts_url": "https://www.youtube.com/shorts/fgs-UfjLSJk",
+      "studio_url": "https://studio.youtube.com/video/fgs-UfjLSJk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fgs-UfjLSJk/hqdefault.jpg",
+      "thumb_text": "PROVERBS 3:8 \u00b7 HEALTH TO THY NAVEL",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 643
     },
     {
       "id": "SHORT-MORNINGPSALM119V149",
@@ -33957,19 +34005,6 @@
         "words": 1487
       },
       {
-        "id": "0441",
-        "slug": "recovery-and-life-for-the-weary-body-isaiah-38-16-17",
-        "file": "0441-recovery-and-life-for-the-weary-body-isaiah-38-16-17.md",
-        "title": "Recovery and Life For the Weary Body: Isaiah 38:16-17",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1544
-      },
-      {
         "id": "0442",
         "slug": "the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm",
         "file": "0442-the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm.md",
@@ -35635,17 +35670,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingproverbs3v8",
-        "file": "0000-short-healingproverbs3v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 3:8",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm105v37",

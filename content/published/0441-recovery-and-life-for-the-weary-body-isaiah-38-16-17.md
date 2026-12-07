@@ -2,7 +2,7 @@
 id: '0441'
 title: 'Recovery and Life For the Weary Body: Isaiah 38:16-17'
 slug: recovery-and-life-for-the-weary-body-isaiah-38-16-17
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-07"
+published_at: "2026-12-07T22:08:15Z"
+youtube_video_id: "QzK2tbXKdqc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3c3f741166d66e90cd9bf75191200e92052acea329e5e5f816e43f7daf7e83ba", "sha256:7b6461598fa01327e6db45c4789514a3452050a8804a5549904a1c679df4fed9", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:d512daa10aa93eaf0c7a551fb4028fa6c5dd2ff5936b301f82e63d79ca7a6f0e", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:1db122f2232cc504b94cc74d409bb135e4555728936cb8a13856bb293d4822c7", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:a3f9504ffc22834111e4a3ea8a59f4a3725a48e9677e6b22d937d1edfe104073", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:fbf57f067a3a0a6ef18b0f7cf0bfc9e484d3563f791ee3247143737c2c22bbf3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 643.75
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_a9e2763e02684019.mp4"
+thumbnail_backdrop_id: "url:1db122f2232cc504b94cc74d409bb135e4555728936cb8a13856bb293d4822c7"
 ---
 
 ## Scene 1 — Approaching the Great Physician
