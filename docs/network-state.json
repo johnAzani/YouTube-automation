@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:24:53Z",
+  "generated_at": "2026-12-07T01:25:21Z",
   "monitor_generated_at": "2026-12-07T00:25:01.386299+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1334,
+    "published_total": 1335,
     "published_longform": 414,
-    "published_shorts": 920,
-    "public_total": 1332,
+    "published_shorts": 921,
+    "public_total": 1333,
     "queued_longform": 145,
-    "queued_shorts": 70,
+    "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 119,
+        "published_total": 120,
         "published_longform": 34,
-        "published_shorts": 85,
-        "thumbnail_pending": 119,
-        "public_total": 119,
+        "published_shorts": 86,
+        "thumbnail_pending": 120,
+        "public_total": 120,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM115V17",
-        "title": "Pray This Psalm 115:17-18 Prayer of Thanksgiving | When The Room Feels Overwhelming #Shorts",
+        "id": "SHORT-GARDENPSALM116V17",
+        "title": "Pray This Psalm 116:17-19 Prayer of Thanksgiving | God Carried You Through #Shorts",
         "format": "short",
-        "youtube_video_id": "1LwPHWJsbSo",
-        "watch_url": "https://www.youtube.com/shorts/1LwPHWJsbSo",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T22:08:24Z"
+        "youtube_video_id": "yIuqLLkvhnU",
+        "watch_url": "https://www.youtube.com/shorts/yIuqLLkvhnU",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T01:23:53Z"
       },
       "next_queued_longform": {
         "id": "0734",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm116v17",
-        "scripture": "Psalm 116:17-19",
+        "short": "short-gardenpsalm118v1",
+        "scripture": "Psalm 118:1-4",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM116V17",
+      "slug": "short-gardenpsalm116v17-thanksgiving-prayer",
+      "file": "short-gardenpsalm116v17-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 116:17-19 Prayer of Thanksgiving | God Carried You Through #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T01:23:53Z",
+      "youtube_video_id": "yIuqLLkvhnU",
+      "watch_url": "https://www.youtube.com/shorts/yIuqLLkvhnU",
+      "youtu_be_url": "https://youtu.be/yIuqLLkvhnU",
+      "shorts_url": "https://www.youtube.com/shorts/yIuqLLkvhnU",
+      "studio_url": "https://studio.youtube.com/video/yIuqLLkvhnU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yIuqLLkvhnU/hqdefault.jpg",
+      "thumb_text": "WHEN GRATITUDE \u00b7 FEELS COSTLY",
+      "thumbnail_pending": true,
+      "duration_label": "44s",
+      "words": 641
+    },
     {
       "id": "SHORT-PROVISIONLEVITICUS26V3",
       "slug": "short-provisionleviticus26v3-stewardship-prayer",
@@ -34631,17 +34655,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm116v17",
-        "file": "0000-short-gardenpsalm116v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 116:17-19",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm118v1",
