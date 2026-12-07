@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:16:24Z",
+  "generated_at": "2026-12-07T11:20:43Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1337,
+    "published_total": 1338,
     "published_longform": 414,
-    "published_shorts": 923,
-    "public_total": 1335,
+    "published_shorts": 924,
+    "public_total": 1336,
     "queued_longform": 145,
-    "queued_shorts": 67,
+    "queued_shorts": 85,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -40,7 +40,7 @@
         "public_total": 155,
         "queued_longform": 21,
         "queued_other": 5,
-        "queued_shorts": 7
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "0130",
@@ -58,30 +58,30 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-psalm104v34",
-        "scripture": "Psalm 104:34",
+        "short": "short-1samuel22v23",
+        "scripture": "1 Samuel 22:23",
         "target_window_utc": "14:14",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 10,
-            "top_scripture": ""
-          },
-          {
-            "theme": "protection",
-            "videos": 2,
+            "videos": 11,
             "top_scripture": ""
           },
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 3,
+            "videos": 4,
+            "top_scripture": ""
+          },
+          {
+            "theme": "protection",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -108,7 +108,7 @@
         "public_total": 165,
         "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-MORNINGMARK13V35",
@@ -126,14 +126,14 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm25v1",
-        "scripture": "Psalm 25:1",
+        "short": "short-morningmark16v9",
+        "scripture": "Mark 16:9",
         "target_window_utc": "06:14",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 2,
         "total_longform_videos": 15,
         "top_themes": [
@@ -176,7 +176,7 @@
         "public_total": 140,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-MIDDAYPROVERBS24V10",
@@ -194,14 +194,14 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaypsalm68v28",
-        "scripture": "Psalm 68:28",
+        "short": "short-middayephesians3v16",
+        "scripture": "Ephesians 3:16",
         "target_window_utc": "12:14",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 0,
         "total_longform_videos": 21,
         "top_themes": [
@@ -244,7 +244,7 @@
         "public_total": 139,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "0244",
@@ -262,14 +262,14 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightpsalm132v4",
-        "scripture": "Psalm 132:4",
+        "short": "short-midnight2timothy4v17",
+        "scripture": "2 Timothy 4:17",
         "target_window_utc": "23:14",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 0,
         "total_longform_videos": 18,
         "top_themes": [
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 125,
+        "published_total": 126,
         "published_longform": 40,
-        "published_shorts": 85,
-        "thumbnail_pending": 125,
-        "public_total": 125,
+        "published_shorts": 86,
+        "thumbnail_pending": 126,
+        "public_total": 126,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-FAMILYJEREMIAH3V19",
-        "title": "Pray This Jeremiah 3:19 Family Prayer Over Your Home | A Goodly Heritage #Shorts",
+        "id": "SHORT-FAMILYJOB42V12",
+        "title": "Pray This Job 42:12-15 Family Prayer Over Your Home | God Restores All #Shorts",
         "format": "short",
-        "youtube_video_id": "XixQKgQLVOQ",
-        "watch_url": "https://www.youtube.com/shorts/XixQKgQLVOQ",
+        "youtube_video_id": "3C7UF824Rn0",
+        "watch_url": "https://www.youtube.com/shorts/3C7UF824Rn0",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T01:21:00Z"
+        "published_at": "2026-12-07T11:19:03Z"
       },
       "next_queued_longform": {
         "id": "0340",
@@ -325,14 +325,14 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyjob42v12",
-        "scripture": "Job 42:12-15",
+        "short": "short-familyjob5v25",
+        "scripture": "Job 5:25",
         "target_window_utc": "17:14",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 0,
         "total_longform_videos": 18,
         "top_themes": [
@@ -390,9 +390,9 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 1,
-        "total_longform_videos": 20,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "healing_recovery",
@@ -405,8 +405,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "stillness_refuge",
-            "videos": 1,
+            "theme": "general_prayer",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -458,13 +458,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 0,
         "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 20,
+            "videos": 19,
+            "top_scripture": ""
+          },
+          {
+            "theme": "general_prayer",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -516,13 +521,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 0,
         "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 13,
+            "videos": 14,
             "top_scripture": ""
           },
           {
@@ -531,8 +536,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "midday_strength_endurance",
-            "videos": 2,
+            "theme": "daily_guidance_wisdom",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -584,7 +589,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 0,
         "total_longform_videos": 18,
         "top_themes": [
@@ -622,7 +627,7 @@
         "public_total": 117,
         "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-GUIDEDPROVERBS20V18",
@@ -640,20 +645,20 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs21v2",
-        "scripture": "Proverbs 21:2",
+        "short": "short-guided1samuel16v7",
+        "scripture": "1 Samuel 16:7",
         "target_window_utc": "18:44",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-07",
         "measured_longform_videos": 0,
         "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 9,
+            "videos": 10,
             "top_scripture": ""
           },
           {
@@ -662,8 +667,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "peace_rest",
-            "videos": 3,
+            "theme": "trust_surrender",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -671,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYJOB42V12",
+      "slug": "short-familyjob42v12-household-prayer",
+      "file": "short-familyjob42v12-household-prayer.md",
+      "title": "Pray This Job 42:12-15 Family Prayer Over Your Home | God Restores All #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:19:03Z",
+      "youtube_video_id": "3C7UF824Rn0",
+      "watch_url": "https://www.youtube.com/shorts/3C7UF824Rn0",
+      "youtu_be_url": "https://youtu.be/3C7UF824Rn0",
+      "shorts_url": "https://www.youtube.com/shorts/3C7UF824Rn0",
+      "studio_url": "https://studio.youtube.com/video/3C7UF824Rn0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3C7UF824Rn0/hqdefault.jpg",
+      "thumb_text": "THE LATE HARVEST \u00b7 FAITH IN THE WAIT",
+      "thumbnail_pending": true,
+      "duration_label": "57s",
+      "words": 689
+    },
     {
       "id": "SHORT-GUIDEDPROVERBS20V18",
       "slug": "short-guidedproverbs20v18-guidance-prayer",
@@ -8379,7 +8408,7 @@
       "id": "0236",
       "slug": "when-longing-keeps-you-awake-isaiah-26-9-the-midnight-watch",
       "file": "0236-when-longing-keeps-you-awake-isaiah-26-9-the-midnight-watch.md",
-      "title": "Longing for God in the Night Hours: Isaiah 26:9 | The Midnight Watch",
+      "title": "Awakened With Longing for God: Isaiah 26:9 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -8451,7 +8480,7 @@
       "id": "0332",
       "slug": "the-legacy-of-generations-proverbs-17-6",
       "file": "0332-the-legacy-of-generations-proverbs-17-6.md",
-      "title": "The Legacy of Generations: Proverbs 17:6 | The Family Altar",
+      "title": "Prayer for Your Grandchildren: Proverbs 17:6 | The Family Altar",
       "channel": "prayer5",
       "channel_name": "The Family Altar",
       "channel_handle": "@TheFamilyAltarDaily",
@@ -8571,7 +8600,7 @@
       "id": "0630",
       "slug": "covered-in-the-day-of-battle-psalm-140-7-the-covenant-shield",
       "file": "0630-covered-in-the-day-of-battle-psalm-140-7-the-covenant-shield.md",
-      "title": "Covered in the Day of Battle: Psalm 140:7 | The Covenant Shield",
+      "title": "When You Are Exhausted by Conflict: Psalm 140:7 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -8691,7 +8720,7 @@
       "id": "0235",
       "slug": "arise-cry-out-in-the-night-lamentations-2-19-the-midnight-watch",
       "file": "0235-arise-cry-out-in-the-night-lamentations-2-19-the-midnight-watch.md",
-      "title": "Arise, Cry Out in the Night: Lamentations 2:19 | The Midnight Watch",
+      "title": "When Heaviness Fills the Night: Lamentations 2:19 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -34650,15 +34679,15 @@
     ],
     "shorts": [
       {
-        "short": "short-familyjob42v12",
-        "file": "0000-short-familyjob42v12.yml",
+        "short": "short-1samuel22v23",
+        "file": "0000-short-1samuel22v23.yml",
         "companion_longform_id": "",
-        "scripture": "Job 42:12-15",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
+        "scripture": "1 Samuel 22:23",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
         "status": "approved",
         "publishable": true,
-        "target_window_utc": "17:14"
+        "target_window_utc": "14:14"
       },
       {
         "short": "short-familyjob5v25",
@@ -34676,6 +34705,28 @@
         "file": "0000-short-familynumbers27v8.yml",
         "companion_longform_id": "",
         "scripture": "Numbers 27:8",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-familyproverbs1v8",
+        "file": "0000-short-familyproverbs1v8.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 1:8",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-familyproverbs23v24",
+        "file": "0000-short-familyproverbs23v24.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 23:24",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -34769,6 +34820,61 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-genesis28v21",
+        "file": "0000-short-genesis28v21.yml",
+        "companion_longform_id": "",
+        "scripture": "Genesis 28:21",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-guided1samuel16v7",
+        "file": "0000-short-guided1samuel16v7.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 16:7",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guided2samuel5v19",
+        "file": "0000-short-guided2samuel5v19.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Samuel 5:19-25",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guideddeuteronomy1v30",
+        "file": "0000-short-guideddeuteronomy1v30.yml",
+        "companion_longform_id": "",
+        "scripture": "Deuteronomy 1:30-33",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidednumbers9v15",
+        "file": "0000-short-guidednumbers9v15.yml",
+        "companion_longform_id": "",
+        "scripture": "Numbers 9:15-23",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs21v2",
@@ -34903,6 +35009,50 @@
         "target_window_utc": "15:44"
       },
       {
+        "short": "short-job24v23",
+        "file": "0000-short-job24v23.yml",
+        "companion_longform_id": "",
+        "scripture": "Job 24:23",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-middayephesians3v16",
+        "file": "0000-short-middayephesians3v16.yml",
+        "companion_longform_id": "",
+        "scripture": "Ephesians 3:16",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
+        "short": "short-middayisaiah54v2",
+        "file": "0000-short-middayisaiah54v2.yml",
+        "companion_longform_id": "",
+        "scripture": "Isaiah 54:2",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
+        "short": "short-middaypsalm41v3",
+        "file": "0000-short-middaypsalm41v3.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 41:3",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
         "short": "short-middaypsalm68v28",
         "file": "0000-short-middaypsalm68v28.yml",
         "companion_longform_id": "",
@@ -34969,6 +35119,28 @@
         "target_window_utc": "12:14"
       },
       {
+        "short": "short-midnight2timothy4v17",
+        "file": "0000-short-midnight2timothy4v17.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Timothy 4:17",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-midnight2timothy4v5",
+        "file": "0000-short-midnight2timothy4v5.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Timothy 4:5",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
         "short": "short-midnightpsalm132v4",
         "file": "0000-short-midnightpsalm132v4.yml",
         "companion_longform_id": "",
@@ -35013,6 +35185,17 @@
         "target_window_utc": "23:14"
       },
       {
+        "short": "short-midnightpsalm39v12",
+        "file": "0000-short-midnightpsalm39v12.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 39:12",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
         "short": "short-midnightpsalm6v6",
         "file": "0000-short-midnightpsalm6v6.yml",
         "companion_longform_id": "",
@@ -35046,6 +35229,28 @@
         "target_window_utc": "23:14"
       },
       {
+        "short": "short-morningmark16v9",
+        "file": "0000-short-morningmark16v9.yml",
+        "companion_longform_id": "",
+        "scripture": "Mark 16:9",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningpsalm119v149",
+        "file": "0000-short-morningpsalm119v149.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 119:149",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
         "short": "short-morningpsalm25v1",
         "file": "0000-short-morningpsalm25v1.yml",
         "companion_longform_id": "",
@@ -35068,10 +35273,32 @@
         "target_window_utc": "06:14"
       },
       {
+        "short": "short-morningpsalm40v11",
+        "file": "0000-short-morningpsalm40v11.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 40:11",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
         "short": "short-morningpsalm90v1",
         "file": "0000-short-morningpsalm90v1.yml",
         "companion_longform_id": "",
         "scripture": "Psalm 90:1",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningpsalm95v7",
+        "file": "0000-short-morningpsalm95v7.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 95:7",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
