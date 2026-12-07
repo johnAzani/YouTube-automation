@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:07:42Z",
+  "generated_at": "2026-12-07T17:13:37Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1350,
+    "published_total": 1351,
     "published_longform": 416,
-    "published_shorts": 934,
-    "public_total": 1348,
+    "published_shorts": 935,
+    "public_total": 1349,
     "queued_longform": 143,
-    "queued_shorts": 94,
+    "queued_shorts": 93,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
+        "published_total": 158,
         "published_longform": 46,
-        "published_shorts": 111,
+        "published_shorts": 112,
         "thumbnail_pending": 1,
-        "public_total": 156,
+        "public_total": 157,
         "queued_longform": 21,
         "queued_other": 5,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-1SAMUEL22V23",
-        "title": "Say This 1 Samuel 22:23 Prayer Before You Sleep | Finding Safeguard In God #Shorts",
+        "id": "SHORT-1KINGS2V6",
+        "title": "Say This 1 Kings 2:6 Prayer Before You Sleep | Unresolved Matters In The Dark #Shorts",
         "format": "short",
-        "youtube_video_id": "KmAvx7ek7qQ",
-        "watch_url": "https://www.youtube.com/shorts/KmAvx7ek7qQ",
+        "youtube_video_id": "R2tVFnC1J7w",
+        "watch_url": "https://www.youtube.com/shorts/R2tVFnC1J7w",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T11:19:24Z"
+        "published_at": "2026-12-07T17:11:59Z"
       },
       "next_queued_longform": {
         "id": "0131",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-1kings2v6",
-        "scripture": "1 Kings 2:6",
+        "short": "short-genesis28v21",
+        "scripture": "Genesis 28:21",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-1KINGS2V6",
+      "slug": "short-1kings2v6-pre-sleep-prayer",
+      "file": "short-1kings2v6-pre-sleep-prayer.md",
+      "title": "Say This 1 Kings 2:6 Prayer Before You Sleep | Unresolved Matters In The Dark #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:11:59Z",
+      "youtube_video_id": "R2tVFnC1J7w",
+      "watch_url": "https://www.youtube.com/shorts/R2tVFnC1J7w",
+      "youtu_be_url": "https://youtu.be/R2tVFnC1J7w",
+      "shorts_url": "https://www.youtube.com/shorts/R2tVFnC1J7w",
+      "studio_url": "https://studio.youtube.com/video/R2tVFnC1J7w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/R2tVFnC1J7w/hqdefault.jpg",
+      "thumb_text": "WHEN GRIEVANCES \u00b7 LINGER",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 631
+    },
     {
       "id": "SHORT-MIDNIGHT2TIMOTHY4V5",
       "slug": "short-midnight2timothy4v5-midnight-prayer",
@@ -34940,17 +34964,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-1kings2v6",
-        "file": "0000-short-1kings2v6.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Kings 2:6",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-familyjob5v25",
         "file": "0000-short-familyjob5v25.yml",
