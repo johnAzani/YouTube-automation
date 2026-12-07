@@ -2,7 +2,7 @@
 id: '0734'
 title: 'Thanksgiving Worship When Breath Remains: Psalm 146:1-2'
 slug: thanksgiving-worship-when-breath-remains-psalm-146-1-2
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-07"
+published_at: "2026-12-07T18:44:17Z"
+youtube_video_id: "ydVTSA_x16Q"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2d2e9e4a2839c1b0ec89c4923b38cf09383f7eb185fd819fd190fb8c71c0bd1c", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:ad6947daa79e0a8dc34399862a34d4f8ce4e9b24acf8ce441a4c6c33a9f04e63", "sha256:b04723bd946170148ae1255ae1868608218488c29997cb216ab374c62a6cf85d", "sha256:caecc4fc23ac01e40d68e3fc59d71f53b4b4d51e4f905d390372a9b6262f2d4a", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:12d34fde2e4921eb8f9890c384253e74a168111c293569e875267973fa36e4c2", "url:4003c5999860b0b421699d81d3bfb3419e73664be1710f382a1ae044f79d3ed7", "url:7c724adb380af6ef0e27a8abd915468f7e3ad4a02f669e44cde50ff622db23fb", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:bf505683957e2c7526b1068e5d22b01fa5668d974c7667b7ae38569a26a6b1a2", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 793.58
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:03:34Z",
+  "generated_at": "2026-12-07T18:45:27Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1361,
-    "published_longform": 419,
-    "published_shorts": 942,
-    "public_total": 1359,
-    "queued_longform": 140,
-    "queued_shorts": 86,
+    "published_total": 1363,
+    "published_longform": 420,
+    "published_shorts": 943,
+    "public_total": 1361,
+    "queued_longform": 139,
+    "queued_shorts": 85,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -557,33 +557,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 121,
-        "published_longform": 34,
-        "published_shorts": 87,
-        "thumbnail_pending": 121,
-        "public_total": 121,
-        "queued_longform": 13,
+        "published_total": 123,
+        "published_longform": 35,
+        "published_shorts": 88,
+        "thumbnail_pending": 123,
+        "public_total": 123,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM118V1",
-        "title": "Pray This Psalm 118:1-4 Prayer of Thanksgiving | Beside Your Keys Today #Shorts",
-        "format": "short",
-        "youtube_video_id": "4Lo3TiBU6wA",
-        "watch_url": "https://www.youtube.com/shorts/4Lo3TiBU6wA",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T11:29:45Z"
-      },
-      "next_queued_longform": {
         "id": "0734",
         "title": "Thanksgiving Worship When Breath Remains: Psalm 146:1-2",
-        "words": 2023,
+        "format": "longform",
+        "youtube_video_id": "ydVTSA_x16Q",
+        "watch_url": "https://youtu.be/ydVTSA_x16Q",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T18:44:17Z"
+      },
+      "next_queued_longform": {
+        "id": "0735",
+        "title": "When Your Heart Is Still Quiet: Psalm 89:1 | The Praise Garden",
+        "words": 1496,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm118v28",
-        "scripture": "Psalm 118:28-29",
+        "short": "short-gardenpsalm146v5",
+        "scripture": "Psalm 146:5-10",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0734",
+      "slug": "thanksgiving-worship-when-breath-remains-psalm-146-1-2",
+      "file": "0734-thanksgiving-worship-when-breath-remains-psalm-146-1-2.md",
+      "title": "Thanksgiving Worship When Breath Remains: Psalm 146:1-2",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T18:44:17Z",
+      "youtube_video_id": "ydVTSA_x16Q",
+      "watch_url": "https://youtu.be/ydVTSA_x16Q",
+      "youtu_be_url": "https://youtu.be/ydVTSA_x16Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ydVTSA_x16Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ydVTSA_x16Q/hqdefault.jpg",
+      "thumb_text": "MY SOUL PRAISES",
+      "thumbnail_pending": true,
+      "duration_label": "13m 14s",
+      "words": 2023
+    },
+    {
       "id": "0913",
       "slug": "when-you-need-strength-to-finish-philippians-1-6",
       "file": "0913-when-you-need-strength-to-finish-philippians-1-6.md",
@@ -723,6 +747,30 @@
       "thumbnail_pending": false,
       "duration_label": "6m 23s",
       "words": 1033
+    },
+    {
+      "id": "SHORT-GARDENPSALM118V28",
+      "slug": "short-gardenpsalm118v28-thanksgiving-prayer",
+      "file": "short-gardenpsalm118v28-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 118:28-29 Prayer of Thanksgiving | Heavy Heart In This Hour #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:37:30Z",
+      "youtube_video_id": "SYj9Ifjqb4c",
+      "watch_url": "https://www.youtube.com/shorts/SYj9Ifjqb4c",
+      "youtu_be_url": "https://youtu.be/SYj9Ifjqb4c",
+      "shorts_url": "https://www.youtube.com/shorts/SYj9Ifjqb4c",
+      "studio_url": "https://studio.youtube.com/video/SYj9Ifjqb4c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SYj9Ifjqb4c/hqdefault.jpg",
+      "thumb_text": "THOU ART MY GOD \u00b7 AND I WILL PRAISE THEE",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 652
     },
     {
       "id": "0340",
@@ -33981,19 +34029,6 @@
         "words": 1284
       },
       {
-        "id": "0734",
-        "slug": "thanksgiving-worship-when-breath-remains-psalm-146-1-2",
-        "file": "0734-thanksgiving-worship-when-breath-remains-psalm-146-1-2.md",
-        "title": "Thanksgiving Worship When Breath Remains: Psalm 146:1-2",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2023
-      },
-      {
         "id": "0735",
         "slug": "thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1",
         "file": "0735-thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1.md",
@@ -35241,17 +35276,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm118v28",
-        "file": "0000-short-gardenpsalm118v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 118:28-29",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm146v5",
