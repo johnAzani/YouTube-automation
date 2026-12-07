@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:25:25Z",
+  "generated_at": "2026-12-07T17:28:19Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1353,
+    "published_total": 1354,
     "published_longform": 416,
-    "published_shorts": 937,
-    "public_total": 1351,
+    "published_shorts": 938,
+    "public_total": 1352,
     "queued_longform": 143,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 121,
+        "published_total": 122,
         "published_longform": 38,
-        "published_shorts": 83,
+        "published_shorts": 84,
         "thumbnail_pending": 0,
-        "public_total": 121,
+        "public_total": 122,
         "queued_longform": 13,
         "queued_other": 6,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-SHIELDDANIEL6V16",
-        "title": "Pray This Daniel 6:16 Prayer for Divine Protection | Walk In Protection #Shorts",
+        "id": "SHORT-SHIELD1CHRONICLES18V6",
+        "title": "Pray This 1 Chronicles 18:6 Prayer for Divine Protection | The Unknown Path Ahead #Shorts",
         "format": "short",
-        "youtube_video_id": "og7E2rNhHz8",
-        "watch_url": "https://www.youtube.com/shorts/og7E2rNhHz8",
+        "youtube_video_id": "Y1oJuSt9XG8",
+        "watch_url": "https://www.youtube.com/shorts/Y1oJuSt9XG8",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T11:28:17Z"
+        "published_at": "2026-12-07T17:26:44Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield1chronicles18v6",
-        "scripture": "1 Chronicles 18:6",
+        "short": "short-shielddeuteronomy3v22",
+        "scripture": "Deuteronomy 3:22",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD1CHRONICLES18V6",
+      "slug": "short-shield1chronicles18v6-protection-prayer",
+      "file": "short-shield1chronicles18v6-protection-prayer.md",
+      "title": "Pray This 1 Chronicles 18:6 Prayer for Divine Protection | The Unknown Path Ahead #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:26:44Z",
+      "youtube_video_id": "Y1oJuSt9XG8",
+      "watch_url": "https://www.youtube.com/shorts/Y1oJuSt9XG8",
+      "youtu_be_url": "https://youtu.be/Y1oJuSt9XG8",
+      "shorts_url": "https://www.youtube.com/shorts/Y1oJuSt9XG8",
+      "studio_url": "https://studio.youtube.com/video/Y1oJuSt9XG8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Y1oJuSt9XG8/hqdefault.jpg",
+      "thumb_text": "THE LORD PRESERVES \u00b7 YOUR EVERY STEP",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 633
+    },
     {
       "id": "SHORT-PROVISIONEZEKIEL34V26",
       "slug": "short-provisionezekiel34v26-stewardship-prayer",
@@ -35814,17 +35838,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield1chronicles18v6",
-        "file": "0000-short-shield1chronicles18v6.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 18:6",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shielddeuteronomy3v22",
