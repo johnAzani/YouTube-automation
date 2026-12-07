@@ -1,6 +1,6 @@
 ---
 id: '0332'
-title: 'The Legacy of Generations: Proverbs 17:6 | The Family Altar'
+title: "Prayer for Your Grandchildren: Proverbs 17:6 | The Family Altar"
 slug: the-legacy-of-generations-proverbs-17-6
 status: published
 channel: prayer5
@@ -78,7 +78,7 @@ originality:
 published_on: "2026-11-30"
 published_at: "2026-11-30T20:43:12Z"
 youtube_video_id: "8Iq5bQq5C4E"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -87,6 +87,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-08T00:29:21Z"
 thumbnail_retry_reason: "permission"
+title_before: "The Legacy of Generations: Proverbs 17:6 | The Family Altar"
+retitled_at: "2026-12-07"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
