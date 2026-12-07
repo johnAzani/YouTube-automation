@@ -28,9 +28,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["DEUTERONOMY 6:6-7", "TEACH YOUR CHILDREN", "TALK OF GOD'S WORD", "IN YOUR HOME"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-07T03:02:58Z"
+thumbnail_retry_after: "2026-12-14T04:14:37Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 3
+thumbnail_attempts: 4
 ---
 
 If weary doubts about your children's future keep you awake, place your home in God's hands. And these words, which I command thee this day, shall be in thine heart: And thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up. Lord, write Your sacred truth upon our hearts today. Give us grace to speak Your wisdom in every quiet conversation, every shared walk, every bedtime prayer, and every morning greeting. Guard our household in love. Subscribe to cover your home in prayer.
