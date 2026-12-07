@@ -1,0 +1,276 @@
+{
+  "key": "short-middayisaiah54v2",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "ENLARGE YOUR TENT",
+    "STRENGTHEN YOUR STAKES"
+  ],
+  "poster": [
+    "MIDDAY PRAYER",
+    "ISAIAH 54:2",
+    "SPACE TO GROW",
+    "STRENGTH TO HOLD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "bright sunlight through window onto desk",
+    "wide open field under midday sun",
+    "worn wooden tent stakes in dry earth",
+    "soft dust motes dancing in light",
+    "calm empty room with long shadows",
+    "mountain horizon at high noon"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy tension remains in your hands.",
+      "img": "short-middayisaiah54v2-scene-01.jpg",
+      "kicker": "TENSION REMAINS",
+      "sub": "THE WORK FEELS TOO SMALL",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Enlarge the place of thy tent, and let them stretch forth the curtains of thine habitations: spare not, lengthen thy cords, and strengthen thy stakes;",
+      "img": "short-middayisaiah54v2-scene-02.jpg",
+      "kicker": "ISAIAH 54:2",
+      "sub": "THE DIVINE COMMAND",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, show me where I have built boundaries too narrow for the purpose You have planted.",
+      "img": "short-middayisaiah54v2-scene-03.jpg",
+      "kicker": "PRAYER",
+      "sub": "SEEKING WIDER GROUND",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "a": "Give me the courage to loosen the ropes that keep me confined to yesterday's smaller measure.",
+      "img": "short-middayisaiah54v2-scene-04.jpg",
+      "kicker": "LIMITS",
+      "sub": "LETTING GO OF CONFINES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let Your grace strengthen my stakes so I may stand firm in the room You provide.",
+      "img": "short-middayisaiah54v2-scene-05.jpg",
+      "kicker": "STRENGTH",
+      "sub": "STANDING FIRM IN GRACE",
+      "cam": "push_in",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "May I trust that this space is enough for the season ahead, for the tension remains.",
+      "img": "short-middayisaiah54v2-scene-06.jpg",
+      "kicker": "TRUST",
+      "sub": "RESTING IN THE MIDDLE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy tension remains in your hands."
+    ],
+    [
+      3,
+      14,
+      "Enlarge the place of thy tent, and let them stretch forth the curtains of thine habitations: spare not, lengthen thy cords, and strengthen thy stakes;"
+    ],
+    [
+      14,
+      25,
+      "Father, show me where I have built boundaries too narrow for the purpose You have planted."
+    ],
+    [
+      25,
+      35,
+      "Give me the courage to loosen the ropes that keep me confined to yesterday's smaller measure."
+    ],
+    [
+      35,
+      45,
+      "Let Your grace strengthen my stakes so I may stand firm in the room You provide."
+    ],
+    [
+      45,
+      55,
+      "May I trust that this space is enough for the season ahead, for the tension remains."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY TENSION",
+        "REMAINS IN YOUR",
+        "HANDS"
+      ],
+      [
+        "TENSION",
+        "REMAINS"
+      ],
+      "ISAIAH 54:2"
+    ],
+    [
+      3,
+      14,
+      [
+        "ENLARGE THE PLACE",
+        "OF THY TENT",
+        "STRENGTHEN THY STAKES"
+      ],
+      [
+        "ENLARGE",
+        "STRENGTHEN"
+      ],
+      "ISAIAH 54:2"
+    ],
+    [
+      14,
+      25,
+      [
+        "SHOW ME WHERE",
+        "I HAVE BUILT",
+        "BOUNDARIES TOO NARROW"
+      ],
+      [
+        "BOUNDARIES",
+        "NARROW"
+      ],
+      "ISAIAH 54:2"
+    ],
+    [
+      25,
+      35,
+      [
+        "LOOSEN THE ROPES",
+        "CONFINED TO THE",
+        "SMALLER MEASURE"
+      ],
+      [
+        "LOOSEN",
+        "CONFINED"
+      ],
+      "ISAIAH 54:2"
+    ],
+    [
+      35,
+      45,
+      [
+        "STRENGTHEN MY STAKES",
+        "STAND FIRM IN",
+        "THE ROOM PROVIDED"
+      ],
+      [
+        "STRENGTHEN",
+        "FIRM"
+      ],
+      "ISAIAH 54:2"
+    ],
+    [
+      45,
+      55,
+      [
+        "TRUST THAT THIS",
+        "SPACE IS ENOUGH",
+        "TENSION REMAINS"
+      ],
+      [
+        "TRUST",
+        "ENOUGH"
+      ],
+      "ISAIAH 54:2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy tension remains in your hands.",
+      "kind": "phrase",
+      "words": [
+        "TENSION",
+        "REMAINS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Enlarge the place of thy tent, and let them stretch forth the curtains of thine habitations: spare not, lengthen thy cords, and strengthen thy stakes;",
+      "kind": "phrase",
+      "words": [
+        "ENLARGE",
+        "STRENGTHEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, show me where I have built boundaries too narrow for the purpose You have planted.",
+      "kind": "phrase",
+      "words": [
+        "BOUNDARIES",
+        "NARROW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Give me the courage to loosen the ropes that keep me confined to yesterday's smaller measure.",
+      "kind": "phrase",
+      "words": [
+        "LOOSEN",
+        "CONFINED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let Your grace strengthen my stakes so I may stand firm in the room You provide.",
+      "kind": "phrase",
+      "words": [
+        "STRENGTHEN",
+        "FIRM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "May I trust that this space is enough for the season ahead, for the tension remains.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "ENOUGH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 54:2"
+}
