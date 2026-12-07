@@ -1,6 +1,6 @@
 ---
 id: '0236'
-title: "Longing for God in the Night Hours: Isaiah 26:9 | The Midnight Watch"
+title: "Awakened With Longing for God: Isaiah 26:9 | The Midnight Watch"
 slug: when-longing-keeps-you-awake-isaiah-26-9-the-midnight-watch
 status: published
 channel: prayer4
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-11-30"
 published_at: "2026-11-30T21:16:33Z"
 youtube_video_id: "JVQUM4_4XhA"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -85,6 +85,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-08T00:29:16Z"
 thumbnail_retry_reason: "permission"
+title_before: "Longing for God in the Night Hours: Isaiah 26:9 | The Midnight Watch"
+retitled_at: "2026-12-07"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Quiet House and the Wakeful Hour
