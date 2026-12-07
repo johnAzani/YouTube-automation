@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:27:28Z",
+  "generated_at": "2026-12-07T11:29:33Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1343,
+    "published_total": 1344,
     "published_longform": 414,
-    "published_shorts": 929,
-    "public_total": 1341,
+    "published_shorts": 930,
+    "public_total": 1342,
     "queued_longform": 145,
-    "queued_shorts": 80,
+    "queued_shorts": 79,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 120,
+        "published_total": 121,
         "published_longform": 38,
-        "published_shorts": 82,
+        "published_shorts": 83,
         "thumbnail_pending": 0,
-        "public_total": 120,
+        "public_total": 121,
         "queued_longform": 13,
         "queued_other": 6,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "0641",
-        "title": "When Outward Resources Fail: Psalm 20:7 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "nzTHbH8ThQs",
-        "watch_url": "https://youtu.be/nzTHbH8ThQs",
+        "id": "SHORT-SHIELDDANIEL6V16",
+        "title": "Pray This Daniel 6:16 Prayer for Divine Protection | Walk In Protection #Shorts",
+        "format": "short",
+        "youtube_video_id": "og7E2rNhHz8",
+        "watch_url": "https://www.youtube.com/shorts/og7E2rNhHz8",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T01:13:47Z"
+        "published_at": "2026-12-07T11:28:17Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shielddaniel6v16",
-        "scripture": "Daniel 6:16",
+        "short": "short-shielddeuteronomy3v22",
+        "scripture": "Deuteronomy 3:22",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDDANIEL6V16",
+      "slug": "short-shielddaniel6v16-protection-prayer",
+      "file": "short-shielddaniel6v16-protection-prayer.md",
+      "title": "Pray This Daniel 6:16 Prayer for Divine Protection | Walk In Protection #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:28:17Z",
+      "youtube_video_id": "og7E2rNhHz8",
+      "watch_url": "https://www.youtube.com/shorts/og7E2rNhHz8",
+      "youtu_be_url": "https://youtu.be/og7E2rNhHz8",
+      "shorts_url": "https://www.youtube.com/shorts/og7E2rNhHz8",
+      "studio_url": "https://studio.youtube.com/video/og7E2rNhHz8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/og7E2rNhHz8/hqdefault.jpg",
+      "thumb_text": "SAFE IN THE DEN \u00b7 DANIEL 6:16",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 629
+    },
     {
       "id": "SHORT-HEALINGMATTHEW9V28",
       "slug": "short-healingmatthew9v28-restoration-prayer",
@@ -35490,17 +35514,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shielddaniel6v16",
-        "file": "0000-short-shielddaniel6v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Daniel 6:16",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shielddeuteronomy3v22",
