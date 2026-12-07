@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:29:33Z",
+  "generated_at": "2026-12-07T11:31:04Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1344,
+    "published_total": 1345,
     "published_longform": 414,
-    "published_shorts": 930,
-    "public_total": 1342,
+    "published_shorts": 931,
+    "public_total": 1343,
     "queued_longform": 145,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 120,
+        "published_total": 121,
         "published_longform": 34,
-        "published_shorts": 86,
-        "thumbnail_pending": 120,
-        "public_total": 120,
+        "published_shorts": 87,
+        "thumbnail_pending": 121,
+        "public_total": 121,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM116V17",
-        "title": "Pray This Psalm 116:17-19 Prayer of Thanksgiving | God Carried You Through #Shorts",
+        "id": "SHORT-GARDENPSALM118V1",
+        "title": "Pray This Psalm 118:1-4 Prayer of Thanksgiving | Beside Your Keys Today #Shorts",
         "format": "short",
-        "youtube_video_id": "yIuqLLkvhnU",
-        "watch_url": "https://www.youtube.com/shorts/yIuqLLkvhnU",
+        "youtube_video_id": "4Lo3TiBU6wA",
+        "watch_url": "https://www.youtube.com/shorts/4Lo3TiBU6wA",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T01:23:53Z"
+        "published_at": "2026-12-07T11:29:45Z"
       },
       "next_queued_longform": {
         "id": "0734",
@@ -582,8 +582,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm118v1",
-        "scripture": "Psalm 118:1-4",
+        "short": "short-gardenpsalm146v5",
+        "scripture": "Psalm 146:5-10",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM118V1",
+      "slug": "short-gardenpsalm118v1-thanksgiving-prayer",
+      "file": "short-gardenpsalm118v1-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 118:1-4 Prayer of Thanksgiving | Beside Your Keys Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:29:45Z",
+      "youtube_video_id": "4Lo3TiBU6wA",
+      "watch_url": "https://www.youtube.com/shorts/4Lo3TiBU6wA",
+      "youtu_be_url": "https://youtu.be/4Lo3TiBU6wA",
+      "shorts_url": "https://www.youtube.com/shorts/4Lo3TiBU6wA",
+      "studio_url": "https://studio.youtube.com/video/4Lo3TiBU6wA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4Lo3TiBU6wA/hqdefault.jpg",
+      "thumb_text": "GIVE THANKS \u00b7 WHEN WEARY",
+      "thumbnail_pending": true,
+      "duration_label": "56s",
+      "words": 652
+    },
     {
       "id": "SHORT-SHIELDDANIEL6V16",
       "slug": "short-shielddaniel6v16-protection-prayer",
@@ -34887,17 +34911,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm118v1",
-        "file": "0000-short-gardenpsalm118v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 118:1-4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm146v5",
