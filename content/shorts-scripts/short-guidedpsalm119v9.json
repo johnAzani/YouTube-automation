@@ -1,0 +1,358 @@
+{
+  "key": "short-guidedpsalm119v9",
+  "channel": "prayer10",
+  "psalm": 119,
+  "title": [
+    "GUARD YOUR STEPS",
+    "SEEK GOD'S WORD TODAY"
+  ],
+  "poster": [
+    "GUARD YOUR STEPS",
+    "PSALM 119:9-11",
+    "SEEK GOD'S WISDOM",
+    "THE GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty mountain trail dawn path",
+    "calm alpine lake reflection sunrise",
+    "quiet forest path early morning light",
+    "peaceful mountain valley fog mist",
+    "golden sunlight through mountain pine forest",
+    "still river valley calm morning",
+    "majestic mountain peak light horizon",
+    "tranquil forest stream sunbeams mist"
+  ],
+  "scenes": [
+    {
+      "a": "You are striving to guard your steps today.",
+      "img": "short-guidedpsalm119v9-scene-01.jpg",
+      "kicker": "GUARD YOUR STEPS",
+      "sub": "WHEN TEMPTATIONS PULL AT YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When quiet temptations push against your resolve, bring your choices into the light of God's counsel.",
+      "img": "short-guidedpsalm119v9-scene-02.jpg",
+      "kicker": "SEEK HIS COUNSEL",
+      "sub": "BRING YOUR CHOICES TO LIGHT",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word.",
+      "img": "short-guidedpsalm119v9-scene-03.jpg",
+      "kicker": "TAKE HEED",
+      "sub": "ACCORDING TO THY WORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "With my whole heart have I sought thee: O let me not wander from thy commandments.",
+      "img": "short-guidedpsalm119v9-scene-04.jpg",
+      "kicker": "WHOLE HEART",
+      "sub": "LET ME NOT WANDER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Thy word have I hid in mine heart, that I might not sin against thee.",
+      "img": "short-guidedpsalm119v9-scene-05.jpg",
+      "kicker": "HID IN MY HEART",
+      "sub": "THAT I MIGHT NOT SIN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, write your truth deep within our hearts and keep us from silent compromise.",
+      "img": "short-guidedpsalm119v9-scene-06.jpg",
+      "kicker": "WRITE YOUR TRUTH",
+      "sub": "KEEP US FROM SILENT COMPROMISE",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach us to take heed to your word so our decisions honor you.",
+      "img": "short-guidedpsalm119v9-scene-07.jpg",
+      "kicker": "HONOR HIS WORD",
+      "sub": "LET DECISIONS HONOR GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Guard your steps today.",
+      "img": "short-guidedpsalm119v9-scene-08.jpg",
+      "kicker": "WALK IN WISDOM",
+      "sub": "GUARD YOUR STEPS TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You are striving to guard your steps today."
+    ],
+    [
+      3,
+      8,
+      "When quiet temptations push against your resolve, bring your choices into the light of God's counsel."
+    ],
+    [
+      8,
+      14,
+      "Wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word."
+    ],
+    [
+      14,
+      20,
+      "With my whole heart have I sought thee: O let me not wander from thy commandments."
+    ],
+    [
+      20,
+      26,
+      "Thy word have I hid in mine heart, that I might not sin against thee."
+    ],
+    [
+      26,
+      31,
+      "Lord, write your truth deep within our hearts and keep us from silent compromise."
+    ],
+    [
+      31,
+      36,
+      "Teach us to take heed to your word so our decisions honor you."
+    ],
+    [
+      36,
+      40,
+      "Amen. Guard your steps today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU ARE STRIVING",
+        "TO GUARD YOUR",
+        "STEPS TODAY."
+      ],
+      [
+        "GUARD",
+        "STEPS"
+      ],
+      "PSALM 119 : 9-11"
+    ],
+    [
+      3,
+      8,
+      [
+        "WHEN QUIET TEMPTATIONS PUSH",
+        "AGAINST YOUR RESOLVE",
+        "BRING CHOICES TO GOD'S COUNSEL"
+      ],
+      [
+        "LIGHT",
+        "COUNSEL"
+      ],
+      "PSALM 119 : 9-11"
+    ],
+    [
+      8,
+      14,
+      [
+        "WHEREWITHAL SHALL A YOUNG MAN",
+        "CLEANSE HIS WAY BY TAKING HEED",
+        "ACCORDING TO THY WORD"
+      ],
+      [
+        "CLEANSE",
+        "WORD"
+      ],
+      "PSALM 119 : 9"
+    ],
+    [
+      14,
+      20,
+      [
+        "WITH MY WHOLE HEART HAVE I SOUGHT THEE",
+        "O LET ME NOT WANDER",
+        "FROM THY COMMANDMENTS"
+      ],
+      [
+        "WHOLE",
+        "HEART"
+      ],
+      "PSALM 119 : 10"
+    ],
+    [
+      20,
+      26,
+      [
+        "THY WORD HAVE I HID IN MINE HEART",
+        "THAT I MIGHT NOT SIN",
+        "AGAINST THEE"
+      ],
+      [
+        "HID",
+        "HEART"
+      ],
+      "PSALM 119 : 11"
+    ],
+    [
+      26,
+      31,
+      [
+        "LORD WRITE YOUR TRUTH",
+        "DEEP WITHIN OUR HEARTS",
+        "AND KEEP US FROM COMPROMISE"
+      ],
+      [
+        "TRUTH",
+        "HEARTS"
+      ],
+      "PSALM 119 : 9-11"
+    ],
+    [
+      31,
+      36,
+      [
+        "TEACH US TO TAKE HEED",
+        "TO YOUR WORD SO OUR",
+        "DECISIONS HONOR YOU"
+      ],
+      [
+        "HONOR",
+        "WORD"
+      ],
+      "PSALM 119 : 9-11"
+    ],
+    [
+      36,
+      40,
+      [
+        "AMEN",
+        "GUARD YOUR STEPS",
+        "TODAY"
+      ],
+      [
+        "GUARD",
+        "STEPS"
+      ],
+      "PSALM 119 : 9-11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You are striving to guard your steps today.",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "STEPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When quiet temptations push against your resolve, bring your choices into the light of God's counsel.",
+      "kind": "phrase",
+      "words": [
+        "LIGHT",
+        "COUNSEL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word.",
+      "kind": "phrase",
+      "words": [
+        "CLEANSE",
+        "WORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "With my whole heart have I sought thee: O let me not wander from thy commandments.",
+      "kind": "phrase",
+      "words": [
+        "WHOLE",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thy word have I hid in mine heart, that I might not sin against thee.",
+      "kind": "phrase",
+      "words": [
+        "HID",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, write your truth deep within our hearts and keep us from silent compromise.",
+      "kind": "phrase",
+      "words": [
+        "TRUTH",
+        "HEARTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Teach us to take heed to your word so our decisions honor you.",
+      "kind": "phrase",
+      "words": [
+        "HONOR",
+        "WORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Guard your steps today.",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "STEPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 119:9-11"
+}

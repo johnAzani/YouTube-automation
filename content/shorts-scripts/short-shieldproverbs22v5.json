@@ -1,0 +1,337 @@
+{
+  "key": "short-shieldproverbs22v5",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "SHIELDED FROM UNSEEN TRAPS",
+    "PROVERBS 22:5 COVENANT PRAYER"
+  ],
+  "poster": [
+    "HIDDEN SNARES",
+    "CANNOT HOLD YOU",
+    "WALK IN DIVINE",
+    "PROTECTION TODAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "sunlit mountain pass foggy pine forest narrow path",
+    "ancient stone watchtower misty valley dawn sunlight",
+    "golden sun rays shining through stormy clouds over river",
+    "peaceful mountain stream flowing through rocky canyon morning light",
+    "ancient fortress stone wall glowing in warm sunrise light",
+    "calm mountain lake sunbeams breaking through mist morning"
+  ],
+  "scenes": [
+    {
+      "a": "Hidden traps may crowd your path today.",
+      "img": "short-shieldproverbs22v5-scene-01.jpg",
+      "kicker": "HIDDEN SNARES",
+      "sub": "WALK IN UNCONTAINED REFUGES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "look to Proverbs 22:5.",
+      "img": "short-shieldproverbs22v5-scene-02.jpg",
+      "kicker": "THE WATCHTOWER",
+      "sub": "PROVERBS 22:5 DIVINE COVENANT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Thorns and snares are in the way of the froward:",
+      "img": "short-shieldproverbs22v5-scene-03.jpg",
+      "kicker": "HOLY COVERING",
+      "sub": "HE THAT KEEPETH HIS SOUL IS SAFE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, guard my feet from every hidden snare",
+      "img": "short-shieldproverbs22v5-scene-04.jpg",
+      "kicker": "GUARDED STEPS",
+      "sub": "DELIVERANCE FROM HIDDEN TRAPS",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "When dark entanglements are laid in secret,",
+      "img": "short-shieldproverbs22v5-scene-05.jpg",
+      "kicker": "UNBROKEN PATH",
+      "sub": "LEAD ME IN RIGHTEOUS LIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Shield my heart, order my steps,",
+      "img": "short-shieldproverbs22v5-scene-06.jpg",
+      "kicker": "STRONG TOWER",
+      "sub": "ABIDE UNDER HIS ALMIGHTY SHADOW",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Hidden traps may crowd your path today."
+    ],
+    [
+      3,
+      10,
+      "When subtle danger presses on every side, look to Proverbs 22:5."
+    ],
+    [
+      10,
+      22,
+      "Thorns and snares are in the way of the froward: he that doth keep his soul shall be far from them."
+    ],
+    [
+      22,
+      34,
+      "Lord, guard my feet from every hidden snare and crooked way. Keep my soul watchful under the shadow of Your holy refuge."
+    ],
+    [
+      34,
+      48,
+      "When dark entanglements are laid in secret, guide me along Your righteous path. Deliver me from subtle compromises that wound the spirit."
+    ],
+    [
+      48,
+      60,
+      "Shield my heart, order my steps, and keep me far from destruction. Amen. Hidden traps may crowd your path today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "HIDDEN TRAPS MAY CROWD",
+        "YOUR PATH TODAY"
+      ],
+      [
+        "HIDDEN",
+        "PATH"
+      ],
+      "PROVERBS 22 : 5"
+    ],
+    [
+      3,
+      10,
+      [
+        "WHEN SUBTLE DANGER PRESSES",
+        "ON EVERY SIDE LOOK TO",
+        "PROVERBS 22 : 5"
+      ],
+      [
+        "DANGER",
+        "PROVERBS"
+      ],
+      "PROVERBS 22 : 5"
+    ],
+    [
+      10,
+      22,
+      [
+        "THORNS AND SNARES ARE IN THE WAY",
+        "OF THE FROWARD HE THAT DOTH",
+        "KEEP HIS SOUL SHALL BE FAR FROM THEM"
+      ],
+      [
+        "THORNS",
+        "SNARES",
+        "SOUL"
+      ],
+      "PROVERBS 22 : 5"
+    ],
+    [
+      22,
+      34,
+      [
+        "LORD GUARD MY FEET FROM",
+        "EVERY HIDDEN SNARE AND CROOKED WAY",
+        "KEEP MY SOUL WATCHFUL UNDER YOUR REFUGE"
+      ],
+      [
+        "GUARD",
+        "FEET",
+        "REFUGE"
+      ],
+      "PROVERBS 22 : 5"
+    ],
+    [
+      34,
+      48,
+      [
+        "WHEN DARK ENTANGLEMENTS ARE LAID",
+        "IN SECRET GUIDE ME ALONG YOUR PATH",
+        "DELIVER ME FROM SUBTLE COMPROMISES"
+      ],
+      [
+        "DARK",
+        "RIGHTEOUS",
+        "DELIVER"
+      ],
+      "PROVERBS 22 : 5"
+    ],
+    [
+      48,
+      60,
+      [
+        "SHIELD MY HEART ORDER MY STEPS",
+        "KEEP ME FAR FROM DESTRUCTION AMEN",
+        "HIDDEN TRAPS MAY CROWD YOUR PATH TODAY"
+      ],
+      [
+        "SHIELD",
+        "HEART",
+        "AMEN"
+      ],
+      "PROVERBS 22 : 5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Hidden traps may crowd your path today.",
+      "kind": "phrase",
+      "words": [
+        "HIDDEN",
+        "TRAPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "look to Proverbs 22:5.",
+      "kind": "phrase",
+      "words": [
+        "PROVERBS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thorns and snares are in the way of the froward:",
+      "kind": "phrase",
+      "words": [
+        "THORNS",
+        "SNARES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "he that doth keep his soul shall be far from them.",
+      "kind": "phrase",
+      "words": [
+        "KEEP",
+        "SOUL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, guard my feet from every hidden snare",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "FEET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Keep my soul watchful under the shadow of Your holy refuge.",
+      "kind": "phrase",
+      "words": [
+        "WATCHFUL",
+        "REFUGE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "When dark entanglements are laid in secret,",
+      "kind": "phrase",
+      "words": [
+        "DARK",
+        "SECRET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "guide me along Your righteous path.",
+      "kind": "phrase",
+      "words": [
+        "RIGHTEOUS",
+        "PATH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Deliver me from subtle compromises that wound the spirit.",
+      "kind": "phrase",
+      "words": [
+        "DELIVER",
+        "SPIRIT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Shield my heart, order my steps,",
+      "kind": "phrase",
+      "words": [
+        "SHIELD",
+        "STEPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and keep me far from destruction.",
+      "kind": "phrase",
+      "words": [
+        "DESTRUCTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Hidden traps may crowd your path today.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "PATH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Proverbs 22:5"
+}
