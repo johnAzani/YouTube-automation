@@ -2,7 +2,7 @@
 id: '0340'
 title: 'The Faith of Those Who Came Before Us: 2 Timothy 1:5'
 slug: the-faith-of-those-who-came-before-us-2-timothy-1-5-the-family-altar
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-07"
+published_at: "2026-12-07T17:36:27Z"
+youtube_video_id: "gDE7Hm7QGGs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ec7e0ce0a55b30abc5317cb020c2bbcf3f9cb66a02eec5996faa61fde1426fd", "sha256:14f338a5469d9114b0e39bedcf36973bd8dae611e4c0bc8b46085fd01affc39f", "sha256:90c7dca6ae5445dae9c2c555dc67d1d0902f86bc38229dc113680632cb14d93f", "sha256:9cc41f984b01b90fa91d349b779c2822916d4e5ffc3dccf5a2c6ef77ee570732", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "sha256:e89475f9ec2a846eb6f4edb676297f1dbdf81294a862a01f3fc61584ce07d19e", "url:112345f671c947494aa12dce8365e28221d33252d6c5d757072380d0f17c0fb5", "url:5f60e8b88025934d4b904180897c24e0d3282d6d725813f629f01b565aa29c7a", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:9517a274bc52242ac4148b6b6f9c584ca835a278fa8021d52f24f94f023f9d8f", "url:d360589cc4dc1881a1269faf999ed2db38b5adb50210dcff3cd2aee2f5fef411", "url:ee915600fd58d2ea657c507d43ebf7fad4c2b05c66f75009ef37676bc7d36a87"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 452.4
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

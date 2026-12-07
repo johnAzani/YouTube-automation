@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:35:57Z",
+  "generated_at": "2026-12-07T17:37:41Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1355,
-    "published_longform": 416,
-    "published_shorts": 939,
-    "public_total": 1353,
-    "queued_longform": 143,
-    "queued_shorts": 89,
+    "published_total": 1357,
+    "published_longform": 417,
+    "published_shorts": 940,
+    "public_total": 1355,
+    "queued_longform": 142,
+    "queued_shorts": 88,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,33 +300,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 126,
-        "published_longform": 40,
-        "published_shorts": 86,
-        "thumbnail_pending": 126,
-        "public_total": 126,
-        "queued_longform": 13,
+        "published_total": 128,
+        "published_longform": 41,
+        "published_shorts": 87,
+        "thumbnail_pending": 128,
+        "public_total": 128,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYJOB42V12",
-        "title": "Pray This Job 42:12-15 Family Prayer Over Your Home | God Restores All #Shorts",
-        "format": "short",
-        "youtube_video_id": "3C7UF824Rn0",
-        "watch_url": "https://www.youtube.com/shorts/3C7UF824Rn0",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T11:19:03Z"
-      },
-      "next_queued_longform": {
         "id": "0340",
         "title": "The Faith of Those Who Came Before Us: 2 Timothy 1:5",
-        "words": 1134,
+        "format": "longform",
+        "youtube_video_id": "gDE7Hm7QGGs",
+        "watch_url": "https://youtu.be/gDE7Hm7QGGs",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T17:36:27Z"
+      },
+      "next_queued_longform": {
+        "id": "0341",
+        "title": "For the Heart of Your Child: 1 Samuel 1:27-28 | The Family Altar",
+        "words": 1319,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyjob5v25",
-        "scripture": "Job 5:25",
+        "short": "short-familynumbers27v8",
+        "scripture": "Numbers 27:8",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0340",
+      "slug": "the-faith-of-those-who-came-before-us-2-timothy-1-5-the-family-altar",
+      "file": "0340-the-faith-of-those-who-came-before-us-2-timothy-1-5-the-family-altar.md",
+      "title": "The Faith of Those Who Came Before Us: 2 Timothy 1:5",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:36:27Z",
+      "youtube_video_id": "gDE7Hm7QGGs",
+      "watch_url": "https://youtu.be/gDE7Hm7QGGs",
+      "youtu_be_url": "https://youtu.be/gDE7Hm7QGGs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/gDE7Hm7QGGs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/gDE7Hm7QGGs/hqdefault.jpg",
+      "thumb_text": "FAITH PASSED DOWN",
+      "thumbnail_pending": true,
+      "duration_label": "7m 32s",
+      "words": 1134
+    },
+    {
       "id": "SHORT-GUIDED2SAMUEL5V19",
       "slug": "short-guided2samuel5v19-guidance-prayer",
       "file": "short-guided2samuel5v19-guidance-prayer.md",
@@ -795,6 +819,30 @@
       "thumbnail_pending": false,
       "duration_label": "55s",
       "words": 631
+    },
+    {
+      "id": "SHORT-FAMILYJOB5V25",
+      "slug": "short-familyjob5v25-household-prayer",
+      "file": "short-familyjob5v25-household-prayer.md",
+      "title": "Pray This Job 5:25 Family Prayer Over Your Home | When Worry Enters Your Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:06:46Z",
+      "youtube_video_id": "EcPi-iPPhVA",
+      "watch_url": "https://www.youtube.com/shorts/EcPi-iPPhVA",
+      "youtu_be_url": "https://youtu.be/EcPi-iPPhVA",
+      "shorts_url": "https://www.youtube.com/shorts/EcPi-iPPhVA",
+      "studio_url": "https://studio.youtube.com/video/EcPi-iPPhVA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EcPi-iPPhVA/hqdefault.jpg",
+      "thumb_text": "WHEN YOU WORRY \u00b7 ABOUT THEIR FUTURE",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 663
     },
     {
       "id": "SHORT-MIDNIGHT2TIMOTHY4V5",
@@ -33486,19 +33534,6 @@
         "words": 1796
       },
       {
-        "id": "0340",
-        "slug": "the-faith-of-those-who-came-before-us-2-timothy-1-5-the-family-altar",
-        "file": "0340-the-faith-of-those-who-came-before-us-2-timothy-1-5-the-family-altar.md",
-        "title": "The Faith of Those Who Came Before Us: 2 Timothy 1:5",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1134
-      },
-      {
         "id": "0341",
         "slug": "for-the-heart-of-your-child",
         "file": "0341-for-the-heart-of-your-child.md",
@@ -35060,17 +35095,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyjob5v25",
-        "file": "0000-short-familyjob5v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 5:25",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familynumbers27v8",
         "file": "0000-short-familynumbers27v8.yml",
