@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:44:16Z",
+  "generated_at": "2026-12-07T18:03:34Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1359,
-    "published_longform": 418,
-    "published_shorts": 941,
-    "public_total": 1357,
-    "queued_longform": 141,
-    "queued_shorts": 87,
+    "published_total": 1361,
+    "published_longform": 419,
+    "published_shorts": 942,
+    "public_total": 1359,
+    "queued_longform": 140,
+    "queued_shorts": 86,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 167,
-        "published_longform": 51,
-        "published_shorts": 116,
+        "published_total": 169,
+        "published_longform": 52,
+        "published_shorts": 117,
         "thumbnail_pending": 0,
-        "public_total": 166,
-        "queued_longform": 28,
+        "public_total": 168,
+        "queued_longform": 27,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MORNINGMARK16V9",
-        "title": "Say This Mark 16:9 Prayer for Fresh Start at Sunrise | When Shame Still Whispers #Shorts",
-        "format": "short",
-        "youtube_video_id": "5JNcsZPTWE8",
-        "watch_url": "https://www.youtube.com/shorts/5JNcsZPTWE8",
+        "id": "0913",
+        "title": "Trusting God to Complete His Work: Philippians 1:6 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "Oa7tIPxSshI",
+        "watch_url": "https://youtu.be/Oa7tIPxSshI",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T11:19:23Z"
+        "published_at": "2026-12-07T18:02:02Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningisaiah26v19",
-        "scripture": "Isaiah 26:19",
+        "short": "short-morningpsalm119v149",
+        "scripture": "Psalm 119:149",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0913",
+      "slug": "when-you-need-strength-to-finish-philippians-1-6",
+      "file": "0913-when-you-need-strength-to-finish-philippians-1-6.md",
+      "title": "Trusting God to Complete His Work: Philippians 1:6 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T18:02:02Z",
+      "youtube_video_id": "Oa7tIPxSshI",
+      "watch_url": "https://youtu.be/Oa7tIPxSshI",
+      "youtu_be_url": "https://youtu.be/Oa7tIPxSshI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Oa7tIPxSshI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Oa7tIPxSshI/hqdefault.jpg",
+      "thumb_text": "HE WILL FINISH IT",
+      "thumbnail_pending": false,
+      "duration_label": "7m 27s",
+      "words": 1169
+    },
+    {
       "id": "0960",
       "slug": "when-your-hands-grow-heavy-exodus-17-11-12",
       "file": "0960-when-your-hands-grow-heavy-exodus-17-11-12.md",
@@ -843,6 +867,30 @@
       "thumbnail_pending": false,
       "duration_label": "55s",
       "words": 631
+    },
+    {
+      "id": "SHORT-MORNINGISAIAH26V19",
+      "slug": "short-morningisaiah26v19-sunrise-prayer",
+      "file": "short-morningisaiah26v19-sunrise-prayer.md",
+      "title": "Say This Isaiah 26:19 Prayer for Fresh Start at Sunrise | Dew Of The Morning Herbs #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:10:10Z",
+      "youtube_video_id": "EP3n_vlaT70",
+      "watch_url": "https://www.youtube.com/shorts/EP3n_vlaT70",
+      "youtu_be_url": "https://youtu.be/EP3n_vlaT70",
+      "shorts_url": "https://www.youtube.com/shorts/EP3n_vlaT70",
+      "studio_url": "https://studio.youtube.com/video/EP3n_vlaT70/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EP3n_vlaT70/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FEEL BURIED \u00b7 MORNING PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 660
     },
     {
       "id": "SHORT-MIDDAYISAIAH54V2",
@@ -34349,19 +34397,6 @@
         "words": 1369
       },
       {
-        "id": "0913",
-        "slug": "when-you-need-strength-to-finish-philippians-1-6",
-        "file": "0913-when-you-need-strength-to-finish-philippians-1-6.md",
-        "title": "Trusting God to Complete His Work: Philippians 1:6 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1169
-      },
-      {
         "id": "0914",
         "slug": "when-you-need-gods-hand-upon-your-day-1-chronicles-4-10",
         "file": "0914-when-you-need-gods-hand-upon-your-day-1-chronicles-4-10.md",
@@ -35668,17 +35703,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningisaiah26v19",
-        "file": "0000-short-morningisaiah26v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 26:19",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm119v149",

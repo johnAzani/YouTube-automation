@@ -2,7 +2,7 @@
 id: 0913
 title: "Trusting God to Complete His Work: Philippians 1:6 | The Morning Altar"
 slug: when-you-need-strength-to-finish-philippians-1-6
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "When You Need Strength to Finish: Philippians 1:6 | The Morning Altar"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-07"
+published_at: "2026-12-07T18:02:02Z"
+youtube_video_id: "Oa7tIPxSshI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:4bc9d4cef183b78e59916f8c106162a80f6236eccd1c3c1def5ac2f4e1836f34", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:db04a20e511c45136e026bb9fb65ccdabe53166d9460ddc5a1ce6d70b9810d80", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:a3b5514723054d71d74205dfd42c20c7b5c1fed029afb1355a8ac97bc6faf415", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:e696b33711f051218d7f624ea5d5446f03953d1292e74ddfcbea37c3462b9ac5", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 447.38
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_2870d073296510a7.mp4"
+thumbnail_backdrop_id: "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"
 ---
 
 ## Scene 1 — The First Light and the Unfinished Task
