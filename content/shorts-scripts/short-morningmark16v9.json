@@ -1,0 +1,303 @@
+{
+  "key": "short-morningmark16v9",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN PAST SHAME",
+    "WHISPERS AT DAWN"
+  ],
+  "poster": [
+    "WHEN SHAME",
+    "WHISPERS AT DAWN",
+    "BEGIN IN PRAYER",
+    "MARK 16:9"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "calm dark bedroom window sunrise light",
+    "golden sunrise horizon over quiet mist",
+    "soft morning sunbeams through morning fog",
+    "early dawn sky gentle mountain silhouette",
+    "bright morning sun rising over peaceful field",
+    "quiet room window opening to morning light",
+    "sunrise glow on still waters early morning"
+  ],
+  "scenes": [
+    {
+      "a": "You carry a past that still whispers shame.",
+      "img": "short-morningmark16v9-scene-01.jpg",
+      "kicker": "HEAVY PAST",
+      "sub": "WHEN SHAME STILL WHISPERS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Before the sun rises high, remember who met Mary first.",
+      "img": "short-morningmark16v9-scene-02.jpg",
+      "kicker": "EARLY LIGHT",
+      "sub": "HE CAME FIRST TO HER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven devils.",
+      "img": "short-morningmark16v9-scene-03.jpg",
+      "kicker": "MARK 16:9",
+      "sub": "HE APPEARED FIRST TO MARY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, you do not turn away from broken histories or heavy yesterdays.",
+      "img": "short-morningmark16v9-scene-04.jpg",
+      "kicker": "BROKEN PAST",
+      "sub": "YOU DO NOT TURN AWAY",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Where dark things once ruled our thoughts, let your morning light break in.",
+      "img": "short-morningmark16v9-scene-05.jpg",
+      "kicker": "LIGHT BREAKS",
+      "sub": "WHERE DARKNESS RULED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Meet us in this quiet room before the world demands our strength.",
+      "img": "short-morningmark16v9-scene-06.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "BEFORE THE WORLD CALLS",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Remind my heart that your grace claims the first word today. Amen. You carry a past that still whispers shame.",
+      "img": "short-morningmark16v9-scene-07.jpg",
+      "kicker": "GRACE FIRST",
+      "sub": "YOUR GRACE CLAIMS TODAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You carry a past that still whispers shame."
+    ],
+    [
+      3,
+      8,
+      "Before the sun rises high, remember who met Mary first."
+    ],
+    [
+      8,
+      17,
+      "Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven devils."
+    ],
+    [
+      17,
+      23,
+      "Lord, you do not turn away from broken histories or heavy yesterdays."
+    ],
+    [
+      23,
+      29,
+      "Where dark things once ruled our thoughts, let your morning light break in."
+    ],
+    [
+      29,
+      36,
+      "Meet us in this quiet room before the world demands our strength."
+    ],
+    [
+      36,
+      45,
+      "Remind my heart that your grace claims the first word today. Amen. You carry a past that still whispers shame."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU CARRY A PAST",
+        "THAT STILL WHISPERS SHAME"
+      ],
+      [
+        "SHAME"
+      ],
+      "MARK 16 : 9"
+    ],
+    [
+      3,
+      8,
+      [
+        "BEFORE THE SUN RISES",
+        "REMEMBER WHO MET MARY"
+      ],
+      [
+        "FIRST"
+      ],
+      "MARK 16 : 9"
+    ],
+    [
+      8,
+      17,
+      [
+        "HE APPEARED FIRST",
+        "TO MARY MAGDALENE"
+      ],
+      [
+        "RISEN"
+      ],
+      "MARK 16 : 9"
+    ],
+    [
+      17,
+      23,
+      [
+        "YOU DO NOT TURN AWAY",
+        "FROM BROKEN HISTORIES"
+      ],
+      [
+        "BROKEN"
+      ],
+      "MARK 16 : 9"
+    ],
+    [
+      23,
+      29,
+      [
+        "LET YOUR MORNING LIGHT",
+        "BREAK INTO DARKNESS"
+      ],
+      [
+        "LIGHT"
+      ],
+      "MARK 16 : 9"
+    ],
+    [
+      29,
+      36,
+      [
+        "MEET US IN THIS QUIET ROOM",
+        "BEFORE THE WORLD DEMANDS"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "MARK 16 : 9"
+    ],
+    [
+      36,
+      45,
+      [
+        "YOUR GRACE CLAIMS",
+        "THE FIRST WORD TODAY"
+      ],
+      [
+        "GRACE"
+      ],
+      "MARK 16 : 9"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You carry a past that still whispers shame.",
+      "kind": "phrase",
+      "words": [
+        "PAST",
+        "SHAME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Before the sun rises high, remember who met Mary first.",
+      "kind": "phrase",
+      "words": [
+        "MET",
+        "MARY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven devils.",
+      "kind": "phrase",
+      "words": [
+        "RISEN",
+        "FIRST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, you do not turn away from broken histories or heavy yesterdays.",
+      "kind": "phrase",
+      "words": [
+        "BROKEN",
+        "HISTORIES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Where dark things once ruled our thoughts, let your morning light break in.",
+      "kind": "phrase",
+      "words": [
+        "MORNING",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Meet us in this quiet room before the world demands our strength.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "ROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Remind my heart that your grace claims the first word today. Amen. You carry a past that still whispers shame.",
+      "kind": "phrase",
+      "words": [
+        "GRACE",
+        "FIRST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Mark 16:9"
+}

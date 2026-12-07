@@ -1,0 +1,258 @@
+{
+  "key": "short-morningpsalm95v7",
+  "channel": "prayer2",
+  "psalm": 95,
+  "title": [
+    "HEAR HIS VOICE",
+    "FIND REST IN HIM"
+  ],
+  "poster": [
+    "THE MORNING ALTAR",
+    "PSALM 95:7",
+    "FINDING HIS VOICE",
+    "IN THE QUIET"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "misty mountain sunrise golden hour",
+    "sunlight breaking through forest canopy",
+    "dew on morning grass close up",
+    "soft morning light on wooden window frame",
+    "peaceful lake at sunrise",
+    "gentle ripples on water morning sun"
+  ],
+  "scenes": [
+    {
+      "a": "The worry you woke with is still here.",
+      "img": "short-morningpsalm95v7-scene-01.jpg",
+      "kicker": "STILL HERE",
+      "sub": "THE WORRY YOU WOKE WITH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It sits in the silence of your room, waiting for you to pick it back up.",
+      "img": "short-morningpsalm95v7-scene-02.jpg",
+      "kicker": "ROOM SILENCE",
+      "sub": "WAITING TO BE CARRIED",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Instead of holding it, listen to what the shepherd speaks over your life.",
+      "img": "short-morningpsalm95v7-scene-03.jpg",
+      "kicker": "HIS VOICE",
+      "sub": "HEAR THE SHEPHERD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "For he is our God; and we are the people of his pasture, and the sheep of his hand. To day if ye will hear his voice,",
+      "img": "short-morningpsalm95v7-scene-04.jpg",
+      "kicker": "PSALM 95:7",
+      "sub": "HIS PROMISE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me release the burden I brought into this morning and trust your hand.",
+      "img": "short-morningpsalm95v7-scene-05.jpg",
+      "kicker": "TRUSTING HIM",
+      "sub": "RELEASE THE BURDEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Quiet my anxious heart so I might walk through this day in your peace. Amen.",
+      "img": "short-morningpsalm95v7-scene-06.jpg",
+      "kicker": "HIS PEACE",
+      "sub": "WALK IN STILLNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The worry you woke with is still here."
+    ],
+    [
+      3,
+      7,
+      "It sits in the silence of your room,"
+    ],
+    [
+      7,
+      10,
+      "waiting for you to pick it back up."
+    ],
+    [
+      10,
+      14,
+      "Instead of holding it, listen to what the shepherd speaks over your life."
+    ],
+    [
+      14,
+      25,
+      "For he is our God; and we are the people of his pasture, and the sheep of his hand. To day if ye will hear his voice,"
+    ],
+    [
+      25,
+      30,
+      "Lord, help me release the burden I brought into this morning and trust your hand."
+    ],
+    [
+      30,
+      35,
+      "Quiet my anxious heart so I might walk through this day in your peace. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE WORRY",
+        "YOU WOKE WITH",
+        "IS STILL HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "PSALM 95:7"
+    ],
+    [
+      3,
+      7,
+      [
+        "IT SITS",
+        "IN THE SILENCE",
+        "OF YOUR ROOM"
+      ],
+      [
+        "SILENCE"
+      ],
+      "PSALM 95:7"
+    ],
+    [
+      7,
+      10,
+      [
+        "WAITING",
+        "TO PICK IT",
+        "BACK UP"
+      ],
+      [
+        "WAITING"
+      ],
+      "PSALM 95:7"
+    ],
+    [
+      10,
+      14,
+      [
+        "LISTEN",
+        "TO WHAT THE",
+        "SHEPHERD SPEAKS"
+      ],
+      [
+        "LISTEN"
+      ],
+      "PSALM 95:7"
+    ],
+    [
+      14,
+      25,
+      [
+        "HE IS OUR GOD",
+        "PEOPLE OF HIS PASTURE",
+        "SHEEP OF HIS HAND",
+        "HEAR HIS VOICE"
+      ],
+      [
+        "HIS VOICE"
+      ],
+      "PSALM 95:7"
+    ],
+    [
+      25,
+      30,
+      [
+        "RELEASE",
+        "THE BURDEN",
+        "TRUST YOUR HAND"
+      ],
+      [
+        "RELEASE"
+      ],
+      "PSALM 95:7"
+    ],
+    [
+      30,
+      35,
+      [
+        "QUIET HEART",
+        "WALK IN PEACE",
+        "AMEN"
+      ],
+      [
+        "PEACE"
+      ],
+      "PSALM 95:7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The worry you woke with is still here.",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Instead of holding it, listen to what the shepherd speaks over your life.",
+      "kind": "phrase",
+      "words": [
+        "LISTEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, help me release the burden I brought into this morning and trust your hand.",
+      "kind": "phrase",
+      "words": [
+        "RELEASE",
+        "BURDEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 95:7"
+}

@@ -1,0 +1,303 @@
+{
+  "key": "short-morningpsalm40v11",
+  "channel": "prayer2",
+  "psalm": 40,
+  "title": [
+    "WHEN MORNING FEELS UNCERTAIN",
+    "PRAY PSALM 40:11"
+  ],
+  "poster": [
+    "PRESERVE MY HEART",
+    "MORNING PRAYER",
+    "PSALM 40:11",
+    "THE MORNING ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "foggy morning mountain sunrise soft light",
+    "calm forest golden morning light mist",
+    "sunrise horizon soft golden clouds morning",
+    "sunbeams through morning trees calm",
+    "peaceful morning lake sunrise reflection",
+    "soft sunrise light over quiet meadow",
+    "early morning sun breaking over mountain range"
+  ],
+  "scenes": [
+    {
+      "a": "You enter this hour needing a shield.",
+      "img": "short-morningpsalm40v11-scene-01.jpg",
+      "kicker": "NEEDING A SHIELD",
+      "sub": "PROTECTION FOR THE MORNING AHEAD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "The day ahead demands strength",
+      "img": "short-morningpsalm40v11-scene-02.jpg",
+      "kicker": "MORNING WEIGHT",
+      "sub": "STRENGTH WHEN YOU FEEL DRAINED",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Withhold not thou thy tender mercies",
+      "img": "short-morningpsalm40v11-scene-03.jpg",
+      "kicker": "PSALM 40:11",
+      "sub": "GOD'S MERCIES ARE NOT WITHHELD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "let thy lovingkindness and thy truth",
+      "img": "short-morningpsalm40v11-scene-04.jpg",
+      "kicker": "PRESERVED IN TRUTH",
+      "sub": "TRUTH AND LOVINGKINDNESS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "cover my heart in your tender mercy.",
+      "img": "short-morningpsalm40v11-scene-05.jpg",
+      "kicker": "MORNING PRAYER",
+      "sub": "COVER MY HEART TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let your steadfast love guard my thoughts",
+      "img": "short-morningpsalm40v11-scene-06.jpg",
+      "kicker": "STEADFAST LOVE",
+      "sub": "GUARD MY THOUGHTS IN PEACE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. You enter this hour needing a shield.",
+      "img": "short-morningpsalm40v11-scene-07.jpg",
+      "kicker": "CONTINUALLY PRESERVED",
+      "sub": "THE LORD IS YOUR SHIELD TODAY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You enter this hour needing a shield."
+    ],
+    [
+      3,
+      9,
+      "The day ahead demands strength you do not feel, and your mind is already racing."
+    ],
+    [
+      9,
+      14,
+      "Listen to Psalm 40 verse 11: Withhold not thou thy tender mercies from me, O LORD:"
+    ],
+    [
+      14,
+      20,
+      "let thy lovingkindness and thy truth continually preserve me."
+    ],
+    [
+      20,
+      27,
+      "Father, as morning light fills this room, cover my heart in your tender mercy."
+    ],
+    [
+      27,
+      34,
+      "Do not hold back your compassion from me today. Let your steadfast love guard my thoughts,"
+    ],
+    [
+      34,
+      45,
+      "and let your truth steady my steps through every sudden storm. Keep me safe whenever quiet worries return. Amen. You enter this hour needing a shield."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU ENTER THIS HOUR",
+        "NEEDING A SHIELD"
+      ],
+      [
+        "SHIELD"
+      ],
+      "NEEDING A SHIELD"
+    ],
+    [
+      3,
+      9,
+      [
+        "DEMANDS STRENGTH YOU DO NOT FEEL",
+        "YOUR MIND IS ALREADY RACING"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "PSALM 40 : 11"
+    ],
+    [
+      9,
+      14,
+      [
+        "WITHHOLD NOT THOU THY TENDER MERCIES",
+        "FROM ME O LORD"
+      ],
+      [
+        "TENDER MERCIES"
+      ],
+      "PSALM 40 : 11"
+    ],
+    [
+      14,
+      20,
+      [
+        "LET THY LOVINGKINDNESS AND TRUTH",
+        "CONTINUALLY PRESERVE ME"
+      ],
+      [
+        "PRESERVE"
+      ],
+      "PSALM 40 : 11"
+    ],
+    [
+      20,
+      27,
+      [
+        "AS MORNING LIGHT FILLS THIS ROOM",
+        "COVER MY HEART IN MERCY"
+      ],
+      [
+        "MERCY"
+      ],
+      "PSALM 40 : 11"
+    ],
+    [
+      27,
+      34,
+      [
+        "LET YOUR STEADFAST LOVE",
+        "GUARD MY THOUGHTS TODAY"
+      ],
+      [
+        "STEADFAST LOVE"
+      ],
+      "PSALM 40 : 11"
+    ],
+    [
+      34,
+      45,
+      [
+        "STEADY MY STEPS THROUGH STORMS",
+        "YOU ENTER THIS HOUR NEEDING A SHIELD"
+      ],
+      [
+        "STEADY"
+      ],
+      "PSALM 40 : 11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You enter this hour needing a shield.",
+      "kind": "phrase",
+      "words": [
+        "NEEDING",
+        "SHIELD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "The day ahead demands strength",
+      "kind": "phrase",
+      "words": [
+        "DEMANDS",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Withhold not thou thy tender mercies",
+      "kind": "phrase",
+      "words": [
+        "TENDER",
+        "MERCIES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "let thy lovingkindness and thy truth",
+      "kind": "phrase",
+      "words": [
+        "LOVINGKINDNESS",
+        "TRUTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "cover my heart in your tender mercy.",
+      "kind": "phrase",
+      "words": [
+        "COVER",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let your steadfast love guard my thoughts",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. You enter this hour needing a shield.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "SHIELD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 40:11"
+}
