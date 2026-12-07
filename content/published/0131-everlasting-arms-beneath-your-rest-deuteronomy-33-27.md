@@ -2,7 +2,7 @@
 id: '0131'
 title: 'The Everlasting Arms Beneath Your Rest: Deuteronomy 33:27'
 slug: everlasting-arms-beneath-your-rest-deuteronomy-33-27
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-07"
+published_at: "2026-12-07T21:50:15Z"
+youtube_video_id: "YVoWMeOdfiM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1b306f040aeef7cb93d50540afe0c54999ecce70db44448eb247d022262cecd3", "sha256:392a6bbd5002d53b0e3cb7c9449ad8def7fa909fe1573afa22a2554556d2e60c", "sha256:3e5ccde2617622c3683fe8453e2b39326b7b97701b8130896e120f0d34b3d7d6", "sha256:55d9297806a86ccbb8f035d66118ab5a234d960b439fd48fb9ec91ef633a5192", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "sha256:f3a38c033343c2427dca4252b2c8b875e226488329f123f2e43899fe04282a04", "url:1cd25c49487ade2ff415645c8318ea6ca101d8731cc498d691c7b68f0b4bc9b2", "url:458c6ea6a856c1b9ea4c0c9fce0133b127529b6c27ca4d0a90094404ca8685f8", "url:4c4f6199fe5a8ce523ea033f2c5c8e6317e3d27c93da0b31e10ffc3a133af96f", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:7f694855981a2d6341936410feb8641d9b77c40a83ee5b0b4996af82dcadbbfa", "url:b3a43e0d19c102b66fa5ad353644912a5984b9c464bb4d2ee173d0dad534e956"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 471.88
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_e44b650cd7117922.mp4"
+thumbnail_backdrop_id: "url:458c6ea6a856c1b9ea4c0c9fce0133b127529b6c27ca4d0a90094404ca8685f8"
 ---
 
 ## Scene 1 — The Midnight Descent

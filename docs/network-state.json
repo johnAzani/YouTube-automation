@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:21:11Z",
+  "generated_at": "2026-12-07T21:51:31Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1371,
-    "published_longform": 420,
-    "published_shorts": 951,
-    "public_total": 1369,
-    "queued_longform": 139,
-    "queued_shorts": 77,
+    "published_total": 1373,
+    "published_longform": 421,
+    "published_shorts": 952,
+    "public_total": 1371,
+    "queued_longform": 138,
+    "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,33 +33,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 158,
-        "published_longform": 46,
-        "published_shorts": 112,
+        "published_total": 160,
+        "published_longform": 47,
+        "published_shorts": 113,
         "thumbnail_pending": 1,
-        "public_total": 157,
-        "queued_longform": 21,
+        "public_total": 159,
+        "queued_longform": 20,
         "queued_other": 5,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-1KINGS2V6",
-        "title": "Say This 1 Kings 2:6 Prayer Before You Sleep | Unresolved Matters In The Dark #Shorts",
-        "format": "short",
-        "youtube_video_id": "R2tVFnC1J7w",
-        "watch_url": "https://www.youtube.com/shorts/R2tVFnC1J7w",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T17:11:59Z"
-      },
-      "next_queued_longform": {
         "id": "0131",
         "title": "The Everlasting Arms Beneath Your Rest: Deuteronomy 33:27",
-        "words": 1156,
+        "format": "longform",
+        "youtube_video_id": "YVoWMeOdfiM",
+        "watch_url": "https://youtu.be/YVoWMeOdfiM",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T21:50:15Z"
+      },
+      "next_queued_longform": {
+        "id": "0132",
+        "title": "Light in the Dark When You Are Alone: Exodus 13:21 | The Secret Place",
+        "words": 1642,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-genesis28v21",
-        "scripture": "Genesis 28:21",
+        "short": "short-job24v23",
+        "scripture": "Job 24:23",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0131",
+      "slug": "everlasting-arms-beneath-your-rest-deuteronomy-33-27",
+      "file": "0131-everlasting-arms-beneath-your-rest-deuteronomy-33-27.md",
+      "title": "The Everlasting Arms Beneath Your Rest: Deuteronomy 33:27",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T21:50:15Z",
+      "youtube_video_id": "YVoWMeOdfiM",
+      "watch_url": "https://youtu.be/YVoWMeOdfiM",
+      "youtu_be_url": "https://youtu.be/YVoWMeOdfiM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/YVoWMeOdfiM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YVoWMeOdfiM/hqdefault.jpg",
+      "thumb_text": "ARMS BENEATH YOUR REST",
+      "thumbnail_pending": false,
+      "duration_label": "7m 52s",
+      "words": 1156
+    },
+    {
       "id": "SHORT-GUIDEDDEUTERONOMY1V30",
       "slug": "short-guideddeuteronomy1v30-guidance-prayer",
       "file": "short-guideddeuteronomy1v30-guidance-prayer.md",
@@ -819,6 +843,30 @@
       "thumbnail_pending": true,
       "duration_label": "57s",
       "words": 632
+    },
+    {
+      "id": "SHORT-GENESIS28V21",
+      "slug": "short-genesis28v21-pre-sleep-prayer",
+      "file": "short-genesis28v21-pre-sleep-prayer.md",
+      "title": "Say This Genesis 28:21 Prayer Before You Sleep | A Prayer For Rest At Night #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T21:01:12Z",
+      "youtube_video_id": "mGnv9oZEPVg",
+      "watch_url": "https://www.youtube.com/shorts/mGnv9oZEPVg",
+      "youtu_be_url": "https://youtu.be/mGnv9oZEPVg",
+      "shorts_url": "https://www.youtube.com/shorts/mGnv9oZEPVg",
+      "studio_url": "https://studio.youtube.com/video/mGnv9oZEPVg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mGnv9oZEPVg/hqdefault.jpg",
+      "thumb_text": "GENESIS 28:21 \u00b7 GOD OF PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 634
     },
     {
       "id": "SHORT-MIDDAYPSALM1V3",
@@ -33597,19 +33645,6 @@
         "words": 780
       },
       {
-        "id": "0131",
-        "slug": "everlasting-arms-beneath-your-rest-deuteronomy-33-27",
-        "file": "0131-everlasting-arms-beneath-your-rest-deuteronomy-33-27.md",
-        "title": "The Everlasting Arms Beneath Your Rest: Deuteronomy 33:27",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1156
-      },
-      {
         "id": "0132",
         "slug": "light-in-the-dark-when-you-are-alone-exodus-13-21",
         "file": "0132-light-in-the-dark-when-you-are-alone-exodus-13-21.md",
@@ -35523,17 +35558,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-genesis28v21",
-        "file": "0000-short-genesis28v21.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 28:21",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-guidednumbers9v15",
