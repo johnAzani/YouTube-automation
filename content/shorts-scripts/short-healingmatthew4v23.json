@@ -1,0 +1,267 @@
+{
+  "key": "short-healingmatthew4v23",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "REST IN",
+    "HIS HEALING"
+  ],
+  "poster": [
+    "MATTHEW 4",
+    "THE HEALING BALM",
+    "RESTORE",
+    "PEACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters",
+    "warm golden sanctuary light",
+    "white dove peace imagery",
+    "calm mountain lake morning",
+    "gentle flowing stream",
+    "soft sunlight through trees"
+  ],
+  "scenes": [
+    {
+      "a": "That medicine bottle rattles.",
+      "img": "short-healingmatthew4v23-scene-01.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "THE MEDICINE BOTTLE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Lord, you see the exhaustion.",
+      "img": "short-healingmatthew4v23-scene-02.jpg",
+      "kicker": "WEARY SOUL",
+      "sub": "HEAR THIS PRAYER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "And Jesus went about all Galilee, teaching in their synagogues, and preaching the gospel of the kingdom, and healing all manner of sickness and all manner of disease among the people.",
+      "img": "short-healingmatthew4v23-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "MATTHEW 4:23",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "And his fame went throughout all Syria: and they brought unto him all sick people that were taken with divers diseases and torments, and those which were possessed with devils, and those which were lunatick, and those that had the palsy; and he healed them.",
+      "img": "short-healingmatthew4v23-scene-04.jpg",
+      "kicker": "HEALING POWER",
+      "sub": "MATTHEW 4:24",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Bring our infirmities to your mercy today.",
+      "img": "short-healingmatthew4v23-scene-05.jpg",
+      "kicker": "MERCY",
+      "sub": "BRING EVERY BURDEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "That medicine bottle rattles again.",
+      "img": "short-healingmatthew4v23-scene-06.jpg",
+      "kicker": "REST",
+      "sub": "THAT MEDICINE BOTTLE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That medicine bottle rattles."
+    ],
+    [
+      3,
+      9,
+      "Lord, you see the exhaustion."
+    ],
+    [
+      9,
+      23,
+      "And Jesus went about all Galilee, teaching in their synagogues, and preaching the gospel of the kingdom, and healing all manner of sickness and all manner of disease among the people."
+    ],
+    [
+      23,
+      40,
+      "And his fame went throughout all Syria: and they brought unto him all sick people that were taken with divers diseases and torments, and those which were possessed with devils, and those which were lunatick, and those that had the palsy; and he healed them."
+    ],
+    [
+      40,
+      48,
+      "Bring our infirmities to your mercy today."
+    ],
+    [
+      48,
+      52,
+      "That medicine bottle rattles again."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT MEDICINE BOTTLE",
+        "RATTLES"
+      ],
+      [
+        "BOTTLE"
+      ],
+      "MATTHEW 4 : 23"
+    ],
+    [
+      3,
+      9,
+      [
+        "LORD YOU SEE",
+        "THE EXHAUSTION"
+      ],
+      [
+        "EXHAUSTION"
+      ],
+      "MATTHEW 4 : 23"
+    ],
+    [
+      9,
+      23,
+      [
+        "AND JESUS WENT",
+        "ABOUT ALL GALILEE",
+        "HEALING ALL MANNER",
+        "OF SICKNESS"
+      ],
+      [
+        "HEALING"
+      ],
+      "MATTHEW 4 : 23"
+    ],
+    [
+      23,
+      40,
+      [
+        "THEY BROUGHT UNTO HIM",
+        "ALL SICK PEOPLE",
+        "AND HE HEALED THEM"
+      ],
+      [
+        "HEALED"
+      ],
+      "MATTHEW 4 : 24"
+    ],
+    [
+      40,
+      48,
+      [
+        "BRING OUR INFIRMITIES",
+        "TO YOUR MERCY"
+      ],
+      [
+        "MERCY"
+      ],
+      "MATTHEW 4 : 23"
+    ],
+    [
+      48,
+      52,
+      [
+        "THAT MEDICINE BOTTLE",
+        "RATTLES AGAIN"
+      ],
+      [
+        "AGAIN"
+      ],
+      "MATTHEW 4 : 23"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That medicine bottle rattles.",
+      "kind": "phrase",
+      "words": [
+        "MEDICINE",
+        "BOTTLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, you see the exhaustion.",
+      "kind": "phrase",
+      "words": [
+        "SEE",
+        "EXHAUSTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And Jesus went about all Galilee, teaching in their synagogues, and preaching the gospel of the kingdom, and healing all manner of sickness and all manner of disease among the people.",
+      "kind": "phrase",
+      "words": [
+        "GALILEE",
+        "HEALING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And his fame went throughout all Syria: and they brought unto him all sick people that were taken with divers diseases and torments, and those which were possessed with devils, and those which were lunatick, and those that had the palsy; and he healed them.",
+      "kind": "phrase",
+      "words": [
+        "SYRIA",
+        "HEALED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Bring our infirmities to your mercy today.",
+      "kind": "phrase",
+      "words": [
+        "INFIRMITIES",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "That medicine bottle rattles again.",
+      "kind": "phrase",
+      "words": [
+        "RATTLES",
+        "AGAIN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 4:23-24"
+}
