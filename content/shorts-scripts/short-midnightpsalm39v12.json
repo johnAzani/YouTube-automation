@@ -1,0 +1,320 @@
+{
+  "key": "short-midnightpsalm39v12",
+  "channel": "prayer4",
+  "psalm": 39,
+  "title": [
+    "TEARS IN THE MIDNIGHT",
+    "GOD HEARS YOUR CRY"
+  ],
+  "poster": [
+    "WHEN TEARS FALL",
+    "IN SILENCE AT NIGHT",
+    "GOD HEARS YOUR CRY",
+    "PSALM 39:12"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "calm mountain lake midnight starry sky",
+    "midnight watchtower silhouette starry sky",
+    "lamp lit sanctuary candle night candle flame",
+    "ancient stone chapel window moonlight night",
+    "deep starry heavens midnight night sky silence",
+    "lamp lit prayer corner Bible open dark room candle",
+    "calm midnight sea horizon moonlight stars"
+  ],
+  "scenes": [
+    {
+      "a": "Your quiet tears tonight fall without a voice.",
+      "img": "short-midnightpsalm39v12-scene-01.jpg",
+      "kicker": "SILENT TEARS",
+      "sub": "FALLING IN THE MIDNIGHT HOUR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You feel like a passerby in your own life, carrying a grief no one around you sees.",
+      "img": "short-midnightpsalm39v12-scene-02.jpg",
+      "kicker": "CARRYING GRIEF",
+      "sub": "WALKING THROUGH THE DARK ALONE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear what David prayed in the silence of his dark hour:",
+      "img": "short-midnightpsalm39v12-scene-03.jpg",
+      "kicker": "A CRY AT NIGHT",
+      "sub": "TURNING TO THE ALMIGHTY",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Hear my prayer, O LORD, and give ear unto my cry; hold not thy peace at my tears: for I am a stranger with thee, and a sojourner, as all my fathers were.",
+      "img": "short-midnightpsalm39v12-scene-04.jpg",
+      "kicker": "PSALM 39:12",
+      "sub": "HOLD NOT THY PEACE AT MY TEARS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, look upon this weary heart sitting in the dark.",
+      "img": "short-midnightpsalm39v12-scene-05.jpg",
+      "kicker": "HEAR OUR CRY",
+      "sub": "LOOK UPON THIS WEARY HEART",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You know how small and temporary we feel in the midnight hours.",
+      "img": "short-midnightpsalm39v12-scene-06.jpg",
+      "kicker": "IN HIS PRESENCE",
+      "sub": "SAFE AT THE WATCHTOWER",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Be not silent to our weeping, but welcome us into your quiet presence tonight. Amen. Your quiet tears tonight fall without a voice.",
+      "img": "short-midnightpsalm39v12-scene-07.jpg",
+      "kicker": "UNSPOKEN TEARS",
+      "sub": "HEAR MY PRAYER O LORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your quiet tears tonight fall without a voice."
+    ],
+    [
+      3,
+      8,
+      "You feel like a passerby in your own life, carrying a grief no one around you sees."
+    ],
+    [
+      8,
+      12,
+      "Hear what David prayed in the silence of his dark hour:"
+    ],
+    [
+      12,
+      24,
+      "Hear my prayer, O LORD, and give ear unto my cry; hold not thy peace at my tears: for I am a stranger with thee, and a sojourner, as all my fathers were."
+    ],
+    [
+      24,
+      29,
+      "Lord, look upon this weary heart sitting in the dark."
+    ],
+    [
+      29,
+      34,
+      "You know how small and temporary we feel in the midnight hours."
+    ],
+    [
+      34,
+      42,
+      "Be not silent to our weeping, but welcome us into your quiet presence tonight. Amen. Your quiet tears tonight fall without a voice."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR QUIET TEARS",
+        "TONIGHT FALL",
+        "WITHOUT A VOICE"
+      ],
+      [
+        "QUIET",
+        "TEARS"
+      ],
+      "PSALM 39 : 12"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU FEEL LIKE A PASSERBY",
+        "IN YOUR OWN LIFE",
+        "CARRYING A GRIEF",
+        "NO ONE SEES"
+      ],
+      [
+        "PASSERBY",
+        "GRIEF"
+      ],
+      "PSALM 39 : 12"
+    ],
+    [
+      8,
+      12,
+      [
+        "HEAR WHAT DAVID PRAYED",
+        "IN THE SILENCE OF HIS",
+        "DARK HOUR"
+      ],
+      [
+        "SILENCE",
+        "DARK"
+      ],
+      "PSALM 39 : 12"
+    ],
+    [
+      12,
+      24,
+      [
+        "HEAR MY PRAYER O LORD",
+        "GIVE EAR UNTO MY CRY",
+        "HOLD NOT THY PEACE",
+        "AT MY TEARS"
+      ],
+      [
+        "PRAYER",
+        "TEARS"
+      ],
+      "PSALM 39 : 12"
+    ],
+    [
+      24,
+      29,
+      [
+        "LORD LOOK UPON THIS",
+        "WEARY HEART SITTING",
+        "IN THE DARK"
+      ],
+      [
+        "WEARY",
+        "HEART"
+      ],
+      "PSALM 39 : 12"
+    ],
+    [
+      29,
+      34,
+      [
+        "YOU KNOW HOW SMALL",
+        "AND TEMPORARY WE FEEL",
+        "IN THE MIDNIGHT HOURS"
+      ],
+      [
+        "MIDNIGHT",
+        "HOURS"
+      ],
+      "PSALM 39 : 12"
+    ],
+    [
+      34,
+      42,
+      [
+        "BE NOT SILENT TO OUR WEEPING",
+        "WELCOME US INTO YOUR",
+        "QUIET PRESENCE TONIGHT",
+        "AMEN"
+      ],
+      [
+        "SILENT",
+        "PRESENCE"
+      ],
+      "PSALM 39 : 12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your quiet tears tonight fall without a voice.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "TEARS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You feel like a passerby in your own life, carrying a grief no one around you sees.",
+      "kind": "phrase",
+      "words": [
+        "PASSERBY",
+        "GRIEF"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear what David prayed in the silence of his dark hour:",
+      "kind": "phrase",
+      "words": [
+        "SILENCE",
+        "DARK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear my prayer, O LORD, and give ear unto my cry; hold not thy peace at my tears: for I am a stranger with thee, and a sojourner, as all my fathers were.",
+      "kind": "phrase",
+      "words": [
+        "PRAYER",
+        "TEARS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, look upon this weary heart sitting in the dark.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You know how small and temporary we feel in the midnight hours.",
+      "kind": "phrase",
+      "words": [
+        "MIDNIGHT",
+        "HOURS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Be not silent to our weeping, but welcome us into your quiet presence tonight. Amen. Your quiet tears tonight fall without a voice.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 39:12"
+}
