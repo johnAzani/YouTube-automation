@@ -1,0 +1,325 @@
+{
+  "key": "short-job24v23",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "RESTLESS IN SAFETY",
+    "PRAYER FOR SLEEP"
+  ],
+  "poster": [
+    "YOUR QUIET ROOM",
+    "STILL FEELS UNSAFE",
+    "JOB 24:23 PRAYER",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "dim lit bedroom window warm night rain outside",
+    "calm dark lake under moonlight still water",
+    "misty candle light glowing softly in darkness",
+    "peaceful mountain pine forest at twilight night",
+    "gentle night sky with faint stars soft clouds",
+    "calm ocean horizon dark night soft waves",
+    "cozy candle reflection window night quiet room"
+  ],
+  "scenes": [
+    {
+      "a": "Your quiet room still feels unsafe tonight.",
+      "img": "short-job24v23-scene-01.jpg",
+      "kicker": "UNSAFE NIGHT",
+      "sub": "WHEN QUIET FEELS FRAGILE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You locked the doors, yet lingering worry stays awake in the shadow of this dark room.",
+      "img": "short-job24v23-scene-02.jpg",
+      "kicker": "STILL AWAKE",
+      "sub": "UNSPOKEN ANXIOUS THOUGHTS",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "God’s word speaks into this quiet, restless place:",
+      "img": "short-job24v23-scene-03.jpg",
+      "kicker": "HIS PROMISE",
+      "sub": "LIGHT IN THE STILLNESS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Though it be given him to be in safety, whereon he resteth; yet his eyes are upon their ways.",
+      "img": "short-job24v23-scene-04.jpg",
+      "kicker": "JOB 24:23",
+      "sub": "HIS EYES ARE UPON OUR WAYS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when our surroundings are secure but our spirits remain on guard, remind us that Your watchful eyes never leave our path.",
+      "img": "short-job24v23-scene-05.jpg",
+      "kicker": "DIVINE GUARD",
+      "sub": "HE NEVER SLUMBERS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Quiet every hidden fear beneath our breathing tonight, and grant true peace where human safety alone feels fragile.",
+      "img": "short-job24v23-scene-06.jpg",
+      "kicker": "GRANT US PEACE",
+      "sub": "REST FOR THE WEARY SOUL",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Rest here tonight, even when your quiet room feels unsafe.",
+      "img": "short-job24v23-scene-07.jpg",
+      "kicker": "REST TONIGHT",
+      "sub": "YOU ARE SAFE IN HIS CARE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your quiet room still feels unsafe tonight."
+    ],
+    [
+      3,
+      8,
+      "You locked the doors, yet lingering worry stays awake in the shadow of this dark room."
+    ],
+    [
+      8,
+      12,
+      "God’s word speaks into this quiet, restless place:"
+    ],
+    [
+      12,
+      20,
+      "Though it be given him to be in safety, whereon he resteth; yet his eyes are upon their ways."
+    ],
+    [
+      20,
+      29,
+      "Lord, when our surroundings are secure but our spirits remain on guard, remind us that Your watchful eyes never leave our path."
+    ],
+    [
+      29,
+      37,
+      "Quiet every hidden fear beneath our breathing tonight, and grant true peace where human safety alone feels fragile."
+    ],
+    [
+      37,
+      43,
+      "Amen. Rest here tonight, even when your quiet room feels unsafe."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR QUIET ROOM",
+        "STILL FEELS UNSAFE",
+        "TONIGHT"
+      ],
+      [
+        "UNSAFE"
+      ],
+      "JOB 24:23"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU LOCKED THE DOORS",
+        "YET LINGERING WORRY",
+        "STAYS AWAKE IN THE DARK"
+      ],
+      [
+        "WORRY"
+      ],
+      "JOB 24:23"
+    ],
+    [
+      8,
+      12,
+      [
+        "GOD’S WORD SPEAKS",
+        "INTO THIS QUIET",
+        "RESTLESS PLACE"
+      ],
+      [
+        "SPEAKS"
+      ],
+      "JOB 24:23"
+    ],
+    [
+      12,
+      20,
+      [
+        "THOUGH IT BE GIVEN HIM",
+        "TO BE IN SAFETY",
+        "WHEREON HE RESTETH",
+        "YET HIS EYES ARE",
+        "UPON THEIR WAYS"
+      ],
+      [
+        "SAFETY",
+        "EYES"
+      ],
+      "JOB 24:23"
+    ],
+    [
+      20,
+      29,
+      [
+        "LORD WHEN SURROUNDINGS ARE SECURE",
+        "BUT SPIRITS REMAIN ON GUARD",
+        "YOUR WATCHFUL EYES",
+        "NEVER LEAVE OUR PATH"
+      ],
+      [
+        "WATCHFUL"
+      ],
+      "JOB 24:23"
+    ],
+    [
+      29,
+      37,
+      [
+        "QUIET EVERY HIDDEN FEAR",
+        "BENEATH OUR BREATHING",
+        "AND GRANT TRUE PEACE"
+      ],
+      [
+        "PEACE"
+      ],
+      "JOB 24:23"
+    ],
+    [
+      37,
+      43,
+      [
+        "AMEN REST HERE TONIGHT",
+        "EVEN WHEN YOUR QUIET ROOM",
+        "FEELS UNSAFE"
+      ],
+      [
+        "REST"
+      ],
+      "JOB 24:23"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your quiet room still feels unsafe tonight.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "ROOM",
+        "UNSAFE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "You locked the doors, yet lingering worry stays awake in the shadow of this dark room.",
+      "kind": "phrase",
+      "words": [
+        "LINGERING",
+        "WORRY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "God’s word speaks into this quiet, restless place:",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "SPEAKS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Though it be given him to be in safety, whereon he resteth; yet his eyes are upon their ways.",
+      "kind": "phrase",
+      "words": [
+        "SAFETY",
+        "RESTETH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "yet his eyes are upon their ways.",
+      "kind": "phrase",
+      "words": [
+        "EYES",
+        "WAYS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when our surroundings are secure but our spirits remain on guard, remind us that Your watchful eyes never leave our path.",
+      "kind": "phrase",
+      "words": [
+        "WATCHFUL",
+        "EYES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Quiet every hidden fear beneath our breathing tonight, and grant true peace where human safety alone feels fragile.",
+      "kind": "phrase",
+      "words": [
+        "TRUE",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Rest here tonight, even when your quiet room feels unsafe.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Job 24:23"
+}

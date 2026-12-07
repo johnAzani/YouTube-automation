@@ -1,0 +1,352 @@
+{
+  "key": "short-genesis28v21",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "RETURN HOME IN PEACE",
+    "BEDTIME PRAYER"
+  ],
+  "poster": [
+    "GENESIS 28:21",
+    "GOD OF PEACE",
+    "NIGHTTIME PRAYER",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm dark room night lantern glowing",
+    "misty path forest at twilight peaceful",
+    "calm mountain lake glowing night sky",
+    "soft candlelight in quiet room night",
+    "quiet night sky with soft stars over water",
+    "peaceful calm stream night moonlight",
+    "gentle ocean waves at twilight darkness",
+    "calm night horizon peaceful landscape"
+  ],
+  "scenes": [
+    {
+      "a": "You wonder if peace will find you tonight.",
+      "img": "short-genesis28v21-scene-01.jpg",
+      "kicker": "WEARY HEART",
+      "sub": "A PRAYER FOR REST AT NIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "The long journey left your heart weary and uncertain.",
+      "img": "short-genesis28v21-scene-02.jpg",
+      "kicker": "GENESIS 28:21",
+      "sub": "RETURN IN PEACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the promise spoken long ago: So that I come again to my father's house in peace; then shall the LORD be my God:",
+      "img": "short-genesis28v21-scene-03.jpg",
+      "kicker": "GENESIS 28:21",
+      "sub": "HIS PROMISE OF PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, as night settles over this room, bring us safely through the dark.",
+      "img": "short-genesis28v21-scene-04.jpg",
+      "kicker": "GENESIS 28:21",
+      "sub": "BRING US HOME SAFELY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Guide our steps back into your gentle presence and quiet our restless mind.",
+      "img": "short-genesis28v21-scene-05.jpg",
+      "kicker": "GENESIS 28:21",
+      "sub": "QUIET RESTLESS MINDS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be our God in the stillness, carrying every heavy burden we cannot bear.",
+      "img": "short-genesis28v21-scene-06.jpg",
+      "kicker": "GENESIS 28:21",
+      "sub": "HE CARRIES THE BURDEN",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant us rest, so we wake knowing you are near.",
+      "img": "short-genesis28v21-scene-07.jpg",
+      "kicker": "GENESIS 28:21",
+      "sub": "REST IN HIS PROXIMITY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Sleep gently while you wonder if peace will find you tonight.",
+      "img": "short-genesis28v21-scene-08.jpg",
+      "kicker": "GENESIS 28:21",
+      "sub": "PEACE FINDS YOU TONIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You wonder if peace will find you tonight."
+    ],
+    [
+      3,
+      7,
+      "The long journey left your heart weary and uncertain."
+    ],
+    [
+      7,
+      13,
+      "Hear the promise spoken long ago: So that I come again to my father's house in peace; then shall the LORD be my God:"
+    ],
+    [
+      13,
+      19,
+      "Lord, as night settles over this room, bring us safely through the dark."
+    ],
+    [
+      19,
+      25,
+      "Guide our steps back into your gentle presence and quiet our restless mind."
+    ],
+    [
+      25,
+      31,
+      "Be our God in the stillness, carrying every heavy burden we cannot bear."
+    ],
+    [
+      31,
+      36,
+      "Grant us rest, so we wake knowing you are near."
+    ],
+    [
+      36,
+      42,
+      "Amen. Sleep gently while you wonder if peace will find you tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU WONDER IF PEACE",
+        "WILL FIND YOU TONIGHT"
+      ],
+      [
+        "PEACE",
+        "TONIGHT"
+      ],
+      "GENESIS 28 : 21"
+    ],
+    [
+      3,
+      7,
+      [
+        "THE LONG JOURNEY LEFT",
+        "YOUR HEART WEARY"
+      ],
+      [
+        "JOURNEY",
+        "WEARY"
+      ],
+      "GENESIS 28 : 21"
+    ],
+    [
+      7,
+      13,
+      [
+        "SO THAT I COME AGAIN TO MY",
+        "FATHER'S HOUSE IN PEACE",
+        "THEN SHALL THE LORD BE MY GOD"
+      ],
+      [
+        "HOUSE",
+        "PEACE",
+        "LORD"
+      ],
+      "GENESIS 28 : 21"
+    ],
+    [
+      13,
+      19,
+      [
+        "LORD AS NIGHT SETTLES",
+        "BRING US SAFELY THROUGH"
+      ],
+      [
+        "SAFELY",
+        "DARK"
+      ],
+      "GENESIS 28 : 21"
+    ],
+    [
+      19,
+      25,
+      [
+        "GUIDE OUR STEPS BACK",
+        "INTO YOUR GENTLE PRESENCE"
+      ],
+      [
+        "STEPS",
+        "PRESENCE"
+      ],
+      "GENESIS 28 : 21"
+    ],
+    [
+      25,
+      31,
+      [
+        "BE OUR GOD IN STILLNESS",
+        "CARRYING EVERY BURDEN"
+      ],
+      [
+        "GOD",
+        "BURDEN"
+      ],
+      "GENESIS 28 : 21"
+    ],
+    [
+      31,
+      36,
+      [
+        "GRANT US REST SO WE WAKE",
+        "KNOWING YOU ARE NEAR"
+      ],
+      [
+        "REST",
+        "NEAR"
+      ],
+      "GENESIS 28 : 21"
+    ],
+    [
+      36,
+      42,
+      [
+        "AMEN SLEEP GENTLY",
+        "WHILE YOU WONDER IF PEACE"
+      ],
+      [
+        "PEACE",
+        "TONIGHT"
+      ],
+      "GENESIS 28 : 21"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You wonder if peace will find you tonight.",
+      "kind": "phrase",
+      "words": [
+        "PEACE",
+        "TONIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The long journey left your heart weary and uncertain.",
+      "kind": "phrase",
+      "words": [
+        "JOURNEY",
+        "WEARY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the promise spoken long ago: So that I come again to my father's house in peace; then shall the LORD be my God:",
+      "kind": "phrase",
+      "words": [
+        "PEACE",
+        "LORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, as night settles over this room, bring us safely through the dark.",
+      "kind": "phrase",
+      "words": [
+        "SAFELY",
+        "DARK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Guide our steps back into your gentle presence and quiet our restless mind.",
+      "kind": "phrase",
+      "words": [
+        "PRESENCE",
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Be our God in the stillness, carrying every heavy burden we cannot bear.",
+      "kind": "phrase",
+      "words": [
+        "STILLNESS",
+        "BURDEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us rest, so we wake knowing you are near.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "NEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Sleep gently while you wonder if peace will find you tonight.",
+      "kind": "phrase",
+      "words": [
+        "SLEEP",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Genesis 28:21"
+}
