@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T10:18:34.512227+00:00",
-  "as_of": "2026-12-06",
+  "generated_at": "2026-12-07T04:16:23.999644+00:00",
+  "as_of": "2026-12-07",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 18,
+  "total_longform_videos": 19,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 151,
+    "receipt_video_ids": 156,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 18,
+    "longform_below_view_threshold": 19,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,15 +18,7 @@
   "themes": [
     {
       "theme": "peace_rest",
-      "videos": 10,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "protection",
-      "videos": 2,
+      "videos": 11,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,7 +26,15 @@
     },
     {
       "theme": "daily_guidance_wisdom",
-      "videos": 3,
+      "videos": 4,
+      "measured_videos": 0,
+      "avg_score": 0.0,
+      "avg_engagement": 0.0,
+      "top_scripture": ""
+    },
+    {
+      "theme": "protection",
+      "videos": 1,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -66,108 +66,113 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 25,
-    "total_shorts": 32,
+    "measured_shorts": 26,
+    "total_shorts": 31,
     "sufficient_data": true,
-    "avg_views": 101.0,
-    "median_views": 23,
-    "total_views": 2526,
+    "avg_views": 137.4,
+    "median_views": 127,
+    "total_views": 3572,
     "minimum_age_days": 2,
     "by_book": {
+      "1 thessalonians": {
+        "shorts": 1,
+        "avg_views": 280.0,
+        "ratio": 1.346
+      },
       "2 corinthians": {
         "shorts": 1,
         "avg_views": 127.0,
-        "ratio": 1.086
+        "ratio": 0.975
       },
       "2 peter": {
         "shorts": 1,
         "avg_views": 168.0,
-        "ratio": 1.221
+        "ratio": 1.074
+      },
+      "3 john": {
+        "shorts": 1,
+        "avg_views": 183.0,
+        "ratio": 1.111
+      },
+      "acts": {
+        "shorts": 1,
+        "avg_views": 109.0,
+        "ratio": 0.931
       },
       "deuteronomy": {
         "shorts": 2,
         "avg_views": 218.0,
-        "ratio": 1.579
+        "ratio": 1.293
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 207.0,
-        "ratio": 1.35
+        "ratio": 1.169
       },
       "ezekiel": {
         "shorts": 1,
         "avg_views": 87.0,
-        "ratio": 0.954
+        "ratio": 0.878
       },
       "isaiah": {
-        "shorts": 3,
-        "avg_views": 15.7,
-        "ratio": 0.493
-      },
-      "lamentations": {
-        "shorts": 1,
-        "avg_views": 5.0,
-        "ratio": 0.683
+        "shorts": 5,
+        "avg_views": 139.0,
+        "ratio": 1.008
       },
       "leviticus": {
         "shorts": 1,
-        "avg_views": 218.0,
-        "ratio": 1.386,
+        "avg_views": 217.0,
+        "ratio": 1.193,
         "avg_apv": 83.9,
         "loop_ratio": 1.073
       },
       "luke": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.673
+        "ratio": 0.672
       },
       "matthew": {
         "shorts": 1,
         "avg_views": 280.0,
-        "ratio": 1.59,
+        "ratio": 1.346,
         "avg_apv": 60.9,
         "loop_ratio": 0.962
       },
       "proverbs": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.673
+        "ratio": 0.672
       },
       "psalm": {
-        "shorts": 11,
-        "avg_views": 86.1,
-        "ratio": 0.875,
+        "shorts": 8,
+        "avg_views": 97.4,
+        "ratio": 0.767,
         "avg_apv": 65.1,
         "loop_ratio": 0.973
       }
     },
     "by_theme": {
-      "daily_guidance_wisdom": {
-        "shorts": 1,
-        "avg_views": 5.0,
-        "ratio": 0.683
-      },
       "midday_strength_endurance": {
-        "shorts": 2,
-        "avg_views": 14.0,
-        "ratio": 0.569
+        "shorts": 3,
+        "avg_views": 102.7,
+        "ratio": 0.848
       },
       "morning_mercy_renewal": {
-        "shorts": 3,
-        "avg_views": 54.0,
-        "ratio": 0.721
+        "shorts": 1,
+        "avg_views": 1.0,
+        "ratio": 0.669
       },
       "peace_rest": {
-        "shorts": 17,
-        "avg_views": 124.5,
-        "ratio": 1.208,
+        "shorts": 21,
+        "avg_views": 145.5,
+        "ratio": 1.054,
         "avg_apv": 68.6,
         "loop_ratio": 0.999
       },
       "trust_surrender": {
-        "shorts": 2,
-        "avg_views": 107.0,
-        "ratio": 1.029,
+        "shorts": 1,
+        "avg_views": 207.0,
+        "ratio": 1.169,
         "avg_apv": 69.1,
         "loop_ratio": 1.002
       }
@@ -176,7 +181,7 @@
     "avg_apv": 68.8,
     "looped_shorts": 0,
     "guidance": [
-      "Shorts: Deuteronomy runs 1.6x this channel's average Short (101 views over 25 Shorts); its passages are written first."
+      "Shorts: Deuteronomy runs 1.3x this channel's average Short (137 views over 26 Shorts); its passages are written first."
     ]
   },
   "guidance": [
