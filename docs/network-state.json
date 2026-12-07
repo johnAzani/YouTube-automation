@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:45:27Z",
+  "generated_at": "2026-12-07T21:00:29Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1363,
+    "published_total": 1364,
     "published_longform": 420,
-    "published_shorts": 943,
-    "public_total": 1361,
+    "published_shorts": 944,
+    "public_total": 1362,
     "queued_longform": 139,
-    "queued_shorts": 85,
+    "queued_shorts": 84,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 128,
+        "published_total": 129,
         "published_longform": 41,
-        "published_shorts": 87,
-        "thumbnail_pending": 128,
-        "public_total": 128,
+        "published_shorts": 88,
+        "thumbnail_pending": 129,
+        "public_total": 129,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0340",
-        "title": "The Faith of Those Who Came Before Us: 2 Timothy 1:5",
-        "format": "longform",
-        "youtube_video_id": "gDE7Hm7QGGs",
-        "watch_url": "https://youtu.be/gDE7Hm7QGGs",
+        "id": "SHORT-FAMILYNUMBERS27V8",
+        "title": "Pray This Numbers 27:8 Family Prayer Over Your Home | Prayer For Home #Shorts",
+        "format": "short",
+        "youtube_video_id": "ngMHSZZiqfM",
+        "watch_url": "https://www.youtube.com/shorts/ngMHSZZiqfM",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T17:36:27Z"
+        "published_at": "2026-12-07T20:59:01Z"
       },
       "next_queued_longform": {
         "id": "0341",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familynumbers27v8",
-        "scripture": "Numbers 27:8",
+        "short": "short-familyproverbs1v8",
+        "scripture": "Proverbs 1:8",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYNUMBERS27V8",
+      "slug": "short-familynumbers27v8-household-prayer",
+      "file": "short-familynumbers27v8-household-prayer.md",
+      "title": "Pray This Numbers 27:8 Family Prayer Over Your Home | Prayer For Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T20:59:01Z",
+      "youtube_video_id": "ngMHSZZiqfM",
+      "watch_url": "https://www.youtube.com/shorts/ngMHSZZiqfM",
+      "youtu_be_url": "https://youtu.be/ngMHSZZiqfM",
+      "shorts_url": "https://www.youtube.com/shorts/ngMHSZZiqfM",
+      "studio_url": "https://studio.youtube.com/video/ngMHSZZiqfM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ngMHSZZiqfM/hqdefault.jpg",
+      "thumb_text": "NUMBERS 27:8 \u00b7 A PORTION FOR",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 660
+    },
     {
       "id": "0734",
       "slug": "thanksgiving-worship-when-breath-remains-psalm-146-1-2",
@@ -35200,17 +35224,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familynumbers27v8",
-        "file": "0000-short-familynumbers27v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Numbers 27:8",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyproverbs1v8",
         "file": "0000-short-familyproverbs1v8.yml",
