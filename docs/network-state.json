@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:13:37Z",
+  "generated_at": "2026-12-07T17:17:24Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1351,
+    "published_total": 1352,
     "published_longform": 416,
-    "published_shorts": 935,
-    "public_total": 1349,
+    "published_shorts": 936,
+    "public_total": 1350,
     "queued_longform": 143,
-    "queued_shorts": 93,
+    "queued_shorts": 92,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 130,
+        "published_total": 131,
         "published_longform": 41,
-        "published_shorts": 89,
+        "published_shorts": 90,
         "thumbnail_pending": 0,
-        "public_total": 130,
+        "public_total": 131,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMATTHEW9V28",
-        "title": "Pray This Matthew 9:28-30 Healing Prayer for Peace & Strength | Eyes Opened #Shorts",
+        "id": "SHORT-HEALINGMATTHEW4V23",
+        "title": "Pray This Matthew 4:23-24 Healing Prayer for Peace & Strength | The Medicine Bottle #Shorts",
         "format": "short",
-        "youtube_video_id": "SHeDe_gWt1U",
-        "watch_url": "https://www.youtube.com/shorts/SHeDe_gWt1U",
+        "youtube_video_id": "ozzF5FXfya0",
+        "watch_url": "https://www.youtube.com/shorts/ozzF5FXfya0",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T11:26:13Z"
+        "published_at": "2026-12-07T17:15:51Z"
       },
       "next_queued_longform": {
         "id": "0441",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmatthew4v23",
-        "scripture": "Matthew 4:23-24",
+        "short": "short-healingproverbs3v8",
+        "scripture": "Proverbs 3:8",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGMATTHEW4V23",
+      "slug": "short-healingmatthew4v23-restoration-prayer",
+      "file": "short-healingmatthew4v23-restoration-prayer.md",
+      "title": "Pray This Matthew 4:23-24 Healing Prayer for Peace & Strength | The Medicine Bottle #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:15:51Z",
+      "youtube_video_id": "ozzF5FXfya0",
+      "watch_url": "https://www.youtube.com/shorts/ozzF5FXfya0",
+      "youtu_be_url": "https://youtu.be/ozzF5FXfya0",
+      "shorts_url": "https://www.youtube.com/shorts/ozzF5FXfya0",
+      "studio_url": "https://studio.youtube.com/video/ozzF5FXfya0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ozzF5FXfya0/hqdefault.jpg",
+      "thumb_text": "MATTHEW 4 \u00b7 THE HEALING BALM",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 634
+    },
     {
       "id": "SHORT-1KINGS2V6",
       "slug": "short-1kings2v6-pre-sleep-prayer",
@@ -35249,17 +35273,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmatthew4v23",
-        "file": "0000-short-healingmatthew4v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 4:23-24",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingproverbs3v8",
