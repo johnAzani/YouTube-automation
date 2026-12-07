@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:17:24Z",
+  "generated_at": "2026-12-07T17:25:25Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1352,
+    "published_total": 1353,
     "published_longform": 416,
-    "published_shorts": 936,
-    "public_total": 1350,
+    "published_shorts": 937,
+    "public_total": 1351,
     "queued_longform": 143,
-    "queued_shorts": 92,
+    "queued_shorts": 91,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 127,
+        "published_total": 128,
         "published_longform": 41,
-        "published_shorts": 86,
+        "published_shorts": 87,
         "thumbnail_pending": 0,
-        "public_total": 127,
+        "public_total": 128,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0540",
-        "title": "The God Who Sustains You in the Wilderness: Deuteronomy 2:7",
-        "format": "longform",
-        "youtube_video_id": "6pvkVjkteag",
-        "watch_url": "https://youtu.be/6pvkVjkteag",
+        "id": "SHORT-PROVISIONEZEKIEL34V26",
+        "title": "Pray This Ezekiel 34:26-27 Prayer for Open Doors & Provision | God's Daily Provision #Shorts",
+        "format": "short",
+        "youtube_video_id": "E4HrAUlFIKI",
+        "watch_url": "https://www.youtube.com/shorts/E4HrAUlFIKI",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T12:23:28Z"
+        "published_at": "2026-12-07T17:23:53Z"
       },
       "next_queued_longform": {
         "id": "0541",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionezekiel34v26",
-        "scripture": "Ezekiel 34:26-27",
+        "short": "short-provisiongenesis45v5",
+        "scripture": "Genesis 45:5-11",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONEZEKIEL34V26",
+      "slug": "short-provisionezekiel34v26-stewardship-prayer",
+      "file": "short-provisionezekiel34v26-stewardship-prayer.md",
+      "title": "Pray This Ezekiel 34:26-27 Prayer for Open Doors & Provision | God's Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T17:23:53Z",
+      "youtube_video_id": "E4HrAUlFIKI",
+      "watch_url": "https://www.youtube.com/shorts/E4HrAUlFIKI",
+      "youtu_be_url": "https://youtu.be/E4HrAUlFIKI",
+      "shorts_url": "https://www.youtube.com/shorts/E4HrAUlFIKI",
+      "studio_url": "https://studio.youtube.com/video/E4HrAUlFIKI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/E4HrAUlFIKI/hqdefault.jpg",
+      "thumb_text": "THE PROVISION TABLE \u00b7 DAILY PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 642
+    },
     {
       "id": "SHORT-HEALINGMATTHEW4V23",
       "slug": "short-healingmatthew4v23-restoration-prayer",
@@ -35658,17 +35682,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionezekiel34v26",
-        "file": "0000-short-provisionezekiel34v26.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezekiel 34:26-27",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisiongenesis45v5",
