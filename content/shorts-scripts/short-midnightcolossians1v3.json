@@ -1,0 +1,359 @@
+{
+  "key": "short-midnightcolossians1v3",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "PRAYING ALWAYS",
+    "FOR YOU TONIGHT"
+  ],
+  "poster": [
+    "MIDNIGHT WATCH",
+    "COLOSSIANS 1:3",
+    "ALWAYS PRAYING",
+    "FOR YOUR SOUL"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "calm mountain lake dark night starry sky",
+    "lit window in dark stone cottage midnight quiet",
+    "ancient open bible candle flame dark sanctuary",
+    "starry deep night sky over quiet valley",
+    "lamp light warm glow soft room dark night",
+    "peaceful dark forest twilight calm sky",
+    "quiet prayer sanctuary warm candlelight glow",
+    "distant watchtower silhouette dark starry horizon"
+  ],
+  "scenes": [
+    {
+      "a": "A quiet prayer carries your name tonight.",
+      "img": "short-midnightcolossians1v3-scene-01.jpg",
+      "kicker": "SILENT BURDEN",
+      "sub": "A PRAYER CARRIES YOUR NAME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "In this quiet midnight hour, when heavy burdens weigh upon your heart, remember that you are never forgotten by God.",
+      "img": "short-midnightcolossians1v3-scene-02.jpg",
+      "kicker": "NEVER FORGOTTEN",
+      "sub": "GOD SEES YOUR MIDNIGHT VIGIL",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "As written in Colossians 1:3,",
+      "img": "short-midnightcolossians1v3-scene-03.jpg",
+      "kicker": "HOLY WORD",
+      "sub": "COLOSSIANS 1:3",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "We give thanks to God and the Father of our Lord Jesus Christ, praying always for you,",
+      "img": "short-midnightcolossians1v3-scene-04.jpg",
+      "kicker": "GIVE THANKS",
+      "sub": "PRAYING ALWAYS FOR YOU",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Father, we give thanks tonight for every weary soul who is seeking Your peace in the darkness.",
+      "img": "short-midnightcolossians1v3-scene-05.jpg",
+      "kicker": "WEARY SOUL",
+      "sub": "SEEKING PEACE IN THE DARK",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Strengthen their heart, lift their quiet sorrow, and let Your steadfast love surround them completely.",
+      "img": "short-midnightcolossians1v3-scene-06.jpg",
+      "kicker": "STEADFAST LOVE",
+      "sub": "SURROUNDING YOU TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "May deep thanksgiving replace all anxiety as they rest in Your unfailing presence.",
+      "img": "short-midnightcolossians1v3-scene-07.jpg",
+      "kicker": "UNFAILING PEACE",
+      "sub": "REST IN HIS PRESENCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. A quiet prayer carries your name tonight.",
+      "img": "short-midnightcolossians1v3-scene-08.jpg",
+      "kicker": "MIDNIGHT WATCH",
+      "sub": "YOU ARE NEVER ALONE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A quiet prayer carries your name tonight."
+    ],
+    [
+      3,
+      9,
+      "In this quiet midnight hour, when heavy burdens weigh upon your heart, remember that you are never forgotten by God."
+    ],
+    [
+      9,
+      13,
+      "As written in Colossians 1:3,"
+    ],
+    [
+      13,
+      21,
+      "We give thanks to God and the Father of our Lord Jesus Christ, praying always for you,"
+    ],
+    [
+      21,
+      28,
+      "Father, we give thanks tonight for every weary soul who is seeking Your peace in the darkness."
+    ],
+    [
+      28,
+      35,
+      "Strengthen their heart, lift their quiet sorrow, and let Your steadfast love surround them completely."
+    ],
+    [
+      35,
+      41,
+      "May deep thanksgiving replace all anxiety as they rest in Your unfailing presence."
+    ],
+    [
+      41,
+      46,
+      "Amen. A quiet prayer carries your name tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A QUIET PRAYER",
+        "CARRIES YOUR NAME",
+        "TONIGHT"
+      ],
+      [
+        "CARRIES",
+        "YOUR",
+        "NAME"
+      ],
+      "COLOSSIANS 1 : 3"
+    ],
+    [
+      3,
+      9,
+      [
+        "IN THIS QUIET",
+        "MIDNIGHT HOUR",
+        "YOU ARE NEVER",
+        "FORGOTTEN BY GOD"
+      ],
+      [
+        "NEVER",
+        "FORGOTTEN"
+      ],
+      "COLOSSIANS 1 : 3"
+    ],
+    [
+      9,
+      13,
+      [
+        "AS WRITTEN IN",
+        "COLOSSIANS 1:3"
+      ],
+      [
+        "COLOSSIANS"
+      ],
+      "COLOSSIANS 1 : 3"
+    ],
+    [
+      13,
+      21,
+      [
+        "WE GIVE THANKS",
+        "TO GOD AND THE FATHER",
+        "PRAYING ALWAYS",
+        "FOR YOU"
+      ],
+      [
+        "PRAYING",
+        "ALWAYS"
+      ],
+      "COLOSSIANS 1 : 3"
+    ],
+    [
+      21,
+      28,
+      [
+        "FOR EVERY WEARY SOUL",
+        "SEEKING YOUR PEACE",
+        "IN THE DARKNESS"
+      ],
+      [
+        "YOUR",
+        "PEACE"
+      ],
+      "COLOSSIANS 1 : 3"
+    ],
+    [
+      28,
+      35,
+      [
+        "LET YOUR STEADFAST LOVE",
+        "SURROUND THEM",
+        "COMPLETELY"
+      ],
+      [
+        "STEADFAST",
+        "LOVE"
+      ],
+      "COLOSSIANS 1 : 3"
+    ],
+    [
+      35,
+      41,
+      [
+        "MAY DEEP THANKSGIVING",
+        "REPLACE ALL ANXIETY",
+        "IN HIS PRESENCE"
+      ],
+      [
+        "UNFAILING",
+        "PRESENCE"
+      ],
+      "COLOSSIANS 1 : 3"
+    ],
+    [
+      41,
+      46,
+      [
+        "AMEN",
+        "A QUIET PRAYER",
+        "CARRIES YOUR NAME",
+        "TONIGHT"
+      ],
+      [
+        "QUIET",
+        "PRAYER"
+      ],
+      "COLOSSIANS 1 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "A quiet prayer carries your name tonight.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "PRAYER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In this quiet midnight hour, when heavy burdens weigh upon your heart, remember that you are never forgotten by God.",
+      "kind": "phrase",
+      "words": [
+        "NEVER",
+        "FORGOTTEN"
+      ],
+      "hi": 1,
+      "slot": "L"
+    },
+    {
+      "a": "As written in Colossians 1:3,",
+      "kind": "phrase",
+      "words": [
+        "COLOSSIANS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We give thanks to God and the Father of our Lord Jesus Christ, praying always for you,",
+      "kind": "phrase",
+      "words": [
+        "PRAYING",
+        "ALWAYS"
+      ],
+      "hi": 0,
+      "slot": "R"
+    },
+    {
+      "a": "Father, we give thanks tonight for every weary soul who is seeking Your peace in the darkness.",
+      "kind": "phrase",
+      "words": [
+        "YOUR",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Strengthen their heart, lift their quiet sorrow, and let Your steadfast love surround them completely.",
+      "kind": "phrase",
+      "words": [
+        "STEADFAST",
+        "LOVE"
+      ],
+      "hi": 0,
+      "slot": "L"
+    },
+    {
+      "a": "May deep thanksgiving replace all anxiety as they rest in Your unfailing presence.",
+      "kind": "phrase",
+      "words": [
+        "UNFAILING",
+        "PRESENCE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. A quiet prayer carries your name tonight.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "PRAYER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Colossians 1:3"
+}
