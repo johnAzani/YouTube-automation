@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:20:43Z",
+  "generated_at": "2026-12-07T11:20:51Z",
   "monitor_generated_at": "2026-12-07T04:14:53.039256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1338,
+    "published_total": 1339,
     "published_longform": 414,
-    "published_shorts": 924,
-    "public_total": 1336,
+    "published_shorts": 925,
+    "public_total": 1337,
     "queued_longform": 145,
-    "queued_shorts": 85,
+    "queued_shorts": 84,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
+        "published_total": 157,
         "published_longform": 46,
-        "published_shorts": 110,
+        "published_shorts": 111,
         "thumbnail_pending": 1,
-        "public_total": 155,
+        "public_total": 156,
         "queued_longform": 21,
         "queued_other": 5,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0130",
-        "title": "Dwelling in Safety When You Feel Exposed: Deuteronomy 33:12",
-        "format": "longform",
-        "youtube_video_id": "SKozS6FnbH8",
-        "watch_url": "https://youtu.be/SKozS6FnbH8",
+        "id": "SHORT-1SAMUEL22V23",
+        "title": "Say This 1 Samuel 22:23 Prayer Before You Sleep | Finding Safeguard In God #Shorts",
+        "format": "short",
+        "youtube_video_id": "KmAvx7ek7qQ",
+        "watch_url": "https://www.youtube.com/shorts/KmAvx7ek7qQ",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T00:02:55Z"
+        "published_at": "2026-12-07T11:19:24Z"
       },
       "next_queued_longform": {
         "id": "0131",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-1samuel22v23",
-        "scripture": "1 Samuel 22:23",
+        "short": "short-genesis28v21",
+        "scripture": "Genesis 28:21",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-1SAMUEL22V23",
+      "slug": "short-1samuel22v23-pre-sleep-prayer",
+      "file": "short-1samuel22v23-pre-sleep-prayer.md",
+      "title": "Say This 1 Samuel 22:23 Prayer Before You Sleep | Finding Safeguard In God #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T11:19:24Z",
+      "youtube_video_id": "KmAvx7ek7qQ",
+      "watch_url": "https://www.youtube.com/shorts/KmAvx7ek7qQ",
+      "youtu_be_url": "https://youtu.be/KmAvx7ek7qQ",
+      "shorts_url": "https://www.youtube.com/shorts/KmAvx7ek7qQ",
+      "studio_url": "https://studio.youtube.com/video/KmAvx7ek7qQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/KmAvx7ek7qQ/hqdefault.jpg",
+      "thumb_text": "SAFEGUARD \u00b7 IN THE",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 632
+    },
     {
       "id": "SHORT-FAMILYJOB42V12",
       "slug": "short-familyjob42v12-household-prayer",
@@ -34678,17 +34702,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-1samuel22v23",
-        "file": "0000-short-1samuel22v23.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 22:23",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-familyjob5v25",
         "file": "0000-short-familyjob5v25.yml",
