@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:25:21Z",
+  "generated_at": "2026-12-07T01:25:41Z",
   "monitor_generated_at": "2026-12-07T00:25:01.386299+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1335,
+    "published_total": 1336,
     "published_longform": 414,
-    "published_shorts": 921,
-    "public_total": 1333,
+    "published_shorts": 922,
+    "public_total": 1334,
     "queued_longform": 145,
-    "queued_shorts": 69,
+    "queued_shorts": 68,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 139,
+        "published_total": 140,
         "published_longform": 47,
-        "published_shorts": 92,
+        "published_shorts": 93,
         "thumbnail_pending": 0,
-        "public_total": 139,
+        "public_total": 140,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYHEBREWS6V10",
-        "title": "Say This Hebrews 6:10 Prayer for Strength at Noon | The Labors No One Notices #Shorts",
+        "id": "SHORT-MIDDAYPROVERBS24V10",
+        "title": "Say This Proverbs 24:10 Prayer for Strength at Noon | When Resolve Fails At Noon #Shorts",
         "format": "short",
-        "youtube_video_id": "jq-EO1jg4uU",
-        "watch_url": "https://www.youtube.com/shorts/jq-EO1jg4uU",
-        "published_on": "2026-12-06",
-        "published_at": "2026-12-06T21:59:40Z"
+        "youtube_video_id": "gtM1tCxtOIc",
+        "watch_url": "https://www.youtube.com/shorts/gtM1tCxtOIc",
+        "published_on": "2026-12-07",
+        "published_at": "2026-12-07T01:24:04Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayproverbs24v10",
-        "scripture": "Proverbs 24:10",
+        "short": "short-middaypsalm68v28",
+        "scripture": "Psalm 68:28",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPROVERBS24V10",
+      "slug": "short-middayproverbs24v10-midday-prayer",
+      "file": "short-middayproverbs24v10-midday-prayer.md",
+      "title": "Say This Proverbs 24:10 Prayer for Strength at Noon | When Resolve Fails At Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T01:24:04Z",
+      "youtube_video_id": "gtM1tCxtOIc",
+      "watch_url": "https://www.youtube.com/shorts/gtM1tCxtOIc",
+      "youtu_be_url": "https://youtu.be/gtM1tCxtOIc",
+      "shorts_url": "https://www.youtube.com/shorts/gtM1tCxtOIc",
+      "studio_url": "https://studio.youtube.com/video/gtM1tCxtOIc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/gtM1tCxtOIc/hqdefault.jpg",
+      "thumb_text": "WHEN STRENGTH FAILS \u00b7 A NOON PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 648
+    },
     {
       "id": "SHORT-GARDENPSALM116V17",
       "slug": "short-gardenpsalm116v17-thanksgiving-prayer",
@@ -34864,17 +34888,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middayproverbs24v10",
-        "file": "0000-short-middayproverbs24v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 24:10",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaypsalm68v28",
