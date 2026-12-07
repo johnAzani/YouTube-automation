@@ -1,0 +1,314 @@
+{
+  "key": "short-gardenrevelation15v3",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "GREAT AND MARVELOUS",
+    "A PRAYER OF PRAISE"
+  ],
+  "poster": [
+    "YOUR MIND IS WEARY",
+    "FROM CONSTANT NOISE",
+    "REVELATION 15:3-4",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit forest glade soft mist golden hour morning light",
+    "misty mountain forest valley calm golden morning light",
+    "peaceful meadow with sunbeams shining through trees light mist",
+    "calm river flowing through sunlit green valley peaceful daylight",
+    "soft light over calm serene lake surrounded by mountains",
+    "golden sunbeams breaking through forest canopy peaceful wilderness",
+    "tranquil pine forest path in soft warm sunlight morning glow"
+  ],
+  "scenes": [
+    {
+      "a": "Your mind is weary from constant noise.",
+      "img": "short-gardenrevelation15v3-scene-01.jpg",
+      "kicker": "CONSTANT NOISE",
+      "sub": "WEARY THOUGHTS RESTING TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Turn your eyes toward the majesty of heaven, where saints and angels sing.",
+      "img": "short-gardenrevelation15v3-scene-02.jpg",
+      "kicker": "LOOK UPWARD",
+      "sub": "THE SONG OF THE HEAVENS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Scripture declares, Great and marvelous are thy works, Lord God Almighty; just and true are thy ways, thou King of saints.",
+      "img": "short-gardenrevelation15v3-scene-03.jpg",
+      "kicker": "REVELATION 15:3",
+      "sub": "GREAT AND MARVELOUS ARE THY WORKS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy.",
+      "img": "short-gardenrevelation15v3-scene-04.jpg",
+      "kicker": "REVELATION 15:4",
+      "sub": "THOU ONLY ART HOLY",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, we praise You today because Your wisdom far exceeds our temporary confusion.",
+      "img": "short-gardenrevelation15v3-scene-05.jpg",
+      "kicker": "EXCEEDING WISDOM",
+      "sub": "HIGHER THAN OUR CONFUSION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "We bring our quiet gratitude into Your holy presence and rest in Your perfect truth.",
+      "img": "short-gardenrevelation15v3-scene-06.jpg",
+      "kicker": "HOLY PRESENCE",
+      "sub": "QUIET GRATITUDE BEFORE HIM",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach us to worship You above every daily storm. Amen. When your mind is weary from constant noise.",
+      "img": "short-gardenrevelation15v3-scene-07.jpg",
+      "kicker": "ABOVE THE STORM",
+      "sub": "WORSHIP AND REST IN GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your mind is weary from constant noise."
+    ],
+    [
+      3,
+      7,
+      "Turn your eyes toward the majesty of heaven, where saints and angels sing."
+    ],
+    [
+      7,
+      14,
+      "Scripture declares, Great and marvelous are thy works, Lord God Almighty; just and true are thy ways, thou King of saints."
+    ],
+    [
+      14,
+      20,
+      "Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy."
+    ],
+    [
+      20,
+      26,
+      "Father, we praise You today because Your wisdom far exceeds our temporary confusion."
+    ],
+    [
+      26,
+      32,
+      "We bring our quiet gratitude into Your holy presence and rest in Your perfect truth."
+    ],
+    [
+      32,
+      38,
+      "Teach us to worship You above every daily storm. Amen. When your mind is weary from constant noise."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR MIND IS WEARY",
+        "FROM CONSTANT NOISE"
+      ],
+      [
+        "WEARY",
+        "NOISE"
+      ],
+      "REVELATION 15 : 3"
+    ],
+    [
+      3,
+      7,
+      [
+        "TURN YOUR EYES TOWARD",
+        "THE MAJESTY OF HEAVEN"
+      ],
+      [
+        "MAJESTY",
+        "HEAVEN"
+      ],
+      "REVELATION 15 : 3"
+    ],
+    [
+      7,
+      14,
+      [
+        "GREAT AND MARVELOUS",
+        "ARE THY WORKS",
+        "LORD GOD ALMIGHTY"
+      ],
+      [
+        "GREAT",
+        "MARVELOUS",
+        "ALMIGHTY"
+      ],
+      "REVELATION 15 : 3"
+    ],
+    [
+      14,
+      20,
+      [
+        "WHO SHALL NOT FEAR THEE",
+        "GLORIFY THY NAME",
+        "FOR THOU ONLY ART HOLY"
+      ],
+      [
+        "GLORIFY",
+        "HOLY"
+      ],
+      "REVELATION 15 : 4"
+    ],
+    [
+      20,
+      26,
+      [
+        "YOUR WISDOM FAR EXCEEDS",
+        "OUR TEMPORARY CONFUSION"
+      ],
+      [
+        "WISDOM",
+        "EXCEEDS"
+      ],
+      "REVELATION 15 : 3-4"
+    ],
+    [
+      26,
+      32,
+      [
+        "WE BRING OUR GRATITUDE",
+        "INTO YOUR HOLY PRESENCE"
+      ],
+      [
+        "GRATITUDE",
+        "PRESENCE"
+      ],
+      "REVELATION 15 : 3-4"
+    ],
+    [
+      32,
+      38,
+      [
+        "TEACH US TO WORSHIP",
+        "ABOVE EVERY DAILY STORM",
+        "AMEN"
+      ],
+      [
+        "WORSHIP",
+        "AMEN"
+      ],
+      "REVELATION 15 : 3-4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your mind is weary from constant noise.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "NOISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Turn your eyes toward the majesty of heaven, where saints and angels sing.",
+      "kind": "phrase",
+      "words": [
+        "MAJESTY",
+        "HEAVEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture declares, Great and marvelous are thy works, Lord God Almighty; just and true are thy ways, thou King of saints.",
+      "kind": "phrase",
+      "words": [
+        "GREAT",
+        "MARVELOUS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy.",
+      "kind": "phrase",
+      "words": [
+        "GLORIFY",
+        "HOLY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, we praise You today because Your wisdom far exceeds our temporary confusion.",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "EXCEEDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We bring our quiet gratitude into Your holy presence and rest in Your perfect truth.",
+      "kind": "phrase",
+      "words": [
+        "GRATITUDE",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Teach us to worship You above every daily storm. Amen. When your mind is weary from constant noise.",
+      "kind": "phrase",
+      "words": [
+        "WORSHIP",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Revelation 15:3-4"
+}

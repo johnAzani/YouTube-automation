@@ -1,0 +1,312 @@
+{
+  "key": "short-gardenpsalm118v28",
+  "channel": "prayer9",
+  "psalm": 118,
+  "title": [
+    "HE IS GOOD",
+    "HIS MERCY ENDURETH FOR EVER"
+  ],
+  "poster": [
+    "THOU ART MY GOD",
+    "AND I WILL PRAISE THEE",
+    "GIVE THANKS UNTO THE LORD",
+    "FOR HIS MERCY ENDURETH FOR EVER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest meadow at dawn sunlight soft golden light peaceful",
+    "calm lake reflection golden sunset peaceful water nature",
+    "sunbeams shining through green forest trees tranquil morning",
+    "golden sun setting over serene mountain valley landscape",
+    "peaceful river flowing gently through lush countryside soft light",
+    "soft glowing twilight over calm misty meadow quiet evening"
+  ],
+  "scenes": [
+    {
+      "a": "You carried a quiet burden into this hour.",
+      "img": "short-gardenpsalm118v28-scene-01.jpg",
+      "kicker": "QUIET BURDEN",
+      "sub": "HEAVY HEART IN THIS HOUR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "grace meets you right where you are.",
+      "img": "short-gardenpsalm118v28-scene-02.jpg",
+      "kicker": "GOD IS GOOD",
+      "sub": "HIS MERCY ENDURETH FOR EVER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Thou art my God, and I will praise thee:",
+      "img": "short-gardenpsalm118v28-scene-03.jpg",
+      "kicker": "PSALM 118:28",
+      "sub": "THOU ART MY GOD",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "O give thanks unto the LORD; for he is good:",
+      "img": "short-gardenpsalm118v28-scene-04.jpg",
+      "kicker": "PSALM 118:29",
+      "sub": "FOR HIS MERCY ENDURETH FOR EVER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "we still place our trust in Your constant goodness.",
+      "img": "short-gardenpsalm118v28-scene-05.jpg",
+      "kicker": "EVERLASTING ROCK",
+      "sub": "TRUST IN HIS CONSTANT GOODNESS",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Rest now, knowing God watches over every quiet burden.",
+      "img": "short-gardenpsalm118v28-scene-06.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "HIS FAITHFUL REFUGE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You carried a quiet burden into this hour."
+    ],
+    [
+      3,
+      8,
+      "Yet in the still room, grace meets you right where you are."
+    ],
+    [
+      8,
+      17,
+      "His word says, Thou art my God, and I will praise thee: thou art my God, I will exalt thee."
+    ],
+    [
+      17,
+      24,
+      "O give thanks unto the LORD; for he is good: for his mercy endureth for ever."
+    ],
+    [
+      24,
+      32,
+      "Lord, when our hearts grow weary, we still place our trust in Your constant goodness."
+    ],
+    [
+      32,
+      40,
+      "Your mercy does not fade with the day, nor does Your love fail when night falls."
+    ],
+    [
+      40,
+      44,
+      "We praise You for being our everlasting rock and faithful refuge."
+    ],
+    [
+      44,
+      48,
+      "Amen. Rest now, knowing God watches over every quiet burden."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU CARRIED A",
+        "QUIET BURDEN INTO",
+        "THIS HOUR."
+      ],
+      [
+        "BURDEN"
+      ],
+      "PSALM 118 : 28-29"
+    ],
+    [
+      3,
+      8,
+      [
+        "YET IN THE STILL ROOM,",
+        "GRACE MEETS YOU RIGHT",
+        "WHERE YOU ARE."
+      ],
+      [
+        "GRACE"
+      ],
+      "PSALM 118 : 28-29"
+    ],
+    [
+      8,
+      17,
+      [
+        "THOU ART MY GOD,",
+        "AND I WILL PRAISE THEE:",
+        "THOU ART MY GOD,",
+        "I WILL EXALT THEE."
+      ],
+      [
+        "MY GOD",
+        "PRAISE"
+      ],
+      "PSALM 118 : 28"
+    ],
+    [
+      17,
+      24,
+      [
+        "O GIVE THANKS",
+        "UNTO THE LORD;",
+        "FOR HE IS GOOD:",
+        "FOR HIS MERCY ENDURETH."
+      ],
+      [
+        "GIVE THANKS",
+        "GOOD"
+      ],
+      "PSALM 118 : 29"
+    ],
+    [
+      24,
+      32,
+      [
+        "LORD, WHEN OUR HEARTS",
+        "GROW WEARY, WE TRUST IN",
+        "YOUR CONSTANT GOODNESS."
+      ],
+      [
+        "TRUST",
+        "GOODNESS"
+      ],
+      "PSALM 118 : 28-29"
+    ],
+    [
+      32,
+      40,
+      [
+        "YOUR MERCY DOES NOT FADE,",
+        "NOR DOES YOUR LOVE FAIL",
+        "WHEN NIGHT FALLS."
+      ],
+      [
+        "MERCY",
+        "LOVE"
+      ],
+      "PSALM 118 : 28-29"
+    ],
+    [
+      40,
+      44,
+      [
+        "WE PRAISE YOU FOR BEING",
+        "OUR EVERLASTING ROCK AND",
+        "FAITHFUL REFUGE."
+      ],
+      [
+        "EVERLASTING ROCK"
+      ],
+      "PSALM 118 : 28-29"
+    ],
+    [
+      44,
+      48,
+      [
+        "AMEN. REST NOW, KNOWING",
+        "GOD WATCHES OVER EVERY",
+        "QUIET BURDEN."
+      ],
+      [
+        "REST NOW"
+      ],
+      "PSALM 118 : 28-29"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You carried a quiet burden into this hour.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "BURDEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "grace meets you right where you are.",
+      "kind": "phrase",
+      "words": [
+        "GRACE",
+        "MEETS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thou art my God, and I will praise thee:",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "THEE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "O give thanks unto the LORD; for he is good:",
+      "kind": "phrase",
+      "words": [
+        "GIVE",
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "we still place our trust in Your constant goodness.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "GOODNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Rest now, knowing God watches over every quiet burden.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "BURDEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 118:28-29"
+}
