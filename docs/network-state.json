@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:12:22Z",
+  "generated_at": "2026-12-07T21:13:38Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1369,
+    "published_total": 1370,
     "published_longform": 420,
-    "published_shorts": 949,
-    "public_total": 1367,
+    "published_shorts": 950,
+    "public_total": 1368,
     "queued_longform": 139,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 122,
+        "published_total": 123,
         "published_longform": 38,
-        "published_shorts": 84,
+        "published_shorts": 85,
         "thumbnail_pending": 0,
-        "public_total": 122,
+        "public_total": 123,
         "queued_longform": 13,
         "queued_other": 6,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1CHRONICLES18V6",
-        "title": "Pray This 1 Chronicles 18:6 Prayer for Divine Protection | The Unknown Path Ahead #Shorts",
+        "id": "SHORT-SHIELDDEUTERONOMY3V22",
+        "title": "Pray This Deuteronomy 3:22 Prayer for Divine Protection | The Fight Waiting Tomorrow #Shorts",
         "format": "short",
-        "youtube_video_id": "Y1oJuSt9XG8",
-        "watch_url": "https://www.youtube.com/shorts/Y1oJuSt9XG8",
+        "youtube_video_id": "VC7BfVlLi2Q",
+        "watch_url": "https://www.youtube.com/shorts/VC7BfVlLi2Q",
         "published_on": "2026-12-07",
-        "published_at": "2026-12-07T17:26:44Z"
+        "published_at": "2026-12-07T21:12:05Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shielddeuteronomy3v22",
-        "scripture": "Deuteronomy 3:22",
+        "short": "short-shieldezekiel3v9",
+        "scripture": "Ezekiel 3:9",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDDEUTERONOMY3V22",
+      "slug": "short-shielddeuteronomy3v22-protection-prayer",
+      "file": "short-shielddeuteronomy3v22-protection-prayer.md",
+      "title": "Pray This Deuteronomy 3:22 Prayer for Divine Protection | The Fight Waiting Tomorrow #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-07",
+      "published_at": "2026-12-07T21:12:05Z",
+      "youtube_video_id": "VC7BfVlLi2Q",
+      "watch_url": "https://www.youtube.com/shorts/VC7BfVlLi2Q",
+      "youtu_be_url": "https://youtu.be/VC7BfVlLi2Q",
+      "shorts_url": "https://www.youtube.com/shorts/VC7BfVlLi2Q",
+      "studio_url": "https://studio.youtube.com/video/VC7BfVlLi2Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VC7BfVlLi2Q/hqdefault.jpg",
+      "thumb_text": "THE LORD FIGHTS \u00b7 YOUR DAUNTING",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 642
+    },
     {
       "id": "SHORT-PROVISIONGENESIS45V5",
       "slug": "short-provisiongenesis45v5-stewardship-prayer",
@@ -36025,17 +36049,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shielddeuteronomy3v22",
-        "file": "0000-short-shielddeuteronomy3v22.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 3:22",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldezekiel3v9",
