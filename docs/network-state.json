@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:38:57Z",
+  "generated_at": "2026-12-08T15:40:24Z",
   "monitor_generated_at": "2026-12-08T11:53:36.778671+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1414,
+    "published_total": 1415,
     "published_longform": 428,
-    "published_shorts": 986,
-    "public_total": 1412,
+    "published_shorts": 987,
+    "public_total": 1413,
     "queued_longform": 131,
-    "queued_shorts": 86,
+    "queued_shorts": 85,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 126,
+        "published_total": 127,
         "published_longform": 39,
-        "published_shorts": 87,
+        "published_shorts": 88,
         "thumbnail_pending": 0,
-        "public_total": 126,
+        "public_total": 127,
         "queued_longform": 12,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1CHRONICLES16V35",
-        "title": "Pray This 1 Chronicles 16:35 Prayer for Divine Protection | This Very Hour #Shorts",
+        "id": "SHORT-SHIELDMATTHEW10V28",
+        "title": "Pray This Matthew 10:28-31 Prayer for Divine Protection | Your Life Is Kept Safe #Shorts",
         "format": "short",
-        "youtube_video_id": "Vm9fm4mNFMI",
-        "watch_url": "https://www.youtube.com/shorts/Vm9fm4mNFMI",
+        "youtube_video_id": "5dn7jAozpeY",
+        "watch_url": "https://www.youtube.com/shorts/5dn7jAozpeY",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T10:51:22Z"
+        "published_at": "2026-12-08T15:38:59Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldmatthew10v28",
-        "scripture": "Matthew 10:28-31",
+        "short": "short-shieldproverbs22v5",
+        "scripture": "Proverbs 22:5",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDMATTHEW10V28",
+      "slug": "short-shieldmatthew10v28-protection-prayer",
+      "file": "short-shieldmatthew10v28-protection-prayer.md",
+      "title": "Pray This Matthew 10:28-31 Prayer for Divine Protection | Your Life Is Kept Safe #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T15:38:59Z",
+      "youtube_video_id": "5dn7jAozpeY",
+      "watch_url": "https://www.youtube.com/shorts/5dn7jAozpeY",
+      "youtu_be_url": "https://youtu.be/5dn7jAozpeY",
+      "shorts_url": "https://www.youtube.com/shorts/5dn7jAozpeY",
+      "studio_url": "https://studio.youtube.com/video/5dn7jAozpeY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5dn7jAozpeY/hqdefault.jpg",
+      "thumb_text": "UNSHAKEN IN GOD \u00b7 MATTHEW 10:28-31",
+      "thumbnail_pending": false,
+      "duration_label": "57s",
+      "words": 638
+    },
     {
       "id": "SHORT-HEALINGPSALM30V8",
       "slug": "short-healingpsalm30v8-restoration-prayer",
@@ -37045,17 +37069,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldmatthew10v28",
-        "file": "0000-short-shieldmatthew10v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 10:28-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldproverbs22v5",
