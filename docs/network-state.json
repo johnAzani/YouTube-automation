@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:13:30Z",
+  "generated_at": "2026-12-08T22:15:43Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1427,
+    "published_total": 1428,
     "published_longform": 430,
-    "published_shorts": 997,
-    "public_total": 1425,
+    "published_shorts": 998,
+    "public_total": 1426,
     "queued_longform": 129,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 129,
+        "published_total": 130,
         "published_longform": 36,
-        "published_shorts": 93,
-        "thumbnail_pending": 129,
-        "public_total": 129,
+        "published_shorts": 94,
+        "thumbnail_pending": 130,
+        "public_total": 130,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENCOLOSSIANS2V6",
-        "title": "Pray This Colossians 2:6-7 Prayer of Thanksgiving | Abounding In Thanks #Shorts",
+        "id": "SHORT-GARDENEZRA3V10",
+        "title": "Pray This Ezra 3:10-11 Prayer of Thanksgiving | Looking At Small Beginnings Today #Shorts",
         "format": "short",
-        "youtube_video_id": "BJI8vYoBSv4",
-        "watch_url": "https://www.youtube.com/shorts/BJI8vYoBSv4",
+        "youtube_video_id": "RDo1u8WJCSA",
+        "watch_url": "https://www.youtube.com/shorts/RDo1u8WJCSA",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T15:45:45Z"
+        "published_at": "2026-12-08T22:14:28Z"
       },
       "next_queued_longform": {
         "id": "0736",
@@ -582,8 +582,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenezra3v10",
-        "scripture": "Ezra 3:10-11",
+        "short": "short-gardenjeremiah33v10",
+        "scripture": "Jeremiah 33:10-11",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENEZRA3V10",
+      "slug": "short-gardenezra3v10-thanksgiving-prayer",
+      "file": "short-gardenezra3v10-thanksgiving-prayer.md",
+      "title": "Pray This Ezra 3:10-11 Prayer of Thanksgiving | Looking At Small Beginnings Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:14:28Z",
+      "youtube_video_id": "RDo1u8WJCSA",
+      "watch_url": "https://www.youtube.com/shorts/RDo1u8WJCSA",
+      "youtu_be_url": "https://youtu.be/RDo1u8WJCSA",
+      "shorts_url": "https://www.youtube.com/shorts/RDo1u8WJCSA",
+      "studio_url": "https://studio.youtube.com/video/RDo1u8WJCSA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/RDo1u8WJCSA/hqdefault.jpg",
+      "thumb_text": "UNFINISHED \u00b7 BEGINNINGS",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 664
+    },
     {
       "id": "SHORT-SHIELDPROVERBS22V5",
       "slug": "short-shieldproverbs22v5-protection-prayer",
@@ -36671,17 +36695,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenezra3v10",
-        "file": "0000-short-gardenezra3v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezra 3:10-11",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenjeremiah33v10",
