@@ -2,7 +2,7 @@
 id: '0132'
 title: 'Light in the Dark When You Are Alone: Exodus 13:21 | The Secret Place'
 slug: light-in-the-dark-when-you-are-alone-exodus-13-21
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -71,6 +71,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-08"
+published_at: "2026-12-08T23:22:04Z"
+youtube_video_id: "vgtedtN7U-c"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1e6bd91e8c44a92d933b7f5d79de179753cbbcada54babde05f3b926366984c1", "sha256:5641d691e549dab5446973b25510990755cf5c4e2462e7e1a1ecca6621971a93", "sha256:5f9f6391855e0ec44502403cbb4777be70b2980516a6f6306c03b86ec59d76d3", "sha256:6a2f5abdd8f55eb6f7305927241b493a680ed1e2bba2be6fb712f49e985ee4e7", "sha256:ea9f0a6ffcc3fac96ccbd2827bab8540a20c584033f0bba91e6dda484b4e71cf", "sha256:fd12f3d318a16a47bbb2ddb3a14d232d6af4c0bfe29b0491c263b0007740c159", "url:063cbaa7e94ddc3f296b79015c4524f65e8ec88b3eb8d026114f2124efa69c65", "url:0bf12f886caa58687ceee9b632d6e32b73256009de67b6678415127b463eab8c", "url:22f5784d130cd138931fa89747290b2056fbcb6d569394fa51d68c1cb05e0633", "url:3868af342ddaf59fa3aceb890a5ba9674132fc1fed598dee47c17853c03b75ef", "url:7f0fa303ccfa681b94d76506ae2455a5003b8b28f4c97b0ed1a56b66378cd410", "url:a95262e17eb4d76e4ddb622afbda5165ef43b2f703686b43fcea8362b2bb68cd"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 719.33
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1baa751a5418e75d.mp4"
+thumbnail_backdrop_id: "url:22f5784d130cd138931fa89747290b2056fbcb6d569394fa51d68c1cb05e0633"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Shadows

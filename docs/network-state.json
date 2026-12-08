@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:47:53Z",
+  "generated_at": "2026-12-08T23:23:24Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1431,
-    "published_longform": 431,
-    "published_shorts": 1000,
-    "public_total": 1429,
-    "queued_longform": 128,
-    "queued_shorts": 72,
+    "published_total": 1433,
+    "published_longform": 432,
+    "published_shorts": 1001,
+    "public_total": 1431,
+    "queued_longform": 127,
+    "queued_shorts": 71,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,33 +33,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 164,
-        "published_longform": 47,
-        "published_shorts": 117,
+        "published_total": 166,
+        "published_longform": 48,
+        "published_shorts": 118,
         "thumbnail_pending": 1,
-        "public_total": 163,
-        "queued_longform": 20,
+        "public_total": 165,
+        "queued_longform": 19,
         "queued_other": 5,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GENESIS15V15",
-        "title": "Say This Genesis 15:15 Prayer Before You Sleep | Future In Peace #Shorts",
-        "format": "short",
-        "youtube_video_id": "dZ-xTHY8o2w",
-        "watch_url": "https://www.youtube.com/shorts/dZ-xTHY8o2w",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T15:23:56Z"
-      },
-      "next_queued_longform": {
         "id": "0132",
         "title": "Light in the Dark When You Are Alone: Exodus 13:21 | The Secret Place",
-        "words": 1642,
+        "format": "longform",
+        "youtube_video_id": "vgtedtN7U-c",
+        "watch_url": "https://youtu.be/vgtedtN7U-c",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T23:22:04Z"
+      },
+      "next_queued_longform": {
+        "id": "0133",
+        "title": "Prayer for a Weary Soul at Night: Jeremiah 31:25-26 | The Secret Place",
+        "words": 1242,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-malachi2v6",
-        "scripture": "Malachi 2:6",
+        "short": "short-psalm31v19",
+        "scripture": "Psalm 31:19",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0132",
+      "slug": "light-in-the-dark-when-you-are-alone-exodus-13-21",
+      "file": "0132-light-in-the-dark-when-you-are-alone-exodus-13-21.md",
+      "title": "Light in the Dark When You Are Alone: Exodus 13:21 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T23:22:04Z",
+      "youtube_video_id": "vgtedtN7U-c",
+      "watch_url": "https://youtu.be/vgtedtN7U-c",
+      "youtu_be_url": "https://youtu.be/vgtedtN7U-c",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vgtedtN7U-c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vgtedtN7U-c/hqdefault.jpg",
+      "thumb_text": "LIGHT IN DARKNESS",
+      "thumbnail_pending": false,
+      "duration_label": "11m 59s",
+      "words": 1642
+    },
+    {
       "id": "0442",
       "slug": "the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm",
       "file": "0442-the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm.md",
@@ -891,6 +915,30 @@
       "thumbnail_pending": false,
       "duration_label": "48s",
       "words": 652
+    },
+    {
+      "id": "SHORT-MALACHI2V6",
+      "slug": "short-malachi2v6-pre-sleep-prayer",
+      "file": "short-malachi2v6-pre-sleep-prayer.md",
+      "title": "Say This Malachi 2:6 Prayer Before You Sleep | Bedtime Prayer #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:02:48Z",
+      "youtube_video_id": "noREbWZE8Gs",
+      "watch_url": "https://www.youtube.com/shorts/noREbWZE8Gs",
+      "youtu_be_url": "https://youtu.be/noREbWZE8Gs",
+      "shorts_url": "https://www.youtube.com/shorts/noREbWZE8Gs",
+      "studio_url": "https://studio.youtube.com/video/noREbWZE8Gs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/noREbWZE8Gs/hqdefault.jpg",
+      "thumb_text": "MALACHI 2:6 \u00b7 HEAVY WORDS",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 623
     },
     {
       "id": "SHORT-FAMILYJEREMIAH49V11",
@@ -35037,19 +35085,6 @@
         "words": 780
       },
       {
-        "id": "0132",
-        "slug": "light-in-the-dark-when-you-are-alone-exodus-13-21",
-        "file": "0132-light-in-the-dark-when-you-are-alone-exodus-13-21.md",
-        "title": "Light in the Dark When You Are Alone: Exodus 13:21 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1642
-      },
-      {
         "id": "0133",
         "slug": "when-exhaustion-pulls-you-under-jeremiah-31-25-26",
         "file": "0133-when-exhaustion-pulls-you-under-jeremiah-31-25-26.md",
@@ -36941,17 +36976,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-malachi2v6",
-        "file": "0000-short-malachi2v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Malachi 2:6",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-middaypsalm18v1",
