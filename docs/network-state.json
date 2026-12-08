@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:34:46Z",
+  "generated_at": "2026-12-08T06:35:16Z",
   "monitor_generated_at": "2026-12-08T04:40:32.595377+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1388,
+    "published_total": 1389,
     "published_longform": 424,
-    "published_shorts": 964,
-    "public_total": 1386,
+    "published_shorts": 965,
+    "public_total": 1387,
     "queued_longform": 135,
-    "queued_shorts": 64,
+    "queued_shorts": 63,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 130,
+        "published_total": 131,
         "published_longform": 41,
-        "published_shorts": 89,
-        "thumbnail_pending": 130,
-        "public_total": 130,
+        "published_shorts": 90,
+        "thumbnail_pending": 131,
+        "public_total": 131,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-FAMILYPROVERBS1V8",
-        "title": "Pray This Proverbs 1:8 Family Prayer Over Your Home | The Weight Of Parenting Tonight #Shorts",
+        "id": "SHORT-FAMILYPROVERBS23V24",
+        "title": "Pray This Proverbs 23:24 Family Prayer Over Your Home | Heard In This Home #Shorts",
         "format": "short",
-        "youtube_video_id": "uCGGADF18lg",
-        "watch_url": "https://www.youtube.com/shorts/uCGGADF18lg",
+        "youtube_video_id": "x4_jNBiorqc",
+        "watch_url": "https://www.youtube.com/shorts/x4_jNBiorqc",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T01:01:13Z"
+        "published_at": "2026-12-08T06:33:51Z"
       },
       "next_queued_longform": {
         "id": "0341",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyproverbs23v24",
-        "scripture": "Proverbs 23:24",
+        "short": "short-familyproverbs23v25",
+        "scripture": "Proverbs 23:25",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYPROVERBS23V24",
+      "slug": "short-familyproverbs23v24-household-prayer",
+      "file": "short-familyproverbs23v24-household-prayer.md",
+      "title": "Pray This Proverbs 23:24 Family Prayer Over Your Home | Heard In This Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T06:33:51Z",
+      "youtube_video_id": "x4_jNBiorqc",
+      "watch_url": "https://www.youtube.com/shorts/x4_jNBiorqc",
+      "youtu_be_url": "https://youtu.be/x4_jNBiorqc",
+      "shorts_url": "https://www.youtube.com/shorts/x4_jNBiorqc",
+      "studio_url": "https://studio.youtube.com/video/x4_jNBiorqc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/x4_jNBiorqc/hqdefault.jpg",
+      "thumb_text": "YOUR QUIET PRAYERS \u00b7 FOR YOUR CHILD",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 661
+    },
     {
       "id": "SHORT-PSALM104V34",
       "slug": "short-psalm104v34-pre-sleep-prayer",
@@ -35753,17 +35777,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyproverbs23v24",
-        "file": "0000-short-familyproverbs23v24.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 23:24",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyproverbs23v25",
         "file": "0000-short-familyproverbs23v25.yml",
