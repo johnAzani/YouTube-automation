@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:02:54Z",
+  "generated_at": "2026-12-08T01:08:41Z",
   "monitor_generated_at": "2026-12-08T00:52:51.089569+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1382,
+    "published_total": 1383,
     "published_longform": 424,
-    "published_shorts": 958,
-    "public_total": 1380,
+    "published_shorts": 959,
+    "public_total": 1381,
     "queued_longform": 135,
-    "queued_shorts": 70,
+    "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 129,
+        "published_total": 130,
         "published_longform": 41,
-        "published_shorts": 88,
+        "published_shorts": 89,
         "thumbnail_pending": 0,
-        "public_total": 129,
+        "public_total": 130,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONGENESIS45V5",
-        "title": "Pray This Genesis 45:5-11 Prayer for Open Doors & Provision | That Past Mistake Still #Shorts",
+        "id": "SHORT-PROVISIONJEREMIAH31V14",
+        "title": "Pray This Jeremiah 31:14 Prayer for Open Doors & Provision | I Will Satiate #Shorts",
         "format": "short",
-        "youtube_video_id": "wms-E2ygAiE",
-        "watch_url": "https://www.youtube.com/shorts/wms-E2ygAiE",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T21:11:01Z"
+        "youtube_video_id": "4vJFIxRA4c8",
+        "watch_url": "https://www.youtube.com/shorts/4vJFIxRA4c8",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T01:07:12Z"
       },
       "next_queued_longform": {
         "id": "0541",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionjeremiah31v14",
-        "scripture": "Jeremiah 31:14",
+        "short": "short-provisionjohn6v35",
+        "scripture": "John 6:35",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONJEREMIAH31V14",
+      "slug": "short-provisionjeremiah31v14-stewardship-prayer",
+      "file": "short-provisionjeremiah31v14-stewardship-prayer.md",
+      "title": "Pray This Jeremiah 31:14 Prayer for Open Doors & Provision | I Will Satiate #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T01:07:12Z",
+      "youtube_video_id": "4vJFIxRA4c8",
+      "watch_url": "https://www.youtube.com/shorts/4vJFIxRA4c8",
+      "youtu_be_url": "https://youtu.be/4vJFIxRA4c8",
+      "shorts_url": "https://www.youtube.com/shorts/4vJFIxRA4c8",
+      "studio_url": "https://studio.youtube.com/video/4vJFIxRA4c8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4vJFIxRA4c8/hqdefault.jpg",
+      "thumb_text": "WHEN RESERVES \u00b7 RUN LOW",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 654
+    },
     {
       "id": "SHORT-FAMILYPROVERBS1V8",
       "slug": "short-familyproverbs1v8-household-prayer",
@@ -36076,17 +36100,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionjeremiah31v14",
-        "file": "0000-short-provisionjeremiah31v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 31:14",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionjohn6v35",
