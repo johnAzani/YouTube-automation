@@ -30,6 +30,13 @@
       "workflow": "community.yml"
     },
     {
+      "late_minutes": 193,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-08T18:27:31+00:00",
+      "slot": "2026-12-08T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 178,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-08T06:35:03+00:00",
@@ -51,8 +58,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-08T18:27:24.376294+00:00",
-  "last_run_at": "2026-12-08T18:25:31+00:00",
+  "generated_at": "2026-12-08T18:29:58.659878+00:00",
+  "last_run_at": "2026-12-08T18:28:59+00:00",
   "on_time": [
     {
       "late_minutes": 111,
@@ -104,6 +111,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
