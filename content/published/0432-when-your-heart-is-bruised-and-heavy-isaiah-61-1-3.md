@@ -1,6 +1,6 @@
 ---
 id: '0432'
-title: "Carrying Grief Through the Long Day: Isaiah 61:1-3 | The Healing Balm"
+title: "Comfort For A Heavy Heart: Isaiah 61:1-3 | The Healing Balm"
 slug: when-your-heart-is-bruised-and-heavy-isaiah-61-1-3
 status: published
 channel: prayer6
@@ -79,13 +79,16 @@ originality:
 published_on: "2026-12-01"
 published_at: "2026-12-01T05:58:30Z"
 youtube_video_id: "RfvnSkCfiFg"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 633.99
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+title_before: "Carrying Grief Through the Long Day: Isaiah 61:1-3 | The Healing Balm"
+retitled_at: "2026-12-08"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
