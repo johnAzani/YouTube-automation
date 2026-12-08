@@ -49,17 +49,10 @@
       "ran_at": "2026-12-08T07:43:57+00:00",
       "slot": "2026-12-08T05:07:00+00:00",
       "workflow": "thumbnail-campaign.yml"
-    },
-    {
-      "late_minutes": 149,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-08T11:52:10+00:00",
-      "slot": "2026-12-08T09:23:00+00:00",
-      "workflow": "monitor.yml"
     }
   ],
-  "generated_at": "2026-12-08T11:53:02.515516+00:00",
-  "last_run_at": "2026-12-08T11:52:10+00:00",
+  "generated_at": "2026-12-08T13:20:06.630351+00:00",
+  "last_run_at": "2026-12-08T13:19:08+00:00",
   "on_time": [
     {
       "late_minutes": 111,
@@ -90,10 +83,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 89,
+      "late_minutes": 32,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-08T11:16:48+00:00",
-      "slot": "2026-12-08T09:47:00+00:00",
+      "ran_at": "2026-12-08T13:19:08+00:00",
+      "slot": "2026-12-08T12:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
