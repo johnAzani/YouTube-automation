@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:04:50Z",
+  "generated_at": "2026-12-08T22:06:10Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1424,
+    "published_total": 1425,
     "published_longform": 430,
-    "published_shorts": 994,
-    "public_total": 1422,
+    "published_shorts": 995,
+    "public_total": 1423,
     "queued_longform": 129,
-    "queued_shorts": 78,
+    "queued_shorts": 77,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 175,
+        "published_total": 176,
         "published_longform": 53,
-        "published_shorts": 122,
+        "published_shorts": 123,
         "thumbnail_pending": 0,
-        "public_total": 174,
+        "public_total": 175,
         "queued_longform": 26,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MORNING1CHRONICLES23V30",
-        "title": "Say This 1 Chronicles 23:30 Prayer for Fresh Start at Sunrise | Your Feet Touch The Gr #Shorts",
+        "id": "SHORT-MORNINGAMOS5V8",
+        "title": "Say This Amos 5:8 Prayer for Fresh Start at Sunrise | Thoughts At Dawn #Shorts",
         "format": "short",
-        "youtube_video_id": "D4ojp5tNsVU",
-        "watch_url": "https://www.youtube.com/shorts/D4ojp5tNsVU",
+        "youtube_video_id": "od3AtiTdfWw",
+        "watch_url": "https://www.youtube.com/shorts/od3AtiTdfWw",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T15:26:02Z"
+        "published_at": "2026-12-08T22:04:27Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningamos5v8",
-        "scripture": "Amos 5:8",
+        "short": "short-morninghosea6v4",
+        "scripture": "Hosea 6:4",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGAMOS5V8",
+      "slug": "short-morningamos5v8-sunrise-prayer",
+      "file": "short-morningamos5v8-sunrise-prayer.md",
+      "title": "Say This Amos 5:8 Prayer for Fresh Start at Sunrise | Thoughts At Dawn #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:04:27Z",
+      "youtube_video_id": "od3AtiTdfWw",
+      "watch_url": "https://www.youtube.com/shorts/od3AtiTdfWw",
+      "youtu_be_url": "https://youtu.be/od3AtiTdfWw",
+      "shorts_url": "https://www.youtube.com/shorts/od3AtiTdfWw",
+      "studio_url": "https://studio.youtube.com/video/od3AtiTdfWw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/od3AtiTdfWw/hqdefault.jpg",
+      "thumb_text": "THE SHADOW TURNS \u00b7 LIGHT OF MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 663
+    },
     {
       "id": "SHORT-MIDNIGHTEZRA10V4",
       "slug": "short-midnightezra10v4-midnight-prayer",
@@ -36995,17 +37019,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningamos5v8",
-        "file": "0000-short-morningamos5v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Amos 5:8",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morninghosea6v4",
