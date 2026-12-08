@@ -30,13 +30,6 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 193,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-08T18:27:31+00:00",
-      "slot": "2026-12-08T15:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 178,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-08T06:35:03+00:00",
@@ -51,9 +44,16 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-08T18:52:04.877058+00:00",
-  "last_run_at": "2026-12-08T18:50:54+00:00",
+  "generated_at": "2026-12-08T19:36:33.796951+00:00",
+  "last_run_at": "2026-12-08T19:35:39+00:00",
   "on_time": [
+    {
+      "late_minutes": 14,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-08T19:28:18+00:00",
+      "slot": "2026-12-08T19:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 111,
       "name": "Growth autopilot",
@@ -83,13 +83,6 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 37,
-      "name": "Produce video",
-      "ran_at": "2026-12-08T14:51:16+00:00",
-      "slot": "2026-12-08T14:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
       "late_minutes": 116,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-08T07:43:59+00:00",
@@ -111,6 +104,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
