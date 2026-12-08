@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:42:45Z",
+  "generated_at": "2026-12-08T10:43:21Z",
   "monitor_generated_at": "2026-12-08T07:43:55.757994+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1401,
+    "published_total": 1402,
     "published_longform": 426,
-    "published_shorts": 975,
-    "public_total": 1399,
+    "published_shorts": 976,
+    "public_total": 1400,
     "queued_longform": 133,
-    "queued_shorts": 78,
+    "queued_shorts": 77,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 173,
+        "published_total": 174,
         "published_longform": 53,
-        "published_shorts": 120,
+        "published_shorts": 121,
         "thumbnail_pending": 0,
-        "public_total": 172,
+        "public_total": 173,
         "queued_longform": 26,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "0914",
-        "title": "Asking God to Bless Your Day: 1 Chronicles 4:10 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "VGcJ3nfcyhc",
-        "watch_url": "https://youtu.be/VGcJ3nfcyhc",
+        "id": "SHORT-MORNINGGENESIS1V31",
+        "title": "Say This Genesis 1:31 Prayer for Fresh Start at Sunrise | Carried Into The First Light #Shorts",
+        "format": "short",
+        "youtube_video_id": "C2FxrJEKw-Y",
+        "watch_url": "https://www.youtube.com/shorts/C2FxrJEKw-Y",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T07:21:24Z"
+        "published_at": "2026-12-08T10:41:44Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morninggenesis1v31",
-        "scripture": "Genesis 1:31",
+        "short": "short-morninghosea6v4",
+        "scripture": "Hosea 6:4",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGGENESIS1V31",
+      "slug": "short-morninggenesis1v31-sunrise-prayer",
+      "file": "short-morninggenesis1v31-sunrise-prayer.md",
+      "title": "Say This Genesis 1:31 Prayer for Fresh Start at Sunrise | Carried Into The First Light #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T10:41:44Z",
+      "youtube_video_id": "C2FxrJEKw-Y",
+      "watch_url": "https://www.youtube.com/shorts/C2FxrJEKw-Y",
+      "youtu_be_url": "https://youtu.be/C2FxrJEKw-Y",
+      "shorts_url": "https://www.youtube.com/shorts/C2FxrJEKw-Y",
+      "studio_url": "https://studio.youtube.com/video/C2FxrJEKw-Y/edit",
+      "thumb_url": "https://i.ytimg.com/vi/C2FxrJEKw-Y/hqdefault.jpg",
+      "thumb_text": "GENESIS 1:31 \u00b7 A MORNING PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 663
+    },
     {
       "id": "SHORT-MIDNIGHTPSALM136V9",
       "slug": "short-midnightpsalm136v9-midnight-prayer",
@@ -36478,17 +36502,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morninggenesis1v31",
-        "file": "0000-short-morninggenesis1v31.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 1:31",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morninghosea6v4",
