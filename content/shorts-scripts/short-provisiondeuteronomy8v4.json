@@ -1,0 +1,362 @@
+{
+  "key": "short-provisiondeuteronomy8v4",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "WHEN THE JOURNEY",
+    "OUTLASTS YOUR STRENGTH"
+  ],
+  "poster": [
+    "THY RAIMENT",
+    "WAXED NOT OLD",
+    "NEITHER DID THY",
+    "FOOT SWELL"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit mountain pass canyon trail morning",
+    "rocky wilderness path gold sunlight mist",
+    "ancient stone path desert sunrise mountain",
+    "sunlit valley river calm morning stone",
+    "golden light quiet forest path mountains",
+    "peaceful stream mountain meadow sunlight",
+    "sunlit mountain ridge morning valley vista",
+    "calm golden sunset over mountain valley"
+  ],
+  "scenes": [
+    {
+      "a": "Your strength feels thin on this long road.",
+      "img": "short-provisiondeuteronomy8v4-scene-01.jpg",
+      "kicker": "THIS LONG ROAD",
+      "sub": "WHEN YOUR STRENGTH FEELS THIN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You look down at what remains and wonder how it will last.",
+      "img": "short-provisiondeuteronomy8v4-scene-02.jpg",
+      "kicker": "WHAT REMAINS",
+      "sub": "WONDERING HOW IT WILL LAST",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear what the Lord spoke to His people in the wilderness: Thy raiment waxed not old upon thee, neither did thy foot swell, these forty years.",
+      "img": "short-provisiondeuteronomy8v4-scene-03.jpg",
+      "kicker": "DEUTERONOMY 8:4",
+      "sub": "GOD SUSTAINED THEM IN THE WAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, we bring our daily labor and quiet weariness into Your hands.",
+      "img": "short-provisiondeuteronomy8v4-scene-04.jpg",
+      "kicker": "DAILY LABOR",
+      "sub": "BRING YOUR WEARINESS TO GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You sustained them step by step when the path showed no end.",
+      "img": "short-provisiondeuteronomy8v4-scene-05.jpg",
+      "kicker": "STEP BY STEP",
+      "sub": "WHEN THE PATH SHOWED NO END",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Keep our feet from failing and supply what we need for tomorrow.",
+      "img": "short-provisiondeuteronomy8v4-scene-06.jpg",
+      "kicker": "DAILY PROVISION",
+      "sub": "GOD SUPPLIES FOR TOMORROW",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We trust Your faithful care over every decision and daily duty.",
+      "img": "short-provisiondeuteronomy8v4-scene-07.jpg",
+      "kicker": "FAITHFUL CARE",
+      "sub": "OVER EVERY DECISION AND DUTY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your strength feels thin on this long road.",
+      "img": "short-provisiondeuteronomy8v4-scene-08.jpg",
+      "kicker": "EVERLASTING GOD",
+      "sub": "YOUR STRENGTH FEELS THIN AGAIN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your strength feels thin on this long road."
+    ],
+    [
+      3,
+      7,
+      "You look down at what remains and wonder how it will last."
+    ],
+    [
+      7,
+      13,
+      "Hear what the Lord spoke to His people in the wilderness: Thy raiment waxed not old upon thee, neither did thy foot swell, these forty years."
+    ],
+    [
+      13,
+      18,
+      "Father, we bring our daily labor and quiet weariness into Your hands."
+    ],
+    [
+      18,
+      23,
+      "You sustained them step by step when the path showed no end."
+    ],
+    [
+      23,
+      28,
+      "Keep our feet from failing and supply what we need for tomorrow."
+    ],
+    [
+      28,
+      33,
+      "We trust Your faithful care over every decision and daily duty."
+    ],
+    [
+      33,
+      37,
+      "Amen. Your strength feels thin on this long road."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR STRENGTH",
+        "FEELS THIN ON",
+        "THIS LONG ROAD"
+      ],
+      [
+        "STRENGTH",
+        "LONG"
+      ],
+      "DEUTERONOMY 8 : 4"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU LOOK DOWN",
+        "AT WHAT REMAINS",
+        "AND WONDER HOW",
+        "IT WILL LAST"
+      ],
+      [
+        "WHAT",
+        "REMAINS"
+      ],
+      "DEUTERONOMY 8 : 4"
+    ],
+    [
+      7,
+      13,
+      [
+        "HEAR WHAT THE LORD SPOKE",
+        "THY RAIMENT WAXED NOT OLD",
+        "NEITHER DID THY FOOT SWELL",
+        "THESE FORTY YEARS"
+      ],
+      [
+        "RAIMENT",
+        "FOOT",
+        "FORTY"
+      ],
+      "DEUTERONOMY 8 : 4"
+    ],
+    [
+      13,
+      18,
+      [
+        "FATHER WE BRING",
+        "OUR DAILY LABOR AND",
+        "QUIET WEARINESS INTO",
+        "YOUR HANDS"
+      ],
+      [
+        "LABOR",
+        "HANDS"
+      ],
+      "DEUTERONOMY 8 : 4"
+    ],
+    [
+      18,
+      23,
+      [
+        "YOU SUSTAINED THEM",
+        "STEP BY STEP WHEN THE",
+        "PATH SHOWED NO END"
+      ],
+      [
+        "STEP",
+        "SUSTAINED"
+      ],
+      "DEUTERONOMY 8 : 4"
+    ],
+    [
+      23,
+      28,
+      [
+        "KEEP OUR FEET",
+        "FROM FAILING AND SUPPLY",
+        "WHAT WE NEED FOR TOMORROW"
+      ],
+      [
+        "FEET",
+        "SUPPLY"
+      ],
+      "DEUTERONOMY 8 : 4"
+    ],
+    [
+      28,
+      33,
+      [
+        "WE TRUST YOUR FAITHFUL CARE",
+        "OVER EVERY DECISION",
+        "AND DAILY DUTY"
+      ],
+      [
+        "TRUST",
+        "FAITHFUL"
+      ],
+      "DEUTERONOMY 8 : 4"
+    ],
+    [
+      33,
+      37,
+      [
+        "AMEN YOUR STRENGTH",
+        "FEELS THIN ON",
+        "THIS LONG ROAD"
+      ],
+      [
+        "AMEN",
+        "STRENGTH"
+      ],
+      "DEUTERONOMY 8 : 4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your strength feels thin on this long road.",
+      "kind": "phrase",
+      "words": [
+        "STRENGTH",
+        "ROAD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You look down at what remains and wonder how it will last.",
+      "kind": "phrase",
+      "words": [
+        "REMAINS",
+        "LAST"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear what the Lord spoke to His people in the wilderness: Thy raiment waxed not old upon thee, neither did thy foot swell, these forty years.",
+      "kind": "phrase",
+      "words": [
+        "RAIMENT",
+        "FORTY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Father, we bring our daily labor and quiet weariness into Your hands.",
+      "kind": "phrase",
+      "words": [
+        "LABOR",
+        "HANDS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You sustained them step by step when the path showed no end.",
+      "kind": "phrase",
+      "words": [
+        "SUSTAINED",
+        "STEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Keep our feet from failing and supply what we need for tomorrow.",
+      "kind": "phrase",
+      "words": [
+        "FEET",
+        "SUPPLY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "We trust Your faithful care over every decision and daily duty.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "CARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your strength feels thin on this long road.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 8:4"
+}

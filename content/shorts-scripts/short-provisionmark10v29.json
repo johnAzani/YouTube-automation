@@ -1,0 +1,217 @@
+{
+  "key": "short-provisionmark10v29",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "SACRIFICE AND",
+    "HUNDREDFOLD GAIN"
+  ],
+  "poster": [
+    "GOD'S PROVISION",
+    "IN YOUR",
+    "PRESENT",
+    "SACRIFICE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit golden wheat field",
+    "tranquil river at dawn",
+    "ancient stone table in morning light",
+    "mountain pass under soft clouds",
+    "open wooden door to meadow",
+    "peaceful forest path at sunrise"
+  ],
+  "scenes": [
+    {
+      "a": "That sacrifice you made is still here.",
+      "img": "short-provisionmark10v29-scene-01.jpg",
+      "kicker": "THE SACRIFICE",
+      "sub": "THAT SACRIFICE YOU MADE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It feels heavy in your weary hands.",
+      "img": "short-provisionmark10v29-scene-02.jpg",
+      "kicker": "WEARY HANDS",
+      "sub": "FEELING THE WEIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And Jesus answered and said, Verily I say unto you, There is no man that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my sake, and the gospel’s,",
+      "img": "short-provisionmark10v29-scene-03.jpg",
+      "kicker": "THE PROMISE",
+      "sub": "HEAR HIS WORD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "But he shall receive an hundredfold now in this time, houses, and brethren, and sisters, and mothers, and children, and lands, with persecutions; and in the world to come eternal life.",
+      "img": "short-provisionmark10v29-scene-04.jpg",
+      "kicker": "HUNDREDFOLD",
+      "sub": "HIS ABUNDANT GRACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "Lord, help me trust this exchange.",
+      "img": "short-provisionmark10v29-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "TRUSTING THE EXCHANGE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let my surrender yield your peace as I rest in that sacrifice you made.",
+      "img": "short-provisionmark10v29-scene-06.jpg",
+      "kicker": "AMEN",
+      "sub": "RESTING IN HIM",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sacrifice you made is still here."
+    ],
+    [
+      3,
+      7,
+      "It feels heavy in your weary hands."
+    ],
+    [
+      7,
+      16,
+      "And Jesus answered and said, Verily I say unto you, There is no man that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my sake, and the gospel’s,"
+    ],
+    [
+      16,
+      26,
+      "But he shall receive an hundredfold now in this time, houses, and brethren, and sisters, and mothers, and children, and lands, with persecutions; and in the world to come eternal life."
+    ],
+    [
+      26,
+      30,
+      "Lord, help me trust this exchange."
+    ],
+    [
+      30,
+      35,
+      "Let my surrender yield your peace as I rest in that sacrifice you made."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SACRIFICE",
+        "YOU MADE IS",
+        "STILL HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "MARK 10 : 29"
+    ],
+    [
+      3,
+      7,
+      [
+        "IT FEELS",
+        "HEAVY IN YOUR",
+        "WEARY HANDS"
+      ],
+      [
+        "HEAVY"
+      ],
+      "MARK 10 : 29"
+    ],
+    [
+      7,
+      16,
+      [
+        "VERILY I SAY",
+        "UNTO YOU"
+      ],
+      [
+        "VERILY"
+      ],
+      "MARK 10 : 29"
+    ],
+    [
+      16,
+      26,
+      [
+        "HE SHALL RECEIVE",
+        "AN HUNDREDFOLD"
+      ],
+      [
+        "HUNDREDFOLD"
+      ],
+      "MARK 10 : 30"
+    ],
+    [
+      26,
+      30,
+      [
+        "LORD HELP ME",
+        "TRUST THIS",
+        "EXCHANGE"
+      ],
+      [
+        "TRUST"
+      ],
+      "MARK 10 : 30"
+    ],
+    [
+      30,
+      35,
+      [
+        "LET MY SURRENDER",
+        "YIELD YOUR PEACE"
+      ],
+      [
+        "YIELD"
+      ],
+      "MARK 10 : 30"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sacrifice you made is still here.",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Mark 10:29-30"
+}
