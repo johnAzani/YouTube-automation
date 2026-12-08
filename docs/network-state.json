@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:09:23Z",
+  "generated_at": "2026-12-08T01:12:05Z",
   "monitor_generated_at": "2026-12-08T00:52:51.089569+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1384,
+    "published_total": 1385,
     "published_longform": 424,
-    "published_shorts": 960,
-    "public_total": 1382,
+    "published_shorts": 961,
+    "public_total": 1383,
     "queued_longform": 135,
-    "queued_shorts": 68,
+    "queued_shorts": 67,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -620,23 +620,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 121,
+        "published_total": 122,
         "published_longform": 33,
-        "published_shorts": 88,
+        "published_shorts": 89,
         "thumbnail_pending": 0,
-        "public_total": 121,
+        "public_total": 122,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDDEUTERONOMY1V30",
-        "title": "Pray This Deuteronomy 1:30-33 Prayer for God's Guidance | Trust His Faithful Hand #Shorts",
+        "id": "SHORT-GUIDEDNUMBERS9V15",
+        "title": "Pray This Numbers 9:15-23 Prayer for God's Guidance | That Quiet Decision On Your Mind #Shorts",
         "format": "short",
-        "youtube_video_id": "HwP_0FDb6iM",
-        "watch_url": "https://www.youtube.com/shorts/HwP_0FDb6iM",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T21:19:52Z"
+        "youtube_video_id": "7xgh0GTokrA",
+        "watch_url": "https://www.youtube.com/shorts/7xgh0GTokrA",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T01:10:26Z"
       },
       "next_queued_longform": {
         "id": "0833",
@@ -645,8 +645,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidednumbers9v15",
-        "scripture": "Numbers 9:15-23",
+        "short": "short-guidedproverbs21v2",
+        "scripture": "Proverbs 21:2",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDNUMBERS9V15",
+      "slug": "short-guidednumbers9v15-guidance-prayer",
+      "file": "short-guidednumbers9v15-guidance-prayer.md",
+      "title": "Pray This Numbers 9:15-23 Prayer for God's Guidance | That Quiet Decision On Your Mind #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T01:10:26Z",
+      "youtube_video_id": "7xgh0GTokrA",
+      "watch_url": "https://www.youtube.com/shorts/7xgh0GTokrA",
+      "youtu_be_url": "https://youtu.be/7xgh0GTokrA",
+      "shorts_url": "https://www.youtube.com/shorts/7xgh0GTokrA",
+      "studio_url": "https://studio.youtube.com/video/7xgh0GTokrA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7xgh0GTokrA/hqdefault.jpg",
+      "thumb_text": "NUMBERS 9:18 \u00b7 WAITING ON",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 643
+    },
     {
       "id": "SHORT-GARDENPSALM67V4",
       "slug": "short-gardenpsalm67v4-thanksgiving-prayer",
@@ -35761,17 +35785,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidednumbers9v15",
-        "file": "0000-short-guidednumbers9v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Numbers 9:15-23",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs21v2",
