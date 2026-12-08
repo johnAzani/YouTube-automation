@@ -1,0 +1,274 @@
+{
+  "key": "short-family1timothy5v4",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "PIETY AT HOME",
+    "HONORING OUR OWN"
+  ],
+  "poster": [
+    "PIETY AT HOME",
+    "LEARNING TO CARE",
+    "HONORING OUR OWN",
+    "THE FAMILY ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "softly lit dining table with open bible",
+    "vintage home interior with olive branches",
+    "warm morning sunlight hitting wooden floor",
+    "quiet garden path near a family home",
+    "close up of hands resting on bible pages",
+    "peaceful countryside view from a window"
+  ],
+  "scenes": [
+    {
+      "a": "That old burden",
+      "img": "short-family1timothy5v4-scene-01.jpg",
+      "kicker": "THAT OLD BURDEN",
+      "sub": "STILL WEIGHING ON YOUR HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But if any widow",
+      "img": "short-family1timothy5v4-scene-02.jpg",
+      "kicker": "THE WORD SPOKEN",
+      "sub": "SCRIPTURE FOR THE HOME",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We ask for",
+      "img": "short-family1timothy5v4-scene-03.jpg",
+      "kicker": "QUIET DEVOTION",
+      "sub": "PRAYING FOR PATIENCE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give us strength",
+      "img": "short-family1timothy5v4-scene-04.jpg",
+      "kicker": "STEADY HANDS",
+      "sub": "GUIDANCE IN OUR SERVICE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "That the care",
+      "img": "short-family1timothy5v4-scene-05.jpg",
+      "kicker": "DAILY LOVE",
+      "sub": "HONORING OUR KIN",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen",
+      "img": "short-family1timothy5v4-scene-06.jpg",
+      "kicker": "THAT OLD BURDEN",
+      "sub": "RELEASED INTO HIS HANDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That old burden is still here."
+    ],
+    [
+      3,
+      8,
+      "1 Timothy 5:4 says, But if any widow have children or nephews, let them learn first to show piety at home, and to requite their parents: for that is good and acceptable before God."
+    ],
+    [
+      8,
+      14,
+      "We ask for your grace to flow through these rooms, teaching us to honor those who raised us with true, steady love."
+    ],
+    [
+      14,
+      20,
+      "Give us strength to serve with patience when the days feel long and our own spirits grow weary of the work."
+    ],
+    [
+      20,
+      26,
+      "That the care we offer may be a sweet sacrifice, pleasing in your sight as we live out our faith today."
+    ],
+    [
+      26,
+      30,
+      "Amen. That old burden remains, but it is now held by you."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT OLD BURDEN",
+        "IS STILL HERE"
+      ],
+      [
+        "BURDEN",
+        "STILL HERE"
+      ],
+      "1 TIMOTHY 5:4"
+    ],
+    [
+      3,
+      8,
+      [
+        "BUT IF ANY WIDOW",
+        "HAVE CHILDREN OR NEPHEWS",
+        "SHOW PIETY AT HOME",
+        "REQUITE THEIR PARENTS",
+        "GOOD BEFORE GOD"
+      ],
+      [
+        "PIETY",
+        "HOME",
+        "GOOD"
+      ],
+      "1 TIMOTHY 5:4"
+    ],
+    [
+      8,
+      14,
+      [
+        "GRACE IN THESE ROOMS",
+        "HONOR THOSE WHO RAISED US",
+        "STEADY LOVE"
+      ],
+      [
+        "GRACE",
+        "HONOR",
+        "LOVE"
+      ],
+      "1 TIMOTHY 5:4"
+    ],
+    [
+      14,
+      20,
+      [
+        "STRENGTH TO SERVE",
+        "PATIENCE IN LONG DAYS",
+        "WEARY SPIRITS"
+      ],
+      [
+        "STRENGTH",
+        "PATIENCE",
+        "WEARY"
+      ],
+      "1 TIMOTHY 5:4"
+    ],
+    [
+      20,
+      26,
+      [
+        "CARE AS SACRIFICE",
+        "PLEASING IN YOUR SIGHT",
+        "LIVE OUT OUR FAITH"
+      ],
+      [
+        "SACRIFICE",
+        "PLEASING",
+        "FAITH"
+      ],
+      "1 TIMOTHY 5:4"
+    ],
+    [
+      26,
+      30,
+      [
+        "AMEN",
+        "BURDEN HELD BY YOU"
+      ],
+      [
+        "AMEN",
+        "HELD"
+      ],
+      "1 TIMOTHY 5:4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That old burden",
+      "kind": "phrase",
+      "words": [
+        "THAT OLD BURDEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "But if any widow",
+      "kind": "phrase",
+      "words": [
+        "BUT IF ANY WIDOW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We ask for",
+      "kind": "phrase",
+      "words": [
+        "WE ASK FOR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Give us strength",
+      "kind": "phrase",
+      "words": [
+        "GIVE US STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "That the care",
+      "kind": "phrase",
+      "words": [
+        "THAT THE CARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen",
+      "kind": "phrase",
+      "words": [
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Timothy 5:4"
+}
