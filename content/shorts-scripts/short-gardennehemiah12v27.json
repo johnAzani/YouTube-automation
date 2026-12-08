@@ -1,0 +1,221 @@
+{
+  "key": "short-gardennehemiah12v27",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "A SACRIFICE OF PRAISE",
+    "NEHEMIAH 12:27"
+  ],
+  "poster": [
+    "WALLS OF THE HEART",
+    "DEDICATION TO GOD",
+    "FINDING CALM",
+    "THE GARDEN PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit morning meadow dew",
+    "golden light on ancient stone",
+    "peaceful stream in forest light",
+    "mist rising over quiet valley",
+    "soft light filtering through trees",
+    "serene landscape at sunrise"
+  ],
+  "scenes": [
+    {
+      "a": "That stubborn wall of worry stands tall.",
+      "img": "short-gardennehemiah12v27-scene-01.jpg",
+      "kicker": "STUBBORN WALLS",
+      "sub": "FINDING CALM AMIDST THE WEIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, to keep the dedication with gladness, both with thanksgivings, and with singing, with cymbals, psalteries, and with harps.",
+      "img": "short-gardennehemiah12v27-scene-02.jpg",
+      "kicker": "THE DEDICATION",
+      "sub": "GOD HEARS EVERY NOTE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me dedicate this heavy heart to You just like the builders did.",
+      "img": "short-gardennehemiah12v27-scene-03.jpg",
+      "kicker": "HEART DEDICATION",
+      "sub": "OFFERING UP THE BURDEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Replace the noise of my doubt with Your melody of thanksgiving and perfect peace.",
+      "img": "short-gardennehemiah12v27-scene-04.jpg",
+      "kicker": "THANKSGIVING",
+      "sub": "PEACE IN THE QUIET",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "May my spirit find grace in Your presence, letting this day remain an offering.",
+      "img": "short-gardennehemiah12v27-scene-05.jpg",
+      "kicker": "GRACE FOUND",
+      "sub": "AN OFFERING OF PRAISE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, my stubborn wall of worry.",
+      "img": "short-gardennehemiah12v27-scene-06.jpg",
+      "kicker": "RENEWED SPIRIT",
+      "sub": "ENTERING HIS GATES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That stubborn wall of worry stands tall."
+    ],
+    [
+      3,
+      15,
+      "And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, to keep the dedication with gladness, both with thanksgivings, and with singing, with cymbals, psalteries, and with harps."
+    ],
+    [
+      15,
+      23,
+      "Lord, help me dedicate this heavy heart to You just like the builders did."
+    ],
+    [
+      23,
+      31,
+      "Replace the noise of my doubt with Your melody of thanksgiving and perfect peace."
+    ],
+    [
+      31,
+      39,
+      "May my spirit find grace in Your presence, letting this day remain an offering."
+    ],
+    [
+      39,
+      44,
+      "Amen, my stubborn wall of worry."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT STUBBORN WALL",
+        "OF WORRY STANDS",
+        "TALL"
+      ],
+      [
+        "STUBBORN",
+        "WALL"
+      ],
+      "NEHEMIAH 12:27"
+    ],
+    [
+      3,
+      15,
+      [
+        "GLADNESS",
+        "THANKSGIVINGS",
+        "SINGING",
+        "PSALTERIES"
+      ],
+      [
+        "GLADNESS"
+      ],
+      "NEHEMIAH 12:27"
+    ],
+    [
+      15,
+      23,
+      [
+        "DEDICATE",
+        "HEAVY HEART",
+        "LIKE THE BUILDERS"
+      ],
+      [
+        "DEDICATE"
+      ],
+      "NEHEMIAH 12:27"
+    ],
+    [
+      23,
+      31,
+      [
+        "REPLACE THE NOISE",
+        "MELODY OF THANKSGIVING",
+        "PERFECT PEACE"
+      ],
+      [
+        "THANKSGIVING"
+      ],
+      "NEHEMIAH 12:27"
+    ],
+    [
+      31,
+      39,
+      [
+        "SPIRIT FIND GRACE",
+        "REMAIN AN OFFERING"
+      ],
+      [
+        "GRACE"
+      ],
+      "NEHEMIAH 12:27"
+    ],
+    [
+      39,
+      44,
+      [
+        "AMEN",
+        "STUBBORN WALL",
+        "OF WORRY"
+      ],
+      [
+        "AMEN"
+      ],
+      "NEHEMIAH 12:27"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That stubborn wall of worry stands tall.",
+      "kind": "phrase",
+      "words": [
+        "STUBBORN",
+        "WALL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Nehemiah 12:27-43"
+}
