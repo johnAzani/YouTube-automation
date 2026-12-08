@@ -2,7 +2,7 @@
 id: '0642'
 title: "When Opposed on Every Side: 2 Chronicles 20:15 | The Covenant Shield"
 slug: the-battle-is-not-yours-2-chronicles-20-15
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "The Battle Is Not Yours: 2 Chronicles 20:15 | The Covenant Shield"
 queue_title_fixed_at: "2026-11-30"
+published_on: "2026-12-08"
+published_at: "2026-12-08T00:49:20Z"
+youtube_video_id: "qAL3pebPIfQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:7c967caa92f290f9a22e3a9ed681fe9f0c16a4cab4eaf9dca17493695a4ae1ec", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:f56ca0a3c117a3b06698f73f471e03958bacb40029fcc76077a97f9721470727", "sha256:fee3ed038a8948130ba1c3dd58572dc41c42403512263eace8de70d6f99fae61", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:2ae57b7727c5eea0be85d93550635612ad457c1b39aee4e1baf4bb5daefbd5c2", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:5053f7c61755f6302ff8a4d56838af9afccf0ef469775a0a5f9aab968db78a2b", "url:b5d6b280112dd955c4889f5164c2abd27e4d541c2247b5df6cb7f6fdfe1ddfc7", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 606.73
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_35f832fb5bfcc0bf.mp4"
+thumbnail_backdrop_id: "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b"
 ---
 
 ## Scene 1 — The Strong Tower in the Face of Conflict

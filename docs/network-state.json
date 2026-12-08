@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:37:41Z",
+  "generated_at": "2026-12-08T00:50:49Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1376,
-    "published_longform": 423,
+    "published_total": 1377,
+    "published_longform": 424,
     "published_shorts": 953,
-    "public_total": 1374,
-    "queued_longform": 136,
+    "public_total": 1375,
+    "queued_longform": 135,
     "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 123,
-        "published_longform": 38,
+        "published_total": 124,
+        "published_longform": 39,
         "published_shorts": 85,
         "thumbnail_pending": 0,
-        "public_total": 123,
-        "queued_longform": 13,
+        "public_total": 124,
+        "queued_longform": 12,
         "queued_other": 6,
         "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-SHIELDDEUTERONOMY3V22",
-        "title": "Pray This Deuteronomy 3:22 Prayer for Divine Protection | The Fight Waiting Tomorrow #Shorts",
-        "format": "short",
-        "youtube_video_id": "VC7BfVlLi2Q",
-        "watch_url": "https://www.youtube.com/shorts/VC7BfVlLi2Q",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T21:12:05Z"
+        "id": "0642",
+        "title": "When Opposed on Every Side: 2 Chronicles 20:15 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "qAL3pebPIfQ",
+        "watch_url": "https://youtu.be/qAL3pebPIfQ",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T00:49:20Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0642",
+      "slug": "the-battle-is-not-yours-2-chronicles-20-15",
+      "file": "0642-the-battle-is-not-yours-2-chronicles-20-15.md",
+      "title": "When Opposed on Every Side: 2 Chronicles 20:15 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T00:49:20Z",
+      "youtube_video_id": "qAL3pebPIfQ",
+      "watch_url": "https://youtu.be/qAL3pebPIfQ",
+      "youtu_be_url": "https://youtu.be/qAL3pebPIfQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qAL3pebPIfQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qAL3pebPIfQ/hqdefault.jpg",
+      "thumb_text": "THE BATTLE IS GOD'S",
+      "thumbnail_pending": false,
+      "duration_label": "10m 07s",
+      "words": 1514
+    },
     {
       "id": "0245",
       "slug": "unto-thee-have-i-cried-psalm-88-1-2-the-midnight-watch",
@@ -34144,19 +34168,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1090
-      },
-      {
-        "id": "0642",
-        "slug": "the-battle-is-not-yours-2-chronicles-20-15",
-        "file": "0642-the-battle-is-not-yours-2-chronicles-20-15.md",
-        "title": "When Opposed on Every Side: 2 Chronicles 20:15 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1514
       },
       {
         "id": "0643",
