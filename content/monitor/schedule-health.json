@@ -23,6 +23,13 @@
       "workflow": "channel-analytics.yml"
     },
     {
+      "late_minutes": 277,
+      "name": "automation-health",
+      "ran_at": "2026-12-08T00:51:12+00:00",
+      "slot": "2026-12-07T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
+    {
       "late_minutes": 260,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-12-07T08:57:37+00:00",
@@ -65,8 +72,8 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-07T23:18:02.579990+00:00",
-  "last_run_at": "2026-12-07T23:17:10+00:00",
+  "generated_at": "2026-12-08T00:52:11.372549+00:00",
+  "last_run_at": "2026-12-08T00:51:13+00:00",
   "on_time": [
     {
       "late_minutes": 88,
@@ -83,10 +90,24 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 90,
+      "late_minutes": 28,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-08T00:51:13+00:00",
+      "slot": "2026-12-08T00:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 33,
+      "name": "Produce video",
+      "ran_at": "2026-12-07T23:47:48+00:00",
+      "slot": "2026-12-07T23:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 4,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-07T23:17:10+00:00",
-      "slot": "2026-12-07T21:47:00+00:00",
+      "ran_at": "2026-12-08T00:51:12+00:00",
+      "slot": "2026-12-08T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
