@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:43:21Z",
+  "generated_at": "2026-12-08T10:48:30Z",
   "monitor_generated_at": "2026-12-08T07:43:55.757994+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1402,
+    "published_total": 1403,
     "published_longform": 426,
-    "published_shorts": 976,
-    "public_total": 1400,
+    "published_shorts": 977,
+    "public_total": 1401,
     "queued_longform": 133,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -363,23 +363,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
+        "published_total": 136,
         "published_longform": 42,
-        "published_shorts": 93,
+        "published_shorts": 94,
         "thumbnail_pending": 0,
-        "public_total": 135,
+        "public_total": 136,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPSALM143V4",
-        "title": "Pray This Psalm 143:4-7 Healing Prayer for Peace & Strength | Finding Stillness #Shorts",
+        "id": "SHORT-HEALINGMARK1V34",
+        "title": "Pray This Mark 1:34 Healing Prayer for Peace & Strength | Healing Peace For Your Weary #Shorts",
         "format": "short",
-        "youtube_video_id": "mVs7g1bEOZg",
-        "watch_url": "https://www.youtube.com/shorts/mVs7g1bEOZg",
+        "youtube_video_id": "D5omy7CfvEs",
+        "watch_url": "https://www.youtube.com/shorts/D5omy7CfvEs",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T06:41:24Z"
+        "published_at": "2026-12-08T10:47:14Z"
       },
       "next_queued_longform": {
         "id": "0442",
@@ -388,8 +388,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmark1v34",
-        "scripture": "Mark 1:34",
+        "short": "short-healingpsalm30v8",
+        "scripture": "Psalm 30:8-10",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGMARK1V34",
+      "slug": "short-healingmark1v34-restoration-prayer",
+      "file": "short-healingmark1v34-restoration-prayer.md",
+      "title": "Pray This Mark 1:34 Healing Prayer for Peace & Strength | Healing Peace For Your Weary #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T10:47:14Z",
+      "youtube_video_id": "D5omy7CfvEs",
+      "watch_url": "https://www.youtube.com/shorts/D5omy7CfvEs",
+      "youtu_be_url": "https://youtu.be/D5omy7CfvEs",
+      "shorts_url": "https://www.youtube.com/shorts/D5omy7CfvEs",
+      "studio_url": "https://studio.youtube.com/video/D5omy7CfvEs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/D5omy7CfvEs/hqdefault.jpg",
+      "thumb_text": "WHEN SICKNESS \u00b7 WEIGHS HEAVY",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 633
+    },
     {
       "id": "SHORT-MORNINGGENESIS1V31",
       "slug": "short-morninggenesis1v31-sunrise-prayer",
@@ -36282,17 +36306,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmark1v34",
-        "file": "0000-short-healingmark1v34.yml",
-        "companion_longform_id": "",
-        "scripture": "Mark 1:34",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm30v8",
