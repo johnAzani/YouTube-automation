@@ -2,7 +2,7 @@
 id: '0442'
 title: 'The Great Physician and the Balm of Gilead: Jeremiah 8:22'
 slug: the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-08"
+published_at: "2026-12-08T22:46:37Z"
+youtube_video_id: "MyDDCkqleZ8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:67d639d062d0c84edd815a54ffbf0afd73cbe23c6184b121dc1fc21d895f8881", "sha256:8c1ade218f438b3a3f78b202f5340e22b558eaeaf5db0d6d11729e2cfde42806", "sha256:9cc41f984b01b90fa91d349b779c2822916d4e5ffc3dccf5a2c6ef77ee570732", "sha256:b6b415fe278f19273a387f61a678767b8c0dc60f177ac2297eb26a69ec1b8544", "sha256:d3188f0ee690d3492953d5a1245034dfe9af33cde3a929ae77f10c82228b0f9d", "url:112345f671c947494aa12dce8365e28221d33252d6c5d757072380d0f17c0fb5", "url:703df351e29693a01173821d2d9a975b6093d1cdaa8a4f8b4ea473f0a1582d73", "url:940fd92ca9aaa221ba628f20c5f1350bf43d6628412b044899dc4bd185750e5e", "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:dc824b4ef0cbf7d7c74390cd8c49771f6f43359a219b387ad0ff6db19c08add5"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 480.13
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_bb4e00cf495b0578.mp4"
+thumbnail_backdrop_id: "url:703df351e29693a01173821d2d9a975b6093d1cdaa8a4f8b4ea473f0a1582d73"
 ---
 
 ## Scene 1 — The Cry for the Great Physician

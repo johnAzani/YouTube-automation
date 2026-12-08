@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:20:49Z",
+  "generated_at": "2026-12-08T22:47:53Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1429,
-    "published_longform": 430,
-    "published_shorts": 999,
-    "public_total": 1427,
-    "queued_longform": 129,
-    "queued_shorts": 73,
+    "published_total": 1431,
+    "published_longform": 431,
+    "published_shorts": 1000,
+    "public_total": 1429,
+    "queued_longform": 128,
+    "queued_shorts": 72,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -363,33 +363,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 137,
-        "published_longform": 42,
-        "published_shorts": 95,
+        "published_total": 139,
+        "published_longform": 43,
+        "published_shorts": 96,
         "thumbnail_pending": 0,
-        "public_total": 137,
-        "queued_longform": 6,
+        "public_total": 139,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPSALM30V8",
-        "title": "Pray This Psalm 30:8-10 Healing Prayer for Peace & Strength | Crying Out To God #Shorts",
-        "format": "short",
-        "youtube_video_id": "4swHoyJnT5E",
-        "watch_url": "https://www.youtube.com/shorts/4swHoyJnT5E",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T15:37:35Z"
-      },
-      "next_queued_longform": {
         "id": "0442",
         "title": "The Great Physician and the Balm of Gilead: Jeremiah 8:22",
-        "words": 1168,
+        "format": "longform",
+        "youtube_video_id": "MyDDCkqleZ8",
+        "watch_url": "https://youtu.be/MyDDCkqleZ8",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T22:46:37Z"
+      },
+      "next_queued_longform": {
+        "id": "0443",
+        "title": "Restoration in the Midst of Trouble: Psalm 138:7 | The Healing Balm",
+        "words": 1025,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingpsalm38v1",
-        "scripture": "Psalm 38:1-10",
+        "short": "short-healingpsalm41v4",
+        "scripture": "Psalm 41:4",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0442",
+      "slug": "the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm",
+      "file": "0442-the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm.md",
+      "title": "The Great Physician and the Balm of Gilead: Jeremiah 8:22",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:46:37Z",
+      "youtube_video_id": "MyDDCkqleZ8",
+      "watch_url": "https://youtu.be/MyDDCkqleZ8",
+      "youtu_be_url": "https://youtu.be/MyDDCkqleZ8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/MyDDCkqleZ8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MyDDCkqleZ8/hqdefault.jpg",
+      "thumb_text": "BALM IN GILEAD",
+      "thumbnail_pending": false,
+      "duration_label": "8m 00s",
+      "words": 1168
+    },
+    {
       "id": "SHORT-GUIDEDPROVERBS12V15",
       "slug": "short-guidedproverbs12v15-guidance-prayer",
       "file": "short-guidedproverbs12v15-guidance-prayer.md",
@@ -771,6 +795,30 @@
       "thumbnail_pending": false,
       "duration_label": "47s",
       "words": 639
+    },
+    {
+      "id": "SHORT-HEALINGPSALM38V1",
+      "slug": "short-healingpsalm38v1-restoration-prayer",
+      "file": "short-healingpsalm38v1-restoration-prayer.md",
+      "title": "Pray This Psalm 38:1-10 Healing Prayer for Peace & Strength | God Hears Your Groaning #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:10:08Z",
+      "youtube_video_id": "-FUGkvTzqe8",
+      "watch_url": "https://www.youtube.com/shorts/-FUGkvTzqe8",
+      "youtu_be_url": "https://youtu.be/-FUGkvTzqe8",
+      "shorts_url": "https://www.youtube.com/shorts/-FUGkvTzqe8",
+      "studio_url": "https://studio.youtube.com/video/-FUGkvTzqe8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-FUGkvTzqe8/hqdefault.jpg",
+      "thumb_text": "YOUR BODY ACHES \u00b7 IN THE QUIET DARK",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 647
     },
     {
       "id": "SHORT-MORNINGAMOS5V8",
@@ -35275,19 +35323,6 @@
         "words": 1487
       },
       {
-        "id": "0442",
-        "slug": "the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm",
-        "file": "0442-the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm.md",
-        "title": "The Great Physician and the Balm of Gilead: Jeremiah 8:22",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1168
-      },
-      {
         "id": "0443",
         "slug": "restoration-in-the-midst-of-trouble-psalm-138-7-the-healing-balm",
         "file": "0443-restoration-in-the-midst-of-trouble-psalm-138-7-the-healing-balm.md",
@@ -36873,17 +36908,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingpsalm38v1",
-        "file": "0000-short-healingpsalm38v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 38:1-10",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm41v4",
