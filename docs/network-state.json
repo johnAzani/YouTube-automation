@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:06:10Z",
+  "generated_at": "2026-12-08T22:11:48Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1425,
+    "published_total": 1426,
     "published_longform": 430,
-    "published_shorts": 995,
-    "public_total": 1423,
+    "published_shorts": 996,
+    "public_total": 1424,
     "queued_longform": 129,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 134,
+        "published_total": 135,
         "published_longform": 42,
-        "published_shorts": 92,
+        "published_shorts": 93,
         "thumbnail_pending": 0,
-        "public_total": 134,
+        "public_total": 135,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-PROVISION2KINGS4V43",
-        "title": "Pray This 2 Kings 4:43-44 Prayer for Open Doors & Provision | Set It Before Them #Shorts",
+        "id": "SHORT-PROVISIONHAGGAI2V19",
+        "title": "Pray This Haggai 2:19 Prayer for Open Doors & Provision | Waiting For Provision #Shorts",
         "format": "short",
-        "youtube_video_id": "S0Uc1o3wiCk",
-        "watch_url": "https://www.youtube.com/shorts/S0Uc1o3wiCk",
+        "youtube_video_id": "iBkJg75P4ME",
+        "watch_url": "https://www.youtube.com/shorts/iBkJg75P4ME",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T15:36:03Z"
+        "published_at": "2026-12-08T22:10:27Z"
       },
       "next_queued_longform": {
         "id": "0542",
@@ -456,8 +456,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionhaggai2v19",
-        "scripture": "Haggai 2:19",
+        "short": "short-provisionmark10v29",
+        "scripture": "Mark 10:29-30",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONHAGGAI2V19",
+      "slug": "short-provisionhaggai2v19-stewardship-prayer",
+      "file": "short-provisionhaggai2v19-stewardship-prayer.md",
+      "title": "Pray This Haggai 2:19 Prayer for Open Doors & Provision | Waiting For Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:10:27Z",
+      "youtube_video_id": "iBkJg75P4ME",
+      "watch_url": "https://www.youtube.com/shorts/iBkJg75P4ME",
+      "youtu_be_url": "https://youtu.be/iBkJg75P4ME",
+      "shorts_url": "https://www.youtube.com/shorts/iBkJg75P4ME",
+      "studio_url": "https://studio.youtube.com/video/iBkJg75P4ME/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iBkJg75P4ME/hqdefault.jpg",
+      "thumb_text": "FROM THIS DAY \u00b7 WILL I BLESS YOU",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 639
+    },
     {
       "id": "SHORT-MORNINGAMOS5V8",
       "slug": "short-morningamos5v8-sunrise-prayer",
@@ -37085,17 +37109,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionhaggai2v19",
-        "file": "0000-short-provisionhaggai2v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Haggai 2:19",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionmark10v29",
