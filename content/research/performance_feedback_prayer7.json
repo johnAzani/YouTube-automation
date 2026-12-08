@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T11:36:05.308308+00:00",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08T04:13:18.190776+00:00",
+  "as_of": "2026-12-08",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 19,
+  "total_longform_videos": 20,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 125,
-    "matched_video_ids": 49,
-    "longform_below_view_threshold": 19,
+    "receipt_video_ids": 130,
+    "matched_video_ids": 50,
+    "longform_below_view_threshold": 20,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 2,
     "minimum_views": 25,
@@ -26,7 +26,7 @@
     },
     {
       "theme": "general_prayer",
-      "videos": 1,
+      "videos": 2,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,84 +34,99 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 24,
+    "measured_shorts": 25,
     "total_shorts": 30,
     "sufficient_data": true,
-    "avg_views": 31.5,
-    "median_views": 18,
-    "total_views": 757,
+    "avg_views": 49.8,
+    "median_views": 30,
+    "total_views": 1246,
     "minimum_age_days": 2,
     "by_book": {
       "1 kings": {
         "shorts": 1,
         "avg_views": 19.0,
-        "ratio": 0.867
+        "ratio": 0.794
       },
       "1 samuel": {
         "shorts": 1,
         "avg_views": 14.0,
-        "ratio": 0.815
+        "ratio": 0.76
       },
       "1 timothy": {
         "shorts": 2,
         "avg_views": 20.0,
-        "ratio": 0.817
+        "ratio": 0.701
       },
       "2 chronicles": {
         "shorts": 2,
         "avg_views": 48.5,
-        "ratio": 1.269
+        "ratio": 0.987
       },
       "2 corinthians": {
         "shorts": 2,
         "avg_views": 45.0,
-        "ratio": 1.213
+        "ratio": 0.951
       },
       "deuteronomy": {
         "shorts": 2,
         "avg_views": 97.5,
-        "ratio": 2.046
+        "ratio": 1.478
       },
       "ephesians": {
         "shorts": 1,
-        "avg_views": 33.0,
-        "ratio": 1.015
+        "avg_views": 34.0,
+        "ratio": 0.894
+      },
+      "ezra": {
+        "shorts": 1,
+        "avg_views": 114.0,
+        "ratio": 1.429
+      },
+      "genesis": {
+        "shorts": 1,
+        "avg_views": 168.0,
+        "ratio": 1.79
       },
       "isaiah": {
-        "shorts": 3,
-        "avg_views": 51.0,
-        "ratio": 1.37
+        "shorts": 5,
+        "avg_views": 55.2,
+        "ratio": 1.077
       },
       "joel": {
         "shorts": 1,
         "avg_views": 23.0,
-        "ratio": 0.91
+        "ratio": 0.82
+      },
+      "john": {
+        "shorts": 1,
+        "avg_views": 117.0,
+        "ratio": 1.449
       },
       "luke": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.741
+        "ratio": 0.713
       },
       "proverbs": {
-        "shorts": 5,
-        "avg_views": 11.6,
-        "ratio": 0.548
+        "shorts": 3,
+        "avg_views": 13.0,
+        "ratio": 0.557
       },
       "psalm": {
-        "shorts": 3,
-        "avg_views": 9.3,
-        "ratio": 0.578
+        "shorts": 1,
+        "avg_views": 13.0,
+        "ratio": 0.754
       }
     },
     "by_theme": {
       "provision_work": {
-        "shorts": 24,
-        "avg_views": 31.5,
+        "shorts": 25,
+        "avg_views": 49.8,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Deuteronomy runs 2.0x this channel's average Short (32 views over 24 Shorts); its passages are written first."
+      "Shorts: Deuteronomy runs 1.5x this channel's average Short (50 views over 25 Shorts); its passages are written first."
     ]
   },
   "guidance": [
@@ -126,13 +141,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-03",
+      "counted_through": "2026-12-04",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 25,
-      "without_views": 141,
+      "without_videos": 26,
+      "without_views": 153,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 25 without it drew 141, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 26 without it drew 153, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "carry this scripture",
@@ -140,13 +155,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-03",
+      "counted_through": "2026-12-04",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 25,
-      "without_views": 141,
+      "without_videos": 26,
+      "without_views": 153,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 25 without it drew 141, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 26 without it drew 153, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "breakthrough comes",
@@ -154,27 +169,24 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-03",
+      "counted_through": "2026-12-04",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 25,
-      "without_views": 141,
+      "without_videos": 26,
+      "without_views": 153,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 25 without it drew 141, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 26 without it drew 153, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
-    "read_on": "2026-12-01",
+    "read_on": "2026-12-08",
     "phrases": [
       "carry this scripture",
       "financial breakthrough",
       "breakthrough comes",
       "morning prayer",
-      "day with god",
-      "put this scripture",
-      "start your day",
-      "results will"
+      "prayer for financial"
     ],
-    "typical_minutes": 47
+    "typical_minutes": 45
   }
 }
