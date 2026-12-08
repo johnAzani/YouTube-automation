@@ -258,6 +258,21 @@ def test_december_refill_is_offered_only_when_unused(monkeypatch, channel, refer
         assert (ref, "corpus") not in ev.candidates(channel, used={reference_parts(ref)})
 
 
+@pytest.mark.parametrize(("channel", "references"), [
+    ("secret-place", ("Isaiah 27:3", "Isaiah 30:29", "Isaiah 63:14", "Jeremiah 31:35")),
+    ("prayer6", ("Matthew 14:14", "Matthew 21:14", "Luke 5:15", "Acts 4:30")),
+])
+def test_rest_and_healing_refill_is_channel_specific_and_excludes_used(monkeypatch, channel, references):
+    monkeypatch.setitem(ev.EVERGREEN, channel, ())
+    monkeypatch.setattr(ev, "_roadmap_ahead", lambda *_args: [])
+    monkeypatch.setattr(ev, "_by_what_is_watched", lambda _channel, refs: list(refs))
+    offered = ev.candidates(channel, used=set())
+    for reference in references:
+        assert (reference, "corpus") in offered
+        assert (reference, "corpus") not in ev.candidates(channel, used={reference_parts(reference)})
+        assert all(reference not in ps.corpus(other) for other in scheduled_channels() if other != channel)
+
+
 def test_no_corpus_passage_is_prayed_listed_or_given_to_two_channels(taken_elsewhere):
     seen: dict[tuple[str, int, int], str] = {}
     for channel in scheduled_channels():

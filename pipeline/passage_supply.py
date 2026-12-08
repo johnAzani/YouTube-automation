@@ -283,6 +283,8 @@ CORPUS: dict[str, tuple[str, ...]] = {
         # Read and added 1 December 2026 (docs/corpus_additions_2026-12-01.md).
         "Genesis 28:21", "Job 24:23", "Genesis 15:15", "1 Kings 2:6",
         "Malachi 2:6",
+        # Read in context; see docs/corpus_additions_2026-12-08.md.
+        "Isaiah 27:3", "Isaiah 30:29", "Isaiah 63:14", "Jeremiah 31:35",
     ),
     # The Morning Altar: the day begun with God.
     "prayer2": (
@@ -326,6 +328,8 @@ CORPUS: dict[str, tuple[str, ...]] = {
         "Matthew 4:23-24",
         # Read and added 1 December 2026.
         "Proverbs 3:8", "Psalm 67:2", "Mark 1:34",
+        # Read in context; see docs/corpus_additions_2026-12-08.md.
+        "Matthew 14:14", "Matthew 21:14", "Luke 5:15", "Acts 4:30",
     ),
     # The Provision Table: God's supply.
     "prayer7": (
