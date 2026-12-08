@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:02:39Z",
+  "generated_at": "2026-12-08T01:02:54Z",
   "monitor_generated_at": "2026-12-08T00:52:51.089569+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1381,
+    "published_total": 1382,
     "published_longform": 424,
-    "published_shorts": 957,
-    "public_total": 1379,
+    "published_shorts": 958,
+    "public_total": 1380,
     "queued_longform": 135,
-    "queued_shorts": 71,
+    "queued_shorts": 70,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 129,
+        "published_total": 130,
         "published_longform": 41,
-        "published_shorts": 88,
-        "thumbnail_pending": 129,
-        "public_total": 129,
+        "published_shorts": 89,
+        "thumbnail_pending": 130,
+        "public_total": 130,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-FAMILYNUMBERS27V8",
-        "title": "Pray This Numbers 27:8 Family Prayer Over Your Home | Prayer For Home #Shorts",
+        "id": "SHORT-FAMILYPROVERBS1V8",
+        "title": "Pray This Proverbs 1:8 Family Prayer Over Your Home | The Weight Of Parenting Tonight #Shorts",
         "format": "short",
-        "youtube_video_id": "ngMHSZZiqfM",
-        "watch_url": "https://www.youtube.com/shorts/ngMHSZZiqfM",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T20:59:01Z"
+        "youtube_video_id": "uCGGADF18lg",
+        "watch_url": "https://www.youtube.com/shorts/uCGGADF18lg",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T01:01:13Z"
       },
       "next_queued_longform": {
         "id": "0341",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyproverbs1v8",
-        "scripture": "Proverbs 1:8",
+        "short": "short-familyproverbs23v24",
+        "scripture": "Proverbs 23:24",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYPROVERBS1V8",
+      "slug": "short-familyproverbs1v8-household-prayer",
+      "file": "short-familyproverbs1v8-household-prayer.md",
+      "title": "Pray This Proverbs 1:8 Family Prayer Over Your Home | The Weight Of Parenting Tonight #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T01:01:13Z",
+      "youtube_video_id": "uCGGADF18lg",
+      "watch_url": "https://www.youtube.com/shorts/uCGGADF18lg",
+      "youtu_be_url": "https://youtu.be/uCGGADF18lg",
+      "shorts_url": "https://www.youtube.com/shorts/uCGGADF18lg",
+      "studio_url": "https://studio.youtube.com/video/uCGGADF18lg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uCGGADF18lg/hqdefault.jpg",
+      "thumb_text": "PROVERBS 1:8 \u00b7 A PRAYER FOR",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 668
+    },
     {
       "id": "SHORT-MIDDAYPSALM41V3",
       "slug": "short-middaypsalm41v3-midday-prayer",
@@ -35580,17 +35604,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyproverbs1v8",
-        "file": "0000-short-familyproverbs1v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 1:8",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyproverbs23v24",
         "file": "0000-short-familyproverbs23v24.yml",
