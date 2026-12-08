@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:35:16Z",
+  "generated_at": "2026-12-08T06:42:44Z",
   "monitor_generated_at": "2026-12-08T04:40:32.595377+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1389,
+    "published_total": 1390,
     "published_longform": 424,
-    "published_shorts": 965,
-    "public_total": 1387,
+    "published_shorts": 966,
+    "public_total": 1388,
     "queued_longform": 135,
-    "queued_shorts": 63,
+    "queued_shorts": 62,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -363,23 +363,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 134,
+        "published_total": 135,
         "published_longform": 42,
-        "published_shorts": 92,
+        "published_shorts": 93,
         "thumbnail_pending": 0,
-        "public_total": 134,
+        "public_total": 135,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPSALM105V37",
-        "title": "Pray This Psalm 105:37 Healing Prayer for Peace & Strength | God Sustains His People #Shorts",
+        "id": "SHORT-HEALINGPSALM143V4",
+        "title": "Pray This Psalm 143:4-7 Healing Prayer for Peace & Strength | Finding Stillness #Shorts",
         "format": "short",
-        "youtube_video_id": "JRAi-bNQ6I4",
-        "watch_url": "https://www.youtube.com/shorts/JRAi-bNQ6I4",
+        "youtube_video_id": "mVs7g1bEOZg",
+        "watch_url": "https://www.youtube.com/shorts/mVs7g1bEOZg",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T00:58:22Z"
+        "published_at": "2026-12-08T06:41:24Z"
       },
       "next_queued_longform": {
         "id": "0442",
@@ -388,8 +388,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingpsalm143v4",
-        "scripture": "Psalm 143:4-7",
+        "short": "short-healingpsalm30v8",
+        "scripture": "Psalm 30:8-10",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPSALM143V4",
+      "slug": "short-healingpsalm143v4-restoration-prayer",
+      "file": "short-healingpsalm143v4-restoration-prayer.md",
+      "title": "Pray This Psalm 143:4-7 Healing Prayer for Peace & Strength | Finding Stillness #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T06:41:24Z",
+      "youtube_video_id": "mVs7g1bEOZg",
+      "watch_url": "https://www.youtube.com/shorts/mVs7g1bEOZg",
+      "youtu_be_url": "https://youtu.be/mVs7g1bEOZg",
+      "shorts_url": "https://www.youtube.com/shorts/mVs7g1bEOZg",
+      "studio_url": "https://studio.youtube.com/video/mVs7g1bEOZg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mVs7g1bEOZg/hqdefault.jpg",
+      "thumb_text": "THE HEALING BALM \u00b7 PSALM 143:4-7",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 626
+    },
     {
       "id": "SHORT-FAMILYPROVERBS23V24",
       "slug": "short-familyproverbs23v24-household-prayer",
@@ -35941,17 +35965,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingpsalm143v4",
-        "file": "0000-short-healingpsalm143v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 143:4-7",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm30v8",
