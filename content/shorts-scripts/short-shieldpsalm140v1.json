@@ -1,0 +1,319 @@
+{
+  "key": "short-shieldpsalm140v1",
+  "channel": "prayer8",
+  "psalm": 140,
+  "title": [
+    "PRESERVED FROM THE VIOLENT",
+    "STRONG TOWER COVERING"
+  ],
+  "poster": [
+    "DELIVER ME",
+    "O LORD",
+    "PRESERVE MY GOINGS",
+    "PSALM 140"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "stormy dark mountain peak sunbeams breaking through dramatic sky",
+    "ancient stone fortress watchtower mist cliff protection scenic",
+    "sunlight breaking through dark storm clouds over mountain valley",
+    "raging storm river mountain gorge safe stone path glowing light",
+    "golden morning light rays beaming through dense forest canopy sky",
+    "majestic calm mountain lake sunset reflection quiet shelter scenic",
+    "dramatic golden sky rays over ancient stone stronghold mountain pass"
+  ],
+  "scenes": [
+    {
+      "a": "Cruel words spoken today still echo around you.",
+      "img": "short-shieldpsalm140v1-scene-01.jpg",
+      "kicker": "SHARP TONGUES",
+      "sub": "CRUEL WORDS ECHOING TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When quiet malice or sharp tongues plan your downfall, hear the divine word of Psalm one forty:",
+      "img": "short-shieldpsalm140v1-scene-02.jpg",
+      "kicker": "QUIET MALICE",
+      "sub": "SEEKING GOD'S STRONG TOWER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Deliver me, O LORD, from the evil man: preserve me from the violent man;",
+      "img": "short-shieldpsalm140v1-scene-03.jpg",
+      "kicker": "PSALM 140:1",
+      "sub": "DELIVER ME O LORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Keep me, O LORD, from the hands of the wicked; preserve me from the violent man; who have purposed to overthrow my goings.",
+      "img": "short-shieldpsalm140v1-scene-04.jpg",
+      "kicker": "PSALM 140:4",
+      "sub": "PRESERVE MY STEPS FROM HARM",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, protect this weary soul from subtle traps and unseen harm.",
+      "img": "short-shieldpsalm140v1-scene-05.jpg",
+      "kicker": "DIVINE SHIELD",
+      "sub": "PROTECT FROM SUBTLE TRAPS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Establish their footsteps high above every scheme to overthrow them, and keep their daily journey secure under Your holy shadow.",
+      "img": "short-shieldpsalm140v1-scene-06.jpg",
+      "kicker": "STEADFAST PATH",
+      "sub": "SECURE UNDER HIS HOLY SHADOW",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Cruel words spoken today still echo.",
+      "img": "short-shieldpsalm140v1-scene-07.jpg",
+      "kicker": "EVERLASTING REFUGE",
+      "sub": "WALK IN GOD'S COVERING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Cruel words spoken today still echo around you."
+    ],
+    [
+      3,
+      8,
+      "When quiet malice or sharp tongues plan your downfall, hear the divine word of Psalm one forty:"
+    ],
+    [
+      8,
+      14,
+      "Deliver me, O LORD, from the evil man: preserve me from the violent man;"
+    ],
+    [
+      14,
+      23,
+      "Keep me, O LORD, from the hands of the wicked; preserve me from the violent man; who have purposed to overthrow my goings."
+    ],
+    [
+      23,
+      29,
+      "Lord, protect this weary soul from subtle traps and unseen harm."
+    ],
+    [
+      29,
+      37,
+      "Establish their footsteps high above every scheme to overthrow them, and keep their daily journey secure under Your holy shadow."
+    ],
+    [
+      37,
+      43,
+      "Amen. Cruel words spoken today still echo."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "CRUEL WORDS SPOKEN TODAY",
+        "STILL ECHO AROUND YOU"
+      ],
+      [
+        "CRUEL",
+        "ECHO"
+      ],
+      "THE COVENANT SHIELD"
+    ],
+    [
+      3,
+      8,
+      [
+        "WHEN QUIET MALICE OR",
+        "SHARP TONGUES PLAN DOWNFALL",
+        "HEAR PSALM ONE FORTY"
+      ],
+      [
+        "MALICE",
+        "DOWNFALL",
+        "PSALM"
+      ],
+      "PSALM 140 : 1-4"
+    ],
+    [
+      8,
+      14,
+      [
+        "DELIVER ME O LORD",
+        "FROM THE EVIL MAN",
+        "PRESERVE ME FROM VIOLENCE"
+      ],
+      [
+        "DELIVER",
+        "LORD",
+        "PRESERVE"
+      ],
+      "PSALM 140 : 1"
+    ],
+    [
+      14,
+      23,
+      [
+        "KEEP ME FROM WICKED HANDS",
+        "PRESERVE ME FROM THE VIOLENT",
+        "PURPOSED TO OVERTHROW MY GOINGS"
+      ],
+      [
+        "KEEP",
+        "PRESERVE",
+        "OVERTHROW"
+      ],
+      "PSALM 140 : 4"
+    ],
+    [
+      23,
+      29,
+      [
+        "LORD PROTECT THIS WEARY SOUL",
+        "FROM SUBTLE TRAPS AND HARM"
+      ],
+      [
+        "PROTECT",
+        "SUBTLE",
+        "TRAPS"
+      ],
+      "DAILY COVERING"
+    ],
+    [
+      29,
+      37,
+      [
+        "ESTABLISH FOOTSTEPS HIGH ABOVE",
+        "EVERY SCHEME TO OVERTHROW",
+        "KEEP JOURNEY SECURE IN SHADOW"
+      ],
+      [
+        "ESTABLISH",
+        "SECURE",
+        "SHADOW"
+      ],
+      "STRONG TOWER"
+    ],
+    [
+      37,
+      43,
+      [
+        "AMEN CRUEL WORDS SPOKEN",
+        "TODAY STILL ECHO"
+      ],
+      [
+        "AMEN",
+        "ECHO"
+      ],
+      "THE COVENANT SHIELD"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Cruel words spoken today",
+      "kind": "phrase",
+      "words": [
+        "CRUEL",
+        "WORDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "plan your downfall",
+      "kind": "phrase",
+      "words": [
+        "PLAN",
+        "DOWNFALL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Deliver me, O LORD",
+      "kind": "phrase",
+      "words": [
+        "DELIVER",
+        "LORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "to overthrow my goings",
+      "kind": "phrase",
+      "words": [
+        "OVERTHROW",
+        "GOINGS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "subtle traps and unseen harm",
+      "kind": "phrase",
+      "words": [
+        "SUBTLE",
+        "TRAPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "under Your holy shadow",
+      "kind": "phrase",
+      "words": [
+        "HOLY",
+        "SHADOW"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Cruel words spoken today still echo",
+      "kind": "phrase",
+      "words": [
+        "CRUEL",
+        "ECHO"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 140:1-4"
+}
