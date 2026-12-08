@@ -2,7 +2,7 @@
 id: 0914
 title: "Asking God to Bless Your Day: 1 Chronicles 4:10 | The Morning Altar"
 slug: when-you-need-gods-hand-upon-your-day-1-chronicles-4-10
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need God's Hand Upon Your Day: 1 Chronicles 4:10"
 queue_title_fixed_at: "2026-11-26"
+published_on: "2026-12-08"
+published_at: "2026-12-08T07:21:24Z"
+youtube_video_id: "VGcJ3nfcyhc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:00133e553117d455070fb26c7ffb581592ac935b5ae308542c2b4e9e01ebf9da", "sha256:06f06b5c1e88b960a641aa2c62179195cfe86da30bbaf82f840b93479de65024", "sha256:37a84f25066b8d93fc1174bfd3fcd93d8f3b2dcc57d243f1e5c4f0fadd5c5e71", "sha256:57b16e829f54752726731282030aa714d930be6e41503c6e2f5b06a716c5c50d", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:f9fd61812e6042aeb93580658950d791d2763d8c37c30ee6a3e579d9d90c6eab", "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f", "url:772199fd9ef8f3c9195a2b017b6a6328981b8d49185cee30a0b3c2b50cc239d3", "url:7727550cae6f4a1860b90bc969a1572c7412218c8578d05eb8111a1b92f7c649", "url:93e0b8d97c4b6f59c4f71e3ac4f75f2e9598e6f9a111180236a9e1372569d659", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e", "url:fd4a2adf33aa539622fc6f41580ca28d56cb339bab4d58a3463bb88482548745"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 517.29
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_6cadb507ce388527.mp4"
+thumbnail_backdrop_id: "url:772199fd9ef8f3c9195a2b017b6a6328981b8d49185cee30a0b3c2b50cc239d3"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer

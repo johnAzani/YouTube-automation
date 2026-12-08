@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:50:18Z",
+  "generated_at": "2026-12-08T07:22:35Z",
   "monitor_generated_at": "2026-12-08T04:40:32.595377+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1393,
-    "published_longform": 424,
-    "published_shorts": 969,
-    "public_total": 1391,
-    "queued_longform": 135,
-    "queued_shorts": 59,
+    "published_total": 1395,
+    "published_longform": 425,
+    "published_shorts": 970,
+    "public_total": 1393,
+    "queued_longform": 134,
+    "queued_shorts": 58,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
-        "published_longform": 52,
-        "published_shorts": 119,
+        "published_total": 173,
+        "published_longform": 53,
+        "published_shorts": 120,
         "thumbnail_pending": 0,
-        "public_total": 170,
-        "queued_longform": 27,
+        "public_total": 172,
+        "queued_longform": 26,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM25V1",
-        "title": "Say This Psalm 25:1 Prayer for Fresh Start at Sunrise | Before Dawn Breaks #Shorts",
-        "format": "short",
-        "youtube_video_id": "TAKB9pHgEwA",
-        "watch_url": "https://www.youtube.com/shorts/TAKB9pHgEwA",
+        "id": "0914",
+        "title": "Asking God to Bless Your Day: 1 Chronicles 4:10 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "VGcJ3nfcyhc",
+        "watch_url": "https://youtu.be/VGcJ3nfcyhc",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T01:00:20Z"
+        "published_at": "2026-12-08T07:21:24Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm28v2",
-        "scripture": "Psalm 28:2",
+        "short": "short-morningpsalm40v11",
+        "scripture": "Psalm 40:11",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0914",
+      "slug": "when-you-need-gods-hand-upon-your-day-1-chronicles-4-10",
+      "file": "0914-when-you-need-gods-hand-upon-your-day-1-chronicles-4-10.md",
+      "title": "Asking God to Bless Your Day: 1 Chronicles 4:10 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T07:21:24Z",
+      "youtube_video_id": "VGcJ3nfcyhc",
+      "watch_url": "https://youtu.be/VGcJ3nfcyhc",
+      "youtu_be_url": "https://youtu.be/VGcJ3nfcyhc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/VGcJ3nfcyhc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VGcJ3nfcyhc/hqdefault.jpg",
+      "thumb_text": "BLESS ME INDEED",
+      "thumbnail_pending": false,
+      "duration_label": "8m 37s",
+      "words": 1357
+    },
+    {
       "id": "SHORT-GUIDEDPROVERBS21V2",
       "slug": "short-guidedproverbs21v2-guidance-prayer",
       "file": "short-guidedproverbs21v2-guidance-prayer.md",
@@ -800,6 +824,30 @@
       "thumbnail_pending": true,
       "duration_label": "50s",
       "words": 661
+    },
+    {
+      "id": "SHORT-MORNINGPSALM28V2",
+      "slug": "short-morningpsalm28v2-sunrise-prayer",
+      "file": "short-morningpsalm28v2-sunrise-prayer.md",
+      "title": "Say This Psalm 28:2 Prayer for Fresh Start at Sunrise | Before The House Wakes #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T06:33:35Z",
+      "youtube_video_id": "VMx-UdAsoEw",
+      "watch_url": "https://www.youtube.com/shorts/VMx-UdAsoEw",
+      "youtu_be_url": "https://youtu.be/VMx-UdAsoEw",
+      "shorts_url": "https://www.youtube.com/shorts/VMx-UdAsoEw",
+      "studio_url": "https://studio.youtube.com/video/VMx-UdAsoEw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VMx-UdAsoEw/hqdefault.jpg",
+      "thumb_text": "A SILENT CRY \u00b7 BEFORE THE DAY",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 660
     },
     {
       "id": "SHORT-PSALM104V34",
@@ -35105,19 +35153,6 @@
         "words": 1369
       },
       {
-        "id": "0914",
-        "slug": "when-you-need-gods-hand-upon-your-day-1-chronicles-4-10",
-        "file": "0914-when-you-need-gods-hand-upon-your-day-1-chronicles-4-10.md",
-        "title": "Asking God to Bless Your Day: 1 Chronicles 4:10 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1357
-      },
-      {
         "id": "0915",
         "slug": "redeeming-the-time-today-ephesians-5-14-16",
         "file": "0915-redeeming-the-time-today-ephesians-5-14-16.md",
@@ -36202,17 +36237,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningpsalm28v2",
-        "file": "0000-short-morningpsalm28v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 28:2",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm40v11",
