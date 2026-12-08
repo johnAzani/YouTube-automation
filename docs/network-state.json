@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:27:57Z",
+  "generated_at": "2026-12-08T15:37:39Z",
   "monitor_generated_at": "2026-12-08T11:53:36.778671+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1412,
+    "published_total": 1413,
     "published_longform": 428,
-    "published_shorts": 984,
-    "public_total": 1410,
+    "published_shorts": 985,
+    "public_total": 1411,
     "queued_longform": 131,
-    "queued_shorts": 88,
+    "queued_shorts": 87,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 133,
+        "published_total": 134,
         "published_longform": 42,
-        "published_shorts": 91,
+        "published_shorts": 92,
         "thumbnail_pending": 0,
-        "public_total": 133,
+        "public_total": 134,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0541",
-        "title": "Earth Yield Her Increase: Psalm 67:5-7 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "TBgWfk8k6JA",
-        "watch_url": "https://youtu.be/TBgWfk8k6JA",
+        "id": "SHORT-PROVISION2KINGS4V43",
+        "title": "Pray This 2 Kings 4:43-44 Prayer for Open Doors & Provision | Set It Before Them #Shorts",
+        "format": "short",
+        "youtube_video_id": "S0Uc1o3wiCk",
+        "watch_url": "https://www.youtube.com/shorts/S0Uc1o3wiCk",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T11:50:21Z"
+        "published_at": "2026-12-08T15:36:03Z"
       },
       "next_queued_longform": {
         "id": "0542",
@@ -456,8 +456,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2kings4v43",
-        "scripture": "2 Kings 4:43-44",
+        "short": "short-provisionhaggai2v19",
+        "scripture": "Haggai 2:19",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION2KINGS4V43",
+      "slug": "short-provision2kings4v43-stewardship-prayer",
+      "file": "short-provision2kings4v43-stewardship-prayer.md",
+      "title": "Pray This 2 Kings 4:43-44 Prayer for Open Doors & Provision | Set It Before Them #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T15:36:03Z",
+      "youtube_video_id": "S0Uc1o3wiCk",
+      "watch_url": "https://www.youtube.com/shorts/S0Uc1o3wiCk",
+      "youtu_be_url": "https://youtu.be/S0Uc1o3wiCk",
+      "shorts_url": "https://www.youtube.com/shorts/S0Uc1o3wiCk",
+      "studio_url": "https://studio.youtube.com/video/S0Uc1o3wiCk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/S0Uc1o3wiCk/hqdefault.jpg",
+      "thumb_text": "WHEN PORTIONS FEEL \u00b7 SMALL",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 649
+    },
     {
       "id": "SHORT-MIDNIGHT2CHRONICLES20V17",
       "slug": "short-midnight2chronicles20v17-midnight-prayer",
@@ -36898,17 +36922,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision2kings4v43",
-        "file": "0000-short-provision2kings4v43.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Kings 4:43-44",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionhaggai2v19",
