@@ -1,0 +1,277 @@
+{
+  "key": "short-middaypsalm22v19",
+  "channel": "prayer3",
+  "psalm": 22,
+  "title": [
+    "MIDDAY STRENGTH",
+    "PSALM 22:19 PRAYER"
+  ],
+  "poster": [
+    "THE MIDDAY WATCH",
+    "PAUSE AND PRAY",
+    "PSALM 22:19",
+    "NOONTIME REFUGE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "midday sun shining through office window onto quiet desk",
+    "calm sunlight reflecting on calm lake water midday",
+    "bright midday light illuminating open Bible on wooden table",
+    "warm midday sunshine casting soft shadows on clean wooden floor",
+    "sunbeams streaming through trees in quiet forest noon",
+    "peaceful sunlit valley midday sky open mountain landscape"
+  ],
+  "scenes": [
+    {
+      "a": "You need strength before this noon passes.",
+      "img": "short-middaypsalm22v19-scene-01.jpg",
+      "kicker": "NEED STRENGTH NOW",
+      "sub": "BEFORE THIS NOON PASSES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Hear the words of Psalm 22:19: But be not thou far from me, O LORD: O my strength, haste thee to help me.",
+      "img": "short-middaypsalm22v19-scene-02.jpg",
+      "kicker": "PSALM 22:19",
+      "sub": "BE NOT THOU FAR FROM ME",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Heavenly Father, my own energy feels spent at this midday hour, and the pressure of this day is pressing hard against my spirit.",
+      "img": "short-middaypsalm22v19-scene-03.jpg",
+      "kicker": "MIDDAY BURDEN",
+      "sub": "WHEN YOUR ENERGY FEELS SPENT",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Do not feel distant while I carry these heavy duties alone. Be my immediate strength right now.",
+      "img": "short-middaypsalm22v19-scene-04.jpg",
+      "kicker": "DRAW NEAR LORD",
+      "sub": "BE MY IMMEDIATE STRENGTH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Haste to help my heart, calm my lingering anxiety, and refresh my tired mind.",
+      "img": "short-middaypsalm22v19-scene-05.jpg",
+      "kicker": "HASTE TO HELP",
+      "sub": "REFRESH MY TIRED MIND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Keep me steady and faithful through the remainder of this afternoon. Amen, whenever you need strength before this noon passes.",
+      "img": "short-middaypsalm22v19-scene-06.jpg",
+      "kicker": "STEADY AND FAITHFUL",
+      "sub": "THE MIDDAY WATCH",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You need strength before this noon passes."
+    ],
+    [
+      3,
+      10,
+      "Hear the words of Psalm 22:19: But be not thou far from me, O LORD: O my strength, haste thee to help me."
+    ],
+    [
+      10,
+      18,
+      "Heavenly Father, my own energy feels spent at this midday hour, and the pressure of this day is pressing hard against my spirit."
+    ],
+    [
+      18,
+      26,
+      "Do not feel distant while I carry these heavy duties alone. Be my immediate strength right now."
+    ],
+    [
+      26,
+      34,
+      "Haste to help my heart, calm my lingering anxiety, and refresh my tired mind."
+    ],
+    [
+      34,
+      42,
+      "Keep me steady and faithful through the remainder of this afternoon. Amen, whenever you need strength before this noon passes."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU NEED STRENGTH",
+        "BEFORE THIS NOON PASSES"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "MIDDAY WATCH"
+    ],
+    [
+      3,
+      10,
+      [
+        "BUT BE NOT THOU FAR FROM ME",
+        "O LORD O MY STRENGTH",
+        "HASTE THEE TO HELP ME"
+      ],
+      [
+        "FAR",
+        "STRENGTH",
+        "HELP"
+      ],
+      "PSALM 22 : 19"
+    ],
+    [
+      10,
+      18,
+      [
+        "HEAVENLY FATHER",
+        "MY ENERGY FEELS SPENT",
+        "AT THIS MIDDAY HOUR"
+      ],
+      [
+        "SPENT",
+        "MIDDAY"
+      ],
+      "NOON PRAYER"
+    ],
+    [
+      18,
+      26,
+      [
+        "DO NOT FEEL DISTANT",
+        "WHILE I CARRY THESE DUTIES",
+        "BE MY IMMEDIATE STRENGTH"
+      ],
+      [
+        "DISTANT",
+        "IMMEDIATE",
+        "STRENGTH"
+      ],
+      "NOON PRAYER"
+    ],
+    [
+      26,
+      34,
+      [
+        "HASTE TO HELP MY HEART",
+        "CALM MY LINGERING ANXIETY",
+        "AND REFRESH MY TIRED MIND"
+      ],
+      [
+        "HASTE",
+        "HELP",
+        "REFRESH"
+      ],
+      "NOON PRAYER"
+    ],
+    [
+      34,
+      42,
+      [
+        "KEEP ME STEADY AND FAITHFUL",
+        "THROUGH THIS AFTERNOON",
+        "AMEN"
+      ],
+      [
+        "STEADY",
+        "FAITHFUL"
+      ],
+      "PSALM 22 : 19"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You need strength before this noon passes.",
+      "kind": "phrase",
+      "words": [
+        "NEED",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the words of Psalm 22:19: But be not thou far from me, O LORD: O my strength, haste thee to help me.",
+      "kind": "phrase",
+      "words": [
+        "MY",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Heavenly Father, my own energy feels spent at this midday hour, and the pressure of this day is pressing hard against my spirit.",
+      "kind": "phrase",
+      "words": [
+        "MIDDAY",
+        "HOUR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Do not feel distant while I carry these heavy duties alone. Be my immediate strength right now.",
+      "kind": "phrase",
+      "words": [
+        "IMMEDIATE",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Haste to help my heart, calm my lingering anxiety, and refresh my tired mind.",
+      "kind": "phrase",
+      "words": [
+        "HASTE",
+        "HELP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Keep me steady and faithful through the remainder of this afternoon. Amen, whenever you need strength before this noon passes.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "FAITHFUL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 22:19"
+}

@@ -1,0 +1,219 @@
+{
+  "key": "short-midday1corinthians15v10",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "GRACE FOR",
+    "THE LABOR"
+  ],
+  "poster": [
+    "GRACE FOR",
+    "THE DAILY",
+    "LABOR",
+    "MIDDAY PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "bright midday light through office window",
+    "empty wooden desk with sun streaks",
+    "warm sun on quiet meadow",
+    "still shadows on a wall at noon",
+    "dust motes dancing in midday sun",
+    "minimalist desk setup top view"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy task is resting on your shoulders.",
+      "img": "short-midday1corinthians15v10-scene-01.jpg",
+      "kicker": "HEAVY TASK",
+      "sub": "THE WORK REMAINS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels like you are carrying it all alone while the hours slip away.",
+      "img": "short-midday1corinthians15v10-scene-02.jpg",
+      "kicker": "ALONE",
+      "sub": "HOURS SLIPPING AWAY",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to these words of truth.",
+      "img": "short-midday1corinthians15v10-scene-03.jpg",
+      "kicker": "TRUTH",
+      "sub": "HEAR THE PROMISE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "But by the grace of God I am what I am: and his grace which was bestowed upon me was not in vain; but I labored more abundantly than they all: yet not I, but the grace of God which was with me.",
+      "img": "short-midday1corinthians15v10-scene-04.jpg",
+      "kicker": "GRACE",
+      "sub": "1 CORINTHIANS 15:10",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, show me how to labor from your strength instead of my own limited supply.",
+      "img": "short-midday1corinthians15v10-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "RELY ON HIM",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "When the work feels heavy, let your grace be enough to sustain this midday hour.",
+      "img": "short-midday1corinthians15v10-scene-06.jpg",
+      "kicker": "SUSTAIN",
+      "sub": "STILL CARRYING THE WEIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy task is resting on your shoulders."
+    ],
+    [
+      3,
+      8,
+      "It feels like you are carrying it all alone while the hours slip away."
+    ],
+    [
+      8,
+      12,
+      "Listen to these words of truth."
+    ],
+    [
+      12,
+      28,
+      "But by the grace of God I am what I am: and his grace which was bestowed upon me was not in vain; but I labored more abundantly than they all: yet not I, but the grace of God which was with me."
+    ],
+    [
+      28,
+      35,
+      "Lord, show me how to labor from your strength instead of my own limited supply."
+    ],
+    [
+      35,
+      42,
+      "When the work feels heavy, let your grace be enough to sustain this midday hour."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY TASK",
+        "IS RESTING ON",
+        "YOUR SHOULDERS"
+      ],
+      [
+        "HEAVY TASK"
+      ],
+      "1 CORINTHIANS 15 : 10"
+    ],
+    [
+      3,
+      8,
+      [
+        "CARRYING IT ALONE",
+        "AS HOURS SLIP",
+        "AWAY"
+      ],
+      [
+        "ALONE"
+      ],
+      "1 CORINTHIANS 15 : 10"
+    ],
+    [
+      8,
+      12,
+      [
+        "LISTEN TO THESE",
+        "WORDS OF TRUTH"
+      ],
+      [
+        "TRUTH"
+      ],
+      "1 CORINTHIANS 15 : 10"
+    ],
+    [
+      12,
+      28,
+      [
+        "BUT BY THE GRACE",
+        "OF GOD",
+        "I AM WHAT I AM"
+      ],
+      [
+        "GRACE"
+      ],
+      "1 CORINTHIANS 15 : 10"
+    ],
+    [
+      28,
+      35,
+      [
+        "LABOR FROM YOUR",
+        "STRENGTH NOT MY",
+        "OWN SUPPLY"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "1 CORINTHIANS 15 : 10"
+    ],
+    [
+      35,
+      42,
+      [
+        "LET YOUR GRACE",
+        "SUSTAIN THIS",
+        "MIDDAY HOUR"
+      ],
+      [
+        "SUSTAIN"
+      ],
+      "1 CORINTHIANS 15 : 10"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy task is resting on your shoulders.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "TASK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Corinthians 15:10"
+}
