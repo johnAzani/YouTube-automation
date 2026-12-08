@@ -2,7 +2,7 @@
 id: '0341'
 title: 'For the Heart of Your Child: 1 Samuel 1:27-28 | The Family Altar'
 slug: for-the-heart-of-your-child
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-08"
+published_at: "2026-12-08T16:19:30Z"
+youtube_video_id: "acp6dXtXY30"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3ef6af97bb350128ad38af0a6617a4a49e3b65c3bfb0cc5a233b865301710215", "sha256:75b0e28a69c60deeae73737767175c50cb5c9b006084cfb8d25c27e322f6dd31", "sha256:b0c35a80e95a63cc375be5e0c893fd305662a058a3a49a87ecad03628fa46310", "sha256:b9e8654811fd771699eb6930d94cf6be13dd4f8d7cf169eaee4198e49ca40c1a", "sha256:bfed23fd1ec6818e135d402882db4c28ccf14c140aa1637000af443291defa6e", "sha256:d920eaadcaeb56a4a44513d76b0b5cd000c3aae68e8580e7094d91f76c71777e", "url:2a2f7c9b3f3ece1118530ca318ab1c33248977365b8de27b3f986229f1761ef5", "url:5755186ffd73a2de42c6401c72d4dddc069d250e0c1d7bf7e96b7e8a756e180e", "url:6f26dc1b20f913a7d26e8c3ed5e1586de1eaca451e43eef1719e21a6d6817018", "url:a4798a34f0876cbafbd9c113e053f1d1aef2fb64861df663e2acc15fcdc1edc8", "url:b947657a874e1f6213f6125d4c4d265621dc770fea4dd2755d587276904b344a", "url:f93e6aa05fe5d15d3ca70291db47f128466e974f8bdbda9246931c86933d8d6a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 467.95
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Weight of a Parent’s Petition

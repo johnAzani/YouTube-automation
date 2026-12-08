@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:07:33Z",
+  "generated_at": "2026-12-08T16:20:53Z",
   "monitor_generated_at": "2026-12-08T11:53:36.778671+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1419,
-    "published_longform": 429,
-    "published_shorts": 990,
-    "public_total": 1417,
-    "queued_longform": 130,
-    "queued_shorts": 82,
+    "published_total": 1421,
+    "published_longform": 430,
+    "published_shorts": 991,
+    "public_total": 1419,
+    "queued_longform": 129,
+    "queued_shorts": 81,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,33 +300,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 132,
-        "published_longform": 41,
-        "published_shorts": 91,
-        "thumbnail_pending": 132,
-        "public_total": 132,
-        "queued_longform": 12,
+        "published_total": 134,
+        "published_longform": 42,
+        "published_shorts": 92,
+        "thumbnail_pending": 134,
+        "public_total": 134,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILY1TIMOTHY5V4",
-        "title": "Pray This 1 Timothy 5:4 Family Prayer Over Your Home | Still Weighing On Your Heart #Shorts",
-        "format": "short",
-        "youtube_video_id": "wK21ncdifoI",
-        "watch_url": "https://www.youtube.com/shorts/wK21ncdifoI",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T10:40:05Z"
-      },
-      "next_queued_longform": {
         "id": "0341",
         "title": "For the Heart of Your Child: 1 Samuel 1:27-28 | The Family Altar",
-        "words": 1319,
+        "format": "longform",
+        "youtube_video_id": "acp6dXtXY30",
+        "watch_url": "https://youtu.be/acp6dXtXY30",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T16:19:30Z"
+      },
+      "next_queued_longform": {
+        "id": "0342",
+        "title": "Blessing the Next Generation: Genesis 48:15-16 | The Family Altar",
+        "words": 1354,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family2timothy3v15",
-        "scripture": "2 Timothy 3:15",
+        "short": "short-familyjeremiah49v11",
+        "scripture": "Jeremiah 49:11",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0341",
+      "slug": "for-the-heart-of-your-child",
+      "file": "0341-for-the-heart-of-your-child.md",
+      "title": "For the Heart of Your Child: 1 Samuel 1:27-28 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T16:19:30Z",
+      "youtube_video_id": "acp6dXtXY30",
+      "watch_url": "https://youtu.be/acp6dXtXY30",
+      "youtu_be_url": "https://youtu.be/acp6dXtXY30",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/acp6dXtXY30/edit",
+      "thumb_url": "https://i.ytimg.com/vi/acp6dXtXY30/hqdefault.jpg",
+      "thumb_text": "TRUSTED TO GOD",
+      "thumbnail_pending": true,
+      "duration_label": "7m 48s",
+      "words": 1319
+    },
+    {
       "id": "0961",
       "slug": "peace-in-the-midday-storm-mark-4-38-40-the-midday-watch",
       "file": "0961-peace-in-the-midday-storm-mark-4-38-40-the-midday-watch.md",
@@ -867,6 +891,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 666
+    },
+    {
+      "id": "SHORT-FAMILY2TIMOTHY3V15",
+      "slug": "short-family2timothy3v15-household-prayer",
+      "file": "short-family2timothy3v15-household-prayer.md",
+      "title": "Pray This 2 Timothy 3:15 Family Prayer Over Your Home | Faith Taught At Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T15:25:53Z",
+      "youtube_video_id": "IAgA0yuZLhM",
+      "watch_url": "https://www.youtube.com/shorts/IAgA0yuZLhM",
+      "youtu_be_url": "https://youtu.be/IAgA0yuZLhM",
+      "shorts_url": "https://www.youtube.com/shorts/IAgA0yuZLhM",
+      "studio_url": "https://studio.youtube.com/video/IAgA0yuZLhM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/IAgA0yuZLhM/hqdefault.jpg",
+      "thumb_text": "SMALL LESSONS \u00b7 TAUGHT AT HOME",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 680
     },
     {
       "id": "SHORT-MIDDAYHEBREWS10V36",
@@ -34996,19 +35044,6 @@
         "words": 1796
       },
       {
-        "id": "0341",
-        "slug": "for-the-heart-of-your-child",
-        "file": "0341-for-the-heart-of-your-child.md",
-        "title": "For the Heart of Your Child: 1 Samuel 1:27-28 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1319
-      },
-      {
         "id": "0342",
         "slug": "a-blessing-over-your-children-and-home-genesis-48-15-16",
         "file": "0342-a-blessing-over-your-children-and-home-genesis-48-15-16.md",
@@ -36427,17 +36462,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-family2timothy3v15",
-        "file": "0000-short-family2timothy3v15.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Timothy 3:15",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyjeremiah49v11",
         "file": "0000-short-familyjeremiah49v11.yml",
