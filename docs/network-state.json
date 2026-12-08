@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:48:30Z",
+  "generated_at": "2026-12-08T10:53:04Z",
   "monitor_generated_at": "2026-12-08T07:43:55.757994+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1403,
+    "published_total": 1404,
     "published_longform": 426,
-    "published_shorts": 977,
-    "public_total": 1401,
+    "published_shorts": 978,
+    "public_total": 1402,
     "queued_longform": 133,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 125,
+        "published_total": 126,
         "published_longform": 39,
-        "published_shorts": 86,
+        "published_shorts": 87,
         "thumbnail_pending": 0,
-        "public_total": 125,
+        "public_total": 126,
         "queued_longform": 12,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELDEZEKIEL3V9",
-        "title": "Pray This Ezekiel 3:9 Prayer for Divine Protection | Strong Shield #Shorts",
+        "id": "SHORT-SHIELD1CHRONICLES16V35",
+        "title": "Pray This 1 Chronicles 16:35 Prayer for Divine Protection | This Very Hour #Shorts",
         "format": "short",
-        "youtube_video_id": "7X_IQwQdds8",
-        "watch_url": "https://www.youtube.com/shorts/7X_IQwQdds8",
+        "youtube_video_id": "Vm9fm4mNFMI",
+        "watch_url": "https://www.youtube.com/shorts/Vm9fm4mNFMI",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T06:44:15Z"
+        "published_at": "2026-12-08T10:51:22Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield1chronicles16v35",
-        "scripture": "1 Chronicles 16:35",
+        "short": "short-shieldproverbs22v5",
+        "scripture": "Proverbs 22:5",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD1CHRONICLES16V35",
+      "slug": "short-shield1chronicles16v35-protection-prayer",
+      "file": "short-shield1chronicles16v35-protection-prayer.md",
+      "title": "Pray This 1 Chronicles 16:35 Prayer for Divine Protection | This Very Hour #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T10:51:22Z",
+      "youtube_video_id": "Vm9fm4mNFMI",
+      "watch_url": "https://www.youtube.com/shorts/Vm9fm4mNFMI",
+      "youtu_be_url": "https://youtu.be/Vm9fm4mNFMI",
+      "shorts_url": "https://www.youtube.com/shorts/Vm9fm4mNFMI",
+      "studio_url": "https://studio.youtube.com/video/Vm9fm4mNFMI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Vm9fm4mNFMI/hqdefault.jpg",
+      "thumb_text": "WHEN PRESSURES \u00b7 GATHER",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 635
+    },
     {
       "id": "SHORT-HEALINGMARK1V34",
       "slug": "short-healingmark1v34-restoration-prayer",
@@ -36702,17 +36726,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield1chronicles16v35",
-        "file": "0000-short-shield1chronicles16v35.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 16:35",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldproverbs22v5",
