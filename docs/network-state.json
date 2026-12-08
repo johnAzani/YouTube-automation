@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:45:49Z",
+  "generated_at": "2026-12-08T06:50:18Z",
   "monitor_generated_at": "2026-12-08T04:40:32.595377+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1392,
+    "published_total": 1393,
     "published_longform": 424,
-    "published_shorts": 968,
-    "public_total": 1390,
+    "published_shorts": 969,
+    "public_total": 1391,
     "queued_longform": 135,
-    "queued_shorts": 60,
+    "queued_shorts": 59,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -625,23 +625,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 122,
+        "published_total": 123,
         "published_longform": 33,
-        "published_shorts": 89,
+        "published_shorts": 90,
         "thumbnail_pending": 0,
-        "public_total": 122,
+        "public_total": 123,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDNUMBERS9V15",
-        "title": "Pray This Numbers 9:15-23 Prayer for God's Guidance | That Quiet Decision On Your Mind #Shorts",
+        "id": "SHORT-GUIDEDPROVERBS21V2",
+        "title": "Pray This Proverbs 21:2 Prayer for God's Guidance | When Your Way Feels Right #Shorts",
         "format": "short",
-        "youtube_video_id": "7xgh0GTokrA",
-        "watch_url": "https://www.youtube.com/shorts/7xgh0GTokrA",
+        "youtube_video_id": "A2PMf6TOcmw",
+        "watch_url": "https://www.youtube.com/shorts/A2PMf6TOcmw",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T01:10:26Z"
+        "published_at": "2026-12-08T06:48:46Z"
       },
       "next_queued_longform": {
         "id": "0833",
@@ -650,8 +650,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs21v2",
-        "scripture": "Proverbs 21:2",
+        "short": "short-guidedproverbs2v9",
+        "scripture": "Proverbs 2:9-12",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPROVERBS21V2",
+      "slug": "short-guidedproverbs21v2-guidance-prayer",
+      "file": "short-guidedproverbs21v2-guidance-prayer.md",
+      "title": "Pray This Proverbs 21:2 Prayer for God's Guidance | When Your Way Feels Right #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T06:48:46Z",
+      "youtube_video_id": "A2PMf6TOcmw",
+      "watch_url": "https://www.youtube.com/shorts/A2PMf6TOcmw",
+      "youtu_be_url": "https://youtu.be/A2PMf6TOcmw",
+      "shorts_url": "https://www.youtube.com/shorts/A2PMf6TOcmw",
+      "studio_url": "https://studio.youtube.com/video/A2PMf6TOcmw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/A2PMf6TOcmw/hqdefault.jpg",
+      "thumb_text": "GOD SEES \u00b7 THE HEART",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 644
+    },
     {
       "id": "SHORT-SHIELDEZEKIEL3V9",
       "slug": "short-shieldezekiel3v9-protection-prayer",
@@ -35947,17 +35971,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedproverbs21v2",
-        "file": "0000-short-guidedproverbs21v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 21:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs2v9",
