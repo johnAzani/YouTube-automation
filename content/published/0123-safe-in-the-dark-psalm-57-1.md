@@ -1,6 +1,6 @@
 ---
 id: '0123'
-title: 'Safe in the Dark: Psalm 57:1 | The Secret Place'
+title: "Refuge Under His Wings: Psalm 57:1 | The Secret Place"
 slug: safe-in-the-dark-psalm-57-1
 status: published
 channel: secret-place
@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-01"
 published_at: "2026-12-01T05:40:20Z"
 youtube_video_id: "95YgBV-9ILg"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -86,6 +86,9 @@ duration_seconds: 661.61
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "quiet"
 live_handle: "@SecretPlaceSanctuary"
+title_before: "Safe in the Dark: Psalm 57:1 | The Secret Place"
+retitled_at: "2026-12-08"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Surrender
