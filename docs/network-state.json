@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:15:43Z",
+  "generated_at": "2026-12-08T22:20:49Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1428,
+    "published_total": 1429,
     "published_longform": 430,
-    "published_shorts": 998,
-    "public_total": 1426,
+    "published_shorts": 999,
+    "public_total": 1427,
     "queued_longform": 129,
-    "queued_shorts": 74,
+    "queued_shorts": 73,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -620,23 +620,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 126,
+        "published_total": 127,
         "published_longform": 34,
-        "published_shorts": 92,
+        "published_shorts": 93,
         "thumbnail_pending": 0,
-        "public_total": 126,
+        "public_total": 127,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDEXODUS31V3",
-        "title": "Pray This Exodus 31:3 Prayer for God's Guidance | When Work Feels Beyond You #Shorts",
+        "id": "SHORT-GUIDEDPROVERBS12V15",
+        "title": "Pray This Proverbs 12:15 Prayer for God's Guidance | Feels Certain In Your Eyes Today #Shorts",
         "format": "short",
-        "youtube_video_id": "JhWdLTroAEM",
-        "watch_url": "https://www.youtube.com/shorts/JhWdLTroAEM",
+        "youtube_video_id": "sNzxk2Zqsfs",
+        "watch_url": "https://www.youtube.com/shorts/sNzxk2Zqsfs",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T15:53:17Z"
+        "published_at": "2026-12-08T22:19:32Z"
       },
       "next_queued_longform": {
         "id": "0834",
@@ -645,8 +645,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs12v15",
-        "scripture": "Proverbs 12:15",
+        "short": "short-guidedproverbs19v20",
+        "scripture": "Proverbs 19:20",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPROVERBS12V15",
+      "slug": "short-guidedproverbs12v15-guidance-prayer",
+      "file": "short-guidedproverbs12v15-guidance-prayer.md",
+      "title": "Pray This Proverbs 12:15 Prayer for God's Guidance | Feels Certain In Your Eyes Today #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:19:32Z",
+      "youtube_video_id": "sNzxk2Zqsfs",
+      "watch_url": "https://www.youtube.com/shorts/sNzxk2Zqsfs",
+      "youtu_be_url": "https://youtu.be/sNzxk2Zqsfs",
+      "shorts_url": "https://www.youtube.com/shorts/sNzxk2Zqsfs",
+      "studio_url": "https://studio.youtube.com/video/sNzxk2Zqsfs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sNzxk2Zqsfs/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR PLAN \u00b7 FEELS CERTAIN",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 641
+    },
     {
       "id": "SHORT-GARDENEZRA3V10",
       "slug": "short-gardenezra3v10-thanksgiving-prayer",
@@ -36772,17 +36796,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedproverbs12v15",
-        "file": "0000-short-guidedproverbs12v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 12:15",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs19v20",
