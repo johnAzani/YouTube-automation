@@ -1,0 +1,369 @@
+{
+  "key": "short-gardenpsalm149v3",
+  "channel": "prayer9",
+  "psalm": 149,
+  "title": [
+    "OFFER PRAISE",
+    "IN THE QUIET"
+  ],
+  "poster": [
+    "WHEN HANDS ARE WEARY",
+    "LET HEARTS REJOICE",
+    "PSALM 149:3",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit forest glade soft morning light",
+    "misty countryside hill golden sunrise",
+    "peaceful mountain lake calm water sunset",
+    "golden sunlight through trees quiet woods",
+    "serene river flowing through lush meadow",
+    "soft golden light over quiet forest path",
+    "calm valley lake at tranquil dawn"
+  ],
+  "scenes": [
+    {
+      "a": "Your weary hands still hold today's tension.",
+      "img": "short-gardenpsalm149v3-scene-01.jpg",
+      "kicker": "HEAVY TENSION",
+      "sub": "YOUR WEARY HANDS STILL HOLD IT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Hear the word of the Lord from Psalm 149:3.",
+      "img": "short-gardenpsalm149v3-scene-02.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "PSALM 149:3",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let them praise his name in the dance: let them sing praises unto him with the timbrel and harp.",
+      "img": "short-gardenpsalm149v3-scene-03.jpg",
+      "kicker": "PRAISE HIS NAME",
+      "sub": "IN THE DANCE AND WITH MUSIC",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, we bring our quiet thanks into Your presence today.",
+      "img": "short-gardenpsalm149v3-scene-04.jpg",
+      "kicker": "QUIET THANKS",
+      "sub": "ENTERING HIS HOLY PRESENCE",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Turn our simple, quiet moments into genuine praise for Your goodness.",
+      "img": "short-gardenpsalm149v3-scene-05.jpg",
+      "kicker": "GENUINE PRAISE",
+      "sub": "TURNING MOMENTS INTO WORSHIP",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lift every heavy thought and fill this room with Your gentle peace.",
+      "img": "short-gardenpsalm149v3-scene-06.jpg",
+      "kicker": "GENTLE PEACE",
+      "sub": "LIFTING EVERY HEAVY THOUGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your weary hands still hold today's tension.",
+      "img": "short-gardenpsalm149v3-scene-07.jpg",
+      "kicker": "RESTORING JOY",
+      "sub": "PRAISE IN THE QUIET HOUR",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your weary hands still hold today's tension."
+    ],
+    [
+      3,
+      7,
+      "Yet the Lord invites you to lay down your worries and rejoice in Him."
+    ],
+    [
+      7,
+      10,
+      "Hear the word of the Lord from Psalm 149:3."
+    ],
+    [
+      10,
+      17,
+      "Let them praise his name in the dance: let them sing praises unto him with the timbrel and harp."
+    ],
+    [
+      17,
+      21,
+      "Father, we bring our quiet thanks into Your presence today."
+    ],
+    [
+      21,
+      25,
+      "We thank You for the deep joy that stays steady beyond our circumstances."
+    ],
+    [
+      25,
+      29,
+      "Turn our simple, quiet moments into genuine praise for Your goodness."
+    ],
+    [
+      29,
+      33,
+      "Lift every heavy thought and fill this room with Your gentle peace."
+    ],
+    [
+      33,
+      36,
+      "We exalt Your holy name with honest, joyful hearts."
+    ],
+    [
+      36,
+      40,
+      "Amen. Your weary hands still hold today's tension."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR WEARY HANDS",
+        "STILL HOLD TODAY'S TENSION"
+      ],
+      [
+        "WEARY",
+        "HANDS"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      3,
+      7,
+      [
+        "YET THE LORD INVITES YOU",
+        "TO LAY DOWN YOUR WORRIES",
+        "AND REJOICE IN HIM"
+      ],
+      [
+        "REJOICE"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      7,
+      10,
+      [
+        "HEAR THE WORD OF THE LORD",
+        "FROM PSALM 149:3"
+      ],
+      [
+        "PSALM 149:3"
+      ],
+      "PSALM 149:3"
+    ],
+    [
+      10,
+      17,
+      [
+        "LET THEM PRAISE HIS NAME IN THE DANCE",
+        "LET THEM SING PRAISES UNTO HIM",
+        "WITH THE TIMBREL AND HARP"
+      ],
+      [
+        "PRAISE",
+        "SING"
+      ],
+      "PSALM 149:3"
+    ],
+    [
+      17,
+      21,
+      [
+        "FATHER WE BRING OUR QUIET THANKS",
+        "INTO YOUR PRESENCE TODAY"
+      ],
+      [
+        "QUIET",
+        "THANKS"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      21,
+      25,
+      [
+        "WE THANK YOU FOR DEEP JOY",
+        "THAT STAYS STEADY",
+        "BEYOND OUR CIRCUMSTANCES"
+      ],
+      [
+        "DEEP",
+        "JOY"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      25,
+      29,
+      [
+        "TURN OUR SIMPLE QUIET MOMENTS",
+        "INTO GENUINE PRAISE",
+        "FOR YOUR GOODNESS"
+      ],
+      [
+        "GENUINE",
+        "PRAISE"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      29,
+      33,
+      [
+        "LIFT EVERY HEAVY THOUGHT",
+        "AND FILL THIS ROOM",
+        "WITH YOUR GENTLE PEACE"
+      ],
+      [
+        "GENTLE",
+        "PEACE"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      33,
+      36,
+      [
+        "WE EXALT YOUR HOLY NAME",
+        "WITH HONEST JOYFUL HEARTS"
+      ],
+      [
+        "HONEST",
+        "JOYFUL"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      36,
+      40,
+      [
+        "AMEN",
+        "YOUR WEARY HANDS",
+        "STILL HOLD TODAY'S TENSION"
+      ],
+      [
+        "WEARY",
+        "HANDS"
+      ],
+      "THE PRAISE GARDEN"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your weary hands still hold today's tension.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "HANDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the word of the Lord from Psalm 149:3.",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "LORD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Let them praise his name in the dance: let them sing praises unto him with the timbrel and harp.",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "DANCE",
+        "SING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, we bring our quiet thanks into Your presence today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "THANKS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Turn our simple, quiet moments into genuine praise for Your goodness.",
+      "kind": "phrase",
+      "words": [
+        "GENUINE",
+        "PRAISE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lift every heavy thought and fill this room with Your gentle peace.",
+      "kind": "phrase",
+      "words": [
+        "GENTLE",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your weary hands still hold today's tension.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "WEARY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 149:3"
+}
