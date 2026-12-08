@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:02:57Z",
+  "generated_at": "2026-12-08T22:04:35Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1422,
+    "published_total": 1423,
     "published_longform": 430,
-    "published_shorts": 992,
-    "public_total": 1420,
+    "published_shorts": 993,
+    "public_total": 1421,
     "queued_longform": 129,
-    "queued_shorts": 80,
+    "queued_shorts": 79,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 149,
+        "published_total": 150,
         "published_longform": 49,
-        "published_shorts": 100,
+        "published_shorts": 101,
         "thumbnail_pending": 0,
-        "public_total": 149,
+        "public_total": 150,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0961",
-        "title": "Peace in the Midday Storm: Mark 4:38-40 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "ThVleOid-2I",
-        "watch_url": "https://youtu.be/ThVleOid-2I",
+        "id": "SHORT-MIDDAYMATTHEW15V32",
+        "title": "Say This Matthew 15:32 Prayer for Strength at Noon | Pause And Pray At Noon #Shorts",
+        "format": "short",
+        "youtube_video_id": "5EOClcaNlfI",
+        "watch_url": "https://www.youtube.com/shorts/5EOClcaNlfI",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T16:06:11Z"
+        "published_at": "2026-12-08T22:03:15Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaymatthew15v32",
-        "scripture": "Matthew 15:32",
+        "short": "short-middaypsalm18v1",
+        "scripture": "Psalm 18:1",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYMATTHEW15V32",
+      "slug": "short-middaymatthew15v32-midday-prayer",
+      "file": "short-middaymatthew15v32-midday-prayer.md",
+      "title": "Say This Matthew 15:32 Prayer for Strength at Noon | Pause And Pray At Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:03:15Z",
+      "youtube_video_id": "5EOClcaNlfI",
+      "watch_url": "https://www.youtube.com/shorts/5EOClcaNlfI",
+      "youtu_be_url": "https://youtu.be/5EOClcaNlfI",
+      "shorts_url": "https://www.youtube.com/shorts/5EOClcaNlfI",
+      "studio_url": "https://studio.youtube.com/video/5EOClcaNlfI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5EOClcaNlfI/hqdefault.jpg",
+      "thumb_text": "YOUR EMPTY HANDS \u00b7 FEEL HEAVY TODAY",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 652
+    },
     {
       "id": "SHORT-FAMILYJEREMIAH49V11",
       "slug": "short-familyjeremiah49v11-household-prayer",
@@ -36782,17 +36806,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middaymatthew15v32",
-        "file": "0000-short-middaymatthew15v32.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 15:32",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaypsalm18v1",
