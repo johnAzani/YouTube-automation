@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:02:09Z",
+  "generated_at": "2026-12-08T01:02:39Z",
   "monitor_generated_at": "2026-12-08T00:52:51.089569+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1380,
+    "published_total": 1381,
     "published_longform": 424,
-    "published_shorts": 956,
-    "public_total": 1378,
+    "published_shorts": 957,
+    "public_total": 1379,
     "queued_longform": 135,
-    "queued_shorts": 72,
+    "queued_shorts": 71,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 144,
+        "published_total": 145,
         "published_longform": 48,
-        "published_shorts": 96,
+        "published_shorts": 97,
         "thumbnail_pending": 0,
-        "public_total": 144,
+        "public_total": 145,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM1V3",
-        "title": "Say This Psalm 1:3 Prayer for Strength at Noon | When Your Work Feels Fruitless #Shorts",
+        "id": "SHORT-MIDDAYPSALM41V3",
+        "title": "Say This Psalm 41:3 Prayer for Strength at Noon | Pause And Pray #Shorts",
         "format": "short",
-        "youtube_video_id": "qr7G6S_WnXo",
-        "watch_url": "https://www.youtube.com/shorts/qr7G6S_WnXo",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T20:59:50Z"
+        "youtube_video_id": "oyyQ4AmazVI",
+        "watch_url": "https://www.youtube.com/shorts/oyyQ4AmazVI",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T01:01:02Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaypsalm41v3",
-        "scripture": "Psalm 41:3",
+        "short": "short-middaypsalm68v28",
+        "scripture": "Psalm 68:28",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPSALM41V3",
+      "slug": "short-middaypsalm41v3-midday-prayer",
+      "file": "short-middaypsalm41v3-midday-prayer.md",
+      "title": "Say This Psalm 41:3 Prayer for Strength at Noon | Pause And Pray #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T01:01:02Z",
+      "youtube_video_id": "oyyQ4AmazVI",
+      "watch_url": "https://www.youtube.com/shorts/oyyQ4AmazVI",
+      "youtu_be_url": "https://youtu.be/oyyQ4AmazVI",
+      "shorts_url": "https://www.youtube.com/shorts/oyyQ4AmazVI",
+      "studio_url": "https://studio.youtube.com/video/oyyQ4AmazVI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/oyyQ4AmazVI/hqdefault.jpg",
+      "thumb_text": "THE MIDDAY WATCH \u00b7 PSALM 41:3",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 649
+    },
     {
       "id": "SHORT-MORNINGPSALM25V1",
       "slug": "short-morningpsalm25v1-sunrise-prayer",
@@ -35819,17 +35843,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middaypsalm41v3",
-        "file": "0000-short-middaypsalm41v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 41:3",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaypsalm68v28",
