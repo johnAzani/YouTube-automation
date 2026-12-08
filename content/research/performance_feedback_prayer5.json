@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T11:33:41.523888+00:00",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08T04:10:57.189136+00:00",
+  "as_of": "2026-12-08",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 126,
+    "receipt_video_ids": 130,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
@@ -18,7 +18,15 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 18,
+      "videos": 17,
+      "measured_videos": 0,
+      "avg_score": 0.0,
+      "avg_engagement": 0.0,
+      "top_scripture": ""
+    },
+    {
+      "theme": "anxiety_peace",
+      "videos": 1,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -26,94 +34,99 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 26,
+    "measured_shorts": 27,
     "total_shorts": 32,
     "sufficient_data": true,
-    "avg_views": 69.3,
-    "median_views": 25,
-    "total_views": 1803,
+    "avg_views": 77.0,
+    "median_views": 32,
+    "total_views": 2079,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 2,
         "avg_views": 18.0,
-        "ratio": 0.63
+        "ratio": 0.617
       },
       "1 kings": {
         "shorts": 1,
         "avg_views": 913.0,
-        "ratio": 5.055
+        "ratio": 4.619
       },
       "2 samuel": {
         "shorts": 2,
-        "avg_views": 25.0,
-        "ratio": 0.68
+        "avg_views": 25.5,
+        "ratio": 0.666
       },
       "acts": {
         "shorts": 1,
         "avg_views": 83.0,
-        "ratio": 1.066
+        "ratio": 1.026
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 98.0,
-        "ratio": 1.138
+        "ratio": 1.091
       },
       "deuteronomy": {
         "shorts": 2,
         "avg_views": 37.0,
-        "ratio": 0.767
+        "ratio": 0.74
+      },
+      "ecclesiastes": {
+        "shorts": 1,
+        "avg_views": 27.0,
+        "ratio": 0.784
       },
       "ephesians": {
-        "shorts": 2,
-        "avg_views": 22.5,
-        "ratio": 0.662
+        "shorts": 1,
+        "avg_views": 19.0,
+        "ratio": 0.749
       },
       "genesis": {
-        "shorts": 2,
-        "avg_views": 11.0,
-        "ratio": 0.579
+        "shorts": 3,
+        "avg_views": 28.7,
+        "ratio": 0.623
       },
       "isaiah": {
+        "shorts": 2,
+        "avg_views": 72.0,
+        "ratio": 0.968
+      },
+      "jeremiah": {
         "shorts": 1,
-        "avg_views": 108.0,
-        "ratio": 1.186
+        "avg_views": 200.0,
+        "ratio": 1.532
       },
       "job": {
         "shorts": 1,
         "avg_views": 74.0,
-        "ratio": 1.022
+        "ratio": 0.987
       },
       "joel": {
         "shorts": 1,
         "avg_views": 22.0,
-        "ratio": 0.772
+        "ratio": 0.762
       },
       "matthew": {
         "shorts": 4,
-        "avg_views": 19.5,
-        "ratio": 0.521
-      },
-      "proverbs": {
-        "shorts": 1,
-        "avg_views": 2.0,
-        "ratio": 0.676
+        "avg_views": 19.8,
+        "ratio": 0.504
       },
       "psalm": {
-        "shorts": 4,
-        "avg_views": 34.5,
-        "ratio": 0.665
+        "shorts": 3,
+        "avg_views": 37.7,
+        "ratio": 0.694
       },
       "titus": {
         "shorts": 1,
         "avg_views": 60.0,
-        "ratio": 0.955
+        "ratio": 0.926
       }
     },
     "by_theme": {
       "family_household": {
-        "shorts": 26,
-        "avg_views": 69.3,
+        "shorts": 27,
+        "avg_views": 77.0,
         "ratio": 1.0
       }
     },
@@ -126,8 +139,8 @@
   "privacy": "Aggregate theme scores only; raw per-video snapshot stays an Actions artifact.",
   "lessons": [],
   "niche": {
-    "read_on": "2026-12-01",
+    "read_on": "2026-12-08",
     "phrases": [],
-    "typical_minutes": 60
+    "typical_minutes": 53
   }
 }
