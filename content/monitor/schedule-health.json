@@ -16,6 +16,13 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 243,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-08T11:17:46+00:00",
+      "slot": "2026-12-08T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 201,
       "name": "Gemini Brain Autonomous Queue Replenishment",
       "ran_at": "2026-12-08T06:35:01+00:00",
@@ -42,10 +49,17 @@
       "ran_at": "2026-12-08T07:43:57+00:00",
       "slot": "2026-12-08T05:07:00+00:00",
       "workflow": "thumbnail-campaign.yml"
+    },
+    {
+      "late_minutes": 149,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-08T11:52:10+00:00",
+      "slot": "2026-12-08T09:23:00+00:00",
+      "workflow": "monitor.yml"
     }
   ],
-  "generated_at": "2026-12-08T11:17:39.647093+00:00",
-  "last_run_at": "2026-12-08T11:16:48+00:00",
+  "generated_at": "2026-12-08T11:53:02.515516+00:00",
+  "last_run_at": "2026-12-08T11:52:10+00:00",
   "on_time": [
     {
       "late_minutes": 111,
