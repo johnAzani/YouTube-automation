@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:53:04Z",
+  "generated_at": "2026-12-08T10:53:17Z",
   "monitor_generated_at": "2026-12-08T07:43:55.757994+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1404,
+    "published_total": 1405,
     "published_longform": 426,
-    "published_shorts": 978,
-    "public_total": 1402,
+    "published_shorts": 979,
+    "public_total": 1403,
     "queued_longform": 133,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 127,
+        "published_total": 128,
         "published_longform": 36,
-        "published_shorts": 91,
-        "thumbnail_pending": 127,
-        "public_total": 127,
+        "published_shorts": 92,
+        "thumbnail_pending": 128,
+        "public_total": 128,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0735",
-        "title": "When Your Heart Is Still Quiet: Psalm 89:1 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "bJBqOSOZgyM",
-        "watch_url": "https://youtu.be/bJBqOSOZgyM",
+        "id": "SHORT-GARDEN2SAMUEL22V4",
+        "title": "Pray This 2 Samuel 22:4 Prayer of Thanksgiving | Enemies Of Fear In Thoughts #Shorts",
+        "format": "short",
+        "youtube_video_id": "m2t5GAGsmUQ",
+        "watch_url": "https://www.youtube.com/shorts/m2t5GAGsmUQ",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T07:41:15Z"
+        "published_at": "2026-12-08T10:51:30Z"
       },
       "next_queued_longform": {
         "id": "0736",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden2samuel22v4",
-        "scripture": "2 Samuel 22:4",
+        "short": "short-gardencolossians2v6",
+        "scripture": "Colossians 2:6-7",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN2SAMUEL22V4",
+      "slug": "short-garden2samuel22v4-thanksgiving-prayer",
+      "file": "short-garden2samuel22v4-thanksgiving-prayer.md",
+      "title": "Pray This 2 Samuel 22:4 Prayer of Thanksgiving | Enemies Of Fear In Thoughts #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T10:51:30Z",
+      "youtube_video_id": "m2t5GAGsmUQ",
+      "watch_url": "https://www.youtube.com/shorts/m2t5GAGsmUQ",
+      "youtu_be_url": "https://youtu.be/m2t5GAGsmUQ",
+      "shorts_url": "https://www.youtube.com/shorts/m2t5GAGsmUQ",
+      "studio_url": "https://studio.youtube.com/video/m2t5GAGsmUQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/m2t5GAGsmUQ/hqdefault.jpg",
+      "thumb_text": "WHEN FEAR \u00b7 SURROUNDS",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 650
+    },
     {
       "id": "SHORT-SHIELD1CHRONICLES16V35",
       "slug": "short-shield1chronicles16v35-protection-prayer",
@@ -36176,17 +36200,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden2samuel22v4",
-        "file": "0000-short-garden2samuel22v4.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Samuel 22:4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardencolossians2v6",
