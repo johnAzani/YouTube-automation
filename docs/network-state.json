@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:50:46Z",
+  "generated_at": "2026-12-08T22:02:57Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1421,
+    "published_total": 1422,
     "published_longform": 430,
-    "published_shorts": 991,
-    "public_total": 1419,
+    "published_shorts": 992,
+    "public_total": 1420,
     "queued_longform": 129,
-    "queued_shorts": 81,
+    "queued_shorts": 80,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 134,
+        "published_total": 135,
         "published_longform": 42,
-        "published_shorts": 92,
-        "thumbnail_pending": 134,
-        "public_total": 134,
+        "published_shorts": 93,
+        "thumbnail_pending": 135,
+        "public_total": 135,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0341",
-        "title": "For the Heart of Your Child: 1 Samuel 1:27-28 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "acp6dXtXY30",
-        "watch_url": "https://youtu.be/acp6dXtXY30",
+        "id": "SHORT-FAMILYJEREMIAH49V11",
+        "title": "Pray This Jeremiah 49:11 Family Prayer Over Your Home | God's Promise To Parents #Shorts",
+        "format": "short",
+        "youtube_video_id": "B9PZfHdq-b4",
+        "watch_url": "https://www.youtube.com/shorts/B9PZfHdq-b4",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T16:19:30Z"
+        "published_at": "2026-12-08T22:01:25Z"
       },
       "next_queued_longform": {
         "id": "0342",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyjeremiah49v11",
-        "scripture": "Jeremiah 49:11",
+        "short": "short-familymatthew21v15",
+        "scripture": "Matthew 21:15-16",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYJEREMIAH49V11",
+      "slug": "short-familyjeremiah49v11-household-prayer",
+      "file": "short-familyjeremiah49v11-household-prayer.md",
+      "title": "Pray This Jeremiah 49:11 Family Prayer Over Your Home | God's Promise To Parents #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:01:25Z",
+      "youtube_video_id": "B9PZfHdq-b4",
+      "watch_url": "https://www.youtube.com/shorts/B9PZfHdq-b4",
+      "youtu_be_url": "https://youtu.be/B9PZfHdq-b4",
+      "shorts_url": "https://www.youtube.com/shorts/B9PZfHdq-b4",
+      "studio_url": "https://studio.youtube.com/video/B9PZfHdq-b4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/B9PZfHdq-b4/hqdefault.jpg",
+      "thumb_text": "JEREMIAH 49:11 \u00b7 GOD PRESERVES YOUR",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 672
+    },
     {
       "id": "0341",
       "slug": "for-the-heart-of-your-child",
@@ -36462,17 +36486,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyjeremiah49v11",
-        "file": "0000-short-familyjeremiah49v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 49:11",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familymatthew21v15",
         "file": "0000-short-familymatthew21v15.yml",
