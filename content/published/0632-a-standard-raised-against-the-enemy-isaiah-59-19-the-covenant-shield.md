@@ -1,6 +1,6 @@
 ---
 id: '0632'
-title: 'A Standard Raised Against the Enemy: Isaiah 59:19'
+title: "When Enemies Press In Like a Flood: Isaiah 59:19 | The Covenant Shield"
 slug: a-standard-raised-against-the-enemy-isaiah-59-19-the-covenant-shield
 status: published
 channel: prayer8
@@ -78,13 +78,16 @@ originality:
 published_on: "2026-12-01"
 published_at: "2026-12-01T09:37:37Z"
 youtube_video_id: "lzF2RThrRh0"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 557.25
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "poster"
+title_before: "A Standard Raised Against the Enemy: Isaiah 59:19"
+retitled_at: "2026-12-08"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Strong Tower in the Rising Tide
