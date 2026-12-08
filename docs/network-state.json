@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:43:25Z",
+  "generated_at": "2026-12-08T06:45:49Z",
   "monitor_generated_at": "2026-12-08T04:40:32.595377+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1391,
+    "published_total": 1392,
     "published_longform": 424,
-    "published_shorts": 967,
-    "public_total": 1389,
+    "published_shorts": 968,
+    "public_total": 1390,
     "queued_longform": 135,
-    "queued_shorts": 61,
+    "queued_shorts": 60,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 124,
+        "published_total": 125,
         "published_longform": 39,
-        "published_shorts": 85,
+        "published_shorts": 86,
         "thumbnail_pending": 0,
-        "public_total": 124,
+        "public_total": 125,
         "queued_longform": 12,
         "queued_other": 6,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0642",
-        "title": "When Opposed on Every Side: 2 Chronicles 20:15 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "qAL3pebPIfQ",
-        "watch_url": "https://youtu.be/qAL3pebPIfQ",
+        "id": "SHORT-SHIELDEZEKIEL3V9",
+        "title": "Pray This Ezekiel 3:9 Prayer for Divine Protection | Strong Shield #Shorts",
+        "format": "short",
+        "youtube_video_id": "7X_IQwQdds8",
+        "watch_url": "https://www.youtube.com/shorts/7X_IQwQdds8",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T00:49:20Z"
+        "published_at": "2026-12-08T06:44:15Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldezekiel3v9",
-        "scripture": "Ezekiel 3:9",
+        "short": "short-shieldproverbs22v5",
+        "scripture": "Proverbs 22:5",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDEZEKIEL3V9",
+      "slug": "short-shieldezekiel3v9-protection-prayer",
+      "file": "short-shieldezekiel3v9-protection-prayer.md",
+      "title": "Pray This Ezekiel 3:9 Prayer for Divine Protection | Strong Shield #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T06:44:15Z",
+      "youtube_video_id": "7X_IQwQdds8",
+      "watch_url": "https://www.youtube.com/shorts/7X_IQwQdds8",
+      "youtu_be_url": "https://youtu.be/7X_IQwQdds8",
+      "shorts_url": "https://www.youtube.com/shorts/7X_IQwQdds8",
+      "studio_url": "https://studio.youtube.com/video/7X_IQwQdds8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7X_IQwQdds8/hqdefault.jpg",
+      "thumb_text": "FEAR NOT \u00b7 THEIR HARSH LOOKS",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 631
+    },
     {
       "id": "SHORT-PROVISIONJOHN6V35",
       "slug": "short-provisionjohn6v35-stewardship-prayer",
@@ -36319,17 +36343,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldezekiel3v9",
-        "file": "0000-short-shieldezekiel3v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezekiel 3:9",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldproverbs22v5",
