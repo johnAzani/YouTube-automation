@@ -32,6 +32,7 @@ thumbnail_poster: ["YOUR QUIET ROOM", "STILL FEELS UNSAFE", "JOB 24:23 PRAYER", 
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_654f51c49446d2dd.mp4"
 thumbnail_backdrop_id: "url:ba08f7b44f5d44ba2b925469086c27decf1209c15ce5bb92d19b845e6eb137bd"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your quiet room still feels unsafe tonight. You locked the doors, yet lingering worry stays awake in the shadow of this dark room. God’s word speaks into this quiet, restless place: Though it be given him to be in safety, whereon he resteth; yet his eyes are upon their ways. Lord, when our surroundings are secure but our spirits remain on guard, remind us that Your watchful eyes never leave our path. Quiet every hidden fear beneath our breathing tonight, and grant true peace where human safety alone feels fragile. Amen. Rest here tonight, even when your quiet room feels unsafe.

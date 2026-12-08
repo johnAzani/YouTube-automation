@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN THE WORLD", "FEELS HEAVY", "GOD GOVERNS", "IN RIGHTEOUSNESS"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_98ae63e78b0c972b.mp4"
 thumbnail_backdrop_id: "url:7a2c5609c5ef67df6b7d13ebdf2dd3f3e7c581d6496fc2eb93aebe0296029bf7"
+thumbnail_retry_after: "2026-12-15T03:33:18Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 When heavy news fills your quiet room. Psalm 67:4 reminds us, O let the nations be glad and sing for joy: for thou shalt judge the people righteously, and govern the nations upon earth. Father, when world affairs feel heavy and uncertain, we thank You that Your judgment is always just and right. We lay down our fear and place our trust in Your sovereign governance over all the earth. Teach our hearts to sing for joy today, knowing no human strife can ever shake Your throne. Fill this quiet space with Your steady peace and simple praise. Amen. When heavy news fills your quiet room.

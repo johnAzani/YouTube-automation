@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PROVERBS 1:8", "A PRAYER FOR", "OUR CHILDREN", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_daa55bd47539f7df.mp4"
 thumbnail_backdrop_id: "url:e662ec70246de7a2f1317d2ea1a01ed441c13c6d03d6af636782c50887e75be8"
+thumbnail_retry_after: "2026-12-15T03:33:13Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your child's quiet heart weighs on you tonight. You wonder if the simple words you speak at home will truly stay with them. Scripture speaks to every home: My son, hear the instruction of thy father, and forsake not the law of thy mother: Lord, plant your lasting truth deep inside our children's hearts today. When gentle teaching feels unnoticed, let your Holy Spirit bring those quiet lessons back to mind in testing times. Give us patient grace to guide our household with steady wisdom. Shield their steps, and keep your holy instruction close to them. Amen, as your child's quiet heart weighs on you tonight.
