@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:11:48Z",
+  "generated_at": "2026-12-08T22:13:30Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1426,
+    "published_total": 1427,
     "published_longform": 430,
-    "published_shorts": 996,
-    "public_total": 1424,
+    "published_shorts": 997,
+    "public_total": 1425,
     "queued_longform": 129,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 127,
+        "published_total": 128,
         "published_longform": 39,
-        "published_shorts": 88,
+        "published_shorts": 89,
         "thumbnail_pending": 0,
-        "public_total": 127,
+        "public_total": 128,
         "queued_longform": 12,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELDMATTHEW10V28",
-        "title": "Pray This Matthew 10:28-31 Prayer for Divine Protection | Your Life Is Kept Safe #Shorts",
+        "id": "SHORT-SHIELDPROVERBS22V5",
+        "title": "Pray This Proverbs 22:5 Prayer for Divine Protection | Protection Today #Shorts",
         "format": "short",
-        "youtube_video_id": "5dn7jAozpeY",
-        "watch_url": "https://www.youtube.com/shorts/5dn7jAozpeY",
+        "youtube_video_id": "NLtKW5xD-dw",
+        "watch_url": "https://www.youtube.com/shorts/NLtKW5xD-dw",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T15:38:59Z"
+        "published_at": "2026-12-08T22:12:19Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldproverbs22v5",
-        "scripture": "Proverbs 22:5",
+        "short": "short-shieldpsalm140v1",
+        "scripture": "Psalm 140:1-4",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPROVERBS22V5",
+      "slug": "short-shieldproverbs22v5-protection-prayer",
+      "file": "short-shieldproverbs22v5-protection-prayer.md",
+      "title": "Pray This Proverbs 22:5 Prayer for Divine Protection | Protection Today #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:12:19Z",
+      "youtube_video_id": "NLtKW5xD-dw",
+      "watch_url": "https://www.youtube.com/shorts/NLtKW5xD-dw",
+      "youtu_be_url": "https://youtu.be/NLtKW5xD-dw",
+      "shorts_url": "https://www.youtube.com/shorts/NLtKW5xD-dw",
+      "studio_url": "https://studio.youtube.com/video/NLtKW5xD-dw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NLtKW5xD-dw/hqdefault.jpg",
+      "thumb_text": "HIDDEN SNARES \u00b7 CANNOT HOLD YOU",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 634
+    },
     {
       "id": "SHORT-PROVISIONHAGGAI2V19",
       "slug": "short-provisionhaggai2v19-stewardship-prayer",
@@ -37208,17 +37232,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldproverbs22v5",
-        "file": "0000-short-shieldproverbs22v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 22:5",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm140v1",
