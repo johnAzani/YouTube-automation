@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:34:04Z",
+  "generated_at": "2026-12-08T06:34:21Z",
   "monitor_generated_at": "2026-12-08T04:40:32.595377+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1386,
+    "published_total": 1387,
     "published_longform": 424,
-    "published_shorts": 962,
-    "public_total": 1384,
+    "published_shorts": 963,
+    "public_total": 1385,
     "queued_longform": 135,
-    "queued_shorts": 66,
+    "queued_shorts": 65,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
+        "published_total": 146,
         "published_longform": 48,
-        "published_shorts": 97,
+        "published_shorts": 98,
         "thumbnail_pending": 0,
-        "public_total": 145,
+        "public_total": 146,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM41V3",
-        "title": "Say This Psalm 41:3 Prayer for Strength at Noon | Pause And Pray #Shorts",
+        "id": "SHORT-MIDDAYPSALM68V28",
+        "title": "Say This Psalm 68:28 Prayer for Strength at Noon | When Your Strength Is Spent #Shorts",
         "format": "short",
-        "youtube_video_id": "oyyQ4AmazVI",
-        "watch_url": "https://www.youtube.com/shorts/oyyQ4AmazVI",
+        "youtube_video_id": "sJYa1b1E5w8",
+        "watch_url": "https://www.youtube.com/shorts/sJYa1b1E5w8",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T01:01:02Z"
+        "published_at": "2026-12-08T06:32:59Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaypsalm68v28",
-        "scripture": "Psalm 68:28",
+        "short": "short-middaypsalm68v9",
+        "scripture": "Psalm 68:9",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPSALM68V28",
+      "slug": "short-middaypsalm68v28-midday-prayer",
+      "file": "short-middaypsalm68v28-midday-prayer.md",
+      "title": "Say This Psalm 68:28 Prayer for Strength at Noon | When Your Strength Is Spent #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T06:32:59Z",
+      "youtube_video_id": "sJYa1b1E5w8",
+      "watch_url": "https://www.youtube.com/shorts/sJYa1b1E5w8",
+      "youtu_be_url": "https://youtu.be/sJYa1b1E5w8",
+      "shorts_url": "https://www.youtube.com/shorts/sJYa1b1E5w8",
+      "studio_url": "https://studio.youtube.com/video/sJYa1b1E5w8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sJYa1b1E5w8/hqdefault.jpg",
+      "thumb_text": "MIDDAY \u00b7 STRENGTH",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 648
+    },
     {
       "id": "SHORT-MIDNIGHTPSALM132V4",
       "slug": "short-midnightpsalm132v4-midnight-prayer",
@@ -35935,17 +35959,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middaypsalm68v28",
-        "file": "0000-short-middaypsalm68v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 68:28",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaypsalm68v9",
