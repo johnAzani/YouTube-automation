@@ -23,7 +23,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 **Counted: 60 hours (64.3% of all watch hours read).**
 
-The threshold asks 71.2 hours a day for the 55 days left before it doubles; the channels run at 3.6 a day.
+The threshold asks 72.6 hours a day for the 54 days left before it doubles; the channels run at 3.6 a day.
 
 **Release length: 10 minutes.** the median view of a measured video is 10.6 minutes (across 11 videos); a release is not built longer than that
 
@@ -37,9 +37,9 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 58 | 1,315 | 1.7% |
-| quiet | 58 | 1,041 | 1.4% |
-| poster | 27 | 679 | 1.5% |
+| hook | 64 | 1,493 | 1.7% |
+| quiet | 58 | 1,043 | 1.4% |
+| poster | 27 | 681 | 1.5% |
 
 Leader: **hook** at 1.7% click rate.
 
@@ -59,7 +59,7 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | click rate to 4% | 3.2 |
 | watch time to 3 minutes and a 4% click rate | 3.2 |
 
-The threshold asks 72.73 hours a day; the channels produce 0.986. With both format levers at their documented levels it would be 3.208. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 10,324 impressions a day where it serves 455. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 74.07 hours a day; the channels produce 0.986. With both format levers at their documented levels it would be 3.208. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 10,515 impressions a day where it serves 455. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
@@ -73,14 +73,14 @@ Not granted Analytics access yet: The Morning Altar, The Midday Watch, The Midni
 
 ## The Secret Place
 
-Last 28 days (2026-11-10 to 2026-12-08): 7,848 views, 97.1 watch hours (68 long-form and live, 29.1 Shorts). Over 365 days: 82.8 hours long-form and live, 88.8 hours Shorts.
+Last 28 days (2026-11-10 to 2026-12-08): 7,838 views, 97.1 watch hours (68 long-form and live, 29.1 Shorts). Over 365 days: 82.8 hours long-form and live, 88.8 hours Shorts.
 
 Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 6,962 | 27.5 |
-| YouTube search | 351 | 1.3 |
+| Shorts feed | 6,954 | 27.5 |
+| YouTube search | 349 | 1.3 |
 | Suggested videos | 283 | 59.4 |
 | Home and subscriptions | 121 | 1.5 |
 | Other YouTube pages | 59 | 3.5 |
