@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T11:38:50.056983+00:00",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08T04:16:25.102616+00:00",
+  "as_of": "2026-12-08",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 16,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 117,
-    "matched_video_ids": 49,
+    "receipt_video_ids": 122,
+    "matched_video_ids": 50,
     "longform_below_view_threshold": 16,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 2,
@@ -58,108 +58,114 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 27,
-    "total_shorts": 33,
+    "measured_shorts": 29,
+    "total_shorts": 34,
     "sufficient_data": true,
-    "avg_views": 32.2,
-    "median_views": 27,
-    "total_views": 869,
+    "avg_views": 34.9,
+    "median_views": 29,
+    "total_views": 1012,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
         "shorts": 1,
         "avg_views": 25.0,
-        "ratio": 0.926
+        "ratio": 0.905
       },
       "ephesians": {
         "shorts": 1,
         "avg_views": 34.0,
-        "ratio": 1.019
+        "ratio": 0.991
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 29.0,
-        "ratio": 0.967
-      },
-      "hosea": {
-        "shorts": 1,
-        "avg_views": 1.0,
-        "ratio": 0.677
+        "ratio": 0.944
       },
       "isaiah": {
         "shorts": 4,
         "avg_views": 68.2,
-        "ratio": 1.747
+        "ratio": 1.637
       },
       "james": {
         "shorts": 1,
         "avg_views": 39.0,
-        "ratio": 1.071
+        "ratio": 1.039
       },
       "jeremiah": {
         "shorts": 2,
-        "avg_views": 27.5,
-        "ratio": 0.927
+        "avg_views": 28.5,
+        "ratio": 0.908
       },
       "job": {
         "shorts": 1,
         "avg_views": 43.0,
-        "ratio": 1.112
+        "ratio": 1.077
       },
       "john": {
         "shorts": 2,
         "avg_views": 46.0,
-        "ratio": 1.215
+        "ratio": 1.159
+      },
+      "luke": {
+        "shorts": 1,
+        "avg_views": 36.0,
+        "ratio": 1.011
+      },
+      "matthew": {
+        "shorts": 1,
+        "avg_views": 36.0,
+        "ratio": 1.011
       },
       "proverbs": {
-        "shorts": 2,
-        "avg_views": 14.5,
-        "ratio": 0.725
+        "shorts": 4,
+        "avg_views": 27.2,
+        "ratio": 0.854
       },
       "psalm": {
-        "shorts": 11,
-        "avg_views": 22.6,
-        "ratio": 0.749
+        "shorts": 10,
+        "avg_views": 23.9,
+        "ratio": 0.737
       }
     },
     "by_theme": {
       "anxiety_peace": {
-        "shorts": 1,
-        "avg_views": 38.0,
-        "ratio": 1.06
+        "shorts": 2,
+        "avg_views": 37.0,
+        "ratio": 1.03
       },
       "daily_guidance_wisdom": {
         "shorts": 22,
-        "avg_views": 35.1,
-        "ratio": 1.083
+        "avg_views": 38.9,
+        "ratio": 1.105
       },
       "midday_strength_endurance": {
-        "shorts": 1,
-        "avg_views": 9.0,
-        "ratio": 0.76
+        "shorts": 2,
+        "avg_views": 16.0,
+        "ratio": 0.729
       },
       "morning_mercy_renewal": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.687
+        "ratio": 0.686
       },
       "peace_rest": {
         "shorts": 1,
         "avg_views": 37.0,
-        "ratio": 1.05
+        "ratio": 1.02
       },
       "trust_surrender": {
         "shorts": 1,
         "avg_views": 11.0,
-        "ratio": 0.781
+        "ratio": 0.772
       }
     },
     "guidance": [
-      "Shorts: Isaiah runs 1.7x this channel's average Short (32 views over 27 Shorts); its passages are written first."
+      "Shorts: Isaiah runs 1.6x this channel's average Short (35 views over 29 Shorts); its passages are written first."
     ]
   },
   "guidance": [
-    "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real."
+    "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real.",
+    "Lesson 'train your spirit' (titles of the most-watched videos of this kind): now being tried in new long-prayer titles."
   ],
   "cost_lock": "$0.00 \u2014 public Data API statistics only; no new quota or secret.",
   "privacy": "Aggregate theme scores only; raw per-video snapshot stays an Actions artifact.",
@@ -170,21 +176,35 @@
       "opened": "2026-11-24",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-03",
+      "counted_through": "2026-12-04",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 15,
-      "without_views": 90,
+      "without_videos": 16,
+      "without_views": 98,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 15 without it drew 90, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 16 without it drew 98, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+    },
+    {
+      "phrase": "train your spirit",
+      "source": "titles of the most-watched videos of this kind",
+      "opened": "2026-12-08",
+      "status": "testing",
+      "decided": "",
+      "counted_through": "2026-12-07",
+      "with_videos": 0,
+      "with_views": 0,
+      "without_videos": 0,
+      "without_views": 0,
+      "ratio": null,
+      "note": "0 long prayer(s) titled with it drew 0 views and 0 without it drew 0, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
-    "read_on": "2026-12-01",
+    "read_on": "2026-12-08",
     "phrases": [
       "morning prayer",
-      "prayer for peace"
+      "train your spirit"
     ],
-    "typical_minutes": 40
+    "typical_minutes": 41
   }
 }
