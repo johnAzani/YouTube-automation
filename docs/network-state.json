@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:42:21Z",
+  "generated_at": "2026-12-08T10:42:45Z",
   "monitor_generated_at": "2026-12-08T07:43:55.757994+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1400,
+    "published_total": 1401,
     "published_longform": 426,
-    "published_shorts": 974,
-    "public_total": 1398,
+    "published_shorts": 975,
+    "public_total": 1399,
     "queued_longform": 133,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 144,
+        "published_total": 145,
         "published_longform": 46,
-        "published_shorts": 98,
-        "thumbnail_pending": 143,
-        "public_total": 144,
+        "published_shorts": 99,
+        "thumbnail_pending": 144,
+        "public_total": 145,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTPSALM132V4",
-        "title": "Pray This Psalm 132:4 Midnight Prayer | The Sleepless Hour #Shorts",
+        "id": "SHORT-MIDNIGHTPSALM136V9",
+        "title": "Pray This Psalm 136:9 Midnight Prayer | Outside Your Window Tonight #Shorts",
         "format": "short",
-        "youtube_video_id": "FGPx29tV9nU",
-        "watch_url": "https://www.youtube.com/shorts/FGPx29tV9nU",
+        "youtube_video_id": "hbzabOJKLt8",
+        "watch_url": "https://www.youtube.com/shorts/hbzabOJKLt8",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T06:32:58Z"
+        "published_at": "2026-12-08T10:41:13Z"
       },
       "next_queued_longform": {
         "id": "0246",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightpsalm136v9",
-        "scripture": "Psalm 136:9",
+        "short": "short-midnightpsalm22v2",
+        "scripture": "Psalm 22:2",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTPSALM136V9",
+      "slug": "short-midnightpsalm136v9-midnight-prayer",
+      "file": "short-midnightpsalm136v9-midnight-prayer.md",
+      "title": "Pray This Psalm 136:9 Midnight Prayer | Outside Your Window Tonight #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T10:41:13Z",
+      "youtube_video_id": "hbzabOJKLt8",
+      "watch_url": "https://www.youtube.com/shorts/hbzabOJKLt8",
+      "youtu_be_url": "https://youtu.be/hbzabOJKLt8",
+      "shorts_url": "https://www.youtube.com/shorts/hbzabOJKLt8",
+      "studio_url": "https://studio.youtube.com/video/hbzabOJKLt8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hbzabOJKLt8/hqdefault.jpg",
+      "thumb_text": "THE MOON \u00b7 AND STARS",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 628
+    },
     {
       "id": "SHORT-PSALM142V3",
       "slug": "short-psalm142v3-pre-sleep-prayer",
@@ -36388,17 +36412,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightpsalm136v9",
-        "file": "0000-short-midnightpsalm136v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 136:9",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightpsalm22v2",
