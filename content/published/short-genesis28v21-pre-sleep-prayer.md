@@ -32,6 +32,7 @@ thumbnail_poster: ["GENESIS 28:21", "GOD OF PEACE", "NIGHTTIME PRAYER", "THE SEC
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_ecbb123abae123c0.mp4"
 thumbnail_backdrop_id: "url:d690d389d4bcb009c44c48059bef4bbba7714c7f303bccb40f08a0cfe8aeb79d"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You wonder if peace will find you tonight. The long journey left your heart weary and uncertain. Hear the promise spoken long ago: So that I come again to my father's house in peace; then shall the LORD be my God: Lord, as night settles over this room, bring us safely through the dark. Guide our steps back into your gentle presence and quiet our restless mind. Be our God in the stillness, carrying every heavy burden we cannot bear. Grant us rest, so we wake knowing you are near. Amen. Sleep gently while you wonder if peace will find you tonight.

@@ -32,6 +32,7 @@ thumbnail_poster: ["WHEN GRIEVANCES", "LINGER", "PRAYER FOR GOD'S", "WISDOM", "1
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_fd9206b420effbd8.mp4"
 thumbnail_backdrop_id: "url:7cf63757d4e06732d390a82627deea25b5493f9e5b0a1912f2ee238c2d1fc5c8"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Unsettled justice still weighs on your heart. When past hurts or old grievances refuse to rest, we need divine wisdom. Scripture records, "Do therefore according to thy wisdom, and let not his hoar head go down to the grave in peace." Lord, we lay every unresolved conflict into Your wise and righteous hands tonight. Give us discernment to act uprightly, and grant peace where old wrongs linger. Guard our minds from carrying bitterness into the dark, leaving all final judgment safely in Your keep. Quiet our spirit and grant deep rest. Amen. Unsettled justice still weighs on your heart.

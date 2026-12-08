@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_e44b650cd7117922.mp4"
 thumbnail_backdrop_id: "url:458c6ea6a856c1b9ea4c0c9fce0133b127529b6c27ca4d0a90094404ca8685f8"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Midnight Descent

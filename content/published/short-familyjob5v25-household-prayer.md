@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOU WORRY", "ABOUT THEIR FUTURE", "CLAIM GOD'S PROMISE", "JOB 5:25"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_9c3b6aae2a722f75.mp4"
 thumbnail_backdrop_id: "url:cbd40436998084c73bfc369b17755e3e5f4bfb3f2e064ca305f45763f4fd0726"
+thumbnail_retry_after: "2026-12-15T00:52:30Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your heart aches for your children's future. When the noise of this shifting world troubles your household, hold fast to God's ancient promise: Thou shalt know also that thy seed shall be great, and thine offspring as the grass of the earth. Lord, quiet our anxious thoughts tonight. You know every child beneath this roof, and You see the paths awaiting them. Guide their steps when they walk into tomorrow. Root their spirits in Your enduring truth, and shelter them with Your grace. Guard this home across the generations, and let Your peace dwell among us. Amen. Rest here whenever your heart aches for your children's future.

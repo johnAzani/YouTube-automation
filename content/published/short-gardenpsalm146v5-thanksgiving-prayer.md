@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE GOD OF JACOB", "IS YOUR HELP", "HIS WORD STANDS", "FOREVER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_f7b37c123a173fd8.mp4"
 thumbnail_backdrop_id: "url:d6ce86bc9a887c18c4406296e22c477c34789723a4a6eb2876262f0def2e7172"
+thumbnail_retry_after: "2026-12-15T00:52:42Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That stubborn doubt you harbor is waiting here. Happy is he that hath the God of Jacob for his help, whose hope is in the LORD his God: Which made heaven, and earth, the sea, and all that therein is: which keepeth truth for ever: The LORD openeth the eyes of the blind: the LORD raiseth them that are bowed down: the LORD loveth the righteous: Lord, may this truth settle deep within my restless soul while the world rushes past. Amen, in the hope of the God of Jacob, that stubborn doubt is silenced.

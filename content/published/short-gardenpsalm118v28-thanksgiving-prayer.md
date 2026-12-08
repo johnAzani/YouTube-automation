@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THOU ART MY GOD", "AND I WILL PRAISE THEE", "GIVE THANKS UNTO THE LORD", "FOR HIS MERCY ENDURETH FOR EVER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_77524782488089f2.mp4"
 thumbnail_backdrop_id: "url:5c872c6f2c31f9043bcfe0acd72574b619a6c3460a7771468a59adfaadc281a0"
+thumbnail_retry_after: "2026-12-15T00:52:41Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You carried a quiet burden into this hour. Yet in the still room, grace meets you right where you are. His word says, Thou art my God, and I will praise thee: thou art my God, I will exalt thee. O give thanks unto the LORD; for he is good: for his mercy endureth for ever. Lord, when our hearts grow weary, we still place our trust in Your constant goodness. Your mercy does not fade with the day, nor does Your love fail when night falls. We praise You for being our everlasting rock and faithful refuge. Amen. Rest now, knowing God watches over every quiet burden.

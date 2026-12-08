@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["MIDNIGHT VIGIL", "WHEN DUTY FEELS", "TOO HEAVY TO BEAR", "2 TIMOTHY 4:5"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_c085d14396811632.mp4"
 thumbnail_backdrop_id: "url:90cd3e863416ca4213cb4d97a0a3c9a6cab07e17b0050888677282b2fb1fc592"
+thumbnail_retry_after: "2026-12-15T00:52:16Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The work in your hands keeps you awake. You wonder if you have strength enough to finish what was given to you tonight. Scripture speaks into this quiet room: "But watch thou in all things, endure afflictions, do the work of an evangelist, make full proof of thy ministry." Lord, at midnight, steady this weary heart to remain watchful when heavy fatigue sets in. Give patience through every quiet testing, and grant wisdom to fulfill every duty placed in these hands. Make this service faithful, complete, and fully accepted in your sight. Amen. The work in your hands keeps you awake.
