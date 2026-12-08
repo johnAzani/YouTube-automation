@@ -2,7 +2,7 @@
 id: 0833
 title: 'Prayer for Peace in a Shaken Season: Luke 1:79 | The Guided Path'
 slug: prayer-for-peace-in-a-shaken-season-luke-1-79
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-08"
+published_at: "2026-12-08T11:21:46Z"
+youtube_video_id: "02QgY72ibTc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:b27f88d09548a6d66202a40f1a4fc7148aa388f94a4b5d0590366a67787789e6", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "sha256:fa9617c5f531353b89738b3699898564705149e3bc60652dce99b43f16822424", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:3bf8ed58d708fdf20a31e03ac23921ffbcae6eb3aec74b45daf0667106b84d42", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:98e0fe090103393f2afeec04a1cd6415c1a640a71a4098f67ba7af7d270355ee", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 478.56
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_b7c330c389e211e8.mp4"
+thumbnail_backdrop_id: "url:3bf8ed58d708fdf20a31e03ac23921ffbcae6eb3aec74b45daf0667106b84d42"
 ---
 
 ## Scene 1 — Finding the Path in the Shadow

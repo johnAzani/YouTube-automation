@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:53:17Z",
+  "generated_at": "2026-12-08T11:22:57Z",
   "monitor_generated_at": "2026-12-08T07:43:55.757994+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1405,
-    "published_longform": 426,
-    "published_shorts": 979,
-    "public_total": 1403,
-    "queued_longform": 133,
-    "queued_shorts": 74,
+    "published_total": 1407,
+    "published_longform": 427,
+    "published_shorts": 980,
+    "public_total": 1405,
+    "queued_longform": 132,
+    "queued_shorts": 73,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -625,33 +625,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 123,
-        "published_longform": 33,
-        "published_shorts": 90,
+        "published_total": 125,
+        "published_longform": 34,
+        "published_shorts": 91,
         "thumbnail_pending": 0,
-        "public_total": 123,
-        "queued_longform": 19,
+        "public_total": 125,
+        "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPROVERBS21V2",
-        "title": "Pray This Proverbs 21:2 Prayer for God's Guidance | When Your Way Feels Right #Shorts",
-        "format": "short",
-        "youtube_video_id": "A2PMf6TOcmw",
-        "watch_url": "https://www.youtube.com/shorts/A2PMf6TOcmw",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T06:48:46Z"
-      },
-      "next_queued_longform": {
         "id": "0833",
         "title": "Prayer for Peace in a Shaken Season: Luke 1:79 | The Guided Path",
-        "words": 1261,
+        "format": "longform",
+        "youtube_video_id": "02QgY72ibTc",
+        "watch_url": "https://youtu.be/02QgY72ibTc",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T11:21:46Z"
+      },
+      "next_queued_longform": {
+        "id": "0834",
+        "title": "Holding Fast When the Ground Is Uneven: Psalm 17:5 | The Guided Path",
+        "words": 1388,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs2v9",
-        "scripture": "Proverbs 2:9-12",
+        "short": "short-guidedproverbs3v4",
+        "scripture": "Proverbs 3:4",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0833",
+      "slug": "prayer-for-peace-in-a-shaken-season-luke-1-79",
+      "file": "0833-prayer-for-peace-in-a-shaken-season-luke-1-79.md",
+      "title": "Prayer for Peace in a Shaken Season: Luke 1:79 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T11:21:46Z",
+      "youtube_video_id": "02QgY72ibTc",
+      "watch_url": "https://youtu.be/02QgY72ibTc",
+      "youtu_be_url": "https://youtu.be/02QgY72ibTc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/02QgY72ibTc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/02QgY72ibTc/hqdefault.jpg",
+      "thumb_text": "THE WAY OF PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "7m 59s",
+      "words": 1261
+    },
     {
       "id": "SHORT-GARDEN2SAMUEL22V4",
       "slug": "short-garden2samuel22v4-thanksgiving-prayer",
@@ -728,6 +752,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 635
+    },
+    {
+      "id": "SHORT-GUIDEDPROVERBS2V9",
+      "slug": "short-guidedproverbs2v9-guidance-prayer",
+      "file": "short-guidedproverbs2v9-guidance-prayer.md",
+      "title": "Pray This Proverbs 2:9-12 Prayer for God's Guidance | A Voice Pushing Compromise #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T10:49:53Z",
+      "youtube_video_id": "pLs6dpObN5Y",
+      "watch_url": "https://www.youtube.com/shorts/pLs6dpObN5Y",
+      "youtu_be_url": "https://youtu.be/pLs6dpObN5Y",
+      "shorts_url": "https://www.youtube.com/shorts/pLs6dpObN5Y",
+      "studio_url": "https://studio.youtube.com/video/pLs6dpObN5Y/edit",
+      "thumb_url": "https://i.ytimg.com/vi/pLs6dpObN5Y/hqdefault.jpg",
+      "thumb_text": "A SUBTLE VOICE \u00b7 PUSHES COMPROMISE",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 651
     },
     {
       "id": "SHORT-HEALINGMARK1V34",
@@ -35133,19 +35181,6 @@
         "words": 1204
       },
       {
-        "id": "0833",
-        "slug": "prayer-for-peace-in-a-shaken-season-luke-1-79",
-        "file": "0833-prayer-for-peace-in-a-shaken-season-luke-1-79.md",
-        "title": "Prayer for Peace in a Shaken Season: Luke 1:79 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1261
-      },
-      {
         "id": "0834",
         "slug": "holding-fast-when-the-ground-is-uneven-psalm-17-5",
         "file": "0834-holding-fast-when-the-ground-is-uneven-psalm-17-5.md",
@@ -36288,17 +36323,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedproverbs2v9",
-        "file": "0000-short-guidedproverbs2v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 2:9-12",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs3v4",
