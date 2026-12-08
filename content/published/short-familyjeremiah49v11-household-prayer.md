@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["JEREMIAH 49:11", "GOD PRESERVES YOUR", "FAMILY", "LEAVE YOUR LOVED ONES IN HIS HANDS", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_7118aabe25d8ac50.mp4"
 thumbnail_backdrop_id: "url:fac0925d5e93dfcd3ccf050208d196ae1cc21acba820a807e0fe0a733ce236fa"
+thumbnail_retry_after: "2026-12-15T23:24:54Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 When you fear for your children's future today. God sees the quiet burden you carry as a parent. His eternal word declares in Jeremiah: Leave thy fatherless children, I will preserve them alive; and let thy widows trust in me. Lord, we place our loved ones into Your loving hands. Guard our sons and daughters when our own strength falls short. Provide for every household walking through seasons of loss or trial. Give us quiet confidence that You are watching over our home. You are faithful to preserve those who trust in You. Amen. We rest here when you fear for your children's future today.

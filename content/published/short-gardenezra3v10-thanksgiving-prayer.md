@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["UNFINISHED", "BEGINNINGS", "PRAISING GOD BEFORE", "COMPLETION", "A CALM EVENING THANKSGIVING", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_c0319a4c342fbfd6.mp4"
 thumbnail_backdrop_id: "url:fef026e682f2330fd1a625e7762ebf6808c911833123fc867f8dc183f5c6be85"
+thumbnail_retry_after: "2026-12-15T23:25:03Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You are looking at an unfinished beginning today. When only the foundation is laid, we give thanks. Hear the word of the Lord from Ezra: And they sang together by course in praising and giving thanks unto the LORD; because he is good, for his mercy endureth for ever toward Israel. And all the people shouted with a great shout, when they praised the LORD, because the foundation of the house of the LORD was laid. Lord, we praise You for small beginnings and unseen progress. Teach us to sing of Your goodness while the work is still starting. Thank You for Your everlasting mercy over every foundation. Amen. You are looking at an unfinished beginning today.

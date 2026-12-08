@@ -32,6 +32,7 @@ thumbnail_poster: ["MALACHI 2:6", "HEAVY WORDS", "QUIET TRUTH", "BEDTIME PRAYER"
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "photo:pixabay_0d0c8000cd2c4b25.jpg"
 thumbnail_backdrop_id: "url:891eda57e4bf4e355e32020e9b6b2e26b44e449c1f2f99a969b3e3ebfd0102a2"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Heavy words still weigh upon your mind tonight. As sleep arrives, listen to Malachi chapter two verse six: The law of truth was in his mouth, and iniquity was not found in his lips: he walked with me in peace and equity, and did turn many away from iniquity. Lord, when false words and heavy dishonesty clutter our thoughts in the dark, place your quiet truth upon our lips. Walk with us in peace tonight. Cleanse our hearts from evil, align our spirit with your righteousness, and steady every restless thought until morning light breaks. Amen. Heavy words still weigh upon your mind tonight.

@@ -84,6 +84,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_1baa751a5418e75d.mp4"
 thumbnail_backdrop_id: "url:22f5784d130cd138931fa89747290b2056fbcb6d569394fa51d68c1cb05e0633"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Shadows
