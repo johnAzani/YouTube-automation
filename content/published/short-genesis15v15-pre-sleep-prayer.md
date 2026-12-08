@@ -32,6 +32,7 @@ thumbnail_poster: ["STILL AWAKE", "OVER TOMORROW?", "GOD HOLDS YOUR FUTURE IN PE
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "photo:pixabay_153a6b3b8ad07ea6.jpg"
 thumbnail_backdrop_id: "url:7ef0b7a7dcc7d122c14705977a2a6612c8f48c2859aedc445b1f74e8b7caa311"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Uncertainty about your future keeps you awake. You wonder how your story will end and if rest will ever come. Hear God's promise in Genesis chapter fifteen, verse fifteen: And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age. Lord, quiet the racing thoughts about tomorrow that fill this dark room. Remind us that our days and years are safely held in Your hands. Grant this weary heart a quiet peace that outlasts every fear of what lies ahead. Cover this night with Your gentle grace until morning comes. Amen. Uncertainty about your future keeps you awake.

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["STILL HERE", "ROOTED IN HIM", "WALKING IN FAITH", "ABOUNDING IN THANKS"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_b86505500b42e784.mp4"
 thumbnail_backdrop_id: "url:ca9a929a69123a62954a3112c9584f7bea58e119a04163cae1d31caa6633a460"
+thumbnail_retry_after: "2026-12-15T18:27:01Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The unsettled thoughts keep returning again. As ye have therefore received Christ Jesus the Lord, so walk ye in him: Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving. Lord, help me to sink my roots deep into your goodness when the winds shift. Even if this day feels uncertain, I choose to see your grace everywhere I look. Keep my heart abounding with thanksgiving as I walk through the uncertainty today. Amen. The unsettled thoughts keep returning again.

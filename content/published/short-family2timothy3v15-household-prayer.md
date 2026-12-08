@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["SMALL LESSONS", "TAUGHT AT HOME", "2 TIMOTHY 3:15 PRAYER", "GATHER YOUR HOUSEHOLD", "THE FAMILY ALTAR"]
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_22f1a37f67b09de2.mp4"
 thumbnail_backdrop_id: "url:69ec1f9b9167ddc25128650869f2e77a05dec52e10f5dc29f2d8303ab658a640"
+thumbnail_retry_after: "2026-12-15T18:26:56Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Small lessons taught around a busy kitchen table. And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus. Lord, as we open Your Word in this home, guard the tender hearts listening today. We plant these sacred truths into young minds, trusting You to give the growth. When doubts arise in years to come, anchor our children in the gospel they heard early. Give us patience to teach and grace to model Christ daily. Make this home a sanctuary where faith is lived and loved. Amen. Small lessons taught around a busy kitchen table.

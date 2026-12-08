@@ -26,12 +26,13 @@ short_visual_fingerprints: ["sha256:024a79bf4181d1294dca62fd742ff9050a4820fb0052
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
-thumbnail_pending: true
-thumbnail_error: "unverified: thumbnails=default,high,maxres,medium,qhd,standard"
+thumbnail_pending: false
 thumbnail_poster: ["WHEN WORK", "FEELS BEYOND YOU", "GOD GIVES SKILL", "EXODUS 31:3"]
 thumbnail_kicker: "HE SHALL DIRECT THY PATHS"
-thumbnail_plate: "video:pixabay_631689a5ab3d91fa.mp4"
-thumbnail_backdrop_id: "url:b4ac7ba67ccb96e4641da9880136665db94dc7f09b13bfd257a5e1810abe922b"
+thumbnail_plate: "short-prayer-scene-06.jpg"
+thumbnail_backdrop_id: "plate:short-prayer-scene-06.jpg"
+thumbnail_revision: "shorts-poster-v1"
+thumbnail_attempts: 0
 ---
 
 That task before your hands feels beyond you. You wonder if you have the skill to complete what you started today. Hear the promise of Exodus 31 verse 3: And I have filled him with the spirit of God, in wisdom, and in understanding, and in knowledge, and in all manner of workmanship, Lord, fill my mind with Your Holy Spirit as I build and decide today. Grant me practical insight where my own experience falls short. Teach my hands to work with patience, steady clarity, and holy order. Amen. Supply what is lacking when that task feels beyond me.

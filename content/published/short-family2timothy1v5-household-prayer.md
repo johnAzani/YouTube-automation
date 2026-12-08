@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A FAITH", "THAT ENDURES", "THE QUIET", "HOUSEHOLD"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-08T15:39:32Z"
+thumbnail_retry_after: "2026-12-15T18:26:55Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 The burden of your past is still here. It lingers in the quiet corners of this home. Listen to the truth of Scripture today. When I call to remembrance the unfeigned faith that is in thee, which dwelt first in thy grandmother Lois, and thy mother Eunice; and I am persuaded that in thee also. Lord, help me see the seeds sown by those who walked this path before me. Give me grace to nurture this same heart in the ones I raise now. Let this faith be the bedrock of our house, Amen. The burden of your past is still here.
