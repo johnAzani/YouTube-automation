@@ -16,13 +16,6 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 260,
-      "name": "Growth score (where the watch hours come from)",
-      "ran_at": "2026-12-07T08:57:37+00:00",
-      "slot": "2026-12-07T04:37:00+00:00",
-      "workflow": "growth-score.yml"
-    },
-    {
       "late_minutes": 245,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-07T08:57:39+00:00",
@@ -51,8 +44,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-08T04:08:04.922084+00:00",
-  "last_run_at": "2026-12-08T04:07:10+00:00",
+  "generated_at": "2026-12-08T04:40:10.835561+00:00",
+  "last_run_at": "2026-12-08T04:39:31+00:00",
   "on_time": [
     {
       "late_minutes": 88,
