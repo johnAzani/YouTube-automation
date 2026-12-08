@@ -1,0 +1,391 @@
+{
+  "key": "short-genesis15v15",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "PEACE FOR YOUR FUTURE",
+    "A BEDTIME PRAYER"
+  ],
+  "poster": [
+    "STILL AWAKE",
+    "OVER TOMORROW?",
+    "GOD HOLDS YOUR",
+    "FUTURE IN PEACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm dark lake night starry sky",
+    "peaceful forest fog night solitude",
+    "candle flickering in dark quiet room",
+    "calm dark ocean gentle waves night",
+    "misty mountain valley night moonlight",
+    "soft candle glow cozy dark room",
+    "calm lake starry night reflection"
+  ],
+  "scenes": [
+    {
+      "a": "Uncertainty about your future keeps you awake.",
+      "img": "short-genesis15v15-scene-01.jpg",
+      "kicker": "UNSETTLED FUTURE",
+      "sub": "WHEN TOMORROW KEEPS YOU AWAKE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You wonder how your story will end",
+      "img": "short-genesis15v15-scene-02.jpg",
+      "kicker": "RESTLESS THOUGHTS",
+      "sub": "SEARCHING FOR PEACE TONIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And thou shalt go to thy fathers in peace",
+      "img": "short-genesis15v15-scene-03.jpg",
+      "kicker": "GENESIS 15:15",
+      "sub": "GOD PROMISES PEACEFUL DAYS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, quiet the racing thoughts",
+      "img": "short-genesis15v15-scene-04.jpg",
+      "kicker": "BEDTIME PRAYER",
+      "sub": "LAYING DOWN THE WORRY",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Remind us that our days and years",
+      "img": "short-genesis15v15-scene-05.jpg",
+      "kicker": "SAFE IN HIS HANDS",
+      "sub": "YOUR YEARS ARE SECURE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant this weary heart a quiet peace",
+      "img": "short-genesis15v15-scene-06.jpg",
+      "kicker": "QUIET YOUR HEART",
+      "sub": "PEACE BEYOND ALL FEAR",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Cover this night with Your gentle grace",
+      "img": "short-genesis15v15-scene-07.jpg",
+      "kicker": "REST TONIGHT",
+      "sub": "SURRENDERING TOMORROW TO GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Uncertainty about your future keeps you awake."
+    ],
+    [
+      3,
+      7,
+      "You wonder how your story will end and if rest will ever come."
+    ],
+    [
+      7,
+      12,
+      "Hear God's promise in Genesis chapter fifteen, verse fifteen:"
+    ],
+    [
+      12,
+      19,
+      "And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age."
+    ],
+    [
+      19,
+      24,
+      "Lord, quiet the racing thoughts about tomorrow that fill this dark room."
+    ],
+    [
+      24,
+      29,
+      "Remind us that our days and years are safely held in Your hands."
+    ],
+    [
+      29,
+      33,
+      "Grant this weary heart a quiet peace that outlasts every fear of what lies ahead."
+    ],
+    [
+      33,
+      37,
+      "Cover this night with Your gentle grace until morning comes."
+    ],
+    [
+      37,
+      40,
+      "Amen. Uncertainty about your future keeps you awake."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "UNCERTAINTY ABOUT YOUR",
+        "FUTURE KEEPS YOU AWAKE."
+      ],
+      [
+        "UNCERTAINTY",
+        "FUTURE",
+        "AWAKE"
+      ],
+      "GENESIS 15 : 15"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU WONDER HOW YOUR",
+        "STORY WILL END AND IF",
+        "REST WILL EVER COME."
+      ],
+      [
+        "STORY",
+        "REST",
+        "COME"
+      ],
+      "GENESIS 15 : 15"
+    ],
+    [
+      7,
+      12,
+      [
+        "HEAR GOD'S PROMISE IN",
+        "GENESIS CHAPTER FIFTEEN",
+        "VERSE FIFTEEN:"
+      ],
+      [
+        "PROMISE",
+        "GENESIS"
+      ],
+      "GENESIS 15 : 15"
+    ],
+    [
+      12,
+      19,
+      [
+        "AND THOU SHALT GO TO",
+        "THY FATHERS IN PEACE;",
+        "THOU SHALT BE BURIED IN",
+        "A GOOD OLD AGE."
+      ],
+      [
+        "PEACE",
+        "BURIED",
+        "GOOD",
+        "AGE"
+      ],
+      "GENESIS 15 : 15"
+    ],
+    [
+      19,
+      24,
+      [
+        "LORD, QUIET THE RACING",
+        "THOUGHTS ABOUT TOMORROW",
+        "THAT FILL THIS DARK ROOM."
+      ],
+      [
+        "QUIET",
+        "RACING",
+        "TOMORROW"
+      ],
+      "GENESIS 15 : 15"
+    ],
+    [
+      24,
+      29,
+      [
+        "REMIND US THAT OUR",
+        "DAYS AND YEARS ARE SAFELY",
+        "HELD IN YOUR HANDS."
+      ],
+      [
+        "SAFELY",
+        "HELD",
+        "HANDS"
+      ],
+      "GENESIS 15 : 15"
+    ],
+    [
+      29,
+      33,
+      [
+        "GRANT THIS WEARY HEART",
+        "A QUIET PEACE THAT OUTLASTS",
+        "EVERY FEAR OF WHAT LIES AHEAD."
+      ],
+      [
+        "QUIET",
+        "PEACE",
+        "OUTLASTS"
+      ],
+      "GENESIS 15 : 15"
+    ],
+    [
+      33,
+      37,
+      [
+        "COVER THIS NIGHT WITH",
+        "YOUR GENTLE GRACE UNTIL",
+        "MORNING COMES."
+      ],
+      [
+        "GENTLE",
+        "GRACE",
+        "MORNING"
+      ],
+      "GENESIS 15 : 15"
+    ],
+    [
+      37,
+      40,
+      [
+        "AMEN. UNCERTAINTY ABOUT",
+        "YOUR FUTURE KEEPS",
+        "YOU AWAKE."
+      ],
+      [
+        "AMEN",
+        "FUTURE",
+        "AWAKE"
+      ],
+      "GENESIS 15 : 15"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Uncertainty about your future keeps you awake.",
+      "kind": "phrase",
+      "words": [
+        "UNCERTAINTY",
+        "FUTURE",
+        "AWAKE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You wonder how your story will end",
+      "kind": "phrase",
+      "words": [
+        "STORY",
+        "END",
+        "REST"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And thou shalt go to thy fathers in peace",
+      "kind": "phrase",
+      "words": [
+        "FATHERS",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "thou shalt be buried in a good old age.",
+      "kind": "phrase",
+      "words": [
+        "GOOD",
+        "OLD",
+        "AGE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, quiet the racing thoughts",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "RACING",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Remind us that our days and years",
+      "kind": "phrase",
+      "words": [
+        "DAYS",
+        "YEARS",
+        "SAFELY"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Grant this weary heart a quiet peace",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "HEART",
+        "PEACE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Cover this night with Your gentle grace",
+      "kind": "phrase",
+      "words": [
+        "GENTLE",
+        "GRACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Uncertainty about your future keeps you awake.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "FUTURE",
+        "AWAKE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Genesis 15:15"
+}
