@@ -32,6 +32,7 @@ thumbnail_poster: ["THE WEIGHT", "OF THE DAY", "FADES IN HIS PEACE", "THE SECRET
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_d635d0aaf0c912a8.mp4"
 thumbnail_backdrop_id: "url:a952e6d70e0b4c75a4041b74dda634e3268943fbd6a6aed3451c1971aacc511f"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The ceiling holds your gaze tonight. When the mind refuses to settle down and every unfinished detail of tomorrow crowds into the dark, you can turn right here. Scripture gives us words to quiet the soul when weariness takes over. My meditation of him shall be sweet: I will be glad in the LORD. Father, let your goodness soften the hard edges of what happened today. Replace our anxious counting with the quiet warmth of your presence. Grant us deep sleep and a heart at peace until the morning comes. Amen.

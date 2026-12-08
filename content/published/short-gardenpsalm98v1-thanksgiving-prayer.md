@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN DEFEAT", "WHISPERS", "PRAISE THE LORD", "HE GIVES VICTORY", "PSALM 98:1-3"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_54fba5addb77ce4d.mp4"
 thumbnail_backdrop_id: "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417"
+thumbnail_retry_after: "2026-12-15T07:43:50Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your quiet struggle feels heavy today. When old defeats whisper that nothing will change, remember how the Scriptures invite us into hope: O sing unto the LORD a new song; for he hath done marvelous things: his right hand, and his holy arm, hath gotten him the victory. Lord, we thank You that Your holy arm is never shortened when we feel weak. You remember Your mercy even in our quietest battles, and You give us a new song to sing today. Teach us to praise You before we see the full answer, resting in Your faithful promises. Amen. Your quiet struggle feels heavy today.
