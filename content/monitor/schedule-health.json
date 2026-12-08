@@ -9,11 +9,11 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 277,
-      "name": "automation-health",
-      "ran_at": "2026-12-08T00:51:12+00:00",
-      "slot": "2026-12-07T20:14:00+00:00",
-      "workflow": "automation-health.yml"
+      "late_minutes": 262,
+      "name": "Weekly metrics snapshot",
+      "ran_at": "2026-12-04T23:03:55+00:00",
+      "slot": "2026-12-04T18:41:00+00:00",
+      "workflow": "metrics.yml"
     },
     {
       "late_minutes": 201,
@@ -30,6 +30,13 @@
       "workflow": "community.yml"
     },
     {
+      "late_minutes": 189,
+      "name": "automation-health",
+      "ran_at": "2026-12-08T23:23:53+00:00",
+      "slot": "2026-12-08T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
+    {
       "late_minutes": 178,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-08T06:35:03+00:00",
@@ -42,10 +49,17 @@
       "ran_at": "2026-12-08T07:43:57+00:00",
       "slot": "2026-12-08T05:07:00+00:00",
       "workflow": "thumbnail-campaign.yml"
+    },
+    {
+      "late_minutes": 120,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-08T23:23:53+00:00",
+      "slot": "2026-12-08T21:23:00+00:00",
+      "workflow": "monitor.yml"
     }
   ],
-  "generated_at": "2026-12-08T19:36:33.796951+00:00",
-  "last_run_at": "2026-12-08T19:35:39+00:00",
+  "generated_at": "2026-12-08T23:24:47.562970+00:00",
+  "last_run_at": "2026-12-08T23:23:53+00:00",
   "on_time": [
     {
       "late_minutes": 14,
@@ -69,20 +83,6 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 19,
-      "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-04T19:00:30+00:00",
-      "slot": "2026-12-04T18:41:00+00:00",
-      "workflow": "metrics.yml"
-    },
-    {
-      "late_minutes": 2,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-08T18:25:31+00:00",
-      "slot": "2026-12-08T18:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
       "late_minutes": 116,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-08T07:43:59+00:00",
@@ -90,10 +90,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 3,
+      "late_minutes": 96,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-08T18:50:54+00:00",
-      "slot": "2026-12-08T18:47:00+00:00",
+      "ran_at": "2026-12-08T23:23:53+00:00",
+      "slot": "2026-12-08T21:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
