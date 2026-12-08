@@ -1,0 +1,216 @@
+{
+  "key": "short-morningamos5v8",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "THE SHADOW TURNS",
+    "LIGHT OF MORNING"
+  ],
+  "poster": [
+    "THE SHADOW TURNS",
+    "LIGHT OF MORNING",
+    "MORNING PRAYER",
+    "AMOS 5:8"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "soft morning light through window",
+    "misty sunrise over mountain",
+    "still water reflecting sunrise",
+    "dew on morning grass close up",
+    "clouds shifting in early dawn",
+    "golden sun rays over forest"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy fog still clings to your thoughts.",
+      "img": "short-morningamos5v8-scene-01.jpg",
+      "kicker": "THE HEAVY FOG",
+      "sub": "THOUGHTS AT DAWN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels as though the darkness remains.",
+      "img": "short-morningamos5v8-scene-02.jpg",
+      "kicker": "REMAINING DARK",
+      "sub": "STILL LINGERING",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Seek him that maketh the seven stars and Orion, and turneth the shadow of death into the morning, and maketh the day dark with night: that calleth for the waters of the sea, and poureth them out upon the face of the earth: The LORD is his name:",
+      "img": "short-morningamos5v8-scene-03.jpg",
+      "kicker": "GOD OF THE STARS",
+      "sub": "HIS WORD REMAINS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Lord, turn the shadow covering my heart into your morning light today.",
+      "img": "short-morningamos5v8-scene-04.jpg",
+      "kicker": "TURN THE SHADOW",
+      "sub": "PRAYER FOR LIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You are the one who calls the waters and sets the stars in place.",
+      "img": "short-morningamos5v8-scene-05.jpg",
+      "kicker": "STARS AND WATERS",
+      "sub": "YOUR MIGHTY HAND",
+      "cam": "pull_out",
+      "focus": [
+        0.2,
+        0.5
+      ]
+    },
+    {
+      "a": "Bring your peace into this hour, steady my spirit, and let the heavy fog lift from my thoughts.",
+      "img": "short-morningamos5v8-scene-06.jpg",
+      "kicker": "STEADY MY SPIRIT",
+      "sub": "AMEN",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy fog still clings to your thoughts."
+    ],
+    [
+      3,
+      7,
+      "It feels as though the darkness remains."
+    ],
+    [
+      7,
+      25,
+      "Seek him that maketh the seven stars and Orion, and turneth the shadow of death into the morning, and maketh the day dark with night: that calleth for the waters of the sea, and poureth them out upon the face of the earth: The LORD is his name:"
+    ],
+    [
+      25,
+      30,
+      "Lord, turn the shadow covering my heart into your morning light today."
+    ],
+    [
+      30,
+      35,
+      "You are the one who calls the waters and sets the stars in place."
+    ],
+    [
+      35,
+      42,
+      "Bring your peace into this hour, steady my spirit, and let the heavy fog lift from my thoughts."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY FOG",
+        "STILL CLINGS TO",
+        "YOUR THOUGHTS"
+      ],
+      [
+        "HEAVY FOG"
+      ],
+      "AMOS 5 : 8"
+    ],
+    [
+      3,
+      7,
+      [
+        "DARKNESS REMAINS"
+      ],
+      [
+        "DARKNESS"
+      ],
+      "AMOS 5 : 8"
+    ],
+    [
+      7,
+      25,
+      [
+        "SEEK HIM",
+        "THE SEVEN STARS",
+        "SHADOW OF DEATH",
+        "THE LORD"
+      ],
+      [
+        "SEEK HIM"
+      ],
+      "AMOS 5 : 8"
+    ],
+    [
+      25,
+      30,
+      [
+        "TURN THE SHADOW",
+        "INTO MORNING LIGHT"
+      ],
+      [
+        "MORNING LIGHT"
+      ],
+      "AMOS 5 : 8"
+    ],
+    [
+      30,
+      35,
+      [
+        "STARS AND WATERS",
+        "YOUR MIGHTY HAND"
+      ],
+      [
+        "MIGHTY HAND"
+      ],
+      "AMOS 5 : 8"
+    ],
+    [
+      35,
+      42,
+      [
+        "STEADY MY SPIRIT",
+        "FOG LIFT"
+      ],
+      [
+        "STEADY"
+      ],
+      "AMOS 5 : 8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy fog still clings to your thoughts.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY FOG",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Amos 5:8"
+}
