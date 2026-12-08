@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:00:30Z",
+  "generated_at": "2026-12-08T01:02:09Z",
   "monitor_generated_at": "2026-12-08T00:52:51.089569+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1379,
+    "published_total": 1380,
     "published_longform": 424,
-    "published_shorts": 955,
-    "public_total": 1377,
+    "published_shorts": 956,
+    "public_total": 1378,
     "queued_longform": 135,
-    "queued_shorts": 73,
+    "queued_shorts": 72,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 170,
+        "published_total": 171,
         "published_longform": 52,
-        "published_shorts": 118,
+        "published_shorts": 119,
         "thumbnail_pending": 0,
-        "public_total": 169,
+        "public_total": 170,
         "queued_longform": 27,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM119V149",
-        "title": "Say This Psalm 119:149 Prayer for Fresh Start at Sunrise | What You Carried Into Dawn #Shorts",
+        "id": "SHORT-MORNINGPSALM25V1",
+        "title": "Say This Psalm 25:1 Prayer for Fresh Start at Sunrise | Before Dawn Breaks #Shorts",
         "format": "short",
-        "youtube_video_id": "w9BWd1qHf-M",
-        "watch_url": "https://www.youtube.com/shorts/w9BWd1qHf-M",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T21:01:30Z"
+        "youtube_video_id": "TAKB9pHgEwA",
+        "watch_url": "https://www.youtube.com/shorts/TAKB9pHgEwA",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T01:00:20Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningpsalm25v1",
-        "scripture": "Psalm 25:1",
+        "short": "short-morningpsalm28v2",
+        "scripture": "Psalm 28:2",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGPSALM25V1",
+      "slug": "short-morningpsalm25v1-sunrise-prayer",
+      "file": "short-morningpsalm25v1-sunrise-prayer.md",
+      "title": "Say This Psalm 25:1 Prayer for Fresh Start at Sunrise | Before Dawn Breaks #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T01:00:20Z",
+      "youtube_video_id": "TAKB9pHgEwA",
+      "watch_url": "https://www.youtube.com/shorts/TAKB9pHgEwA",
+      "youtu_be_url": "https://youtu.be/TAKB9pHgEwA",
+      "shorts_url": "https://www.youtube.com/shorts/TAKB9pHgEwA",
+      "studio_url": "https://studio.youtube.com/video/TAKB9pHgEwA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TAKB9pHgEwA/hqdefault.jpg",
+      "thumb_text": "THE MORNING ALTAR \u00b7 PSALM 25:1",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 669
+    },
     {
       "id": "SHORT-JOB24V23",
       "slug": "short-job24v23-pre-sleep-prayer",
@@ -35960,17 +35984,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningpsalm25v1",
-        "file": "0000-short-morningpsalm25v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 25:1",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningpsalm28v2",
