@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:54:23Z",
+  "generated_at": "2026-12-08T00:59:37Z",
   "monitor_generated_at": "2026-12-08T00:52:51.089569+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1377,
+    "published_total": 1378,
     "published_longform": 424,
-    "published_shorts": 953,
-    "public_total": 1375,
+    "published_shorts": 954,
+    "public_total": 1376,
     "queued_longform": 135,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 133,
+        "published_total": 134,
         "published_longform": 42,
-        "published_shorts": 91,
+        "published_shorts": 92,
         "thumbnail_pending": 0,
-        "public_total": 133,
+        "public_total": 134,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0441",
-        "title": "Recovery and Life For the Weary Body: Isaiah 38:16-17",
-        "format": "longform",
-        "youtube_video_id": "QzK2tbXKdqc",
-        "watch_url": "https://youtu.be/QzK2tbXKdqc",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T22:08:15Z"
+        "id": "SHORT-HEALINGPSALM105V37",
+        "title": "Pray This Psalm 105:37 Healing Prayer for Peace & Strength | God Sustains His People #Shorts",
+        "format": "short",
+        "youtube_video_id": "JRAi-bNQ6I4",
+        "watch_url": "https://www.youtube.com/shorts/JRAi-bNQ6I4",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T00:58:22Z"
       },
       "next_queued_longform": {
         "id": "0442",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingpsalm105v37",
-        "scripture": "Psalm 105:37",
+        "short": "short-healingpsalm143v4",
+        "scripture": "Psalm 143:4-7",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPSALM105V37",
+      "slug": "short-healingpsalm105v37-restoration-prayer",
+      "file": "short-healingpsalm105v37-restoration-prayer.md",
+      "title": "Pray This Psalm 105:37 Healing Prayer for Peace & Strength | God Sustains His People #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T00:58:22Z",
+      "youtube_video_id": "JRAi-bNQ6I4",
+      "watch_url": "https://www.youtube.com/shorts/JRAi-bNQ6I4",
+      "youtu_be_url": "https://youtu.be/JRAi-bNQ6I4",
+      "shorts_url": "https://www.youtube.com/shorts/JRAi-bNQ6I4",
+      "studio_url": "https://studio.youtube.com/video/JRAi-bNQ6I4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JRAi-bNQ6I4/hqdefault.jpg",
+      "thumb_text": "RESTORING YOUR \u00b7 WEARY BODY",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 634
+    },
     {
       "id": "0642",
       "slug": "the-battle-is-not-yours-2-chronicles-20-15",
@@ -35692,17 +35716,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingpsalm105v37",
-        "file": "0000-short-healingpsalm105v37.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 105:37",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm143v4",
