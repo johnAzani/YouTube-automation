@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:04:35Z",
+  "generated_at": "2026-12-08T22:04:50Z",
   "monitor_generated_at": "2026-12-08T18:49:08.054217+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1423,
+    "published_total": 1424,
     "published_longform": 430,
-    "published_shorts": 993,
-    "public_total": 1421,
+    "published_shorts": 994,
+    "public_total": 1422,
     "queued_longform": 129,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 146,
+        "published_total": 147,
         "published_longform": 46,
-        "published_shorts": 100,
-        "thumbnail_pending": 145,
-        "public_total": 146,
+        "published_shorts": 101,
+        "thumbnail_pending": 146,
+        "public_total": 147,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT2CHRONICLES20V17",
-        "title": "Pray This 2 Chronicles 20:17 Midnight Prayer | The Battle Is The Lord's #Shorts",
+        "id": "SHORT-MIDNIGHTEZRA10V4",
+        "title": "Pray This Ezra 10:4 Midnight Prayer | The Task Before You Will Not Wait #Shorts",
         "format": "short",
-        "youtube_video_id": "NOPe-lf06R0",
-        "watch_url": "https://www.youtube.com/shorts/NOPe-lf06R0",
+        "youtube_video_id": "mPT7zZm84vY",
+        "watch_url": "https://www.youtube.com/shorts/mPT7zZm84vY",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T15:26:15Z"
+        "published_at": "2026-12-08T22:03:15Z"
       },
       "next_queued_longform": {
         "id": "0246",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightezra10v4",
-        "scripture": "Ezra 10:4",
+        "short": "short-midnightjeremiah32v16",
+        "scripture": "Jeremiah 32:16",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTEZRA10V4",
+      "slug": "short-midnightezra10v4-midnight-prayer",
+      "file": "short-midnightezra10v4-midnight-prayer.md",
+      "title": "Pray This Ezra 10:4 Midnight Prayer | The Task Before You Will Not Wait #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T22:03:15Z",
+      "youtube_video_id": "mPT7zZm84vY",
+      "watch_url": "https://www.youtube.com/shorts/mPT7zZm84vY",
+      "youtu_be_url": "https://youtu.be/mPT7zZm84vY",
+      "shorts_url": "https://www.youtube.com/shorts/mPT7zZm84vY",
+      "studio_url": "https://studio.youtube.com/video/mPT7zZm84vY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mPT7zZm84vY/hqdefault.jpg",
+      "thumb_text": "THIS MATTER \u00b7 BELONGS TO YOU",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 636
+    },
     {
       "id": "SHORT-MIDDAYMATTHEW15V32",
       "slug": "short-middaymatthew15v32-midday-prayer",
@@ -36883,17 +36907,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightezra10v4",
-        "file": "0000-short-midnightezra10v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezra 10:4",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightjeremiah32v16",
