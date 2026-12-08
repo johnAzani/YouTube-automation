@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:22:57Z",
+  "generated_at": "2026-12-08T11:51:44Z",
   "monitor_generated_at": "2026-12-08T07:43:55.757994+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1407,
-    "published_longform": 427,
-    "published_shorts": 980,
-    "public_total": 1405,
-    "queued_longform": 132,
-    "queued_shorts": 73,
+    "published_total": 1409,
+    "published_longform": 428,
+    "published_shorts": 981,
+    "public_total": 1407,
+    "queued_longform": 131,
+    "queued_shorts": 72,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -431,33 +431,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 131,
-        "published_longform": 41,
-        "published_shorts": 90,
+        "published_total": 133,
+        "published_longform": 42,
+        "published_shorts": 91,
         "thumbnail_pending": 0,
-        "public_total": 131,
-        "queued_longform": 11,
+        "public_total": 133,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONJOHN6V35",
-        "title": "Pray This John 6:35 Prayer for Open Doors & Provision | Find Rest #Shorts",
-        "format": "short",
-        "youtube_video_id": "iST-lFAgpXc",
-        "watch_url": "https://www.youtube.com/shorts/iST-lFAgpXc",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T06:41:53Z"
-      },
-      "next_queued_longform": {
         "id": "0541",
         "title": "Earth Yield Her Increase: Psalm 67:5-7 | The Provision Table",
-        "words": 1434,
+        "format": "longform",
+        "youtube_video_id": "TBgWfk8k6JA",
+        "watch_url": "https://youtu.be/TBgWfk8k6JA",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T11:50:21Z"
+      },
+      "next_queued_longform": {
+        "id": "0542",
+        "title": "When Daily Work Needs God's Hand: Genesis 39:2-3 | The Provision Table",
+        "words": 1421,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisiondeuteronomy8v4",
-        "scripture": "Deuteronomy 8:4",
+        "short": "short-provisionhaggai2v19",
+        "scripture": "Haggai 2:19",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0541",
+      "slug": "earth-yield-her-increase-psalm-67-psalm-67-5-7",
+      "file": "0541-earth-yield-her-increase-psalm-67-psalm-67-5-7.md",
+      "title": "Earth Yield Her Increase: Psalm 67:5-7 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T11:50:21Z",
+      "youtube_video_id": "TBgWfk8k6JA",
+      "watch_url": "https://youtu.be/TBgWfk8k6JA",
+      "youtu_be_url": "https://youtu.be/TBgWfk8k6JA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/TBgWfk8k6JA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TBgWfk8k6JA/hqdefault.jpg",
+      "thumb_text": "EARTH YIELD INCREASE",
+      "thumbnail_pending": false,
+      "duration_label": "9m 56s",
+      "words": 1434
+    },
+    {
       "id": "0833",
       "slug": "prayer-for-peace-in-a-shaken-season-luke-1-79",
       "file": "0833-prayer-for-peace-in-a-shaken-season-luke-1-79.md",
@@ -776,6 +800,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 651
+    },
+    {
+      "id": "SHORT-PROVISIONDEUTERONOMY8V4",
+      "slug": "short-provisiondeuteronomy8v4-stewardship-prayer",
+      "file": "short-provisiondeuteronomy8v4-stewardship-prayer.md",
+      "title": "Pray This Deuteronomy 8:4 Prayer for Open Doors & Provision | Foot Swell #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T10:49:28Z",
+      "youtube_video_id": "BPxX1bLUcbA",
+      "watch_url": "https://www.youtube.com/shorts/BPxX1bLUcbA",
+      "youtu_be_url": "https://youtu.be/BPxX1bLUcbA",
+      "shorts_url": "https://www.youtube.com/shorts/BPxX1bLUcbA",
+      "studio_url": "https://studio.youtube.com/video/BPxX1bLUcbA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BPxX1bLUcbA/hqdefault.jpg",
+      "thumb_text": "THY RAIMENT \u00b7 WAXED NOT OLD",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 643
     },
     {
       "id": "SHORT-HEALINGMARK1V34",
@@ -34830,19 +34878,6 @@
         "words": 1790
       },
       {
-        "id": "0541",
-        "slug": "earth-yield-her-increase-psalm-67-psalm-67-5-7",
-        "file": "0541-earth-yield-her-increase-psalm-67-psalm-67-5-7.md",
-        "title": "Earth Yield Her Increase: Psalm 67:5-7 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1434
-      },
-      {
         "id": "0542",
         "slug": "when-honest-labour-needs-gods-hand",
         "file": "0542-when-honest-labour-needs-gods-hand.md",
@@ -36642,17 +36677,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisiondeuteronomy8v4",
-        "file": "0000-short-provisiondeuteronomy8v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 8:4",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionhaggai2v19",

@@ -2,7 +2,7 @@
 id: '0541'
 title: 'Earth Yield Her Increase: Psalm 67:5-7 | The Provision Table'
 slug: earth-yield-her-increase-psalm-67-psalm-67-5-7
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-08"
+published_at: "2026-12-08T11:50:21Z"
+youtube_video_id: "TBgWfk8k6JA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:75b0e28a69c60deeae73737767175c50cb5c9b006084cfb8d25c27e322f6dd31", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:e89475f9ec2a846eb6f4edb676297f1dbdf81294a862a01f3fc61584ce07d19e", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:2a2f7c9b3f3ece1118530ca318ab1c33248977365b8de27b3f986229f1761ef5", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:5f60e8b88025934d4b904180897c24e0d3282d6d725813f629f01b565aa29c7a", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 595.79
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:wikimedia_8cbd8ca075599cc8.webm"
+thumbnail_backdrop_id: "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839"
 ---
 
 ## Scene 1 — The Table Prepared in the Open Field
