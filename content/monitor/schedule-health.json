@@ -51,8 +51,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-08T04:05:40.982423+00:00",
-  "last_run_at": "2026-12-08T04:04:49+00:00",
+  "generated_at": "2026-12-08T04:08:04.922084+00:00",
+  "last_run_at": "2026-12-08T04:07:10+00:00",
   "on_time": [
     {
       "late_minutes": 88,
@@ -60,6 +60,13 @@
       "ran_at": "2026-12-07T20:42:20+00:00",
       "slot": "2026-12-07T19:14:00+00:00",
       "workflow": "comments.yml"
+    },
+    {
+      "late_minutes": 111,
+      "name": "Growth autopilot",
+      "ran_at": "2026-12-08T04:05:48+00:00",
+      "slot": "2026-12-08T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
     },
     {
       "late_minutes": 19,
