@@ -1,6 +1,6 @@
 ---
 id: '0237'
-title: 'When You Struggle to Keep Vigil: Matthew 26:40-41 | The Midnight Watch'
+title: "When the Spirit Is Willing: Matthew 26:40-41 | The Midnight Watch"
 slug: when-you-struggle-to-keep-vigil-matthew-26-40-41
 status: published
 channel: prayer4
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-01"
 published_at: "2026-12-01T00:26:50Z"
 youtube_video_id: "6fSgEfT2eb4"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -85,6 +85,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-15T00:52:13Z"
 thumbnail_retry_reason: "permission"
+title_before: "When You Struggle to Keep Vigil: Matthew 26:40-41 | The Midnight Watch"
+retitled_at: "2026-12-08"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Midnight Hour of Decision
