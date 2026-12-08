@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:08:41Z",
+  "generated_at": "2026-12-08T01:09:23Z",
   "monitor_generated_at": "2026-12-08T00:52:51.089569+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1383,
+    "published_total": 1384,
     "published_longform": 424,
-    "published_shorts": 959,
-    "public_total": 1381,
+    "published_shorts": 960,
+    "public_total": 1382,
     "queued_longform": 135,
-    "queued_shorts": 69,
+    "queued_shorts": 68,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 124,
+        "published_total": 125,
         "published_longform": 35,
-        "published_shorts": 89,
-        "thumbnail_pending": 124,
-        "public_total": 124,
+        "published_shorts": 90,
+        "thumbnail_pending": 125,
+        "public_total": 125,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM146V5",
-        "title": "Pray This Psalm 146:5-10 Prayer of Thanksgiving | Hear His Promise #Shorts",
+        "id": "SHORT-GARDENPSALM67V4",
+        "title": "Pray This Psalm 67:4 Prayer of Thanksgiving | When The World Feels Unrested #Shorts",
         "format": "short",
-        "youtube_video_id": "EnNyhpxwE_g",
-        "watch_url": "https://www.youtube.com/shorts/EnNyhpxwE_g",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T21:10:31Z"
+        "youtube_video_id": "Jjl7kV0GFzE",
+        "watch_url": "https://www.youtube.com/shorts/Jjl7kV0GFzE",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T01:08:09Z"
       },
       "next_queued_longform": {
         "id": "0735",
@@ -582,8 +582,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm67v4",
-        "scripture": "Psalm 67:4",
+        "short": "short-gardenpsalm98v1",
+        "scripture": "Psalm 98:1-3",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM67V4",
+      "slug": "short-gardenpsalm67v4-thanksgiving-prayer",
+      "file": "short-gardenpsalm67v4-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 67:4 Prayer of Thanksgiving | When The World Feels Unrested #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T01:08:09Z",
+      "youtube_video_id": "Jjl7kV0GFzE",
+      "watch_url": "https://www.youtube.com/shorts/Jjl7kV0GFzE",
+      "youtu_be_url": "https://youtu.be/Jjl7kV0GFzE",
+      "shorts_url": "https://www.youtube.com/shorts/Jjl7kV0GFzE",
+      "studio_url": "https://studio.youtube.com/video/Jjl7kV0GFzE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Jjl7kV0GFzE/hqdefault.jpg",
+      "thumb_text": "WHEN THE WORLD \u00b7 FEELS HEAVY",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 647
+    },
     {
       "id": "SHORT-PROVISIONJEREMIAH31V14",
       "slug": "short-provisionjeremiah31v14-stewardship-prayer",
@@ -35682,17 +35706,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm67v4",
-        "file": "0000-short-gardenpsalm67v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 67:4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm98v1",
