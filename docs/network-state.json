@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:37:39Z",
+  "generated_at": "2026-12-08T15:38:57Z",
   "monitor_generated_at": "2026-12-08T11:53:36.778671+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1413,
+    "published_total": 1414,
     "published_longform": 428,
-    "published_shorts": 985,
-    "public_total": 1411,
+    "published_shorts": 986,
+    "public_total": 1412,
     "queued_longform": 131,
-    "queued_shorts": 87,
+    "queued_shorts": 86,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -363,23 +363,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 136,
+        "published_total": 137,
         "published_longform": 42,
-        "published_shorts": 94,
+        "published_shorts": 95,
         "thumbnail_pending": 0,
-        "public_total": 136,
+        "public_total": 137,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMARK1V34",
-        "title": "Pray This Mark 1:34 Healing Prayer for Peace & Strength | Healing Peace For Your Weary #Shorts",
+        "id": "SHORT-HEALINGPSALM30V8",
+        "title": "Pray This Psalm 30:8-10 Healing Prayer for Peace & Strength | Crying Out To God #Shorts",
         "format": "short",
-        "youtube_video_id": "D5omy7CfvEs",
-        "watch_url": "https://www.youtube.com/shorts/D5omy7CfvEs",
+        "youtube_video_id": "4swHoyJnT5E",
+        "watch_url": "https://www.youtube.com/shorts/4swHoyJnT5E",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T10:47:14Z"
+        "published_at": "2026-12-08T15:37:35Z"
       },
       "next_queued_longform": {
         "id": "0442",
@@ -388,8 +388,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingpsalm30v8",
-        "scripture": "Psalm 30:8-10",
+        "short": "short-healingpsalm38v1",
+        "scripture": "Psalm 38:1-10",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPSALM30V8",
+      "slug": "short-healingpsalm30v8-restoration-prayer",
+      "file": "short-healingpsalm30v8-restoration-prayer.md",
+      "title": "Pray This Psalm 30:8-10 Healing Prayer for Peace & Strength | Crying Out To God #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T15:37:35Z",
+      "youtube_video_id": "4swHoyJnT5E",
+      "watch_url": "https://www.youtube.com/shorts/4swHoyJnT5E",
+      "youtu_be_url": "https://youtu.be/4swHoyJnT5E",
+      "shorts_url": "https://www.youtube.com/shorts/4swHoyJnT5E",
+      "studio_url": "https://studio.youtube.com/video/4swHoyJnT5E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4swHoyJnT5E/hqdefault.jpg",
+      "thumb_text": "HEAR O LORD \u00b7 AND HAVE MERCY",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 638
+    },
     {
       "id": "SHORT-PROVISION2KINGS4V43",
       "slug": "short-provision2kings4v43-stewardship-prayer",
@@ -36581,17 +36605,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingpsalm30v8",
-        "file": "0000-short-healingpsalm30v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 30:8-10",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm38v1",
