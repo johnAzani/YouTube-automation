@@ -290,6 +290,8 @@ CORPUS: dict[str, tuple[str, ...]] = {
         "Psalm 119:149", "Psalm 95:7", "Psalm 40:11",
         # Read and added 1 December 2026.
         "Isaiah 26:19", "Hosea 6:4",
+        # Context reviewed against the bundled KJV; see docs/corpus_additions_2026-12-07.md.
+        "1 Chronicles 23:30", "Genesis 1:31", "Amos 5:8",
     ),
     # The Midday Watch: strength for the work in front of you.
     "prayer3": (
@@ -297,6 +299,9 @@ CORPUS: dict[str, tuple[str, ...]] = {
         "2 Chronicles 1:1", "Zechariah 10:6", "Isaiah 54:2",
         # Read and added 1 December 2026.
         "Ephesians 3:16", "Psalm 41:3", "Psalm 1:3",
+        # Context reviewed against the bundled KJV; see docs/corpus_additions_2026-12-07.md.
+        "Psalm 18:1", "Psalm 22:19", "Hebrews 10:36", "1 Corinthians 15:10",
+        "Matthew 15:32",
     ),
     # The Midnight Watch: the Lord with you in the night.
     "prayer4": (

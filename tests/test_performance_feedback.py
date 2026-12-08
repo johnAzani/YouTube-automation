@@ -135,6 +135,17 @@ class TestVerseLevelClassification:
         # that was written for one verse of it.
         assert classify_theme("Ecclesiastes 11 Morning Prayer") != "morning_mercy_renewal"
 
+    @pytest.mark.parametrize("title", [
+        "The Promise to Those Who Seek Him First: Proverbs 8:17",
+        "Man Goeth Forth Unto His Work: Psalm 104:22-23 | The Morning Altar",
+    ])
+    def test_new_morning_passages_are_ranked(self, title):
+        assert classify_theme(title) == "morning_mercy_renewal"
+
+    @pytest.mark.parametrize("title", ["Proverbs 8:18", "Psalm 104:21"])
+    def test_new_morning_passages_do_not_claim_neighboring_verses(self, title):
+        assert classify_theme(title) != "morning_mercy_renewal"
+
     def test_no_published_long_form_is_left_unranked(self):
         """The whole catalogue, not one title: every published long-form must
         land in a bucket the system can rank and steer by."""
@@ -152,6 +163,27 @@ class TestVerseLevelClassification:
                 assert video["scripture"], (
                     f"{cid} video {video['title']!r} extracted blank scripture"
                 )
+
+
+@pytest.mark.parametrize(("title", "theme"), [
+    ("When You Have Seen Great and Sore Troubles: Psalm 71:20-21", "healing_recovery"),
+    ("Healing Every Sickness and Every Disease: Matthew 9:35", "healing_recovery"),
+    ("Gathering the Fragments of Honest Labour: John 6:11-13", "provision_work"),
+    ("The God Who Sustains You in the Wilderness: Deuteronomy 2:7", "provision_work"),
+])
+def test_specific_ministry_titles_are_ranked(title, theme):
+    assert classify_theme(title) == theme
+
+
+def test_whispers_alone_does_not_claim_another_ministry():
+    assert classify_theme(
+        "Say This Mark 16:9 Prayer for Fresh Start at Sunrise | When Shame Still Whispers #Shorts"
+    ) != "midnight_vigil"
+
+
+@pytest.mark.parametrize("reference", ["Psalm 71:20-21", "Matthew 9:35", "John 6:11-13", "Deuteronomy 2:7"])
+def test_ministry_title_matches_do_not_claim_passages(reference):
+    assert classify_theme(reference) not in {"healing_recovery", "provision_work"}
 
 
 class TestMinistryBuckets:
