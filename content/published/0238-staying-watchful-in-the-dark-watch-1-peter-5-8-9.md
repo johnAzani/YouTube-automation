@@ -82,7 +82,7 @@ narration_voice: "Charon"
 duration_seconds: 869.4
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-08T10:20:54Z"
+thumbnail_retry_after: "2026-12-15T11:53:02Z"
 thumbnail_retry_reason: "permission"
 ---
 

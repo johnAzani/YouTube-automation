@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN FEAR", "SURROUNDS", "CALL UPON HIM", "HE IS WORTHY OF PRAISE", "2 SAMUEL 22:4"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_6e8ed701bab21dcc.mp4"
 thumbnail_backdrop_id: "url:73bdb510ae59163fa995326a3d0ba853a3816a3c7c48082db338440974e6a7bb"
+thumbnail_retry_after: "2026-12-15T11:53:26Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 When enemies of fear surround your thoughts today, you do not have to fight in your own strength. The Scripture promises, I will call on the LORD, who is worthy to be praised: so shall I be saved from mine enemies. Lord, we turn our eyes to You in praise before the victory is even seen. You are worthy of every thanksgiving, and You shield the soul that calls upon Your name. Deliver us from the quiet worries that crowd our peace today. We rest in Your faithful protection and give You praise. Amen. Stand steady when enemies of fear surround your thoughts.

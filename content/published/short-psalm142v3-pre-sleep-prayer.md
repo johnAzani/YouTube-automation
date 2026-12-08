@@ -32,6 +32,7 @@ thumbnail_poster: ["WHEN YOU CANNOT", "SEE THE PATH AHEAD", "A BEDTIME PRAYER", 
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_c0319a4c342fbfd6.mp4"
 thumbnail_backdrop_id: "url:fef026e682f2330fd1a625e7762ebf6808c911833123fc867f8dc183f5c6be85"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You cannot see the way forward tonight. When my spirit was overwhelmed within me, then thou knewest my path. In the way wherein I walked have they privily laid a snare for me. Lord, my soul is exhausted and tomorrow feels heavier than I can bear alone. I cannot see through the shadows ahead, but You already know my entire path. Disarm every hidden trap of anxiety and quiet every racing fear in this room. Cover my weary spirit with Your deep peace while the dark world sleeps. I surrender tomorrow into Your faithful hands. Amen. Rest now, even when the way feels hidden.

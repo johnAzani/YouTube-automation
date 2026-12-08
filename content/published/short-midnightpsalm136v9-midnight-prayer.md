@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MOON", "AND STARS", "RULE BY NIGHT", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_9484197efdf60a60.mp4"
 thumbnail_backdrop_id: "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382"
+thumbnail_retry_after: "2026-12-15T11:53:06Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The dark outside your window feels endless tonight. You wonder if God still watches over this quiet house. Hear what His word promises in Psalm 136 verse 9: The moon and stars to rule by night: for his mercy endureth for ever. Lord, when the dark stretches long, remind us that You appointed the night sky. The same steady mercy holding the stars keeps our fragile hearts safe until dawn. Pour Your lasting peace into this room right now. We trust Your unchanging love in the silent hours. Amen. The dark outside your window is governed by His mercy.

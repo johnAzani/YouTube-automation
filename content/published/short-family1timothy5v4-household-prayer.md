@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PIETY AT HOME", "LEARNING TO CARE", "HONORING OUR OWN", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_0743604665020c61.mp4"
 thumbnail_backdrop_id: "url:39d6b4e8b75faeeb4793f0e13d4568d310ce240f00e9b0dc6a5dcbe3912c61cb"
+thumbnail_retry_after: "2026-12-15T11:53:12Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That old burden is still here. 1 Timothy 5:4 says, But if any widow have children or nephews, let them learn first to show piety at home, and to requite their parents: for that is good and acceptable before God. We ask for your grace to flow through these rooms, teaching us to honor those who raised us with true, steady love. Give us strength to serve with patience when the days feel long and our own spirits grow weary of the work. That the care we offer may be a sweet sacrifice, pleasing in your sight as we live out our faith today. Amen. That old burden remains, but it is now held by you.
