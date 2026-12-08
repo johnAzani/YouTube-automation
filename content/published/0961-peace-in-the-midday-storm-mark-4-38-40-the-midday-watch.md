@@ -2,7 +2,7 @@
 id: 0961
 title: 'Peace in the Midday Storm: Mark 4:38-40 | The Midday Watch'
 slug: peace-in-the-midday-storm-mark-4-38-40-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-08"
+published_at: "2026-12-08T16:06:11Z"
+youtube_video_id: "ThVleOid-2I"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5655eb695b090ce00a3f3a4e1c573e4c7da3b2cb5d14a1d46db9e73c74b750ca", "sha256:5668c75e91d9d44e750d61f3caece6e7bd16ebb6cc581efadf4d8025a33d5408", "sha256:9d7a9855d8c73c072bc5a0a459d9d20898f8f7cd4c786ccc9b809fc14f15fb7a", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:d3e0b59b08f9bcb64fba4e7123495a7803394f81d34adb7864dba17f0aa3f93b", "sha256:dbd530a4c3b5a71f0522dde23488a2372043171f1343fae3f15c822ac541c686", "url:028f17284b146ced2ba52a3d35e664cb6d379a611fc5380f86711d26ef5ba3fc", "url:08eefd47aa538b40a593f1de267b404ff14a56219e5b9b6ff582399c62920351", "url:9be5f8c0b3643c56a8eaf23e4ee271390296d7b65e2b7a1cc9335b4661783f84", "url:a02ac5b4704c1ff95f797031a8653d767864bde1981a6efd4b9610a8b9a0eccd", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:e79c59db818baab3eeead87274ccf8f409196e3d6e867f1ec01f5cd557ab6467"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 461.86
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4aeec634d45b24a8.mp4"
+thumbnail_backdrop_id: "url:a02ac5b4704c1ff95f797031a8653d767864bde1981a6efd4b9610a8b9a0eccd"
 ---
 
 ## Scene 1 — The Pause at Noon

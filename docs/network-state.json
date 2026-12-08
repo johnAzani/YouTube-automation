@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:54:47Z",
+  "generated_at": "2026-12-08T16:07:33Z",
   "monitor_generated_at": "2026-12-08T11:53:36.778671+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1417,
-    "published_longform": 428,
-    "published_shorts": 989,
-    "public_total": 1415,
-    "queued_longform": 131,
-    "queued_shorts": 83,
+    "published_total": 1419,
+    "published_longform": 429,
+    "published_shorts": 990,
+    "public_total": 1417,
+    "queued_longform": 130,
+    "queued_shorts": 82,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 147,
-        "published_longform": 48,
-        "published_shorts": 99,
+        "published_total": 149,
+        "published_longform": 49,
+        "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 147,
-        "queued_longform": 9,
+        "public_total": 149,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY1CORINTHIANS15V10",
-        "title": "Say This 1 Corinthians 15:10 Prayer for Strength at Noon | The Work Remains #Shorts",
-        "format": "short",
-        "youtube_video_id": "AP7Uf-qYN9k",
-        "watch_url": "https://www.youtube.com/shorts/AP7Uf-qYN9k",
+        "id": "0961",
+        "title": "Peace in the Midday Storm: Mark 4:38-40 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "ThVleOid-2I",
+        "watch_url": "https://youtu.be/ThVleOid-2I",
         "published_on": "2026-12-08",
-        "published_at": "2026-12-08T10:40:25Z"
+        "published_at": "2026-12-08T16:06:11Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayhebrews10v36",
-        "scripture": "Hebrews 10:36",
+        "short": "short-middaymatthew15v32",
+        "scripture": "Matthew 15:32",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -677,6 +677,30 @@
   ],
   "videos": [
     {
+      "id": "0961",
+      "slug": "peace-in-the-midday-storm-mark-4-38-40-the-midday-watch",
+      "file": "0961-peace-in-the-midday-storm-mark-4-38-40-the-midday-watch.md",
+      "title": "Peace in the Midday Storm: Mark 4:38-40 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T16:06:11Z",
+      "youtube_video_id": "ThVleOid-2I",
+      "watch_url": "https://youtu.be/ThVleOid-2I",
+      "youtu_be_url": "https://youtu.be/ThVleOid-2I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ThVleOid-2I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ThVleOid-2I/hqdefault.jpg",
+      "thumb_text": "PEACE IN THE STORM",
+      "thumbnail_pending": false,
+      "duration_label": "7m 42s",
+      "words": 1235
+    },
+    {
       "id": "SHORT-GUIDEDEXODUS31V3",
       "slug": "short-guidedexodus31v3-guidance-prayer",
       "file": "short-guidedexodus31v3-guidance-prayer.md",
@@ -843,6 +867,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 666
+    },
+    {
+      "id": "SHORT-MIDDAYHEBREWS10V36",
+      "slug": "short-middayhebrews10v36-midday-prayer",
+      "file": "short-middayhebrews10v36-midday-prayer.md",
+      "title": "Say This Hebrews 10:36 Prayer for Strength at Noon | You Have Done Everything You Can #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T15:25:20Z",
+      "youtube_video_id": "TOIfXrcM3VU",
+      "watch_url": "https://www.youtube.com/shorts/TOIfXrcM3VU",
+      "youtu_be_url": "https://youtu.be/TOIfXrcM3VU",
+      "shorts_url": "https://www.youtube.com/shorts/TOIfXrcM3VU",
+      "studio_url": "https://studio.youtube.com/video/TOIfXrcM3VU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TOIfXrcM3VU/hqdefault.jpg",
+      "thumb_text": "STILL WAITING \u00b7 HEBREWS 10:36",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 653
     },
     {
       "id": "SHORT-GENESIS15V15",
@@ -35689,19 +35737,6 @@
         "words": 833
       },
       {
-        "id": "0961",
-        "slug": "peace-in-the-midday-storm-mark-4-38-40-the-midday-watch",
-        "file": "0961-peace-in-the-midday-storm-mark-4-38-40-the-midday-watch.md",
-        "title": "Peace in the Midday Storm: Mark 4:38-40 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1235
-      },
-      {
         "id": "0962",
         "slug": "strength-for-weak-hands-and-fearful-hearts",
         "file": "0962-strength-for-weak-hands-and-fearful-hearts.md",
@@ -36710,17 +36745,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayhebrews10v36",
-        "file": "0000-short-middayhebrews10v36.yml",
-        "companion_longform_id": "",
-        "scripture": "Hebrews 10:36",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaymatthew15v32",
