@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:22:35Z",
+  "generated_at": "2026-12-08T07:42:26Z",
   "monitor_generated_at": "2026-12-08T04:40:32.595377+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1395,
-    "published_longform": 425,
-    "published_shorts": 970,
-    "public_total": 1393,
-    "queued_longform": 134,
-    "queued_shorts": 58,
+    "published_total": 1397,
+    "published_longform": 426,
+    "published_shorts": 971,
+    "public_total": 1395,
+    "queued_longform": 133,
+    "queued_shorts": 57,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -562,33 +562,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 125,
-        "published_longform": 35,
-        "published_shorts": 90,
-        "thumbnail_pending": 125,
-        "public_total": 125,
-        "queued_longform": 12,
+        "published_total": 127,
+        "published_longform": 36,
+        "published_shorts": 91,
+        "thumbnail_pending": 127,
+        "public_total": 127,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM67V4",
-        "title": "Pray This Psalm 67:4 Prayer of Thanksgiving | When The World Feels Unrested #Shorts",
-        "format": "short",
-        "youtube_video_id": "Jjl7kV0GFzE",
-        "watch_url": "https://www.youtube.com/shorts/Jjl7kV0GFzE",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T01:08:09Z"
-      },
-      "next_queued_longform": {
         "id": "0735",
         "title": "When Your Heart Is Still Quiet: Psalm 89:1 | The Praise Garden",
-        "words": 1496,
+        "format": "longform",
+        "youtube_video_id": "bJBqOSOZgyM",
+        "watch_url": "https://youtu.be/bJBqOSOZgyM",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T07:41:15Z"
+      },
+      "next_queued_longform": {
+        "id": "0736",
+        "title": "Thanksgiving Worship for His Delight in You: Psalm 149:1-4",
+        "words": 1468,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm98v1",
-        "scripture": "Psalm 98:1-3",
+        "short": "short-gardenrevelation15v3",
+        "scripture": "Revelation 15:3-4",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0735",
+      "slug": "thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1",
+      "file": "0735-thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1.md",
+      "title": "When Your Heart Is Still Quiet: Psalm 89:1 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T07:41:15Z",
+      "youtube_video_id": "bJBqOSOZgyM",
+      "watch_url": "https://youtu.be/bJBqOSOZgyM",
+      "youtu_be_url": "https://youtu.be/bJBqOSOZgyM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/bJBqOSOZgyM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bJBqOSOZgyM/hqdefault.jpg",
+      "thumb_text": "SING HIS MERCIES",
+      "thumbnail_pending": true,
+      "duration_label": "10m 25s",
+      "words": 1496
+    },
+    {
       "id": "0914",
       "slug": "when-you-need-gods-hand-upon-your-day-1-chronicles-4-10",
       "file": "0914-when-you-need-gods-hand-upon-your-day-1-chronicles-4-10.md",
@@ -752,6 +776,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 631
+    },
+    {
+      "id": "SHORT-GARDENPSALM98V1",
+      "slug": "short-gardenpsalm98v1-thanksgiving-prayer",
+      "file": "short-gardenpsalm98v1-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 98:1-3 Prayer of Thanksgiving | When The Weight Feels Heavy Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T06:43:06Z",
+      "youtube_video_id": "73r8EfbuxNA",
+      "watch_url": "https://www.youtube.com/shorts/73r8EfbuxNA",
+      "youtu_be_url": "https://youtu.be/73r8EfbuxNA",
+      "shorts_url": "https://www.youtube.com/shorts/73r8EfbuxNA",
+      "studio_url": "https://studio.youtube.com/video/73r8EfbuxNA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/73r8EfbuxNA/hqdefault.jpg",
+      "thumb_text": "WHEN DEFEAT \u00b7 WHISPERS",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 647
     },
     {
       "id": "SHORT-PROVISIONJOHN6V35",
@@ -34750,19 +34798,6 @@
         "words": 1284
       },
       {
-        "id": "0735",
-        "slug": "thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1",
-        "file": "0735-thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1.md",
-        "title": "When Your Heart Is Still Quiet: Psalm 89:1 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1496
-      },
-      {
         "id": "0736",
         "slug": "thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4",
         "file": "0736-thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4.md",
@@ -35951,17 +35986,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm98v1",
-        "file": "0000-short-gardenpsalm98v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 98:1-3",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenrevelation15v3",

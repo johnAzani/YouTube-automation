@@ -2,7 +2,7 @@
 id: '0735'
 title: "When Your Heart Is Still Quiet: Psalm 89:1 | The Praise Garden"
 slug: thanksgiving-worship-when-your-soul-is-quiet-psalm-89-1
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   source_notes: true
 title_before: "Thanksgiving Worship When Your Soul Is Quiet: Psalm 89:1"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-08"
+published_at: "2026-12-08T07:41:15Z"
+youtube_video_id: "bJBqOSOZgyM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:7b6461598fa01327e6db45c4789514a3452050a8804a5549904a1c679df4fed9", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:88b7387b946d31fc6309427a805288e2d1cd704416a3bf7cc757a432fa8a2801", "sha256:92e97c6bdc4009b4a0e74b370f6d2c8133b97d610455cca02aea904863ec14bb", "sha256:be40299d1ff6bac576533a82339b03a9d2e87d3b1949762c64bdec2624cc0d78", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "url:1db122f2232cc504b94cc74d409bb135e4555728936cb8a13856bb293d4822c7", "url:23817ca750055d0253ab51c3a6a7b76f0f952e05de58b4c97b628570a05fa22f", "url:4f32ba1dbc63bcc75f8fad932e12ebba0f310c39e21632017e6c4a23102c5e55", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:77b78ca703726a23946bc1fe2af336be7dcb29b5fbd75a85c058538d24faef8e", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 624.96
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
