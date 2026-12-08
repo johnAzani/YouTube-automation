@@ -2,7 +2,7 @@
 id: '0245'
 title: 'Unto Thee Have I Cried: Psalm 88:1-2 | The Midnight Watch'
 slug: unto-thee-have-i-cried-psalm-88-1-2-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-08"
+published_at: "2026-12-08T00:36:22Z"
+youtube_video_id: "Y_cj6-RAZVw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1aa3ee0e20405371272fc8803f9cf4759a79a90015a4b2cd92dcf86cf26a28c0", "sha256:5bc202088bac657d4d91b0af53e2c8a86bf5529d446f1c1c9689bbbbd9368c8b", "sha256:712ddf49bc643af1a8df8765ff4cd9250105371ea16c4f540df0733df55bad08", "sha256:87887565b75b031ca89205ccfd9788ddb261238557912e45fc8e030f4d5c7b9d", "sha256:8c1ade218f438b3a3f78b202f5340e22b558eaeaf5db0d6d11729e2cfde42806", "sha256:9315a1d32b59eab91ed460de0621be2a3d76cb58160103cd6b5890103a52e264", "url:8a2cb2eacb1988700ae321b0ebed76e38d57491831c8d72d21ab120636748194", "url:940fd92ca9aaa221ba628f20c5f1350bf43d6628412b044899dc4bd185750e5e", "url:a8f97ceb6e87e9a53d07b90a8fff628909c8d55a7254ffbfd503a1fec7c15ccb", "url:befe5158d6183c196cf077c845c5c90597f813a0d2d89932c5e7a4778bb23657", "url:e8b38c943dfe7c825815601797744072e4fa4a974b9df97d3fc8acbfcd143582", "url:f69fcf1e52724b3c5dd658ab57d60b6db26ed97be3d00ebf685162edfab37148"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 411.36
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour

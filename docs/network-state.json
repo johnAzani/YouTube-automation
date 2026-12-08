@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:09:26Z",
+  "generated_at": "2026-12-08T00:37:41Z",
   "monitor_generated_at": "2026-12-07T17:04:36.170475+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1375,
-    "published_longform": 422,
+    "published_total": 1376,
+    "published_longform": 423,
     "published_shorts": 953,
-    "public_total": 1373,
-    "queued_longform": 137,
+    "public_total": 1374,
+    "queued_longform": 136,
     "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 142,
-        "published_longform": 45,
+        "published_total": 143,
+        "published_longform": 46,
         "published_shorts": 97,
-        "thumbnail_pending": 141,
-        "public_total": 142,
-        "queued_longform": 8,
+        "thumbnail_pending": 142,
+        "public_total": 143,
+        "queued_longform": 7,
         "queued_other": 0,
         "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTCOLOSSIANS1V3",
-        "title": "Pray This Colossians 1:3 Midnight Prayer | A Prayer Carries Your Name #Shorts",
-        "format": "short",
-        "youtube_video_id": "BhVhf9HJTXk",
-        "watch_url": "https://www.youtube.com/shorts/BhVhf9HJTXk",
-        "published_on": "2026-12-07",
-        "published_at": "2026-12-07T21:01:27Z"
-      },
-      "next_queued_longform": {
         "id": "0245",
         "title": "Unto Thee Have I Cried: Psalm 88:1-2 | The Midnight Watch",
-        "words": 1029,
+        "format": "longform",
+        "youtube_video_id": "Y_cj6-RAZVw",
+        "watch_url": "https://youtu.be/Y_cj6-RAZVw",
+        "published_on": "2026-12-08",
+        "published_at": "2026-12-08T00:36:22Z"
+      },
+      "next_queued_longform": {
+        "id": "0246",
+        "title": "A Song in the Night Hour: Psalm 42:8 | The Midnight Watch",
+        "words": 1139,
         "status": "approved"
       },
       "next_queued_short": {
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0245",
+      "slug": "unto-thee-have-i-cried-psalm-88-1-2-the-midnight-watch",
+      "file": "0245-unto-thee-have-i-cried-psalm-88-1-2-the-midnight-watch.md",
+      "title": "Unto Thee Have I Cried: Psalm 88:1-2 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-08",
+      "published_at": "2026-12-08T00:36:22Z",
+      "youtube_video_id": "Y_cj6-RAZVw",
+      "watch_url": "https://youtu.be/Y_cj6-RAZVw",
+      "youtu_be_url": "https://youtu.be/Y_cj6-RAZVw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Y_cj6-RAZVw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Y_cj6-RAZVw/hqdefault.jpg",
+      "thumb_text": "I CRIED",
+      "thumbnail_pending": true,
+      "duration_label": "6m 51s",
+      "words": 1029
+    },
     {
       "id": "0441",
       "slug": "recovery-and-life-for-the-weary-body-isaiah-38-16-17",
@@ -33873,19 +33897,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0245",
-        "slug": "unto-thee-have-i-cried-psalm-88-1-2-the-midnight-watch",
-        "file": "0245-unto-thee-have-i-cried-psalm-88-1-2-the-midnight-watch.md",
-        "title": "Unto Thee Have I Cried: Psalm 88:1-2 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1029
       },
       {
         "id": "0246",
