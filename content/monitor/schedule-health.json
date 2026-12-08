@@ -44,13 +44,6 @@
       "workflow": "channel-analytics.yml"
     },
     {
-      "late_minutes": 158,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-08T18:25:31+00:00",
-      "slot": "2026-12-08T15:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
-    },
-    {
       "late_minutes": 156,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-08T07:43:57+00:00",
@@ -58,8 +51,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-08T18:29:58.659878+00:00",
-  "last_run_at": "2026-12-08T18:28:59+00:00",
+  "generated_at": "2026-12-08T18:52:04.877058+00:00",
+  "last_run_at": "2026-12-08T18:50:54+00:00",
   "on_time": [
     {
       "late_minutes": 111,
@@ -104,6 +97,13 @@
       "workflow": "reporting-jobs.yml"
     },
     {
+      "late_minutes": 3,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-08T18:50:54+00:00",
+      "slot": "2026-12-08T18:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
+    },
+    {
       "late_minutes": 103,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-08T06:35:07+00:00",
@@ -111,6 +111,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
