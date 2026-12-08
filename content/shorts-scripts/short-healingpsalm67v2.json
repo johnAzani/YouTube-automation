@@ -1,0 +1,381 @@
+{
+  "key": "short-healingpsalm67v2",
+  "channel": "prayer6",
+  "psalm": 67,
+  "title": [
+    "GOD'S SAVING HEALTH",
+    "PSALM 67:2 RESTORATION PRAYER"
+  ],
+  "poster": [
+    "SAVING HEALTH",
+    "RESTORING PEACE",
+    "PSALM 67:2",
+    "THE HEALING BALM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters soft light",
+    "warm golden sanctuary light soft glow",
+    "white dove peace soaring sky golden hour",
+    "calm turquoise mountain lake twilight reflection",
+    "warm golden light beam through sanctuary window",
+    "tranquil living waters flowing peaceful stream",
+    "white dove soft peace wings golden sunrise",
+    "calm turquoise water gentle ripples sunset glow"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy ache in your chest needs peace.",
+      "img": "short-healingpsalm67v2-scene-01.jpg",
+      "kicker": "HEAVY ACHE",
+      "sub": "THAT HEAVY ACHE IN YOUR CHEST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Scripture reminds us in Psalm 67 verse 2:",
+      "img": "short-healingpsalm67v2-scene-02.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "GOD REVEALS HIS SAVING HEALTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "That thy way may be known upon earth, thy saving health among all nations.",
+      "img": "short-healingpsalm67v2-scene-03.jpg",
+      "kicker": "PSALM 67:2",
+      "sub": "THY SAVING HEALTH AMONG NATIONS",
+      "cam": "push_in",
+      "focus": [
+        0.48,
+        0.52
+      ]
+    },
+    {
+      "a": "Lord, reach into the hidden places where strength has run dry.",
+      "img": "short-healingpsalm67v2-scene-04.jpg",
+      "kicker": "REACHING IN",
+      "sub": "WHERE STRENGTH HAS RUN DRY",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Reveal Your restoration to this weary heart, pouring out Your saving health over every broken cell and quiet sorrow.",
+      "img": "short-healingpsalm67v2-scene-05.jpg",
+      "kicker": "SAVING HEALTH",
+      "sub": "POURING PEACE OVER WEARY HEARTS",
+      "cam": "push_in",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "May Your way become known in every room of this home tonight, restoring what pain has stolen.",
+      "img": "short-healingpsalm67v2-scene-06.jpg",
+      "kicker": "RESTORED PEACE",
+      "sub": "RESTORING WHAT PAIN HAS STOLEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let Your gentle mercy touch every burden until peace fills the quiet.",
+      "img": "short-healingpsalm67v2-scene-07.jpg",
+      "kicker": "GENTLE MERCY",
+      "sub": "PEACE FILLS THE QUIET",
+      "cam": "pan_left",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Rest now, as that heavy ache in your chest needs peace.",
+      "img": "short-healingpsalm67v2-scene-08.jpg",
+      "kicker": "HEALING REST",
+      "sub": "YOUR CHEST FINDS PEACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy ache in your chest needs peace."
+    ],
+    [
+      3,
+      9,
+      "Scripture reminds us in Psalm 67 verse 2:"
+    ],
+    [
+      9,
+      17,
+      "That thy way may be known upon earth, thy saving health among all nations."
+    ],
+    [
+      17,
+      26,
+      "Lord, reach into the hidden places where strength has run dry."
+    ],
+    [
+      26,
+      36,
+      "Reveal Your restoration to this weary heart, pouring out Your saving health over every broken cell and quiet sorrow."
+    ],
+    [
+      36,
+      46,
+      "May Your way become known in every room of this home tonight, restoring what pain has stolen."
+    ],
+    [
+      46,
+      55,
+      "Let Your gentle mercy touch every burden until peace fills the quiet."
+    ],
+    [
+      55,
+      60,
+      "Amen. Rest now, as that heavy ache in your chest needs peace."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY ACHE",
+        "IN YOUR CHEST",
+        "NEEDS PEACE"
+      ],
+      [
+        "HEAVY",
+        "CHEST",
+        "PEACE"
+      ],
+      "PSALM 67 : 2"
+    ],
+    [
+      3,
+      9,
+      [
+        "SCRIPTURE REMINDS US",
+        "IN PSALM 67 VERSE 2"
+      ],
+      [
+        "SCRIPTURE",
+        "PSALM"
+      ],
+      "PSALM 67 : 2"
+    ],
+    [
+      9,
+      17,
+      [
+        "THAT THY WAY",
+        "MAY BE KNOWN UPON EARTH",
+        "THY SAVING HEALTH",
+        "AMONG ALL NATIONS"
+      ],
+      [
+        "WAY",
+        "EARTH",
+        "SAVING",
+        "HEALTH"
+      ],
+      "PSALM 67 : 2"
+    ],
+    [
+      17,
+      26,
+      [
+        "LORD REACH INTO",
+        "THE HIDDEN PLACES",
+        "WHERE STRENGTH",
+        "HAS RUN DRY"
+      ],
+      [
+        "HIDDEN",
+        "STRENGTH",
+        "DRY"
+      ],
+      "PSALM 67 : 2"
+    ],
+    [
+      26,
+      36,
+      [
+        "REVEAL YOUR RESTORATION",
+        "TO THIS WEARY HEART",
+        "POURING OUT SAVING HEALTH",
+        "OVER BROKEN CELL",
+        "AND QUIET SORROW"
+      ],
+      [
+        "RESTORATION",
+        "WEARY",
+        "SAVING",
+        "SORROW"
+      ],
+      "PSALM 67 : 2"
+    ],
+    [
+      36,
+      46,
+      [
+        "MAY YOUR WAY BECOME KNOWN",
+        "IN EVERY ROOM",
+        "OF THIS HOME TONIGHT",
+        "RESTORING WHAT PAIN HAS STOLEN"
+      ],
+      [
+        "WAY",
+        "KNOWN",
+        "RESTORING",
+        "STOLEN"
+      ],
+      "PSALM 67 : 2"
+    ],
+    [
+      46,
+      55,
+      [
+        "LET YOUR GENTLE MERCY",
+        "TOUCH EVERY BURDEN",
+        "UNTIL PEACE FILLS",
+        "THE QUIET"
+      ],
+      [
+        "GENTLE",
+        "MERCY",
+        "BURDEN",
+        "PEACE"
+      ],
+      "PSALM 67 : 2"
+    ],
+    [
+      55,
+      60,
+      [
+        "AMEN REST NOW",
+        "AS THAT HEAVY ACHE",
+        "IN YOUR CHEST",
+        "NEEDS PEACE"
+      ],
+      [
+        "AMEN",
+        "REST",
+        "HEAVY",
+        "PEACE"
+      ],
+      "PSALM 67 : 2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy ache in your chest needs peace.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "ACHE",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture reminds us in Psalm 67 verse 2:",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "PSALM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "That thy way may be known upon earth, thy saving health among all nations.",
+      "kind": "phrase",
+      "words": [
+        "SAVING",
+        "HEALTH",
+        "NATIONS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, reach into the hidden places where strength has run dry.",
+      "kind": "phrase",
+      "words": [
+        "HIDDEN",
+        "STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Reveal Your restoration to this weary heart, pouring out Your saving health over every broken cell and quiet sorrow.",
+      "kind": "phrase",
+      "words": [
+        "RESTORATION",
+        "SAVING",
+        "HEALTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "May Your way become known in every room of this home tonight, restoring what pain has stolen.",
+      "kind": "phrase",
+      "words": [
+        "WAY",
+        "RESTORING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Let Your gentle mercy touch every burden until peace fills the quiet.",
+      "kind": "phrase",
+      "words": [
+        "GENTLE",
+        "MERCY",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Rest now, as that heavy ache in your chest needs peace.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "HEAVY",
+        "ACHE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 67:2"
+}
