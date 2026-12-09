@@ -1,0 +1,299 @@
+{
+  "key": "short-gardenisaiah52v9",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "BREAK FORTH",
+    "INTO JOY"
+  ],
+  "poster": [
+    "WASTE PLACES",
+    "SHALL SING",
+    "CHRIST IS COMING",
+    "ISAIAH 52:9"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit forest glade soft winter light",
+    "misty countryside sunrise soft golden glow",
+    "golden light over calm mountain valley",
+    "peaceful river flowing through misty morning forest",
+    "soft sunlight filtering through quiet winter woods",
+    "calm lake at dawn golden light horizon"
+  ],
+  "scenes": [
+    {
+      "a": "Cold ruins in your heart can sing today.",
+      "img": "short-gardenisaiah52v9-scene-01.jpg",
+      "kicker": "COLD RUINS",
+      "sub": "CAN SING TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "In this season of Advent, as we watch for the coming light, hear the promise of God from Isaiah 52:9:",
+      "img": "short-gardenisaiah52v9-scene-02.jpg",
+      "kicker": "SEASON OF ADVENT",
+      "sub": "WAITING FOR THE COMING LIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Break forth into joy, sing together, ye waste places of Jerusalem: for the LORD hath comforted his people, he hath redeemed Jerusalem.",
+      "img": "short-gardenisaiah52v9-scene-03.jpg",
+      "kicker": "ISAIAH 52:9",
+      "sub": "THE LORD HATH REDEEMED",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Father, we thank You that no quiet, broken corner of our lives is hidden from Your tender comfort.",
+      "img": "short-gardenisaiah52v9-scene-04.jpg",
+      "kicker": "TENDER COMFORT",
+      "sub": "NO BROKEN CORNER IS HIDDEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "As the light of Christ draws near in our dark hours, redeem every worn path and restore our joy.",
+      "img": "short-gardenisaiah52v9-scene-05.jpg",
+      "kicker": "LIGHT DRAWS NEAR",
+      "sub": "RESTORE OUR JOY IN HIM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give us strength to praise You while we wait.",
+      "img": "short-gardenisaiah52v9-scene-06.jpg",
+      "kicker": "PRAISE WHILE WE WAIT",
+      "sub": "COLD RUINS CAN SING TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Cold ruins in your heart can sing today."
+    ],
+    [
+      3,
+      11,
+      "In this season of Advent, as we watch for the coming light, hear the promise of God from Isaiah 52:9:"
+    ],
+    [
+      11,
+      24,
+      "Break forth into joy, sing together, ye waste places of Jerusalem: for the LORD hath comforted his people, he hath redeemed Jerusalem."
+    ],
+    [
+      24,
+      34,
+      "Father, we thank You that no quiet, broken corner of our lives is hidden from Your tender comfort."
+    ],
+    [
+      34,
+      44,
+      "As the light of Christ draws near in our dark hours, redeem every worn path and restore our joy."
+    ],
+    [
+      44,
+      48,
+      "Give us strength to praise You while we wait."
+    ],
+    [
+      48,
+      54,
+      "Amen. Cold ruins in your heart can sing today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "COLD RUINS IN YOUR HEART",
+        "CAN SING TODAY"
+      ],
+      [
+        "RUINS",
+        "SING"
+      ],
+      "ISAIAH 52 : 9"
+    ],
+    [
+      3,
+      11,
+      [
+        "IN THIS SEASON OF ADVENT",
+        "AS WE WATCH FOR THE LIGHT",
+        "HEAR GOD'S PROMISE"
+      ],
+      [
+        "ADVENT",
+        "LIGHT"
+      ],
+      "ISAIAH 52 : 9"
+    ],
+    [
+      11,
+      24,
+      [
+        "BREAK FORTH INTO JOY",
+        "YE WASTE PLACES",
+        "THE LORD HATH REDEEMED"
+      ],
+      [
+        "JOY",
+        "REDEEMED"
+      ],
+      "ISAIAH 52 : 9"
+    ],
+    [
+      24,
+      34,
+      [
+        "NO BROKEN CORNER",
+        "IS HIDDEN FROM",
+        "YOUR TENDER COMFORT"
+      ],
+      [
+        "BROKEN",
+        "COMFORT"
+      ],
+      "ISAIAH 52 : 9"
+    ],
+    [
+      34,
+      44,
+      [
+        "LIGHT OF CHRIST DRAWS NEAR",
+        "REDEEM EVERY WORN PATH",
+        "RESTORE OUR JOY"
+      ],
+      [
+        "LIGHT",
+        "RESTORE"
+      ],
+      "ISAIAH 52 : 9"
+    ],
+    [
+      44,
+      48,
+      [
+        "STRENGTH TO PRAISE YOU",
+        "WHILE WE WAIT"
+      ],
+      [
+        "STRENGTH",
+        "PRAISE"
+      ],
+      "ISAIAH 52 : 9"
+    ],
+    [
+      48,
+      54,
+      [
+        "AMEN",
+        "COLD RUINS IN YOUR HEART",
+        "CAN SING TODAY"
+      ],
+      [
+        "SING",
+        "TODAY"
+      ],
+      "ISAIAH 52 : 9"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Cold ruins in your heart can sing today.",
+      "kind": "phrase",
+      "words": [
+        "COLD",
+        "RUINS",
+        "SING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "In this season of Advent, as we watch for the coming light, hear the promise of God from Isaiah 52:9:",
+      "kind": "phrase",
+      "words": [
+        "ADVENT",
+        "COMING",
+        "LIGHT"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Break forth into joy, sing together, ye waste places of Jerusalem: for the LORD hath comforted his people, he hath redeemed Jerusalem.",
+      "kind": "phrase",
+      "words": [
+        "JOY",
+        "COMFORTED",
+        "REDEEMED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, we thank You that no quiet, broken corner of our lives is hidden from Your tender comfort.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "BROKEN",
+        "COMFORT"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "As the light of Christ draws near in our dark hours, redeem every worn path and restore our joy.",
+      "kind": "phrase",
+      "words": [
+        "CHRIST",
+        "RESTORE",
+        "JOY"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Cold ruins in your heart can sing today.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "SING",
+        "TODAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 52:9"
+}

@@ -1,0 +1,347 @@
+{
+  "key": "short-gardenpsalm95v2",
+  "channel": "prayer9",
+  "psalm": 95,
+  "title": [
+    "COME BEFORE HIS PRESENCE",
+    "PRAYER OF THANKSGIVING"
+  ],
+  "poster": [
+    "WHEN NOISE FILLS YOUR MIND",
+    "PRAY PSALM 95:2 WITH US",
+    "ENTERING HIS PRESENCE",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty countryside in soft morning light",
+    "sunlit forest glade with gentle golden beams",
+    "golden light over calm landscape valley",
+    "peaceful river flowing through sunlit meadow",
+    "misty forest stream bathed in warm sunlight",
+    "golden morning light over peaceful countryside hills",
+    "calm lake reflection surrounded by quiet misty woods"
+  ],
+  "scenes": [
+    {
+      "a": "The noise of this week still echoes inside.",
+      "img": "short-gardenpsalm95v2-scene-01.jpg",
+      "kicker": "NOISY THOUGHTS",
+      "sub": "THE NOISE STILL ECHOES INSIDE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "God invites you to step into His peaceful presence.",
+      "img": "short-gardenpsalm95v2-scene-02.jpg",
+      "kicker": "HIS PEACE",
+      "sub": "STEP INTO HIS PEACEFUL PRESENCE",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "The Scripture promises in Psalm 95:2:",
+      "img": "short-gardenpsalm95v2-scene-03.jpg",
+      "kicker": "PSALM 95:2",
+      "sub": "COME BEFORE HIS PRESENCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms.",
+      "img": "short-gardenpsalm95v2-scene-04.jpg",
+      "kicker": "JOYFUL NOISE",
+      "sub": "WITH THANKSGIVING AND PSALMS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, we bring our weary hearts and untidy praise before Your throne today.",
+      "img": "short-gardenpsalm95v2-scene-05.jpg",
+      "kicker": "UNTIDY PRAISE",
+      "sub": "WE BRING OUR WEARY HEARTS",
+      "cam": "push_in",
+      "focus": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "a": "We thank You right now for Your steady grace, Your unearned mercy, and Your holy presence.",
+      "img": "short-gardenpsalm95v2-scene-06.jpg",
+      "kicker": "STEADY GRACE",
+      "sub": "THANKFUL BEFORE WORRIES SETTLE",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. The noise of this week still echoes inside.",
+      "img": "short-gardenpsalm95v2-scene-07.jpg",
+      "kicker": "QUIET SPACE",
+      "sub": "FILLED WITH JOYFUL GRATITUDE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The noise of this week still echoes inside."
+    ],
+    [
+      3,
+      7,
+      "Yet right here in the clutter of your thoughts, God invites you to step into His peaceful presence."
+    ],
+    [
+      7,
+      10,
+      "The Scripture promises in Psalm 95:2:"
+    ],
+    [
+      10,
+      17,
+      "Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms."
+    ],
+    [
+      17,
+      21,
+      "Lord, we bring our weary hearts and untidy praise before Your throne today."
+    ],
+    [
+      21,
+      25,
+      "We do not wait for every heavy worry to settle before giving You thanks."
+    ],
+    [
+      25,
+      30,
+      "We thank You right now for Your steady grace, Your unearned mercy, and Your holy presence."
+    ],
+    [
+      30,
+      33,
+      "Fill this quiet space with real and joyful gratitude."
+    ],
+    [
+      33,
+      36,
+      "Amen. The noise of this week still echoes inside."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE NOISE OF THIS WEEK",
+        "STILL ECHOES INSIDE"
+      ],
+      [
+        "NOISE",
+        "ECHOES"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      3,
+      7,
+      [
+        "GOD INVITES YOU TO STEP",
+        "INTO HIS PEACEFUL PRESENCE"
+      ],
+      [
+        "PEACEFUL",
+        "PRESENCE"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      7,
+      10,
+      [
+        "THE SCRIPTURE PROMISES",
+        "IN PSALM 95 : 2"
+      ],
+      [
+        "PSALM 95 : 2"
+      ],
+      "PSALM 95 : 2"
+    ],
+    [
+      10,
+      17,
+      [
+        "LET US COME BEFORE HIS PRESENCE",
+        "WITH THANKSGIVING AND MAKE A",
+        "JOYFUL NOISE UNTO HIM WITH PSALMS"
+      ],
+      [
+        "THANKSGIVING",
+        "JOYFUL",
+        "NOISE"
+      ],
+      "PSALM 95 : 2"
+    ],
+    [
+      17,
+      21,
+      [
+        "WE BRING OUR WEARY HEARTS",
+        "AND UNTIDY PRAISE BEFORE YOU"
+      ],
+      [
+        "WEARY",
+        "PRAISE"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      21,
+      25,
+      [
+        "WE DO NOT WAIT FOR WORRY",
+        "TO SETTLE BEFORE GIVING THANKS"
+      ],
+      [
+        "THANKS"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      25,
+      30,
+      [
+        "WE THANK YOU RIGHT NOW FOR YOUR",
+        "STEADY GRACE AND HOLY PRESENCE"
+      ],
+      [
+        "STEADY",
+        "GRACE",
+        "MERCY"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      30,
+      33,
+      [
+        "FILL THIS QUIET SPACE WITH",
+        "REAL AND JOYFUL GRATITUDE"
+      ],
+      [
+        "JOYFUL",
+        "GRATITUDE"
+      ],
+      "THE PRAISE GARDEN"
+    ],
+    [
+      33,
+      36,
+      [
+        "AMEN. THE NOISE OF THIS WEEK",
+        "STILL ECHOES INSIDE"
+      ],
+      [
+        "AMEN",
+        "ECHOES"
+      ],
+      "THE PRAISE GARDEN"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The noise of this week still echoes inside.",
+      "kind": "phrase",
+      "words": [
+        "NOISE",
+        "ECHOES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "God invites you to step into His peaceful presence.",
+      "kind": "phrase",
+      "words": [
+        "PEACEFUL",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms.",
+      "kind": "phrase",
+      "words": [
+        "PRESENCE",
+        "THANKSGIVING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we bring our weary hearts and untidy praise before Your throne today.",
+      "kind": "phrase",
+      "words": [
+        "UNTIDY",
+        "PRAISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We do not wait for every heavy worry to settle before giving You thanks.",
+      "kind": "phrase",
+      "words": [
+        "GIVING",
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We thank You right now for Your steady grace, Your unearned mercy, and Your holy presence.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "GRACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Fill this quiet space with real and joyful gratitude.",
+      "kind": "phrase",
+      "words": [
+        "JOYFUL",
+        "GRATITUDE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 95:2"
+}

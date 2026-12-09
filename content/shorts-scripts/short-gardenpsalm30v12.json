@@ -1,0 +1,329 @@
+{
+  "key": "short-gardenpsalm30v12",
+  "channel": "prayer9",
+  "psalm": 30,
+  "title": [
+    "A PRAYER OF THANKS",
+    "WHEN SILENCE FEELS HEAVY"
+  ],
+  "poster": [
+    "NEVER BE SILENT",
+    "GIVE THANKS UNTO HIM",
+    "A PRAYER FOR PEACE",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest glade warm sunrise light",
+    "sunlit pine forest mist calm morning",
+    "golden light peaceful mountain valley stream",
+    "soft sunlight through green woodland trees",
+    "calm river meadow golden sunset light",
+    "misty countryside soft morning sunlight",
+    "sunlit peaceful forest glade quiet river"
+  ],
+  "scenes": [
+    {
+      "a": "The quiet weight in your chest remains heavy.",
+      "img": "short-gardenpsalm30v12-scene-01.jpg",
+      "kicker": "HEAVY CHEST",
+      "sub": "THE QUIET WEIGHT YOU CARRY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "To the end that my glory may sing praise to thee, and not be silent.",
+      "img": "short-gardenpsalm30v12-scene-02.jpg",
+      "kicker": "PSALM 30:12",
+      "sub": "SING PRAISE AND NOT BE SILENT",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "O LORD my God, I will give thanks unto thee for ever.",
+      "img": "short-gardenpsalm30v12-scene-03.jpg",
+      "kicker": "EVERLASTING THANKS",
+      "sub": "I WILL GIVE THANKS UNTO THEE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, when sorrow threatens to quiet our praise, awaken our hearts to your steadfast love.",
+      "img": "short-gardenpsalm30v12-scene-04.jpg",
+      "kicker": "AWAKEN OUR HEARTS",
+      "sub": "STEADFAST LOVE IN THE DARK",
+      "cam": "tilt_up",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Turn our mourning into honest gratitude, so that every breath we carry gives glory to your name.",
+      "img": "short-gardenpsalm30v12-scene-05.jpg",
+      "kicker": "HONEST GRATITUDE",
+      "sub": "EVERY BREATH GIVES GLORY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We lay down this burden before you, trusting your grace endures through every shadow.",
+      "img": "short-gardenpsalm30v12-scene-06.jpg",
+      "kicker": "LAY DOWN BURDENS",
+      "sub": "GRACE ENDURES THROUGH SHADOWS",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Keep our lips from silence and anchor our hope in your endless goodness. Amen. The quiet weight in your chest remains heavy.",
+      "img": "short-gardenpsalm30v12-scene-07.jpg",
+      "kicker": "ENDLESS GOODNESS",
+      "sub": "ANCHOR OUR HOPE IN GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The quiet weight in your chest remains heavy."
+    ],
+    [
+      3,
+      8,
+      "To the end that my glory may sing praise to thee, and not be silent."
+    ],
+    [
+      8,
+      13,
+      "O LORD my God, I will give thanks unto thee for ever."
+    ],
+    [
+      13,
+      18,
+      "Father, when sorrow threatens to quiet our praise, awaken our hearts to your steadfast love."
+    ],
+    [
+      18,
+      23,
+      "Turn our mourning into honest gratitude, so that every breath we carry gives glory to your name."
+    ],
+    [
+      23,
+      29,
+      "We lay down this burden before you, trusting your grace endures through every shadow."
+    ],
+    [
+      29,
+      35,
+      "Keep our lips from silence and anchor our hope in your endless goodness. Amen. The quiet weight in your chest remains heavy."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE QUIET WEIGHT",
+        "IN YOUR CHEST",
+        "REMAINS HEAVY"
+      ],
+      [
+        "WEIGHT",
+        "HEAVY"
+      ],
+      "PSALM 30 : 12"
+    ],
+    [
+      3,
+      8,
+      [
+        "TO THE END THAT MY GLORY",
+        "MAY SING PRAISE TO THEE",
+        "AND NOT BE SILENT"
+      ],
+      [
+        "SING",
+        "PRAISE"
+      ],
+      "PSALM 30 : 12"
+    ],
+    [
+      8,
+      13,
+      [
+        "O LORD MY GOD",
+        "I WILL GIVE THANKS",
+        "UNTO THEE FOR EVER"
+      ],
+      [
+        "GIVE",
+        "THANKS"
+      ],
+      "PSALM 30 : 12"
+    ],
+    [
+      13,
+      18,
+      [
+        "WHEN SORROW THREATENS",
+        "AWAKEN OUR HEARTS TO YOUR",
+        "STEADFAST LOVE"
+      ],
+      [
+        "STEADFAST",
+        "LOVE"
+      ],
+      "PSALM 30 : 12"
+    ],
+    [
+      18,
+      23,
+      [
+        "TURN OUR MOURNING INTO",
+        "HONEST GRATITUDE",
+        "GIVING GLORY TO YOUR NAME"
+      ],
+      [
+        "HONEST",
+        "GRATITUDE"
+      ],
+      "PSALM 30 : 12"
+    ],
+    [
+      23,
+      29,
+      [
+        "WE LAY DOWN THIS BURDEN",
+        "TRUSTING YOUR GRACE ENDURES",
+        "THROUGH EVERY SHADOW"
+      ],
+      [
+        "GRACE",
+        "ENDURES"
+      ],
+      "PSALM 30 : 12"
+    ],
+    [
+      29,
+      35,
+      [
+        "KEEP OUR LIPS FROM SILENCE",
+        "ANCHOR OUR HOPE IN YOUR",
+        "ENDLESS GOODNESS"
+      ],
+      [
+        "ENDLESS",
+        "GOODNESS"
+      ],
+      "PSALM 30 : 12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The quiet weight in your chest remains heavy.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "WEIGHT",
+        "HEAVY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "To the end that my glory may sing praise to thee, and not be silent.",
+      "kind": "phrase",
+      "words": [
+        "GLORY",
+        "SING",
+        "PRAISE",
+        "SILENT"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "O LORD my God, I will give thanks unto thee for ever.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "THANKS",
+        "EVER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Father, when sorrow threatens to quiet our praise, awaken our hearts to your steadfast love.",
+      "kind": "phrase",
+      "words": [
+        "AWAKEN",
+        "HEARTS",
+        "STEADFAST",
+        "LOVE"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Turn our mourning into honest gratitude, so that every breath we carry gives glory to your name.",
+      "kind": "phrase",
+      "words": [
+        "MOURNING",
+        "GRATITUDE",
+        "BREATH",
+        "GLORY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "We lay down this burden before you, trusting your grace endures through every shadow.",
+      "kind": "phrase",
+      "words": [
+        "BURDEN",
+        "GRACE",
+        "ENDURES",
+        "SHADOW"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Keep our lips from silence and anchor our hope in your endless goodness. Amen. The quiet weight in your chest remains heavy.",
+      "kind": "phrase",
+      "words": [
+        "ANCHOR",
+        "HOPE",
+        "ENDLESS",
+        "GOODNESS"
+      ],
+      "hi": 3,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 30:12"
+}
