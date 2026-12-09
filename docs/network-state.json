@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:23:52Z",
+  "generated_at": "2026-12-09T15:08:11Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 438,
     "published_shorts": 1028,
     "public_total": 1464,
-    "queued_longform": 123,
+    "queued_longform": 125,
     "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
@@ -67,7 +67,7 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "peace_rest",
@@ -75,12 +75,12 @@
             "top_scripture": ""
           },
           {
-            "theme": "protection",
+            "theme": "light_courage",
             "videos": 1,
             "top_scripture": ""
           },
           {
-            "theme": "trust_surrender",
+            "theme": "protection",
             "videos": 1,
             "top_scripture": ""
           }
@@ -135,20 +135,20 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 1,
-        "total_longform_videos": 14,
+        "total_longform_videos": 12,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 8,
+            "videos": 7,
             "top_scripture": "Psalm 17"
           },
           {
-            "theme": "light_courage",
-            "videos": 1,
+            "theme": "general_prayer",
+            "videos": 2,
             "top_scripture": ""
           },
           {
-            "theme": "protection",
+            "theme": "light_courage",
             "videos": 1,
             "top_scripture": ""
           }
@@ -203,11 +203,11 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 9,
+            "videos": 7,
             "top_scripture": ""
           },
           {
@@ -271,11 +271,11 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 18,
+            "videos": 16,
             "top_scripture": ""
           }
         ]
@@ -329,11 +329,11 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 15,
+            "videos": 13,
             "top_scripture": ""
           },
           {
@@ -363,7 +363,7 @@
         "published_shorts": 99,
         "thumbnail_pending": 0,
         "public_total": 142,
-        "queued_longform": 7,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -392,11 +392,11 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 10,
+            "videos": 9,
             "top_scripture": ""
           },
           {
@@ -460,11 +460,11 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 16,
+            "videos": 14,
             "top_scripture": ""
           }
         ]
@@ -518,7 +518,7 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 20,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "protection",
@@ -586,11 +586,11 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 17,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 16,
+            "videos": 15,
             "top_scripture": ""
           },
           {
@@ -649,11 +649,11 @@
         "available": true,
         "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 9,
+            "videos": 8,
             "top_scripture": ""
           },
           {
@@ -663,7 +663,7 @@
           },
           {
             "theme": "peace_rest",
-            "videos": 3,
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -37365,6 +37365,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1060
+      },
+      {
+        "id": "1071",
+        "slug": "when-you-are-too-fragile-to-stand-isaiah-42-3",
+        "file": "1071-when-you-are-too-fragile-to-stand-isaiah-42-3.md",
+        "title": "When You Are Too Fragile to Stand: Isaiah 42:3 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1489
+      },
+      {
+        "id": "1072",
+        "slug": "finding-cleansing-in-your-weakness",
+        "file": "1072-finding-cleansing-in-your-weakness.md",
+        "title": "Finding Cleansing in Your Weakness: Mark 1:40-42 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1408
       },
       {
         "id": "1088",
