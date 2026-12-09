@@ -2826,7 +2826,7 @@
     "result": "dispatched secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10"
   },
   "produce.yml@2026-12-08T23:14:00+00:00": {
-    "at": "2026-12-08T23:47:12.200233+00:00",
+    "at": "2026-12-09T00:49:57.220003+00:00",
     "attempted_channels": [
       "prayer2",
       "prayer3",
@@ -2836,11 +2836,18 @@
       "prayer7",
       "prayer8",
       "prayer9",
+      "prayer10",
+      "prayer2",
+      "prayer3",
+      "prayer5",
+      "prayer6",
+      "prayer7",
+      "prayer9",
       "prayer10"
     ],
-    "attempts": 1,
+    "attempts": 2,
     "code_id": "b1d9bbbe0f9e0cb8",
-    "result": "dispatched prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10"
+    "result": "dispatched prayer2, prayer3, prayer5, prayer6, prayer7, prayer9, prayer10"
   },
   "reporting-jobs.yml@2026-11-15T05:47:00+00:00": {
     "at": "2026-11-15T09:26:59.051436+00:00",
