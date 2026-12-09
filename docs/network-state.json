@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:47:00Z",
+  "generated_at": "2026-12-09T07:48:47Z",
   "monitor_generated_at": "2026-12-09T05:57:29.435365+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1444,
+    "published_total": 1445,
     "published_longform": 434,
-    "published_shorts": 1010,
-    "public_total": 1442,
+    "published_shorts": 1011,
+    "public_total": 1443,
     "queued_longform": 126,
-    "queued_shorts": 88,
+    "queued_shorts": 87,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
+        "published_total": 167,
         "published_longform": 48,
-        "published_shorts": 118,
+        "published_shorts": 119,
         "thumbnail_pending": 1,
-        "public_total": 165,
+        "public_total": 166,
         "queued_longform": 19,
         "queued_other": 5,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0132",
-        "title": "Light in the Dark When You Are Alone: Exodus 13:21 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "vgtedtN7U-c",
-        "watch_url": "https://youtu.be/vgtedtN7U-c",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T23:22:04Z"
+        "id": "SHORT-PSALM31V19",
+        "title": "Say This Psalm 31:19 Prayer Before You Sleep | Tomorrow's Troubles In The Dark #Shorts",
+        "format": "short",
+        "youtube_video_id": "9arSZ4csiMU",
+        "watch_url": "https://www.youtube.com/shorts/9arSZ4csiMU",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T07:47:16Z"
       },
       "next_queued_longform": {
         "id": "0133",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PSALM31V19",
+      "slug": "short-psalm31v19-pre-sleep-prayer",
+      "file": "short-psalm31v19-pre-sleep-prayer.md",
+      "title": "Say This Psalm 31:19 Prayer Before You Sleep | Tomorrow's Troubles In The Dark #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T07:47:16Z",
+      "youtube_video_id": "9arSZ4csiMU",
+      "watch_url": "https://www.youtube.com/shorts/9arSZ4csiMU",
+      "youtu_be_url": "https://youtu.be/9arSZ4csiMU",
+      "shorts_url": "https://www.youtube.com/shorts/9arSZ4csiMU",
+      "studio_url": "https://studio.youtube.com/video/9arSZ4csiMU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9arSZ4csiMU/hqdefault.jpg",
+      "thumb_text": "PSALM 31:19 \u00b7 BEDTIME PRAYER FOR",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 628
+    },
     {
       "id": "SHORT-MIDNIGHTGENESIS26V24",
       "slug": "short-midnightgenesis26v24-midnight-prayer",
@@ -37662,17 +37686,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-psalm31v19",
-        "file": "0000-short-psalm31v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 31:19",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-psalm73v28",
