@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:27:21Z",
+  "generated_at": "2026-12-09T17:35:13Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1472,
+    "published_total": 1473,
     "published_longform": 440,
-    "published_shorts": 1032,
-    "public_total": 1470,
+    "published_shorts": 1033,
+    "public_total": 1471,
     "queued_longform": 125,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 134,
+        "published_total": 135,
         "published_longform": 37,
-        "published_shorts": 97,
-        "thumbnail_pending": 134,
-        "public_total": 134,
+        "published_shorts": 98,
+        "thumbnail_pending": 135,
+        "public_total": 135,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENNEHEMIAH12V27",
-        "title": "Pray This Nehemiah 12:27-43 Prayer of Thanksgiving | Finding Calm Amidst The Weight #Shorts",
+        "id": "SHORT-GARDENPSALM149V3",
+        "title": "Pray This Psalm 149:3 Prayer of Thanksgiving | Your Weary Hands Still Hold It #Shorts",
         "format": "short",
-        "youtube_video_id": "xCfk6loSswk",
-        "watch_url": "https://www.youtube.com/shorts/xCfk6loSswk",
+        "youtube_video_id": "-_jnbzlg38E",
+        "watch_url": "https://www.youtube.com/shorts/-_jnbzlg38E",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T12:19:51Z"
+        "published_at": "2026-12-09T17:33:44Z"
       },
       "next_queued_longform": {
         "id": "0737",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM149V3",
+      "slug": "short-gardenpsalm149v3-thanksgiving-prayer",
+      "file": "short-gardenpsalm149v3-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 149:3 Prayer of Thanksgiving | Your Weary Hands Still Hold It #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T17:33:44Z",
+      "youtube_video_id": "-_jnbzlg38E",
+      "watch_url": "https://www.youtube.com/shorts/-_jnbzlg38E",
+      "youtu_be_url": "https://youtu.be/-_jnbzlg38E",
+      "shorts_url": "https://www.youtube.com/shorts/-_jnbzlg38E",
+      "studio_url": "https://studio.youtube.com/video/-_jnbzlg38E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-_jnbzlg38E/hqdefault.jpg",
+      "thumb_text": "WHEN HANDS ARE \u00b7 WEARY",
+      "thumbnail_pending": true,
+      "duration_label": "53s",
+      "words": 655
+    },
     {
       "id": "SHORT-PSALM9V9",
       "slug": "short-psalm9v9-pre-sleep-prayer",
@@ -37722,17 +37746,6 @@
         "file": "0000-short-gardenisaiah52v9.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 52:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm149v3",
-        "file": "0000-short-gardenpsalm149v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 149:3",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
