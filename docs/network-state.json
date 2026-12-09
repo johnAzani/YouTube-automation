@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:19:53Z",
+  "generated_at": "2026-12-09T21:24:26Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1483,
+    "published_total": 1484,
     "published_longform": 441,
-    "published_shorts": 1042,
-    "public_total": 1481,
+    "published_shorts": 1043,
+    "public_total": 1482,
     "queued_longform": 124,
-    "queued_shorts": 63,
+    "queued_shorts": 62,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 132,
+        "published_total": 133,
         "published_longform": 35,
-        "published_shorts": 97,
+        "published_shorts": 98,
         "thumbnail_pending": 0,
-        "public_total": 132,
+        "public_total": 133,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPROVERBS3V4",
-        "title": "Pray This Proverbs 3:4 Prayer for God's Guidance | A Quiet Choice Before You Today #Shorts",
+        "id": "SHORT-GUIDEDPROVERBS9V10",
+        "title": "Pray This Proverbs 9:10 Prayer for God's Guidance | Prayer For Wisdom #Shorts",
         "format": "short",
-        "youtube_video_id": "Td6YHjTEUUA",
-        "watch_url": "https://www.youtube.com/shorts/Td6YHjTEUUA",
+        "youtube_video_id": "PpcV6x5OE4U",
+        "watch_url": "https://www.youtube.com/shorts/PpcV6x5OE4U",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T17:34:12Z"
+        "published_at": "2026-12-09T21:23:06Z"
       },
       "next_queued_longform": {
         "id": "0835",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPROVERBS9V10",
+      "slug": "short-guidedproverbs9v10-guidance-prayer",
+      "file": "short-guidedproverbs9v10-guidance-prayer.md",
+      "title": "Pray This Proverbs 9:10 Prayer for God's Guidance | Prayer For Wisdom #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:23:06Z",
+      "youtube_video_id": "PpcV6x5OE4U",
+      "watch_url": "https://www.youtube.com/shorts/PpcV6x5OE4U",
+      "youtu_be_url": "https://youtu.be/PpcV6x5OE4U",
+      "shorts_url": "https://www.youtube.com/shorts/PpcV6x5OE4U",
+      "studio_url": "https://studio.youtube.com/video/PpcV6x5OE4U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PpcV6x5OE4U/hqdefault.jpg",
+      "thumb_text": "THE BEGINNING \u00b7 OF WISDOM",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 637
+    },
     {
       "id": "SHORT-GARDENPSALM30V12",
       "slug": "short-gardenpsalm30v12-thanksgiving-prayer",
@@ -38028,17 +38052,6 @@
         "file": "0000-short-guidedmicah5v2.yml",
         "companion_longform_id": "",
         "scripture": "Micah 5:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedproverbs9v10",
-        "file": "0000-short-guidedproverbs9v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 9:10",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
