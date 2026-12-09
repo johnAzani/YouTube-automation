@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:57:35Z",
+  "generated_at": "2026-12-09T07:57:46Z",
   "monitor_generated_at": "2026-12-09T05:57:29.435365+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1447,
+    "published_total": 1448,
     "published_longform": 434,
-    "published_shorts": 1013,
-    "public_total": 1445,
+    "published_shorts": 1014,
+    "public_total": 1446,
     "queued_longform": 126,
-    "queued_shorts": 85,
+    "queued_shorts": 84,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 129,
+        "published_total": 130,
         "published_longform": 40,
-        "published_shorts": 89,
+        "published_shorts": 90,
         "thumbnail_pending": 0,
-        "public_total": 129,
+        "public_total": 130,
         "queued_longform": 11,
         "queued_other": 6,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "0643",
-        "title": "Hiding in God For Safety: Psalm 119:114 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "__UC3rugMaE",
-        "watch_url": "https://youtu.be/__UC3rugMaE",
+        "id": "SHORT-SHIELDACTS18V9",
+        "title": "Pray This Acts 18:9-10 Prayer for Divine Protection | God Spoke In The Night #Shorts",
+        "format": "short",
+        "youtube_video_id": "quiUD3gOSPY",
+        "watch_url": "https://www.youtube.com/shorts/quiUD3gOSPY",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T00:36:19Z"
+        "published_at": "2026-12-09T07:56:08Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldacts18v9",
-        "scripture": "Acts 18:9-10",
+        "short": "short-shieldluke1v30",
+        "scripture": "Luke 1:30-31",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDACTS18V9",
+      "slug": "short-shieldacts18v9-protection-prayer",
+      "file": "short-shieldacts18v9-protection-prayer.md",
+      "title": "Pray This Acts 18:9-10 Prayer for Divine Protection | God Spoke In The Night #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T07:56:08Z",
+      "youtube_video_id": "quiUD3gOSPY",
+      "watch_url": "https://www.youtube.com/shorts/quiUD3gOSPY",
+      "youtu_be_url": "https://youtu.be/quiUD3gOSPY",
+      "shorts_url": "https://www.youtube.com/shorts/quiUD3gOSPY",
+      "studio_url": "https://studio.youtube.com/video/quiUD3gOSPY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/quiUD3gOSPY/hqdefault.jpg",
+      "thumb_text": "BE NOT AFRAID \u00b7 HOLD NOT THY PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 639
+    },
     {
       "id": "SHORT-PROVISIONGENESIS27V28",
       "slug": "short-provisiongenesis27v28-stewardship-prayer",
@@ -37734,17 +37758,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldacts18v9",
-        "file": "0000-short-shieldacts18v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 18:9-10",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldluke1v30",
