@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:14:14Z",
+  "generated_at": "2026-12-09T04:14:53Z",
   "monitor_generated_at": "2026-12-09T00:50:04.798725+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1437,
+    "published_total": 1438,
     "published_longform": 434,
-    "published_shorts": 1003,
-    "public_total": 1435,
+    "published_shorts": 1004,
+    "public_total": 1436,
     "queued_longform": 125,
-    "queued_shorts": 69,
+    "queued_shorts": 68,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
+        "published_total": 136,
         "published_longform": 42,
-        "published_shorts": 93,
-        "thumbnail_pending": 135,
-        "public_total": 135,
+        "published_shorts": 94,
+        "thumbnail_pending": 136,
+        "public_total": 136,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-FAMILYJEREMIAH49V11",
-        "title": "Pray This Jeremiah 49:11 Family Prayer Over Your Home | God's Promise To Parents #Shorts",
+        "id": "SHORT-FAMILYMATTHEW21V15",
+        "title": "Pray This Matthew 21:15-16 Family Prayer Over Your Home | Hosanna In The Temple #Shorts",
         "format": "short",
-        "youtube_video_id": "B9PZfHdq-b4",
-        "watch_url": "https://www.youtube.com/shorts/B9PZfHdq-b4",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T22:01:25Z"
+        "youtube_video_id": "HwLGGtKPAcc",
+        "watch_url": "https://www.youtube.com/shorts/HwLGGtKPAcc",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T04:13:21Z"
       },
       "next_queued_longform": {
         "id": "0342",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familymatthew21v15",
-        "scripture": "Matthew 21:15-16",
+        "short": "short-familyproverbs23v25",
+        "scripture": "Proverbs 23:25",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYMATTHEW21V15",
+      "slug": "short-familymatthew21v15-household-prayer",
+      "file": "short-familymatthew21v15-household-prayer.md",
+      "title": "Pray This Matthew 21:15-16 Family Prayer Over Your Home | Hosanna In The Temple #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T04:13:21Z",
+      "youtube_video_id": "HwLGGtKPAcc",
+      "watch_url": "https://www.youtube.com/shorts/HwLGGtKPAcc",
+      "youtu_be_url": "https://youtu.be/HwLGGtKPAcc",
+      "shorts_url": "https://www.youtube.com/shorts/HwLGGtKPAcc",
+      "studio_url": "https://studio.youtube.com/video/HwLGGtKPAcc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HwLGGtKPAcc/hqdefault.jpg",
+      "thumb_text": "CHILDREN CRYING \u00b7 HOSANNA",
+      "thumbnail_pending": true,
+      "duration_label": "43s",
+      "words": 659
+    },
     {
       "id": "SHORT-PROVISIONMARK10V29",
       "slug": "short-provisionmark10v29-stewardship-prayer",
@@ -36794,17 +36818,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familymatthew21v15",
-        "file": "0000-short-familymatthew21v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 21:15-16",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyproverbs23v25",
         "file": "0000-short-familyproverbs23v25.yml",
