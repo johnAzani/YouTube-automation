@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:08:23Z",
+  "generated_at": "2026-12-09T21:15:34Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1480,
+    "published_total": 1481,
     "published_longform": 441,
-    "published_shorts": 1039,
-    "public_total": 1478,
+    "published_shorts": 1040,
+    "public_total": 1479,
     "queued_longform": 124,
-    "queued_shorts": 66,
+    "queued_shorts": 65,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 140,
+        "published_total": 141,
         "published_longform": 43,
-        "published_shorts": 97,
+        "published_shorts": 98,
         "thumbnail_pending": 0,
-        "public_total": 140,
+        "public_total": 141,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONDEUTERONOMY11V14",
-        "title": "Pray This Deuteronomy 11:14 Prayer for Open Doors & Provision | Daily KJV Prayer #Shorts",
+        "id": "SHORT-PROVISIONNEHEMIAH9V20",
+        "title": "Pray This Nehemiah 9:20-21 Prayer for Open Doors & Provision | They Lacked Nothing #Shorts",
         "format": "short",
-        "youtube_video_id": "cHxMnZeEMro",
-        "watch_url": "https://www.youtube.com/shorts/cHxMnZeEMro",
+        "youtube_video_id": "RyW0pIDHPAg",
+        "watch_url": "https://www.youtube.com/shorts/RyW0pIDHPAg",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T17:24:55Z"
+        "published_at": "2026-12-09T21:14:13Z"
       },
       "next_queued_longform": {
         "id": "0543",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONNEHEMIAH9V20",
+      "slug": "short-provisionnehemiah9v20-stewardship-prayer",
+      "file": "short-provisionnehemiah9v20-stewardship-prayer.md",
+      "title": "Pray This Nehemiah 9:20-21 Prayer for Open Doors & Provision | They Lacked Nothing #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:14:13Z",
+      "youtube_video_id": "RyW0pIDHPAg",
+      "watch_url": "https://www.youtube.com/shorts/RyW0pIDHPAg",
+      "youtu_be_url": "https://youtu.be/RyW0pIDHPAg",
+      "shorts_url": "https://www.youtube.com/shorts/RyW0pIDHPAg",
+      "studio_url": "https://studio.youtube.com/video/RyW0pIDHPAg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/RyW0pIDHPAg/hqdefault.jpg",
+      "thumb_text": "FORTY YEARS IN THE \u00b7 WILDERNESS",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 651
+    },
     {
       "id": "SHORT-MIDDAYPSALM86V16",
       "slug": "short-middaypsalm86v16-midday-prayer",
@@ -38231,17 +38255,6 @@
         "file": "0000-short-provisionisaiah55v1.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 55:1",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionnehemiah9v20",
-        "file": "0000-short-provisionnehemiah9v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Nehemiah 9:20-21",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
