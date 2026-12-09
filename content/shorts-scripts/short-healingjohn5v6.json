@@ -1,0 +1,269 @@
+{
+  "key": "short-healingjohn5v6",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "HEALING THE LONG",
+    "WAITING PERIOD"
+  ],
+  "poster": [
+    "THE BURDENED SOUL",
+    "GOD SEES THE WAIT",
+    "HIS WORD TO YOU",
+    "A PRAYER FOR STRENGTH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "rippling turquoise water surface",
+    "warm golden light in an empty stone sanctuary",
+    "soft morning sun rays through wooden shutters",
+    "white dove resting on a weathered stone ledge",
+    "abstract peaceful blue light bokeh",
+    "shadows retreating in a quiet garden",
+    "glowing oil lamp in soft focus",
+    "gentle moving clouds over a quiet landscape"
+  ],
+  "scenes": [
+    {
+      "a": "The weariness in your bones is familiar.",
+      "img": "short-healingjohn5v6-scene-01.jpg",
+      "kicker": "FAMILIAR WEARINESS",
+      "sub": "GOD SEES YOUR LONG WAIT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "He knows how long you have waited.",
+      "img": "short-healingjohn5v6-scene-02.jpg",
+      "kicker": "THE LONG WAIT",
+      "sub": "HE IS WATCHING OVER YOU",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When Jesus saw him lie, and knew that he had been now a long time in that case, he saith unto him, Wilt thou be made whole?",
+      "img": "short-healingjohn5v6-scene-03.jpg",
+      "kicker": "JOHN 5:6",
+      "sub": "HIS QUESTION TO YOU",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "The impotent man answered him, Sir, I have no man, when the water is troubled, to put me into the pool: but while I am coming, another steppeth down before me.",
+      "img": "short-healingjohn5v6-scene-04.jpg",
+      "kicker": "JOHN 5:7",
+      "sub": "THE FEELING OF FALLING BEHIND",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Jesus saith unto him, Rise, take up thy bed, and walk.",
+      "img": "short-healingjohn5v6-scene-05.jpg",
+      "kicker": "JOHN 5:8",
+      "sub": "HE SPEAKS TO YOUR SOUL",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, give me grace to receive this word even when my body feels heavy and the path ahead is uncertain.",
+      "img": "short-healingjohn5v6-scene-06.jpg",
+      "kicker": "PRAYING FOR STRENGTH",
+      "sub": "HEARING HIS VOICE TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "I trust Your timing over my frustration and ask for the courage to rise and move in Your strength.",
+      "img": "short-healingjohn5v6-scene-07.jpg",
+      "kicker": "TRUSTING HIS PLAN",
+      "sub": "MOVING BY HIS GRACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, in this familiar weariness, I lean upon You.",
+      "img": "short-healingjohn5v6-scene-08.jpg",
+      "kicker": "AMEN",
+      "sub": "THE WEARINESS IS SEEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The weariness in your bones is familiar."
+    ],
+    [
+      3,
+      10,
+      "He knows how long you have waited."
+    ],
+    [
+      10,
+      25,
+      "When Jesus saw him lie, and knew that he had been now a long time in that case, he saith unto him, Wilt thou be made whole?"
+    ],
+    [
+      25,
+      45,
+      "The impotent man answered him, Sir, I have no man, when the water is troubled, to put me into the pool: but while I am coming, another steppeth down before me."
+    ],
+    [
+      45,
+      60,
+      "Jesus saith unto him, Rise, take up thy bed, and walk."
+    ],
+    [
+      60,
+      85,
+      "Lord, give me grace to receive this word even when my body feels heavy and the path ahead is uncertain."
+    ],
+    [
+      85,
+      105,
+      "I trust Your timing over my frustration and ask for the courage to rise and move in Your strength. Amen, in this familiar weariness, I lean upon You."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE WEARINESS",
+        "IN YOUR BONES",
+        "IS FAMILIAR"
+      ],
+      [
+        "WEARINESS",
+        "FAMILIAR"
+      ],
+      "JOHN 5:6"
+    ],
+    [
+      3,
+      10,
+      [
+        "HE KNOWS",
+        "HOW LONG",
+        "YOU HAVE WAITED"
+      ],
+      [
+        "HE KNOWS",
+        "WAITED"
+      ],
+      "JOHN 5:6"
+    ],
+    [
+      10,
+      25,
+      [
+        "JESUS SAW",
+        "HE KNEW",
+        "WILT THOU",
+        "BE MADE WHOLE"
+      ],
+      [
+        "WHOLE"
+      ],
+      "JOHN 5:6"
+    ],
+    [
+      25,
+      45,
+      [
+        "I HAVE NO MAN",
+        "TO PUT ME",
+        "INTO THE POOL"
+      ],
+      [
+        "NO MAN"
+      ],
+      "JOHN 5:7"
+    ],
+    [
+      45,
+      60,
+      [
+        "RISE",
+        "TAKE UP",
+        "THY BED",
+        "AND WALK"
+      ],
+      [
+        "RISE",
+        "WALK"
+      ],
+      "JOHN 5:8"
+    ],
+    [
+      60,
+      85,
+      [
+        "LORD",
+        "GIVE ME GRACE",
+        "IN MY UNCERTAINTY"
+      ],
+      [
+        "GRACE"
+      ],
+      "PRAYER"
+    ],
+    [
+      85,
+      105,
+      [
+        "I TRUST",
+        "YOUR TIMING",
+        "I LEAN",
+        "UPON YOU"
+      ],
+      [
+        "TRUST",
+        "LEAN"
+      ],
+      "PRAYER"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The weariness in your bones is familiar.",
+      "kind": "phrase",
+      "words": [
+        "WEARINESS",
+        "FAMILIAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "John 5:6-8"
+}

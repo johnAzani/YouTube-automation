@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:36:32Z",
+  "generated_at": "2026-12-09T22:19:49Z",
   "monitor_generated_at": "2026-12-09T21:25:36.327671+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1486,
-    "published_longform": 442,
-    "published_shorts": 1044,
-    "public_total": 1484,
-    "queued_longform": 123,
+    "published_total": 1488,
+    "published_longform": 443,
+    "published_shorts": 1045,
+    "public_total": 1486,
+    "queued_longform": 124,
     "queued_shorts": 61,
     "automations_ok": 12,
     "automations_total": 15,
@@ -358,28 +358,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 143,
-        "published_longform": 44,
-        "published_shorts": 99,
+        "published_total": 145,
+        "published_longform": 45,
+        "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 143,
-        "queued_longform": 10,
+        "public_total": 145,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0443",
-        "title": "Restoration in the Midst of Trouble: Psalm 138:7 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "T589EOz9gqo",
-        "watch_url": "https://youtu.be/T589EOz9gqo",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T17:53:59Z"
-      },
-      "next_queued_longform": {
         "id": "0444",
         "title": "Strength for Weak Limbs and Weary Bones: Acts 3:6-8 | The Healing Balm",
-        "words": 1720,
+        "format": "longform",
+        "youtube_video_id": "f3yEX5codFU",
+        "watch_url": "https://youtu.be/f3yEX5codFU",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T22:18:39Z"
+      },
+      "next_queued_longform": {
+        "id": "0445",
+        "title": "The Nearness of God to a Broken Heart: Psalm 34:18 | The Healing Balm",
+        "words": 1142,
         "status": "approved"
       },
       "next_queued_short": {
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0444",
+      "slug": "strength-for-weak-limbs-and-weary-bones-acts-3-6-8-the-healing-balm",
+      "file": "0444-strength-for-weak-limbs-and-weary-bones-acts-3-6-8-the-healing-balm.md",
+      "title": "Strength for Weak Limbs and Weary Bones: Acts 3:6-8 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T22:18:39Z",
+      "youtube_video_id": "f3yEX5codFU",
+      "watch_url": "https://youtu.be/f3yEX5codFU",
+      "youtu_be_url": "https://youtu.be/f3yEX5codFU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/f3yEX5codFU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/f3yEX5codFU/hqdefault.jpg",
+      "thumb_text": "RISE UP AND WALK",
+      "thumbnail_pending": false,
+      "duration_label": "11m 34s",
+      "words": 1720
+    },
+    {
       "id": "0133",
       "slug": "when-exhaustion-pulls-you-under-jeremiah-31-25-26",
       "file": "0133-when-exhaustion-pulls-you-under-jeremiah-31-25-26.md",
@@ -742,6 +766,30 @@
       "thumbnail_pending": true,
       "duration_label": "52s",
       "words": 647
+    },
+    {
+      "id": "SHORT-HEALINGJOHN5V6",
+      "slug": "short-healingjohn5v6-restoration-prayer",
+      "file": "short-healingjohn5v6-restoration-prayer.md",
+      "title": "Pray This John 5:6-8 Healing Prayer for Peace & Strength | God Sees Your Long Wait #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:15:36Z",
+      "youtube_video_id": "ayfODi_zW7M",
+      "watch_url": "https://www.youtube.com/shorts/ayfODi_zW7M",
+      "youtu_be_url": "https://youtu.be/ayfODi_zW7M",
+      "shorts_url": "https://www.youtube.com/shorts/ayfODi_zW7M",
+      "studio_url": "https://studio.youtube.com/video/ayfODi_zW7M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ayfODi_zW7M/hqdefault.jpg",
+      "thumb_text": "THE BURDENED SOUL \u00b7 GOD SEES THE WAIT",
+      "thumbnail_pending": false,
+      "duration_label": "62s",
+      "words": 675
     },
     {
       "id": "SHORT-SHIELDPROVERBS21V31",
@@ -36586,19 +36634,6 @@
         "words": 1487
       },
       {
-        "id": "0444",
-        "slug": "strength-for-weak-limbs-and-weary-bones-acts-3-6-8-the-healing-balm",
-        "file": "0444-strength-for-weak-limbs-and-weary-bones-acts-3-6-8-the-healing-balm.md",
-        "title": "Strength for Weak Limbs and Weary Bones: Acts 3:6-8 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1720
-      },
-      {
         "id": "0445",
         "slug": "the-nearness-of-god-to-a-broken-heart-psalm-34-18",
         "file": "0445-the-nearness-of-god-to-a-broken-heart-psalm-34-18.md",
@@ -37845,6 +37880,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1486
+      },
+      {
+        "id": "1075",
+        "slug": "when-you-stand-by-the-bier-of-your-hopes-luke-7-13-15-the-healing-balm",
+        "file": "1075-when-you-stand-by-the-bier-of-your-hopes-luke-7-13-15-the-healing-balm.md",
+        "title": "When You Stand by the Bier of Your Hopes: Luke 7:13-15",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1785
+      },
+      {
+        "id": "1076",
+        "slug": "when-recovery-takes-thirty-years-john-5-6-8-the-healing-balm",
+        "file": "1076-when-recovery-takes-thirty-years-john-5-6-8-the-healing-balm.md",
+        "title": "When Recovery Takes Thirty Years: John 5:6-8 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1013
       },
       {
         "id": "1088",

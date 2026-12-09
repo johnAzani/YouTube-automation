@@ -2,7 +2,7 @@
 id: '0444'
 title: 'Strength for Weak Limbs and Weary Bones: Acts 3:6-8 | The Healing Balm'
 slug: strength-for-weak-limbs-and-weary-bones-acts-3-6-8-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-09"
+published_at: "2026-12-09T22:18:39Z"
+youtube_video_id: "f3yEX5codFU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:69d23af6ae26b795c5bc36bb8843976c77a0667e275f6df7c1415c0dca41f221", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:ba037b56d6f5a8a75025f0436574c873894208689fd59763792f057b5e2d384d", "sha256:cd96d27d0940dd3eaa320b63addcd78a6795a6206c9bfaa472829e1186f19436", "sha256:cea45ab8ae90e84f1412e2c58b21e0328ba25f9e963f89957e9a8960fcc02d6e", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:00aa539d21271ada6a4d4e58dd8fa33d5b99aaa30c4dac7a92add71eeed4029b", "url:227690403907b87a10ac213e0645b8304372f9d7830eb9448027bb1f331f9215", "url:281344f4467d3e93234c5197cf4996c37054f9ca7dc15f0d968462d2c231b287", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:cc0031fe4344455f1a5f61ecf9eca882a53273f6f0b8688749c03c3042e6d9d3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 694.21
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_09785d9cc60e7789.mp4"
+thumbnail_backdrop_id: "url:00aa539d21271ada6a4d4e58dd8fa33d5b99aaa30c4dac7a92add71eeed4029b"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
