@@ -65,13 +65,6 @@
       "workflow": "gemini_brain.yml"
     },
     {
-      "late_minutes": 144,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-09T08:47:40+00:00",
-      "slot": "2026-12-09T06:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
       "late_minutes": 143,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-09T06:00:13+00:00",
@@ -79,22 +72,22 @@
       "workflow": "channel-analytics.yml"
     },
     {
+      "late_minutes": 132,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-09T11:59:10+00:00",
+      "slot": "2026-12-09T09:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
+    },
+    {
       "late_minutes": 121,
       "name": "Growth autopilot",
       "ran_at": "2026-12-09T04:15:08+00:00",
       "slot": "2026-12-09T02:14:00+00:00",
       "workflow": "growth-autopilot.yml"
-    },
-    {
-      "late_minutes": 120,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-09T08:47:40+00:00",
-      "slot": "2026-12-09T06:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-09T08:51:41.730148+00:00",
-  "last_run_at": "2026-12-09T08:50:48+00:00",
+  "generated_at": "2026-12-09T12:00:11.170720+00:00",
+  "last_run_at": "2026-12-09T11:59:10+00:00",
   "on_time": [
     {
       "late_minutes": 94,
@@ -102,15 +95,8 @@
       "ran_at": "2026-12-09T08:48:57+00:00",
       "slot": "2026-12-09T07:14:00+00:00",
       "workflow": "comments.yml"
-    },
-    {
-      "late_minutes": 84,
-      "name": "Produce video",
-      "ran_at": "2026-12-09T07:38:59+00:00",
-      "slot": "2026-12-09T06:14:00+00:00",
-      "workflow": "produce.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
