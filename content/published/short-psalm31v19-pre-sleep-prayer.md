@@ -32,6 +32,7 @@ thumbnail_poster: ["PSALM 31:19", "BEDTIME PRAYER FOR", "THE WEARY HEART", "THE 
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_54fba5addb77ce4d.mp4"
 thumbnail_backdrop_id: "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your heart is burdened by tomorrow's troubles. In the quiet darkness of your room, you wonder if God has forgotten your faithful work. Scripture reminds us in Psalm thirty-one, nineteen: Oh how great is thy goodness, which thou hast laid up for them that fear thee; which thou hast wrought for them that trust in thee before the sons of men! Heavenly Father, when fear whispers that our strength is spent, remind this tired heart of the hidden goodness prepared for those who place their hope in you. You have already laid up what we need for the morning. We rest safely in your care. Amen. Your heart is burdened by tomorrow's troubles.

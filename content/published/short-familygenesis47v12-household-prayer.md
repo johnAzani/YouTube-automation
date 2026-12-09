@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GOD NOURISHES", "YOUR FAMILY", "GENESIS 47:12", "PRAYER FOR YOUR HOME"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d420a0b13420755c.mp4"
 thumbnail_backdrop_id: "url:60ef01fc5cbc5e2a206a43030c7a69d4920502130aed4aa4968361c683b827ad"
+thumbnail_retry_after: "2026-12-16T08:48:31Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your kitchen table holds tonight's heavy worries. Genesis 47:12 says, 'And Joseph nourished his father, and his brethren, and all his father’s household, with bread, according to their families.' Lord, when providing for our home feels overwhelming, remind us that You sustain every generation. You see the quiet sacrifices made in these rooms each day. Grant us daily bread, steady faith, and patient love for one another. Supply every need according to Your riches, and guard our family in Your peace. We trust You to feed and protect this household through every season. Amen. Your kitchen table holds tonight's heavy worries.
