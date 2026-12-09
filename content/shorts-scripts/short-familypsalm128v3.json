@@ -1,0 +1,277 @@
+{
+  "key": "short-familypsalm128v3",
+  "channel": "prayer5",
+  "psalm": 128,
+  "title": [
+    "FRUITFUL HOME",
+    "PSALM 128 PRAYER"
+  ],
+  "poster": [
+    "THE FAMILY ALTAR",
+    "A PRAYER FOR YOUR HOME",
+    "PSALM 128:3",
+    "PEACE AROUND YOUR TABLE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp lit rustic wooden dining table evening glow",
+    "peaceful countryside house window soft warm light dusk",
+    "open Holy Bible on wooden table beside olive branch soft glow",
+    "green olive tree branches fruitful vine leaves golden sunlight",
+    "cozy rustic home interior warm fireplace glow quiet evening",
+    "calm warm sunset over peaceful rolling hills countryside home"
+  ],
+  "scenes": [
+    {
+      "a": "The quiet dinner table holds your silent worries.",
+      "img": "short-familypsalm128v3-scene-01.jpg",
+      "kicker": "SILENT WORRIES",
+      "sub": "AT THE FAMILY TABLE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You wonder whether your daily work will yield peace in your home.",
+      "img": "short-familypsalm128v3-scene-02.jpg",
+      "kicker": "SEEKING PEACE",
+      "sub": "IN YOUR DAILY FAITH",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the promise of Psalm 128, verse three:",
+      "img": "short-familypsalm128v3-scene-03.jpg",
+      "kicker": "GOD'S WORD",
+      "sub": "PSALM 128:3",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table.",
+      "img": "short-familypsalm128v3-scene-04.jpg",
+      "kicker": "FRUITFUL VINE",
+      "sub": "LIKE OLIVE PLANTS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, bless this home with your tender grace. Plant deep faith around our table and keep our family steadfast in your truth.",
+      "img": "short-familypsalm128v3-scene-05.jpg",
+      "kicker": "HOUSEHOLD PRAYER",
+      "sub": "PLANT DEEP FAITH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Nourish every heart in this household with quiet strength and lasting peace. Protect our loved ones beneath your caring shadow. Amen, while the quiet dinner table holds your silent worries.",
+      "img": "short-familypsalm128v3-scene-06.jpg",
+      "kicker": "ABIDING PEACE",
+      "sub": "COVER YOUR HOME IN PRAYER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The quiet dinner table holds your silent worries."
+    ],
+    [
+      3,
+      8,
+      "You wonder whether your daily work will yield peace in your home."
+    ],
+    [
+      8,
+      12,
+      "Hear the promise of Psalm 128, verse three:"
+    ],
+    [
+      12,
+      20,
+      "Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table."
+    ],
+    [
+      20,
+      27,
+      "Lord, bless this home with your tender grace. Plant deep faith around our table and keep our family steadfast in your truth."
+    ],
+    [
+      27,
+      35,
+      "Nourish every heart in this household with quiet strength and lasting peace. Protect our loved ones beneath your caring shadow. Amen, while the quiet dinner table holds your silent worries."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE QUIET DINNER TABLE",
+        "HOLDS YOUR",
+        "SILENT WORRIES"
+      ],
+      [
+        "TABLE",
+        "WORRIES"
+      ],
+      "PSALM 128 : 3"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU WONDER WHETHER",
+        "YOUR DAILY WORK",
+        "WILL YIELD PEACE"
+      ],
+      [
+        "WORK",
+        "PEACE"
+      ],
+      "PSALM 128 : 3"
+    ],
+    [
+      8,
+      12,
+      [
+        "HEAR THE PROMISE",
+        "OF PSALM 128",
+        "VERSE THREE"
+      ],
+      [
+        "PROMISE"
+      ],
+      "PSALM 128 : 3"
+    ],
+    [
+      12,
+      20,
+      [
+        "THY WIFE SHALL BE",
+        "AS A FRUITFUL VINE",
+        "LIKE OLIVE PLANTS",
+        "ROUND ABOUT THY TABLE"
+      ],
+      [
+        "FRUITFUL",
+        "OLIVE"
+      ],
+      "PSALM 128 : 3"
+    ],
+    [
+      20,
+      27,
+      [
+        "LORD BLESS THIS HOME",
+        "PLANT DEEP FAITH",
+        "AROUND OUR TABLE"
+      ],
+      [
+        "BLESS",
+        "FAITH"
+      ],
+      "PSALM 128 : 3"
+    ],
+    [
+      27,
+      35,
+      [
+        "NOURISH EVERY HEART",
+        "WITH QUIET STRENGTH",
+        "PROTECT OUR LOVED ONES",
+        "IN LASTING PEACE"
+      ],
+      [
+        "STRENGTH",
+        "PEACE"
+      ],
+      "PSALM 128 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The quiet dinner table holds your silent worries.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "WORRIES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You wonder whether your daily work will yield peace in your home.",
+      "kind": "phrase",
+      "words": [
+        "YIELD",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the promise of Psalm 128, verse three:",
+      "kind": "phrase",
+      "words": [
+        "HEAR",
+        "PROMISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table.",
+      "kind": "phrase",
+      "words": [
+        "FRUITFUL",
+        "VINE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, bless this home with your tender grace. Plant deep faith around our table and keep our family steadfast in your truth.",
+      "kind": "phrase",
+      "words": [
+        "DEEP",
+        "FAITH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Nourish every heart in this household with quiet strength and lasting peace. Protect our loved ones beneath your caring shadow. Amen, while the quiet dinner table holds your silent worries.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 128:3"
+}
