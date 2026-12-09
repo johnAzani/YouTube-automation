@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 498,
+      "late_minutes": 575,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-05T02:59:06+00:00",
+      "ran_at": "2026-12-05T04:16:17+00:00",
       "slot": "2026-12-04T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -30,45 +30,52 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 166,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-12-09T06:00:11+00:00",
+      "slot": "2026-12-09T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 144,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-09T08:47:40+00:00",
+      "slot": "2026-12-09T06:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 143,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2026-12-09T06:00:13+00:00",
+      "slot": "2026-12-09T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
+    },
+    {
       "late_minutes": 121,
       "name": "Growth autopilot",
       "ran_at": "2026-12-09T04:15:08+00:00",
       "slot": "2026-12-09T02:14:00+00:00",
       "workflow": "growth-autopilot.yml"
-    }
-  ],
-  "generated_at": "2026-12-09T06:00:07.806814+00:00",
-  "last_run_at": "2026-12-09T05:59:19+00:00",
-  "on_time": [
-    {
-      "late_minutes": 14,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-08T19:28:18+00:00",
-      "slot": "2026-12-08T19:14:00+00:00",
-      "workflow": "comments.yml"
     },
     {
-      "late_minutes": 60,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-09T04:23:49+00:00",
-      "slot": "2026-12-09T03:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 33,
-      "name": "Produce video",
-      "ran_at": "2026-12-08T23:47:31+00:00",
-      "slot": "2026-12-08T23:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 27,
+      "late_minutes": 120,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-09T04:14:09+00:00",
-      "slot": "2026-12-09T03:47:00+00:00",
+      "ran_at": "2026-12-09T08:47:40+00:00",
+      "slot": "2026-12-09T06:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "generated_at": "2026-12-09T08:48:43.147593+00:00",
+  "last_run_at": "2026-12-09T08:47:40+00:00",
+  "on_time": [
+    {
+      "late_minutes": 84,
+      "name": "Produce video",
+      "ran_at": "2026-12-09T07:38:59+00:00",
+      "slot": "2026-12-09T06:14:00+00:00",
+      "workflow": "produce.yml"
+    }
+  ],
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
