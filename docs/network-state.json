@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:21:42Z",
+  "generated_at": "2026-12-09T12:58:13Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1462,
-    "published_longform": 436,
-    "published_shorts": 1026,
-    "public_total": 1460,
-    "queued_longform": 125,
-    "queued_shorts": 71,
+    "published_total": 1464,
+    "published_longform": 437,
+    "published_shorts": 1027,
+    "public_total": 1462,
+    "queued_longform": 124,
+    "queued_shorts": 70,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -426,33 +426,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 137,
-        "published_longform": 42,
-        "published_shorts": 95,
+        "published_total": 139,
+        "published_longform": 43,
+        "published_shorts": 96,
         "thumbnail_pending": 0,
-        "public_total": 137,
-        "queued_longform": 10,
+        "public_total": 139,
+        "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONGENESIS27V28",
-        "title": "Pray This Genesis 27:28 Prayer for Open Doors & Provision | Still Here #Shorts",
-        "format": "short",
-        "youtube_video_id": "gt7tYmDl1MY",
-        "watch_url": "https://www.youtube.com/shorts/gt7tYmDl1MY",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T07:55:45Z"
-      },
-      "next_queued_longform": {
         "id": "0542",
         "title": "When Daily Work Needs God's Hand: Genesis 39:2-3 | The Provision Table",
-        "words": 1421,
+        "format": "longform",
+        "youtube_video_id": "8ma9oq0dSQU",
+        "watch_url": "https://youtu.be/8ma9oq0dSQU",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T12:56:45Z"
+      },
+      "next_queued_longform": {
+        "id": "0543",
+        "title": "The God Who Carries Your Daily Load: Psalm 68:19 | The Provision Table",
+        "words": 1227,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionisaiah45v3",
-        "scripture": "Isaiah 45:3",
+        "short": "short-provisionisaiah55v1",
+        "scripture": "Isaiah 55:1",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0542",
+      "slug": "when-honest-labour-needs-gods-hand",
+      "file": "0542-when-honest-labour-needs-gods-hand.md",
+      "title": "When Daily Work Needs God's Hand: Genesis 39:2-3 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:56:45Z",
+      "youtube_video_id": "8ma9oq0dSQU",
+      "watch_url": "https://youtu.be/8ma9oq0dSQU",
+      "youtu_be_url": "https://youtu.be/8ma9oq0dSQU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/8ma9oq0dSQU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8ma9oq0dSQU/hqdefault.jpg",
+      "thumb_text": "PROSPER IN MY HAND",
+      "thumbnail_pending": false,
+      "duration_label": "9m 39s",
+      "words": 1421
+    },
+    {
       "id": "SHORT-SHIELDLUKE21V18",
       "slug": "short-shieldluke21v18-protection-prayer",
       "file": "short-shieldluke21v18-protection-prayer.md",
@@ -718,6 +742,30 @@
       "thumbnail_pending": true,
       "duration_label": "42s",
       "words": 637
+    },
+    {
+      "id": "SHORT-PROVISIONISAIAH45V3",
+      "slug": "short-provisionisaiah45v3-stewardship-prayer",
+      "file": "short-provisionisaiah45v3-stewardship-prayer.md",
+      "title": "Pray This Isaiah 45:3 Prayer for Open Doors & Provision | He Calls You By Your Name #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:17:01Z",
+      "youtube_video_id": "DSLz7ImZSUE",
+      "watch_url": "https://www.youtube.com/shorts/DSLz7ImZSUE",
+      "youtu_be_url": "https://youtu.be/DSLz7ImZSUE",
+      "shorts_url": "https://www.youtube.com/shorts/DSLz7ImZSUE",
+      "studio_url": "https://studio.youtube.com/video/DSLz7ImZSUE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DSLz7ImZSUE/hqdefault.jpg",
+      "thumb_text": "WHEN PROVISION FEELS \u00b7 HIDDEN",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 652
     },
     {
       "id": "SHORT-HEALINGPSALM69V3",
@@ -36088,19 +36136,6 @@
         "words": 1790
       },
       {
-        "id": "0542",
-        "slug": "when-honest-labour-needs-gods-hand",
-        "file": "0542-when-honest-labour-needs-gods-hand.md",
-        "title": "When Daily Work Needs God's Hand: Genesis 39:2-3 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1421
-      },
-      {
         "id": "0543",
         "slug": "the-god-who-carries-your-daily-load-psalm-68-19",
         "file": "0543-the-god-who-carries-your-daily-load-psalm-68-19.md",
@@ -37861,17 +37896,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionisaiah45v3",
-        "file": "0000-short-provisionisaiah45v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 45:3",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionisaiah55v1",

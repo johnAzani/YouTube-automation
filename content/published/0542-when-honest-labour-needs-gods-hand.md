@@ -2,7 +2,7 @@
 id: '0542'
 title: "When Daily Work Needs God's Hand: Genesis 39:2-3 | The Provision Table"
 slug: when-honest-labour-needs-gods-hand
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   source_notes: true
 title_before: "When Honest Labour Needs God's Hand: Genesis 39:2-3"
 queue_title_fixed_at: "2026-11-27"
+published_on: "2026-12-09"
+published_at: "2026-12-09T12:56:45Z"
+youtube_video_id: "8ma9oq0dSQU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0a9a81d7d0fea4ef70d20381e978f7b40bf29e1f5fbe55296ad6c802a00635ab", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:9875c1dcc3b51ac93c33f2d6e17a96ed2121fbf498abd642e00183511a9c030c", "sha256:9c8ba509c082ee2cb15b4bdd79d4b75172a7ca48dcc4340e7e94983cdd90b5ff", "sha256:c72b020655401f013e8e09e964c8d3a605146714bcc5f5d0d4dd7b045430f7fe", "sha256:ede39df7cc0c23fe6992637bbfda6a5db30fb9fa2d3af4a0543051cfb0ca3015", "url:211c04ffd4ce4e444f16122674f8e1ecba71bf016a128c8bc5c504259cb7b2ad", "url:4511a91700a668706fa2473032cab4a2f84cd92b873e1885ceb403109a613028", "url:80b49cd6208331b645878cb9d005986b49d38639c9722c299e6a35d6bba9d41b", "url:ddd88416d46edcd72eb7ea922b1d23ef65991b82e57717c99a37f66cf26c61bc", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8", "url:ecb38919ac4ddc8a81b9db8a6c64fd718f4f93a96d6cc5b191b9fdd01764dd09"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 578.88
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_33de7489fb55f90f.mp4"
+thumbnail_backdrop_id: "url:4511a91700a668706fa2473032cab4a2f84cd92b873e1885ceb403109a613028"
 ---
 
 ## Scene 1 — The Master's Presence in the Daily Task
