@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WALLS OF THE HEART", "DEDICATION TO GOD", "FINDING CALM", "THE GARDEN PRAYER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_613d2cc19f4c3c96.mp4"
 thumbnail_backdrop_id: "url:4ced87e9d4d47ced37a254bf14464b13d5dc28e3d29f4b83528a189374f7118e"
+thumbnail_retry_after: "2026-12-16T21:25:27Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That stubborn wall of worry stands tall. And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, to keep the dedication with gladness, both with thanksgivings, and with singing, with cymbals, psalteries, and with harps. Lord, help me dedicate this heavy heart to You just like the builders did. Replace the noise of my doubt with Your melody of thanksgiving and perfect peace. May my spirit find grace in Your presence, letting this day remain an offering. Amen, my stubborn wall of worry.

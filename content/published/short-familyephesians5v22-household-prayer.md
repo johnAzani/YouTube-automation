@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A PRAYER FOR", "MARRIAGE AND", "GENTLE PEACE", "IN YOUR HOME"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T14:49:30Z"
+thumbnail_retry_after: "2026-12-16T21:25:12Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 A quiet tension fills your home tonight. When distance or sharp words creep between husband and wife, God's word restores gentle unity. Husbands, love your wives, even as Christ also loved the church, and gave himself for it; Nevertheless let every one of you in particular so love his wife even as himself; and the wife see that she reverence her husband. Lord, heal the quiet rifts in our marriage today. Soften our hearts, strip away all stubborn pride, and teach us to honor one another in patience and grace. Cover our household with Your peaceful presence. Amen. A quiet tension fills your home.

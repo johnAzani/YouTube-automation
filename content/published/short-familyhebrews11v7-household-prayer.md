@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["BY FAITH", "NOAH PREPARED", "AN ARK TO SAVE", "HIS HOUSEHOLD"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T19:06:02Z"
+thumbnail_retry_after: "2026-12-16T21:25:12Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You are building safety for your family today. Hebrews 11 verse 7 says: By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house; by the which he condemned the world, and became heir of the righteousness which is by faith. Lord, when the future feels uncertain and we cannot see what lies ahead, give us quiet obedience. Help us guard the souls in our care and build a sanctuary of truth for our children. Protect our household, Lord, and anchor our hearts in Your holy promise. Amen. Keep building safety for your family today.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN HEAVY HEARTS", "OFFER THANKSGIVING", "GOD RECEIVES OUR SACRIFICE OF PRAISE", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T19:06:18Z"
+thumbnail_retry_after: "2026-12-16T21:25:27Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The silent burden of this evening remains heavy. When quiet hours return, we often count what is missing rather than what God has given. Hear the word of the Lord in Psalm one hundred seven: Oh that men would praise the LORD for his goodness, and for his wonderful works to the children of men! And let them sacrifice the sacrifices of thanksgiving, and declare his works with rejoicing. Lord, we bring our honest sacrifice of thanksgiving to You today. Turn our weary thoughts into song, and teach our hearts to remember Your faithful wonders. Amen. The silent burden of this evening remains heavy.

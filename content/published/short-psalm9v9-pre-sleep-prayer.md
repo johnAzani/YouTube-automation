@@ -32,6 +32,7 @@ thumbnail_poster: ["BEDTIME PRAYER", "PSALM 9:9", "FIND YOUR SHELTER", "THE SECR
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_3a856ef5c6c86203.mp4"
 thumbnail_backdrop_id: "url:060775595d00f12a4f10b2ce4f65eb396227fcc6544e0bfee0b9f4553ed1dbc4"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Heavy thoughts are keeping you awake tonight. You tried to set down every heavy worry, yet your mind keeps turning. Hear what God promises us in Psalm nine, verse nine: The LORD also will be a refuge for the oppressed, a refuge in times of trouble. Lord, be a quiet shelter for this weary heart right now. When trouble presses close, wrap your gentle peace around this room. Soften the tension in these tired shoulders and still every anxious thought. We leave tomorrow safely in your hands and rest in your abiding love. Amen. Heavy thoughts will leave you tonight.

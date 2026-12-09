@@ -32,6 +32,7 @@ thumbnail_poster: ["THE DARK ROOM", "HOLDS YOUR", "THOUGHTS", "BEDTIME PRAYER", 
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_81eff29954d07c0b.mp4"
 thumbnail_backdrop_id: "url:c612992c9696ef3c4af777aff2f639626d1c2cc4e3da6ea49e7f8a0f1747e674"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The dark room holds all your unsaid thoughts. You carried so much today, searching for a place to rest. But it is good for me to draw near to God: I have put my trust in the Lord GOD, that I may declare all thy works. Lord, tonight I turn away from the noise and come close to You. You are my refuge when my own strength falls quiet. I place every heavy burden, every unanswered question, and every fear into Your hands. Fill this room with peace, and guard my heart until morning. Amen. The dark room holds your thoughts.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["YOUR FAMILY IS", "BLESSED OF GOD", "NO LABOR WASTED", "ISAIAH 65:23"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T19:06:04Z"
+thumbnail_retry_after: "2026-12-16T21:25:14Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You wonder if your quiet labor matters today. When you spend your strength pouring into your family, the fear of failing them can weigh heavy. God speaks through Isaiah: 'They shall not labor in vain, nor bring forth for trouble; for they are the seed of the blessed of the LORD, and their offspring with them.' Father, establish the work of our hands and guard our children in your lasting peace. Let our household rest in the promise that no prayer or effort given to them is ever wasted. Amen, even when you wonder if your quiet labor matters today.
