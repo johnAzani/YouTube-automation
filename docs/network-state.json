@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:07:58Z",
+  "generated_at": "2026-12-09T21:08:23Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1479,
+    "published_total": 1480,
     "published_longform": 441,
-    "published_shorts": 1038,
-    "public_total": 1477,
+    "published_shorts": 1039,
+    "public_total": 1478,
     "queued_longform": 124,
-    "queued_shorts": 67,
+    "queued_shorts": 66,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 154,
+        "published_total": 155,
         "published_longform": 50,
-        "published_shorts": 104,
+        "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 154,
+        "public_total": 155,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0962",
-        "title": "Strength for Weak Hands and Fearful Hearts: Isaiah 35:3-4",
-        "format": "longform",
-        "youtube_video_id": "bkRtbOaDbg8",
-        "watch_url": "https://youtu.be/bkRtbOaDbg8",
+        "id": "SHORT-MIDDAYPSALM86V16",
+        "title": "Say This Psalm 86:16 Prayer for Strength at Noon | Pause And Pray At Noon #Shorts",
+        "format": "short",
+        "youtube_video_id": "JEjK0Jk7ckc",
+        "watch_url": "https://www.youtube.com/shorts/JEjK0Jk7ckc",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T16:08:48Z"
+        "published_at": "2026-12-09T21:06:45Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPSALM86V16",
+      "slug": "short-middaypsalm86v16-midday-prayer",
+      "file": "short-middaypsalm86v16-midday-prayer.md",
+      "title": "Say This Psalm 86:16 Prayer for Strength at Noon | Pause And Pray At Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:06:45Z",
+      "youtube_video_id": "JEjK0Jk7ckc",
+      "watch_url": "https://www.youtube.com/shorts/JEjK0Jk7ckc",
+      "youtu_be_url": "https://youtu.be/JEjK0Jk7ckc",
+      "shorts_url": "https://www.youtube.com/shorts/JEjK0Jk7ckc",
+      "studio_url": "https://studio.youtube.com/video/JEjK0Jk7ckc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JEjK0Jk7ckc/hqdefault.jpg",
+      "thumb_text": "NEED STRENGTH THIS \u00b7 MIDDAY?",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 643
+    },
     {
       "id": "SHORT-FAMILYJOSHUA2V18",
       "slug": "short-familyjoshua2v18-household-prayer",
@@ -38042,17 +38066,6 @@
         "file": "0000-short-middayjames5v7.yml",
         "companion_longform_id": "",
         "scripture": "James 5:7-8",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middaypsalm86v16",
-        "file": "0000-short-middaypsalm86v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 86:16",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
