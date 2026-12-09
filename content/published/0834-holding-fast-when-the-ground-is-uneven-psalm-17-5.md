@@ -2,7 +2,7 @@
 id: 0834
 title: 'Holding Fast When the Ground Is Uneven: Psalm 17:5 | The Guided Path'
 slug: holding-fast-when-the-ground-is-uneven-psalm-17-5
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-09"
+published_at: "2026-12-09T13:22:24Z"
+youtube_video_id: "6zz3RTiCPaU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0eaa1034208f567cc25e30d68778239967cf3d82dd8546375c52bbdacb081943", "sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:5668c75e91d9d44e750d61f3caece6e7bd16ebb6cc581efadf4d8025a33d5408", "sha256:ab3afb2fb51f160869c67b15c2db59433335df34ed09a1ad51ec83c9d697cc8a", "sha256:e716dfe8aa6dd84c4f27481454435e809514e6279ac57e3f08aa0b24b63b2101", "url:028f17284b146ced2ba52a3d35e664cb6d379a611fc5380f86711d26ef5ba3fc", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:9fd46ecb346ff6b6c7bdf2c696776f7b878fe5fd209b63ca481ed55a1da1a936", "url:d2a1fa9086405b462525fe8db3d521f90e110c00132df8e70bfa007c3b9656dd", "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 537.46
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_d54323315bdf49c1.jpg"
+thumbnail_backdrop_id: "url:d2a1fa9086405b462525fe8db3d521f90e110c00132df8e70bfa007c3b9656dd"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

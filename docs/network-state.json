@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:58:13Z",
+  "generated_at": "2026-12-09T13:23:52Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1464,
-    "published_longform": 437,
-    "published_shorts": 1027,
-    "public_total": 1462,
-    "queued_longform": 124,
-    "queued_shorts": 70,
+    "published_total": 1466,
+    "published_longform": 438,
+    "published_shorts": 1028,
+    "public_total": 1464,
+    "queued_longform": 123,
+    "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -615,33 +615,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 129,
-        "published_longform": 34,
-        "published_shorts": 95,
+        "published_total": 131,
+        "published_longform": 35,
+        "published_shorts": 96,
         "thumbnail_pending": 0,
-        "public_total": 129,
-        "queued_longform": 18,
+        "public_total": 131,
+        "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPROVERBS15V21",
-        "title": "Pray This Proverbs 15:21 Prayer for God's Guidance | Seeking His Path #Shorts",
-        "format": "short",
-        "youtube_video_id": "d_y8wACmnaA",
-        "watch_url": "https://www.youtube.com/shorts/d_y8wACmnaA",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T08:05:49Z"
-      },
-      "next_queued_longform": {
         "id": "0834",
         "title": "Holding Fast When the Ground Is Uneven: Psalm 17:5 | The Guided Path",
-        "words": 1388,
+        "format": "longform",
+        "youtube_video_id": "6zz3RTiCPaU",
+        "watch_url": "https://youtu.be/6zz3RTiCPaU",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T13:22:24Z"
+      },
+      "next_queued_longform": {
+        "id": "0835",
+        "title": "Peace for an Uncertain Tomorrow: Jeremiah 29:11 | The Guided Path",
+        "words": 1485,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs21v30",
-        "scripture": "Proverbs 21:30",
+        "short": "short-guidedproverbs3v4",
+        "scripture": "Proverbs 3:4",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0834",
+      "slug": "holding-fast-when-the-ground-is-uneven-psalm-17-5",
+      "file": "0834-holding-fast-when-the-ground-is-uneven-psalm-17-5.md",
+      "title": "Holding Fast When the Ground Is Uneven: Psalm 17:5 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T13:22:24Z",
+      "youtube_video_id": "6zz3RTiCPaU",
+      "watch_url": "https://youtu.be/6zz3RTiCPaU",
+      "youtu_be_url": "https://youtu.be/6zz3RTiCPaU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6zz3RTiCPaU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6zz3RTiCPaU/hqdefault.jpg",
+      "thumb_text": "KEEP MY FOOTSTEPS",
+      "thumbnail_pending": false,
+      "duration_label": "8m 57s",
+      "words": 1388
+    },
+    {
       "id": "0542",
       "slug": "when-honest-labour-needs-gods-hand",
       "file": "0542-when-honest-labour-needs-gods-hand.md",
@@ -694,6 +718,30 @@
       "thumbnail_pending": false,
       "duration_label": "9m 39s",
       "words": 1421
+    },
+    {
+      "id": "SHORT-GUIDEDPROVERBS21V30",
+      "slug": "short-guidedproverbs21v30-guidance-prayer",
+      "file": "short-guidedproverbs21v30-guidance-prayer.md",
+      "title": "Pray This Proverbs 21:30 Prayer for God's Guidance | Still Stands #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:21:34Z",
+      "youtube_video_id": "Zqo5ZoNVVsA",
+      "watch_url": "https://www.youtube.com/shorts/Zqo5ZoNVVsA",
+      "youtu_be_url": "https://youtu.be/Zqo5ZoNVVsA",
+      "shorts_url": "https://www.youtube.com/shorts/Zqo5ZoNVVsA",
+      "studio_url": "https://studio.youtube.com/video/Zqo5ZoNVVsA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Zqo5ZoNVVsA/hqdefault.jpg",
+      "thumb_text": "THE WEIGHT OF \u00b7 YOUR WORRY",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 646
     },
     {
       "id": "SHORT-SHIELDLUKE21V18",
@@ -36435,19 +36483,6 @@
         "words": 1204
       },
       {
-        "id": "0834",
-        "slug": "holding-fast-when-the-ground-is-uneven-psalm-17-5",
-        "file": "0834-holding-fast-when-the-ground-is-uneven-psalm-17-5.md",
-        "title": "Holding Fast When the Ground Is Uneven: Psalm 17:5 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1388
-      },
-      {
         "id": "0835",
         "slug": "prayer-for-peace-jeremiah-29-11",
         "file": "0835-prayer-for-peace-jeremiah-29-11.md",
@@ -37588,17 +37623,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedproverbs21v30",
-        "file": "0000-short-guidedproverbs21v30.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 21:30",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs3v4",
