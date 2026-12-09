@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:07:29Z",
+  "generated_at": "2026-12-09T21:07:58Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1478,
+    "published_total": 1479,
     "published_longform": 441,
-    "published_shorts": 1037,
-    "public_total": 1476,
+    "published_shorts": 1038,
+    "public_total": 1477,
     "queued_longform": 124,
-    "queued_shorts": 68,
+    "queued_shorts": 67,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -295,23 +295,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 139,
+        "published_total": 140,
         "published_longform": 43,
-        "published_shorts": 96,
-        "thumbnail_pending": 139,
-        "public_total": 139,
+        "published_shorts": 97,
+        "thumbnail_pending": 140,
+        "public_total": 140,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0342",
-        "title": "Blessing the Next Generation: Genesis 48:15-16 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "SDm14XjUvt4",
-        "watch_url": "https://youtu.be/SDm14XjUvt4",
+        "id": "SHORT-FAMILYJOSHUA2V18",
+        "title": "Pray This Joshua 2:18 Family Prayer Over Your Home | Safety Over Your Home #Shorts",
+        "format": "short",
+        "youtube_video_id": "OKJ8H8K6nBo",
+        "watch_url": "https://www.youtube.com/shorts/OKJ8H8K6nBo",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T16:00:10Z"
+        "published_at": "2026-12-09T21:06:22Z"
       },
       "next_queued_longform": {
         "id": "0343",
@@ -320,8 +320,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyjoshua2v18",
-        "scripture": "Joshua 2:18",
+        "short": "short-familyluke1v16",
+        "scripture": "Luke 1:16-17",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYJOSHUA2V18",
+      "slug": "short-familyjoshua2v18-household-prayer",
+      "file": "short-familyjoshua2v18-household-prayer.md",
+      "title": "Pray This Joshua 2:18 Family Prayer Over Your Home | Safety Over Your Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:06:22Z",
+      "youtube_video_id": "OKJ8H8K6nBo",
+      "watch_url": "https://www.youtube.com/shorts/OKJ8H8K6nBo",
+      "youtu_be_url": "https://youtu.be/OKJ8H8K6nBo",
+      "shorts_url": "https://www.youtube.com/shorts/OKJ8H8K6nBo",
+      "studio_url": "https://studio.youtube.com/video/OKJ8H8K6nBo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/OKJ8H8K6nBo/hqdefault.jpg",
+      "thumb_text": "COVER YOUR HOUSE \u00b7 IN PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 680
+    },
     {
       "id": "SHORT-MORNINGREVELATION22V16",
       "slug": "short-morningrevelation22v16-sunrise-prayer",
@@ -37760,17 +37784,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyjoshua2v18",
-        "file": "0000-short-familyjoshua2v18.yml",
-        "companion_longform_id": "",
-        "scripture": "Joshua 2:18",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyluke1v16",
         "file": "0000-short-familyluke1v16.yml",
