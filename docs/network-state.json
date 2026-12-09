@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:57:46Z",
+  "generated_at": "2026-12-09T07:58:14Z",
   "monitor_generated_at": "2026-12-09T05:57:29.435365+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1448,
+    "published_total": 1449,
     "published_longform": 434,
-    "published_shorts": 1014,
-    "public_total": 1446,
+    "published_shorts": 1015,
+    "public_total": 1447,
     "queued_longform": 126,
-    "queued_shorts": 84,
+    "queued_shorts": 82,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 140,
+        "published_total": 141,
         "published_longform": 43,
-        "published_shorts": 97,
+        "published_shorts": 98,
         "thumbnail_pending": 0,
-        "public_total": 140,
+        "public_total": 141,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPSALM41V4",
-        "title": "Pray This Psalm 41:4 Healing Prayer for Peace & Strength | Prayer For Mercy #Shorts",
+        "id": "SHORT-HEALINGPSALM67V2",
+        "title": "Pray This Psalm 67:2 Healing Prayer for Peace & Strength | Where Strength Has Run Dry #Shorts",
         "format": "short",
-        "youtube_video_id": "FhE4T6tNRdo",
-        "watch_url": "https://www.youtube.com/shorts/FhE4T6tNRdo",
+        "youtube_video_id": "0dEt7IZkiYA",
+        "watch_url": "https://www.youtube.com/shorts/0dEt7IZkiYA",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T04:16:35Z"
+        "published_at": "2026-12-09T07:56:46Z"
       },
       "next_queued_longform": {
         "id": "0443",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPSALM67V2",
+      "slug": "short-healingpsalm67v2-restoration-prayer",
+      "file": "short-healingpsalm67v2-restoration-prayer.md",
+      "title": "Pray This Psalm 67:2 Healing Prayer for Peace & Strength | Where Strength Has Run Dry #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T07:56:46Z",
+      "youtube_video_id": "0dEt7IZkiYA",
+      "watch_url": "https://www.youtube.com/shorts/0dEt7IZkiYA",
+      "youtu_be_url": "https://youtu.be/0dEt7IZkiYA",
+      "shorts_url": "https://www.youtube.com/shorts/0dEt7IZkiYA",
+      "studio_url": "https://studio.youtube.com/video/0dEt7IZkiYA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0dEt7IZkiYA/hqdefault.jpg",
+      "thumb_text": "SAVING HEALTH \u00b7 RESTORING PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 636
+    },
     {
       "id": "SHORT-SHIELDACTS18V9",
       "slug": "short-shieldacts18v9-protection-prayer",
@@ -37375,17 +37399,6 @@
         "target_window_utc": "15:44"
       },
       {
-        "short": "short-healingpsalm67v2",
-        "file": "0000-short-healingpsalm67v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 67:2",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
         "short": "short-healingpsalm69v3",
         "file": "0000-short-healingpsalm69v3.yml",
         "companion_longform_id": "",
@@ -37956,17 +37969,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-healingacts5v15",
-        "file": "1069-short-healingacts5v15.yml",
-        "companion_longform_id": "1069",
-        "scripture": "Acts 5:15-16",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-provisionproverbs28v19",
