@@ -1,0 +1,274 @@
+{
+  "key": "short-middayjames5v7",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "PATIENCE IN THE",
+    "WAITING SEASON"
+  ],
+  "poster": [
+    "THE MIDDAY WATCH",
+    "JAMES 5:7-8",
+    "PATIENCE FOR THE HARVEST",
+    "WAITING ON THE LORD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "midday sun casting long shadows through a window onto a wooden desk",
+    "soft golden light hitting an empty open chair",
+    "close up of morning dew on dry soil during advent",
+    "faded calendar pages on a quiet desk",
+    "a single candle flickering in a bright room",
+    "empty landscape at high noon under a wide sky"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy expectation is",
+      "img": "short-middayjames5v7-scene-01.jpg",
+      "kicker": "HEAVY EXPECTATION",
+      "sub": "WAITING IN THE DARK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be patient therefore",
+      "img": "short-middayjames5v7-scene-02.jpg",
+      "kicker": "BE PATIENT",
+      "sub": "THE HARVEST COMES",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Be ye also patient",
+      "img": "short-middayjames5v7-scene-03.jpg",
+      "kicker": "STABLISH HEARTS",
+      "sub": "ADVENT PROMISE",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, these weeks",
+      "img": "short-middayjames5v7-scene-04.jpg",
+      "kicker": "MIDDAY PETITION",
+      "sub": "STRENGTH FOR THE WAIT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Give me grace",
+      "img": "short-middayjames5v7-scene-05.jpg",
+      "kicker": "QUIET TRUST",
+      "sub": "RENEWING HOPE",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, that heavy",
+      "img": "short-middayjames5v7-scene-06.jpg",
+      "kicker": "PEACE AT NOON",
+      "sub": "EXPECTATION REMAINS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy expectation is still here."
+    ],
+    [
+      3,
+      12,
+      "Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain."
+    ],
+    [
+      12,
+      22,
+      "Be ye also patient; stablish your hearts: for the coming of the Lord draweth nigh."
+    ],
+    [
+      22,
+      35,
+      "Lord, these weeks of Advent feel long and the waiting for your light is hard."
+    ],
+    [
+      35,
+      45,
+      "Give me grace to stay steady and quiet my heart while I look for you."
+    ],
+    [
+      45,
+      52,
+      "Amen, that heavy expectation is still here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY",
+        "EXPECTATION IS",
+        "STILL HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "JAMES 5 : 7"
+    ],
+    [
+      3,
+      12,
+      [
+        "BE PATIENT",
+        "BEHOLD THE",
+        "HUSBANDMAN WAITETH",
+        "FOR THE RAIN"
+      ],
+      [
+        "BE PATIENT"
+      ],
+      "JAMES 5 : 7"
+    ],
+    [
+      12,
+      22,
+      [
+        "BE YE",
+        "ALSO PATIENT",
+        "STABLISH YOUR",
+        "HEARTS"
+      ],
+      [
+        "STABLISH"
+      ],
+      "JAMES 5 : 8"
+    ],
+    [
+      22,
+      35,
+      [
+        "LORD THESE",
+        "WEEKS OF",
+        "ADVENT FEEL",
+        "LONG AND",
+        "WAITING IS HARD"
+      ],
+      [
+        "ADVENT"
+      ],
+      "JAMES 5 : 8"
+    ],
+    [
+      35,
+      45,
+      [
+        "GIVE ME",
+        "GRACE TO",
+        "STAY STEADY",
+        "AND QUIET",
+        "MY HEART"
+      ],
+      [
+        "GRACE"
+      ],
+      "JAMES 5 : 8"
+    ],
+    [
+      45,
+      52,
+      [
+        "AMEN THAT",
+        "HEAVY EXPECTATION",
+        "IS STILL",
+        "HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "JAMES 5 : 8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy expectation is",
+      "kind": "phrase",
+      "words": [
+        "STILL HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Be patient therefore",
+      "kind": "phrase",
+      "words": [
+        "BE PATIENT",
+        "PRECIOUS FRUIT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Be ye also patient",
+      "kind": "phrase",
+      "words": [
+        "STABLISH YOUR HEARTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, these weeks",
+      "kind": "phrase",
+      "words": [
+        "ADVENT",
+        "WAITING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Give me grace",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen, that heavy",
+      "kind": "phrase",
+      "words": [
+        "EXPECTATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "James 5:7-8"
+}
