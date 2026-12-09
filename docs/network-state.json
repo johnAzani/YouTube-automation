@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:12:02Z",
+  "generated_at": "2026-12-09T12:17:37Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1459,
+    "published_total": 1460,
     "published_longform": 436,
-    "published_shorts": 1023,
-    "public_total": 1457,
-    "queued_longform": 124,
-    "queued_shorts": 74,
+    "published_shorts": 1024,
+    "public_total": 1458,
+    "queued_longform": 125,
+    "queued_shorts": 73,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 141,
+        "published_total": 142,
         "published_longform": 43,
-        "published_shorts": 98,
+        "published_shorts": 99,
         "thumbnail_pending": 0,
-        "public_total": 141,
-        "queued_longform": 6,
+        "public_total": 142,
+        "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPSALM67V2",
-        "title": "Pray This Psalm 67:2 Healing Prayer for Peace & Strength | Where Strength Has Run Dry #Shorts",
+        "id": "SHORT-HEALINGPSALM69V3",
+        "title": "Pray This Psalm 69:3 Healing Prayer for Peace & Strength | God Hears Your Cry #Shorts",
         "format": "short",
-        "youtube_video_id": "0dEt7IZkiYA",
-        "watch_url": "https://www.youtube.com/shorts/0dEt7IZkiYA",
+        "youtube_video_id": "V2a1NRg3kFU",
+        "watch_url": "https://www.youtube.com/shorts/V2a1NRg3kFU",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T07:56:46Z"
+        "published_at": "2026-12-09T12:16:21Z"
       },
       "next_queued_longform": {
         "id": "0443",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPSALM69V3",
+      "slug": "short-healingpsalm69v3-restoration-prayer",
+      "file": "short-healingpsalm69v3-restoration-prayer.md",
+      "title": "Pray This Psalm 69:3 Healing Prayer for Peace & Strength | God Hears Your Cry #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:16:21Z",
+      "youtube_video_id": "V2a1NRg3kFU",
+      "watch_url": "https://www.youtube.com/shorts/V2a1NRg3kFU",
+      "youtu_be_url": "https://youtu.be/V2a1NRg3kFU",
+      "shorts_url": "https://www.youtube.com/shorts/V2a1NRg3kFU",
+      "studio_url": "https://studio.youtube.com/video/V2a1NRg3kFU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/V2a1NRg3kFU/hqdefault.jpg",
+      "thumb_text": "THE HEALING BALM \u00b7 PSALM 69:3",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 636
+    },
     {
       "id": "SHORT-MIDNIGHTJEREMIAH32V16",
       "slug": "short-midnightjeremiah32v16-midnight-prayer",
@@ -37212,6 +37236,19 @@
         "words": 1203
       },
       {
+        "id": "1070",
+        "slug": "restoration-for-a-weary-heart-hosea-14-4-6",
+        "file": "1070-restoration-for-a-weary-heart-hosea-14-4-6.md",
+        "title": "Restoration for a Weary Heart: Hosea 14:4-6 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1060
+      },
+      {
         "id": "1088",
         "slug": "trusting-the-living-god-for-daily-provision-1-timothy-6-17-19",
         "file": "1088-trusting-the-living-god-for-daily-provision-1-timothy-6-17-19.md",
@@ -37573,17 +37610,6 @@
         "file": "0000-short-healingisaiah35v5.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 35:5-6",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingpsalm69v3",
-        "file": "0000-short-healingpsalm69v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 69:3",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
