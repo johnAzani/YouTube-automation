@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:22:47Z",
+  "generated_at": "2026-12-09T04:23:32Z",
   "monitor_generated_at": "2026-12-09T00:50:04.798725+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1441,
+    "published_total": 1442,
     "published_longform": 434,
-    "published_shorts": 1007,
-    "public_total": 1439,
+    "published_shorts": 1008,
+    "public_total": 1440,
     "queued_longform": 125,
-    "queued_shorts": 65,
+    "queued_shorts": 64,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -458,13 +458,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 19,
+            "videos": 16,
             "top_scripture": ""
           }
         ]
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 130,
+        "published_total": 131,
         "published_longform": 36,
-        "published_shorts": 94,
-        "thumbnail_pending": 130,
-        "public_total": 130,
+        "published_shorts": 95,
+        "thumbnail_pending": 131,
+        "public_total": 131,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GARDENEZRA3V10",
-        "title": "Pray This Ezra 3:10-11 Prayer of Thanksgiving | Looking At Small Beginnings Today #Shorts",
+        "id": "SHORT-GARDENJEREMIAH33V10",
+        "title": "Pray This Jeremiah 33:10-11 Prayer of Thanksgiving | Feeling The Absence #Shorts",
         "format": "short",
-        "youtube_video_id": "RDo1u8WJCSA",
-        "watch_url": "https://www.youtube.com/shorts/RDo1u8WJCSA",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T22:14:28Z"
+        "youtube_video_id": "nQd_5AgpG6A",
+        "watch_url": "https://www.youtube.com/shorts/nQd_5AgpG6A",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T04:22:11Z"
       },
       "next_queued_longform": {
         "id": "0736",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenjeremiah33v10",
-        "scripture": "Jeremiah 33:10-11",
+        "short": "short-gardennehemiah12v27",
+        "scripture": "Nehemiah 12:27-43",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENJEREMIAH33V10",
+      "slug": "short-gardenjeremiah33v10-thanksgiving-prayer",
+      "file": "short-gardenjeremiah33v10-thanksgiving-prayer.md",
+      "title": "Pray This Jeremiah 33:10-11 Prayer of Thanksgiving | Feeling The Absence #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T04:22:11Z",
+      "youtube_video_id": "nQd_5AgpG6A",
+      "watch_url": "https://www.youtube.com/shorts/nQd_5AgpG6A",
+      "youtu_be_url": "https://youtu.be/nQd_5AgpG6A",
+      "shorts_url": "https://www.youtube.com/shorts/nQd_5AgpG6A",
+      "studio_url": "https://studio.youtube.com/video/nQd_5AgpG6A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nQd_5AgpG6A/hqdefault.jpg",
+      "thumb_text": "WHERE JOY FEELS LOST \u00b7 A PRAYER FOR",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 654
+    },
     {
       "id": "SHORT-GUIDEDPROVERBS19V20",
       "slug": "short-guidedproverbs19v20-guidance-prayer",
@@ -36939,17 +36963,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenjeremiah33v10",
-        "file": "0000-short-gardenjeremiah33v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 33:10-11",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardennehemiah12v27",
