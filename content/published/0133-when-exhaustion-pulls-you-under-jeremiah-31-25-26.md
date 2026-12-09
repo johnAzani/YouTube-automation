@@ -86,6 +86,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "photo:pixabay_9be62c16a42a26b9.jpg"
 thumbnail_backdrop_id: "url:35a45f2763ca6e8003aa0949a3f5eb87dedce8da7f50cfa8974945df469da1e3"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Room at Night and the Weight of the Day

@@ -32,6 +32,7 @@ thumbnail_poster: ["WHEN BAD NEWS", "THREATENS", "PSALM 112:7 PRAYER", "FOR ANXI
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_966e4e598f941a87.mp4"
 thumbnail_backdrop_id: "url:d75c15ab138c077198bd1a7789af11b7584b5c01001bf5bc6bc71bb44665f529"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You fear what tomorrow might bring. When unexpected messages or sudden worries disrupt your quiet rest tonight, turn to the steadfast assurance of God's word in Psalm 112:7: He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD. Heavenly Father, anchor this weary heart when frightening news threatens to break my peace in the dark. Replace every racing thought with the calm confidence that you hold my future securely. Steady my troubled mind, cover this bedroom with your stillness, and let your faithful love silence every lingering fear before restful sleep comes. Amen. You fear what tomorrow might bring.

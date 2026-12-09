@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["TELL YOUR CHILDREN", "FROM GENERATION", "TO GENERATION", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T19:06:05Z"
+thumbnail_retry_after: "2026-12-16T22:21:19Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You wonder what your children will remember. Scripture speaks in Joel one, verse three: Tell ye your children of it, and let your children tell their children, and their children another generation. Lord, we entrust the hearts in this house into Your hands. Plant Your truth deeper than the voices of the world, and make our daily lives a testimony of Your goodness. When our words fall short, let Your Spirit teach our sons and daughters to walk faithfully with You. Carry Your covenant through our bloodline from one generation to the next. Amen. Rest knowing what your children will remember.

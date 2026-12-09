@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN HANDS ARE", "WEARY", "LET HEARTS REJOICE", "PSALM 149:3", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_1b785ddf3ef986c6.mp4"
 thumbnail_backdrop_id: "url:4a761a6d8028b7d07a1c73056ded16de2052b8c32dbe56a990ccf5e84070661e"
+thumbnail_retry_after: "2026-12-16T22:21:26Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your weary hands still hold today's tension. Yet the Lord invites you to lay down your worries and rejoice in Him. Hear the word of the Lord from Psalm 149:3. Let them praise his name in the dance: let them sing praises unto him with the timbrel and harp. Father, we bring our quiet thanks into Your presence today. We thank You for the deep joy that stays steady beyond our circumstances. Turn our simple, quiet moments into genuine praise for Your goodness. Lift every heavy thought and fill this room with Your gentle peace. We exalt Your holy name with honest, joyful hearts. Amen. Your weary hands still hold today's tension.
