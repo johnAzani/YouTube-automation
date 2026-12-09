@@ -1,0 +1,420 @@
+{
+  "key": "short-provisionisaiah55v1",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "THIS ADVENT",
+    "FREE PROVISION"
+  ],
+  "poster": [
+    "EMPTY PURSE",
+    "FREELY FILLED",
+    "ISAIAH 55:1",
+    "DAILY PROVISION"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "peaceful sunlit valley winter morning light",
+    "calm snow covered mountain path warm sunlight",
+    "quiet river flowing through morning sunlit forest",
+    "golden light on rustic wooden table sanctuary",
+    "sunbeams shining into quiet stone room",
+    "serene mountain lake illuminated by morning sun",
+    "sunlit pathway through winter trees golden light"
+  ],
+  "scenes": [
+    {
+      "a": "This Advent, your empty purse is welcome here.",
+      "img": "short-provisionisaiah55v1-scene-01.jpg",
+      "kicker": "EMPTY PURSE",
+      "sub": "THIS ADVENT SEASON",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "As Christmas approaches, you silently count what you cannot afford.",
+      "img": "short-provisionisaiah55v1-scene-02.jpg",
+      "kicker": "COUNTING COSTS",
+      "sub": "WHAT YOU CANNOT AFFORD",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Hear the promise of the Lord:",
+      "img": "short-provisionisaiah55v1-scene-03.jpg",
+      "kicker": "COME TO WATERS",
+      "sub": "ISAIAH 55:1",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "yea, come, buy wine and milk without money and without price.",
+      "img": "short-provisionisaiah55v1-scene-04.jpg",
+      "kicker": "WITHOUT PRICE",
+      "sub": "WINE AND MILK FREELY GIVEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, in this Advent season of mounting expenses,",
+      "img": "short-provisionisaiah55v1-scene-05.jpg",
+      "kicker": "BARE HANDS",
+      "sub": "PRAYER AT GOD'S TABLE",
+      "cam": "push_in",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Supply our daily bread, cover our quiet deficits,",
+      "img": "short-provisionisaiah55v1-scene-06.jpg",
+      "kicker": "QUIET DEFICITS",
+      "sub": "DAILY PROVISION SUPPLIED",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your empty purse is welcome.",
+      "img": "short-provisionisaiah55v1-scene-07.jpg",
+      "kicker": "FREE GRACE",
+      "sub": "YOUR EMPTY PURSE IS WELCOME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "This Advent, your empty purse is welcome here."
+    ],
+    [
+      3,
+      7,
+      "As Christmas approaches, you silently count what you cannot afford."
+    ],
+    [
+      7,
+      10,
+      "Hear the promise of the Lord:"
+    ],
+    [
+      10,
+      18,
+      "Ho, every one that thirsteth, come ye to the waters,"
+    ],
+    [
+      18,
+      26,
+      "and he that hath no money; come ye, buy, and eat;"
+    ],
+    [
+      26,
+      34,
+      "yea, come, buy wine and milk without money and without price."
+    ],
+    [
+      34,
+      41,
+      "Lord, in this Advent season of mounting expenses,"
+    ],
+    [
+      41,
+      47,
+      "we bring our bare hands to Your table."
+    ],
+    [
+      47,
+      54,
+      "Supply our daily bread, cover our quiet deficits,"
+    ],
+    [
+      54,
+      61,
+      "and fill our spirits with Your grace that costs us nothing."
+    ],
+    [
+      61,
+      65,
+      "Amen. Your empty purse is welcome."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THIS ADVENT YOUR EMPTY PURSE",
+        "IS WELCOME HERE"
+      ],
+      [
+        "EMPTY",
+        "WELCOME"
+      ],
+      "ADVENT PROVISION"
+    ],
+    [
+      3,
+      7,
+      [
+        "AS CHRISTMAS APPROACHES YOU SILENTLY",
+        "COUNT WHAT YOU CANNOT AFFORD"
+      ],
+      [
+        "COUNT",
+        "AFFORD"
+      ],
+      "ADVENT PROVISION"
+    ],
+    [
+      7,
+      10,
+      [
+        "HEAR THE PROMISE",
+        "OF THE LORD"
+      ],
+      [
+        "PROMISE"
+      ],
+      "ISAIAH 55 : 1"
+    ],
+    [
+      10,
+      18,
+      [
+        "HO EVERY ONE THAT THIRSTETH",
+        "COME YE TO THE WATERS"
+      ],
+      [
+        "THIRSTETH",
+        "WATERS"
+      ],
+      "ISAIAH 55 : 1"
+    ],
+    [
+      18,
+      26,
+      [
+        "AND HE THAT HATH NO MONEY",
+        "COME YE BUY AND EAT"
+      ],
+      [
+        "NO MONEY",
+        "BUY"
+      ],
+      "ISAIAH 55 : 1"
+    ],
+    [
+      26,
+      34,
+      [
+        "YEA COME BUY WINE AND MILK",
+        "WITHOUT MONEY AND WITHOUT PRICE"
+      ],
+      [
+        "WITHOUT PRICE"
+      ],
+      "ISAIAH 55 : 1"
+    ],
+    [
+      34,
+      41,
+      [
+        "LORD IN THIS ADVENT SEASON",
+        "OF MOUNTING EXPENSES"
+      ],
+      [
+        "ADVENT",
+        "EXPENSES"
+      ],
+      "PRAYER OF PROVISION"
+    ],
+    [
+      41,
+      47,
+      [
+        "WE BRING OUR BARE HANDS",
+        "TO YOUR TABLE"
+      ],
+      [
+        "BARE HANDS",
+        "TABLE"
+      ],
+      "PRAYER OF PROVISION"
+    ],
+    [
+      47,
+      54,
+      [
+        "SUPPLY OUR DAILY BREAD",
+        "COVER OUR QUIET DEFICITS"
+      ],
+      [
+        "SUPPLY",
+        "DEFICITS"
+      ],
+      "PRAYER OF PROVISION"
+    ],
+    [
+      54,
+      61,
+      [
+        "AND FILL OUR SPIRITS WITH YOUR GRACE",
+        "THAT COSTS US NOTHING"
+      ],
+      [
+        "GRACE",
+        "NOTHING"
+      ],
+      "PRAYER OF PROVISION"
+    ],
+    [
+      61,
+      65,
+      [
+        "AMEN YOUR EMPTY PURSE",
+        "IS WELCOME"
+      ],
+      [
+        "AMEN",
+        "WELCOME"
+      ],
+      "ADVENT PROVISION"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "This Advent, your empty purse is welcome here.",
+      "kind": "phrase",
+      "words": [
+        "EMPTY",
+        "WELCOME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "As Christmas approaches, you silently count what you cannot afford.",
+      "kind": "phrase",
+      "words": [
+        "SILENTLY",
+        "COUNT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the promise of the Lord:",
+      "kind": "phrase",
+      "words": [
+        "PROMISE",
+        "LORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Ho, every one that thirsteth, come ye to the waters,",
+      "kind": "phrase",
+      "words": [
+        "THIRSTETH",
+        "WATERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and he that hath no money; come ye, buy, and eat;",
+      "kind": "phrase",
+      "words": [
+        "NO MONEY",
+        "BUY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "yea, come, buy wine and milk without money and without price.",
+      "kind": "phrase",
+      "words": [
+        "WITHOUT MONEY",
+        "WITHOUT PRICE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, in this Advent season of mounting expenses,",
+      "kind": "phrase",
+      "words": [
+        "ADVENT",
+        "EXPENSES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "we bring our bare hands to Your table.",
+      "kind": "phrase",
+      "words": [
+        "BARE HANDS",
+        "TABLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Supply our daily bread, cover our quiet deficits,",
+      "kind": "phrase",
+      "words": [
+        "SUPPLY",
+        "DEFICITS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and fill our spirits with Your grace that costs us nothing.",
+      "kind": "phrase",
+      "words": [
+        "GRACE",
+        "NOTHING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your empty purse is welcome.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "WELCOME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 55:1"
+}

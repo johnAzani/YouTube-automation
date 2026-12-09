@@ -1,0 +1,255 @@
+{
+  "key": "short-provisiongenesis27v28",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "HEAVENLY PROVISION",
+    "IN EVERY FIELD"
+  ],
+  "poster": [
+    "GOD GIVES THE DEW",
+    "THE FATNESS OF EARTH",
+    "PLENTY OF WINE",
+    "STILL HERE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "morning mist over golden wheat field",
+    "dew drops on green meadow grass close up",
+    "sunlight breaking through mountain clouds",
+    "flowing stream in quiet valley",
+    "harvest wheat stalks at golden hour",
+    "old wooden table in sunlit room"
+  ],
+  "scenes": [
+    {
+      "a": "That ledger weighs heavy tonight.",
+      "img": "short-provisiongenesis27v28-scene-01.jpg",
+      "kicker": "THE HEAVY LEDGER",
+      "sub": "THE WEIGHT IN YOUR HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You are staring at the columns.",
+      "img": "short-provisiongenesis27v28-scene-02.jpg",
+      "kicker": "COLUMNS OF CONCERN",
+      "sub": "THE FIGURES ON THE PAGE",
+      "cam": "pan_right",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the promise of your Father.",
+      "img": "short-provisiongenesis27v28-scene-03.jpg",
+      "kicker": "DIVINE PROMISE",
+      "sub": "THE WORD OF THE LORD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Therefore God give thee of the dew of heaven, and the fatness of the earth, and plenty of corn and wine:",
+      "img": "short-provisiongenesis27v28-scene-04.jpg",
+      "kicker": "THE SCRIPTURE",
+      "sub": "GENESIS 27:28",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, pour out this grace now.",
+      "img": "short-provisiongenesis27v28-scene-05.jpg",
+      "kicker": "PRAYER OF FAITH",
+      "sub": "SOWING IN TRUST",
+      "cam": "pan_left",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "May your daily harvest be certain.",
+      "img": "short-provisiongenesis27v28-scene-06.jpg",
+      "kicker": "DAILY PROVISION",
+      "sub": "STILL HERE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That ledger weighs heavy tonight."
+    ],
+    [
+      3,
+      12,
+      "You are staring at the columns and wondering how the balance will ever be met."
+    ],
+    [
+      12,
+      22,
+      "Hear the promise of your Father as He directs your work for this season."
+    ],
+    [
+      22,
+      45,
+      "Therefore God give thee of the dew of heaven, and the fatness of the earth, and plenty of corn and wine:"
+    ],
+    [
+      45,
+      68,
+      "Lord, pour out this grace now upon my labor, turning my dry fields into fruitful ground."
+    ],
+    [
+      68,
+      85,
+      "May your daily harvest be certain, keeping the weight of the ledger in His hands."
+    ],
+    [
+      85,
+      105,
+      "Amen, for the thing that you carried is still here, waiting for His morning dew."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT LEDGER",
+        "WEIGHS HEAVY",
+        "TONIGHT"
+      ],
+      [
+        "LEDGER",
+        "HEAVY"
+      ],
+      "GENESIS 27:28"
+    ],
+    [
+      3,
+      12,
+      [
+        "YOU ARE",
+        "STARING AT",
+        "THE COLUMNS"
+      ],
+      [
+        "COLUMNS",
+        "STARING"
+      ],
+      "GENESIS 27:28"
+    ],
+    [
+      12,
+      22,
+      [
+        "HEAR THE",
+        "PROMISE OF",
+        "YOUR FATHER"
+      ],
+      [
+        "PROMISE",
+        "FATHER"
+      ],
+      "GENESIS 27:28"
+    ],
+    [
+      22,
+      45,
+      [
+        "GOD GIVE THEE",
+        "OF THE DEW",
+        "OF HEAVEN"
+      ],
+      [
+        "DEW",
+        "HEAVEN"
+      ],
+      "GENESIS 27:28"
+    ],
+    [
+      45,
+      68,
+      [
+        "POUR OUT",
+        "THIS GRACE",
+        "NOW"
+      ],
+      [
+        "GRACE",
+        "POUR"
+      ],
+      "GENESIS 27:28"
+    ],
+    [
+      68,
+      85,
+      [
+        "HARVEST BE",
+        "CERTAIN",
+        "IN HIS HANDS"
+      ],
+      [
+        "HARVEST",
+        "CERTAIN"
+      ],
+      "GENESIS 27:28"
+    ],
+    [
+      85,
+      105,
+      [
+        "STILL HERE",
+        "IN HIS",
+        "MORNING DEW"
+      ],
+      [
+        "STILL HERE",
+        "DEW"
+      ],
+      "GENESIS 27:28"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That ledger weighs heavy tonight.",
+      "kind": "phrase",
+      "words": [
+        "LEDGER",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Therefore God give thee of the dew of heaven, and the fatness of the earth, and plenty of corn and wine:",
+      "kind": "phrase",
+      "words": [
+        "DEW",
+        "FATNESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Genesis 27:28"
+}
