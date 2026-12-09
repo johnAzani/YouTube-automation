@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:11:03Z",
+  "generated_at": "2026-12-09T12:11:45Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1457,
+    "published_total": 1458,
     "published_longform": 436,
-    "published_shorts": 1021,
-    "public_total": 1455,
+    "published_shorts": 1022,
+    "public_total": 1456,
     "queued_longform": 124,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
+        "published_total": 180,
         "published_longform": 54,
-        "published_shorts": 125,
+        "published_shorts": 126,
         "thumbnail_pending": 0,
-        "public_total": 178,
+        "public_total": 179,
         "queued_longform": 25,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0915",
-        "title": "Redeeming the Time Today: Ephesians 5:14-16 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "6d_64BMG08Y",
-        "watch_url": "https://youtu.be/6d_64BMG08Y",
+        "id": "SHORT-MORNINGPSALM90V1",
+        "title": "Say This Psalm 90:1 Prayer for Fresh Start at Sunrise | When Everything Feels Unsteady #Shorts",
+        "format": "short",
+        "youtube_video_id": "pN2hjnX6lQQ",
+        "watch_url": "https://www.youtube.com/shorts/pN2hjnX6lQQ",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T08:45:40Z"
+        "published_at": "2026-12-09T12:09:54Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGPSALM90V1",
+      "slug": "short-morningpsalm90v1-sunrise-prayer",
+      "file": "short-morningpsalm90v1-sunrise-prayer.md",
+      "title": "Say This Psalm 90:1 Prayer for Fresh Start at Sunrise | When Everything Feels Unsteady #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:09:54Z",
+      "youtube_video_id": "pN2hjnX6lQQ",
+      "watch_url": "https://www.youtube.com/shorts/pN2hjnX6lQQ",
+      "youtu_be_url": "https://youtu.be/pN2hjnX6lQQ",
+      "shorts_url": "https://www.youtube.com/shorts/pN2hjnX6lQQ",
+      "studio_url": "https://studio.youtube.com/video/pN2hjnX6lQQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/pN2hjnX6lQQ/hqdefault.jpg",
+      "thumb_text": "WHEN GROUND \u00b7 FEELS SHAKY",
+      "thumbnail_pending": false,
+      "duration_label": "63s",
+      "words": 659
+    },
     {
       "id": "SHORT-PSALM73V28",
       "slug": "short-psalm73v28-pre-sleep-prayer",
@@ -37723,17 +37747,6 @@
         "file": "0000-short-morningjohn8v12.yml",
         "companion_longform_id": "",
         "scripture": "John 8:12",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningpsalm90v1",
-        "file": "0000-short-morningpsalm90v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 90:1",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
