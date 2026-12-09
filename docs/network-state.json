@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:24:10Z",
+  "generated_at": "2026-12-09T17:26:00Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1469,
+    "published_total": 1470,
     "published_longform": 440,
-    "published_shorts": 1029,
-    "public_total": 1467,
+    "published_shorts": 1030,
+    "public_total": 1468,
     "queued_longform": 125,
-    "queued_shorts": 78,
+    "queued_shorts": 77,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 180,
+        "published_total": 181,
         "published_longform": 54,
-        "published_shorts": 126,
+        "published_shorts": 127,
         "thumbnail_pending": 0,
-        "public_total": 179,
+        "public_total": 180,
         "queued_longform": 25,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MORNINGPSALM90V1",
-        "title": "Say This Psalm 90:1 Prayer for Fresh Start at Sunrise | When Everything Feels Unsteady #Shorts",
+        "id": "SHORT-MORNINGPSALM95V7",
+        "title": "Say This Psalm 95:7 Prayer for Fresh Start at Sunrise | The Worry You Woke With #Shorts",
         "format": "short",
-        "youtube_video_id": "pN2hjnX6lQQ",
-        "watch_url": "https://www.youtube.com/shorts/pN2hjnX6lQQ",
+        "youtube_video_id": "4zm5Nfgcfo8",
+        "watch_url": "https://www.youtube.com/shorts/4zm5Nfgcfo8",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T12:09:54Z"
+        "published_at": "2026-12-09T17:24:06Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGPSALM95V7",
+      "slug": "short-morningpsalm95v7-sunrise-prayer",
+      "file": "short-morningpsalm95v7-sunrise-prayer.md",
+      "title": "Say This Psalm 95:7 Prayer for Fresh Start at Sunrise | The Worry You Woke With #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T17:24:06Z",
+      "youtube_video_id": "4zm5Nfgcfo8",
+      "watch_url": "https://www.youtube.com/shorts/4zm5Nfgcfo8",
+      "youtu_be_url": "https://youtu.be/4zm5Nfgcfo8",
+      "shorts_url": "https://www.youtube.com/shorts/4zm5Nfgcfo8",
+      "studio_url": "https://studio.youtube.com/video/4zm5Nfgcfo8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4zm5Nfgcfo8/hqdefault.jpg",
+      "thumb_text": "THE MORNING ALTAR \u00b7 PSALM 95:7",
+      "thumbnail_pending": false,
+      "duration_label": "38s",
+      "words": 648
+    },
     {
       "id": "SHORT-MIDNIGHT1KINGS3V20",
       "slug": "short-midnight1kings3v20-midnight-prayer",
@@ -38013,17 +38037,6 @@
         "file": "0000-short-morningjohn8v12.yml",
         "companion_longform_id": "",
         "scripture": "John 8:12",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningpsalm95v7",
-        "file": "0000-short-morningpsalm95v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 95:7",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
