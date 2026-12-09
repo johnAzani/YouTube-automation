@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:27:23Z",
+  "generated_at": "2026-12-09T21:36:32Z",
   "monitor_generated_at": "2026-12-09T21:25:36.327671+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1484,
-    "published_longform": 441,
-    "published_shorts": 1043,
-    "public_total": 1482,
-    "queued_longform": 124,
-    "queued_shorts": 62,
+    "published_total": 1486,
+    "published_longform": 442,
+    "published_shorts": 1044,
+    "public_total": 1484,
+    "queued_longform": 123,
+    "queued_shorts": 61,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 169,
-        "published_longform": 48,
-        "published_shorts": 121,
+        "published_total": 171,
+        "published_longform": 49,
+        "published_shorts": 122,
         "thumbnail_pending": 1,
-        "public_total": 168,
-        "queued_longform": 19,
+        "public_total": 170,
+        "queued_longform": 18,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-PSALM9V9",
-        "title": "Say This Psalm 9:9 Prayer Before You Sleep | When Minds Will Not Rest #Shorts",
-        "format": "short",
-        "youtube_video_id": "cU_hJZUjEYc",
-        "watch_url": "https://www.youtube.com/shorts/cU_hJZUjEYc",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T17:25:44Z"
-      },
-      "next_queued_longform": {
         "id": "0133",
         "title": "Prayer for a Weary Soul at Night: Jeremiah 31:25-26 | The Secret Place",
-        "words": 1242,
+        "format": "longform",
+        "youtube_video_id": "yPm1qgrMa-I",
+        "watch_url": "https://youtu.be/yPm1qgrMa-I",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T21:35:19Z"
+      },
+      "next_queued_longform": {
+        "id": "0134",
+        "title": "Resting in the Love That Sings: Zephaniah 3:17 | The Secret Place",
+        "words": 1593,
         "status": "approved"
       },
       "next_queued_short": {
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0133",
+      "slug": "when-exhaustion-pulls-you-under-jeremiah-31-25-26",
+      "file": "0133-when-exhaustion-pulls-you-under-jeremiah-31-25-26.md",
+      "title": "Prayer for a Weary Soul at Night: Jeremiah 31:25-26 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:35:19Z",
+      "youtube_video_id": "yPm1qgrMa-I",
+      "watch_url": "https://youtu.be/yPm1qgrMa-I",
+      "youtu_be_url": "https://youtu.be/yPm1qgrMa-I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yPm1qgrMa-I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yPm1qgrMa-I/hqdefault.jpg",
+      "thumb_text": "WEARY SOUL SATISFIED",
+      "thumbnail_pending": false,
+      "duration_label": "8m 04s",
+      "words": 1242
+    },
+    {
       "id": "SHORT-GUIDEDPROVERBS9V10",
       "slug": "short-guidedproverbs9v10-guidance-prayer",
       "file": "short-guidedproverbs9v10-guidance-prayer.md",
@@ -862,6 +886,30 @@
       "thumbnail_pending": true,
       "duration_label": "45s",
       "words": 644
+    },
+    {
+      "id": "SHORT-PSALM112V7",
+      "slug": "short-psalm112v7-pre-sleep-prayer",
+      "file": "short-psalm112v7-pre-sleep-prayer.md",
+      "title": "Say This Psalm 112:7 Prayer Before You Sleep | When Bad News Threatens Peace #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:04:05Z",
+      "youtube_video_id": "eh9-JanGD34",
+      "watch_url": "https://www.youtube.com/shorts/eh9-JanGD34",
+      "youtu_be_url": "https://youtu.be/eh9-JanGD34",
+      "shorts_url": "https://www.youtube.com/shorts/eh9-JanGD34",
+      "studio_url": "https://studio.youtube.com/video/eh9-JanGD34/edit",
+      "thumb_url": "https://i.ytimg.com/vi/eh9-JanGD34/hqdefault.jpg",
+      "thumb_text": "WHEN BAD NEWS \u00b7 THREATENS",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 632
     },
     {
       "id": "0443",
@@ -36304,19 +36352,6 @@
         "words": 780
       },
       {
-        "id": "0133",
-        "slug": "when-exhaustion-pulls-you-under-jeremiah-31-25-26",
-        "file": "0133-when-exhaustion-pulls-you-under-jeremiah-31-25-26.md",
-        "title": "Prayer for a Weary Soul at Night: Jeremiah 31:25-26 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1242
-      },
-      {
         "id": "0134",
         "slug": "when-your-soul-cannot-quiet-down-zephaniah-3-17",
         "file": "0134-when-your-soul-cannot-quiet-down-zephaniah-3-17.md",
@@ -38497,17 +38532,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-psalm112v7",
-        "file": "0991-short-psalm112v7.yml",
-        "companion_longform_id": "0991",
-        "scripture": "Psalm 112:7",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-ecclesiastes5v12",
