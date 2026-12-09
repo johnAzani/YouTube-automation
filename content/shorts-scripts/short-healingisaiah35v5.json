@@ -1,0 +1,258 @@
+{
+  "key": "short-healingisaiah35v5",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "ADVENT WAITING",
+    "THE HEALING BALM"
+  ],
+  "poster": [
+    "LIGHT IN THE DARK",
+    "ISAIAH 35",
+    "A PRAYER FOR RESTORATION",
+    "THE HEALING BALM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "tranquil turquoise living waters",
+    "warm golden sanctuary light",
+    "white dove peace imagery",
+    "gentle morning light on desert stream",
+    "peaceful desert oasis at sunrise"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy shadow falls across your advent days.",
+      "img": "short-healingisaiah35v5-scene-01.jpg",
+      "kicker": "ADVENT SHADOW",
+      "sub": "THAT HEAVY SHADOW",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When the body aches and weary days grow long in this season of waiting,",
+      "img": "short-healingisaiah35v5-scene-02.jpg",
+      "kicker": "WEARY DAYS",
+      "sub": "SEASON OF WAITING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "hear what the prophet spoke for the tired soul:",
+      "img": "short-healingisaiah35v5-scene-03.jpg",
+      "kicker": "PROPHET'S WORD",
+      "sub": "HEAR THE PROPHET",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped.",
+      "img": "short-healingisaiah35v5-scene-04.jpg",
+      "kicker": "SCRIPTURE",
+      "sub": "ISAIAH 35:5",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert.",
+      "img": "short-healingisaiah35v5-scene-05.jpg",
+      "kicker": "STREAMS",
+      "sub": "ISAIAH 35:6",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, grant us grace to trust your promise as we wait, amen that heavy shadow falls across your advent days.",
+      "img": "short-healingisaiah35v5-scene-06.jpg",
+      "kicker": "RESTORE",
+      "sub": "GRANT US GRACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy shadow falls across your advent days."
+    ],
+    [
+      3,
+      9,
+      "When the body aches and weary days grow long in this season of waiting,"
+    ],
+    [
+      9,
+      14,
+      "hear what the prophet spoke for the tired soul:"
+    ],
+    [
+      14,
+      23,
+      "Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped."
+    ],
+    [
+      23,
+      35,
+      "Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert."
+    ],
+    [
+      35,
+      42,
+      "Lord, grant us grace to trust your promise as we wait, amen that heavy shadow falls across your advent days."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY SHADOW",
+        "FALLS ACROSS",
+        "YOUR ADVENT DAYS"
+      ],
+      "SHADOW",
+      "ISAIAH 35 : 5"
+    ],
+    [
+      3,
+      9,
+      [
+        "WHEN THE BODY ACHES",
+        "AND WEARY DAYS GROW LONG",
+        "IN THIS SEASON OF WAITING"
+      ],
+      "ACHES",
+      "ISAIAH 35 : 5"
+    ],
+    [
+      9,
+      14,
+      [
+        "HEAR WHAT THE PROPHET",
+        "SPOKE FOR THE TIRED",
+        "SOUL TODAY"
+      ],
+      "PROPHET",
+      "ISAIAH 35 : 5"
+    ],
+    [
+      14,
+      23,
+      [
+        "EYES OF THE BLIND",
+        "SHALL BE OPENED",
+        "EARS UNSTOPPED"
+      ],
+      "OPENED",
+      "ISAIAH 35 : 5"
+    ],
+    [
+      23,
+      35,
+      [
+        "LAME MAN LEAP",
+        "TONGUE OF THE DUMB SING",
+        "WATERS IN THE WILDERNESS"
+      ],
+      "LEAP",
+      "ISAIAH 35 : 6"
+    ],
+    [
+      35,
+      42,
+      [
+        "GRANT US GRACE",
+        "TO TRUST YOUR PROMISE",
+        "AS WE WAIT AMEN"
+      ],
+      "GRACE",
+      "ISAIAH 35 : 6"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy shadow falls across your advent days.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "SHADOW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When the body aches and weary days grow long in this season of waiting,",
+      "kind": "phrase",
+      "words": [
+        "BODY",
+        "ACHES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "hear what the prophet spoke for the tired soul:",
+      "kind": "phrase",
+      "words": [
+        "PROPHET",
+        "SPOKE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped.",
+      "kind": "phrase",
+      "words": [
+        "EYES",
+        "OPENED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert.",
+      "kind": "phrase",
+      "words": [
+        "LEAP",
+        "WATERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, grant us grace to trust your promise as we wait, amen that heavy shadow falls across your advent days.",
+      "kind": "phrase",
+      "words": [
+        "GRACE",
+        "PROMISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 35:5-6"
+}
