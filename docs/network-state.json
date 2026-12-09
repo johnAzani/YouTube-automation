@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:17:37Z",
+  "generated_at": "2026-12-09T12:21:24Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1460,
+    "published_total": 1461,
     "published_longform": 436,
-    "published_shorts": 1024,
-    "public_total": 1458,
+    "published_shorts": 1025,
+    "public_total": 1459,
     "queued_longform": 125,
-    "queued_shorts": 73,
+    "queued_shorts": 72,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 133,
+        "published_total": 134,
         "published_longform": 37,
-        "published_shorts": 96,
-        "thumbnail_pending": 133,
-        "public_total": 133,
+        "published_shorts": 97,
+        "thumbnail_pending": 134,
+        "public_total": 134,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0736",
-        "title": "Thanksgiving Worship for His Delight in You: Psalm 149:1-4",
-        "format": "longform",
-        "youtube_video_id": "y4P0Y4U0HtA",
-        "watch_url": "https://youtu.be/y4P0Y4U0HtA",
+        "id": "SHORT-GARDENNEHEMIAH12V27",
+        "title": "Pray This Nehemiah 12:27-43 Prayer of Thanksgiving | Finding Calm Amidst The Weight #Shorts",
+        "format": "short",
+        "youtube_video_id": "xCfk6loSswk",
+        "watch_url": "https://www.youtube.com/shorts/xCfk6loSswk",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T08:36:13Z"
+        "published_at": "2026-12-09T12:19:51Z"
       },
       "next_queued_longform": {
         "id": "0737",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENNEHEMIAH12V27",
+      "slug": "short-gardennehemiah12v27-thanksgiving-prayer",
+      "file": "short-gardennehemiah12v27-thanksgiving-prayer.md",
+      "title": "Pray This Nehemiah 12:27-43 Prayer of Thanksgiving | Finding Calm Amidst The Weight #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:19:51Z",
+      "youtube_video_id": "xCfk6loSswk",
+      "watch_url": "https://www.youtube.com/shorts/xCfk6loSswk",
+      "youtu_be_url": "https://youtu.be/xCfk6loSswk",
+      "shorts_url": "https://www.youtube.com/shorts/xCfk6loSswk",
+      "studio_url": "https://studio.youtube.com/video/xCfk6loSswk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xCfk6loSswk/hqdefault.jpg",
+      "thumb_text": "WALLS OF THE HEART \u00b7 DEDICATION TO GOD",
+      "thumbnail_pending": true,
+      "duration_label": "42s",
+      "words": 637
+    },
     {
       "id": "SHORT-HEALINGPSALM69V3",
       "slug": "short-healingpsalm69v3-restoration-prayer",
@@ -37423,17 +37447,6 @@
         "file": "0000-short-gardenisaiah52v9.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 52:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardennehemiah12v27",
-        "file": "0000-short-gardennehemiah12v27.yml",
-        "companion_longform_id": "",
-        "scripture": "Nehemiah 12:27-43",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
