@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:14:53Z",
+  "generated_at": "2026-12-09T04:15:59Z",
   "monitor_generated_at": "2026-12-09T00:50:04.798725+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1438,
+    "published_total": 1439,
     "published_longform": 434,
-    "published_shorts": 1004,
-    "public_total": 1436,
+    "published_shorts": 1005,
+    "public_total": 1437,
     "queued_longform": 125,
-    "queued_shorts": 68,
+    "queued_shorts": 67,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 150,
+        "published_total": 151,
         "published_longform": 49,
-        "published_shorts": 101,
+        "published_shorts": 102,
         "thumbnail_pending": 0,
-        "public_total": 150,
+        "public_total": 151,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYMATTHEW15V32",
-        "title": "Say This Matthew 15:32 Prayer for Strength at Noon | Pause And Pray At Noon #Shorts",
+        "id": "SHORT-MIDDAYPSALM18V1",
+        "title": "Say This Psalm 18:1 Prayer for Strength at Noon | The Midday Tasks Pile High #Shorts",
         "format": "short",
-        "youtube_video_id": "5EOClcaNlfI",
-        "watch_url": "https://www.youtube.com/shorts/5EOClcaNlfI",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T22:03:15Z"
+        "youtube_video_id": "fXsWR-0SgDg",
+        "watch_url": "https://www.youtube.com/shorts/fXsWR-0SgDg",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T04:14:32Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaypsalm18v1",
-        "scripture": "Psalm 18:1",
+        "short": "short-middaypsalm22v19",
+        "scripture": "Psalm 22:19",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPSALM18V1",
+      "slug": "short-middaypsalm18v1-midday-prayer",
+      "file": "short-middaypsalm18v1-midday-prayer.md",
+      "title": "Say This Psalm 18:1 Prayer for Strength at Noon | The Midday Tasks Pile High #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T04:14:32Z",
+      "youtube_video_id": "fXsWR-0SgDg",
+      "watch_url": "https://www.youtube.com/shorts/fXsWR-0SgDg",
+      "youtu_be_url": "https://youtu.be/fXsWR-0SgDg",
+      "shorts_url": "https://www.youtube.com/shorts/fXsWR-0SgDg",
+      "studio_url": "https://studio.youtube.com/video/fXsWR-0SgDg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fXsWR-0SgDg/hqdefault.jpg",
+      "thumb_text": "MIDDAY WATCH \u00b7 PSALM 18:1",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 642
+    },
     {
       "id": "SHORT-FAMILYMATTHEW21V15",
       "slug": "short-familymatthew21v15-household-prayer",
@@ -37059,17 +37083,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middaypsalm18v1",
-        "file": "0000-short-middaypsalm18v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 18:1",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaypsalm22v19",
