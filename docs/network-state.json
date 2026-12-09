@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:21:24Z",
+  "generated_at": "2026-12-09T12:21:42Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1461,
+    "published_total": 1462,
     "published_longform": 436,
-    "published_shorts": 1025,
-    "public_total": 1459,
+    "published_shorts": 1026,
+    "public_total": 1460,
     "queued_longform": 125,
-    "queued_shorts": 72,
+    "queued_shorts": 71,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 130,
+        "published_total": 131,
         "published_longform": 40,
-        "published_shorts": 90,
+        "published_shorts": 91,
         "thumbnail_pending": 0,
-        "public_total": 130,
+        "public_total": 131,
         "queued_longform": 11,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELDACTS18V9",
-        "title": "Pray This Acts 18:9-10 Prayer for Divine Protection | God Spoke In The Night #Shorts",
+        "id": "SHORT-SHIELDLUKE21V18",
+        "title": "Pray This Luke 21:18-19 Prayer for Divine Protection | Your Soul Is Safe In His Hand #Shorts",
         "format": "short",
-        "youtube_video_id": "quiUD3gOSPY",
-        "watch_url": "https://www.youtube.com/shorts/quiUD3gOSPY",
+        "youtube_video_id": "6x2SX2rdAU4",
+        "watch_url": "https://www.youtube.com/shorts/6x2SX2rdAU4",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T07:56:08Z"
+        "published_at": "2026-12-09T12:20:18Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDLUKE21V18",
+      "slug": "short-shieldluke21v18-protection-prayer",
+      "file": "short-shieldluke21v18-protection-prayer.md",
+      "title": "Pray This Luke 21:18-19 Prayer for Divine Protection | Your Soul Is Safe In His Hand #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:20:18Z",
+      "youtube_video_id": "6x2SX2rdAU4",
+      "watch_url": "https://www.youtube.com/shorts/6x2SX2rdAU4",
+      "youtu_be_url": "https://youtu.be/6x2SX2rdAU4",
+      "shorts_url": "https://www.youtube.com/shorts/6x2SX2rdAU4",
+      "studio_url": "https://studio.youtube.com/video/6x2SX2rdAU4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6x2SX2rdAU4/hqdefault.jpg",
+      "thumb_text": "LUKE 21:18-19 \u00b7 DIVINE PROTECTION",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 633
+    },
     {
       "id": "SHORT-GARDENNEHEMIAH12V27",
       "slug": "short-gardennehemiah12v27-thanksgiving-prayer",
@@ -37942,17 +37966,6 @@
         "file": "0000-short-shieldluke1v30.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:30-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldluke21v18",
-        "file": "0000-short-shieldluke21v18.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 21:18-19",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
