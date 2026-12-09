@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:48:47Z",
+  "generated_at": "2026-12-09T07:50:14Z",
   "monitor_generated_at": "2026-12-09T05:57:29.435365+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1445,
+    "published_total": 1446,
     "published_longform": 434,
-    "published_shorts": 1011,
-    "public_total": 1443,
+    "published_shorts": 1012,
+    "public_total": 1444,
     "queued_longform": 126,
-    "queued_shorts": 87,
+    "queued_shorts": 86,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -295,23 +295,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 136,
+        "published_total": 137,
         "published_longform": 42,
-        "published_shorts": 94,
-        "thumbnail_pending": 136,
-        "public_total": 136,
+        "published_shorts": 95,
+        "thumbnail_pending": 137,
+        "public_total": 137,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-FAMILYMATTHEW21V15",
-        "title": "Pray This Matthew 21:15-16 Family Prayer Over Your Home | Hosanna In The Temple #Shorts",
+        "id": "SHORT-FAMILYGENESIS47V12",
+        "title": "Pray This Genesis 47:12 Family Prayer Over Your Home | Prayer For Your Home #Shorts",
         "format": "short",
-        "youtube_video_id": "HwLGGtKPAcc",
-        "watch_url": "https://www.youtube.com/shorts/HwLGGtKPAcc",
+        "youtube_video_id": "_4v_ciMTKmw",
+        "watch_url": "https://www.youtube.com/shorts/_4v_ciMTKmw",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T04:13:21Z"
+        "published_at": "2026-12-09T07:48:44Z"
       },
       "next_queued_longform": {
         "id": "0342",
@@ -320,8 +320,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familygenesis47v12",
-        "scripture": "Genesis 47:12",
+        "short": "short-familyluke1v16",
+        "scripture": "Luke 1:16-17",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYGENESIS47V12",
+      "slug": "short-familygenesis47v12-household-prayer",
+      "file": "short-familygenesis47v12-household-prayer.md",
+      "title": "Pray This Genesis 47:12 Family Prayer Over Your Home | Prayer For Your Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T07:48:44Z",
+      "youtube_video_id": "_4v_ciMTKmw",
+      "watch_url": "https://www.youtube.com/shorts/_4v_ciMTKmw",
+      "youtu_be_url": "https://youtu.be/_4v_ciMTKmw",
+      "shorts_url": "https://www.youtube.com/shorts/_4v_ciMTKmw",
+      "studio_url": "https://studio.youtube.com/video/_4v_ciMTKmw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_4v_ciMTKmw/hqdefault.jpg",
+      "thumb_text": "GOD NOURISHES \u00b7 YOUR FAMILY",
+      "thumbnail_pending": true,
+      "duration_label": "55s",
+      "words": 670
+    },
     {
       "id": "SHORT-PSALM31V19",
       "slug": "short-psalm31v19-pre-sleep-prayer",
@@ -36994,17 +37018,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familygenesis47v12",
-        "file": "0000-short-familygenesis47v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 47:12",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyluke1v16",
         "file": "0000-short-familyluke1v16.yml",
