@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T04:23:09.309041+00:00",
+  "generated_at": "2026-12-09T14:51:52.279680+00:00",
   "as_of": "2026-12-09",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 16,
+  "total_longform_videos": 14,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 136,
+    "receipt_video_ids": 139,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 16,
+    "longform_below_view_threshold": 14,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "provision_work",
-      "videos": 16,
+      "videos": 14,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -27,11 +27,11 @@
   ],
   "shorts": {
     "measured_shorts": 28,
-    "total_shorts": 34,
+    "total_shorts": 36,
     "sufficient_data": true,
     "avg_views": 65.6,
     "median_views": 34,
-    "total_views": 1836,
+    "total_views": 1838,
     "minimum_age_days": 2,
     "by_book": {
       "1 kings": {
@@ -52,7 +52,7 @@
       "2 chronicles": {
         "shorts": 2,
         "avg_views": 48.5,
-        "ratio": 0.87
+        "ratio": 0.869
       },
       "2 corinthians": {
         "shorts": 2,
@@ -67,12 +67,12 @@
       "ephesians": {
         "shorts": 1,
         "avg_views": 34.0,
-        "ratio": 0.84
+        "ratio": 0.839
       },
       "ezekiel": {
         "shorts": 1,
-        "avg_views": 27.0,
-        "ratio": 0.804
+        "avg_views": 28.0,
+        "ratio": 0.809
       },
       "ezra": {
         "shorts": 1,
@@ -82,17 +82,17 @@
       "genesis": {
         "shorts": 2,
         "avg_views": 101.5,
-        "ratio": 1.274
+        "ratio": 1.273
       },
       "isaiah": {
         "shorts": 4,
         "avg_views": 68.2,
-        "ratio": 1.027
+        "ratio": 1.026
       },
       "joel": {
         "shorts": 1,
         "avg_views": 23.0,
-        "ratio": 0.784
+        "ratio": 0.783
       },
       "john": {
         "shorts": 1,
@@ -102,7 +102,7 @@
       "leviticus": {
         "shorts": 1,
         "avg_views": 34.0,
-        "ratio": 0.84
+        "ratio": 0.839
       },
       "luke": {
         "shorts": 1,
@@ -111,8 +111,8 @@
       },
       "matthew": {
         "shorts": 1,
-        "avg_views": 496.0,
-        "ratio": 3.188
+        "avg_views": 497.0,
+        "ratio": 3.19
       },
       "proverbs": {
         "shorts": 3,
