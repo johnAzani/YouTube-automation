@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T04:25:52.954857+00:00",
+  "generated_at": "2026-12-09T14:53:48.463478+00:00",
   "as_of": "2026-12-09",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 17,
+  "total_longform_videos": 16,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 131,
+    "receipt_video_ids": 134,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 17,
+    "longform_below_view_threshold": 16,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "thanksgiving_praise",
-      "videos": 16,
+      "videos": 15,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,49 +34,49 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 27,
-    "total_shorts": 33,
+    "measured_shorts": 26,
+    "total_shorts": 34,
     "sufficient_data": true,
-    "avg_views": 128.1,
-    "median_views": 82,
-    "total_views": 3458,
+    "avg_views": 132.0,
+    "median_views": 88,
+    "total_views": 3433,
     "minimum_age_days": 2,
     "by_book": {
       "1 peter": {
         "shorts": 1,
         "avg_views": 56.0,
-        "ratio": 0.812
+        "ratio": 0.808
       },
       "1 thessalonians": {
         "shorts": 1,
-        "avg_views": 467.0,
-        "ratio": 1.882
+        "avg_views": 474.0,
+        "ratio": 1.863
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 874.0,
-        "ratio": 2.941
+        "ratio": 2.873
       },
       "isaiah": {
         "shorts": 3,
-        "avg_views": 131.3,
-        "ratio": 1.015
+        "avg_views": 131.7,
+        "ratio": 0.998
       },
       "jonah": {
         "shorts": 1,
         "avg_views": 96.0,
-        "ratio": 0.917
+        "ratio": 0.909
       },
       "psalm": {
-        "shorts": 20,
-        "avg_views": 78.5,
-        "ratio": 0.648
+        "shorts": 19,
+        "avg_views": 80.9,
+        "ratio": 0.65
       }
     },
     "by_theme": {
       "thanksgiving_praise": {
-        "shorts": 27,
-        "avg_views": 128.1,
+        "shorts": 26,
+        "avg_views": 132.0,
         "ratio": 1.0
       }
     },
