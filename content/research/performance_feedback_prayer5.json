@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T13:13:12.648993+00:00",
-  "as_of": "2026-12-08",
+  "generated_at": "2026-12-09T04:21:08.135461+00:00",
+  "as_of": "2026-12-09",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 18,
+  "total_longform_videos": 16,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 132,
+    "receipt_video_ids": 136,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 18,
+    "longform_below_view_threshold": 16,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 2,
     "minimum_views": 25,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 17,
+      "videos": 15,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,103 +34,110 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 25,
-    "total_shorts": 32,
+    "measured_shorts": 28,
+    "total_shorts": 34,
     "sufficient_data": true,
-    "avg_views": 82.6,
+    "avg_views": 75.9,
     "median_views": 36,
-    "total_views": 2066,
+    "total_views": 2124,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 2,
-        "avg_views": 18.0,
-        "ratio": 0.609
+        "avg_views": 18.5,
+        "ratio": 0.622
       },
       "1 kings": {
         "shorts": 1,
-        "avg_views": 913.0,
-        "ratio": 4.349
+        "avg_views": 918.0,
+        "ratio": 4.701
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 46.0,
-        "ratio": 0.852
+        "ratio": 0.869
       },
       "acts": {
         "shorts": 1,
         "avg_views": 84.0,
-        "ratio": 1.005
+        "ratio": 1.036
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 98.0,
-        "ratio": 1.062
+        "ratio": 1.097
       },
       "deuteronomy": {
         "shorts": 2,
         "avg_views": 37.0,
-        "ratio": 0.724
+        "ratio": 0.744
       },
       "ecclesiastes": {
         "shorts": 1,
         "avg_views": 27.0,
-        "ratio": 0.776
+        "ratio": 0.785
       },
       "ephesians": {
         "shorts": 1,
         "avg_views": 19.0,
-        "ratio": 0.743
+        "ratio": 0.75
       },
       "genesis": {
-        "shorts": 3,
-        "avg_views": 28.7,
-        "ratio": 0.608
+        "shorts": 2,
+        "avg_views": 41.0,
+        "ratio": 0.77
       },
       "isaiah": {
         "shorts": 2,
         "avg_views": 72.0,
-        "ratio": 0.936
+        "ratio": 0.975
       },
       "jeremiah": {
-        "shorts": 1,
-        "avg_views": 200.0,
-        "ratio": 1.473
+        "shorts": 2,
+        "avg_views": 120.5,
+        "ratio": 1.294
       },
       "job": {
-        "shorts": 1,
-        "avg_views": 74.0,
-        "ratio": 0.965
+        "shorts": 3,
+        "avg_views": 28.0,
+        "ratio": 0.621
       },
       "joel": {
         "shorts": 1,
         "avg_views": 22.0,
-        "ratio": 0.755
+        "ratio": 0.763
       },
       "matthew": {
         "shorts": 4,
         "avg_views": 19.8,
-        "ratio": 0.493
+        "ratio": 0.507
+      },
+      "numbers": {
+        "shorts": 1,
+        "avg_views": 5.0,
+        "ratio": 0.689
       },
       "psalm": {
         "shorts": 2,
         "avg_views": 52.0,
-        "ratio": 0.815
+        "ratio": 0.843
       },
       "titus": {
         "shorts": 1,
         "avg_views": 60.0,
-        "ratio": 0.909
+        "ratio": 0.93
       }
     },
     "by_theme": {
       "family_household": {
-        "shorts": 25,
-        "avg_views": 82.6,
+        "shorts": 28,
+        "avg_views": 75.9,
         "ratio": 1.0
       }
     },
-    "guidance": []
+    "guidance": [
+      "Shorts: Jeremiah runs 1.3x this channel's average Short (76 views over 28 Shorts); its passages are written first."
+    ]
   },
   "guidance": [
     "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real."
