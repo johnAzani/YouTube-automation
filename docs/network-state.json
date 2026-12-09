@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:07:22Z",
+  "generated_at": "2026-12-09T08:37:33Z",
   "monitor_generated_at": "2026-12-09T05:57:29.435365+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1450,
-    "published_longform": 434,
-    "published_shorts": 1016,
-    "public_total": 1448,
-    "queued_longform": 126,
-    "queued_shorts": 81,
+    "published_total": 1452,
+    "published_longform": 435,
+    "published_shorts": 1017,
+    "public_total": 1450,
+    "queued_longform": 125,
+    "queued_shorts": 80,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -552,33 +552,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 131,
-        "published_longform": 36,
-        "published_shorts": 95,
-        "thumbnail_pending": 131,
-        "public_total": 131,
-        "queued_longform": 11,
+        "published_total": 133,
+        "published_longform": 37,
+        "published_shorts": 96,
+        "thumbnail_pending": 133,
+        "public_total": 133,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-GARDENJEREMIAH33V10",
-        "title": "Pray This Jeremiah 33:10-11 Prayer of Thanksgiving | Feeling The Absence #Shorts",
-        "format": "short",
-        "youtube_video_id": "nQd_5AgpG6A",
-        "watch_url": "https://www.youtube.com/shorts/nQd_5AgpG6A",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T04:22:11Z"
-      },
-      "next_queued_longform": {
         "id": "0736",
         "title": "Thanksgiving Worship for His Delight in You: Psalm 149:1-4",
-        "words": 1468,
+        "format": "longform",
+        "youtube_video_id": "y4P0Y4U0HtA",
+        "watch_url": "https://youtu.be/y4P0Y4U0HtA",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T08:36:13Z"
+      },
+      "next_queued_longform": {
+        "id": "0737",
+        "title": "When You Talk of His Wondrous Works: 1 Chronicles 16:8-10",
+        "words": 1689,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenisaiah42v10",
-        "scripture": "Isaiah 42:10",
+        "short": "short-gardenisaiah52v9",
+        "scripture": "Isaiah 52:9",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0736",
+      "slug": "thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4",
+      "file": "0736-thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4.md",
+      "title": "Thanksgiving Worship for His Delight in You: Psalm 149:1-4",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T08:36:13Z",
+      "youtube_video_id": "y4P0Y4U0HtA",
+      "watch_url": "https://youtu.be/y4P0Y4U0HtA",
+      "youtu_be_url": "https://youtu.be/y4P0Y4U0HtA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/y4P0Y4U0HtA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/y4P0Y4U0HtA/hqdefault.jpg",
+      "thumb_text": "HIS PLEASURE IN US",
+      "thumbnail_pending": true,
+      "duration_label": "9m 31s",
+      "words": 1468
+    },
+    {
       "id": "SHORT-GUIDEDPROVERBS15V21",
       "slug": "short-guidedproverbs15v21-guidance-prayer",
       "file": "short-guidedproverbs15v21-guidance-prayer.md",
@@ -718,6 +742,30 @@
       "thumbnail_pending": false,
       "duration_label": "53s",
       "words": 636
+    },
+    {
+      "id": "SHORT-GARDENISAIAH42V10",
+      "slug": "short-gardenisaiah42v10-thanksgiving-prayer",
+      "file": "short-gardenisaiah42v10-thanksgiving-prayer.md",
+      "title": "Pray This Isaiah 42:10 Prayer of Thanksgiving | The Heavy Silence #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T07:56:46Z",
+      "youtube_video_id": "v8gMP9Kd1x4",
+      "watch_url": "https://www.youtube.com/shorts/v8gMP9Kd1x4",
+      "youtu_be_url": "https://youtu.be/v8gMP9Kd1x4",
+      "shorts_url": "https://www.youtube.com/shorts/v8gMP9Kd1x4",
+      "studio_url": "https://studio.youtube.com/video/v8gMP9Kd1x4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/v8gMP9Kd1x4/hqdefault.jpg",
+      "thumb_text": "THE PRAISE GARDEN \u00b7 ISAIAH 42:10",
+      "thumbnail_pending": true,
+      "duration_label": "41s",
+      "words": 642
     },
     {
       "id": "SHORT-SHIELDACTS18V9",
@@ -35982,19 +36030,6 @@
         "words": 1284
       },
       {
-        "id": "0736",
-        "slug": "thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4",
-        "file": "0736-thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4.md",
-        "title": "Thanksgiving Worship for His Delight in You: Psalm 149:1-4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1468
-      },
-      {
         "id": "0737",
         "slug": "thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10",
         "file": "0737-thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10.md",
@@ -37201,17 +37236,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenisaiah42v10",
-        "file": "0000-short-gardenisaiah42v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 42:10",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenisaiah52v9",

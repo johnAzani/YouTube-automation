@@ -2,7 +2,7 @@
 id: '0736'
 title: 'Thanksgiving Worship for His Delight in You: Psalm 149:1-4'
 slug: thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-09"
+published_at: "2026-12-09T08:36:13Z"
+youtube_video_id: "y4P0Y4U0HtA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:106f12a6c2419e1df7362e060e47022b4af1678ebdcef64d4673851df747642e", "sha256:5533fbaccee4e0f3075aa1561987e6514acdc6df0d92555fd2e1dd22be726b97", "sha256:6eb23c3c5584400cefc59bcd3a618f4413963807bd07b7e4e43e57c0e42cc2c0", "sha256:9b5f7085cc8b7ef9df6260775a7db868bbab705092c6b0e6b08739123ef93386", "sha256:f3e2075a27669d7f3732cc4ab232274752a0cdbb65eab1af67ba1d1d73b31dd4", "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8", "url:2564d3dafaaebeaab3c22048177aa47fdc3774ca349b512b247a9209ade7be76", "url:5a44e0fbad81a50136487bd90013ae88952bd8ea127699b1d106e1ad1a9d1d1c", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:d2d0b0a35e41591e2d64b1e991208d577a680f1676f361ed501d62d9ce1f93b1", "url:ef63a873a986b904e021bf67055100fea4d3269b4ed3e9521c9e8732712055c5"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 570.51
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
