@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:13:48Z",
+  "generated_at": "2026-12-09T04:14:14Z",
   "monitor_generated_at": "2026-12-09T00:50:04.798725+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1436,
+    "published_total": 1437,
     "published_longform": 434,
-    "published_shorts": 1002,
-    "public_total": 1434,
+    "published_shorts": 1003,
+    "public_total": 1435,
     "queued_longform": 125,
-    "queued_shorts": 70,
+    "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
+        "published_total": 136,
         "published_longform": 42,
-        "published_shorts": 93,
+        "published_shorts": 94,
         "thumbnail_pending": 0,
-        "public_total": 135,
+        "public_total": 136,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONHAGGAI2V19",
-        "title": "Pray This Haggai 2:19 Prayer for Open Doors & Provision | Waiting For Provision #Shorts",
+        "id": "SHORT-PROVISIONMARK10V29",
+        "title": "Pray This Mark 10:29-30 Prayer for Open Doors & Provision | That Sacrifice You Made #Shorts",
         "format": "short",
-        "youtube_video_id": "iBkJg75P4ME",
-        "watch_url": "https://www.youtube.com/shorts/iBkJg75P4ME",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T22:10:27Z"
+        "youtube_video_id": "KeSRmtVvleE",
+        "watch_url": "https://www.youtube.com/shorts/KeSRmtVvleE",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T04:13:00Z"
       },
       "next_queued_longform": {
         "id": "0542",
@@ -456,8 +456,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionmark10v29",
-        "scripture": "Mark 10:29-30",
+        "short": "short-provisionnehemiah9v20",
+        "scripture": "Nehemiah 9:20-21",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONMARK10V29",
+      "slug": "short-provisionmark10v29-stewardship-prayer",
+      "file": "short-provisionmark10v29-stewardship-prayer.md",
+      "title": "Pray This Mark 10:29-30 Prayer for Open Doors & Provision | That Sacrifice You Made #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T04:13:00Z",
+      "youtube_video_id": "KeSRmtVvleE",
+      "watch_url": "https://www.youtube.com/shorts/KeSRmtVvleE",
+      "youtu_be_url": "https://youtu.be/KeSRmtVvleE",
+      "shorts_url": "https://www.youtube.com/shorts/KeSRmtVvleE",
+      "studio_url": "https://studio.youtube.com/video/KeSRmtVvleE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/KeSRmtVvleE/hqdefault.jpg",
+      "thumb_text": "GOD'S PROVISION \u00b7 IN YOUR",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 641
+    },
     {
       "id": "SHORT-MORNINGHOSEA6V4",
       "slug": "short-morninghosea6v4-sunrise-prayer",
@@ -37242,17 +37266,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionmark10v29",
-        "file": "0000-short-provisionmark10v29.yml",
-        "companion_longform_id": "",
-        "scripture": "Mark 10:29-30",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionnehemiah9v20",
