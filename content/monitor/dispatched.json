@@ -531,6 +531,12 @@
     "code_id": "716b3dba855d2168",
     "result": "dispatched"
   },
+  "comments.yml@2026-12-09T15:14:00+00:00": {
+    "at": "2026-12-09T17:16:22.670616+00:00",
+    "attempts": 1,
+    "code_id": "716b3dba855d2168",
+    "result": "dispatched"
+  },
   "community.yml@2026-11-04T19:14:00+00:00": {
     "at": "2026-11-04T21:22:34.480686+00:00",
     "attempts": 3,
@@ -2898,7 +2904,7 @@
     "result": "dispatched secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10"
   },
   "produce.yml@2026-12-09T14:14:00+00:00": {
-    "at": "2026-12-09T14:56:41.965646+00:00",
+    "at": "2026-12-09T17:16:22.670616+00:00",
     "attempted_channels": [
       "secret-place",
       "prayer2",
@@ -2909,11 +2915,19 @@
       "prayer7",
       "prayer8",
       "prayer9",
+      "prayer10",
+      "secret-place",
+      "prayer2",
+      "prayer4",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
       "prayer10"
     ],
-    "attempts": 1,
+    "attempts": 2,
     "code_id": "b1d9bbbe0f9e0cb8",
-    "result": "dispatched secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10"
+    "result": "dispatched secret-place, prayer2, prayer4, prayer6, prayer7, prayer8, prayer9, prayer10"
   },
   "reporting-jobs.yml@2026-11-15T05:47:00+00:00": {
     "at": "2026-11-15T09:26:59.051436+00:00",
