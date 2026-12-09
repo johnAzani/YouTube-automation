@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:10:37Z",
+  "generated_at": "2026-12-09T12:11:03Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1456,
+    "published_total": 1457,
     "published_longform": 436,
-    "published_shorts": 1020,
-    "public_total": 1454,
+    "published_shorts": 1021,
+    "public_total": 1455,
     "queued_longform": 124,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 167,
+        "published_total": 168,
         "published_longform": 48,
-        "published_shorts": 119,
+        "published_shorts": 120,
         "thumbnail_pending": 1,
-        "public_total": 166,
+        "public_total": 167,
         "queued_longform": 19,
         "queued_other": 5,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-PSALM31V19",
-        "title": "Say This Psalm 31:19 Prayer Before You Sleep | Tomorrow's Troubles In The Dark #Shorts",
+        "id": "SHORT-PSALM73V28",
+        "title": "Say This Psalm 73:28 Prayer Before You Sleep | The Dark Room Holds Them #Shorts",
         "format": "short",
-        "youtube_video_id": "9arSZ4csiMU",
-        "watch_url": "https://www.youtube.com/shorts/9arSZ4csiMU",
+        "youtube_video_id": "dBUjZLqakt0",
+        "watch_url": "https://www.youtube.com/shorts/dBUjZLqakt0",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T07:47:16Z"
+        "published_at": "2026-12-09T12:09:10Z"
       },
       "next_queued_longform": {
         "id": "0133",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PSALM73V28",
+      "slug": "short-psalm73v28-pre-sleep-prayer",
+      "file": "short-psalm73v28-pre-sleep-prayer.md",
+      "title": "Say This Psalm 73:28 Prayer Before You Sleep | The Dark Room Holds Them #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:09:10Z",
+      "youtube_video_id": "dBUjZLqakt0",
+      "watch_url": "https://www.youtube.com/shorts/dBUjZLqakt0",
+      "youtu_be_url": "https://youtu.be/dBUjZLqakt0",
+      "shorts_url": "https://www.youtube.com/shorts/dBUjZLqakt0",
+      "studio_url": "https://studio.youtube.com/video/dBUjZLqakt0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dBUjZLqakt0/hqdefault.jpg",
+      "thumb_text": "THE DARK ROOM \u00b7 HOLDS YOUR",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 619
+    },
     {
       "id": "SHORT-FAMILYMATTHEW19V29",
       "slug": "short-familymatthew19v29-household-prayer",
@@ -37836,17 +37860,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-psalm73v28",
-        "file": "0000-short-psalm73v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 73:28",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-psalm9v9",
