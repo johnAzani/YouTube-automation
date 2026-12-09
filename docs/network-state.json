@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:15:34Z",
+  "generated_at": "2026-12-09T21:16:55Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1481,
+    "published_total": 1482,
     "published_longform": 441,
-    "published_shorts": 1040,
-    "public_total": 1479,
+    "published_shorts": 1041,
+    "public_total": 1480,
     "queued_longform": 124,
-    "queued_shorts": 65,
+    "queued_shorts": 64,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 132,
+        "published_total": 133,
         "published_longform": 40,
-        "published_shorts": 92,
+        "published_shorts": 93,
         "thumbnail_pending": 0,
-        "public_total": 132,
+        "public_total": 133,
         "queued_longform": 11,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPROVERBS16V17",
-        "title": "Pray This Proverbs 16:17 Prayer for Divine Protection | Daily Covenant Prayer #Shorts",
+        "id": "SHORT-SHIELDPROVERBS21V31",
+        "title": "Pray This Proverbs 21:31 Prayer for Divine Protection | When Preparation Is Not Enough #Shorts",
         "format": "short",
-        "youtube_video_id": "sqL3ERMCyJA",
-        "watch_url": "https://www.youtube.com/shorts/sqL3ERMCyJA",
+        "youtube_video_id": "PN_xwC9-IAw",
+        "watch_url": "https://www.youtube.com/shorts/PN_xwC9-IAw",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T17:42:26Z"
+        "published_at": "2026-12-09T21:15:35Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPROVERBS21V31",
+      "slug": "short-shieldproverbs21v31-protection-prayer",
+      "file": "short-shieldproverbs21v31-protection-prayer.md",
+      "title": "Pray This Proverbs 21:31 Prayer for Divine Protection | When Preparation Is Not Enough #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:15:35Z",
+      "youtube_video_id": "PN_xwC9-IAw",
+      "watch_url": "https://www.youtube.com/shorts/PN_xwC9-IAw",
+      "youtu_be_url": "https://youtu.be/PN_xwC9-IAw",
+      "shorts_url": "https://www.youtube.com/shorts/PN_xwC9-IAw",
+      "studio_url": "https://studio.youtube.com/video/PN_xwC9-IAw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PN_xwC9-IAw/hqdefault.jpg",
+      "thumb_text": "PROVERBS 21:31 \u00b7 THE HORSE IS PREPARED",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 632
+    },
     {
       "id": "SHORT-PROVISIONNEHEMIAH9V20",
       "slug": "short-provisionnehemiah9v20-stewardship-prayer",
@@ -38332,17 +38356,6 @@
         "file": "0000-short-shieldluke1v30.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:30-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldproverbs21v31",
-        "file": "0000-short-shieldproverbs21v31.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 21:31",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
