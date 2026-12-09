@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:37:33Z",
+  "generated_at": "2026-12-09T08:47:11Z",
   "monitor_generated_at": "2026-12-09T05:57:29.435365+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1452,
-    "published_longform": 435,
-    "published_shorts": 1017,
-    "public_total": 1450,
-    "queued_longform": 125,
-    "queued_shorts": 80,
+    "published_total": 1454,
+    "published_longform": 436,
+    "published_shorts": 1018,
+    "public_total": 1452,
+    "queued_longform": 124,
+    "queued_shorts": 79,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 177,
-        "published_longform": 53,
-        "published_shorts": 124,
+        "published_total": 179,
+        "published_longform": 54,
+        "published_shorts": 125,
         "thumbnail_pending": 0,
-        "public_total": 176,
-        "queued_longform": 26,
+        "public_total": 178,
+        "queued_longform": 25,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MORNINGHOSEA6V4",
-        "title": "Say This Hosea 6:4 Prayer for Fresh Start at Sunrise | When Good Intentions Slip Away #Shorts",
-        "format": "short",
-        "youtube_video_id": "IKjFZLoVMQE",
-        "watch_url": "https://www.youtube.com/shorts/IKjFZLoVMQE",
+        "id": "0915",
+        "title": "Redeeming the Time Today: Ephesians 5:14-16 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "6d_64BMG08Y",
+        "watch_url": "https://youtu.be/6d_64BMG08Y",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T04:12:16Z"
+        "published_at": "2026-12-09T08:45:40Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0915",
+      "slug": "redeeming-the-time-today-ephesians-5-14-16",
+      "file": "0915-redeeming-the-time-today-ephesians-5-14-16.md",
+      "title": "Redeeming the Time Today: Ephesians 5:14-16 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T08:45:40Z",
+      "youtube_video_id": "6d_64BMG08Y",
+      "watch_url": "https://youtu.be/6d_64BMG08Y",
+      "youtu_be_url": "https://youtu.be/6d_64BMG08Y",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6d_64BMG08Y/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6d_64BMG08Y/hqdefault.jpg",
+      "thumb_text": "REDEEM THE TIME",
+      "thumbnail_pending": false,
+      "duration_label": "10m 11s",
+      "words": 1598
+    },
+    {
       "id": "0736",
       "slug": "thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4",
       "file": "0736-thanksgiving-worship-for-his-delight-in-you-psalm-149-1-4.md",
@@ -862,6 +886,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 628
+    },
+    {
+      "id": "SHORT-MORNINGPSALM40V11",
+      "slug": "short-morningpsalm40v11-sunrise-prayer",
+      "file": "short-morningpsalm40v11-sunrise-prayer.md",
+      "title": "Say This Psalm 40:11 Prayer for Fresh Start at Sunrise | Truth And Lovingkindness #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T07:47:09Z",
+      "youtube_video_id": "T5ZrjU-M01k",
+      "watch_url": "https://www.youtube.com/shorts/T5ZrjU-M01k",
+      "youtu_be_url": "https://youtu.be/T5ZrjU-M01k",
+      "shorts_url": "https://www.youtube.com/shorts/T5ZrjU-M01k",
+      "studio_url": "https://studio.youtube.com/video/T5ZrjU-M01k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/T5ZrjU-M01k/hqdefault.jpg",
+      "thumb_text": "PRESERVE MY HEART \u00b7 MORNING PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 662
     },
     {
       "id": "SHORT-MIDNIGHTGENESIS26V24",
@@ -36394,19 +36442,6 @@
         "words": 1369
       },
       {
-        "id": "0915",
-        "slug": "redeeming-the-time-today-ephesians-5-14-16",
-        "file": "0915-redeeming-the-time-today-ephesians-5-14-16.md",
-        "title": "Redeeming the Time Today: Ephesians 5:14-16 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1598
-      },
-      {
         "id": "0916",
         "slug": "waking-up-to-a-new-purpose-romans-13-11-12",
         "file": "0916-waking-up-to-a-new-purpose-romans-13-11-12.md",
@@ -37638,17 +37673,6 @@
         "file": "0000-short-morningjohn8v12.yml",
         "companion_longform_id": "",
         "scripture": "John 8:12",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningpsalm40v11",
-        "file": "0000-short-morningpsalm40v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 40:11",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",

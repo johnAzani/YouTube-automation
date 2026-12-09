@@ -2,7 +2,7 @@
 id: 0915
 title: 'Redeeming the Time Today: Ephesians 5:14-16 | The Morning Altar'
 slug: redeeming-the-time-today-ephesians-5-14-16
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-09"
+published_at: "2026-12-09T08:45:40Z"
+youtube_video_id: "6d_64BMG08Y"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:442f627fda8fbe30dfb49712533fe2f2a5c34d63fcbcb627215ac5aa40a479bc", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:9be56f769ee7fefb85117dc26f932b1d7782ea1b64dc9b969db1f821f7449053", "sha256:fbe2de1452469b30b0ae995efbc2661ec066c8c80e08d8624d77e3468e21cb75", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:9cb24dd27d4a4530a8d20e0fc29b346ed620eaf583392e9356cd9f9a78ffad58", "url:b1717896992595e04ee4379020f53298d02ff879d77dd54e2e8fc632c1d2eb6d", "url:ba08f7b44f5d44ba2b925469086c27decf1209c15ce5bb92d19b845e6eb137bd", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 611.48
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_03e477be619b0a77.mp4"
+thumbnail_backdrop_id: "url:9cb24dd27d4a4530a8d20e0fc29b346ed620eaf583392e9356cd9f9a78ffad58"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer
