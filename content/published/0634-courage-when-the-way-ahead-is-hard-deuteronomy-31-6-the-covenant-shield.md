@@ -1,6 +1,6 @@
 ---
 id: '0634'
-title: 'Courage When the Way Ahead Is Hard: Deuteronomy 31:6'
+title: "Facing an Uncertain Road Ahead: Deuteronomy 31:6 | The Covenant Shield"
 slug: courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield
 status: published
 channel: prayer8
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-12-01"
 published_at: "2026-12-01T19:55:27Z"
 youtube_video_id: "5vbwn0WyWmc"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 444.95
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+title_before: "Courage When the Way Ahead Is Hard: Deuteronomy 31:6"
+retitled_at: "2026-12-09"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
