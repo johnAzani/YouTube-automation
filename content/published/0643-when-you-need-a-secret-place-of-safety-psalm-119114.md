@@ -2,7 +2,7 @@
 id: '0643'
 title: "Hiding in God For Safety: Psalm 119:114 | The Covenant Shield"
 slug: when-you-need-a-secret-place-of-safety-psalm-119114
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "When You Need a Secret Place of Safety: Psalm 119:114"
 queue_title_fixed_at: "2026-12-01"
+published_on: "2026-12-09"
+published_at: "2026-12-09T00:36:19Z"
+youtube_video_id: "__UC3rugMaE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0a9a81d7d0fea4ef70d20381e978f7b40bf29e1f5fbe55296ad6c802a00635ab", "sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:3cdf27b4e2a34c35e0ea790b6c0d572a57e13189677c7090ea6f585476c56e49", "sha256:b82e75338d50755e4d241bf85d01ea58af6d75ef050be390408663d72c7f2eae", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "url:0622143f0d6f264680e68bac390485fa76fdeab67b86adf31f16b64cb238976b", "url:211c04ffd4ce4e444f16122674f8e1ecba71bf016a128c8bc5c504259cb7b2ad", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:6f410473ee818f7e0d99c9b97d949590e827224aa8c4a8b87b73f5aa02bfa6ad", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 583.18
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_b64e896aa87b0808.mp4"
+thumbnail_backdrop_id: "url:0622143f0d6f264680e68bac390485fa76fdeab67b86adf31f16b64cb238976b"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD

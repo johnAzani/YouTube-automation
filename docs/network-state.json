@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:32:21Z",
+  "generated_at": "2026-12-09T00:37:33Z",
   "monitor_generated_at": "2026-12-08T23:25:14.712053+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1434,
-    "published_longform": 433,
+    "published_total": 1435,
+    "published_longform": 434,
     "published_shorts": 1001,
-    "public_total": 1432,
-    "queued_longform": 126,
+    "public_total": 1433,
+    "queued_longform": 125,
     "queued_shorts": 71,
     "automations_ok": 12,
     "automations_total": 15,
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 128,
-        "published_longform": 39,
+        "published_total": 129,
+        "published_longform": 40,
         "published_shorts": 89,
         "thumbnail_pending": 0,
-        "public_total": 128,
-        "queued_longform": 12,
+        "public_total": 129,
+        "queued_longform": 11,
         "queued_other": 6,
         "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPROVERBS22V5",
-        "title": "Pray This Proverbs 22:5 Prayer for Divine Protection | Protection Today #Shorts",
-        "format": "short",
-        "youtube_video_id": "NLtKW5xD-dw",
-        "watch_url": "https://www.youtube.com/shorts/NLtKW5xD-dw",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T22:12:19Z"
+        "id": "0643",
+        "title": "Hiding in God For Safety: Psalm 119:114 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "__UC3rugMaE",
+        "watch_url": "https://youtu.be/__UC3rugMaE",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T00:36:19Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0643",
+      "slug": "when-you-need-a-secret-place-of-safety-psalm-119114",
+      "file": "0643-when-you-need-a-secret-place-of-safety-psalm-119114.md",
+      "title": "Hiding in God For Safety: Psalm 119:114 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T00:36:19Z",
+      "youtube_video_id": "__UC3rugMaE",
+      "watch_url": "https://youtu.be/__UC3rugMaE",
+      "youtu_be_url": "https://youtu.be/__UC3rugMaE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/__UC3rugMaE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/__UC3rugMaE/hqdefault.jpg",
+      "thumb_text": "HIDDEN AND SHIELDED",
+      "thumbnail_pending": false,
+      "duration_label": "9m 43s",
+      "words": 1458
+    },
     {
       "id": "0246",
       "slug": "a-song-in-the-night-hour-psalm-42-8",
@@ -35471,19 +35495,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1090
-      },
-      {
-        "id": "0643",
-        "slug": "when-you-need-a-secret-place-of-safety-psalm-119114",
-        "file": "0643-when-you-need-a-secret-place-of-safety-psalm-119114.md",
-        "title": "Hiding in God For Safety: Psalm 119:114 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1458
       },
       {
         "id": "0644",
