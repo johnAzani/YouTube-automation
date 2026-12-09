@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:50:41Z",
+  "generated_at": "2026-12-09T12:10:15Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1454,
+    "published_total": 1455,
     "published_longform": 436,
-    "published_shorts": 1018,
-    "public_total": 1452,
+    "published_shorts": 1019,
+    "public_total": 1453,
     "queued_longform": 124,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 152,
+        "published_total": 153,
         "published_longform": 49,
-        "published_shorts": 103,
+        "published_shorts": 104,
         "thumbnail_pending": 0,
-        "public_total": 152,
+        "public_total": 153,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM22V19",
-        "title": "Say This Psalm 22:19 Prayer for Strength at Noon | Noontime Refuge #Shorts",
+        "id": "SHORT-MIDDAYPSALM68V9",
+        "title": "Say This Psalm 68:9 Prayer for Strength at Noon | This Noon Hour #Shorts",
         "format": "short",
-        "youtube_video_id": "8YEtE5m5rxg",
-        "watch_url": "https://www.youtube.com/shorts/8YEtE5m5rxg",
+        "youtube_video_id": "eD1vMBeH3MI",
+        "watch_url": "https://www.youtube.com/shorts/eD1vMBeH3MI",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T07:45:34Z"
+        "published_at": "2026-12-09T12:08:32Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPSALM68V9",
+      "slug": "short-middaypsalm68v9-midday-prayer",
+      "file": "short-middaypsalm68v9-midday-prayer.md",
+      "title": "Say This Psalm 68:9 Prayer for Strength at Noon | This Noon Hour #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:08:32Z",
+      "youtube_video_id": "eD1vMBeH3MI",
+      "watch_url": "https://www.youtube.com/shorts/eD1vMBeH3MI",
+      "youtu_be_url": "https://youtu.be/eD1vMBeH3MI",
+      "shorts_url": "https://www.youtube.com/shorts/eD1vMBeH3MI",
+      "studio_url": "https://studio.youtube.com/video/eD1vMBeH3MI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/eD1vMBeH3MI/hqdefault.jpg",
+      "thumb_text": "WHEN WORK FEELS DRY \u00b7 GOD SENDS RAIN",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 645
+    },
     {
       "id": "0915",
       "slug": "redeeming-the-time-today-ephesians-5-14-16",
@@ -37497,17 +37521,6 @@
         "file": "0000-short-middayjames5v7.yml",
         "companion_longform_id": "",
         "scripture": "James 5:7-8",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middaypsalm68v9",
-        "file": "0000-short-middaypsalm68v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 68:9",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
