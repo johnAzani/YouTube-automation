@@ -2,7 +2,7 @@
 id: 0962
 title: 'Strength for Weak Hands and Fearful Hearts: Isaiah 35:3-4'
 slug: strength-for-weak-hands-and-fearful-hearts
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-09"
+published_at: "2026-12-09T16:08:48Z"
+youtube_video_id: "bkRtbOaDbg8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:371cdc91cbacc253d6a1f83f8d89ac8427e20f5bc8ab63bf8868d75f017a4af3", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:b6ffc71b43947969ddc020f4cd4f29ad0906c07cfcfb5ab8b6e9dcf0ac4015ba", "sha256:bd448b0ccc49f5a18d3e92ab064eddacdbd1ef001a2a143456faeb26a2ea31f1", "sha256:d3188f0ee690d3492953d5a1245034dfe9af33cde3a929ae77f10c82228b0f9d", "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:b180dcc8b4dff0026cfa8d0713b4ba555b83bb15e282b9eb49d701c170b0933a", "url:de2b16304ea92acde86fd98872edeaa14340b02b81f73091e14f403019f72b68"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 623.87
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_125d47a6497ccc87.mp4"
+thumbnail_backdrop_id: "url:b180dcc8b4dff0026cfa8d0713b4ba555b83bb15e282b9eb49d701c170b0933a"
 ---
 
 ## Scene 1 — The Noonday Pause and the Weight of the Day

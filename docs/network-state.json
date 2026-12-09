@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:01:50Z",
+  "generated_at": "2026-12-09T16:10:16Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1467,
-    "published_longform": 439,
+    "published_total": 1468,
+    "published_longform": 440,
     "published_shorts": 1028,
-    "public_total": 1465,
-    "queued_longform": 124,
+    "public_total": 1466,
+    "queued_longform": 123,
     "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
-        "published_longform": 49,
+        "published_total": 154,
+        "published_longform": 50,
         "published_shorts": 104,
         "thumbnail_pending": 0,
-        "public_total": 153,
-        "queued_longform": 8,
+        "public_total": 154,
+        "queued_longform": 7,
         "queued_other": 0,
         "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM68V9",
-        "title": "Say This Psalm 68:9 Prayer for Strength at Noon | This Noon Hour #Shorts",
-        "format": "short",
-        "youtube_video_id": "eD1vMBeH3MI",
-        "watch_url": "https://www.youtube.com/shorts/eD1vMBeH3MI",
+        "id": "0962",
+        "title": "Strength for Weak Hands and Fearful Hearts: Isaiah 35:3-4",
+        "format": "longform",
+        "youtube_video_id": "bkRtbOaDbg8",
+        "watch_url": "https://youtu.be/bkRtbOaDbg8",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T12:08:32Z"
+        "published_at": "2026-12-09T16:08:48Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0962",
+      "slug": "strength-for-weak-hands-and-fearful-hearts",
+      "file": "0962-strength-for-weak-hands-and-fearful-hearts.md",
+      "title": "Strength for Weak Hands and Fearful Hearts: Isaiah 35:3-4",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T16:08:48Z",
+      "youtube_video_id": "bkRtbOaDbg8",
+      "watch_url": "https://youtu.be/bkRtbOaDbg8",
+      "youtu_be_url": "https://youtu.be/bkRtbOaDbg8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/bkRtbOaDbg8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bkRtbOaDbg8/hqdefault.jpg",
+      "thumb_text": "BE STRONG, FEAR NOT",
+      "thumbnail_pending": false,
+      "duration_label": "10m 24s",
+      "words": 1567
+    },
     {
       "id": "0342",
       "slug": "a-blessing-over-your-children-and-home-genesis-48-15-16",
@@ -36752,19 +36776,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0962",
-        "slug": "strength-for-weak-hands-and-fearful-hearts",
-        "file": "0962-strength-for-weak-hands-and-fearful-hearts.md",
-        "title": "Strength for Weak Hands and Fearful Hearts: Isaiah 35:3-4",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1567
       },
       {
         "id": "0963",
