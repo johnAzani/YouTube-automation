@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:26:18Z",
+  "generated_at": "2026-12-09T17:27:21Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1471,
+    "published_total": 1472,
     "published_longform": 440,
-    "published_shorts": 1031,
-    "public_total": 1469,
+    "published_shorts": 1032,
+    "public_total": 1470,
     "queued_longform": 125,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 168,
+        "published_total": 169,
         "published_longform": 48,
-        "published_shorts": 120,
+        "published_shorts": 121,
         "thumbnail_pending": 1,
-        "public_total": 167,
+        "public_total": 168,
         "queued_longform": 19,
         "queued_other": 5,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-PSALM73V28",
-        "title": "Say This Psalm 73:28 Prayer Before You Sleep | The Dark Room Holds Them #Shorts",
+        "id": "SHORT-PSALM9V9",
+        "title": "Say This Psalm 9:9 Prayer Before You Sleep | When Minds Will Not Rest #Shorts",
         "format": "short",
-        "youtube_video_id": "dBUjZLqakt0",
-        "watch_url": "https://www.youtube.com/shorts/dBUjZLqakt0",
+        "youtube_video_id": "cU_hJZUjEYc",
+        "watch_url": "https://www.youtube.com/shorts/cU_hJZUjEYc",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T12:09:10Z"
+        "published_at": "2026-12-09T17:25:44Z"
       },
       "next_queued_longform": {
         "id": "0133",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PSALM9V9",
+      "slug": "short-psalm9v9-pre-sleep-prayer",
+      "file": "short-psalm9v9-pre-sleep-prayer.md",
+      "title": "Say This Psalm 9:9 Prayer Before You Sleep | When Minds Will Not Rest #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T17:25:44Z",
+      "youtube_video_id": "cU_hJZUjEYc",
+      "watch_url": "https://www.youtube.com/shorts/cU_hJZUjEYc",
+      "youtu_be_url": "https://youtu.be/cU_hJZUjEYc",
+      "shorts_url": "https://www.youtube.com/shorts/cU_hJZUjEYc",
+      "studio_url": "https://studio.youtube.com/video/cU_hJZUjEYc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cU_hJZUjEYc/hqdefault.jpg",
+      "thumb_text": "BEDTIME PRAYER \u00b7 PSALM 9:9",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 621
+    },
     {
       "id": "SHORT-PROVISIONDEUTERONOMY11V14",
       "slug": "short-provisiondeuteronomy11v14-stewardship-prayer",
@@ -38176,17 +38200,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-psalm9v9",
-        "file": "0000-short-psalm9v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 9:9",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-shieldluke1v30",
