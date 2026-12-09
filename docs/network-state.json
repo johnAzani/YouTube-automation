@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:10:15Z",
+  "generated_at": "2026-12-09T12:10:37Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1455,
+    "published_total": 1456,
     "published_longform": 436,
-    "published_shorts": 1019,
-    "public_total": 1453,
+    "published_shorts": 1020,
+    "public_total": 1454,
     "queued_longform": 124,
-    "queued_shorts": 78,
+    "queued_shorts": 77,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -295,23 +295,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 137,
+        "published_total": 138,
         "published_longform": 42,
-        "published_shorts": 95,
-        "thumbnail_pending": 137,
-        "public_total": 137,
+        "published_shorts": 96,
+        "thumbnail_pending": 138,
+        "public_total": 138,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYGENESIS47V12",
-        "title": "Pray This Genesis 47:12 Family Prayer Over Your Home | Prayer For Your Home #Shorts",
+        "id": "SHORT-FAMILYMATTHEW19V29",
+        "title": "Pray This Matthew 19:29 Family Prayer Over Your Home | Your Household #Shorts",
         "format": "short",
-        "youtube_video_id": "_4v_ciMTKmw",
-        "watch_url": "https://www.youtube.com/shorts/_4v_ciMTKmw",
+        "youtube_video_id": "r1bdXw8Qdas",
+        "watch_url": "https://www.youtube.com/shorts/r1bdXw8Qdas",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T07:48:44Z"
+        "published_at": "2026-12-09T12:09:01Z"
       },
       "next_queued_longform": {
         "id": "0342",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYMATTHEW19V29",
+      "slug": "short-familymatthew19v29-household-prayer",
+      "file": "short-familymatthew19v29-household-prayer.md",
+      "title": "Pray This Matthew 19:29 Family Prayer Over Your Home | Your Household #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:09:01Z",
+      "youtube_video_id": "r1bdXw8Qdas",
+      "watch_url": "https://www.youtube.com/shorts/r1bdXw8Qdas",
+      "youtu_be_url": "https://youtu.be/r1bdXw8Qdas",
+      "shorts_url": "https://www.youtube.com/shorts/r1bdXw8Qdas",
+      "studio_url": "https://studio.youtube.com/video/r1bdXw8Qdas/edit",
+      "thumb_url": "https://i.ytimg.com/vi/r1bdXw8Qdas/hqdefault.jpg",
+      "thumb_text": "MATTHEW 19:29 \u00b7 WHEN SACRIFICE",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 676
+    },
     {
       "id": "SHORT-MIDDAYPSALM68V9",
       "slug": "short-middaypsalm68v9-midday-prayer",
@@ -37213,17 +37237,6 @@
         "file": "0000-short-familyluke1v16.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:16-17",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familymatthew19v29",
-        "file": "0000-short-familymatthew19v29.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 19:29",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
