@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:10:16Z",
+  "generated_at": "2026-12-09T17:24:10Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1468,
+    "published_total": 1469,
     "published_longform": 440,
-    "published_shorts": 1028,
-    "public_total": 1466,
-    "queued_longform": 123,
-    "queued_shorts": 69,
+    "published_shorts": 1029,
+    "public_total": 1467,
+    "queued_longform": 125,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 150,
+        "published_total": 151,
         "published_longform": 47,
-        "published_shorts": 103,
-        "thumbnail_pending": 149,
-        "public_total": 150,
+        "published_shorts": 104,
+        "thumbnail_pending": 150,
+        "public_total": 151,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJEREMIAH32V16",
-        "title": "Pray This Jeremiah 32:16 Midnight Prayer | Stand In Prayer #Shorts",
+        "id": "SHORT-MIDNIGHT1KINGS3V20",
+        "title": "Pray This 1 Kings 3:20 Midnight Prayer | What Was Taken While You Slept #Shorts",
         "format": "short",
-        "youtube_video_id": "shIVsdI96X8",
-        "watch_url": "https://www.youtube.com/shorts/shIVsdI96X8",
+        "youtube_video_id": "jKnc9VVQqKg",
+        "watch_url": "https://www.youtube.com/shorts/jKnc9VVQqKg",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T12:10:14Z"
+        "published_at": "2026-12-09T17:22:50Z"
       },
       "next_queued_longform": {
         "id": "0247",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightisaiah59v20",
-        "scripture": "Isaiah 59:20",
+        "short": "short-midnight1samuel4v13",
+        "scripture": "1 Samuel 4:13",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -302,7 +302,7 @@
         "public_total": 139,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "0342",
@@ -320,8 +320,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyluke1v16",
-        "scripture": "Luke 1:16-17",
+        "short": "short-familyjoshua2v18",
+        "scripture": "Joshua 2:18",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -363,9 +363,9 @@
         "published_shorts": 99,
         "thumbnail_pending": 0,
         "public_total": 142,
-        "queued_longform": 9,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-HEALINGPSALM69V3",
@@ -433,7 +433,7 @@
         "public_total": 139,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 11
       },
       "latest_video": {
         "id": "0542",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionisaiah55v1",
-        "scripture": "Isaiah 55:1",
+        "short": "short-provisiondeuteronomy11v14",
+        "scripture": "Deuteronomy 11:14",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -491,7 +491,7 @@
         "public_total": 131,
         "queued_longform": 11,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 11
       },
       "latest_video": {
         "id": "SHORT-SHIELDLUKE21V18",
@@ -622,7 +622,7 @@
         "public_total": 131,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 9
       },
       "latest_video": {
         "id": "0834",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs3v4",
-        "scripture": "Proverbs 3:4",
+        "short": "short-guidedmicah5v2",
+        "scripture": "Micah 5:2",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHT1KINGS3V20",
+      "slug": "short-midnight1kings3v20-midnight-prayer",
+      "file": "short-midnight1kings3v20-midnight-prayer.md",
+      "title": "Pray This 1 Kings 3:20 Midnight Prayer | What Was Taken While You Slept #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T17:22:50Z",
+      "youtube_video_id": "jKnc9VVQqKg",
+      "watch_url": "https://www.youtube.com/shorts/jKnc9VVQqKg",
+      "youtu_be_url": "https://youtu.be/jKnc9VVQqKg",
+      "shorts_url": "https://www.youtube.com/shorts/jKnc9VVQqKg",
+      "studio_url": "https://studio.youtube.com/video/jKnc9VVQqKg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jKnc9VVQqKg/hqdefault.jpg",
+      "thumb_text": "WHAT WAS TAKEN \u00b7 WHILE YOU SLEPT",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 639
+    },
     {
       "id": "0962",
       "slug": "strength-for-weak-hands-and-fearful-hearts",
@@ -37415,6 +37439,32 @@
         "words": 1408
       },
       {
+        "id": "1073",
+        "slug": "when-recovery-takes-years-and-strength-fails-luke-8-43-48",
+        "file": "1073-when-recovery-takes-years-and-strength-fails-luke-8-43-48.md",
+        "title": "When Recovery Takes Years and Strength Fails: Luke 8:43-48",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1234
+      },
+      {
+        "id": "1074",
+        "slug": "when-you-have-carried-long-blindness-john-9-1-7-the-healing-balm",
+        "file": "1074-when-you-have-carried-long-blindness-john-9-1-7-the-healing-balm.md",
+        "title": "When Sight Fades Into Years of Darkness: John 9:1-7 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1486
+      },
+      {
         "id": "1088",
         "slug": "trusting-the-living-god-for-daily-provision-1-timothy-6-17-19",
         "file": "1088-trusting-the-living-god-for-daily-provision-1-timothy-6-17-19.md",
@@ -37507,6 +37557,17 @@
       }
     ],
     "shorts": [
+      {
+        "short": "short-familyjoshua2v18",
+        "file": "0000-short-familyjoshua2v18.yml",
+        "companion_longform_id": "",
+        "scripture": "Joshua 2:18",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
       {
         "short": "short-familyluke1v16",
         "file": "0000-short-familyluke1v16.yml",
@@ -37673,6 +37734,17 @@
         "target_window_utc": "09:44"
       },
       {
+        "short": "short-guidedmicah5v2",
+        "file": "0000-short-guidedmicah5v2.yml",
+        "companion_longform_id": "",
+        "scripture": "Micah 5:2",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
         "short": "short-guidedproverbs3v4",
         "file": "0000-short-guidedproverbs3v4.yml",
         "companion_longform_id": "",
@@ -37827,6 +37899,17 @@
         "target_window_utc": "12:14"
       },
       {
+        "short": "short-midnight1samuel4v13",
+        "file": "0000-short-midnight1samuel4v13.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 4:13",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
         "short": "short-midnightisaiah59v20",
         "file": "0000-short-midnightisaiah59v20.yml",
         "companion_longform_id": "",
@@ -37970,6 +38053,17 @@
         "target_window_utc": "06:14"
       },
       {
+        "short": "short-provisiondeuteronomy11v14",
+        "file": "0000-short-provisiondeuteronomy11v14.yml",
+        "companion_longform_id": "",
+        "scripture": "Deuteronomy 11:14",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
         "short": "short-provisionisaiah55v1",
         "file": "0000-short-provisionisaiah55v1.yml",
         "companion_longform_id": "",
@@ -37985,6 +38079,17 @@
         "file": "0000-short-provisionnehemiah9v20.yml",
         "companion_longform_id": "",
         "scripture": "Nehemiah 9:20-21",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-provisionproverbs22v16",
+        "file": "0000-short-provisionproverbs22v16.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 22:16",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -38062,6 +38167,28 @@
         "file": "0000-short-shieldluke1v30.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:30-31",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldproverbs16v17",
+        "file": "0000-short-shieldproverbs16v17.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 16:17",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldproverbs21v31",
+        "file": "0000-short-shieldproverbs21v31.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 21:31",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -38243,6 +38370,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-healingluke8v43",
+        "file": "1073-short-healingluke8v43.yml",
+        "companion_longform_id": "1073",
+        "scripture": "Luke 8:43-48",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingjohn9v1",
+        "file": "1074-short-healingjohn9v1.yml",
+        "companion_longform_id": "1074",
+        "scripture": "John 9:1-7",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
       },
       {
         "short": "short-provisionproverbs28v19",
