@@ -2,7 +2,7 @@
 id: '0443'
 title: 'Restoration in the Midst of Trouble: Psalm 138:7 | The Healing Balm'
 slug: restoration-in-the-midst-of-trouble-psalm-138-7-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-09"
+published_at: "2026-12-09T17:53:59Z"
+youtube_video_id: "T589EOz9gqo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:14f338a5469d9114b0e39bedcf36973bd8dae611e4c0bc8b46085fd01affc39f", "sha256:3812b15fd31cccf50ba66ab9c56f2f3651011135be28dd4f0c870d0f7d562840", "sha256:3b3b58ebc1dfc0cc7250cf9579a7dc071c86b09acae031a52cf872390d1919fe", "sha256:3cdf27b4e2a34c35e0ea790b6c0d572a57e13189677c7090ea6f585476c56e49", "sha256:d4382a2dde43a6a3d052cc6e2c1285c5eab688d970cd258bce8569472b8d0128", "sha256:fee3ed038a8948130ba1c3dd58572dc41c42403512263eace8de70d6f99fae61", "url:5053f7c61755f6302ff8a4d56838af9afccf0ef469775a0a5f9aab968db78a2b", "url:58ac266a3651dff19af282f1471f031117cbb56c6023ff61a633967aeefd32d5", "url:63d17c508c0b598da76601a89a7fab55bd9b4575f1dccf7692cba579c256bb9a", "url:6f410473ee818f7e0d99c9b97d949590e827224aa8c4a8b87b73f5aa02bfa6ad", "url:92a86f90a6cc253b6c1f21af787c2e1c0837024c8274a268241562ab8d1c9af8", "url:d360589cc4dc1881a1269faf999ed2db38b5adb50210dcff3cd2aee2f5fef411"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 398.57
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_faf85cfe25c4b2a0.mp4"
+thumbnail_backdrop_id: "url:58ac266a3651dff19af282f1471f031117cbb56c6023ff61a633967aeefd32d5"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
