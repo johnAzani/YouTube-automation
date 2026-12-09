@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:35:45Z",
+  "generated_at": "2026-12-09T17:43:56Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1474,
+    "published_total": 1475,
     "published_longform": 440,
-    "published_shorts": 1034,
-    "public_total": 1472,
+    "published_shorts": 1035,
+    "public_total": 1473,
     "queued_longform": 125,
-    "queued_shorts": 73,
+    "queued_shorts": 72,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 131,
+        "published_total": 132,
         "published_longform": 40,
-        "published_shorts": 91,
+        "published_shorts": 92,
         "thumbnail_pending": 0,
-        "public_total": 131,
+        "public_total": 132,
         "queued_longform": 11,
         "queued_other": 6,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-SHIELDLUKE21V18",
-        "title": "Pray This Luke 21:18-19 Prayer for Divine Protection | Your Soul Is Safe In His Hand #Shorts",
+        "id": "SHORT-SHIELDPROVERBS16V17",
+        "title": "Pray This Proverbs 16:17 Prayer for Divine Protection | Daily Covenant Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "6x2SX2rdAU4",
-        "watch_url": "https://www.youtube.com/shorts/6x2SX2rdAU4",
+        "youtube_video_id": "sqL3ERMCyJA",
+        "watch_url": "https://www.youtube.com/shorts/sqL3ERMCyJA",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T12:20:18Z"
+        "published_at": "2026-12-09T17:42:26Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPROVERBS16V17",
+      "slug": "short-shieldproverbs16v17-protection-prayer",
+      "file": "short-shieldproverbs16v17-protection-prayer.md",
+      "title": "Pray This Proverbs 16:17 Prayer for Divine Protection | Daily Covenant Prayer #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T17:42:26Z",
+      "youtube_video_id": "sqL3ERMCyJA",
+      "watch_url": "https://www.youtube.com/shorts/sqL3ERMCyJA",
+      "youtu_be_url": "https://youtu.be/sqL3ERMCyJA",
+      "shorts_url": "https://www.youtube.com/shorts/sqL3ERMCyJA",
+      "studio_url": "https://studio.youtube.com/video/sqL3ERMCyJA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sqL3ERMCyJA/hqdefault.jpg",
+      "thumb_text": "WALK IN SAFETY \u00b7 DEPART FROM EVIL",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 631
+    },
     {
       "id": "SHORT-GUIDEDPROVERBS3V4",
       "slug": "short-guidedproverbs3v4-guidance-prayer",
@@ -38232,17 +38256,6 @@
         "file": "0000-short-shieldluke1v30.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:30-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldproverbs16v17",
-        "file": "0000-short-shieldproverbs16v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 16:17",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
