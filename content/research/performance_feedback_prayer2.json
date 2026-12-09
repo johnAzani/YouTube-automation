@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T04:17:42.605314+00:00",
+  "generated_at": "2026-12-09T14:46:46.999439+00:00",
   "as_of": "2026-12-09",
   "sufficient_data": false,
   "measured_longform_videos": 1,
-  "total_longform_videos": 14,
+  "total_longform_videos": 12,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 177,
+    "receipt_video_ids": 180,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 13,
+    "longform_below_view_threshold": 11,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -20,11 +20,19 @@
   "themes": [
     {
       "theme": "morning_mercy_renewal",
-      "videos": 8,
+      "videos": 7,
       "measured_videos": 1,
       "avg_score": 1.0,
       "avg_engagement": 0.1,
       "top_scripture": "Psalm 17"
+    },
+    {
+      "theme": "general_prayer",
+      "videos": 2,
+      "measured_videos": 0,
+      "avg_score": 0.0,
+      "avg_engagement": 0.0,
+      "top_scripture": ""
     },
     {
       "theme": "light_courage",
@@ -43,30 +51,6 @@
       "top_scripture": ""
     },
     {
-      "theme": "daily_guidance_wisdom",
-      "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "general_prayer",
-      "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "midday_strength_endurance",
-      "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
       "theme": "trust_surrender",
       "videos": 1,
       "measured_videos": 0,
@@ -77,11 +61,11 @@
   ],
   "shorts": {
     "measured_shorts": 30,
-    "total_shorts": 36,
+    "total_shorts": 38,
     "sufficient_data": true,
-    "avg_views": 54.2,
-    "median_views": 19,
-    "total_views": 1627,
+    "avg_views": 54.3,
+    "median_views": 20,
+    "total_views": 1629,
     "minimum_age_days": 2,
     "by_book": {
       "1 kings": {
@@ -92,7 +76,7 @@
       "1 samuel": {
         "shorts": 1,
         "avg_views": 6.0,
-        "ratio": 0.704
+        "ratio": 0.703
       },
       "2 chronicles": {
         "shorts": 1,
@@ -102,7 +86,7 @@
       "2 samuel": {
         "shorts": 1,
         "avg_views": 298.0,
-        "ratio": 2.498
+        "ratio": 2.496
       },
       "acts": {
         "shorts": 1,
@@ -117,7 +101,7 @@
       "exodus": {
         "shorts": 3,
         "avg_views": 150.7,
-        "ratio": 2.067
+        "ratio": 2.065
       },
       "genesis": {
         "shorts": 6,
@@ -132,17 +116,17 @@
       "job": {
         "shorts": 1,
         "avg_views": 20.0,
-        "ratio": 0.79
+        "ratio": 0.789
       },
       "jonah": {
         "shorts": 1,
         "avg_views": 40.0,
-        "ratio": 0.913
+        "ratio": 0.912
       },
       "luke": {
         "shorts": 1,
         "avg_views": 105.0,
-        "ratio": 1.312
+        "ratio": 1.311
       },
       "mark": {
         "shorts": 2,
@@ -151,8 +135,8 @@
       },
       "psalm": {
         "shorts": 9,
-        "avg_views": 33.2,
-        "ratio": 0.683
+        "avg_views": 33.4,
+        "ratio": 0.686
       }
     },
     "by_theme": {
@@ -168,13 +152,13 @@
       },
       "morning_mercy_renewal": {
         "shorts": 25,
-        "avg_views": 58.0,
+        "avg_views": 58.1,
         "ratio": 1.065
       },
       "peace_rest": {
         "shorts": 1,
         "avg_views": 20.0,
-        "ratio": 0.79
+        "ratio": 0.789
       },
       "stillness_refuge": {
         "shorts": 1,
