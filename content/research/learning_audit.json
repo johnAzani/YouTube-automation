@@ -8,47 +8,47 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-08T15:53:43.196355+00:00",
+   "stamp": "2026-12-09T08:49:32.788482+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-08T15:53:41.266306+00:00",
+   "stamp": "2026-12-09T08:49:30.893406+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 9.3,
+   "age_hours": 16.9,
    "stale": false,
-   "stamp": "2026-12-08T06:35:38.001322+00:00",
+   "stamp": "2026-12-08T15:53:43.518364+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 2.7,
+   "age_hours": 4.6,
    "stale": false,
-   "stamp": "2026-12-08T13:09:09.517260+00:00",
+   "stamp": "2026-12-09T04:16:26.493106+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-08T15:53:43.054728+00:00",
+   "stamp": "2026-12-09T08:49:32.640660+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 15.9,
+   "age_hours": 8.8,
    "stale": false,
-   "stamp": "2026-12-08",
+   "stamp": "2026-12-09",
    "why": ""
   }
  },
- "generated_at": "2026-12-08T15:53:43.518364+00:00",
+ "generated_at": "2026-12-09T08:49:33.114514+00:00",
  "loops": [
   {
    "channels_reordered": 0,
    "evidence": "Shorts are measured but no book or theme has enough of them to reorder",
    "loop": "shorts_steering",
-   "measured_shorts": 27,
+   "measured_shorts": 30,
    "owner": "pipeline/performance_feedback.py: rank_candidates",
    "state": "measuring",
    "what": "which passages and books the brain writes Shorts on next"
@@ -59,7 +59,7 @@
    "loop": "thumbnail_choice",
    "owner": "pipeline/thumbnail_campaign.py: live_concept",
    "state": "measuring",
-   "videos_assigned": 149,
+   "videos_assigned": 156,
    "what": "which of the three thumbnail concepts goes live"
   },
   {
@@ -72,7 +72,7 @@
    "what": "wording offered to the title and overlay writers"
   },
   {
-   "evidence": "ceiling 634s is below the tail's own floor, so the tail is off on every channel \u2014 the measurement changed the build",
+   "evidence": "ceiling 527s is below the tail's own floor, so the tail is off on every channel \u2014 the measurement changed the build",
    "loop": "night_tail_length",
    "owner": "pipeline/night_tail.py: configured_minutes",
    "state": "acting",
@@ -92,7 +92,7 @@
   },
   {
    "compositions": 1,
-   "evidence": "one composition across 1071 Shorts, but 434 of them (41%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
+   "evidence": "one composition across 1096 Shorts, but 434 of them (40%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
    "loop": "first_frame_composition",
    "owner": "pipeline/first_frame.py + pipeline/first_frame_repair.py",
    "state": "measuring",

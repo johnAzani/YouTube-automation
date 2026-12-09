@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T15:53:41.266306+00:00",
-  "as_of": "2026-12-08",
+  "generated_at": "2026-12-09T08:49:30.893406+00:00",
+  "as_of": "2026-12-09",
   "window": {
-    "first_day": "2026-11-10",
-    "last_day": "2026-12-05",
+    "first_day": "2026-11-11",
+    "last_day": "2026-12-06",
     "days": 26
   },
   "channels_read": [
@@ -13,42 +13,38 @@
   "channels_not_read": [],
   "network": {
     "hours_by_source": {
-      "suggested": 59.42,
-      "shorts_feed": 27.48,
-      "yt_search": 1.33,
+      "suggested": 59.58,
+      "shorts_feed": 27.45,
+      "yt_search": 1.5,
       "home_subs": 1.53,
-      "other_pages": 3.47,
+      "other_pages": 3.48,
       "playlist": 0.0,
       "notifications": 0.1,
-      "ext_url": 1.27,
+      "ext_url": 1.23,
       "direct_unknown": 2.03,
       "channel_page": 0.4,
       "sound_pages": 0.0
     },
     "share_by_source": {
-      "suggested": 0.6124,
-      "shorts_feed": 0.2832,
-      "yt_search": 0.0137,
-      "home_subs": 0.0158,
+      "suggested": 0.6123,
+      "shorts_feed": 0.2821,
+      "yt_search": 0.0154,
+      "home_subs": 0.0157,
       "other_pages": 0.0358,
       "playlist": 0.0,
       "notifications": 0.001,
-      "ext_url": 0.0131,
+      "ext_url": 0.0126,
       "direct_unknown": 0.0209,
       "channel_page": 0.0041,
       "sound_pages": 0.0
     },
-    "counted_hours": 60.75,
-    "counted_share": 0.6261,
+    "counted_hours": 61.08,
+    "counted_share": 0.6277,
     "pace": {
       "days": 26,
-      "hours_a_day": 3.73,
-      "hours_a_day_last_7": 2.0,
+      "hours_a_day": 3.74,
+      "hours_a_day_last_7": 2.2,
       "by_day": [
-        {
-          "day": "2026-11-10",
-          "hours": 1.27
-        },
         {
           "day": "2026-11-11",
           "hours": 1.8
@@ -148,49 +144,53 @@
         {
           "day": "2026-12-05",
           "hours": 4.72
+        },
+        {
+          "day": "2026-12-06",
+          "hours": 1.57
         }
       ]
     },
     "need": {
       "threshold_hours": 4000,
-      "counted_hours_365d": 82.82,
-      "remaining_hours": 3917.18,
-      "days_until_the_threshold_doubles": 54,
-      "hours_a_day_needed": 72.54,
-      "hours_a_day_now": 3.73,
-      "times_the_pace_must_rise": 19.4,
+      "counted_hours_365d": 83.08,
+      "remaining_hours": 3916.92,
+      "days_until_the_threshold_doubles": 53,
+      "hours_a_day_needed": 73.9,
+      "hours_a_day_now": 3.74,
+      "times_the_pace_must_rise": 19.8,
       "note": "counted hours are long-form and live only; Shorts-feed hours do not count. Only channels with the Analytics grant are in this figure."
     },
-    "held_percent_median": 10.8
+    "held_percent_median": 21.0
   },
   "targets": [
     {
       "channel": "secret-place",
-      "hours": 96.88,
-      "views": 7840,
+      "hours": 97.18,
+      "views": 8147,
       "days": 26,
-      "hours_a_day": 3.73,
-      "views_a_day": 301.5,
-      "long_form_view_share": 0.0623,
-      "long_form_views_a_day": 18.79,
-      "held_percent": 10.8,
-      "videos_read": 13,
+      "hours_a_day": 3.74,
+      "views_a_day": 313.3,
+      "long_form_view_share": 0.0593,
+      "long_form_views_a_day": 18.58,
+      "held_percent": 21.0,
+      "videos_read": 15,
       "share_of_network_hours": 1.0,
-      "target_minutes": 10,
+      "target_minutes": 8,
       "longer_is_watched": false
     }
   ],
   "budget": {
-    "minutes": 10,
-    "basis": "the median view of a measured video is 10.6 minutes (across 11 videos); a release is not built longer than that",
+    "minutes": 8,
+    "basis": "the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that",
     "considered": [
       {
         "band": "up to 15 minutes",
-        "videos": 3,
-        "views": 23,
-        "hours": 1.57,
-        "minutes": 9,
-        "hours_a_view": 0.0683,
+        "videos": 4,
+        "views": 37,
+        "hours": 2.0,
+        "minutes": 11,
+        "hours_a_view": 0.0541,
         "measured": true
       },
       {
@@ -204,18 +204,18 @@
       }
     ],
     "ceiling": {
-      "seconds": 600,
-      "minutes": 10.0,
+      "seconds": 480,
+      "minutes": 8.0,
       "changed": true,
-      "basis": "the median view of a measured video is 10.6 minutes (across 11 videos); a release is not built longer than that",
+      "basis": "the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that",
       "reading": {
-        "videos": 11,
-        "median_seconds": 634.0,
-        "average_seconds": 963.6,
+        "videos": 13,
+        "median_seconds": 527.0,
+        "average_seconds": 849.6,
         "shortest_seconds": 169.0,
         "longest_seconds": 2853.0
       },
-      "wasted_share": 0.9413,
+      "wasted_share": 0.9512,
       "tail_is_the_problem": true
     }
   },
@@ -223,11 +223,11 @@
     "bands": [
       {
         "band": "up to 15 minutes",
-        "videos": 3,
-        "views": 23,
-        "hours": 1.57,
-        "minutes": 9,
-        "hours_a_view": 0.0683,
+        "videos": 4,
+        "views": 37,
+        "hours": 2.0,
+        "minutes": 11,
+        "hours_a_view": 0.0541,
         "measured": true
       },
       {
@@ -243,22 +243,22 @@
     "best_band": "over 3 hours",
     "best_hours_a_view": 0.1987,
     "longest_measured_band": "over 3 hours",
-    "videos_without_a_length": 32,
+    "videos_without_a_length": 35,
     "note": "hours a view, by the video's own length. Only videos whose real length is known are compared, and a band needs two videos to count. A video whose receipt carries only the planned length is counted above, not guessed at."
   },
   "watch_ceiling": {
-    "seconds": 600,
-    "minutes": 10.0,
+    "seconds": 480,
+    "minutes": 8.0,
     "changed": true,
-    "basis": "the median view of a measured video is 10.6 minutes (across 11 videos); a release is not built longer than that",
+    "basis": "the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that",
     "reading": {
-      "videos": 11,
-      "median_seconds": 634.0,
-      "average_seconds": 963.6,
+      "videos": 13,
+      "median_seconds": 527.0,
+      "average_seconds": 849.6,
       "shortest_seconds": 169.0,
       "longest_seconds": 2853.0
     },
-    "wasted_share": 0.9413,
+    "wasted_share": 0.9512,
     "tail_is_the_problem": true
   },
   "hints": {
@@ -270,7 +270,7 @@
       "channels": [
         {
           "channel": "secret-place",
-          "hours_read": 96.88,
+          "hours_read": 97.18,
           "days_read": 26,
           "bump_share": 0.3077,
           "verdict": "hold",
@@ -278,20 +278,20 @@
             {
               "day": "2026-11-15",
               "hours": 7.13,
-              "usual": 1.8,
-              "rise": 5.33
+              "usual": 1.81,
+              "rise": 5.32
             },
             {
               "day": "2026-11-16",
               "hours": 6.4,
-              "usual": 1.81,
-              "rise": 4.59
+              "usual": 1.82,
+              "rise": 4.58
             },
             {
               "day": "2026-11-20",
               "hours": 9.8,
-              "usual": 2.44,
-              "rise": 7.36
+              "usual": 2.53,
+              "rise": 7.27
             },
             {
               "day": "2026-11-21",
@@ -335,7 +335,7 @@
         {
           "channel": "secret-place",
           "end_screen_hours": 0.0,
-          "suggested_hours": 59.42,
+          "suggested_hours": 59.58,
           "views": 0,
           "end_screen_share_of_tail": 0.0
         }
@@ -346,7 +346,7 @@
       "note": "a Related video needs advanced access and an edit in Studio; scripts/growth_ab.py reads the hours before and after one is added"
     }
   },
-  "watchers_needed_a_day": 207.2,
+  "watchers_needed_a_day": 133.6,
   "cost_lock": "$0.00 \u2014 reads committed Analytics files; no API call, no new secret.",
   "privacy": "Hours, views, minutes and shares only. No revenue, no viewer, no other channel's title."
 }
