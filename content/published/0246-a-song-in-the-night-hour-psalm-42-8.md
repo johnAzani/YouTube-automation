@@ -2,7 +2,7 @@
 id: '0246'
 title: 'A Song in the Night Hour: Psalm 42:8 | The Midnight Watch'
 slug: a-song-in-the-night-hour-psalm-42-8
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-09"
+published_at: "2026-12-09T00:31:11Z"
+youtube_video_id: "TpyPjX5YGJk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:10f7071592d9f1290a7da54ea0b218b9309ac0a66c301d911c8a66a5c2006e57", "sha256:11ccf7431fb21d1e1cdbe86dab312c0259462bc5a87c7305940ab74302b3c8c8", "sha256:648c90b9cfaac3ebe5ac7992b0e6717eeca80760cf8f847f5147394dd21cf0c1", "sha256:b83a5ce540a3851ebaf68c556e0097596401aaa9d4744063cd8018cfea5c7c57", "sha256:fd12f3d318a16a47bbb2ddb3a14d232d6af4c0bfe29b0491c263b0007740c159", "sha256:fdd0aa51758ce644ec92fa87fb6b3310fcd568ac2dff5e3a016805b1680bbb17", "url:0bf12f886caa58687ceee9b632d6e32b73256009de67b6678415127b463eab8c", "url:219d75f0a7cb4847c7423e472839c0a6add718117ec1610b264b88bb40821f36", "url:a180fafc4eedae8d1c719d6e487607c4e0d5aa1be8b5a0a85fb05ec4cdd10e1e", "url:c04db93c29cb435edf56f748d83e04a4e686ad4df724241b5d2459d370d23a69", "url:d20e062289c5b1b28227cb026b4c383d6aadc92aedb390696c97004215af7727", "url:dab64144bc46408fe1aa4da0eb25d2046e8ee4b31af5aeb6c74910f43c40caf6"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 451.48
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Silence of the Twelfth Hour

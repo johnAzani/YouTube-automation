@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:26:55Z",
+  "generated_at": "2026-12-09T00:32:21Z",
   "monitor_generated_at": "2026-12-08T23:25:14.712053+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1433,
-    "published_longform": 432,
+    "published_total": 1434,
+    "published_longform": 433,
     "published_shorts": 1001,
-    "public_total": 1431,
-    "queued_longform": 127,
+    "public_total": 1432,
+    "queued_longform": 126,
     "queued_shorts": 71,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 147,
-        "published_longform": 46,
+        "published_total": 148,
+        "published_longform": 47,
         "published_shorts": 101,
-        "thumbnail_pending": 146,
-        "public_total": 147,
-        "queued_longform": 7,
+        "thumbnail_pending": 147,
+        "public_total": 148,
+        "queued_longform": 6,
         "queued_other": 0,
         "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTEZRA10V4",
-        "title": "Pray This Ezra 10:4 Midnight Prayer | The Task Before You Will Not Wait #Shorts",
-        "format": "short",
-        "youtube_video_id": "mPT7zZm84vY",
-        "watch_url": "https://www.youtube.com/shorts/mPT7zZm84vY",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T22:03:15Z"
-      },
-      "next_queued_longform": {
         "id": "0246",
         "title": "A Song in the Night Hour: Psalm 42:8 | The Midnight Watch",
-        "words": 1139,
+        "format": "longform",
+        "youtube_video_id": "TpyPjX5YGJk",
+        "watch_url": "https://youtu.be/TpyPjX5YGJk",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T00:31:11Z"
+      },
+      "next_queued_longform": {
+        "id": "0247",
+        "title": "Finding a Song in the Dark: Psalm 77:6 | The Midnight Watch",
+        "words": 1699,
         "status": "approved"
       },
       "next_queued_short": {
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0246",
+      "slug": "a-song-in-the-night-hour-psalm-42-8",
+      "file": "0246-a-song-in-the-night-hour-psalm-42-8.md",
+      "title": "A Song in the Night Hour: Psalm 42:8 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T00:31:11Z",
+      "youtube_video_id": "TpyPjX5YGJk",
+      "watch_url": "https://youtu.be/TpyPjX5YGJk",
+      "youtu_be_url": "https://youtu.be/TpyPjX5YGJk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/TpyPjX5YGJk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TpyPjX5YGJk/hqdefault.jpg",
+      "thumb_text": "HIS SONG",
+      "thumbnail_pending": true,
+      "duration_label": "7m 31s",
+      "words": 1139
+    },
     {
       "id": "0132",
       "slug": "light-in-the-dark-when-you-are-alone-exodus-13-21",
@@ -35252,19 +35276,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0246",
-        "slug": "a-song-in-the-night-hour-psalm-42-8",
-        "file": "0246-a-song-in-the-night-hour-psalm-42-8.md",
-        "title": "A Song in the Night Hour: Psalm 42:8 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1139
       },
       {
         "id": "0247",
