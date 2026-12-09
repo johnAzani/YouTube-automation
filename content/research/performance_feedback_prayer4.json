@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T04:19:41.909847+00:00",
+  "generated_at": "2026-12-09T14:48:48.275990+00:00",
   "as_of": "2026-12-09",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 18,
+  "total_longform_videos": 16,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 148,
+    "receipt_video_ids": 150,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 18,
+    "longform_below_view_threshold": 16,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 3,
     "minimum_views": 25,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "midnight_vigil",
-      "videos": 18,
+      "videos": 16,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -27,7 +27,7 @@
   ],
   "shorts": {
     "measured_shorts": 28,
-    "total_shorts": 32,
+    "total_shorts": 34,
     "sufficient_data": true,
     "avg_views": 38.4,
     "median_views": 40,
