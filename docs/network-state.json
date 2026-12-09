@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:46:45Z",
+  "generated_at": "2026-12-09T07:47:00Z",
   "monitor_generated_at": "2026-12-09T05:57:29.435365+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1443,
+    "published_total": 1444,
     "published_longform": 434,
-    "published_shorts": 1009,
-    "public_total": 1441,
+    "published_shorts": 1010,
+    "public_total": 1442,
     "queued_longform": 126,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 151,
+        "published_total": 152,
         "published_longform": 49,
-        "published_shorts": 102,
+        "published_shorts": 103,
         "thumbnail_pending": 0,
-        "public_total": 151,
+        "public_total": 152,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM18V1",
-        "title": "Say This Psalm 18:1 Prayer for Strength at Noon | The Midday Tasks Pile High #Shorts",
+        "id": "SHORT-MIDDAYPSALM22V19",
+        "title": "Say This Psalm 22:19 Prayer for Strength at Noon | Noontime Refuge #Shorts",
         "format": "short",
-        "youtube_video_id": "fXsWR-0SgDg",
-        "watch_url": "https://www.youtube.com/shorts/fXsWR-0SgDg",
+        "youtube_video_id": "8YEtE5m5rxg",
+        "watch_url": "https://www.youtube.com/shorts/8YEtE5m5rxg",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T04:14:32Z"
+        "published_at": "2026-12-09T07:45:34Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -694,6 +694,30 @@
       "thumbnail_pending": true,
       "duration_label": "51s",
       "words": 644
+    },
+    {
+      "id": "SHORT-MIDDAYPSALM22V19",
+      "slug": "short-middaypsalm22v19-midday-prayer",
+      "file": "short-middaypsalm22v19-midday-prayer.md",
+      "title": "Say This Psalm 22:19 Prayer for Strength at Noon | Noontime Refuge #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T07:45:34Z",
+      "youtube_video_id": "8YEtE5m5rxg",
+      "watch_url": "https://www.youtube.com/shorts/8YEtE5m5rxg",
+      "youtu_be_url": "https://youtu.be/8YEtE5m5rxg",
+      "shorts_url": "https://www.youtube.com/shorts/8YEtE5m5rxg",
+      "studio_url": "https://studio.youtube.com/video/8YEtE5m5rxg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8YEtE5m5rxg/hqdefault.jpg",
+      "thumb_text": "THE MIDDAY WATCH \u00b7 PAUSE AND PRAY",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 645
     },
     {
       "id": "SHORT-GARDENJEREMIAH33V10",
@@ -37303,17 +37327,6 @@
         "file": "0000-short-middayjames5v7.yml",
         "companion_longform_id": "",
         "scripture": "James 5:7-8",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middaypsalm22v19",
-        "file": "0000-short-middaypsalm22v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 22:19",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
