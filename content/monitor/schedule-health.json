@@ -72,10 +72,10 @@
       "workflow": "channel-analytics.yml"
     },
     {
-      "late_minutes": 132,
+      "late_minutes": 128,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-09T11:59:10+00:00",
-      "slot": "2026-12-09T09:47:00+00:00",
+      "ran_at": "2026-12-09T14:55:01+00:00",
+      "slot": "2026-12-09T12:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
@@ -86,8 +86,8 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-09T12:00:11.170720+00:00",
-  "last_run_at": "2026-12-09T11:59:10+00:00",
+  "generated_at": "2026-12-09T14:56:41.965646+00:00",
+  "last_run_at": "2026-12-09T14:55:01+00:00",
   "on_time": [
     {
       "late_minutes": 94,
