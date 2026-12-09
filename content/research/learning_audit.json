@@ -8,47 +8,47 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-09T08:49:32.788482+00:00",
+   "stamp": "2026-12-09T18:23:23.279940+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-09T08:49:30.893406+00:00",
+   "stamp": "2026-12-09T18:23:21.413358+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 16.9,
+   "age_hours": 9.6,
    "stale": false,
-   "stamp": "2026-12-08T15:53:43.518364+00:00",
+   "stamp": "2026-12-09T08:49:33.114514+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 4.6,
+   "age_hours": 3.6,
    "stale": false,
-   "stamp": "2026-12-09T04:16:26.493106+00:00",
+   "stamp": "2026-12-09T14:45:42.850624+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-09T08:49:32.640660+00:00",
+   "stamp": "2026-12-09T18:23:23.137439+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 8.8,
+   "age_hours": 18.4,
    "stale": false,
    "stamp": "2026-12-09",
    "why": ""
   }
  },
- "generated_at": "2026-12-09T08:49:33.114514+00:00",
+ "generated_at": "2026-12-09T18:23:23.605450+00:00",
  "loops": [
   {
    "channels_reordered": 0,
    "evidence": "Shorts are measured but no book or theme has enough of them to reorder",
    "loop": "shorts_steering",
-   "measured_shorts": 30,
+   "measured_shorts": 29,
    "owner": "pipeline/performance_feedback.py: rank_candidates",
    "state": "measuring",
    "what": "which passages and books the brain writes Shorts on next"
@@ -92,7 +92,7 @@
   },
   {
    "compositions": 1,
-   "evidence": "one composition across 1096 Shorts, but 434 of them (40%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
+   "evidence": "one composition across 1104 Shorts, but 434 of them (39%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
    "loop": "first_frame_composition",
    "owner": "pipeline/first_frame.py + pipeline/first_frame_repair.py",
    "state": "measuring",

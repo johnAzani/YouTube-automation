@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T08:49:30.893406+00:00",
+  "generated_at": "2026-12-09T18:23:21.413358+00:00",
   "as_of": "2026-12-09",
   "window": {
     "first_day": "2026-11-11",
@@ -13,33 +13,33 @@
   "channels_not_read": [],
   "network": {
     "hours_by_source": {
-      "suggested": 59.58,
-      "shorts_feed": 27.45,
-      "yt_search": 1.5,
+      "suggested": 59.45,
+      "shorts_feed": 27.43,
+      "yt_search": 1.53,
       "home_subs": 1.53,
       "other_pages": 3.48,
       "playlist": 0.0,
       "notifications": 0.1,
       "ext_url": 1.23,
-      "direct_unknown": 2.03,
+      "direct_unknown": 2.13,
       "channel_page": 0.4,
       "sound_pages": 0.0
     },
     "share_by_source": {
-      "suggested": 0.6123,
-      "shorts_feed": 0.2821,
-      "yt_search": 0.0154,
+      "suggested": 0.6111,
+      "shorts_feed": 0.282,
+      "yt_search": 0.0157,
       "home_subs": 0.0157,
       "other_pages": 0.0358,
       "playlist": 0.0,
       "notifications": 0.001,
       "ext_url": 0.0126,
-      "direct_unknown": 0.0209,
+      "direct_unknown": 0.0219,
       "channel_page": 0.0041,
       "sound_pages": 0.0
     },
-    "counted_hours": 61.08,
-    "counted_share": 0.6277,
+    "counted_hours": 60.98,
+    "counted_share": 0.6269,
     "pace": {
       "days": 26,
       "hours_a_day": 3.74,
@@ -335,7 +335,7 @@
         {
           "channel": "secret-place",
           "end_screen_hours": 0.0,
-          "suggested_hours": 59.58,
+          "suggested_hours": 59.45,
           "views": 0,
           "end_screen_share_of_tail": 0.0
         }
