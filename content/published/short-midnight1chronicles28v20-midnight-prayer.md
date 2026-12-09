@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MIDNIGHT PRAYER", "1 CHRONICLES 28:20", "THE MIDNIGHT WATCH", "STAND IN PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T03:48:21Z"
+thumbnail_retry_after: "2026-12-16T05:56:58Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That heavy blueprint sits unfinished before you tonight. And the hands feel tired while the room grows still. Listen to these words given for the midnight hour. And David said to Solomon his son, Be strong and of good courage, and do it: fear not, nor be dismayed: for the LORD God, even my God, will be with thee; he will not fail thee, nor forsake thee, until thou hast finished all the work for the service of the house of the LORD. Lord steady these hands to finish the work.

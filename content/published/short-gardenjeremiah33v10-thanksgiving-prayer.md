@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHERE JOY FEELS LOST", "A PRAYER FOR", "DESOLATE PLACES", "JEREMIAH 33:10-11", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_23b4f7f28ae86a7b.mp4"
 thumbnail_backdrop_id: "url:e655760ee088d3c56e985eb2f4436641233448ff9a0c1b6eb50ad7b47e8d2b44"
+thumbnail_retry_after: "2026-12-16T05:57:16Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The loneliness in your quiet house. The Lord says in Jeremiah 33:10-11. Thus saith the LORD; Again there shall be heard in this place, the voice of joy, and the voice of gladness, the voice of the bridegroom, and the voice of the bride. The voice of them that shall say, Praise the LORD of hosts: for the LORD is good; for his mercy endureth for ever. Lord, restore the joy that seems absent from these halls today; let our hearts offer the sacrifice of praise even in the waiting. In this place of waiting, let your peace bloom like a garden, Amen. The loneliness in your quiet house.

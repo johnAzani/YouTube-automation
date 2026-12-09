@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["NEHEMIAH 4:9", "STAND IN PRAYER", "SET A WATCH", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T02:44:31Z"
+thumbnail_retry_after: "2026-12-16T05:56:58Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Unseen pressures feel heavy in your room tonight. When subtle opposition threatens your spirit, turn to God and post a vigilant guard. Hear Nehemiah four verse nine: Nevertheless we made our prayer unto our God, and set a watch against them day and night, because of them. Lord, as midnight darkness settles, we bring our deepest burdens directly to Your throne. Give us strength to pray continuously while standing unwavering against every fear. Protect this home and fill every quiet space with Your abiding peace. Keep our spirit watchful, steadfast, and firmly anchored in Your eternal truth. Amen, even as unseen pressures feel heavy tonight.

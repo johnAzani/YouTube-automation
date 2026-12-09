@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A PRAYER FOR", "THE STEADY HEART", "OF YOUR HOME", "DEUTERONOMY SIX"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T02:44:35Z"
+thumbnail_retry_after: "2026-12-16T05:57:08Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The restless thought you hold is still here. Hear, O Israel: The LORD our God is one LORD: And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might. Father, we bring this scattered focus to Your feet, asking that You steady our wandering minds. Help us to love You better in the ordinary tasks that fill our kitchen and hallways. Let Your truth remain our firm foundation through every changing season, Amen. The restless thought you hold is still here.

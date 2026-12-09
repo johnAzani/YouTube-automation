@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A NEW SONG", "PSALM 144:9", "PRAISE & THANKSGIVING", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T03:00:11Z"
+thumbnail_retry_after: "2026-12-16T05:57:16Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your quiet room feels heavy with repeated thoughts. When the old patterns return, hear what David wrote in Psalm 144, verse nine: I will sing a new song unto thee, O God: upon a psaltery and an instrument of ten strings will I sing praises unto thee. Lord, when our minds rehearse the same tired worries, turn our hearts toward praise. Give us a fresh tune of gratitude for your constant faithfulness. Teach us to tune our daily lives like an instrument to your grace. Let every breath today offer you genuine thanksgiving and glad praise. Amen. Even when your quiet room feels heavy with repeated thoughts.
