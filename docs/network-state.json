@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:15:59Z",
+  "generated_at": "2026-12-09T04:17:46Z",
   "monitor_generated_at": "2026-12-09T00:50:04.798725+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1439,
+    "published_total": 1440,
     "published_longform": 434,
-    "published_shorts": 1005,
-    "public_total": 1437,
+    "published_shorts": 1006,
+    "public_total": 1438,
     "queued_longform": 125,
-    "queued_shorts": 67,
+    "queued_shorts": 66,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -65,9 +65,9 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "measured_longform_videos": 0,
-        "total_longform_videos": 17,
+        "total_longform_videos": 15,
         "top_themes": [
           {
             "theme": "peace_rest",
@@ -75,12 +75,12 @@
             "top_scripture": ""
           },
           {
-            "theme": "daily_guidance_wisdom",
-            "videos": 5,
+            "theme": "protection",
+            "videos": 1,
             "top_scripture": ""
           },
           {
-            "theme": "protection",
+            "theme": "trust_surrender",
             "videos": 1,
             "top_scripture": ""
           }
@@ -363,23 +363,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 139,
+        "published_total": 140,
         "published_longform": 43,
-        "published_shorts": 96,
+        "published_shorts": 97,
         "thumbnail_pending": 0,
-        "public_total": 139,
+        "public_total": 140,
         "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0442",
-        "title": "The Great Physician and the Balm of Gilead: Jeremiah 8:22",
-        "format": "longform",
-        "youtube_video_id": "MyDDCkqleZ8",
-        "watch_url": "https://youtu.be/MyDDCkqleZ8",
-        "published_on": "2026-12-08",
-        "published_at": "2026-12-08T22:46:37Z"
+        "id": "SHORT-HEALINGPSALM41V4",
+        "title": "Pray This Psalm 41:4 Healing Prayer for Peace & Strength | Prayer For Mercy #Shorts",
+        "format": "short",
+        "youtube_video_id": "FhE4T6tNRdo",
+        "watch_url": "https://www.youtube.com/shorts/FhE4T6tNRdo",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T04:16:35Z"
       },
       "next_queued_longform": {
         "id": "0443",
@@ -388,8 +388,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingpsalm41v4",
-        "scripture": "Psalm 41:4",
+        "short": "short-healingpsalm67v2",
+        "scripture": "Psalm 67:2",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPSALM41V4",
+      "slug": "short-healingpsalm41v4-restoration-prayer",
+      "file": "short-healingpsalm41v4-restoration-prayer.md",
+      "title": "Pray This Psalm 41:4 Healing Prayer for Peace & Strength | Prayer For Mercy #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T04:16:35Z",
+      "youtube_video_id": "FhE4T6tNRdo",
+      "watch_url": "https://www.youtube.com/shorts/FhE4T6tNRdo",
+      "youtu_be_url": "https://youtu.be/FhE4T6tNRdo",
+      "shorts_url": "https://www.youtube.com/shorts/FhE4T6tNRdo",
+      "studio_url": "https://studio.youtube.com/video/FhE4T6tNRdo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FhE4T6tNRdo/hqdefault.jpg",
+      "thumb_text": "THE HEALING BALM \u00b7 RESTORE YOUR SOUL",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 636
+    },
     {
       "id": "SHORT-MIDDAYPSALM18V1",
       "slug": "short-middaypsalm18v1-midday-prayer",
@@ -9440,7 +9464,7 @@
       "id": "0124",
       "slug": "when-your-heart-is-overwhelmed-psalm-61-night-prayer",
       "file": "0124-when-your-heart-is-overwhelmed-psalm-61-night-prayer.md",
-      "title": "Overwhelmed and Weary at Night: Psalm 61:2-4 | The Secret Place",
+      "title": "Heart Overwhelmed at Bedtime: Psalm 61:2-4 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -37050,17 +37074,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingpsalm41v4",
-        "file": "0000-short-healingpsalm41v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 41:4",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm67v2",
