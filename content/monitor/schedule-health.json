@@ -37,20 +37,6 @@
       "workflow": "thumbnail-campaign.yml"
     },
     {
-      "late_minutes": 197,
-      "name": "Autonomous Community Tab Automation",
-      "ran_at": "2026-12-06T22:31:58+00:00",
-      "slot": "2026-12-06T19:14:00+00:00",
-      "workflow": "community.yml"
-    },
-    {
-      "late_minutes": 189,
-      "name": "automation-health",
-      "ran_at": "2026-12-08T23:23:53+00:00",
-      "slot": "2026-12-08T20:14:00+00:00",
-      "workflow": "automation-health.yml"
-    },
-    {
       "late_minutes": 181,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-09T08:48:55+00:00",
@@ -63,6 +49,13 @@
       "ran_at": "2026-12-09T06:00:11+00:00",
       "slot": "2026-12-09T03:14:00+00:00",
       "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 160,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-09T21:27:35+00:00",
+      "slot": "2026-12-09T18:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     },
     {
       "late_minutes": 143,
@@ -79,22 +72,22 @@
       "workflow": "growth-autopilot.yml"
     }
   ],
-  "generated_at": "2026-12-09T17:16:22.670616+00:00",
-  "last_run_at": "2026-12-09T17:15:39+00:00",
+  "generated_at": "2026-12-09T21:28:27.682107+00:00",
+  "last_run_at": "2026-12-09T21:27:35+00:00",
   "on_time": [
     {
-      "late_minutes": 43,
-      "name": "Produce video",
-      "ran_at": "2026-12-09T14:57:00+00:00",
-      "slot": "2026-12-09T14:14:00+00:00",
-      "workflow": "produce.yml"
+      "late_minutes": 0,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-09T21:23:55+00:00",
+      "slot": "2026-12-09T21:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 87,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-09T17:14:06+00:00",
-      "slot": "2026-12-09T15:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
+      "late_minutes": 103,
+      "name": "Produce video",
+      "ran_at": "2026-12-09T20:57:44+00:00",
+      "slot": "2026-12-09T19:14:00+00:00",
+      "workflow": "produce.yml"
     }
   ],
   "silence_minutes": 0,
