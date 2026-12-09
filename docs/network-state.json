@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:26:00Z",
+  "generated_at": "2026-12-09T17:26:18Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1470,
+    "published_total": 1471,
     "published_longform": 440,
-    "published_shorts": 1030,
-    "public_total": 1468,
+    "published_shorts": 1031,
+    "public_total": 1469,
     "queued_longform": 125,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 139,
+        "published_total": 140,
         "published_longform": 43,
-        "published_shorts": 96,
+        "published_shorts": 97,
         "thumbnail_pending": 0,
-        "public_total": 139,
+        "public_total": 140,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "0542",
-        "title": "When Daily Work Needs God's Hand: Genesis 39:2-3 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "8ma9oq0dSQU",
-        "watch_url": "https://youtu.be/8ma9oq0dSQU",
+        "id": "SHORT-PROVISIONDEUTERONOMY11V14",
+        "title": "Pray This Deuteronomy 11:14 Prayer for Open Doors & Provision | Daily KJV Prayer #Shorts",
+        "format": "short",
+        "youtube_video_id": "cHxMnZeEMro",
+        "watch_url": "https://www.youtube.com/shorts/cHxMnZeEMro",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T12:56:45Z"
+        "published_at": "2026-12-09T17:24:55Z"
       },
       "next_queued_longform": {
         "id": "0543",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisiondeuteronomy11v14",
-        "scripture": "Deuteronomy 11:14",
+        "short": "short-provisionisaiah55v1",
+        "scripture": "Isaiah 55:1",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONDEUTERONOMY11V14",
+      "slug": "short-provisiondeuteronomy11v14-stewardship-prayer",
+      "file": "short-provisiondeuteronomy11v14-stewardship-prayer.md",
+      "title": "Pray This Deuteronomy 11:14 Prayer for Open Doors & Provision | Daily KJV Prayer #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T17:24:55Z",
+      "youtube_video_id": "cHxMnZeEMro",
+      "watch_url": "https://www.youtube.com/shorts/cHxMnZeEMro",
+      "youtu_be_url": "https://youtu.be/cHxMnZeEMro",
+      "shorts_url": "https://www.youtube.com/shorts/cHxMnZeEMro",
+      "studio_url": "https://studio.youtube.com/video/cHxMnZeEMro/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cHxMnZeEMro/hqdefault.jpg",
+      "thumb_text": "WHEN PROVISION FEELS \u00b7 DELAYED",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 654
+    },
     {
       "id": "SHORT-MORNINGPSALM95V7",
       "slug": "short-morningpsalm95v7-sunrise-prayer",
@@ -38064,17 +38088,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisiondeuteronomy11v14",
-        "file": "0000-short-provisiondeuteronomy11v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 11:14",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionisaiah55v1",
