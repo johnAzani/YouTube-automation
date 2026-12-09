@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:16:55Z",
+  "generated_at": "2026-12-09T21:19:53Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1482,
+    "published_total": 1483,
     "published_longform": 441,
-    "published_shorts": 1041,
-    "public_total": 1480,
+    "published_shorts": 1042,
+    "public_total": 1481,
     "queued_longform": 124,
-    "queued_shorts": 64,
+    "queued_shorts": 63,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
+        "published_total": 136,
         "published_longform": 37,
-        "published_shorts": 98,
-        "thumbnail_pending": 135,
-        "public_total": 135,
+        "published_shorts": 99,
+        "thumbnail_pending": 136,
+        "public_total": 136,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM149V3",
-        "title": "Pray This Psalm 149:3 Prayer of Thanksgiving | Your Weary Hands Still Hold It #Shorts",
+        "id": "SHORT-GARDENPSALM30V12",
+        "title": "Pray This Psalm 30:12 Prayer of Thanksgiving | The Quiet Weight You Carry #Shorts",
         "format": "short",
-        "youtube_video_id": "-_jnbzlg38E",
-        "watch_url": "https://www.youtube.com/shorts/-_jnbzlg38E",
+        "youtube_video_id": "rUEOf6RLqro",
+        "watch_url": "https://www.youtube.com/shorts/rUEOf6RLqro",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T17:33:44Z"
+        "published_at": "2026-12-09T21:18:31Z"
       },
       "next_queued_longform": {
         "id": "0737",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM30V12",
+      "slug": "short-gardenpsalm30v12-thanksgiving-prayer",
+      "file": "short-gardenpsalm30v12-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 30:12 Prayer of Thanksgiving | The Quiet Weight You Carry #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T21:18:31Z",
+      "youtube_video_id": "rUEOf6RLqro",
+      "watch_url": "https://www.youtube.com/shorts/rUEOf6RLqro",
+      "youtu_be_url": "https://youtu.be/rUEOf6RLqro",
+      "shorts_url": "https://www.youtube.com/shorts/rUEOf6RLqro",
+      "studio_url": "https://studio.youtube.com/video/rUEOf6RLqro/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rUEOf6RLqro/hqdefault.jpg",
+      "thumb_text": "NEVER BE SILENT \u00b7 GIVE THANKS UNTO HIM",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 647
+    },
     {
       "id": "SHORT-SHIELDPROVERBS21V31",
       "slug": "short-shieldproverbs21v31-protection-prayer",
@@ -37938,17 +37962,6 @@
         "file": "0000-short-gardenisaiah52v9.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 52:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm30v12",
-        "file": "0000-short-gardenpsalm30v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 30:12",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
