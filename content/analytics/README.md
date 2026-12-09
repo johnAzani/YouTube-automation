@@ -9,27 +9,27 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 | Door | Hours, shared window |
 | :--- | ---: |
-| suggested | 59.4 |
-| Shorts feed — does not count | 27.5 |
-| yt search | 1.3 |
+| suggested | 59.6 |
+| Shorts feed — does not count | 27.4 |
+| yt search | 1.5 |
 | home subs | 1.5 |
 | other pages | 3.5 |
 | playlist | 0 |
 | notifications | 0.1 |
-| ext url | 1.3 |
+| ext url | 1.2 |
 | direct unknown | 2 |
 | channel page | 0.4 |
 | sound pages | 0 |
 
-**Counted: 60.8 hours (62.6% of all watch hours read).**
+**Counted: 61.1 hours (62.8% of all watch hours read).**
 
-The threshold asks 72.5 hours a day for the 54 days left before it doubles; the channels run at 3.7 a day.
+The threshold asks 73.9 hours a day for the 53 days left before it doubles; the channels run at 3.7 a day.
 
-**Release length: 10 minutes.** the median view of a measured video is 10.6 minutes (across 11 videos); a release is not built longer than that
+**Release length: 8 minutes.** the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that
 
 Night tail: `hold` — kept.
 
-Long-form retention, median of videos with a reading: **10.8% watched**. A Short is excluded from this figure: a looping Short reports past 100%.
+Long-form retention, median of videos with a reading: **21% watched**. A Short is excluded from this figure: a looping Short reports past 100%.
 
 ### Which thumbnail concept earns the click
 
@@ -37,17 +37,17 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 67 | 1,493 | 1.7% |
-| quiet | 58 | 1,043 | 1.4% |
-| poster | 27 | 681 | 1.5% |
+| hook | 71 | 1,539 | 1.8% |
+| quiet | 58 | 1,044 | 1.4% |
+| poster | 27 | 683 | 1.5% |
 
-Leader: **hook** at 1.7% click rate.
+Leader: **hook** at 1.8% click rate.
 
 ### How long a release should be
 
-A view is watched for a median of **10.6 minutes** across 11 measured videos. A release is not built longer than that, so length outside the prayer is time nobody spends.
+A view is watched for a median of **8.8 minutes** across 13 measured videos. A release is not built longer than that, so length outside the prayer is time nobody spends.
 
-The night tail is the problem: `10` — 94.1% of every published minute is never watched.
+The night tail is the problem: `8` — 95.1% of every published minute is never watched.
 
 ### What is actually reachable
 
@@ -55,11 +55,11 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 
 | Lever | Hours a day |
 | :--- | ---: |
-| as it stands | 0.99 |
-| click rate to 4% | 3.2 |
-| watch time to 3 minutes and a 4% click rate | 3.2 |
+| as it stands | 0.81 |
+| click rate to 4% | 2.6 |
+| watch time to 3 minutes and a 4% click rate | 2.6 |
 
-The threshold asks 74.07 hours a day; the channels produce 0.99. With both format levers at their documented levels it would be 3.193. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 10,515 impressions a day where it serves 453. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 75.47 hours a day; the channels produce 0.815. With both format levers at their documented levels it would be 2.628. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 12,889 impressions a day where it serves 448. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
@@ -79,15 +79,15 @@ Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 7,253 | 27.4 |
-| YouTube search | 362 | 1.5 |
-| Suggested videos | 288 | 59.6 |
+| Shorts feed | 7,236 | 27.4 |
+| YouTube search | 365 | 1.5 |
+| Suggested videos | 287 | 59.5 |
 | Home and subscriptions | 122 | 1.5 |
 | Other YouTube pages | 57 | 3.5 |
 | Other sites and apps | 23 | 1.2 |
 | Channel page | 21 | 0.4 |
 | Notifications | 10 | 0.1 |
-| Direct or unknown | 7 | 2 |
+| Direct or unknown | 7 | 2.1 |
 | Playlists | 3 | 0 |
 | Shorts sound pages | 1 | 0 |
 
