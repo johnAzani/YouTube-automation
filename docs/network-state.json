@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:08:11Z",
+  "generated_at": "2026-12-09T16:01:50Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1466,
-    "published_longform": 438,
+    "published_total": 1467,
+    "published_longform": 439,
     "published_shorts": 1028,
-    "public_total": 1464,
-    "queued_longform": 125,
+    "public_total": 1465,
+    "queued_longform": 124,
     "queued_shorts": 69,
     "automations_ok": 12,
     "automations_total": 15,
@@ -295,28 +295,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 138,
-        "published_longform": 42,
+        "published_total": 139,
+        "published_longform": 43,
         "published_shorts": 96,
-        "thumbnail_pending": 138,
-        "public_total": 138,
-        "queued_longform": 11,
+        "thumbnail_pending": 139,
+        "public_total": 139,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYMATTHEW19V29",
-        "title": "Pray This Matthew 19:29 Family Prayer Over Your Home | Your Household #Shorts",
-        "format": "short",
-        "youtube_video_id": "r1bdXw8Qdas",
-        "watch_url": "https://www.youtube.com/shorts/r1bdXw8Qdas",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T12:09:01Z"
-      },
-      "next_queued_longform": {
         "id": "0342",
         "title": "Blessing the Next Generation: Genesis 48:15-16 | The Family Altar",
-        "words": 1354,
+        "format": "longform",
+        "youtube_video_id": "SDm14XjUvt4",
+        "watch_url": "https://youtu.be/SDm14XjUvt4",
+        "published_on": "2026-12-09",
+        "published_at": "2026-12-09T16:00:10Z"
+      },
+      "next_queued_longform": {
+        "id": "0343",
+        "title": "Building a Refuge for Your Family: Hebrews 11:7 | The Family Altar",
+        "words": 1220,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0342",
+      "slug": "a-blessing-over-your-children-and-home-genesis-48-15-16",
+      "file": "0342-a-blessing-over-your-children-and-home-genesis-48-15-16.md",
+      "title": "Blessing the Next Generation: Genesis 48:15-16 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T16:00:10Z",
+      "youtube_video_id": "SDm14XjUvt4",
+      "watch_url": "https://youtu.be/SDm14XjUvt4",
+      "youtu_be_url": "https://youtu.be/SDm14XjUvt4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/SDm14XjUvt4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SDm14XjUvt4/hqdefault.jpg",
+      "thumb_text": "BLESS THE CHILDREN",
+      "thumbnail_pending": true,
+      "duration_label": "8m 44s",
+      "words": 1354
+    },
     {
       "id": "0834",
       "slug": "holding-fast-when-the-ground-is-uneven-psalm-17-5",
@@ -36091,19 +36115,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0342",
-        "slug": "a-blessing-over-your-children-and-home-genesis-48-15-16",
-        "file": "0342-a-blessing-over-your-children-and-home-genesis-48-15-16.md",
-        "title": "Blessing the Next Generation: Genesis 48:15-16 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1354
       },
       {
         "id": "0343",

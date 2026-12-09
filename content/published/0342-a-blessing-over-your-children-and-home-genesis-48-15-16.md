@@ -2,7 +2,7 @@
 id: '0342'
 title: "Blessing the Next Generation: Genesis 48:15-16 | The Family Altar"
 slug: a-blessing-over-your-children-and-home-genesis-48-15-16
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-09"
+published_at: "2026-12-09T16:00:10Z"
+youtube_video_id: "SDm14XjUvt4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:19da0a04c0fb45dd85b8a48b078e5b314eec3a0760b234461c79d9c9f4dbf385", "sha256:9173f485d5de01b0ea7a607e5c8ac6463b160b12a3d9e0faa34b80a84fd1cff5", "sha256:b27f88d09548a6d66202a40f1a4fc7148aa388f94a4b5d0590366a67787789e6", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:dbd530a4c3b5a71f0522dde23488a2372043171f1343fae3f15c822ac541c686", "url:555eedc9b7d7d2e3ce65b9e8aec63ecacb5b5c8656aa5b256df9aebc0c349c73", "url:5f642de9a646e4eaf1c5a00c42b4fa6aa8fff64bb038011d48d656f9c899ddbb", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:98e0fe090103393f2afeec04a1cd6415c1a640a71a4098f67ba7af7d270355ee", "url:a02ac5b4704c1ff95f797031a8653d767864bde1981a6efd4b9610a8b9a0eccd"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 524.29
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
