@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:11:45Z",
+  "generated_at": "2026-12-09T12:12:02Z",
   "monitor_generated_at": "2026-12-09T08:48:54.314320+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1458,
+    "published_total": 1459,
     "published_longform": 436,
-    "published_shorts": 1022,
-    "public_total": 1456,
+    "published_shorts": 1023,
+    "public_total": 1457,
     "queued_longform": 124,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 149,
+        "published_total": 150,
         "published_longform": 47,
-        "published_shorts": 102,
-        "thumbnail_pending": 148,
-        "public_total": 149,
+        "published_shorts": 103,
+        "thumbnail_pending": 149,
+        "public_total": 150,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTGENESIS26V24",
-        "title": "Pray This Genesis 26:24 Midnight Prayer | Over Keeps You Awake Tonight #Shorts",
+        "id": "SHORT-MIDNIGHTJEREMIAH32V16",
+        "title": "Pray This Jeremiah 32:16 Midnight Prayer | Stand In Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "Q3nxPkIbRIw",
-        "watch_url": "https://www.youtube.com/shorts/Q3nxPkIbRIw",
+        "youtube_video_id": "shIVsdI96X8",
+        "watch_url": "https://www.youtube.com/shorts/shIVsdI96X8",
         "published_on": "2026-12-09",
-        "published_at": "2026-12-09T07:45:40Z"
+        "published_at": "2026-12-09T12:10:14Z"
       },
       "next_queued_longform": {
         "id": "0247",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJEREMIAH32V16",
+      "slug": "short-midnightjeremiah32v16-midnight-prayer",
+      "file": "short-midnightjeremiah32v16-midnight-prayer.md",
+      "title": "Pray This Jeremiah 32:16 Midnight Prayer | Stand In Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-09",
+      "published_at": "2026-12-09T12:10:14Z",
+      "youtube_video_id": "shIVsdI96X8",
+      "watch_url": "https://www.youtube.com/shorts/shIVsdI96X8",
+      "youtu_be_url": "https://youtu.be/shIVsdI96X8",
+      "shorts_url": "https://www.youtube.com/shorts/shIVsdI96X8",
+      "studio_url": "https://studio.youtube.com/video/shIVsdI96X8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/shIVsdI96X8/hqdefault.jpg",
+      "thumb_text": "JEREMIAH 32:16 \u00b7 SURRENDER YOUR",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 637
+    },
     {
       "id": "SHORT-MORNINGPSALM90V1",
       "slug": "short-morningpsalm90v1-sunrise-prayer",
@@ -37637,17 +37661,6 @@
         "file": "0000-short-midnightisaiah59v20.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 59:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightjeremiah32v16",
-        "file": "0000-short-midnightjeremiah32v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 32:16",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
