@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:26:05Z",
+  "generated_at": "2026-12-10T12:31:03Z",
   "monitor_generated_at": "2026-12-10T12:16:31.667642+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1515,
+    "published_total": 1516,
     "published_longform": 451,
-    "published_shorts": 1064,
-    "public_total": 1513,
+    "published_shorts": 1065,
+    "public_total": 1514,
     "queued_longform": 141,
-    "queued_shorts": 50,
+    "queued_shorts": 49,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 136,
+        "published_total": 137,
         "published_longform": 41,
-        "published_shorts": 95,
+        "published_shorts": 96,
         "thumbnail_pending": 0,
-        "public_total": 136,
+        "public_total": 137,
         "queued_longform": 10,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELDMALACHI3V6",
-        "title": "Pray This Malachi 3:6 Prayer for Divine Protection | Daily Covering #Shorts",
+        "id": "SHORT-SHIELDPROVERBS2V8",
+        "title": "Pray This Proverbs 2:8 Prayer for Divine Protection | When The Road Feels Exposed #Shorts",
         "format": "short",
-        "youtube_video_id": "g6wXbNu6914",
-        "watch_url": "https://www.youtube.com/shorts/g6wXbNu6914",
+        "youtube_video_id": "nKNU6v8wrtg",
+        "watch_url": "https://www.youtube.com/shorts/nKNU6v8wrtg",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T08:35:25Z"
+        "published_at": "2026-12-10T12:29:38Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPROVERBS2V8",
+      "slug": "short-shieldproverbs2v8-protection-prayer",
+      "file": "short-shieldproverbs2v8-protection-prayer.md",
+      "title": "Pray This Proverbs 2:8 Prayer for Divine Protection | When The Road Feels Exposed #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T12:29:38Z",
+      "youtube_video_id": "nKNU6v8wrtg",
+      "watch_url": "https://www.youtube.com/shorts/nKNU6v8wrtg",
+      "youtu_be_url": "https://youtu.be/nKNU6v8wrtg",
+      "shorts_url": "https://www.youtube.com/shorts/nKNU6v8wrtg",
+      "studio_url": "https://studio.youtube.com/video/nKNU6v8wrtg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nKNU6v8wrtg/hqdefault.jpg",
+      "thumb_text": "PROTECTION FOR \u00b7 EVERY UNCERTAIN STEP",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 633
+    },
     {
       "id": "SHORT-MIDDAYZECHARIAH10V6",
       "slug": "short-middayzechariah10v6-midday-prayer",
@@ -39237,17 +39261,6 @@
         "file": "0000-short-shieldluke1v30.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:30-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldproverbs2v8",
-        "file": "0000-short-shieldproverbs2v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 2:8",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
