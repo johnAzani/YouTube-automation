@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:25:08Z",
+  "generated_at": "2026-12-10T08:26:13Z",
   "monitor_generated_at": "2026-12-10T05:08:03.540385+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1500,
+    "published_total": 1501,
     "published_longform": 445,
-    "published_shorts": 1055,
-    "public_total": 1498,
+    "published_shorts": 1056,
+    "public_total": 1499,
     "queued_longform": 137,
-    "queued_shorts": 65,
+    "queued_shorts": 64,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
+        "published_total": 157,
         "published_longform": 50,
-        "published_shorts": 106,
+        "published_shorts": 107,
         "thumbnail_pending": 0,
-        "public_total": 156,
+        "public_total": 157,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM89V21",
-        "title": "Say This Psalm 89:21 Prayer for Strength at Noon | Empty This Midday Hour #Shorts",
+        "id": "SHORT-MIDDAYREVELATION3V2",
+        "title": "Say This Revelation 3:2 Prayer for Strength at Noon | Sitting At A Quiet Desk At Noon #Shorts",
         "format": "short",
-        "youtube_video_id": "43P7sTErcEk",
-        "watch_url": "https://www.youtube.com/shorts/43P7sTErcEk",
+        "youtube_video_id": "cSuXDpZXNF4",
+        "watch_url": "https://www.youtube.com/shorts/cSuXDpZXNF4",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T01:00:27Z"
+        "published_at": "2026-12-10T08:24:43Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYREVELATION3V2",
+      "slug": "short-middayrevelation3v2-midday-prayer",
+      "file": "short-middayrevelation3v2-midday-prayer.md",
+      "title": "Say This Revelation 3:2 Prayer for Strength at Noon | Sitting At A Quiet Desk At Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T08:24:43Z",
+      "youtube_video_id": "cSuXDpZXNF4",
+      "watch_url": "https://www.youtube.com/shorts/cSuXDpZXNF4",
+      "youtu_be_url": "https://youtu.be/cSuXDpZXNF4",
+      "shorts_url": "https://www.youtube.com/shorts/cSuXDpZXNF4",
+      "studio_url": "https://studio.youtube.com/video/cSuXDpZXNF4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cSuXDpZXNF4/hqdefault.jpg",
+      "thumb_text": "WHEN FAITH FEELS \u00b7 WEAK AT NOON",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 647
+    },
     {
       "id": "SHORT-FAMILYPROVERBS27V27",
       "slug": "short-familyproverbs27v27-household-prayer",
@@ -38649,17 +38673,6 @@
         "file": "0000-short-middayjames5v7.yml",
         "companion_longform_id": "",
         "scripture": "James 5:7-8",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middayrevelation3v2",
-        "file": "0000-short-middayrevelation3v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Revelation 3:2",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
