@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:23:10Z",
+  "generated_at": "2026-12-10T01:00:20Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1488,
+    "published_total": 1489,
     "published_longform": 443,
-    "published_shorts": 1045,
-    "public_total": 1486,
+    "published_shorts": 1046,
+    "public_total": 1487,
     "queued_longform": 124,
-    "queued_shorts": 61,
+    "queued_shorts": 60,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 182,
+        "published_total": 183,
         "published_longform": 54,
-        "published_shorts": 128,
+        "published_shorts": 129,
         "thumbnail_pending": 0,
-        "public_total": 181,
+        "public_total": 182,
         "queued_longform": 25,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MORNINGREVELATION22V16",
-        "title": "Say This Revelation 22:16 Prayer for Fresh Start at Sunrise | Morning Star #Shorts",
+        "id": "SHORT-MORNINGREVELATION2V28",
+        "title": "Say This Revelation 2:28 Prayer for Fresh Start at Sunrise | Morning Star #Shorts",
         "format": "short",
-        "youtube_video_id": "e_R42dqbgao",
-        "watch_url": "https://www.youtube.com/shorts/e_R42dqbgao",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:06:04Z"
+        "youtube_video_id": "omxsoMsdbow",
+        "watch_url": "https://www.youtube.com/shorts/omxsoMsdbow",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T00:58:45Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGREVELATION2V28",
+      "slug": "short-morningrevelation2v28-sunrise-prayer",
+      "file": "short-morningrevelation2v28-sunrise-prayer.md",
+      "title": "Say This Revelation 2:28 Prayer for Fresh Start at Sunrise | Morning Star #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T00:58:45Z",
+      "youtube_video_id": "omxsoMsdbow",
+      "watch_url": "https://www.youtube.com/shorts/omxsoMsdbow",
+      "youtu_be_url": "https://youtu.be/omxsoMsdbow",
+      "shorts_url": "https://www.youtube.com/shorts/omxsoMsdbow",
+      "studio_url": "https://studio.youtube.com/video/omxsoMsdbow/edit",
+      "thumb_url": "https://i.ytimg.com/vi/omxsoMsdbow/hqdefault.jpg",
+      "thumb_text": "THE DARKNESS \u00b7 STILL LINGERS",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 651
+    },
     {
       "id": "0444",
       "slug": "strength-for-weak-limbs-and-weary-bones-acts-3-6-8-the-healing-balm",
@@ -38379,17 +38403,6 @@
         "file": "0000-short-morningjohn8v12.yml",
         "companion_longform_id": "",
         "scripture": "John 8:12",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningrevelation2v28",
-        "file": "0000-short-morningrevelation2v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Revelation 2:28",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
