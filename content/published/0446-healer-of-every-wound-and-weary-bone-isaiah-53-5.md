@@ -2,7 +2,7 @@
 id: '0446'
 title: 'Healer of Every Wound and Weary Bone: Isaiah 53:5 | The Healing Balm'
 slug: healer-of-every-wound-and-weary-bone-isaiah-53-5
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T18:17:49Z"
+youtube_video_id: "EhZ8RTTFxNY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:9b5f7085cc8b7ef9df6260775a7db868bbab705092c6b0e6b08739123ef93386", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:abcfd65b4ce8830c03a334481cd9f5aa742e7a1018d63edb15c00a45fafe5f4d", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:d425daaf8c6f3c4eca44ef543f3f80b301bf91c4ed2e0b28ca192d661849941f", "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:6a1f4ac33d64cdffe8ac49c5e388301cd46c0fb120b8b68a9074b1937416d3b8", "url:c804acdef068f514b0c46da2885437ee88c60c6c1b7f1e05f4bc2055c05a61be", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 760.52
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f0c04bb6969970bf.mp4"
+thumbnail_backdrop_id: "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8"
 ---
 
 ## Scene 1 — Approaching the Great Physician

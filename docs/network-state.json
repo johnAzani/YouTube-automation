@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:15:09Z",
+  "generated_at": "2026-12-10T18:19:08Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1527,
-    "published_longform": 455,
+    "published_total": 1528,
+    "published_longform": 456,
     "published_shorts": 1072,
-    "public_total": 1525,
+    "public_total": 1526,
     "queued_longform": 141,
     "queued_shorts": 42,
     "automations_ok": 12,
@@ -358,28 +358,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 146,
-        "published_longform": 46,
+        "published_total": 147,
+        "published_longform": 47,
         "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 146,
+        "public_total": 147,
         "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0445",
-        "title": "The Nearness of God to a Broken Heart: Psalm 34:18 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "wWYvHKCpxhU",
-        "watch_url": "https://youtu.be/wWYvHKCpxhU",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T09:11:17Z"
-      },
-      "next_queued_longform": {
         "id": "0446",
         "title": "Healer of Every Wound and Weary Bone: Isaiah 53:5 | The Healing Balm",
-        "words": 1790,
+        "format": "longform",
+        "youtube_video_id": "EhZ8RTTFxNY",
+        "watch_url": "https://youtu.be/EhZ8RTTFxNY",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T18:17:49Z"
+      },
+      "next_queued_longform": {
+        "id": "1068",
+        "title": "The Nearness of God in Sickness: Acts 28:8-9 | The Healing Balm",
+        "words": 1278,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0446",
+      "slug": "healer-of-every-wound-and-weary-bone-isaiah-53-5",
+      "file": "0446-healer-of-every-wound-and-weary-bone-isaiah-53-5.md",
+      "title": "Healer of Every Wound and Weary Bone: Isaiah 53:5 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T18:17:49Z",
+      "youtube_video_id": "EhZ8RTTFxNY",
+      "watch_url": "https://youtu.be/EhZ8RTTFxNY",
+      "youtu_be_url": "https://youtu.be/EhZ8RTTFxNY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/EhZ8RTTFxNY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EhZ8RTTFxNY/hqdefault.jpg",
+      "thumb_text": "BY HIS STRIPES",
+      "thumbnail_pending": false,
+      "duration_label": "12m 41s",
+      "words": 1790
+    },
     {
       "id": "SHORT-GUIDEDPSALM119V9",
       "slug": "short-guidedpsalm119v9-guidance-prayer",
@@ -37505,19 +37529,6 @@
         "words": 1796
       },
       {
-        "id": "0446",
-        "slug": "healer-of-every-wound-and-weary-bone-isaiah-53-5",
-        "file": "0446-healer-of-every-wound-and-weary-bone-isaiah-53-5.md",
-        "title": "Healer of Every Wound and Weary Bone: Isaiah 53:5 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1790
-      },
-      {
         "id": "0544",
         "slug": "the-prayer-for-daily-bread-matthew-6-11",
         "file": "0544-the-prayer-for-daily-bread-matthew-6-11.md",
@@ -39154,6 +39165,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1947
+      },
+      {
+        "id": "1186",
+        "slug": "comfort-when-grief-is-like-the-sea-lamentations-2-13",
+        "file": "1186-comfort-when-grief-is-like-the-sea-lamentations-2-13.md",
+        "title": "Comfort When Grief Is Like the Sea: Lamentations 2:13",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1269
       }
     ],
     "shorts": [
