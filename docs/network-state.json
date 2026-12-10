@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:01:30Z",
+  "generated_at": "2026-12-10T01:01:52Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1491,
+    "published_total": 1492,
     "published_longform": 443,
-    "published_shorts": 1048,
-    "public_total": 1489,
+    "published_shorts": 1049,
+    "public_total": 1490,
     "queued_longform": 125,
-    "queued_shorts": 58,
+    "queued_shorts": 57,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 155,
+        "published_total": 156,
         "published_longform": 50,
-        "published_shorts": 105,
+        "published_shorts": 106,
         "thumbnail_pending": 0,
-        "public_total": 155,
+        "public_total": 156,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPSALM86V16",
-        "title": "Say This Psalm 86:16 Prayer for Strength at Noon | Pause And Pray At Noon #Shorts",
+        "id": "SHORT-MIDDAYPSALM89V21",
+        "title": "Say This Psalm 89:21 Prayer for Strength at Noon | Empty This Midday Hour #Shorts",
         "format": "short",
-        "youtube_video_id": "JEjK0Jk7ckc",
-        "watch_url": "https://www.youtube.com/shorts/JEjK0Jk7ckc",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:06:45Z"
+        "youtube_video_id": "43P7sTErcEk",
+        "watch_url": "https://www.youtube.com/shorts/43P7sTErcEk",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T01:00:27Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPSALM89V21",
+      "slug": "short-middaypsalm89v21-midday-prayer",
+      "file": "short-middaypsalm89v21-midday-prayer.md",
+      "title": "Say This Psalm 89:21 Prayer for Strength at Noon | Empty This Midday Hour #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T01:00:27Z",
+      "youtube_video_id": "43P7sTErcEk",
+      "watch_url": "https://www.youtube.com/shorts/43P7sTErcEk",
+      "youtu_be_url": "https://youtu.be/43P7sTErcEk",
+      "shorts_url": "https://www.youtube.com/shorts/43P7sTErcEk",
+      "studio_url": "https://studio.youtube.com/video/43P7sTErcEk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/43P7sTErcEk/hqdefault.jpg",
+      "thumb_text": "STRENGTH FOR WEARY \u00b7 HANDS",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 641
+    },
     {
       "id": "SHORT-ECCLESIASTES5V12",
       "slug": "short-ecclesiastes5v12-pre-sleep-prayer",
@@ -38310,17 +38334,6 @@
         "file": "0000-short-middayjames5v7.yml",
         "companion_longform_id": "",
         "scripture": "James 5:7-8",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middaypsalm89v21",
-        "file": "0000-short-middaypsalm89v21.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 89:21",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
