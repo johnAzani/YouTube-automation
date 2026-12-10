@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:17:58Z",
+  "generated_at": "2026-12-10T12:20:38Z",
   "monitor_generated_at": "2026-12-10T12:16:31.667642+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 451,
     "published_shorts": 1062,
     "public_total": 1511,
-    "queued_longform": 135,
+    "queued_longform": 137,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -38,7 +38,7 @@
         "published_shorts": 123,
         "thumbnail_pending": 1,
         "public_total": 172,
-        "queued_longform": 21,
+        "queued_longform": 23,
         "queued_other": 5,
         "queued_shorts": 1
       },
@@ -38064,6 +38064,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 841
+      },
+      {
+        "id": "0998",
+        "slug": "rest-from-every-enemy-round-about-deuteronomy-12-10",
+        "file": "0998-rest-from-every-enemy-round-about-deuteronomy-12-10.md",
+        "title": "Rest From Every Enemy Round About: Deuteronomy 12:10",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 997
+      },
+      {
+        "id": "0999",
+        "slug": "where-god-dwells-in-the-quiet-psalm-132-14",
+        "file": "0999-where-god-dwells-in-the-quiet-psalm-132-14.md",
+        "title": "Where God Dwells in the Quiet: Psalm 132:14 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1243
       },
       {
         "id": "1004",
