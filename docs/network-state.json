@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:36:27Z",
+  "generated_at": "2026-12-10T08:36:43Z",
   "monitor_generated_at": "2026-12-10T05:08:03.540385+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1503,
+    "published_total": 1504,
     "published_longform": 445,
-    "published_shorts": 1058,
-    "public_total": 1501,
+    "published_shorts": 1059,
+    "public_total": 1502,
     "queued_longform": 137,
-    "queued_shorts": 61,
+    "queued_shorts": 60,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
+        "published_total": 136,
         "published_longform": 41,
-        "published_shorts": 94,
+        "published_shorts": 95,
         "thumbnail_pending": 0,
-        "public_total": 135,
+        "public_total": 136,
         "queued_longform": 10,
         "queued_other": 6,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "0644",
-        "title": "Trust in the LORD When You Need a Refuge: Psalm 115:9-11",
-        "format": "longform",
-        "youtube_video_id": "hQauJAcW9c4",
-        "watch_url": "https://youtu.be/hQauJAcW9c4",
+        "id": "SHORT-SHIELDMALACHI3V6",
+        "title": "Pray This Malachi 3:6 Prayer for Divine Protection | Daily Covering #Shorts",
+        "format": "short",
+        "youtube_video_id": "g6wXbNu6914",
+        "watch_url": "https://www.youtube.com/shorts/g6wXbNu6914",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T02:15:13Z"
+        "published_at": "2026-12-10T08:35:25Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDMALACHI3V6",
+      "slug": "short-shieldmalachi3v6-protection-prayer",
+      "file": "short-shieldmalachi3v6-protection-prayer.md",
+      "title": "Pray This Malachi 3:6 Prayer for Divine Protection | Daily Covering #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T08:35:25Z",
+      "youtube_video_id": "g6wXbNu6914",
+      "watch_url": "https://www.youtube.com/shorts/g6wXbNu6914",
+      "youtu_be_url": "https://youtu.be/g6wXbNu6914",
+      "shorts_url": "https://www.youtube.com/shorts/g6wXbNu6914",
+      "studio_url": "https://studio.youtube.com/video/g6wXbNu6914/edit",
+      "thumb_url": "https://i.ytimg.com/vi/g6wXbNu6914/hqdefault.jpg",
+      "thumb_text": "UNSHAKABLE REFUGE \u00b7 MALACHI 3:6 PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "57s",
+      "words": 639
+    },
     {
       "id": "SHORT-PROVISION1SAMUEL30V19",
       "slug": "short-provision1samuel30v19-stewardship-prayer",
@@ -38941,17 +38965,6 @@
         "file": "0000-short-shieldluke1v30.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:30-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldmalachi3v6",
-        "file": "0000-short-shieldmalachi3v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Malachi 3:6",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
