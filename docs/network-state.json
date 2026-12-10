@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:57:49Z",
+  "generated_at": "2026-12-10T23:00:11Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1534,
+    "published_total": 1535,
     "published_longform": 457,
-    "published_shorts": 1077,
-    "public_total": 1532,
+    "published_shorts": 1078,
+    "public_total": 1533,
     "queued_longform": 147,
-    "queued_shorts": 44,
+    "queued_shorts": 43,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 141,
+        "published_total": 142,
         "published_longform": 38,
-        "published_shorts": 103,
-        "thumbnail_pending": 141,
-        "public_total": 141,
+        "published_shorts": 104,
+        "thumbnail_pending": 142,
+        "public_total": 142,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GARDENREVELATION5V9",
-        "title": "Pray This Revelation 5:9-10 Prayer of Thanksgiving | God Is Worthy #Shorts",
+        "id": "SHORT-GARDENZEPHANIAH3V14",
+        "title": "Pray This Zephaniah 3:14-15 Prayer of Thanksgiving | The Lord Is Near #Shorts",
         "format": "short",
-        "youtube_video_id": "SVg_74YuIwU",
-        "watch_url": "https://www.youtube.com/shorts/SVg_74YuIwU",
+        "youtube_video_id": "zYMo3iLn-8U",
+        "watch_url": "https://www.youtube.com/shorts/zYMo3iLn-8U",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T18:05:07Z"
+        "published_at": "2026-12-10T22:59:01Z"
       },
       "next_queued_longform": {
         "id": "0738",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENZEPHANIAH3V14",
+      "slug": "short-gardenzephaniah3v14-thanksgiving-prayer",
+      "file": "short-gardenzephaniah3v14-thanksgiving-prayer.md",
+      "title": "Pray This Zephaniah 3:14-15 Prayer of Thanksgiving | The Lord Is Near #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T22:59:01Z",
+      "youtube_video_id": "zYMo3iLn-8U",
+      "watch_url": "https://www.youtube.com/shorts/zYMo3iLn-8U",
+      "youtu_be_url": "https://youtu.be/zYMo3iLn-8U",
+      "shorts_url": "https://www.youtube.com/shorts/zYMo3iLn-8U",
+      "studio_url": "https://studio.youtube.com/video/zYMo3iLn-8U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zYMo3iLn-8U/hqdefault.jpg",
+      "thumb_text": "THE PRAISE GARDEN \u00b7 ZEPHANIAH 3:14-15",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 643
+    },
     {
       "id": "SHORT-SHIELDHOSEA2V18",
       "slug": "short-shieldhosea2v18-protection-prayer",
@@ -39441,17 +39465,6 @@
         "file": "0000-short-gardenisaiah52v9.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 52:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenzephaniah3v14",
-        "file": "0000-short-gardenzephaniah3v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Zephaniah 3:14-15",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
