@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:06:43Z",
+  "generated_at": "2026-12-10T23:35:10Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1536,
-    "published_longform": 457,
+    "published_total": 1537,
+    "published_longform": 458,
     "published_shorts": 1079,
-    "public_total": 1534,
-    "queued_longform": 147,
+    "public_total": 1535,
+    "queued_longform": 146,
     "queued_shorts": 42,
     "automations_ok": 12,
     "automations_total": 15,
@@ -358,28 +358,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 147,
-        "published_longform": 47,
+        "published_total": 148,
+        "published_longform": 48,
         "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 147,
-        "queued_longform": 24,
+        "public_total": 148,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0446",
-        "title": "Healer of Every Wound and Weary Bone: Isaiah 53:5 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "EhZ8RTTFxNY",
-        "watch_url": "https://youtu.be/EhZ8RTTFxNY",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T18:17:49Z"
-      },
-      "next_queued_longform": {
         "id": "1068",
         "title": "The Nearness of God in Sickness: Acts 28:8-9 | The Healing Balm",
-        "words": 1278,
+        "format": "longform",
+        "youtube_video_id": "zJw2IvyIZhU",
+        "watch_url": "https://youtu.be/zJw2IvyIZhU",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T23:34:00Z"
+      },
+      "next_queued_longform": {
+        "id": "1069",
+        "title": "Healed Every One: Acts 5:15-16 | The Healing Balm",
+        "words": 1203,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1068",
+      "slug": "the-nearness-of-god-in-sickness-acts-28-8-9",
+      "file": "1068-the-nearness-of-god-in-sickness-acts-28-8-9.md",
+      "title": "The Nearness of God in Sickness: Acts 28:8-9 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T23:34:00Z",
+      "youtube_video_id": "zJw2IvyIZhU",
+      "watch_url": "https://youtu.be/zJw2IvyIZhU",
+      "youtu_be_url": "https://youtu.be/zJw2IvyIZhU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/zJw2IvyIZhU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zJw2IvyIZhU/hqdefault.jpg",
+      "thumb_text": "PRAYED, AND HEALED HIM",
+      "thumbnail_pending": false,
+      "duration_label": "8m 29s",
+      "words": 1278
+    },
     {
       "id": "SHORT-GUIDEDPSALM119V97",
       "slug": "short-guidedpsalm119v97-guidance-prayer",
@@ -39045,19 +39069,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1578
-      },
-      {
-        "id": "1068",
-        "slug": "the-nearness-of-god-in-sickness-acts-28-8-9",
-        "file": "1068-the-nearness-of-god-in-sickness-acts-28-8-9.md",
-        "title": "The Nearness of God in Sickness: Acts 28:8-9 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1278
       },
       {
         "id": "1069",

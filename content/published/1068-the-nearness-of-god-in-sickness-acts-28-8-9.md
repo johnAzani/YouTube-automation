@@ -2,7 +2,7 @@
 id: '1068'
 title: 'The Nearness of God in Sickness: Acts 28:8-9 | The Healing Balm'
 slug: the-nearness-of-god-in-sickness-acts-28-8-9
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T23:34:00Z"
+youtube_video_id: "zJw2IvyIZhU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "sha256:b0c35a80e95a63cc375be5e0c893fd305662a058a3a49a87ecad03628fa46310", "sha256:d8d7c022d80111c53a82ac7905a8282456d6f80894bc8654f7d56b54a8aae9b9", "sha256:edd415d06a809c48eb4dc15d148e97a7aed9048c07b7d22484bab5f1a7360189", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:6f26dc1b20f913a7d26e8c3ed5e1586de1eaca451e43eef1719e21a6d6817018", "url:7341be9b88245839f3f66fca23b45a7e10a8cdcbef76f2a2b2a700eda65d6c33", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:ca2f1668182876e505eeb3008902fe53e8a680d0857191ca1760e80d02983652"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 509.06
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_0afeb30102a14e10.mp4"
+thumbnail_backdrop_id: "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
