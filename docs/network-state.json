@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:00:11Z",
+  "generated_at": "2026-12-10T23:06:43Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1535,
+    "published_total": 1536,
     "published_longform": 457,
-    "published_shorts": 1078,
-    "public_total": 1533,
+    "published_shorts": 1079,
+    "public_total": 1534,
     "queued_longform": 147,
-    "queued_shorts": 43,
+    "queued_shorts": 42,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 137,
+        "published_total": 138,
         "published_longform": 36,
-        "published_shorts": 101,
+        "published_shorts": 102,
         "thumbnail_pending": 0,
-        "public_total": 137,
+        "public_total": 138,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPSALM119V9",
-        "title": "Pray This Psalm 119:9-11 Prayer for God's Guidance | When Temptations Pull At You #Shorts",
+        "id": "SHORT-GUIDEDPSALM119V97",
+        "title": "Pray This Psalm 119:97-104 Prayer for God's Guidance | When Counsel Overwhelms You #Shorts",
         "format": "short",
-        "youtube_video_id": "CvVDxLi853E",
-        "watch_url": "https://www.youtube.com/shorts/CvVDxLi853E",
+        "youtube_video_id": "AwObEZEWNx4",
+        "watch_url": "https://www.youtube.com/shorts/AwObEZEWNx4",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T18:13:32Z"
+        "published_at": "2026-12-10T23:05:21Z"
       },
       "next_queued_longform": {
         "id": "0836",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPSALM119V97",
+      "slug": "short-guidedpsalm119v97-guidance-prayer",
+      "file": "short-guidedpsalm119v97-guidance-prayer.md",
+      "title": "Pray This Psalm 119:97-104 Prayer for God's Guidance | When Counsel Overwhelms You #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T23:05:21Z",
+      "youtube_video_id": "AwObEZEWNx4",
+      "watch_url": "https://www.youtube.com/shorts/AwObEZEWNx4",
+      "youtu_be_url": "https://youtu.be/AwObEZEWNx4",
+      "shorts_url": "https://www.youtube.com/shorts/AwObEZEWNx4",
+      "studio_url": "https://studio.youtube.com/video/AwObEZEWNx4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/AwObEZEWNx4/hqdefault.jpg",
+      "thumb_text": "WEARY MIND \u00b7 SEEK GOD'S WORD",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 638
+    },
     {
       "id": "SHORT-GARDENZEPHANIAH3V14",
       "slug": "short-gardenzephaniah3v14-thanksgiving-prayer",
@@ -39476,17 +39500,6 @@
         "file": "0000-short-guidedmicah5v2.yml",
         "companion_longform_id": "",
         "scripture": "Micah 5:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedpsalm119v97",
-        "file": "0000-short-guidedpsalm119v97.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 119:97-104",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
