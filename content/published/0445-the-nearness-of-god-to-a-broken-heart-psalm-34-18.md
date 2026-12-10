@@ -2,7 +2,7 @@
 id: '0445'
 title: 'The Nearness of God to a Broken Heart: Psalm 34:18 | The Healing Balm'
 slug: the-nearness-of-god-to-a-broken-heart-psalm-34-18
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T09:11:17Z"
+youtube_video_id: "wWYvHKCpxhU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:84d06a0fa453547c2c3b2c484b02869d0f3dc199fd56ddd25640a378eb4ed5ed", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:ab3afb2fb51f160869c67b15c2db59433335df34ed09a1ad51ec83c9d697cc8a", "sha256:f4909b23bf58ac0ac0e286fd7fabf1bb53bdd736edbbef01801eb741d7ed8785", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:7fc0370c78a7a7fff89dcf0382bbc1688f29bc4454705fcee138db45aab14731", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:df2f0899a9e09dc5dd67b5a876d59f5ec98d88d00a8926caf63160d636f244f2", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8", "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 478.89
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d18e3322f3a8b11f.mp4"
+thumbnail_backdrop_id: "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

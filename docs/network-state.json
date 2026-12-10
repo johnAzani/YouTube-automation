@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:06:45Z",
+  "generated_at": "2026-12-10T09:12:30Z",
   "monitor_generated_at": "2026-12-10T05:08:03.540385+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1507,
-    "published_longform": 446,
+    "published_total": 1508,
+    "published_longform": 447,
     "published_shorts": 1061,
-    "public_total": 1505,
-    "queued_longform": 136,
-    "queued_shorts": 57,
+    "public_total": 1506,
+    "queued_longform": 135,
+    "queued_shorts": 55,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,28 +358,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
-        "published_longform": 45,
+        "published_total": 146,
+        "published_longform": 46,
         "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 145,
-        "queued_longform": 21,
+        "public_total": 146,
+        "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0444",
-        "title": "Strength for Weak Limbs and Weary Bones: Acts 3:6-8 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "f3yEX5codFU",
-        "watch_url": "https://youtu.be/f3yEX5codFU",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T22:18:39Z"
-      },
-      "next_queued_longform": {
         "id": "0445",
         "title": "The Nearness of God to a Broken Heart: Psalm 34:18 | The Healing Balm",
-        "words": 1142,
+        "format": "longform",
+        "youtube_video_id": "wWYvHKCpxhU",
+        "watch_url": "https://youtu.be/wWYvHKCpxhU",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T09:11:17Z"
+      },
+      "next_queued_longform": {
+        "id": "0446",
+        "title": "Healer of Every Wound and Weary Bone: Isaiah 53:5 | The Healing Balm",
+        "words": 1790,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0445",
+      "slug": "the-nearness-of-god-to-a-broken-heart-psalm-34-18",
+      "file": "0445-the-nearness-of-god-to-a-broken-heart-psalm-34-18.md",
+      "title": "The Nearness of God to a Broken Heart: Psalm 34:18 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T09:11:17Z",
+      "youtube_video_id": "wWYvHKCpxhU",
+      "watch_url": "https://youtu.be/wWYvHKCpxhU",
+      "youtu_be_url": "https://youtu.be/wWYvHKCpxhU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/wWYvHKCpxhU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wWYvHKCpxhU/hqdefault.jpg",
+      "thumb_text": "NIGH TO THE BROKEN",
+      "thumbnail_pending": false,
+      "duration_label": "7m 59s",
+      "words": 1142
+    },
     {
       "id": "0916",
       "slug": "waking-up-to-a-new-purpose-romans-13-11-12",
@@ -37077,19 +37101,6 @@
         "words": 1487
       },
       {
-        "id": "0445",
-        "slug": "the-nearness-of-god-to-a-broken-heart-psalm-34-18",
-        "file": "0445-the-nearness-of-god-to-a-broken-heart-psalm-34-18.md",
-        "title": "The Nearness of God to a Broken Heart: Psalm 34:18 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1142
-      },
-      {
         "id": "0446",
         "slug": "healer-of-every-wound-and-weary-bone-isaiah-53-5",
         "file": "0446-healer-of-every-wound-and-weary-bone-isaiah-53-5.md",
@@ -39194,28 +39205,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-healingpsalm105v37",
-        "file": "1085-short-healingpsalm105v37.yml",
-        "companion_longform_id": "1085",
-        "scripture": "Psalm 105:37",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingmatthew14v34",
-        "file": "1086-short-healingmatthew14v34.yml",
-        "companion_longform_id": "1086",
-        "scripture": "Matthew 14:34-36",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-provisionproverbs28v19",
