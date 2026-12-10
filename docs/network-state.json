@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:45:31Z",
+  "generated_at": "2026-12-10T22:46:31Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1073,
     "public_total": 1528,
     "queued_longform": 147,
-    "queued_shorts": 50,
+    "queued_shorts": 48,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -108,7 +108,7 @@
         "public_total": 185,
         "queued_longform": 31,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
         "id": "0917",
@@ -39790,28 +39790,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-morningjonah1v6",
-        "file": "1017-short-morningjonah1v6.yml",
-        "companion_longform_id": "1017",
-        "scripture": "Jonah 1:6",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningpsalm59v9",
-        "file": "1018-short-morningpsalm59v9.yml",
-        "companion_longform_id": "1018",
-        "scripture": "Psalm 59:9-10",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-familyproverbs31v10",
