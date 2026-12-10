@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:24:53Z",
+  "generated_at": "2026-12-10T02:26:42Z",
   "monitor_generated_at": "2026-12-10T02:22:54.366567+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 445,
     "published_shorts": 1054,
     "public_total": 1497,
-    "queued_longform": 125,
+    "queued_longform": 127,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -363,7 +363,7 @@
         "published_shorts": 100,
         "thumbnail_pending": 0,
         "public_total": 145,
-        "queued_longform": 13,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -38183,6 +38183,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1131
+      },
+      {
+        "id": "1079",
+        "slug": "when-you-need-god-to-hear-your-cry-psalm-102",
+        "file": "1079-when-you-need-god-to-hear-your-cry-psalm-102.md",
+        "title": "Crying Out to God From Deep Distress: Psalm 102:1-5 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 956
+      },
+      {
+        "id": "1080",
+        "slug": "rest-for-an-overwhelmed-spirit-psalm-143-4-7",
+        "file": "1080-rest-for-an-overwhelmed-spirit-psalm-143-4-7.md",
+        "title": "Rest for an Overwhelmed Spirit: Psalm 143:4-7 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1124
       },
       {
         "id": "1088",
