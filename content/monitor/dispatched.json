@@ -143,6 +143,12 @@
     "code_id": "f0d99b463438e142",
     "result": "dispatched"
   },
+  "channel-analytics.yml@2026-12-10T03:37:00+00:00": {
+    "at": "2026-12-10T05:07:34.923881+00:00",
+    "attempts": 1,
+    "code_id": "f0d99b463438e142",
+    "result": "dispatched"
+  },
   "comments.yml@2026-11-02T07:14:00+00:00": {
     "at": "2026-11-02T08:44:44.213375+00:00",
     "result": "dispatched"
@@ -825,6 +831,12 @@
     "code_id": "a04b851175ad367a",
     "result": "dispatched"
   },
+  "gemini_brain.yml@2026-12-10T03:14:00+00:00": {
+    "at": "2026-12-10T05:07:34.923881+00:00",
+    "attempts": 1,
+    "code_id": "a04b851175ad367a",
+    "result": "dispatched"
+  },
   "growth-autopilot.yml@2026-11-06T02:14:00+00:00": {
     "at": "2026-11-06T08:00:29.583521+00:00",
     "attempts": 1,
@@ -1012,6 +1024,12 @@
   },
   "growth-autopilot.yml@2026-12-09T02:14:00+00:00": {
     "at": "2026-12-09T04:15:03.058675+00:00",
+    "attempts": 1,
+    "code_id": "436f1d77a98bff7b",
+    "result": "dispatched"
+  },
+  "growth-autopilot.yml@2026-12-10T02:14:00+00:00": {
+    "at": "2026-12-10T05:07:34.923881+00:00",
     "attempts": 1,
     "code_id": "436f1d77a98bff7b",
     "result": "dispatched"
@@ -2942,12 +2960,12 @@
     "result": "dispatched secret-place, prayer2, prayer4, prayer6, prayer7, prayer8, prayer9, prayer10"
   },
   "produce.yml@2026-12-09T23:14:00+00:00": {
-    "at": "2026-12-10T03:40:07.837943+00:00",
+    "at": "2026-12-10T05:07:34.923881+00:00",
     "attempted_channels": [
       "prayer6",
       "prayer6"
     ],
-    "attempts": 3,
+    "attempts": 4,
     "code_id": "b1d9bbbe0f9e0cb8",
     "result": "nothing dispatched: prayer6 already tried 2x for this slot"
   },

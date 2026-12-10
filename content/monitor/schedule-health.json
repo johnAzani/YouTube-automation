@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 1444,
+      "late_minutes": 1707,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-05T18:45:37+00:00",
+      "ran_at": "2026-12-05T23:08:13+00:00",
       "slot": "2026-12-04T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -14,27 +14,6 @@
       "ran_at": "2026-12-07T08:57:34+00:00",
       "slot": "2026-12-07T03:23:00+00:00",
       "workflow": "keepalive.yml"
-    },
-    {
-      "late_minutes": 251,
-      "name": "Growth score (where the watch hours come from)",
-      "ran_at": "2026-12-09T08:48:49+00:00",
-      "slot": "2026-12-09T04:37:00+00:00",
-      "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 236,
-      "name": "Tests on main (daily)",
-      "ran_at": "2026-12-09T08:48:51+00:00",
-      "slot": "2026-12-09T04:52:00+00:00",
-      "workflow": "tests-on-main.yml"
-    },
-    {
-      "late_minutes": 221,
-      "name": "Thumbnail campaign (which concept earns the click)",
-      "ran_at": "2026-12-09T08:48:53+00:00",
-      "slot": "2026-12-09T05:07:00+00:00",
-      "workflow": "thumbnail-campaign.yml"
     },
     {
       "late_minutes": 181,
@@ -65,9 +44,16 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-12-10T03:40:07.837943+00:00",
-  "last_run_at": "2026-12-10T03:39:05+00:00",
+  "generated_at": "2026-12-10T05:07:34.923881+00:00",
+  "last_run_at": "2026-12-10T05:06:47+00:00",
   "on_time": [
+    {
+      "late_minutes": 103,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-10T05:06:47+00:00",
+      "slot": "2026-12-10T03:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
     {
       "late_minutes": 98,
       "name": "Produce video",
@@ -76,13 +62,13 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 94,
+      "late_minutes": 79,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-10T02:21:41+00:00",
-      "slot": "2026-12-10T00:47:00+00:00",
+      "ran_at": "2026-12-10T05:06:47+00:00",
+      "slot": "2026-12-10T03:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
