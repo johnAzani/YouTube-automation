@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:57:21Z",
+  "generated_at": "2026-12-10T18:04:11Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1522,
-    "published_longform": 453,
-    "published_shorts": 1069,
-    "public_total": 1520,
-    "queued_longform": 141,
-    "queued_shorts": 45,
+    "published_total": 1524,
+    "published_longform": 454,
+    "published_shorts": 1070,
+    "public_total": 1522,
+    "queued_longform": 140,
+    "queued_shorts": 44,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -295,28 +295,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 143,
-        "published_longform": 44,
-        "published_shorts": 99,
-        "thumbnail_pending": 143,
-        "public_total": 143,
-        "queued_longform": 9,
+        "published_total": 145,
+        "published_longform": 45,
+        "published_shorts": 100,
+        "thumbnail_pending": 145,
+        "public_total": 145,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "0343",
-        "title": "Building a Refuge for Your Family: Hebrews 11:7 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "zXTkxhnv1n8",
-        "watch_url": "https://youtu.be/zXTkxhnv1n8",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T13:04:51Z"
-      },
-      "next_queued_longform": {
         "id": "0344",
         "title": "A Joyful Mother of Children: Psalm 113:9 | The Family Altar",
-        "words": 1487,
+        "format": "longform",
+        "youtube_video_id": "poszcfIjmaE",
+        "watch_url": "https://youtu.be/poszcfIjmaE",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T18:03:00Z"
+      },
+      "next_queued_longform": {
+        "id": "1052",
+        "title": "Passing Down the Faith of Our Fathers: Joel 1:3 | The Family Altar",
+        "words": 1928,
         "status": "approved"
       },
       "next_queued_short": {
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0344",
+      "slug": "a-joyful-mother-of-children-psalm-113-9-the-family-altar",
+      "file": "0344-a-joyful-mother-of-children-psalm-113-9-the-family-altar.md",
+      "title": "A Joyful Mother of Children: Psalm 113:9 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T18:03:00Z",
+      "youtube_video_id": "poszcfIjmaE",
+      "watch_url": "https://youtu.be/poszcfIjmaE",
+      "youtu_be_url": "https://youtu.be/poszcfIjmaE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/poszcfIjmaE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/poszcfIjmaE/hqdefault.jpg",
+      "thumb_text": "JOY IN THIS HOUSE",
+      "thumbnail_pending": true,
+      "duration_label": "11m 12s",
+      "words": 1487
+    },
+    {
       "id": "SHORT-SHIELDPSALM145V19",
       "slug": "short-shieldpsalm145v19-protection-prayer",
       "file": "short-shieldpsalm145v19-protection-prayer.md",
@@ -742,6 +766,30 @@
       "thumbnail_pending": false,
       "duration_label": "8m 30s",
       "words": 1332
+    },
+    {
+      "id": "SHORT-FAMILYPSALM128V3",
+      "slug": "short-familypsalm128v3-household-prayer",
+      "file": "short-familypsalm128v3-household-prayer.md",
+      "title": "Pray This Psalm 128:3 Family Prayer Over Your Home | Peace Around Your Table #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T17:06:47Z",
+      "youtube_video_id": "b7VDJo16ffI",
+      "watch_url": "https://www.youtube.com/shorts/b7VDJo16ffI",
+      "youtu_be_url": "https://youtu.be/b7VDJo16ffI",
+      "shorts_url": "https://www.youtube.com/shorts/b7VDJo16ffI",
+      "studio_url": "https://studio.youtube.com/video/b7VDJo16ffI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/b7VDJo16ffI/hqdefault.jpg",
+      "thumb_text": "THE FAMILY ALTAR \u00b7 A PRAYER FOR YOUR",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 670
     },
     {
       "id": "SHORT-MIDNIGHTMARK11V25",
@@ -37398,19 +37446,6 @@
         "words": 1796
       },
       {
-        "id": "0344",
-        "slug": "a-joyful-mother-of-children-psalm-113-9-the-family-altar",
-        "file": "0344-a-joyful-mother-of-children-psalm-113-9-the-family-altar.md",
-        "title": "A Joyful Mother of Children: Psalm 113:9 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1487
-      },
-      {
         "id": "0446",
         "slug": "healer-of-every-wound-and-weary-bone-isaiah-53-5",
         "file": "0446-healer-of-every-wound-and-weary-bone-isaiah-53-5.md",
@@ -39042,17 +39077,6 @@
         "file": "0000-short-familyluke1v16.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:16-17",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familypsalm128v3",
-        "file": "0000-short-familypsalm128v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 128:3",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",

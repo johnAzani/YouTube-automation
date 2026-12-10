@@ -2,7 +2,7 @@
 id: '0344'
 title: 'A Joyful Mother of Children: Psalm 113:9 | The Family Altar'
 slug: a-joyful-mother-of-children-psalm-113-9-the-family-altar
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T18:03:00Z"
+youtube_video_id: "poszcfIjmaE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:852f4b056c22d99705da98a64cbce0f3a5cca1dd0e410fcd0d864da3098797eb", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:541d9835c2031605419dff78258c19d9d59367a815af65ab183923c93f14617b", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 671.71
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
