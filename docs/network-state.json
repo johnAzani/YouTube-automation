@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:09:31Z",
+  "generated_at": "2026-12-10T01:12:18Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1493,
+    "published_total": 1494,
     "published_longform": 443,
-    "published_shorts": 1050,
-    "public_total": 1491,
+    "published_shorts": 1051,
+    "public_total": 1492,
     "queued_longform": 127,
-    "queued_shorts": 56,
+    "queued_shorts": 55,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 133,
+        "published_total": 134,
         "published_longform": 35,
-        "published_shorts": 98,
+        "published_shorts": 99,
         "thumbnail_pending": 0,
-        "public_total": 133,
+        "public_total": 134,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPROVERBS9V10",
-        "title": "Pray This Proverbs 9:10 Prayer for God's Guidance | Prayer For Wisdom #Shorts",
+        "id": "SHORT-GUIDEDPSALM119V59",
+        "title": "Pray This Psalm 119:59 Prayer for God's Guidance | Bring Your Path To The Lord #Shorts",
         "format": "short",
-        "youtube_video_id": "PpcV6x5OE4U",
-        "watch_url": "https://www.youtube.com/shorts/PpcV6x5OE4U",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:23:06Z"
+        "youtube_video_id": "LckxU7yCZnM",
+        "watch_url": "https://www.youtube.com/shorts/LckxU7yCZnM",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T01:11:02Z"
       },
       "next_queued_longform": {
         "id": "0835",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPSALM119V59",
+      "slug": "short-guidedpsalm119v59-guidance-prayer",
+      "file": "short-guidedpsalm119v59-guidance-prayer.md",
+      "title": "Pray This Psalm 119:59 Prayer for God's Guidance | Bring Your Path To The Lord #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T01:11:02Z",
+      "youtube_video_id": "LckxU7yCZnM",
+      "watch_url": "https://www.youtube.com/shorts/LckxU7yCZnM",
+      "youtu_be_url": "https://youtu.be/LckxU7yCZnM",
+      "shorts_url": "https://www.youtube.com/shorts/LckxU7yCZnM",
+      "studio_url": "https://studio.youtube.com/video/LckxU7yCZnM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LckxU7yCZnM/hqdefault.jpg",
+      "thumb_text": "WHEN YOU DRIFT \u00b7 THINK ON YOUR WAYS",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 644
+    },
     {
       "id": "SHORT-PROVISIONPROVERBS22V16",
       "slug": "short-provisionproverbs22v16-stewardship-prayer",
@@ -38296,17 +38320,6 @@
         "file": "0000-short-guidedmicah5v2.yml",
         "companion_longform_id": "",
         "scripture": "Micah 5:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedpsalm119v59",
-        "file": "0000-short-guidedpsalm119v59.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 119:59",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
