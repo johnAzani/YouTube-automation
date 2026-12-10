@@ -8,41 +8,41 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-10T08:21:05.694683+00:00",
+   "stamp": "2026-12-10T20:10:11.474088+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-10T08:21:03.781903+00:00",
+   "stamp": "2026-12-10T20:10:09.586024+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 14.0,
+   "age_hours": 11.8,
    "stale": false,
-   "stamp": "2026-12-09T18:23:23.605450+00:00",
+   "stamp": "2026-12-10T08:21:06.029854+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 3.2,
+   "age_hours": 3.4,
    "stale": false,
-   "stamp": "2026-12-10T05:08:46.543716+00:00",
+   "stamp": "2026-12-10T16:47:49.442876+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-10T08:21:05.544454+00:00",
+   "stamp": "2026-12-10T20:10:11.332210+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 32.4,
+   "age_hours": 20.2,
    "stale": false,
-   "stamp": "2026-12-09",
+   "stamp": "2026-12-10",
    "why": ""
   }
  },
- "generated_at": "2026-12-10T08:21:06.029854+00:00",
+ "generated_at": "2026-12-10T20:10:11.816608+00:00",
  "loops": [
   {
    "channels_reordered": 0,
@@ -59,7 +59,7 @@
    "loop": "thumbnail_choice",
    "owner": "pipeline/thumbnail_campaign.py: live_concept",
    "state": "measuring",
-   "videos_assigned": 160,
+   "videos_assigned": 163,
    "what": "which of the three thumbnail concepts goes live"
   },
   {
@@ -92,7 +92,7 @@
   },
   {
    "compositions": 1,
-   "evidence": "one composition across 1113 Shorts, but 434 of them (39%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
+   "evidence": "one composition across 1118 Shorts, but 434 of them (39%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
    "loop": "first_frame_composition",
    "owner": "pipeline/first_frame.py + pipeline/first_frame_repair.py",
    "state": "measuring",
