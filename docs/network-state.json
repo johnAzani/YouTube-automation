@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:08:55Z",
+  "generated_at": "2026-12-10T12:15:01Z",
   "monitor_generated_at": "2026-12-10T09:47:56.691013+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1512,
-    "published_longform": 450,
+    "published_total": 1513,
+    "published_longform": 451,
     "published_shorts": 1062,
-    "public_total": 1510,
-    "queued_longform": 136,
+    "public_total": 1511,
+    "queued_longform": 135,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -615,28 +615,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 135,
-        "published_longform": 35,
+        "published_total": 136,
+        "published_longform": 36,
         "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 135,
-        "queued_longform": 17,
+        "public_total": 136,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPSALM119V66",
-        "title": "Pray This Psalm 119:66-67 Prayer for God's Guidance | Seeking God's Good Judgment #Shorts",
-        "format": "short",
-        "youtube_video_id": "yUY_3R4HLXg",
-        "watch_url": "https://www.youtube.com/shorts/yUY_3R4HLXg",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T08:45:32Z"
-      },
-      "next_queued_longform": {
         "id": "0835",
         "title": "Peace for an Uncertain Tomorrow: Jeremiah 29:11 | The Guided Path",
-        "words": 1485,
+        "format": "longform",
+        "youtube_video_id": "_tvw1FYa4dY",
+        "watch_url": "https://youtu.be/_tvw1FYa4dY",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T12:13:49Z"
+      },
+      "next_queued_longform": {
+        "id": "0836",
+        "title": "Prayer for Peace in Troubled Times: Jeremiah 33:3 | The Guided Path",
+        "words": 981,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0835",
+      "slug": "prayer-for-peace-jeremiah-29-11",
+      "file": "0835-prayer-for-peace-jeremiah-29-11.md",
+      "title": "Peace for an Uncertain Tomorrow: Jeremiah 29:11 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T12:13:49Z",
+      "youtube_video_id": "_tvw1FYa4dY",
+      "watch_url": "https://youtu.be/_tvw1FYa4dY",
+      "youtu_be_url": "https://youtu.be/_tvw1FYa4dY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_tvw1FYa4dY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_tvw1FYa4dY/hqdefault.jpg",
+      "thumb_text": "AN EXPECTED END",
+      "thumbnail_pending": false,
+      "duration_label": "9m 22s",
+      "words": 1485
+    },
     {
       "id": "0543",
       "slug": "the-god-who-carries-your-daily-load-psalm-68-19",
@@ -37455,19 +37479,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1204
-      },
-      {
-        "id": "0835",
-        "slug": "prayer-for-peace-jeremiah-29-11",
-        "file": "0835-prayer-for-peace-jeremiah-29-11.md",
-        "title": "Peace for an Uncertain Tomorrow: Jeremiah 29:11 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1485
       },
       {
         "id": "0836",

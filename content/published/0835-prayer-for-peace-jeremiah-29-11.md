@@ -2,7 +2,7 @@
 id: 0835
 title: "Peace for an Uncertain Tomorrow: Jeremiah 29:11 | The Guided Path"
 slug: prayer-for-peace-jeremiah-29-11
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Fear the Future: Jeremiah 29:11 | The Guided Path"
 queue_title_fixed_at: "2026-12-04"
+published_on: "2026-12-10"
+published_at: "2026-12-10T12:13:49Z"
+youtube_video_id: "_tvw1FYa4dY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3bf1a377aee2b04be6a3e6898e4ac7e8e7f94875627bbe518009a88228d32bbc", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7", "url:e8328dc6a6892cd03ccf54d7bdeecbc8aa3b9618e63a643ff49afe72d6172b9e", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 561.8
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_ce6194c02fa63ae8.mp4"
+thumbnail_backdrop_id: "url:e8328dc6a6892cd03ccf54d7bdeecbc8aa3b9618e63a643ff49afe72d6172b9e"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
