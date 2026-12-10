@@ -1,6 +1,6 @@
 ---
 id: '0125'
-title: 'Peace in the Stillness of Midnight: Psalm 85:8 | The Secret Place'
+title: "Rest Over a Restless Mind: Psalm 85:8 | The Secret Place"
 slug: peace-in-the-stillness-of-midnight-psalm-85-8
 status: published
 channel: secret-place
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-03"
 published_at: "2026-12-03T13:46:46Z"
 youtube_video_id: "NvKWQ8vxPbc"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -85,6 +85,9 @@ duration_seconds: 590.39
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 live_handle: "@SecretPlaceSanctuary"
+title_before: "Peace in the Stillness of Midnight: Psalm 85:8 | The Secret Place"
+retitled_at: "2026-12-10"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Turning Away from the Day
