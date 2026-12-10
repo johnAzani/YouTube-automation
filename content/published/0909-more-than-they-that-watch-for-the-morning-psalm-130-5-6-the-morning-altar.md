@@ -1,6 +1,6 @@
 ---
 id: 0909
-title: 'More Than They That Watch for the Morning: Psalm 130:5-6'
+title: "When Morning Feels Too Long to Wait: Psalm 130:5-6 | The Morning Altar"
 slug: more-than-they-that-watch-for-the-morning-psalm-130-5-6-the-morning-altar
 status: published
 channel: prayer2
@@ -79,13 +79,16 @@ originality:
 published_on: "2026-12-03"
 published_at: "2026-12-03T08:12:06Z"
 youtube_video_id: "nCTKFVhzsGs"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 450.04
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+title_before: "More Than They That Watch for the Morning: Psalm 130:5-6"
+retitled_at: "2026-12-10"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer
