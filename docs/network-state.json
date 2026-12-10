@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:40:03Z",
+  "generated_at": "2026-12-10T17:06:18Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1518,
+    "published_total": 1519,
     "published_longform": 452,
-    "published_shorts": 1066,
-    "public_total": 1516,
+    "published_shorts": 1067,
+    "public_total": 1517,
     "queued_longform": 140,
-    "queued_shorts": 48,
+    "queued_shorts": 47,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -80,8 +80,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "daily_guidance_wisdom",
-            "videos": 2,
+            "theme": "anxiety_peace",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -144,7 +144,7 @@
           },
           {
             "theme": "general_prayer",
-            "videos": 2,
+            "videos": 3,
             "top_scripture": ""
           },
           {
@@ -203,11 +203,11 @@
         "available": true,
         "as_of": "2026-12-10",
         "measured_longform_videos": 0,
-        "total_longform_videos": 13,
+        "total_longform_videos": 11,
         "top_themes": [
           {
             "theme": "stillness_refuge",
-            "videos": 4,
+            "videos": 3,
             "top_scripture": ""
           },
           {
@@ -217,7 +217,7 @@
           },
           {
             "theme": "anxiety_peace",
-            "videos": 2,
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
+        "published_total": 157,
         "published_longform": 48,
-        "published_shorts": 108,
-        "thumbnail_pending": 155,
-        "public_total": 156,
+        "published_shorts": 109,
+        "thumbnail_pending": 156,
+        "public_total": 157,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTEZEKIEL7V6",
-        "title": "Pray This Ezekiel 7:6 Midnight Prayer | Known In The Darkness #Shorts",
+        "id": "SHORT-MIDNIGHTMARK11V25",
+        "title": "Pray This Mark 11:25 Midnight Prayer | Release The Burden #Shorts",
         "format": "short",
-        "youtube_video_id": "PHqt0tAUJ5Y",
-        "watch_url": "https://www.youtube.com/shorts/PHqt0tAUJ5Y",
+        "youtube_video_id": "m90CbYShagg",
+        "watch_url": "https://www.youtube.com/shorts/m90CbYShagg",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T12:23:46Z"
+        "published_at": "2026-12-10T17:04:50Z"
       },
       "next_queued_longform": {
         "id": "0248",
@@ -271,11 +271,11 @@
         "available": true,
         "as_of": "2026-12-10",
         "measured_longform_videos": 0,
-        "total_longform_videos": 14,
+        "total_longform_videos": 12,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 14,
+            "videos": 12,
             "top_scripture": ""
           }
         ]
@@ -329,11 +329,11 @@
         "available": true,
         "as_of": "2026-12-10",
         "measured_longform_videos": 0,
-        "total_longform_videos": 13,
+        "total_longform_videos": 12,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 12,
+            "videos": 11,
             "top_scripture": ""
           },
           {
@@ -460,11 +460,11 @@
         "available": true,
         "as_of": "2026-12-10",
         "measured_longform_videos": 0,
-        "total_longform_videos": 12,
+        "total_longform_videos": 11,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 12,
+            "videos": 11,
             "top_scripture": ""
           }
         ]
@@ -518,11 +518,11 @@
         "available": true,
         "as_of": "2026-12-10",
         "measured_longform_videos": 0,
-        "total_longform_videos": 17,
+        "total_longform_videos": 15,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 10,
+            "videos": 9,
             "top_scripture": ""
           },
           {
@@ -531,7 +531,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "blessing_benediction",
+            "theme": "trust_surrender",
             "videos": 1,
             "top_scripture": ""
           }
@@ -586,15 +586,15 @@
         "available": true,
         "as_of": "2026-12-10",
         "measured_longform_videos": 0,
-        "total_longform_videos": 13,
+        "total_longform_videos": 11,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 12,
+            "videos": 10,
             "top_scripture": ""
           },
           {
-            "theme": "peace_rest",
+            "theme": "general_prayer",
             "videos": 1,
             "top_scripture": ""
           }
@@ -649,7 +649,7 @@
         "available": true,
         "as_of": "2026-12-10",
         "measured_longform_videos": 0,
-        "total_longform_videos": 12,
+        "total_longform_videos": 11,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
@@ -662,8 +662,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "trust_surrender",
-            "videos": 1,
+            "theme": "peace_rest",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTMARK11V25",
+      "slug": "short-midnightmark11v25-midnight-prayer",
+      "file": "short-midnightmark11v25-midnight-prayer.md",
+      "title": "Pray This Mark 11:25 Midnight Prayer | Release The Burden #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T17:04:50Z",
+      "youtube_video_id": "m90CbYShagg",
+      "watch_url": "https://www.youtube.com/shorts/m90CbYShagg",
+      "youtu_be_url": "https://youtu.be/m90CbYShagg",
+      "shorts_url": "https://www.youtube.com/shorts/m90CbYShagg",
+      "studio_url": "https://studio.youtube.com/video/m90CbYShagg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/m90CbYShagg/hqdefault.jpg",
+      "thumb_text": "THE MIDNIGHT WATCH \u00b7 MARK 11:25",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 644
+    },
     {
       "id": "0343",
       "slug": "building-a-refuge-for-your-family-hebrews-117-the-family-altar",
@@ -38202,7 +38226,7 @@
         "id": "1004",
         "slug": "finding-strength-in-the-first-light-psalm-110-3",
         "file": "1004-finding-strength-in-the-first-light-psalm-110-3.md",
-        "title": "Finding Strength in the First Light: Psalm 110:3 | The Morning Altar",
+        "title": "When Morning Weight Feels Too Heavy: Psalm 110:3 | The Morning Altar",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
@@ -38293,7 +38317,7 @@
         "id": "1011",
         "slug": "finding-light-in-the-first-hour-revelation-22-16",
         "file": "1011-finding-light-in-the-first-hour-revelation-22-16.md",
-        "title": "Finding Light in the First Hour: Revelation 22:16 | The Morning Altar",
+        "title": "Morning Worship at Sunrise: Revelation 22:16 | The Morning Altar",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
@@ -38657,7 +38681,7 @@
         "id": "1077",
         "slug": "strength-for-weak-limbs-and-weary-bones-acts-14-8-10",
         "file": "1077-strength-for-weak-limbs-and-weary-bones-acts-14-8-10.md",
-        "title": "Strength for Weak Limbs and Weary Bones: Acts 14:8-10",
+        "title": "When Chronic Weakness Weighs You Down: Acts 14:8-10 | The Healing Balm",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
@@ -38761,7 +38785,7 @@
         "id": "1085",
         "slug": "strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm",
         "file": "1085-strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm.md",
-        "title": "Strength for Weak Limbs and Weary Bones: Psalm 105:37",
+        "title": "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
@@ -39098,17 +39122,6 @@
         "file": "0000-short-midnightisaiah59v20.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 59:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightmark11v25",
-        "file": "0000-short-midnightmark11v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Mark 11:25",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
