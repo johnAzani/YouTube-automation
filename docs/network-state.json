@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:00:34Z",
+  "generated_at": "2026-12-10T01:01:30Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1490,
+    "published_total": 1491,
     "published_longform": 443,
-    "published_shorts": 1047,
-    "public_total": 1488,
-    "queued_longform": 124,
-    "queued_shorts": 59,
+    "published_shorts": 1048,
+    "public_total": 1489,
+    "queued_longform": 125,
+    "queued_shorts": 58,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
+        "published_total": 172,
         "published_longform": 49,
-        "published_shorts": 122,
+        "published_shorts": 123,
         "thumbnail_pending": 1,
-        "public_total": 170,
-        "queued_longform": 18,
+        "public_total": 171,
+        "queued_longform": 19,
         "queued_other": 5,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0133",
-        "title": "Prayer for a Weary Soul at Night: Jeremiah 31:25-26 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "yPm1qgrMa-I",
-        "watch_url": "https://youtu.be/yPm1qgrMa-I",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:35:19Z"
+        "id": "SHORT-ECCLESIASTES5V12",
+        "title": "Say This Ecclesiastes 5:12 Prayer Before You Sleep | After A Long Day #Shorts",
+        "format": "short",
+        "youtube_video_id": "Z9RFTS9hHLg",
+        "watch_url": "https://www.youtube.com/shorts/Z9RFTS9hHLg",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T01:00:11Z"
       },
       "next_queued_longform": {
         "id": "0134",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-ECCLESIASTES5V12",
+      "slug": "short-ecclesiastes5v12-pre-sleep-prayer",
+      "file": "short-ecclesiastes5v12-pre-sleep-prayer.md",
+      "title": "Say This Ecclesiastes 5:12 Prayer Before You Sleep | After A Long Day #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T01:00:11Z",
+      "youtube_video_id": "Z9RFTS9hHLg",
+      "watch_url": "https://www.youtube.com/shorts/Z9RFTS9hHLg",
+      "youtu_be_url": "https://youtu.be/Z9RFTS9hHLg",
+      "shorts_url": "https://www.youtube.com/shorts/Z9RFTS9hHLg",
+      "studio_url": "https://studio.youtube.com/video/Z9RFTS9hHLg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Z9RFTS9hHLg/hqdefault.jpg",
+      "thumb_text": "SWEET REST FOR \u00b7 THE WEARY WORKER",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 632
+    },
     {
       "id": "SHORT-FAMILYPROVERBS23V25",
       "slug": "short-familyproverbs23v25-household-prayer",
@@ -37566,6 +37590,19 @@
         "words": 1464
       },
       {
+        "id": "0994",
+        "slug": "finding-god-in-the-quiet-hours-matthew-14-23",
+        "file": "0994-finding-god-in-the-quiet-hours-matthew-14-23.md",
+        "title": "Finding God in the Quiet Hours: Matthew 14:23 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1387
+      },
+      {
         "id": "1004",
         "slug": "finding-strength-in-the-first-light-psalm-110-3",
         "file": "1004-finding-strength-in-the-first-light-psalm-110-3.md",
@@ -38619,17 +38656,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-ecclesiastes5v12",
-        "file": "0992-short-ecclesiastes5v12.yml",
-        "companion_longform_id": "0992",
-        "scripture": "Ecclesiastes 5:12",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-morningpsalm17v7",
