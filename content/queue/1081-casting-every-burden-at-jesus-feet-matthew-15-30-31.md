@@ -1,6 +1,6 @@
 ---
 id: '1081'
-title: 'Casting Every Burden at Jesus'' Feet: Matthew 15:30-31'
+title: "Laying Down Your Heavy Burden: Matthew 15:30-31 | The Healing Balm"
 slug: casting-every-burden-at-jesus-feet-matthew-15-30-31
 status: approved
 channel: prayer6
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Casting Every Burden at Jesus' Feet: Matthew 15:30-31"
+queue_title_fixed_at: "2026-12-10"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
