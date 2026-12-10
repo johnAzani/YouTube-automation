@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T05:10:45.949601+00:00",
+  "generated_at": "2026-12-10T16:49:55.035032+00:00",
   "as_of": "2026-12-10",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 13,
+  "total_longform_videos": 11,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 156,
+    "receipt_video_ids": 158,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 13,
+    "longform_below_view_threshold": 11,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 2,
     "minimum_views": 25,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "stillness_refuge",
-      "videos": 4,
+      "videos": 3,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,7 +34,7 @@
     },
     {
       "theme": "anxiety_peace",
-      "videos": 2,
+      "videos": 1,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -51,27 +51,27 @@
   ],
   "shorts": {
     "measured_shorts": 32,
-    "total_shorts": 37,
+    "total_shorts": 39,
     "sufficient_data": true,
-    "avg_views": 47.6,
+    "avg_views": 47.7,
     "median_views": 30,
-    "total_views": 1523,
+    "total_views": 1526,
     "minimum_age_days": 2,
     "by_book": {
       "1 corinthians": {
         "shorts": 1,
         "avg_views": 23.0,
-        "ratio": 0.828
+        "ratio": 0.827
       },
       "1 thessalonians": {
         "shorts": 1,
         "avg_views": 62.0,
-        "ratio": 1.101
+        "ratio": 1.1
       },
       "2 chronicles": {
         "shorts": 3,
         "avg_views": 106.0,
-        "ratio": 1.736
+        "ratio": 1.734
       },
       "2 samuel": {
         "shorts": 1,
@@ -86,88 +86,88 @@
       "daniel": {
         "shorts": 1,
         "avg_views": 35.0,
-        "ratio": 0.912
+        "ratio": 0.911
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 62.0,
-        "ratio": 1.101
+        "ratio": 1.1
       },
       "ephesians": {
         "shorts": 1,
-        "avg_views": 262.0,
-        "ratio": 2.502
+        "avg_views": 264.0,
+        "ratio": 2.512
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 32.0,
-        "ratio": 0.891
+        "ratio": 0.89
       },
       "ezra": {
         "shorts": 1,
         "avg_views": 17.0,
-        "ratio": 0.786
+        "ratio": 0.785
       },
       "hebrews": {
         "shorts": 3,
         "avg_views": 36.0,
-        "ratio": 0.854
+        "ratio": 0.853
       },
       "isaiah": {
         "shorts": 4,
         "avg_views": 28.8,
-        "ratio": 0.736
+        "ratio": 0.735
       },
       "job": {
         "shorts": 1,
         "avg_views": 77.0,
-        "ratio": 1.206
+        "ratio": 1.205
       },
       "luke": {
         "shorts": 2,
-        "avg_views": 52.0,
-        "ratio": 1.046
+        "avg_views": 52.5,
+        "ratio": 1.05
       },
       "matthew": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 0.793
+        "ratio": 0.792
       },
       "nehemiah": {
         "shorts": 1,
         "avg_views": 29.0,
-        "ratio": 0.87
+        "ratio": 0.869
       },
       "proverbs": {
         "shorts": 2,
         "avg_views": 11.0,
-        "ratio": 0.616
+        "ratio": 0.615
       },
       "psalm": {
         "shorts": 6,
         "avg_views": 36.0,
-        "ratio": 0.817
+        "ratio": 0.816
       }
     },
     "by_theme": {
       "daily_guidance_wisdom": {
         "shorts": 1,
         "avg_views": 48.0,
-        "ratio": 1.003
+        "ratio": 1.002
       },
       "midday_strength_endurance": {
         "shorts": 4,
         "avg_views": 37.8,
-        "ratio": 0.862
+        "ratio": 0.861
       },
       "peace_rest": {
         "shorts": 2,
         "avg_views": 17.0,
-        "ratio": 0.679
+        "ratio": 0.678
       },
       "stillness_refuge": {
         "shorts": 25,
-        "avg_views": 51.6,
+        "avg_views": 51.7,
         "ratio": 1.078
       }
     },
