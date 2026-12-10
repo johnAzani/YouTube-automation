@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:23:19Z",
+  "generated_at": "2026-12-10T12:08:55Z",
   "monitor_generated_at": "2026-12-10T09:47:56.691013+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1511,
-    "published_longform": 449,
+    "published_total": 1512,
+    "published_longform": 450,
     "published_shorts": 1062,
-    "public_total": 1509,
-    "queued_longform": 137,
+    "public_total": 1510,
+    "queued_longform": 136,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -426,28 +426,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 143,
-        "published_longform": 43,
+        "published_total": 144,
+        "published_longform": 44,
         "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 143,
-        "queued_longform": 9,
+        "public_total": 144,
+        "queued_longform": 8,
         "queued_other": 0,
         "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1SAMUEL30V19",
-        "title": "Pray This 1 Samuel 30:19 Prayer for Open Doors & Provision | God's Faithful Word #Shorts",
-        "format": "short",
-        "youtube_video_id": "8HDgH6fpEDo",
-        "watch_url": "https://www.youtube.com/shorts/8HDgH6fpEDo",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T08:34:56Z"
-      },
-      "next_queued_longform": {
         "id": "0543",
         "title": "The God Who Carries Your Daily Load: Psalm 68:19 | The Provision Table",
-        "words": 1227,
+        "format": "longform",
+        "youtube_video_id": "3xv1ErK7XWw",
+        "watch_url": "https://youtu.be/3xv1ErK7XWw",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T12:07:42Z"
+      },
+      "next_queued_longform": {
+        "id": "0544",
+        "title": "The Prayer for Daily Bread: Matthew 6:11 | The Provision Table",
+        "words": 1167,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0543",
+      "slug": "the-god-who-carries-your-daily-load-psalm-68-19",
+      "file": "0543-the-god-who-carries-your-daily-load-psalm-68-19.md",
+      "title": "The God Who Carries Your Daily Load: Psalm 68:19 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T12:07:42Z",
+      "youtube_video_id": "3xv1ErK7XWw",
+      "watch_url": "https://youtu.be/3xv1ErK7XWw",
+      "youtu_be_url": "https://youtu.be/3xv1ErK7XWw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/3xv1ErK7XWw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3xv1ErK7XWw/hqdefault.jpg",
+      "thumb_text": "LOADED WITH BENEFITS",
+      "thumbnail_pending": false,
+      "duration_label": "7m 58s",
+      "words": 1227
+    },
     {
       "id": "0737",
       "slug": "thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10",
@@ -37171,19 +37195,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1790
-      },
-      {
-        "id": "0543",
-        "slug": "the-god-who-carries-your-daily-load-psalm-68-19",
-        "file": "0543-the-god-who-carries-your-daily-load-psalm-68-19.md",
-        "title": "The God Who Carries Your Daily Load: Psalm 68:19 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1227
       },
       {
         "id": "0544",

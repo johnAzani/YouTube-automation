@@ -2,7 +2,7 @@
 id: '0543'
 title: 'The God Who Carries Your Daily Load: Psalm 68:19 | The Provision Table'
 slug: the-god-who-carries-your-daily-load-psalm-68-19
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T12:07:42Z"
+youtube_video_id: "3xv1ErK7XWw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:03b127862ab6617535fe410489b1e985852665011b9c4085074dba5963926850", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:a87ca4272427ac0f29cb902ccba0be10c095e23f7762d789c8d0ff2e7469e6ec", "sha256:b2d13ff4b0f825e25630a62545afc12e7e9661a2143ed7367fd8dd72adb80e1b", "sha256:f39a070137d803e33832beb628bb12c2592baf672c5f40697c846cfad20af55e", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:3e15a94efb438187dae9341eb9d8ddc0c6c153ad3bf8fc6c65531a18fb17be0e", "url:86e969b8bf911bf8efe70ed4706baca37fdbcc223d437c589ddeb07c039a53c4", "url:8dbd61a23fe02f1a9c498958b0f019a105be6ae9a5086a21b1cadb5192af5cbd", "url:c02e07f120281684b51a69fd3492e0fcab4957a6036c76f9184dabb070566fb8", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 477.62
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_ea3bc2757fd47b4d.mp4"
+thumbnail_backdrop_id: "url:86e969b8bf911bf8efe70ed4706baca37fdbcc223d437c589ddeb07c039a53c4"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
