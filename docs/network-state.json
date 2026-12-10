@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:12:18Z",
+  "generated_at": "2026-12-10T01:12:35Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1494,
+    "published_total": 1495,
     "published_longform": 443,
-    "published_shorts": 1051,
-    "public_total": 1492,
+    "published_shorts": 1052,
+    "public_total": 1493,
     "queued_longform": 127,
-    "queued_shorts": 55,
+    "queued_shorts": 54,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 136,
+        "published_total": 137,
         "published_longform": 37,
-        "published_shorts": 99,
-        "thumbnail_pending": 136,
-        "public_total": 136,
+        "published_shorts": 100,
+        "thumbnail_pending": 137,
+        "public_total": 137,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM30V12",
-        "title": "Pray This Psalm 30:12 Prayer of Thanksgiving | The Quiet Weight You Carry #Shorts",
+        "id": "SHORT-GARDENPSALM95V2",
+        "title": "Pray This Psalm 95:2 Prayer of Thanksgiving | The Noise Still Echoes Inside #Shorts",
         "format": "short",
-        "youtube_video_id": "rUEOf6RLqro",
-        "watch_url": "https://www.youtube.com/shorts/rUEOf6RLqro",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:18:31Z"
+        "youtube_video_id": "arkOYPM_CU4",
+        "watch_url": "https://www.youtube.com/shorts/arkOYPM_CU4",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T01:11:00Z"
       },
       "next_queued_longform": {
         "id": "0737",
@@ -694,6 +694,30 @@
       "thumbnail_pending": false,
       "duration_label": "53s",
       "words": 644
+    },
+    {
+      "id": "SHORT-GARDENPSALM95V2",
+      "slug": "short-gardenpsalm95v2-thanksgiving-prayer",
+      "file": "short-gardenpsalm95v2-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 95:2 Prayer of Thanksgiving | The Noise Still Echoes Inside #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T01:11:00Z",
+      "youtube_video_id": "arkOYPM_CU4",
+      "watch_url": "https://www.youtube.com/shorts/arkOYPM_CU4",
+      "youtu_be_url": "https://youtu.be/arkOYPM_CU4",
+      "shorts_url": "https://www.youtube.com/shorts/arkOYPM_CU4",
+      "studio_url": "https://studio.youtube.com/video/arkOYPM_CU4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/arkOYPM_CU4/hqdefault.jpg",
+      "thumb_text": "WHEN NOISE FILLS \u00b7 YOUR MIND",
+      "thumbnail_pending": true,
+      "duration_label": "56s",
+      "words": 654
     },
     {
       "id": "SHORT-PROVISIONPROVERBS22V16",
@@ -38254,17 +38278,6 @@
         "file": "0000-short-gardenisaiah52v9.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 52:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm95v2",
-        "file": "0000-short-gardenpsalm95v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 95:2",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
