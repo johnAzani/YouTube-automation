@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["GOD BUILDS WITH", "WHAT OTHERS REFUSED", "PSALM 118:21-23", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T02:43:27Z"
+thumbnail_retry_after: "2026-12-17T05:07:53Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The door that closed left a deep sting. Yet God sees what others set aside and builds something lasting with it. Hear His word in Psalm 118: I will praise thee: for thou hast heard me, and art become my salvation. The stone which the builders refused is become the head stone of the corner. This is the LORD’s doing; it is marvelous in our eyes. Father, thank You for hearing my quiet prayer when I felt overlooked. Take what was rejected and turn it into Your glorious foundation. Amen. The door that closed left a deep sting.

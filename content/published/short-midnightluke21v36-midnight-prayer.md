@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT VIGIL", "STRENGTH TO STAND", "WATCHING IN PRAYER", "LUKE 21:36"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T02:43:17Z"
+thumbnail_retry_after: "2026-12-17T05:07:41Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your restless thoughts demand attention. They circle the spaces where you seek peace. Watch ye therefore, and pray always, that ye may be accounted worthy to escape all these things that shall come to pass, and to stand before the Son of man. Lord, give me the strength to remain alert when the shadows lengthen across my path. Let my spirit be anchored in Your promise as the darkness presses in around me. May I stand ready for Your purpose tonight, keeping my eyes fixed upon Your grace. Amen. Your restless thoughts.

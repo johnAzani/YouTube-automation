@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["HE TAKES PLEASURE", "IN HIS PEOPLE", "SING PRAISE TODAY", "PSALM 149"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T02:43:28Z"
+thumbnail_retry_after: "2026-12-17T05:07:54Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You carry a quiet weight into this room. Hear the word of the Lord from Psalm 149: Praise ye the LORD. Sing unto the LORD a new song, and his praise in the congregation of saints. Let Israel rejoice in him that made him: let the children of Zion be joyful in their King. For the LORD taketh pleasure in his people: he will beautify the meek with salvation. Father, thank You that You take pleasure in Your children even when we feel unseen. Adorn our hearts with Your peace, restore our strength, and give us a new song of praise today. Amen. You carry a quiet weight.

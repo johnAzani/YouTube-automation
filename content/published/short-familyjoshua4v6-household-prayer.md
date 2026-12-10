@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["HOW TO TELL", "THE STORY TO", "YOUR CHILDREN", "TONIGHT"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T02:43:22Z"
+thumbnail_retry_after: "2026-12-17T05:07:46Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 When tomorrow brings questions from your children, remember what God has brought you through. That this may be a sign among you, that when your children ask their fathers in time to come, saying, What mean ye by these stones? Then ye shall answer them, That the waters of Jordan were cut off before the ark of the covenant of the LORD; when it passed over Jordan, the waters of Jordan were cut off: and these stones shall be for a memorial unto the children of Israel for ever. Lord, help us tell our children of Your mighty acts. Keep our hearts anchored in Your enduring grace. Amen. When tomorrow brings questions from your children,
