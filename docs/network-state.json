@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:57:20Z",
+  "generated_at": "2026-12-10T22:57:49Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1533,
+    "published_total": 1534,
     "published_longform": 457,
-    "published_shorts": 1076,
-    "public_total": 1531,
+    "published_shorts": 1077,
+    "public_total": 1532,
     "queued_longform": 147,
-    "queued_shorts": 45,
+    "queued_shorts": 44,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 138,
+        "published_total": 139,
         "published_longform": 41,
-        "published_shorts": 97,
-        "thumbnail_pending": 0,
-        "public_total": 138,
+        "published_shorts": 98,
+        "thumbnail_pending": 1,
+        "public_total": 139,
         "queued_longform": 10,
         "queued_other": 6,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM145V19",
-        "title": "Pray This Psalm 145:19-20 Prayer for Divine Protection | Love Him #Shorts",
+        "id": "SHORT-SHIELDHOSEA2V18",
+        "title": "Pray This Hosea 2:18 Prayer for Divine Protection | When Every Road Feels Unsafe #Shorts",
         "format": "short",
-        "youtube_video_id": "ee9poXXQE5k",
-        "watch_url": "https://www.youtube.com/shorts/ee9poXXQE5k",
+        "youtube_video_id": "YJKM84UyaIo",
+        "watch_url": "https://www.youtube.com/shorts/YJKM84UyaIo",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T17:55:46Z"
+        "published_at": "2026-12-10T22:56:38Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldhosea2v18",
-        "scripture": "Hosea 2:18",
+        "short": "short-shieldluke1v30",
+        "scripture": "Luke 1:30-31",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDHOSEA2V18",
+      "slug": "short-shieldhosea2v18-protection-prayer",
+      "file": "short-shieldhosea2v18-protection-prayer.md",
+      "title": "Pray This Hosea 2:18 Prayer for Divine Protection | When Every Road Feels Unsafe #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T22:56:38Z",
+      "youtube_video_id": "YJKM84UyaIo",
+      "watch_url": "https://www.youtube.com/shorts/YJKM84UyaIo",
+      "youtu_be_url": "https://youtu.be/YJKM84UyaIo",
+      "shorts_url": "https://www.youtube.com/shorts/YJKM84UyaIo",
+      "studio_url": "https://studio.youtube.com/video/YJKM84UyaIo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YJKM84UyaIo/hqdefault.jpg",
+      "thumb_text": "DIVINE PROTECTION \u00b7 STRONG TOWER",
+      "thumbnail_pending": true,
+      "duration_label": "44s",
+      "words": 634
+    },
     {
       "id": "SHORT-PROVISION1SAMUEL1V11",
       "slug": "short-provision1samuel1v11-stewardship-prayer",
@@ -39664,17 +39688,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldhosea2v18",
-        "file": "0000-short-shieldhosea2v18.yml",
-        "companion_longform_id": "",
-        "scripture": "Hosea 2:18",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldluke1v30",
