@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T05:12:51.128587+00:00",
+  "generated_at": "2026-12-10T16:52:02.449150+00:00",
   "as_of": "2026-12-10",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 13,
+  "total_longform_videos": 12,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 141,
+    "receipt_video_ids": 143,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 13,
+    "longform_below_view_threshold": 12,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 12,
+      "videos": 11,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -35,11 +35,11 @@
   ],
   "shorts": {
     "measured_shorts": 32,
-    "total_shorts": 37,
+    "total_shorts": 38,
     "sufficient_data": true,
-    "avg_views": 67.2,
+    "avg_views": 67.3,
     "median_views": 27,
-    "total_views": 2152,
+    "total_views": 2154,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
@@ -50,7 +50,7 @@
       "1 kings": {
         "shorts": 1,
         "avg_views": 918.0,
-        "ratio": 5.217
+        "ratio": 5.213
       },
       "1 timothy": {
         "shorts": 1,
@@ -60,7 +60,7 @@
       "2 samuel": {
         "shorts": 1,
         "avg_views": 46.0,
-        "ratio": 0.895
+        "ratio": 0.894
       },
       "2 timothy": {
         "shorts": 1,
@@ -80,7 +80,7 @@
       "deuteronomy": {
         "shorts": 2,
         "avg_views": 38.0,
-        "ratio": 0.783
+        "ratio": 0.782
       },
       "ecclesiastes": {
         "shorts": 1,
@@ -100,12 +100,12 @@
       "isaiah": {
         "shorts": 2,
         "avg_views": 73.0,
-        "ratio": 1.043
+        "ratio": 1.042
       },
       "jeremiah": {
         "shorts": 3,
-        "avg_views": 83.3,
-        "ratio": 1.143
+        "avg_views": 84.0,
+        "ratio": 1.149
       },
       "job": {
         "shorts": 3,
@@ -135,7 +135,7 @@
       "psalm": {
         "shorts": 2,
         "avg_views": 52.0,
-        "ratio": 0.887
+        "ratio": 0.886
       },
       "titus": {
         "shorts": 1,
@@ -146,7 +146,7 @@
     "by_theme": {
       "family_household": {
         "shorts": 32,
-        "avg_views": 67.2,
+        "avg_views": 67.3,
         "ratio": 1.0
       }
     },
