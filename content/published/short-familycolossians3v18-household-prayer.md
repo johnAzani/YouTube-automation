@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["COLOSSIANS 3:18-21", "PRAYER", "COLOSSIANS 3:18-21", "COME BEFORE HIM", "A SHORT PRAYER"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T08:31:09Z"
+thumbnail_retry_after: "2026-12-17T09:47:24Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Gather your home and loved ones in faith. This is The Family Altar, and this is the hour we keep. The Family Altar reads it again, slowly: Wives, submit yourselves unto your own husbands, as it is fit in the Lord. Husbands, love your wives, and be not bitter against them. Children, obey your parents in all things: for this is well pleasing unto the Lord. Fathers, provoke not your children to anger, lest they be discouraged. Lord, The Family Altar comes to You about household peace. What this verse promises is what The Family Altar is asking for on this channel. Where household peace has gone wrong in our lives, stand in for us. We are not asking for an easier hour at The Family Altar, but for Your hand in it. Take what The Family Altar just prayed into the rest of your day.

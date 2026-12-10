@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["EPHESIANS 6:18", "PRAYER", "EPHESIANS 6:18", "COME BEFORE HIM", "A SHORT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T08:31:07Z"
+thumbnail_retry_after: "2026-12-17T09:47:12Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Rise in spirit at this midnight hour. This is The Midnight Watch, and this is the hour we keep. The Midnight Watch reads it again, slowly: Praying always with all prayer and supplication in the Spirit, and watching thereunto with all perseverance and supplication for all saints; Lord, The Midnight Watch comes to You about midnight breakthrough. What this verse promises is what The Midnight Watch is asking for on this channel. Where midnight breakthrough has gone wrong in our lives, stand in for us. We are not asking for an easier hour at The Midnight Watch, but for Your hand in it. Take what The Midnight Watch just prayed into the rest of your day.

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PROVERBS 27:27", "ENOUGH FOR YOUR", "HOME", "A HOUSEHOLD PRAYER FOR PROVISION", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_6822914103264a0a.mp4"
 thumbnail_backdrop_id: "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741"
+thumbnail_retry_after: "2026-12-17T09:47:25Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your quiet worry about provision is heavy. You look across your kitchen table tonight and wonder if what you have will be enough for tomorrow. Hear God's word in Proverbs 27:27: And thou shalt have goats’ milk enough for thy food, for the food of thy household, and for the maintenance for thy maidens. Lord, cover this home in faith. Give us steady grace to trust Your faithful supply for everyone under this roof. Provide for our family, protect our daily labor, and meet every need with Your peace. When morning comes, quiet every anxious thought. Amen. Your quiet worry about provision is heavy.

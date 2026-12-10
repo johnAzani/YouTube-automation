@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["CONTINUAL HOPE", "STRENGTH IN WAITING", "PSALM 71:14", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T08:31:15Z"
+thumbnail_retry_after: "2026-12-17T09:47:42Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The weary waiting has stretched long today. When answers delay and your strength feels small, turn your heart to Scripture. Psalm 71:14 says, But I will hope continually, and will yet praise thee more and more. Lord, when silence surrounds us and the hours feel heavy, anchor our souls in Your promises. Teach us to offer thanksgiving not only after the answer comes, but while we are still standing here. Increase our trust today and let praise rise more and more, confident that Your goodness never fails. We choose to hope, even when the weary waiting stretches long. Amen.

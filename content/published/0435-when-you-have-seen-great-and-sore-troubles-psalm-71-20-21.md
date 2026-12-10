@@ -80,7 +80,7 @@ originality:
 published_on: "2026-12-03"
 published_at: "2026-12-03T21:25:00Z"
 youtube_video_id: "5u5-P7dNF4A"
-metadata_revision: "retitle-pending"
+metadata_revision: "selar-seo-v1"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"

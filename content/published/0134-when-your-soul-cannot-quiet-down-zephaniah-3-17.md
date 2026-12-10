@@ -90,6 +90,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_54b2cd65975f7edb.mp4"
 thumbnail_backdrop_id: "url:7a8169eef157d9cee3dcc2dcf3ebdb68abb5f27753723b23e179f1286a108d46"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Racing Mind

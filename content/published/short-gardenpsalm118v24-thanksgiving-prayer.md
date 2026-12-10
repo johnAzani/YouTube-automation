@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THIS IS THE DAY", "WHICH THE LORD", "HATH MADE", "PSALM 118:24"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T09:25:12Z"
+thumbnail_retry_after: "2026-12-17T09:47:40Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 If you are standing over your morning coffee wondering how you will face today, listen. God's Word declares, This is the day which the LORD hath made; we will rejoice and be glad in it. Father, thank You for waking us into this exact morning and surrounding us with unearned grace. When anxiety bids us to worry about tomorrow, remind us that this moment belongs to You. We choose praise over panic, trusting that Your hand guides every step we take today. Fill our hearts with honest gratitude for Your quiet kindness and constant presence. Subscribe to join The Praise Garden as we walk in daily thanksgiving.
