@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:26:42Z",
+  "generated_at": "2026-12-10T02:34:46Z",
   "monitor_generated_at": "2026-12-10T02:22:54.366567+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 445,
     "published_shorts": 1054,
     "public_total": 1497,
-    "queued_longform": 127,
+    "queued_longform": 129,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -363,7 +363,7 @@
         "published_shorts": 100,
         "thumbnail_pending": 0,
         "public_total": 145,
-        "queued_longform": 15,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -38209,6 +38209,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1124
+      },
+      {
+        "id": "1081",
+        "slug": "casting-every-burden-at-jesus-feet-matthew-15-30-31",
+        "file": "1081-casting-every-burden-at-jesus-feet-matthew-15-30-31.md",
+        "title": "Casting Every Burden at Jesus' Feet: Matthew 15:30-31",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1278
+      },
+      {
+        "id": "1082",
+        "slug": "healed-when-you-come-to-him-luke-9-11",
+        "file": "1082-healed-when-you-come-to-him-luke-9-11.md",
+        "title": "Healed When You Come to Him: Luke 9:11 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1084
       },
       {
         "id": "1088",
