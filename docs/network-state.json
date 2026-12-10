@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:00:20Z",
+  "generated_at": "2026-12-10T01:00:34Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1489,
+    "published_total": 1490,
     "published_longform": 443,
-    "published_shorts": 1046,
-    "public_total": 1487,
+    "published_shorts": 1047,
+    "public_total": 1488,
     "queued_longform": 124,
-    "queued_shorts": 60,
+    "queued_shorts": 59,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -295,23 +295,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 140,
+        "published_total": 141,
         "published_longform": 43,
-        "published_shorts": 97,
-        "thumbnail_pending": 140,
-        "public_total": 140,
+        "published_shorts": 98,
+        "thumbnail_pending": 141,
+        "public_total": 141,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-FAMILYJOSHUA2V18",
-        "title": "Pray This Joshua 2:18 Family Prayer Over Your Home | Safety Over Your Home #Shorts",
+        "id": "SHORT-FAMILYPROVERBS23V25",
+        "title": "Pray This Proverbs 23:25 Family Prayer Over Your Home | God's Grace #Shorts",
         "format": "short",
-        "youtube_video_id": "OKJ8H8K6nBo",
-        "watch_url": "https://www.youtube.com/shorts/OKJ8H8K6nBo",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:06:22Z"
+        "youtube_video_id": "YuBUpt-vcgU",
+        "watch_url": "https://www.youtube.com/shorts/YuBUpt-vcgU",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T00:59:17Z"
       },
       "next_queued_longform": {
         "id": "0343",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYPROVERBS23V25",
+      "slug": "short-familyproverbs23v25-household-prayer",
+      "file": "short-familyproverbs23v25-household-prayer.md",
+      "title": "Pray This Proverbs 23:25 Family Prayer Over Your Home | God's Grace #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T00:59:17Z",
+      "youtube_video_id": "YuBUpt-vcgU",
+      "watch_url": "https://www.youtube.com/shorts/YuBUpt-vcgU",
+      "youtu_be_url": "https://youtu.be/YuBUpt-vcgU",
+      "shorts_url": "https://www.youtube.com/shorts/YuBUpt-vcgU",
+      "studio_url": "https://studio.youtube.com/video/YuBUpt-vcgU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YuBUpt-vcgU/hqdefault.jpg",
+      "thumb_text": "PRAYER FOR \u00b7 PARENTS AND",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 670
+    },
     {
       "id": "SHORT-MORNINGREVELATION2V28",
       "slug": "short-morningrevelation2v28-sunrise-prayer",
@@ -38029,17 +38053,6 @@
         "file": "0000-short-familyluke1v16.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:16-17",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyproverbs23v25",
-        "file": "0000-short-familyproverbs23v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 23:25",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
