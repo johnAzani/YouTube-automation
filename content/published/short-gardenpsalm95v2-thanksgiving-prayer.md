@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN NOISE FILLS", "YOUR MIND", "PRAY PSALM 95:2 WITH", "US", "ENTERING HIS PRESENCE", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_d420a0b13420755c.mp4"
 thumbnail_backdrop_id: "url:60ef01fc5cbc5e2a206a43030c7a69d4920502130aed4aa4968361c683b827ad"
+thumbnail_retry_after: "2026-12-17T02:22:44Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The noise of this week still echoes inside. Yet right here in the clutter of your thoughts, God invites you to step into His peaceful presence. The Scripture promises in Psalm 95:2: Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms. Lord, we bring our weary hearts and untidy praise before Your throne today. We do not wait for every heavy worry to settle before giving You thanks. We thank You right now for Your steady grace, Your unearned mercy, and Your holy presence. Fill this quiet space with real and joyful gratitude. Amen. The noise of this week still echoes inside.

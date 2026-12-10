@@ -84,7 +84,9 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 704.16
 thumbnail_pending: true
-thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
+thumbnail_retry_after: "2026-12-17T02:22:32Z"
+thumbnail_retry_reason: "permission"
 ---
 
 ## Scene 1 — The Heavy Quiet of the Twelfth Hour

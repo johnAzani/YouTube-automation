@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["FEAR NOT THE KING", "OF BABYLON", "MIDNIGHT STRENGTH", "THE LORD SAVES"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-09T19:05:49Z"
+thumbnail_retry_after: "2026-12-17T02:22:33Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That looming fear won't let you sleep. It stands like a king of Babylon in your thoughts. Be not afraid of the king of Babylon, of whom ye are afraid; be not afraid of him, saith the LORD: for I am with you to save you, and to deliver you from his hand. Lord, the shadow of this threat feels so immense in the dark. Yet You are here, and Your presence is greater than any power I face. Deliver my heart from this trembling, that I might trust in Your salvation alone. Amen. That looming fear.

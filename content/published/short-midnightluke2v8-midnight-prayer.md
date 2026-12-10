@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOU WATCH", "ALONE AT NIGHT", "GOD SHINES HIS", "GLORY UPON YOU"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_db71e37448f8dba0.jpg"
 thumbnail_backdrop_id: "url:330af80ef1de0ef7bca79d36ce2fe3b0dbccc3222392d879ea65e71f76f2b6bb"
+thumbnail_retry_after: "2026-12-17T02:22:34Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You are watching over what matters alone tonight. Luke wrote, And there were in the same country shepherds abiding in the field, keeping watch over their flock by night. Lord, in this quiet hour, when the world sleeps and anxiety guards the darkness, remember the faithful watchers. Strengthen hands that hold heavy burdens in silence. Let Your glory shine round about the forgotten places of our lives tonight. Protect what you have entrusted to our care, and grant rest to the weary soul standing guard in the shadows. We rest in Your presence now, even while watching over what matters alone tonight.

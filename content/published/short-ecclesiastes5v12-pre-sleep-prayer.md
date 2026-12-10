@@ -32,6 +32,7 @@ thumbnail_poster: ["SWEET REST FOR", "THE WEARY WORKER", "ECCLESIASTES 5:12", "T
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_357a28d5511817c4.mp4"
 thumbnail_backdrop_id: "url:7a5a3344546de72093db527df07047812f2b1697f86b96a47e8bfe9d3aeaea77"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You earned this quiet rest tonight. Yet abundance and worry keep your mind awake, turning small cares into heavy burdens. Scripture reminds us, The sleep of a labouring man is sweet, whether he eat little or much: but the abundance of the rich will not suffer him to sleep. Lord, replace our restless striving with Your sweet peace. Calm the thoughts that try to manage tomorrow, and let tired hands lie still in Your care. Grant quiet slumber to the weary worker tonight. Teach our hearts to trust Your faithful provision every hour. Amen. Rest knowing you earned this quiet rest tonight.
