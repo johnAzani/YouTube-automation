@@ -16,13 +16,6 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 181,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-09T08:48:55+00:00",
-      "slot": "2026-12-09T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
-    },
-    {
       "late_minutes": 173,
       "name": "Growth autopilot",
       "ran_at": "2026-12-10T05:07:41+00:00",
@@ -51,8 +44,8 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-12-10T05:10:44.746247+00:00",
-  "last_run_at": "2026-12-10T05:09:53+00:00",
+  "generated_at": "2026-12-10T05:52:04.676963+00:00",
+  "last_run_at": "2026-12-10T05:51:16+00:00",
   "on_time": [
     {
       "late_minutes": 90,
