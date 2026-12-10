@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:50:55Z",
+  "generated_at": "2026-12-10T22:52:13Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1531,
+    "published_total": 1532,
     "published_longform": 457,
-    "published_shorts": 1074,
-    "public_total": 1529,
+    "published_shorts": 1075,
+    "public_total": 1530,
     "queued_longform": 147,
-    "queued_shorts": 47,
+    "queued_shorts": 46,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -295,23 +295,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
+        "published_total": 146,
         "published_longform": 45,
-        "published_shorts": 100,
-        "thumbnail_pending": 145,
-        "public_total": 145,
+        "published_shorts": 101,
+        "thumbnail_pending": 146,
+        "public_total": 146,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0344",
-        "title": "A Joyful Mother of Children: Psalm 113:9 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "poszcfIjmaE",
-        "watch_url": "https://youtu.be/poszcfIjmaE",
+        "id": "SHORT-FAMILYRUTH4V12",
+        "title": "Pray This Ruth 4:12 Family Prayer Over Your Home | The Seed Of Promise #Shorts",
+        "format": "short",
+        "youtube_video_id": "H5vZhRCVKDo",
+        "watch_url": "https://www.youtube.com/shorts/H5vZhRCVKDo",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T18:03:00Z"
+        "published_at": "2026-12-10T22:50:53Z"
       },
       "next_queued_longform": {
         "id": "1052",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYRUTH4V12",
+      "slug": "short-familyruth4v12-household-prayer",
+      "file": "short-familyruth4v12-household-prayer.md",
+      "title": "Pray This Ruth 4:12 Family Prayer Over Your Home | The Seed Of Promise #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T22:50:53Z",
+      "youtube_video_id": "H5vZhRCVKDo",
+      "watch_url": "https://www.youtube.com/shorts/H5vZhRCVKDo",
+      "youtu_be_url": "https://youtu.be/H5vZhRCVKDo",
+      "shorts_url": "https://www.youtube.com/shorts/H5vZhRCVKDo",
+      "studio_url": "https://studio.youtube.com/video/H5vZhRCVKDo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/H5vZhRCVKDo/hqdefault.jpg",
+      "thumb_text": "A PRAYER FOR \u00b7 YOUR HOUSEHOLD",
+      "thumbnail_pending": true,
+      "duration_label": "53s",
+      "words": 666
+    },
     {
       "id": "SHORT-MIDNIGHTPSALM22V2",
       "slug": "short-midnightpsalm22v2-midnight-prayer",
@@ -39336,17 +39360,6 @@
         "file": "0000-short-familyluke1v16.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:16-17",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyruth4v12",
-        "file": "0000-short-familyruth4v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Ruth 4:12",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
