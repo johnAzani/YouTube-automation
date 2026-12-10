@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:38:27Z",
+  "generated_at": "2026-12-10T17:47:45Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1520,
+    "published_total": 1521,
     "published_longform": 453,
-    "published_shorts": 1067,
-    "public_total": 1518,
+    "published_shorts": 1068,
+    "public_total": 1519,
     "queued_longform": 141,
-    "queued_shorts": 47,
+    "queued_shorts": 46,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 144,
+        "published_total": 145,
         "published_longform": 44,
-        "published_shorts": 100,
+        "published_shorts": 101,
         "thumbnail_pending": 0,
-        "public_total": 144,
+        "public_total": 145,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0543",
-        "title": "The God Who Carries Your Daily Load: Psalm 68:19 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "3xv1ErK7XWw",
-        "watch_url": "https://youtu.be/3xv1ErK7XWw",
+        "id": "SHORT-PROVISION2CORINTHIANS8V15",
+        "title": "Pray This 2 Corinthians 8:15 Prayer for Open Doors & Provision | Enough Today #Shorts",
+        "format": "short",
+        "youtube_video_id": "bFELTn0kiWk",
+        "watch_url": "https://www.youtube.com/shorts/bFELTn0kiWk",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T12:07:42Z"
+        "published_at": "2026-12-10T17:46:14Z"
       },
       "next_queued_longform": {
         "id": "0544",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2corinthians8v15",
-        "scripture": "2 Corinthians 8:15",
+        "short": "short-provisionacts17v25",
+        "scripture": "Acts 17:25",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION2CORINTHIANS8V15",
+      "slug": "short-provision2corinthians8v15-stewardship-prayer",
+      "file": "short-provision2corinthians8v15-stewardship-prayer.md",
+      "title": "Pray This 2 Corinthians 8:15 Prayer for Open Doors & Provision | Enough Today #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T17:46:14Z",
+      "youtube_video_id": "bFELTn0kiWk",
+      "watch_url": "https://www.youtube.com/shorts/bFELTn0kiWk",
+      "youtu_be_url": "https://youtu.be/bFELTn0kiWk",
+      "shorts_url": "https://www.youtube.com/shorts/bFELTn0kiWk",
+      "studio_url": "https://studio.youtube.com/video/bFELTn0kiWk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bFELTn0kiWk/hqdefault.jpg",
+      "thumb_text": "NO LACK \u00b7 GOD'S DAILY",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 650
+    },
     {
       "id": "0917",
       "slug": "the-dayspring-from-on-high-luke-1-78-79",
@@ -39241,17 +39265,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision2corinthians8v15",
-        "file": "0000-short-provision2corinthians8v15.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 8:15",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionacts17v25",
