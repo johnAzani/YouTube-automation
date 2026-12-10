@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:34:46Z",
+  "generated_at": "2026-12-10T05:06:35Z",
   "monitor_generated_at": "2026-12-10T02:22:54.366567+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 445,
     "published_shorts": 1054,
     "public_total": 1497,
-    "queued_longform": 129,
+    "queued_longform": 131,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -363,7 +363,7 @@
         "published_shorts": 100,
         "thumbnail_pending": 0,
         "public_total": 145,
-        "queued_longform": 17,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -38235,6 +38235,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1084
+      },
+      {
+        "id": "1083",
+        "slug": "jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm",
+        "file": "1083-jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm.md",
+        "title": "Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1604
+      },
+      {
+        "id": "1084",
+        "slug": "cleansing-in-the-humble-waters-2-kings-5-10-14",
+        "file": "1084-cleansing-in-the-humble-waters-2-kings-5-10-14.md",
+        "title": "Cleansing in the Humble Waters: 2 Kings 5:10-14 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1370
       },
       {
         "id": "1088",
