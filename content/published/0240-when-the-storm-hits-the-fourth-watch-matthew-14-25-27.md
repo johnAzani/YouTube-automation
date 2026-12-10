@@ -1,6 +1,6 @@
 ---
 id: '0240'
-title: 'When the Storm Hits the Fourth Watch: Matthew 14:25-27'
+title: "Courage When the Waves Are High: Matthew 14:25-27 | The Midnight Watch"
 slug: when-the-storm-hits-the-fourth-watch-matthew-14-25-27
 status: published
 channel: prayer4
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-03"
 published_at: "2026-12-03T01:48:59Z"
 youtube_video_id: "v0x5E8bOvlk"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -85,6 +85,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-17T05:07:40Z"
 thumbnail_retry_reason: "permission"
+title_before: "When the Storm Hits the Fourth Watch: Matthew 14:25-27"
+retitled_at: "2026-12-10"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Long Hours Before Dawn
