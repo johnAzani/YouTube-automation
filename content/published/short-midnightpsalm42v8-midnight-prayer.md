@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A SONG IN THE DARK", "MIDNIGHT WATCH", "PSALM 42:8", "PRAYER FOR RESTLESS HOURS"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T06:36:01Z"
+thumbnail_retry_after: "2026-12-17T12:16:14Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 The night feels heavy in this quiet room. Yet the LORD will command his lovingkindness in the day time, and in the night his song shall be with me, and my prayer unto the God of my life. Lord of my life, when shadows cover the hours and silence presses close, send your song into the quiet dark. Surround this weary heart with mercy. Even when sleep stays far off, let your presence be a steady light. Anchor this restless mind in your unfailing grace. Hear this prayer made in the stillness, and turn every quiet fear into trust. Amen. The night feels heavy in this quiet room.

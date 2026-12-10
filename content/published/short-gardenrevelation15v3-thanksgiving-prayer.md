@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["YOUR MIND IS WEARY", "FROM CONSTANT NOISE", "REVELATION 15:3-4", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_478cb6f03174cdce.mp4"
 thumbnail_backdrop_id: "url:d2cc61cadc69a6890698e70305aa22e227b1436a7815b0258fb8e1e3df0e4b7b"
+thumbnail_retry_after: "2026-12-17T12:16:22Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your mind is weary from constant noise. Turn your eyes toward the majesty of heaven, where saints and angels sing. Scripture declares, Great and marvelous are thy works, Lord God Almighty; just and true are thy ways, thou King of saints. Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy. Father, we praise You today because Your wisdom far exceeds our temporary confusion. We bring our quiet gratitude into Your holy presence and rest in Your perfect truth. Teach us to worship You above every daily storm. Amen. When your mind is weary from constant noise.

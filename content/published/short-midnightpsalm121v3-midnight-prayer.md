@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MIDNIGHT PRAYER", "PSALM 121:3-4", "GOD NEVER SLUMBERS", "STAND IN FAITH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T08:31:08Z"
+thumbnail_retry_after: "2026-12-17T12:16:12Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your heavy mind refuses to rest tonight. You lie awake in the dark, wondering who guards your life when your human strength runs dry. He will not suffer thy foot to be moved: he that keepeth thee will not slumber. Behold, he that keepeth Israel shall neither slumber nor sleep. Lord, anchor our weary feet in this quiet space when fear and exhaustion threaten to overturn us. Guard our restless thoughts with your holy presence, for your watchful eyes never close or grow tired. Keep watch over every hidden fear tonight, Amen, even when your heavy mind refuses to rest.

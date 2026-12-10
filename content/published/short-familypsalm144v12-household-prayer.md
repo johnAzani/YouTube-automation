@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["BLESSINGS FOR", "YOUR HOME AND", "YOUR CHILDREN", "PSALM 144:12-15"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T08:31:10Z"
+thumbnail_retry_after: "2026-12-17T12:16:16Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 When you worry whether your home will stand strong in this world, hear God's promise. That our sons may be as plants grown up in their youth; that our daughters may be as corner stones, polished after the similitude of a palace: Happy is that people, that is in such a case: yea, happy is that people, whose God is the LORD. Heavenly Father, establish our children in Your truth and shield our household from harm. Supply all our needs, fill our rooms with joy, and keep our family steadfast in faith. Subscribe to join us in covering your home in daily prayer.

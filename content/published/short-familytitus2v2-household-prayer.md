@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["TITUS 2:2-6", "WISDOM & PEACE", "FOR EVERY AGE", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T06:36:10Z"
+thumbnail_retry_after: "2026-12-17T12:16:18Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 When your household feels pulled in every direction, look to God's design for steady peace and wisdom across every generation. Scripture says: That the aged men be sober, grave, temperate, sound in faith, in charity, in patience. The aged women likewise, that they be in behavior as becometh holiness, not false accusers, not given to much wine, teachers of good things; Lord, anchor our home in quiet strength, patient faith, self-control, and genuine love today. Give us grace to teach goodness and honor You in every word, habit, and small duty. Amen. When your household feels pulled in every direction.
