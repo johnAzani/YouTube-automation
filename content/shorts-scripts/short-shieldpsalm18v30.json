@@ -1,0 +1,364 @@
+{
+  "key": "short-shieldpsalm18v30",
+  "channel": "prayer8",
+  "psalm": 18,
+  "title": [
+    "WHEN YOU FEEL UNDEFENDED",
+    "A PRAYER UNDER GOD'S SHIELD"
+  ],
+  "poster": [
+    "WHEN YOU FEEL",
+    "EXPOSED",
+    "GOD IS YOUR",
+    "BUCKLER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "dramatic mountain pass dark storm clouds sunlight breaking through",
+    "ancient stone fortress watchtower golden sunlight mountain ridge",
+    "massive ancient stone fortress wall sunbeams breaking through clouds",
+    "sunlit winding path through rugged mountain valley peaceful dawn",
+    "golden sunlight through storm clouds over peaceful river valley",
+    "ancient stone watchtower cliff edge golden dawn light misty mountains",
+    "mighty mountain peak glowing golden sunrise rays fortress rock",
+    "calm tranquil mountain lake sunset golden light reflection peaceful"
+  ],
+  "scenes": [
+    {
+      "a": "You feel undefended against this sudden storm.",
+      "img": "short-shieldpsalm18v30-scene-01.jpg",
+      "kicker": "UNDEFENDED STORM",
+      "sub": "EXPOSED TO SUDDEN THREATS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "As for God, his way is perfect: the word of the LORD is tried:",
+      "img": "short-shieldpsalm18v30-scene-02.jpg",
+      "kicker": "HIS WAY IS PERFECT",
+      "sub": "THE WORD OF THE LORD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "he is a buckler to all those that trust in him.",
+      "img": "short-shieldpsalm18v30-scene-03.jpg",
+      "kicker": "A MIGHTY BUCKLER",
+      "sub": "TO ALL WHO TRUST IN HIM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, when our own way seems fractured and unsure, settle our hearts in Your flawless path.",
+      "img": "short-shieldpsalm18v30-scene-04.jpg",
+      "kicker": "FLAWLESS PATH",
+      "sub": "GUIDANCE IN UNCERTAINTY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Your promise has been tested through every generation and never failed. Be our buckler right now.",
+      "img": "short-shieldpsalm18v30-scene-05.jpg",
+      "kicker": "TRIED AND PROVEN",
+      "sub": "A SHIELD FOR EVERY GENERATION",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Intercept the unseen arrows of fear, shield our families from hidden harm, and guard our minds.",
+      "img": "short-shieldpsalm18v30-scene-06.jpg",
+      "kicker": "DIVINE PROTECTION",
+      "sub": "SHIELDED FROM HIDDEN ARROWS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "We place our trust into Your strong defense, knowing You stand between us and the peril.",
+      "img": "short-shieldpsalm18v30-scene-07.jpg",
+      "kicker": "STRONG DEFENSE",
+      "sub": "STANDING BETWEEN YOU AND PERIL",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Rest now, whenever you feel undefended.",
+      "img": "short-shieldpsalm18v30-scene-08.jpg",
+      "kicker": "REST SECURE",
+      "sub": "SHELTERED IN HIS HAND",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You feel undefended against this sudden storm."
+    ],
+    [
+      3,
+      8,
+      "As for God, his way is perfect: the word of the LORD is tried:"
+    ],
+    [
+      8,
+      13,
+      "he is a buckler to all those that trust in him."
+    ],
+    [
+      13,
+      21,
+      "Lord, when our own way seems fractured and unsure, settle our hearts in Your flawless path."
+    ],
+    [
+      21,
+      29,
+      "Your promise has been tested through every generation and never failed. Be our buckler right now."
+    ],
+    [
+      29,
+      37,
+      "Intercept the unseen arrows of fear, shield our families from hidden harm, and guard our minds."
+    ],
+    [
+      37,
+      45,
+      "We place our trust into Your strong defense, knowing You stand between us and the peril."
+    ],
+    [
+      45,
+      50,
+      "Amen. Rest now, whenever you feel undefended."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU FEEL UNDEFENDED",
+        "AGAINST THIS SUDDEN STORM"
+      ],
+      [
+        "UNDEFENDED",
+        "STORM"
+      ],
+      "PSALM 18 : 30"
+    ],
+    [
+      3,
+      8,
+      [
+        "AS FOR GOD HIS WAY",
+        "IS PERFECT THE WORD",
+        "OF THE LORD IS TRIED"
+      ],
+      [
+        "PERFECT",
+        "TRIED"
+      ],
+      "PSALM 18 : 30"
+    ],
+    [
+      8,
+      13,
+      [
+        "HE IS A BUCKLER",
+        "TO ALL THOSE",
+        "THAT TRUST IN HIM"
+      ],
+      [
+        "BUCKLER",
+        "TRUST"
+      ],
+      "PSALM 18 : 30"
+    ],
+    [
+      13,
+      21,
+      [
+        "LORD WHEN OUR OWN WAY",
+        "SEEMS FRACTURED AND UNSURE",
+        "SETTLE OUR HEARTS",
+        "IN YOUR FLAWLESS PATH"
+      ],
+      [
+        "SETTLE",
+        "FLAWLESS"
+      ],
+      "PSALM 18 : 30"
+    ],
+    [
+      21,
+      29,
+      [
+        "YOUR PROMISE HAS BEEN TESTED",
+        "THROUGH EVERY GENERATION",
+        "AND NEVER FAILED",
+        "BE OUR BUCKLER RIGHT NOW"
+      ],
+      [
+        "TESTED",
+        "BUCKLER"
+      ],
+      "PSALM 18 : 30"
+    ],
+    [
+      29,
+      37,
+      [
+        "INTERCEPT THE UNSEEN ARROWS",
+        "OF FEAR SHIELD OUR FAMILIES",
+        "FROM HIDDEN HARM",
+        "AND GUARD OUR MINDS"
+      ],
+      [
+        "SHIELD",
+        "GUARD"
+      ],
+      "PSALM 18 : 30"
+    ],
+    [
+      37,
+      45,
+      [
+        "WE PLACE OUR TRUST",
+        "INTO YOUR STRONG DEFENSE",
+        "KNOWING YOU STAND",
+        "BETWEEN US AND THE PERIL"
+      ],
+      [
+        "STRONG",
+        "DEFENSE"
+      ],
+      "PSALM 18 : 30"
+    ],
+    [
+      45,
+      50,
+      [
+        "AMEN REST NOW",
+        "WHENEVER YOU FEEL UNDEFENDED"
+      ],
+      [
+        "REST",
+        "UNDEFENDED"
+      ],
+      "PSALM 18 : 30"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You feel undefended",
+      "kind": "phrase",
+      "words": [
+        "FEEL",
+        "UNDEFENDED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "As for God, his way is perfect:",
+      "kind": "phrase",
+      "words": [
+        "WAY",
+        "IS",
+        "PERFECT"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "he is a buckler",
+      "kind": "phrase",
+      "words": [
+        "A",
+        "BUCKLER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "settle our hearts",
+      "kind": "phrase",
+      "words": [
+        "SETTLE",
+        "OUR",
+        "HEARTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Be our buckler right now.",
+      "kind": "phrase",
+      "words": [
+        "OUR",
+        "BUCKLER",
+        "NOW"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "guard our minds.",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "OUR",
+        "MINDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "strong defense,",
+      "kind": "phrase",
+      "words": [
+        "STRONG",
+        "DEFENSE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Rest now,",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "NOW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 18:30"
+}
