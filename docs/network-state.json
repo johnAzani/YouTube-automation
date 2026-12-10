@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:20:01Z",
+  "generated_at": "2026-12-10T11:23:19Z",
   "monitor_generated_at": "2026-12-10T09:47:56.691013+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 449,
     "published_shorts": 1062,
     "public_total": 1509,
-    "queued_longform": 135,
+    "queued_longform": 137,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -363,7 +363,7 @@
         "published_shorts": 100,
         "thumbnail_pending": 0,
         "public_total": 146,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -38603,6 +38603,19 @@
         "words": 923
       },
       {
+        "id": "1087",
+        "slug": "when-weakness-presses-sore-psalm-38-1-10-the-healing-balm",
+        "file": "1087-when-weakness-presses-sore-psalm-38-1-10-the-healing-balm.md",
+        "title": "When Weakness Presses Sore: Psalm 38:1-10 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1079
+      },
+      {
         "id": "1088",
         "slug": "trusting-the-living-god-for-daily-provision-1-timothy-6-17-19",
         "file": "1088-trusting-the-living-god-for-daily-provision-1-timothy-6-17-19.md",
@@ -38692,6 +38705,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1269
+      },
+      {
+        "id": "1183",
+        "slug": "at-the-sunset-hour-luke-4-40-the-healing-balm",
+        "file": "1183-at-the-sunset-hour-luke-4-40-the-healing-balm.md",
+        "title": "At the Sunset Hour: Luke 4:40 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1548
       }
     ],
     "shorts": [
