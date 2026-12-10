@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:19:47Z",
+  "generated_at": "2026-12-10T11:20:01Z",
   "monitor_generated_at": "2026-12-10T09:47:56.691013+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 449,
     "published_shorts": 1062,
     "public_total": 1509,
-    "queued_longform": 134,
+    "queued_longform": 135,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -106,7 +106,7 @@
         "published_shorts": 130,
         "thumbnail_pending": 0,
         "public_total": 184,
-        "queued_longform": 25,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -38146,6 +38146,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1588
+      },
+      {
+        "id": "1012",
+        "slug": "the-promise-of-the-dawn-revelation-2-28",
+        "file": "1012-the-promise-of-the-dawn-revelation-2-28.md",
+        "title": "The Promise of the Dawn: Revelation 2:28 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 793
       },
       {
         "id": "1020",
