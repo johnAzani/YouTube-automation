@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:46:58Z",
+  "generated_at": "2026-12-10T09:06:45Z",
   "monitor_generated_at": "2026-12-10T05:08:03.540385+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1505,
-    "published_longform": 445,
-    "published_shorts": 1060,
-    "public_total": 1503,
-    "queued_longform": 137,
-    "queued_shorts": 59,
+    "published_total": 1507,
+    "published_longform": 446,
+    "published_shorts": 1061,
+    "public_total": 1505,
+    "queued_longform": 136,
+    "queued_shorts": 57,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 183,
-        "published_longform": 54,
-        "published_shorts": 129,
+        "published_total": 185,
+        "published_longform": 55,
+        "published_shorts": 130,
         "thumbnail_pending": 0,
-        "public_total": 182,
-        "queued_longform": 26,
+        "public_total": 184,
+        "queued_longform": 25,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MORNINGREVELATION2V28",
-        "title": "Say This Revelation 2:28 Prayer for Fresh Start at Sunrise | Morning Star #Shorts",
-        "format": "short",
-        "youtube_video_id": "omxsoMsdbow",
-        "watch_url": "https://www.youtube.com/shorts/omxsoMsdbow",
+        "id": "0916",
+        "title": "Waking Up to a New Purpose: Romans 13:11-12 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "MeD_X9jsMOU",
+        "watch_url": "https://youtu.be/MeD_X9jsMOU",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T00:58:45Z"
+        "published_at": "2026-12-10T09:05:19Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0916",
+      "slug": "waking-up-to-a-new-purpose-romans-13-11-12",
+      "file": "0916-waking-up-to-a-new-purpose-romans-13-11-12.md",
+      "title": "Waking Up to a New Purpose: Romans 13:11-12 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T09:05:19Z",
+      "youtube_video_id": "MeD_X9jsMOU",
+      "watch_url": "https://youtu.be/MeD_X9jsMOU",
+      "youtu_be_url": "https://youtu.be/MeD_X9jsMOU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/MeD_X9jsMOU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MeD_X9jsMOU/hqdefault.jpg",
+      "thumb_text": "AWAKE. RISE. SHINE.",
+      "thumbnail_pending": false,
+      "duration_label": "7m 36s",
+      "words": 1265
+    },
+    {
       "id": "SHORT-GUIDEDPSALM119V66",
       "slug": "short-guidedpsalm119v66-guidance-prayer",
       "file": "short-guidedpsalm119v66-guidance-prayer.md",
@@ -814,6 +838,30 @@
       "thumbnail_pending": true,
       "duration_label": "54s",
       "words": 669
+    },
+    {
+      "id": "SHORT-MORNINGPSALM17V7",
+      "slug": "short-morningpsalm17v7-sunrise-prayer",
+      "file": "short-morningpsalm17v7-sunrise-prayer.md",
+      "title": "Say This Psalm 17:7 Prayer for Fresh Start at Sunrise | The Tension In Your Chest #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T08:23:20Z",
+      "youtube_video_id": "fqb4Jb0RPYw",
+      "watch_url": "https://www.youtube.com/shorts/fqb4Jb0RPYw",
+      "youtu_be_url": "https://youtu.be/fqb4Jb0RPYw",
+      "shorts_url": "https://www.youtube.com/shorts/fqb4Jb0RPYw",
+      "studio_url": "https://studio.youtube.com/video/fqb4Jb0RPYw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fqb4Jb0RPYw/hqdefault.jpg",
+      "thumb_text": "MORNING \u00b7 PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 648
     },
     {
       "id": "0247",
@@ -37562,19 +37610,6 @@
         "words": 1369
       },
       {
-        "id": "0916",
-        "slug": "waking-up-to-a-new-purpose-romans-13-11-12",
-        "file": "0916-waking-up-to-a-new-purpose-romans-13-11-12.md",
-        "title": "Waking Up to a New Purpose: Romans 13:11-12 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1265
-      },
-      {
         "id": "0917",
         "slug": "the-dayspring-from-on-high-luke-1-78-79",
         "file": "0917-the-dayspring-from-on-high-luke-1-78-79.md",
@@ -39126,28 +39161,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-morningpsalm17v7",
-        "file": "1010-short-morningpsalm17v7.yml",
-        "companion_longform_id": "1010",
-        "scripture": "Psalm 17:7",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningrevelation22v16",
-        "file": "1011-short-morningrevelation22v16.yml",
-        "companion_longform_id": "1011",
-        "scripture": "Revelation 22:16",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-middayzechariah10v12",

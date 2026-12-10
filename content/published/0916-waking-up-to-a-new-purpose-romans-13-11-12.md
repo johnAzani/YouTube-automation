@@ -2,7 +2,7 @@
 id: 0916
 title: 'Waking Up to a New Purpose: Romans 13:11-12 | The Morning Altar'
 slug: waking-up-to-a-new-purpose-romans-13-11-12
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T09:05:19Z"
+youtube_video_id: "MeD_X9jsMOU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5655eb695b090ce00a3f3a4e1c573e4c7da3b2cb5d14a1d46db9e73c74b750ca", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:80debd4c3de95bd618211894320c5f04848ba1239c09bdddc1581caa8ccc9480", "sha256:fa9617c5f531353b89738b3699898564705149e3bc60652dce99b43f16822424", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "sha256:fbf12464aa7e3a2fb3df28d4bd46f8f1ba3e3ef020b90b90bc3509422ab73917", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad", "url:3bf8ed58d708fdf20a31e03ac23921ffbcae6eb3aec74b45daf0667106b84d42", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:9be5f8c0b3643c56a8eaf23e4ee271390296d7b65e2b7a1cc9335b4661783f84", "url:d2cc61cadc69a6890698e70305aa22e227b1436a7815b0258fb8e1e3df0e4b7b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 456.42
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_b7c330c389e211e8.mp4"
+thumbnail_backdrop_id: "url:3bf8ed58d708fdf20a31e03ac23921ffbcae6eb3aec74b45daf0667106b84d42"
 ---
 
 ## Scene 1 — The Call to Awaken
