@@ -44,20 +44,6 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 166,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-09T06:00:11+00:00",
-      "slot": "2026-12-09T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
-      "late_minutes": 143,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-09T06:00:13+00:00",
-      "slot": "2026-12-09T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
-    },
-    {
       "late_minutes": 134,
       "name": "Autonomous Comment Replies",
       "ran_at": "2026-12-09T21:28:33+00:00",
@@ -79,16 +65,9 @@
       "workflow": "automation-health.yml"
     }
   ],
-  "generated_at": "2026-12-10T02:22:38.761242+00:00",
-  "last_run_at": "2026-12-10T02:21:41+00:00",
+  "generated_at": "2026-12-10T03:40:07.837943+00:00",
+  "last_run_at": "2026-12-10T03:39:05+00:00",
   "on_time": [
-    {
-      "late_minutes": 118,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-10T02:21:41+00:00",
-      "slot": "2026-12-10T00:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
     {
       "late_minutes": 98,
       "name": "Produce video",
@@ -104,6 +83,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }

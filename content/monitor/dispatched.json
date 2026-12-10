@@ -2942,14 +2942,14 @@
     "result": "dispatched secret-place, prayer2, prayer4, prayer6, prayer7, prayer8, prayer9, prayer10"
   },
   "produce.yml@2026-12-09T23:14:00+00:00": {
-    "at": "2026-12-10T02:30:45.756840+00:00",
+    "at": "2026-12-10T03:40:07.837943+00:00",
     "attempted_channels": [
       "prayer6",
       "prayer6"
     ],
-    "attempts": 2,
+    "attempts": 3,
     "code_id": "b1d9bbbe0f9e0cb8",
-    "result": "dispatched prayer6"
+    "result": "nothing dispatched: prayer6 already tried 2x for this slot"
   },
   "reporting-jobs.yml@2026-11-15T05:47:00+00:00": {
     "at": "2026-11-15T09:26:59.051436+00:00",
