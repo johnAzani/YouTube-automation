@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:52:13Z",
+  "generated_at": "2026-12-10T22:57:20Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1532,
+    "published_total": 1533,
     "published_longform": 457,
-    "published_shorts": 1075,
-    "public_total": 1530,
+    "published_shorts": 1076,
+    "public_total": 1531,
     "queued_longform": 147,
-    "queued_shorts": 46,
+    "queued_shorts": 45,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
+        "published_total": 146,
         "published_longform": 44,
-        "published_shorts": 101,
+        "published_shorts": 102,
         "thumbnail_pending": 0,
-        "public_total": 145,
+        "public_total": 146,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-PROVISION2CORINTHIANS8V15",
-        "title": "Pray This 2 Corinthians 8:15 Prayer for Open Doors & Provision | Enough Today #Shorts",
+        "id": "SHORT-PROVISION1SAMUEL1V11",
+        "title": "Pray This 1 Samuel 1:11 Prayer for Open Doors & Provision | God Sees #Shorts",
         "format": "short",
-        "youtube_video_id": "bFELTn0kiWk",
-        "watch_url": "https://www.youtube.com/shorts/bFELTn0kiWk",
+        "youtube_video_id": "e4jXAbvgMAI",
+        "watch_url": "https://www.youtube.com/shorts/e4jXAbvgMAI",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T17:46:14Z"
+        "published_at": "2026-12-10T22:55:40Z"
       },
       "next_queued_longform": {
         "id": "0544",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision1samuel1v11",
-        "scripture": "1 Samuel 1:11",
+        "short": "short-provision2samuel9v7",
+        "scripture": "2 Samuel 9:7",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION1SAMUEL1V11",
+      "slug": "short-provision1samuel1v11-stewardship-prayer",
+      "file": "short-provision1samuel1v11-stewardship-prayer.md",
+      "title": "Pray This 1 Samuel 1:11 Prayer for Open Doors & Provision | God Sees #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T22:55:40Z",
+      "youtube_video_id": "e4jXAbvgMAI",
+      "watch_url": "https://www.youtube.com/shorts/e4jXAbvgMAI",
+      "youtu_be_url": "https://youtu.be/e4jXAbvgMAI",
+      "shorts_url": "https://www.youtube.com/shorts/e4jXAbvgMAI",
+      "studio_url": "https://studio.youtube.com/video/e4jXAbvgMAI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/e4jXAbvgMAI/hqdefault.jpg",
+      "thumb_text": "THE BURDEN \u00b7 IN THE QUIET",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 671
+    },
     {
       "id": "SHORT-FAMILYRUTH4V12",
       "slug": "short-familyruth4v12-household-prayer",
@@ -39552,17 +39576,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision1samuel1v11",
-        "file": "0000-short-provision1samuel1v11.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 1:11",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision2samuel9v7",
