@@ -1,0 +1,305 @@
+{
+  "key": "short-provisionacts17v25",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "HE GIVETH ALL THINGS",
+    "THE PROVISION TABLE"
+  ],
+  "poster": [
+    "ACTS 17 25",
+    "DAILY PROVISION",
+    "GOD GIVETH ALL",
+    "STILL HERE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit mountain valley mist morning",
+    "peaceful river flowing through forest sunlight",
+    "golden light shining on quiet mountain pass",
+    "morning sun over calm valley stones",
+    "river flowing under warm morning light",
+    "mountain landscape golden hour sunlight",
+    "sunlit sanctuary stone table peaceful"
+  ],
+  "scenes": [
+    {
+      "a": "That unread letter rests by your hand.",
+      "img": "short-provisionacts17v25-scene-01.jpg",
+      "kicker": "THE UNREAD LETTER",
+      "sub": "THAT RESTS BY YOUR HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You wonder how this week's provision will arrive.",
+      "img": "short-provisionacts17v25-scene-02.jpg",
+      "kicker": "THE WEIGHING THOUGHT",
+      "sub": "HOW PROVISION ARRIVES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the word of the Lord from Acts chapter seventeen and verse twenty-five.",
+      "img": "short-provisionacts17v25-scene-03.jpg",
+      "kicker": "ACTS 17:25",
+      "sub": "HEAR HIS HOLY WORD",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things;",
+      "img": "short-provisionacts17v25-scene-04.jpg",
+      "kicker": "HIS GRACE",
+      "sub": "HE GIVETH ALL THINGS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, we confess we try to sustain ourselves with our own tired strength.",
+      "img": "short-provisionacts17v25-scene-05.jpg",
+      "kicker": "OUR STRENGTH",
+      "sub": "CONFESSING OUR STRUGGLE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Provide for our daily needs according to your riches.",
+      "img": "short-provisionacts17v25-scene-06.jpg",
+      "kicker": "DAILY BREAD",
+      "sub": "ACCORDING TO HIS RICHES",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Help us rest in the God who gives life and breath and all things today, Amen. That unread letter rests by your hand.",
+      "img": "short-provisionacts17v25-scene-07.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "THAT UNREAD LETTER RESTS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That unread letter rests by your hand."
+    ],
+    [
+      3,
+      7,
+      "You wonder how this week's provision will arrive."
+    ],
+    [
+      7,
+      12,
+      "Listen to the word of the Lord from Acts chapter seventeen and verse twenty-five."
+    ],
+    [
+      12,
+      20,
+      "Neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things;"
+    ],
+    [
+      20,
+      27,
+      "Father, we confess we try to sustain ourselves with our own tired strength."
+    ],
+    [
+      27,
+      33,
+      "Provide for our daily needs according to your riches."
+    ],
+    [
+      33,
+      40,
+      "Help us rest in the God who gives life and breath and all things today, Amen. That unread letter rests by your hand."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT UNREAD",
+        "LETTER RESTS BY",
+        "YOUR HAND"
+      ],
+      "LETTER",
+      "ACTS 17 : 25"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU WONDER",
+        "HOW THIS WEEK'S",
+        "PROVISION ARRIVES"
+      ],
+      "PROVISION",
+      "ACTS 17 : 25"
+    ],
+    [
+      7,
+      12,
+      [
+        "LISTEN TO",
+        "THE WORD OF",
+        "THE LORD"
+      ],
+      "WORD",
+      "ACTS 17 : 25"
+    ],
+    [
+      12,
+      20,
+      [
+        "NEITHER IS",
+        "WORSHIPPED WITH",
+        "MENS HANDS"
+      ],
+      "HANDS",
+      "ACTS 17 : 25"
+    ],
+    [
+      20,
+      27,
+      [
+        "FATHER WE",
+        "CONFESS OUR OWN",
+        "TIRED STRENGTH"
+      ],
+      "STRENGTH",
+      "ACTS 17 : 25"
+    ],
+    [
+      27,
+      33,
+      [
+        "PROVIDE FOR",
+        "OUR DAILY NEEDS",
+        "YOUR RICHES"
+      ],
+      "NEEDS",
+      "ACTS 17 : 25"
+    ],
+    [
+      33,
+      40,
+      [
+        "HELP US",
+        "REST IN GOD",
+        "TODAY AMEN"
+      ],
+      "REST",
+      "ACTS 17 : 25"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That unread letter rests by your hand.",
+      "kind": "phrase",
+      "words": [
+        "That",
+        "unread",
+        "letter"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You wonder how this week's provision will arrive.",
+      "kind": "phrase",
+      "words": [
+        "provision",
+        "will",
+        "arrive"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to the word of the Lord from Acts chapter seventeen and verse twenty-five.",
+      "kind": "phrase",
+      "words": [
+        "word",
+        "of",
+        "the",
+        "Lord"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things;",
+      "kind": "phrase",
+      "words": [
+        "giveth",
+        "to",
+        "all",
+        "life"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Father, we confess we try to sustain ourselves with our own tired strength.",
+      "kind": "phrase",
+      "words": [
+        "confess",
+        "tired",
+        "strength"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Provide for our daily needs according to your riches.",
+      "kind": "phrase",
+      "words": [
+        "Provide",
+        "daily",
+        "needs"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help us rest in the God who gives life and breath and all things today, Amen. That unread letter rests by your hand.",
+      "kind": "phrase",
+      "words": [
+        "rest",
+        "today",
+        "Amen"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 17:25"
+}
