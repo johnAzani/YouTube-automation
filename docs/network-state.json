@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:20:38Z",
+  "generated_at": "2026-12-10T12:21:03Z",
   "monitor_generated_at": "2026-12-10T12:16:31.667642+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 451,
     "published_shorts": 1062,
     "public_total": 1511,
-    "queued_longform": 137,
+    "queued_longform": 139,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -106,7 +106,7 @@
         "published_shorts": 130,
         "thumbnail_pending": 0,
         "public_total": 184,
-        "queued_longform": 26,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -38207,6 +38207,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 793
+      },
+      {
+        "id": "1013",
+        "slug": "rising-early-to-seek-his-face",
+        "file": "1013-rising-early-to-seek-his-face.md",
+        "title": "Rising Early to Seek His Face: 2 Chronicles 29:20 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1248
+      },
+      {
+        "id": "1014",
+        "slug": "rising-early-to-ascend-with-him-exodus-34-4",
+        "file": "1014-rising-early-to-ascend-with-him-exodus-34-4.md",
+        "title": "Rising Early to Ascend With Him: Exodus 34:4 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1438
       },
       {
         "id": "1020",
