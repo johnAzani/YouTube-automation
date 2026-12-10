@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 1910,
+      "late_minutes": 1993,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-06T02:31:09+00:00",
+      "ran_at": "2026-12-06T03:54:44+00:00",
       "slot": "2026-12-04T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -63,17 +63,10 @@
       "ran_at": "2026-12-09T22:20:16+00:00",
       "slot": "2026-12-09T20:14:00+00:00",
       "workflow": "automation-health.yml"
-    },
-    {
-      "late_minutes": 122,
-      "name": "Produce video",
-      "ran_at": "2026-12-10T08:16:08+00:00",
-      "slot": "2026-12-10T06:14:00+00:00",
-      "workflow": "produce.yml"
     }
   ],
-  "generated_at": "2026-12-10T09:50:34.205341+00:00",
-  "last_run_at": "2026-12-10T09:49:44+00:00",
+  "generated_at": "2026-12-10T12:16:18.730271+00:00",
+  "last_run_at": "2026-12-10T12:15:25+00:00",
   "on_time": [
     {
       "late_minutes": 90,
@@ -102,6 +95,13 @@
       "ran_at": "2026-12-10T09:46:13+00:00",
       "slot": "2026-12-10T09:23:00+00:00",
       "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 61,
+      "name": "Produce video",
+      "ran_at": "2026-12-10T11:15:38+00:00",
+      "slot": "2026-12-10T10:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 2,
