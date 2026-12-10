@@ -14,7 +14,7 @@
    "binding": "enough ready Shorts",
    "channel": "prayer2",
    "companion_longforms": 0,
-   "ready": 4,
+   "ready": 3,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
@@ -24,7 +24,7 @@
    "binding": "enough ready Shorts",
    "channel": "prayer3",
    "companion_longforms": 0,
-   "ready": 6,
+   "ready": 4,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
@@ -34,72 +34,68 @@
    "binding": "enough ready Shorts",
    "channel": "prayer4",
    "companion_longforms": 0,
-   "ready": 10,
-   "sources": 2,
-   "standalone_examples": [
-    "1 Samuel 14:16",
-    "Ezekiel 7:6"
-   ],
-   "standalone_passages": 2,
+   "ready": 11,
+   "sources": 0,
+   "standalone_examples": [],
+   "standalone_passages": 0,
    "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer5",
    "companion_longforms": 0,
-   "ready": 10,
+   "ready": 8,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
    "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "enough ready Shorts",
    "channel": "prayer6",
    "companion_longforms": 0,
-   "ready": 1,
+   "ready": 3,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
-   "verdict": "dry"
+   "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer7",
    "companion_longforms": 0,
-   "ready": 10,
-   "sources": 7,
+   "ready": 11,
+   "sources": 4,
    "standalone_examples": [
-    "2 Corinthians 8:15",
-    "Acts 17:25",
-    "1 Samuel 30:19",
     "2 Samuel 9:7",
-    "1 Samuel 1:11"
+    "1 Samuel 1:11",
+    "1 Kings 18:41",
+    "1 Kings 18:44"
    ],
-   "standalone_passages": 7,
+   "standalone_passages": 4,
    "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer8",
    "companion_longforms": 0,
-   "ready": 10,
-   "sources": 14,
+   "ready": 11,
+   "sources": 11,
    "standalone_examples": [
-    "Proverbs 2:8",
-    "Zechariah 9:8",
-    "Malachi 3:6",
     "Hosea 2:18",
-    "Psalm 115:11"
+    "Psalm 115:11",
+    "Psalm 18:30",
+    "Psalm 25:20",
+    "Job 5:19"
    ],
-   "standalone_passages": 14,
+   "standalone_passages": 11,
    "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer9",
    "companion_longforms": 0,
-   "ready": 8,
+   "ready": 6,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
@@ -109,7 +105,7 @@
    "binding": "enough ready Shorts",
    "channel": "prayer10",
    "companion_longforms": 0,
-   "ready": 8,
+   "ready": 6,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
@@ -117,18 +113,14 @@
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
- "dry": [
-  "prayer6"
- ],
- "generated_at": "2026-12-09T18:23:23.137439+00:00",
+ "dry": [],
+ "generated_at": "2026-12-10T08:21:05.544454+00:00",
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "schema": 1,
- "sentence": "prayer6 is below the floor of 2 ready Shorts; and prayer6 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion.",
- "total_sources": 23,
- "under_floor": [
-  "prayer6"
- ]
+ "sentence": "Every channel holds at least 2 ready Shorts.",
+ "total_sources": 15,
+ "under_floor": []
 }
