@@ -2,7 +2,7 @@
 id: '0134'
 title: "Resting in the Love That Sings: Zephaniah 3:17 | The Secret Place"
 slug: when-your-soul-cannot-quiet-down-zephaniah-3-17
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   source_notes: true
 title_before: "When Your Soul Cannot Quiet Down: Zephaniah 3:17 | The Secret Place"
 queue_title_fixed_at: "2026-12-03"
+published_on: "2026-12-10"
+published_at: "2026-12-10T09:29:08Z"
+youtube_video_id: "tgGfD5sIdYo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:14f338a5469d9114b0e39bedcf36973bd8dae611e4c0bc8b46085fd01affc39f", "sha256:59edae8ff59212022bee471d342bb6eab03fb724bd03e8cb7b0a87e6ff40d23e", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:848e1654578cd11599e5335e62a3d23b5aca171b0415103af11e38e675b8c7ad", "sha256:91fb72f4e72f24a06106c9bbe5f14293a41c60c11ff90368ab865b7d7477378e", "sha256:c3ab9cbda061812749a71b56c5c1bfca1b59fcfaee51ede7159310329a03aef7", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:7a8169eef157d9cee3dcc2dcf3ebdb68abb5f27753723b23e179f1286a108d46", "url:895c2ad63137961d6bacb0d69306f5841bc92692e511b16dcd37c729b19f95d6", "url:8b2bf6bdfbf94c28874dacec8350b26a35726b4f2e466817a4f14c877a49d3ee", "url:ae5e49d2b277b0e53ef861cd7473da8453c3a6d4c1fe37c6cfd2c571abf52598", "url:d360589cc4dc1881a1269faf999ed2db38b5adb50210dcff3cd2aee2f5fef411"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 614.8
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_54b2cd65975f7edb.mp4"
+thumbnail_backdrop_id: "url:7a8169eef157d9cee3dcc2dcf3ebdb68abb5f27753723b23e179f1286a108d46"
 ---
 
 ## Scene 1 — The Quiet Room and the Racing Mind
