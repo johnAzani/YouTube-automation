@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:06:30Z",
+  "generated_at": "2026-12-10T18:11:40Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1525,
-    "published_longform": 454,
+    "published_total": 1526,
+    "published_longform": 455,
     "published_shorts": 1071,
-    "public_total": 1523,
-    "queued_longform": 140,
+    "public_total": 1524,
+    "queued_longform": 141,
     "queued_shorts": 43,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 173,
-        "published_longform": 50,
+        "published_total": 174,
+        "published_longform": 51,
         "published_shorts": 123,
         "thumbnail_pending": 1,
-        "public_total": 172,
-        "queued_longform": 23,
+        "public_total": 173,
+        "queued_longform": 24,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0134",
-        "title": "Resting in the Love That Sings: Zephaniah 3:17 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "tgGfD5sIdYo",
-        "watch_url": "https://youtu.be/tgGfD5sIdYo",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T09:29:08Z"
-      },
-      "next_queued_longform": {
         "id": "0135",
         "title": "A Place of Refuge When Trouble Comes: Nahum 1:7 | The Secret Place",
-        "words": 1458,
+        "format": "longform",
+        "youtube_video_id": "jDHg8qXLUA8",
+        "watch_url": "https://youtu.be/jDHg8qXLUA8",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T18:10:07Z"
+      },
+      "next_queued_longform": {
+        "id": "0136",
+        "title": "Nothing Shall Separate You: Romans 8:38-39 | The Secret Place",
+        "words": 1785,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0135",
+      "slug": "a-strong-hold-in-the-day-of-trouble-nahum-1-7",
+      "file": "0135-a-strong-hold-in-the-day-of-trouble-nahum-1-7.md",
+      "title": "A Place of Refuge When Trouble Comes: Nahum 1:7 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T18:10:07Z",
+      "youtube_video_id": "jDHg8qXLUA8",
+      "watch_url": "https://youtu.be/jDHg8qXLUA8",
+      "youtu_be_url": "https://youtu.be/jDHg8qXLUA8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/jDHg8qXLUA8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jDHg8qXLUA8/hqdefault.jpg",
+      "thumb_text": "KNOWN BY THE LORD",
+      "thumbnail_pending": false,
+      "duration_label": "9m 54s",
+      "words": 1458
+    },
     {
       "id": "SHORT-GARDENREVELATION5V9",
       "slug": "short-gardenrevelation5v9-thanksgiving-prayer",
@@ -37288,19 +37312,6 @@
         "words": 780
       },
       {
-        "id": "0135",
-        "slug": "a-strong-hold-in-the-day-of-trouble-nahum-1-7",
-        "file": "0135-a-strong-hold-in-the-day-of-trouble-nahum-1-7.md",
-        "title": "A Place of Refuge When Trouble Comes: Nahum 1:7 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1458
-      },
-      {
         "id": "0136",
         "slug": "nothing-shall-separate-you-romans-8-38-39-the-secret_place",
         "file": "0136-nothing-shall-separate-you-romans-8-38-39-the-secret_place.md",
@@ -38339,6 +38350,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1243
+      },
+      {
+        "id": "1000",
+        "slug": "carried-through-the-longest-night-isaiah-46-4",
+        "file": "1000-carried-through-the-longest-night-isaiah-46-4.md",
+        "title": "Carried Through the Longest Night: Isaiah 46:4 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1386
+      },
+      {
+        "id": "1001",
+        "slug": "when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12",
+        "file": "1001-when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12.md",
+        "title": "When You Need to Know God Is Ahead of You: Isaiah 52:12",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1435
       },
       {
         "id": "1004",

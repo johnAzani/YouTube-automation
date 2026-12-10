@@ -2,7 +2,7 @@
 id: '0135'
 title: "A Place of Refuge When Trouble Comes: Nahum 1:7 | The Secret Place"
 slug: a-strong-hold-in-the-day-of-trouble-nahum-1-7
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "A Strong Hold in the Day of Trouble: Nahum 1:7 | The Secret Place"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-10"
+published_at: "2026-12-10T18:10:07Z"
+youtube_video_id: "jDHg8qXLUA8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:27238a4e522e5de47e3160344aa24f8ddfc3fe06231b7db323d50020c04aa7f9", "sha256:2a52ea80c96721e46809568c1af11bcbe7de44477bce6f9e06e943a075afefaf", "sha256:2f5688071a0db6df2a1eff2981354d1ab1c675ee82848d80fe3899650062baa1", "sha256:b27890062d0070781a63673c1cacedcf760285b525f93dbe912e0db3d5f986f6", "sha256:b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:028f933e7782d5251399a5ed4e6d00759b7dad143828181f2a1cbb6d8c0a945c", "url:1531fc669fcb07040631362964ab1cf373c4a67c8d37bb6e090732dde2f6121e", "url:7aa7b08aa34699e0f3eda608bc22e05726fcab212551a718825e522f95237644", "url:8577a578fd054d70f0e348f4cbdeac6a06f8956c92ea319e7f48a4a64b205a63", "url:e4c2bec84bcb12783aa64508041a1cc7cdc0df7e7393dd2d3eb8094145dfe6df", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 594.04
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_2870d073296510a7.mp4"
+thumbnail_backdrop_id: "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"
 ---
 
 ## Scene 1 — The Midnight Shelter
