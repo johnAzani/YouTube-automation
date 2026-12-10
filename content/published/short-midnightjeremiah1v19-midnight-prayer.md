@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THEY SHALL NOT", "PREVAIL OVER YOU", "JEREMIAH 1:19", "MIDNIGHT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T14:10:30Z"
+thumbnail_retry_after: "2026-12-17T14:37:55Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The battle followed you into this quiet room. You carried the opposition past midnight, waiting for your racing thoughts to yield. Receive the steadfast word written for your defense: And they shall fight against thee; but they shall not prevail against thee; for I am with thee, saith the LORD, to deliver thee. Lord, stand guard around this weary heart in the dark watch. Silence the voices that threaten to overwhelm us before dawn. You see every pressure contending against our faith tonight; break its grip and prove Your deliverance. We rest inside Your unshakeable peace, Amen. The battle followed you into this quiet room.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["JOB 1:5 PRAYER", "JOB 1:5", "COME BEFORE HIM", "A SHORT PRAYER"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T14:10:34Z"
+thumbnail_retry_after: "2026-12-17T14:38:02Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Gather your home and loved ones in faith. This is The Family Altar, and this is the hour we keep. The Family Altar reads it again, slowly: And it was so, when the days of their feasting were gone about, that Job sent and sanctified them, and rose up early in the morning, and offered burnt offerings according to the number of them all: for Job said, It may be that my sons have sinned, and cursed God in their hearts. Thus did Job continually. Lord, The Family Altar comes to You about household peace. What this verse promises is what The Family Altar is asking for on this channel. Where household peace has gone wrong in our lives, stand in for us. We are not asking for an easier hour at The Family Altar, but for Your hand in it. Take what The Family Altar just prayed into the rest of your day.

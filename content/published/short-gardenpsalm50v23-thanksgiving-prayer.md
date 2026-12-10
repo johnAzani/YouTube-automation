@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["OFFER PRAISE", "HONOUR GOD", "PSALM 50:23", "DAILY THANKSGIVING PRAYER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T14:10:43Z"
+thumbnail_retry_after: "2026-12-17T14:38:13Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You wonder if your quiet thankfulness matters. In the middle of an ordinary day, when no one sees, offering honest praise to God carries eternal weight. Scripture reminds us: Whoso offereth praise glorifieth me: and to him that ordereth his conversation aright will I show the salvation of God. Heavenly Father, we turn our heart toward You now with gratitude, not because every trouble has vanished, but because You remain constant and worthy of our worship. Help us order our daily words and conduct in obedience, trusting You to reveal Your saving help in every moment. Amen, your quiet thankfulness matters.
