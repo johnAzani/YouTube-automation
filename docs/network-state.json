@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:25:01Z",
+  "generated_at": "2026-12-10T12:26:05Z",
   "monitor_generated_at": "2026-12-10T12:16:31.667642+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1514,
+    "published_total": 1515,
     "published_longform": 451,
-    "published_shorts": 1063,
-    "public_total": 1512,
+    "published_shorts": 1064,
+    "public_total": 1513,
     "queued_longform": 141,
-    "queued_shorts": 51,
+    "queued_shorts": 50,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
+        "published_total": 158,
         "published_longform": 50,
-        "published_shorts": 107,
+        "published_shorts": 108,
         "thumbnail_pending": 0,
-        "public_total": 157,
+        "public_total": 158,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYREVELATION3V2",
-        "title": "Say This Revelation 3:2 Prayer for Strength at Noon | Sitting At A Quiet Desk At Noon #Shorts",
+        "id": "SHORT-MIDDAYZECHARIAH10V6",
+        "title": "Say This Zechariah 10:6 Prayer for Strength at Noon | When You Feel Cast Aside #Shorts",
         "format": "short",
-        "youtube_video_id": "cSuXDpZXNF4",
-        "watch_url": "https://www.youtube.com/shorts/cSuXDpZXNF4",
+        "youtube_video_id": "6uLbXZA6w1o",
+        "watch_url": "https://www.youtube.com/shorts/6uLbXZA6w1o",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T08:24:43Z"
+        "published_at": "2026-12-10T12:24:32Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYZECHARIAH10V6",
+      "slug": "short-middayzechariah10v6-midday-prayer",
+      "file": "short-middayzechariah10v6-midday-prayer.md",
+      "title": "Say This Zechariah 10:6 Prayer for Strength at Noon | When You Feel Cast Aside #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T12:24:32Z",
+      "youtube_video_id": "6uLbXZA6w1o",
+      "watch_url": "https://www.youtube.com/shorts/6uLbXZA6w1o",
+      "youtu_be_url": "https://youtu.be/6uLbXZA6w1o",
+      "shorts_url": "https://www.youtube.com/shorts/6uLbXZA6w1o",
+      "studio_url": "https://studio.youtube.com/video/6uLbXZA6w1o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6uLbXZA6w1o/hqdefault.jpg",
+      "thumb_text": "GOD REMEMBERS \u00b7 YOUR PLACE",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 654
+    },
     {
       "id": "SHORT-MIDNIGHTEZEKIEL7V6",
       "slug": "short-midnightezekiel7v6-midnight-prayer",
@@ -39015,17 +39039,6 @@
         "file": "0000-short-middayjames5v7.yml",
         "companion_longform_id": "",
         "scripture": "James 5:7-8",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middayzechariah10v6",
-        "file": "0000-short-middayzechariah10v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Zechariah 10:6",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
