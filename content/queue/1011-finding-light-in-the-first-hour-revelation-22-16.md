@@ -1,6 +1,6 @@
 ---
 id: '1011'
-title: 'Finding Light in the First Hour: Revelation 22:16 | The Morning Altar'
+title: "Morning Worship at Sunrise: Revelation 22:16 | The Morning Altar"
 slug: finding-light-in-the-first-hour-revelation-22-16
 status: approved
 channel: prayer2
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Finding Light in the First Hour: Revelation 22:16 | The Morning Altar"
+queue_title_fixed_at: "2026-12-10"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer

@@ -1,6 +1,6 @@
 ---
 id: '1004'
-title: 'Finding Strength in the First Light: Psalm 110:3 | The Morning Altar'
+title: "When Morning Weight Feels Too Heavy: Psalm 110:3 | The Morning Altar"
 slug: finding-strength-in-the-first-light-psalm-110-3
 status: approved
 channel: prayer2
@@ -66,6 +66,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Finding Strength in the First Light: Psalm 110:3 | The Morning Altar"
+queue_title_fixed_at: "2026-12-10"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer
