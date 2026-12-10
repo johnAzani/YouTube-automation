@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:26:47Z",
+  "generated_at": "2026-12-10T08:36:27Z",
   "monitor_generated_at": "2026-12-10T05:08:03.540385+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1502,
+    "published_total": 1503,
     "published_longform": 445,
-    "published_shorts": 1057,
-    "public_total": 1500,
+    "published_shorts": 1058,
+    "public_total": 1501,
     "queued_longform": 137,
-    "queued_shorts": 62,
+    "queued_shorts": 61,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 142,
+        "published_total": 143,
         "published_longform": 43,
-        "published_shorts": 99,
+        "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 142,
+        "public_total": 143,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPROVERBS22V16",
-        "title": "Pray This Proverbs 22:16 Prayer for Open Doors & Provision | Daily Stewardship Prayer #Shorts",
+        "id": "SHORT-PROVISION1SAMUEL30V19",
+        "title": "Pray This 1 Samuel 30:19 Prayer for Open Doors & Provision | God's Faithful Word #Shorts",
         "format": "short",
-        "youtube_video_id": "Sa7FjX2RWQY",
-        "watch_url": "https://www.youtube.com/shorts/Sa7FjX2RWQY",
+        "youtube_video_id": "8HDgH6fpEDo",
+        "watch_url": "https://www.youtube.com/shorts/8HDgH6fpEDo",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T01:08:09Z"
+        "published_at": "2026-12-10T08:34:56Z"
       },
       "next_queued_longform": {
         "id": "0543",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision1samuel30v19",
-        "scripture": "1 Samuel 30:19",
+        "short": "short-provision2corinthians8v15",
+        "scripture": "2 Corinthians 8:15",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION1SAMUEL30V19",
+      "slug": "short-provision1samuel30v19-stewardship-prayer",
+      "file": "short-provision1samuel30v19-stewardship-prayer.md",
+      "title": "Pray This 1 Samuel 30:19 Prayer for Open Doors & Provision | God's Faithful Word #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T08:34:56Z",
+      "youtube_video_id": "8HDgH6fpEDo",
+      "watch_url": "https://www.youtube.com/shorts/8HDgH6fpEDo",
+      "youtu_be_url": "https://youtu.be/8HDgH6fpEDo",
+      "shorts_url": "https://www.youtube.com/shorts/8HDgH6fpEDo",
+      "studio_url": "https://studio.youtube.com/video/8HDgH6fpEDo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8HDgH6fpEDo/hqdefault.jpg",
+      "thumb_text": "WHEN LOSS FEELS \u00b7 FINAL",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 654
+    },
     {
       "id": "SHORT-MIDNIGHT1SAMUEL14V16",
       "slug": "short-midnight1samuel14v16-midnight-prayer",
@@ -38823,17 +38847,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provision1samuel30v19",
-        "file": "0000-short-provision1samuel30v19.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 30:19",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision2corinthians8v15",
