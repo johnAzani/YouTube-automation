@@ -2,7 +2,7 @@
 id: '0343'
 title: 'Building a Refuge for Your Family: Hebrews 11:7 | The Family Altar'
 slug: building-a-refuge-for-your-family-hebrews-117-the-family-altar
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T13:04:51Z"
+youtube_video_id: "zXTkxhnv1n8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:63e529448fe525377b2b5797d5f063720ce728169dad70680dac881f159a5da5", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:aa32f85a08ff6f842137e6e3ef7e8faa69fa98ec448d50bb816a51e42f04b453", "sha256:cd96d27d0940dd3eaa320b63addcd78a6795a6206c9bfaa472829e1186f19436", "sha256:f4909b23bf58ac0ac0e286fd7fabf1bb53bdd736edbbef01801eb741d7ed8785", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:1c2749a252d9cb6fd97d481f8def23a29e3b638421a51be2c28e7dc2113dacad", "url:3e8fab34a2006de402554eb7f3f9531f108973f8dab599ed56738da02c862f94", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:cc0031fe4344455f1a5f61ecf9eca882a53273f6f0b8688749c03c3042e6d9d3", "url:df2f0899a9e09dc5dd67b5a876d59f5ec98d88d00a8926caf63160d636f244f2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 502.7
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

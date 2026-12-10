@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:33:52Z",
+  "generated_at": "2026-12-10T13:06:19Z",
   "monitor_generated_at": "2026-12-10T12:16:31.667642+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1517,
-    "published_longform": 451,
+    "published_total": 1518,
+    "published_longform": 452,
     "published_shorts": 1066,
-    "public_total": 1515,
-    "queued_longform": 141,
+    "public_total": 1516,
+    "queued_longform": 140,
     "queued_shorts": 48,
     "automations_ok": 12,
     "automations_total": 15,
@@ -295,28 +295,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 142,
-        "published_longform": 43,
+        "published_total": 143,
+        "published_longform": 44,
         "published_shorts": 99,
-        "thumbnail_pending": 142,
-        "public_total": 142,
-        "queued_longform": 10,
+        "thumbnail_pending": 143,
+        "public_total": 143,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-FAMILYPROVERBS27V27",
-        "title": "Pray This Proverbs 27:27 Family Prayer Over Your Home | The Weight Of Tomorrow #Shorts",
-        "format": "short",
-        "youtube_video_id": "ABocYOuxaho",
-        "watch_url": "https://www.youtube.com/shorts/ABocYOuxaho",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T08:23:56Z"
-      },
-      "next_queued_longform": {
         "id": "0343",
         "title": "Building a Refuge for Your Family: Hebrews 11:7 | The Family Altar",
-        "words": 1220,
+        "format": "longform",
+        "youtube_video_id": "zXTkxhnv1n8",
+        "watch_url": "https://youtu.be/zXTkxhnv1n8",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T13:04:51Z"
+      },
+      "next_queued_longform": {
+        "id": "0344",
+        "title": "A Joyful Mother of Children: Psalm 113:9 | The Family Altar",
+        "words": 1487,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0343",
+      "slug": "building-a-refuge-for-your-family-hebrews-117-the-family-altar",
+      "file": "0343-building-a-refuge-for-your-family-hebrews-117-the-family-altar.md",
+      "title": "Building a Refuge for Your Family: Hebrews 11:7 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T13:04:51Z",
+      "youtube_video_id": "zXTkxhnv1n8",
+      "watch_url": "https://youtu.be/zXTkxhnv1n8",
+      "youtu_be_url": "https://youtu.be/zXTkxhnv1n8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/zXTkxhnv1n8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zXTkxhnv1n8/hqdefault.jpg",
+      "thumb_text": "AN ARK",
+      "thumbnail_pending": true,
+      "duration_label": "8m 23s",
+      "words": 1220
+    },
     {
       "id": "SHORT-GARDENREVELATION19V5",
       "slug": "short-gardenrevelation19v5-thanksgiving-prayer",
@@ -37276,19 +37300,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1796
-      },
-      {
-        "id": "0343",
-        "slug": "building-a-refuge-for-your-family-hebrews-117-the-family-altar",
-        "file": "0343-building-a-refuge-for-your-family-hebrews-117-the-family-altar.md",
-        "title": "Building a Refuge for Your Family: Hebrews 11:7 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1220
       },
       {
         "id": "0344",
