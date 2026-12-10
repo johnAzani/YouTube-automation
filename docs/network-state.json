@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:47:45Z",
+  "generated_at": "2026-12-10T17:57:21Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1521,
+    "published_total": 1522,
     "published_longform": 453,
-    "published_shorts": 1068,
-    "public_total": 1519,
+    "published_shorts": 1069,
+    "public_total": 1520,
     "queued_longform": 141,
-    "queued_shorts": 46,
+    "queued_shorts": 45,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 137,
+        "published_total": 138,
         "published_longform": 41,
-        "published_shorts": 96,
+        "published_shorts": 97,
         "thumbnail_pending": 0,
-        "public_total": 137,
+        "public_total": 138,
         "queued_longform": 10,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPROVERBS2V8",
-        "title": "Pray This Proverbs 2:8 Prayer for Divine Protection | When The Road Feels Exposed #Shorts",
+        "id": "SHORT-SHIELDPSALM145V19",
+        "title": "Pray This Psalm 145:19-20 Prayer for Divine Protection | Love Him #Shorts",
         "format": "short",
-        "youtube_video_id": "nKNU6v8wrtg",
-        "watch_url": "https://www.youtube.com/shorts/nKNU6v8wrtg",
+        "youtube_video_id": "ee9poXXQE5k",
+        "watch_url": "https://www.youtube.com/shorts/ee9poXXQE5k",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T12:29:38Z"
+        "published_at": "2026-12-10T17:55:46Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM145V19",
+      "slug": "short-shieldpsalm145v19-protection-prayer",
+      "file": "short-shieldpsalm145v19-protection-prayer.md",
+      "title": "Pray This Psalm 145:19-20 Prayer for Divine Protection | Love Him #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T17:55:46Z",
+      "youtube_video_id": "ee9poXXQE5k",
+      "watch_url": "https://www.youtube.com/shorts/ee9poXXQE5k",
+      "youtu_be_url": "https://youtu.be/ee9poXXQE5k",
+      "shorts_url": "https://www.youtube.com/shorts/ee9poXXQE5k",
+      "studio_url": "https://studio.youtube.com/video/ee9poXXQE5k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ee9poXXQE5k/hqdefault.jpg",
+      "thumb_text": "THE LORD \u00b7 PRESERVETH",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 628
+    },
     {
       "id": "SHORT-PROVISION2CORINTHIANS8V15",
       "slug": "short-provision2corinthians8v15-stewardship-prayer",
@@ -39348,17 +39372,6 @@
         "file": "0000-short-shieldluke1v30.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:30-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldpsalm145v19",
-        "file": "0000-short-shieldpsalm145v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 145:19-20",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
