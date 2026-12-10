@@ -2,7 +2,7 @@
 id: 0963
 title: 'The Wisdom of Numbering Our Days: Psalm 90:12 | The Midday Watch'
 slug: the-wisdom-of-numbering-our-days-psalm-90-12
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T18:30:50Z"
+youtube_video_id: "SEm0iDbx1Gc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:08f62ca78374c57d46971f1fc56192698f412be11b09227f0642b2ac2f260328", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:444b5f3eb1d48fce95e69f2d0403455f01ab42c2c8de7ed50078d232fd5b5a97", "sha256:6c9768bafb79bb9811b7eed42eae5f1a64e7b73c619ba0c744c40d3fbd0136f4", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "url:16e00c189a5fe6fb6c3e2b82fbb096ae1bfbca5de3354900b8f43333cf3422b3", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:7a76732e4b4ee7757a35342b5bbacdd857812cee2bfb6101c55f2018eb224c95", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:ad8c2a9baa071cf60f769b991af8ef4851a8f4cda6972c72815cbe8f606f5606"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 716.05
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_a75dfc155274e5d2.mp4"
+thumbnail_backdrop_id: "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8"
 ---
 
 ## Scene 1 — The Noonday Pause

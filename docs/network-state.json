@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:19:08Z",
+  "generated_at": "2026-12-10T18:32:22Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1528,
-    "published_longform": 456,
-    "published_shorts": 1072,
-    "public_total": 1526,
+    "published_total": 1530,
+    "published_longform": 457,
+    "published_shorts": 1073,
+    "public_total": 1528,
     "queued_longform": 141,
-    "queued_shorts": 42,
+    "queued_shorts": 41,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 158,
-        "published_longform": 50,
-        "published_shorts": 108,
+        "published_total": 160,
+        "published_longform": 51,
+        "published_shorts": 109,
         "thumbnail_pending": 0,
-        "public_total": 158,
+        "public_total": 160,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYZECHARIAH10V6",
-        "title": "Say This Zechariah 10:6 Prayer for Strength at Noon | When You Feel Cast Aside #Shorts",
-        "format": "short",
-        "youtube_video_id": "6uLbXZA6w1o",
-        "watch_url": "https://www.youtube.com/shorts/6uLbXZA6w1o",
+        "id": "0963",
+        "title": "The Wisdom of Numbering Our Days: Psalm 90:12 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "SEm0iDbx1Gc",
+        "watch_url": "https://youtu.be/SEm0iDbx1Gc",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T12:24:32Z"
+        "published_at": "2026-12-10T18:30:50Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0963",
+      "slug": "the-wisdom-of-numbering-our-days-psalm-90-12",
+      "file": "0963-the-wisdom-of-numbering-our-days-psalm-90-12.md",
+      "title": "The Wisdom of Numbering Our Days: Psalm 90:12 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T18:30:50Z",
+      "youtube_video_id": "SEm0iDbx1Gc",
+      "watch_url": "https://youtu.be/SEm0iDbx1Gc",
+      "youtu_be_url": "https://youtu.be/SEm0iDbx1Gc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/SEm0iDbx1Gc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SEm0iDbx1Gc/hqdefault.jpg",
+      "thumb_text": "NUMBER OUR DAYS",
+      "thumbnail_pending": false,
+      "duration_label": "11m 56s",
+      "words": 1809
+    },
+    {
       "id": "0446",
       "slug": "healer-of-every-wound-and-weary-bone-isaiah-53-5",
       "file": "0446-healer-of-every-wound-and-weary-bone-isaiah-53-5.md",
@@ -862,6 +886,30 @@
       "thumbnail_pending": false,
       "duration_label": "8m 30s",
       "words": 1332
+    },
+    {
+      "id": "SHORT-MIDDAYZECHARIAH10V12",
+      "slug": "short-middayzechariah10v12-midday-prayer",
+      "file": "short-middayzechariah10v12-midday-prayer.md",
+      "title": "Say This Zechariah 10:12 Prayer for Strength at Noon | Strength To Walk #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T17:11:26Z",
+      "youtube_video_id": "AI4kRxs0Zls",
+      "watch_url": "https://www.youtube.com/shorts/AI4kRxs0Zls",
+      "youtu_be_url": "https://youtu.be/AI4kRxs0Zls",
+      "shorts_url": "https://www.youtube.com/shorts/AI4kRxs0Zls",
+      "studio_url": "https://studio.youtube.com/video/AI4kRxs0Zls/edit",
+      "thumb_url": "https://i.ytimg.com/vi/AI4kRxs0Zls/hqdefault.jpg",
+      "thumb_text": "WHEN TIRED AT NOON \u00b7 A MIDDAY PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "58s",
+      "words": 656
     },
     {
       "id": "SHORT-FAMILYPSALM128V3",
@@ -38010,19 +38058,6 @@
         "words": 833
       },
       {
-        "id": "0963",
-        "slug": "the-wisdom-of-numbering-our-days-psalm-90-12",
-        "file": "0963-the-wisdom-of-numbering-our-days-psalm-90-12.md",
-        "title": "The Wisdom of Numbering Our Days: Psalm 90:12 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1809
-      },
-      {
         "id": "0964",
         "slug": "when-your-foot-slips-psalm-94-18",
         "file": "0964-when-your-foot-slips-psalm-94-18.md",
@@ -38632,6 +38667,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
+      },
+      {
+        "id": "1024",
+        "slug": "where-true-security-is-found-proverbs-11-28",
+        "file": "1024-where-true-security-is-found-proverbs-11-28.md",
+        "title": "Where True Security Is Found: Proverbs 11:28 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1364
       },
       {
         "id": "1036",
@@ -39587,17 +39635,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-middayzechariah10v12",
-        "file": "1020-short-middayzechariah10v12.yml",
-        "companion_longform_id": "1020",
-        "scripture": "Zechariah 10:12",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-familyproverbs31v10",
