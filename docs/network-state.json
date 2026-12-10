@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:03:41Z",
+  "generated_at": "2026-12-10T01:09:31Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1492,
+    "published_total": 1493,
     "published_longform": 443,
-    "published_shorts": 1049,
-    "public_total": 1490,
+    "published_shorts": 1050,
+    "public_total": 1491,
     "queued_longform": 127,
-    "queued_shorts": 57,
+    "queued_shorts": 56,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 141,
+        "published_total": 142,
         "published_longform": 43,
-        "published_shorts": 98,
+        "published_shorts": 99,
         "thumbnail_pending": 0,
-        "public_total": 141,
+        "public_total": 142,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONNEHEMIAH9V20",
-        "title": "Pray This Nehemiah 9:20-21 Prayer for Open Doors & Provision | They Lacked Nothing #Shorts",
+        "id": "SHORT-PROVISIONPROVERBS22V16",
+        "title": "Pray This Proverbs 22:16 Prayer for Open Doors & Provision | Daily Stewardship Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "RyW0pIDHPAg",
-        "watch_url": "https://www.youtube.com/shorts/RyW0pIDHPAg",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:14:13Z"
+        "youtube_video_id": "Sa7FjX2RWQY",
+        "watch_url": "https://www.youtube.com/shorts/Sa7FjX2RWQY",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T01:08:09Z"
       },
       "next_queued_longform": {
         "id": "0543",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONPROVERBS22V16",
+      "slug": "short-provisionproverbs22v16-stewardship-prayer",
+      "file": "short-provisionproverbs22v16-stewardship-prayer.md",
+      "title": "Pray This Proverbs 22:16 Prayer for Open Doors & Provision | Daily Stewardship Prayer #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T01:08:09Z",
+      "youtube_video_id": "Sa7FjX2RWQY",
+      "watch_url": "https://www.youtube.com/shorts/Sa7FjX2RWQY",
+      "youtu_be_url": "https://youtu.be/Sa7FjX2RWQY",
+      "shorts_url": "https://www.youtube.com/shorts/Sa7FjX2RWQY",
+      "studio_url": "https://studio.youtube.com/video/Sa7FjX2RWQY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Sa7FjX2RWQY/hqdefault.jpg",
+      "thumb_text": "HONEST GAIN \u00b7 DIVINE PROVISION",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 658
+    },
     {
       "id": "SHORT-MIDDAYPSALM89V21",
       "slug": "short-middaypsalm89v21-midday-prayer",
@@ -38503,17 +38527,6 @@
         "file": "0000-short-provisionisaiah55v1.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 55:1",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionproverbs22v16",
-        "file": "0000-short-provisionproverbs22v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 22:16",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
