@@ -2,7 +2,7 @@
 id: '0737'
 title: "When You Talk of His Wondrous Works: 1 Chronicles 16:8-10"
 slug: thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   source_notes: true
 title_before: "Thanksgiving Worship When Your Soul Is Quiet: 1 Chronicles 16:8-10"
 queue_title_fixed_at: "2026-12-01"
+published_on: "2026-12-10"
+published_at: "2026-12-10T09:44:28Z"
+youtube_video_id: "Qmy60gfhlY8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:06f06b5c1e88b960a641aa2c62179195cfe86da30bbaf82f840b93479de65024", "sha256:516b527569fdf8cc277919aec5f418ad6ba95dbb904d7f5f2c386c6cdb192c08", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:84b9d83862b1087e2ce2cdac4a3fa5ff99dd05f72f81262129b5ff7c1d2fe288", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:a90bdbc54862f5fe74056fc9ea08b2cb026cb9af1a3603058f48fff8f218d889", "url:224042efc950590b7ccc84ef499e633f60593492becb49b0052f26231c7b4ac9", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:93e0b8d97c4b6f59c4f71e3ac4f75f2e9598e6f9a111180236a9e1372569d659", "url:a232299c3335ae648b0cb17087855803607f6715cc1d0d4be60418eb32edadab", "url:ca9a929a69123a62954a3112c9584f7bea58e119a04163cae1d31caa6633a460", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 654.61
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

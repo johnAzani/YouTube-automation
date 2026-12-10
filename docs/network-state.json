@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:30:41Z",
+  "generated_at": "2026-12-10T09:45:41Z",
   "monitor_generated_at": "2026-12-10T05:08:03.540385+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1509,
-    "published_longform": 448,
-    "published_shorts": 1061,
-    "public_total": 1507,
-    "queued_longform": 134,
-    "queued_shorts": 53,
+    "published_total": 1511,
+    "published_longform": 449,
+    "published_shorts": 1062,
+    "public_total": 1509,
+    "queued_longform": 133,
+    "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -552,28 +552,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 137,
-        "published_longform": 37,
-        "published_shorts": 100,
-        "thumbnail_pending": 137,
-        "public_total": 137,
-        "queued_longform": 10,
+        "published_total": 139,
+        "published_longform": 38,
+        "published_shorts": 101,
+        "thumbnail_pending": 139,
+        "public_total": 139,
+        "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM95V2",
-        "title": "Pray This Psalm 95:2 Prayer of Thanksgiving | The Noise Still Echoes Inside #Shorts",
-        "format": "short",
-        "youtube_video_id": "arkOYPM_CU4",
-        "watch_url": "https://www.youtube.com/shorts/arkOYPM_CU4",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T01:11:00Z"
-      },
-      "next_queued_longform": {
         "id": "0737",
         "title": "When You Talk of His Wondrous Works: 1 Chronicles 16:8-10",
-        "words": 1689,
+        "format": "longform",
+        "youtube_video_id": "Qmy60gfhlY8",
+        "watch_url": "https://youtu.be/Qmy60gfhlY8",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T09:44:28Z"
+      },
+      "next_queued_longform": {
+        "id": "0738",
+        "title": "Whoso Offereth Praise: Psalm 50:23 | The Praise Garden",
+        "words": 1411,
         "status": "approved"
       },
       "next_queued_short": {
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0737",
+      "slug": "thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10",
+      "file": "0737-thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10.md",
+      "title": "When You Talk of His Wondrous Works: 1 Chronicles 16:8-10",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T09:44:28Z",
+      "youtube_video_id": "Qmy60gfhlY8",
+      "watch_url": "https://youtu.be/Qmy60gfhlY8",
+      "youtu_be_url": "https://youtu.be/Qmy60gfhlY8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Qmy60gfhlY8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Qmy60gfhlY8/hqdefault.jpg",
+      "thumb_text": "MAKE HIS DEEDS KNOWN",
+      "thumbnail_pending": true,
+      "duration_label": "10m 55s",
+      "words": 1689
+    },
+    {
       "id": "0134",
       "slug": "when-your-soul-cannot-quiet-down-zephaniah-3-17",
       "file": "0134-when-your-soul-cannot-quiet-down-zephaniah-3-17.md",
@@ -766,6 +790,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 643
+    },
+    {
+      "id": "SHORT-GARDENREVELATION15V3",
+      "slug": "short-gardenrevelation15v3-thanksgiving-prayer",
+      "file": "short-gardenrevelation15v3-thanksgiving-prayer.md",
+      "title": "Pray This Revelation 15:3-4 Prayer of Thanksgiving | Weary Thoughts Resting Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T08:44:15Z",
+      "youtube_video_id": "nFNCzh4x2ac",
+      "watch_url": "https://www.youtube.com/shorts/nFNCzh4x2ac",
+      "youtu_be_url": "https://youtu.be/nFNCzh4x2ac",
+      "shorts_url": "https://www.youtube.com/shorts/nFNCzh4x2ac",
+      "studio_url": "https://studio.youtube.com/video/nFNCzh4x2ac/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nFNCzh4x2ac/hqdefault.jpg",
+      "thumb_text": "YOUR MIND IS WEARY \u00b7 FROM CONSTANT NOISE",
+      "thumbnail_pending": true,
+      "duration_label": "53s",
+      "words": 653
     },
     {
       "id": "SHORT-SHIELDMALACHI3V6",
@@ -37281,19 +37329,6 @@
         "words": 1284
       },
       {
-        "id": "0737",
-        "slug": "thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10",
-        "file": "0737-thanksgiving-worship-when-your-soul-is-quiet-1-chronicles-16-8-10.md",
-        "title": "When You Talk of His Wondrous Works: 1 Chronicles 16:8-10",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1689
-      },
-      {
         "id": "0738",
         "slug": "whoso-offereth-praise-psalm-50-23",
         "file": "0738-whoso-offereth-praise-psalm-50-23.md",
@@ -38694,17 +38729,6 @@
         "file": "0000-short-gardenisaiah52v9.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 52:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenrevelation15v3",
-        "file": "0000-short-gardenrevelation15v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Revelation 15:3-4",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
