@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:46:31Z",
+  "generated_at": "2026-12-10T22:50:55Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1530,
+    "published_total": 1531,
     "published_longform": 457,
-    "published_shorts": 1073,
-    "public_total": 1528,
+    "published_shorts": 1074,
+    "public_total": 1529,
     "queued_longform": 147,
-    "queued_shorts": 48,
+    "queued_shorts": 47,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
+        "published_total": 158,
         "published_longform": 48,
-        "published_shorts": 109,
-        "thumbnail_pending": 156,
-        "public_total": 157,
+        "published_shorts": 110,
+        "thumbnail_pending": 157,
+        "public_total": 158,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTMARK11V25",
-        "title": "Pray This Mark 11:25 Midnight Prayer | Release The Burden #Shorts",
+        "id": "SHORT-MIDNIGHTPSALM22V2",
+        "title": "Pray This Psalm 22:2 Midnight Prayer | Midnight Breakthrough #Shorts",
         "format": "short",
-        "youtube_video_id": "m90CbYShagg",
-        "watch_url": "https://www.youtube.com/shorts/m90CbYShagg",
+        "youtube_video_id": "nZK_9Cv1tnE",
+        "watch_url": "https://www.youtube.com/shorts/nZK_9Cv1tnE",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T17:04:50Z"
+        "published_at": "2026-12-10T22:49:45Z"
       },
       "next_queued_longform": {
         "id": "0248",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTPSALM22V2",
+      "slug": "short-midnightpsalm22v2-midnight-prayer",
+      "file": "short-midnightpsalm22v2-midnight-prayer.md",
+      "title": "Pray This Psalm 22:2 Midnight Prayer | Midnight Breakthrough #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T22:49:45Z",
+      "youtube_video_id": "nZK_9Cv1tnE",
+      "watch_url": "https://www.youtube.com/shorts/nZK_9Cv1tnE",
+      "youtu_be_url": "https://youtu.be/nZK_9Cv1tnE",
+      "shorts_url": "https://www.youtube.com/shorts/nZK_9Cv1tnE",
+      "studio_url": "https://studio.youtube.com/video/nZK_9Cv1tnE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nZK_9Cv1tnE/hqdefault.jpg",
+      "thumb_text": "THE MIDNIGHT WATCH \u00b7 PSALM 22:2",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 647
+    },
     {
       "id": "0963",
       "slug": "the-wisdom-of-numbering-our-days-psalm-90-12",
@@ -39444,17 +39468,6 @@
         "file": "0000-short-midnightisaiah59v20.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 59:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightpsalm22v2",
-        "file": "0000-short-midnightpsalm22v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 22:2",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
