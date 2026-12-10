@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:16:46Z",
+  "generated_at": "2026-12-10T02:21:18Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1497,
-    "published_longform": 444,
-    "published_shorts": 1053,
-    "public_total": 1495,
-    "queued_longform": 126,
-    "queued_shorts": 53,
+    "published_total": 1499,
+    "published_longform": 445,
+    "published_shorts": 1054,
+    "public_total": 1497,
+    "queued_longform": 125,
+    "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 152,
-        "published_longform": 47,
-        "published_shorts": 105,
-        "thumbnail_pending": 151,
-        "public_total": 152,
-        "queued_longform": 6,
+        "published_total": 154,
+        "published_longform": 48,
+        "published_shorts": 106,
+        "thumbnail_pending": 153,
+        "public_total": 154,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT1SAMUEL4V13",
-        "title": "Pray This 1 Samuel 4:13 Midnight Prayer | Stand Vigil In Faith #Shorts",
-        "format": "short",
-        "youtube_video_id": "Cvjy245Ccrw",
-        "watch_url": "https://www.youtube.com/shorts/Cvjy245Ccrw",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:04:20Z"
-      },
-      "next_queued_longform": {
         "id": "0247",
         "title": "Finding a Song in the Dark: Psalm 77:6 | The Midnight Watch",
-        "words": 1699,
+        "format": "longform",
+        "youtube_video_id": "Cbk80tAP2ik",
+        "watch_url": "https://youtu.be/Cbk80tAP2ik",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T02:19:57Z"
+      },
+      "next_queued_longform": {
+        "id": "0248",
+        "title": "The Keeper Who Never Sleeps: Psalm 121:3-4 | The Midnight Watch",
+        "words": 1458,
         "status": "approved"
       },
       "next_queued_short": {
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0247",
+      "slug": "finding-a-song-in-the-dark-psalm-77-6",
+      "file": "0247-finding-a-song-in-the-dark-psalm-77-6.md",
+      "title": "Finding a Song in the Dark: Psalm 77:6 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T02:19:57Z",
+      "youtube_video_id": "Cbk80tAP2ik",
+      "watch_url": "https://youtu.be/Cbk80tAP2ik",
+      "youtu_be_url": "https://youtu.be/Cbk80tAP2ik",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Cbk80tAP2ik/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Cbk80tAP2ik/hqdefault.jpg",
+      "thumb_text": "A SONG",
+      "thumbnail_pending": true,
+      "duration_label": "11m 44s",
+      "words": 1699
+    },
+    {
       "id": "0644",
       "slug": "trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11",
       "file": "0644-trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11.md",
@@ -814,6 +838,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 641
+    },
+    {
+      "id": "SHORT-MIDNIGHTLUKE2V8",
+      "slug": "short-midnightluke2v8-midnight-prayer",
+      "file": "short-midnightluke2v8-midnight-prayer.md",
+      "title": "Pray This Luke 2:8 Midnight Prayer | Glory Upon You #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T01:00:17Z",
+      "youtube_video_id": "c0dqd31kQxM",
+      "watch_url": "https://www.youtube.com/shorts/c0dqd31kQxM",
+      "youtu_be_url": "https://youtu.be/c0dqd31kQxM",
+      "shorts_url": "https://www.youtube.com/shorts/c0dqd31kQxM",
+      "studio_url": "https://studio.youtube.com/video/c0dqd31kQxM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/c0dqd31kQxM/hqdefault.jpg",
+      "thumb_text": "WHEN YOU WATCH \u00b7 ALONE AT NIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 642
     },
     {
       "id": "SHORT-ECCLESIASTES5V12",
@@ -36772,19 +36820,6 @@
         "words": 1264
       },
       {
-        "id": "0247",
-        "slug": "finding-a-song-in-the-dark-psalm-77-6",
-        "file": "0247-finding-a-song-in-the-dark-psalm-77-6.md",
-        "title": "Finding a Song in the Dark: Psalm 77:6 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1699
-      },
-      {
         "id": "0248",
         "slug": "the-keeper-who-never-sleeps-psalm-121-3-4",
         "file": "0248-the-keeper-who-never-sleeps-psalm-121-3-4.md",
@@ -38478,17 +38513,6 @@
         "file": "0000-short-midnightisaiah59v20.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 59:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightluke2v8",
-        "file": "0000-short-midnightluke2v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 2:8",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
