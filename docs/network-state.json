@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:31:03Z",
+  "generated_at": "2026-12-10T12:33:52Z",
   "monitor_generated_at": "2026-12-10T12:16:31.667642+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1516,
+    "published_total": 1517,
     "published_longform": 451,
-    "published_shorts": 1065,
-    "public_total": 1514,
+    "published_shorts": 1066,
+    "public_total": 1515,
     "queued_longform": 141,
-    "queued_shorts": 49,
+    "queued_shorts": 48,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 139,
+        "published_total": 140,
         "published_longform": 38,
-        "published_shorts": 101,
-        "thumbnail_pending": 139,
-        "public_total": 139,
+        "published_shorts": 102,
+        "thumbnail_pending": 140,
+        "public_total": 140,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "0737",
-        "title": "When You Talk of His Wondrous Works: 1 Chronicles 16:8-10",
-        "format": "longform",
-        "youtube_video_id": "Qmy60gfhlY8",
-        "watch_url": "https://youtu.be/Qmy60gfhlY8",
+        "id": "SHORT-GARDENREVELATION19V5",
+        "title": "Pray This Revelation 19:5-8 Prayer of Thanksgiving | You Feel Small Today #Shorts",
+        "format": "short",
+        "youtube_video_id": "MnIkaiw_Z9o",
+        "watch_url": "https://www.youtube.com/shorts/MnIkaiw_Z9o",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T09:44:28Z"
+        "published_at": "2026-12-10T12:32:29Z"
       },
       "next_queued_longform": {
         "id": "0738",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENREVELATION19V5",
+      "slug": "short-gardenrevelation19v5-thanksgiving-prayer",
+      "file": "short-gardenrevelation19v5-thanksgiving-prayer.md",
+      "title": "Pray This Revelation 19:5-8 Prayer of Thanksgiving | You Feel Small Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T12:32:29Z",
+      "youtube_video_id": "MnIkaiw_Z9o",
+      "watch_url": "https://www.youtube.com/shorts/MnIkaiw_Z9o",
+      "youtu_be_url": "https://youtu.be/MnIkaiw_Z9o",
+      "shorts_url": "https://www.youtube.com/shorts/MnIkaiw_Z9o",
+      "studio_url": "https://studio.youtube.com/video/MnIkaiw_Z9o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MnIkaiw_Z9o/hqdefault.jpg",
+      "thumb_text": "REVELATION 19:6 \u00b7 FOR THE LORD",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 650
+    },
     {
       "id": "SHORT-SHIELDPROVERBS2V8",
       "slug": "short-shieldproverbs2v8-protection-prayer",
@@ -38953,17 +38977,6 @@
         "file": "0000-short-gardenisaiah52v9.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 52:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenrevelation19v5",
-        "file": "0000-short-gardenrevelation19v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Revelation 19:5-8",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
