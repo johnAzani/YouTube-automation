@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:12:35Z",
+  "generated_at": "2026-12-10T02:16:46Z",
   "monitor_generated_at": "2026-12-09T22:21:38.661121+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1495,
-    "published_longform": 443,
-    "published_shorts": 1052,
-    "public_total": 1493,
-    "queued_longform": 127,
-    "queued_shorts": 54,
+    "published_total": 1497,
+    "published_longform": 444,
+    "published_shorts": 1053,
+    "public_total": 1495,
+    "queued_longform": 126,
+    "queued_shorts": 53,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 133,
-        "published_longform": 40,
-        "published_shorts": 93,
+        "published_total": 135,
+        "published_longform": 41,
+        "published_shorts": 94,
         "thumbnail_pending": 0,
-        "public_total": 133,
-        "queued_longform": 11,
+        "public_total": 135,
+        "queued_longform": 10,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPROVERBS21V31",
-        "title": "Pray This Proverbs 21:31 Prayer for Divine Protection | When Preparation Is Not Enough #Shorts",
-        "format": "short",
-        "youtube_video_id": "PN_xwC9-IAw",
-        "watch_url": "https://www.youtube.com/shorts/PN_xwC9-IAw",
-        "published_on": "2026-12-09",
-        "published_at": "2026-12-09T21:15:35Z"
+        "id": "0644",
+        "title": "Trust in the LORD When You Need a Refuge: Psalm 115:9-11",
+        "format": "longform",
+        "youtube_video_id": "hQauJAcW9c4",
+        "watch_url": "https://youtu.be/hQauJAcW9c4",
+        "published_on": "2026-12-10",
+        "published_at": "2026-12-10T02:15:13Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -672,6 +672,30 @@
   ],
   "videos": [
     {
+      "id": "0644",
+      "slug": "trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11",
+      "file": "0644-trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11.md",
+      "title": "Trust in the LORD When You Need a Refuge: Psalm 115:9-11",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T02:15:13Z",
+      "youtube_video_id": "hQauJAcW9c4",
+      "watch_url": "https://youtu.be/hQauJAcW9c4",
+      "youtu_be_url": "https://youtu.be/hQauJAcW9c4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hQauJAcW9c4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hQauJAcW9c4/hqdefault.jpg",
+      "thumb_text": "HELP AND SHIELD",
+      "thumbnail_pending": false,
+      "duration_label": "9m 10s",
+      "words": 1354
+    },
+    {
       "id": "SHORT-GUIDEDPSALM119V59",
       "slug": "short-guidedpsalm119v59-guidance-prayer",
       "file": "short-guidedpsalm119v59-guidance-prayer.md",
@@ -718,6 +742,30 @@
       "thumbnail_pending": true,
       "duration_label": "56s",
       "words": 654
+    },
+    {
+      "id": "SHORT-SHIELDPSALM140V1",
+      "slug": "short-shieldpsalm140v1-protection-prayer",
+      "file": "short-shieldpsalm140v1-protection-prayer.md",
+      "title": "Pray This Psalm 140:1-4 Prayer for Divine Protection | Cruel Words Echoing Today #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T01:09:21Z",
+      "youtube_video_id": "EbuxYV8sKvY",
+      "watch_url": "https://www.youtube.com/shorts/EbuxYV8sKvY",
+      "youtu_be_url": "https://youtu.be/EbuxYV8sKvY",
+      "shorts_url": "https://www.youtube.com/shorts/EbuxYV8sKvY",
+      "studio_url": "https://studio.youtube.com/video/EbuxYV8sKvY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EbuxYV8sKvY/hqdefault.jpg",
+      "thumb_text": "DELIVER ME \u00b7 O LORD",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 628
     },
     {
       "id": "SHORT-PROVISIONPROVERBS22V16",
@@ -36867,19 +36915,6 @@
         "words": 1090
       },
       {
-        "id": "0644",
-        "slug": "trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11",
-        "file": "0644-trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11.md",
-        "title": "Trust in the LORD When You Need a Refuge: Psalm 115:9-11",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1354
-      },
-      {
         "id": "0645",
         "slug": "when-fear-whispers-your-name-isaiah-43-1",
         "file": "0645-when-fear-whispers-your-name-isaiah-43-1.md",
@@ -38619,17 +38654,6 @@
         "file": "0000-short-shieldluke1v30.yml",
         "companion_longform_id": "",
         "scripture": "Luke 1:30-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldpsalm140v1",
-        "file": "0000-short-shieldpsalm140v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 140:1-4",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",

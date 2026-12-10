@@ -2,7 +2,7 @@
 id: '0644'
 title: 'Trust in the LORD When You Need a Refuge: Psalm 115:9-11'
 slug: trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T02:15:13Z"
+youtube_video_id: "hQauJAcW9c4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:9b5f7085cc8b7ef9df6260775a7db868bbab705092c6b0e6b08739123ef93386", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:a5e95ae7b21f60c94c747a98e133052f8e16a3e54d5562d49ed328829559e2be", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:b74c20829edb7c19f784a1e33c13134925a8903c5d3b574605f5a199e4407a62", "sha256:c171e7da4ac7c52a0b27dbdd616464f09e5918b62e26e8ec033f18c64fe0d508", "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:7c8998390a3c66c90f01402ae914a3c685b07d9933ff89f13be13559269f292b", "url:7fcb748791d9ee9f2cf80d539b20addabbffe0efba414f61800f1f2f2be9538a", "url:8f220d121643a8c583022fa2a6a248a1a76618afab88d675494a2a46378272f2", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 549.83
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_435b2225cd21e6e2.mp4"
+thumbnail_backdrop_id: "url:8f220d121643a8c583022fa2a6a248a1a76618afab88d675494a2a46378272f2"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
