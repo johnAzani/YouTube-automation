@@ -1,6 +1,6 @@
 ---
 id: '0637'
-title: "When You Need a Refuge in Trouble: Psalm 71:3 | The Covenant Shield"
+title: "When You Have Nowhere Else to Turn: Psalm 71:3 | The Covenant Shield"
 slug: when-you-need-a-safe-place-to-hide-psalm-71-3
 status: published
 channel: prayer8
@@ -79,13 +79,16 @@ originality:
 published_on: "2026-12-03"
 published_at: "2026-12-03T02:04:00Z"
 youtube_video_id: "2EF90G6Y0_o"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 575.07
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+title_before: "When You Need a Refuge in Trouble: Psalm 71:3 | The Covenant Shield"
+retitled_at: "2026-12-10"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
