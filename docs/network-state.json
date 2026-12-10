@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:21:03Z",
+  "generated_at": "2026-12-10T12:24:26Z",
   "monitor_generated_at": "2026-12-10T12:16:31.667642+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 451,
     "published_shorts": 1062,
     "public_total": 1511,
-    "queued_longform": 139,
+    "queued_longform": 141,
     "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
@@ -363,7 +363,7 @@
         "published_shorts": 100,
         "thumbnail_pending": 0,
         "public_total": 146,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -38792,6 +38792,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1548
+      },
+      {
+        "id": "1184",
+        "slug": "mercy-in-a-season-of-sickness-philippians-2-27",
+        "file": "1184-mercy-in-a-season-of-sickness-philippians-2-27.md",
+        "title": "Mercy in a Season of Sickness: Philippians 2:27 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1224
+      },
+      {
+        "id": "1185",
+        "slug": "when-crying-makes-us-weary-psalm-69-3",
+        "file": "1185-when-crying-makes-us-weary-psalm-69-3.md",
+        "title": "When Crying Makes Us Weary: Psalm 69:3 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1947
       }
     ],
     "shorts": [
