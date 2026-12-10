@@ -2,7 +2,7 @@
 id: 0917
 title: 'The Dayspring From on High: Luke 1:78-79 | The Morning Altar'
 slug: the-dayspring-from-on-high-luke-1-78-79
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-10"
+published_at: "2026-12-10T17:37:10Z"
+youtube_video_id: "ReagMxrjIrA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:08f62ca78374c57d46971f1fc56192698f412be11b09227f0642b2ac2f260328", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:64d03459813267df628af5231da4649c8f07fabec77a0683c863b4520a820ab9", "sha256:84b9d83862b1087e2ce2cdac4a3fa5ff99dd05f72f81262129b5ff7c1d2fe288", "sha256:c3df2aeb4a0d4f2ee45437b299ace74b4d9075e5a59bc902888868cdc390d3e0", "sha256:fc75ace771f04a622975ad64970f4173134f3d3bed478ce0c4f5aeb79ebfa464", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:50c3484d1a81ef63bdb5e3e79fdced64d19628cfc0e428f94e9cfe1200786686", "url:7a76732e4b4ee7757a35342b5bbacdd857812cee2bfb6101c55f2018eb224c95", "url:c166a6fcebcb61c4fa8db1709a418438dcf53bb827d609da23825a3e01534ffd", "url:ca9a929a69123a62954a3112c9584f7bea58e119a04163cae1d31caa6633a460", "url:d1087d8cf56976dbe2fdd10c7ebb142b3d20f96c4002e668f9ed392cd8642627"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 509.76
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_666629fcabf6f709.jpg"
+thumbnail_backdrop_id: "url:d1087d8cf56976dbe2fdd10c7ebb142b3d20f96c4002e668f9ed392cd8642627"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer

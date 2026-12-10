@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:06:18Z",
+  "generated_at": "2026-12-10T17:38:27Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1519,
-    "published_longform": 452,
+    "published_total": 1520,
+    "published_longform": 453,
     "published_shorts": 1067,
-    "public_total": 1517,
-    "queued_longform": 140,
+    "public_total": 1518,
+    "queued_longform": 141,
     "queued_shorts": 47,
     "automations_ok": 12,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 185,
-        "published_longform": 55,
+        "published_total": 186,
+        "published_longform": 56,
         "published_shorts": 130,
         "thumbnail_pending": 0,
-        "public_total": 184,
-        "queued_longform": 28,
+        "public_total": 185,
+        "queued_longform": 29,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0916",
-        "title": "Waking Up to a New Purpose: Romans 13:11-12 | The Morning Altar",
+        "id": "0917",
+        "title": "The Dayspring From on High: Luke 1:78-79 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "MeD_X9jsMOU",
-        "watch_url": "https://youtu.be/MeD_X9jsMOU",
+        "youtube_video_id": "ReagMxrjIrA",
+        "watch_url": "https://youtu.be/ReagMxrjIrA",
         "published_on": "2026-12-10",
-        "published_at": "2026-12-10T09:05:19Z"
+        "published_at": "2026-12-10T17:37:10Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0917",
+      "slug": "the-dayspring-from-on-high-luke-1-78-79",
+      "file": "0917-the-dayspring-from-on-high-luke-1-78-79.md",
+      "title": "The Dayspring From on High: Luke 1:78-79 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-10",
+      "published_at": "2026-12-10T17:37:10Z",
+      "youtube_video_id": "ReagMxrjIrA",
+      "watch_url": "https://youtu.be/ReagMxrjIrA",
+      "youtu_be_url": "https://youtu.be/ReagMxrjIrA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ReagMxrjIrA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ReagMxrjIrA/hqdefault.jpg",
+      "thumb_text": "DAYSPRING MERCY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 30s",
+      "words": 1332
+    },
     {
       "id": "SHORT-MIDNIGHTMARK11V25",
       "slug": "short-midnightmark11v25-midnight-prayer",
@@ -37820,19 +37844,6 @@
         "words": 1369
       },
       {
-        "id": "0917",
-        "slug": "the-dayspring-from-on-high-luke-1-78-79",
-        "file": "0917-the-dayspring-from-on-high-luke-1-78-79.md",
-        "title": "The Dayspring From on High: Luke 1:78-79 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1332
-      },
-      {
         "id": "0958",
         "slug": "when-words-slip-and-sting-psalm-141-3",
         "file": "0958-when-words-slip-and-sting-psalm-141-3.md",
@@ -38364,6 +38375,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1438
+      },
+      {
+        "id": "1015",
+        "slug": "worship-in-the-first-light-psalm-19-1-2-the-morning-altar",
+        "file": "1015-worship-in-the-first-light-psalm-19-1-2-the-morning-altar.md",
+        "title": "Worship in the First Light: Psalm 19:1-2 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1498
+      },
+      {
+        "id": "1016",
+        "slug": "beginning-your-day-with-god-psalm-113-1-2",
+        "file": "1016-beginning-your-day-with-god-psalm-113-1-2.md",
+        "title": "Beginning Your Day with God: Psalm 113:1-2 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1224
       },
       {
         "id": "1020",
