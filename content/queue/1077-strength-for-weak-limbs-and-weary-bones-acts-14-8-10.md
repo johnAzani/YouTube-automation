@@ -1,6 +1,6 @@
 ---
 id: '1077'
-title: 'Strength for Weak Limbs and Weary Bones: Acts 14:8-10'
+title: "When Chronic Weakness Weighs You Down: Acts 14:8-10 | The Healing Balm"
 slug: strength-for-weak-limbs-and-weary-bones-acts-14-8-10
 status: approved
 channel: prayer6
@@ -77,6 +77,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Strength for Weak Limbs and Weary Bones: Acts 14:8-10"
+queue_title_fixed_at: "2026-12-10"
 ---
 
 ## Scene 1 — The Man at Lystrog

@@ -1,6 +1,6 @@
 ---
 id: '1085'
-title: 'Strength for Weak Limbs and Weary Bones: Psalm 105:37'
+title: "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm"
 slug: strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm
 status: approved
 channel: prayer6
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Strength for Weak Limbs and Weary Bones: Psalm 105:37"
+queue_title_fixed_at: "2026-12-10"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
