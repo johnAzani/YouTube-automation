@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:38:46Z",
+  "generated_at": "2026-12-11T23:39:48Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1580,
+    "published_total": 1581,
     "published_longform": 473,
-    "published_shorts": 1107,
-    "public_total": 1578,
-    "queued_longform": 185,
+    "published_shorts": 1108,
+    "public_total": 1579,
+    "queued_longform": 186,
     "queued_shorts": 27,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
+        "published_total": 180,
         "published_longform": 53,
-        "published_shorts": 126,
+        "published_shorts": 127,
         "thumbnail_pending": 1,
-        "public_total": 178,
-        "queued_longform": 25,
+        "public_total": 179,
+        "queued_longform": 26,
         "queued_other": 5,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0137",
-        "title": "Peace Always by All Means: 2 Thessalonians 3:16 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "r-hRwTChjgA",
-        "watch_url": "https://youtu.be/r-hRwTChjgA",
+        "id": "SHORT-ISAIAH63V14",
+        "title": "Say This Isaiah 63:14 Prayer Before You Sleep | Carried Into The Dark #Shorts",
+        "format": "short",
+        "youtube_video_id": "wWAZTfBhpyo",
+        "watch_url": "https://www.youtube.com/shorts/wWAZTfBhpyo",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T21:03:33Z"
+        "published_at": "2026-12-11T23:38:10Z"
       },
       "next_queued_longform": {
         "id": "0138",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-isaiah63v14",
-        "scripture": "Isaiah 63:14",
+        "short": "short-jeremiah31v35",
+        "scripture": "Jeremiah 31:35",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-ISAIAH63V14",
+      "slug": "short-isaiah63v14-pre-sleep-prayer",
+      "file": "short-isaiah63v14-pre-sleep-prayer.md",
+      "title": "Say This Isaiah 63:14 Prayer Before You Sleep | Carried Into The Dark #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T23:38:10Z",
+      "youtube_video_id": "wWAZTfBhpyo",
+      "watch_url": "https://www.youtube.com/shorts/wWAZTfBhpyo",
+      "youtu_be_url": "https://youtu.be/wWAZTfBhpyo",
+      "shorts_url": "https://www.youtube.com/shorts/wWAZTfBhpyo",
+      "studio_url": "https://studio.youtube.com/video/wWAZTfBhpyo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wWAZTfBhpyo/hqdefault.jpg",
+      "thumb_text": "WHEN YOU ARE WEARY \u00b7 THE SPIRIT LEADS YOU",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 634
+    },
     {
       "id": "SHORT-FAMILYEPHESIANS5V25",
       "slug": "short-familyephesians5v25-household-prayer",
@@ -40676,6 +40700,19 @@
         "words": 1392
       },
       {
+        "id": "1109",
+        "slug": "the-shepherd-who-makes-you-lie-down-ezekiel-34-15",
+        "file": "1109-the-shepherd-who-makes-you-lie-down-ezekiel-34-15.md",
+        "title": "The Shepherd Who Makes You Lie Down: Ezekiel 34:15 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1287
+      },
+      {
         "id": "1114",
         "slug": "when-your-soul-needs-worship-job-38-7",
         "file": "1114-when-your-soul-needs-worship-job-38-7.md",
@@ -40999,17 +41036,6 @@
         "target_window_utc": "15:44"
       },
       {
-        "short": "short-isaiah63v14",
-        "file": "0000-short-isaiah63v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 63:14",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
         "short": "short-jeremiah31v35",
         "file": "0000-short-jeremiah31v35.yml",
         "companion_longform_id": "",
@@ -41272,6 +41298,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-ezekiel34v15",
+        "file": "1109-short-ezekiel34v15.yml",
+        "companion_longform_id": "1109",
+        "scripture": "Ezekiel 34:15",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
       }
     ]
   },
