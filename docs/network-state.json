@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:45:40Z",
+  "generated_at": "2026-12-11T11:14:11Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 464,
     "published_shorts": 1093,
     "public_total": 1555,
-    "queued_longform": 150,
+    "queued_longform": 152,
     "queued_shorts": 35,
     "automations_ok": 12,
     "automations_total": 15,
@@ -106,7 +106,7 @@
         "published_shorts": 131,
         "thumbnail_pending": 0,
         "public_total": 187,
-        "queued_longform": 33,
+        "queued_longform": 35,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39919,6 +39919,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1877
+      },
+      {
+        "id": "1116",
+        "slug": "when-distress-meets-the-throne-2-samuel-22-7",
+        "file": "1116-when-distress-meets-the-throne-2-samuel-22-7.md",
+        "title": "When Distress Meets the Throne: 2 Samuel 22:7 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1141
+      },
+      {
+        "id": "1117",
+        "slug": "morning-provision-in-the-wilderness-genesis-21-14",
+        "file": "1117-morning-provision-in-the-wilderness-genesis-21-14.md",
+        "title": "Morning Provision in the Wilderness: Genesis 21:14 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1687
       },
       {
         "id": "1183",
