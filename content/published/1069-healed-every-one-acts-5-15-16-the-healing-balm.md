@@ -2,7 +2,7 @@
 id: '1069'
 title: 'Healed Every One: Acts 5:15-16 | The Healing Balm'
 slug: healed-every-one-acts-5-15-16-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T21:28:55Z"
+youtube_video_id: "vImdnJwKE8A"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:a829989d64cb9c8f7374b9746b9bec31fb6353489aef7b76478eadebbe478827", "sha256:ad006d1ddb0a5b1443aebd075a4c7c45ce440ae8e68cc2efc05c7811b6a837e4", "sha256:fabf0cf2a8b56ce957a4a16b0ce174d5c49f39c5246cd13ac7f2d53322db8807", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:4b23236ed51927d68092f3b91b224850c952870d91530ea313d1ccd3ede01568", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340", "url:78ec34fc2c287ff7243277ddf38d7c36137534604322d7200c64a081d96587e5", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:b7bb3e623b4a10a4203738fdc948a9cae41991405503a63571b14596f0d953d8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 508.78
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7b7dfe665ab918b8.mp4"
+thumbnail_backdrop_id: "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

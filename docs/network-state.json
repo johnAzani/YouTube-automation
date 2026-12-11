@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:14:26Z",
+  "generated_at": "2026-12-11T21:30:13Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1578,
-    "published_longform": 472,
+    "published_total": 1579,
+    "published_longform": 473,
     "published_shorts": 1106,
-    "public_total": 1576,
-    "queued_longform": 186,
+    "public_total": 1577,
+    "queued_longform": 185,
     "queued_shorts": 30,
     "automations_ok": 12,
     "automations_total": 15,
@@ -348,28 +348,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 151,
-        "published_longform": 48,
+        "published_total": 152,
+        "published_longform": 49,
         "published_shorts": 103,
         "thumbnail_pending": 0,
-        "public_total": 151,
-        "queued_longform": 23,
+        "public_total": 152,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-HEALINGLUKE5V15",
-        "title": "Pray This Luke 5:15 Healing Prayer for Peace & Strength | Quiet Every Anxious Thought #Shorts",
-        "format": "short",
-        "youtube_video_id": "EWshw7-bYCY",
-        "watch_url": "https://www.youtube.com/shorts/EWshw7-bYCY",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T18:33:37Z"
-      },
-      "next_queued_longform": {
         "id": "1069",
         "title": "Healed Every One: Acts 5:15-16 | The Healing Balm",
-        "words": 1203,
+        "format": "longform",
+        "youtube_video_id": "vImdnJwKE8A",
+        "watch_url": "https://youtu.be/vImdnJwKE8A",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T21:28:55Z"
+      },
+      "next_queued_longform": {
+        "id": "1070",
+        "title": "Restoration for a Weary Heart: Hosea 14:4-6 | The Healing Balm",
+        "words": 1060,
         "status": "approved"
       },
       "next_queued_short": {
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1069",
+      "slug": "healed-every-one-acts-5-15-16-the-healing-balm",
+      "file": "1069-healed-every-one-acts-5-15-16-the-healing-balm.md",
+      "title": "Healed Every One: Acts 5:15-16 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T21:28:55Z",
+      "youtube_video_id": "vImdnJwKE8A",
+      "watch_url": "https://youtu.be/vImdnJwKE8A",
+      "youtu_be_url": "https://youtu.be/vImdnJwKE8A",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vImdnJwKE8A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vImdnJwKE8A/hqdefault.jpg",
+      "thumb_text": "HEALED EVERY ONE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 29s",
+      "words": 1203
+    },
     {
       "id": "0837",
       "slug": "light-for-a-darkened-path-psalm-119-130-the-guided-path",
@@ -40293,19 +40317,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 891
-      },
-      {
-        "id": "1069",
-        "slug": "healed-every-one-acts-5-15-16-the-healing-balm",
-        "file": "1069-healed-every-one-acts-5-15-16-the-healing-balm.md",
-        "title": "Healed Every One: Acts 5:15-16 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1203
       },
       {
         "id": "1070",
