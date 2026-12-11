@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE FAMILY ALTAR", "A PRAYER FOR YOUR", "HOME", "PSALM 128:3", "PEACE AROUND YOUR TABLE"]
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_0afeb30102a14e10.mp4"
 thumbnail_backdrop_id: "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f"
+thumbnail_retry_after: "2026-12-18T06:33:40Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The quiet dinner table holds your silent worries. You wonder whether your daily work will yield peace in your home. Hear the promise of Psalm 128, verse three: Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table. Lord, bless this home with your tender grace. Plant deep faith around our table and keep our family steadfast in your truth. Nourish every heart in this household with quiet strength and lasting peace. Protect our loved ones beneath your caring shadow. Amen, while the quiet dinner table holds your silent worries.

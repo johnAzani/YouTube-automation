@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MY HEART IS FIXED", "A PRAYER OF PRAISE", "WHEN EVERYTHING SHIFTS", "PSALM 57:7"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T04:35:23Z"
+thumbnail_retry_after: "2026-12-18T06:33:46Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Too many things are shifting around you. When circumstances change without warning, your mind can easily wander into restless fear. Anchor your soul today in the steadfast testimony of Psalm fifty-seven, verse seven: My heart is fixed, O God, my heart is fixed: I will sing and give praise. Heavenly Father, we thank You that our foundation rests upon Your eternal truth rather than our fragile feelings. Steady our trembling thoughts, calm every anxious pulse, and tune our spirits to sincere thanksgiving. Teach us to lift our voices in worship even before the storm subsides, resting securely in Your unfailing hands. Amen. Even while things shift around you.
