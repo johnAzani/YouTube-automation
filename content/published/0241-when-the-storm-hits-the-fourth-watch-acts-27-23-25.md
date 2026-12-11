@@ -1,6 +1,6 @@
 ---
 id: '0241'
-title: "Finding Calm in Sudden Fear: Acts 27:23-25 | The Midnight Watch"
+title: "When You Are Afraid of the Dark: Acts 27:23-25 | The Midnight Watch"
 slug: when-the-storm-hits-the-fourth-watch-acts-27-23-25
 status: published
 channel: prayer4
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-04"
 published_at: "2026-12-04T03:45:41Z"
 youtube_video_id: "qMQJDtg3_cw"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -85,6 +85,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-11T04:35:17Z"
 thumbnail_retry_reason: "permission"
+title_before: "Finding Calm in Sudden Fear: Acts 27:23-25 | The Midnight Watch"
+retitled_at: "2026-12-11"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Darkest Hour on the Deck
