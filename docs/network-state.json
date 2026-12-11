@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:01:35Z",
+  "generated_at": "2026-12-11T12:05:00Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1564,
-    "published_longform": 465,
-    "published_shorts": 1099,
-    "public_total": 1562,
-    "queued_longform": 157,
-    "queued_shorts": 29,
+    "published_total": 1566,
+    "published_longform": 466,
+    "published_shorts": 1100,
+    "public_total": 1564,
+    "queued_longform": 156,
+    "queued_shorts": 28,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -416,33 +416,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 148,
-        "published_longform": 44,
-        "published_shorts": 104,
+        "published_total": 150,
+        "published_longform": 45,
+        "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 148,
-        "queued_longform": 8,
+        "public_total": 150,
+        "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1KINGS18V41",
-        "title": "Pray This 1 Kings 18:41 Prayer for Open Doors & Provision | Before The Clouds Appear #Shorts",
-        "format": "short",
-        "youtube_video_id": "dQ-EJFRekMw",
-        "watch_url": "https://www.youtube.com/shorts/dQ-EJFRekMw",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T07:25:44Z"
-      },
-      "next_queued_longform": {
         "id": "0544",
         "title": "The Prayer for Daily Bread: Matthew 6:11 | The Provision Table",
-        "words": 1167,
+        "format": "longform",
+        "youtube_video_id": "iGP5eSbFHw0",
+        "watch_url": "https://youtu.be/iGP5eSbFHw0",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T12:03:36Z"
+      },
+      "next_queued_longform": {
+        "id": "1088",
+        "title": "Trusting the Living God for Daily Provision: 1 Timothy 6:17-19",
+        "words": 1155,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2samuel9v7",
-        "scripture": "2 Samuel 9:7",
+        "short": "short-provisionacts17v25",
+        "scripture": "Acts 17:25",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -647,6 +647,30 @@
   ],
   "videos": [
     {
+      "id": "0544",
+      "slug": "the-prayer-for-daily-bread-matthew-6-11",
+      "file": "0544-the-prayer-for-daily-bread-matthew-6-11.md",
+      "title": "The Prayer for Daily Bread: Matthew 6:11 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T12:03:36Z",
+      "youtube_video_id": "iGP5eSbFHw0",
+      "watch_url": "https://youtu.be/iGP5eSbFHw0",
+      "youtu_be_url": "https://youtu.be/iGP5eSbFHw0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iGP5eSbFHw0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iGP5eSbFHw0/hqdefault.jpg",
+      "thumb_text": "OUR DAILY BREAD",
+      "thumbnail_pending": false,
+      "duration_label": "7m 41s",
+      "words": 1167
+    },
+    {
       "id": "0836",
       "slug": "prayer-for-peace-jeremiah-33-3",
       "file": "0836-prayer-for-peace-jeremiah-33-3.md",
@@ -741,6 +765,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 651
+    },
+    {
+      "id": "SHORT-PROVISION2SAMUEL9V7",
+      "slug": "short-provision2samuel9v7-stewardship-prayer",
+      "file": "short-provision2samuel9v7-stewardship-prayer.md",
+      "title": "Pray This 2 Samuel 9:7 Prayer for Open Doors & Provision | His Table #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T11:21:53Z",
+      "youtube_video_id": "tF0Ryj_nDzo",
+      "watch_url": "https://www.youtube.com/shorts/tF0Ryj_nDzo",
+      "youtu_be_url": "https://youtu.be/tF0Ryj_nDzo",
+      "shorts_url": "https://www.youtube.com/shorts/tF0Ryj_nDzo",
+      "studio_url": "https://studio.youtube.com/video/tF0Ryj_nDzo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tF0Ryj_nDzo/hqdefault.jpg",
+      "thumb_text": "THE UNCERTAIN \u00b7 FUTURE AHEAD",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 652
     },
     {
       "id": "SHORT-FAMILYZECHARIAH8V4",
@@ -38342,19 +38390,6 @@
         "words": 1796
       },
       {
-        "id": "0544",
-        "slug": "the-prayer-for-daily-bread-matthew-6-11",
-        "file": "0544-the-prayer-for-daily-bread-matthew-6-11.md",
-        "title": "The Prayer for Daily Bread: Matthew 6:11 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1167
-      },
-      {
         "id": "0634",
         "slug": "courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield",
         "file": "0634-courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield.md",
@@ -40337,17 +40372,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-provision2samuel9v7",
-        "file": "0000-short-provision2samuel9v7.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Samuel 9:7",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionacts17v25",

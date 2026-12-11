@@ -2,7 +2,7 @@
 id: '0544'
 title: 'The Prayer for Daily Bread: Matthew 6:11 | The Provision Table'
 slug: the-prayer-for-daily-bread-matthew-6-11
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T12:03:36Z"
+youtube_video_id: "iGP5eSbFHw0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:08f62ca78374c57d46971f1fc56192698f412be11b09227f0642b2ac2f260328", "sha256:1cd4111616592c712e6faa6bdfeb1d09fd8641a4867b2d286226354999a9a63b", "sha256:49592f1cdb04e70cbffce6b52566eebc3cbbf6229e0699b70460c2b82b4cbb9b", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:9b50a48cd13520818f2496fc59997fcd763c501adbc33158152cc611cb30e66e", "sha256:af0612e6890af7a9f317122d0e74242dcc34e50ce466ac4a74c0914d9b056831", "url:430c4dd0b91d4a79301b07ff3f19afb2c88682b9fd968d1516dacfb063bc72ea", "url:5426ecc5453f925dd36ca813703efaa412e9d2adf04fbf674208474b1fb5515d", "url:7a76732e4b4ee7757a35342b5bbacdd857812cee2bfb6101c55f2018eb224c95", "url:94fb62823856753ee83cef847dd7354f246a8e99a9d08004b48b067cb7802737", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:bcd6bd50bb5e3d0288d187b1b2724478d21d8f2a255049e6885eee31895888de"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 461.32
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_d82ed22c4d4f0669.jpg"
+thumbnail_backdrop_id: "url:5426ecc5453f925dd36ca813703efaa412e9d2adf04fbf674208474b1fb5515d"
 ---
 
 ## Scene 1 — Approaching the Prepared Table at Dawn
