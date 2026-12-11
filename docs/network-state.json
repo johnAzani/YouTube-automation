@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:05:00Z",
+  "generated_at": "2026-12-11T12:09:41Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 466,
     "published_shorts": 1100,
     "public_total": 1564,
-    "queued_longform": 156,
+    "queued_longform": 158,
     "queued_shorts": 28,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,7 +169,7 @@
         "published_shorts": 110,
         "thumbnail_pending": 0,
         "public_total": 162,
-        "queued_longform": 13,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39662,6 +39662,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1715
+      },
+      {
+        "id": "1032",
+        "slug": "your-work-of-faith-and-labour-of-love-1-thessalonians-1-3",
+        "file": "1032-your-work-of-faith-and-labour-of-love-1-thessalonians-1-3.md",
+        "title": "Your Work of Faith and Labour of Love: 1 Thessalonians 1:3",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1402
+      },
+      {
+        "id": "1033",
+        "slug": "when-the-task-before-you-is-too-great-nehemiah-2-18-the-midday-watch",
+        "file": "1033-when-the-task-before-you-is-too-great-nehemiah-2-18-the-midday-watch.md",
+        "title": "When the Task Before You Is Too Great: Nehemiah 2:18",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1169
       },
       {
         "id": "1036",
