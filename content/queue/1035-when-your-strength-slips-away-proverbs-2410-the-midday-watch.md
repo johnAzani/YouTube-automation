@@ -1,6 +1,6 @@
 ---
 id: '1035'
-title: 'When Your Strength Slips Away: Proverbs 24:10 | The Midday Watch'
+title: "When the Day Tests Your Resolve: Proverbs 24:10 | The Midday Watch"
 slug: when-your-strength-slips-away-proverbs-2410-the-midday-watch
 status: approved
 channel: prayer3
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Your Strength Slips Away: Proverbs 24:10 | The Midday Watch"
+queue_title_fixed_at: "2026-12-11"
 ---
 
 ## Scene 1 — The Noonday Pause and the Heavy Hour
