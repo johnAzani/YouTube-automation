@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:39:48Z",
+  "generated_at": "2026-12-11T23:40:18Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 473,
     "published_shorts": 1108,
     "public_total": 1579,
-    "queued_longform": 186,
+    "queued_longform": 188,
     "queued_shorts": 27,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,7 +169,7 @@
         "published_shorts": 110,
         "thumbnail_pending": 0,
         "public_total": 163,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -40958,6 +40958,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1650
+      },
+      {
+        "id": "1180",
+        "slug": "the-labour-of-love-in-the-midday-hours-hebrews-610",
+        "file": "1180-the-labour-of-love-in-the-midday-hours-hebrews-610.md",
+        "title": "The Labour of Love in the Midday Hours: Hebrews 6:10",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1814
+      },
+      {
+        "id": "1181",
+        "slug": "strength-for-a-long-afternoon-psalm-86-16-the-midday-watch",
+        "file": "1181-strength-for-a-long-afternoon-psalm-86-16-the-midday-watch.md",
+        "title": "Strength for the Afternoon Hours: Psalm 86:16 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1694
       },
       {
         "id": "1183",
