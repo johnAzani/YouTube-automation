@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:15:16Z",
+  "generated_at": "2026-12-11T12:15:34Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 466,
     "published_shorts": 1100,
     "public_total": 1564,
-    "queued_longform": 166,
+    "queued_longform": 168,
     "queued_shorts": 28,
     "automations_ok": 12,
     "automations_total": 15,
@@ -547,7 +547,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 145,
         "public_total": 145,
-        "queued_longform": 14,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -38687,6 +38687,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1638
+      },
+      {
+        "id": "0753",
+        "slug": "praise-when-you-see-his-unexpected-work-psalm-118-21-23-the-praise-garden",
+        "file": "0753-praise-when-you-see-his-unexpected-work-psalm-118-21-23-the-praise-garden.md",
+        "title": "Praise When You See His Unexpected Work: Psalm 118:21-23",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1316
+      },
+      {
+        "id": "0754",
+        "slug": "when-your-heart-is-steady-in-trouble-psalm-57-7",
+        "file": "0754-when-your-heart-is-steady-in-trouble-psalm-57-7.md",
+        "title": "When Your Heart Is Steady in Trouble: Psalm 57:7 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1311
       },
       {
         "id": "0837",
