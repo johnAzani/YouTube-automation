@@ -1,0 +1,263 @@
+{
+  "key": "short-provision1kings18v44",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "THE SEVENTH TIME",
+    "THE LITTLE CLOUD"
+  ],
+  "poster": [
+    "SEVENTH TIME",
+    "LITTLE CLOUD",
+    "GODS PROVISION",
+    "WALK IN FAITH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "distant stormy sea horizon under a break of golden light",
+    "arid cracked earth under a wide overcast sky",
+    "mountain range with heavy rain clouds approaching in the distance",
+    "single bright sunbeam breaking through dark rain clouds over a valley",
+    "lush green valley floor after a heavy downpour",
+    "peaceful river winding through green fields under an open sky"
+  ],
+  "scenes": [
+    {
+      "a": "That cracked ground beneath your feet",
+      "img": "short-provision1kings18v44-scene-01.jpg",
+      "kicker": "THE DRY GROUND",
+      "sub": "THE WAITING SEASON",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You have prayed once, twice, and kept looking toward the horizon.",
+      "img": "short-provision1kings18v44-scene-02.jpg",
+      "kicker": "SEVEN TIMES",
+      "sub": "KEEPS LOOKING UP",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And it came to pass at the seventh time, that he said, Behold, there ariseth a little cloud out of the sea, like a man’s hand.",
+      "img": "short-provision1kings18v44-scene-03.jpg",
+      "kicker": "THE PROMISE",
+      "sub": "A LITTLE CLOUD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And he said, Go up, say unto Ahab, Prepare thy chariot, and get thee down, that the rain stop thee not.",
+      "img": "short-provision1kings18v44-scene-04.jpg",
+      "kicker": "PREPARE NOW",
+      "sub": "THE RAIN IS COMING",
+      "cam": "push_in",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when our resources run dry and we grow weary of watching empty skies, grant us patience to look again.",
+      "img": "short-provision1kings18v44-scene-05.jpg",
+      "kicker": "PATIENT FAITH",
+      "sub": "LOOK AGAIN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Help us prepare for the provision You are sending, trusting Your timing until the rain falls on our dry ground.",
+      "img": "short-provision1kings18v44-scene-06.jpg",
+      "kicker": "HIS TIMING",
+      "sub": "THE DRY GROUND",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That cracked ground beneath your feet."
+    ],
+    [
+      3,
+      7,
+      "You have prayed once, twice, and kept looking toward the horizon."
+    ],
+    [
+      7,
+      17,
+      "And it came to pass at the seventh time, that he said, Behold, there ariseth a little cloud out of the sea, like a man’s hand."
+    ],
+    [
+      17,
+      27,
+      "And he said, Go up, say unto Ahab, Prepare thy chariot, and get thee down, that the rain stop thee not."
+    ],
+    [
+      27,
+      33,
+      "Lord, when our resources run dry and we grow weary of watching empty skies, grant us patience to look again."
+    ],
+    [
+      33,
+      41,
+      "Help us prepare for the provision You are sending, trusting Your timing until the rain falls on our dry ground."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT",
+        "CRACKED",
+        "GROUND"
+      ],
+      "GROUND",
+      "1 KINGS 18 : 44"
+    ],
+    [
+      3,
+      7,
+      [
+        "PRAYED",
+        "AGAIN",
+        "AND",
+        "AGAIN"
+      ],
+      "AGAIN",
+      "1 KINGS 18 : 44"
+    ],
+    [
+      7,
+      17,
+      [
+        "SEVENTH",
+        "TIME",
+        "LITTLE",
+        "CLOUD"
+      ],
+      "CLOUD",
+      "1 KINGS 18 : 44"
+    ],
+    [
+      17,
+      27,
+      [
+        "PREPARE",
+        "THY",
+        "CHARIOT",
+        "NOW"
+      ],
+      "PREPARE",
+      "1 KINGS 18 : 44"
+    ],
+    [
+      27,
+      33,
+      [
+        "GRANT",
+        "US",
+        "PATIENCE",
+        "LORD"
+      ],
+      "PATIENCE",
+      "1 KINGS 18 : 44"
+    ],
+    [
+      33,
+      41,
+      [
+        "TRUSTING",
+        "YOUR",
+        "TIMING",
+        "TODAY"
+      ],
+      "TIMING",
+      "1 KINGS 18 : 44"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That cracked ground beneath your feet",
+      "kind": "phrase",
+      "words": [
+        "CRACKED",
+        "GROUND"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You have prayed once, twice, and kept looking toward the horizon.",
+      "kind": "phrase",
+      "words": [
+        "PRAYED",
+        "LOOKING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And it came to pass at the seventh time, that he said, Behold, there ariseth a little cloud out of the sea, like a man’s hand.",
+      "kind": "phrase",
+      "words": [
+        "SEVENTH",
+        "TIME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And he said, Go up, say unto Ahab, Prepare thy chariot, and get thee down, that the rain stop thee not.",
+      "kind": "phrase",
+      "words": [
+        "PREPARE",
+        "CHARIOT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when our resources run dry and we grow weary of watching empty skies, grant us patience to look again.",
+      "kind": "phrase",
+      "words": [
+        "RESOURCES",
+        "PATIENCE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Help us prepare for the provision You are sending, trusting Your timing until the rain falls on our dry ground.",
+      "kind": "phrase",
+      "words": [
+        "PROVISION",
+        "TIMING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Kings 18:44"
+}
