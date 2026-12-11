@@ -2,7 +2,7 @@
 id: '0137'
 title: 'Peace Always by All Means: 2 Thessalonians 3:16 | The Secret Place'
 slug: peace-always-by-all-means-2-thessalonians-3-16
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T21:03:33Z"
+youtube_video_id: "r-hRwTChjgA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0c3f780e8f203567e16162a9c828aa51aa2fe5bf51158a1af3f5326dfdfeda3a", "sha256:418c70715a8bd90c12f33f386ba0a018a482e7c76a2f9ad04d5e1c48f7783217", "sha256:54ee4a95a0b45dc62e26a390471aef3e606bbf165a82e4af06bfddbefd0df903", "sha256:852e137546be7239ee8d264c35cde9de0903216bcd66cc4acbd5258bbe33505f", "sha256:edd415d06a809c48eb4dc15d148e97a7aed9048c07b7d22484bab5f1a7360189", "sha256:f50b79c2e56397f2e6844db03287e2268dbf54b418f324e6f03f8db2f7bb9ef5", "url:2240315a220872c53f01847859fe51ff7c40b45d90ebfaa0915a9a97287c89ae", "url:2b4b2179883cd26f7f6600fb64962db60bfa70b04c7c77638d2a27109a717e63", "url:7341be9b88245839f3f66fca23b45a7e10a8cdcbef76f2a2b2a700eda65d6c33", "url:a4a756f276faa7bf9f836cc374df435ba45905ec3231a21c5f74725b07e3b595", "url:db79c0cc9285809b6781ca91ff7480c3f065c972adfeba81e934e4fcd92750b1", "url:e4389760c27aaf8150d0d247b6f70484287d4cf78adcf4b6217c358326a02454"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 347.93
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7ef39d6024e50195.mp4"
+thumbnail_backdrop_id: "url:2240315a220872c53f01847859fe51ff7c40b45d90ebfaa0915a9a97287c89ae"
 ---
 
 ## Scene 1 — The Room at Night and the Weight of the Day

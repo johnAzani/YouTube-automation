@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:42:20Z",
+  "generated_at": "2026-12-11T21:04:59Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1576,
-    "published_longform": 470,
+    "published_total": 1577,
+    "published_longform": 471,
     "published_shorts": 1106,
-    "public_total": 1574,
-    "queued_longform": 187,
-    "queued_shorts": 33,
+    "public_total": 1575,
+    "queued_longform": 186,
+    "queued_shorts": 32,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 178,
-        "published_longform": 52,
+        "published_total": 179,
+        "published_longform": 53,
         "published_shorts": 126,
         "thumbnail_pending": 1,
-        "public_total": 177,
-        "queued_longform": 26,
+        "public_total": 178,
+        "queued_longform": 25,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-ISAIAH30V29",
-        "title": "Say This Isaiah 30:29 Prayer Before You Sleep | The Mighty One Of Israel #Shorts",
-        "format": "short",
-        "youtube_video_id": "kGQxd1e2P9o",
-        "watch_url": "https://www.youtube.com/shorts/kGQxd1e2P9o",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T18:24:18Z"
-      },
-      "next_queued_longform": {
         "id": "0137",
         "title": "Peace Always by All Means: 2 Thessalonians 3:16 | The Secret Place",
-        "words": 874,
+        "format": "longform",
+        "youtube_video_id": "r-hRwTChjgA",
+        "watch_url": "https://youtu.be/r-hRwTChjgA",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T21:03:33Z"
+      },
+      "next_queued_longform": {
+        "id": "0138",
+        "title": "The Promise That Never Breaks: Hebrews 13:5-6 | The Secret Place",
+        "words": 1683,
         "status": "approved"
       },
       "next_queued_short": {
@@ -656,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0137",
+      "slug": "peace-always-by-all-means-2-thessalonians-3-16",
+      "file": "0137-peace-always-by-all-means-2-thessalonians-3-16.md",
+      "title": "Peace Always by All Means: 2 Thessalonians 3:16 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T21:03:33Z",
+      "youtube_video_id": "r-hRwTChjgA",
+      "watch_url": "https://youtu.be/r-hRwTChjgA",
+      "youtu_be_url": "https://youtu.be/r-hRwTChjgA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/r-hRwTChjgA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/r-hRwTChjgA/hqdefault.jpg",
+      "thumb_text": "PEACE BY ALL MEANS",
+      "thumbnail_pending": false,
+      "duration_label": "5m 48s",
+      "words": 874
+    },
     {
       "id": "1052",
       "slug": "passing-down-the-faith-of-our-fathers-joel-1-3",
@@ -38497,19 +38521,6 @@
         "words": 780
       },
       {
-        "id": "0137",
-        "slug": "peace-always-by-all-means-2-thessalonians-3-16",
-        "file": "0137-peace-always-by-all-means-2-thessalonians-3-16.md",
-        "title": "Peace Always by All Means: 2 Thessalonians 3:16 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 874
-      },
-      {
         "id": "0138",
         "slug": "the-promise-that-never-breaks-hebrews-13-5-6-the-secret-place",
         "file": "0138-the-promise-that-never-breaks-hebrews-13-5-6-the-secret-place.md",
@@ -41267,17 +41278,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-leviticus26v6",
-        "file": "1108-short-leviticus26v6.yml",
-        "companion_longform_id": "1108",
-        "scripture": "Leviticus 26:6",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       }
     ]
   },
