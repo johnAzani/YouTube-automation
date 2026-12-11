@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:23:28Z",
+  "generated_at": "2026-12-11T03:30:55Z",
   "monitor_generated_at": "2026-12-11T00:14:17.651842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1542,
+    "published_total": 1543,
     "published_longform": 461,
-    "published_shorts": 1081,
-    "public_total": 1540,
+    "published_shorts": 1082,
+    "public_total": 1541,
     "queued_longform": 148,
-    "queued_shorts": 43,
+    "queued_shorts": 42,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 146,
+        "published_total": 147,
         "published_longform": 44,
-        "published_shorts": 102,
+        "published_shorts": 103,
         "thumbnail_pending": 0,
-        "public_total": 146,
+        "public_total": 147,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1SAMUEL1V11",
-        "title": "Pray This 1 Samuel 1:11 Prayer for Open Doors & Provision | God Sees #Shorts",
+        "id": "SHORT-PROVISIONISAIAH55V1",
+        "title": "Pray This Isaiah 55:1 Prayer for Open Doors & Provision | Daily Provision #Shorts",
         "format": "short",
-        "youtube_video_id": "e4jXAbvgMAI",
-        "watch_url": "https://www.youtube.com/shorts/e4jXAbvgMAI",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T22:55:40Z"
+        "youtube_video_id": "Npzc4KEra4M",
+        "watch_url": "https://www.youtube.com/shorts/Npzc4KEra4M",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T03:29:46Z"
       },
       "next_queued_longform": {
         "id": "0544",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONISAIAH55V1",
+      "slug": "short-provisionisaiah55v1-stewardship-prayer",
+      "file": "short-provisionisaiah55v1-stewardship-prayer.md",
+      "title": "Pray This Isaiah 55:1 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T03:29:46Z",
+      "youtube_video_id": "Npzc4KEra4M",
+      "watch_url": "https://www.youtube.com/shorts/Npzc4KEra4M",
+      "youtu_be_url": "https://youtu.be/Npzc4KEra4M",
+      "shorts_url": "https://www.youtube.com/shorts/Npzc4KEra4M",
+      "studio_url": "https://studio.youtube.com/video/Npzc4KEra4M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Npzc4KEra4M/hqdefault.jpg",
+      "thumb_text": "EMPTY PURSE \u00b7 FREELY FILLED",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 644
+    },
     {
       "id": "0248",
       "slug": "the-keeper-who-never-sleeps-psalm-121-3-4",
@@ -39778,17 +39802,6 @@
         "file": "0000-short-provisionacts17v25.yml",
         "companion_longform_id": "",
         "scripture": "Acts 17:25",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionisaiah55v1",
-        "file": "0000-short-provisionisaiah55v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 55:1",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
