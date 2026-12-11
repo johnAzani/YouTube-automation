@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T06:24:42.920388+00:00",
+  "generated_at": "2026-12-11T18:14:01.738870+00:00",
   "as_of": "2026-12-11",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 11,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 143,
+    "receipt_video_ids": 145,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 11,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -34,33 +34,33 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 33,
+    "measured_shorts": 32,
     "total_shorts": 39,
     "sufficient_data": true,
-    "avg_views": 106.0,
+    "avg_views": 105.1,
     "median_views": 52,
-    "total_views": 3498,
+    "total_views": 3363,
     "minimum_age_days": 2,
     "by_book": {
       "1 peter": {
         "shorts": 1,
         "avg_views": 56.0,
-        "ratio": 0.843
+        "ratio": 0.844
       },
       "1 thessalonians": {
         "shorts": 1,
-        "avg_views": 475.0,
-        "ratio": 2.16
+        "avg_views": 476.0,
+        "ratio": 2.176
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 874.0,
-        "ratio": 3.415
+        "ratio": 3.439
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 26.0,
-        "ratio": 0.748
+        "ratio": 0.749
       },
       "colossians": {
         "shorts": 1,
@@ -70,12 +70,12 @@
       "ezra": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 0.723
+        "ratio": 0.724
       },
       "isaiah": {
         "shorts": 3,
-        "avg_views": 132.0,
-        "ratio": 1.147
+        "avg_views": 132.7,
+        "ratio": 1.157
       },
       "jeremiah": {
         "shorts": 1,
@@ -85,7 +85,7 @@
       "jonah": {
         "shorts": 1,
         "avg_views": 97.0,
-        "ratio": 0.972
+        "ratio": 0.974
       },
       "nehemiah": {
         "shorts": 1,
@@ -93,15 +93,15 @@
         "ratio": 0.711
       },
       "psalm": {
-        "shorts": 21,
-        "avg_views": 72.0,
-        "ratio": 0.707
+        "shorts": 20,
+        "avg_views": 68.7,
+        "ratio": 0.685
       }
     },
     "by_theme": {
       "thanksgiving_praise": {
-        "shorts": 33,
-        "avg_views": 106.0,
+        "shorts": 32,
+        "avg_views": 105.1,
         "ratio": 1.0
       }
     },
