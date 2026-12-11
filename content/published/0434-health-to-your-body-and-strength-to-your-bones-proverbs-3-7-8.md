@@ -1,6 +1,6 @@
 ---
 id: '0434'
-title: 'Health to Your Body and Strength to Your Bones: Proverbs 3:7-8'
+title: "Restoring Strength to Tired Bones: Proverbs 3:7-8 | The Healing Balm"
 slug: health-to-your-body-and-strength-to-your-bones-proverbs-3-7-8
 status: published
 channel: prayer6
@@ -77,13 +77,16 @@ originality:
 published_on: "2026-12-03"
 published_at: "2026-12-03T13:38:43Z"
 youtube_video_id: "Z2hJMG_-32w"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 441.76
 thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
+title_before: "Health to Your Body and Strength to Your Bones: Proverbs 3:7-8"
+retitled_at: "2026-12-11"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
