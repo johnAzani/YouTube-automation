@@ -1,0 +1,317 @@
+{
+  "key": "short-isaiah30v29",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "SONG IN THE NIGHT",
+    "ISAIAH 30:29"
+  ],
+  "poster": [
+    "A SONG IN THE NIGHT",
+    "QUIET MOUNTAIN PATH",
+    "GLADNESS OF HEART",
+    "THE MIGHTY ONE OF ISRAEL"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "dark forest under starry sky",
+    "dimly lit path through pine trees",
+    "quiet valley under moonlight",
+    "mountain stream in starlight",
+    "distant lantern glow in night",
+    "silent mountain peak at night"
+  ],
+  "scenes": [
+    {
+      "a": "When the dark hour arrives",
+      "img": "short-isaiah30v29-scene-01.jpg",
+      "kicker": "DARK HOUR",
+      "sub": "WHEN SLEEP IS FAR AWAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "and the quiet room feels heavy with unspoken cares,",
+      "img": "short-isaiah30v29-scene-02.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "UNSPOKEN CARES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "there is a promise kept for the weary spirit.",
+      "img": "short-isaiah30v29-scene-03.jpg",
+      "kicker": "PROMISE KEPT",
+      "sub": "WEARY SPIRIT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Ye shall have a song, as in the night when a holy solemnity is kept; and gladness of heart, as when one goeth with a pipe to come into the mountain of the LORD, to the mighty One of Israel.",
+      "img": "short-isaiah30v29-scene-04.jpg",
+      "kicker": "ISAIAH 30:29",
+      "sub": "A SONG IN THE NIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when our thoughts echo in the dark and rest escapes us,",
+      "img": "short-isaiah30v29-scene-05.jpg",
+      "kicker": "LORD",
+      "sub": "REST ESCAPES US",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "let Your steadfast presence quiet every anxious fear.",
+      "img": "short-isaiah30v29-scene-06.jpg",
+      "kicker": "PRESENCE",
+      "sub": "QUIET ANXIOUS FEAR",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Grant us peace until the morning comes.",
+      "img": "short-isaiah30v29-scene-07.jpg",
+      "kicker": "PEACE",
+      "sub": "UNTIL MORNING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "When the dark hour arrives"
+    ],
+    [
+      3,
+      10,
+      "and the quiet room feels heavy with unspoken cares, there is a promise kept for the weary spirit."
+    ],
+    [
+      10,
+      22,
+      "Ye shall have a song, as in the night when a holy solemnity is kept; and gladness of heart, as when one goeth with a pipe to come into the mountain of the LORD, to the mighty One of Israel."
+    ],
+    [
+      22,
+      30,
+      "Lord, when our thoughts echo in the dark and rest escapes us,"
+    ],
+    [
+      30,
+      38,
+      "let Your steadfast presence quiet every anxious fear."
+    ],
+    [
+      38,
+      45,
+      "Grant us peace until the morning comes."
+    ],
+    [
+      45,
+      48,
+      "When the dark hour arrives"
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHEN THE",
+        "DARK HOUR",
+        "ARRIVES"
+      ],
+      [
+        "DARK",
+        "HOUR"
+      ],
+      "ISAIAH 30:29"
+    ],
+    [
+      3,
+      10,
+      [
+        "AND THE QUIET",
+        "ROOM FEELS HEAVY",
+        "WITH CARES"
+      ],
+      [
+        "QUIET",
+        "ROOM"
+      ],
+      "ISAIAH 30:29"
+    ],
+    [
+      10,
+      22,
+      [
+        "YE SHALL HAVE",
+        "A SONG IN",
+        "THE NIGHT"
+      ],
+      [
+        "SONG",
+        "NIGHT"
+      ],
+      "ISAIAH 30:29"
+    ],
+    [
+      22,
+      30,
+      [
+        "LORD WHEN OUR",
+        "THOUGHTS ECHO",
+        "IN THE DARK"
+      ],
+      [
+        "LORD",
+        "DARK"
+      ],
+      "ISAIAH 30:29"
+    ],
+    [
+      30,
+      38,
+      [
+        "LET YOUR PRESENCE",
+        "QUIET EVERY",
+        "ANXIOUS FEAR"
+      ],
+      [
+        "PRESENCE",
+        "QUIET"
+      ],
+      "ISAIAH 30:29"
+    ],
+    [
+      38,
+      45,
+      [
+        "GRANT US PEACE",
+        "UNTIL THE",
+        "MORNING COMES"
+      ],
+      [
+        "PEACE",
+        "MORNING"
+      ],
+      "ISAIAH 30:29"
+    ],
+    [
+      45,
+      48,
+      [
+        "WHEN THE",
+        "DARK HOUR",
+        "ARRIVES"
+      ],
+      [
+        "DARK",
+        "HOUR"
+      ],
+      "ISAIAH 30:29"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "When the dark hour arrives",
+      "kind": "phrase",
+      "words": [
+        "dark",
+        "hour"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and the quiet room feels heavy with unspoken cares,",
+      "kind": "phrase",
+      "words": [
+        "quiet",
+        "room"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "there is a promise kept for the weary spirit.",
+      "kind": "phrase",
+      "words": [
+        "promise",
+        "kept"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Ye shall have a song, as in the night when a holy solemnity is kept; and gladness of heart, as when one goeth with a pipe to come into the mountain of the LORD, to the mighty One of Israel.",
+      "kind": "phrase",
+      "words": [
+        "song",
+        "night"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when our thoughts echo in the dark and rest escapes us,",
+      "kind": "phrase",
+      "words": [
+        "thoughts",
+        "echo"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "let Your steadfast presence quiet every anxious fear.",
+      "kind": "phrase",
+      "words": [
+        "steadfast",
+        "presence"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us peace until the morning comes.",
+      "kind": "phrase",
+      "words": [
+        "peace",
+        "morning"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 30:29"
+}
