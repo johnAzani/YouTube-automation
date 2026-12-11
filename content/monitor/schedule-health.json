@@ -30,39 +30,11 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 223,
-      "name": "Growth score (where the watch hours come from)",
-      "ran_at": "2026-12-10T08:20:26+00:00",
-      "slot": "2026-12-10T04:37:00+00:00",
-      "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 208,
-      "name": "Tests on main (daily)",
-      "ran_at": "2026-12-10T08:20:28+00:00",
-      "slot": "2026-12-10T04:52:00+00:00",
-      "workflow": "tests-on-main.yml"
-    },
-    {
-      "late_minutes": 193,
-      "name": "Thumbnail campaign (which concept earns the click)",
-      "ran_at": "2026-12-10T08:20:30+00:00",
-      "slot": "2026-12-10T05:07:00+00:00",
-      "workflow": "thumbnail-campaign.yml"
-    },
-    {
-      "late_minutes": 165,
+      "late_minutes": 147,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-11T03:32:49+00:00",
-      "slot": "2026-12-11T00:47:00+00:00",
+      "ran_at": "2026-12-11T06:14:42+00:00",
+      "slot": "2026-12-11T03:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
-    },
-    {
-      "late_minutes": 153,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-10T08:20:32+00:00",
-      "slot": "2026-12-10T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
     },
     {
       "late_minutes": 134,
@@ -72,8 +44,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-11T03:37:17.917727+00:00",
-  "last_run_at": "2026-12-11T03:36:29+00:00",
+  "generated_at": "2026-12-11T06:15:44.695644+00:00",
+  "last_run_at": "2026-12-11T06:14:42+00:00",
   "on_time": [
     {
       "late_minutes": 9,
@@ -83,13 +55,13 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 59,
-      "name": "Produce video",
-      "ran_at": "2026-12-11T00:13:40+00:00",
-      "slot": "2026-12-10T23:14:00+00:00",
-      "workflow": "produce.yml"
+      "late_minutes": 82,
+      "name": "Tests on main (daily)",
+      "ran_at": "2026-12-11T06:14:42+00:00",
+      "slot": "2026-12-11T04:52:00+00:00",
+      "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
