@@ -2,7 +2,7 @@
 id: 0964
 title: 'When Your Foot Slips: Psalm 94:18 | The Midday Watch'
 slug: when-your-foot-slips-psalm-94-18
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T08:20:38Z"
+youtube_video_id: "QLcGfFzuGI0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1ee978eb1eb3b171dab523472824be6dcccbcda00c899e5ee2c9ce4efb826795", "sha256:4097e419c96f4918beb4195239331f4ece7a94e4c7bf11078d55c0c9f5df50ec", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:b0a94d801c9a26442ff702b4c662463f8f9fa85d0b673673fefc2335583d755a", "sha256:cd96d27d0940dd3eaa320b63addcd78a6795a6206c9bfaa472829e1186f19436", "sha256:e89475f9ec2a846eb6f4edb676297f1dbdf81294a862a01f3fc61584ce07d19e", "url:5f60e8b88025934d4b904180897c24e0d3282d6d725813f629f01b565aa29c7a", "url:69821fabf47a106669af927ecb45cde863ee8bf298fc2f25c855e3c4e85929d2", "url:743fb9675a992aef81659e0690e929210e7c97bd576ab25505b60cbd8ac736d8", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:9f23426e2657198dc002a0855971060248209db0be2ce5c7bbc88b6932dc3bb3", "url:cc0031fe4344455f1a5f61ecf9eca882a53273f6f0b8688749c03c3042e6d9d3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 836.18
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d93359c11252187c.mp4"
+thumbnail_backdrop_id: "url:5f60e8b88025934d4b904180897c24e0d3282d6d725813f629f01b565aa29c7a"
 ---
 
 ## Scene 1 — The Midday Slip
