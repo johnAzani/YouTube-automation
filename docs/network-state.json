@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:41:26Z",
+  "generated_at": "2026-12-11T23:44:01Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,8 +12,8 @@
     "published_longform": 473,
     "published_shorts": 1109,
     "public_total": 1580,
-    "queued_longform": 188,
-    "queued_shorts": 26,
+    "queued_longform": 189,
+    "queued_shorts": 24,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -542,9 +542,9 @@
         "published_shorts": 106,
         "thumbnail_pending": 146,
         "public_total": 146,
-        "queued_longform": 19,
+        "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "0739",
@@ -561,12 +561,7 @@
         "words": 1442,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-gardenpsalm148v1",
-        "scripture": "Psalm 148:1-14",
-        "target_window_utc": "09:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-11",
@@ -39125,6 +39120,19 @@
         "words": 1371
       },
       {
+        "id": "0759",
+        "slug": "rejoice-with-all-the-heart-zephaniah-3-14-15",
+        "file": "0759-rejoice-with-all-the-heart-zephaniah-3-14-15.md",
+        "title": "Rejoice With All the Heart: Zephaniah 3:14-15 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1057
+      },
+      {
         "id": "0838",
         "slug": "prayer-for-peace-hosea-14-9-the-guided-path",
         "file": "0838-prayer-for-peace-hosea-14-9-the-guided-path.md",
@@ -41293,28 +41301,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-gardenpsalm148v1",
-        "file": "0757-short-gardenpsalm148v1.yml",
-        "companion_longform_id": "0757",
-        "scripture": "Psalm 148:1-14",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm150v1",
-        "file": "0758-short-gardenpsalm150v1.yml",
-        "companion_longform_id": "0758",
-        "scripture": "Psalm 150:1-5",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-provisionproverbs28v19",
