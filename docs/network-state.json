@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:23:57Z",
+  "generated_at": "2026-12-11T11:25:20Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1561,
+    "published_total": 1562,
     "published_longform": 464,
-    "published_shorts": 1097,
-    "public_total": 1559,
+    "published_shorts": 1098,
+    "public_total": 1560,
     "queued_longform": 156,
-    "queued_shorts": 31,
+    "queued_shorts": 30,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -474,23 +474,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 141,
+        "published_total": 142,
         "published_longform": 42,
-        "published_shorts": 99,
+        "published_shorts": 100,
         "thumbnail_pending": 0,
-        "public_total": 141,
+        "public_total": 142,
         "queued_longform": 9,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELDLUKE1V30",
-        "title": "Pray This Luke 1:30-31 Prayer for Divine Protection | When Sudden News Arrives #Shorts",
+        "id": "SHORT-SHIELDPSALM115V11",
+        "title": "Pray This Psalm 115:11 Prayer for Divine Protection | The Unseen Worry You Carry #Shorts",
         "format": "short",
-        "youtube_video_id": "r22UfCL7U40",
-        "watch_url": "https://www.youtube.com/shorts/r22UfCL7U40",
+        "youtube_video_id": "VFn-dzhpOtY",
+        "watch_url": "https://www.youtube.com/shorts/VFn-dzhpOtY",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T07:24:47Z"
+        "published_at": "2026-12-11T11:23:53Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -499,8 +499,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm115v11",
-        "scripture": "Psalm 115:11",
+        "short": "short-shieldpsalm18v30",
+        "scripture": "Psalm 18:30",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM115V11",
+      "slug": "short-shieldpsalm115v11-protection-prayer",
+      "file": "short-shieldpsalm115v11-protection-prayer.md",
+      "title": "Pray This Psalm 115:11 Prayer for Divine Protection | The Unseen Worry You Carry #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T11:23:53Z",
+      "youtube_video_id": "VFn-dzhpOtY",
+      "watch_url": "https://www.youtube.com/shorts/VFn-dzhpOtY",
+      "youtu_be_url": "https://youtu.be/VFn-dzhpOtY",
+      "shorts_url": "https://www.youtube.com/shorts/VFn-dzhpOtY",
+      "studio_url": "https://studio.youtube.com/video/VFn-dzhpOtY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VFn-dzhpOtY/hqdefault.jpg",
+      "thumb_text": "THE UNSEEN WORRY \u00b7 YOU CARRY TODAY",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 633
+    },
     {
       "id": "SHORT-HEALINGACTS4V30",
       "slug": "short-healingacts4v30-restoration-prayer",
@@ -40334,17 +40358,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldpsalm115v11",
-        "file": "0000-short-shieldpsalm115v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 115:11",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm18v30",
