@@ -37,7 +37,7 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 78 | 1,633 | 1.8% |
+| hook | 87 | 1,633 | 1.8% |
 | quiet | 58 | 1,046 | 1.4% |
 | poster | 27 | 684 | 1.5% |
 
@@ -65,7 +65,7 @@ The threshold asks 76.92 hours a day; the channels produce 0.802. With both form
 
 | Channel | Subscribers (need 1,000) | Watch hours, 365 days (need 4,000) | Shorts views, 90 days (need 10,000,000) | Long-form hours a day, last 28 days (need 11) | Read |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| The Secret Place | 1,300 | 83.2 | 10,402 | 2.4 | 2026-12-10 |
+| The Secret Place | 1,300 | 83.4 | 10,876 | 2.4 | 2026-12-11 |
 
 Ads need the subscribers and either the watch hours or the Shorts views. Watch hours counted here are long-form and live only: time watched in the Shorts feed does not count. A year of the daily figure in the last column is what the 365-day total becomes. YouTube Studio's Earn page holds the official count.
 
@@ -73,21 +73,21 @@ Not granted Analytics access yet: The Morning Altar, The Midday Watch, The Midni
 
 ## The Secret Place
 
-Last 28 days (2026-11-12 to 2026-12-10): 8,367 views, 96.8 watch hours (67.8 long-form and live, 28.9 Shorts). Over 365 days: 83.2 hours long-form and live, 91.2 hours Shorts.
+Last 28 days (2026-11-13 to 2026-12-11): 8,503 views, 96.2 watch hours (67.6 long-form and live, 28.6 Shorts). Over 365 days: 83.4 hours long-form and live, 92.8 hours Shorts.
 
 Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 7,472 | 27.4 |
-| YouTube search | 373 | 1.4 |
-| Suggested videos | 277 | 58.9 |
+| Shorts feed | 7,593 | 27.1 |
+| YouTube search | 391 | 1.4 |
+| Suggested videos | 273 | 58.7 |
 | Home and subscriptions | 122 | 1.5 |
-| Other YouTube pages | 53 | 3.6 |
-| Other sites and apps | 22 | 1.2 |
+| Other YouTube pages | 49 | 3.5 |
 | Channel page | 21 | 0.4 |
-| Notifications | 10 | 0.1 |
-| Direct or unknown | 7 | 2.1 |
+| Other sites and apps | 19 | 1.2 |
+| Direct or unknown | 9 | 2.1 |
+| Notifications | 9 | 0.03 |
 | Playlists | 3 | 0 |
 | Shorts sound pages | 1 | 0 |
 
@@ -115,7 +115,7 @@ Videos by watch time, 365 days (up to 50):
 
 | Video | Watch hours | Views | Average watched |
 | :--- | ---: | ---: | ---: |
-| [When Exhaustion Weighs on Your Soul: Isaiah 40:28-31](https://youtu.be/XLXi986WZ_k) | 20.8 | 64 | 19:51 (10.8%) |
+| [When Exhaustion Weighs on Your Soul: Isaiah 40:28-31](https://youtu.be/XLXi986WZ_k) | 20.8 | 65 | 19:28 (10.6%) |
 | [Bedtime Prayer for a Troubled Heart: John 14:27 / The Secret Place](https://youtu.be/uGkV42GvplM) | 10.6 | 50 | 13:32 (7.2%) |
 | [Bedtime Prayer for Anxiety and Overthinking: Philippians 4:6-7](https://youtu.be/YsHGDAO8uRE) | 7.1 | 9 | 47:33 (25.4%) |
 | [Night Prayer When Dread Keeps You Awake: 2 Timothy 1:7](https://youtu.be/IhL8prNsgaU) | 6.5 | 16 | 39:08 (21%) |
@@ -127,18 +127,19 @@ Videos by watch time, 365 days (up to 50):
 | [Say This Psalm 27 Prayer Before You Sleep / Fear No Evil #Shorts](https://youtu.be/KkPAtMLoGf4) | 2 | 394 | 0:46 (75.4%) |
 | [Say This Psalm 62:1-2 Prayer Before You Sleep / The Secret Place #Sho…](https://youtu.be/-kl7Qg8lQhk) | 1.9 | 113 | 3:31 (358%) |
 | [Say This Psalm 16:7-8 Prayer Before You Sleep / Never Be Moved #Shorts](https://youtu.be/d0Et8L_6y1o) | 1.8 | 139 | 1:52 (191%) |
-| [Say This Psalm 93:3-4 Prayer Before You Sleep / When Waves Of Worry R…](https://youtu.be/O4uINX96Gfg) | 1.7 | 502 | 0:32 (61.1%) |
+| [Say This Psalm 93:3-4 Prayer Before You Sleep / When Waves Of Worry R…](https://youtu.be/O4uINX96Gfg) | 1.7 | 503 | 0:32 (61.1%) |
 | [Night Prayer When You Feel Afraid: Isaiah 41:10 / The Secret Place](https://youtu.be/nBujp4zoTCk) | 1.6 | 38 | 4:42 (2.5%) |
 | [Say This John 14:27 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/dmwIvRt6Ve8) | 1.5 | 177 | 1:04 (109%) |
 | [Say This Isaiah 4:6 Prayer Before You Sleep / Still Lingers Tonight #…](https://youtu.be/1F8xzDrq99s) | 1.5 | 296 | 1:18 (167%) |
 | [Say This Psalm 42:8 Prayer Before You Sleep / He Is With You #Shorts](https://youtu.be/D4SsfbWpMK4) | 1.3 | 118 | 1:47 (238%) |
 | [Say This John 14:1-3 Prayer Before You Sleep / Your Tired Soul #Shorts](https://youtu.be/SAA1fLyeNgo) | 0.98 | 241 | 0:32 (72.8%) |
 | [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 0.92 | 26 | 2:30 (39.5%) |
+| [Say This Leviticus 26:6 Prayer Before You Sleep / A Short Prayer #Sho…](https://youtu.be/c4EVIjtAmxo) | 0.9 | 218 | 0:45 (82.9%) |
 | [Say This Psalm 16:9 Prayer Before You Sleep / Night Prayer #Shorts](https://youtu.be/XWHT0VMYfCI) | 0.9 | 207 | 0:40 (68.2%) |
-| [Say This Leviticus 26:6 Prayer Before You Sleep / A Short Prayer #Sho…](https://youtu.be/c4EVIjtAmxo) | 0.9 | 217 | 0:46 (83.8%) |
 | [Say This Psalm 56:3 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/uSsaVvsLsfU) | 0.9 | 195 | 0:32 (63.1%) |
 | [Say This Psalm 91 Prayer Before You Sleep / Divine Protection #Shorts](https://youtu.be/SG69BbNlfRw) | 0.83 | 267 | 0:25 (64.9%) |
 | [Say This Isaiah 52:12 Prayer Before You Sleep / Lay Down The Racing T…](https://youtu.be/DOQWdVgp6CU) | 0.83 | 356 | 0:27 (60.5%) |
+| [Say This Psalm 142:3 Prayer Before You Sleep / When Tomorrow Feels Un…](https://youtu.be/L6sVJyZsACU) | 0.82 | 199 | 0:42 (81.3%) |
 | [Say This Job 5:24 Prayer Before You Sleep / When Quiet Rooms Cannot R…](https://youtu.be/pIWre3XDB7o) | 0.78 | 274 | 0:25 (51.7%) |
 | [Say This Isaiah 30:15 Prayer Before You Sleep / Isaiah 30:15 #Shorts](https://youtu.be/57j_VQcPFlI) | 0.77 | 82 | 1:21 (150%) |
 | [Say This Psalm 18:2 Prayer Before You Sleep / Safe Stronghold #Shorts](https://youtu.be/jhOlEJvNg-0) | 0.73 | 126 | 0:54 (98.8%) |
@@ -148,9 +149,9 @@ Videos by watch time, 365 days (up to 50):
 | [Say This Psalm 4:4 Prayer Before You Sleep / Commune With Your Heart…](https://youtu.be/fsnBaSiXhHY) | 0.67 | 123 | 0:37 (69.5%) |
 | [Say This Exodus 18:23 Prayer Before You Sleep / Release The Weight To…](https://youtu.be/2Cwr_lTZF10) | 0.65 | 207 | 0:27 (54.1%) |
 | [Say This Deuteronomy 12:10 Prayer Before You Sleep / When The Noise F…](https://youtu.be/y7AnyoE8ZpU) | 0.65 | 223 | 0:41 (96.2%) |
+| [Say This Genesis 28:21 Prayer Before You Sleep / A Prayer For Rest At…](https://youtu.be/mGnv9oZEPVg) | 0.65 | 247 | 0:32 (66.7%) |
 | [Say This 1 Thessalonians 5:23 Prayer Before You Sleep / When Your Hea…](https://youtu.be/oGH9GnU6VW8) | 0.63 | 281 | 0:27 (52.2%) |
-| [Say This Genesis 28:21 Prayer Before You Sleep / A Prayer For Rest At…](https://youtu.be/mGnv9oZEPVg) | 0.62 | 240 | 0:33 (68.6%) |
-| [Say This Psalm 31:5 Prayer Before You Sleep / Redeemed In Peace #Shor…](https://youtu.be/nHTVsgHaLpE) | 0.58 | 99 | 0:44 (70.8%) |
+| [Say This Psalm 31:5 Prayer Before You Sleep / Redeemed In Peace #Shor…](https://youtu.be/nHTVsgHaLpE) | 0.58 | 100 | 0:44 (70.8%) |
 | [Say This 3 John 1:14 Prayer Before You Sleep / The Distance You Carry…](https://youtu.be/Xb3vGFMg8oo) | 0.58 | 183 | 0:29 (57.6%) |
 | [Say This 1 Peter 5:7 Prayer Before You Sleep / 1 Peter 5:7 #Shorts](https://youtu.be/GQT7eKz9MAE) | 0.57 | 120 | 0:35 (81.3%) |
 | [Say This Psalm 37:7 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/5ekShDmycic) | 0.53 | 55 | 1:24 (124%) |
@@ -162,15 +163,14 @@ Videos by watch time, 365 days (up to 50):
 | [Say This Isaiah 41:10 Prayer Before You Sleep / The Secret Place #Sho…](https://youtu.be/nZO6mwej0Is) | 0.43 | 70 | 0:42 (68.7%) |
 | [Safe in the Shadow of His Wings: Psalm 17:8 / The Secret Place](https://youtu.be/cA1314itcP8) | 0.43 | 8 | 4:00 (36.5%) |
 | [Say This Psalm 91 Prayer Before You Sleep / Find Peace Now #Shorts](https://youtu.be/jQOsb_7el2A) | 0.42 | 28 | 3:05 (411%) |
-| [Say This Deuteronomy 24:13 Prayer Before You Sleep / Leave What Was B…](https://youtu.be/WSdd3RieIvU) | 0.42 | 212 | 0:23 (56.3%) |
 
 #### What was started, and what was actually watched
 
-Of 8,113 plays across the 45 most-viewed videos, **2,645 were engaged views** — plays that lasted rather than started. That 32.6% is the nearest thing the Analytics API offers to YouTube Studio's "viewed vs swiped away"; Studio does not expose that figure to any API, so it is a proxy, not the number itself.
+Of 8,322 plays across the 45 most-viewed videos, **2,689 were engaged views** — plays that lasted rather than started. That 32.3% is the nearest thing the Analytics API offers to YouTube Studio's "viewed vs swiped away"; Studio does not expose that figure to any API, so it is a proxy, not the number itself.
 
 | Video | Views | Engaged | Average watched |
 | :--- | ---: | ---: | ---: |
-| [O4uINX96Gfg](https://youtu.be/O4uINX96Gfg) | 502 | 165 | 0:32 (61.1%) |
+| [O4uINX96Gfg](https://youtu.be/O4uINX96Gfg) | 503 | 166 | 0:32 (61.1%) |
 | [KkPAtMLoGf4](https://youtu.be/KkPAtMLoGf4) | 394 | 146 | 0:46 (75.4%) |
 | [DOQWdVgp6CU](https://youtu.be/DOQWdVgp6CU) | 356 | 97 | 0:27 (60.5%) |
 | [1F8xzDrq99s](https://youtu.be/1F8xzDrq99s) | 296 | 65 | 1:18 (167%) |
@@ -179,14 +179,14 @@ Of 8,113 plays across the 45 most-viewed videos, **2,645 were engaged views** �
 | [pIWre3XDB7o](https://youtu.be/pIWre3XDB7o) | 274 | 93 | 0:25 (51.7%) |
 | [SG69BbNlfRw](https://youtu.be/SG69BbNlfRw) | 267 | 108 | 0:25 (64.9%) |
 | [kLgHN57fb1w](https://youtu.be/kLgHN57fb1w) | 260 | 96 | 1:17 (146%) |
+| [mGnv9oZEPVg](https://youtu.be/mGnv9oZEPVg) | 247 | 64 | 0:32 (66.7%) |
 | [SAA1fLyeNgo](https://youtu.be/SAA1fLyeNgo) | 241 | 103 | 0:32 (72.8%) |
-| [mGnv9oZEPVg](https://youtu.be/mGnv9oZEPVg) | 240 | 59 | 0:33 (68.6%) |
 | [y7AnyoE8ZpU](https://youtu.be/y7AnyoE8ZpU) | 223 | 50 | 0:41 (96.2%) |
-| [c4EVIjtAmxo](https://youtu.be/c4EVIjtAmxo) | 217 | 66 | 0:46 (83.8%) |
+| [c4EVIjtAmxo](https://youtu.be/c4EVIjtAmxo) | 218 | 67 | 0:45 (82.9%) |
 | [WSdd3RieIvU](https://youtu.be/WSdd3RieIvU) | 212 | 54 | 0:23 (56.3%) |
 | [2Cwr_lTZF10](https://youtu.be/2Cwr_lTZF10) | 207 | 77 | 0:27 (54.1%) |
 
-Thumbnails, 2026-10-15 to 2026-12-08 (52 days of YouTube's daily reach files): shown 23,150 times, clicked 285 times, a click rate of 1.2%.
+Thumbnails, 2026-10-15 to 2026-12-08 (52 days of YouTube's daily reach files): shown 23,146 times, clicked 285 times, a click rate of 1.2%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
