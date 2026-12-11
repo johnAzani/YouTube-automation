@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:22:15Z",
+  "generated_at": "2026-12-11T00:22:54Z",
   "monitor_generated_at": "2026-12-11T00:14:17.651842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1539,
+    "published_total": 1540,
     "published_longform": 459,
-    "published_shorts": 1080,
-    "public_total": 1537,
-    "queued_longform": 148,
-    "queued_shorts": 42,
+    "published_shorts": 1081,
+    "public_total": 1538,
+    "queued_longform": 150,
+    "queued_shorts": 43,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 186,
+        "published_total": 187,
         "published_longform": 56,
-        "published_shorts": 130,
+        "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 185,
-        "queued_longform": 31,
+        "public_total": 186,
+        "queued_longform": 33,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0917",
-        "title": "The Dayspring From on High: Luke 1:78-79 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "ReagMxrjIrA",
-        "watch_url": "https://youtu.be/ReagMxrjIrA",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T17:37:10Z"
+        "id": "SHORT-MORNINGJOHN8V12",
+        "title": "Say This John 8:12 Prayer for Fresh Start at Sunrise | Light Of Life #Shorts",
+        "format": "short",
+        "youtube_video_id": "7r31hmmPVC8",
+        "watch_url": "https://www.youtube.com/shorts/7r31hmmPVC8",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T00:21:26Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningjohn8v12",
-        "scripture": "John 8:12",
+        "short": "short-morningmark13v35",
+        "scripture": "Mark 13:35",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGJOHN8V12",
+      "slug": "short-morningjohn8v12-sunrise-prayer",
+      "file": "short-morningjohn8v12-sunrise-prayer.md",
+      "title": "Say This John 8:12 Prayer for Fresh Start at Sunrise | Light Of Life #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T00:21:26Z",
+      "youtube_video_id": "7r31hmmPVC8",
+      "watch_url": "https://www.youtube.com/shorts/7r31hmmPVC8",
+      "youtu_be_url": "https://youtu.be/7r31hmmPVC8",
+      "shorts_url": "https://www.youtube.com/shorts/7r31hmmPVC8",
+      "studio_url": "https://studio.youtube.com/video/7r31hmmPVC8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7r31hmmPVC8/hqdefault.jpg",
+      "thumb_text": "THE MORNING ALTAR \u00b7 SUNRISE PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 653
+    },
     {
       "id": "SHORT-MIDDAYJAMES5V7",
       "slug": "short-middayjames5v7-midday-prayer",
@@ -38885,6 +38909,19 @@
         "words": 1801
       },
       {
+        "id": "1019",
+        "slug": "staying-awake-in-the-early-hours-mark-13-35",
+        "file": "1019-staying-awake-in-the-early-hours-mark-13-35.md",
+        "title": "Staying Awake in the Early Hours: Mark 13:35 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 967
+      },
+      {
         "id": "1020",
         "slug": "strength-for-the-midday-hours-zechariah-1012",
         "file": "1020-strength-for-the-midday-hours-zechariah-1012.md",
@@ -39483,6 +39520,19 @@
         "words": 1269
       },
       {
+        "id": "1114",
+        "slug": "when-your-soul-needs-worship-job-38-7",
+        "file": "1114-when-your-soul-needs-worship-job-38-7.md",
+        "title": "When Your Soul Needs Worship: Job 38:7 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1661
+      },
+      {
         "id": "1183",
         "slug": "at-the-sunset-hour-luke-4-40-the-healing-balm",
         "file": "1183-at-the-sunset-hour-luke-4-40-the-healing-balm.md",
@@ -39689,17 +39739,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningjohn8v12",
-        "file": "0000-short-morningjohn8v12.yml",
-        "companion_longform_id": "",
-        "scripture": "John 8:12",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-provision2samuel9v7",
@@ -39933,6 +39972,17 @@
         "target_window_utc": "18:44"
       },
       {
+        "short": "short-morningmark13v35",
+        "file": "1019-short-morningmark13v35.yml",
+        "companion_longform_id": "1019",
+        "scripture": "Mark 13:35",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
         "short": "short-middaydaniel10v19",
         "file": "1027-short-middaydaniel10v19.yml",
         "companion_longform_id": "1027",
@@ -39997,6 +40047,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-morningjob38v7",
+        "file": "1114-short-morningjob38v7.yml",
+        "companion_longform_id": "1114",
+        "scripture": "Job 38:7",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
       }
     ]
   },
