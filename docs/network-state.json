@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:09:53Z",
+  "generated_at": "2026-12-11T12:10:05Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 466,
     "published_shorts": 1100,
     "public_total": 1564,
-    "queued_longform": 160,
+    "queued_longform": 162,
     "queued_shorts": 28,
     "automations_ok": 12,
     "automations_total": 15,
@@ -106,7 +106,7 @@
         "published_shorts": 131,
         "thumbnail_pending": 0,
         "public_total": 187,
-        "queued_longform": 35,
+        "queued_longform": 37,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -40260,6 +40260,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1687
+      },
+      {
+        "id": "1118",
+        "slug": "genesis-28-3-blessing-of-fruitfulness-morning-altar",
+        "file": "1118-genesis-28-3-blessing-of-fruitfulness-morning-altar.md",
+        "title": "The Blessing of Fruitfulness at Sunrise: Genesis 28:3",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1068
+      },
+      {
+        "id": "1119",
+        "slug": "when-provisions-fail-in-the-desert-1-kings-17-6-the-morning-altar",
+        "file": "1119-when-provisions-fail-in-the-desert-1-kings-17-6-the-morning-altar.md",
+        "title": "When Provisions Fail in the Desert: 1 Kings 17:6 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 830
       },
       {
         "id": "1183",
