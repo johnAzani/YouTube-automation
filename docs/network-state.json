@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:15:57Z",
+  "generated_at": "2026-12-11T00:21:29Z",
   "monitor_generated_at": "2026-12-11T00:14:17.651842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,8 +12,8 @@
     "published_longform": 459,
     "published_shorts": 1079,
     "public_total": 1536,
-    "queued_longform": 145,
-    "queued_shorts": 40,
+    "queued_longform": 146,
+    "queued_shorts": 41,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -557,9 +557,9 @@
         "published_shorts": 104,
         "thumbnail_pending": 142,
         "public_total": 142,
-        "queued_longform": 9,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-GARDENZEPHANIAH3V14",
@@ -38016,6 +38016,19 @@
         "words": 1204
       },
       {
+        "id": "0747",
+        "slug": "when-your-soul-longs-for-green-places-isaiah-51-3",
+        "file": "0747-when-your-soul-longs-for-green-places-isaiah-51-3.md",
+        "title": "When Your Soul Longs for Green Places: Isaiah 51:3 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 893
+      },
+      {
         "id": "0836",
         "slug": "prayer-for-peace-jeremiah-33-3",
         "file": "0836-prayer-for-peace-jeremiah-33-3.md",
@@ -39852,6 +39865,17 @@
         "file": "0746-short-gardenpsalm147v7.yml",
         "companion_longform_id": "0746",
         "scripture": "Psalm 147:7",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardenisaiah51v3",
+        "file": "0747-short-gardenisaiah51v3.yml",
+        "companion_longform_id": "0747",
+        "scripture": "Isaiah 51:3",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
