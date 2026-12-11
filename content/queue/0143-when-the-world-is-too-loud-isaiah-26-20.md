@@ -1,6 +1,6 @@
 ---
 id: '0143'
-title: 'When the World Is Too Loud: Isaiah 26:20 | The Secret Place'
+title: "Quiet Refuge From a Restless Mind: Isaiah 26:20 | The Secret Place"
 slug: when-the-world-is-too-loud-isaiah-26-20
 status: approved
 channel: secret-place
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When the World Is Too Loud: Isaiah 26:20 | The Secret Place"
+queue_title_fixed_at: "2026-12-11"
 ---
 
 ## Scene 1 — The Quiet Chamber
