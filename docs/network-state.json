@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:14:11Z",
+  "generated_at": "2026-12-11T11:14:41Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 464,
     "published_shorts": 1093,
     "public_total": 1555,
-    "queued_longform": 152,
+    "queued_longform": 154,
     "queued_shorts": 35,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,7 +169,7 @@
         "published_shorts": 110,
         "thumbnail_pending": 0,
         "public_total": 162,
-        "queued_longform": 11,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39399,6 +39399,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1549
+      },
+      {
+        "id": "1030",
+        "slug": "the-law-of-rest-and-labor-exodus-23-12",
+        "file": "1030-the-law-of-rest-and-labor-exodus-23-12.md",
+        "title": "The Law of Rest and Labor: Exodus 23:12 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1020
+      },
+      {
+        "id": "1031",
+        "slug": "he-will-be-very-gracious-unto-thee-isaiah-30-19-20",
+        "file": "1031-he-will-be-very-gracious-unto-thee-isaiah-30-19-20.md",
+        "title": "He Will Be Very Gracious Unto Thee: Isaiah 30:19-20 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1715
       },
       {
         "id": "1036",
