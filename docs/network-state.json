@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:04:59Z",
+  "generated_at": "2026-12-11T21:14:26Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1577,
-    "published_longform": 471,
+    "published_total": 1578,
+    "published_longform": 472,
     "published_shorts": 1106,
-    "public_total": 1575,
+    "public_total": 1576,
     "queued_longform": 186,
-    "queued_shorts": 32,
+    "queued_shorts": 30,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -605,36 +605,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 142,
-        "published_longform": 37,
+        "published_total": 143,
+        "published_longform": 38,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 142,
+        "public_total": 143,
         "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0836",
-        "title": "Prayer for Peace in Troubled Times: Jeremiah 33:3 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "03Csgt0W68M",
-        "watch_url": "https://youtu.be/03Csgt0W68M",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T12:00:18Z"
-      },
-      "next_queued_longform": {
         "id": "0837",
         "title": "Light For a Darkened Path: Psalm 119:130 | The Guided Path",
-        "words": 1001,
+        "format": "longform",
+        "youtube_video_id": "jv0u0F3ng1U",
+        "watch_url": "https://youtu.be/jv0u0F3ng1U",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T21:13:18Z"
+      },
+      "next_queued_longform": {
+        "id": "0838",
+        "title": "Seeking Peace in an Uncertain Season: Hosea 14:9 | The Guided Path",
+        "words": 1385,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedproverbs21v2",
-        "scripture": "Proverbs 21:2",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-11",
@@ -656,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0837",
+      "slug": "light-for-a-darkened-path-psalm-119-130-the-guided-path",
+      "file": "0837-light-for-a-darkened-path-psalm-119-130-the-guided-path.md",
+      "title": "Light For a Darkened Path: Psalm 119:130 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T21:13:18Z",
+      "youtube_video_id": "jv0u0F3ng1U",
+      "watch_url": "https://youtu.be/jv0u0F3ng1U",
+      "youtu_be_url": "https://youtu.be/jv0u0F3ng1U",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/jv0u0F3ng1U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jv0u0F3ng1U/hqdefault.jpg",
+      "thumb_text": "HIS WORD GIVES LIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "6m 33s",
+      "words": 1001
+    },
     {
       "id": "0137",
       "slug": "peace-always-by-all-means-2-thessalonians-3-16",
@@ -39015,19 +39034,6 @@
         "words": 1371
       },
       {
-        "id": "0837",
-        "slug": "light-for-a-darkened-path-psalm-119-130-the-guided-path",
-        "file": "0837-light-for-a-darkened-path-psalm-119-130-the-guided-path.md",
-        "title": "Light For a Darkened Path: Psalm 119:130 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1001
-      },
-      {
         "id": "0838",
         "slug": "prayer-for-peace-hosea-14-9-the-guided-path",
         "file": "0838-prayer-for-peace-hosea-14-9-the-guided-path.md",
@@ -39299,6 +39305,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1120
+      },
+      {
+        "id": "0859",
+        "slug": "the-spirit-of-wisdom-and-counsel-isaiah-11-2",
+        "file": "0859-the-spirit-of-wisdom-and-counsel-isaiah-11-2.md",
+        "title": "The Spirit of Wisdom and Counsel: Isaiah 11:2 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1334
       },
       {
         "id": "0958",
@@ -41201,28 +41220,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedproverbs21v2",
-        "file": "0857-short-guidedproverbs21v2.yml",
-        "companion_longform_id": "0857",
-        "scripture": "Proverbs 21:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedproverbs9v10",
-        "file": "0858-short-guidedproverbs9v10.yml",
-        "companion_longform_id": "0858",
-        "scripture": "Proverbs 9:10",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-familyephesians5v25",

@@ -2,7 +2,7 @@
 id: 0837
 title: 'Light For a Darkened Path: Psalm 119:130 | The Guided Path'
 slug: light-for-a-darkened-path-psalm-119-130-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T21:13:18Z"
+youtube_video_id: "jv0u0F3ng1U"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:276a0cdf38e6575ce1addbd778644011e5a114dd0943cf44c91664b0e8138160", "sha256:29e04f4e1783512315db1bec349e4cb4648910456a608e97b010639d58df9334", "sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:a90bdbc54862f5fe74056fc9ea08b2cb026cb9af1a3603058f48fff8f218d889", "sha256:c72b020655401f013e8e09e964c8d3a605146714bcc5f5d0d4dd7b045430f7fe", "url:224042efc950590b7ccc84ef499e633f60593492becb49b0052f26231c7b4ac9", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:4296a9a17ff2aad3e4fb2b43d7a1a06c65168126ec010c9d967c300e8c7f1d83", "url:4511a91700a668706fa2473032cab4a2f84cd92b873e1885ceb403109a613028", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340", "url:80d04a57512574215344e36789a7e654679720b41afb5758702c3dceb2566b8b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 393.08
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_c296da6073980b33.jpg"
+thumbnail_backdrop_id: "url:224042efc950590b7ccc84ef499e633f60593492becb49b0052f26231c7b4ac9"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
