@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:25:57Z",
+  "generated_at": "2026-12-11T07:27:06Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1551,
+    "published_total": 1552,
     "published_longform": 461,
-    "published_shorts": 1090,
-    "public_total": 1549,
+    "published_shorts": 1091,
+    "public_total": 1550,
     "queued_longform": 153,
-    "queued_shorts": 47,
+    "queued_shorts": 46,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 147,
+        "published_total": 148,
         "published_longform": 44,
-        "published_shorts": 103,
+        "published_shorts": 104,
         "thumbnail_pending": 0,
-        "public_total": 147,
+        "public_total": 148,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONISAIAH55V1",
-        "title": "Pray This Isaiah 55:1 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+        "id": "SHORT-PROVISION1KINGS18V41",
+        "title": "Pray This 1 Kings 18:41 Prayer for Open Doors & Provision | Before The Clouds Appear #Shorts",
         "format": "short",
-        "youtube_video_id": "Npzc4KEra4M",
-        "watch_url": "https://www.youtube.com/shorts/Npzc4KEra4M",
+        "youtube_video_id": "dQ-EJFRekMw",
+        "watch_url": "https://www.youtube.com/shorts/dQ-EJFRekMw",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T03:29:46Z"
+        "published_at": "2026-12-11T07:25:44Z"
       },
       "next_queued_longform": {
         "id": "0544",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision1kings18v41",
-        "scripture": "1 Kings 18:41",
+        "short": "short-provision2samuel9v7",
+        "scripture": "2 Samuel 9:7",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION1KINGS18V41",
+      "slug": "short-provision1kings18v41-stewardship-prayer",
+      "file": "short-provision1kings18v41-stewardship-prayer.md",
+      "title": "Pray This 1 Kings 18:41 Prayer for Open Doors & Provision | Before The Clouds Appear #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T07:25:44Z",
+      "youtube_video_id": "dQ-EJFRekMw",
+      "watch_url": "https://www.youtube.com/shorts/dQ-EJFRekMw",
+      "youtu_be_url": "https://youtu.be/dQ-EJFRekMw",
+      "shorts_url": "https://www.youtube.com/shorts/dQ-EJFRekMw",
+      "studio_url": "https://studio.youtube.com/video/dQ-EJFRekMw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dQ-EJFRekMw/hqdefault.jpg",
+      "thumb_text": "WHEN THE HORIZON IS \u00b7 DRY",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 652
+    },
     {
       "id": "SHORT-SHIELDLUKE1V30",
       "slug": "short-shieldluke1v30-protection-prayer",
@@ -40048,17 +40072,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-provision1kings18v41",
-        "file": "0000-short-provision1kings18v41.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Kings 18:41",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision2samuel9v7",
