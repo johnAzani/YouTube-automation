@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:16:44Z",
+  "generated_at": "2026-12-11T07:17:44Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1548,
+    "published_total": 1549,
     "published_longform": 461,
-    "published_shorts": 1087,
-    "public_total": 1546,
+    "published_shorts": 1088,
+    "public_total": 1547,
     "queued_longform": 153,
-    "queued_shorts": 50,
+    "queued_shorts": 49,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 159,
+        "published_total": 160,
         "published_longform": 49,
-        "published_shorts": 110,
-        "thumbnail_pending": 158,
-        "public_total": 159,
+        "published_shorts": 111,
+        "thumbnail_pending": 159,
+        "public_total": 160,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0248",
-        "title": "The Keeper Who Never Sleeps: Psalm 121:3-4 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "uNKrF9l52nk",
-        "watch_url": "https://youtu.be/uNKrF9l52nk",
+        "id": "SHORT-MIDNIGHTISAIAH59V20",
+        "title": "Pray This Isaiah 59:20 Midnight Prayer | The Dark Feels Long Tonight #Shorts",
+        "format": "short",
+        "youtube_video_id": "QQ1Lo2lHA2g",
+        "watch_url": "https://www.youtube.com/shorts/QQ1Lo2lHA2g",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T01:22:09Z"
+        "published_at": "2026-12-11T07:16:18Z"
       },
       "next_queued_longform": {
         "id": "0249",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightisaiah59v20",
-        "scripture": "Isaiah 59:20",
+        "short": "short-midnightpsalm33v20",
+        "scripture": "Psalm 33:20",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTISAIAH59V20",
+      "slug": "short-midnightisaiah59v20-midnight-prayer",
+      "file": "short-midnightisaiah59v20-midnight-prayer.md",
+      "title": "Pray This Isaiah 59:20 Midnight Prayer | The Dark Feels Long Tonight #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T07:16:18Z",
+      "youtube_video_id": "QQ1Lo2lHA2g",
+      "watch_url": "https://www.youtube.com/shorts/QQ1Lo2lHA2g",
+      "youtu_be_url": "https://youtu.be/QQ1Lo2lHA2g",
+      "shorts_url": "https://www.youtube.com/shorts/QQ1Lo2lHA2g",
+      "studio_url": "https://studio.youtube.com/video/QQ1Lo2lHA2g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/QQ1Lo2lHA2g/hqdefault.jpg",
+      "thumb_text": "THE REDEEMER \u00b7 SHALL COME",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 641
+    },
     {
       "id": "SHORT-FAMILYRUTH4V14",
       "slug": "short-familyruth4v14-household-prayer",
@@ -39932,17 +39956,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midnightisaiah59v20",
-        "file": "0000-short-midnightisaiah59v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 59:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightpsalm33v20",
