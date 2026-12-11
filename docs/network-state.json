@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:19:38Z",
+  "generated_at": "2026-12-11T01:23:28Z",
   "monitor_generated_at": "2026-12-11T00:14:17.651842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1541,
-    "published_longform": 460,
+    "published_total": 1542,
+    "published_longform": 461,
     "published_shorts": 1081,
-    "public_total": 1539,
-    "queued_longform": 149,
+    "public_total": 1540,
+    "queued_longform": 148,
     "queued_shorts": 43,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 158,
-        "published_longform": 48,
+        "published_total": 159,
+        "published_longform": 49,
         "published_shorts": 110,
-        "thumbnail_pending": 157,
-        "public_total": 158,
-        "queued_longform": 6,
+        "thumbnail_pending": 158,
+        "public_total": 159,
+        "queued_longform": 5,
         "queued_other": 0,
         "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTPSALM22V2",
-        "title": "Pray This Psalm 22:2 Midnight Prayer | Midnight Breakthrough #Shorts",
-        "format": "short",
-        "youtube_video_id": "nZK_9Cv1tnE",
-        "watch_url": "https://www.youtube.com/shorts/nZK_9Cv1tnE",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T22:49:45Z"
-      },
-      "next_queued_longform": {
         "id": "0248",
         "title": "The Keeper Who Never Sleeps: Psalm 121:3-4 | The Midnight Watch",
-        "words": 1458,
+        "format": "longform",
+        "youtube_video_id": "uNKrF9l52nk",
+        "watch_url": "https://youtu.be/uNKrF9l52nk",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T01:22:09Z"
+      },
+      "next_queued_longform": {
+        "id": "0249",
+        "title": "When Weeping Lasts All Night: Psalm 30:5 | The Midnight Watch",
+        "words": 1357,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0248",
+      "slug": "the-keeper-who-never-sleeps-psalm-121-3-4",
+      "file": "0248-the-keeper-who-never-sleeps-psalm-121-3-4.md",
+      "title": "The Keeper Who Never Sleeps: Psalm 121:3-4 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T01:22:09Z",
+      "youtube_video_id": "uNKrF9l52nk",
+      "watch_url": "https://youtu.be/uNKrF9l52nk",
+      "youtu_be_url": "https://youtu.be/uNKrF9l52nk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/uNKrF9l52nk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uNKrF9l52nk/hqdefault.jpg",
+      "thumb_text": "HE NEVER SLUMBERS",
+      "thumbnail_pending": true,
+      "duration_label": "9m 57s",
+      "words": 1458
+    },
     {
       "id": "0646",
       "slug": "comfort-from-the-maker-isaiah-51-12-16",
@@ -37787,19 +37811,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1264
-      },
-      {
-        "id": "0248",
-        "slug": "the-keeper-who-never-sleeps-psalm-121-3-4",
-        "file": "0248-the-keeper-who-never-sleeps-psalm-121-3-4.md",
-        "title": "The Keeper Who Never Sleeps: Psalm 121:3-4 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1458
       },
       {
         "id": "0249",
