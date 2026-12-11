@@ -58,8 +58,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-11T09:51:57.030282+00:00",
-  "last_run_at": "2026-12-11T09:51:01+00:00",
+  "generated_at": "2026-12-11T11:09:56.488162+00:00",
+  "last_run_at": "2026-12-11T11:09:02+00:00",
   "on_time": [
     {
       "late_minutes": 23,
@@ -81,13 +81,6 @@
       "ran_at": "2026-12-11T09:42:43+00:00",
       "slot": "2026-12-11T09:23:00+00:00",
       "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 54,
-      "name": "Produce video",
-      "ran_at": "2026-12-11T07:08:18+00:00",
-      "slot": "2026-12-11T06:14:00+00:00",
-      "workflow": "produce.yml"
     },
     {
       "late_minutes": 118,
