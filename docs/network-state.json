@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:25:20Z",
+  "generated_at": "2026-12-11T12:01:35Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1562,
-    "published_longform": 464,
-    "published_shorts": 1098,
-    "public_total": 1560,
-    "queued_longform": 156,
-    "queued_shorts": 30,
+    "published_total": 1564,
+    "published_longform": 465,
+    "published_shorts": 1099,
+    "public_total": 1562,
+    "queued_longform": 157,
+    "queued_shorts": 29,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -600,36 +600,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 140,
-        "published_longform": 36,
-        "published_shorts": 104,
+        "published_total": 142,
+        "published_longform": 37,
+        "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 140,
-        "queued_longform": 17,
+        "public_total": 142,
+        "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPSALM25V5",
-        "title": "Pray This Psalm 25:5 Prayer for God's Guidance | A Decision Awaiting Wisdom #Shorts",
-        "format": "short",
-        "youtube_video_id": "MW9xut6C364",
-        "watch_url": "https://www.youtube.com/shorts/MW9xut6C364",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T07:34:12Z"
-      },
-      "next_queued_longform": {
         "id": "0836",
         "title": "Prayer for Peace in Troubled Times: Jeremiah 33:3 | The Guided Path",
-        "words": 981,
+        "format": "longform",
+        "youtube_video_id": "03Csgt0W68M",
+        "watch_url": "https://youtu.be/03Csgt0W68M",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T12:00:18Z"
+      },
+      "next_queued_longform": {
+        "id": "0837",
+        "title": "Light For a Darkened Path: Psalm 119:130 | The Guided Path",
+        "words": 1001,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedpsalm18v32",
-        "scripture": "Psalm 18:32",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-11",
@@ -651,6 +646,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "0836",
+      "slug": "prayer-for-peace-jeremiah-33-3",
+      "file": "0836-prayer-for-peace-jeremiah-33-3.md",
+      "title": "Prayer for Peace in Troubled Times: Jeremiah 33:3 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T12:00:18Z",
+      "youtube_video_id": "03Csgt0W68M",
+      "watch_url": "https://youtu.be/03Csgt0W68M",
+      "youtu_be_url": "https://youtu.be/03Csgt0W68M",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/03Csgt0W68M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/03Csgt0W68M/hqdefault.jpg",
+      "thumb_text": "CALL AND HE ANSWERS",
+      "thumbnail_pending": false,
+      "duration_label": "6m 05s",
+      "words": 981
+    },
+    {
+      "id": "SHORT-GUIDEDPSALM18V32",
+      "slug": "short-guidedpsalm18v32-guidance-prayer",
+      "file": "short-guidedpsalm18v32-guidance-prayer.md",
+      "title": "Pray This Psalm 18:32 Prayer for God's Guidance | When Your Own Power Fails #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T11:26:45Z",
+      "youtube_video_id": "Xo4bHOrXB_s",
+      "watch_url": "https://www.youtube.com/shorts/Xo4bHOrXB_s",
+      "youtu_be_url": "https://youtu.be/Xo4bHOrXB_s",
+      "shorts_url": "https://www.youtube.com/shorts/Xo4bHOrXB_s",
+      "studio_url": "https://studio.youtube.com/video/Xo4bHOrXB_s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Xo4bHOrXB_s/hqdefault.jpg",
+      "thumb_text": "WHEN STRENGTH FAILS \u00b7 GOD MAKES YOUR WAY",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 642
+    },
     {
       "id": "SHORT-SHIELDPSALM115V11",
       "slug": "short-shieldpsalm115v11-protection-prayer",
@@ -38585,19 +38628,6 @@
         "words": 985
       },
       {
-        "id": "0836",
-        "slug": "prayer-for-peace-jeremiah-33-3",
-        "file": "0836-prayer-for-peace-jeremiah-33-3.md",
-        "title": "Prayer for Peace in Troubled Times: Jeremiah 33:3 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 981
-      },
-      {
         "id": "0837",
         "slug": "light-for-a-darkened-path-psalm-119-130-the-guided-path",
         "file": "0837-light-for-a-darkened-path-psalm-119-130-the-guided-path.md",
@@ -38804,6 +38834,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1444
+      },
+      {
+        "id": "0853",
+        "slug": "examining-your-steps-in-quiet-reflection-psalm-119-59",
+        "file": "0853-examining-your-steps-in-quiet-reflection-psalm-119-59.md",
+        "title": "Examining Your Steps in Quiet Reflection: Psalm 119:59",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1257
+      },
+      {
+        "id": "0854",
+        "slug": "crying-out-for-wisdom-and-understanding-proverbs-2-3-5",
+        "file": "0854-crying-out-for-wisdom-and-understanding-proverbs-2-3-5.md",
+        "title": "Crying Out for Wisdom and Understanding: Proverbs 2:3-5",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1503
       },
       {
         "id": "0958",
@@ -40446,17 +40502,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-guidedpsalm18v32",
-        "file": "0850-short-guidedpsalm18v32.yml",
-        "companion_longform_id": "0850",
-        "scripture": "Psalm 18:32",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-familyproverbs31v10",

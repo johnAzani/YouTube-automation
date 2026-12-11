@@ -2,7 +2,7 @@
 id: 0836
 title: "Prayer for Peace in Troubled Times: Jeremiah 33:3 | The Guided Path"
 slug: prayer-for-peace-jeremiah-33-3
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "Prayer for Peace: Jeremiah 33:3 | The Guided Path"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-11"
+published_at: "2026-12-11T12:00:18Z"
+youtube_video_id: "03Csgt0W68M"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:8d33b3aa3f06e07e823f655f8af947e0db0132173a3583fb1511e390aa5c19b2", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:9b5f7085cc8b7ef9df6260775a7db868bbab705092c6b0e6b08739123ef93386", "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 364.95
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f0c04bb6969970bf.mp4"
+thumbnail_backdrop_id: "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
