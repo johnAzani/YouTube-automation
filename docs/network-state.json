@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:15:06Z",
+  "generated_at": "2026-12-11T12:15:16Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 466,
     "published_shorts": 1100,
     "public_total": 1564,
-    "queued_longform": 164,
+    "queued_longform": 166,
     "queued_shorts": 28,
     "automations_ok": 12,
     "automations_total": 15,
@@ -106,7 +106,7 @@
         "published_shorts": 131,
         "thumbnail_pending": 0,
         "public_total": 187,
-        "queued_longform": 37,
+        "queued_longform": 39,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -40312,6 +40312,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
+      },
+      {
+        "id": "1120",
+        "slug": "an-altar-before-dawn-exodus-24-4",
+        "file": "1120-an-altar-before-dawn-exodus-24-4.md",
+        "title": "An Altar Before Dawn: Exodus 24:4 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1543
+      },
+      {
+        "id": "1121",
+        "slug": "morning-worship-as-the-dew-falls-deuteronomy-32-2",
+        "file": "1121-morning-worship-as-the-dew-falls-deuteronomy-32-2.md",
+        "title": "Morning Worship As The Dew Falls: Deuteronomy 32:2 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1462
       },
       {
         "id": "1183",
