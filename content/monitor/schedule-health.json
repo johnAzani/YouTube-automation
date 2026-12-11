@@ -16,13 +16,6 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 285,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-10T23:59:44+00:00",
-      "slot": "2026-12-10T19:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 241,
       "name": "Growth autopilot",
       "ran_at": "2026-12-11T06:15:48+00:00",
@@ -51,13 +44,6 @@
       "workflow": "channel-analytics.yml"
     },
     {
-      "late_minutes": 147,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-11T06:14:42+00:00",
-      "slot": "2026-12-11T03:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
-    },
-    {
       "late_minutes": 134,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-09T21:28:35+00:00",
@@ -65,9 +51,16 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-11T06:33:31.356874+00:00",
-  "last_run_at": "2026-12-11T06:32:37+00:00",
+  "generated_at": "2026-12-11T07:45:05.200300+00:00",
+  "last_run_at": "2026-12-11T07:44:02+00:00",
   "on_time": [
+    {
+      "late_minutes": 23,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-11T07:37:59+00:00",
+      "slot": "2026-12-11T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 98,
       "name": "Growth score (where the watch hours come from)",
@@ -83,6 +76,20 @@
       "workflow": "monitor.yml"
     },
     {
+      "late_minutes": 54,
+      "name": "Produce video",
+      "ran_at": "2026-12-11T07:08:18+00:00",
+      "slot": "2026-12-11T06:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 57,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-11T07:44:02+00:00",
+      "slot": "2026-12-11T06:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
+    },
+    {
       "late_minutes": 82,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-11T06:14:42+00:00",
@@ -90,6 +97,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
