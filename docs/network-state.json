@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:14:41Z",
+  "generated_at": "2026-12-11T11:17:01Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1557,
+    "published_total": 1558,
     "published_longform": 464,
-    "published_shorts": 1093,
-    "public_total": 1555,
+    "published_shorts": 1094,
+    "public_total": 1556,
     "queued_longform": 154,
-    "queued_shorts": 35,
+    "queued_shorts": 34,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -227,23 +227,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 160,
+        "published_total": 161,
         "published_longform": 49,
-        "published_shorts": 111,
-        "thumbnail_pending": 159,
-        "public_total": 160,
+        "published_shorts": 112,
+        "thumbnail_pending": 160,
+        "public_total": 161,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTISAIAH59V20",
-        "title": "Pray This Isaiah 59:20 Midnight Prayer | The Dark Feels Long Tonight #Shorts",
+        "id": "SHORT-MIDNIGHTPSALM33V20",
+        "title": "Pray This Psalm 33:20 Midnight Prayer | When Tomorrow Feels Too Heavy #Shorts",
         "format": "short",
-        "youtube_video_id": "QQ1Lo2lHA2g",
-        "watch_url": "https://www.youtube.com/shorts/QQ1Lo2lHA2g",
+        "youtube_video_id": "GDxLTIIy_tI",
+        "watch_url": "https://www.youtube.com/shorts/GDxLTIIy_tI",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T07:16:18Z"
+        "published_at": "2026-12-11T11:15:44Z"
       },
       "next_queued_longform": {
         "id": "0249",
@@ -252,8 +252,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightpsalm33v20",
-        "scripture": "Psalm 33:20",
+        "short": "short-midnightpsalm39v12",
+        "scripture": "Psalm 39:12",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTPSALM33V20",
+      "slug": "short-midnightpsalm33v20-midnight-prayer",
+      "file": "short-midnightpsalm33v20-midnight-prayer.md",
+      "title": "Pray This Psalm 33:20 Midnight Prayer | When Tomorrow Feels Too Heavy #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T11:15:44Z",
+      "youtube_video_id": "GDxLTIIy_tI",
+      "watch_url": "https://www.youtube.com/shorts/GDxLTIIy_tI",
+      "youtu_be_url": "https://youtu.be/GDxLTIIy_tI",
+      "shorts_url": "https://www.youtube.com/shorts/GDxLTIIy_tI",
+      "studio_url": "https://studio.youtube.com/video/GDxLTIIy_tI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GDxLTIIy_tI/hqdefault.jpg",
+      "thumb_text": "WHEN STRENGTH FAILS \u00b7 WAIT UPON THE LORD",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 641
+    },
     {
       "id": "0738",
       "slug": "whoso-offereth-praise-psalm-50-23",
@@ -40124,17 +40148,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midnightpsalm33v20",
-        "file": "0000-short-midnightpsalm33v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 33:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightpsalm39v12",
