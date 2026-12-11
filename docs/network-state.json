@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:17:31Z",
+  "generated_at": "2026-12-11T11:19:18Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1559,
+    "published_total": 1560,
     "published_longform": 464,
-    "published_shorts": 1095,
-    "public_total": 1557,
+    "published_shorts": 1096,
+    "public_total": 1558,
     "queued_longform": 154,
-    "queued_shorts": 33,
+    "queued_shorts": 32,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -285,23 +285,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 148,
+        "published_total": 149,
         "published_longform": 45,
-        "published_shorts": 103,
-        "thumbnail_pending": 148,
-        "public_total": 148,
+        "published_shorts": 104,
+        "thumbnail_pending": 149,
+        "public_total": 149,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-FAMILYRUTH4V14",
-        "title": "Pray This Ruth 4:14-15 Family Prayer Over Your Home | God Remembers Your Household #Shorts",
+        "id": "SHORT-FAMILYZECHARIAH8V4",
+        "title": "Pray This Zechariah 8:4-5 Family Prayer Over Your Home | The Hours Of Waiting #Shorts",
         "format": "short",
-        "youtube_video_id": "hQQo2xFjjJM",
-        "watch_url": "https://www.youtube.com/shorts/hQQo2xFjjJM",
+        "youtube_video_id": "ayTMtpmdct8",
+        "watch_url": "https://www.youtube.com/shorts/ayTMtpmdct8",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T07:15:36Z"
+        "published_at": "2026-12-11T11:17:49Z"
       },
       "next_queued_longform": {
         "id": "1052",
@@ -310,8 +310,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyzechariah8v4",
-        "scripture": "Zechariah 8:4-5",
+        "short": "short-familyproverbs31v10",
+        "scripture": "Proverbs 31:10-12",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYZECHARIAH8V4",
+      "slug": "short-familyzechariah8v4-household-prayer",
+      "file": "short-familyzechariah8v4-household-prayer.md",
+      "title": "Pray This Zechariah 8:4-5 Family Prayer Over Your Home | The Hours Of Waiting #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T11:17:49Z",
+      "youtube_video_id": "ayTMtpmdct8",
+      "watch_url": "https://www.youtube.com/shorts/ayTMtpmdct8",
+      "youtu_be_url": "https://youtu.be/ayTMtpmdct8",
+      "shorts_url": "https://www.youtube.com/shorts/ayTMtpmdct8",
+      "studio_url": "https://studio.youtube.com/video/ayTMtpmdct8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ayTMtpmdct8/hqdefault.jpg",
+      "thumb_text": "ZECHARIAH 8 \u00b7 A PRAYER FOR THE",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 657
+    },
     {
       "id": "SHORT-ISAIAH27V3",
       "slug": "short-isaiah27v3-pre-sleep-prayer",
@@ -40074,17 +40098,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyzechariah8v4",
-        "file": "0000-short-familyzechariah8v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Zechariah 8:4-5",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-healingacts4v30",
         "file": "0000-short-healingacts4v30.yml",
