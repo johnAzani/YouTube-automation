@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:44:01Z",
+  "generated_at": "2026-12-11T23:45:03Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 473,
     "published_shorts": 1109,
     "public_total": 1580,
-    "queued_longform": 189,
+    "queued_longform": 191,
     "queued_shorts": 24,
     "automations_ok": 12,
     "automations_total": 15,
@@ -600,7 +600,7 @@
         "published_shorts": 105,
         "thumbnail_pending": 0,
         "public_total": 143,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39417,6 +39417,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1334
+      },
+      {
+        "id": "0860",
+        "slug": "finding-wisdom-through-the-comforter-john-14-26",
+        "file": "0860-finding-wisdom-through-the-comforter-john-14-26.md",
+        "title": "Finding Wisdom Through the Comforter: John 14:26 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1513
+      },
+      {
+        "id": "0861",
+        "slug": "asking-for-the-path-we-should-take-jeremiah-423-the-guided-path",
+        "file": "0861-asking-for-the-path-we-should-take-jeremiah-423-the-guided-path.md",
+        "title": "Asking for the Path We Should Take: Jeremiah 42:3 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1587
       },
       {
         "id": "0958",
