@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:30:13Z",
+  "generated_at": "2026-12-11T23:38:46Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1579,
+    "published_total": 1580,
     "published_longform": 473,
-    "published_shorts": 1106,
-    "public_total": 1577,
+    "published_shorts": 1107,
+    "public_total": 1578,
     "queued_longform": 185,
-    "queued_shorts": 30,
+    "queued_shorts": 27,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -285,23 +285,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 151,
+        "published_total": 152,
         "published_longform": 46,
-        "published_shorts": 105,
-        "thumbnail_pending": 151,
-        "public_total": 151,
+        "published_shorts": 106,
+        "thumbnail_pending": 152,
+        "public_total": 152,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1052",
-        "title": "Passing Down the Faith of Our Fathers: Joel 1:3 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "ZGqqogxMKvg",
-        "watch_url": "https://youtu.be/ZGqqogxMKvg",
+        "id": "SHORT-FAMILYEPHESIANS5V25",
+        "title": "Pray This Ephesians 5:25 Family Prayer Over Your Home | When Marriage Feels Weary #Shorts",
+        "format": "short",
+        "youtube_video_id": "UHrFvq5ioF4",
+        "watch_url": "https://www.youtube.com/shorts/UHrFvq5ioF4",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T19:50:55Z"
+        "published_at": "2026-12-11T23:37:35Z"
       },
       "next_queued_longform": {
         "id": "1053",
@@ -309,12 +309,7 @@
         "words": 1379,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familyephesians5v25",
-        "scripture": "Ephesians 5:25",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-11",
@@ -651,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYEPHESIANS5V25",
+      "slug": "short-familyephesians5v25-household-prayer",
+      "file": "short-familyephesians5v25-household-prayer.md",
+      "title": "Pray This Ephesians 5:25 Family Prayer Over Your Home | When Marriage Feels Weary #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T23:37:35Z",
+      "youtube_video_id": "UHrFvq5ioF4",
+      "watch_url": "https://www.youtube.com/shorts/UHrFvq5ioF4",
+      "youtu_be_url": "https://youtu.be/UHrFvq5ioF4",
+      "shorts_url": "https://www.youtube.com/shorts/UHrFvq5ioF4",
+      "studio_url": "https://studio.youtube.com/video/UHrFvq5ioF4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UHrFvq5ioF4/hqdefault.jpg",
+      "thumb_text": "COVER YOUR MARRIAGE \u00b7 IN DAILY PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "54s",
+      "words": 668
+    },
     {
       "id": "1069",
       "slug": "healed-every-one-acts-5-15-16-the-healing-balm",
@@ -41231,39 +41250,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-familyephesians5v25",
-        "file": "1059-short-familyephesians5v25.yml",
-        "companion_longform_id": "1059",
-        "scripture": "Ephesians 5:25",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyisaiah49v22",
-        "file": "1061-short-familyisaiah49v22.yml",
-        "companion_longform_id": "1061",
-        "scripture": "Isaiah 49:22-23",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familymatthew19v13",
-        "file": "1062-short-familymatthew19v13.yml",
-        "companion_longform_id": "1062",
-        "scripture": "Matthew 19:13-15",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-provisionproverbs28v19",
