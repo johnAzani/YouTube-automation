@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:36:00Z",
+  "generated_at": "2026-12-11T07:16:03Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1546,
+    "published_total": 1547,
     "published_longform": 461,
-    "published_shorts": 1085,
-    "public_total": 1544,
-    "queued_longform": 151,
-    "queued_shorts": 45,
+    "published_shorts": 1086,
+    "public_total": 1545,
+    "queued_longform": 153,
+    "queued_shorts": 51,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 175,
+        "published_total": 176,
         "published_longform": 52,
-        "published_shorts": 123,
+        "published_shorts": 124,
         "thumbnail_pending": 1,
-        "public_total": 174,
+        "public_total": 175,
         "queued_longform": 25,
         "queued_other": 5,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "0136",
-        "title": "Nothing Shall Separate You: Romans 8:38-39 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "qexvZSLDHrg",
-        "watch_url": "https://youtu.be/qexvZSLDHrg",
+        "id": "SHORT-LAMENTATIONS3V25",
+        "title": "Say This Lamentations 3:25-26 Prayer Before You Sleep | Waiting In The Dark #Shorts",
+        "format": "short",
+        "youtube_video_id": "uPQupDcNNcM",
+        "watch_url": "https://www.youtube.com/shorts/uPQupDcNNcM",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T00:10:39Z"
+        "published_at": "2026-12-11T07:14:36Z"
       },
       "next_queued_longform": {
         "id": "0137",
@@ -365,7 +365,7 @@
         "public_total": 148,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 5
       },
       "latest_video": {
         "id": "1068",
@@ -383,8 +383,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingisaiah35v5",
-        "scripture": "Isaiah 35:5-6",
+        "short": "short-healingacts4v30",
+        "scripture": "Acts 4:30",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -433,7 +433,7 @@
         "public_total": 147,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-PROVISIONISAIAH55V1",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2samuel9v7",
-        "scripture": "2 Samuel 9:7",
+        "short": "short-provision1kings18v41",
+        "scripture": "1 Kings 18:41",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -557,9 +557,9 @@
         "published_shorts": 105,
         "thumbnail_pending": 143,
         "public_total": 143,
-        "queued_longform": 10,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-GARDENISAIAH52V9",
@@ -620,9 +620,9 @@
         "published_shorts": 103,
         "thumbnail_pending": 0,
         "public_total": 139,
-        "queued_longform": 16,
+        "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-GUIDEDMICAH5V2",
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-LAMENTATIONS3V25",
+      "slug": "short-lamentations3v25-pre-sleep-prayer",
+      "file": "short-lamentations3v25-pre-sleep-prayer.md",
+      "title": "Say This Lamentations 3:25-26 Prayer Before You Sleep | Waiting In The Dark #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T07:14:36Z",
+      "youtube_video_id": "uPQupDcNNcM",
+      "watch_url": "https://www.youtube.com/shorts/uPQupDcNNcM",
+      "youtu_be_url": "https://youtu.be/uPQupDcNNcM",
+      "shorts_url": "https://www.youtube.com/shorts/uPQupDcNNcM",
+      "studio_url": "https://studio.youtube.com/video/uPQupDcNNcM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uPQupDcNNcM/hqdefault.jpg",
+      "thumb_text": "ADVENT NIGHT PRAYER \u00b7 LAMENTATIONS",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 629
+    },
     {
       "id": "SHORT-GUIDEDMICAH5V2",
       "slug": "short-guidedmicah5v2-guidance-prayer",
@@ -38190,6 +38214,19 @@
         "words": 893
       },
       {
+        "id": "0748",
+        "slug": "praise-for-his-holiness-psalm-30-4-the-praise-garden",
+        "file": "0748-praise-for-his-holiness-psalm-30-4-the-praise-garden.md",
+        "title": "Praise for His Holiness: Psalm 30:4 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1045
+      },
+      {
         "id": "0836",
         "slug": "prayer-for-peace-jeremiah-33-3",
         "file": "0836-prayer-for-peace-jeremiah-33-3.md",
@@ -38396,6 +38433,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1369
+      },
+      {
+        "id": "0852",
+        "slug": "understanding-the-way-of-thy-precepts-psalm-119-27",
+        "file": "0852-understanding-the-way-of-thy-precepts-psalm-119-27.md",
+        "title": "Understanding the Way of Thy Precepts: Psalm 119:27 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1444
       },
       {
         "id": "0958",
@@ -39772,10 +39822,54 @@
         "target_window_utc": "18:44"
       },
       {
+        "short": "short-healingacts4v30",
+        "file": "0000-short-healingacts4v30.yml",
+        "companion_longform_id": "",
+        "scripture": "Acts 4:30",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
         "short": "short-healingisaiah35v5",
         "file": "0000-short-healingisaiah35v5.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 35:5-6",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingluke5v15",
+        "file": "0000-short-healingluke5v15.yml",
+        "companion_longform_id": "",
+        "scripture": "Luke 5:15",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingmatthew14v14",
+        "file": "0000-short-healingmatthew14v14.yml",
+        "companion_longform_id": "",
+        "scripture": "Matthew 14:14",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingmatthew21v14",
+        "file": "0000-short-healingmatthew21v14.yml",
+        "companion_longform_id": "",
+        "scripture": "Matthew 21:14",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
@@ -39820,17 +39914,6 @@
         "file": "0000-short-jeremiah31v35.yml",
         "companion_longform_id": "",
         "scripture": "Jeremiah 31:35",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-lamentations3v25",
-        "file": "0000-short-lamentations3v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Lamentations 3:25-26",
         "channel": "secret-place",
         "channel_name": "The Secret Place",
         "status": "approved",
@@ -39902,6 +39985,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-provision1kings18v41",
+        "file": "0000-short-provision1kings18v41.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Kings 18:41",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision2samuel9v7",
@@ -40113,10 +40207,32 @@
         "target_window_utc": "09:44"
       },
       {
+        "short": "short-gardenpsalm30v4",
+        "file": "0748-short-gardenpsalm30v4.yml",
+        "companion_longform_id": "0748",
+        "scripture": "Psalm 30:4",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
         "short": "short-guidedpsalm18v32",
         "file": "0850-short-guidedpsalm18v32.yml",
         "companion_longform_id": "0850",
         "scripture": "Psalm 18:32",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidedpsalm119v27",
+        "file": "0852-short-guidedpsalm119v27.yml",
+        "companion_longform_id": "0852",
+        "scripture": "Psalm 119:27",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
