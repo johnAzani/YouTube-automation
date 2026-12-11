@@ -44,6 +44,13 @@
       "workflow": "channel-analytics.yml"
     },
     {
+      "late_minutes": 158,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2026-12-11T07:45:09+00:00",
+      "slot": "2026-12-11T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
+    },
+    {
       "late_minutes": 134,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-09T21:28:35+00:00",
@@ -51,8 +58,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-11T07:45:05.200300+00:00",
-  "last_run_at": "2026-12-11T07:44:02+00:00",
+  "generated_at": "2026-12-11T07:46:51.652521+00:00",
+  "last_run_at": "2026-12-11T07:45:50+00:00",
   "on_time": [
     {
       "late_minutes": 23,
@@ -81,6 +88,13 @@
       "ran_at": "2026-12-11T07:08:18+00:00",
       "slot": "2026-12-11T06:14:00+00:00",
       "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 118,
+      "name": "YouTube reporting jobs (thumbnail impressions)",
+      "ran_at": "2026-12-11T07:45:10+00:00",
+      "slot": "2026-12-11T05:47:00+00:00",
+      "workflow": "reporting-jobs.yml"
     },
     {
       "late_minutes": 57,
