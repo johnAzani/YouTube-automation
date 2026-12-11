@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:27:06Z",
+  "generated_at": "2026-12-11T07:35:27Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1552,
+    "published_total": 1553,
     "published_longform": 461,
-    "published_shorts": 1091,
-    "public_total": 1550,
+    "published_shorts": 1092,
+    "public_total": 1551,
     "queued_longform": 153,
-    "queued_shorts": 46,
+    "queued_shorts": 44,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -615,23 +615,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 139,
+        "published_total": 140,
         "published_longform": 36,
-        "published_shorts": 103,
+        "published_shorts": 104,
         "thumbnail_pending": 0,
-        "public_total": 139,
+        "public_total": 140,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDMICAH5V2",
-        "title": "Pray This Micah 5:2 Prayer for God's Guidance | Light In The Waiting #Shorts",
+        "id": "SHORT-GUIDEDPSALM25V5",
+        "title": "Pray This Psalm 25:5 Prayer for God's Guidance | A Decision Awaiting Wisdom #Shorts",
         "format": "short",
-        "youtube_video_id": "1PVxck1EjU8",
-        "watch_url": "https://www.youtube.com/shorts/1PVxck1EjU8",
+        "youtube_video_id": "MW9xut6C364",
+        "watch_url": "https://www.youtube.com/shorts/MW9xut6C364",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T03:30:56Z"
+        "published_at": "2026-12-11T07:34:12Z"
       },
       "next_queued_longform": {
         "id": "0836",
@@ -640,8 +640,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedpsalm25v5",
-        "scripture": "Psalm 25:5",
+        "short": "short-guidedpsalm18v32",
+        "scripture": "Psalm 18:32",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPSALM25V5",
+      "slug": "short-guidedpsalm25v5-guidance-prayer",
+      "file": "short-guidedpsalm25v5-guidance-prayer.md",
+      "title": "Pray This Psalm 25:5 Prayer for God's Guidance | A Decision Awaiting Wisdom #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T07:34:12Z",
+      "youtube_video_id": "MW9xut6C364",
+      "watch_url": "https://www.youtube.com/shorts/MW9xut6C364",
+      "youtu_be_url": "https://youtu.be/MW9xut6C364",
+      "shorts_url": "https://www.youtube.com/shorts/MW9xut6C364",
+      "studio_url": "https://studio.youtube.com/video/MW9xut6C364/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MW9xut6C364/hqdefault.jpg",
+      "thumb_text": "PRAYER FOR DIRECTION \u00b7 LEAD ME IN TRUTH",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 646
+    },
     {
       "id": "SHORT-PROVISION1KINGS18V41",
       "slug": "short-provision1kings18v41-stewardship-prayer",
@@ -39920,17 +39944,6 @@
         "target_window_utc": "17:14"
       },
       {
-        "short": "short-guidedpsalm25v5",
-        "file": "0000-short-guidedpsalm25v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 25:5",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
         "short": "short-healingacts4v30",
         "file": "0000-short-healingacts4v30.yml",
         "companion_longform_id": "",
@@ -40287,17 +40300,6 @@
         "file": "0850-short-guidedpsalm18v32.yml",
         "companion_longform_id": "0850",
         "scripture": "Psalm 18:32",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedpsalm119v27",
-        "file": "0852-short-guidedpsalm119v27.yml",
-        "companion_longform_id": "0852",
-        "scripture": "Psalm 119:27",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
