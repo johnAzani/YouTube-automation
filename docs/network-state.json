@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:15:34Z",
+  "generated_at": "2026-12-11T18:24:16Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1566,
+    "published_total": 1567,
     "published_longform": 466,
-    "published_shorts": 1100,
-    "public_total": 1564,
+    "published_shorts": 1101,
+    "public_total": 1565,
     "queued_longform": 168,
-    "queued_shorts": 28,
+    "queued_shorts": 27,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -130,7 +130,7 @@
         "available": true,
         "as_of": "2026-12-11",
         "measured_longform_videos": 1,
-        "total_longform_videos": 10,
+        "total_longform_videos": 11,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
@@ -143,7 +143,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "light_courage",
+            "theme": "daily_guidance_wisdom",
             "videos": 1,
             "top_scripture": ""
           }
@@ -193,11 +193,11 @@
         "available": true,
         "as_of": "2026-12-11",
         "measured_longform_videos": 0,
-        "total_longform_videos": 10,
+        "total_longform_videos": 11,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 7,
+            "videos": 8,
             "top_scripture": ""
           },
           {
@@ -227,23 +227,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 161,
+        "published_total": 162,
         "published_longform": 49,
-        "published_shorts": 112,
-        "thumbnail_pending": 160,
-        "public_total": 161,
+        "published_shorts": 113,
+        "thumbnail_pending": 161,
+        "public_total": 162,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTPSALM33V20",
-        "title": "Pray This Psalm 33:20 Midnight Prayer | When Tomorrow Feels Too Heavy #Shorts",
+        "id": "SHORT-MIDNIGHTPSALM39V12",
+        "title": "Pray This Psalm 39:12 Midnight Prayer | Falling In The Midnight Hour #Shorts",
         "format": "short",
-        "youtube_video_id": "GDxLTIIy_tI",
-        "watch_url": "https://www.youtube.com/shorts/GDxLTIIy_tI",
+        "youtube_video_id": "dDrYf4XwMlk",
+        "watch_url": "https://www.youtube.com/shorts/dDrYf4XwMlk",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T11:15:44Z"
+        "published_at": "2026-12-11T18:23:10Z"
       },
       "next_queued_longform": {
         "id": "0249",
@@ -252,8 +252,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightpsalm39v12",
-        "scripture": "Psalm 39:12",
+        "short": "short-midnightpsalm6v6",
+        "scripture": "Psalm 6:6",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -319,11 +319,11 @@
         "available": true,
         "as_of": "2026-12-11",
         "measured_longform_videos": 0,
-        "total_longform_videos": 11,
+        "total_longform_videos": 10,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 10,
+            "videos": 9,
             "top_scripture": ""
           },
           {
@@ -386,16 +386,16 @@
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 10,
-            "top_scripture": ""
-          },
-          {
-            "theme": "anxiety_peace",
-            "videos": 2,
+            "videos": 11,
             "top_scripture": ""
           },
           {
             "theme": "stillness_refuge",
+            "videos": 1,
+            "top_scripture": ""
+          },
+          {
+            "theme": "midday_strength_endurance",
             "videos": 1,
             "top_scripture": ""
           }
@@ -450,11 +450,11 @@
         "available": true,
         "as_of": "2026-12-11",
         "measured_longform_videos": 0,
-        "total_longform_videos": 9,
+        "total_longform_videos": 10,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 9,
+            "videos": 10,
             "top_scripture": ""
           }
         ]
@@ -508,7 +508,7 @@
         "available": true,
         "as_of": "2026-12-11",
         "measured_longform_videos": 0,
-        "total_longform_videos": 13,
+        "total_longform_videos": 12,
         "top_themes": [
           {
             "theme": "protection",
@@ -629,7 +629,7 @@
         "available": true,
         "as_of": "2026-12-11",
         "measured_longform_videos": 0,
-        "total_longform_videos": 9,
+        "total_longform_videos": 10,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
@@ -638,7 +638,7 @@
           },
           {
             "theme": "peace_rest",
-            "videos": 2,
+            "videos": 3,
             "top_scripture": ""
           }
         ]
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTPSALM39V12",
+      "slug": "short-midnightpsalm39v12-midnight-prayer",
+      "file": "short-midnightpsalm39v12-midnight-prayer.md",
+      "title": "Pray This Psalm 39:12 Midnight Prayer | Falling In The Midnight Hour #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T18:23:10Z",
+      "youtube_video_id": "dDrYf4XwMlk",
+      "watch_url": "https://www.youtube.com/shorts/dDrYf4XwMlk",
+      "youtu_be_url": "https://youtu.be/dDrYf4XwMlk",
+      "shorts_url": "https://www.youtube.com/shorts/dDrYf4XwMlk",
+      "studio_url": "https://studio.youtube.com/video/dDrYf4XwMlk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dDrYf4XwMlk/hqdefault.jpg",
+      "thumb_text": "WHEN TEARS FALL \u00b7 IN SILENCE AT NIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 651
+    },
     {
       "id": "0544",
       "slug": "the-prayer-for-daily-bread-matthew-6-11",
@@ -9314,7 +9338,7 @@
       "id": "0337",
       "slug": "when-your-family-needs-peace-and-protection-psalm-147-13-14",
       "file": "0337-when-your-family-needs-peace-and-protection-psalm-147-13-14.md",
-      "title": "When Your Family Needs Peace and Protection: Psalm 147:13-14",
+      "title": "When Quietness Fills Your Walls: Psalm 147:13-14 | The Family Altar",
       "channel": "prayer5",
       "channel_name": "The Family Altar",
       "channel_handle": "@TheFamilyAltarDaily",
@@ -12746,7 +12770,7 @@
       "id": "0239",
       "slug": "breaking-the-pitcher-in-the-night-judges-7-19-21-the-midnight-watch",
       "file": "0239-breaking-the-pitcher-in-the-night-judges-7-19-21-the-midnight-watch.md",
-      "title": "Breaking the Pitcher in the Night: Judges 7:19-21 | The Midnight Watch",
+      "title": "Courage for the Middle Watch: Judges 7:19-21 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -38315,7 +38339,7 @@
         "id": "0142",
         "slug": "when-no-one-else-understands-psalm-31-7",
         "file": "0142-when-no-one-else-understands-psalm-31-7.md",
-        "title": "When No One Else Understands: Psalm 31:7 | The Secret Place",
+        "title": "Rest When No One Sees Your Pain: Psalm 31:7 | The Secret Place",
         "channel": "secret-place",
         "channel_name": "The Secret Place",
         "status": "approved",
@@ -39745,7 +39769,7 @@
         "id": "1034",
         "slug": "when-your-strength-slips-away-job-4-4",
         "file": "1034-when-your-strength-slips-away-job-4-4.md",
-        "title": "When Your Strength Slips Away: Job 4:4 | The Midday Watch",
+        "title": "When Your Knees Feel Weak: Job 4:4 | The Midday Watch",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
@@ -39758,7 +39782,7 @@
         "id": "1035",
         "slug": "when-your-strength-slips-away-proverbs-2410-the-midday-watch",
         "file": "1035-when-your-strength-slips-away-proverbs-2410-the-midday-watch.md",
-        "title": "When Your Strength Slips Away: Proverbs 24:10 | The Midday Watch",
+        "title": "When the Day Tests Your Resolve: Proverbs 24:10 | The Midday Watch",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
@@ -40484,17 +40508,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midnightpsalm39v12",
-        "file": "0000-short-midnightpsalm39v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 39:12",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightpsalm6v6",
