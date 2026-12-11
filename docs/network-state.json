@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:09:41Z",
+  "generated_at": "2026-12-11T12:09:53Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 466,
     "published_shorts": 1100,
     "public_total": 1564,
-    "queued_longform": 158,
+    "queued_longform": 160,
     "queued_shorts": 28,
     "automations_ok": 12,
     "automations_total": 15,
@@ -547,7 +547,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 145,
         "public_total": 145,
-        "queued_longform": 12,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -38661,6 +38661,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 985
+      },
+      {
+        "id": "0751",
+        "slug": "extol-him-in-the-noise-of-the-day-psalm-68-4",
+        "file": "0751-extol-him-in-the-noise-of-the-day-psalm-68-4.md",
+        "title": "Extol Him in the Noise of the Day: Psalm 68:4 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1412
+      },
+      {
+        "id": "0752",
+        "slug": "praise-for-his-goodness-psalm-107",
+        "file": "0752-praise-for-his-goodness-psalm-107.md",
+        "title": "Praise for His Goodness: Psalm 107:21-22 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1638
       },
       {
         "id": "0837",
