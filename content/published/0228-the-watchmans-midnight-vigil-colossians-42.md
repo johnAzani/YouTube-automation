@@ -86,7 +86,7 @@ narration_voice: "Charon"
 duration_seconds: 445.28
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-11T02:21:03Z"
+thumbnail_retry_after: "2026-12-18T03:33:51Z"
 thumbnail_retry_reason: "permission"
 title_before: "The Watchman's Midnight Vigil: Colossians 4:2 | The Midnight Watch"
 retitled_at: "2026-12-04"

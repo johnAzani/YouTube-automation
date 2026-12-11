@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["BLESS THIS HOUSE", "LORD GOD HAS SPOKEN", "EVERLASTING BLESSING", "THE FAMILY ALTAR"]
 thumbnail_kicker: ""
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T02:21:11Z"
+thumbnail_retry_after: "2026-12-18T03:34:03Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 When worry over your family's future fills your heart today, turn to God's eternal word. Therefore now let it please thee to bless the house of thy servant, that it may continue for ever before thee: for thou, O Lord GOD, hast spoken it: and with thy blessing let the house of thy servant be blessed for ever. Heavenly Father, we bring our home before You today. Bless every room, protect our family, and let Your abiding presence rule our hearts forever. Establish our household in Your truth and shield us from all harm. Subscribe to The Family Altar to cover your home in prayer every day.

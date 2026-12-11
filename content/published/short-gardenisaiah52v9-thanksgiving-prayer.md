@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WASTE PLACES", "SHALL SING", "CHRIST IS COMING", "ISAIAH 52:9"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_6f002052fe729f82.mp4"
 thumbnail_backdrop_id: "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18"
+thumbnail_retry_after: "2026-12-18T03:34:13Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Cold ruins in your heart can sing today. In this season of Advent, as we watch for the coming light, hear the promise of God from Isaiah 52:9: Break forth into joy, sing together, ye waste places of Jerusalem: for the LORD hath comforted his people, he hath redeemed Jerusalem. Father, we thank You that no quiet, broken corner of our lives is hidden from Your tender comfort. As the light of Christ draws near in our dark hours, redeem every worn path and restore our joy. Give us strength to praise You while we wait. Amen. Cold ruins in your heart can sing today.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN MEMORIES", "KEEP YOU AWAKE", "STAND IN PRAYER", "MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T02:21:04Z"
+thumbnail_retry_after: "2026-12-18T03:33:57Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your quiet room holds a restless memory tonight. As the hour turns, the psalmist writes: I call to remembrance my song in the night: I commune with mine own heart: and my spirit made diligent search. Lord, in this dark hour, when forgotten melodies feel far away, we bring our quiet questioning before You. Search our hearts where heavy sorrow lingers, and stir the steady praise we thought was lost. Grant true diligence to our seeking spirit until Your calm presence restores our hope tonight. In this silent hour, we place every deep search into Your hands. Amen. Your quiet room holds a restless memory.

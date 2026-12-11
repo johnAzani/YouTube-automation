@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["REJOICE IN THE LORD", "GIVE THANKS TODAY", "REMEMBER HIS HOLINESS", "PSALM 97:12 PRAYER"]
 thumbnail_kicker: ""
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T14:25:07Z"
+thumbnail_retry_after: "2026-12-18T03:34:15Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 This lingering worry still sits in your hands. You keep measuring today by what feels uncertain, forgetting the quiet strength of God's purity. Scripture speaks directly to our weary heart: Rejoice in the LORD, ye righteous; and give thanks at the remembrance of his holiness. Lord, when trouble clouds our view, turn our thoughts back to Your light. Your holiness never changes, and Your goodness does not fade. Teach us to praise You with honest hearts today, anchored in who You are rather than what we face. Amen. We thank You, Lord, even while this lingering worry still sits in your hands.

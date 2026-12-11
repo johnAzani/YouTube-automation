@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "PSALM 22:2", "WHEN GOD SEEMS SILENT", "MIDNIGHT BREAKTHROUGH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_b5062e90c9294c69.mp4"
 thumbnail_backdrop_id: "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c"
+thumbnail_retry_after: "2026-12-18T03:33:56Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You prayed all day and silence met you. The night season has arrived, yet your heavy heart remains awake. In the scriptures it is written: O my God, I cry in the day time, but thou hearest not; and in the night season, and am not silent. Lord God, you hear the quiet tears poured out when answers do not come. Though daylight brought no reply, we continue calling to you in the dark. Strengthen this weary soul tonight, and let your presence assure us that our crying is never wasted. We trust your unfailing love in the darkness. Amen. You prayed all day and silence met you.
