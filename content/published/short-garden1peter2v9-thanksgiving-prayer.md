@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["YOU ARE CHOSEN", "1 PETER 2:9", "ENTER HIS GATES", "WITH THANKSGIVING"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T10:50:44Z"
+thumbnail_retry_after: "2026-12-18T12:11:30Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Unseen doubts linger in your room. When you feel overlooked or forgotten, hear the word of the Lord in First Peter chapter two, verse nine: But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should show forth the praises of him who hath called you out of darkness into his marvelous light: Lord, thank You for calling us into Your marvelous light. When shadows whisper that we do not belong, remind our hearts that we are Yours. We praise You for choosing us out of darkness and setting our feet in grace. Amen. Unseen doubts linger in your room.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A PRAYER FOR", "YOUR FAMILY", "AND FUTURE", "GENERATIONS"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T12:00:45Z"
+thumbnail_retry_after: "2026-12-18T12:11:20Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Worry for your household keeps you awake. You wonder if faith will outlast your own strength. Hear the promise of First Chronicles seventeen, twenty-seven: 'Now therefore let it please thee to bless the house of thy servant, that it may be before thee for ever: for thou blessest, O LORD, and it shall be blessed for ever.' Lord, establish this home in your steadfast mercy. Shield our children and guide every step across generations. Let your enduring peace guard each doorway, anchoring our lineage securely in your covenant love. Amen. Rest tonight, even while worry for your household keeps you awake.

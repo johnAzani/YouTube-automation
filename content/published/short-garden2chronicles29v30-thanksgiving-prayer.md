@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN YOUR VOICE", "FEELS TOO HEAVY", "A PRAYER OF PRAISE", "2 CHRONICLES 29:30"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T12:00:49Z"
+thumbnail_retry_after: "2026-12-18T12:11:31Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your voice feels too heavy for worship today. In Second Chronicles twenty-nine thirty, it is written: Moreover Hezekiah the king and the princes commanded the Levites to sing praise unto the LORD with the words of David, and of Asaph the seer. And they sang praises with gladness, and they bowed their heads and worshipped. Lord, when our own words fail us, give us grace to sing ancient praises. Fill our hearts with honest gladness, and teach us to bow in reverent worship right where we stand. We thank You for Your enduring mercy. Amen. When your voice feels too heavy for worship today.

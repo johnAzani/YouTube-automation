@@ -32,6 +32,7 @@ thumbnail_poster: ["HE KEEPS", "YOUR NIGHT", "ISAIAH 27:3", "PEACEFUL SLEEP"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_a81c0197965a91eb.mp4"
 thumbnail_backdrop_id: "url:44bbddfbc3d3e8df13d029dc0a48594ba376707816f1831536219d5c32af4d08"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You do not have to watch tonight. The heavy burdens you carried all day can rest without your guarding. Receive the gentle promise spoken in Isaiah 27:3: I the LORD do keep it; I will water it every moment: lest any hurt it, I will keep it night and day. Lord, quiet this restless mind as darkness settles over the room. Water every fragile seed of hope we cannot tend while sleeping. Stand guard over our home and our loved ones through the silent hours. We surrender every lingering worry into Your faithful keeping. Amen. Sleep peacefully; you do not have to watch tonight.

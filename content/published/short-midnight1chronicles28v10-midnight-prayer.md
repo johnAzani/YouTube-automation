@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["BE STRONG", "AND DO IT", "1 CHRONICLES 28:10", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T12:00:43Z"
+thumbnail_retry_after: "2026-12-18T12:11:16Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The task placed before you feels too heavy. First Chronicles twenty-eight verse ten says, Take heed now; for the LORD hath chosen thee to build an house for the sanctuary: be strong, and do it. Lord, when the assignment before us seems greater than our strength, remind us that You chose us for this work. Give this quiet heart the courage to obey, the focus to build, and the faith to take the next step tonight. Grant us endurance to finish what You have started. Amen. Step forward in courage, even when the task placed before you feels too heavy.

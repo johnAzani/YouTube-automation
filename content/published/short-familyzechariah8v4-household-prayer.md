@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["ZECHARIAH 8", "A PRAYER FOR THE", "HOME", "STREETS OF PEACE", "THE FAMILY ALTAR"]
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_bd193289d8b75eb3.mp4"
 thumbnail_backdrop_id: "url:eb0391f31b5dd8b64a6d0519b3b82ac8b0d24652ecf360acd27ac56f1c65d142"
+thumbnail_retry_after: "2026-12-18T12:11:21Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Empty sidewalks outside your window tonight. You listen for the sound of life returning to this neighborhood. Thus saith the LORD of hosts; There shall yet old men and old women dwell in the streets of Jerusalem, and every man with his staff in his hand for very age. And the streets of the city shall be full of boys and girls playing in the streets thereof. Father, let this household see your steadfast preservation in our own day. Grant us quiet confidence in your unchanging word. Amen. Empty sidewalks outside your window tonight.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MIDNIGHT WATCH", "1 CHRONICLES 19:13", "VALIANT FOR CITIES", "THE LORD IS GOOD"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T10:50:34Z"
+thumbnail_retry_after: "2026-12-18T12:11:15Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That heavy ledger on the desk. That heavy ledger on the desk, weighing down your thoughts at this silent hour, invites a deeper strength. Be of good courage, and let us behave ourselves valiantly for our people, and for the cities of our God: and let the LORD do that which is good in his sight. Lord, when the burden of our cities and our families presses hard against our rest, grant us true courage. Help us to stand valiantly where You have placed us, trusting your sovereign goodness to prevail in every trial. Amen. That heavy ledger.
