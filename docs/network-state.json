@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:17:44Z",
+  "generated_at": "2026-12-11T07:24:23Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1549,
+    "published_total": 1550,
     "published_longform": 461,
-    "published_shorts": 1088,
-    "public_total": 1547,
+    "published_shorts": 1089,
+    "public_total": 1548,
     "queued_longform": 153,
-    "queued_shorts": 49,
+    "queued_shorts": 48,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 148,
+        "published_total": 149,
         "published_longform": 48,
-        "published_shorts": 100,
+        "published_shorts": 101,
         "thumbnail_pending": 0,
-        "public_total": 148,
+        "public_total": 149,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "1068",
-        "title": "The Nearness of God in Sickness: Acts 28:8-9 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "zJw2IvyIZhU",
-        "watch_url": "https://youtu.be/zJw2IvyIZhU",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T23:34:00Z"
+        "id": "SHORT-HEALINGISAIAH35V5",
+        "title": "Pray This Isaiah 35:5-6 Healing Prayer for Peace & Strength | That Heavy Shadow #Shorts",
+        "format": "short",
+        "youtube_video_id": "-T6JWQo-jqI",
+        "watch_url": "https://www.youtube.com/shorts/-T6JWQo-jqI",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T07:22:48Z"
       },
       "next_queued_longform": {
         "id": "1069",
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGISAIAH35V5",
+      "slug": "short-healingisaiah35v5-restoration-prayer",
+      "file": "short-healingisaiah35v5-restoration-prayer.md",
+      "title": "Pray This Isaiah 35:5-6 Healing Prayer for Peace & Strength | That Heavy Shadow #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T07:22:48Z",
+      "youtube_video_id": "-T6JWQo-jqI",
+      "watch_url": "https://www.youtube.com/shorts/-T6JWQo-jqI",
+      "youtu_be_url": "https://youtu.be/-T6JWQo-jqI",
+      "shorts_url": "https://www.youtube.com/shorts/-T6JWQo-jqI",
+      "studio_url": "https://studio.youtube.com/video/-T6JWQo-jqI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-T6JWQo-jqI/hqdefault.jpg",
+      "thumb_text": "LIGHT IN THE DARK \u00b7 ISAIAH 35",
+      "thumbnail_pending": false,
+      "duration_label": "41s",
+      "words": 640
+    },
     {
       "id": "SHORT-MIDNIGHTISAIAH59V20",
       "slug": "short-midnightisaiah59v20-midnight-prayer",
@@ -39863,17 +39887,6 @@
         "file": "0000-short-healingacts4v30.yml",
         "companion_longform_id": "",
         "scripture": "Acts 4:30",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingisaiah35v5",
-        "file": "0000-short-healingisaiah35v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 35:5-6",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
