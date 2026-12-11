@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "concepts": [
     {
       "concept": "hook",
-      "videos": 87,
-      "impressions": 1633,
+      "videos": 90,
+      "impressions": 1632,
       "clicks": 30,
       "click_rate_percent": 1.84,
       "measurable": true
@@ -30,7 +30,7 @@
   "leader": "hook",
   "leader_click_rate_percent": 1.84,
   "min_impressions": 300,
-  "videos_assigned": 172,
+  "videos_assigned": 175,
   "videos_in_reach": 23,
   "channels_with_reach": [
     "secret-place"
@@ -44,7 +44,7 @@
     "prayer8",
     "secret-place"
   ],
-  "network_impressions_in_reach_files": 23150,
+  "network_impressions_in_reach_files": 23146,
   "note": "A per-video Test & Compare cannot be opened or read by the Data API; this compares the concepts the rotation put live on different videos of the same channel. A concept under the impression floor is shown and not trusted.",
   "privacy": "Impressions, clicks and a click rate. No revenue, no viewer.",
   "cost_lock": "$0.00 \u2014 reads committed reach files; no API call."
