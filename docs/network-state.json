@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:36:42Z",
+  "generated_at": "2026-12-11T18:42:42Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1570,
-    "published_longform": 466,
+    "published_total": 1571,
+    "published_longform": 467,
     "published_shorts": 1104,
-    "public_total": 1568,
-    "queued_longform": 168,
+    "public_total": 1569,
+    "queued_longform": 169,
     "queued_shorts": 24,
     "automations_ok": 12,
     "automations_total": 15,
@@ -164,23 +164,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 162,
-        "published_longform": 52,
+        "published_total": 163,
+        "published_longform": 53,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 162,
-        "queued_longform": 17,
+        "public_total": 163,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0964",
-        "title": "When Your Foot Slips: Psalm 94:18 | The Midday Watch",
+        "id": "1020",
+        "title": "Strength for the Midday Hours: Zechariah 10:12 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "QLcGfFzuGI0",
-        "watch_url": "https://youtu.be/QLcGfFzuGI0",
+        "youtube_video_id": "CxLB3x3T3OM",
+        "watch_url": "https://youtu.be/CxLB3x3T3OM",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T08:20:38Z"
+        "published_at": "2026-12-11T18:41:33Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1020",
+      "slug": "strength-for-the-midday-hours-zechariah-1012",
+      "file": "1020-strength-for-the-midday-hours-zechariah-1012.md",
+      "title": "Strength for the Midday Hours: Zechariah 10:12 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T18:41:33Z",
+      "youtube_video_id": "CxLB3x3T3OM",
+      "watch_url": "https://youtu.be/CxLB3x3T3OM",
+      "youtu_be_url": "https://youtu.be/CxLB3x3T3OM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/CxLB3x3T3OM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/CxLB3x3T3OM/hqdefault.jpg",
+      "thumb_text": "STRENGTH IN THE LORD",
+      "thumbnail_pending": false,
+      "duration_label": "5m 30s",
+      "words": 912
+    },
     {
       "id": "SHORT-PROVISIONACTS17V25",
       "slug": "short-provisionacts17v25-stewardship-prayer",
@@ -39656,19 +39680,6 @@
         "words": 967
       },
       {
-        "id": "1020",
-        "slug": "strength-for-the-midday-hours-zechariah-1012",
-        "file": "1020-strength-for-the-midday-hours-zechariah-1012.md",
-        "title": "Strength for the Midday Hours: Zechariah 10:12 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 912
-      },
-      {
         "id": "1021",
         "slug": "strength-when-the-afternoon-breaks-you-luke-22-43",
         "file": "1021-strength-when-the-afternoon-breaks-you-luke-22-43.md",
@@ -40460,6 +40471,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1462
+      },
+      {
+        "id": "1127",
+        "slug": "when-you-reach-the-midday-wall-2-samuel-16-14-the-midday-watch",
+        "file": "1127-when-you-reach-the-midday-wall-2-samuel-16-14-the-midday-watch.md",
+        "title": "When You Reach the Midday Wall: 2 Samuel 16:14 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2160
+      },
+      {
+        "id": "1128",
+        "slug": "arise-o-lord-into-thy-rest-psalm-132-8",
+        "file": "1128-arise-o-lord-into-thy-rest-psalm-132-8.md",
+        "title": "Arise, O Lord, Into Thy Rest: Psalm 132:8 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2397
       },
       {
         "id": "1183",

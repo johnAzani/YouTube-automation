@@ -2,7 +2,7 @@
 id: '1020'
 title: 'Strength for the Midday Hours: Zechariah 10:12 | The Midday Watch'
 slug: strength-for-the-midday-hours-zechariah-1012
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T18:41:33Z"
+youtube_video_id: "CxLB3x3T3OM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0a9a81d7d0fea4ef70d20381e978f7b40bf29e1f5fbe55296ad6c802a00635ab", "sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:d1f4085b41b0588e060da23098729a927ebc98fffa39e6d4981720296aa735ed", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:211c04ffd4ce4e444f16122674f8e1ecba71bf016a128c8bc5c504259cb7b2ad", "url:2ec3794374b66a36544a32cae30a6c831889cd05881440ac1f67598b42f0ca3b", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 329.58
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_367301a8b7c30905.mp4"
+thumbnail_backdrop_id: "url:2ec3794374b66a36544a32cae30a6c831889cd05881440ac1f67598b42f0ca3b"
 ---
 
 ## Scene 1 — The Noonday Pause
