@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 2882,
+      "late_minutes": 3149,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-06T18:43:44+00:00",
+      "ran_at": "2026-12-06T23:10:36+00:00",
       "slot": "2026-12-04T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -58,8 +58,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-11T07:46:51.652521+00:00",
-  "last_run_at": "2026-12-11T07:45:50+00:00",
+  "generated_at": "2026-12-11T08:34:16.024327+00:00",
+  "last_run_at": "2026-12-11T08:33:22+00:00",
   "on_time": [
     {
       "late_minutes": 23,
@@ -111,6 +111,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
