@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 2750,
+      "late_minutes": 2882,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-06T16:31:10+00:00",
+      "ran_at": "2026-12-06T18:43:44+00:00",
       "slot": "2026-12-04T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -51,18 +51,11 @@
       "workflow": "thumbnail-campaign.yml"
     },
     {
-      "late_minutes": 173,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-10T05:07:41+00:00",
-      "slot": "2026-12-10T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
-    {
-      "late_minutes": 169,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-11T00:12:26+00:00",
-      "slot": "2026-12-10T21:23:00+00:00",
-      "workflow": "monitor.yml"
+      "late_minutes": 165,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-11T03:32:49+00:00",
+      "slot": "2026-12-11T00:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     },
     {
       "late_minutes": 153,
@@ -72,13 +65,6 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 139,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-11T00:06:45+00:00",
-      "slot": "2026-12-10T21:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
-    },
-    {
       "late_minutes": 134,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-09T21:28:35+00:00",
@@ -86,8 +72,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-11T00:16:56.140281+00:00",
-  "last_run_at": "2026-12-11T00:16:04+00:00",
+  "generated_at": "2026-12-11T03:33:31.574596+00:00",
+  "last_run_at": "2026-12-11T03:32:49+00:00",
   "on_time": [
     {
       "late_minutes": 90,
@@ -97,11 +83,11 @@
       "workflow": "channel-analytics.yml"
     },
     {
-      "late_minutes": 113,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-10T05:07:43+00:00",
-      "slot": "2026-12-10T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
+      "late_minutes": 9,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-11T03:32:49+00:00",
+      "slot": "2026-12-11T03:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 59,
