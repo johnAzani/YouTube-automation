@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GOD REMEMBERS", "YOUR HOUSEHOLD", "RUTH 4:14-15", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d50793cbc9bdb76a.mp4"
 thumbnail_backdrop_id: "url:3bfe9b9646f7390b80cc00693f452af80726e7bd69244238a894f756143a1c42"
+thumbnail_retry_after: "2026-12-18T08:34:21Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Carrying the silent weight of your family's future? God meets us in quiet seasons with unexpected provision and lasting peace. Scripture says, "And the women said unto Naomi, Blessed be the LORD, which hath not left thee this day without a kinsman, that his name may be famous in Israel." "And he shall be unto thee a restorer of thy life, and a nourisher of thine old age: for thy daughter in law, which loveth thee, which is better to thee than seven sons, hath born him." Lord, restorer of life, sustain our home today and nourish our family across every generation. Amen. Carrying the silent weight of your family's future.

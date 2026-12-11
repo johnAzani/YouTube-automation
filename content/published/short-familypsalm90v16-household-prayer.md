@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE GLORY", "OF THE LORD", "UPON OUR HOUSEHOLD", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T02:21:14Z"
+thumbnail_retry_after: "2026-12-18T08:34:19Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 If the uncertainty of your future feels heavy today, let this prayer settle your heart. Let thy work appear unto thy servants, and thy glory unto their children. And let the beauty of the LORD our God be upon us: and establish thou the work of our hands upon us; yea, the work of our hands establish thou it. Lord, breathe your purpose into our daily labors and guide every decision we make together. May our family reflect your goodness in all that we do as we walk forward. We entrust our home and our future into your steady and loving hands today, Amen.

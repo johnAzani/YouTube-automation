@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["SING PRAISE UNTO GOD", "A QUIET PRAYER OF", "THANKSGIVING", "PSALM 147:7", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_13e00af734b7b28f.mp4"
 thumbnail_backdrop_id: "url:63888d1b19178c70d8f35dd37e1fc7d7f665e3e1be3785ed849ccf3617bfe4a9"
+thumbnail_retry_after: "2026-12-18T08:34:29Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your quiet room feels heavy with unsaid thoughts. Even here, in the quiet of this lingering evening, God hears the music of a humble heart. The Scripture reminds us in Psalm 147 verse 7: Sing unto the LORD with thanksgiving; sing praise upon the harp unto our God: Father, we bring You our quiet gratitude, knowing Your loving mercy surrounds every hidden struggle today. Tune our spirit to praise You even when our hands carry heavy burdens and weary doubts. We thank You for Your faithful grace, lifting our song up to Your throne tonight. Amen. When your quiet room feels heavy with unsaid thoughts.

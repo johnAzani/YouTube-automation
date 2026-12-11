@@ -32,6 +32,7 @@ thumbnail_poster: ["ADVENT NIGHT PRAYER", "LAMENTATIONS", "3:25-26", "PEACE FOR 
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_720c78557326c4c2.mp4"
 thumbnail_backdrop_id: "url:5de88082dfcafa56222b45d32ac2243ce2c486c0c729ecd4340690a3900a8571"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 In this dark season of Advent, you wait. The house is quiet, and your tired heart is watching for the morning light. Hear these words tonight: The LORD is good unto them that wait for him, to the soul that seeketh him. It is good that a man should both hope and quietly wait for the salvation of the LORD. Heavenly Father, in these long winter shadows, teach my soul to rest while I wait for your Son's coming. Quiet my restless thoughts, fill this room with your stillness, and guard my sleep until dawn. Amen. In this dark season of Advent, you wait.
