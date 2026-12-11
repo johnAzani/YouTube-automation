@@ -1,0 +1,270 @@
+{
+  "key": "short-healingluke5v15",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "HEALED OF INFIRMITIES",
+    "PRAYER FOR RESTORATION"
+  ],
+  "poster": [
+    "GREAT MULTITUDES CAME",
+    "TO BE HEALED BY HIM",
+    "FIND RESTORATION TODAY",
+    "LUKE 5:15"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters soft golden glow",
+    "warm golden sanctuary light rays soft haze",
+    "peaceful turquoise lake calm water reflection glowing sky",
+    "white dove flying calm blue atmospheric light",
+    "golden sunlight streaming sanctuary tranquil water",
+    "calm turquoise ocean sunset golden hour warm light"
+  ],
+  "scenes": [
+    {
+      "a": "Your body carries an exhausting weariness today.",
+      "img": "short-healingluke5v15-scene-01.jpg",
+      "kicker": "EXHAUSTING WEARINESS",
+      "sub": "YOUR BODY CARRIES AN ACHE TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "But so much the more went there a fame abroad of him:",
+      "img": "short-healingluke5v15-scene-02.jpg",
+      "kicker": "HEALED OF INFIRMITIES",
+      "sub": "GREAT MULTITUDES CAME TO HEAR",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord Jesus, just as those weary crowds gathered",
+      "img": "short-healingluke5v15-scene-03.jpg",
+      "kicker": "GATHERED IN WEAKNESS",
+      "sub": "BRINGING INFIRMITIES TO LIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Reach into every aching nerve and quiet every anxious thought",
+      "img": "short-healingluke5v15-scene-04.jpg",
+      "kicker": "LIVING PEACE",
+      "sub": "QUIET EVERY ANXIOUS THOUGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Where physical strength has failed, let Your holy presence",
+      "img": "short-healingluke5v15-scene-05.jpg",
+      "kicker": "DEEP RESTORATION",
+      "sub": "LINGERING COMFORT IN THIS HOME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "We rest fully in Your mercy, Amen.",
+      "img": "short-healingluke5v15-scene-06.jpg",
+      "kicker": "REST IN MERCY",
+      "sub": "YOUR BODY CARRIES WEARINESS TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your body carries an exhausting weariness today."
+    ],
+    [
+      3,
+      11,
+      "But so much the more went there a fame abroad of him: and great multitudes came together to hear, and to be healed by him of their infirmities."
+    ],
+    [
+      11,
+      18,
+      "Lord Jesus, just as those weary crowds gathered in their weakness, we come bringing every infirmity into Your gentle light."
+    ],
+    [
+      18,
+      24,
+      "Reach into every aching nerve and quiet every anxious thought with Your living peace."
+    ],
+    [
+      24,
+      30,
+      "Where physical strength has failed, let Your holy presence bring deep restoration and lingering comfort to this home."
+    ],
+    [
+      30,
+      36,
+      "We rest fully in Your mercy, Amen. Your body carries an exhausting weariness today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "EXHAUSTING WEARINESS",
+        "CARRIES AN ACHE TODAY"
+      ],
+      [
+        "EXHAUSTING",
+        "WEARINESS"
+      ],
+      "LUKE 5 : 15"
+    ],
+    [
+      3,
+      11,
+      [
+        "HEALED OF THEIR INFIRMITIES",
+        "GREAT MULTITUDES CAME"
+      ],
+      [
+        "HEALED",
+        "INFIRMITIES"
+      ],
+      "LUKE 5 : 15"
+    ],
+    [
+      11,
+      18,
+      [
+        "WE COME BRINGING",
+        "EVERY INFIRMITY TO LIGHT"
+      ],
+      [
+        "BRINGING",
+        "INFIRMITY"
+      ],
+      "LUKE 5 : 15"
+    ],
+    [
+      18,
+      24,
+      [
+        "REACH INTO ACHING NERVES",
+        "QUIET ANXIOUS THOUGHTS"
+      ],
+      [
+        "ACHING",
+        "PEACE"
+      ],
+      "LUKE 5 : 15"
+    ],
+    [
+      24,
+      30,
+      [
+        "WHERE STRENGTH HAS FAILED",
+        "BRING DEEP RESTORATION"
+      ],
+      [
+        "DEEP",
+        "RESTORATION"
+      ],
+      "LUKE 5 : 15"
+    ],
+    [
+      30,
+      36,
+      [
+        "WE REST IN MERCY",
+        "WEARINESS CARRIED TODAY"
+      ],
+      [
+        "REST",
+        "MERCY"
+      ],
+      "LUKE 5 : 15"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your body carries an exhausting weariness today.",
+      "kind": "phrase",
+      "words": [
+        "EXHAUSTING",
+        "WEARINESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "healed by him of their infirmities.",
+      "kind": "phrase",
+      "words": [
+        "HEALED",
+        "INFIRMITIES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "we come bringing every infirmity into Your gentle light.",
+      "kind": "phrase",
+      "words": [
+        "GENTLE",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "quiet every anxious thought with Your living peace.",
+      "kind": "phrase",
+      "words": [
+        "LIVING",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "let Your holy presence bring deep restoration",
+      "kind": "phrase",
+      "words": [
+        "DEEP",
+        "RESTORATION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "We rest fully in Your mercy, Amen.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 5:15"
+}

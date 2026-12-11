@@ -1,0 +1,319 @@
+{
+  "key": "short-healingacts4v30",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "STRETCH FORTH THINE HAND",
+    "GOD'S HEALING POWER"
+  ],
+  "poster": [
+    "STRETCH FORTH THINE HAND",
+    "GOD'S HEALING POWER",
+    "PRAYER FOR RESTORATION",
+    "ACTS 4:30"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters calm lake morning",
+    "warm golden sanctuary light soft glow sanctuary",
+    "white dove peace soaring golden sunlight sky",
+    "calm turquoise water gentle waves golden rays",
+    "warm golden altar light sacred peaceful sanctuary",
+    "emerald quiet stream living waters golden sunbeams",
+    "tranquil turquoise ocean calm horizon golden light"
+  ],
+  "scenes": [
+    {
+      "a": "Your weary body carries pain today.",
+      "img": "short-healingacts4v30-scene-01.jpg",
+      "kicker": "WEARY BODY",
+      "sub": "PAIN THAT LINGERS TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You long for the quiet touch of God's mercy.",
+      "img": "short-healingacts4v30-scene-02.jpg",
+      "kicker": "SEEKING MERCY",
+      "sub": "LONGING FOR HIS TOUCH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "By stretching forth thine hand to heal; and that signs and wonders may be done by the name of thy holy child Jesus.",
+      "img": "short-healingacts4v30-scene-03.jpg",
+      "kicker": "ACTS 4:30",
+      "sub": "BY STRETCHING FORTH THINE HAND",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Stretch out Your mighty hand over every aching joint and tired heart.",
+      "img": "short-healingacts4v30-scene-04.jpg",
+      "kicker": "STRETCH OUT YOUR HAND",
+      "sub": "HEAL EVERY ACHING PLACE",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Perform Your wonders in the holy name of Jesus.",
+      "img": "short-healingacts4v30-scene-05.jpg",
+      "kicker": "SIGNS AND WONDERS",
+      "sub": "IN THE NAME OF JESUS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Breathe divine life into this weary frame and bring complete relief.",
+      "img": "short-healingacts4v30-scene-06.jpg",
+      "kicker": "DIVINE RESTORATION",
+      "sub": "BRING COMPLETE RELIEF",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Amen. Your weary body carries pain today.",
+      "img": "short-healingacts4v30-scene-07.jpg",
+      "kicker": "GOD'S HEALING PEACE",
+      "sub": "REST IN HIS PRESENCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your weary body carries pain today."
+    ],
+    [
+      3,
+      7,
+      "You long for the quiet touch of God's mercy."
+    ],
+    [
+      7,
+      16,
+      "Hear the word of the Lord: By stretching forth thine hand to heal; and that signs and wonders may be done by the name of thy holy child Jesus."
+    ],
+    [
+      16,
+      24,
+      "Lord, reach into this quiet room right now. Stretch out Your mighty hand over every aching joint and tired heart."
+    ],
+    [
+      24,
+      32,
+      "Perform Your wonders in the holy name of Jesus. Restore strength where pain has taken hold."
+    ],
+    [
+      32,
+      40,
+      "Breathe divine life into this weary frame and bring complete relief. Grant steady stillness and lasting comfort to this soul."
+    ],
+    [
+      40,
+      45,
+      "Amen. Your weary body carries pain today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR WEARY BODY",
+        "CARRIES PAIN TODAY"
+      ],
+      [
+        "WEARY",
+        "PAIN"
+      ],
+      "ACTS 4:30"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU LONG FOR THE QUIET",
+        "TOUCH OF GOD'S MERCY"
+      ],
+      [
+        "TOUCH",
+        "MERCY"
+      ],
+      "ACTS 4:30"
+    ],
+    [
+      7,
+      16,
+      [
+        "BY STRETCHING FORTH",
+        "THINE HAND TO HEAL",
+        "SIGNS AND WONDERS",
+        "IN JESUS NAME"
+      ],
+      [
+        "STRETCHING",
+        "HEAL",
+        "WONDERS"
+      ],
+      "ACTS 4:30"
+    ],
+    [
+      16,
+      24,
+      [
+        "REACH INTO THIS ROOM",
+        "STRETCH OUT YOUR HAND",
+        "OVER EVERY ACHING PLACE"
+      ],
+      [
+        "REACH",
+        "HAND",
+        "HEAL"
+      ],
+      "ACTS 4:30"
+    ],
+    [
+      24,
+      32,
+      [
+        "PERFORM YOUR WONDERS",
+        "IN JESUS HOLY NAME",
+        "RESTORE STRENGTH"
+      ],
+      [
+        "WONDERS",
+        "RESTORE"
+      ],
+      "ACTS 4:30"
+    ],
+    [
+      32,
+      40,
+      [
+        "BREATHE DIVINE LIFE",
+        "BRING COMPLETE RELIEF",
+        "GRANT LASTING COMFORT"
+      ],
+      [
+        "DIVINE",
+        "RELIEF",
+        "COMFORT"
+      ],
+      "ACTS 4:30"
+    ],
+    [
+      40,
+      45,
+      [
+        "AMEN",
+        "YOUR WEARY BODY",
+        "CARRIES PAIN TODAY"
+      ],
+      [
+        "AMEN",
+        "PAIN"
+      ],
+      "ACTS 4:30"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your weary body carries pain today.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "PAIN"
+      ],
+      "hi": 0,
+      "slot": "A"
+    },
+    {
+      "a": "You long for the quiet touch of God's mercy.",
+      "kind": "phrase",
+      "words": [
+        "TOUCH",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "By stretching forth thine hand to heal; and that signs and wonders may be done by the name of thy holy child Jesus.",
+      "kind": "phrase",
+      "words": [
+        "STRETCHING",
+        "HEAL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Stretch out Your mighty hand over every aching joint and tired heart.",
+      "kind": "phrase",
+      "words": [
+        "MIGHTY",
+        "HAND"
+      ],
+      "hi": 0,
+      "slot": "A"
+    },
+    {
+      "a": "Perform Your wonders in the holy name of Jesus.",
+      "kind": "phrase",
+      "words": [
+        "PERFORM",
+        "WONDERS"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "Breathe divine life into this weary frame and bring complete relief.",
+      "kind": "phrase",
+      "words": [
+        "DIVINE",
+        "RELIEF"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your weary body carries pain today.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "PAIN"
+      ],
+      "hi": 0,
+      "slot": "A"
+    }
+  ],
+  "scripture": "Acts 4:30"
+}
