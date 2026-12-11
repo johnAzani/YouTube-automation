@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:24:51Z",
+  "generated_at": "2026-12-11T19:52:19Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1574,
-    "published_longform": 469,
-    "published_shorts": 1105,
-    "public_total": 1572,
+    "published_total": 1576,
+    "published_longform": 470,
+    "published_shorts": 1106,
+    "public_total": 1574,
     "queued_longform": 173,
-    "queued_shorts": 23,
+    "queued_shorts": 22,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -285,33 +285,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 149,
-        "published_longform": 45,
-        "published_shorts": 104,
-        "thumbnail_pending": 149,
-        "public_total": 149,
+        "published_total": 151,
+        "published_longform": 46,
+        "published_shorts": 105,
+        "thumbnail_pending": 151,
+        "public_total": 151,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-FAMILYZECHARIAH8V4",
-        "title": "Pray This Zechariah 8:4-5 Family Prayer Over Your Home | The Hours Of Waiting #Shorts",
-        "format": "short",
-        "youtube_video_id": "ayTMtpmdct8",
-        "watch_url": "https://www.youtube.com/shorts/ayTMtpmdct8",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T11:17:49Z"
-      },
-      "next_queued_longform": {
         "id": "1052",
         "title": "Passing Down the Faith of Our Fathers: Joel 1:3 | The Family Altar",
-        "words": 1928,
+        "format": "longform",
+        "youtube_video_id": "ZGqqogxMKvg",
+        "watch_url": "https://youtu.be/ZGqqogxMKvg",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T19:50:55Z"
+      },
+      "next_queued_longform": {
+        "id": "1053",
+        "title": "Finding Humility Like a Child: Matthew 18:2-5 | The Family Altar",
+        "words": 1379,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyproverbs31v10",
-        "scripture": "Proverbs 31:10-12",
+        "short": "short-familyephesians5v25",
+        "scripture": "Ephesians 5:25",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -647,6 +647,30 @@
   ],
   "videos": [
     {
+      "id": "1052",
+      "slug": "passing-down-the-faith-of-our-fathers-joel-1-3",
+      "file": "1052-passing-down-the-faith-of-our-fathers-joel-1-3.md",
+      "title": "Passing Down the Faith of Our Fathers: Joel 1:3 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T19:50:55Z",
+      "youtube_video_id": "ZGqqogxMKvg",
+      "watch_url": "https://youtu.be/ZGqqogxMKvg",
+      "youtu_be_url": "https://youtu.be/ZGqqogxMKvg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ZGqqogxMKvg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZGqqogxMKvg/hqdefault.jpg",
+      "thumb_text": "LET THE CHILDREN TELL",
+      "thumbnail_pending": true,
+      "duration_label": "11m 50s",
+      "words": 1928
+    },
+    {
       "id": "0739",
       "slug": "exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2",
       "file": "0739-exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2.md",
@@ -789,6 +813,30 @@
       "thumbnail_pending": false,
       "duration_label": "55s",
       "words": 644
+    },
+    {
+      "id": "SHORT-FAMILYPROVERBS31V10",
+      "slug": "short-familyproverbs31v10-household-prayer",
+      "file": "short-familyproverbs31v10-household-prayer.md",
+      "title": "Pray This Proverbs 31:10-12 Family Prayer Over Your Home | Trust Fills The Rooms #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T18:28:32Z",
+      "youtube_video_id": "1d0jYYzS3os",
+      "watch_url": "https://www.youtube.com/shorts/1d0jYYzS3os",
+      "youtu_be_url": "https://youtu.be/1d0jYYzS3os",
+      "shorts_url": "https://www.youtube.com/shorts/1d0jYYzS3os",
+      "studio_url": "https://studio.youtube.com/video/1d0jYYzS3os/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1d0jYYzS3os/hqdefault.jpg",
+      "thumb_text": "PROVERBS \u00b7 THIRTY",
+      "thumbnail_pending": true,
+      "duration_label": "39s",
+      "words": 656
     },
     {
       "id": "SHORT-ISAIAH30V29",
@@ -40025,19 +40073,6 @@
         "words": 1631
       },
       {
-        "id": "1052",
-        "slug": "passing-down-the-faith-of-our-fathers-joel-1-3",
-        "file": "1052-passing-down-the-faith-of-our-fathers-joel-1-3.md",
-        "title": "Passing Down the Faith of Our Fathers: Joel 1:3 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1928
-      },
-      {
         "id": "1053",
         "slug": "finding-humility-like-a-child-matthew-18-2-5",
         "file": "1053-finding-humility-like-a-child-matthew-18-2-5.md",
@@ -40127,6 +40162,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1578
+      },
+      {
+        "id": "1060",
+        "slug": "order-and-peace-under-your-roof-colossians-3-18-21",
+        "file": "1060-order-and-peace-under-your-roof-colossians-3-18-21.md",
+        "title": "Order and Peace Under Your Roof: Colossians 3:18-21 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1365
       },
       {
         "id": "1069",
@@ -40884,17 +40932,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-familyproverbs31v10",
-        "file": "1058-short-familyproverbs31v10.yml",
-        "companion_longform_id": "1058",
-        "scripture": "Proverbs 31:10-12",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familyephesians5v25",
