@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T06:16:21.344337+00:00",
+  "generated_at": "2026-12-11T21:23:44.343162+00:00",
   "as_of": "2026-12-11",
   "window": {
-    "first_day": "2026-11-12",
-    "last_day": "2026-12-07",
-    "days": 26
+    "first_day": "2026-11-13",
+    "last_day": "2026-12-09",
+    "days": 27
   },
   "channels_read": [
     "secret-place"
@@ -13,42 +13,38 @@
   "channels_not_read": [],
   "network": {
     "hours_by_source": {
-      "suggested": 58.9,
-      "shorts_feed": 27.42,
-      "yt_search": 1.42,
-      "home_subs": 1.53,
-      "other_pages": 3.57,
+      "suggested": 60.05,
+      "shorts_feed": 31.0,
+      "yt_search": 1.57,
+      "home_subs": 1.87,
+      "other_pages": 3.67,
       "playlist": 0.0,
-      "notifications": 0.1,
-      "ext_url": 1.23,
+      "notifications": 0.03,
+      "ext_url": 1.2,
       "direct_unknown": 2.13,
       "channel_page": 0.4,
       "sound_pages": 0.0
     },
     "share_by_source": {
-      "suggested": 0.6091,
-      "shorts_feed": 0.2836,
-      "yt_search": 0.0147,
-      "home_subs": 0.0158,
-      "other_pages": 0.0369,
+      "suggested": 0.5892,
+      "shorts_feed": 0.3042,
+      "yt_search": 0.0154,
+      "home_subs": 0.0183,
+      "other_pages": 0.036,
       "playlist": 0.0,
-      "notifications": 0.001,
-      "ext_url": 0.0127,
-      "direct_unknown": 0.022,
-      "channel_page": 0.0041,
+      "notifications": 0.0003,
+      "ext_url": 0.0118,
+      "direct_unknown": 0.0209,
+      "channel_page": 0.0039,
       "sound_pages": 0.0
     },
-    "counted_hours": 60.32,
-    "counted_share": 0.6238,
+    "counted_hours": 61.62,
+    "counted_share": 0.6046,
     "pace": {
-      "days": 26,
-      "hours_a_day": 3.71,
-      "hours_a_day_last_7": 2.31,
+      "days": 27,
+      "hours_a_day": 3.77,
+      "hours_a_day_last_7": 3.01,
       "by_day": [
-        {
-          "day": "2026-11-12",
-          "hours": 2.35
-        },
         {
           "day": "2026-11-13",
           "hours": 1.32
@@ -143,37 +139,45 @@
         },
         {
           "day": "2026-12-06",
-          "hours": 1.57
+          "hours": 1.53
         },
         {
           "day": "2026-12-07",
           "hours": 1.22
+        },
+        {
+          "day": "2026-12-08",
+          "hours": 1.77
+        },
+        {
+          "day": "2026-12-09",
+          "hours": 5.82
         }
       ]
     },
     "need": {
       "threshold_hours": 4000,
-      "counted_hours_365d": 83.22,
-      "remaining_hours": 3916.78,
+      "counted_hours_365d": 85.2,
+      "remaining_hours": 3914.8,
       "days_until_the_threshold_doubles": 51,
-      "hours_a_day_needed": 76.8,
-      "hours_a_day_now": 3.71,
-      "times_the_pace_must_rise": 20.7,
+      "hours_a_day_needed": 76.76,
+      "hours_a_day_now": 3.77,
+      "times_the_pace_must_rise": 20.4,
       "note": "counted hours are long-form and live only; Shorts-feed hours do not count. Only channels with the Analytics grant are in this figure."
     },
-    "held_percent_median": 15.9
+    "held_percent_median": 15.8
   },
   "targets": [
     {
       "channel": "secret-place",
-      "hours": 96.58,
-      "views": 8367,
-      "days": 26,
-      "hours_a_day": 3.71,
-      "views_a_day": 321.8,
-      "long_form_view_share": 0.0559,
-      "long_form_views_a_day": 17.99,
-      "held_percent": 15.9,
+      "hours": 101.78,
+      "views": 9440,
+      "days": 27,
+      "hours_a_day": 3.77,
+      "views_a_day": 349.6,
+      "long_form_view_share": 0.0517,
+      "long_form_views_a_day": 18.08,
+      "held_percent": 15.8,
       "videos_read": 14,
       "share_of_network_hours": 1.0,
       "target_minutes": 8,
@@ -187,19 +191,19 @@
       {
         "band": "up to 15 minutes",
         "videos": 4,
-        "views": 38,
-        "hours": 2.12,
-        "minutes": 11,
-        "hours_a_view": 0.0558,
+        "views": 49,
+        "hours": 3.19,
+        "minutes": 8,
+        "hours_a_view": 0.0651,
         "measured": true
       },
       {
         "band": "over 3 hours",
         "videos": 9,
-        "views": 316,
+        "views": 317,
         "hours": 62.78,
         "minutes": 187,
-        "hours_a_view": 0.1987,
+        "hours_a_view": 0.198,
         "measured": true
       }
     ],
@@ -211,8 +215,8 @@
       "reading": {
         "videos": 13,
         "median_seconds": 527.0,
-        "average_seconds": 851.1,
-        "shortest_seconds": 188.0,
+        "average_seconds": 856.0,
+        "shortest_seconds": 204.0,
         "longest_seconds": 2853.0
       },
       "wasted_share": 0.9512,
@@ -224,24 +228,24 @@
       {
         "band": "up to 15 minutes",
         "videos": 4,
-        "views": 38,
-        "hours": 2.12,
-        "minutes": 11,
-        "hours_a_view": 0.0558,
+        "views": 49,
+        "hours": 3.19,
+        "minutes": 8,
+        "hours_a_view": 0.0651,
         "measured": true
       },
       {
         "band": "over 3 hours",
         "videos": 9,
-        "views": 316,
+        "views": 317,
         "hours": 62.78,
         "minutes": 187,
-        "hours_a_view": 0.1987,
+        "hours_a_view": 0.198,
         "measured": true
       }
     ],
     "best_band": "over 3 hours",
-    "best_hours_a_view": 0.1987,
+    "best_hours_a_view": 0.198,
     "longest_measured_band": "over 3 hours",
     "videos_without_a_length": 35,
     "note": "hours a view, by the video's own length. Only videos whose real length is known are compared, and a band needs two videos to count. A video whose receipt carries only the planned length is counted above, not guessed at."
@@ -254,8 +258,8 @@
     "reading": {
       "videos": 13,
       "median_seconds": 527.0,
-      "average_seconds": 851.1,
-      "shortest_seconds": 188.0,
+      "average_seconds": 856.0,
+      "shortest_seconds": 204.0,
       "longest_seconds": 2853.0
     },
     "wasted_share": 0.9512,
@@ -270,40 +274,34 @@
       "channels": [
         {
           "channel": "secret-place",
-          "hours_read": 96.58,
-          "days_read": 26,
-          "bump_share": 0.3077,
+          "hours_read": 101.78,
+          "days_read": 27,
+          "bump_share": 0.2963,
           "verdict": "hold",
           "bumps": [
             {
-              "day": "2026-11-15",
-              "hours": 7.13,
-              "usual": 1.82,
-              "rise": 5.31
-            },
-            {
               "day": "2026-11-16",
               "hours": 6.4,
-              "usual": 2.08,
-              "rise": 4.32
+              "usual": 1.82,
+              "rise": 4.58
             },
             {
               "day": "2026-11-20",
               "hours": 9.8,
-              "usual": 3.1,
-              "rise": 6.7
+              "usual": 3.68,
+              "rise": 6.12
             },
             {
               "day": "2026-11-21",
               "hours": 22.32,
-              "usual": 3.68,
-              "rise": 18.64
+              "usual": 3.93,
+              "rise": 18.39
             },
             {
               "day": "2026-11-22",
               "hours": 14.18,
-              "usual": 3.93,
-              "rise": 10.25
+              "usual": 4.18,
+              "rise": 10.0
             },
             {
               "day": "2026-12-03",
@@ -322,6 +320,12 @@
               "hours": 4.7,
               "usual": 0.52,
               "rise": 4.19
+            },
+            {
+              "day": "2026-12-09",
+              "hours": 5.82,
+              "usual": 1.65,
+              "rise": 4.17
             }
           ]
         }
@@ -335,7 +339,7 @@
         {
           "channel": "secret-place",
           "end_screen_hours": 0.0,
-          "suggested_hours": 58.9,
+          "suggested_hours": 60.05,
           "views": 0,
           "end_screen_share_of_tail": 0.0
         }
@@ -346,7 +350,7 @@
       "note": "a Related video needs advanced access and an edit in Studio; scripts/growth_ab.py reads the hours before and after one is added"
     }
   },
-  "watchers_needed_a_day": 175.0,
+  "watchers_needed_a_day": 179.0,
   "cost_lock": "$0.00 \u2014 reads committed Analytics files; no API call, no new secret.",
   "privacy": "Hours, views, minutes and shares only. No revenue, no viewer, no other channel's title."
 }

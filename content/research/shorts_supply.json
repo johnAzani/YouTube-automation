@@ -1,45 +1,40 @@
 {
  "channels": [
   {
-   "binding": "authorable, and will be on the next pass",
+   "binding": "enough ready Shorts",
    "channel": "secret-place",
    "companion_longforms": 0,
-   "ready": 1,
-   "sources": 4,
-   "standalone_examples": [
-    "Isaiah 27:3",
-    "Isaiah 30:29",
-    "Isaiah 63:14",
-    "Jeremiah 31:35"
-   ],
-   "standalone_passages": 4,
-   "verdict": "can author"
+   "ready": 2,
+   "sources": 0,
+   "standalone_examples": [],
+   "standalone_passages": 0,
+   "verdict": "enough"
   },
   {
-   "binding": "enough ready Shorts",
+   "binding": "no passage and no companion: this channel cannot make another Short",
    "channel": "prayer2",
    "companion_longforms": 0,
-   "ready": 2,
+   "ready": 0,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
-   "verdict": "enough"
+   "verdict": "dry"
   },
   {
-   "binding": "enough ready Shorts",
+   "binding": "authorable, and will be on the next pass",
    "channel": "prayer3",
-   "companion_longforms": 0,
-   "ready": 2,
-   "sources": 0,
+   "companion_longforms": 1,
+   "ready": 0,
+   "sources": 1,
    "standalone_examples": [],
    "standalone_passages": 0,
-   "verdict": "enough"
+   "verdict": "can author"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer4",
    "companion_longforms": 0,
-   "ready": 6,
+   "ready": 3,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
@@ -49,38 +44,30 @@
    "binding": "enough ready Shorts",
    "channel": "prayer5",
    "companion_longforms": 0,
-   "ready": 4,
+   "ready": 3,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
    "verdict": "enough"
   },
   {
-   "binding": "authorable, and will be on the next pass",
+   "binding": "enough ready Shorts",
    "channel": "prayer6",
    "companion_longforms": 0,
-   "ready": 1,
-   "sources": 4,
-   "standalone_examples": [
-    "Matthew 14:14",
-    "Matthew 21:14",
-    "Luke 5:15",
-    "Acts 4:30"
-   ],
-   "standalone_passages": 4,
-   "verdict": "can author"
+   "ready": 2,
+   "sources": 0,
+   "standalone_examples": [],
+   "standalone_passages": 0,
+   "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer7",
    "companion_longforms": 0,
-   "ready": 9,
-   "sources": 2,
-   "standalone_examples": [
-    "1 Kings 18:41",
-    "1 Kings 18:44"
-   ],
-   "standalone_passages": 2,
+   "ready": 8,
+   "sources": 0,
+   "standalone_examples": [],
+   "standalone_passages": 0,
    "verdict": "enough"
   },
   {
@@ -88,15 +75,15 @@
    "channel": "prayer8",
    "companion_longforms": 0,
    "ready": 10,
-   "sources": 8,
+   "sources": 5,
    "standalone_examples": [
-    "Psalm 25:20",
-    "Job 5:19",
-    "Jeremiah 16:19",
     "1 Peter 3:14",
-    "1 Samuel 24:18"
+    "1 Samuel 24:18",
+    "1 Samuel 30:23",
+    "1 Samuel 23:12",
+    "1 Samuel 14:10"
    ],
-   "standalone_passages": 8,
+   "standalone_passages": 5,
    "verdict": "enough"
   },
   {
@@ -110,28 +97,32 @@
    "verdict": "enough"
   },
   {
-   "binding": "enough ready Shorts",
+   "binding": "no passage and no companion: this channel cannot make another Short",
    "channel": "prayer10",
    "companion_longforms": 0,
-   "ready": 2,
+   "ready": 0,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
-   "verdict": "enough"
+   "verdict": "dry"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
- "dry": [],
- "generated_at": "2026-12-11T06:16:23.612141+00:00",
+ "dry": [
+  "prayer2",
+  "prayer10"
+ ],
+ "generated_at": "2026-12-11T21:23:45.696886+00:00",
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "schema": 1,
- "sentence": "secret-place, prayer6 are below the floor of 2 ready Shorts; but they have passages to author from, so the next scheduled pass fills them.",
- "total_sources": 18,
+ "sentence": "prayer2, prayer3, prayer10 are below the floor of 2 ready Shorts; and prayer2, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion.",
+ "total_sources": 6,
  "under_floor": [
-  "secret-place",
-  "prayer6"
+  "prayer2",
+  "prayer3",
+  "prayer10"
  ]
 }
