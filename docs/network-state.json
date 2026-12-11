@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:34:22Z",
+  "generated_at": "2026-12-11T20:42:20Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,8 +12,8 @@
     "published_longform": 470,
     "published_shorts": 1106,
     "public_total": 1574,
-    "queued_longform": 185,
-    "queued_shorts": 34,
+    "queued_longform": 187,
+    "queued_shorts": 33,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,9 +169,9 @@
         "published_shorts": 110,
         "thumbnail_pending": 0,
         "public_total": 163,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "1020",
@@ -188,12 +188,7 @@
         "words": 833,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-middayisaiah22v21",
-        "scripture": "Isaiah 22:21",
-        "target_window_utc": "12:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-11",
@@ -40842,6 +40837,32 @@
         "words": 1447
       },
       {
+        "id": "1131",
+        "slug": "arise-o-lord-into-thy-resting-place-2-chronicles-6-41",
+        "file": "1131-arise-o-lord-into-thy-resting-place-2-chronicles-6-41.md",
+        "title": "Arise, O Lord, Into Thy Resting Place: 2 Chronicles 6:41",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1515
+      },
+      {
+        "id": "1179",
+        "slug": "weary-minds-and-heavy-thoughts-hebrews-12-3",
+        "file": "1179-weary-minds-and-heavy-thoughts-hebrews-12-3.md",
+        "title": "Weary Minds and Heavy Thoughts: Hebrews 12:3 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1650
+      },
+      {
         "id": "1183",
         "slug": "at-the-sunset-hour-luke-4-40-the-healing-balm",
         "file": "1183-at-the-sunset-hour-luke-4-40-the-healing-balm.md",
@@ -41257,17 +41278,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayisaiah22v21",
-        "file": "1130-short-middayisaiah22v21.yml",
-        "companion_longform_id": "1130",
-        "scripture": "Isaiah 22:21",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       }
     ]
   },
