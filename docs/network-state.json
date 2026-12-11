@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:35:27Z",
+  "generated_at": "2026-12-11T08:11:11Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1553,
-    "published_longform": 461,
+    "published_total": 1554,
+    "published_longform": 462,
     "published_shorts": 1092,
-    "public_total": 1551,
-    "queued_longform": 153,
-    "queued_shorts": 44,
+    "public_total": 1552,
+    "queued_longform": 152,
+    "queued_shorts": 41,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 187,
-        "published_longform": 56,
+        "published_total": 188,
+        "published_longform": 57,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 186,
-        "queued_longform": 34,
+        "public_total": 187,
+        "queued_longform": 33,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MORNINGJOHN8V12",
-        "title": "Say This John 8:12 Prayer for Fresh Start at Sunrise | Light Of Life #Shorts",
-        "format": "short",
-        "youtube_video_id": "7r31hmmPVC8",
-        "watch_url": "https://www.youtube.com/shorts/7r31hmmPVC8",
+        "id": "0973",
+        "title": "Guarding Your Words Before the Day Begins: Psalm 19:14",
+        "format": "longform",
+        "youtube_video_id": "f_q6c-aBU2w",
+        "watch_url": "https://youtu.be/f_q6c-aBU2w",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T00:21:26Z"
+        "published_at": "2026-12-11T08:09:49Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -125,12 +125,7 @@
         "words": 780,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-morningmark13v35",
-        "scripture": "Mark 13:35",
-        "target_window_utc": "06:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-11",
@@ -666,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0973",
+      "slug": "guarding-your-words-before-the-day-begins-psalm-19-14",
+      "file": "0973-guarding-your-words-before-the-day-begins-psalm-19-14.md",
+      "title": "Guarding Your Words Before the Day Begins: Psalm 19:14",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T08:09:49Z",
+      "youtube_video_id": "f_q6c-aBU2w",
+      "watch_url": "https://youtu.be/f_q6c-aBU2w",
+      "youtu_be_url": "https://youtu.be/f_q6c-aBU2w",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/f_q6c-aBU2w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/f_q6c-aBU2w/hqdefault.jpg",
+      "thumb_text": "GUARDING YOUR WORDS BEFORE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 41s",
+      "words": 1326
+    },
     {
       "id": "SHORT-GUIDEDPSALM25V5",
       "slug": "short-guidedpsalm25v5-guidance-prayer",
@@ -38618,19 +38637,6 @@
         "words": 2147
       },
       {
-        "id": "0973",
-        "slug": "guarding-your-words-before-the-day-begins-psalm-19-14",
-        "file": "0973-guarding-your-words-before-the-day-begins-psalm-19-14.md",
-        "title": "Guarding Your Words Before the Day Begins: Psalm 19:14",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1326
-      },
-      {
         "id": "0974",
         "slug": "when-you-need-your-path-made-clear-psalm-7324",
         "file": "0974-when-you-need-your-path-made-clear-psalm-7324.md",
@@ -40307,17 +40313,6 @@
         "target_window_utc": "18:44"
       },
       {
-        "short": "short-morningmark13v35",
-        "file": "1019-short-morningmark13v35.yml",
-        "companion_longform_id": "1019",
-        "scripture": "Mark 13:35",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
         "short": "short-middaydaniel10v19",
         "file": "1027-short-middaydaniel10v19.yml",
         "companion_longform_id": "1027",
@@ -40393,28 +40388,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-morningjob38v7",
-        "file": "1114-short-morningjob38v7.yml",
-        "companion_longform_id": "1114",
-        "scripture": "Job 38:7",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningacts5v21",
-        "file": "1115-short-morningacts5v21.yml",
-        "companion_longform_id": "1115",
-        "scripture": "Acts 5:21",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       }
     ]
   },
