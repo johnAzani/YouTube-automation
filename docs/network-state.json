@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:26:06Z",
+  "generated_at": "2026-12-11T18:35:06Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1568,
+    "published_total": 1569,
     "published_longform": 466,
-    "published_shorts": 1102,
-    "public_total": 1566,
+    "published_shorts": 1103,
+    "public_total": 1567,
     "queued_longform": 168,
-    "queued_shorts": 26,
+    "queued_shorts": 25,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -348,23 +348,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 150,
+        "published_total": 151,
         "published_longform": 48,
-        "published_shorts": 102,
+        "published_shorts": 103,
         "thumbnail_pending": 0,
-        "public_total": 150,
+        "public_total": 151,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-HEALINGACTS4V30",
-        "title": "Pray This Acts 4:30 Healing Prayer for Peace & Strength | Pain That Lingers Today #Shorts",
+        "id": "SHORT-HEALINGLUKE5V15",
+        "title": "Pray This Luke 5:15 Healing Prayer for Peace & Strength | Quiet Every Anxious Thought #Shorts",
         "format": "short",
-        "youtube_video_id": "xqu4viUSlWU",
-        "watch_url": "https://www.youtube.com/shorts/xqu4viUSlWU",
+        "youtube_video_id": "EWshw7-bYCY",
+        "watch_url": "https://www.youtube.com/shorts/EWshw7-bYCY",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T11:22:13Z"
+        "published_at": "2026-12-11T18:33:37Z"
       },
       "next_queued_longform": {
         "id": "1069",
@@ -373,8 +373,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingluke5v15",
-        "scripture": "Luke 5:15",
+        "short": "short-healingmatthew14v14",
+        "scripture": "Matthew 14:14",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGLUKE5V15",
+      "slug": "short-healingluke5v15-restoration-prayer",
+      "file": "short-healingluke5v15-restoration-prayer.md",
+      "title": "Pray This Luke 5:15 Healing Prayer for Peace & Strength | Quiet Every Anxious Thought #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T18:33:37Z",
+      "youtube_video_id": "EWshw7-bYCY",
+      "watch_url": "https://www.youtube.com/shorts/EWshw7-bYCY",
+      "youtu_be_url": "https://youtu.be/EWshw7-bYCY",
+      "shorts_url": "https://www.youtube.com/shorts/EWshw7-bYCY",
+      "studio_url": "https://studio.youtube.com/video/EWshw7-bYCY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/EWshw7-bYCY/hqdefault.jpg",
+      "thumb_text": "GREAT MULTITUDES \u00b7 CAME",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 644
+    },
     {
       "id": "SHORT-ISAIAH30V29",
       "slug": "short-isaiah30v29-pre-sleep-prayer",
@@ -40467,17 +40491,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-healingluke5v15",
-        "file": "0000-short-healingluke5v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 5:15",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
       {
         "short": "short-healingmatthew14v14",
         "file": "0000-short-healingmatthew14v14.yml",
