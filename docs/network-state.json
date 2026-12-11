@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:31:07Z",
+  "generated_at": "2026-12-11T03:31:29Z",
   "monitor_generated_at": "2026-12-11T00:14:17.651842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1544,
+    "published_total": 1545,
     "published_longform": 461,
-    "published_shorts": 1083,
-    "public_total": 1542,
+    "published_shorts": 1084,
+    "public_total": 1543,
     "queued_longform": 148,
-    "queued_shorts": 41,
+    "queued_shorts": 40,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 142,
+        "published_total": 143,
         "published_longform": 38,
-        "published_shorts": 104,
-        "thumbnail_pending": 142,
-        "public_total": 142,
+        "published_shorts": 105,
+        "thumbnail_pending": 143,
+        "public_total": 143,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GARDENZEPHANIAH3V14",
-        "title": "Pray This Zephaniah 3:14-15 Prayer of Thanksgiving | The Lord Is Near #Shorts",
+        "id": "SHORT-GARDENISAIAH52V9",
+        "title": "Pray This Isaiah 52:9 Prayer of Thanksgiving | Can Sing Today #Shorts",
         "format": "short",
-        "youtube_video_id": "zYMo3iLn-8U",
-        "watch_url": "https://www.youtube.com/shorts/zYMo3iLn-8U",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T22:59:01Z"
+        "youtube_video_id": "gXPwjaopiOs",
+        "watch_url": "https://www.youtube.com/shorts/gXPwjaopiOs",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T03:30:13Z"
       },
       "next_queued_longform": {
         "id": "0738",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenisaiah52v9",
-        "scripture": "Isaiah 52:9",
+        "short": "short-gardenpsalm147v7",
+        "scripture": "Psalm 147:7",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENISAIAH52V9",
+      "slug": "short-gardenisaiah52v9-thanksgiving-prayer",
+      "file": "short-gardenisaiah52v9-thanksgiving-prayer.md",
+      "title": "Pray This Isaiah 52:9 Prayer of Thanksgiving | Can Sing Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T03:30:13Z",
+      "youtube_video_id": "gXPwjaopiOs",
+      "watch_url": "https://www.youtube.com/shorts/gXPwjaopiOs",
+      "youtu_be_url": "https://youtu.be/gXPwjaopiOs",
+      "shorts_url": "https://www.youtube.com/shorts/gXPwjaopiOs",
+      "studio_url": "https://studio.youtube.com/video/gXPwjaopiOs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/gXPwjaopiOs/hqdefault.jpg",
+      "thumb_text": "WASTE PLACES \u00b7 SHALL SING",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 647
+    },
     {
       "id": "SHORT-FAMILYLUKE1V16",
       "slug": "short-familyluke1v16-household-prayer",
@@ -39677,17 +39701,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenisaiah52v9",
-        "file": "0000-short-gardenisaiah52v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 52:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-guidedmicah5v2",
