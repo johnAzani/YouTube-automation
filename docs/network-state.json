@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:13:42Z",
+  "generated_at": "2026-12-11T12:15:06Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 466,
     "published_shorts": 1100,
     "public_total": 1564,
-    "queued_longform": 162,
+    "queued_longform": 164,
     "queued_shorts": 28,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,7 +169,7 @@
         "published_shorts": 110,
         "thumbnail_pending": 0,
         "public_total": 162,
-        "queued_longform": 15,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39714,6 +39714,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1169
+      },
+      {
+        "id": "1034",
+        "slug": "when-your-strength-slips-away-job-4-4",
+        "file": "1034-when-your-strength-slips-away-job-4-4.md",
+        "title": "When Your Strength Slips Away: Job 4:4 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1743
+      },
+      {
+        "id": "1035",
+        "slug": "when-your-strength-slips-away-proverbs-2410-the-midday-watch",
+        "file": "1035-when-your-strength-slips-away-proverbs-2410-the-midday-watch.md",
+        "title": "When Your Strength Slips Away: Proverbs 24:10 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1905
       },
       {
         "id": "1036",
