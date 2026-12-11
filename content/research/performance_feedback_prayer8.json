@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T06:23:40.860549+00:00",
+  "generated_at": "2026-12-11T18:12:23.580715+00:00",
   "as_of": "2026-12-11",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 13,
+  "total_longform_videos": 12,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 140,
+    "receipt_video_ids": 142,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 13,
+    "longform_below_view_threshold": 12,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 3,
     "minimum_views": 25,
@@ -41,14 +41,6 @@
       "top_scripture": ""
     },
     {
-      "theme": "midnight_vigil",
-      "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
       "theme": "daily_guidance_wisdom",
       "videos": 1,
       "measured_videos": 0,
@@ -66,109 +58,109 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 32,
-    "total_shorts": 37,
+    "measured_shorts": 31,
+    "total_shorts": 38,
     "sufficient_data": true,
-    "avg_views": 69.6,
-    "median_views": 39,
-    "total_views": 2227,
+    "avg_views": 66.2,
+    "median_views": 38,
+    "total_views": 2051,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 2,
         "avg_views": 14.0,
-        "ratio": 0.601
+        "ratio": 0.606
       },
       "1 peter": {
         "shorts": 1,
         "avg_views": 183.0,
-        "ratio": 1.543
+        "ratio": 1.589
       },
       "1 samuel": {
         "shorts": 3,
         "avg_views": 79.0,
-        "ratio": 1.081
+        "ratio": 1.116
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 161.0,
-        "ratio": 1.438
+        "ratio": 1.478
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 34.0,
-        "ratio": 0.83
+        "ratio": 0.838
       },
       "acts": {
         "shorts": 2,
         "avg_views": 50.5,
-        "ratio": 0.863
+        "ratio": 0.882
       },
       "daniel": {
         "shorts": 2,
         "avg_views": 55.0,
-        "ratio": 0.895
+        "ratio": 0.916
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 0.753
+        "ratio": 0.757
       },
       "ezekiel": {
         "shorts": 1,
-        "avg_views": 10.0,
-        "ratio": 0.715
+        "avg_views": 9.0,
+        "ratio": 0.712
       },
       "isaiah": {
-        "shorts": 3,
-        "avg_views": 168.0,
-        "ratio": 1.848
+        "shorts": 2,
+        "avg_views": 164.0,
+        "ratio": 1.739
       },
       "jeremiah": {
         "shorts": 1,
         "avg_views": 38.0,
-        "ratio": 0.849
+        "ratio": 0.858
       },
       "luke": {
         "shorts": 3,
         "avg_views": 90.7,
-        "ratio": 1.182
+        "ratio": 1.222
       },
       "matthew": {
         "shorts": 2,
         "avg_views": 51.0,
-        "ratio": 0.866
+        "ratio": 0.885
       },
       "proverbs": {
         "shorts": 4,
-        "avg_views": 11.8,
-        "ratio": 0.446
+        "avg_views": 12.0,
+        "ratio": 0.454
       },
       "psalm": {
         "shorts": 5,
         "avg_views": 76.4,
-        "ratio": 1.07
+        "ratio": 1.111
       }
     },
     "by_theme": {
       "midday_strength_endurance": {
         "shorts": 2,
         "avg_views": 73.0,
-        "ratio": 1.024
+        "ratio": 1.052
       },
       "protection": {
-        "shorts": 29,
-        "avg_views": 66.5,
-        "ratio": 0.959
+        "shorts": 28,
+        "avg_views": 62.6,
+        "ratio": 0.95
       },
       "trust_surrender": {
         "shorts": 1,
         "avg_views": 152.0,
-        "ratio": 1.395
+        "ratio": 1.432
       }
     },
     "guidance": [
-      "Shorts: Isaiah runs 1.8x this channel's average Short (70 views over 32 Shorts); its passages are written first."
+      "Shorts: Isaiah runs 1.7x this channel's average Short (66 views over 31 Shorts); its passages are written first."
     ]
   },
   "guidance": [
