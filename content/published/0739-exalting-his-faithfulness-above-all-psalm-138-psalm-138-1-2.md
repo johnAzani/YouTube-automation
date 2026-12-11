@@ -2,7 +2,7 @@
 id: 0739
 title: 'Exalting His Faithfulness Above All: Psalm 138:1-2 | The Praise Garden'
 slug: exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T19:23:45Z"
+youtube_video_id: "XL1ZHCTwXr0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:7bc2f6f723390166eab54a48093a68909a1219284d3fd1df6298360ec0a4c253", "sha256:a31ec6bd5f7dafba7771bd8b3b0661a031319bd5cee4a0e32c55830b8ad2b6fa", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "sha256:fbf12464aa7e3a2fb3df28d4bd46f8f1ba3e3ef020b90b90bc3509422ab73917", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:79a55e0e66d4460c38be10f3f48b8842ecb287ed00d9374d9591a9424d5fb1b1", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:8b0abbfbd495c383bc0080cc5902a272985d98ea75ed2447912ea1ab4d6e7748", "url:d2cc61cadc69a6890698e70305aa22e227b1436a7815b0258fb8e1e3df0e4b7b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 532.67
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

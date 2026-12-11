@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:55:21Z",
+  "generated_at": "2026-12-11T19:24:51Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1573,
-    "published_longform": 468,
+    "published_total": 1574,
+    "published_longform": 469,
     "published_shorts": 1105,
-    "public_total": 1571,
-    "queued_longform": 172,
+    "public_total": 1572,
+    "queued_longform": 173,
     "queued_shorts": 23,
     "automations_ok": 12,
     "automations_total": 15,
@@ -542,28 +542,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
-        "published_longform": 39,
+        "published_total": 146,
+        "published_longform": 40,
         "published_shorts": 106,
-        "thumbnail_pending": 145,
-        "public_total": 145,
-        "queued_longform": 16,
+        "thumbnail_pending": 146,
+        "public_total": 146,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0738",
-        "title": "Whoso Offereth Praise: Psalm 50:23 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "JXL5DXDCCvY",
-        "watch_url": "https://youtu.be/JXL5DXDCCvY",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T08:31:42Z"
-      },
-      "next_queued_longform": {
         "id": "0739",
         "title": "Exalting His Faithfulness Above All: Psalm 138:1-2 | The Praise Garden",
-        "words": 1363,
+        "format": "longform",
+        "youtube_video_id": "XL1ZHCTwXr0",
+        "watch_url": "https://youtu.be/XL1ZHCTwXr0",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T19:23:45Z"
+      },
+      "next_queued_longform": {
+        "id": "0740",
+        "title": "Exalting the Risen Lamb: Revelation 5:12-13 | The Praise Garden",
+        "words": 1442,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0739",
+      "slug": "exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2",
+      "file": "0739-exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2.md",
+      "title": "Exalting His Faithfulness Above All: Psalm 138:1-2 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T19:23:45Z",
+      "youtube_video_id": "XL1ZHCTwXr0",
+      "watch_url": "https://youtu.be/XL1ZHCTwXr0",
+      "youtu_be_url": "https://youtu.be/XL1ZHCTwXr0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/XL1ZHCTwXr0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XL1ZHCTwXr0/hqdefault.jpg",
+      "thumb_text": "HIS WORD MAGNIFIED",
+      "thumbnail_pending": true,
+      "duration_label": "8m 53s",
+      "words": 1363
+    },
     {
       "id": "0974",
       "slug": "when-you-need-your-path-made-clear-psalm-7324",
@@ -38675,19 +38699,6 @@
         "words": 1284
       },
       {
-        "id": "0739",
-        "slug": "exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2",
-        "file": "0739-exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2.md",
-        "title": "Exalting His Faithfulness Above All: Psalm 138:1-2 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1363
-      },
-      {
         "id": "0740",
         "slug": "exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden",
         "file": "0740-exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden.md",
@@ -38881,6 +38892,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1311
+      },
+      {
+        "id": "0755",
+        "slug": "when-hope-wears-thin-psalm-71-14-the-praise-garden",
+        "file": "0755-when-hope-wears-thin-psalm-71-14-the-praise-garden.md",
+        "title": "When Hope Wears Thin: Psalm 71:14 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1990
+      },
+      {
+        "id": "0756",
+        "slug": "a-new-song-when-your-spirit-is-quiet-psalm-98-1-3",
+        "file": "0756-a-new-song-when-your-spirit-is-quiet-psalm-98-1-3.md",
+        "title": "When Your Praise Feels Quiet: Psalm 98:1-3 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1567
       },
       {
         "id": "0837",
