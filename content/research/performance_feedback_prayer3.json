@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T06:18:47.718818+00:00",
+  "generated_at": "2026-12-11T18:06:59.278224+00:00",
   "as_of": "2026-12-11",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 10,
+  "total_longform_videos": 11,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 161,
+    "receipt_video_ids": 162,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 10,
+    "longform_below_view_threshold": 11,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "midday_strength_endurance",
-      "videos": 7,
+      "videos": 8,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -42,33 +42,33 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 35,
-    "total_shorts": 40,
+    "measured_shorts": 34,
+    "total_shorts": 39,
     "sufficient_data": true,
-    "avg_views": 44.3,
+    "avg_views": 44.7,
     "median_views": 25,
-    "total_views": 1549,
+    "total_views": 1519,
     "minimum_age_days": 2,
     "by_book": {
       "1 corinthians": {
         "shorts": 1,
         "avg_views": 23.0,
-        "ratio": 0.84
+        "ratio": 0.838
       },
       "1 thessalonians": {
         "shorts": 1,
         "avg_views": 62.0,
-        "ratio": 1.134
+        "ratio": 1.129
       },
       "2 chronicles": {
         "shorts": 3,
         "avg_views": 106.0,
-        "ratio": 1.837
+        "ratio": 1.824
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 14.0,
-        "ratio": 0.772
+        "ratio": 0.771
       },
       "colossians": {
         "shorts": 1,
@@ -78,93 +78,88 @@
       "daniel": {
         "shorts": 1,
         "avg_views": 35.0,
-        "ratio": 0.93
+        "ratio": 0.928
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 62.0,
-        "ratio": 1.134
+        "ratio": 1.129
       },
       "ephesians": {
         "shorts": 1,
         "avg_views": 264.0,
-        "ratio": 2.655
-      },
-      "exodus": {
-        "shorts": 1,
-        "avg_views": 32.0,
-        "ratio": 0.908
+        "ratio": 2.636
       },
       "ezra": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 0.802
+        "ratio": 0.801
       },
       "hebrews": {
         "shorts": 3,
         "avg_views": 36.0,
-        "ratio": 0.888
+        "ratio": 0.883
       },
       "isaiah": {
         "shorts": 4,
-        "avg_views": 29.0,
+        "avg_views": 29.2,
         "ratio": 0.77
       },
       "job": {
         "shorts": 1,
         "avg_views": 77.0,
-        "ratio": 1.247
+        "ratio": 1.241
       },
       "luke": {
         "shorts": 2,
-        "avg_views": 53.0,
+        "avg_views": 53.5,
         "ratio": 1.099
       },
       "matthew": {
         "shorts": 1,
         "avg_views": 19.0,
-        "ratio": 0.81
+        "ratio": 0.808
       },
       "proverbs": {
         "shorts": 2,
         "avg_views": 11.0,
-        "ratio": 0.624
+        "ratio": 0.623
       },
       "psalm": {
         "shorts": 10,
         "avg_views": 26.4,
-        "ratio": 0.664
+        "ratio": 0.659
       }
     },
     "by_theme": {
       "daily_guidance_wisdom": {
         "shorts": 1,
         "avg_views": 48.0,
-        "ratio": 1.028
+        "ratio": 1.025
       },
       "midday_strength_endurance": {
         "shorts": 3,
         "avg_views": 41.0,
-        "ratio": 0.956
+        "ratio": 0.951
       },
       "peace_rest": {
         "shorts": 2,
         "avg_views": 17.0,
-        "ratio": 0.692
+        "ratio": 0.69
       },
       "stillness_refuge": {
-        "shorts": 28,
-        "avg_views": 47.6,
-        "ratio": 1.071
+        "shorts": 27,
+        "avg_views": 48.3,
+        "ratio": 1.075
       },
       "trust_surrender": {
         "shorts": 1,
         "avg_views": 11.0,
-        "ratio": 0.75
+        "ratio": 0.749
       }
     },
     "guidance": [
-      "Shorts: 2 Chronicles runs 1.8x this channel's average Short (44 views over 35 Shorts); its passages are written first."
+      "Shorts: 2 Chronicles runs 1.8x this channel's average Short (45 views over 34 Shorts); its passages are written first."
     ]
   },
   "guidance": [
