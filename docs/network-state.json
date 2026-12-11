@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:35:06Z",
+  "generated_at": "2026-12-11T18:36:42Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1569,
+    "published_total": 1570,
     "published_longform": 466,
-    "published_shorts": 1103,
-    "public_total": 1567,
+    "published_shorts": 1104,
+    "public_total": 1568,
     "queued_longform": 168,
-    "queued_shorts": 25,
+    "queued_shorts": 24,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -416,23 +416,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 150,
+        "published_total": 151,
         "published_longform": 45,
-        "published_shorts": 105,
+        "published_shorts": 106,
         "thumbnail_pending": 0,
-        "public_total": 150,
+        "public_total": 151,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "0544",
-        "title": "The Prayer for Daily Bread: Matthew 6:11 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "iGP5eSbFHw0",
-        "watch_url": "https://youtu.be/iGP5eSbFHw0",
+        "id": "SHORT-PROVISIONACTS17V25",
+        "title": "Pray This Acts 17:25 Prayer for Open Doors & Provision | Still Here #Shorts",
+        "format": "short",
+        "youtube_video_id": "aS4bdOAa-i4",
+        "watch_url": "https://www.youtube.com/shorts/aS4bdOAa-i4",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T12:03:36Z"
+        "published_at": "2026-12-11T18:35:06Z"
       },
       "next_queued_longform": {
         "id": "1088",
@@ -441,8 +441,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionacts17v25",
-        "scripture": "Acts 17:25",
+        "short": "short-provisionproverbs22v9",
+        "scripture": "Proverbs 22:9",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONACTS17V25",
+      "slug": "short-provisionacts17v25-stewardship-prayer",
+      "file": "short-provisionacts17v25-stewardship-prayer.md",
+      "title": "Pray This Acts 17:25 Prayer for Open Doors & Provision | Still Here #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T18:35:06Z",
+      "youtube_video_id": "aS4bdOAa-i4",
+      "watch_url": "https://www.youtube.com/shorts/aS4bdOAa-i4",
+      "youtu_be_url": "https://youtu.be/aS4bdOAa-i4",
+      "shorts_url": "https://www.youtube.com/shorts/aS4bdOAa-i4",
+      "studio_url": "https://studio.youtube.com/video/aS4bdOAa-i4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aS4bdOAa-i4/hqdefault.jpg",
+      "thumb_text": "ACTS 17 25 \u00b7 DAILY PROVISION",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 643
+    },
     {
       "id": "SHORT-HEALINGLUKE5V15",
       "slug": "short-healingluke5v15-restoration-prayer",
@@ -40567,17 +40591,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-provisionacts17v25",
-        "file": "0000-short-provisionacts17v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 17:25",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionproverbs22v9",
