@@ -1,6 +1,6 @@
 ---
 id: '0142'
-title: 'When No One Else Understands: Psalm 31:7 | The Secret Place'
+title: "Rest When No One Sees Your Pain: Psalm 31:7 | The Secret Place"
 slug: when-no-one-else-understands-psalm-31-7
 status: approved
 channel: secret-place
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When No One Else Understands: Psalm 31:7 | The Secret Place"
+queue_title_fixed_at: "2026-12-11"
 ---
 
 ## Scene 1 — The Quiet Room and the Unseen Burden
