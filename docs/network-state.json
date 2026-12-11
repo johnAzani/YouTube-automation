@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:22:54Z",
+  "generated_at": "2026-12-11T01:19:38Z",
   "monitor_generated_at": "2026-12-11T00:14:17.651842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1540,
-    "published_longform": 459,
+    "published_total": 1541,
+    "published_longform": 460,
     "published_shorts": 1081,
-    "public_total": 1538,
-    "queued_longform": 150,
+    "public_total": 1539,
+    "queued_longform": 149,
     "queued_shorts": 43,
     "automations_ok": 12,
     "automations_total": 15,
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 139,
-        "published_longform": 41,
+        "published_total": 140,
+        "published_longform": 42,
         "published_shorts": 98,
         "thumbnail_pending": 0,
-        "public_total": 139,
-        "queued_longform": 10,
+        "public_total": 140,
+        "queued_longform": 9,
         "queued_other": 6,
         "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-SHIELDHOSEA2V18",
-        "title": "Pray This Hosea 2:18 Prayer for Divine Protection | When Every Road Feels Unsafe #Shorts",
-        "format": "short",
-        "youtube_video_id": "YJKM84UyaIo",
-        "watch_url": "https://www.youtube.com/shorts/YJKM84UyaIo",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T22:56:38Z"
+        "id": "0646",
+        "title": "Comfort From the Maker: Isaiah 51:12-16 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "oIJ0KZJokFI",
+        "watch_url": "https://youtu.be/oIJ0KZJokFI",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T01:18:08Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0646",
+      "slug": "comfort-from-the-maker-isaiah-51-12-16",
+      "file": "0646-comfort-from-the-maker-isaiah-51-12-16.md",
+      "title": "Comfort From the Maker: Isaiah 51:12-16 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T01:18:08Z",
+      "youtube_video_id": "oIJ0KZJokFI",
+      "watch_url": "https://youtu.be/oIJ0KZJokFI",
+      "youtu_be_url": "https://youtu.be/oIJ0KZJokFI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/oIJ0KZJokFI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/oIJ0KZJokFI/hqdefault.jpg",
+      "thumb_text": "COMFORT FROM THE MAKER",
+      "thumbnail_pending": false,
+      "duration_label": "8m 53s",
+      "words": 1362
+    },
     {
       "id": "SHORT-MORNINGJOHN8V12",
       "slug": "short-morningjohn8v12-sunrise-prayer",
@@ -37841,19 +37865,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0646",
-        "slug": "comfort-from-the-maker-isaiah-51-12-16",
-        "file": "0646-comfort-from-the-maker-isaiah-51-12-16.md",
-        "title": "Comfort From the Maker: Isaiah 51:12-16 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1362
       },
       {
         "id": "0647",

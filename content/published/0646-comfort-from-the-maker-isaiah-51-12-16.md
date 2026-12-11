@@ -2,7 +2,7 @@
 id: '0646'
 title: 'Comfort From the Maker: Isaiah 51:12-16 | The Covenant Shield'
 slug: comfort-from-the-maker-isaiah-51-12-16
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T01:18:08Z"
+youtube_video_id: "oIJ0KZJokFI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:39f94a56d4772236e0a4d38f87f4eb7ced56b1f733ae359f8dfa222ee5ad5238", "sha256:83f2c2ed4c7521a73260b400cf1218a99592fcb90daaf12c781ab148c6ee4eba", "sha256:accfb7d7182af9599de154fbc545fbc34a622ff1bc2929fcc7ed902775da291a", "sha256:b743a8a9c23b88121f84a7250dc4ee01a273a9a88db0b21788285db607bcf54b", "sha256:d59f71e232a496b9d197925286d789e2d79654800738b9a9a3adb1c9ef55d4b0", "url:7604891aabd655566fc66129adc1de5e9c05178cd5af7953f6b0e280da11d80c", "url:7b6b98d350c9362da3366836bb141728d44dd185f5d8c80a2321f7f8dc750b24", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:915c55bf3b434a92997f6c81f989032319c56ead5f3cf74d8cb921763f71c671", "url:eea51543c0f63fd07b5ff89ec2fcc32260badb28a0d73a8ea6b8452c2dfb6646", "url:feaf1aac25e467047930e5dbc23b6dbbabdd4e92479b49746cfa1a0dae6cf5f1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 532.91
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_4625905c3109bcaa.jpg"
+thumbnail_backdrop_id: "url:eea51543c0f63fd07b5ff89ec2fcc32260badb28a0d73a8ea6b8452c2dfb6646"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
