@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:17:01Z",
+  "generated_at": "2026-12-11T11:17:31Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1558,
+    "published_total": 1559,
     "published_longform": 464,
-    "published_shorts": 1094,
-    "public_total": 1556,
+    "published_shorts": 1095,
+    "public_total": 1557,
     "queued_longform": 154,
-    "queued_shorts": 34,
+    "queued_shorts": 33,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 176,
+        "published_total": 177,
         "published_longform": 52,
-        "published_shorts": 124,
+        "published_shorts": 125,
         "thumbnail_pending": 1,
-        "public_total": 175,
+        "public_total": 176,
         "queued_longform": 25,
         "queued_other": 5,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-LAMENTATIONS3V25",
-        "title": "Say This Lamentations 3:25-26 Prayer Before You Sleep | Waiting In The Dark #Shorts",
+        "id": "SHORT-ISAIAH27V3",
+        "title": "Say This Isaiah 27:3 Prayer Before You Sleep | Peaceful Sleep #Shorts",
         "format": "short",
-        "youtube_video_id": "uPQupDcNNcM",
-        "watch_url": "https://www.youtube.com/shorts/uPQupDcNNcM",
+        "youtube_video_id": "Fp3XvlOqVTI",
+        "watch_url": "https://www.youtube.com/shorts/Fp3XvlOqVTI",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T07:14:36Z"
+        "published_at": "2026-12-11T11:16:03Z"
       },
       "next_queued_longform": {
         "id": "0137",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-isaiah27v3",
-        "scripture": "Isaiah 27:3",
+        "short": "short-isaiah30v29",
+        "scripture": "Isaiah 30:29",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-ISAIAH27V3",
+      "slug": "short-isaiah27v3-pre-sleep-prayer",
+      "file": "short-isaiah27v3-pre-sleep-prayer.md",
+      "title": "Say This Isaiah 27:3 Prayer Before You Sleep | Peaceful Sleep #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T11:16:03Z",
+      "youtube_video_id": "Fp3XvlOqVTI",
+      "watch_url": "https://www.youtube.com/shorts/Fp3XvlOqVTI",
+      "youtu_be_url": "https://youtu.be/Fp3XvlOqVTI",
+      "shorts_url": "https://www.youtube.com/shorts/Fp3XvlOqVTI",
+      "studio_url": "https://studio.youtube.com/video/Fp3XvlOqVTI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Fp3XvlOqVTI/hqdefault.jpg",
+      "thumb_text": "HE KEEPS \u00b7 YOUR NIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 629
+    },
     {
       "id": "SHORT-MIDNIGHTPSALM33V20",
       "slug": "short-midnightpsalm33v20-midnight-prayer",
@@ -40104,17 +40128,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-isaiah27v3",
-        "file": "0000-short-isaiah27v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 27:3",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-isaiah30v29",
