@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:40:18Z",
+  "generated_at": "2026-12-11T23:41:26Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1581,
+    "published_total": 1582,
     "published_longform": 473,
-    "published_shorts": 1108,
-    "public_total": 1579,
+    "published_shorts": 1109,
+    "public_total": 1580,
     "queued_longform": 188,
-    "queued_shorts": 27,
+    "queued_shorts": 26,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -343,23 +343,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 152,
+        "published_total": 153,
         "published_longform": 49,
-        "published_shorts": 103,
+        "published_shorts": 104,
         "thumbnail_pending": 0,
-        "public_total": 152,
+        "public_total": 153,
         "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1069",
-        "title": "Healed Every One: Acts 5:15-16 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "vImdnJwKE8A",
-        "watch_url": "https://youtu.be/vImdnJwKE8A",
+        "id": "SHORT-HEALINGMATTHEW14V14",
+        "title": "Pray This Matthew 14:14 Healing Prayer for Peace & Strength | When Your Body Fails #Shorts",
+        "format": "short",
+        "youtube_video_id": "jnbhAMb-PN8",
+        "watch_url": "https://www.youtube.com/shorts/jnbhAMb-PN8",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T21:28:55Z"
+        "published_at": "2026-12-11T23:40:01Z"
       },
       "next_queued_longform": {
         "id": "1070",
@@ -368,8 +368,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmatthew14v14",
-        "scripture": "Matthew 14:14",
+        "short": "short-healingmatthew21v14",
+        "scripture": "Matthew 21:14",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGMATTHEW14V14",
+      "slug": "short-healingmatthew14v14-restoration-prayer",
+      "file": "short-healingmatthew14v14-restoration-prayer.md",
+      "title": "Pray This Matthew 14:14 Healing Prayer for Peace & Strength | When Your Body Fails #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T23:40:01Z",
+      "youtube_video_id": "jnbhAMb-PN8",
+      "watch_url": "https://www.youtube.com/shorts/jnbhAMb-PN8",
+      "youtu_be_url": "https://youtu.be/jnbhAMb-PN8",
+      "shorts_url": "https://www.youtube.com/shorts/jnbhAMb-PN8",
+      "studio_url": "https://studio.youtube.com/video/jnbhAMb-PN8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jnbhAMb-PN8/hqdefault.jpg",
+      "thumb_text": "A PRAYER FOR HEALING \u00b7 WHEN YOUR BODY",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 634
+    },
     {
       "id": "SHORT-ISAIAH63V14",
       "slug": "short-isaiah63v14-pre-sleep-prayer",
@@ -41039,17 +41063,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-healingmatthew14v14",
-        "file": "0000-short-healingmatthew14v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 14:14",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
       {
         "short": "short-healingmatthew21v14",
         "file": "0000-short-healingmatthew21v14.yml",
