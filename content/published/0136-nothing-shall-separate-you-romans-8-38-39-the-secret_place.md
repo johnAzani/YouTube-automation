@@ -90,6 +90,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_943323df4ba65bb7.mp4"
 thumbnail_backdrop_id: "url:c34f9b19d5335be76e78a9b8aa656b676fa1f06cea6c7be84db2050fb60ffa67"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Midnight Anchor and the Quiet Room

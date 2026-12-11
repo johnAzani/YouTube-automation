@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MATTHEW 18:10", "PRAYER", "MATTHEW 18:10", "COME BEFORE HIM", "A SHORT PRAYER"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T21:28:40Z"
+thumbnail_retry_after: "2026-12-18T00:13:49Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Gather your home and loved ones in faith. This is The Family Altar, and this is the hour we keep. The Family Altar reads it again, slowly: Take heed that ye despise not one of these little ones; for I say unto you, That in heaven their angels do always behold the face of my Father which is in heaven. Lord, The Family Altar comes to You about household peace. What this verse promises is what The Family Altar is asking for on this channel. Where household peace has gone wrong in our lives, stand in for us. We are not asking for an easier hour at The Family Altar, but for Your hand in it. Take what The Family Altar just prayed into the rest of your day.

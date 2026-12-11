@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN YOUR MIND", "WON'T SETTLE", "A THANKSGIVING PRAYER", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T16:57:40Z"
+thumbnail_retry_after: "2026-12-18T00:14:08Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The silent weight in your mind won't settle. Yet even here, all creation lifts its voice to the Creator. Let them praise the name of the LORD: for his name alone is excellent; his glory is above the earth and heaven. Lord, we thank You that Your glory towers above every burden we carry. When our hands are tired, remind us that all the heights and deeps belong to You. We offer our praise with an honest heart, trusting Your goodness in this very moment. Fill this room with Your peace, for You alone are worthy. Amen. The silent weight in your mind won't settle.

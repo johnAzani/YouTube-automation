@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["PRAISE GOD IN", "HIS SANCTUARY", "EVEN WITH EMPTY HANDS", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T21:28:44Z"
+thumbnail_retry_after: "2026-12-18T00:14:09Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your hands feel too empty for praise today. Yet God does not ask for what you lack, but receives your honest breath. His word says, Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power. Praise him for his mighty acts: praise him according to his excellent greatness. Lord, we bring our quiet breath to Your sanctuary and praise You for Your excellent greatness, even when our strength is small. Thank You for Your mighty acts that hold us steady through every quiet trial. Amen. Our hearts rest when your hands feel too empty for praise today.

@@ -88,6 +88,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_2870d073296510a7.mp4"
 thumbnail_backdrop_id: "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Midnight Shelter

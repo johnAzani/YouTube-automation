@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["JOSHUA 1:6 PRAYER", "JOSHUA 1:6", "COME BEFORE HIM", "A SHORT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-10T21:28:38Z"
+thumbnail_retry_after: "2026-12-18T00:13:34Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Rise in spirit at this midnight hour. This is The Midnight Watch, and this is the hour we keep. The Midnight Watch reads it again, slowly: Be strong and of a good courage: for unto this people shalt thou divide for an inheritance the land, which I sware unto their fathers to give them. Lord, The Midnight Watch comes to You about midnight breakthrough. What this verse promises is what The Midnight Watch is asking for on this channel. Where midnight breakthrough has gone wrong in our lives, stand in for us. We are not asking for an easier hour at The Midnight Watch, but for Your hand in it. Take what The Midnight Watch just prayed into the rest of your day.

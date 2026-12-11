@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "MARK 11:25", "STAND IN PRAYER", "RELEASE THE BURDEN"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_b6ce5b0facfef6eb.jpg"
 thumbnail_backdrop_id: "url:3999791fd1155912cc065bafa65115ea657c0335d1151541a509d0bedb4ca83f"
+thumbnail_retry_after: "2026-12-18T00:13:34Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The offense you carry still burns tonight. You stand in the silence, holding an unhealed debt while seeking peace. Hear the words of Christ in Mark 11 verse 25: And when ye stand praying, forgive, if ye have ought against any: that your Father also which is in heaven may forgive you your trespasses. Lord, at this midnight hour, we release every unspoken grievance. Unbind the bitter memory we have guarded against our neighbor. Cleanse our hands as we yield our hurts into Your holy care. Father, forgive us, even as we choose to forgive tonight. Amen. The offense you carry still burns tonight.

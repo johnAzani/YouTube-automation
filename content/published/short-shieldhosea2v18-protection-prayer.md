@@ -26,12 +26,13 @@ short_visual_fingerprints: ["sha256:0a9a81d7d0fea4ef70d20381e978f7b40bf29e1f5fbe
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
-thumbnail_pending: true
-thumbnail_error: "unverified: thumbnails=default,high,maxres,medium,qhd,standard"
+thumbnail_pending: false
 thumbnail_poster: ["DIVINE PROTECTION", "STRONG TOWER", "SAFE KEEPING", "HOSEA 2:18"]
 thumbnail_kicker: "THE LORD IS THY KEEPER"
-thumbnail_plate: "video:pixabay_61fcabae02e77f59.mp4"
-thumbnail_backdrop_id: "url:b82313dc5653f7219a6bec149cf05c539c9a0323539c8b682ae5c76413c99577"
+thumbnail_plate: "short-prayer-scene-04.jpg"
+thumbnail_backdrop_id: "plate:short-prayer-scene-04.jpg"
+thumbnail_revision: "shorts-poster-v1"
+thumbnail_attempts: 0
 ---
 
 When every path around you feels exposed and the threat of hostility lingers near, turn your heart toward the refuge God has built. Listen to His promise in Hosea chapter two, And in that day will I make a covenant for them with the beasts of the field, and with the fowls of heaven, and with the creeping things of the ground: and I will break the bow and the sword and the battle out of the earth, and will make them to lie down safely. Lord, quiet the terror that walks in the dark and grant us peace when exposed paths feel unsafe.
