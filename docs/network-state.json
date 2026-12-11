@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:24:16Z",
+  "generated_at": "2026-12-11T18:26:06Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1567,
+    "published_total": 1568,
     "published_longform": 466,
-    "published_shorts": 1101,
-    "public_total": 1565,
+    "published_shorts": 1102,
+    "public_total": 1566,
     "queued_longform": 168,
-    "queued_shorts": 27,
+    "queued_shorts": 26,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 177,
+        "published_total": 178,
         "published_longform": 52,
-        "published_shorts": 125,
+        "published_shorts": 126,
         "thumbnail_pending": 1,
-        "public_total": 176,
+        "public_total": 177,
         "queued_longform": 25,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-ISAIAH27V3",
-        "title": "Say This Isaiah 27:3 Prayer Before You Sleep | Peaceful Sleep #Shorts",
+        "id": "SHORT-ISAIAH30V29",
+        "title": "Say This Isaiah 30:29 Prayer Before You Sleep | The Mighty One Of Israel #Shorts",
         "format": "short",
-        "youtube_video_id": "Fp3XvlOqVTI",
-        "watch_url": "https://www.youtube.com/shorts/Fp3XvlOqVTI",
+        "youtube_video_id": "kGQxd1e2P9o",
+        "watch_url": "https://www.youtube.com/shorts/kGQxd1e2P9o",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T11:16:03Z"
+        "published_at": "2026-12-11T18:24:18Z"
       },
       "next_queued_longform": {
         "id": "0137",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-isaiah30v29",
-        "scripture": "Isaiah 30:29",
+        "short": "short-isaiah63v14",
+        "scripture": "Isaiah 63:14",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-ISAIAH30V29",
+      "slug": "short-isaiah30v29-pre-sleep-prayer",
+      "file": "short-isaiah30v29-pre-sleep-prayer.md",
+      "title": "Say This Isaiah 30:29 Prayer Before You Sleep | The Mighty One Of Israel #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T18:24:18Z",
+      "youtube_video_id": "kGQxd1e2P9o",
+      "watch_url": "https://www.youtube.com/shorts/kGQxd1e2P9o",
+      "youtu_be_url": "https://youtu.be/kGQxd1e2P9o",
+      "shorts_url": "https://www.youtube.com/shorts/kGQxd1e2P9o",
+      "studio_url": "https://studio.youtube.com/video/kGQxd1e2P9o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kGQxd1e2P9o/hqdefault.jpg",
+      "thumb_text": "A SONG IN THE NIGHT \u00b7 QUIET MOUNTAIN PATH",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 621
+    },
     {
       "id": "SHORT-MIDNIGHTPSALM39V12",
       "slug": "short-midnightpsalm39v12-midnight-prayer",
@@ -40475,17 +40499,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-isaiah30v29",
-        "file": "0000-short-isaiah30v29.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 30:29",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-isaiah63v14",
