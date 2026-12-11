@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:35:10Z",
+  "generated_at": "2026-12-11T00:12:06Z",
   "monitor_generated_at": "2026-12-10T14:38:22.016980+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1537,
-    "published_longform": 458,
+    "published_total": 1538,
+    "published_longform": 459,
     "published_shorts": 1079,
-    "public_total": 1535,
-    "queued_longform": 146,
-    "queued_shorts": 42,
+    "public_total": 1536,
+    "queued_longform": 145,
+    "queued_shorts": 40,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 174,
-        "published_longform": 51,
+        "published_total": 175,
+        "published_longform": 52,
         "published_shorts": 123,
         "thumbnail_pending": 1,
-        "public_total": 173,
-        "queued_longform": 26,
+        "public_total": 174,
+        "queued_longform": 25,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0135",
-        "title": "A Place of Refuge When Trouble Comes: Nahum 1:7 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "jDHg8qXLUA8",
-        "watch_url": "https://youtu.be/jDHg8qXLUA8",
-        "published_on": "2026-12-10",
-        "published_at": "2026-12-10T18:10:07Z"
-      },
-      "next_queued_longform": {
         "id": "0136",
         "title": "Nothing Shall Separate You: Romans 8:38-39 | The Secret Place",
-        "words": 1785,
+        "format": "longform",
+        "youtube_video_id": "qexvZSLDHrg",
+        "watch_url": "https://youtu.be/qexvZSLDHrg",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T00:10:39Z"
+      },
+      "next_queued_longform": {
+        "id": "0137",
+        "title": "Peace Always by All Means: 2 Thessalonians 3:16 | The Secret Place",
+        "words": 874,
         "status": "approved"
       },
       "next_queued_short": {
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0136",
+      "slug": "nothing-shall-separate-you-romans-8-38-39-the-secret_place",
+      "file": "0136-nothing-shall-separate-you-romans-8-38-39-the-secret_place.md",
+      "title": "Nothing Shall Separate You: Romans 8:38-39 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T00:10:39Z",
+      "youtube_video_id": "qexvZSLDHrg",
+      "watch_url": "https://youtu.be/qexvZSLDHrg",
+      "youtu_be_url": "https://youtu.be/qexvZSLDHrg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qexvZSLDHrg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qexvZSLDHrg/hqdefault.jpg",
+      "thumb_text": "HELD BY HIS LOVE",
+      "thumbnail_pending": false,
+      "duration_label": "12m 57s",
+      "words": 1785
+    },
     {
       "id": "1068",
       "slug": "the-nearness-of-god-in-sickness-acts-28-8-9",
@@ -37576,19 +37600,6 @@
         "words": 780
       },
       {
-        "id": "0136",
-        "slug": "nothing-shall-separate-you-romans-8-38-39-the-secret_place",
-        "file": "0136-nothing-shall-separate-you-romans-8-38-39-the-secret_place.md",
-        "title": "Nothing Shall Separate You: Romans 8:38-39 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1785
-      },
-      {
         "id": "0137",
         "slug": "peace-always-by-all-means-2-thessalonians-3-16",
         "file": "0137-peace-always-by-all-means-2-thessalonians-3-16.md",
@@ -39857,28 +39868,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-2peter3v14",
-        "file": "1002-short-2peter3v14.yml",
-        "companion_longform_id": "1002",
-        "scripture": "2 Peter 3:14",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-exodus18v23",
-        "file": "1003-short-exodus18v23.yml",
-        "companion_longform_id": "1003",
-        "scripture": "Exodus 18:23",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-familyproverbs31v10",

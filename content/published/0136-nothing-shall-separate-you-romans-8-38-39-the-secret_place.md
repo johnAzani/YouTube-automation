@@ -2,7 +2,7 @@
 id: '0136'
 title: 'Nothing Shall Separate You: Romans 8:38-39 | The Secret Place'
 slug: nothing-shall-separate-you-romans-8-38-39-the-secret_place
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T00:10:39Z"
+youtube_video_id: "qexvZSLDHrg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:514fae559f48a41b9e603c2b515c48cf6f1dc37eea09005483375bf3fe5921d1", "sha256:601e2cff54581513990473e9676ce607ac3d62477d37b1adbe567ec8b81931af", "sha256:648d06147b656a936eddfa9407f0c6ec5aec80822c08a8bf182565278e7b4c0e", "sha256:75b0e28a69c60deeae73737767175c50cb5c9b006084cfb8d25c27e322f6dd31", "sha256:8b98a4f606394bab27299c0794b16c289f60bf1f4f37f44132721510634816b1", "sha256:8fdef778771beec3cb3d74f55df8c3b25f15feeb905f0e6b5bdb9c1d41ddbaab", "url:2a2f7c9b3f3ece1118530ca318ab1c33248977365b8de27b3f986229f1761ef5", "url:c34f9b19d5335be76e78a9b8aa656b676fa1f06cea6c7be84db2050fb60ffa67", "url:d366d9a0a22bac44e26a736c61c997854b67f1612f6ed74f644ae4fd199f57c3", "url:e4d13c433982e24c78966f659210dfff80b21d6b0b8566575b4c22ca2990eb81", "url:ed5675f0ce91844e91b176506af50bc206a09f825787f5a29f51bb5772c106f0", "url:f2b2822b3584e14f0730c6112f3764c1c6bbe4e5f7506006d3d683035f8cfd30"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 777.22
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_943323df4ba65bb7.mp4"
+thumbnail_backdrop_id: "url:c34f9b19d5335be76e78a9b8aa656b676fa1f06cea6c7be84db2050fb60ffa67"
 ---
 
 ## Scene 1 — The Midnight Anchor and the Quiet Room
