@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:42:42Z",
+  "generated_at": "2026-12-11T18:44:24Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1571,
+    "published_total": 1572,
     "published_longform": 467,
-    "published_shorts": 1104,
-    "public_total": 1569,
+    "published_shorts": 1105,
+    "public_total": 1570,
     "queued_longform": 169,
-    "queued_shorts": 24,
+    "queued_shorts": 23,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -474,23 +474,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 142,
+        "published_total": 143,
         "published_longform": 42,
-        "published_shorts": 100,
+        "published_shorts": 101,
         "thumbnail_pending": 0,
-        "public_total": 142,
+        "public_total": 143,
         "queued_longform": 9,
         "queued_other": 6,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM115V11",
-        "title": "Pray This Psalm 115:11 Prayer for Divine Protection | The Unseen Worry You Carry #Shorts",
+        "id": "SHORT-SHIELDPSALM18V30",
+        "title": "Pray This Psalm 18:30 Prayer for Divine Protection | Exposed To Sudden Threats #Shorts",
         "format": "short",
-        "youtube_video_id": "VFn-dzhpOtY",
-        "watch_url": "https://www.youtube.com/shorts/VFn-dzhpOtY",
+        "youtube_video_id": "Mn40ocT4YOw",
+        "watch_url": "https://www.youtube.com/shorts/Mn40ocT4YOw",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T11:23:53Z"
+        "published_at": "2026-12-11T18:43:14Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -499,8 +499,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm18v30",
-        "scripture": "Psalm 18:30",
+        "short": "short-shieldpsalm37v32",
+        "scripture": "Psalm 37:32-33",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM18V30",
+      "slug": "short-shieldpsalm18v30-protection-prayer",
+      "file": "short-shieldpsalm18v30-protection-prayer.md",
+      "title": "Pray This Psalm 18:30 Prayer for Divine Protection | Exposed To Sudden Threats #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T18:43:14Z",
+      "youtube_video_id": "Mn40ocT4YOw",
+      "watch_url": "https://www.youtube.com/shorts/Mn40ocT4YOw",
+      "youtu_be_url": "https://youtu.be/Mn40ocT4YOw",
+      "shorts_url": "https://www.youtube.com/shorts/Mn40ocT4YOw",
+      "studio_url": "https://studio.youtube.com/video/Mn40ocT4YOw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Mn40ocT4YOw/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FEEL \u00b7 EXPOSED",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 632
+    },
     {
       "id": "1020",
       "slug": "strength-for-the-midday-hours-zechariah-1012",
@@ -40683,17 +40707,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldpsalm18v30",
-        "file": "0000-short-shieldpsalm18v30.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 18:30",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm37v32",
