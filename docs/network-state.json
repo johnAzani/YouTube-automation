@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:21:49Z",
+  "generated_at": "2026-12-11T11:23:57Z",
   "monitor_generated_at": "2026-12-11T09:43:55.508645+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1560,
+    "published_total": 1561,
     "published_longform": 464,
-    "published_shorts": 1096,
-    "public_total": 1558,
+    "published_shorts": 1097,
+    "public_total": 1559,
     "queued_longform": 156,
-    "queued_shorts": 32,
+    "queued_shorts": 31,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -348,23 +348,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 149,
+        "published_total": 150,
         "published_longform": 48,
-        "published_shorts": 101,
+        "published_shorts": 102,
         "thumbnail_pending": 0,
-        "public_total": 149,
+        "public_total": 150,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-HEALINGISAIAH35V5",
-        "title": "Pray This Isaiah 35:5-6 Healing Prayer for Peace & Strength | That Heavy Shadow #Shorts",
+        "id": "SHORT-HEALINGACTS4V30",
+        "title": "Pray This Acts 4:30 Healing Prayer for Peace & Strength | Pain That Lingers Today #Shorts",
         "format": "short",
-        "youtube_video_id": "-T6JWQo-jqI",
-        "watch_url": "https://www.youtube.com/shorts/-T6JWQo-jqI",
+        "youtube_video_id": "xqu4viUSlWU",
+        "watch_url": "https://www.youtube.com/shorts/xqu4viUSlWU",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T07:22:48Z"
+        "published_at": "2026-12-11T11:22:13Z"
       },
       "next_queued_longform": {
         "id": "1069",
@@ -373,8 +373,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingacts4v30",
-        "scripture": "Acts 4:30",
+        "short": "short-healingluke5v15",
+        "scripture": "Luke 5:15",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGACTS4V30",
+      "slug": "short-healingacts4v30-restoration-prayer",
+      "file": "short-healingacts4v30-restoration-prayer.md",
+      "title": "Pray This Acts 4:30 Healing Prayer for Peace & Strength | Pain That Lingers Today #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T11:22:13Z",
+      "youtube_video_id": "xqu4viUSlWU",
+      "watch_url": "https://www.youtube.com/shorts/xqu4viUSlWU",
+      "youtu_be_url": "https://youtu.be/xqu4viUSlWU",
+      "shorts_url": "https://www.youtube.com/shorts/xqu4viUSlWU",
+      "studio_url": "https://studio.youtube.com/video/xqu4viUSlWU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xqu4viUSlWU/hqdefault.jpg",
+      "thumb_text": "STRETCH FORTH THINE \u00b7 HAND",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 651
+    },
     {
       "id": "SHORT-FAMILYZECHARIAH8V4",
       "slug": "short-familyzechariah8v4-household-prayer",
@@ -40124,17 +40148,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-healingacts4v30",
-        "file": "0000-short-healingacts4v30.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 4:30",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
       {
         "short": "short-healingluke5v15",
         "file": "0000-short-healingluke5v15.yml",
