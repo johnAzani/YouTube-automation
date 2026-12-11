@@ -2,7 +2,7 @@
 id: 0974
 title: 'When You Need Your Path Made Clear: Psalm 73:24 | The Morning Altar'
 slug: when-you-need-your-path-made-clear-psalm-7324
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T18:54:09Z"
+youtube_video_id: "6BXrq5OZUMk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1f0b6f2e21554885276c1b452199b12d0edf0960174ad8a0607fb3a13f50f5d1", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:6c734e84d199e3d2e38d9d51064ce5bdd741def0b842fe4fb5dbb20d8c0f7f8f", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:b261f90ea11ae87acdd17e5cb0075e794e3d203cc93b851f84dcc34b41a96f12", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:c652c510ff966d974a59a07d09d2bd19a8366872fa365d3e108ac1db54fa7d6f", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 375.15
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_af160f398d6b1a3a.mp4"
+thumbnail_backdrop_id: "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer

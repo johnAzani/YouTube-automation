@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:47:12Z",
+  "generated_at": "2026-12-11T18:55:21Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1572,
-    "published_longform": 467,
+    "published_total": 1573,
+    "published_longform": 468,
     "published_shorts": 1105,
-    "public_total": 1570,
-    "queued_longform": 171,
+    "public_total": 1571,
+    "queued_longform": 172,
     "queued_shorts": 23,
     "automations_ok": 12,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 188,
-        "published_longform": 57,
+        "published_total": 189,
+        "published_longform": 58,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 187,
-        "queued_longform": 39,
+        "public_total": 188,
+        "queued_longform": 40,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0973",
-        "title": "Guarding Your Words Before the Day Begins: Psalm 19:14",
+        "id": "0974",
+        "title": "When You Need Your Path Made Clear: Psalm 73:24 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "f_q6c-aBU2w",
-        "watch_url": "https://youtu.be/f_q6c-aBU2w",
+        "youtube_video_id": "6BXrq5OZUMk",
+        "watch_url": "https://youtu.be/6BXrq5OZUMk",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T08:09:49Z"
+        "published_at": "2026-12-11T18:54:09Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0974",
+      "slug": "when-you-need-your-path-made-clear-psalm-7324",
+      "file": "0974-when-you-need-your-path-made-clear-psalm-7324.md",
+      "title": "When You Need Your Path Made Clear: Psalm 73:24 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T18:54:09Z",
+      "youtube_video_id": "6BXrq5OZUMk",
+      "watch_url": "https://youtu.be/6BXrq5OZUMk",
+      "youtu_be_url": "https://youtu.be/6BXrq5OZUMk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6BXrq5OZUMk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6BXrq5OZUMk/hqdefault.jpg",
+      "thumb_text": "COUNSEL AND GLORY",
+      "thumbnail_pending": false,
+      "duration_label": "6m 15s",
+      "words": 991
+    },
     {
       "id": "SHORT-SHIELDPSALM18V30",
       "slug": "short-shieldpsalm18v30-protection-prayer",
@@ -39132,19 +39156,6 @@
         "words": 833
       },
       {
-        "id": "0974",
-        "slug": "when-you-need-your-path-made-clear-psalm-7324",
-        "file": "0974-when-you-need-your-path-made-clear-psalm-7324.md",
-        "title": "When You Need Your Path Made Clear: Psalm 73:24 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 991
-      },
-      {
         "id": "0975",
         "slug": "morning-worship-and-your-day-with-god-psalm-71-15",
         "file": "0975-morning-worship-and-your-day-with-god-psalm-71-15.md",
@@ -40521,6 +40532,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1462
+      },
+      {
+        "id": "1122",
+        "slug": "when-distress-meets-the-throne-psalm-141-1",
+        "file": "1122-when-distress-meets-the-throne-psalm-141-1.md",
+        "title": "When You Need Help Early: Psalm 141:1 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1808
+      },
+      {
+        "id": "1123",
+        "slug": "an-early-cry-for-help-psalm-143-1",
+        "file": "1123-an-early-cry-for-help-psalm-143-1.md",
+        "title": "An Early Cry for Help: Psalm 143:1 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1309
       },
       {
         "id": "1127",
