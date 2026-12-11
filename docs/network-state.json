@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:16:03Z",
+  "generated_at": "2026-12-11T07:16:44Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1547,
+    "published_total": 1548,
     "published_longform": 461,
-    "published_shorts": 1086,
-    "public_total": 1545,
+    "published_shorts": 1087,
+    "public_total": 1546,
     "queued_longform": 153,
-    "queued_shorts": 51,
+    "queued_shorts": 50,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -295,23 +295,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 147,
+        "published_total": 148,
         "published_longform": 45,
-        "published_shorts": 102,
-        "thumbnail_pending": 147,
-        "public_total": 147,
+        "published_shorts": 103,
+        "thumbnail_pending": 148,
+        "public_total": 148,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-FAMILYLUKE1V16",
-        "title": "Pray This Luke 1:16-17 Family Prayer Over Your Home | Your Family Waits In Quiet Faith #Shorts",
+        "id": "SHORT-FAMILYRUTH4V14",
+        "title": "Pray This Ruth 4:14-15 Family Prayer Over Your Home | God Remembers Your Household #Shorts",
         "format": "short",
-        "youtube_video_id": "HdB352RJiNg",
-        "watch_url": "https://www.youtube.com/shorts/HdB352RJiNg",
+        "youtube_video_id": "hQQo2xFjjJM",
+        "watch_url": "https://www.youtube.com/shorts/hQQo2xFjjJM",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T03:29:49Z"
+        "published_at": "2026-12-11T07:15:36Z"
       },
       "next_queued_longform": {
         "id": "1052",
@@ -320,8 +320,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyruth4v14",
-        "scripture": "Ruth 4:14-15",
+        "short": "short-familyzechariah8v4",
+        "scripture": "Zechariah 8:4-5",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYRUTH4V14",
+      "slug": "short-familyruth4v14-household-prayer",
+      "file": "short-familyruth4v14-household-prayer.md",
+      "title": "Pray This Ruth 4:14-15 Family Prayer Over Your Home | God Remembers Your Household #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T07:15:36Z",
+      "youtube_video_id": "hQQo2xFjjJM",
+      "watch_url": "https://www.youtube.com/shorts/hQQo2xFjjJM",
+      "youtu_be_url": "https://youtu.be/hQQo2xFjjJM",
+      "shorts_url": "https://www.youtube.com/shorts/hQQo2xFjjJM",
+      "studio_url": "https://studio.youtube.com/video/hQQo2xFjjJM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hQQo2xFjjJM/hqdefault.jpg",
+      "thumb_text": "GOD REMEMBERS \u00b7 YOUR HOUSEHOLD",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 672
+    },
     {
       "id": "SHORT-LAMENTATIONS3V25",
       "slug": "short-lamentations3v25-pre-sleep-prayer",
@@ -39788,17 +39812,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyruth4v14",
-        "file": "0000-short-familyruth4v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Ruth 4:14-15",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyzechariah8v4",
         "file": "0000-short-familyzechariah8v4.yml",
