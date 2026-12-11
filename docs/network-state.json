@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:21:50Z",
+  "generated_at": "2026-12-11T08:33:01Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1555,
-    "published_longform": 463,
-    "published_shorts": 1092,
-    "public_total": 1553,
-    "queued_longform": 151,
-    "queued_shorts": 38,
+    "published_total": 1557,
+    "published_longform": 464,
+    "published_shorts": 1093,
+    "public_total": 1555,
+    "queued_longform": 150,
+    "queued_shorts": 35,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -542,36 +542,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 143,
-        "published_longform": 38,
-        "published_shorts": 105,
-        "thumbnail_pending": 143,
-        "public_total": 143,
-        "queued_longform": 11,
+        "published_total": 145,
+        "published_longform": 39,
+        "published_shorts": 106,
+        "thumbnail_pending": 145,
+        "public_total": 145,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GARDENISAIAH52V9",
-        "title": "Pray This Isaiah 52:9 Prayer of Thanksgiving | Can Sing Today #Shorts",
-        "format": "short",
-        "youtube_video_id": "gXPwjaopiOs",
-        "watch_url": "https://www.youtube.com/shorts/gXPwjaopiOs",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T03:30:13Z"
-      },
-      "next_queued_longform": {
         "id": "0738",
         "title": "Whoso Offereth Praise: Psalm 50:23 | The Praise Garden",
-        "words": 1411,
+        "format": "longform",
+        "youtube_video_id": "JXL5DXDCCvY",
+        "watch_url": "https://youtu.be/JXL5DXDCCvY",
+        "published_on": "2026-12-11",
+        "published_at": "2026-12-11T08:31:42Z"
+      },
+      "next_queued_longform": {
+        "id": "0739",
+        "title": "Exalting His Faithfulness Above All: Psalm 138:1-2 | The Praise Garden",
+        "words": 1363,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-gardenpsalm147v7",
-        "scripture": "Psalm 147:7",
-        "target_window_utc": "09:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-11",
@@ -657,6 +652,30 @@
   ],
   "videos": [
     {
+      "id": "0738",
+      "slug": "whoso-offereth-praise-psalm-50-23",
+      "file": "0738-whoso-offereth-praise-psalm-50-23.md",
+      "title": "Whoso Offereth Praise: Psalm 50:23 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T08:31:42Z",
+      "youtube_video_id": "JXL5DXDCCvY",
+      "watch_url": "https://youtu.be/JXL5DXDCCvY",
+      "youtu_be_url": "https://youtu.be/JXL5DXDCCvY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/JXL5DXDCCvY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JXL5DXDCCvY/hqdefault.jpg",
+      "thumb_text": "PRAISE AS OFFERING",
+      "thumbnail_pending": true,
+      "duration_label": "8m 50s",
+      "words": 1411
+    },
+    {
       "id": "0964",
       "slug": "when-your-foot-slips-psalm-94-18",
       "file": "0964-when-your-foot-slips-psalm-94-18.md",
@@ -727,6 +746,30 @@
       "thumbnail_pending": false,
       "duration_label": "55s",
       "words": 646
+    },
+    {
+      "id": "SHORT-GARDENPSALM147V7",
+      "slug": "short-gardenpsalm147v7-thanksgiving-prayer",
+      "file": "short-gardenpsalm147v7-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 147:7 Prayer of Thanksgiving | Your Quiet Room Feels Heavy Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T07:32:34Z",
+      "youtube_video_id": "b8rbTspO1tU",
+      "watch_url": "https://www.youtube.com/shorts/b8rbTspO1tU",
+      "youtu_be_url": "https://youtu.be/b8rbTspO1tU",
+      "shorts_url": "https://www.youtube.com/shorts/b8rbTspO1tU",
+      "studio_url": "https://studio.youtube.com/video/b8rbTspO1tU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/b8rbTspO1tU/hqdefault.jpg",
+      "thumb_text": "SING PRAISE UNTO GOD \u00b7 A QUIET PRAYER OF",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 650
     },
     {
       "id": "SHORT-PROVISION1KINGS18V41",
@@ -38266,19 +38309,6 @@
         "words": 1284
       },
       {
-        "id": "0738",
-        "slug": "whoso-offereth-praise-psalm-50-23",
-        "file": "0738-whoso-offereth-praise-psalm-50-23.md",
-        "title": "Whoso Offereth Praise: Psalm 50:23 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1411
-      },
-      {
         "id": "0739",
         "slug": "exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2",
         "file": "0739-exalting-his-faithfulness-above-all-psalm-138-psalm-138-1-2.md",
@@ -40273,39 +40303,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-gardenpsalm147v7",
-        "file": "0746-short-gardenpsalm147v7.yml",
-        "companion_longform_id": "0746",
-        "scripture": "Psalm 147:7",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenisaiah51v3",
-        "file": "0747-short-gardenisaiah51v3.yml",
-        "companion_longform_id": "0747",
-        "scripture": "Isaiah 51:3",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenpsalm30v4",
-        "file": "0748-short-gardenpsalm30v4.yml",
-        "companion_longform_id": "0748",
-        "scripture": "Psalm 30:4",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-guidedpsalm18v32",

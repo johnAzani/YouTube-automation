@@ -2,7 +2,7 @@
 id: 0738
 title: 'Whoso Offereth Praise: Psalm 50:23 | The Praise Garden'
 slug: whoso-offereth-praise-psalm-50-23
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-11"
+published_at: "2026-12-11T08:31:42Z"
+youtube_video_id: "JXL5DXDCCvY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:839472fe11bf82514db364e009157ddf3ab53d542360524bce02f656b47fd8b7", "sha256:a5e95ae7b21f60c94c747a98e133052f8e16a3e54d5562d49ed328829559e2be", "sha256:ab3afb2fb51f160869c67b15c2db59433335df34ed09a1ad51ec83c9d697cc8a", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:bd448b0ccc49f5a18d3e92ab064eddacdbd1ef001a2a143456faeb26a2ea31f1", "sha256:c3df2aeb4a0d4f2ee45437b299ace74b4d9075e5a59bc902888868cdc390d3e0", "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859", "url:8f220d121643a8c583022fa2a6a248a1a76618afab88d675494a2a46378272f2", "url:a0e8bc1022a167621d3872a960b0204dc3841bc0401ba28804e25f2904edc448", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:c166a6fcebcb61c4fa8db1709a418438dcf53bb827d609da23825a3e01534ffd", "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 530.29
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
