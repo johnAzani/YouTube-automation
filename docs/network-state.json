@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:24:23Z",
+  "generated_at": "2026-12-11T07:25:57Z",
   "monitor_generated_at": "2026-12-11T06:34:04.735467+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1550,
+    "published_total": 1551,
     "published_longform": 461,
-    "published_shorts": 1089,
-    "public_total": 1548,
+    "published_shorts": 1090,
+    "public_total": 1549,
     "queued_longform": 153,
-    "queued_shorts": 48,
+    "queued_shorts": 47,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 140,
+        "published_total": 141,
         "published_longform": 42,
-        "published_shorts": 98,
+        "published_shorts": 99,
         "thumbnail_pending": 0,
-        "public_total": 140,
+        "public_total": 141,
         "queued_longform": 9,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0646",
-        "title": "Comfort From the Maker: Isaiah 51:12-16 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "oIJ0KZJokFI",
-        "watch_url": "https://youtu.be/oIJ0KZJokFI",
+        "id": "SHORT-SHIELDLUKE1V30",
+        "title": "Pray This Luke 1:30-31 Prayer for Divine Protection | When Sudden News Arrives #Shorts",
+        "format": "short",
+        "youtube_video_id": "r22UfCL7U40",
+        "watch_url": "https://www.youtube.com/shorts/r22UfCL7U40",
         "published_on": "2026-12-11",
-        "published_at": "2026-12-11T01:18:08Z"
+        "published_at": "2026-12-11T07:24:47Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldluke1v30",
-        "scripture": "Luke 1:30-31",
+        "short": "short-shieldpsalm115v11",
+        "scripture": "Psalm 115:11",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDLUKE1V30",
+      "slug": "short-shieldluke1v30-protection-prayer",
+      "file": "short-shieldluke1v30-protection-prayer.md",
+      "title": "Pray This Luke 1:30-31 Prayer for Divine Protection | When Sudden News Arrives #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T07:24:47Z",
+      "youtube_video_id": "r22UfCL7U40",
+      "watch_url": "https://www.youtube.com/shorts/r22UfCL7U40",
+      "youtu_be_url": "https://youtu.be/r22UfCL7U40",
+      "shorts_url": "https://www.youtube.com/shorts/r22UfCL7U40",
+      "studio_url": "https://studio.youtube.com/video/r22UfCL7U40/edit",
+      "thumb_url": "https://i.ytimg.com/vi/r22UfCL7U40/hqdefault.jpg",
+      "thumb_text": "ADVENT REFUGE \u00b7 FAVOR OVER FEAR",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 631
+    },
     {
       "id": "SHORT-HEALINGISAIAH35V5",
       "slug": "short-healingisaiah35v5-restoration-prayer",
@@ -40112,17 +40136,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldluke1v30",
-        "file": "0000-short-shieldluke1v30.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 1:30-31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm115v11",
