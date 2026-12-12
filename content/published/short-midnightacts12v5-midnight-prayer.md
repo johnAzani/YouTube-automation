@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MIDNIGHT VIGIL", "ACTS CHAPTER TWELVE", "THE CHAINS FALL", "THE GATE OPENS"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T15:06:24Z"
+thumbnail_retry_after: "2026-12-19T00:36:15Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 The locked door you are staring at right now is not the end of your story. Peter therefore was kept in prison: but prayer was made without ceasing of the church unto God for him. And when they were past the first and the second ward, they came unto the iron gate that leadeth unto the city; which opened to them of his own accord. Father, move in the quiet of this night as only You can. Break every chain that restricts your path and lead your weary heart into the light. May the peace of the Lord carry you safely through this hour and beyond.

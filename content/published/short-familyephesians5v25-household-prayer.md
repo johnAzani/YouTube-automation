@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["COVER YOUR MARRIAGE", "IN DAILY PRAYER", "EPHESIANS 5:25", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "photo:pixabay_113585a005ca5cf9.jpg"
 thumbnail_backdrop_id: "url:8edaf7c38a6e26e622ca3dbf41c232b0d60509b0ca8ba3d884221b9c26d68bcd"
+thumbnail_retry_after: "2026-12-19T00:36:33Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your marriage feels weary under today's unspoken strain. When quiet frustration builds between two hearts, hear what Holy Scripture commands: Husbands, love your wives, even as Christ also loved the church, and gave himself for it; Lord, teach us to lay down our pride at home today. Give a husband grace to sacrifice his own comfort for his wife, mirroring the patient love of Christ. Softening hard words, replace distance with tender devotion across this household. Protect this marriage from quiet resentment, and renew their sacred union in your truth. We commit our hearts and home into your faithful hands. Amen. Even when your marriage feels weary.

@@ -32,6 +32,7 @@ thumbnail_poster: ["A SONG IN THE NIGHT", "QUIET MOUNTAIN PATH", "GLADNESS OF HE
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_13335e45b506bbbc.mp4"
 thumbnail_backdrop_id: "url:34c9c7ed9696c13382f9e5a45929b9190fe07c7c32aec1aa6fb19f071784aa12"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 When the dark hour arrives and the quiet room feels heavy with unspoken cares, there is a promise kept for the weary spirit. Ye shall have a song, as in the night when a holy solemnity is kept; and gladness of heart, as when one goeth with a pipe to come into the mountain of the LORD, to the mighty One of Israel. Lord, when our thoughts echo in the dark and rest escapes us, let Your steadfast presence quiet every anxious fear. Grant us peace until the morning comes. When the dark hour arrives

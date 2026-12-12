@@ -32,6 +32,7 @@ thumbnail_poster: ["WHEN YOU ARE WEARY", "THE SPIRIT LEADS YOU", "INTO QUIET RES
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_edcfc6735b8a15fe.mp4"
 thumbnail_backdrop_id: "url:bffb4dea95ef9d92284415079389a5df58da289167157777a8c2dfb076c76e0d"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You carry a quiet weariness into the dark. You have pushed through every hour, but now your body needs to lay the burden down. As a beast goeth down into the valley, the Spirit of the LORD caused him to rest: so didst thou lead thy people, to make thyself a glorious name. Lord, as cattle descend into the quiet valley to find rest, bring this weary heart into your quiet peace tonight. Guide every anxious thought into your steady hand. Lead us safely through the shadows, and let your Spirit cause this soul to rest. Amen. Rest now from the weariness you carried into the dark.
