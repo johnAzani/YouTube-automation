@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:28:10Z",
+  "generated_at": "2026-12-12T11:30:04Z",
   "monitor_generated_at": "2026-12-12T11:26:28.297997+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 484,
     "published_shorts": 1121,
     "public_total": 1603,
-    "queued_longform": 212,
+    "queued_longform": 213,
     "queued_shorts": 13,
     "automations_ok": 12,
     "automations_total": 15,
@@ -527,7 +527,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 148,
         "public_total": 148,
-        "queued_longform": 27,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39733,6 +39733,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1210
+      },
+      {
+        "id": "0769",
+        "slug": "sacrificing-with-the-voice-of-thanksgiving-jonah-2-9-the-praise-garden",
+        "file": "0769-sacrificing-with-the-voice-of-thanksgiving-jonah-2-9-the-praise-garden.md",
+        "title": "Sacrificing With the Voice of Thanksgiving: Jonah 2:9",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1585
       },
       {
         "id": "0840",
