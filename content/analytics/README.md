@@ -23,7 +23,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 **Counted: 61.6 hours (60.5% of all watch hours read).**
 
-The threshold asks 76.8 hours a day for the 51 days left before it doubles; the channels run at 3.8 a day.
+The threshold asks 78.3 hours a day for the 50 days left before it doubles; the channels run at 3.8 a day.
 
 **Release length: 8 minutes.** the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that
 
@@ -37,8 +37,8 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 99 | 1,973 | 2.1% |
-| quiet | 58 | 1,046 | 1.4% |
+| hook | 102 | 2,258 | 2.1% |
+| quiet | 58 | 1,050 | 1.4% |
 | poster | 27 | 684 | 1.5% |
 
 Leader: **hook** at 2.1% click rate.
@@ -59,7 +59,7 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | click rate to 4% | 2.6 |
 | watch time to 3 minutes and a 4% click rate | 2.6 |
 
-The threshold asks 78.43 hours a day; the channels produce 0.824. With both format levers at their documented levels it would be 2.616. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 13,394 impressions a day where it serves 446. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 80.0 hours a day; the channels produce 0.824. With both format levers at their documented levels it would be 2.616. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 13,662 impressions a day where it serves 446. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
@@ -185,7 +185,7 @@ Of 9,001 plays across the 47 most-viewed videos, **2,896 were engaged views** â€
 | [y7AnyoE8ZpU](https://youtu.be/y7AnyoE8ZpU) | 223 | 50 | 0:41 (96.2%) |
 | [c4EVIjtAmxo](https://youtu.be/c4EVIjtAmxo) | 218 | 67 | 0:45 (82.9%) |
 
-Thumbnails, 2026-10-15 to 2026-12-10 (54 days of YouTube's daily reach files): shown 24,089 times, clicked 304 times, a click rate of 1.3%.
+Thumbnails, 2026-10-15 to 2026-12-10 (54 days of YouTube's daily reach files): shown 24,088 times, clicked 304 times, a click rate of 1.3%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -203,7 +203,7 @@ Videos by times shown (up to 25):
 | [Bedtime Prayer to Let Go of Worry: 1 Peter 5:7 / The Secret Place](https://youtu.be/mzA1qTbk1Kc) | 746 | 9 | 1.2% |
 | [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 595 | 19 | 3.2% |
 | [Resting in the Presence of God: Psalm 134:1-3 / The Secret Place](https://youtu.be/3b3lIx6_5rE) | 362 | 8 | 2.2% |
-| [Light in the Dark When You Are Alone: Exodus 13:21 / The Secret Place](https://youtu.be/vgtedtN7U-c) | 326 | 13 | 4% |
+| [Light in the Dark When You Are Alone: Exodus 13:21 / The Secret Place](https://youtu.be/vgtedtN7U-c) | 325 | 13 | 4% |
 | [Counting Your Blessings Before You Sleep: Psalm 103:1-5](https://youtu.be/KD-wvpqKaD4) | 273 | 3 | 1.1% |
 | [When Your Soul Is Exhausted: Psalm 23 / The Secret Place](https://youtu.be/LFFs7Nwy_p0) | 237 | 1 | 0.42% |
 | [Heart Overwhelmed at Bedtime: Psalm 61:2-4 / The Secret Place](https://youtu.be/srqA20HQhko) | 217 | 1 | 0.46% |
