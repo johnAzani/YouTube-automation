@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:35:58Z",
+  "generated_at": "2026-12-12T12:40:07Z",
   "monitor_generated_at": "2026-12-12T11:26:28.297997+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 486,
     "published_shorts": 1121,
     "public_total": 1605,
-    "queued_longform": 213,
+    "queued_longform": 215,
     "queued_shorts": 13,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,7 +280,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 153,
         "public_total": 153,
-        "queued_longform": 16,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -41861,6 +41861,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1208
+      },
+      {
+        "id": "1157",
+        "slug": "peace-over-a-troubled-home-2-samuel-6-12",
+        "file": "1157-peace-over-a-troubled-home-2-samuel-6-12.md",
+        "title": "Peace Over a Troubled Home: 2 Samuel 6:12 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1448
+      },
+      {
+        "id": "1158",
+        "slug": "the-joy-of-dwelling-in-gods-house-psalm-84-4",
+        "file": "1158-the-joy-of-dwelling-in-gods-house-psalm-84-4.md",
+        "title": "The Joy of Dwelling in God's House: Psalm 84:4 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1262
       },
       {
         "id": "1179",
