@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:30:04Z",
+  "generated_at": "2026-12-12T11:30:21Z",
   "monitor_generated_at": "2026-12-12T11:26:28.297997+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 484,
     "published_shorts": 1121,
     "public_total": 1603,
-    "queued_longform": 213,
+    "queued_longform": 215,
     "queued_shorts": 13,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,7 +280,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 153,
         "public_total": 153,
-        "queued_longform": 14,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -41813,6 +41813,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1515
+      },
+      {
+        "id": "1155",
+        "slug": "seeking-gods-permanent-blessing-upon-your-home",
+        "file": "1155-seeking-gods-permanent-blessing-upon-your-home.md",
+        "title": "Seeking God's Permanent Blessing Upon Your Home: 1 Chronicles 17:27",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1071
+      },
+      {
+        "id": "1156",
+        "slug": "when-your-house-needs-the-presence-of-god-1-chronicles-13-14",
+        "file": "1156-when-your-house-needs-the-presence-of-god-1-chronicles-13-14.md",
+        "title": "When Your House Needs the Presence of God: 1 Chronicles 13:14",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1208
       },
       {
         "id": "1179",
