@@ -2,7 +2,7 @@
 id: 0838
 title: "Seeking Peace in an Uncertain Season: Hosea 14:9 | The Guided Path"
 slug: prayer-for-peace-hosea-14-9-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "Prayer for Peace: Hosea 14:9 | The Guided Path"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-12"
+published_at: "2026-12-12T08:13:51Z"
+youtube_video_id: "gsnie591oVk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:84b9d83862b1087e2ce2cdac4a3fa5ff99dd05f72f81262129b5ff7c1d2fe288", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:b2d13ff4b0f825e25630a62545afc12e7e9661a2143ed7367fd8dd72adb80e1b", "sha256:d1f4085b41b0588e060da23098729a927ebc98fffa39e6d4981720296aa735ed", "sha256:dbd530a4c3b5a71f0522dde23488a2372043171f1343fae3f15c822ac541c686", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:2ec3794374b66a36544a32cae30a6c831889cd05881440ac1f67598b42f0ca3b", "url:a02ac5b4704c1ff95f797031a8653d767864bde1981a6efd4b9610a8b9a0eccd", "url:c02e07f120281684b51a69fd3492e0fcab4957a6036c76f9184dabb070566fb8", "url:ca9a929a69123a62954a3112c9584f7bea58e119a04163cae1d31caa6633a460", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 533.18
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_b86505500b42e784.mp4"
+thumbnail_backdrop_id: "url:ca9a929a69123a62954a3112c9584f7bea58e119a04163cae1d31caa6633a460"
 ---
 
 ## Scene 1 — The Turning Point of Decision

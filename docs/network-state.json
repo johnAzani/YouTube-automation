@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:03:46Z",
+  "generated_at": "2026-12-12T08:14:58Z",
   "monitor_generated_at": "2026-12-12T07:55:18.510851+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1597,
-    "published_longform": 480,
+    "published_total": 1598,
+    "published_longform": 481,
     "published_shorts": 1117,
-    "public_total": 1595,
+    "public_total": 1596,
     "queued_longform": 204,
-    "queued_shorts": 21,
+    "queued_shorts": 19,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -595,36 +595,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 143,
-        "published_longform": 38,
+        "published_total": 144,
+        "published_longform": 39,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 143,
+        "public_total": 144,
         "queued_longform": 32,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0837",
-        "title": "Light For a Darkened Path: Psalm 119:130 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "jv0u0F3ng1U",
-        "watch_url": "https://youtu.be/jv0u0F3ng1U",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T21:13:18Z"
-      },
-      "next_queued_longform": {
         "id": "0838",
         "title": "Seeking Peace in an Uncertain Season: Hosea 14:9 | The Guided Path",
-        "words": 1385,
+        "format": "longform",
+        "youtube_video_id": "gsnie591oVk",
+        "watch_url": "https://youtu.be/gsnie591oVk",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T08:13:51Z"
+      },
+      "next_queued_longform": {
+        "id": "0839",
+        "title": "Steps Ordered by a Pillar of Fire: Exodus 13:21 | The Guided Path",
+        "words": 1189,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedexodus35v31",
-        "scripture": "Exodus 35:31",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -646,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0838",
+      "slug": "prayer-for-peace-hosea-14-9-the-guided-path",
+      "file": "0838-prayer-for-peace-hosea-14-9-the-guided-path.md",
+      "title": "Seeking Peace in an Uncertain Season: Hosea 14:9 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T08:13:51Z",
+      "youtube_video_id": "gsnie591oVk",
+      "watch_url": "https://youtu.be/gsnie591oVk",
+      "youtu_be_url": "https://youtu.be/gsnie591oVk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/gsnie591oVk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/gsnie591oVk/hqdefault.jpg",
+      "thumb_text": "HIS WAYS ARE RIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "8m 53s",
+      "words": 1385
+    },
     {
       "id": "0976",
       "slug": "starting-a-day-with-god-psalm-145-2",
@@ -39537,19 +39556,6 @@
         "words": 1108
       },
       {
-        "id": "0838",
-        "slug": "prayer-for-peace-hosea-14-9-the-guided-path",
-        "file": "0838-prayer-for-peace-hosea-14-9-the-guided-path.md",
-        "title": "Seeking Peace in an Uncertain Season: Hosea 14:9 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1385
-      },
-      {
         "id": "0839",
         "slug": "when-you-cannot-see-the-next-step-exodus-13-21",
         "file": "0839-when-you-cannot-see-the-next-step-exodus-13-21.md",
@@ -39951,6 +39957,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1410
+      },
+      {
+        "id": "0870",
+        "slug": "when-you-should-stay-silent-proverbs-11-12",
+        "file": "0870-when-you-should-stay-silent-proverbs-11-12.md",
+        "title": "Restraint for Your Words: Proverbs 11:12 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1223
       },
       {
         "id": "0958",
@@ -41806,28 +41825,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedexodus35v31",
-        "file": "0868-short-guidedexodus35v31.yml",
-        "companion_longform_id": "0868",
-        "scripture": "Exodus 35:31",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedjames3v13",
-        "file": "0869-short-guidedjames3v13.yml",
-        "companion_longform_id": "0869",
-        "scripture": "James 3:13",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-provisionproverbs28v19",
