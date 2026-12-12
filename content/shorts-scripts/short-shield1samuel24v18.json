@@ -1,0 +1,270 @@
+{
+  "key": "short-shield1samuel24v18",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "WHEN MERCY",
+    "REPLACES DANGER"
+  ],
+  "poster": [
+    "DIVINE MERCY IN DANGER",
+    "1 SAMUEL 24:18 PRAYER",
+    "UNDER GOD'S COVERING",
+    "THE COVENANT SHIELD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "golden light rays through dramatic dark mountain canyon",
+    "ancient stone fortress watchtower against sunset sky",
+    "calm mountain lake glowing under golden sunlight rays",
+    "sunlit rocky mountain pass with peaceful sky",
+    "peaceful river flowing through majestic stone canyon",
+    "golden morning mist over quiet mountain valley"
+  ],
+  "scenes": [
+    {
+      "a": "You expected judgment, but found mercy instead.",
+      "img": "short-shield1samuel24v18-scene-01.jpg",
+      "kicker": "UNEXPECTED MERCY",
+      "sub": "WHEN TENSION SURROUNDED YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "God turns moments of danger into quiet evidence of His safe-keeping.",
+      "img": "short-shield1samuel24v18-scene-02.jpg",
+      "kicker": "DIVINE PROTECTION",
+      "sub": "SAFE IN GOD'S HAND",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The scripture declares in 1 Samuel 24:18, \"And thou hast showed this day how that thou hast dealt well with me: forasmuch as when the LORD had delivered me into thine hand, thou killedst me not.\"",
+      "img": "short-shield1samuel24v18-scene-03.jpg",
+      "kicker": "1 SAMUEL 24:18",
+      "sub": "THE LORD DELIVERED ME",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, when we are exposed to harm, stand between us and every threat.",
+      "img": "short-shield1samuel24v18-scene-04.jpg",
+      "kicker": "STAND BETWEEN US",
+      "sub": "SHIELD AGAINST HARM",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Turn every hostile hour into a record of your deliverance, keeping our steps secure under your strong tower.",
+      "img": "short-shield1samuel24v18-scene-05.jpg",
+      "kicker": "STRONG TOWER REFUGE",
+      "sub": "YOUR STEPS ARE SECURE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We trust your hand to preserve us. Amen. You expected judgment, but found mercy instead.",
+      "img": "short-shield1samuel24v18-scene-06.jpg",
+      "kicker": "PRESERVED IN PEACE",
+      "sub": "WALK IN MERCY TODAY",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You expected judgment, but found mercy instead."
+    ],
+    [
+      3,
+      8,
+      "God turns moments of danger into quiet evidence of His safe-keeping."
+    ],
+    [
+      8,
+      20,
+      "The scripture declares in 1 Samuel 24:18, \"And thou hast showed this day how that thou hast dealt well with me: forasmuch as when the LORD had delivered me into thine hand, thou killedst me not.\""
+    ],
+    [
+      20,
+      27,
+      "Lord, when we are exposed to harm, stand between us and every threat."
+    ],
+    [
+      27,
+      36,
+      "Turn every hostile hour into a record of your deliverance, keeping our steps secure under your strong tower."
+    ],
+    [
+      36,
+      42,
+      "We trust your hand to preserve us. Amen. You expected judgment, but found mercy instead."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "EXPECTED JUDGMENT",
+        "FOUND MERCY INSTEAD"
+      ],
+      [
+        "MERCY"
+      ],
+      "1 SAMUEL 24:18"
+    ],
+    [
+      3,
+      8,
+      [
+        "MOMENTS OF DANGER",
+        "QUIET EVIDENCE",
+        "OF HIS SAFE-KEEPING"
+      ],
+      [
+        "SAFE-KEEPING"
+      ],
+      "1 SAMUEL 24:18"
+    ],
+    [
+      8,
+      20,
+      [
+        "THE LORD HAD DELIVERED ME",
+        "INTO THINE HAND",
+        "THOU KILLEDST ME NOT"
+      ],
+      [
+        "DELIVERED"
+      ],
+      "1 SAMUEL 24:18"
+    ],
+    [
+      20,
+      27,
+      [
+        "EXPOSED TO HARM",
+        "STAND BETWEEN US",
+        "AND EVERY THREAT"
+      ],
+      [
+        "STAND"
+      ],
+      "1 SAMUEL 24:18"
+    ],
+    [
+      27,
+      36,
+      [
+        "TURN HOSTILE HOURS",
+        "RECORD OF DELIVERANCE",
+        "UNDER YOUR TOWER"
+      ],
+      [
+        "DELIVERANCE"
+      ],
+      "1 SAMUEL 24:18"
+    ],
+    [
+      36,
+      42,
+      [
+        "TRUST YOUR HAND",
+        "EXPECTED JUDGMENT",
+        "FOUND MERCY INSTEAD"
+      ],
+      [
+        "MERCY"
+      ],
+      "1 SAMUEL 24:18"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You expected judgment, but found mercy instead.",
+      "kind": "phrase",
+      "words": [
+        "EXPECTED",
+        "MERCY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "God turns moments of danger",
+      "kind": "phrase",
+      "words": [
+        "MOMENTS",
+        "DANGER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And thou hast showed this day",
+      "kind": "phrase",
+      "words": [
+        "SHOWED",
+        "DEALT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "stand between us and every threat.",
+      "kind": "phrase",
+      "words": [
+        "STAND",
+        "THREAT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "keeping our steps secure under your strong tower.",
+      "kind": "phrase",
+      "words": [
+        "SECURE",
+        "TOWER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "We trust your hand to preserve us.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "PRESERVE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Samuel 24:18",
+  "scripture_translation": "kjv"
+}

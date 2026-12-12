@@ -1,0 +1,235 @@
+{
+  "key": "short-shield1samuel30v23",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "THE PORTION RECEIVED",
+    "UNDER HIS KEEPING"
+  ],
+  "poster": [
+    "A PRAYER FOR",
+    "THE PORTION",
+    "YOU NOW HOLD",
+    "IN YOUR HANDS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "solitary stone watchtower silhouette at dusk",
+    "golden rays of light piercing heavy storm clouds",
+    "calm river flowing through a quiet mountain valley",
+    "ancient fortress wall with morning mist",
+    "still lake reflecting a vast evening sky",
+    "rugged mountain path under a stable horizon"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy burden",
+      "img": "short-shield1samuel30v23-scene-01.jpg",
+      "kicker": "THE HEAVY BURDEN",
+      "sub": "HELD IN YOUR OPEN HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "the Lord has given",
+      "img": "short-shield1samuel30v23-scene-02.jpg",
+      "kicker": "DIVINE PROVISION",
+      "sub": "RECOGNIZING HIS GIFT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Then said David",
+      "img": "short-shield1samuel30v23-scene-03.jpg",
+      "kicker": "SCRIPTURE OF TRUTH",
+      "sub": "1 SAMUEL 30:23",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "who hath preserved us",
+      "img": "short-shield1samuel30v23-scene-04.jpg",
+      "kicker": "TOTAL PRESERVATION",
+      "sub": "SAFE IN HIS SHADOW",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Father protect this",
+      "img": "short-shield1samuel30v23-scene-05.jpg",
+      "kicker": "RESTING IN HIM",
+      "sub": "A PETITION FOR PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen",
+      "img": "short-shield1samuel30v23-scene-06.jpg",
+      "kicker": "THE BURDEN REMAINS",
+      "sub": "HE IS STILL HERE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy burden you hold right now."
+    ],
+    [
+      3,
+      10,
+      "You wonder if it is truly yours to carry or if it belongs to God."
+    ],
+    [
+      10,
+      22,
+      "Then said David, Ye shall not do so, my brethren, with that which the LORD hath given us, who hath preserved us, and delivered the company that came against us into our hand."
+    ],
+    [
+      22,
+      30,
+      "Father, protect this portion I hold today. Let me see it through the lens of Your keeping."
+    ],
+    [
+      30,
+      35,
+      "May I trust that You are the one who preserves me and delivers me."
+    ],
+    [
+      35,
+      42,
+      "Amen. The heavy burden you hold is under His sovereign care and is still here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY",
+        "BURDEN YOU HOLD",
+        "RIGHT NOW"
+      ],
+      [
+        "HEAVY",
+        "BURDEN"
+      ],
+      "PRAYER FOR PROTECTION"
+    ],
+    [
+      3,
+      10,
+      [
+        "IS IT YOURS",
+        "OR IS IT HIS"
+      ],
+      [
+        "HIS"
+      ],
+      "HIS PROVISION"
+    ],
+    [
+      10,
+      22,
+      [
+        "1 SAMUEL 30:23"
+      ],
+      [
+        "PRESERVED"
+      ],
+      "DIVINE REFUGE"
+    ],
+    [
+      22,
+      30,
+      [
+        "PROTECT THIS",
+        "PORTION I HOLD"
+      ],
+      [
+        "PROTECT"
+      ],
+      "THE SHIELD"
+    ],
+    [
+      30,
+      35,
+      [
+        "YOU ARE",
+        "THE PRESERVER"
+      ],
+      [
+        "PRESERVER"
+      ],
+      "OUR REFUGE"
+    ],
+    [
+      35,
+      42,
+      [
+        "AMEN",
+        "STILL HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "HIS KEEPING"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy burden",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "BURDEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "who hath preserved us",
+      "kind": "phrase",
+      "words": [
+        "PRESERVED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "HERE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Samuel 30:23",
+  "scripture_translation": "kjv"
+}
