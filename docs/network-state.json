@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:25:56Z",
+  "generated_at": "2026-12-12T22:26:27Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 494,
     "published_shorts": 1125,
     "public_total": 1617,
-    "queued_longform": 231,
+    "queued_longform": 233,
     "queued_shorts": 12,
     "automations_ok": 13,
     "automations_total": 15,
@@ -227,7 +227,7 @@
         "published_shorts": 116,
         "thumbnail_pending": 166,
         "public_total": 167,
-        "queued_longform": 12,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -41338,6 +41338,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1566
+      },
+      {
+        "id": "1048",
+        "slug": "calling-out-in-the-night-season-psalm-22-2",
+        "file": "1048-calling-out-in-the-night-season-psalm-22-2.md",
+        "title": "Calling Out in the Night Season: Psalm 22:2 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1036
+      },
+      {
+        "id": "1049",
+        "slug": "when-time-weighs-heavy-psalm-90-4",
+        "file": "1049-when-time-weighs-heavy-psalm-90-4.md",
+        "title": "A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 3393
       },
       {
         "id": "1055",
