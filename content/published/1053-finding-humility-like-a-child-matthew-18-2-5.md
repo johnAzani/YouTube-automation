@@ -2,7 +2,7 @@
 id: '1053'
 title: 'Finding Humility Like a Child: Matthew 18:2-5 | The Family Altar'
 slug: finding-humility-like-a-child-matthew-18-2-5
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T07:57:26Z"
+youtube_video_id: "qMt4S7PdWM8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1d9647b23c3570ecbbb7ddafe7d5259a132252abefc00d757669001eb33acfc4", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:3475dc5f5069b9c091ae457acff330b55ae3fec12862720dac48228f48682542", "sha256:3812b15fd31cccf50ba66ab9c56f2f3651011135be28dd4f0c870d0f7d562840", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:bd448b0ccc49f5a18d3e92ab064eddacdbd1ef001a2a143456faeb26a2ea31f1", "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859", "url:3e0312106f162050bb715a3557e0f2420018d06752e2565cbf3631cabf65a844", "url:63d17c508c0b598da76601a89a7fab55bd9b4575f1dccf7692cba579c256bb9a", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:c9e1a56e6cb15e6cfd8462815485f3595f7402a8acfd81084f5e8735352579e3", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 547.53
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Gathering Around the Master

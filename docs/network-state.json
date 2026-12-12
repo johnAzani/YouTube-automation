@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:56:44Z",
+  "generated_at": "2026-12-12T07:58:34Z",
   "monitor_generated_at": "2026-12-12T07:55:18.510851+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1595,
-    "published_longform": 478,
+    "published_total": 1596,
+    "published_longform": 479,
     "published_shorts": 1117,
-    "public_total": 1593,
+    "public_total": 1594,
     "queued_longform": 205,
-    "queued_shorts": 23,
+    "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -285,36 +285,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 152,
-        "published_longform": 46,
+        "published_total": 153,
+        "published_longform": 47,
         "published_shorts": 106,
-        "thumbnail_pending": 152,
-        "public_total": 152,
+        "thumbnail_pending": 153,
+        "public_total": 153,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-FAMILYEPHESIANS5V25",
-        "title": "Pray This Ephesians 5:25 Family Prayer Over Your Home | When Marriage Feels Weary #Shorts",
-        "format": "short",
-        "youtube_video_id": "UHrFvq5ioF4",
-        "watch_url": "https://www.youtube.com/shorts/UHrFvq5ioF4",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T23:37:35Z"
-      },
-      "next_queued_longform": {
         "id": "1053",
         "title": "Finding Humility Like a Child: Matthew 18:2-5 | The Family Altar",
-        "words": 1379,
+        "format": "longform",
+        "youtube_video_id": "qMt4S7PdWM8",
+        "watch_url": "https://youtu.be/qMt4S7PdWM8",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T07:57:26Z"
+      },
+      "next_queued_longform": {
+        "id": "1054",
+        "title": "Teaching Your Children the Way of the Lord: Deuteronomy 6:4-5",
+        "words": 1613,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familymatthew18v10",
-        "scripture": "Matthew 18:10",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -651,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1053",
+      "slug": "finding-humility-like-a-child-matthew-18-2-5",
+      "file": "1053-finding-humility-like-a-child-matthew-18-2-5.md",
+      "title": "Finding Humility Like a Child: Matthew 18:2-5 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T07:57:26Z",
+      "youtube_video_id": "qMt4S7PdWM8",
+      "watch_url": "https://youtu.be/qMt4S7PdWM8",
+      "youtu_be_url": "https://youtu.be/qMt4S7PdWM8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qMt4S7PdWM8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qMt4S7PdWM8/hqdefault.jpg",
+      "thumb_text": "RECEIVETH ME",
+      "thumbnail_pending": true,
+      "duration_label": "9m 08s",
+      "words": 1379
+    },
     {
       "id": "SHORT-SHIELD1PETER3V14",
       "slug": "short-shield1peter3v14-protection-prayer",
@@ -40742,19 +40761,6 @@
         "words": 1994
       },
       {
-        "id": "1053",
-        "slug": "finding-humility-like-a-child-matthew-18-2-5",
-        "file": "1053-finding-humility-like-a-child-matthew-18-2-5.md",
-        "title": "Finding Humility Like a Child: Matthew 18:2-5 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1379
-      },
-      {
         "id": "1054",
         "slug": "teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5",
         "file": "1054-teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5.md",
@@ -40896,6 +40902,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1203
+      },
+      {
+        "id": "1065",
+        "slug": "restoration-after-your-season-of-trial-job-42-12-15",
+        "file": "1065-restoration-after-your-season-of-trial-job-42-12-15.md",
+        "title": "Restoration After Your Season of Trial: Job 42:12-15",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1346
       },
       {
         "id": "1070",
@@ -41798,28 +41817,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-familymatthew18v10",
-        "file": "1063-short-familymatthew18v10.yml",
-        "companion_longform_id": "1063",
-        "scripture": "Matthew 18:10",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyjob1v5",
-        "file": "1064-short-familyjob1v5.yml",
-        "companion_longform_id": "1064",
-        "scripture": "Job 1:5",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-provisionproverbs28v19",
