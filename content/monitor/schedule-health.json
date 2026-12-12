@@ -58,8 +58,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-12T11:26:05.326346+00:00",
-  "last_run_at": "2026-12-12T11:25:19+00:00",
+  "generated_at": "2026-12-12T11:29:11.367691+00:00",
+  "last_run_at": "2026-12-12T11:28:16+00:00",
   "on_time": [
     {
       "late_minutes": 30,
@@ -88,6 +88,13 @@
       "ran_at": "2026-12-11T20:29:48+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
+    },
+    {
+      "late_minutes": 72,
+      "name": "Produce video",
+      "ran_at": "2026-12-12T11:26:20+00:00",
+      "slot": "2026-12-12T10:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 95,
