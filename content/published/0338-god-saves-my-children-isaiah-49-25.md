@@ -1,6 +1,6 @@
 ---
 id: 0338
-title: 'God Saves My Children: Isaiah 49:25 | The Family Altar'
+title: "When Your Children Are Far From Home: Isaiah 49:25 | The Family Altar"
 slug: god-saves-my-children-isaiah-49-25
 status: published
 channel: prayer5
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-05"
 published_at: "2026-12-05T16:03:32Z"
 youtube_video_id: "MFFxHc5N76g"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -86,6 +86,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-12T16:06:03Z"
 thumbnail_retry_reason: "permission"
+title_before: "God Saves My Children: Isaiah 49:25 | The Family Altar"
+retitled_at: "2026-12-12"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
