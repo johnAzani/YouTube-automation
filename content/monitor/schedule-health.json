@@ -51,8 +51,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-12T12:41:22.609279+00:00",
-  "last_run_at": "2026-12-12T12:40:16+00:00",
+  "generated_at": "2026-12-12T12:47:58.500197+00:00",
+  "last_run_at": "2026-12-12T12:47:06+00:00",
   "on_time": [
     {
       "late_minutes": 30,
@@ -104,13 +104,13 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 14,
+      "late_minutes": 0,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-12T10:01:14+00:00",
-      "slot": "2026-12-12T09:47:00+00:00",
+      "ran_at": "2026-12-12T12:47:06+00:00",
+      "slot": "2026-12-12T12:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
