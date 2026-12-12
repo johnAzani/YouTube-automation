@@ -2,7 +2,7 @@
 id: '1088'
 title: 'Trusting the Living God for Daily Provision: 1 Timothy 6:17-19'
 slug: trusting-the-living-god-for-daily-provision-1-timothy-6-17-19
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T11:23:42Z"
+youtube_video_id: "N5RVMEYDzO0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1ee978eb1eb3b171dab523472824be6dcccbcda00c899e5ee2c9ce4efb826795", "sha256:2f5688071a0db6df2a1eff2981354d1ab1c675ee82848d80fe3899650062baa1", "sha256:400ef0753250d7c464018a958b38d59e9394f558e7046d1488ceda0bc4e8ad84", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:cd96d27d0940dd3eaa320b63addcd78a6795a6206c9bfaa472829e1186f19436", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "url:1531fc669fcb07040631362964ab1cf373c4a67c8d37bb6e090732dde2f6121e", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:69821fabf47a106669af927ecb45cde863ee8bf298fc2f25c855e3c4e85929d2", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:cc0031fe4344455f1a5f61ecf9eca882a53273f6f0b8688749c03c3042e6d9d3", "url:e2ce6266ef95c894bc3a1d22961e5aa82cc405907e91e6fb9c4ea64c1ed82a81"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 490.27
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_efae4d33b158a08a.mp4"
+thumbnail_backdrop_id: "url:1531fc669fcb07040631362964ab1cf373c4a67c8d37bb6e090732dde2f6121e"
 ---
 
 ## Scene 1 — The Living God Who Gives Richly

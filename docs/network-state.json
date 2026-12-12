@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:15:24Z",
+  "generated_at": "2026-12-12T11:24:59Z",
   "monitor_generated_at": "2026-12-12T08:29:34.760604+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1603,
-    "published_longform": 483,
-    "published_shorts": 1120,
-    "public_total": 1601,
-    "queued_longform": 213,
-    "queued_shorts": 14,
+    "published_total": 1605,
+    "published_longform": 484,
+    "published_shorts": 1121,
+    "public_total": 1603,
+    "queued_longform": 212,
+    "queued_shorts": 13,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -396,33 +396,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
-        "published_longform": 45,
-        "published_shorts": 108,
+        "published_total": 155,
+        "published_longform": 46,
+        "published_shorts": 109,
         "thumbnail_pending": 0,
-        "public_total": 153,
-        "queued_longform": 7,
+        "public_total": 155,
+        "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPROVERBS22V9",
-        "title": "Pray This Proverbs 22:9 Prayer for Open Doors & Provision | When Provision Feels Small #Shorts",
-        "format": "short",
-        "youtube_video_id": "vi_6sHFrd5s",
-        "watch_url": "https://www.youtube.com/shorts/vi_6sHFrd5s",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T07:18:47Z"
-      },
-      "next_queued_longform": {
         "id": "1088",
         "title": "Trusting the Living God for Daily Provision: 1 Timothy 6:17-19",
-        "words": 1155,
+        "format": "longform",
+        "youtube_video_id": "N5RVMEYDzO0",
+        "watch_url": "https://youtu.be/N5RVMEYDzO0",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T11:23:42Z"
+      },
+      "next_queued_longform": {
+        "id": "1089",
+        "title": "When You Need Rain for Your Labour: Isaiah 30:23 | The Provision Table",
+        "words": 1266,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionproverbs28v27",
-        "scripture": "Proverbs 28:27",
+        "short": "short-provisionpsalm104v24",
+        "scripture": "Psalm 104:24",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -627,6 +627,30 @@
   ],
   "videos": [
     {
+      "id": "1088",
+      "slug": "trusting-the-living-god-for-daily-provision-1-timothy-6-17-19",
+      "file": "1088-trusting-the-living-god-for-daily-provision-1-timothy-6-17-19.md",
+      "title": "Trusting the Living God for Daily Provision: 1 Timothy 6:17-19",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T11:23:42Z",
+      "youtube_video_id": "N5RVMEYDzO0",
+      "watch_url": "https://youtu.be/N5RVMEYDzO0",
+      "youtu_be_url": "https://youtu.be/N5RVMEYDzO0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/N5RVMEYDzO0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/N5RVMEYDzO0/hqdefault.jpg",
+      "thumb_text": "RICH IN GOOD WORKS",
+      "thumbnail_pending": false,
+      "duration_label": "8m 10s",
+      "words": 1155
+    },
+    {
       "id": "0839",
       "slug": "when-you-cannot-see-the-next-step-exodus-13-21",
       "file": "0839-when-you-cannot-see-the-next-step-exodus-13-21.md",
@@ -673,6 +697,30 @@
       "thumbnail_pending": false,
       "duration_label": "53s",
       "words": 626
+    },
+    {
+      "id": "SHORT-PROVISIONPROVERBS28V27",
+      "slug": "short-provisionproverbs28v27-stewardship-prayer",
+      "file": "short-provisionproverbs28v27-stewardship-prayer.md",
+      "title": "Pray This Proverbs 28:27 Prayer for Open Doors & Provision | Daily Provision Prayer #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T10:27:48Z",
+      "youtube_video_id": "sjTXVzCMVJQ",
+      "watch_url": "https://www.youtube.com/shorts/sjTXVzCMVJQ",
+      "youtu_be_url": "https://youtu.be/sjTXVzCMVJQ",
+      "shorts_url": "https://www.youtube.com/shorts/sjTXVzCMVJQ",
+      "studio_url": "https://studio.youtube.com/video/sjTXVzCMVJQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sjTXVzCMVJQ/hqdefault.jpg",
+      "thumb_text": "PROVERBS 28:27 \u00b7 HE THAT GIVETH",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 652
     },
     {
       "id": "SHORT-MIDNIGHTREVELATION16V15",
@@ -41377,19 +41425,6 @@
         "words": 1079
       },
       {
-        "id": "1088",
-        "slug": "trusting-the-living-god-for-daily-provision-1-timothy-6-17-19",
-        "file": "1088-trusting-the-living-god-for-daily-provision-1-timothy-6-17-19.md",
-        "title": "Trusting the Living God for Daily Provision: 1 Timothy 6:17-19",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1155
-      },
-      {
         "id": "1089",
         "slug": "when-your-labour-needs-heavens-rain-isaiah-30-23",
         "file": "1089-when-your-labour-needs-heavens-rain-isaiah-30-23.md",
@@ -41872,17 +41907,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-provisionproverbs28v27",
-        "file": "0000-short-provisionproverbs28v27.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 28:27",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
       {
         "short": "short-provisionpsalm104v24",
         "file": "0000-short-provisionpsalm104v24.yml",
