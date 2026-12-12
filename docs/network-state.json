@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:09:04Z",
+  "generated_at": "2026-12-12T20:21:38Z",
   "monitor_generated_at": "2026-12-12T18:35:52.514709+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1616,
-    "published_longform": 493,
+    "published_total": 1617,
+    "published_longform": 494,
     "published_shorts": 1123,
-    "public_total": 1614,
+    "public_total": 1615,
     "queued_longform": 227,
-    "queued_shorts": 20,
+    "queued_shorts": 18,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,36 +33,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 182,
-        "published_longform": 53,
+        "published_total": 183,
+        "published_longform": 54,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 181,
+        "public_total": 182,
         "queued_longform": 33,
         "queued_other": 5,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-EZEKIEL34V15",
-        "title": "Say This Ezekiel 34:15 Prayer Before You Sleep | A Short Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "5ao2mLN3Kv0",
-        "watch_url": "https://www.youtube.com/shorts/5ao2mLN3Kv0",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T10:23:14Z"
-      },
-      "next_queued_longform": {
         "id": "0138",
         "title": "The Promise That Never Breaks: Hebrews 13:5-6 | The Secret Place",
-        "words": 1683,
+        "format": "longform",
+        "youtube_video_id": "iZCi2rjW-xI",
+        "watch_url": "https://youtu.be/iZCi2rjW-xI",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T20:20:18Z"
+      },
+      "next_queued_longform": {
+        "id": "0139",
+        "title": "Calming Fear When You Cannot Sleep: 1 John 4:18 | The Secret Place",
+        "words": 1766,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-isaiah4v6",
-        "scripture": "Isaiah 4:6",
-        "target_window_utc": "14:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -636,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0138",
+      "slug": "the-promise-that-never-breaks-hebrews-13-5-6-the-secret-place",
+      "file": "0138-the-promise-that-never-breaks-hebrews-13-5-6-the-secret-place.md",
+      "title": "The Promise That Never Breaks: Hebrews 13:5-6 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T20:20:18Z",
+      "youtube_video_id": "iZCi2rjW-xI",
+      "watch_url": "https://youtu.be/iZCi2rjW-xI",
+      "youtu_be_url": "https://youtu.be/iZCi2rjW-xI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iZCi2rjW-xI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iZCi2rjW-xI/hqdefault.jpg",
+      "thumb_text": "I WILL NEVER LEAVE",
+      "thumbnail_pending": false,
+      "duration_label": "11m 19s",
+      "words": 1683
+    },
     {
       "id": "1071",
       "slug": "when-you-are-too-fragile-to-stand-isaiah-42-3",
@@ -39437,19 +39456,6 @@
         "words": 780
       },
       {
-        "id": "0138",
-        "slug": "the-promise-that-never-breaks-hebrews-13-5-6-the-secret-place",
-        "file": "0138-the-promise-that-never-breaks-hebrews-13-5-6-the-secret-place.md",
-        "title": "The Promise That Never Breaks: Hebrews 13:5-6 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1683
-      },
-      {
         "id": "0139",
         "slug": "when-fear-keeps-you-awake-1-john-4-18",
         "file": "0139-when-fear-keeps-you-awake-1-john-4-18.md",
@@ -42271,6 +42277,19 @@
         "words": 1646
       },
       {
+        "id": "1176",
+        "slug": "when-you-need-a-place-to-hide-psalm-9-9",
+        "file": "1176-when-you-need-a-place-to-hide-psalm-9-9.md",
+        "title": "When Trouble Presses Close: Psalm 9:9 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1650
+      },
+      {
         "id": "1179",
         "slug": "weary-minds-and-heavy-thoughts-hebrews-12-3",
         "file": "1179-weary-minds-and-heavy-thoughts-hebrews-12-3.md",
@@ -42573,28 +42592,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-isaiah4v6",
-        "file": "1174-short-isaiah4v6.yml",
-        "companion_longform_id": "1174",
-        "scripture": "Isaiah 4:6",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-1thessalonians5v23",
-        "file": "1175-short-1thessalonians5v23.yml",
-        "companion_longform_id": "1175",
-        "scripture": "1 Thessalonians 5:23",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       }
     ]
   },

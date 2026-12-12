@@ -2,7 +2,7 @@
 id: 0138
 title: 'The Promise That Never Breaks: Hebrews 13:5-6 | The Secret Place'
 slug: the-promise-that-never-breaks-hebrews-13-5-6-the-secret-place
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T20:20:18Z"
+youtube_video_id: "iZCi2rjW-xI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0c8f306bf037e8e58e20aad8b0223680575375972b1a2cdc8cdcdfeb29d12346", "sha256:6aed4694ffe6f4048d66706543f9785fd21f768b4f0ba996e77c779ba9119118", "sha256:7b71237c818eca5eb58a78139de65791e1ddccd2714b02c97bcf7793e2cfb690", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:9b50a48cd13520818f2496fc59997fcd763c501adbc33158152cc611cb30e66e", "sha256:b4dd18b861aa0b201e7613891716fd1977e6fb3aec71ace4121be2cc2bd3e4f2", "url:366406029b3b6d53b5cfc4f7c8a1e891b80e4c3723e07356fa9caeb0b2d45287", "url:430c4dd0b91d4a79301b07ff3f19afb2c88682b9fd968d1516dacfb063bc72ea", "url:5db1837033f7d36076dcd357c916194c58fdf0fbc9bda3db7853af12a23c3b54", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:cbaa38e43b3b93a38526cc9263f671f65c02965088efd9518267b0c6dfeb931f", "url:efc9b74d748d70a6e407ed3650851c01bb1f2160adf69da126488b001b9769da"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 679.28
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_0e21fec648bb73f0.mp4"
+thumbnail_backdrop_id: "url:430c4dd0b91d4a79301b07ff3f19afb2c88682b9fd968d1516dacfb063bc72ea"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Day
