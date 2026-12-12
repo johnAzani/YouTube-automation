@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:13:40Z",
+  "generated_at": "2026-12-12T18:17:15Z",
   "monitor_generated_at": "2026-12-12T13:43:31.261909+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1612,
-    "published_longform": 489,
+    "published_total": 1613,
+    "published_longform": 490,
     "published_shorts": 1123,
-    "public_total": 1610,
-    "queued_longform": 225,
+    "public_total": 1611,
+    "queued_longform": 224,
     "queued_shorts": 11,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 191,
-        "published_longform": 60,
+        "published_total": 192,
+        "published_longform": 61,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 190,
-        "queued_longform": 41,
+        "public_total": 191,
+        "queued_longform": 40,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0976",
-        "title": "Praising God Every Single Day: Psalm 145:2 | The Morning Altar",
+        "id": "0977",
+        "title": "He Bowed to Listen: Psalm 116:1-2 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "vUVgsFN_bwE",
-        "watch_url": "https://youtu.be/vUVgsFN_bwE",
+        "youtube_video_id": "es7ZOUzQSPY",
+        "watch_url": "https://youtu.be/es7ZOUzQSPY",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T08:02:33Z"
+        "published_at": "2026-12-12T18:15:52Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0977",
+      "slug": "he-bowed-to-listen-psalm-116-1-2",
+      "file": "0977-he-bowed-to-listen-psalm-116-1-2.md",
+      "title": "He Bowed to Listen: Psalm 116:1-2 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T18:15:52Z",
+      "youtube_video_id": "es7ZOUzQSPY",
+      "watch_url": "https://youtu.be/es7ZOUzQSPY",
+      "youtu_be_url": "https://youtu.be/es7ZOUzQSPY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/es7ZOUzQSPY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/es7ZOUzQSPY/hqdefault.jpg",
+      "thumb_text": "HE BOWED TO LISTEN",
+      "thumbnail_pending": false,
+      "duration_label": "10m 28s",
+      "words": 1733
+    },
     {
       "id": "0250",
       "slug": "peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch",
@@ -40351,19 +40375,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0977",
-        "slug": "he-bowed-to-listen-psalm-116-1-2",
-        "file": "0977-he-bowed-to-listen-psalm-116-1-2.md",
-        "title": "He Bowed to Listen: Psalm 116:1-2 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1733
       },
       {
         "id": "0978",

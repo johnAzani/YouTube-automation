@@ -2,7 +2,7 @@
 id: 0977
 title: 'He Bowed to Listen: Psalm 116:1-2 | The Morning Altar'
 slug: he-bowed-to-listen-psalm-116-1-2
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T18:15:52Z"
+youtube_video_id: "es7ZOUzQSPY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:4bc9d4cef183b78e59916f8c106162a80f6236eccd1c3c1def5ac2f4e1836f34", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:b0c35a80e95a63cc375be5e0c893fd305662a058a3a49a87ecad03628fa46310", "sha256:d6c41863783fbf206fb063d2511162457ee51c80d3382d05dfa57c4a8645125f", "url:23968d837f9f1f70ced41039e0e5ce03e3157e1b97fbbf0b1448919daf979547", "url:6f26dc1b20f913a7d26e8c3ed5e1586de1eaca451e43eef1719e21a6d6817018", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:a3b5514723054d71d74205dfd42c20c7b5c1fed029afb1355a8ac97bc6faf415", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 627.84
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_75bd268e10e89b44.mp4"
+thumbnail_backdrop_id: "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f"
 ---
 
 ## Scene 1 — The First Light of Morning
