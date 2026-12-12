@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT WATCH", "VICTORY IN PRAYER", "1 JOHN 5:4", "FAITH OVERCOMES ALL"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-12T16:05:59Z"
+thumbnail_retry_after: "2026-12-19T18:35:11Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The heavy weight of tonight feels overwhelming. You sit in the quiet room, wondering how to overcome what stands against you right now. Hear the word of God in First John chapter five verse four. For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith. Heavenly Father, at this midnight watch, we bring every crushing strain into your holy presence. Give us strength to trust your unshakeable promises, so that living faith quietens every fear tonight. We rest secure in your victory tonight, knowing the heavy weight of tonight feels overwhelming.

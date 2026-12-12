@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN MEMORY FEELS", "HEAVY", "RECOUNT THE LORD'S", "MERCIES", "ISAIAH 63:7", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-12T16:06:11Z"
+thumbnail_retry_after: "2026-12-19T18:35:42Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 When memory holds only what went wrong, the prophet reminds our anxious hearts: I will mention the lovingkindnesses of the LORD, and the praises of the LORD, according to all that the LORD hath bestowed on us, and the great goodness toward the house of Israel, which he hath bestowed on them according to his mercies, and according to the multitude of his lovingkindnesses. Father, we recount Your faithful mercies over our home today. Thank You for unseen gifts, quiet protection, and abundant grace. We choose praise over worry tonight. Amen. When memory holds only what went wrong.
