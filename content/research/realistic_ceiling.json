@@ -5,36 +5,36 @@
   "days_until_the_threshold_doubles": 50,
   "hours_a_day_needed": 80.0,
   "measured": {
-    "impressions_a_day": 446.8,
+    "impressions_a_day": 446.1,
     "click_rate_percent": 1.26,
     "watch_seconds_a_view": 527.0,
-    "views_a_day": 349.6,
+    "views_a_day": 355.5,
     "reach_sufficient": true,
     "watch_sufficient": true
   },
   "levers": [
     {
       "lever": "as it stands",
-      "hours_a_day": 0.824,
+      "hours_a_day": 0.823,
       "note": "the measured impressions, click rate and watch time"
     },
     {
       "lever": "click rate to 4%",
-      "hours_a_day": 2.616,
+      "hours_a_day": 2.612,
       "note": "the bottom of the 4-8% band prayer and sleep channels report"
     },
     {
       "lever": "watch time to 3 minutes and a 4% click rate",
-      "hours_a_day": 2.616,
+      "hours_a_day": 2.612,
       "note": "both format levers at their documented levels, impressions unchanged"
     }
   ],
   "verdict": {
     "reachable_on_impressions_alone": false,
-    "times_the_pace_must_rise": 97.1,
+    "times_the_pace_must_rise": 97.2,
     "impressions_a_day_needed": 13662,
     "impressions_multiple_needed": 30.6,
-    "sentence": "The threshold asks 80.0 hours a day; the channels produce 0.824. With both format levers at their documented levels it would be 2.616. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 13,662 impressions a day where it serves 446. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
+    "sentence": "The threshold asks 80.0 hours a day; the channels produce 0.823. With both format levers at their documented levels it would be 2.612. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 13,662 impressions a day where it serves 446. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
   },
   "not_claimed": [
     "any particular view count on any particular video",

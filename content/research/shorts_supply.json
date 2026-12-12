@@ -41,20 +41,20 @@
    "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "enough ready Shorts",
    "channel": "prayer5",
    "companion_longforms": 0,
-   "ready": 0,
+   "ready": 2,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
-   "verdict": "dry"
+   "verdict": "enough"
   },
   {
    "binding": "no passage and no companion: this channel cannot make another Short",
    "channel": "prayer6",
    "companion_longforms": 0,
-   "ready": 1,
+   "ready": 0,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
@@ -64,7 +64,7 @@
    "binding": "enough ready Shorts",
    "channel": "prayer7",
    "companion_longforms": 0,
-   "ready": 7,
+   "ready": 4,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
@@ -74,16 +74,12 @@
    "binding": "enough ready Shorts",
    "channel": "prayer8",
    "companion_longforms": 0,
-   "ready": 9,
-   "sources": 5,
+   "ready": 10,
+   "sources": 1,
    "standalone_examples": [
-    "1 Peter 3:14",
-    "1 Samuel 24:18",
-    "1 Samuel 30:23",
-    "1 Samuel 23:12",
     "1 Samuel 14:10"
    ],
-   "standalone_passages": 5,
+   "standalone_passages": 1,
    "verdict": "enough"
   },
   {
@@ -110,23 +106,21 @@
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "dry": [
   "prayer2",
-  "prayer5",
   "prayer6",
   "prayer9",
   "prayer10"
  ],
- "generated_at": "2026-12-12T06:10:11.033387+00:00",
+ "generated_at": "2026-12-12T20:04:42.734870+00:00",
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "schema": 1,
- "sentence": "prayer2, prayer3, prayer5, prayer6, prayer9, prayer10 are below the floor of 2 ready Shorts; and prayer2, prayer5, prayer6, prayer9, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion.",
- "total_sources": 6,
+ "sentence": "prayer2, prayer3, prayer6, prayer9, prayer10 are below the floor of 2 ready Shorts; and prayer2, prayer6, prayer9, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion.",
+ "total_sources": 2,
  "under_floor": [
   "prayer2",
   "prayer3",
-  "prayer5",
   "prayer6",
   "prayer9",
   "prayer10"
