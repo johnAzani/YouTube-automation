@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:12:45Z",
+  "generated_at": "2026-12-12T18:13:40Z",
   "monitor_generated_at": "2026-12-12T13:43:31.261909+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 489,
     "published_shorts": 1123,
     "public_total": 1610,
-    "queued_longform": 224,
+    "queued_longform": 225,
     "queued_shorts": 11,
     "automations_ok": 12,
     "automations_total": 15,
@@ -580,7 +580,7 @@
         "published_shorts": 105,
         "thumbnail_pending": 0,
         "public_total": 145,
-        "queued_longform": 33,
+        "queued_longform": 34,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -40325,6 +40325,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1337
+      },
+      {
+        "id": "0873",
+        "slug": "finding-direction-when-you-need-to-learn-his-ways-isaiah-23",
+        "file": "0873-finding-direction-when-you-need-to-learn-his-ways-isaiah-23.md",
+        "title": "Finding Direction When You Need to Learn His Ways: Isaiah 2:3",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1442
       },
       {
         "id": "0958",
