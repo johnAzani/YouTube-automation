@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE PRAISE GARDEN", "PSALM 103:20-22", "THANKSGIVING PRAYER", "KJV WORSHIP"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T22:37:47Z"
+thumbnail_retry_after: "2026-12-19T02:38:21Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That unfinished task on your desk seems to demand more strength than you currently possess today. Lord, we pause to lift our voices in genuine thanks to You. Your word reminds us of the heavenly hosts who honor Your name. Bless the LORD, ye his angels, that excel in strength, that do his commandments, hearkening unto the voice of his word. Bless ye the LORD, all ye his hosts; ye ministers of his, that do his pleasure. Bless the LORD, all his works in all places of his dominion: bless the LORD, O my soul. Grant us the grace to trust Your sovereign power completely. Amen.

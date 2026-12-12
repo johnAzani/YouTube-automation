@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["DANIEL 2:19", "THE NIGHT VISION", "WISDOM FROM ABOVE", "GOD KNOWS ALL"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T15:06:25Z"
+thumbnail_retry_after: "2026-12-19T02:37:49Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 That question you cannot answer is being solved by the light of heaven right now. Then was the secret revealed unto Daniel in a night vision. Then Daniel blessed the God of heaven. He revealeth the deep and secret things: he knoweth what is in the darkness, and the light dwelleth with him. Father, bring your clarity into this hidden struggle that weighs upon my spirit tonight. Let your peace rest upon this room and guide my thoughts toward your perfect truth. Subscribe to join us for our next midnight watch.
