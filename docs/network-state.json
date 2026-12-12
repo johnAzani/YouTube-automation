@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:21:05Z",
+  "generated_at": "2026-12-12T07:22:39Z",
   "monitor_generated_at": "2026-12-12T07:13:18.513180+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1594,
+    "published_total": 1595,
     "published_longform": 478,
-    "published_shorts": 1116,
-    "public_total": 1592,
+    "published_shorts": 1117,
+    "public_total": 1593,
     "queued_longform": 205,
-    "queued_shorts": 24,
+    "queued_shorts": 23,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -469,23 +469,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
+        "published_total": 146,
         "published_longform": 43,
-        "published_shorts": 102,
+        "published_shorts": 103,
         "thumbnail_pending": 0,
-        "public_total": 145,
+        "public_total": 146,
         "queued_longform": 8,
         "queued_other": 6,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0647",
-        "title": "When Fear of Man Binds Your Steps: Proverbs 29:25",
-        "format": "longform",
-        "youtube_video_id": "aP64un6_jss",
-        "watch_url": "https://youtu.be/aP64un6_jss",
+        "id": "SHORT-SHIELD1PETER3V14",
+        "title": "Pray This 1 Peter 3:14 Prayer for Divine Protection | Find Refuge #Shorts",
+        "format": "short",
+        "youtube_video_id": "Dn9Yt5CuvyE",
+        "watch_url": "https://www.youtube.com/shorts/Dn9Yt5CuvyE",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T00:33:39Z"
+        "published_at": "2026-12-12T07:21:32Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -494,8 +494,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield1peter3v14",
-        "scripture": "1 Peter 3:14",
+        "short": "short-shieldjob5v19",
+        "scripture": "Job 5:19",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD1PETER3V14",
+      "slug": "short-shield1peter3v14-protection-prayer",
+      "file": "short-shield1peter3v14-protection-prayer.md",
+      "title": "Pray This 1 Peter 3:14 Prayer for Divine Protection | Find Refuge #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T07:21:32Z",
+      "youtube_video_id": "Dn9Yt5CuvyE",
+      "watch_url": "https://www.youtube.com/shorts/Dn9Yt5CuvyE",
+      "youtu_be_url": "https://youtu.be/Dn9Yt5CuvyE",
+      "shorts_url": "https://www.youtube.com/shorts/Dn9Yt5CuvyE",
+      "studio_url": "https://studio.youtube.com/video/Dn9Yt5CuvyE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Dn9Yt5CuvyE/hqdefault.jpg",
+      "thumb_text": "WHEN THREATS \u00b7 ECHO IN YOUR",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 625
+    },
     {
       "id": "SHORT-HEALINGMATTHEW21V14",
       "slug": "short-healingmatthew21v14-restoration-prayer",
@@ -41631,17 +41655,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shield1peter3v14",
-        "file": "0000-short-shield1peter3v14.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Peter 3:14",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldjob5v19",
