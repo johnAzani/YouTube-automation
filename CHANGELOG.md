@@ -1,3 +1,22 @@
+## 2026-12-12 — four arena branches became one `main`, and the modern-English foundation landed without the published videos it was going to delete
+
+- **What was asked.** Move everything to `main`; delete the arena branches.
+- **What the branches actually held.** Four `arena/*` refs existed. Three (`53e76bdc`, `cc0070eb`, `ea12b19a`) were the heads of **already-merged** PRs #541, #539 and #542 — their content was already on `main` and their refs had simply never been deleted. **Deleted, nothing lost.** The fourth was **draft PR #553**.
+- **#553 could not be merged as it stood**, and the reason matters more than the mechanics. It was branched from an older history with **no merge base** with `main` — the same situation recorded on 2 December. Its commit range also carried roughly **5,000 commits of automation churn** and, decisively, **41 deletions of already-published videos** (15 `content/published/*.md` files and their factchecks). Merging that range would have removed published receipts from the record. So its **net source result** was replayed onto `main`'s root instead: **12 source/test files and 2 asset files, 0 content deletions**. Two published-receipt edits and the `docs/network-state.json` churn were dropped with it.
+- **What landed.** The pinned World English Bible (Protestant) corpus and its provenance (`assets/scripture/webp.json.gz`, `WEBP_SOURCE.txt`, sha256 checked by test); an **explicit, translation-aware** exact-quote checker in `pipeline/scripture_text.py`; the opt-in modern-English Shorts authoring path with edition metadata; and a read-only archaic-wording audit of the unpublished queue. **The KJV verifier is untouched and is still the default** — `translation: str = "kjv"` on every public function. Nothing in production can publish modern English by accident.
+- **The one failure #553 added, fixed.** `scripts/audit_prayer_language.py` held a hand-written roster — `frozenset(["secret-place", *(f"prayer{i}" for i in range(2, 11))])`. That is precisely the pattern `tests/test_channel_parity.py` refuses: an eleventh channel would be audited as "not one of ours" and skipped in silence. It now reads `known_channels()` from the registry. This was the only new red on the branch.
+- **Measured, before and after, with the CI entrypoint itself** (`bash scripts/ci_unit_tests.sh`):
+
+  | | `main` `e2912edc` | this work |
+  |---|---|
+  | passed | 2697 | **2718** |
+  | failed | 19 | **18** |
+
+  **0 failures introduced** and **1 fixed** (`test_a_ministry_bucket_never_holds_another_channels_videos`, stranded on the branch). The remaining **18 are pre-existing on `main`** and are **content-supply** failures, not code: nine channels have 0 passages free and `prayer3` has 0 ready Shorts, so the headroom assertions fail. `python -m scripts.channel_protection`: **25 warnings, identical before and after** — no check weakened.
+- **Not claimed.** Only two passages of the corpus were spot-checked against the publisher; the full corpus is **not** verified. Production still writes KJV — switching authoring to modern English was **not** done. No queued prayer or Short was reworded or re-approved.
+- **The next real work** is the 18 red tests: the roadmaps are dry on nine of ten channels. `python -m scripts.roadmap_headroom` names the shortest. A red suite is not a merge blocker that a code change can fix.
+- Merged as PR **#565**. Both merges of the period (#539, #542) carried a red `Unit tests + doctor` for this same content reason.
+
 ## 2026-12-03 — The Family Altar was one row from the floor; the search proposed twenty-five passages and ten were worth keeping
 
 - **Measured.** `python -m scripts.roadmap_headroom` showed **The Family Altar at 16** against a floor of fifteen — the thinnest of the ten channels. The other nine stood at 17–25. `python -m pipeline.passage_supply --no-write --channel prayer5` proposed **25 passages** from **385 unused verses** that fit the channel's need, so the supply was never the shortage.
