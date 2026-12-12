@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:40:08Z",
+  "generated_at": "2026-12-12T00:40:28Z",
   "monitor_generated_at": "2026-12-12T00:37:07.483924+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 475,
     "published_shorts": 1112,
     "public_total": 1585,
-    "queued_longform": 191,
+    "queued_longform": 193,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -600,7 +600,7 @@
         "published_shorts": 105,
         "thumbnail_pending": 0,
         "public_total": 143,
-        "queued_longform": 24,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39563,6 +39563,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1587
+      },
+      {
+        "id": "0862",
+        "slug": "clarity-when-the-path-is-unclear-ephesians-1-17-18",
+        "file": "0862-clarity-when-the-path-is-unclear-ephesians-1-17-18.md",
+        "title": "Seeing Through Spiritual Darkness: Ephesians 1:17-18 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 862
+      },
+      {
+        "id": "0863",
+        "slug": "seeking-direction-when-everything-is-lost",
+        "file": "0863-seeking-direction-when-everything-is-lost.md",
+        "title": "Seeking Direction When Everything Is Lost: 1 Samuel 30:7-8",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1611
       },
       {
         "id": "0958",
