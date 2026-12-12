@@ -16,6 +16,13 @@
       "workflow": "comments.yml"
     },
     {
+      "late_minutes": 261,
+      "name": "automation-health",
+      "ran_at": "2026-12-12T00:35:10+00:00",
+      "slot": "2026-12-11T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
+    {
       "late_minutes": 241,
       "name": "Growth autopilot",
       "ran_at": "2026-12-11T06:15:48+00:00",
@@ -58,8 +65,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-12T00:33:21.341411+00:00",
-  "last_run_at": "2026-12-12T00:32:15+00:00",
+  "generated_at": "2026-12-12T00:36:11.596222+00:00",
+  "last_run_at": "2026-12-12T00:35:10+00:00",
   "on_time": [
     {
       "late_minutes": 98,
@@ -74,6 +81,13 @@
       "ran_at": "2026-12-11T20:29:48+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
+    },
+    {
+      "late_minutes": 12,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-12T00:35:10+00:00",
+      "slot": "2026-12-12T00:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 15,
