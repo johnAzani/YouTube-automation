@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:25:11Z",
+  "generated_at": "2026-12-12T10:28:29Z",
   "monitor_generated_at": "2026-12-12T08:29:34.760604+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 482,
     "published_shorts": 1119,
     "public_total": 1599,
-    "queued_longform": 210,
+    "queued_longform": 212,
     "queued_shorts": 15,
     "automations_ok": 12,
     "automations_total": 15,
@@ -527,7 +527,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 148,
         "public_total": 148,
-        "queued_longform": 25,
+        "queued_longform": 27,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39611,6 +39611,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 2203
+      },
+      {
+        "id": "0767",
+        "slug": "let-the-nations-be-glad-psalm-67-4-the-praise-garden",
+        "file": "0767-let-the-nations-be-glad-psalm-67-4-the-praise-garden.md",
+        "title": "Let the Nations Be Glad: Psalm 67:4 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1190
+      },
+      {
+        "id": "0768",
+        "slug": "counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden",
+        "file": "0768-counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden.md",
+        "title": "Counting Blessings When Memory Fails: Isaiah 63:7 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1210
       },
       {
         "id": "0839",
