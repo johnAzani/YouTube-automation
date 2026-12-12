@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN TEARS FALL", "IN SILENCE AT NIGHT", "GOD HEARS YOUR CRY", "PSALM 39:12"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_97a4afd69a4cbd7f.mp4"
 thumbnail_backdrop_id: "url:a95262e17eb4d76e4ddb622afbda5165ef43b2f703686b43fcea8362b2bb68cd"
+thumbnail_retry_after: "2026-12-19T07:09:28Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your quiet tears tonight fall without a voice. You feel like a passerby in your own life, carrying a grief no one around you sees. Hear what David prayed in the silence of his dark hour: Hear my prayer, O LORD, and give ear unto my cry; hold not thy peace at my tears: for I am a stranger with thee, and a sojourner, as all my fathers were. Lord, look upon this weary heart sitting in the dark. You know how small and temporary we feel in the midnight hours. Be not silent to our weeping, but welcome us into your quiet presence tonight. Amen. Your quiet tears tonight fall without a voice.

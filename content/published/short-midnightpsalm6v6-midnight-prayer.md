@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN TEARS FALL", "AT MIDNIGHT", "PSALM 6:6", "FIND REST IN GOD"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_cc23259783bd455a.jpg"
 thumbnail_backdrop_id: "url:a42dbc52cfd8178bc5685d17a748900e6f68a1d920dd8168ac5a842b20704ec6"
+thumbnail_retry_after: "2026-12-19T07:09:30Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your pillow holds every unspoken tear tonight. When grief refuses to sleep, the quiet walls can feel entirely overwhelming. I am weary with my groaning; all the night make I my bed to swim; I water my couch with my tears. Lord, You count each weeping breath and know the ache no one else sees. Draw close to this tired heart right now, lifting the heavy weight that drained all strength. Pour Your tender mercy into this dark hour, transforming secret groans into gentle assurance. Give quiet rest where sorrow once overflowed, and guard this fragile soul until dawn arrives. Amen. Your pillow holds every unspoken tear tonight.
