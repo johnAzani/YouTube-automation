@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:58:34Z",
+  "generated_at": "2026-12-12T08:03:46Z",
   "monitor_generated_at": "2026-12-12T07:55:18.510851+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1596,
-    "published_longform": 479,
+    "published_total": 1597,
+    "published_longform": 480,
     "published_shorts": 1117,
-    "public_total": 1594,
-    "queued_longform": 205,
+    "public_total": 1595,
+    "queued_longform": 204,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 190,
-        "published_longform": 59,
+        "published_total": 191,
+        "published_longform": 60,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 189,
-        "queued_longform": 42,
+        "public_total": 190,
+        "queued_longform": 41,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0975",
-        "title": "Morning Worship and Your Day With God: Psalm 71:15 | The Morning Altar",
+        "id": "0976",
+        "title": "Praising God Every Single Day: Psalm 145:2 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "GPXgPgKNw3U",
-        "watch_url": "https://youtu.be/GPXgPgKNw3U",
+        "youtube_video_id": "vUVgsFN_bwE",
+        "watch_url": "https://youtu.be/vUVgsFN_bwE",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T03:38:50Z"
+        "published_at": "2026-12-12T08:02:33Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0976",
+      "slug": "starting-a-day-with-god-psalm-145-2",
+      "file": "0976-starting-a-day-with-god-psalm-145-2.md",
+      "title": "Praising God Every Single Day: Psalm 145:2 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T08:02:33Z",
+      "youtube_video_id": "vUVgsFN_bwE",
+      "watch_url": "https://youtu.be/vUVgsFN_bwE",
+      "youtu_be_url": "https://youtu.be/vUVgsFN_bwE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vUVgsFN_bwE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vUVgsFN_bwE/hqdefault.jpg",
+      "thumb_text": "EVERY DAY",
+      "thumbnail_pending": false,
+      "duration_label": "9m 53s",
+      "words": 1525
+    },
     {
       "id": "1053",
       "slug": "finding-humility-like-a-child-matthew-18-2-5",
@@ -39940,19 +39964,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0976",
-        "slug": "starting-a-day-with-god-psalm-145-2",
-        "file": "0976-starting-a-day-with-god-psalm-145-2.md",
-        "title": "Praising God Every Single Day: Psalm 145:2 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1525
       },
       {
         "id": "0977",

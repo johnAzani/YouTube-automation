@@ -2,7 +2,7 @@
 id: 0976
 title: "Praising God Every Single Day: Psalm 145:2 | The Morning Altar"
 slug: starting-a-day-with-god-psalm-145-2
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T08:02:33Z"
+youtube_video_id: "vUVgsFN_bwE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3cdf27b4e2a34c35e0ea790b6c0d572a57e13189677c7090ea6f585476c56e49", "sha256:40a35800699018aaee8b5f550ed72a29f7bda20899224406581b52c6ca2d965f", "sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:6eb23c3c5584400cefc59bcd3a618f4413963807bd07b7e4e43e57c0e42cc2c0", "sha256:cba067a38e37738d8d8d45e581f6b46dcf93e4d69ca2510b34087bd16e6fb06c", "sha256:d312711b23fe58667f4bc140bcfbcbd2e7c4e49c22a39d1125d037e731c94d97", "url:1c409d19a0e086edcb83cc00f6fd8b97322f15b483e56636e97b8dc36e739249", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340", "url:6f410473ee818f7e0d99c9b97d949590e827224aa8c4a8b87b73f5aa02bfa6ad", "url:b51726935ebd31f4fc0290371b9d11c14992240c94989275690d61bdc661077f", "url:e4044365df8af8740fd55f49b435e851d7130fa1e69094ffa788a206980e0ebb", "url:ef63a873a986b904e021bf67055100fea4d3269b4ed3e9521c9e8732712055c5"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 592.83
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_37551ed829652ecb.mp4"
+thumbnail_backdrop_id: "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340"
 ---
 
 ## Scene 1 — The First Light and the Vow of Praise
