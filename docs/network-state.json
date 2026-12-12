@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:25:15Z",
+  "generated_at": "2026-12-12T13:27:13Z",
   "monitor_generated_at": "2026-12-12T13:23:32.135469+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 486,
     "published_shorts": 1121,
     "public_total": 1605,
-    "queued_longform": 217,
+    "queued_longform": 219,
     "queued_shorts": 13,
     "automations_ok": 13,
     "automations_total": 15,
@@ -280,7 +280,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 153,
         "public_total": 153,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -41913,6 +41913,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1229
+      },
+      {
+        "id": "1161",
+        "slug": "the-blessing-of-generations-in-your-home-acts-3-25",
+        "file": "1161-the-blessing-of-generations-in-your-home-acts-3-25.md",
+        "title": "When You Pray for Your Children: Acts 3:25 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1342
+      },
+      {
+        "id": "1162",
+        "slug": "honouring-those-who-went-before-us-deuteronomy-5-16",
+        "file": "1162-honouring-those-who-went-before-us-deuteronomy-5-16.md",
+        "title": "Honouring Those Who Went Before Us: Deuteronomy 5:16",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1338
       },
       {
         "id": "1179",
