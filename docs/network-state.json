@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:41:16Z",
+  "generated_at": "2026-12-12T19:51:04Z",
   "monitor_generated_at": "2026-12-12T18:35:52.514709+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1614,
-    "published_longform": 491,
+    "published_total": 1615,
+    "published_longform": 492,
     "published_shorts": 1123,
-    "public_total": 1612,
-    "queued_longform": 223,
-    "queued_shorts": 11,
+    "public_total": 1613,
+    "queued_longform": 228,
+    "queued_shorts": 20,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -38,9 +38,9 @@
         "published_shorts": 129,
         "thumbnail_pending": 1,
         "public_total": 181,
-        "queued_longform": 31,
+        "queued_longform": 33,
         "queued_other": 5,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "SHORT-EZEKIEL34V15",
@@ -57,7 +57,12 @@
         "words": 1683,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-isaiah4v6",
+        "scripture": "Isaiah 4:6",
+        "target_window_utc": "14:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -227,9 +232,9 @@
         "published_shorts": 116,
         "thumbnail_pending": 166,
         "public_total": 167,
-        "queued_longform": 9,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0250",
@@ -246,7 +251,12 @@
         "words": 1815,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-midnightjeremiah42v11",
+        "scripture": "Jeremiah 42:11",
+        "target_window_utc": "23:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -280,9 +290,9 @@
         "published_shorts": 106,
         "thumbnail_pending": 154,
         "public_total": 154,
-        "queued_longform": 25,
+        "queued_longform": 27,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1054",
@@ -299,7 +309,12 @@
         "words": 885,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-familyruth4v12",
+        "scripture": "Ruth 4:12",
+        "target_window_utc": "17:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -461,7 +476,7 @@
         "public_total": 148,
         "queued_longform": 8,
         "queued_other": 6,
-        "queued_shorts": 7
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-SHIELDPSALM25V20",
@@ -479,8 +494,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm37v32",
-        "scripture": "Psalm 37:32-33",
+        "short": "short-shield1samuel23v12",
+        "scripture": "1 Samuel 23:12",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -575,28 +590,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 145,
-        "published_longform": 40,
+        "published_total": 146,
+        "published_longform": 41,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 145,
-        "queued_longform": 34,
+        "public_total": 146,
+        "queued_longform": 33,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0839",
-        "title": "Steps Ordered by a Pillar of Fire: Exodus 13:21 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "GbwWwD92gVE",
-        "watch_url": "https://youtu.be/GbwWwD92gVE",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T11:14:05Z"
-      },
-      "next_queued_longform": {
         "id": "0840",
         "title": "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path",
-        "words": 1302,
+        "format": "longform",
+        "youtube_video_id": "vzMDdVGsoew",
+        "watch_url": "https://youtu.be/vzMDdVGsoew",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T19:49:57Z"
+      },
+      "next_queued_longform": {
+        "id": "0841",
+        "title": "The Steps We Cannot See: Proverbs 20:24 | The Guided Path",
+        "words": 1156,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0840",
+      "slug": "when-you-fear-the-unknown-ahead-deuteronomy-31-8",
+      "file": "0840-when-you-fear-the-unknown-ahead-deuteronomy-31-8.md",
+      "title": "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T19:49:57Z",
+      "youtube_video_id": "vzMDdVGsoew",
+      "watch_url": "https://youtu.be/vzMDdVGsoew",
+      "youtu_be_url": "https://youtu.be/vzMDdVGsoew",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vzMDdVGsoew/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vzMDdVGsoew/hqdefault.jpg",
+      "thumb_text": "HE GOES BEFORE YOU",
+      "thumbnail_pending": false,
+      "duration_label": "8m 23s",
+      "words": 1302
+    },
     {
       "id": "0742",
       "slug": "thanksgiving-worship-when-god-restores-psalm-126-2-3",
@@ -39933,19 +39972,6 @@
         "words": 1585
       },
       {
-        "id": "0840",
-        "slug": "when-you-fear-the-unknown-ahead-deuteronomy-31-8",
-        "file": "0840-when-you-fear-the-unknown-ahead-deuteronomy-31-8.md",
-        "title": "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1302
-      },
-      {
         "id": "0841",
         "slug": "the-steps-we-cannot-see-proverbs-20-24",
         "file": "0841-the-steps-we-cannot-see-proverbs-20-24.md",
@@ -41207,6 +41233,32 @@
         "words": 1479
       },
       {
+        "id": "1045",
+        "slug": "when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch",
+        "file": "1045-when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch.md",
+        "title": "When Fear of Tomorrow Meets Midnight: Jeremiah 42:11",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1428
+      },
+      {
+        "id": "1046",
+        "slug": "when-waiting-feels-too-heavy-psalm-33-20",
+        "file": "1046-when-waiting-feels-too-heavy-psalm-33-20.md",
+        "title": "When Waiting Feels Too Heavy: Psalm 33:20 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1232
+      },
+      {
         "id": "1055",
         "slug": "generations-anchored-in-truth-titus-2-2-6",
         "file": "1055-generations-anchored-in-truth-titus-2-2-6.md",
@@ -42143,6 +42195,32 @@
         "words": 1070
       },
       {
+        "id": "1167",
+        "slug": "the-blessing-of-a-firm-foundation-ruth-4-12",
+        "file": "1167-the-blessing-of-a-firm-foundation-ruth-4-12.md",
+        "title": "The Blessing of a Firm Foundation: Ruth 4:12 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1017
+      },
+      {
+        "id": "1168",
+        "slug": "guiding-your-children-in-truth-and-faith-1-kings-2-4",
+        "file": "1168-guiding-your-children-in-truth-and-faith-1-kings-2-4.md",
+        "title": "Guiding Your Children in Truth and Faith: 1 Kings 2:4",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1202
+      },
+      {
         "id": "1173",
         "slug": "peace-to-friends-far-away-3-john-1-14",
         "file": "1173-peace-to-friends-far-away-3-john-1-14.md",
@@ -42154,6 +42232,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1328
+      },
+      {
+        "id": "1174",
+        "slug": "a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place",
+        "file": "1174-a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place.md",
+        "title": "A Shelter From Storm and Rain: Isaiah 4:6 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1504
+      },
+      {
+        "id": "1175",
+        "slug": "the-god-of-peace-1-thessalonians-5-23",
+        "file": "1175-the-god-of-peace-1-thessalonians-5-23.md",
+        "title": "The God of Peace to Sanctify You Wholly: 1 Thessalonians 5:23",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1646
       },
       {
         "id": "1179",
@@ -42284,6 +42388,39 @@
         "target_window_utc": "10:44"
       },
       {
+        "short": "short-shield1samuel23v12",
+        "file": "0000-short-shield1samuel23v12.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 23:12",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shield1samuel24v18",
+        "file": "0000-short-shield1samuel24v18.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 24:18",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shield1samuel30v23",
+        "file": "0000-short-shield1samuel30v23.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 30:23",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
         "short": "short-shieldpsalm37v32",
         "file": "0000-short-shieldpsalm37v32.yml",
         "companion_longform_id": "",
@@ -42361,6 +42498,28 @@
         "target_window_utc": "08:44"
       },
       {
+        "short": "short-midnightjeremiah42v11",
+        "file": "1045-short-midnightjeremiah42v11.yml",
+        "companion_longform_id": "1045",
+        "scripture": "Jeremiah 42:11",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-midnightpsalm33v20",
+        "file": "1046-short-midnightpsalm33v20.yml",
+        "companion_longform_id": "1046",
+        "scripture": "Psalm 33:20",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
         "short": "short-provisionproverbs28v19",
         "file": "1093-short-provisionproverbs28v19.yml",
         "companion_longform_id": "1093",
@@ -42381,6 +42540,50 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-familyruth4v12",
+        "file": "1167-short-familyruth4v12.yml",
+        "companion_longform_id": "1167",
+        "scripture": "Ruth 4:12",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-family1kings2v4",
+        "file": "1168-short-family1kings2v4.yml",
+        "companion_longform_id": "1168",
+        "scripture": "1 Kings 2:4",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-isaiah4v6",
+        "file": "1174-short-isaiah4v6.yml",
+        "companion_longform_id": "1174",
+        "scripture": "Isaiah 4:6",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-1thessalonians5v23",
+        "file": "1175-short-1thessalonians5v23.yml",
+        "companion_longform_id": "1175",
+        "scripture": "1 Thessalonians 5:23",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
       }
     ]
   },
