@@ -32,6 +32,7 @@ thumbnail_poster: ["BEDTIME PRAYER", "JEREMIAH 31:35", "REST FOR THE WEARY", "TH
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_f67c8ea50a44e573.mp4"
 thumbnail_backdrop_id: "url:0567597b3af76234c7c96e945964f1bf0e823bfbcb42d29382e18319268e56ef"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your tired mind is still measuring tomorrow. Rest your heavy thoughts upon the God who rules the dark. Jeremiah writes, Thus saith the LORD, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, which divideth the sea when the waves thereof roar; The LORD of hosts is his name. Lord, You order the night sky and quiet every roaring tide. Hold this weary heart in Your unfailing peace tonight. Keep gentle watch over this home while quiet sleep arrives. Amen. Your tired mind is still measuring tomorrow.

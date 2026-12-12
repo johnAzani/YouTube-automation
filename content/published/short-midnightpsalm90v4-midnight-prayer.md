@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PSALM 90:4 PRAYER", "PSALM 90:4", "COME BEFORE HIM", "A SHORT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_cd3165c502789cba.mp4"
 thumbnail_backdrop_id: "url:4f520288805ac687b50ec3908265b13da137ea78a431dcdd9e7c6564fb7b0981"
+thumbnail_retry_after: "2026-12-19T07:22:14Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Rise in spirit at this midnight hour. This is The Midnight Watch, and this is the hour we keep. The Midnight Watch reads it again, slowly: For a thousand years in thy sight are but as yesterday when it is past, and as a watch in the night. Lord, The Midnight Watch comes to You about midnight breakthrough. What this verse promises is what The Midnight Watch is asking for on this channel. Where midnight breakthrough has gone wrong in our lives, stand in for us. We are not asking for an easier hour at The Midnight Watch, but for Your hand in it. Take what The Midnight Watch just prayed into the rest of your day.
