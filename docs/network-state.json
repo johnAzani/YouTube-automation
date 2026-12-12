@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:40:28Z",
+  "generated_at": "2026-12-12T00:43:22Z",
   "monitor_generated_at": "2026-12-12T00:37:07.483924+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 475,
     "published_shorts": 1112,
     "public_total": 1585,
-    "queued_longform": 193,
+    "queued_longform": 194,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,7 +169,7 @@
         "published_shorts": 110,
         "thumbnail_pending": 0,
         "public_total": 163,
-        "queued_longform": 24,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -41188,6 +41188,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1694
+      },
+      {
+        "id": "1182",
+        "slug": "rain-upon-a-weary-inheritance-psalm-68-9-the-midday-watch",
+        "file": "1182-rain-upon-a-weary-inheritance-psalm-68-9-the-midday-watch.md",
+        "title": "Rain Upon a Weary Inheritance: Psalm 68:9 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1858
       },
       {
         "id": "1183",
