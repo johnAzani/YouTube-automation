@@ -45,14 +45,21 @@
     },
     {
       "late_minutes": 122,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-12T11:25:19+00:00",
+      "slot": "2026-12-12T09:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 122,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-12T07:09:50+00:00",
       "slot": "2026-12-12T05:07:00+00:00",
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-12T10:14:50.445186+00:00",
-  "last_run_at": "2026-12-12T10:13:50+00:00",
+  "generated_at": "2026-12-12T11:26:05.326346+00:00",
+  "last_run_at": "2026-12-12T11:25:19+00:00",
   "on_time": [
     {
       "late_minutes": 30,
@@ -97,6 +104,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
