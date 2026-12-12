@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:24:50Z",
+  "generated_at": "2026-12-12T22:25:56Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 494,
     "published_shorts": 1125,
     "public_total": 1617,
-    "queued_longform": 229,
+    "queued_longform": 231,
     "queued_shorts": 12,
     "automations_ok": 13,
     "automations_total": 15,
@@ -280,7 +280,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 154,
         "public_total": 154,
-        "queued_longform": 28,
+        "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -42300,6 +42300,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1242
+      },
+      {
+        "id": "1170",
+        "slug": "when-children-need-godly-counsel-proverbs-1-8",
+        "file": "1170-when-children-need-godly-counsel-proverbs-1-8.md",
+        "title": "When Children Need Godly Counsel: Proverbs 1:8 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1060
+      },
+      {
+        "id": "1171",
+        "slug": "joy-in-your-marriage-under-the-sun",
+        "file": "1171-joy-in-your-marriage-under-the-sun.md",
+        "title": "Joy in Your Marriage Under the Sun: Ecclesiastes 9:9",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1164
       },
       {
         "id": "1173",
