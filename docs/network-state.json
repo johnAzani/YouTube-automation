@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:10:12Z",
+  "generated_at": "2026-12-12T18:12:45Z",
   "monitor_generated_at": "2026-12-12T13:43:31.261909+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1611,
-    "published_longform": 488,
+    "published_total": 1612,
+    "published_longform": 489,
     "published_shorts": 1123,
-    "public_total": 1609,
-    "queued_longform": 223,
+    "public_total": 1610,
+    "queued_longform": 224,
     "queued_shorts": 11,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
-        "published_longform": 50,
+        "published_total": 167,
+        "published_longform": 51,
         "published_shorts": 116,
-        "thumbnail_pending": 165,
-        "public_total": 166,
-        "queued_longform": 8,
+        "thumbnail_pending": 166,
+        "public_total": 167,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTREVELATION16V15",
-        "title": "Pray This Revelation 16:15 Midnight Prayer | Stay Watchful In The Dark #Shorts",
-        "format": "short",
-        "youtube_video_id": "I1osdrgSsEA",
-        "watch_url": "https://www.youtube.com/shorts/I1osdrgSsEA",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T10:23:53Z"
-      },
-      "next_queued_longform": {
         "id": "0250",
         "title": "Quiet Rest for a Troubled Mind: Isaiah 26:3-4 | The Midnight Watch",
-        "words": 1796,
+        "format": "longform",
+        "youtube_video_id": "lx5Z9Jx4vZo",
+        "watch_url": "https://youtu.be/lx5Z9Jx4vZo",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T18:11:24Z"
+      },
+      "next_queued_longform": {
+        "id": "1036",
+        "title": "Strength for the Fourth Watch: Mark 6:47-48 | The Midnight Watch",
+        "words": 1815,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0250",
+      "slug": "peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch",
+      "file": "0250-peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch.md",
+      "title": "Quiet Rest for a Troubled Mind: Isaiah 26:3-4 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T18:11:24Z",
+      "youtube_video_id": "lx5Z9Jx4vZo",
+      "watch_url": "https://youtu.be/lx5Z9Jx4vZo",
+      "youtu_be_url": "https://youtu.be/lx5Z9Jx4vZo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/lx5Z9Jx4vZo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lx5Z9Jx4vZo/hqdefault.jpg",
+      "thumb_text": "PERFECT PEACE",
+      "thumbnail_pending": true,
+      "duration_label": "11m 37s",
+      "words": 1796
+    },
     {
       "id": "1054",
       "slug": "teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5",
@@ -39406,19 +39430,6 @@
         "words": 1264
       },
       {
-        "id": "0250",
-        "slug": "peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch",
-        "file": "0250-peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch.md",
-        "title": "Quiet Rest for a Troubled Mind: Isaiah 26:3-4 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1796
-      },
-      {
         "id": "0634",
         "slug": "courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield",
         "file": "0634-courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield.md",
@@ -41133,6 +41144,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1224
+      },
+      {
+        "id": "1043",
+        "slug": "staying-ready-for-the-coming-hour-matthew-25-6-the-midnight-watch",
+        "file": "1043-staying-ready-for-the-coming-hour-matthew-25-6-the-midnight-watch.md",
+        "title": "Waiting in the Dark for His Return: Matthew 25:6 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1002
+      },
+      {
+        "id": "1044",
+        "slug": "when-god-directs-your-steps-at-night-acts-16-9-the-midnight-watch",
+        "file": "1044-when-god-directs-your-steps-at-night-acts-16-9-the-midnight-watch.md",
+        "title": "When God Directs Your Steps at Night: Acts 16:9 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1479
       },
       {
         "id": "1055",

@@ -2,7 +2,7 @@
 id: '0250'
 title: "Quiet Rest for a Troubled Mind: Isaiah 26:3-4 | The Midnight Watch"
 slug: peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -77,6 +77,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T18:11:24Z"
+youtube_video_id: "lx5Z9Jx4vZo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c88efa9e9f2b6ca24d108deab356c6ed5a8b5671af86625554b7d58874e6153", "sha256:601e2cff54581513990473e9676ce607ac3d62477d37b1adbe567ec8b81931af", "sha256:cc67656129e80bf8570119af63fab1e28b3b24ae1dd1c79fa2f5ee51437bea5d", "sha256:d41daa67817c9e81dd85e1daed8f14c59053be3c72837ada43355bf3578ea9fd", "sha256:f097cfbbe23ee805d1afc3beaccc3926872754748703d23352fb4b3b35e817a8", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:16abf2148aba933507c4a01aff96f8856787237f0e332d818d383f21f920d67e", "url:1be3d55d88d121c503fa3287675ad7caaecd796db0e2cca0fb2c324d6d3fedf7", "url:aae8c6a585e471fb3fd3b4706a2f218b6c030470e17a1d17b1fa9c36eafa26b7", "url:c6604b312baa083e5e7c7246e979546370b0485c168139fed3c1905affcbd915", "url:e4d13c433982e24c78966f659210dfff80b21d6b0b8566575b4c22ca2990eb81", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 697.48
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Wakeful Mind
