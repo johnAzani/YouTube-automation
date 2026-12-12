@@ -1,6 +1,6 @@
 ---
 id: '1061'
-title: "When You Worry About Your Children: Isaiah 49:22-23 | The Family Altar"
+title: "For Every Step Your Children Take: Isaiah 49:22-23 | The Family Altar"
 slug: trusting-god-with-your-childrens-future-isaiah-49-22-23
 status: approved
 channel: prayer5
@@ -75,7 +75,7 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "Trusting God With Your Children's Future: Isaiah 49:22-23"
+title_before: "When You Worry About Your Children: Isaiah 49:22-23 | The Family Altar"
 queue_title_fixed_at: "2026-12-12"
 ---
 

@@ -1,6 +1,6 @@
 ---
 id: '1158'
-title: 'The Joy of Dwelling in God''s House: Psalm 84:4 | The Family Altar'
+title: "When Your Soul Longs for God: Psalm 84:4 | The Family Altar"
 slug: the-joy-of-dwelling-in-gods-house-psalm-84-4
 status: approved
 channel: prayer5
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "The Joy of Dwelling in God's House: Psalm 84:4 | The Family Altar"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — The Threshold of His Presence

@@ -1,6 +1,6 @@
 ---
 id: '1157'
-title: 'Peace Over a Troubled Home: 2 Samuel 6:12 | The Family Altar'
+title: "When Your Family Needs God''s Peace: 2 Samuel 6:12 | The Family Altar"
 slug: peace-over-a-troubled-home-2-samuel-6-12
 status: approved
 channel: prayer5
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Peace Over a Troubled Home: 2 Samuel 6:12 | The Family Altar"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

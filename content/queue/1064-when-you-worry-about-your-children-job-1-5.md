@@ -1,6 +1,6 @@
 ---
 id: '1064'
-title: 'When You Worry About Your Children: Job 1:5 | The Family Altar'
+title: "Lifting Your Children to the Lord: Job 1:5 | The Family Altar"
 slug: when-you-worry-about-your-children-job-1-5
 status: approved
 channel: prayer5
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Worry About Your Children: Job 1:5 | The Family Altar"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — The Quiet Burden of a Parent's Heart
