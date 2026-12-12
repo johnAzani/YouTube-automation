@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:26:27Z",
+  "generated_at": "2026-12-12T22:33:21Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 494,
     "published_shorts": 1125,
     "public_total": 1617,
-    "queued_longform": 233,
+    "queued_longform": 235,
     "queued_shorts": 12,
     "automations_ok": 13,
     "automations_total": 15,
@@ -227,7 +227,7 @@
         "published_shorts": 116,
         "thumbnail_pending": 166,
         "public_total": 167,
-        "queued_longform": 14,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -41364,6 +41364,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 3393
+      },
+      {
+        "id": "1050",
+        "slug": "children-of-the-day-1-thessalonians-5-5-8",
+        "file": "1050-children-of-the-day-1-thessalonians-5-5-8.md",
+        "title": "Children of the Day: 1 Thessalonians 5:5-8 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1403
+      },
+      {
+        "id": "1051",
+        "slug": "when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch",
+        "file": "1051-when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch.md",
+        "title": "When Faith Demands Endurance: 1 Timothy 6:12 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1279
       },
       {
         "id": "1055",
