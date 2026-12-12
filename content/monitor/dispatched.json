@@ -3173,7 +3173,7 @@
     "result": "dispatched prayer3"
   },
   "produce.yml@2026-12-12T10:14:00+00:00": {
-    "at": "2026-12-12T13:37:47.174572+00:00",
+    "at": "2026-12-12T13:46:15.999843+00:00",
     "attempted_channels": [
       "prayer2",
       "prayer5",
@@ -3182,9 +3182,9 @@
       "prayer5",
       "prayer9"
     ],
-    "attempts": 8,
+    "attempts": 9,
     "code_id": "e975d05a31741b8c",
-    "result": "dispatched prayer2, prayer5, prayer9"
+    "result": "nothing dispatched: prayer2, prayer5, prayer9 already tried 2x for this slot"
   },
   "reporting-jobs.yml@2026-11-15T05:47:00+00:00": {
     "at": "2026-11-15T09:26:59.051436+00:00",
