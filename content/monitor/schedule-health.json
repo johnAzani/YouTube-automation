@@ -23,20 +23,6 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 181,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-11T06:15:50+00:00",
-      "slot": "2026-12-11T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
-      "late_minutes": 158,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-11T06:15:51+00:00",
-      "slot": "2026-12-11T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
-    },
-    {
       "late_minutes": 158,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-11T07:45:09+00:00",
@@ -51,8 +37,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-12T02:41:22.561571+00:00",
-  "last_run_at": "2026-12-12T02:40:23+00:00",
+  "generated_at": "2026-12-12T04:02:33.736952+00:00",
+  "last_run_at": "2026-12-12T04:01:47+00:00",
   "on_time": [
     {
       "late_minutes": 98,
@@ -69,10 +55,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 12,
+      "late_minutes": 38,
       "name": "Automation monitor",
-      "ran_at": "2026-12-12T00:35:10+00:00",
-      "slot": "2026-12-12T00:23:00+00:00",
+      "ran_at": "2026-12-12T04:01:47+00:00",
+      "slot": "2026-12-12T03:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
@@ -90,10 +76,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 113,
+      "late_minutes": 14,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-12T02:40:23+00:00",
-      "slot": "2026-12-12T00:47:00+00:00",
+      "ran_at": "2026-12-12T04:01:40+00:00",
+      "slot": "2026-12-12T03:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
