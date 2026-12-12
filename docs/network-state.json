@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:57:05Z",
+  "generated_at": "2026-12-12T04:01:31Z",
   "monitor_generated_at": "2026-12-12T02:38:33.724741+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 478,
     "published_shorts": 1112,
     "public_total": 1588,
-    "queued_longform": 195,
+    "queued_longform": 197,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -600,7 +600,7 @@
         "published_shorts": 105,
         "thumbnail_pending": 0,
         "public_total": 143,
-        "queued_longform": 28,
+        "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39700,6 +39700,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1173
+      },
+      {
+        "id": "0866",
+        "slug": "when-you-need-gods-favor-and-wisdom-proverbs-3-4",
+        "file": "0866-when-you-need-gods-favor-and-wisdom-proverbs-3-4.md",
+        "title": "When You Need God's Favor and Wisdom: Proverbs 3:4 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1328
+      },
+      {
+        "id": "0867",
+        "slug": "when-you-need-a-teachable-heart-psalm-25-9-the-guided-path",
+        "file": "0867-when-you-need-a-teachable-heart-psalm-25-9-the-guided-path.md",
+        "title": "When You Need a Teachable Heart: Psalm 25:9 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1046
       },
       {
         "id": "0958",
