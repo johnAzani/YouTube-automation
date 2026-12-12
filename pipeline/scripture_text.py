@@ -17,12 +17,13 @@ Two things are done here, both offline:
    at least one whole verse of its passage word for word, or that carries a
    verse nearly but not exactly (a dropped or swapped word).
 
-Why the King James Version and not the translation a script happened to use:
-it is the only widely known English text that is free to quote in full, so it
-can be shipped in the repository and checked against without a network call or
-a licence. Scripts written before this module quote several translations; some
-of those translations are under copyright, which is a second reason to stop
-letting the writer pick one.
+KJV remains the default for existing release paths. WEBP is available only by
+explicit selection for migration work; the release pipeline has not yet been
+switched, and old quotations must not be mislabelled. The World English Bible
+is a public-domain modern translation; source and verification limitations are
+recorded in assets/scripture/WEBP_SOURCE.txt. Scripts written before this module
+quote several translations, some copyrighted; never let the writer pick one
+without checking its text and permission.
 
 What this does not prove: that the prayer around the verse says something true.
 It proves that the words presented as scripture are scripture.
@@ -38,6 +39,8 @@ from pathlib import Path
 
 KJV_PATH = Path(__file__).resolve().parent.parent / "assets" / "scripture" / "kjv.json.gz"
 TRANSLATION = "King James Version"
+WEBP_TRANSLATION = "World English Bible, Protestant Edition"
+WEBP_PATH = Path(__file__).resolve().parent.parent / "assets" / "scripture" / "webp.json.gz"
 
 #: A verse the narration carries this much of, in order, without carrying it
 #: exactly, is treated as a misquotation rather than as prayer in the writer's
@@ -152,9 +155,32 @@ def parse_reference(reference: str) -> tuple[str, int, list[int] | None]:
     raise UnknownReference(f"no book of the Bible found in {reference!r}")
 
 
-def passage(reference: str) -> list[Verse]:
-    """The verses a reference names, in order. A bare chapter is the whole chapter."""
+@lru_cache(maxsize=1)
+def _webp_bible() -> dict[str, dict[str, dict[str, str]]]:
+    """Load a separate, numbered edition; never substitute KJV for missing text."""
+    with gzip.open(WEBP_PATH, "rt", encoding="utf-8") as handle:
+        data = json.load(handle)
+    return {("psalm" if book.lower() == "psalms" else book.lower()): chapters
+            for book, chapters in data.items()}
+
+
+def passage(reference: str, *, translation: str = "kjv") -> list[Verse]:
+    """The named verses from the selected bundled translation."""
+    if translation not in {"kjv", "webp"}:
+        raise ValueError(f"unsupported scripture translation: {translation!r}")
     book, chapter, wanted = parse_reference(reference)
+    if translation == "webp":
+        verses_by_number = _webp_bible().get(book, {}).get(str(chapter))
+        if not verses_by_number:
+            raise UnknownReference(f"{reference!r} is not available in WEBP")
+        numbers = wanted if wanted is not None else sorted(map(int, verses_by_number))
+        out = []
+        for number in numbers:
+            text = verses_by_number.get(str(number))
+            if not isinstance(text, str) or not text.strip():
+                raise UnknownReference(f"{book.title()} {chapter}:{number} is not available in WEBP")
+            out.append(Verse(book, chapter, number, text))
+        return out
     verses = _bible()[book].get(str(chapter))
     if verses is None:
         raise UnknownReference(f"{book.title()} has no chapter {chapter} ({reference!r})")
@@ -327,10 +353,10 @@ class QuoteCheck:
         return not self.problems
 
 
-def check_quote(narration: str, reference: str) -> QuoteCheck:
+def check_quote(narration: str, reference: str, *, translation: str = "kjv") -> QuoteCheck:
     """Does this narration carry its passage as written?"""
     try:
-        verses = passage(reference)
+        verses = passage(reference, translation=translation)
     except UnknownReference as exc:
         return QuoteCheck(reference, [], [f"scripture reference not found: {exc}"])
     spoken = _letters(narration)
@@ -376,23 +402,24 @@ def check_quote(narration: str, reference: str) -> QuoteCheck:
         first = verses[0]
         problems.insert(0, (
             f"the narration does not quote any whole verse of {reference} word for word "
-            f"({TRANSLATION}). Copy at least this exactly: \"{readable(first.text)}\""))
+            f"({WEBP_TRANSLATION if translation == 'webp' else TRANSLATION}). Copy at least this exactly: \"{readable(first.text)}\""))
     return QuoteCheck(reference, quoted, problems, sorted(in_part))
 
 
-def quote_problems(narration: str, reference: str) -> list[str]:
+def quote_problems(narration: str, reference: str, *, translation: str = "kjv") -> list[str]:
     """Reasons to refuse the script; an empty list means it quotes its passage faithfully."""
-    return check_quote(narration, reference).problems
+    return check_quote(narration, reference, translation=translation).problems
 
 
-def prompt_block(reference: str, *, max_words: int = PROMPT_MAX_WORDS) -> str:
+def prompt_block(reference: str, *, max_words: int = PROMPT_MAX_WORDS,
+                 translation: str = "kjv") -> str:
     """The passage as the writer is shown it, with the rule for quoting it.
 
     Returns ``""`` when the reference is not in the text; the caller refuses the
     script later with the reason, so a bad reference is reported, not hidden.
     """
     try:
-        verses = passage(reference)
+        verses = passage(reference, translation=translation)
     except UnknownReference:
         return ""
     shown: list[Verse] = []
@@ -412,7 +439,7 @@ def prompt_block(reference: str, *, max_words: int = PROMPT_MAX_WORDS) -> str:
             f"  {LONG_VERSE_PART_MIN} words, with no word changed.\n")
     book = shown[0].book.title()
     return (
-        f"\nTHE WORDS OF {reference.upper()} ({TRANSLATION}; {book} {shown[0].chapter}, "
+        f"\nTHE WORDS OF {reference.upper()} ({WEBP_TRANSLATION if translation == 'webp' else TRANSLATION}; {book} {shown[0].chapter}, "
         "verse numbers shown for you, do not read them out):\n"
         f"{lines}\n"
         "- When the narration quotes scripture it uses THESE words, exactly as written:\n"
