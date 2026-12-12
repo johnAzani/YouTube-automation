@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:12:20Z",
+  "generated_at": "2026-12-12T07:13:54Z",
   "monitor_generated_at": "2026-12-12T07:09:51.013523+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1591,
+    "published_total": 1592,
     "published_longform": 478,
-    "published_shorts": 1113,
-    "public_total": 1589,
+    "published_shorts": 1114,
+    "public_total": 1590,
     "queued_longform": 205,
-    "queued_shorts": 28,
+    "queued_shorts": 26,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 180,
+        "published_total": 181,
         "published_longform": 53,
-        "published_shorts": 127,
+        "published_shorts": 128,
         "thumbnail_pending": 1,
-        "public_total": 179,
+        "public_total": 180,
         "queued_longform": 27,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-ISAIAH63V14",
-        "title": "Say This Isaiah 63:14 Prayer Before You Sleep | Carried Into The Dark #Shorts",
+        "id": "SHORT-JEREMIAH31V35",
+        "title": "Say This Jeremiah 31:35 Prayer Before You Sleep | When The Mind Cannot Rest #Shorts",
         "format": "short",
-        "youtube_video_id": "wWAZTfBhpyo",
-        "watch_url": "https://www.youtube.com/shorts/wWAZTfBhpyo",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T23:38:10Z"
+        "youtube_video_id": "1a6o6bnCSg0",
+        "watch_url": "https://www.youtube.com/shorts/1a6o6bnCSg0",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T07:12:28Z"
       },
       "next_queued_longform": {
         "id": "0138",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-jeremiah31v35",
-        "scripture": "Jeremiah 31:35",
+        "short": "short-ezekiel34v15",
+        "scripture": "Ezekiel 34:15",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -656,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-JEREMIAH31V35",
+      "slug": "short-jeremiah31v35-pre-sleep-prayer",
+      "file": "short-jeremiah31v35-pre-sleep-prayer.md",
+      "title": "Say This Jeremiah 31:35 Prayer Before You Sleep | When The Mind Cannot Rest #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T07:12:28Z",
+      "youtube_video_id": "1a6o6bnCSg0",
+      "watch_url": "https://www.youtube.com/shorts/1a6o6bnCSg0",
+      "youtu_be_url": "https://youtu.be/1a6o6bnCSg0",
+      "shorts_url": "https://www.youtube.com/shorts/1a6o6bnCSg0",
+      "studio_url": "https://studio.youtube.com/video/1a6o6bnCSg0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1a6o6bnCSg0/hqdefault.jpg",
+      "thumb_text": "BEDTIME PRAYER \u00b7 JEREMIAH 31:35",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 630
+    },
     {
       "id": "SHORT-MIDNIGHTPSALM90V4",
       "slug": "short-midnightpsalm90v4-midnight-prayer",
@@ -41522,17 +41546,6 @@
         "target_window_utc": "15:44"
       },
       {
-        "short": "short-jeremiah31v35",
-        "file": "0000-short-jeremiah31v35.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 31:35",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
         "short": "short-midnightrevelation16v15",
         "file": "0000-short-midnightrevelation16v15.yml",
         "companion_longform_id": "",
@@ -41801,17 +41814,6 @@
         "file": "1109-short-ezekiel34v15.yml",
         "companion_longform_id": "1109",
         "scripture": "Ezekiel 34:15",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-ezekiel34v25",
-        "file": "1110-short-ezekiel34v25.yml",
-        "companion_longform_id": "1110",
-        "scripture": "Ezekiel 34:25",
         "channel": "secret-place",
         "channel_name": "The Secret Place",
         "status": "approved",
