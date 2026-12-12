@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:14:17Z",
+  "generated_at": "2026-12-12T22:20:00Z",
   "monitor_generated_at": "2026-12-12T18:35:52.514709+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1617,
+    "published_total": 1618,
     "published_longform": 494,
-    "published_shorts": 1123,
-    "public_total": 1615,
+    "published_shorts": 1124,
+    "public_total": 1616,
     "queued_longform": 229,
-    "queued_shorts": 14,
+    "queued_shorts": 13,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -396,23 +396,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
+        "published_total": 157,
         "published_longform": 46,
-        "published_shorts": 110,
+        "published_shorts": 111,
         "thumbnail_pending": 0,
-        "public_total": 156,
+        "public_total": 157,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPSALM104V24",
-        "title": "Pray This Psalm 104:24 Prayer for Open Doors & Provision | His Riches #Shorts",
+        "id": "SHORT-PROVISIONPSALM37V16",
+        "title": "Pray This Psalm 37:16 Prayer for Open Doors & Provision | Modest Balance In Your Hand #Shorts",
         "format": "short",
-        "youtube_video_id": "uXEyO_99WqY",
-        "watch_url": "https://www.youtube.com/shorts/uXEyO_99WqY",
+        "youtube_video_id": "bORypINEPMc",
+        "watch_url": "https://www.youtube.com/shorts/bORypINEPMc",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T17:21:20Z"
+        "published_at": "2026-12-12T22:18:43Z"
       },
       "next_queued_longform": {
         "id": "1089",
@@ -421,8 +421,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionpsalm37v16",
-        "scripture": "Psalm 37:16",
+        "short": "short-provisionzechariah8v12",
+        "scripture": "Zechariah 8:12",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONPSALM37V16",
+      "slug": "short-provisionpsalm37v16-stewardship-prayer",
+      "file": "short-provisionpsalm37v16-stewardship-prayer.md",
+      "title": "Pray This Psalm 37:16 Prayer for Open Doors & Provision | Modest Balance In Your Hand #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T22:18:43Z",
+      "youtube_video_id": "bORypINEPMc",
+      "watch_url": "https://www.youtube.com/shorts/bORypINEPMc",
+      "youtu_be_url": "https://youtu.be/bORypINEPMc",
+      "shorts_url": "https://www.youtube.com/shorts/bORypINEPMc",
+      "studio_url": "https://studio.youtube.com/video/bORypINEPMc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bORypINEPMc/hqdefault.jpg",
+      "thumb_text": "A LITTLE PORTION \u00b7 BETTER THAN RICHES",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 648
+    },
     {
       "id": "0138",
       "slug": "the-promise-that-never-breaks-hebrews-13-5-6-the-secret-place",
@@ -42411,17 +42435,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-provisionpsalm37v16",
-        "file": "0000-short-provisionpsalm37v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 37:16",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
       {
         "short": "short-provisionzechariah8v12",
         "file": "0000-short-provisionzechariah8v12.yml",
