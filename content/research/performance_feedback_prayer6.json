@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T04:08:58.069215+00:00",
+  "generated_at": "2026-12-12T16:57:01.407480+00:00",
   "as_of": "2026-12-12",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 15,
+  "total_longform_videos": 16,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 153,
+    "receipt_video_ids": 155,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 15,
+    "longform_below_view_threshold": 16,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 4,
+    "longform_too_young_or_undated": 5,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "healing_recovery",
-      "videos": 12,
+      "videos": 14,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -39,79 +39,68 @@
       "avg_score": 0.0,
       "avg_engagement": 0.0,
       "top_scripture": ""
-    },
-    {
-      "theme": "general_prayer",
-      "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
     }
   ],
   "shorts": {
-    "measured_shorts": 31,
-    "total_shorts": 35,
+    "measured_shorts": 29,
+    "total_shorts": 34,
     "sufficient_data": true,
-    "avg_views": 18.1,
+    "avg_views": 16.0,
     "median_views": 15,
-    "total_views": 561,
+    "total_views": 463,
     "minimum_age_days": 2,
     "by_book": {
-      "isaiah": {
-        "shorts": 1,
-        "avg_views": 89.0,
-        "ratio": 2.306
-      },
       "john": {
-        "shorts": 5,
-        "avg_views": 21.6,
-        "ratio": 1.138
+        "shorts": 4,
+        "avg_views": 24.5,
+        "ratio": 1.356
       },
       "lamentations": {
         "shorts": 1,
         "avg_views": 15.0,
-        "ratio": 0.943
+        "ratio": 0.98
       },
       "luke": {
         "shorts": 6,
         "avg_views": 18.2,
-        "ratio": 1.003
+        "ratio": 1.103
       },
       "mark": {
         "shorts": 2,
         "avg_views": 21.0,
-        "ratio": 1.08
+        "ratio": 1.158
       },
       "matthew": {
         "shorts": 6,
         "avg_views": 16.2,
-        "ratio": 0.92
+        "ratio": 1.009
       },
       "philippians": {
         "shorts": 1,
         "avg_views": 29.0,
-        "ratio": 1.201
+        "ratio": 1.272
       },
       "proverbs": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.685
+        "ratio": 0.688
       },
       "psalm": {
         "shorts": 8,
-        "avg_views": 8.9,
-        "ratio": 0.592
+        "avg_views": 9.0,
+        "ratio": 0.651
       }
     },
     "by_theme": {
       "healing_recovery": {
-        "shorts": 31,
-        "avg_views": 18.1,
+        "shorts": 29,
+        "avg_views": 16.0,
         "ratio": 1.0
       }
     },
-    "guidance": []
+    "guidance": [
+      "Shorts: John runs 1.4x this channel's average Short (16 views over 29 Shorts); its passages are written first."
+    ]
   },
   "guidance": [
     "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real."
