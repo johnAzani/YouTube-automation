@@ -1,6 +1,6 @@
 ---
 id: 0866
-title: 'When You Need God''s Favor and Wisdom: Proverbs 3:4 | The Guided Path'
+title: "Finding Grace in Sight of All: Proverbs 3:4 | The Guided Path"
 slug: when-you-need-gods-favor-and-wisdom-proverbs-3-4
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need God's Favor and Wisdom: Proverbs 3:4 | The Guided Path"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

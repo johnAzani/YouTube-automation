@@ -1,6 +1,6 @@
 ---
 id: 0839
-title: "When You Do Not Know Where to Go: Exodus 13:21 | The Guided Path"
+title: "Steps Ordered by a Pillar of Fire: Exodus 13:21 | The Guided Path"
 slug: when-you-cannot-see-the-next-step-exodus-13-21
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Do Not Know Where to Go: Exodus 13:21 | The Guided Path"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — The Unmarked Road

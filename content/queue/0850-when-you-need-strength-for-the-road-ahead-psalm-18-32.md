@@ -1,6 +1,6 @@
 ---
 id: 0850
-title: 'When You Need Strength for the Road Ahead: Psalm 18:32'
+title: "Finding Strength for the Road Ahead: Psalm 18:32 | The Guided Path"
 slug: when-you-need-strength-for-the-road-ahead-psalm-18-32
 status: approved
 channel: prayer10
@@ -76,6 +76,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Strength for the Road Ahead: Psalm 18:32"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

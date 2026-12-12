@@ -1,6 +1,6 @@
 ---
 id: 0858
-title: 'Finding Wisdom Through Reverence: Proverbs 9:10 | The Guided Path'
+title: "A Quiet Heart That Trusts God: Proverbs 9:10 | The Guided Path"
 slug: finding-wisdom-through-reverence-proverbs-9-10
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Finding Wisdom Through Reverence: Proverbs 9:10 | The Guided Path"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

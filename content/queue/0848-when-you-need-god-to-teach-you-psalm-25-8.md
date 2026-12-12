@@ -1,6 +1,6 @@
 ---
 id: 0848
-title: 'When You Need God to Teach You: Psalm 25:8 | The Guided Path'
+title: "A Prayer for a Teachable Spirit: Psalm 25:8 | The Guided Path"
 slug: when-you-need-god-to-teach-you-psalm-25-8
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need God to Teach You: Psalm 25:8 | The Guided Path"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

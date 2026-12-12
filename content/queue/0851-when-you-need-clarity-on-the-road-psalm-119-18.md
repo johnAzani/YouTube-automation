@@ -1,6 +1,6 @@
 ---
 id: 0851
-title: 'When You Need Clarity on the Road: Psalm 119:18 | The Guided Path'
+title: "Clear Vision for the Next Step: Psalm 119:18 | The Guided Path"
 slug: when-you-need-clarity-on-the-road-psalm-119-18
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Clarity on the Road: Psalm 119:18 | The Guided Path"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

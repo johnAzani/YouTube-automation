@@ -1,6 +1,6 @@
 ---
 id: 0840
-title: 'When You Fear the Unknown Ahead: Deuteronomy 31:8 | The Guided Path'
+title: "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path"
 slug: when-you-fear-the-unknown-ahead-deuteronomy-31-8
 status: approved
 channel: prayer10
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Fear the Unknown Ahead: Deuteronomy 31:8 | The Guided Path"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Bringing the Unknown Tomorrow to the Lord

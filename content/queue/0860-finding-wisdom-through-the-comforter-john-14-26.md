@@ -1,6 +1,6 @@
 ---
 id: 0860
-title: 'Finding Wisdom Through the Comforter: John 14:26 | The Guided Path'
+title: "Peace for a Troubled Spirit: John 14:26 | The Guided Path"
 slug: finding-wisdom-through-the-comforter-john-14-26
 status: approved
 channel: prayer10
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Finding Wisdom Through the Comforter: John 14:26 | The Guided Path"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
