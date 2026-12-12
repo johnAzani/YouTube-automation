@@ -2,7 +2,7 @@
 id: '1070'
 title: 'Restoration for a Weary Heart: Hosea 14:4-6 | The Healing Balm'
 slug: restoration-for-a-weary-heart-hosea-14-4-6
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T11:57:23Z"
+youtube_video_id: "7pmEqBDZ3p8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:42f7ca8f542566449e14319d5e66aeed8dad6be5a404b6a2b554dd8745ad472c", "sha256:9c8ba509c082ee2cb15b4bdd79d4b75172a7ca48dcc4340e7e94983cdd90b5ff", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "sha256:ede7494783427edb6129b265b79d2dce8ac32243264b7ea6c6e7654d9bd4a965", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:80b49cd6208331b645878cb9d005986b49d38639c9722c299e6a35d6bba9d41b", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:9e84af48e7e23066b3af4599352ba396747e20ccdfa7e4759a67e20d4f7d577e", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:eb00ed02a0bcae48c46b8e46821cde80dcc55bc04d2c9a914124149be5537bdf"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 436.98
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_d1cb403eb36e9bc5.jpg"
+thumbnail_backdrop_id: "url:9e84af48e7e23066b3af4599352ba396747e20ccdfa7e4759a67e20d4f7d577e"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

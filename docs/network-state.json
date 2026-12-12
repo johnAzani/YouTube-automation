@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:30:21Z",
+  "generated_at": "2026-12-12T11:58:41Z",
   "monitor_generated_at": "2026-12-12T11:26:28.297997+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1605,
-    "published_longform": 484,
+    "published_total": 1606,
+    "published_longform": 485,
     "published_shorts": 1121,
-    "public_total": 1603,
-    "queued_longform": 215,
+    "public_total": 1604,
+    "queued_longform": 214,
     "queued_shorts": 13,
     "automations_ok": 12,
     "automations_total": 15,
@@ -333,28 +333,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 154,
-        "published_longform": 49,
+        "published_total": 155,
+        "published_longform": 50,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 154,
-        "queued_longform": 22,
+        "public_total": 155,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMATTHEW21V14",
-        "title": "Pray This Matthew 21:14 Healing Prayer for Peace & Strength | You Carry A Weary Step #Shorts",
-        "format": "short",
-        "youtube_video_id": "eU1wLs2QALk",
-        "watch_url": "https://www.youtube.com/shorts/eU1wLs2QALk",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T07:19:42Z"
-      },
-      "next_queued_longform": {
         "id": "1070",
         "title": "Restoration for a Weary Heart: Hosea 14:4-6 | The Healing Balm",
-        "words": 1060,
+        "format": "longform",
+        "youtube_video_id": "7pmEqBDZ3p8",
+        "watch_url": "https://youtu.be/7pmEqBDZ3p8",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T11:57:23Z"
+      },
+      "next_queued_longform": {
+        "id": "1071",
+        "title": "When You Are Too Fragile to Stand: Isaiah 42:3 | The Healing Balm",
+        "words": 1489,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1070",
+      "slug": "restoration-for-a-weary-heart-hosea-14-4-6",
+      "file": "1070-restoration-for-a-weary-heart-hosea-14-4-6.md",
+      "title": "Restoration for a Weary Heart: Hosea 14:4-6 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T11:57:23Z",
+      "youtube_video_id": "7pmEqBDZ3p8",
+      "watch_url": "https://youtu.be/7pmEqBDZ3p8",
+      "youtu_be_url": "https://youtu.be/7pmEqBDZ3p8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7pmEqBDZ3p8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7pmEqBDZ3p8/hqdefault.jpg",
+      "thumb_text": "HEALED AND LOVED FREELY",
+      "thumbnail_pending": false,
+      "duration_label": "7m 17s",
+      "words": 1060
+    },
     {
       "id": "1088",
       "slug": "trusting-the-living-god-for-daily-provision-1-timothy-6-17-19",
@@ -41202,19 +41226,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1070",
-        "slug": "restoration-for-a-weary-heart-hosea-14-4-6",
-        "file": "1070-restoration-for-a-weary-heart-hosea-14-4-6.md",
-        "title": "Restoration for a Weary Heart: Hosea 14:4-6 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1060
       },
       {
         "id": "1071",
