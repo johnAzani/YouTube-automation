@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:20:04Z",
+  "generated_at": "2026-12-12T07:21:05Z",
   "monitor_generated_at": "2026-12-12T07:13:18.513180+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1593,
+    "published_total": 1594,
     "published_longform": 478,
-    "published_shorts": 1115,
-    "public_total": 1591,
+    "published_shorts": 1116,
+    "public_total": 1592,
     "queued_longform": 205,
-    "queued_shorts": 25,
+    "queued_shorts": 24,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -348,23 +348,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
+        "published_total": 154,
         "published_longform": 49,
-        "published_shorts": 104,
+        "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 153,
+        "public_total": 154,
         "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMATTHEW14V14",
-        "title": "Pray This Matthew 14:14 Healing Prayer for Peace & Strength | When Your Body Fails #Shorts",
+        "id": "SHORT-HEALINGMATTHEW21V14",
+        "title": "Pray This Matthew 21:14 Healing Prayer for Peace & Strength | You Carry A Weary Step #Shorts",
         "format": "short",
-        "youtube_video_id": "jnbhAMb-PN8",
-        "watch_url": "https://www.youtube.com/shorts/jnbhAMb-PN8",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T23:40:01Z"
+        "youtube_video_id": "eU1wLs2QALk",
+        "watch_url": "https://www.youtube.com/shorts/eU1wLs2QALk",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T07:19:42Z"
       },
       "next_queued_longform": {
         "id": "1070",
@@ -372,12 +372,7 @@
         "words": 1060,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-healingmatthew21v14",
-        "scripture": "Matthew 21:14",
-        "target_window_utc": "15:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -656,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGMATTHEW21V14",
+      "slug": "short-healingmatthew21v14-restoration-prayer",
+      "file": "short-healingmatthew21v14-restoration-prayer.md",
+      "title": "Pray This Matthew 21:14 Healing Prayer for Peace & Strength | You Carry A Weary Step #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T07:19:42Z",
+      "youtube_video_id": "eU1wLs2QALk",
+      "watch_url": "https://www.youtube.com/shorts/eU1wLs2QALk",
+      "youtu_be_url": "https://youtu.be/eU1wLs2QALk",
+      "shorts_url": "https://www.youtube.com/shorts/eU1wLs2QALk",
+      "studio_url": "https://studio.youtube.com/video/eU1wLs2QALk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/eU1wLs2QALk/hqdefault.jpg",
+      "thumb_text": "MATTHEW 21:14 \u00b7 PRAYER FOR HEALING",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 644
+    },
     {
       "id": "SHORT-PROVISIONPROVERBS22V9",
       "slug": "short-provisionproverbs22v9-stewardship-prayer",
@@ -41558,17 +41577,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-healingmatthew21v14",
-        "file": "0000-short-healingmatthew21v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 21:14",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
       {
         "short": "short-midnightrevelation16v15",
         "file": "0000-short-midnightrevelation16v15.yml",
