@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT WATCH", "ACTS 16:9", "A PRAYER FOR DIRECTION TONIGHT", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-12T18:12:36Z"
+thumbnail_retry_after: "2026-12-19T22:22:28Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That quiet call keeping you awake tonight will not be ignored. In Acts 16 verse 9 we read: And a vision appeared to Paul in the night; There stood a man of Macedonia, and prayed him, saying, Come over into Macedonia, and help us. Lord, when an unseen need cries out in the dark, give us courage to respond. Open paths where we see only closed doors. Send clear direction to every weary heart searching in quiet hours. Lead us across every divide to serve your holy purpose in peace. Strengthen those who stand watch right now. Amen. Hear that quiet call keeping you awake tonight.
