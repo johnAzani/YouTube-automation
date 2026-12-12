@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:21:38Z",
+  "generated_at": "2026-12-12T22:14:04Z",
   "monitor_generated_at": "2026-12-12T18:35:52.514709+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,8 +12,8 @@
     "published_longform": 494,
     "published_shorts": 1123,
     "public_total": 1615,
-    "queued_longform": 227,
-    "queued_shorts": 18,
+    "queued_longform": 228,
+    "queued_shorts": 16,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -227,9 +227,9 @@
         "published_shorts": 116,
         "thumbnail_pending": 166,
         "public_total": 167,
-        "queued_longform": 11,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "0250",
@@ -246,12 +246,7 @@
         "words": 1815,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-midnightjeremiah42v11",
-        "scripture": "Jeremiah 42:11",
-        "target_window_utc": "23:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -41289,6 +41284,19 @@
         "words": 1232
       },
       {
+        "id": "1047",
+        "slug": "when-the-dark-hours-feel-too-long-psalm-136-9",
+        "file": "1047-when-the-dark-hours-feel-too-long-psalm-136-9.md",
+        "title": "When the Dark Hours Feel Too Long: Psalm 136:9 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1566
+      },
+      {
         "id": "1055",
         "slug": "generations-anchored-in-truth-titus-2-2-6",
         "file": "1055-generations-anchored-in-truth-titus-2-2-6.md",
@@ -42526,28 +42534,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-midnightjeremiah42v11",
-        "file": "1045-short-midnightjeremiah42v11.yml",
-        "companion_longform_id": "1045",
-        "scripture": "Jeremiah 42:11",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightpsalm33v20",
-        "file": "1046-short-midnightpsalm33v20.yml",
-        "companion_longform_id": "1046",
-        "scripture": "Psalm 33:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-provisionproverbs28v19",
