@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:52:09Z",
+  "generated_at": "2026-12-12T03:57:05Z",
   "monitor_generated_at": "2026-12-12T02:38:33.724741+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1589,
-    "published_longform": 477,
+    "published_total": 1590,
+    "published_longform": 478,
     "published_shorts": 1112,
-    "public_total": 1587,
-    "queued_longform": 196,
+    "public_total": 1588,
+    "queued_longform": 195,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -164,23 +164,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 163,
-        "published_longform": 53,
+        "published_total": 164,
+        "published_longform": 54,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 163,
-        "queued_longform": 25,
+        "public_total": 164,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1020",
-        "title": "Strength for the Midday Hours: Zechariah 10:12 | The Midday Watch",
+        "id": "1021",
+        "title": "Strength When the Afternoon Breaks You: Luke 22:43 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "CxLB3x3T3OM",
-        "watch_url": "https://youtu.be/CxLB3x3T3OM",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T18:41:33Z"
+        "youtube_video_id": "C7hMnsGz2l0",
+        "watch_url": "https://youtu.be/C7hMnsGz2l0",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T03:56:00Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1021",
+      "slug": "strength-when-the-afternoon-breaks-you-luke-22-43",
+      "file": "1021-strength-when-the-afternoon-breaks-you-luke-22-43.md",
+      "title": "Strength When the Afternoon Breaks You: Luke 22:43 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T03:56:00Z",
+      "youtube_video_id": "C7hMnsGz2l0",
+      "watch_url": "https://youtu.be/C7hMnsGz2l0",
+      "youtu_be_url": "https://youtu.be/C7hMnsGz2l0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/C7hMnsGz2l0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/C7hMnsGz2l0/hqdefault.jpg",
+      "thumb_text": "STRENGTH FROM HEAVEN",
+      "thumbnail_pending": false,
+      "duration_label": "12m 16s",
+      "words": 1828
+    },
     {
       "id": "0740",
       "slug": "exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden",
@@ -40261,19 +40285,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1021",
-        "slug": "strength-when-the-afternoon-breaks-you-luke-22-43",
-        "file": "1021-strength-when-the-afternoon-breaks-you-luke-22-43.md",
-        "title": "Strength When the Afternoon Breaks You: Luke 22:43 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1828
       },
       {
         "id": "1022",
