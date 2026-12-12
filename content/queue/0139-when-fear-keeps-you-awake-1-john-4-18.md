@@ -1,6 +1,6 @@
 ---
 id: 0139
-title: "When Terror Grips Your Mind: 1 John 4:18 | The Secret Place"
+title: "Calming Fear When You Cannot Sleep: 1 John 4:18 | The Secret Place"
 slug: when-fear-keeps-you-awake-1-john-4-18
 status: approved
 channel: secret-place
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Terror Grips Your Mind: 1 John 4:18 | The Secret Place"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Day
