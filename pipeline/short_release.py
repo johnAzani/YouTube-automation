@@ -538,6 +538,13 @@ def resolve_edition(key: str, channel_id: str | None = None) -> ShortEdition | N
     before = brand.short_title_template.format(label=label, hook=last_line.title())
     before = f"{smart_truncate_title(before, SHORT_TITLE_LIMIT)} #Shorts"
     tag_key = re.sub(r"[^a-zA-Z0-9]+", "", label)
+    translation_label = {
+        "webp": "World English Bible, Protestant Edition / Public Domain",
+        "kjv": "KJV / Public Domain biblical text",
+        "": "KJV / Public Domain biblical text",
+    }.get(getattr(spec, "scripture_translation", ""))
+    if translation_label is None:
+        return None
     return ShortEdition(
         key=key,
         job_id=f"SHORT-{key.removeprefix('short-').upper()}",
@@ -547,7 +554,7 @@ def resolve_edition(key: str, channel_id: str | None = None) -> ShortEdition | N
         tags=["shorts", label.lower(), *brand.short_tags],
         description=(
             f"{spec.narration_text}\n\n"
-            f"Scripture reference: {label} (KJV / Public Domain biblical text).\n"
+            f"Scripture reference: {label} ({translation_label}).\n"
             f"{brand.producer_line}\n\n"
             f"{brand.short_hashtags.format(tag_key=tag_key)}"
         ),
@@ -765,7 +772,12 @@ def scripture_status(key: str, manifest: dict | None = None) -> str:
         reference = f"Psalm {spec['psalm']}"
     if not reference:
         return "unknown"
-    return "unverified" if quote_problems(narration, reference) else "verified"
+    # The spec owns the edition: a manifest must not silently relabel its text.
+    declared = str(spec.get("scripture_translation") or "kjv").strip().lower()
+    manifest_edition = str((manifest or {}).get("scripture_translation") or "").strip().lower()
+    if declared not in {"kjv", "webp"} or (manifest_edition and manifest_edition != declared):
+        return "unverified"
+    return "unverified" if quote_problems(narration, reference, translation=declared) else "verified"
 
 
 def _build_script_doc(edition: ShortEdition) -> ScriptDoc:

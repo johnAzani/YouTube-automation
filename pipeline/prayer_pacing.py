@@ -32,6 +32,19 @@ def pacing_notes(narration: str) -> list[str]:
     return notes
 
 
+# A deliberately narrow triage guard: this catches common archaic pronouns and
+# verbs, but absence of these words cannot establish that a prayer is relatable.
+_ARCHAIC_PRAYER = re.compile(
+    r"\b(?:thou|thee|thy|thine|hast|hath|doth|shalt|wilt|didst|"
+    r"canst|wouldst|sayeth|doeth|cometh|maketh|keepeth|giveth|loveth|leadeth|walketh)\b",
+    re.IGNORECASE,
+)
+
+
+def archaic_prayer_words(narration: str) -> list[str]:
+    return sorted({match.group(0).lower() for match in _ARCHAIC_PRAYER.finditer(narration or "")})
+
+
 SPOKEN_PRAYER_GUIDANCE = """WRITE FOR THE EAR, NOT THE PAGE:
 - Speak to one listener. Choose one ordinary detail that belongs to this passage,
   this channel, and this moment in the day. Present it as a possibility, not as
@@ -40,7 +53,8 @@ SPOKEN_PRAYER_GUIDANCE = """WRITE FOR THE EAR, NOT THE PAGE:
 - In your own narration, choose everyday verbs and natural contractions where
   they fit. Use a short sentence at moments of weight; let the sentences around
   it carry the thought. Don't fake warmth with fragments, slang, or a string of
-  rhetorical questions. Leave the exact KJV quotation untouched.
+  rhetorical questions. Use everyday modern English in the prayer, not archaic
+  pronouns such as thee or thou; keep the selected scripture quotation untouched.
 - When you talk to the listener, speak plainly. When you turn to God, give the
   listener words they could pray themselves. Let the turn be clear without
   announcing a section or explaining what the script is doing.

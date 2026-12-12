@@ -1,0 +1,20 @@
+World English Bible, Protestant Edition (WEBP / engwebp)
+
+The publisher eBible.org describes this as a public-domain modern English Bible:
+https://worldenglish.bible/ and https://ebible.org/engwebp/copyright.htm.
+"World English Bible" is a trademark used to identify faithful copies:
+https://ebible.org/legal.php. Publisher sources accessed 11 December 2026.
+
+The bundled JSON is a byte-for-byte gzip of the machine-readable conversion at:
+https://github.com/Craterbrain/opensanctuary-bibles/blob/e275724f134d856fc40825fabe3e4424e43be1ec/bibles/engwebp.json
+That project's README identifies eBible.org as the source, describes removal
+of formatting, notes and headings, and states that omitted verses are absent.
+The uncompressed JSON SHA-256 is
+4c0be97a87d3213bb6b0d1e61f5bcc2cea413a99d577839eec50a655eb946525.
+It has 66 books, 1,189 chapters and 31,098 verse entries. John 3:16 and Psalm
+23:1 were spot-checked against the publisher's respective web pages. These are
+samples, not independent verification of all words in the corpus. Missing
+verse numbers must not be filled from another translation.
+
+This file supports explicit WEBP verification only; the publishing pipeline
+has not yet switched editions or reviewed queued scripts.
