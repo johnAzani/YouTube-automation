@@ -1,6 +1,6 @@
 ---
 id: 0958
-title: 'When Words Slip and Sting: Psalm 141:3 | The Midday Watch'
+title: "Midday Guard Over Your Lips: Psalm 141:3 | The Midday Watch"
 slug: when-words-slip-and-sting-psalm-141-3
 status: approved
 channel: prayer3
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Words Slip and Sting: Psalm 141:3 | The Midday Watch"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — The Noonday Hook & The Pause

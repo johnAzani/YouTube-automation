@@ -1,6 +1,6 @@
 ---
 id: '1022'
-title: 'When Your Labour Seems to Yield No Fruit: Isaiah 49:4'
+title: "Labor Seen Only by God: Isaiah 49:4 | The Midday Watch"
 slug: when-your-labour-seems-to-yield-no-fruit-isaiah-49-4
 status: approved
 channel: prayer3
@@ -77,6 +77,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Your Labour Seems to Yield No Fruit: Isaiah 49:4"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — The Noonday Pause and the Heavy Hand
