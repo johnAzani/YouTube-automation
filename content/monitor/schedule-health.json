@@ -51,8 +51,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-12T07:16:12.616743+00:00",
-  "last_run_at": "2026-12-12T07:15:19+00:00",
+  "generated_at": "2026-12-12T07:24:38.800043+00:00",
+  "last_run_at": "2026-12-12T07:23:49+00:00",
   "on_time": [
     {
       "late_minutes": 108,
@@ -88,6 +88,13 @@
       "ran_at": "2026-12-12T07:04:35+00:00",
       "slot": "2026-12-12T06:14:00+00:00",
       "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 95,
+      "name": "YouTube reporting jobs (thumbnail impressions)",
+      "ran_at": "2026-12-12T07:22:17+00:00",
+      "slot": "2026-12-12T05:47:00+00:00",
+      "workflow": "reporting-jobs.yml"
     },
     {
       "late_minutes": 21,
