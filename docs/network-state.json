@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:40:17Z",
+  "generated_at": "2026-12-12T02:46:04Z",
   "monitor_generated_at": "2026-12-12T02:38:33.724741+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 475,
     "published_shorts": 1112,
     "public_total": 1585,
-    "queued_longform": 194,
+    "queued_longform": 196,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -600,7 +600,7 @@
         "published_shorts": 105,
         "thumbnail_pending": 0,
         "public_total": 143,
-        "queued_longform": 26,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39589,6 +39589,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1611
+      },
+      {
+        "id": "0864",
+        "slug": "when-you-need-to-recognize-his-voice-john-10-3-5",
+        "file": "0864-when-you-need-to-recognize-his-voice-john-10-3-5.md",
+        "title": "When You Need to Recognize His Voice: John 10:3-5 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1556
+      },
+      {
+        "id": "0865",
+        "slug": "order-my-steps-in-thy-word-psalm-119-133",
+        "file": "0865-order-my-steps-in-thy-word-psalm-119-133.md",
+        "title": "Order My Steps in Thy Word: Psalm 119:133 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1173
       },
       {
         "id": "0958",
