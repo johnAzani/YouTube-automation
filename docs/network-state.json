@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:39:04Z",
+  "generated_at": "2026-12-12T00:40:08Z",
   "monitor_generated_at": "2026-12-12T00:37:07.483924+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 475,
     "published_shorts": 1112,
     "public_total": 1585,
-    "queued_longform": 189,
+    "queued_longform": 191,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -542,7 +542,7 @@
         "published_shorts": 106,
         "thumbnail_pending": 146,
         "public_total": 146,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -39225,6 +39225,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1057
+      },
+      {
+        "id": "0760",
+        "slug": "garments-of-salvation-isaiah-61-10-11",
+        "file": "0760-garments-of-salvation-isaiah-61-10-11.md",
+        "title": "Garments of Salvation: Isaiah 61:10-11 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1152
+      },
+      {
+        "id": "0761",
+        "slug": "joining-the-chorus-of-creation-psalm-103-20-22",
+        "file": "0761-joining-the-chorus-of-creation-psalm-103-20-22.md",
+        "title": "Joining the Chorus of Creation: Psalm 103:20-22 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1326
       },
       {
         "id": "0838",
