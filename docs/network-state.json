@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:28:29Z",
+  "generated_at": "2026-12-12T10:34:55Z",
   "monitor_generated_at": "2026-12-12T08:29:34.760604+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1601,
+    "published_total": 1602,
     "published_longform": 482,
-    "published_shorts": 1119,
-    "public_total": 1599,
+    "published_shorts": 1120,
+    "public_total": 1600,
     "queued_longform": 212,
-    "queued_shorts": 15,
+    "queued_shorts": 14,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -454,23 +454,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 146,
+        "published_total": 147,
         "published_longform": 43,
-        "published_shorts": 103,
+        "published_shorts": 104,
         "thumbnail_pending": 0,
-        "public_total": 146,
+        "public_total": 147,
         "queued_longform": 8,
         "queued_other": 6,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1PETER3V14",
-        "title": "Pray This 1 Peter 3:14 Prayer for Divine Protection | Find Refuge #Shorts",
+        "id": "SHORT-SHIELDJOB5V19",
+        "title": "Pray This Job 5:19 Prayer for Divine Protection | When Trials Multiply Today #Shorts",
         "format": "short",
-        "youtube_video_id": "Dn9Yt5CuvyE",
-        "watch_url": "https://www.youtube.com/shorts/Dn9Yt5CuvyE",
+        "youtube_video_id": "IKq0O9pqO8E",
+        "watch_url": "https://www.youtube.com/shorts/IKq0O9pqO8E",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T07:21:32Z"
+        "published_at": "2026-12-12T10:33:33Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -479,8 +479,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldjob5v19",
-        "scripture": "Job 5:19",
+        "short": "short-shieldpsalm25v20",
+        "scripture": "Psalm 25:20",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDJOB5V19",
+      "slug": "short-shieldjob5v19-protection-prayer",
+      "file": "short-shieldjob5v19-protection-prayer.md",
+      "title": "Pray This Job 5:19 Prayer for Divine Protection | When Trials Multiply Today #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T10:33:33Z",
+      "youtube_video_id": "IKq0O9pqO8E",
+      "watch_url": "https://www.youtube.com/shorts/IKq0O9pqO8E",
+      "youtu_be_url": "https://youtu.be/IKq0O9pqO8E",
+      "shorts_url": "https://www.youtube.com/shorts/IKq0O9pqO8E",
+      "studio_url": "https://studio.youtube.com/video/IKq0O9pqO8E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/IKq0O9pqO8E/hqdefault.jpg",
+      "thumb_text": "WHEN TRIALS \u00b7 MULTIPLY TODAY",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 626
+    },
     {
       "id": "SHORT-MIDNIGHTREVELATION16V15",
       "slug": "short-midnightrevelation16v15-midnight-prayer",
@@ -41854,17 +41878,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldjob5v19",
-        "file": "0000-short-shieldjob5v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 5:19",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm25v20",
