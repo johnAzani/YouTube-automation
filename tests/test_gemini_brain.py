@@ -107,7 +107,8 @@ It is of the LORD's mercies that we are not consumed, because his compassions fa
         result_text = brain.author_longform_script(cand)
         contents = brain._client.models.generate_content.call_args.kwargs["contents"]
         self.assertIn("WRITE FOR THE EAR, NOT THE PAGE", contents)
-        self.assertIn("Leave the exact KJV quotation untouched", contents)
+        self.assertIn("keep the selected scripture quotation untouched", contents)
+        self.assertIn("King James Version", contents)  # legacy default remains explicit
         self.assertIn('id: "0010"', result_text)
         self.assertIn("Psalm 121", result_text)
 

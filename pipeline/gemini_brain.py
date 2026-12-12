@@ -1511,7 +1511,8 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
                 f"{brand.display_name} authoring rejected: " + "; ".join(problems))
 
     def author_short_spec(self, longform_doc: ScriptDoc | None, key: str | None = None,
-                          *, scripture: str | None = None, occasion: str = "") -> "ShortSpec":
+                          *, scripture: str | None = None, occasion: str = "",
+                          scripture_translation: str = "kjv") -> "ShortSpec":
         """Ask the model to write a complete 9:16 Short spec, then validate it.
 
         This is the step that was missing: `tools/shorts.py` could only render Shorts
@@ -1544,7 +1545,8 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
             )
         key = key or (short_key_for_doc(longform_doc) if longform_doc is not None
                       else short_key_for_reference(self.channel_id, scripture))
-        prompt = build_prompt(scripture, key=key, channel_id=self.channel_id, occasion=occasion)
+        prompt = build_prompt(scripture, key=key, channel_id=self.channel_id, occasion=occasion,
+                              scripture_translation=scripture_translation)
         last_error = ""
         # Two attempts per model, then *change the model*: a spec that comes back
         # under the word floor or with five scenes instead of six is a capability
@@ -1615,6 +1617,13 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
                     data = parse_model_json(getattr(resp, "text", "") or "")
                     data.setdefault("scripture", scripture)
                     data.setdefault("channel", self.channel_id)
+                    if scripture_translation == "webp":
+                        from .scripture_text import parse_reference
+                        if parse_reference(str(data["scripture"])) != parse_reference(scripture):
+                            last_error = "the model declared a different scripture reference"
+                            continue
+                    # The requested edition is authoritative, never the model's label.
+                    data["scripture_translation"] = scripture_translation
                     # The spec is written for *this* channel: a spec that comes back
                     # declaring another one is rejected by validation, not relabelled.
                     spec = validate_spec(data, key=key, channel_id=self.channel_id)
@@ -1624,12 +1633,18 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
                     # The words presented as scripture must be scripture: one
                     # whole verse of the passage word for word, and no verse
                     # carried with a word changed (pipeline/scripture_text.py).
-                    misquoted = quote_problems(spec.narration_text, scripture)
+                    misquoted = quote_problems(spec.narration_text, scripture, translation=scripture_translation)
                     if misquoted:
                         last_error = "; ".join(misquoted[:2])
                         print(f"[gemini-brain] Short {key}: {model} misquoted {scripture} "
                               f"(attempt {attempt}): {last_error[:200]}", flush=True)
                         continue
+                    if scripture_translation == "webp":
+                        from .prayer_pacing import archaic_prayer_words
+                        archaic = archaic_prayer_words(spec.narration_text)
+                        if archaic:
+                            last_error = "archaic wording in modern prayer: " + ", ".join(archaic)
+                            continue
                     # A Short speaks in its own channel's words, as a long-form
                     # prayer must (`_check_channel_brand`).
                     foreign = foreign_wording(spec)

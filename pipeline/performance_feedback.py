@@ -108,6 +108,10 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # Seeking early (Proverbs 8:17) and going out to work in the morning
         # (Psalm 104:22-23). Do not claim their entire chapters.
         "proverbs 8:17", "psalm 104:22",
+        # Specific published morning titles; do not claim their shared passages.
+        "asking god to bless your day", "redeeming the time today",
+        "waking up to a new purpose", "the dayspring from on high",
+        "morning worship and your day with god",
     ],
     "daily_guidance_wisdom": [
         "psalm 25", "psalm 119", "psalm 118", "psalm 19", "proverbs 4",
@@ -162,7 +166,8 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # in this channel's titles and in no other channel's — checked against
         # the whole published catalogue, so a word that another channel also
         # uses is not here.
-        "vigil", "zerubbabel", "brass", "wrestle", "struggle", "flood",
+        "vigil", "zerubbabel", "brass", "wrestle", "struggle",
+        "the standard lifted against the flood",
         # "In the fourth watch of the night Jesus went unto them, walking on
         # the sea" (Matthew 14:25) — the watch of the night named the way
         # Scripture names it. Checked against the whole catalogue: no other
@@ -197,7 +202,7 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "prayer of thanksgiving", "thanksgiving prayer", "praise garden",
         "the praise garden", "give thanks", "giving thanks", "thanksgiving",
         # The Praise Garden's own subject matter, exclusive to this channel.
-        "worship", "sacrifice of praise",
+        "sacrifice of praise", "when you talk of his wondrous works",
         # "Unspeakable gift beyond all words" (2 Corinthians 9:15) — praise
         # for a gift that cannot be said out loud, in the words the channel's
         # own titles already use. Checked against the whole catalogue: no
@@ -212,6 +217,7 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # this ministry when another channel uses them.
         "when you have seen great and sore troubles",
         "healing every sickness and every disease",
+        "the great physician and the balm of gilead",
     ],
 }
 

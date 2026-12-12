@@ -186,6 +186,25 @@ def test_ministry_title_matches_do_not_claim_passages(reference):
     assert classify_theme(reference) not in {"healing_recovery", "provision_work"}
 
 
+@pytest.mark.parametrize(("title", "expected"), [
+    ("Asking God to Bless Your Day: 1 Chronicles 4:10 | The Morning Altar", "morning_mercy_renewal"),
+    ("Redeeming the Time Today: Ephesians 5:14-16 | The Morning Altar", "morning_mercy_renewal"),
+    ("Waking Up to a New Purpose: Romans 13:11-12 | The Morning Altar", "morning_mercy_renewal"),
+    ("The Dayspring From on High: Luke 1:78-79 | The Morning Altar", "morning_mercy_renewal"),
+    ("Morning Worship and Your Day With God: Psalm 71:15 | The Morning Altar", "morning_mercy_renewal"),
+    ("The Great Physician and the Balm of Gilead: Jeremiah 8:22", "healing_recovery"),
+    ("When You Talk of His Wondrous Works: 1 Chronicles 16:8-10", "thanksgiving_praise"),
+    ("The Standard Lifted Against the Flood: Isaiah 59:19", "midnight_vigil"),
+])
+def test_new_published_titles_are_ranked(title, expected):
+    assert classify_theme(title) == expected
+
+
+def test_generic_flood_and_worship_do_not_claim_another_ministry():
+    assert classify_theme("When Enemies Press In Like a Flood: Isaiah 59:19 | The Covenant Shield") != "midnight_vigil"
+    assert classify_theme("Morning Worship and Your Day With God: Psalm 71:15 | The Morning Altar") != "thanksgiving_praise"
+
+
 class TestMinistryBuckets:
     """A ministry bucket belongs to one channel and to no other.
 

@@ -55,6 +55,27 @@ def good_spec(key="short-psalm121", scripture="Psalm 121"):
 
 
 class TestSchema(unittest.TestCase):
+    def test_translation_survives_spec_roundtrip_and_unknown_is_rejected(self):
+        data = good_spec()
+        data["scripture_translation"] = "webp"
+        spec = ss.validate_spec(data)
+        self.assertEqual(spec.scripture_translation, "webp")
+        self.assertEqual(ss.validate_spec(spec.as_dict()).scripture_translation, "webp")
+        data["scripture_translation"] = "invented"
+        self.assertTrue(any("unsupported scripture translation" in p for p in ss.validate_spec(data).problems))
+
+    def test_modern_spec_is_not_labelled_kjv_in_description(self):
+        from pipeline import short_release
+        data = good_spec(key="short-modernpsalm121")
+        data["scripture_translation"] = "webp"
+        spec = ss.require_valid(ss.validate_spec(data))
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(ss, "SPEC_DIR", Path(tmp)):
+            ss.save_spec(spec)
+            edition = short_release.resolve_edition(spec.key, channel_id="secret-place")
+        self.assertIsNotNone(edition)
+        self.assertIn("World English Bible, Protestant Edition", edition.description)
+        self.assertNotIn("(KJV /", edition.description)
+
     def test_a_complete_spec_validates(self):
         spec = ss.validate_spec(good_spec())
         self.assertEqual(spec.problems, [])
@@ -164,7 +185,8 @@ class TestModelContract(unittest.TestCase):
                 prompt = ss.build_prompt("Psalm 121", channel_id=channel_id, avoid_openings=[])
                 self.assertIn("WRITE FOR THE EAR, NOT THE PAGE", prompt)
                 self.assertIn("Don't invent a personal memory", prompt)
-                self.assertIn("Leave the exact KJV quotation untouched", prompt)
+                self.assertIn("keep the selected scripture quotation untouched", prompt)
+                self.assertIn("King James Version", prompt)  # legacy default remains explicit
 
     def test_parses_bare_json(self):
         self.assertEqual(ss.parse_model_json('{"a": 1}'), {"a": 1})
@@ -214,6 +236,38 @@ class TestBrainAuthorsTheShort(unittest.TestCase):
         self.assertEqual(data["status"], "approved")
         self.assertTrue(data["authored_by_brain"])
         self.assertTrue((self.dir / "specs" / "short-psalm121.json").is_file())
+
+    def test_opt_in_modern_authoring_carries_and_verifies_edition(self):
+        from pipeline.scripture_text import passage
+        data = good_spec()
+        # Keep the test's scene/beat anchors valid while adding a complete WEBP verse.
+        modern = passage("Psalm 121:2", translation="webp")[0].text
+        data["scripture"] = "Psalm 121:2"
+        data["captions"][1][2] = "When you feel alone, lift your eyes toward the hills and ask God for help."
+        data["beats"][0]["a"] = "lift your eyes"
+        data["captions"][2][2] = modern
+        data["scripture_translation"] = "kjv"  # model's label is not trusted
+        brain = gb.GeminiBrain(api_key="fake")
+        with mock.patch.object(gb.GeminiBrain, "is_api_available", return_value=True), \
+             mock.patch.object(brain, "_client", create=True) as client:
+            client.models.generate_content.return_value.text = json.dumps(data)
+            result = brain.author_short_spec(None, key="short-psalm121", scripture="Psalm 121:2",
+                                             scripture_translation="webp")
+        self.assertEqual(result.scripture_translation, "webp")
+        self.assertIn(modern, result.narration_text)
+        self.assertIn("World English Bible", client.models.generate_content.call_args.kwargs["contents"])
+
+    def test_modern_authoring_refuses_legacy_verse_even_if_model_labels_it_modern(self):
+        data = good_spec()
+        data["scripture"] = "Psalm 121:1"
+        data["scripture_translation"] = "webp"
+        brain = gb.GeminiBrain(api_key="fake")
+        with mock.patch.object(gb.GeminiBrain, "is_api_available", return_value=True), \
+             mock.patch.object(brain, "_client", create=True) as client:
+            client.models.generate_content.return_value.text = json.dumps(data)
+            with self.assertRaises(gb.BrainAuthoringError):
+                brain.author_short_spec(None, key="short-psalm121", scripture="Psalm 121:1",
+                                        scripture_translation="webp")
 
     def test_an_invalid_model_response_is_refused_not_saved(self):
         broken = good_spec()
