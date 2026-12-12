@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:14:04Z",
+  "generated_at": "2026-12-12T22:14:17Z",
   "monitor_generated_at": "2026-12-12T18:35:52.514709+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,8 +12,8 @@
     "published_longform": 494,
     "published_shorts": 1123,
     "public_total": 1615,
-    "queued_longform": 228,
-    "queued_shorts": 16,
+    "queued_longform": 229,
+    "queued_shorts": 14,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -280,9 +280,9 @@
         "published_shorts": 106,
         "thumbnail_pending": 154,
         "public_total": 154,
-        "queued_longform": 27,
+        "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "1054",
@@ -299,12 +299,7 @@
         "words": 885,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familyruth4v12",
-        "scripture": "Ruth 4:12",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -42246,6 +42241,19 @@
         "words": 1202
       },
       {
+        "id": "1169",
+        "slug": "securing-a-future-for-your-household-numbers-27-8",
+        "file": "1169-securing-a-future-for-your-household-numbers-27-8.md",
+        "title": "Securing a Future for Your Household: Numbers 27:8 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1242
+      },
+      {
         "id": "1173",
         "slug": "peace-to-friends-far-away-3-john-1-14",
         "file": "1173-peace-to-friends-far-away-3-john-1-14.md",
@@ -42556,28 +42564,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-familyruth4v12",
-        "file": "1167-short-familyruth4v12.yml",
-        "companion_longform_id": "1167",
-        "scripture": "Ruth 4:12",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-family1kings2v4",
-        "file": "1168-short-family1kings2v4.yml",
-        "companion_longform_id": "1168",
-        "scripture": "1 Kings 2:4",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       }
     ]
   },
