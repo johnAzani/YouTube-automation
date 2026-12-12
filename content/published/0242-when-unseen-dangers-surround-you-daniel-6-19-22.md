@@ -1,6 +1,6 @@
 ---
 id: '0242'
-title: 'When Unseen Dangers Surround You: Daniel 6:19-22 | The Midnight Watch'
+title: "When Fears Keep You Awake: Daniel 6:19-22 | The Midnight Watch"
 slug: when-unseen-dangers-surround-you-daniel-6-19-22
 status: published
 channel: prayer4
@@ -75,7 +75,7 @@ originality:
 published_on: "2026-12-05"
 published_at: "2026-12-05T02:30:10Z"
 youtube_video_id: "MCmfSe3eBN8"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -84,6 +84,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-19T04:02:32Z"
 thumbnail_retry_reason: "permission"
+title_before: "When Unseen Dangers Surround You: Daniel 6:19-22 | The Midnight Watch"
+retitled_at: "2026-12-12"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Silent Den
