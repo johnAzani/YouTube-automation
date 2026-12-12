@@ -2,7 +2,7 @@
 id: 0975
 title: 'Morning Worship and Your Day With God: Psalm 71:15 | The Morning Altar'
 slug: morning-worship-and-your-day-with-god-psalm-71-15
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T03:38:50Z"
+youtube_video_id: "GPXgPgKNw3U"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:045effb09955a02b7b281d9bb58e0cea61116e5550f21ea2ae6aedeb0d5e4c70", "sha256:11ccf7431fb21d1e1cdbe86dab312c0259462bc5a87c7305940ab74302b3c8c8", "sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:87d839c97911e2f764f177adbed6095805a68383fb983557260e040f8a13ff0e", "sha256:ab3afb2fb51f160869c67b15c2db59433335df34ed09a1ad51ec83c9d697cc8a", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:3c8f7fcee14f5005e3e4e8155f7fd6c383fccedb0c9a4e3349c845749022b06d", "url:a180fafc4eedae8d1c719d6e487607c4e0d5aa1be8b5a0a85fb05ec4cdd10e1e", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea", "url:fa65916ac3c2cd2bdefaa248c6cac9acc6d303a239e870be416ee73d515337d8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 657.75
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_29f977c24534454a.mp4"
+thumbnail_backdrop_id: "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer

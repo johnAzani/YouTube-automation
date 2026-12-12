@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:46:04Z",
+  "generated_at": "2026-12-12T03:39:57Z",
   "monitor_generated_at": "2026-12-12T02:38:33.724741+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1587,
-    "published_longform": 475,
+    "published_total": 1588,
+    "published_longform": 476,
     "published_shorts": 1112,
-    "public_total": 1585,
-    "queued_longform": 196,
+    "public_total": 1586,
+    "queued_longform": 195,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 189,
-        "published_longform": 58,
+        "published_total": 190,
+        "published_longform": 59,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 188,
-        "queued_longform": 43,
+        "public_total": 189,
+        "queued_longform": 42,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0974",
-        "title": "When You Need Your Path Made Clear: Psalm 73:24 | The Morning Altar",
+        "id": "0975",
+        "title": "Morning Worship and Your Day With God: Psalm 71:15 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "6BXrq5OZUMk",
-        "watch_url": "https://youtu.be/6BXrq5OZUMk",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T18:54:09Z"
+        "youtube_video_id": "GPXgPgKNw3U",
+        "watch_url": "https://youtu.be/GPXgPgKNw3U",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T03:38:50Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0975",
+      "slug": "morning-worship-and-your-day-with-god-psalm-71-15",
+      "file": "0975-morning-worship-and-your-day-with-god-psalm-71-15.md",
+      "title": "Morning Worship and Your Day With God: Psalm 71:15 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T03:38:50Z",
+      "youtube_video_id": "GPXgPgKNw3U",
+      "watch_url": "https://youtu.be/GPXgPgKNw3U",
+      "youtu_be_url": "https://youtu.be/GPXgPgKNw3U",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GPXgPgKNw3U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GPXgPgKNw3U/hqdefault.jpg",
+      "thumb_text": "STILL SOMETHING TO SAY",
+      "thumbnail_pending": false,
+      "duration_label": "10m 58s",
+      "words": 1629
+    },
     {
       "id": "0647",
       "slug": "when-fear-of-man-binds-your-steps-proverbs-29-25",
@@ -39628,19 +39652,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0975",
-        "slug": "morning-worship-and-your-day-with-god-psalm-71-15",
-        "file": "0975-morning-worship-and-your-day-with-god-psalm-71-15.md",
-        "title": "Morning Worship and Your Day With God: Psalm 71:15 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1629
       },
       {
         "id": "0976",
