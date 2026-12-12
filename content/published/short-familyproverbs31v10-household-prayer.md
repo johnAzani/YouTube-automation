@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PROVERBS", "THIRTY", "ONE", "TEN"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_a2fc30cf05030c79.mp4"
 thumbnail_backdrop_id: "url:d0a7f236658e7783e0876e76bb393a5896ba1b3e2e8e2458c93a1aefe3551e96"
+thumbnail_retry_after: "2026-12-19T04:02:42Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 When quiet devotion anchors your household, trust fills the rooms where you live. Hear the wisdom written for those who labor in love within their families today. Who can find a virtuous woman? for her price is far above rubies. The heart of her husband doth safely trust in her, so that he shall have no need of spoil. She will do him good and not evil all the days of her life. Lord, strengthen every wife and mother whose steady hands sustain our homes. Grant us grace to walk in integrity, amen.

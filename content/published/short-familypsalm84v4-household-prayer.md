@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE FAMILY ALTAR", "PSALM 84:4", "PEACE WITHIN", "THESE WALLS"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-12T03:00:09Z"
+thumbnail_retry_after: "2026-12-19T04:02:43Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You long for quiet inside these walls. When daily noise fills every room, your heart searches for a steady place to rest. God offers an abiding refuge for your household. Psalm 84 verse 4 promises, Blessed are they that dwell in thy house: they will be still praising thee. Lord, anchor our family in Your presence today. Make our home a sanctuary where Your peace remains, and where soft praise rises above every heavy worry. Guard our hallways with Your grace, and let Your spirit rest upon everyone under this roof. Amen. Peace inside these walls.

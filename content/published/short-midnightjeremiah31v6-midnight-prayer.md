@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT WATCH", "JEREMIAH 31:6", "STAND IN PRAYER", "MIDNIGHT BREAKTHROUGH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-11T22:37:36Z"
+thumbnail_retry_after: "2026-12-19T04:02:33Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The midnight silence weighs heavy on your mind. You lie awake in the dark, searching for a sign that help is near. Hear the word of the Lord from Jeremiah: For there shall be a day, that the watchmen upon the mount Ephraim shall cry, Arise ye, and let us go up to Zion unto the LORD our God. Lord, sound Your call within our quiet hearts tonight. Stand watch over us when fatigue sets in. Lift our weary eyes above this dark hill, and lead us straight into Your holy presence. Amen. The midnight silence weighs heavy on your mind.
