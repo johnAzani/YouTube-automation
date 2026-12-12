@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:34:55Z",
+  "generated_at": "2026-12-12T11:15:24Z",
   "monitor_generated_at": "2026-12-12T08:29:34.760604+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1602,
-    "published_longform": 482,
+    "published_total": 1603,
+    "published_longform": 483,
     "published_shorts": 1120,
-    "public_total": 1600,
-    "queued_longform": 212,
+    "public_total": 1601,
+    "queued_longform": 213,
     "queued_shorts": 14,
     "automations_ok": 12,
     "automations_total": 15,
@@ -580,28 +580,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 144,
-        "published_longform": 39,
+        "published_total": 145,
+        "published_longform": 40,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 144,
-        "queued_longform": 32,
+        "public_total": 145,
+        "queued_longform": 33,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0838",
-        "title": "Seeking Peace in an Uncertain Season: Hosea 14:9 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "gsnie591oVk",
-        "watch_url": "https://youtu.be/gsnie591oVk",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T08:13:51Z"
-      },
-      "next_queued_longform": {
         "id": "0839",
         "title": "Steps Ordered by a Pillar of Fire: Exodus 13:21 | The Guided Path",
-        "words": 1189,
+        "format": "longform",
+        "youtube_video_id": "GbwWwD92gVE",
+        "watch_url": "https://youtu.be/GbwWwD92gVE",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T11:14:05Z"
+      },
+      "next_queued_longform": {
+        "id": "0840",
+        "title": "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path",
+        "words": 1302,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0839",
+      "slug": "when-you-cannot-see-the-next-step-exodus-13-21",
+      "file": "0839-when-you-cannot-see-the-next-step-exodus-13-21.md",
+      "title": "Steps Ordered by a Pillar of Fire: Exodus 13:21 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T11:14:05Z",
+      "youtube_video_id": "GbwWwD92gVE",
+      "watch_url": "https://youtu.be/GbwWwD92gVE",
+      "youtu_be_url": "https://youtu.be/GbwWwD92gVE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GbwWwD92gVE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GbwWwD92gVE/hqdefault.jpg",
+      "thumb_text": "CLOUD AND FIRE",
+      "thumbnail_pending": false,
+      "duration_label": "7m 30s",
+      "words": 1189
+    },
     {
       "id": "SHORT-SHIELDJOB5V19",
       "slug": "short-shieldjob5v19-protection-prayer",
@@ -39663,19 +39687,6 @@
         "words": 1210
       },
       {
-        "id": "0839",
-        "slug": "when-you-cannot-see-the-next-step-exodus-13-21",
-        "file": "0839-when-you-cannot-see-the-next-step-exodus-13-21.md",
-        "title": "Steps Ordered by a Pillar of Fire: Exodus 13:21 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1189
-      },
-      {
         "id": "0840",
         "slug": "when-you-fear-the-unknown-ahead-deuteronomy-31-8",
         "file": "0840-when-you-fear-the-unknown-ahead-deuteronomy-31-8.md",
@@ -40077,6 +40088,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1223
+      },
+      {
+        "id": "0871",
+        "slug": "when-you-cannot-find-the-answers-job-38-36",
+        "file": "0871-when-you-cannot-find-the-answers-job-38-36.md",
+        "title": "Seeking Clarity for a Confused Mind: Job 38:36 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1096
+      },
+      {
+        "id": "0872",
+        "slug": "when-you-need-a-teachable-heart-proverbs-15-32",
+        "file": "0872-when-you-need-a-teachable-heart-proverbs-15-32.md",
+        "title": "When You Need a Teachable Heart: Proverbs 15:32 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1337
       },
       {
         "id": "0958",

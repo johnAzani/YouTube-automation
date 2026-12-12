@@ -2,7 +2,7 @@
 id: 0839
 title: "Steps Ordered by a Pillar of Fire: Exodus 13:21 | The Guided Path"
 slug: when-you-cannot-see-the-next-step-exodus-13-21
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Do Not Know Where to Go: Exodus 13:21 | The Guided Path"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-12"
+published_at: "2026-12-12T11:14:05Z"
+youtube_video_id: "GbwWwD92gVE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:00133e553117d455070fb26c7ffb581592ac935b5ae308542c2b4e9e01ebf9da", "sha256:3a17b7486d29e2243b982daf21a70d6dd6c6d65abae07eeb5ebe24cf0dbe8f9d", "sha256:6c9768bafb79bb9811b7eed42eae5f1a64e7b73c619ba0c744c40d3fbd0136f4", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:16e00c189a5fe6fb6c3e2b82fbb096ae1bfbca5de3354900b8f43333cf3422b3", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:ec6ad21fe5135b4cb9f9ecebb88143af92b90557c45fe5021c1a3067a69a450e", "url:fd4a2adf33aa539622fc6f41580ca28d56cb339bab4d58a3463bb88482548745"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 450.19
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_c7c86bca293071a2.mp4"
+thumbnail_backdrop_id: "url:fd4a2adf33aa539622fc6f41580ca28d56cb339bab4d58a3463bb88482548745"
 ---
 
 ## Scene 1 — The Unmarked Road
