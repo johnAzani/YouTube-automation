@@ -2,7 +2,7 @@
 id: 0249
 title: 'When Weeping Lasts All Night: Psalm 30:5 | The Midnight Watch'
 slug: when-weeping-lasts-all-night-psalm-30-5-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -70,6 +70,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T00:27:18Z"
+youtube_video_id: "jIG_C8NHj9U"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:04629dee9e8fb9abd828b155a2aa2858df1416550fb4fed4825f21aa7294d3a1", "sha256:23b356ad25cf87c13260b121e6a7eead86353e8c62210e249bae64bf9104a707", "sha256:2b5a34c47b5f838013e0ea3c4c4cc6edfabe594d170aedece76aa98d45867d39", "sha256:42f7ca8f542566449e14319d5e66aeed8dad6be5a404b6a2b554dd8745ad472c", "sha256:c23afd903a31f02895d518a7028f11284bd04bb115770debb16ccd241dca3de9", "sha256:ca1da250be6706f22179dbbafe0e77432c07f3fdc9f7eb4f99d2d7bb404803a6", "url:5b45e766df389e2a4ee72780a8e4520074d346f8744a9fffaaf31a5ae65354ca", "url:6f0e93ef493927c1333d6f43a4ccdc8946ba15d5b5d79450efe100d4573723d2", "url:b21e0ef9246347dad78838e0847f11e52edf750d6dc53c0f08b78ccafe56d04c", "url:b9907267d98adbc6ff937b5264b110694cd194306d2b20ecf52c3b595ce29fc9", "url:da7d35a38877d671033f08c47ec8b7a16335bb466b9cfb7f850f33497d77677c", "url:eb00ed02a0bcae48c46b8e46821cde80dcc55bc04d2c9a914124149be5537bdf"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 527.38
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Long Hours of the Night

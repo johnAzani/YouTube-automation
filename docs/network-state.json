@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:47:21Z",
+  "generated_at": "2026-12-12T00:28:34Z",
   "monitor_generated_at": "2026-12-11T12:11:41.352978+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1583,
-    "published_longform": 473,
-    "published_shorts": 1110,
-    "public_total": 1581,
-    "queued_longform": 191,
-    "queued_shorts": 23,
+    "published_total": 1585,
+    "published_longform": 474,
+    "published_shorts": 1111,
+    "public_total": 1583,
+    "queued_longform": 190,
+    "queued_shorts": 22,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -227,33 +227,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 162,
-        "published_longform": 49,
-        "published_shorts": 113,
-        "thumbnail_pending": 161,
-        "public_total": 162,
-        "queued_longform": 6,
+        "published_total": 164,
+        "published_longform": 50,
+        "published_shorts": 114,
+        "thumbnail_pending": 163,
+        "public_total": 164,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTPSALM39V12",
-        "title": "Pray This Psalm 39:12 Midnight Prayer | Falling In The Midnight Hour #Shorts",
-        "format": "short",
-        "youtube_video_id": "dDrYf4XwMlk",
-        "watch_url": "https://www.youtube.com/shorts/dDrYf4XwMlk",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T18:23:10Z"
-      },
-      "next_queued_longform": {
         "id": "0249",
         "title": "When Weeping Lasts All Night: Psalm 30:5 | The Midnight Watch",
-        "words": 1357,
+        "format": "longform",
+        "youtube_video_id": "jIG_C8NHj9U",
+        "watch_url": "https://youtu.be/jIG_C8NHj9U",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T00:27:18Z"
+      },
+      "next_queued_longform": {
+        "id": "0250",
+        "title": "Quiet Rest for a Troubled Mind: Isaiah 26:3-4 | The Midnight Watch",
+        "words": 1796,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightpsalm6v6",
-        "scripture": "Psalm 6:6",
+        "short": "short-midnightpsalm90v4",
+        "scripture": "Psalm 90:4",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -642,6 +642,30 @@
   ],
   "videos": [
     {
+      "id": "0249",
+      "slug": "when-weeping-lasts-all-night-psalm-30-5-the-midnight-watch",
+      "file": "0249-when-weeping-lasts-all-night-psalm-30-5-the-midnight-watch.md",
+      "title": "When Weeping Lasts All Night: Psalm 30:5 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T00:27:18Z",
+      "youtube_video_id": "jIG_C8NHj9U",
+      "watch_url": "https://youtu.be/jIG_C8NHj9U",
+      "youtu_be_url": "https://youtu.be/jIG_C8NHj9U",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/jIG_C8NHj9U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jIG_C8NHj9U/hqdefault.jpg",
+      "thumb_text": "JOY COMETH",
+      "thumbnail_pending": true,
+      "duration_label": "8m 47s",
+      "words": 1357
+    },
+    {
       "id": "SHORT-PROVISION1KINGS18V44",
       "slug": "short-provision1kings18v44-stewardship-prayer",
       "file": "short-provision1kings18v44-stewardship-prayer.md",
@@ -712,6 +736,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 634
+    },
+    {
+      "id": "SHORT-MIDNIGHTPSALM6V6",
+      "slug": "short-midnightpsalm6v6-midnight-prayer",
+      "file": "short-midnightpsalm6v6-midnight-prayer.md",
+      "title": "Pray This Psalm 6:6 Midnight Prayer | Find Rest In God #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-11",
+      "published_at": "2026-12-11T23:37:35Z",
+      "youtube_video_id": "KHoFY2kDv6M",
+      "watch_url": "https://www.youtube.com/shorts/KHoFY2kDv6M",
+      "youtu_be_url": "https://youtu.be/KHoFY2kDv6M",
+      "shorts_url": "https://www.youtube.com/shorts/KHoFY2kDv6M",
+      "studio_url": "https://studio.youtube.com/video/KHoFY2kDv6M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/KHoFY2kDv6M/hqdefault.jpg",
+      "thumb_text": "WHEN TEARS FALL \u00b7 AT MIDNIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "63s",
+      "words": 645
     },
     {
       "id": "SHORT-FAMILYEPHESIANS5V25",
@@ -38754,19 +38802,6 @@
         "words": 1264
       },
       {
-        "id": "0249",
-        "slug": "when-weeping-lasts-all-night-psalm-30-5-the-midnight-watch",
-        "file": "0249-when-weeping-lasts-all-night-psalm-30-5-the-midnight-watch.md",
-        "title": "When Weeping Lasts All Night: Psalm 30:5 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1357
-      },
-      {
         "id": "0250",
         "slug": "peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch",
         "file": "0250-peace-when-your-mind-wont-rest-isaiah-26-3-4-the-midnight-watch.md",
@@ -41142,17 +41177,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midnightpsalm6v6",
-        "file": "0000-short-midnightpsalm6v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 6:6",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightpsalm90v4",
