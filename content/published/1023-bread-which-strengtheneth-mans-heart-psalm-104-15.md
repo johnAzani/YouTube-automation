@@ -2,7 +2,7 @@
 id: '1023'
 title: "Nourishment for a Fainting Heart: Psalm 104:15 | The Midday Watch"
 slug: bread-which-strengtheneth-mans-heart-psalm-104-15
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "Bread Which Strengtheneth Man's Heart: Psalm 104:15 | The Midday Watch"
 queue_title_fixed_at: "2026-12-04"
+published_on: "2026-12-12"
+published_at: "2026-12-12T18:08:29Z"
+youtube_video_id: "x3EC_BhIJO8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:852f4b056c22d99705da98a64cbce0f3a5cca1dd0e410fcd0d864da3098797eb", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:ad006d1ddb0a5b1443aebd075a4c7c45ce440ae8e68cc2efc05c7811b6a837e4", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:541d9835c2031605419dff78258c19d9d59367a815af65ab183923c93f14617b", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:b7bb3e623b4a10a4203738fdc948a9cae41991405503a63571b14596f0d953d8", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 503.58
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_0c055ac4708d19d8.mp4"
+thumbnail_backdrop_id: "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a"
 ---
 
 ## Scene 1 — The Noonday Pause and the Burden of the Hours

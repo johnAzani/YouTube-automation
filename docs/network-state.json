@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:30:55Z",
+  "generated_at": "2026-12-12T18:09:40Z",
   "monitor_generated_at": "2026-12-12T13:43:31.261909+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1609,
-    "published_longform": 486,
+    "published_total": 1610,
+    "published_longform": 487,
     "published_shorts": 1123,
-    "public_total": 1607,
-    "queued_longform": 223,
+    "public_total": 1608,
+    "queued_longform": 222,
     "queued_shorts": 11,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 165,
-        "published_longform": 55,
+        "published_total": 166,
+        "published_longform": 56,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 165,
-        "queued_longform": 23,
+        "public_total": 166,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1022",
-        "title": "Labor Seen Only by God: Isaiah 49:4 | The Midday Watch",
+        "id": "1023",
+        "title": "Nourishment for a Fainting Heart: Psalm 104:15 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "IGuYPxa9JpU",
-        "watch_url": "https://youtu.be/IGuYPxa9JpU",
+        "youtube_video_id": "x3EC_BhIJO8",
+        "watch_url": "https://youtu.be/x3EC_BhIJO8",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T12:34:46Z"
+        "published_at": "2026-12-12T18:08:29Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1023",
+      "slug": "bread-which-strengtheneth-mans-heart-psalm-104-15",
+      "file": "1023-bread-which-strengtheneth-mans-heart-psalm-104-15.md",
+      "title": "Nourishment for a Fainting Heart: Psalm 104:15 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T18:08:29Z",
+      "youtube_video_id": "x3EC_BhIJO8",
+      "watch_url": "https://youtu.be/x3EC_BhIJO8",
+      "youtu_be_url": "https://youtu.be/x3EC_BhIJO8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/x3EC_BhIJO8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/x3EC_BhIJO8/hqdefault.jpg",
+      "thumb_text": "BREAD FOR THE HEART",
+      "thumbnail_pending": false,
+      "duration_label": "8m 24s",
+      "words": 1279
+    },
     {
       "id": "SHORT-SHIELDPSALM25V20",
       "slug": "short-shieldpsalm25v20-protection-prayer",
@@ -40838,19 +40862,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1023",
-        "slug": "bread-which-strengtheneth-mans-heart-psalm-104-15",
-        "file": "1023-bread-which-strengtheneth-mans-heart-psalm-104-15.md",
-        "title": "Nourishment for a Fainting Heart: Psalm 104:15 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1279
       },
       {
         "id": "1024",
