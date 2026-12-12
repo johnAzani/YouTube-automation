@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:09:40Z",
+  "generated_at": "2026-12-12T18:10:12Z",
   "monitor_generated_at": "2026-12-12T13:43:31.261909+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1610,
-    "published_longform": 487,
+    "published_total": 1611,
+    "published_longform": 488,
     "published_shorts": 1123,
-    "public_total": 1608,
-    "queued_longform": 222,
+    "public_total": 1609,
+    "queued_longform": 223,
     "queued_shorts": 11,
     "automations_ok": 12,
     "automations_total": 15,
@@ -275,28 +275,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
-        "published_longform": 47,
+        "published_total": 154,
+        "published_longform": 48,
         "published_shorts": 106,
-        "thumbnail_pending": 153,
-        "public_total": 153,
-        "queued_longform": 24,
+        "thumbnail_pending": 154,
+        "public_total": 154,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1053",
-        "title": "Finding Humility Like a Child: Matthew 18:2-5 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "qMt4S7PdWM8",
-        "watch_url": "https://youtu.be/qMt4S7PdWM8",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T07:57:26Z"
-      },
-      "next_queued_longform": {
         "id": "1054",
         "title": "Teaching Your Children the Way of the Lord: Deuteronomy 6:4-5",
-        "words": 1613,
+        "format": "longform",
+        "youtube_video_id": "yLJ_UF2dQek",
+        "watch_url": "https://youtu.be/yLJ_UF2dQek",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T18:08:58Z"
+      },
+      "next_queued_longform": {
+        "id": "1055",
+        "title": "Generations Anchored in Truth: Titus 2:2-6 | The Family Altar",
+        "words": 885,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1054",
+      "slug": "teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5",
+      "file": "1054-teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5.md",
+      "title": "Teaching Your Children the Way of the Lord: Deuteronomy 6:4-5",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T18:08:58Z",
+      "youtube_video_id": "yLJ_UF2dQek",
+      "watch_url": "https://youtu.be/yLJ_UF2dQek",
+      "youtu_be_url": "https://youtu.be/yLJ_UF2dQek",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yLJ_UF2dQek/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yLJ_UF2dQek/hqdefault.jpg",
+      "thumb_text": "WITH ALL THINE HEART",
+      "thumbnail_pending": true,
+      "duration_label": "9m 57s",
+      "words": 1613
+    },
     {
       "id": "1023",
       "slug": "bread-which-strengtheneth-mans-heart-psalm-104-15",
@@ -41111,19 +41135,6 @@
         "words": 1224
       },
       {
-        "id": "1054",
-        "slug": "teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5",
-        "file": "1054-teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5.md",
-        "title": "Teaching Your Children the Way of the Lord: Deuteronomy 6:4-5",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1613
-      },
-      {
         "id": "1055",
         "slug": "generations-anchored-in-truth-titus-2-2-6",
         "file": "1055-generations-anchored-in-truth-titus-2-2-6.md",
@@ -42032,6 +42043,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 893
+      },
+      {
+        "id": "1165",
+        "slug": "calling-upon-god-as-father-jeremiah-3-19",
+        "file": "1165-calling-upon-god-as-father-jeremiah-3-19.md",
+        "title": "Calling Upon God As Father: Jeremiah 3:19 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1556
+      },
+      {
+        "id": "1166",
+        "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-25",
+        "file": "1166-the-joy-of-parenting-in-gods-wisdom-proverbs-23-25.md",
+        "title": "Bringing Joy to Your Parents: Proverbs 23:25 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1070
       },
       {
         "id": "1173",

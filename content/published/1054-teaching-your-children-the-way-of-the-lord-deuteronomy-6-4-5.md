@@ -2,7 +2,7 @@
 id: '1054'
 title: 'Teaching Your Children the Way of the Lord: Deuteronomy 6:4-5'
 slug: teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T18:08:58Z"
+youtube_video_id: "yLJ_UF2dQek"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1e7405e71afa525e552cdc4bd5d3f688659cdac3c64d5aac18c056e927c5ee14", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:9c8ba509c082ee2cb15b4bdd79d4b75172a7ca48dcc4340e7e94983cdd90b5ff", "sha256:a87ca4272427ac0f29cb902ccba0be10c095e23f7762d789c8d0ff2e7469e6ec", "sha256:b9619a6ed7faac36b434e44d596796a89ee4d6c28e02b0aa9b661d4ad332acc0", "sha256:cea45ab8ae90e84f1412e2c58b21e0328ba25f9e963f89957e9a8960fcc02d6e", "url:00aa539d21271ada6a4d4e58dd8fa33d5b99aaa30c4dac7a92add71eeed4029b", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:3b9e4f35b619318581d1a0e9f7cae4b910dc82a05e564562f4dfc65507562d51", "url:430d429b99a7ef2ce3b43a44f1b4c68da1bf21c1e3f7e3d9ca5ae1f403a7c925", "url:80b49cd6208331b645878cb9d005986b49d38639c9722c299e6a35d6bba9d41b", "url:86e969b8bf911bf8efe70ed4706baca37fdbcc223d437c589ddeb07c039a53c4"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 596.79
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Call to Gather the Household
