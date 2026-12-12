@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:51:04Z",
+  "generated_at": "2026-12-12T20:09:04Z",
   "monitor_generated_at": "2026-12-12T18:35:52.514709+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1615,
-    "published_longform": 492,
+    "published_total": 1616,
+    "published_longform": 493,
     "published_shorts": 1123,
-    "public_total": 1613,
-    "queued_longform": 228,
+    "public_total": 1614,
+    "queued_longform": 227,
     "queued_shorts": 20,
     "automations_ok": 12,
     "automations_total": 15,
@@ -348,28 +348,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 155,
-        "published_longform": 50,
+        "published_total": 156,
+        "published_longform": 51,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 155,
-        "queued_longform": 21,
+        "public_total": 156,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1070",
-        "title": "Restoration for a Weary Heart: Hosea 14:4-6 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "7pmEqBDZ3p8",
-        "watch_url": "https://youtu.be/7pmEqBDZ3p8",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T11:57:23Z"
-      },
-      "next_queued_longform": {
         "id": "1071",
         "title": "When You Are Too Fragile to Stand: Isaiah 42:3 | The Healing Balm",
-        "words": 1489,
+        "format": "longform",
+        "youtube_video_id": "G_bz0wqLPr4",
+        "watch_url": "https://youtu.be/G_bz0wqLPr4",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T20:07:50Z"
+      },
+      "next_queued_longform": {
+        "id": "1072",
+        "title": "Finding Cleansing in Your Weakness: Mark 1:40-42 | The Healing Balm",
+        "words": 1408,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1071",
+      "slug": "when-you-are-too-fragile-to-stand-isaiah-42-3",
+      "file": "1071-when-you-are-too-fragile-to-stand-isaiah-42-3.md",
+      "title": "When You Are Too Fragile to Stand: Isaiah 42:3 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T20:07:50Z",
+      "youtube_video_id": "G_bz0wqLPr4",
+      "watch_url": "https://youtu.be/G_bz0wqLPr4",
+      "youtu_be_url": "https://youtu.be/G_bz0wqLPr4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/G_bz0wqLPr4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/G_bz0wqLPr4/hqdefault.jpg",
+      "thumb_text": "THE BRUISED REED",
+      "thumbnail_pending": false,
+      "duration_label": "10m 46s",
+      "words": 1489
+    },
     {
       "id": "0840",
       "slug": "when-you-fear-the-unknown-ahead-deuteronomy-31-8",
@@ -41426,19 +41450,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1071",
-        "slug": "when-you-are-too-fragile-to-stand-isaiah-42-3",
-        "file": "1071-when-you-are-too-fragile-to-stand-isaiah-42-3.md",
-        "title": "When You Are Too Fragile to Stand: Isaiah 42:3 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1489
       },
       {
         "id": "1072",
