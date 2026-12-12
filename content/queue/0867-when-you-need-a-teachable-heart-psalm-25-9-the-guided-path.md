@@ -1,6 +1,6 @@
 ---
 id: 0867
-title: 'When You Need a Teachable Heart: Psalm 25:9 | The Guided Path'
+title: "Prayer for Peace When Seeking Direction: Psalm 25:9 | The Guided Path"
 slug: when-you-need-a-teachable-heart-psalm-25-9-the-guided-path
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need a Teachable Heart: Psalm 25:9 | The Guided Path"
+queue_title_fixed_at: "2026-12-12"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
