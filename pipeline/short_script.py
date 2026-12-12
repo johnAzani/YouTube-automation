@@ -95,6 +95,8 @@ class ShortSpec:
     #: the passage itself when no model is available. Recorded so a reader can tell
     #: the two apart without guessing from the prose.
     authored_by: str = ""
+    # Empty means legacy content, not proof that it is a modern translation.
+    scripture_translation: str = ""
 
     @property
     def narration_text(self) -> str:
@@ -118,6 +120,8 @@ class ShortSpec:
             out["scripture"] = self.scripture
         if self.authored_by:
             out["authored_by"] = self.authored_by
+        if self.scripture_translation:
+            out["scripture_translation"] = self.scripture_translation
         return out
 
     def to_renderer(self) -> dict:
@@ -195,6 +199,9 @@ def validate_spec(data: dict, key: str | None = None,
         problems.append("end card must be two non-empty lines")
 
     scriptural = _norm(data.get("scripture", ""))
+    translation = _norm(data.get("scripture_translation", "")).lower()
+    if translation not in {"", "kjv", "webp"}:
+        problems.append(f"unsupported scripture translation {translation!r}")
     psalm = data.get("psalm") if isinstance(data.get("psalm"), int) else None
     match = re.search(r"(?i)\bpsalm[s]?\s+(\d+)", scriptural)
     if match:
@@ -316,6 +323,7 @@ def validate_spec(data: dict, key: str | None = None,
         kinetic_phrases=phrases, beats=beats, problems=problems,
         repairs=repairs, scripture=scriptural, channel=declared_channel,
         authored_by=_norm(data.get("authored_by", "")),
+        scripture_translation=translation,
     )
 
 
@@ -666,7 +674,7 @@ def recent_openings(channel_id: str | None, limit: int = RECENT_OPENINGS_SHOWN,
 def build_prompt(scripture: str, key: str = "short-psalmNN", words: int = TARGET_WORDS,
                  channel_id: str | None = None,
                  avoid_openings: list[str] | None = None,
-                 occasion: str = "") -> str:
+                 occasion: str = "", *, scripture_translation: str = "kjv") -> str:
     """The model contract, in the voice of the channel the Short belongs to."""
     from .channel_capabilities import brand_for
 
@@ -704,10 +712,13 @@ def build_prompt(scripture: str, key: str = "short-psalmNN", words: int = TARGET
                          + "; ".join(f'"{phrase}"' for phrase in theirs) + ".\n")
     from .prayer_pacing import SPOKEN_PRAYER_GUIDANCE
 
+    scripture_block = prompt_block(scripture, translation=scripture_translation)
+    if scripture_translation == "webp" and not scripture_block:
+        raise ShortSpecError(f"{scripture!r} is unavailable in the selected WEBP text")
     return PROMPT.format(
         spoken_prayer_guidance=SPOKEN_PRAYER_GUIDANCE,
         key=key, scripture=scripture, words=words, foreign_block=foreign_block,
-        scripture_block=prompt_block(scripture) + occasion_block,
+        scripture_block=scripture_block + occasion_block,
         floor=max(MIN_WORDS, TARGET_WORDS_RANGE[0]), ceiling=TARGET_WORDS_RANGE[1],
         hook_words=MAX_HOOK_WORDS, first_end=MAX_FIRST_CAPTION_END,
         first_caption_words=MAX_FIRST_CAPTION_WORDS, avoid_block=avoid_block,
