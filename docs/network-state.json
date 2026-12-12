@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:22:25Z",
+  "generated_at": "2026-12-12T17:30:55Z",
   "monitor_generated_at": "2026-12-12T13:43:31.261909+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1608,
+    "published_total": 1609,
     "published_longform": 486,
-    "published_shorts": 1122,
-    "public_total": 1606,
+    "published_shorts": 1123,
+    "public_total": 1607,
     "queued_longform": 223,
-    "queued_shorts": 12,
+    "queued_shorts": 11,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -454,23 +454,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 147,
+        "published_total": 148,
         "published_longform": 43,
-        "published_shorts": 104,
+        "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 147,
+        "public_total": 148,
         "queued_longform": 8,
         "queued_other": 6,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-SHIELDJOB5V19",
-        "title": "Pray This Job 5:19 Prayer for Divine Protection | When Trials Multiply Today #Shorts",
+        "id": "SHORT-SHIELDPSALM25V20",
+        "title": "Pray This Psalm 25:20 Prayer for Divine Protection | When Exposure Weighs On You #Shorts",
         "format": "short",
-        "youtube_video_id": "IKq0O9pqO8E",
-        "watch_url": "https://www.youtube.com/shorts/IKq0O9pqO8E",
+        "youtube_video_id": "V9XnskJxEjk",
+        "watch_url": "https://www.youtube.com/shorts/V9XnskJxEjk",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T10:33:33Z"
+        "published_at": "2026-12-12T17:29:44Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -479,8 +479,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm25v20",
-        "scripture": "Psalm 25:20",
+        "short": "short-shieldpsalm37v32",
+        "scripture": "Psalm 37:32-33",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM25V20",
+      "slug": "short-shieldpsalm25v20-protection-prayer",
+      "file": "short-shieldpsalm25v20-protection-prayer.md",
+      "title": "Pray This Psalm 25:20 Prayer for Divine Protection | When Exposure Weighs On You #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T17:29:44Z",
+      "youtube_video_id": "V9XnskJxEjk",
+      "watch_url": "https://www.youtube.com/shorts/V9XnskJxEjk",
+      "youtu_be_url": "https://youtu.be/V9XnskJxEjk",
+      "shorts_url": "https://www.youtube.com/shorts/V9XnskJxEjk",
+      "studio_url": "https://studio.youtube.com/video/V9XnskJxEjk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/V9XnskJxEjk/hqdefault.jpg",
+      "thumb_text": "DIVINE PROTECTION \u00b7 PSALM 25:20",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 630
+    },
     {
       "id": "SHORT-PROVISIONPSALM104V24",
       "slug": "short-provisionpsalm104v24-stewardship-prayer",
@@ -42138,17 +42162,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-shieldpsalm25v20",
-        "file": "0000-short-shieldpsalm25v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 25:20",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm37v32",
