@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:58:41Z",
+  "generated_at": "2026-12-12T12:35:58Z",
   "monitor_generated_at": "2026-12-12T11:26:28.297997+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1606,
-    "published_longform": 485,
+    "published_total": 1607,
+    "published_longform": 486,
     "published_shorts": 1121,
-    "public_total": 1604,
-    "queued_longform": 214,
+    "public_total": 1605,
+    "queued_longform": 213,
     "queued_shorts": 13,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 164,
-        "published_longform": 54,
+        "published_total": 165,
+        "published_longform": 55,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 164,
-        "queued_longform": 24,
+        "public_total": 165,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1021",
-        "title": "Strength When the Afternoon Breaks You: Luke 22:43 | The Midday Watch",
+        "id": "1022",
+        "title": "Labor Seen Only by God: Isaiah 49:4 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "C7hMnsGz2l0",
-        "watch_url": "https://youtu.be/C7hMnsGz2l0",
+        "youtube_video_id": "IGuYPxa9JpU",
+        "watch_url": "https://youtu.be/IGuYPxa9JpU",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T03:56:00Z"
+        "published_at": "2026-12-12T12:34:46Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1022",
+      "slug": "when-your-labour-seems-to-yield-no-fruit-isaiah-49-4",
+      "file": "1022-when-your-labour-seems-to-yield-no-fruit-isaiah-49-4.md",
+      "title": "Labor Seen Only by God: Isaiah 49:4 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T12:34:46Z",
+      "youtube_video_id": "IGuYPxa9JpU",
+      "watch_url": "https://youtu.be/IGuYPxa9JpU",
+      "youtu_be_url": "https://youtu.be/IGuYPxa9JpU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/IGuYPxa9JpU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/IGuYPxa9JpU/hqdefault.jpg",
+      "thumb_text": "MY WORK",
+      "thumbnail_pending": false,
+      "duration_label": "13m 13s",
+      "words": 2101
+    },
     {
       "id": "1070",
       "slug": "restoration-for-a-weary-heart-hosea-14-4-6",
@@ -40771,19 +40795,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1022",
-        "slug": "when-your-labour-seems-to-yield-no-fruit-isaiah-49-4",
-        "file": "1022-when-your-labour-seems-to-yield-no-fruit-isaiah-49-4.md",
-        "title": "Labor Seen Only by God: Isaiah 49:4 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2101
       },
       {
         "id": "1023",

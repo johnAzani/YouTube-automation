@@ -2,7 +2,7 @@
 id: '1022'
 title: "Labor Seen Only by God: Isaiah 49:4 | The Midday Watch"
 slug: when-your-labour-seems-to-yield-no-fruit-isaiah-49-4
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -79,6 +79,19 @@ originality:
   source_notes: true
 title_before: "When Your Labour Seems to Yield No Fruit: Isaiah 49:4"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-12"
+published_at: "2026-12-12T12:34:46Z"
+youtube_video_id: "IGuYPxa9JpU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:442f627fda8fbe30dfb49712533fe2f2a5c34d63fcbcb627215ac5aa40a479bc", "sha256:accfb7d7182af9599de154fbc545fbc34a622ff1bc2929fcc7ed902775da291a", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:7b6b98d350c9362da3366836bb141728d44dd185f5d8c80a2321f7f8dc750b24", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:b1717896992595e04ee4379020f53298d02ff879d77dd54e2e8fc632c1d2eb6d", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 793.01
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_b21d163e4acda3be.mp4"
+thumbnail_backdrop_id: "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b"
 ---
 
 ## Scene 1 — The Noonday Pause and the Heavy Hand
