@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["KEEP YOUR", "LAMP BURNING", "AT MIDNIGHT", "REVELATION 16:15"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_f25456332ef27d55.mp4"
 thumbnail_backdrop_id: "url:a6553fed51f4badddf9c9f3f9e74460b09c1e2ebeb7339236233ee2ef3e05290"
+thumbnail_retry_after: "2026-12-19T11:26:11Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your lamp burns low in the silent midnight. You wonder if your faith can stand when tested without warning. Hear the solemn words of Revelation 16:15: Behold, I come as a thief. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame. Lord, guard our hearts while the world slumbers. Do not let us drift into careless ease or throw off the robes of righteousness you gave us. Clothe us in your truth, refine our devotion, and keep us watchful at this quiet hour. Make us ready for your sudden return. Amen. Keep your lamp burning.

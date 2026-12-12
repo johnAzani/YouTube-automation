@@ -32,6 +32,7 @@ thumbnail_poster: ["EZEKIEL 34:15 PRAYER", "EZEKIEL 34:15", "COME BEFORE HIM", "
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_8bc7f3cbfdeb793d.mp4"
 thumbnail_backdrop_id: "url:7f0fa303ccfa681b94d76506ae2455a5003b8b28f4c97b0ed1a56b66378cd410"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Breathe. This is The Secret Place, and this is the hour we keep. The Secret Place reads it again, slowly: I will feed my flock, and I will cause them to lie down, saith the Lord GOD. Lord, The Secret Place comes to You about peaceful rest and sovereign nighttime protection. What this verse promises is what The Secret Place is asking for on this channel. Where peaceful rest and sovereign nighttime protection has gone wrong in our lives, stand in for us. We are not asking for an easier hour at The Secret Place, but for Your hand in it. Take what The Secret Place just prayed into the rest of your day.
