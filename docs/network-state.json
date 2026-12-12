@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:39:57Z",
+  "generated_at": "2026-12-12T03:52:09Z",
   "monitor_generated_at": "2026-12-12T02:38:33.724741+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1588,
-    "published_longform": 476,
+    "published_total": 1589,
+    "published_longform": 477,
     "published_shorts": 1112,
-    "public_total": 1586,
-    "queued_longform": 195,
+    "public_total": 1587,
+    "queued_longform": 196,
     "queued_shorts": 21,
     "automations_ok": 12,
     "automations_total": 15,
@@ -537,28 +537,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 146,
-        "published_longform": 40,
+        "published_total": 147,
+        "published_longform": 41,
         "published_shorts": 106,
-        "thumbnail_pending": 146,
-        "public_total": 146,
-        "queued_longform": 22,
+        "thumbnail_pending": 147,
+        "public_total": 147,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0739",
-        "title": "Exalting His Faithfulness Above All: Psalm 138:1-2 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "XL1ZHCTwXr0",
-        "watch_url": "https://youtu.be/XL1ZHCTwXr0",
-        "published_on": "2026-12-11",
-        "published_at": "2026-12-11T19:23:45Z"
-      },
-      "next_queued_longform": {
         "id": "0740",
         "title": "Exalting the Risen Lamb: Revelation 5:12-13 | The Praise Garden",
-        "words": 1442,
+        "format": "longform",
+        "youtube_video_id": "y0nz10yZZ78",
+        "watch_url": "https://youtu.be/y0nz10yZZ78",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T03:50:56Z"
+      },
+      "next_queued_longform": {
+        "id": "0741",
+        "title": "Strength and Song in Weary Days: Exodus 15:2 | The Praise Garden",
+        "words": 1484,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0740",
+      "slug": "exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden",
+      "file": "0740-exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden.md",
+      "title": "Exalting the Risen Lamb: Revelation 5:12-13 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T03:50:56Z",
+      "youtube_video_id": "y0nz10yZZ78",
+      "watch_url": "https://youtu.be/y0nz10yZZ78",
+      "youtu_be_url": "https://youtu.be/y0nz10yZZ78",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/y0nz10yZZ78/edit",
+      "thumb_url": "https://i.ytimg.com/vi/y0nz10yZZ78/hqdefault.jpg",
+      "thumb_text": "WORTHY IS THE LAMB",
+      "thumbnail_pending": true,
+      "duration_label": "9m 46s",
+      "words": 1442
+    },
     {
       "id": "0975",
       "slug": "morning-worship-and-your-day-with-god-psalm-71-15",
@@ -38991,19 +39015,6 @@
         "words": 1284
       },
       {
-        "id": "0740",
-        "slug": "exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden",
-        "file": "0740-exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden.md",
-        "title": "Exalting the Risen Lamb: Revelation 5:12-13 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1442
-      },
-      {
         "id": "0741",
         "slug": "strength-and-song-in-weary-days-exodus-15-2",
         "file": "0741-strength-and-song-in-weary-days-exodus-15-2.md",
@@ -39275,6 +39286,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1326
+      },
+      {
+        "id": "0762",
+        "slug": "when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden",
+        "file": "0762-when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden.md",
+        "title": "When You Wonder If You Belong: 1 Peter 2:9 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1353
+      },
+      {
+        "id": "0763",
+        "slug": "calling-upon-his-name-psalm-105-1-5",
+        "file": "0763-calling-upon-his-name-psalm-105-1-5.md",
+        "title": "Calling Upon His Name in Every Season: Psalm 105:1-5",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1476
       },
       {
         "id": "0838",
