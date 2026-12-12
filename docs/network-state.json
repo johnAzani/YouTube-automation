@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:24:38Z",
+  "generated_at": "2026-12-12T10:25:11Z",
   "monitor_generated_at": "2026-12-12T08:29:34.760604+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1600,
+    "published_total": 1601,
     "published_longform": 482,
-    "published_shorts": 1118,
-    "public_total": 1598,
-    "queued_longform": 208,
-    "queued_shorts": 16,
+    "published_shorts": 1119,
+    "public_total": 1599,
+    "queued_longform": 210,
+    "queued_shorts": 15,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -222,23 +222,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 165,
+        "published_total": 166,
         "published_longform": 50,
-        "published_shorts": 115,
-        "thumbnail_pending": 164,
-        "public_total": 165,
-        "queued_longform": 6,
+        "published_shorts": 116,
+        "thumbnail_pending": 165,
+        "public_total": 166,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTPSALM90V4",
-        "title": "Pray This Psalm 90:4 Midnight Prayer | A Short Prayer #Shorts",
+        "id": "SHORT-MIDNIGHTREVELATION16V15",
+        "title": "Pray This Revelation 16:15 Midnight Prayer | Stay Watchful In The Dark #Shorts",
         "format": "short",
-        "youtube_video_id": "neK16JJicr8",
-        "watch_url": "https://www.youtube.com/shorts/neK16JJicr8",
+        "youtube_video_id": "I1osdrgSsEA",
+        "watch_url": "https://www.youtube.com/shorts/I1osdrgSsEA",
         "published_on": "2026-12-12",
-        "published_at": "2026-12-12T07:10:54Z"
+        "published_at": "2026-12-12T10:23:53Z"
       },
       "next_queued_longform": {
         "id": "0250",
@@ -246,12 +246,7 @@
         "words": 1796,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-midnightrevelation16v15",
-        "scripture": "Revelation 16:15",
-        "target_window_utc": "23:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-12",
@@ -631,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTREVELATION16V15",
+      "slug": "short-midnightrevelation16v15-midnight-prayer",
+      "file": "short-midnightrevelation16v15-midnight-prayer.md",
+      "title": "Pray This Revelation 16:15 Midnight Prayer | Stay Watchful In The Dark #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T10:23:53Z",
+      "youtube_video_id": "I1osdrgSsEA",
+      "watch_url": "https://www.youtube.com/shorts/I1osdrgSsEA",
+      "youtu_be_url": "https://youtu.be/I1osdrgSsEA",
+      "shorts_url": "https://www.youtube.com/shorts/I1osdrgSsEA",
+      "studio_url": "https://studio.youtube.com/video/I1osdrgSsEA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/I1osdrgSsEA/hqdefault.jpg",
+      "thumb_text": "KEEP YOUR \u00b7 LAMP BURNING",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 637
+    },
     {
       "id": "SHORT-EZEKIEL34V15",
       "slug": "short-ezekiel34v15-pre-sleep-prayer",
@@ -40829,6 +40848,32 @@
         "words": 1994
       },
       {
+        "id": "1041",
+        "slug": "finding-strength-in-midnight-vigil",
+        "file": "1041-finding-strength-in-midnight-vigil.md",
+        "title": "Finding Strength in Midnight Vigil: Luke 6:12 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1157
+      },
+      {
+        "id": "1042",
+        "slug": "staying-ready-for-the-coming-hour-luke-21-36",
+        "file": "1042-staying-ready-for-the-coming-hour-luke-21-36.md",
+        "title": "Staying Ready for the Coming Hour: Luke 21:36 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1224
+      },
+      {
         "id": "1054",
         "slug": "teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5",
         "file": "1054-teaching-your-children-the-way-of-the-lord-deuteronomy-6-4-5.md",
@@ -41740,17 +41785,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-midnightrevelation16v15",
-        "file": "0000-short-midnightrevelation16v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Revelation 16:15",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
       {
         "short": "short-provisionproverbs28v27",
         "file": "0000-short-provisionproverbs28v27.yml",
