@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:37:22Z",
+  "generated_at": "2026-12-12T18:41:16Z",
   "monitor_generated_at": "2026-12-12T18:35:52.514709+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1613,
-    "published_longform": 490,
+    "published_total": 1614,
+    "published_longform": 491,
     "published_shorts": 1123,
-    "public_total": 1611,
-    "queued_longform": 224,
+    "public_total": 1612,
+    "queued_longform": 223,
     "queued_shorts": 11,
     "automations_ok": 12,
     "automations_total": 15,
@@ -522,28 +522,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 148,
-        "published_longform": 42,
+        "published_total": 149,
+        "published_longform": 43,
         "published_shorts": 106,
-        "thumbnail_pending": 148,
-        "public_total": 148,
-        "queued_longform": 28,
+        "thumbnail_pending": 149,
+        "public_total": 149,
+        "queued_longform": 27,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0741",
-        "title": "Strength and Song in Weary Days: Exodus 15:2 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "nhpnlBteVRM",
-        "watch_url": "https://youtu.be/nhpnlBteVRM",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T08:26:35Z"
-      },
-      "next_queued_longform": {
         "id": "0742",
         "title": "Thanksgiving Worship When God Restores: Psalm 126:2-3",
-        "words": 2072,
+        "format": "longform",
+        "youtube_video_id": "DBtiy49COr4",
+        "watch_url": "https://youtu.be/DBtiy49COr4",
+        "published_on": "2026-12-12",
+        "published_at": "2026-12-12T18:40:02Z"
+      },
+      "next_queued_longform": {
+        "id": "0743",
+        "title": "Finding Joy When Hearts Are Heavy: Psalm 135:3 | The Praise Garden",
+        "words": 1108,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0742",
+      "slug": "thanksgiving-worship-when-god-restores-psalm-126-2-3",
+      "file": "0742-thanksgiving-worship-when-god-restores-psalm-126-2-3.md",
+      "title": "Thanksgiving Worship When God Restores: Psalm 126:2-3",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-12",
+      "published_at": "2026-12-12T18:40:02Z",
+      "youtube_video_id": "DBtiy49COr4",
+      "watch_url": "https://youtu.be/DBtiy49COr4",
+      "youtu_be_url": "https://youtu.be/DBtiy49COr4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/DBtiy49COr4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DBtiy49COr4/hqdefault.jpg",
+      "thumb_text": "GREAT THINGS DONE",
+      "thumbnail_pending": true,
+      "duration_label": "12m 48s",
+      "words": 2072
+    },
     {
       "id": "0977",
       "slug": "he-bowed-to-listen-psalm-116-1-2",
@@ -39556,19 +39580,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1284
-      },
-      {
-        "id": "0742",
-        "slug": "thanksgiving-worship-when-god-restores-psalm-126-2-3",
-        "file": "0742-thanksgiving-worship-when-god-restores-psalm-126-2-3.md",
-        "title": "Thanksgiving Worship When God Restores: Psalm 126:2-3",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2072
       },
       {
         "id": "0743",

@@ -2,7 +2,7 @@
 id: '0742'
 title: 'Thanksgiving Worship When God Restores: Psalm 126:2-3'
 slug: thanksgiving-worship-when-god-restores-psalm-126-2-3
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-12"
+published_at: "2026-12-12T18:40:02Z"
+youtube_video_id: "DBtiy49COr4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3cdf27b4e2a34c35e0ea790b6c0d572a57e13189677c7090ea6f585476c56e49", "sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:896457bc5c51d3f49a511038a55a0a49ab8f176c9810ebeb7e1dba86e16ad24d", "sha256:ab9c38d1817f74b6981fdb2abb210d90f5156ad03487b2a2aa404701ef07cd08", "sha256:cea45ab8ae90e84f1412e2c58b21e0328ba25f9e963f89957e9a8960fcc02d6e", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:00aa539d21271ada6a4d4e58dd8fa33d5b99aaa30c4dac7a92add71eeed4029b", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:404afd52812739ad7228a4e8a6203f10542ebb6ac047a6062f240c170e2a0f23", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:6f410473ee818f7e0d99c9b97d949590e827224aa8c4a8b87b73f5aa02bfa6ad", "url:77b9837909295ea198f4b70ec80ff45ab2dd1d06f9300938e7d6c589e8e08fba"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 767.65
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
