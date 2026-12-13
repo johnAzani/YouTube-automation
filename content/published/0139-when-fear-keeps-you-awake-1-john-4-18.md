@@ -2,7 +2,7 @@
 id: 0139
 title: "Calming Fear When You Cannot Sleep: 1 John 4:18 | The Secret Place"
 slug: when-fear-keeps-you-awake-1-john-4-18
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   source_notes: true
 title_before: "When Terror Grips Your Mind: 1 John 4:18 | The Secret Place"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-13"
+published_at: "2026-12-13T04:20:36Z"
+youtube_video_id: "4BtbqZBAZ2o"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:23b356ad25cf87c13260b121e6a7eead86353e8c62210e249bae64bf9104a707", "sha256:374fa8350c2550d7df7108c607bfe110ee2ec5ff631e9f404e0c218f7217ce74", "sha256:71cacaca163be55bc31c1fa1014cd5c5ad121317143464e62c4bb5e6444c32c9", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:a1c91c80cb82de1091710086c7b8553e76bf40fd6a5c644b9c380f94a6d0eabf", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "url:4aad3cdc024a9968027ff6bf0e299034ea1cb961a93f1eaa9e5f9ba581f55742", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:97e7d0fc57e16f769ee514e1ee0b555221bc494ee5e303266fd749385b53591c", "url:b21e0ef9246347dad78838e0847f11e52edf750d6dc53c0f08b78ccafe56d04c", "url:c6227d7dc6e760b0a2eac9a6d4d5e52586e75344ccbf647507c558add2e520b5"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 689.19
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_19b5b0b35e695e0d.mp4"
+thumbnail_backdrop_id: "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Day

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:34:24Z",
+  "generated_at": "2026-12-13T04:21:47Z",
   "monitor_generated_at": "2026-12-13T03:32:54.100233+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1627,
-    "published_longform": 500,
+    "published_total": 1628,
+    "published_longform": 501,
     "published_shorts": 1127,
-    "public_total": 1625,
-    "queued_longform": 234,
+    "public_total": 1626,
+    "queued_longform": 233,
     "queued_shorts": 10,
     "automations_ok": 13,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 183,
-        "published_longform": 54,
+        "published_total": 184,
+        "published_longform": 55,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 182,
-        "queued_longform": 35,
+        "public_total": 183,
+        "queued_longform": 34,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0138",
-        "title": "The Promise That Never Breaks: Hebrews 13:5-6 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "iZCi2rjW-xI",
-        "watch_url": "https://youtu.be/iZCi2rjW-xI",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T20:20:18Z"
-      },
-      "next_queued_longform": {
         "id": "0139",
         "title": "Calming Fear When You Cannot Sleep: 1 John 4:18 | The Secret Place",
-        "words": 1766,
+        "format": "longform",
+        "youtube_video_id": "4BtbqZBAZ2o",
+        "watch_url": "https://youtu.be/4BtbqZBAZ2o",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T04:20:36Z"
+      },
+      "next_queued_longform": {
+        "id": "0140",
+        "title": "Kept Through the Night When You Feel Weak: Jude 1:24-25",
+        "words": 1059,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0139",
+      "slug": "when-fear-keeps-you-awake-1-john-4-18",
+      "file": "0139-when-fear-keeps-you-awake-1-john-4-18.md",
+      "title": "Calming Fear When You Cannot Sleep: 1 John 4:18 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T04:20:36Z",
+      "youtube_video_id": "4BtbqZBAZ2o",
+      "watch_url": "https://youtu.be/4BtbqZBAZ2o",
+      "youtu_be_url": "https://youtu.be/4BtbqZBAZ2o",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/4BtbqZBAZ2o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4BtbqZBAZ2o/hqdefault.jpg",
+      "thumb_text": "NO FEAR IN LOVE",
+      "thumbnail_pending": false,
+      "duration_label": "11m 29s",
+      "words": 1766
+    },
     {
       "id": "0648",
       "slug": "strength-in-the-time-of-trouble-psalm-37-39-40",
@@ -39684,19 +39708,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0139",
-        "slug": "when-fear-keeps-you-awake-1-john-4-18",
-        "file": "0139-when-fear-keeps-you-awake-1-john-4-18.md",
-        "title": "Calming Fear When You Cannot Sleep: 1 John 4:18 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1766
       },
       {
         "id": "0140",
