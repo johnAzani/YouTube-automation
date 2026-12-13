@@ -1,6 +1,6 @@
 ---
 id: '1096'
-title: 'When You Need Rain for Your Labour: Leviticus 26:3-5'
+title: "When Your Work Needs Rain: Leviticus 26:3-5 | The Provision Table"
 slug: when-you-need-rain-for-labour-leviticus-26-3-5
 status: approved
 channel: prayer7
@@ -77,6 +77,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Rain for Your Labour: Leviticus 26:3-5"
+queue_title_fixed_at: "2026-12-13"
 ---
 
 ## Scene 1 — The Open Field of Honest Labour
