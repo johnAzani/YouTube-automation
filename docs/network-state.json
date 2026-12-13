@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:26:36Z",
+  "generated_at": "2026-12-13T12:32:45Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1641,
-    "published_longform": 510,
+    "published_total": 1642,
+    "published_longform": 511,
     "published_shorts": 1131,
-    "public_total": 1639,
-    "queued_longform": 234,
+    "public_total": 1640,
+    "queued_longform": 235,
     "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 168,
-        "published_longform": 52,
+        "published_total": 169,
+        "published_longform": 53,
         "published_shorts": 116,
-        "thumbnail_pending": 167,
-        "public_total": 168,
-        "queued_longform": 24,
+        "thumbnail_pending": 168,
+        "public_total": 169,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1036",
-        "title": "Strength for the Fourth Watch: Mark 6:47-48 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "bvxDAwn0wRo",
-        "watch_url": "https://youtu.be/bvxDAwn0wRo",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T03:22:51Z"
-      },
-      "next_queued_longform": {
         "id": "1037",
         "title": "The Promise When Opposition Rises: Jeremiah 1:19 | The Midnight Watch",
-        "words": 1830,
+        "format": "longform",
+        "youtube_video_id": "2SpLoZrSgFs",
+        "watch_url": "https://youtu.be/2SpLoZrSgFs",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T12:31:37Z"
+      },
+      "next_queued_longform": {
+        "id": "1038",
+        "title": "Standing Firm Against Adversity: Jeremiah 15:20 | The Midnight Watch",
+        "words": 1016,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -616,6 +616,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1037",
+      "slug": "the-promise-when-opposition-rises-jeremiah-1-19",
+      "file": "1037-the-promise-when-opposition-rises-jeremiah-1-19.md",
+      "title": "The Promise When Opposition Rises: Jeremiah 1:19 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T12:31:37Z",
+      "youtube_video_id": "2SpLoZrSgFs",
+      "watch_url": "https://youtu.be/2SpLoZrSgFs",
+      "youtu_be_url": "https://youtu.be/2SpLoZrSgFs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/2SpLoZrSgFs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2SpLoZrSgFs/hqdefault.jpg",
+      "thumb_text": "I AM WITH THEE",
+      "thumbnail_pending": true,
+      "duration_label": "12m 19s",
+      "words": 1830
+    },
     {
       "id": "1089",
       "slug": "when-your-labour-needs-heavens-rain-isaiah-30-23",
@@ -41564,19 +41588,6 @@
         "words": 1905
       },
       {
-        "id": "1037",
-        "slug": "the-promise-when-opposition-rises-jeremiah-1-19",
-        "file": "1037-the-promise-when-opposition-rises-jeremiah-1-19.md",
-        "title": "The Promise When Opposition Rises: Jeremiah 1:19 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1830
-      },
-      {
         "id": "1038",
         "slug": "when-opposition-rises-against-you-jeremiah-15-20-the-midnight-watch",
         "file": "1038-when-opposition-rises-against-you-jeremiah-15-20-the-midnight-watch.md",
@@ -42628,6 +42639,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1362
+      },
+      {
+        "id": "1153",
+        "slug": "when-the-world-feels-stronger-than-your-faith-1-john-5-4",
+        "file": "1153-when-the-world-feels-stronger-than-your-faith-1-john-5-4.md",
+        "title": "When the World Feels Stronger Than Your Faith: 1 John 5:4",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1786
+      },
+      {
+        "id": "1154",
+        "slug": "courage-to-obey-when-you-feel-unready-1-chronicles-28-10",
+        "file": "1154-courage-to-obey-when-you-feel-unready-1-chronicles-28-10.md",
+        "title": "Courage to Obey When You Feel Unready: 1 Chronicles 28:10",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1092
       },
       {
         "id": "1155",
