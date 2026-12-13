@@ -2,7 +2,7 @@
 id: '0141'
 title: 'Release What You Cannot Carry: Psalm 62:8 | The Secret Place'
 slug: release-what-you-cannot-carry-psalm-62-8
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T22:21:11Z"
+youtube_video_id: "_RTlOit5oEQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:026184532fd238064e4e14a4a33bca622dd20fee036031bf1277c3f14166bcc9", "sha256:120096dd341c7f6fc2316b67d39a60c3bb5a0f4af2063bbd9a47d5693eade312", "sha256:1a4f0b992ac6d9ccd7dea838ecee20a8223cdca33261b02f87501bc81c6e686b", "sha256:abcfd65b4ce8830c03a334481cd9f5aa742e7a1018d63edb15c00a45fafe5f4d", "sha256:c39cbefc9cd8a886d683b64bf577c21f5741531e656280e932dd8705a94def04", "sha256:f467f99ec7d57c5bc47cc9aa19d3760b2f7a1cc8f8688818ca21bbfaf43b9a4e", "url:2f88539885906967bd993127e1b22531769b3be6b9cb6ebe27ba0ad5c2d517a6", "url:6f10eac6c3957c7ffe4c5248221826313bf9cf3d09f9309a13a7d3ba15e3bf24", "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483", "url:bee4e62e27ee623fc047252d1d5215780972d21957fc065cd68d17a886c2d1dc", "url:c804acdef068f514b0c46da2885437ee88c60c6c1b7f1e05f4bc2055c05a61be", "url:ecda1f5f9c189f001931f17a94b20c721a361d178d85510f97645a80f813cad0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 491.27
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_5402756d1480adae.jpg"
+thumbnail_backdrop_id: "url:bee4e62e27ee623fc047252d1d5215780972d21957fc065cd68d17a886c2d1dc"
 ---
 
 ## Scene 1 — The Sacred Hook & Evening Surrender

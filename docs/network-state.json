@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:16:23Z",
+  "generated_at": "2026-12-13T22:22:20Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1650,
-    "published_longform": 518,
+    "published_total": 1651,
+    "published_longform": 519,
     "published_shorts": 1132,
-    "public_total": 1648,
-    "queued_longform": 235,
+    "public_total": 1649,
+    "queued_longform": 234,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 185,
-        "published_longform": 56,
+        "published_total": 186,
+        "published_longform": 57,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 184,
-        "queued_longform": 33,
+        "public_total": 185,
+        "queued_longform": 32,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0140",
-        "title": "Kept Through the Night When You Feel Weak: Jude 1:24-25",
-        "format": "longform",
-        "youtube_video_id": "68PttiCpKmc",
-        "watch_url": "https://youtu.be/68PttiCpKmc",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T12:13:06Z"
-      },
-      "next_queued_longform": {
         "id": "0141",
         "title": "Release What You Cannot Carry: Psalm 62:8 | The Secret Place",
-        "words": 1256,
+        "format": "longform",
+        "youtube_video_id": "_RTlOit5oEQ",
+        "watch_url": "https://youtu.be/_RTlOit5oEQ",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T22:21:11Z"
+      },
+      "next_queued_longform": {
+        "id": "0142",
+        "title": "Rest When No One Sees Your Pain: Psalm 31:7 | The Secret Place",
+        "words": 1295,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0141",
+      "slug": "release-what-you-cannot-carry-psalm-62-8",
+      "file": "0141-release-what-you-cannot-carry-psalm-62-8.md",
+      "title": "Release What You Cannot Carry: Psalm 62:8 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T22:21:11Z",
+      "youtube_video_id": "_RTlOit5oEQ",
+      "watch_url": "https://youtu.be/_RTlOit5oEQ",
+      "youtu_be_url": "https://youtu.be/_RTlOit5oEQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_RTlOit5oEQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_RTlOit5oEQ/hqdefault.jpg",
+      "thumb_text": "POUR IT OUT",
+      "thumbnail_pending": false,
+      "duration_label": "8m 11s",
+      "words": 1256
+    },
     {
       "id": "1090",
       "slug": "true-honour-in-quiet-work-proverbs-22-4",
@@ -40236,19 +40260,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0141",
-        "slug": "release-what-you-cannot-carry-psalm-62-8",
-        "file": "0141-release-what-you-cannot-carry-psalm-62-8.md",
-        "title": "Release What You Cannot Carry: Psalm 62:8 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1256
       },
       {
         "id": "0142",
