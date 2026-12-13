@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:13:07Z",
+  "generated_at": "2026-12-13T16:18:30Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1643,
+    "published_total": 1644,
     "published_longform": 512,
-    "published_shorts": 1131,
-    "public_total": 1641,
+    "published_shorts": 1132,
+    "public_total": 1642,
     "queued_longform": 236,
-    "queued_shorts": 7,
+    "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -449,23 +449,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
+        "published_total": 154,
         "published_longform": 44,
-        "published_shorts": 109,
+        "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 153,
+        "public_total": 154,
         "queued_longform": 7,
         "queued_other": 6,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1SAMUEL30V23",
-        "title": "Pray This 1 Samuel 30:23 Prayer for Divine Protection | Held In Your Open Hand #Shorts",
+        "id": "SHORT-SHIELDPSALM37V32",
+        "title": "Pray This Psalm 37:32-33 Prayer for Divine Protection | When Unseen Eyes Watch You #Shorts",
         "format": "short",
-        "youtube_video_id": "McELd_kOngg",
-        "watch_url": "https://www.youtube.com/shorts/McELd_kOngg",
+        "youtube_video_id": "N4Vr3aX568E",
+        "watch_url": "https://www.youtube.com/shorts/N4Vr3aX568E",
         "published_on": "2026-12-13",
-        "published_at": "2026-12-13T11:30:48Z"
+        "published_at": "2026-12-13T16:17:23Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -474,8 +474,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm37v32",
-        "scripture": "Psalm 37:32-33",
+        "short": "short-shieldpsalm59v1",
+        "scripture": "Psalm 59:1-4",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM37V32",
+      "slug": "short-shieldpsalm37v32-protection-prayer",
+      "file": "short-shieldpsalm37v32-protection-prayer.md",
+      "title": "Pray This Psalm 37:32-33 Prayer for Divine Protection | When Unseen Eyes Watch You #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T16:17:23Z",
+      "youtube_video_id": "N4Vr3aX568E",
+      "watch_url": "https://www.youtube.com/shorts/N4Vr3aX568E",
+      "youtu_be_url": "https://youtu.be/N4Vr3aX568E",
+      "shorts_url": "https://www.youtube.com/shorts/N4Vr3aX568E",
+      "studio_url": "https://studio.youtube.com/video/N4Vr3aX568E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/N4Vr3aX568E/hqdefault.jpg",
+      "thumb_text": "PSALM 37:32-33 \u00b7 DELIVERANCE FROM",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 641
+    },
     {
       "id": "1073",
       "slug": "when-recovery-takes-years-and-strength-fails-luke-8-43-48",
@@ -43126,17 +43150,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-shieldpsalm37v32",
-        "file": "0000-short-shieldpsalm37v32.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 37:32-33",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
       {
         "short": "short-shieldpsalm59v1",
         "file": "0000-short-shieldpsalm59v1.yml",
