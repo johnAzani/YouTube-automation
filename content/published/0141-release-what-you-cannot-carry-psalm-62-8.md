@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "photo:pixabay_5402756d1480adae.jpg"
 thumbnail_backdrop_id: "url:bee4e62e27ee623fc047252d1d5215780972d21957fc065cd68d17a886c2d1dc"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Sacred Hook & Evening Surrender

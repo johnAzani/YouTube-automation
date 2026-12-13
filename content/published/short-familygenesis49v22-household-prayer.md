@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A FRUITFUL BOUGH", "BY A WELL", "PRAYER FOR YOUR HOUSEHOLD", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-13T16:32:36Z"
+thumbnail_retry_after: "2026-12-20T23:19:06Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Walls feel too high around your home. Genesis declares, Joseph is a fruitful bough, even a fruitful bough by a well; whose branches run over the wall: Lord, plant this family beside Your deep and living waters. When limits press close, nourish our children in secret so their faith outgrows every hardship. Let Your gentle grace stretch past our limitations, extending peace and hope far beyond our doorway. Shelter our loved ones under Your hand and keep their hearts tender toward You. Teach our home to rest in Your unfailing supply. Amen. His life overflows, whenever walls feel too high around your home.
