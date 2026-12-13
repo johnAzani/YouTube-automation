@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:03:31Z",
+  "generated_at": "2026-12-13T17:16:48Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1646,
-    "published_longform": 514,
+    "published_total": 1647,
+    "published_longform": 515,
     "published_shorts": 1132,
-    "public_total": 1644,
-    "queued_longform": 234,
+    "public_total": 1645,
+    "queued_longform": 233,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 168,
-        "published_longform": 58,
+        "published_total": 169,
+        "published_longform": 59,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 168,
-        "queued_longform": 20,
+        "public_total": 169,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1025",
-        "title": "Sustaining Faith Through the Trial: Luke 22:32 | The Midday Watch",
+        "id": "1026",
+        "title": "Strength for a Hard Afternoon: Colossians 1:11 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "LLbKnM3blDI",
-        "watch_url": "https://youtu.be/LLbKnM3blDI",
+        "youtube_video_id": "_CF4b5VxfIM",
+        "watch_url": "https://youtu.be/_CF4b5VxfIM",
         "published_on": "2026-12-13",
-        "published_at": "2026-12-13T11:18:36Z"
+        "published_at": "2026-12-13T17:15:40Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1026",
+      "slug": "strength-for-a-long-afternoon-colossians-1-11",
+      "file": "1026-strength-for-a-long-afternoon-colossians-1-11.md",
+      "title": "Strength for a Hard Afternoon: Colossians 1:11 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T17:15:40Z",
+      "youtube_video_id": "_CF4b5VxfIM",
+      "watch_url": "https://youtu.be/_CF4b5VxfIM",
+      "youtu_be_url": "https://youtu.be/_CF4b5VxfIM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_CF4b5VxfIM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_CF4b5VxfIM/hqdefault.jpg",
+      "thumb_text": "STRENGTH WITH ALL MIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "9m 01s",
+      "words": 1365
+    },
     {
       "id": "0980",
       "slug": "when-waiting-on-god-tests-your-strength-psalm-130-6",
@@ -41544,19 +41568,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1026",
-        "slug": "strength-for-a-long-afternoon-colossians-1-11",
-        "file": "1026-strength-for-a-long-afternoon-colossians-1-11.md",
-        "title": "Strength for a Hard Afternoon: Colossians 1:11 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1365
       },
       {
         "id": "1027",
