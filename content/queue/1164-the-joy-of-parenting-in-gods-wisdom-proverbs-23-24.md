@@ -1,6 +1,6 @@
 ---
 id: '1164'
-title: 'The Joy of Parenting in God''s Wisdom: Proverbs 23:24'
+title: "Guidance for Raising Your Children: Proverbs 23:24 | The Family Altar"
 slug: the-joy-of-parenting-in-gods-wisdom-proverbs-23-24
 status: approved
 channel: prayer5
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "The Joy of Parenting in God's Wisdom: Proverbs 23:24"
+queue_title_fixed_at: "2026-12-13"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
