@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:14:24Z",
+  "generated_at": "2026-12-13T12:26:36Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1639,
-    "published_longform": 509,
-    "published_shorts": 1130,
-    "public_total": 1637,
-    "queued_longform": 233,
-    "queued_shorts": 8,
+    "published_total": 1641,
+    "published_longform": 510,
+    "published_shorts": 1131,
+    "public_total": 1639,
+    "queued_longform": 234,
+    "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -396,36 +396,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 159,
-        "published_longform": 46,
-        "published_shorts": 113,
+        "published_total": 161,
+        "published_longform": 47,
+        "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 159,
-        "queued_longform": 7,
+        "public_total": 161,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPROVERBS28V19",
-        "title": "Pray This Proverbs 28:19-20 Prayer for Open Doors & Provision | Abiding Blessings #Shorts",
-        "format": "short",
-        "youtube_video_id": "y0s2vjNk-_g",
-        "watch_url": "https://www.youtube.com/shorts/y0s2vjNk-_g",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T08:08:51Z"
-      },
-      "next_queued_longform": {
         "id": "1089",
         "title": "When You Need Rain for Your Labour: Isaiah 30:23 | The Provision Table",
-        "words": 1266,
+        "format": "longform",
+        "youtube_video_id": "-adzBHo_Fb8",
+        "watch_url": "https://youtu.be/-adzBHo_Fb8",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T12:25:23Z"
+      },
+      "next_queued_longform": {
+        "id": "1090",
+        "title": "True Honour in Quiet Work: Proverbs 22:4 | The Provision Table",
+        "words": 1380,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-provisionecclesiastes5v18",
-        "scripture": "Ecclesiastes 5:18-19",
-        "target_window_utc": "10:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-13",
@@ -622,6 +617,30 @@
   ],
   "videos": [
     {
+      "id": "1089",
+      "slug": "when-your-labour-needs-heavens-rain-isaiah-30-23",
+      "file": "1089-when-your-labour-needs-heavens-rain-isaiah-30-23.md",
+      "title": "When You Need Rain for Your Labour: Isaiah 30:23 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T12:25:23Z",
+      "youtube_video_id": "-adzBHo_Fb8",
+      "watch_url": "https://youtu.be/-adzBHo_Fb8",
+      "youtu_be_url": "https://youtu.be/-adzBHo_Fb8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/-adzBHo_Fb8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-adzBHo_Fb8/hqdefault.jpg",
+      "thumb_text": "RAIN FOR THY SEED",
+      "thumbnail_pending": false,
+      "duration_label": "8m 18s",
+      "words": 1266
+    },
+    {
       "id": "0140",
       "slug": "kept-through-the-night-when-you-feel-weak",
       "file": "0140-kept-through-the-night-when-you-feel-weak.md",
@@ -692,6 +711,30 @@
       "thumbnail_pending": false,
       "duration_label": "42s",
       "words": 633
+    },
+    {
+      "id": "SHORT-PROVISIONECCLESIASTES5V18",
+      "slug": "short-provisionecclesiastes5v18-stewardship-prayer",
+      "file": "short-provisionecclesiastes5v18-stewardship-prayer.md",
+      "title": "Pray This Ecclesiastes 5:18-19 Prayer for Open Doors & Provision | Walk In Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T11:30:40Z",
+      "youtube_video_id": "yPX22tkpo8U",
+      "watch_url": "https://www.youtube.com/shorts/yPX22tkpo8U",
+      "youtu_be_url": "https://youtu.be/yPX22tkpo8U",
+      "shorts_url": "https://www.youtube.com/shorts/yPX22tkpo8U",
+      "studio_url": "https://studio.youtube.com/video/yPX22tkpo8U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yPX22tkpo8U/hqdefault.jpg",
+      "thumb_text": "THE PROVISION TABLE \u00b7 Ecclesiastes 5:18-19",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 675
     },
     {
       "id": "1025",
@@ -42054,19 +42097,6 @@
         "words": 1079
       },
       {
-        "id": "1089",
-        "slug": "when-your-labour-needs-heavens-rain-isaiah-30-23",
-        "file": "1089-when-your-labour-needs-heavens-rain-isaiah-30-23.md",
-        "title": "When You Need Rain for Your Labour: Isaiah 30:23 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1266
-      },
-      {
         "id": "1090",
         "slug": "true-honour-in-quiet-work-proverbs-22-4",
         "file": "1090-true-honour-in-quiet-work-proverbs-22-4.md",
@@ -42143,6 +42173,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1197
+      },
+      {
+        "id": "1096",
+        "slug": "when-you-need-rain-for-labour-leviticus-26-3-5",
+        "file": "1096-when-you-need-rain-for-labour-leviticus-26-3-5.md",
+        "title": "When You Need Rain for Your Labour: Leviticus 26:3-5",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1341
+      },
+      {
+        "id": "1097",
+        "slug": "the-fruits-of-your-honest-labour-isaiah-62-8-9",
+        "file": "1097-the-fruits-of-your-honest-labour-isaiah-62-8-9.md",
+        "title": "The Fruits of Your Honest Labour: Isaiah 62:8-9 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1002
       },
       {
         "id": "1108",
@@ -43067,17 +43123,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-provisionecclesiastes5v18",
-        "file": "1094-short-provisionecclesiastes5v18.yml",
-        "companion_longform_id": "1094",
-        "scripture": "Ecclesiastes 5:18-19",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       }
     ]
   },
