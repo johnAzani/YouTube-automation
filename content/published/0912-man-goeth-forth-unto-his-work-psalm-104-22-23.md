@@ -75,7 +75,7 @@ originality:
 published_on: "2026-12-06"
 published_at: "2026-12-06T09:52:16Z"
 youtube_video_id: "vqN7rbOflzA"
-metadata_revision: "retitle-pending"
+metadata_revision: "selar-seo-v1"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
