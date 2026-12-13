@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:01:09Z",
+  "generated_at": "2026-12-13T08:09:57Z",
   "monitor_generated_at": "2026-12-13T03:32:54.100233+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1630,
+    "published_total": 1631,
     "published_longform": 503,
-    "published_shorts": 1127,
-    "public_total": 1628,
+    "published_shorts": 1128,
+    "public_total": 1629,
     "queued_longform": 235,
-    "queued_shorts": 12,
+    "queued_shorts": 10,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -396,23 +396,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 158,
+        "published_total": 159,
         "published_longform": 46,
-        "published_shorts": 112,
+        "published_shorts": 113,
         "thumbnail_pending": 0,
-        "public_total": 158,
+        "public_total": 159,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONZECHARIAH8V12",
-        "title": "Pray This Zechariah 8:12 Prayer for Open Doors & Provision | Waiting For Rain #Shorts",
+        "id": "SHORT-PROVISIONPROVERBS28V19",
+        "title": "Pray This Proverbs 28:19-20 Prayer for Open Doors & Provision | Abiding Blessings #Shorts",
         "format": "short",
-        "youtube_video_id": "hxy3Wk5SLdM",
-        "watch_url": "https://www.youtube.com/shorts/hxy3Wk5SLdM",
+        "youtube_video_id": "y0s2vjNk-_g",
+        "watch_url": "https://www.youtube.com/shorts/y0s2vjNk-_g",
         "published_on": "2026-12-13",
-        "published_at": "2026-12-13T02:13:13Z"
+        "published_at": "2026-12-13T08:08:51Z"
       },
       "next_queued_longform": {
         "id": "1089",
@@ -421,8 +421,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionproverbs28v19",
-        "scripture": "Proverbs 28:19-20",
+        "short": "short-provisionecclesiastes5v18",
+        "scripture": "Ecclesiastes 5:18-19",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONPROVERBS28V19",
+      "slug": "short-provisionproverbs28v19-stewardship-prayer",
+      "file": "short-provisionproverbs28v19-stewardship-prayer.md",
+      "title": "Pray This Proverbs 28:19-20 Prayer for Open Doors & Provision | Abiding Blessings #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T08:08:51Z",
+      "youtube_video_id": "y0s2vjNk-_g",
+      "watch_url": "https://www.youtube.com/shorts/y0s2vjNk-_g",
+      "youtu_be_url": "https://youtu.be/y0s2vjNk-_g",
+      "shorts_url": "https://www.youtube.com/shorts/y0s2vjNk-_g",
+      "studio_url": "https://studio.youtube.com/video/y0s2vjNk-_g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/y0s2vjNk-_g/hqdefault.jpg",
+      "thumb_text": "THE PROVISION TABLE \u00b7 PROVERBS 28:19-20",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 640
+    },
     {
       "id": "1072",
       "slug": "finding-cleansing-in-your-weakness",
@@ -42901,32 +42925,10 @@
         "target_window_utc": "08:44"
       },
       {
-        "short": "short-provisionproverbs28v19",
-        "file": "1093-short-provisionproverbs28v19.yml",
-        "companion_longform_id": "1093",
-        "scripture": "Proverbs 28:19-20",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
         "short": "short-provisionecclesiastes5v18",
         "file": "1094-short-provisionecclesiastes5v18.yml",
         "companion_longform_id": "1094",
         "scripture": "Ecclesiastes 5:18-19",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionproverbs22v9",
-        "file": "1095-short-provisionproverbs22v9.yml",
-        "companion_longform_id": "1095",
-        "scripture": "Proverbs 22:9",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
