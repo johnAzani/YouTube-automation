@@ -2,7 +2,7 @@
 id: 0979
 title: "Asking For Mercy Every Morning: Psalm 86:3 | The Morning Altar"
 slug: when-you-need-mercy-today-psalm-86-3-the-morning-altar
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need Mercy to Start Again: Psalm 86:3 | The Morning Altar"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-13"
+published_at: "2026-12-13T09:06:43Z"
+youtube_video_id: "ZBRh41sYsBc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:06f06b5c1e88b960a641aa2c62179195cfe86da30bbaf82f840b93479de65024", "sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:b21bdea33ce7cba82704850bf3cb184b67d2397ec151acf5c0836967705da8ac", "sha256:cd96d27d0940dd3eaa320b63addcd78a6795a6206c9bfaa472829e1186f19436", "sha256:efbc618993c99ac08233512cfcc7a408de31201185b982cb085f62503bf3462c", "url:1ba53e71c9b345367b3e30413ef6b6856f66fe57d457ca21112e9ddb15fe2653", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:93e0b8d97c4b6f59c4f71e3ac4f75f2e9598e6f9a111180236a9e1372569d659", "url:a9e1889118b4c056f245117c5d4692eb0ef9724f33d86e67fb9996c0c7da7bf7", "url:cc0031fe4344455f1a5f61ecf9eca882a53273f6f0b8688749c03c3042e6d9d3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 599.18
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_20d3a6a44180c2e7.mp4"
+thumbnail_backdrop_id: "url:93e0b8d97c4b6f59c4f71e3ac4f75f2e9598e6f9a111180236a9e1372569d659"
 ---
 
 ## Scene 1 — The Morning Cry for Mercy
