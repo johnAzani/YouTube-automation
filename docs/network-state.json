@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:10:53Z",
+  "generated_at": "2026-12-13T09:13:58Z",
   "monitor_generated_at": "2026-12-13T09:09:31.949780+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 505,
     "published_shorts": 1129,
     "public_total": 1632,
-    "queued_longform": 233,
+    "queued_longform": 235,
     "queued_shorts": 9,
     "automations_ok": 12,
     "automations_total": 15,
@@ -227,7 +227,7 @@
         "published_shorts": 116,
         "thumbnail_pending": 167,
         "public_total": 168,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -42452,6 +42452,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 980
+      },
+      {
+        "id": "1137",
+        "slug": "the-watchmen-shall-cry-arise-jeremiah-31-6",
+        "file": "1137-the-watchmen-shall-cry-arise-jeremiah-31-6.md",
+        "title": "The Watchmen Shall Cry Arise: Jeremiah 31:6 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1235
+      },
+      {
+        "id": "1138",
+        "slug": "hope-for-your-heaviest-midnight-hours",
+        "file": "1138-hope-for-your-heaviest-midnight-hours.md",
+        "title": "Hope for Your Heaviest Midnight Hours: Psalm 6:6 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 905
       },
       {
         "id": "1155",
