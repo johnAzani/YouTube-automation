@@ -2,7 +2,7 @@
 id: '1090'
 title: 'True Honour in Quiet Work: Proverbs 22:4 | The Provision Table'
 slug: true-honour-in-quiet-work-proverbs-22-4
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T22:15:16Z"
+youtube_video_id: "_VZ3jZVAAA0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:371cdc91cbacc253d6a1f83f8d89ac8427e20f5bc8ab63bf8868d75f017a4af3", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:63e529448fe525377b2b5797d5f063720ce728169dad70680dac881f159a5da5", "sha256:6dd599b1613996824eb8c17ea597b9ffe861663d2e6e9a7fccf8f6365e9f06bf", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:1c2749a252d9cb6fd97d481f8def23a29e3b638421a51be2c28e7dc2113dacad", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:d5b6a1e0831f13537581e8f7c704ec7146ea0118d777a83c8199ecb2013bef26", "url:de2b16304ea92acde86fd98872edeaa14340b02b81f73091e14f403019f72b68", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 524.15
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_bfcb606434d50f1b.jpg"
+thumbnail_backdrop_id: "url:d5b6a1e0831f13537581e8f7c704ec7146ea0118d777a83c8199ecb2013bef26"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

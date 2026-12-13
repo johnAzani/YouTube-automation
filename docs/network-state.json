@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:13:32Z",
+  "generated_at": "2026-12-13T22:16:23Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1649,
-    "published_longform": 517,
+    "published_total": 1650,
+    "published_longform": 518,
     "published_shorts": 1132,
-    "public_total": 1647,
-    "queued_longform": 234,
+    "public_total": 1648,
+    "queued_longform": 235,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -396,28 +396,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 161,
-        "published_longform": 47,
+        "published_total": 162,
+        "published_longform": 48,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 161,
-        "queued_longform": 13,
+        "public_total": 162,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1089",
-        "title": "When You Need Rain for Your Labour: Isaiah 30:23 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "-adzBHo_Fb8",
-        "watch_url": "https://youtu.be/-adzBHo_Fb8",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T12:25:23Z"
-      },
-      "next_queued_longform": {
         "id": "1090",
         "title": "True Honour in Quiet Work: Proverbs 22:4 | The Provision Table",
-        "words": 1380,
+        "format": "longform",
+        "youtube_video_id": "_VZ3jZVAAA0",
+        "watch_url": "https://youtu.be/_VZ3jZVAAA0",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T22:15:16Z"
+      },
+      "next_queued_longform": {
+        "id": "1091",
+        "title": "When Honest Labour Feels Unseen: Proverbs 13:11 | The Provision Table",
+        "words": 1465,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1090",
+      "slug": "true-honour-in-quiet-work-proverbs-22-4",
+      "file": "1090-true-honour-in-quiet-work-proverbs-22-4.md",
+      "title": "True Honour in Quiet Work: Proverbs 22:4 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T22:15:16Z",
+      "youtube_video_id": "_VZ3jZVAAA0",
+      "watch_url": "https://youtu.be/_VZ3jZVAAA0",
+      "youtu_be_url": "https://youtu.be/_VZ3jZVAAA0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_VZ3jZVAAA0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_VZ3jZVAAA0/hqdefault.jpg",
+      "thumb_text": "HUMILITY AND THE FEAR",
+      "thumbnail_pending": false,
+      "duration_label": "8m 44s",
+      "words": 1380
+    },
     {
       "id": "1038",
       "slug": "when-opposition-rises-against-you-jeremiah-15-20-the-midnight-watch",
@@ -42203,19 +42227,6 @@
         "words": 1079
       },
       {
-        "id": "1090",
-        "slug": "true-honour-in-quiet-work-proverbs-22-4",
-        "file": "1090-true-honour-in-quiet-work-proverbs-22-4.md",
-        "title": "True Honour in Quiet Work: Proverbs 22:4 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1380
-      },
-      {
         "id": "1091",
         "slug": "when-honest-labour-feels-unseen-proverbs-13-11-the-provision-table",
         "file": "1091-when-honest-labour-feels-unseen-proverbs-13-11-the-provision-table.md",
@@ -42370,6 +42381,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1200
+      },
+      {
+        "id": "1103",
+        "slug": "when-your-honest-labour-bears-fruit-2-chronicles-32-29",
+        "file": "1103-when-your-honest-labour-bears-fruit-2-chronicles-32-29.md",
+        "title": "When Your Honest Labour Bears Fruit: 2 Chronicles 32:29",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1100
+      },
+      {
+        "id": "1104",
+        "slug": "wisdom-first-then-riches-2-chronicles-1-12",
+        "file": "1104-wisdom-first-then-riches-2-chronicles-1-12.md",
+        "title": "Wisdom First, Then Riches: 2 Chronicles 1:12 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1305
       },
       {
         "id": "1108",
