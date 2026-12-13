@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:32:45Z",
+  "generated_at": "2026-12-13T14:50:41Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1642,
-    "published_longform": 511,
+    "published_total": 1643,
+    "published_longform": 512,
     "published_shorts": 1131,
-    "public_total": 1640,
-    "queued_longform": 235,
+    "public_total": 1641,
+    "queued_longform": 234,
     "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
@@ -333,28 +333,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
-        "published_longform": 52,
+        "published_total": 158,
+        "published_longform": 53,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 157,
-        "queued_longform": 19,
+        "public_total": 158,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1072",
-        "title": "Finding Cleansing in Your Weakness: Mark 1:40-42 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "u7V41yQFirY",
-        "watch_url": "https://youtu.be/u7V41yQFirY",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T04:37:22Z"
-      },
-      "next_queued_longform": {
         "id": "1073",
         "title": "When Recovery Takes Years and Strength Fails: Luke 8:43-48",
-        "words": 1234,
+        "format": "longform",
+        "youtube_video_id": "5n5tB6rVr0Y",
+        "watch_url": "https://youtu.be/5n5tB6rVr0Y",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T14:49:17Z"
+      },
+      "next_queued_longform": {
+        "id": "1074",
+        "title": "When Sight Fades Into Years of Darkness: John 9:1-7 | The Healing Balm",
+        "words": 1486,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -616,6 +616,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1073",
+      "slug": "when-recovery-takes-years-and-strength-fails-luke-8-43-48",
+      "file": "1073-when-recovery-takes-years-and-strength-fails-luke-8-43-48.md",
+      "title": "When Recovery Takes Years and Strength Fails: Luke 8:43-48",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T14:49:17Z",
+      "youtube_video_id": "5n5tB6rVr0Y",
+      "watch_url": "https://youtu.be/5n5tB6rVr0Y",
+      "youtu_be_url": "https://youtu.be/5n5tB6rVr0Y",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5n5tB6rVr0Y/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5n5tB6rVr0Y/hqdefault.jpg",
+      "thumb_text": "THY FAITH HATH MADE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 30s",
+      "words": 1234
+    },
     {
       "id": "1037",
       "slug": "the-promise-when-opposition-rises-jeremiah-1-19",
@@ -41911,19 +41935,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1073",
-        "slug": "when-recovery-takes-years-and-strength-fails-luke-8-43-48",
-        "file": "1073-when-recovery-takes-years-and-strength-fails-luke-8-43-48.md",
-        "title": "When Recovery Takes Years and Strength Fails: Luke 8:43-48",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1234
       },
       {
         "id": "1074",

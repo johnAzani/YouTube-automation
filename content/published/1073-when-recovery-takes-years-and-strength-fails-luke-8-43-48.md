@@ -2,7 +2,7 @@
 id: '1073'
 title: 'When Recovery Takes Years and Strength Fails: Luke 8:43-48'
 slug: when-recovery-takes-years-and-strength-fails-luke-8-43-48
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T14:49:17Z"
+youtube_video_id: "5n5tB6rVr0Y"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:70c7f31945afcee89ed8fb534eef6528ce56655010484f9cafff0c5ad4102340", "sha256:7797a2cb58f5906b93423dc8e02d71957ebd67300a1549521a99f707fc93a094", "sha256:9b50a48cd13520818f2496fc59997fcd763c501adbc33158152cc611cb30e66e", "sha256:ab9c38d1817f74b6981fdb2abb210d90f5156ad03487b2a2aa404701ef07cd08", "sha256:b62195c71c51bbc3fcaf01b56f539b9a8f9762fbb19fee40e2e32a6c2967202a", "sha256:be5934abf6271b683ac84f91eae93a050e2a4381e3a5309a89d9471eb77b3cc9", "url:08d6ae9c542566cb974c89d5a245ff9786a5404d89bf17bd52fc4c3980a0bba1", "url:28dff43660cb45e27d632c9cdb1b1da734a7864d76cb94c160bf641fd7f9833b", "url:404afd52812739ad7228a4e8a6203f10542ebb6ac047a6062f240c170e2a0f23", "url:430c4dd0b91d4a79301b07ff3f19afb2c88682b9fd968d1516dacfb063bc72ea", "url:c8e29ec577189ed62f7e89a0cf2915e91a1149ffdde76e10325ba8fb3328b529", "url:e15802dfc0bbab25099adaafacc7f78d012d425eea3731b23bf5e504efe88f8c"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 509.6
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_fe8386621f50dfe1.jpg"
+thumbnail_backdrop_id: "url:e15802dfc0bbab25099adaafacc7f78d012d425eea3731b23bf5e504efe88f8c"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
