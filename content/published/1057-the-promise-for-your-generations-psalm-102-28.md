@@ -2,7 +2,7 @@
 id: '1057'
 title: "When Your Children Walk in Truth: Psalm 102:28 | The Family Altar"
 slug: the-promise-for-your-generations-psalm-102-28
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T16:53:16Z"
+youtube_video_id: "8xBxLT12m34"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:33a59a8fa468fc264322dd76ee24bc47a306efce942cee16300af2ad0c600136", "sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:d998a70f7d5cf00ac7f1867320a3fcbe9b0dc86c47f23986b12e399545f80cdc"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 420.86
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

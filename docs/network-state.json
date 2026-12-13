@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:18:30Z",
+  "generated_at": "2026-12-13T16:54:27Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1644,
-    "published_longform": 512,
+    "published_total": 1645,
+    "published_longform": 513,
     "published_shorts": 1132,
-    "public_total": 1642,
-    "queued_longform": 236,
+    "public_total": 1643,
+    "queued_longform": 235,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -275,28 +275,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
-        "published_longform": 50,
+        "published_total": 157,
+        "published_longform": 51,
         "published_shorts": 106,
-        "thumbnail_pending": 156,
-        "public_total": 156,
-        "queued_longform": 29,
+        "thumbnail_pending": 157,
+        "public_total": 157,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1056",
-        "title": "The Promise for Your Generations: Genesis 17:7 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "YYuv9tyYKUk",
-        "watch_url": "https://youtu.be/YYuv9tyYKUk",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T10:44:40Z"
-      },
-      "next_queued_longform": {
         "id": "1057",
         "title": "When Your Children Walk in Truth: Psalm 102:28 | The Family Altar",
-        "words": 1077,
+        "format": "longform",
+        "youtube_video_id": "8xBxLT12m34",
+        "watch_url": "https://youtu.be/8xBxLT12m34",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T16:53:16Z"
+      },
+      "next_queued_longform": {
+        "id": "1058",
+        "title": "Honoring a Godly Wife and Mother: Proverbs 31:10-12 | The Family Altar",
+        "words": 1280,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1057",
+      "slug": "the-promise-for-your-generations-psalm-102-28",
+      "file": "1057-the-promise-for-your-generations-psalm-102-28.md",
+      "title": "When Your Children Walk in Truth: Psalm 102:28 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T16:53:16Z",
+      "youtube_video_id": "8xBxLT12m34",
+      "watch_url": "https://youtu.be/8xBxLT12m34",
+      "youtu_be_url": "https://youtu.be/8xBxLT12m34",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/8xBxLT12m34/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8xBxLT12m34/hqdefault.jpg",
+      "thumb_text": "CHILDREN SHALL CONTINUE",
+      "thumbnail_pending": true,
+      "duration_label": "7m 01s",
+      "words": 1077
+    },
     {
       "id": "SHORT-SHIELDPSALM37V32",
       "slug": "short-shieldpsalm37v32-protection-prayer",
@@ -41821,19 +41845,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1057",
-        "slug": "the-promise-for-your-generations-psalm-102-28",
-        "file": "1057-the-promise-for-your-generations-psalm-102-28.md",
-        "title": "When Your Children Walk in Truth: Psalm 102:28 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1077
       },
       {
         "id": "1058",
