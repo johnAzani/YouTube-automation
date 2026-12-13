@@ -58,8 +58,8 @@
       "workflow": "channel-analytics.yml"
     }
   ],
-  "generated_at": "2026-12-13T05:42:13.873658+00:00",
-  "last_run_at": "2026-12-13T05:41:22+00:00",
+  "generated_at": "2026-12-13T06:07:58.730205+00:00",
+  "last_run_at": "2026-12-13T06:05:42+00:00",
   "on_time": [
     {
       "late_minutes": 108,
@@ -76,13 +76,6 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 95,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-12T07:22:17+00:00",
-      "slot": "2026-12-12T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
-    },
-    {
       "late_minutes": 110,
       "name": "Scheduler supervisor",
       "ran_at": "2026-12-13T05:37:51+00:00",
@@ -90,6 +83,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 2,
   "warn_minutes": 120
 }
