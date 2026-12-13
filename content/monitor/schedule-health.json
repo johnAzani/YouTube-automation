@@ -65,8 +65,8 @@
       "workflow": "channel-analytics.yml"
     }
   ],
-  "generated_at": "2026-12-13T11:21:13.741563+00:00",
-  "last_run_at": "2026-12-13T11:20:29+00:00",
+  "generated_at": "2026-12-13T11:24:31.699773+00:00",
+  "last_run_at": "2026-12-13T11:23:35+00:00",
   "on_time": [
     {
       "late_minutes": 43,
@@ -95,6 +95,13 @@
       "ran_at": "2026-12-13T11:20:29+00:00",
       "slot": "2026-12-13T09:23:00+00:00",
       "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 67,
+      "name": "Produce video",
+      "ran_at": "2026-12-13T11:21:28+00:00",
+      "slot": "2026-12-13T10:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 93,
