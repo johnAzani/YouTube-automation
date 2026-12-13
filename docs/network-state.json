@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:14:28Z",
+  "generated_at": "2026-12-13T10:03:08Z",
   "monitor_generated_at": "2026-12-13T09:12:39.714988+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 505,
     "published_shorts": 1129,
     "public_total": 1632,
-    "queued_longform": 235,
+    "queued_longform": 237,
     "queued_shorts": 9,
     "automations_ok": 12,
     "automations_total": 15,
@@ -227,7 +227,7 @@
         "published_shorts": 116,
         "thumbnail_pending": 167,
         "public_total": 168,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -42478,6 +42478,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 905
+      },
+      {
+        "id": "1139",
+        "slug": "restless-vigil-for-what-matters-most-psalm-132-4-the-midnight-watch",
+        "file": "1139-restless-vigil-for-what-matters-most-psalm-132-4-the-midnight-watch.md",
+        "title": "Restless Vigil for What Matters Most: Psalm 132:4 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1532
+      },
+      {
+        "id": "1152",
+        "slug": "the-discipline-of-remaining-steadfast",
+        "file": "1152-the-discipline-of-remaining-steadfast.md",
+        "title": "The Discipline of Remaining Steadfast: 1 Corinthians 16:13",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1362
       },
       {
         "id": "1155",
