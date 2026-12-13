@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:50:41Z",
+  "generated_at": "2026-12-13T16:13:07Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 512,
     "published_shorts": 1131,
     "public_total": 1641,
-    "queued_longform": 234,
+    "queued_longform": 236,
     "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
@@ -62,11 +62,11 @@
         "available": true,
         "as_of": "2026-12-13",
         "measured_longform_videos": 0,
-        "total_longform_videos": 14,
+        "total_longform_videos": 15,
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 7,
+            "videos": 8,
             "top_scripture": ""
           },
           {
@@ -75,7 +75,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "stillness_refuge",
+            "theme": "midday_strength_endurance",
             "videos": 1,
             "top_scripture": ""
           }
@@ -129,7 +129,7 @@
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 8,
+            "videos": 6,
             "top_scripture": ""
           },
           {
@@ -138,8 +138,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "light_courage",
-            "videos": 1,
+            "theme": "midday_strength_endurance",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -192,12 +192,12 @@
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 10,
+            "videos": 9,
             "top_scripture": ""
           },
           {
             "theme": "stillness_refuge",
-            "videos": 4,
+            "videos": 5,
             "top_scripture": ""
           },
           {
@@ -251,11 +251,11 @@
         "available": true,
         "as_of": "2026-12-13",
         "measured_longform_videos": 0,
-        "total_longform_videos": 11,
+        "total_longform_videos": 12,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 11,
+            "videos": 12,
             "top_scripture": ""
           }
         ]
@@ -304,11 +304,11 @@
         "available": true,
         "as_of": "2026-12-13",
         "measured_longform_videos": 0,
-        "total_longform_videos": 13,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 12,
+            "videos": 13,
             "top_scripture": ""
           },
           {
@@ -362,7 +362,7 @@
         "available": true,
         "as_of": "2026-12-13",
         "measured_longform_videos": 0,
-        "total_longform_videos": 17,
+        "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "healing_recovery",
@@ -371,7 +371,7 @@
           },
           {
             "theme": "stillness_refuge",
-            "videos": 1,
+            "videos": 2,
             "top_scripture": ""
           },
           {
@@ -401,7 +401,7 @@
         "published_shorts": 114,
         "thumbnail_pending": 0,
         "public_total": 161,
-        "queued_longform": 8,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -546,11 +546,16 @@
         "available": true,
         "as_of": "2026-12-13",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
             "videos": 15,
+            "top_scripture": ""
+          },
+          {
+            "theme": "peace_rest",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -599,11 +604,11 @@
         "available": true,
         "as_of": "2026-12-13",
         "measured_longform_videos": 0,
-        "total_longform_videos": 13,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 9,
+            "videos": 10,
             "top_scripture": ""
           },
           {
@@ -40471,7 +40476,7 @@
         "id": "0764",
         "slug": "when-praise-is-hard-to-find-revelation-5-9-10",
         "file": "0764-when-praise-is-hard-to-find-revelation-5-9-10.md",
-        "title": "When Praise Is Hard to Find: Revelation 5:9-10 | The Praise Garden",
+        "title": "When Praise Is Hard: Revelation 5:9-10 | The Praise Garden",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
@@ -42200,7 +42205,7 @@
         "id": "1096",
         "slug": "when-you-need-rain-for-labour-leviticus-26-3-5",
         "file": "1096-when-you-need-rain-for-labour-leviticus-26-3-5.md",
-        "title": "When You Need Rain for Your Labour: Leviticus 26:3-5",
+        "title": "When Your Work Needs Rain: Leviticus 26:3-5 | The Provision Table",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -42221,6 +42226,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1002
+      },
+      {
+        "id": "1098",
+        "slug": "the-seed-shall-be-prosperous-zechariah-8-12",
+        "file": "1098-the-seed-shall-be-prosperous-zechariah-8-12.md",
+        "title": "The Seed Shall Be Prosperous: Zechariah 8:12 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1250
+      },
+      {
+        "id": "1099",
+        "slug": "the-river-of-god-for-your-labour-psalm-65-9-10",
+        "file": "1099-the-river-of-god-for-your-labour-psalm-65-9-10.md",
+        "title": "The River of God for Your Labour: Psalm 65:9-10 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 942
       },
       {
         "id": "1108",
