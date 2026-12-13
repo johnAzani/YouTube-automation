@@ -2,7 +2,7 @@
 id: '0140'
 title: 'Kept Through the Night When You Feel Weak: Jude 1:24-25'
 slug: kept-through-the-night-when-you-feel-weak
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T12:13:06Z"
+youtube_video_id: "68PttiCpKmc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2b5a34c47b5f838013e0ea3c4c4cc6edfabe594d170aedece76aa98d45867d39", "sha256:43c434b24b5316be61cc6b0f6e5c4fb2e721c6e8c55f574e0decc947104b9ee6", "sha256:4af67b82c9fa4f241273e878975af6c8bd7a19b43ad887698eb20c65ecd66e96", "sha256:6f0d208569c46d4fdba4ba116b4c28404662f030a3200a4843d495009f25b0e8", "sha256:8ffadfe538d929ed322705d3264ec6415ad37bccfd0c93840a20e52f2a23384f", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "url:5b45e766df389e2a4ee72780a8e4520074d346f8744a9fffaaf31a5ae65354ca", "url:66a5ce6dbf6ec1aecc8b12228831a1aa5e5ede5a55a38651652a43e95f1863e2", "url:9161d224a7f93217cd31c27be2dcbd06aef019b0deb05b41267bb8b5e061b464", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:d5e5c8a151c3ad838430009e1b8fa96d734339a5c1c295a5390d04ffec304ce7", "url:dfbaaa94e8fb66c18ca8babe80e78298ca5a8ef35a734bcabf2b9d4da651ad30"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 436.6
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_74ad915548f2b06b.mp4"
+thumbnail_backdrop_id: "url:d5e5c8a151c3ad838430009e1b8fa96d734339a5c1c295a5390d04ffec304ce7"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Day
