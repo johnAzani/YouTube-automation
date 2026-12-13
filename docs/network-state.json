@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:08:21Z",
+  "generated_at": "2026-12-13T22:13:32Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1648,
-    "published_longform": 516,
+    "published_total": 1649,
+    "published_longform": 517,
     "published_shorts": 1132,
-    "public_total": 1646,
-    "queued_longform": 235,
+    "public_total": 1647,
+    "queued_longform": 234,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 169,
-        "published_longform": 53,
+        "published_total": 170,
+        "published_longform": 54,
         "published_shorts": 116,
-        "thumbnail_pending": 168,
-        "public_total": 169,
-        "queued_longform": 25,
+        "thumbnail_pending": 169,
+        "public_total": 170,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1037",
-        "title": "The Promise When Opposition Rises: Jeremiah 1:19 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "2SpLoZrSgFs",
-        "watch_url": "https://youtu.be/2SpLoZrSgFs",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T12:31:37Z"
-      },
-      "next_queued_longform": {
         "id": "1038",
         "title": "Standing Firm Against Adversity: Jeremiah 15:20 | The Midnight Watch",
-        "words": 1016,
+        "format": "longform",
+        "youtube_video_id": "3Nqz8gxn8U0",
+        "watch_url": "https://youtu.be/3Nqz8gxn8U0",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T22:12:28Z"
+      },
+      "next_queued_longform": {
+        "id": "1039",
+        "title": "Staying Awake in the Dark: Revelation 16:15 | The Midnight Watch",
+        "words": 1631,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1038",
+      "slug": "when-opposition-rises-against-you-jeremiah-15-20-the-midnight-watch",
+      "file": "1038-when-opposition-rises-against-you-jeremiah-15-20-the-midnight-watch.md",
+      "title": "Standing Firm Against Adversity: Jeremiah 15:20 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T22:12:28Z",
+      "youtube_video_id": "3Nqz8gxn8U0",
+      "watch_url": "https://youtu.be/3Nqz8gxn8U0",
+      "youtu_be_url": "https://youtu.be/3Nqz8gxn8U0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/3Nqz8gxn8U0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3Nqz8gxn8U0/hqdefault.jpg",
+      "thumb_text": "THEY SHALL NOT PREVAIL",
+      "thumbnail_pending": true,
+      "duration_label": "6m 54s",
+      "words": 1016
+    },
     {
       "id": "0745",
       "slug": "thanksgiving-worship-in-ordinary-hours-psalm-106-1",
@@ -41696,19 +41720,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1905
-      },
-      {
-        "id": "1038",
-        "slug": "when-opposition-rises-against-you-jeremiah-15-20-the-midnight-watch",
-        "file": "1038-when-opposition-rises-against-you-jeremiah-15-20-the-midnight-watch.md",
-        "title": "Standing Firm Against Adversity: Jeremiah 15:20 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1016
       },
       {
         "id": "1039",

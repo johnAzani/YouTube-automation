@@ -2,7 +2,7 @@
 id: '1038'
 title: "Standing Firm Against Adversity: Jeremiah 15:20 | The Midnight Watch"
 slug: when-opposition-rises-against-you-jeremiah-15-20-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T22:12:28Z"
+youtube_video_id: "3Nqz8gxn8U0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18504fd32c57156a478995601a4451cc073d9c2f14663365ee612a390a060436", "sha256:562bcfd6e6ecd979c3a10e4fe0d5a45712614af8495ff68e70ad45f1b8dbecb0", "sha256:5b68d05a169f0de535c2bd30014a866aedfd2a2cd5b4bf1f41229b41f951b5ae", "sha256:8b98a4f606394bab27299c0794b16c289f60bf1f4f37f44132721510634816b1", "sha256:abcfd65b4ce8830c03a334481cd9f5aa742e7a1018d63edb15c00a45fafe5f4d", "sha256:d7461f5cbad3267a52b260e02711af03139efe43ba66c704f635da17fdb90aa6", "url:3c018248fb2ec80e7119483decd307ee63464e18ea7840a008330d565ad062eb", "url:6ecd50936fb79cede90b024cb24a1d0640126b4a621508d6ad0729083c91d114", "url:c612992c9696ef3c4af777aff2f639626d1c2cc4e3da6ea49e7f8a0f1747e674", "url:c804acdef068f514b0c46da2885437ee88c60c6c1b7f1e05f4bc2055c05a61be", "url:d366d9a0a22bac44e26a736c61c997854b67f1612f6ed74f644ae4fd199f57c3", "url:e4bb423fa890d22c814b941c1a9ed08b44738b3be6f68073cfdf18225c83bd84"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 413.89
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
