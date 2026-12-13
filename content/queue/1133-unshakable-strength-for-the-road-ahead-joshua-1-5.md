@@ -1,6 +1,6 @@
 ---
 id: '1133'
-title: 'Unshakable Strength for the Road Ahead: Joshua 1:5'
+title: "Unwavering Courage for Unknown Roads: Joshua 1:5 | The Midnight Watch"
 slug: unshakable-strength-for-the-road-ahead-joshua-1-5
 status: approved
 channel: prayer4
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Unshakable Strength for the Road Ahead: Joshua 1:5"
+queue_title_fixed_at: "2026-12-13"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
