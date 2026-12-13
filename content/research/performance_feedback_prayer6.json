@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T05:45:06.592407+00:00",
+  "generated_at": "2026-12-13T16:01:25.703511+00:00",
   "as_of": "2026-12-13",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 17,
+  "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 157,
+    "receipt_video_ids": 158,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 17,
+    "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 4,
+    "longform_too_young_or_undated": 5,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -26,7 +26,7 @@
     },
     {
       "theme": "stillness_refuge",
-      "videos": 1,
+      "videos": 2,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -42,12 +42,12 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 32,
-    "total_shorts": 33,
+    "measured_shorts": 31,
+    "total_shorts": 32,
     "sufficient_data": true,
     "avg_views": 13.5,
-    "median_views": 14,
-    "total_views": 431,
+    "median_views": 12,
+    "total_views": 417,
     "minimum_age_days": 2,
     "by_book": {
       "acts": {
@@ -62,8 +62,8 @@
       },
       "john": {
         "shorts": 3,
-        "avg_views": 21.7,
-        "ratio": 1.365
+        "avg_views": 22.0,
+        "ratio": 1.381
       },
       "lamentations": {
         "shorts": 1,
@@ -71,24 +71,24 @@
         "ratio": 1.038
       },
       "luke": {
-        "shorts": 7,
-        "avg_views": 15.6,
-        "ratio": 1.121
+        "shorts": 6,
+        "avg_views": 15.7,
+        "ratio": 1.124
       },
       "mark": {
         "shorts": 2,
         "avg_views": 21.0,
-        "ratio": 1.28
+        "ratio": 1.281
       },
       "matthew": {
         "shorts": 7,
         "avg_views": 13.9,
-        "ratio": 1.022
+        "ratio": 1.023
       },
       "philippians": {
         "shorts": 1,
         "avg_views": 29.0,
-        "ratio": 1.384
+        "ratio": 1.385
       },
       "proverbs": {
         "shorts": 1,
@@ -103,13 +103,13 @@
     },
     "by_theme": {
       "healing_recovery": {
-        "shorts": 32,
+        "shorts": 31,
         "avg_views": 13.5,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: John runs 1.4x this channel's average Short (14 views over 32 Shorts); its passages are written first."
+      "Shorts: John runs 1.4x this channel's average Short (14 views over 31 Shorts); its passages are written first."
     ]
   },
   "guidance": [
