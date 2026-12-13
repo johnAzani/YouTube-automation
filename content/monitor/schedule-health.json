@@ -9,6 +9,13 @@
       "workflow": "keepalive.yml"
     },
     {
+      "late_minutes": 212,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-13T22:46:51+00:00",
+      "slot": "2026-12-13T19:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 204,
       "name": "Growth autopilot",
       "ran_at": "2026-12-13T05:38:40+00:00",
@@ -37,25 +44,18 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 141,
+      "name": "Produce video",
+      "ran_at": "2026-12-13T21:35:15+00:00",
+      "slot": "2026-12-13T19:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 139,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-13T08:06:02+00:00",
       "slot": "2026-12-13T05:47:00+00:00",
       "workflow": "reporting-jobs.yml"
-    },
-    {
-      "late_minutes": 134,
-      "name": "Autonomous Community Tab Automation",
-      "ran_at": "2026-12-09T21:28:35+00:00",
-      "slot": "2026-12-09T19:14:00+00:00",
-      "workflow": "community.yml"
-    },
-    {
-      "late_minutes": 127,
-      "name": "automation-health",
-      "ran_at": "2026-12-12T22:21:16+00:00",
-      "slot": "2026-12-12T20:14:00+00:00",
-      "workflow": "automation-health.yml"
     },
     {
       "late_minutes": 121,
@@ -65,8 +65,8 @@
       "workflow": "channel-analytics.yml"
     }
   ],
-  "generated_at": "2026-12-13T18:04:35.076936+00:00",
-  "last_run_at": "2026-12-13T18:03:41+00:00",
+  "generated_at": "2026-12-13T22:54:51.024858+00:00",
+  "last_run_at": "2026-12-13T22:54:00+00:00",
   "on_time": [
     {
       "late_minutes": 91,
@@ -83,17 +83,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 112,
-      "name": "Produce video",
-      "ran_at": "2026-12-13T16:06:43+00:00",
-      "slot": "2026-12-13T14:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 18,
+      "late_minutes": 67,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-13T16:05:14+00:00",
-      "slot": "2026-12-13T15:47:00+00:00",
+      "ran_at": "2026-12-13T22:54:00+00:00",
+      "slot": "2026-12-13T21:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
