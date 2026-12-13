@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:03:08Z",
+  "generated_at": "2026-12-13T10:45:47Z",
   "monitor_generated_at": "2026-12-13T09:12:39.714988+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1634,
-    "published_longform": 505,
+    "published_total": 1635,
+    "published_longform": 506,
     "published_shorts": 1129,
-    "public_total": 1632,
-    "queued_longform": 237,
+    "public_total": 1633,
+    "queued_longform": 236,
     "queued_shorts": 9,
     "automations_ok": 12,
     "automations_total": 15,
@@ -275,28 +275,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 155,
-        "published_longform": 49,
+        "published_total": 156,
+        "published_longform": 50,
         "published_shorts": 106,
-        "thumbnail_pending": 155,
-        "public_total": 155,
-        "queued_longform": 30,
+        "thumbnail_pending": 156,
+        "public_total": 156,
+        "queued_longform": 29,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1055",
-        "title": "Generations Anchored in Truth: Titus 2:2-6 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "s3kqiPP5dgo",
-        "watch_url": "https://youtu.be/s3kqiPP5dgo",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T02:43:03Z"
-      },
-      "next_queued_longform": {
         "id": "1056",
         "title": "The Promise for Your Generations: Genesis 17:7 | The Family Altar",
-        "words": 1364,
+        "format": "longform",
+        "youtube_video_id": "YYuv9tyYKUk",
+        "watch_url": "https://youtu.be/YYuv9tyYKUk",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T10:44:40Z"
+      },
+      "next_queued_longform": {
+        "id": "1057",
+        "title": "When Your Children Walk in Truth: Psalm 102:28 | The Family Altar",
+        "words": 1077,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1056",
+      "slug": "the-promise-for-your-generations-genesis-17-7",
+      "file": "1056-the-promise-for-your-generations-genesis-17-7.md",
+      "title": "The Promise for Your Generations: Genesis 17:7 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T10:44:40Z",
+      "youtube_video_id": "YYuv9tyYKUk",
+      "watch_url": "https://youtu.be/YYuv9tyYKUk",
+      "youtu_be_url": "https://youtu.be/YYuv9tyYKUk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/YYuv9tyYKUk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YYuv9tyYKUk/hqdefault.jpg",
+      "thumb_text": "THE PROMISE",
+      "thumbnail_pending": true,
+      "duration_label": "8m 37s",
+      "words": 1364
+    },
     {
       "id": "0979",
       "slug": "when-you-need-mercy-today-psalm-86-3-the-morning-altar",
@@ -41633,19 +41657,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1056",
-        "slug": "the-promise-for-your-generations-genesis-17-7",
-        "file": "1056-the-promise-for-your-generations-genesis-17-7.md",
-        "title": "The Promise for Your Generations: Genesis 17:7 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1364
       },
       {
         "id": "1057",
