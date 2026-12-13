@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:33:39Z",
+  "generated_at": "2026-12-13T02:03:08Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 494,
     "published_shorts": 1125,
     "public_total": 1617,
-    "queued_longform": 236,
+    "queued_longform": 238,
     "queued_shorts": 12,
     "automations_ok": 13,
     "automations_total": 15,
@@ -38,7 +38,7 @@
         "published_shorts": 129,
         "thumbnail_pending": 1,
         "public_total": 182,
-        "queued_longform": 33,
+        "queued_longform": 35,
         "queued_other": 5,
         "queued_shorts": 0
       },
@@ -42443,6 +42443,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1650
+      },
+      {
+        "id": "1177",
+        "slug": "sweet-meditation-before-sleep-psalm-104-34",
+        "file": "1177-sweet-meditation-before-sleep-psalm-104-34.md",
+        "title": "Sweet Meditation Before Sleep: Psalm 104:34 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1102
+      },
+      {
+        "id": "1178",
+        "slug": "when-you-feel-distant-from-god-psalm-73-28",
+        "file": "1178-when-you-feel-distant-from-god-psalm-73-28.md",
+        "title": "Resting in the Presence of the Lord: Psalm 73:28 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1114
       },
       {
         "id": "1179",
