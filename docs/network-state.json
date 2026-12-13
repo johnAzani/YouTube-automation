@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:25:02Z",
+  "generated_at": "2026-12-13T18:08:21Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 516,
     "published_shorts": 1132,
     "public_total": 1646,
-    "queued_longform": 232,
+    "queued_longform": 235,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -401,7 +401,7 @@
         "published_shorts": 114,
         "thumbnail_pending": 0,
         "public_total": 161,
-        "queued_longform": 10,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -42320,6 +42320,45 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 942
+      },
+      {
+        "id": "1100",
+        "slug": "honest-labour-and-generous-provision-2-corinthians-9-6-7",
+        "file": "1100-honest-labour-and-generous-provision-2-corinthians-9-6-7.md",
+        "title": "Honest Labour and Generous Provision: 2 Corinthians 9:6-7",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1583
+      },
+      {
+        "id": "1101",
+        "slug": "when-provision-feels-delayed-joel-2-19",
+        "file": "1101-when-provision-feels-delayed-joel-2-19.md",
+        "title": "When Provision Feels Delayed: Joel 2:19 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1321
+      },
+      {
+        "id": "1102",
+        "slug": "finding-provision-in-unfamiliar-tasks-matthew-17-24-27",
+        "file": "1102-finding-provision-in-unfamiliar-tasks-matthew-17-24-27.md",
+        "title": "Finding Provision in Unfamiliar Tasks: Matthew 17:24-27",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1200
       },
       {
         "id": "1108",
