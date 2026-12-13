@@ -2,7 +2,7 @@
 id: '1024'
 title: 'Where True Security Is Found: Proverbs 11:28 | The Midday Watch'
 slug: where-true-security-is-found-proverbs-11-28
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -79,6 +79,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T03:07:54Z"
+youtube_video_id: "LtgtJF9rLgI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:9187e883af3e3ca5ccfe17dc18626729fc7634ffd975fd0370417d414c8bf345", "sha256:b2d13ff4b0f825e25630a62545afc12e7e9661a2143ed7367fd8dd72adb80e1b", "sha256:d8d7c022d80111c53a82ac7905a8282456d6f80894bc8654f7d56b54a8aae9b9", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:c02e07f120281684b51a69fd3492e0fcab4957a6036c76f9184dabb070566fb8", "url:ca2f1668182876e505eeb3008902fe53e8a680d0857191ca1760e80d02983652", "url:f335be3d155e6944019759a3f99c27e85d429242189777eaf45d84082c6b648f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 577.8
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4988d5d8d2d47063.mp4"
+thumbnail_backdrop_id: "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045"
 ---
 
 ## Scene 1 — The Noonday Hook & The Pause

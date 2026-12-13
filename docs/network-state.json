@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:44:29Z",
+  "generated_at": "2026-12-13T03:09:15Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1622,
-    "published_longform": 496,
+    "published_total": 1623,
+    "published_longform": 497,
     "published_shorts": 1126,
-    "public_total": 1620,
-    "queued_longform": 236,
+    "public_total": 1621,
+    "queued_longform": 235,
     "queued_shorts": 11,
     "automations_ok": 13,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
-        "published_longform": 56,
+        "published_total": 167,
+        "published_longform": 57,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 166,
-        "queued_longform": 22,
+        "public_total": 167,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1023",
-        "title": "Nourishment for a Fainting Heart: Psalm 104:15 | The Midday Watch",
+        "id": "1024",
+        "title": "Where True Security Is Found: Proverbs 11:28 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "x3EC_BhIJO8",
-        "watch_url": "https://youtu.be/x3EC_BhIJO8",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T18:08:29Z"
+        "youtube_video_id": "LtgtJF9rLgI",
+        "watch_url": "https://youtu.be/LtgtJF9rLgI",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T03:07:54Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1024",
+      "slug": "where-true-security-is-found-proverbs-11-28",
+      "file": "1024-where-true-security-is-found-proverbs-11-28.md",
+      "title": "Where True Security Is Found: Proverbs 11:28 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T03:07:54Z",
+      "youtube_video_id": "LtgtJF9rLgI",
+      "watch_url": "https://youtu.be/LtgtJF9rLgI",
+      "youtu_be_url": "https://youtu.be/LtgtJF9rLgI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/LtgtJF9rLgI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LtgtJF9rLgI/hqdefault.jpg",
+      "thumb_text": "FLOURISH AS A BRANCH",
+      "thumbnail_pending": false,
+      "duration_label": "9m 38s",
+      "words": 1364
+    },
     {
       "id": "1055",
       "slug": "generations-anchored-in-truth-titus-2-2-6",
@@ -41085,19 +41109,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1024",
-        "slug": "where-true-security-is-found-proverbs-11-28",
-        "file": "1024-where-true-security-is-found-proverbs-11-28.md",
-        "title": "Where True Security Is Found: Proverbs 11:28 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1364
       },
       {
         "id": "1025",
