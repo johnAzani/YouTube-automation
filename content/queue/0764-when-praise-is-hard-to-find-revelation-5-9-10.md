@@ -1,6 +1,6 @@
 ---
 id: '0764'
-title: 'When Praise Is Hard to Find: Revelation 5:9-10 | The Praise Garden'
+title: "When Praise Is Hard: Revelation 5:9-10 | The Praise Garden"
 slug: when-praise-is-hard-to-find-revelation-5-9-10
 status: approved
 channel: prayer9
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Praise Is Hard to Find: Revelation 5:9-10 | The Praise Garden"
+queue_title_fixed_at: "2026-12-13"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
