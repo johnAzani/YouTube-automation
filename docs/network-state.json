@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:03:08Z",
+  "generated_at": "2026-12-13T02:14:26Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1619,
+    "published_total": 1620,
     "published_longform": 494,
-    "published_shorts": 1125,
-    "public_total": 1617,
+    "published_shorts": 1126,
+    "public_total": 1618,
     "queued_longform": 238,
-    "queued_shorts": 12,
+    "queued_shorts": 11,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -396,23 +396,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
+        "published_total": 158,
         "published_longform": 46,
-        "published_shorts": 111,
+        "published_shorts": 112,
         "thumbnail_pending": 0,
-        "public_total": 157,
+        "public_total": 158,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPSALM37V16",
-        "title": "Pray This Psalm 37:16 Prayer for Open Doors & Provision | Modest Balance In Your Hand #Shorts",
+        "id": "SHORT-PROVISIONZECHARIAH8V12",
+        "title": "Pray This Zechariah 8:12 Prayer for Open Doors & Provision | Waiting For Rain #Shorts",
         "format": "short",
-        "youtube_video_id": "bORypINEPMc",
-        "watch_url": "https://www.youtube.com/shorts/bORypINEPMc",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T22:18:43Z"
+        "youtube_video_id": "hxy3Wk5SLdM",
+        "watch_url": "https://www.youtube.com/shorts/hxy3Wk5SLdM",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T02:13:13Z"
       },
       "next_queued_longform": {
         "id": "1089",
@@ -421,8 +421,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionzechariah8v12",
-        "scripture": "Zechariah 8:12",
+        "short": "short-provisionproverbs28v19",
+        "scripture": "Proverbs 28:19-20",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONZECHARIAH8V12",
+      "slug": "short-provisionzechariah8v12-stewardship-prayer",
+      "file": "short-provisionzechariah8v12-stewardship-prayer.md",
+      "title": "Pray This Zechariah 8:12 Prayer for Open Doors & Provision | Waiting For Rain #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T02:13:13Z",
+      "youtube_video_id": "hxy3Wk5SLdM",
+      "watch_url": "https://www.youtube.com/shorts/hxy3Wk5SLdM",
+      "youtu_be_url": "https://youtu.be/hxy3Wk5SLdM",
+      "shorts_url": "https://www.youtube.com/shorts/hxy3Wk5SLdM",
+      "studio_url": "https://studio.youtube.com/video/hxy3Wk5SLdM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hxy3Wk5SLdM/hqdefault.jpg",
+      "thumb_text": "WHEN LABORS WAIT \u00b7 FOR HEAVENLY DEW",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 648
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL23V12",
       "slug": "short-shield1samuel23v12-protection-prayer",
@@ -42576,17 +42600,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-provisionzechariah8v12",
-        "file": "0000-short-provisionzechariah8v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Zechariah 8:12",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
       {
         "short": "short-shield1samuel24v18",
         "file": "0000-short-shield1samuel24v18.yml",
