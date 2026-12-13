@@ -2,7 +2,7 @@
 id: '0744'
 title: 'When You Have Waited Long in Hard Times: Psalm 40:1-3'
 slug: when-you-have-waited-long-in-hard-times-psalm-40-1-3
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -76,6 +76,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T08:44:05Z"
+youtube_video_id: "AnUwtUtINKk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4bc9d4cef183b78e59916f8c106162a80f6236eccd1c3c1def5ac2f4e1836f34", "sha256:7fa55601e37d2600bc652c4c0df7da548ac2880dd1fdbc1b9aafbbbe450aec45", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:aaf6c6167555dbea78fc74bde1fa35e7ec1ed5b81360e0ef28175332a26f1704", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "url:111d4818a32496236682b1549a892fc5e00dbb30291837781e0b0b3532a398e7", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:a3b5514723054d71d74205dfd42c20c7b5c1fed029afb1355a8ac97bc6faf415", "url:a52050511921f2fad700b1dcbe4efc761f3139d86b8b9017f91a9744aef0497d", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 584.61
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

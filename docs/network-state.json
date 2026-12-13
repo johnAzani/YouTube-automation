@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:11:23Z",
+  "generated_at": "2026-12-13T08:45:09Z",
   "monitor_generated_at": "2026-12-13T03:32:54.100233+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1632,
-    "published_longform": 503,
+    "published_total": 1633,
+    "published_longform": 504,
     "published_shorts": 1129,
-    "public_total": 1630,
-    "queued_longform": 235,
+    "public_total": 1631,
+    "queued_longform": 234,
     "queued_shorts": 9,
     "automations_ok": 13,
     "automations_total": 15,
@@ -522,28 +522,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 150,
-        "published_longform": 44,
+        "published_total": 151,
+        "published_longform": 45,
         "published_shorts": 106,
-        "thumbnail_pending": 150,
-        "public_total": 150,
-        "queued_longform": 26,
+        "thumbnail_pending": 151,
+        "public_total": 151,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0743",
-        "title": "Finding Joy When Hearts Are Heavy: Psalm 135:3 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "RkRDRcpxqkM",
-        "watch_url": "https://youtu.be/RkRDRcpxqkM",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T03:21:24Z"
-      },
-      "next_queued_longform": {
         "id": "0744",
         "title": "When You Have Waited Long in Hard Times: Psalm 40:1-3",
-        "words": 1505,
+        "format": "longform",
+        "youtube_video_id": "AnUwtUtINKk",
+        "watch_url": "https://youtu.be/AnUwtUtINKk",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T08:44:05Z"
+      },
+      "next_queued_longform": {
+        "id": "0745",
+        "title": "Giving Thanks Through Ordinary Hours: Psalm 106:1 | The Praise Garden",
+        "words": 1983,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0744",
+      "slug": "when-you-have-waited-long-in-hard-times-psalm-40-1-3",
+      "file": "0744-when-you-have-waited-long-in-hard-times-psalm-40-1-3.md",
+      "title": "When You Have Waited Long in Hard Times: Psalm 40:1-3",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T08:44:05Z",
+      "youtube_video_id": "AnUwtUtINKk",
+      "watch_url": "https://youtu.be/AnUwtUtINKk",
+      "youtu_be_url": "https://youtu.be/AnUwtUtINKk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/AnUwtUtINKk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/AnUwtUtINKk/hqdefault.jpg",
+      "thumb_text": "OUT OF THE PIT",
+      "thumbnail_pending": true,
+      "duration_label": "9m 45s",
+      "words": 1505
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL14V10",
       "slug": "short-shield1samuel14v10-protection-prayer",
@@ -39973,19 +39997,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1284
-      },
-      {
-        "id": "0744",
-        "slug": "when-you-have-waited-long-in-hard-times-psalm-40-1-3",
-        "file": "0744-when-you-have-waited-long-in-hard-times-psalm-40-1-3.md",
-        "title": "When You Have Waited Long in Hard Times: Psalm 40:1-3",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1505
       },
       {
         "id": "0745",
