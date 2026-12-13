@@ -2,7 +2,7 @@
 id: 0843
 title: 'Walking Wisely in an Uncertain Hour: Ephesians 5:15-17'
 slug: walking-wisely-in-an-uncertain-hour-ephesians-5-15-17
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T23:16:45Z"
+youtube_video_id: "tGL1qb7gsbk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1e7405e71afa525e552cdc4bd5d3f688659cdac3c64d5aac18c056e927c5ee14", "sha256:84c6e7b9c1e6fdf7d0220540397ef2ae8be917af2fb1868e4ec35204f1e9b124", "sha256:aaf6c6167555dbea78fc74bde1fa35e7ec1ed5b81360e0ef28175332a26f1704", "sha256:ab3afb2fb51f160869c67b15c2db59433335df34ed09a1ad51ec83c9d697cc8a", "sha256:b0a94d801c9a26442ff702b4c662463f8f9fa85d0b673673fefc2335583d755a", "sha256:de219cefe9591c219fd5c9c2fc540c42c4e9fe6b32758ac290eeba3841127ed9", "url:3b9e4f35b619318581d1a0e9f7cae4b910dc82a05e564562f4dfc65507562d51", "url:9f23426e2657198dc002a0855971060248209db0be2ce5c7bbc88b6932dc3bb3", "url:a52050511921f2fad700b1dcbe4efc761f3139d86b8b9017f91a9744aef0497d", "url:bf3911fc151fbb2bfb5bf580d3f868cd76ced9ed5463af75cfce0e2312cfb1c3", "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea", "url:fed9760d870537328e605f776eca9a05ef50778c1ca2748a15277c1d403d9f1f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 644.34
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_741b3ba735a7e9e6.mp4"
+thumbnail_backdrop_id: "url:a52050511921f2fad700b1dcbe4efc761f3139d86b8b9017f91a9744aef0497d"
 ---
 
 ## Scene 1 — The Weight of a Choice and the Call to Walk Wisely

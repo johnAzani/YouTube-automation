@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:47:34Z",
+  "generated_at": "2026-12-13T23:17:54Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1653,
-    "published_longform": 521,
+    "published_total": 1654,
+    "published_longform": 522,
     "published_shorts": 1132,
-    "public_total": 1651,
-    "queued_longform": 232,
+    "public_total": 1652,
+    "queued_longform": 231,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -575,28 +575,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 148,
-        "published_longform": 43,
+        "published_total": 149,
+        "published_longform": 44,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 148,
-        "queued_longform": 31,
+        "public_total": 149,
+        "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0842",
-        "title": "The Path of Delight: Psalm 119:35 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "fgoU5ZGunVY",
-        "watch_url": "https://youtu.be/fgoU5ZGunVY",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T12:11:50Z"
-      },
-      "next_queued_longform": {
         "id": "0843",
         "title": "Walking Wisely in an Uncertain Hour: Ephesians 5:15-17",
-        "words": 1604,
+        "format": "longform",
+        "youtube_video_id": "tGL1qb7gsbk",
+        "watch_url": "https://youtu.be/tGL1qb7gsbk",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T23:16:45Z"
+      },
+      "next_queued_longform": {
+        "id": "0844",
+        "title": "Unto Perfection: Psalm 138:8 | The Guided Path",
+        "words": 1431,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0843",
+      "slug": "walking-wisely-in-an-uncertain-hour-ephesians-5-15-17",
+      "file": "0843-walking-wisely-in-an-uncertain-hour-ephesians-5-15-17.md",
+      "title": "Walking Wisely in an Uncertain Hour: Ephesians 5:15-17",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T23:16:45Z",
+      "youtube_video_id": "tGL1qb7gsbk",
+      "watch_url": "https://youtu.be/tGL1qb7gsbk",
+      "youtu_be_url": "https://youtu.be/tGL1qb7gsbk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/tGL1qb7gsbk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tGL1qb7gsbk/hqdefault.jpg",
+      "thumb_text": "WALK WISELY",
+      "thumbnail_pending": false,
+      "duration_label": "10m 44s",
+      "words": 1604
+    },
     {
       "id": "0649",
       "slug": "the-god-of-my-rock-and-shield-2-samuel-22-3",
@@ -40750,19 +40774,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0843",
-        "slug": "walking-wisely-in-an-uncertain-hour-ephesians-5-15-17",
-        "file": "0843-walking-wisely-in-an-uncertain-hour-ephesians-5-15-17.md",
-        "title": "Walking Wisely in an Uncertain Hour: Ephesians 5:15-17",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1604
       },
       {
         "id": "0844",
