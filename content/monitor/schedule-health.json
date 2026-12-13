@@ -30,13 +30,6 @@
       "workflow": "scheduler-supervisor.yml"
     },
     {
-      "late_minutes": 152,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-12T06:09:39+00:00",
-      "slot": "2026-12-12T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
-    },
-    {
       "late_minutes": 137,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-12T07:09:48+00:00",
@@ -65,8 +58,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-13T03:32:30.444338+00:00",
-  "last_run_at": "2026-12-13T03:31:32+00:00",
+  "generated_at": "2026-12-13T03:39:06.328929+00:00",
+  "last_run_at": "2026-12-13T03:38:07+00:00",
   "on_time": [
     {
       "late_minutes": 92,
