@@ -2,7 +2,7 @@
 id: '1072'
 title: 'Finding Cleansing in Your Weakness: Mark 1:40-42 | The Healing Balm'
 slug: finding-cleansing-in-your-weakness
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T04:37:22Z"
+youtube_video_id: "u7V41yQFirY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:33a59a8fa468fc264322dd76ee24bc47a306efce942cee16300af2ad0c600136", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:9cc41f984b01b90fa91d349b779c2822916d4e5ffc3dccf5a2c6ef77ee570732", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:d3188f0ee690d3492953d5a1245034dfe9af33cde3a929ae77f10c82228b0f9d", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "url:112345f671c947494aa12dce8365e28221d33252d6c5d757072380d0f17c0fb5", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417", "url:d998a70f7d5cf00ac7f1867320a3fcbe9b0dc86c47f23986b12e399545f80cdc"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 536.42
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_54fba5addb77ce4d.mp4"
+thumbnail_backdrop_id: "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417"
 ---
 
 ## Scene 1 — The Approach of Humble Faith

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:25:32Z",
+  "generated_at": "2026-12-13T04:38:50Z",
   "monitor_generated_at": "2026-12-13T03:32:54.100233+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1629,
-    "published_longform": 502,
+    "published_total": 1630,
+    "published_longform": 503,
     "published_shorts": 1127,
-    "public_total": 1627,
-    "queued_longform": 232,
+    "public_total": 1628,
+    "queued_longform": 231,
     "queued_shorts": 10,
     "automations_ok": 13,
     "automations_total": 15,
@@ -333,28 +333,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
-        "published_longform": 51,
+        "published_total": 157,
+        "published_longform": 52,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 156,
-        "queued_longform": 20,
+        "public_total": 157,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1071",
-        "title": "When You Are Too Fragile to Stand: Isaiah 42:3 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "G_bz0wqLPr4",
-        "watch_url": "https://youtu.be/G_bz0wqLPr4",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T20:07:50Z"
-      },
-      "next_queued_longform": {
         "id": "1072",
         "title": "Finding Cleansing in Your Weakness: Mark 1:40-42 | The Healing Balm",
-        "words": 1408,
+        "format": "longform",
+        "youtube_video_id": "u7V41yQFirY",
+        "watch_url": "https://youtu.be/u7V41yQFirY",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T04:37:22Z"
+      },
+      "next_queued_longform": {
+        "id": "1073",
+        "title": "When Recovery Takes Years and Strength Fails: Luke 8:43-48",
+        "words": 1234,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1072",
+      "slug": "finding-cleansing-in-your-weakness",
+      "file": "1072-finding-cleansing-in-your-weakness.md",
+      "title": "Finding Cleansing in Your Weakness: Mark 1:40-42 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T04:37:22Z",
+      "youtube_video_id": "u7V41yQFirY",
+      "watch_url": "https://youtu.be/u7V41yQFirY",
+      "youtu_be_url": "https://youtu.be/u7V41yQFirY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/u7V41yQFirY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/u7V41yQFirY/hqdefault.jpg",
+      "thumb_text": "I WILL BE CLEAN",
+      "thumbnail_pending": false,
+      "duration_label": "8m 56s",
+      "words": 1408
+    },
     {
       "id": "0841",
       "slug": "the-steps-we-cannot-see-proverbs-20-24",
@@ -41695,19 +41719,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1072",
-        "slug": "finding-cleansing-in-your-weakness",
-        "file": "1072-finding-cleansing-in-your-weakness.md",
-        "title": "Finding Cleansing in Your Weakness: Mark 1:40-42 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1408
       },
       {
         "id": "1073",
