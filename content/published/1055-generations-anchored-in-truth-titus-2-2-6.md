@@ -2,7 +2,7 @@
 id: '1055'
 title: 'Generations Anchored in Truth: Titus 2:2-6 | The Family Altar'
 slug: generations-anchored-in-truth-titus-2-2-6
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T02:43:03Z"
+youtube_video_id: "s3kqiPP5dgo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0a9a81d7d0fea4ef70d20381e978f7b40bf29e1f5fbe55296ad6c802a00635ab", "sha256:39f94a56d4772236e0a4d38f87f4eb7ced56b1f733ae359f8dfa222ee5ad5238", "sha256:a5ef4fa795d8d2144a173b214727b2a5ea428a36b0170db354fbbcbe1afb0e58", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:d1f4085b41b0588e060da23098729a927ebc98fffa39e6d4981720296aa735ed", "sha256:fabf0cf2a8b56ce957a4a16b0ce174d5c49f39c5246cd13ac7f2d53322db8807", "url:211c04ffd4ce4e444f16122674f8e1ecba71bf016a128c8bc5c504259cb7b2ad", "url:2ec3794374b66a36544a32cae30a6c831889cd05881440ac1f67598b42f0ca3b", "url:4b23236ed51927d68092f3b91b224850c952870d91530ea313d1ccd3ede01568", "url:9d3343b105511da0ed46dbeb3047059fc0db6a3174c357c8505c59880c5b86cb", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:eea51543c0f63fd07b5ff89ec2fcc32260badb28a0d73a8ea6b8452c2dfb6646"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 365.67
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Weight and Grace of Years

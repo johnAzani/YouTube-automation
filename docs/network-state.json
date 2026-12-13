@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:39:39Z",
+  "generated_at": "2026-12-13T02:44:29Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1621,
-    "published_longform": 495,
+    "published_total": 1622,
+    "published_longform": 496,
     "published_shorts": 1126,
-    "public_total": 1619,
-    "queued_longform": 237,
+    "public_total": 1620,
+    "queued_longform": 236,
     "queued_shorts": 11,
     "automations_ok": 13,
     "automations_total": 15,
@@ -275,28 +275,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 154,
-        "published_longform": 48,
+        "published_total": 155,
+        "published_longform": 49,
         "published_shorts": 106,
-        "thumbnail_pending": 154,
-        "public_total": 154,
-        "queued_longform": 31,
+        "thumbnail_pending": 155,
+        "public_total": 155,
+        "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1054",
-        "title": "Teaching Your Children the Way of the Lord: Deuteronomy 6:4-5",
-        "format": "longform",
-        "youtube_video_id": "yLJ_UF2dQek",
-        "watch_url": "https://youtu.be/yLJ_UF2dQek",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T18:08:58Z"
-      },
-      "next_queued_longform": {
         "id": "1055",
         "title": "Generations Anchored in Truth: Titus 2:2-6 | The Family Altar",
-        "words": 885,
+        "format": "longform",
+        "youtube_video_id": "s3kqiPP5dgo",
+        "watch_url": "https://youtu.be/s3kqiPP5dgo",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T02:43:03Z"
+      },
+      "next_queued_longform": {
+        "id": "1056",
+        "title": "The Promise for Your Generations: Genesis 17:7 | The Family Altar",
+        "words": 1364,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1055",
+      "slug": "generations-anchored-in-truth-titus-2-2-6",
+      "file": "1055-generations-anchored-in-truth-titus-2-2-6.md",
+      "title": "Generations Anchored in Truth: Titus 2:2-6 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T02:43:03Z",
+      "youtube_video_id": "s3kqiPP5dgo",
+      "watch_url": "https://youtu.be/s3kqiPP5dgo",
+      "youtu_be_url": "https://youtu.be/s3kqiPP5dgo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/s3kqiPP5dgo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/s3kqiPP5dgo/hqdefault.jpg",
+      "thumb_text": "SOUND IN FAITH",
+      "thumbnail_pending": true,
+      "duration_label": "6m 06s",
+      "words": 885
+    },
     {
       "id": "0978",
       "slug": "when-you-wake-with-your-mind-reaching-for-him-psalm-63-6",
@@ -41425,19 +41449,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1055",
-        "slug": "generations-anchored-in-truth-titus-2-2-6",
-        "file": "1055-generations-anchored-in-truth-titus-2-2-6.md",
-        "title": "Generations Anchored in Truth: Titus 2:2-6 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 885
       },
       {
         "id": "1056",
