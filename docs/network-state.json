@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:22:37Z",
+  "generated_at": "2026-12-13T03:24:09Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1624,
-    "published_longform": 498,
+    "published_total": 1625,
+    "published_longform": 499,
     "published_shorts": 1126,
-    "public_total": 1622,
-    "queued_longform": 234,
+    "public_total": 1623,
+    "queued_longform": 235,
     "queued_shorts": 11,
     "automations_ok": 13,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 167,
-        "published_longform": 51,
+        "published_total": 168,
+        "published_longform": 52,
         "published_shorts": 116,
-        "thumbnail_pending": 166,
-        "public_total": 167,
-        "queued_longform": 16,
+        "thumbnail_pending": 167,
+        "public_total": 168,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0250",
-        "title": "Quiet Rest for a Troubled Mind: Isaiah 26:3-4 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "lx5Z9Jx4vZo",
-        "watch_url": "https://youtu.be/lx5Z9Jx4vZo",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T18:11:24Z"
-      },
-      "next_queued_longform": {
         "id": "1036",
         "title": "Strength for the Fourth Watch: Mark 6:47-48 | The Midnight Watch",
-        "words": 1815,
+        "format": "longform",
+        "youtube_video_id": "bvxDAwn0wRo",
+        "watch_url": "https://youtu.be/bvxDAwn0wRo",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T03:22:51Z"
+      },
+      "next_queued_longform": {
+        "id": "1037",
+        "title": "The Promise When Opposition Rises: Jeremiah 1:19 | The Midnight Watch",
+        "words": 1830,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1036",
+      "slug": "strength-for-the-fourth-watch-mark-6-47-48",
+      "file": "1036-strength-for-the-fourth-watch-mark-6-47-48.md",
+      "title": "Strength for the Fourth Watch: Mark 6:47-48 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T03:22:51Z",
+      "youtube_video_id": "bvxDAwn0wRo",
+      "watch_url": "https://youtu.be/bvxDAwn0wRo",
+      "youtu_be_url": "https://youtu.be/bvxDAwn0wRo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/bvxDAwn0wRo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bvxDAwn0wRo/hqdefault.jpg",
+      "thumb_text": "HE SEES YOUR TOIL",
+      "thumbnail_pending": true,
+      "duration_label": "11m 56s",
+      "words": 1815
+    },
     {
       "id": "0743",
       "slug": "finding-joy-when-hearts-are-heavy-psalm-135-3",
@@ -41265,19 +41289,6 @@
         "words": 1905
       },
       {
-        "id": "1036",
-        "slug": "strength-for-the-fourth-watch-mark-6-47-48",
-        "file": "1036-strength-for-the-fourth-watch-mark-6-47-48.md",
-        "title": "Strength for the Fourth Watch: Mark 6:47-48 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1815
-      },
-      {
         "id": "1037",
         "slug": "the-promise-when-opposition-rises-jeremiah-1-19",
         "file": "1037-the-promise-when-opposition-rises-jeremiah-1-19.md",
@@ -42225,6 +42236,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1515
+      },
+      {
+        "id": "1132",
+        "slug": "courage-to-stand-in-the-midnight-watch-1-chronicles-19-13",
+        "file": "1132-courage-to-stand-in-the-midnight-watch-1-chronicles-19-13.md",
+        "title": "Courage to Stand in the Midnight Watch: 1 Chronicles 19:13",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1325
+      },
+      {
+        "id": "1133",
+        "slug": "unshakable-strength-for-the-road-ahead-joshua-1-5",
+        "file": "1133-unshakable-strength-for-the-road-ahead-joshua-1-5.md",
+        "title": "Unshakable Strength for the Road Ahead: Joshua 1:5",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 874
       },
       {
         "id": "1155",
