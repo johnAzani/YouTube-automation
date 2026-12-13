@@ -2,7 +2,7 @@
 id: 0978
 title: 'When You Wake With Your Mind Reaching For Him: Psalm 63:6'
 slug: when-you-wake-with-your-mind-reaching-for-him-psalm-63-6
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T02:38:33Z"
+youtube_video_id: "I0dNhYKSj3Q"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:23375210568857def990e3195a62ad7d2191ee0b18d79f7513b3d3d1ab8d4516", "sha256:56c2306036c7fed6266c9ac95f3cf9fa289cb22a632f218104af131b6276a8fe", "sha256:5c8fe04fc6d90328194399a52f2128b3533099eecd0c514c4d4544c89121b097", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:9d7a9855d8c73c072bc5a0a459d9d20898f8f7cd4c786ccc9b809fc14f15fb7a", "url:08eefd47aa538b40a593f1de267b404ff14a56219e5b9b6ff582399c62920351", "url:38fe439a78ece96d838579286eda711809c90face82ee654532e53063e8451c8", "url:72e289042df135795ae007146ce51abe15b76f323b122154e8d63dc27fd98ab6", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:fb0f23db65c0c1f767dc3e627a1ea55d6a6545070d363a16e86281284200eaca", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 437.81
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_3a3314762b5fff2a.mp4"
+thumbnail_backdrop_id: "url:72e289042df135795ae007146ce51abe15b76f323b122154e8d63dc27fd98ab6"
 ---
 
 ## Scene 1 — The First Light of Memory

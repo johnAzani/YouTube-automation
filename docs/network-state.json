@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:14:26Z",
+  "generated_at": "2026-12-13T02:39:39Z",
   "monitor_generated_at": "2026-12-12T22:23:06.666842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1620,
-    "published_longform": 494,
+    "published_total": 1621,
+    "published_longform": 495,
     "published_shorts": 1126,
-    "public_total": 1618,
-    "queued_longform": 238,
+    "public_total": 1619,
+    "queued_longform": 237,
     "queued_shorts": 11,
     "automations_ok": 13,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 192,
-        "published_longform": 61,
+        "published_total": 193,
+        "published_longform": 62,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 191,
-        "queued_longform": 40,
+        "public_total": 192,
+        "queued_longform": 39,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0977",
-        "title": "He Bowed to Listen: Psalm 116:1-2 | The Morning Altar",
+        "id": "0978",
+        "title": "When You Wake With Your Mind Reaching For Him: Psalm 63:6",
         "format": "longform",
-        "youtube_video_id": "es7ZOUzQSPY",
-        "watch_url": "https://youtu.be/es7ZOUzQSPY",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T18:15:52Z"
+        "youtube_video_id": "I0dNhYKSj3Q",
+        "watch_url": "https://youtu.be/I0dNhYKSj3Q",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T02:38:33Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0978",
+      "slug": "when-you-wake-with-your-mind-reaching-for-him-psalm-63-6",
+      "file": "0978-when-you-wake-with-your-mind-reaching-for-him-psalm-63-6.md",
+      "title": "When You Wake With Your Mind Reaching For Him: Psalm 63:6",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T02:38:33Z",
+      "youtube_video_id": "I0dNhYKSj3Q",
+      "watch_url": "https://youtu.be/I0dNhYKSj3Q",
+      "youtu_be_url": "https://youtu.be/I0dNhYKSj3Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/I0dNhYKSj3Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/I0dNhYKSj3Q/hqdefault.jpg",
+      "thumb_text": "AT DAWN",
+      "thumbnail_pending": false,
+      "duration_label": "7m 18s",
+      "words": 1174
+    },
     {
       "id": "SHORT-PROVISIONZECHARIAH8V12",
       "slug": "short-provisionzechariah8v12-stewardship-prayer",
@@ -40504,19 +40528,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0978",
-        "slug": "when-you-wake-with-your-mind-reaching-for-him-psalm-63-6",
-        "file": "0978-when-you-wake-with-your-mind-reaching-for-him-psalm-63-6.md",
-        "title": "When You Wake With Your Mind Reaching For Him: Psalm 63:6",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1174
       },
       {
         "id": "0979",
