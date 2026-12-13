@@ -10,20 +10,20 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 | Door | Hours, shared window |
 | :--- | ---: |
 | suggested | 60 |
-| Shorts feed — does not count | 31 |
+| Shorts feed — does not count | 29.9 |
 | yt search | 1.6 |
 | home subs | 1.9 |
 | other pages | 3.7 |
 | playlist | 0 |
-| notifications | 0.03 |
+| notifications | 0.02 |
 | ext url | 1.2 |
 | direct unknown | 2.1 |
-| channel page | 0.4 |
+| channel page | 0.28 |
 | sound pages | 0 |
 
-**Counted: 61.6 hours (60.5% of all watch hours read).**
+**Counted: 61.6 hours (61.2% of all watch hours read).**
 
-The threshold asks 78.3 hours a day for the 50 days left before it doubles; the channels run at 3.8 a day.
+The threshold asks 78.3 hours a day for the 50 days left before it doubles; the channels run at 3.9 a day.
 
 **Release length: 8 minutes.** the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that
 
@@ -37,7 +37,7 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 102 | 2,258 | 2.1% |
+| hook | 113 | 2,257 | 2.1% |
 | quiet | 58 | 1,050 | 1.4% |
 | poster | 27 | 684 | 1.5% |
 
@@ -59,13 +59,13 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | click rate to 4% | 2.6 |
 | watch time to 3 minutes and a 4% click rate | 2.6 |
 
-The threshold asks 80.0 hours a day; the channels produce 0.824. With both format levers at their documented levels it would be 2.616. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 13,662 impressions a day where it serves 446. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 80.0 hours a day; the channels produce 0.823. With both format levers at their documented levels it would be 2.612. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 13,662 impressions a day where it serves 446. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
 | Channel | Subscribers (need 1,000) | Watch hours, 365 days (need 4,000) | Shorts views, 90 days (need 10,000,000) | Long-form hours a day, last 28 days (need 11) | Read |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| The Secret Place | 1,300 | 85.2 | 11,782 | 2.5 | 2026-12-12 |
+| The Secret Place | 1,300 | 85.5 | 11,899 | 2.5 | 2026-12-13 |
 
 Ads need the subscribers and either the watch hours or the Shorts views. Watch hours counted here are long-form and live only: time watched in the Shorts feed does not count. A year of the daily figure in the last column is what the 365-day total becomes. YouTube Studio's Earn page holds the official count.
 
@@ -73,21 +73,21 @@ Not granted Analytics access yet: The Morning Altar, The Midday Watch, The Midni
 
 ## The Secret Place
 
-Last 28 days (2026-11-14 to 2026-12-12): 9,243 views, 101 watch hours (69.3 long-form and live, 31.4 Shorts). Over 365 days: 85.2 hours long-form and live, 96.7 hours Shorts.
+Last 28 days (2026-11-15 to 2026-12-13): 8,900 views, 99.7 watch hours (69.3 long-form and live, 30.4 Shorts). Over 365 days: 85.5 hours long-form and live, 97.3 hours Shorts.
 
 Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 8,314 | 29.9 |
-| YouTube search | 412 | 1.6 |
-| Suggested videos | 286 | 60 |
-| Home and subscriptions | 125 | 1.9 |
-| Other YouTube pages | 52 | 3.7 |
-| Other sites and apps | 18 | 1.2 |
-| Channel page | 11 | 0.28 |
-| Direct or unknown | 9 | 2.1 |
-| Notifications | 7 | 0.02 |
+| Shorts feed | 7,972 | 28.8 |
+| YouTube search | 413 | 1.7 |
+| Suggested videos | 278 | 59.9 |
+| Home and subscriptions | 124 | 1.9 |
+| Other YouTube pages | 43 | 3.6 |
+| Other sites and apps | 25 | 1.2 |
+| Channel page | 12 | 0.37 |
+| Direct or unknown | 11 | 2.1 |
+| Notifications | 5 | 0.02 |
 | Playlists | 3 | 0 |
 | Shorts sound pages | 2 | 0 |
 
@@ -96,6 +96,7 @@ What viewers typed into YouTube search to find this channel, last 90 days:
 | Words typed | Views | Watch hours |
 | :--- | ---: | ---: |
 | psalm 91 | 8 | 0.02 |
+| psalm 112 | 7 | 0.17 |
 | psalm 31 | 7 | 0.15 |
 | grace for purpose night prayer today | 5 | 0.08 |
 | psalm 27 explained | 4 | 0.05 |
@@ -106,7 +107,6 @@ What viewers typed into YouTube search to find this channel, last 90 days:
 | numbers 6 24 26 | 2 | 0 |
 | psalm 34 | 2 | 0 |
 | psalm 42 | 2 | 0 |
-| psalms 91 | 2 | 0 |
 
 13 other search(es) in YouTube's top 25 were not about prayer or scripture and are not listed.
 
@@ -121,7 +121,7 @@ Videos by watch time, 365 days (up to 50):
 | [Bedtime Prayer When You Are Worn Out: Matthew 11:28-30](https://youtu.be/EmLY_qhrc7c) | 6.3 | 32 | 19:03 (10.2%) |
 | [Night Prayer to Quiet a Racing Mind: Isaiah 26:3-4 / The Secret Place](https://youtu.be/t00bsmMtC-s) | 4.8 | 70 | 8:47 (4.7%) |
 | [When the Night Feels Too Dark: Psalm 139:11-12 / The Secret Place](https://youtu.be/VPAFfGNkCGs) | 2.8 | 18 | 10:34 (5.7%) |
-| [Say This Psalm 112:7 Prayer Before You Sleep / When Bad News Threaten…](https://youtu.be/eh9-JanGD34) | 2.4 | 384 | 0:57 (111%) |
+| [Say This Psalm 112:7 Prayer Before You Sleep / When Bad News Threaten…](https://youtu.be/eh9-JanGD34) | 2.8 | 458 | 0:55 (106%) |
 | [Say This Psalm 23 Prayer Before You Sleep / Divine Peace #Shorts](https://youtu.be/kLgHN57fb1w) | 2.1 | 260 | 1:17 (146%) |
 | [Bedtime Prayer to Let Go of Worry: 1 Peter 5:7 / The Secret Place](https://youtu.be/mzA1qTbk1Kc) | 2.1 | 19 | 5:26 (2.9%) |
 | [Say This Psalm 27 Prayer Before You Sleep / Fear No Evil #Shorts](https://youtu.be/KkPAtMLoGf4) | 2 | 394 | 0:46 (75.4%) |
@@ -131,11 +131,11 @@ Videos by watch time, 365 days (up to 50):
 | [Night Prayer When You Feel Afraid: Isaiah 41:10 / The Secret Place](https://youtu.be/nBujp4zoTCk) | 1.6 | 38 | 4:42 (2.5%) |
 | [Say This John 14:27 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/dmwIvRt6Ve8) | 1.5 | 177 | 1:04 (109%) |
 | [Say This Isaiah 4:6 Prayer Before You Sleep / Still Lingers Tonight #…](https://youtu.be/1F8xzDrq99s) | 1.5 | 297 | 1:18 (167%) |
-| [Say This Psalm 42:8 Prayer Before You Sleep / He Is With You #Shorts](https://youtu.be/D4SsfbWpMK4) | 1.3 | 118 | 1:47 (238%) |
+| [Say This Psalm 42:8 Prayer Before You Sleep / He Is With You #Shorts](https://youtu.be/D4SsfbWpMK4) | 1.3 | 119 | 1:47 (238%) |
 | [Light in the Dark When You Are Alone: Exodus 13:21 / The Secret Place](https://youtu.be/vgtedtN7U-c) | 1.2 | 16 | 4:50 (40.3%) |
+| [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 1 | 28 | 2:30 (39.6%) |
 | [Say This John 14:1-3 Prayer Before You Sleep / Your Tired Soul #Shorts](https://youtu.be/SAA1fLyeNgo) | 0.98 | 241 | 0:32 (72.8%) |
-| [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 0.92 | 27 | 2:24 (38%) |
-| [Say This Leviticus 26:6 Prayer Before You Sleep / A Short Prayer #Sho…](https://youtu.be/c4EVIjtAmxo) | 0.9 | 218 | 0:45 (82.9%) |
+| [Say This Leviticus 26:6 Prayer Before You Sleep / A Short Prayer #Sho…](https://youtu.be/c4EVIjtAmxo) | 0.9 | 219 | 0:45 (82.9%) |
 | [Say This Psalm 16:9 Prayer Before You Sleep / Night Prayer #Shorts](https://youtu.be/XWHT0VMYfCI) | 0.9 | 207 | 0:40 (68.2%) |
 | [Say This Psalm 56:3 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/uSsaVvsLsfU) | 0.9 | 195 | 0:32 (63.1%) |
 | [Psalm 91 Night Prayer for Protection While You Sleep (Full KJV)](https://youtu.be/n9-rm8KCtEk) | 0.85 | 15 | 3:24 (47.6%) |
@@ -144,7 +144,7 @@ Videos by watch time, 365 days (up to 50):
 | [Say This Psalm 142:3 Prayer Before You Sleep / When Tomorrow Feels Un…](https://youtu.be/L6sVJyZsACU) | 0.82 | 201 | 0:41 (79.4%) |
 | [Say This Job 5:24 Prayer Before You Sleep / When Quiet Rooms Cannot R…](https://youtu.be/pIWre3XDB7o) | 0.78 | 272 | 0:26 (52.1%) |
 | [Say This Isaiah 30:15 Prayer Before You Sleep / Isaiah 30:15 #Shorts](https://youtu.be/57j_VQcPFlI) | 0.77 | 82 | 1:21 (150%) |
-| [Say This Psalm 9:9 Prayer Before You Sleep / When Minds Will Not Rest…](https://youtu.be/cU_hJZUjEYc) | 0.75 | 225 | 0:40 (78.9%) |
+| [Say This Psalm 9:9 Prayer Before You Sleep / When Minds Will Not Rest…](https://youtu.be/cU_hJZUjEYc) | 0.77 | 232 | 0:38 (76.3%) |
 | [Say This Psalm 18:2 Prayer Before You Sleep / Safe Stronghold #Shorts](https://youtu.be/jhOlEJvNg-0) | 0.73 | 126 | 0:54 (98.8%) |
 | [Say This Matthew 14:23 Prayer Before You Sleep / Sleep In Peace #Shor…](https://youtu.be/XePg14eJEss) | 0.68 | 280 | 0:27 (53.1%) |
 | [Say This Philippians 4:6-7 Prayer Before You Sleep / Tonight #Shorts](https://youtu.be/QHm6Z2sfpnc) | 0.67 | 115 | 0:45 (66%) |
@@ -154,10 +154,10 @@ Videos by watch time, 365 days (up to 50):
 | [Say This Genesis 28:21 Prayer Before You Sleep / A Prayer For Rest At…](https://youtu.be/mGnv9oZEPVg) | 0.65 | 242 | 0:33 (67.6%) |
 | [Say This 1 Thessalonians 5:23 Prayer Before You Sleep / When Your Hea…](https://youtu.be/oGH9GnU6VW8) | 0.63 | 281 | 0:27 (52.2%) |
 | [Surrendering the Weight of This Day: Psalm 141:2 / The Secret Place](https://youtu.be/txHWEggQ_XY) | 0.62 | 10 | 3:46 (51.1%) |
+| [Say This Psalm 31:19 Prayer Before You Sleep / Tomorrow's Troubles In…](https://youtu.be/9arSZ4csiMU) | 0.6 | 171 | 0:38 (75.9%) |
 | [Say This Psalm 31:5 Prayer Before You Sleep / Redeemed In Peace #Shor…](https://youtu.be/nHTVsgHaLpE) | 0.58 | 100 | 0:44 (70.8%) |
 | [Say This 3 John 1:14 Prayer Before You Sleep / The Distance You Carry…](https://youtu.be/Xb3vGFMg8oo) | 0.58 | 183 | 0:29 (57.6%) |
 | [Say This 1 Peter 5:7 Prayer Before You Sleep / 1 Peter 5:7 #Shorts](https://youtu.be/GQT7eKz9MAE) | 0.57 | 120 | 0:35 (81.3%) |
-| [Say This Psalm 31:19 Prayer Before You Sleep / Tomorrow's Troubles In…](https://youtu.be/9arSZ4csiMU) | 0.57 | 162 | 0:38 (75.2%) |
 | [Say This Psalm 37:7 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/5ekShDmycic) | 0.53 | 55 | 1:24 (124%) |
 | [Say This Psalm 34 Prayer Before You Sleep / Angels Stand Watch #Shorts](https://youtu.be/fTYu1V5GHUE) | 0.53 | 129 | 0:49 (91.9%) |
 | [Return Unto Thy Rest: Psalm 116:7 / The Secret Place](https://youtu.be/x5k-dNPB00A) | 0.52 | 8 | 5:15 (64.8%) |
@@ -165,13 +165,13 @@ Videos by watch time, 365 days (up to 50):
 
 #### What was started, and what was actually watched
 
-Of 9,001 plays across the 47 most-viewed videos, **2,896 were engaged views** — plays that lasted rather than started. That 32.2% is the nearest thing the Analytics API offers to YouTube Studio's "viewed vs swiped away"; Studio does not expose that figure to any API, so it is a proxy, not the number itself.
+Of 9,093 plays across the 47 most-viewed videos, **2,935 were engaged views** — plays that lasted rather than started. That 32.3% is the nearest thing the Analytics API offers to YouTube Studio's "viewed vs swiped away"; Studio does not expose that figure to any API, so it is a proxy, not the number itself.
 
 | Video | Views | Engaged | Average watched |
 | :--- | ---: | ---: | ---: |
 | [O4uINX96Gfg](https://youtu.be/O4uINX96Gfg) | 503 | 166 | 0:32 (61.1%) |
+| [eh9-JanGD34](https://youtu.be/eh9-JanGD34) | 458 | 166 | 0:55 (106%) |
 | [KkPAtMLoGf4](https://youtu.be/KkPAtMLoGf4) | 394 | 146 | 0:46 (75.4%) |
-| [eh9-JanGD34](https://youtu.be/eh9-JanGD34) | 384 | 133 | 0:57 (111%) |
 | [DOQWdVgp6CU](https://youtu.be/DOQWdVgp6CU) | 356 | 97 | 0:27 (60.5%) |
 | [1F8xzDrq99s](https://youtu.be/1F8xzDrq99s) | 297 | 65 | 1:18 (167%) |
 | [oGH9GnU6VW8](https://youtu.be/oGH9GnU6VW8) | 281 | 72 | 0:27 (52.2%) |
@@ -181,11 +181,11 @@ Of 9,001 plays across the 47 most-viewed videos, **2,896 were engaged views** �
 | [kLgHN57fb1w](https://youtu.be/kLgHN57fb1w) | 260 | 96 | 1:17 (146%) |
 | [mGnv9oZEPVg](https://youtu.be/mGnv9oZEPVg) | 242 | 63 | 0:33 (67.6%) |
 | [SAA1fLyeNgo](https://youtu.be/SAA1fLyeNgo) | 241 | 103 | 0:32 (72.8%) |
-| [cU_hJZUjEYc](https://youtu.be/cU_hJZUjEYc) | 225 | 59 | 0:40 (78.9%) |
+| [cU_hJZUjEYc](https://youtu.be/cU_hJZUjEYc) | 232 | 62 | 0:38 (76.3%) |
 | [y7AnyoE8ZpU](https://youtu.be/y7AnyoE8ZpU) | 223 | 50 | 0:41 (96.2%) |
-| [c4EVIjtAmxo](https://youtu.be/c4EVIjtAmxo) | 218 | 67 | 0:45 (82.9%) |
+| [c4EVIjtAmxo](https://youtu.be/c4EVIjtAmxo) | 219 | 67 | 0:45 (82.9%) |
 
-Thumbnails, 2026-10-15 to 2026-12-10 (54 days of YouTube's daily reach files): shown 24,088 times, clicked 304 times, a click rate of 1.3%.
+Thumbnails, 2026-10-15 to 2026-12-11 (55 days of YouTube's daily reach files): shown 24,293 times, clicked 305 times, a click rate of 1.3%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -197,26 +197,26 @@ Videos by times shown (up to 25):
 | [Night Prayer When Dread Keeps You Awake: 2 Timothy 1:7](https://youtu.be/IhL8prNsgaU) | 1,752 | 7 | 0.4% |
 | [When Exhaustion Weighs on Your Soul: Isaiah 40:28-31](https://youtu.be/XLXi986WZ_k) | 1,446 | 37 | 2.6% |
 | [Bedtime Prayer for a Troubled Heart: John 14:27 / The Secret Place](https://youtu.be/uGkV42GvplM) | 1,423 | 36 | 2.5% |
-| [When the Night Feels Too Dark: Psalm 139:11-12 / The Secret Place](https://youtu.be/VPAFfGNkCGs) | 1,354 | 10 | 0.74% |
+| [When the Night Feels Too Dark: Psalm 139:11-12 / The Secret Place](https://youtu.be/VPAFfGNkCGs) | 1,355 | 10 | 0.74% |
 | [Bedtime Prayer for Anxiety and Overthinking: Philippians 4:6-7](https://youtu.be/YsHGDAO8uRE) | 1,224 | 5 | 0.41% |
 | [Night Prayer When You Feel Afraid: Isaiah 41:10 / The Secret Place](https://youtu.be/nBujp4zoTCk) | 1,105 | 18 | 1.6% |
 | [Bedtime Prayer to Let Go of Worry: 1 Peter 5:7 / The Secret Place](https://youtu.be/mzA1qTbk1Kc) | 746 | 9 | 1.2% |
 | [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 595 | 19 | 3.2% |
 | [Resting in the Presence of God: Psalm 134:1-3 / The Secret Place](https://youtu.be/3b3lIx6_5rE) | 362 | 8 | 2.2% |
-| [Light in the Dark When You Are Alone: Exodus 13:21 / The Secret Place](https://youtu.be/vgtedtN7U-c) | 325 | 13 | 4% |
-| [Counting Your Blessings Before You Sleep: Psalm 103:1-5](https://youtu.be/KD-wvpqKaD4) | 273 | 3 | 1.1% |
+| [Light in the Dark When You Are Alone: Exodus 13:21 / The Secret Place](https://youtu.be/vgtedtN7U-c) | 326 | 13 | 4% |
+| [Counting Your Blessings Before You Sleep: Psalm 103:1-5](https://youtu.be/KD-wvpqKaD4) | 298 | 3 | 1% |
 | [When Your Soul Is Exhausted: Psalm 23 / The Secret Place](https://youtu.be/LFFs7Nwy_p0) | 237 | 1 | 0.42% |
 | [Heart Overwhelmed at Bedtime: Psalm 61:2-4 / The Secret Place](https://youtu.be/srqA20HQhko) | 217 | 1 | 0.46% |
 | [Psalm 91 Night Prayer for Protection While You Sleep (Full KJV)](https://youtu.be/n9-rm8KCtEk) | 216 | 8 | 3.7% |
 | [Psalm 37:7 Bedtime Prayer / Rest in the Lord & Fret Not](https://youtu.be/sAyMduXhoeQ) | 206 | 5 | 2.4% |
 | [Safe in the Shadow of His Wings: Psalm 17:8 / The Secret Place](https://youtu.be/cA1314itcP8) | 201 | 4 | 2% |
-| [Return Unto Thy Rest: Psalm 116:7 / The Secret Place](https://youtu.be/x5k-dNPB00A) | 196 | 3 | 1.5% |
-| [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 191 | 0 | 0% |
+| [Return Unto Thy Rest: Psalm 116:7 / The Secret Place](https://youtu.be/x5k-dNPB00A) | 197 | 3 | 1.5% |
+| [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 197 | 0 | 0% |
 | [Rest for the Mind at Midnight: Psalm 119:55 / The Secret Place](https://youtu.be/4EE5JSVJeCY) | 174 | 2 | 1.1% |
 | [Surrendering the Weight of This Day: Psalm 141:2 / The Secret Place](https://youtu.be/txHWEggQ_XY) | 172 | 2 | 1.2% |
 | [Say This Matthew 6:34 Prayer Before You Sleep / The Secret Place #Sho…](https://youtu.be/EiF_FNNAhCU) | 169 | 1 | 0.59% |
-| [Under the Shadow of His Wings: Psalm 36:7 / The Secret Place](https://youtu.be/EtCssATiyHE) | 162 | 4 | 2.5% |
-| [When Your Soul Refuses Comfort: Psalm 77:6 / The Secret Place](https://youtu.be/iloryqdQ3NY) | 159 | 6 | 3.8% |
+| [Under the Shadow of His Wings: Psalm 36:7 / The Secret Place](https://youtu.be/EtCssATiyHE) | 163 | 4 | 2.5% |
+| [Nothing Shall Separate You: Romans 8:38-39 / The Secret Place](https://youtu.be/qexvZSLDHrg) | 160 | 3 | 1.9% |
 
 ## What each channel is trying in its titles
 
