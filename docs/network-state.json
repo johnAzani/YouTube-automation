@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:45:47Z",
+  "generated_at": "2026-12-13T11:20:05Z",
   "monitor_generated_at": "2026-12-13T09:12:39.714988+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1635,
-    "published_longform": 506,
+    "published_total": 1636,
+    "published_longform": 507,
     "published_shorts": 1129,
-    "public_total": 1633,
-    "queued_longform": 236,
+    "public_total": 1634,
+    "queued_longform": 235,
     "queued_shorts": 9,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 167,
-        "published_longform": 57,
+        "published_total": 168,
+        "published_longform": 58,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 167,
-        "queued_longform": 21,
+        "public_total": 168,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1024",
-        "title": "Where True Security Is Found: Proverbs 11:28 | The Midday Watch",
+        "id": "1025",
+        "title": "Sustaining Faith Through the Trial: Luke 22:32 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "LtgtJF9rLgI",
-        "watch_url": "https://youtu.be/LtgtJF9rLgI",
+        "youtube_video_id": "LLbKnM3blDI",
+        "watch_url": "https://youtu.be/LLbKnM3blDI",
         "published_on": "2026-12-13",
-        "published_at": "2026-12-13T03:07:54Z"
+        "published_at": "2026-12-13T11:18:36Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1025",
+      "slug": "when-your-faith-is-tested-luke-22-32",
+      "file": "1025-when-your-faith-is-tested-luke-22-32.md",
+      "title": "Sustaining Faith Through the Trial: Luke 22:32 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T11:18:36Z",
+      "youtube_video_id": "LLbKnM3blDI",
+      "watch_url": "https://youtu.be/LLbKnM3blDI",
+      "youtu_be_url": "https://youtu.be/LLbKnM3blDI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/LLbKnM3blDI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LLbKnM3blDI/hqdefault.jpg",
+      "thumb_text": "THY FAITH FAIL NOT",
+      "thumbnail_pending": false,
+      "duration_label": "10m 24s",
+      "words": 1656
+    },
     {
       "id": "1056",
       "slug": "the-promise-for-your-generations-genesis-17-7",
@@ -41319,19 +41343,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1025",
-        "slug": "when-your-faith-is-tested-luke-22-32",
-        "file": "1025-when-your-faith-is-tested-luke-22-32.md",
-        "title": "Sustaining Faith Through the Trial: Luke 22:32 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1656
       },
       {
         "id": "1026",
