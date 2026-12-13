@@ -2,7 +2,7 @@
 id: 0648
 title: 'Strength in the Time of Trouble: Psalm 37:39-40 | The Covenant Shield'
 slug: strength-in-the-time-of-trouble-psalm-37-39-40
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T03:29:52Z"
+youtube_video_id: "Dbs9_YKNHws"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:1e7405e71afa525e552cdc4bd5d3f688659cdac3c64d5aac18c056e927c5ee14", "sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "sha256:cea45ab8ae90e84f1412e2c58b21e0328ba25f9e963f89957e9a8960fcc02d6e", "url:00aa539d21271ada6a4d4e58dd8fa33d5b99aaa30c4dac7a92add71eeed4029b", "url:3b9e4f35b619318581d1a0e9f7cae4b910dc82a05e564562f4dfc65507562d51", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 606.32
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_09785d9cc60e7789.mp4"
+thumbnail_backdrop_id: "url:00aa539d21271ada6a4d4e58dd8fa33d5b99aaa30c4dac7a92add71eeed4029b"
 ---
 
 ## Scene 1 — The Strong Tower in the Day of Trouble
