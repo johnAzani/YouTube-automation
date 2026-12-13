@@ -2,7 +2,7 @@
 id: '1074'
 title: "When Sight Fades Into Years of Darkness: John 9:1-7 | The Healing Balm"
 slug: when-you-have-carried-long-blindness-john-9-1-7-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T22:34:26Z"
+youtube_video_id: "IvpUB6AZnOE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1ee978eb1eb3b171dab523472824be6dcccbcda00c899e5ee2c9ce4efb826795", "sha256:3cdf27b4e2a34c35e0ea790b6c0d572a57e13189677c7090ea6f585476c56e49", "sha256:442f627fda8fbe30dfb49712533fe2f2a5c34d63fcbcb627215ac5aa40a479bc", "sha256:579714056dcadd145df90a1e6aaea4914633bf3fc0434a8c11c31eca1fbafc1e", "sha256:af0612e6890af7a9f317122d0e74242dcc34e50ce466ac4a74c0914d9b056831", "sha256:ba037b56d6f5a8a75025f0436574c873894208689fd59763792f057b5e2d384d", "url:281344f4467d3e93234c5197cf4996c37054f9ca7dc15f0d968462d2c231b287", "url:3036bd4be70e7eb9819e891f1e269be68528deb48c07a18720e5e23e6b45acdb", "url:69821fabf47a106669af927ecb45cde863ee8bf298fc2f25c855e3c4e85929d2", "url:6f410473ee818f7e0d99c9b97d949590e827224aa8c4a8b87b73f5aa02bfa6ad", "url:b1717896992595e04ee4379020f53298d02ff879d77dd54e2e8fc632c1d2eb6d", "url:bcd6bd50bb5e3d0288d187b1b2724478d21d8f2a255049e6885eee31895888de"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 584.49
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_296a29fd3278f281.mp4"
+thumbnail_backdrop_id: "url:bcd6bd50bb5e3d0288d187b1b2724478d21d8f2a255049e6885eee31895888de"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
