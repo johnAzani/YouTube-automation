@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:21:47Z",
+  "generated_at": "2026-12-13T04:25:32Z",
   "monitor_generated_at": "2026-12-13T03:32:54.100233+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1628,
-    "published_longform": 501,
+    "published_total": 1629,
+    "published_longform": 502,
     "published_shorts": 1127,
-    "public_total": 1626,
-    "queued_longform": 233,
+    "public_total": 1627,
+    "queued_longform": 232,
     "queued_shorts": 10,
     "automations_ok": 13,
     "automations_total": 15,
@@ -575,28 +575,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 146,
-        "published_longform": 41,
+        "published_total": 147,
+        "published_longform": 42,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 146,
-        "queued_longform": 33,
+        "public_total": 147,
+        "queued_longform": 32,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0840",
-        "title": "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "vzMDdVGsoew",
-        "watch_url": "https://youtu.be/vzMDdVGsoew",
-        "published_on": "2026-12-12",
-        "published_at": "2026-12-12T19:49:57Z"
-      },
-      "next_queued_longform": {
         "id": "0841",
         "title": "The Steps We Cannot See: Proverbs 20:24 | The Guided Path",
-        "words": 1156,
+        "format": "longform",
+        "youtube_video_id": "8BZ-HnHZ9q8",
+        "watch_url": "https://youtu.be/8BZ-HnHZ9q8",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T04:24:09Z"
+      },
+      "next_queued_longform": {
+        "id": "0842",
+        "title": "The Path of Delight: Psalm 119:35 | The Guided Path",
+        "words": 1104,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0841",
+      "slug": "the-steps-we-cannot-see-proverbs-20-24",
+      "file": "0841-the-steps-we-cannot-see-proverbs-20-24.md",
+      "title": "The Steps We Cannot See: Proverbs 20:24 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T04:24:09Z",
+      "youtube_video_id": "8BZ-HnHZ9q8",
+      "watch_url": "https://youtu.be/8BZ-HnHZ9q8",
+      "youtu_be_url": "https://youtu.be/8BZ-HnHZ9q8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/8BZ-HnHZ9q8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8BZ-HnHZ9q8/hqdefault.jpg",
+      "thumb_text": "MY WAY",
+      "thumbnail_pending": false,
+      "duration_label": "7m 25s",
+      "words": 1156
+    },
     {
       "id": "0139",
       "slug": "when-fear-keeps-you-awake-1-john-4-18",
@@ -40215,19 +40239,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0841",
-        "slug": "the-steps-we-cannot-see-proverbs-20-24",
-        "file": "0841-the-steps-we-cannot-see-proverbs-20-24.md",
-        "title": "The Steps We Cannot See: Proverbs 20:24 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1156
       },
       {
         "id": "0842",

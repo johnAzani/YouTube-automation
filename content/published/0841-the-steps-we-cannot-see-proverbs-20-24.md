@@ -2,7 +2,7 @@
 id: 0841
 title: 'The Steps We Cannot See: Proverbs 20:24 | The Guided Path'
 slug: the-steps-we-cannot-see-proverbs-20-24
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T04:24:09Z"
+youtube_video_id: "8BZ-HnHZ9q8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1322b3f5b32a20e7e97fc9607ff37fb01e858547e0cead6e386a8fa0e05493c2", "sha256:36cf6d4df58b22f6f04444993d848f6b3f114de1a6d5ae3f6cafa9201daa460b", "sha256:5c8fe04fc6d90328194399a52f2128b3533099eecd0c514c4d4544c89121b097", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:9e0dd233094ef2f01d3df9413c3b006117e06c4696700ecf26eb2ed7fb4e1958", "url:19d8fe4a11cc2d563771b958f008cda159964529c72337224e29f9fd908b2301", "url:38fe439a78ece96d838579286eda711809c90face82ee654532e53063e8451c8", "url:459e48a2022eb787bb2187c077f58f9c847792efda0615f594a54fec68664984", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:f97c9263edc9e39ddbbbb5df8c55d0585d42fc5a86026ce924a7892bb201bc6a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 444.61
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_75bd268e10e89b44.mp4"
+thumbnail_backdrop_id: "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
