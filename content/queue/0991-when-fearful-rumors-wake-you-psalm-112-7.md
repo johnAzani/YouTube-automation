@@ -1,6 +1,6 @@
 ---
 id: 0991
-title: 'When Fearful Rumors Wake You: Psalm 112:7 | The Secret Place'
+title: "Peace When Evil Rumors Come: Psalm 112:7 | The Secret Place"
 slug: when-fearful-rumors-wake-you-psalm-112-7
 status: approved
 channel: secret-place
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Fearful Rumors Wake You: Psalm 112:7 | The Secret Place"
+queue_title_fixed_at: "2026-12-13"
 ---
 
 ## Scene 1 — The Midnight Awakening

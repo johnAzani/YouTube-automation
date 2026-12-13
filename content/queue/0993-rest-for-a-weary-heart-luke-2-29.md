@@ -1,6 +1,6 @@
 ---
 id: 0993
-title: "When Your Soul Is Tired: Luke 2:29 | The Secret Place"
+title: "Rest for a Weary Spirit: Luke 2:29 | The Secret Place"
 slug: rest-for-a-weary-heart-luke-2-29
 status: approved
 channel: secret-place
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Your Soul Is Tired: Luke 2:29 | The Secret Place"
+queue_title_fixed_at: "2026-12-13"
 ---
 
 ## Scene 1 — The Midnight Quiet and the Weary Spirit

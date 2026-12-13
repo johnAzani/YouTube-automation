@@ -1,6 +1,6 @@
 ---
 id: 0997
-title: 'When Your Home Needs Quiet: Job 5:24 | The Secret Place'
+title: "Rest for Your Dwelling Place: Job 5:24 | The Secret Place"
 slug: when-your-home-needs-quiet-job-5-24
 status: approved
 channel: secret-place
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Your Home Needs Quiet: Job 5:24 | The Secret Place"
+queue_title_fixed_at: "2026-12-13"
 ---
 
 ## Scene 1 — The Quiet House
