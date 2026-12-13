@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:54:27Z",
+  "generated_at": "2026-12-13T17:03:31Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1645,
-    "published_longform": 513,
+    "published_total": 1646,
+    "published_longform": 514,
     "published_shorts": 1132,
-    "public_total": 1643,
-    "queued_longform": 235,
+    "public_total": 1644,
+    "queued_longform": 234,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 194,
-        "published_longform": 63,
+        "published_total": 195,
+        "published_longform": 64,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 193,
-        "queued_longform": 38,
+        "public_total": 194,
+        "queued_longform": 37,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0979",
-        "title": "Asking For Mercy Every Morning: Psalm 86:3 | The Morning Altar",
+        "id": "0980",
+        "title": "When Waiting on God Tests Your Strength: Psalm 130:6",
         "format": "longform",
-        "youtube_video_id": "ZBRh41sYsBc",
-        "watch_url": "https://youtu.be/ZBRh41sYsBc",
+        "youtube_video_id": "sHSrYmQJhHY",
+        "watch_url": "https://youtu.be/sHSrYmQJhHY",
         "published_on": "2026-12-13",
-        "published_at": "2026-12-13T09:06:43Z"
+        "published_at": "2026-12-13T17:02:12Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0980",
+      "slug": "when-waiting-on-god-tests-your-strength-psalm-130-6",
+      "file": "0980-when-waiting-on-god-tests-your-strength-psalm-130-6.md",
+      "title": "When Waiting on God Tests Your Strength: Psalm 130:6",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T17:02:12Z",
+      "youtube_video_id": "sHSrYmQJhHY",
+      "watch_url": "https://youtu.be/sHSrYmQJhHY",
+      "youtu_be_url": "https://youtu.be/sHSrYmQJhHY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/sHSrYmQJhHY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sHSrYmQJhHY/hqdefault.jpg",
+      "thumb_text": "MORE THAN WATCHERS",
+      "thumbnail_pending": false,
+      "duration_label": "8m 19s",
+      "words": 1340
+    },
     {
       "id": "1057",
       "slug": "the-promise-for-your-generations-psalm-102-28",
@@ -41013,19 +41037,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0980",
-        "slug": "when-waiting-on-god-tests-your-strength-psalm-130-6",
-        "file": "0980-when-waiting-on-god-tests-your-strength-psalm-130-6.md",
-        "title": "When Waiting on God Tests Your Strength: Psalm 130:6",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1340
       },
       {
         "id": "0981",
