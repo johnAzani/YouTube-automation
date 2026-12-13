@@ -2,7 +2,7 @@
 id: 0842
 title: 'The Path of Delight: Psalm 119:35 | The Guided Path'
 slug: the-path-of-delight-psalm-119-35
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T12:11:50Z"
+youtube_video_id: "fgoU5ZGunVY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:11ccf7431fb21d1e1cdbe86dab312c0259462bc5a87c7305940ab74302b3c8c8", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:b9619a6ed7faac36b434e44d596796a89ee4d6c28e02b0aa9b661d4ad332acc0", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:430d429b99a7ef2ce3b43a44f1b4c68da1bf21c1e3f7e3d9ca5ae1f403a7c925", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:a180fafc4eedae8d1c719d6e487607c4e0d5aa1be8b5a0a85fb05ec4cdd10e1e", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 421.79
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_19b5b0b35e695e0d.mp4"
+thumbnail_backdrop_id: "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:31:56Z",
+  "generated_at": "2026-12-13T12:13:05Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1637,
-    "published_longform": 507,
+    "published_total": 1638,
+    "published_longform": 508,
     "published_shorts": 1130,
-    "public_total": 1635,
-    "queued_longform": 235,
+    "public_total": 1636,
+    "queued_longform": 234,
     "queued_shorts": 8,
     "automations_ok": 12,
     "automations_total": 15,
@@ -575,28 +575,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 147,
-        "published_longform": 42,
+        "published_total": 148,
+        "published_longform": 43,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 147,
-        "queued_longform": 32,
+        "public_total": 148,
+        "queued_longform": 31,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0841",
-        "title": "The Steps We Cannot See: Proverbs 20:24 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "8BZ-HnHZ9q8",
-        "watch_url": "https://youtu.be/8BZ-HnHZ9q8",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T04:24:09Z"
-      },
-      "next_queued_longform": {
         "id": "0842",
         "title": "The Path of Delight: Psalm 119:35 | The Guided Path",
-        "words": 1104,
+        "format": "longform",
+        "youtube_video_id": "fgoU5ZGunVY",
+        "watch_url": "https://youtu.be/fgoU5ZGunVY",
+        "published_on": "2026-12-13",
+        "published_at": "2026-12-13T12:11:50Z"
+      },
+      "next_queued_longform": {
+        "id": "0843",
+        "title": "Walking Wisely in an Uncertain Hour: Ephesians 5:15-17",
+        "words": 1604,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0842",
+      "slug": "the-path-of-delight-psalm-119-35",
+      "file": "0842-the-path-of-delight-psalm-119-35.md",
+      "title": "The Path of Delight: Psalm 119:35 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T12:11:50Z",
+      "youtube_video_id": "fgoU5ZGunVY",
+      "watch_url": "https://youtu.be/fgoU5ZGunVY",
+      "youtu_be_url": "https://youtu.be/fgoU5ZGunVY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/fgoU5ZGunVY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fgoU5ZGunVY/hqdefault.jpg",
+      "thumb_text": "PATH OF DELIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "7m 02s",
+      "words": 1104
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL30V23",
       "slug": "short-shield1samuel30v23-protection-prayer",
@@ -40418,19 +40442,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0842",
-        "slug": "the-path-of-delight-psalm-119-35",
-        "file": "0842-the-path-of-delight-psalm-119-35.md",
-        "title": "The Path of Delight: Psalm 119:35 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1104
       },
       {
         "id": "0843",
