@@ -2,7 +2,7 @@
 id: 0649
 title: 'The God of My Rock and Shield: 2 Samuel 22:3 | The Covenant Shield'
 slug: the-god-of-my-rock-and-shield-2-samuel-22-3
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-13"
+published_at: "2026-12-13T22:46:01Z"
+youtube_video_id: "8XAIqzsJ9R4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:af0612e6890af7a9f317122d0e74242dcc34e50ce466ac4a74c0914d9b056831", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:b9619a6ed7faac36b434e44d596796a89ee4d6c28e02b0aa9b661d4ad332acc0", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "url:430d429b99a7ef2ce3b43a44f1b4c68da1bf21c1e3f7e3d9ca5ae1f403a7c925", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:bcd6bd50bb5e3d0288d187b1b2724478d21d8f2a255049e6885eee31895888de", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 513.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_296a29fd3278f281.mp4"
+thumbnail_backdrop_id: "url:bcd6bd50bb5e3d0288d187b1b2724478d21d8f2a255049e6885eee31895888de"
 ---
 
 ## Scene 1 — The God of My Rock

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:35:35Z",
+  "generated_at": "2026-12-13T22:47:34Z",
   "monitor_generated_at": "2026-12-13T11:21:43.495678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1652,
-    "published_longform": 520,
+    "published_total": 1653,
+    "published_longform": 521,
     "published_shorts": 1132,
-    "public_total": 1650,
-    "queued_longform": 233,
+    "public_total": 1651,
+    "queued_longform": 232,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -449,23 +449,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 154,
-        "published_longform": 44,
+        "published_total": 155,
+        "published_longform": 45,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 154,
-        "queued_longform": 7,
+        "public_total": 155,
+        "queued_longform": 6,
         "queued_other": 6,
         "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM37V32",
-        "title": "Pray This Psalm 37:32-33 Prayer for Divine Protection | When Unseen Eyes Watch You #Shorts",
-        "format": "short",
-        "youtube_video_id": "N4Vr3aX568E",
-        "watch_url": "https://www.youtube.com/shorts/N4Vr3aX568E",
+        "id": "0649",
+        "title": "The God of My Rock and Shield: 2 Samuel 22:3 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "8XAIqzsJ9R4",
+        "watch_url": "https://youtu.be/8XAIqzsJ9R4",
         "published_on": "2026-12-13",
-        "published_at": "2026-12-13T16:17:23Z"
+        "published_at": "2026-12-13T22:46:01Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0649",
+      "slug": "the-god-of-my-rock-and-shield-2-samuel-22-3",
+      "file": "0649-the-god-of-my-rock-and-shield-2-samuel-22-3.md",
+      "title": "The God of My Rock and Shield: 2 Samuel 22:3 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-13",
+      "published_at": "2026-12-13T22:46:01Z",
+      "youtube_video_id": "8XAIqzsJ9R4",
+      "watch_url": "https://youtu.be/8XAIqzsJ9R4",
+      "youtu_be_url": "https://youtu.be/8XAIqzsJ9R4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/8XAIqzsJ9R4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8XAIqzsJ9R4/hqdefault.jpg",
+      "thumb_text": "MY SHIELD",
+      "thumbnail_pending": false,
+      "duration_label": "8m 33s",
+      "words": 1328
+    },
     {
       "id": "1074",
       "slug": "when-you-have-carried-long-blindness-john-9-1-7-the-healing-balm",
@@ -40362,19 +40386,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0649",
-        "slug": "the-god-of-my-rock-and-shield-2-samuel-22-3",
-        "file": "0649-the-god-of-my-rock-and-shield-2-samuel-22-3.md",
-        "title": "The God of My Rock and Shield: 2 Samuel 22:3 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1328
       },
       {
         "id": "0651",
