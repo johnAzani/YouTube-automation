@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:35:09Z",
+  "generated_at": "2026-12-14T09:37:59Z",
   "monitor_generated_at": "2026-12-14T05:10:59.578865+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1666,
-    "published_longform": 532,
+    "published_total": 1667,
+    "published_longform": 533,
     "published_shorts": 1134,
-    "public_total": 1664,
+    "public_total": 1665,
     "queued_longform": 231,
-    "queued_shorts": 6,
+    "queued_shorts": 4,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -396,36 +396,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 162,
-        "published_longform": 48,
+        "published_total": 163,
+        "published_longform": 49,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 162,
+        "public_total": 163,
         "queued_longform": 24,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1090",
-        "title": "True Honour in Quiet Work: Proverbs 22:4 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "_VZ3jZVAAA0",
-        "watch_url": "https://youtu.be/_VZ3jZVAAA0",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T22:15:16Z"
-      },
-      "next_queued_longform": {
         "id": "1091",
         "title": "When Honest Labour Feels Unseen: Proverbs 13:11 | The Provision Table",
-        "words": 1465,
+        "format": "longform",
+        "youtube_video_id": "C2-DOZE4fCM",
+        "watch_url": "https://youtu.be/C2-DOZE4fCM",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T09:36:40Z"
+      },
+      "next_queued_longform": {
+        "id": "1092",
+        "title": "Steady Diligence in Your Work: Proverbs 21:5 | The Provision Table",
+        "words": 1337,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-provisionjohn6v33",
-        "scripture": "John 6:33",
-        "target_window_utc": "10:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-14",
@@ -626,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1091",
+      "slug": "when-honest-labour-feels-unseen-proverbs-13-11-the-provision-table",
+      "file": "1091-when-honest-labour-feels-unseen-proverbs-13-11-the-provision-table.md",
+      "title": "When Honest Labour Feels Unseen: Proverbs 13:11 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T09:36:40Z",
+      "youtube_video_id": "C2-DOZE4fCM",
+      "watch_url": "https://youtu.be/C2-DOZE4fCM",
+      "youtu_be_url": "https://youtu.be/C2-DOZE4fCM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/C2-DOZE4fCM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/C2-DOZE4fCM/hqdefault.jpg",
+      "thumb_text": "GATHERETH BY LABOUR",
+      "thumbnail_pending": false,
+      "duration_label": "9m 42s",
+      "words": 1465
+    },
     {
       "id": "0982",
       "slug": "remembering-gods-wonders-of-old-psalm-77-11",
@@ -42434,19 +42453,6 @@
         "words": 1079
       },
       {
-        "id": "1091",
-        "slug": "when-honest-labour-feels-unseen-proverbs-13-11-the-provision-table",
-        "file": "1091-when-honest-labour-feels-unseen-proverbs-13-11-the-provision-table.md",
-        "title": "When Honest Labour Feels Unseen: Proverbs 13:11 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1465
-      },
-      {
         "id": "1092",
         "slug": "when-hasty-decisions-bring-want-proverbs-21-5",
         "file": "1092-when-hasty-decisions-bring-want-proverbs-21-5.md",
@@ -43615,6 +43621,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 2123
+      },
+      {
+        "id": "1190",
+        "slug": "receiving-your-daily-bread-with-gratitude",
+        "file": "1190-receiving-your-daily-bread-with-gratitude.md",
+        "title": "Receiving Your Daily Bread With Gratitude: 1 Timothy 4:4",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 978
       }
     ],
     "shorts": [
@@ -43661,28 +43680,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-provisionjohn6v33",
-        "file": "1188-short-provisionjohn6v33.yml",
-        "companion_longform_id": "1188",
-        "scripture": "John 6:33",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisiongenesis28v20",
-        "file": "1189-short-provisiongenesis28v20.yml",
-        "companion_longform_id": "1189",
-        "scripture": "Genesis 28:20",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       }
     ]
   },

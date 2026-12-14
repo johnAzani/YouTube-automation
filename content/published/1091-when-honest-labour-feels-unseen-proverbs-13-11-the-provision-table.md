@@ -2,7 +2,7 @@
 id: '1091'
 title: 'When Honest Labour Feels Unseen: Proverbs 13:11 | The Provision Table'
 slug: when-honest-labour-feels-unseen-proverbs-13-11-the-provision-table
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T09:36:40Z"
+youtube_video_id: "C2-DOZE4fCM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:10cdc47078af35ce3451449cad7d46cb7ddfedaf9886e919055e505397dad822", "sha256:3812b15fd31cccf50ba66ab9c56f2f3651011135be28dd4f0c870d0f7d562840", "sha256:42f7ca8f542566449e14319d5e66aeed8dad6be5a404b6a2b554dd8745ad472c", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:852f4b056c22d99705da98a64cbce0f3a5cca1dd0e410fcd0d864da3098797eb", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "url:541d9835c2031605419dff78258c19d9d59367a815af65ab183923c93f14617b", "url:5825f0f43a46b94e2a72e29d88405791cb66764fc5cfe62ef8ef45593b5f2b92", "url:63d17c508c0b598da76601a89a7fab55bd9b4575f1dccf7692cba579c256bb9a", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:eb00ed02a0bcae48c46b8e46821cde80dcc55bc04d2c9a914124149be5537bdf", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 581.89
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_41f9e0feee332073.mp4"
+thumbnail_backdrop_id: "url:5825f0f43a46b94e2a72e29d88405791cb66764fc5cfe62ef8ef45593b5f2b92"
 ---
 
 ## Scene 1 — The Weight of the Daily Task
