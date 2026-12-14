@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:45:00Z",
+  "generated_at": "2026-12-14T18:56:51Z",
   "monitor_generated_at": "2026-12-14T12:13:20.311998+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1679,
-    "published_longform": 543,
+    "published_total": 1680,
+    "published_longform": 544,
     "published_shorts": 1136,
-    "public_total": 1677,
-    "queued_longform": 223,
+    "public_total": 1678,
+    "queued_longform": 222,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -580,28 +580,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 150,
-        "published_longform": 45,
+        "published_total": 151,
+        "published_longform": 46,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 150,
-        "queued_longform": 29,
+        "public_total": 151,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0844",
-        "title": "Unto Perfection: Psalm 138:8 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "W29hMlwVZFA",
-        "watch_url": "https://youtu.be/W29hMlwVZFA",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T10:14:42Z"
-      },
-      "next_queued_longform": {
         "id": "0845",
         "title": "Understanding for the Path Before You: Psalm 119:34 | The Guided Path",
-        "words": 892,
+        "format": "longform",
+        "youtube_video_id": "rpAEju-UiV8",
+        "watch_url": "https://youtu.be/rpAEju-UiV8",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T18:55:33Z"
+      },
+      "next_queued_longform": {
+        "id": "0846",
+        "title": "Seeking Light and Truth: Psalm 43:3 | The Guided Path",
+        "words": 1492,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0845",
+      "slug": "understanding-for-the-path-before-you-psalm-119-34",
+      "file": "0845-understanding-for-the-path-before-you-psalm-119-34.md",
+      "title": "Understanding for the Path Before You: Psalm 119:34 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T18:55:33Z",
+      "youtube_video_id": "rpAEju-UiV8",
+      "watch_url": "https://youtu.be/rpAEju-UiV8",
+      "youtu_be_url": "https://youtu.be/rpAEju-UiV8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/rpAEju-UiV8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rpAEju-UiV8/hqdefault.jpg",
+      "thumb_text": "GIVE ME WISDOM",
+      "thumbnail_pending": false,
+      "duration_label": "5m 58s",
+      "words": 892
+    },
     {
       "id": "0748",
       "slug": "praise-for-his-holiness-psalm-30-4-the-praise-garden",
@@ -41301,19 +41325,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0845",
-        "slug": "understanding-for-the-path-before-you-psalm-119-34",
-        "file": "0845-understanding-for-the-path-before-you-psalm-119-34.md",
-        "title": "Understanding for the Path Before You: Psalm 119:34 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 892
       },
       {
         "id": "0846",

@@ -2,7 +2,7 @@
 id: 0845
 title: 'Understanding for the Path Before You: Psalm 119:34 | The Guided Path'
 slug: understanding-for-the-path-before-you-psalm-119-34
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T18:55:33Z"
+youtube_video_id: "rpAEju-UiV8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0a9a81d7d0fea4ef70d20381e978f7b40bf29e1f5fbe55296ad6c802a00635ab", "sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:1ee978eb1eb3b171dab523472824be6dcccbcda00c899e5ee2c9ce4efb826795", "sha256:40a35800699018aaee8b5f550ed72a29f7bda20899224406581b52c6ca2d965f", "sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "url:211c04ffd4ce4e444f16122674f8e1ecba71bf016a128c8bc5c504259cb7b2ad", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:69821fabf47a106669af927ecb45cde863ee8bf298fc2f25c855e3c4e85929d2", "url:e4044365df8af8740fd55f49b435e851d7130fa1e69094ffa788a206980e0ebb", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 357.64
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_65f28e0cd25801d3.mp4"
+thumbnail_backdrop_id: "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
