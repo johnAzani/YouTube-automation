@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:05:03Z",
+  "generated_at": "2026-12-14T02:13:41Z",
   "monitor_generated_at": "2026-12-14T01:09:37.472061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1658,
-    "published_longform": 525,
+    "published_total": 1659,
+    "published_longform": 526,
     "published_shorts": 1133,
-    "public_total": 1656,
-    "queued_longform": 230,
+    "public_total": 1657,
+    "queued_longform": 229,
     "queued_shorts": 5,
     "automations_ok": 12,
     "automations_total": 15,
@@ -275,28 +275,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
-        "published_longform": 51,
+        "published_total": 158,
+        "published_longform": 52,
         "published_shorts": 106,
-        "thumbnail_pending": 157,
-        "public_total": 157,
-        "queued_longform": 28,
+        "thumbnail_pending": 158,
+        "public_total": 158,
+        "queued_longform": 27,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1057",
-        "title": "When Your Children Walk in Truth: Psalm 102:28 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "8xBxLT12m34",
-        "watch_url": "https://youtu.be/8xBxLT12m34",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T16:53:16Z"
-      },
-      "next_queued_longform": {
         "id": "1058",
         "title": "Honoring a Godly Wife and Mother: Proverbs 31:10-12 | The Family Altar",
-        "words": 1280,
+        "format": "longform",
+        "youtube_video_id": "8p-Xb9qOzMU",
+        "watch_url": "https://youtu.be/8p-Xb9qOzMU",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T02:12:15Z"
+      },
+      "next_queued_longform": {
+        "id": "1059",
+        "title": "Covenant Love in Marriage: Ephesians 5:25 | The Family Altar",
+        "words": 1578,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1058",
+      "slug": "honoring-a-godly-wife-and-mother-proverbs-31",
+      "file": "1058-honoring-a-godly-wife-and-mother-proverbs-31.md",
+      "title": "Honoring a Godly Wife and Mother: Proverbs 31:10-12 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T02:12:15Z",
+      "youtube_video_id": "8p-Xb9qOzMU",
+      "watch_url": "https://youtu.be/8p-Xb9qOzMU",
+      "youtu_be_url": "https://youtu.be/8p-Xb9qOzMU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/8p-Xb9qOzMU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8p-Xb9qOzMU/hqdefault.jpg",
+      "thumb_text": "SHE WILL DO HIM",
+      "thumbnail_pending": true,
+      "duration_label": "8m 17s",
+      "words": 1280
+    },
     {
       "id": "0651",
       "slug": "the-fathers-care-over-every-sparrow-luke-12-4-7",
@@ -42027,19 +42051,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1058",
-        "slug": "honoring-a-godly-wife-and-mother-proverbs-31",
-        "file": "1058-honoring-a-godly-wife-and-mother-proverbs-31.md",
-        "title": "Honoring a Godly Wife and Mother: Proverbs 31:10-12 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1280
       },
       {
         "id": "1059",
