@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:11:29Z",
+  "generated_at": "2026-12-14T01:22:37Z",
   "monitor_generated_at": "2026-12-14T01:09:37.472061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 522,
     "published_shorts": 1132,
     "public_total": 1652,
-    "queued_longform": 231,
+    "queued_longform": 233,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -401,7 +401,7 @@
         "published_shorts": 114,
         "thumbnail_pending": 0,
         "public_total": 162,
-        "queued_longform": 14,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -42451,6 +42451,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1305
+      },
+      {
+        "id": "1105",
+        "slug": "labour-and-generous-provision-ephesians-4-28",
+        "file": "1105-labour-and-generous-provision-ephesians-4-28.md",
+        "title": "Labour and Generous Provision: Ephesians 4:28 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1195
+      },
+      {
+        "id": "1106",
+        "slug": "plenteous-in-every-work-of-thine-hand-deuteronomy-30-9",
+        "file": "1106-plenteous-in-every-work-of-thine-hand-deuteronomy-30-9.md",
+        "title": "Plenteous in Every Work of Thine Hand: Deuteronomy 30:9",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1360
       },
       {
         "id": "1108",
