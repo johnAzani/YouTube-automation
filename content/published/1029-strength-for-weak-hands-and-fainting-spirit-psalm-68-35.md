@@ -2,7 +2,7 @@
 id: '1029'
 title: 'Strength for Weak Hands and Fainting Spirit: Psalm 68:35'
 slug: strength-for-weak-hands-and-fainting-spirit-psalm-68-35
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T19:02:34Z"
+youtube_video_id: "-d65zDkQYEU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:14658588743518f688ba75c54a9223449359693952c7d7c7b754db29b4502530", "sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:579714056dcadd145df90a1e6aaea4914633bf3fc0434a8c11c31eca1fbafc1e", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:ab9c38d1817f74b6981fdb2abb210d90f5156ad03487b2a2aa404701ef07cd08", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "url:3036bd4be70e7eb9819e891f1e269be68528deb48c07a18720e5e23e6b45acdb", "url:404afd52812739ad7228a4e8a6203f10542ebb6ac047a6062f240c170e2a0f23", "url:8a30d6be56d8e64b4ae57abf7073a1b359dedccb93f34f81c9b18c0c993d2ee6", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 634.21
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_65f28e0cd25801d3.mp4"
+thumbnail_backdrop_id: "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"
 ---
 
 ## Scene 1 — The Noonday Pause

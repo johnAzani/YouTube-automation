@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:56:51Z",
+  "generated_at": "2026-12-14T19:03:57Z",
   "monitor_generated_at": "2026-12-14T12:13:20.311998+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1680,
-    "published_longform": 544,
+    "published_total": 1681,
+    "published_longform": 545,
     "published_shorts": 1136,
-    "public_total": 1678,
-    "queued_longform": 222,
+    "public_total": 1679,
+    "queued_longform": 221,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
-        "published_longform": 61,
+        "published_total": 172,
+        "published_longform": 62,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 171,
-        "queued_longform": 17,
+        "public_total": 172,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1028",
-        "title": "Thy God Hath Commanded Thy Strength: Psalm 68:28 | The Midday Watch",
+        "id": "1029",
+        "title": "Strength for Weak Hands and Fainting Spirit: Psalm 68:35",
         "format": "longform",
-        "youtube_video_id": "eoEWPQLdUCk",
-        "watch_url": "https://youtu.be/eoEWPQLdUCk",
+        "youtube_video_id": "-d65zDkQYEU",
+        "watch_url": "https://youtu.be/-d65zDkQYEU",
         "published_on": "2026-12-14",
-        "published_at": "2026-12-14T11:45:48Z"
+        "published_at": "2026-12-14T19:02:34Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1029",
+      "slug": "strength-for-weak-hands-and-fainting-spirit-psalm-68-35",
+      "file": "1029-strength-for-weak-hands-and-fainting-spirit-psalm-68-35.md",
+      "title": "Strength for Weak Hands and Fainting Spirit: Psalm 68:35",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T19:02:34Z",
+      "youtube_video_id": "-d65zDkQYEU",
+      "watch_url": "https://youtu.be/-d65zDkQYEU",
+      "youtu_be_url": "https://youtu.be/-d65zDkQYEU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/-d65zDkQYEU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-d65zDkQYEU/hqdefault.jpg",
+      "thumb_text": "HE GIVETH STRENGTH",
+      "thumbnail_pending": false,
+      "duration_label": "10m 34s",
+      "words": 1549
+    },
     {
       "id": "0845",
       "slug": "understanding-for-the-path-before-you-psalm-119-34",
@@ -42170,19 +42194,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1029",
-        "slug": "strength-for-weak-hands-and-fainting-spirit-psalm-68-35",
-        "file": "1029-strength-for-weak-hands-and-fainting-spirit-psalm-68-35.md",
-        "title": "Strength for Weak Hands and Fainting Spirit: Psalm 68:35",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1549
       },
       {
         "id": "1030",
