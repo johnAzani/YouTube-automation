@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["JEREMIAH 3:19", "PRAYER FOR YOUR", "CHILDREN'S FUTURE", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-14T01:32:48Z"
+thumbnail_retry_after: "2026-12-21T02:59:36Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your heart aches for your children's future. When you wonder how faith will survive in your home, remember the God who promises a goodly heritage. Jeremiah chapter three, verse nineteen says: But I said, How shall I put thee among the children, and give thee a pleasant land, a goodly heritage of the hosts of nations? and I said, Thou shalt call me, My father; and shalt not turn away from me. Heavenly Father, place our family among Your beloved children. Anchor our household in Your truth, grant us Your peace, and turn our hearts to call You Father forever. Amen. Your heart aches for your children's future.
