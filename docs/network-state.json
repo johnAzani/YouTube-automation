@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:36:15Z",
+  "generated_at": "2026-12-14T20:39:46Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1682,
-    "published_longform": 546,
+    "published_total": 1683,
+    "published_longform": 547,
     "published_shorts": 1136,
-    "public_total": 1680,
-    "queued_longform": 220,
+    "public_total": 1681,
+    "queued_longform": 219,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 172,
-        "published_longform": 56,
+        "published_total": 173,
+        "published_longform": 57,
         "published_shorts": 116,
-        "thumbnail_pending": 171,
-        "public_total": 172,
-        "queued_longform": 22,
+        "thumbnail_pending": 172,
+        "public_total": 173,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1040",
-        "title": "Courage to Finish What God Gave You: 1 Chronicles 28:20",
-        "format": "longform",
-        "youtube_video_id": "YUbH-wHQ6lI",
-        "watch_url": "https://youtu.be/YUbH-wHQ6lI",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T12:10:36Z"
-      },
-      "next_queued_longform": {
         "id": "1041",
         "title": "Finding Strength in Midnight Vigil: Luke 6:12 | The Midnight Watch",
-        "words": 1157,
+        "format": "longform",
+        "youtube_video_id": "BRc-dhbpLEs",
+        "watch_url": "https://youtu.be/BRc-dhbpLEs",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T20:38:25Z"
+      },
+      "next_queued_longform": {
+        "id": "1042",
+        "title": "Staying Ready for the Coming Hour: Luke 21:36 | The Midnight Watch",
+        "words": 1224,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1041",
+      "slug": "finding-strength-in-midnight-vigil",
+      "file": "1041-finding-strength-in-midnight-vigil.md",
+      "title": "Finding Strength in Midnight Vigil: Luke 6:12 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T20:38:25Z",
+      "youtube_video_id": "BRc-dhbpLEs",
+      "watch_url": "https://youtu.be/BRc-dhbpLEs",
+      "youtu_be_url": "https://youtu.be/BRc-dhbpLEs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/BRc-dhbpLEs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BRc-dhbpLEs/hqdefault.jpg",
+      "thumb_text": "ALL NIGHT IN PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "7m 22s",
+      "words": 1157
+    },
     {
       "id": "0144",
       "slug": "secure-in-the-dark-job-11-18",
@@ -42283,19 +42307,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1905
-      },
-      {
-        "id": "1041",
-        "slug": "finding-strength-in-midnight-vigil",
-        "file": "1041-finding-strength-in-midnight-vigil.md",
-        "title": "Finding Strength in Midnight Vigil: Luke 6:12 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1157
       },
       {
         "id": "1042",

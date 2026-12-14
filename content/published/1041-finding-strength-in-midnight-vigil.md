@@ -2,7 +2,7 @@
 id: '1041'
 title: 'Finding Strength in Midnight Vigil: Luke 6:12 | The Midnight Watch'
 slug: finding-strength-in-midnight-vigil
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T20:38:25Z"
+youtube_video_id: "BRc-dhbpLEs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:61e2b0cf8c322b414bacc588f64467577f3cf214e5702ee428ba3ccdd2d92214", "sha256:79ac00e8c5e368fa0bd23f1aeda783b24aeb2eed212d504552f313bf6afe83c1", "sha256:b682e9c88ac9331894a8d540361f6e421be11092f498bf4cfd2fcbad59fdcd2b", "sha256:ede39df7cc0c23fe6992637bbfda6a5db30fb9fa2d3af4a0543051cfb0ca3015", "sha256:f0fb6394d90bd924f0cb4c5fade75d4a11dfe6abd35043d9cf8f180531f384fa", "sha256:fabf0cf2a8b56ce957a4a16b0ce174d5c49f39c5246cd13ac7f2d53322db8807", "url:137a0615dcec42766afdfa82561d85bc527e8a2d965fb24603423745c9f403a2", "url:2687605bb8ba994b915e2159296995f2dd5d58ab95e8e0a77bd1e5dcf329bbf5", "url:4b23236ed51927d68092f3b91b224850c952870d91530ea313d1ccd3ede01568", "url:83f4cac6f79bdfa571732cb0a6bba996efb9db0330349f0854601dbf18b1ad23", "url:90f2c06c2637c5033dcb23b27ad66f0f22a31a2b4ce7b19e0e352ea320d6984e", "url:ecb38919ac4ddc8a81b9db8a6c64fd718f4f93a96d6cc5b191b9fdd01764dd09"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 442.45
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Master’s Midnight Posture
