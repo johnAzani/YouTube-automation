@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:25:55Z",
+  "generated_at": "2026-12-14T18:40:18Z",
   "monitor_generated_at": "2026-12-14T12:13:20.311998+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1677,
-    "published_longform": 541,
+    "published_total": 1678,
+    "published_longform": 542,
     "published_shorts": 1136,
-    "public_total": 1675,
-    "queued_longform": 225,
+    "public_total": 1676,
+    "queued_longform": 224,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 159,
-        "published_longform": 53,
+        "published_total": 160,
+        "published_longform": 54,
         "published_shorts": 106,
-        "thumbnail_pending": 159,
-        "public_total": 159,
-        "queued_longform": 26,
+        "thumbnail_pending": 160,
+        "public_total": 160,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1059",
-        "title": "Covenant Love in Marriage: Ephesians 5:25 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "XTZjMQYJ8mk",
-        "watch_url": "https://youtu.be/XTZjMQYJ8mk",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T11:41:15Z"
-      },
-      "next_queued_longform": {
         "id": "1060",
         "title": "Order and Peace Under Your Roof: Colossians 3:18-21 | The Family Altar",
-        "words": 1365,
+        "format": "longform",
+        "youtube_video_id": "olAJ1rq6KWY",
+        "watch_url": "https://youtu.be/olAJ1rq6KWY",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T18:38:36Z"
+      },
+      "next_queued_longform": {
+        "id": "1061",
+        "title": "For Every Step Your Children Take: Isaiah 49:22-23 | The Family Altar",
+        "words": 1404,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1060",
+      "slug": "order-and-peace-under-your-roof-colossians-3-18-21",
+      "file": "1060-order-and-peace-under-your-roof-colossians-3-18-21.md",
+      "title": "Order and Peace Under Your Roof: Colossians 3:18-21 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T18:38:36Z",
+      "youtube_video_id": "olAJ1rq6KWY",
+      "watch_url": "https://youtu.be/olAJ1rq6KWY",
+      "youtu_be_url": "https://youtu.be/olAJ1rq6KWY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/olAJ1rq6KWY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/olAJ1rq6KWY/hqdefault.jpg",
+      "thumb_text": "PROVOKE NOT YOUR CHILDREN",
+      "thumbnail_pending": true,
+      "duration_label": "9m 04s",
+      "words": 1365
+    },
     {
       "id": "SHORT-SHIELDZECHARIAH9V8",
       "slug": "short-shieldzechariah9v8-protection-prayer",
@@ -42358,19 +42382,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1060",
-        "slug": "order-and-peace-under-your-roof-colossians-3-18-21",
-        "file": "1060-order-and-peace-under-your-roof-colossians-3-18-21.md",
-        "title": "Order and Peace Under Your Roof: Colossians 3:18-21 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1365
       },
       {
         "id": "1061",
