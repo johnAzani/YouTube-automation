@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:12:41Z",
+  "generated_at": "2026-12-14T08:57:58Z",
   "monitor_generated_at": "2026-12-14T05:10:59.578865+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1661,
+    "published_total": 1662,
     "published_longform": 528,
-    "published_shorts": 1133,
-    "public_total": 1659,
-    "queued_longform": 233,
-    "queued_shorts": 5,
+    "published_shorts": 1134,
+    "public_total": 1660,
+    "queued_longform": 235,
+    "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -123,13 +123,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 6,
+            "videos": 7,
             "top_scripture": ""
           },
           {
@@ -186,9 +186,9 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
@@ -197,12 +197,12 @@
           },
           {
             "theme": "stillness_refuge",
-            "videos": 5,
+            "videos": 6,
             "top_scripture": ""
           },
           {
             "theme": "peace_rest",
-            "videos": 1,
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -249,13 +249,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 12,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 12,
+            "videos": 14,
             "top_scripture": ""
           }
         ]
@@ -302,13 +302,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 14,
+        "total_longform_videos": 15,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 13,
+            "videos": 14,
             "top_scripture": ""
           },
           {
@@ -360,13 +360,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 15,
+            "videos": 16,
             "top_scripture": ""
           },
           {
@@ -401,9 +401,9 @@
         "published_shorts": 114,
         "thumbnail_pending": 0,
         "public_total": 162,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1090",
@@ -420,16 +420,21 @@
         "words": 1465,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-provisionjohn6v33",
+        "scripture": "John 6:33",
+        "target_window_utc": "10:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 9,
+        "total_longform_videos": 10,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 9,
+            "videos": 10,
             "top_scripture": ""
           }
         ]
@@ -449,23 +454,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
+        "published_total": 158,
         "published_longform": 46,
-        "published_shorts": 111,
+        "published_shorts": 112,
         "thumbnail_pending": 0,
-        "public_total": 157,
+        "public_total": 158,
         "queued_longform": 5,
-        "queued_other": 6,
-        "queued_shorts": 5
+        "queued_other": 7,
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "0651",
-        "title": "When Opposition Tests Your Faith: Luke 12:4-7 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "BMEGWjvnpHE",
-        "watch_url": "https://youtu.be/BMEGWjvnpHE",
+        "id": "SHORT-SHIELDPSALM7V1",
+        "title": "Pray This Psalm 7:1 Prayer for Divine Protection | Still Clutched In Your Palm #Shorts",
+        "format": "short",
+        "youtube_video_id": "pLbW6HgI4Rk",
+        "watch_url": "https://www.youtube.com/shorts/pLbW6HgI4Rk",
         "published_on": "2026-12-14",
-        "published_at": "2026-12-14T02:03:57Z"
+        "published_at": "2026-12-14T08:56:44Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -474,25 +479,25 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldpsalm7v1",
-        "scripture": "Psalm 7:1",
+        "short": "short-shieldrevelation3v10",
+        "scripture": "Revelation 3:10",
         "target_window_utc": "08:44",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
-        "measured_longform_videos": 0,
-        "total_longform_videos": 10,
+        "as_of": "2026-12-14",
+        "measured_longform_videos": 1,
+        "total_longform_videos": 11,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 4,
-            "top_scripture": ""
+            "videos": 6,
+            "top_scripture": "Isaiah 51"
           },
           {
             "theme": "midday_strength_endurance",
-            "videos": 3,
+            "videos": 2,
             "top_scripture": ""
           },
           {
@@ -544,13 +549,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 15,
+            "videos": 17,
             "top_scripture": ""
           },
           {
@@ -602,13 +607,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 14,
+        "total_longform_videos": 15,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 10,
+            "videos": 11,
             "top_scripture": ""
           },
           {
@@ -621,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM7V1",
+      "slug": "short-shieldpsalm7v1-protection-prayer",
+      "file": "short-shieldpsalm7v1-protection-prayer.md",
+      "title": "Pray This Psalm 7:1 Prayer for Divine Protection | Still Clutched In Your Palm #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T08:56:44Z",
+      "youtube_video_id": "pLbW6HgI4Rk",
+      "watch_url": "https://www.youtube.com/shorts/pLbW6HgI4Rk",
+      "youtu_be_url": "https://youtu.be/pLbW6HgI4Rk",
+      "shorts_url": "https://www.youtube.com/shorts/pLbW6HgI4Rk",
+      "studio_url": "https://studio.youtube.com/video/pLbW6HgI4Rk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/pLbW6HgI4Rk/hqdefault.jpg",
+      "thumb_text": "THE BURDEN \u00b7 STILL CLUTCHED",
+      "thumbnail_pending": false,
+      "duration_label": "42s",
+      "words": 626
+    },
     {
       "id": "0746",
       "slug": "thanksgiving-worship-for-ordinary-days-psalm-147-7",
@@ -9913,7 +9942,7 @@
       "id": "0243",
       "slug": "when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch",
       "file": "0243-when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch.md",
-      "title": "When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch",
+      "title": "When Fear Threatens Your Peace: 1 Samuel 17:45-47 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -42377,7 +42406,7 @@
         "id": "1092",
         "slug": "when-hasty-decisions-bring-want-proverbs-21-5",
         "file": "1092-when-hasty-decisions-bring-want-proverbs-21-5.md",
-        "title": "When Hasty Decisions Bring Want: Proverbs 21:5 | The Provision Table",
+        "title": "Steady Diligence in Your Work: Proverbs 21:5 | The Provision Table",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -42546,7 +42575,7 @@
         "id": "1105",
         "slug": "labour-and-generous-provision-ephesians-4-28",
         "file": "1105-labour-and-generous-provision-ephesians-4-28.md",
-        "title": "Labour and Generous Provision: Ephesians 4:28 | The Provision Table",
+        "title": "Blessing on Your Daily Work: Ephesians 4:28 | The Provision Table",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -43516,20 +43545,35 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1526
+      },
+      {
+        "id": "1188",
+        "slug": "the-bread-that-gives-life-to-the-world-john-633-the-provision-table",
+        "file": "1188-the-bread-that-gives-life-to-the-world-john-633-the-provision-table.md",
+        "title": "The Bread That Gives Life to the World: John 6:33",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1347
+      },
+      {
+        "id": "1189",
+        "slug": "bread-and-clothing-on-the-journey-genesis-28-20",
+        "file": "1189-bread-and-clothing-on-the-journey-genesis-28-20.md",
+        "title": "Bread and Clothing on the Journey: Genesis 28:20 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2123
       }
     ],
     "shorts": [
-      {
-        "short": "short-shieldpsalm7v1",
-        "file": "0000-short-shieldpsalm7v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 7:1",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
       {
         "short": "short-shieldrevelation3v10",
         "file": "0000-short-shieldrevelation3v10.yml",
@@ -43573,6 +43617,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-provisionjohn6v33",
+        "file": "1188-short-provisionjohn6v33.yml",
+        "companion_longform_id": "1188",
+        "scripture": "John 6:33",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-provisiongenesis28v20",
+        "file": "1189-short-provisiongenesis28v20.yml",
+        "companion_longform_id": "1189",
+        "scripture": "Genesis 28:20",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
       }
     ]
   },
