@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:39:46Z",
+  "generated_at": "2026-12-14T20:53:21Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1683,
-    "published_longform": 547,
+    "published_total": 1684,
+    "published_longform": 548,
     "published_shorts": 1136,
-    "public_total": 1681,
-    "queued_longform": 219,
+    "public_total": 1682,
+    "queued_longform": 218,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -338,28 +338,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 161,
-        "published_longform": 56,
+        "published_total": 162,
+        "published_longform": 57,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 161,
-        "queued_longform": 15,
+        "public_total": 162,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1076",
-        "title": "When Recovery Takes Thirty Years: John 5:6-8 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "fk1N1EN5sGI",
-        "watch_url": "https://youtu.be/fk1N1EN5sGI",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T18:15:41Z"
-      },
-      "next_queued_longform": {
         "id": "1077",
         "title": "When Chronic Weakness Weighs You Down: Acts 14:8-10 | The Healing Balm",
-        "words": 1354,
+        "format": "longform",
+        "youtube_video_id": "14_s1ww0AwI",
+        "watch_url": "https://youtu.be/14_s1ww0AwI",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T20:51:59Z"
+      },
+      "next_queued_longform": {
+        "id": "1078",
+        "title": "Mercy When You Cry Out From the Depths: Psalm 30:8-10",
+        "words": 1131,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1077",
+      "slug": "strength-for-weak-limbs-and-weary-bones-acts-14-8-10",
+      "file": "1077-strength-for-weak-limbs-and-weary-bones-acts-14-8-10.md",
+      "title": "When Chronic Weakness Weighs You Down: Acts 14:8-10 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T20:51:59Z",
+      "youtube_video_id": "14_s1ww0AwI",
+      "watch_url": "https://youtu.be/14_s1ww0AwI",
+      "youtu_be_url": "https://youtu.be/14_s1ww0AwI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/14_s1ww0AwI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/14_s1ww0AwI/hqdefault.jpg",
+      "thumb_text": "HE LEAPED AND WALKED",
+      "thumbnail_pending": false,
+      "duration_label": "8m 48s",
+      "words": 1354
+    },
     {
       "id": "1041",
       "slug": "finding-strength-in-midnight-vigil",
@@ -42528,19 +42552,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1077",
-        "slug": "strength-for-weak-limbs-and-weary-bones-acts-14-8-10",
-        "file": "1077-strength-for-weak-limbs-and-weary-bones-acts-14-8-10.md",
-        "title": "When Chronic Weakness Weighs You Down: Acts 14:8-10 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1354
       },
       {
         "id": "1078",
