@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T16:00:06.610741+00:00",
-  "as_of": "2026-12-13",
+  "generated_at": "2026-12-14T05:16:00.836491+00:00",
+  "as_of": "2026-12-14",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 14,
+  "total_longform_videos": 15,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 156,
+    "receipt_video_ids": 158,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 14,
+    "longform_below_view_threshold": 15,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 5,
+    "longform_too_young_or_undated": 6,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 13,
+      "videos": 14,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,33 +34,33 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 36,
-    "total_shorts": 36,
+    "measured_shorts": 35,
+    "total_shorts": 35,
     "sufficient_data": true,
-    "avg_views": 49.7,
+    "avg_views": 51.1,
     "median_views": 9,
-    "total_views": 1789,
+    "total_views": 1787,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 2,
         "avg_views": 19.0,
-        "ratio": 0.691
+        "ratio": 0.686
       },
       "1 kings": {
         "shorts": 1,
         "avg_views": 918.0,
-        "ratio": 6.824
+        "ratio": 6.66
       },
       "1 timothy": {
         "shorts": 1,
         "avg_views": 10.0,
-        "ratio": 0.734
+        "ratio": 0.732
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 47.0,
-        "ratio": 0.982
+        "ratio": 0.974
       },
       "2 timothy": {
         "shorts": 1,
@@ -70,47 +70,47 @@
       "acts": {
         "shorts": 1,
         "avg_views": 87.0,
-        "ratio": 1.25
+        "ratio": 1.235
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 24.0,
-        "ratio": 0.828
+        "ratio": 0.823
       },
       "ecclesiastes": {
         "shorts": 1,
         "avg_views": 27.0,
-        "ratio": 0.848
+        "ratio": 0.843
       },
       "ephesians": {
         "shorts": 1,
-        "avg_views": 3.0,
-        "ratio": 0.687
+        "avg_views": 2.0,
+        "ratio": 0.68
       },
       "genesis": {
         "shorts": 3,
         "avg_views": 29.0,
-        "ratio": 0.75
+        "ratio": 0.741
       },
       "isaiah": {
         "shorts": 2,
         "avg_views": 73.5,
-        "ratio": 1.24
+        "ratio": 1.22
       },
       "jeremiah": {
         "shorts": 3,
         "avg_views": 84.7,
-        "ratio": 1.422
+        "ratio": 1.395
       },
       "job": {
         "shorts": 2,
         "avg_views": 5.0,
-        "ratio": 0.55
+        "ratio": 0.549
       },
       "joshua": {
         "shorts": 1,
         "avg_views": 6.0,
-        "ratio": 0.707
+        "ratio": 0.706
       },
       "luke": {
         "shorts": 1,
@@ -118,29 +118,29 @@
         "ratio": 0.673
       },
       "matthew": {
-        "shorts": 3,
-        "avg_views": 2.3,
-        "ratio": 0.428
+        "shorts": 2,
+        "avg_views": 2.5,
+        "ratio": 0.524
       },
       "numbers": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.7
+        "ratio": 0.699
       },
       "proverbs": {
         "shorts": 5,
-        "avg_views": 5.8,
-        "ratio": 0.369
+        "avg_views": 6.0,
+        "ratio": 0.37
       },
       "psalm": {
         "shorts": 2,
         "avg_views": 40.5,
-        "ratio": 0.907
+        "ratio": 0.897
       },
       "ruth": {
         "shorts": 2,
         "avg_views": 3.5,
-        "ratio": 0.535
+        "ratio": 0.534
       },
       "zechariah": {
         "shorts": 1,
@@ -150,13 +150,13 @@
     },
     "by_theme": {
       "family_household": {
-        "shorts": 36,
-        "avg_views": 49.7,
+        "shorts": 35,
+        "avg_views": 51.1,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Jeremiah runs 1.4x this channel's average Short (50 views over 36 Shorts); its passages are written first."
+      "Shorts: Jeremiah runs 1.4x this channel's average Short (51 views over 35 Shorts); its passages are written first."
     ]
   },
   "guidance": [
