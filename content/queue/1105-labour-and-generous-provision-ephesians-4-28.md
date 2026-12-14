@@ -1,6 +1,6 @@
 ---
 id: '1105'
-title: 'Labour and Generous Provision: Ephesians 4:28 | The Provision Table'
+title: "Blessing on Your Daily Work: Ephesians 4:28 | The Provision Table"
 slug: labour-and-generous-provision-ephesians-4-28
 status: approved
 channel: prayer7
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Labour and Generous Provision: Ephesians 4:28 | The Provision Table"
+queue_title_fixed_at: "2026-12-14"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
