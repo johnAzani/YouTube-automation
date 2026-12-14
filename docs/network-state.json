@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:42:26Z",
+  "generated_at": "2026-12-14T11:47:05Z",
   "monitor_generated_at": "2026-12-14T10:17:32.540103+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1670,
-    "published_longform": 536,
+    "published_total": 1671,
+    "published_longform": 537,
     "published_shorts": 1134,
-    "public_total": 1668,
-    "queued_longform": 230,
+    "public_total": 1669,
+    "queued_longform": 229,
     "queued_shorts": 4,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 170,
-        "published_longform": 60,
+        "published_total": 171,
+        "published_longform": 61,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 170,
-        "queued_longform": 18,
+        "public_total": 171,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1027",
-        "title": "Peace Be Unto Thee and Strength: Daniel 10:19 | The Midday Watch",
+        "id": "1028",
+        "title": "Thy God Hath Commanded Thy Strength: Psalm 68:28 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "A6ev9HEs2V8",
-        "watch_url": "https://youtu.be/A6ev9HEs2V8",
+        "youtube_video_id": "eoEWPQLdUCk",
+        "watch_url": "https://youtu.be/eoEWPQLdUCk",
         "published_on": "2026-12-14",
-        "published_at": "2026-12-14T01:57:38Z"
+        "published_at": "2026-12-14T11:45:48Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1028",
+      "slug": "thy-god-hath-commanded-thy-strength-psalm-68-28-the-midday-watch",
+      "file": "1028-thy-god-hath-commanded-thy-strength-psalm-68-28-the-midday-watch.md",
+      "title": "Thy God Hath Commanded Thy Strength: Psalm 68:28 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T11:45:48Z",
+      "youtube_video_id": "eoEWPQLdUCk",
+      "watch_url": "https://youtu.be/eoEWPQLdUCk",
+      "youtu_be_url": "https://youtu.be/eoEWPQLdUCk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/eoEWPQLdUCk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/eoEWPQLdUCk/hqdefault.jpg",
+      "thumb_text": "THAT THOU HAST WROUGHT",
+      "thumbnail_pending": false,
+      "duration_label": "8m 18s",
+      "words": 1280
+    },
     {
       "id": "1059",
       "slug": "covenant-love-in-marriage-ephesians-5-25",
@@ -41977,19 +42001,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1028",
-        "slug": "thy-god-hath-commanded-thy-strength-psalm-68-28-the-midday-watch",
-        "file": "1028-thy-god-hath-commanded-thy-strength-psalm-68-28-the-midday-watch.md",
-        "title": "Thy God Hath Commanded Thy Strength: Psalm 68:28 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1280
       },
       {
         "id": "1029",
