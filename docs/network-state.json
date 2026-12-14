@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:01:32Z",
+  "generated_at": "2026-12-14T03:04:19Z",
   "monitor_generated_at": "2026-12-14T02:59:52.240665+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 528,
     "published_shorts": 1133,
     "public_total": 1659,
-    "queued_longform": 229,
+    "queued_longform": 231,
     "queued_shorts": 5,
     "automations_ok": 12,
     "automations_total": 15,
@@ -401,7 +401,7 @@
         "published_shorts": 114,
         "thumbnail_pending": 0,
         "public_total": 162,
-        "queued_longform": 18,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -43009,6 +43009,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1124
+      },
+      {
+        "id": "1141",
+        "slug": "when-you-have-enough-deuteronomy-8-10-the-provision-table",
+        "file": "1141-when-you-have-enough-deuteronomy-8-10-the-provision-table.md",
+        "title": "When You Have Enough: Deuteronomy 8:10 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1295
+      },
+      {
+        "id": "1142",
+        "slug": "the-measure-of-daily-bread-1-kings-4-22",
+        "file": "1142-the-measure-of-daily-bread-1-kings-4-22.md",
+        "title": "Sustained Through the Workday: 1 Kings 4:22 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1377
       },
       {
         "id": "1152",
