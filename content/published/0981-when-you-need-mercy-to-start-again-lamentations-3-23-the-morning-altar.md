@@ -2,7 +2,7 @@
 id: 0981
 title: "Starting Fresh Each Morning: Lamentations 3:23 | The Morning Altar"
 slug: when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "When You Need Mercy to Start Again: Lamentations 3:23"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-14"
+published_at: "2026-12-14T02:14:34Z"
+youtube_video_id: "veZVEI9S_R4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:08f62ca78374c57d46971f1fc56192698f412be11b09227f0642b2ac2f260328", "sha256:29e04f4e1783512315db1bec349e4cb4648910456a608e97b010639d58df9334", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:b0a94d801c9a26442ff702b4c662463f8f9fa85d0b673673fefc2335583d755a", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:4296a9a17ff2aad3e4fb2b43d7a1a06c65168126ec010c9d967c300e8c7f1d83", "url:7a76732e4b4ee7757a35342b5bbacdd857812cee2bfb6101c55f2018eb224c95", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:9f23426e2657198dc002a0855971060248209db0be2ce5c7bbc88b6932dc3bb3", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 522.12
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_3686d0838ebdfba9.mp4"
+thumbnail_backdrop_id: "url:4296a9a17ff2aad3e4fb2b43d7a1a06c65168126ec010c9d967c300e8c7f1d83"
 ---
 
 ## Scene 1 — The First Light of Morning

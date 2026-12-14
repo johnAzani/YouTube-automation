@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:13:41Z",
+  "generated_at": "2026-12-14T02:15:59Z",
   "monitor_generated_at": "2026-12-14T01:09:37.472061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1659,
-    "published_longform": 526,
+    "published_total": 1660,
+    "published_longform": 527,
     "published_shorts": 1133,
-    "public_total": 1657,
-    "queued_longform": 229,
+    "public_total": 1658,
+    "queued_longform": 228,
     "queued_shorts": 5,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 195,
-        "published_longform": 64,
+        "published_total": 196,
+        "published_longform": 65,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 194,
-        "queued_longform": 37,
+        "public_total": 195,
+        "queued_longform": 36,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0980",
-        "title": "When Waiting on God Tests Your Strength: Psalm 130:6",
+        "id": "0981",
+        "title": "Starting Fresh Each Morning: Lamentations 3:23 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "sHSrYmQJhHY",
-        "watch_url": "https://youtu.be/sHSrYmQJhHY",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T17:02:12Z"
+        "youtube_video_id": "veZVEI9S_R4",
+        "watch_url": "https://youtu.be/veZVEI9S_R4",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T02:14:34Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0981",
+      "slug": "when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar",
+      "file": "0981-when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar.md",
+      "title": "Starting Fresh Each Morning: Lamentations 3:23 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T02:14:34Z",
+      "youtube_video_id": "veZVEI9S_R4",
+      "watch_url": "https://youtu.be/veZVEI9S_R4",
+      "youtu_be_url": "https://youtu.be/veZVEI9S_R4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/veZVEI9S_R4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/veZVEI9S_R4/hqdefault.jpg",
+      "thumb_text": "NEW EVERY MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "8m 42s",
+      "words": 1428
+    },
     {
       "id": "1058",
       "slug": "honoring-a-godly-wife-and-mother-proverbs-31",
@@ -41284,19 +41308,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0981",
-        "slug": "when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar",
-        "file": "0981-when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar.md",
-        "title": "Starting Fresh Each Morning: Lamentations 3:23 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1428
       },
       {
         "id": "0982",
