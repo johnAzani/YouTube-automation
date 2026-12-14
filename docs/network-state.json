@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:35:54Z",
+  "generated_at": "2026-12-14T11:42:26Z",
   "monitor_generated_at": "2026-12-14T10:17:32.540103+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1669,
-    "published_longform": 535,
+    "published_total": 1670,
+    "published_longform": 536,
     "published_shorts": 1134,
-    "public_total": 1667,
-    "queued_longform": 231,
+    "public_total": 1668,
+    "queued_longform": 230,
     "queued_shorts": 4,
     "automations_ok": 12,
     "automations_total": 15,
@@ -275,28 +275,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 158,
-        "published_longform": 52,
+        "published_total": 159,
+        "published_longform": 53,
         "published_shorts": 106,
-        "thumbnail_pending": 158,
-        "public_total": 158,
-        "queued_longform": 27,
+        "thumbnail_pending": 159,
+        "public_total": 159,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1058",
-        "title": "Honoring a Godly Wife and Mother: Proverbs 31:10-12 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "8p-Xb9qOzMU",
-        "watch_url": "https://youtu.be/8p-Xb9qOzMU",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T02:12:15Z"
-      },
-      "next_queued_longform": {
         "id": "1059",
         "title": "Covenant Love in Marriage: Ephesians 5:25 | The Family Altar",
-        "words": 1578,
+        "format": "longform",
+        "youtube_video_id": "XTZjMQYJ8mk",
+        "watch_url": "https://youtu.be/XTZjMQYJ8mk",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T11:41:15Z"
+      },
+      "next_queued_longform": {
+        "id": "1060",
+        "title": "Order and Peace Under Your Roof: Colossians 3:18-21 | The Family Altar",
+        "words": 1365,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1059",
+      "slug": "covenant-love-in-marriage-ephesians-5-25",
+      "file": "1059-covenant-love-in-marriage-ephesians-5-25.md",
+      "title": "Covenant Love in Marriage: Ephesians 5:25 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T11:41:15Z",
+      "youtube_video_id": "XTZjMQYJ8mk",
+      "watch_url": "https://youtu.be/XTZjMQYJ8mk",
+      "youtu_be_url": "https://youtu.be/XTZjMQYJ8mk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/XTZjMQYJ8mk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XTZjMQYJ8mk/hqdefault.jpg",
+      "thumb_text": "HUSBANDS, LOVE YOUR WIVES",
+      "thumbnail_pending": true,
+      "duration_label": "10m 29s",
+      "words": 1578
+    },
     {
       "id": "1092",
       "slug": "when-hasty-decisions-bring-want-proverbs-21-5",
@@ -42213,19 +42237,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1059",
-        "slug": "covenant-love-in-marriage-ephesians-5-25",
-        "file": "1059-covenant-love-in-marriage-ephesians-5-25.md",
-        "title": "Covenant Love in Marriage: Ephesians 5:25 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1578
       },
       {
         "id": "1060",
