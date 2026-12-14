@@ -2,7 +2,7 @@
 id: '0746'
 title: "Finding Quiet Joy in Routine Hours: Psalm 147:7 | The Praise Garden"
 slug: thanksgiving-worship-for-ordinary-days-psalm-147-7
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T02:53:03Z"
+youtube_video_id: "wvWkr_v-4_s"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:36cf6d4df58b22f6f04444993d848f6b3f114de1a6d5ae3f6cafa9201daa460b", "sha256:3d12a82f5e4a3d5fa09756007bab74b258c7d668abd7b0de576bf53e68fbcd34", "sha256:400ef0753250d7c464018a958b38d59e9394f558e7046d1488ceda0bc4e8ad84", "sha256:5533fbaccee4e0f3075aa1561987e6514acdc6df0d92555fd2e1dd22be726b97", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:9b5f7085cc8b7ef9df6260775a7db868bbab705092c6b0e6b08739123ef93386", "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:9e8d29bb30de6735d8912a80c7964c4c2f05053708cd7877b53c09f025eec2fe", "url:d2d0b0a35e41591e2d64b1e991208d577a680f1676f361ed501d62d9ce1f93b1", "url:e2ce6266ef95c894bc3a1d22961e5aa82cc405907e91e6fb9c4ea64c1ed82a81", "url:f97c9263edc9e39ddbbbb5df8c55d0585d42fc5a86026ce924a7892bb201bc6a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 467.23
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

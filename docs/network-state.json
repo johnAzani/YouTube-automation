@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:15:59Z",
+  "generated_at": "2026-12-14T02:54:36Z",
   "monitor_generated_at": "2026-12-14T01:09:37.472061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1660,
-    "published_longform": 527,
+    "published_total": 1661,
+    "published_longform": 528,
     "published_shorts": 1133,
-    "public_total": 1658,
-    "queued_longform": 228,
+    "public_total": 1659,
+    "queued_longform": 227,
     "queued_shorts": 5,
     "automations_ok": 12,
     "automations_total": 15,
@@ -517,28 +517,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 152,
-        "published_longform": 46,
+        "published_total": 153,
+        "published_longform": 47,
         "published_shorts": 106,
-        "thumbnail_pending": 152,
-        "public_total": 152,
-        "queued_longform": 24,
+        "thumbnail_pending": 153,
+        "public_total": 153,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0745",
-        "title": "Giving Thanks Through Ordinary Hours: Psalm 106:1 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "kQZslBWKK5U",
-        "watch_url": "https://youtu.be/kQZslBWKK5U",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T17:23:48Z"
-      },
-      "next_queued_longform": {
         "id": "0746",
         "title": "Finding Quiet Joy in Routine Hours: Psalm 147:7 | The Praise Garden",
-        "words": 1204,
+        "format": "longform",
+        "youtube_video_id": "wvWkr_v-4_s",
+        "watch_url": "https://youtu.be/wvWkr_v-4_s",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T02:53:03Z"
+      },
+      "next_queued_longform": {
+        "id": "0747",
+        "title": "When Your Soul Longs for Green Places: Isaiah 51:3 | The Praise Garden",
+        "words": 893,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0746",
+      "slug": "thanksgiving-worship-for-ordinary-days-psalm-147-7",
+      "file": "0746-thanksgiving-worship-for-ordinary-days-psalm-147-7.md",
+      "title": "Finding Quiet Joy in Routine Hours: Psalm 147:7 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T02:53:03Z",
+      "youtube_video_id": "wvWkr_v-4_s",
+      "watch_url": "https://youtu.be/wvWkr_v-4_s",
+      "youtu_be_url": "https://youtu.be/wvWkr_v-4_s",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/wvWkr_v-4_s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wvWkr_v-4_s/hqdefault.jpg",
+      "thumb_text": "SING PRAISE UPON",
+      "thumbnail_pending": true,
+      "duration_label": "7m 47s",
+      "words": 1204
+    },
     {
       "id": "0981",
       "slug": "when-you-need-mercy-to-start-again-lamentations-3-23-the-morning-altar",
@@ -40593,19 +40617,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1284
-      },
-      {
-        "id": "0746",
-        "slug": "thanksgiving-worship-for-ordinary-days-psalm-147-7",
-        "file": "0746-thanksgiving-worship-for-ordinary-days-psalm-147-7.md",
-        "title": "Finding Quiet Joy in Routine Hours: Psalm 147:7 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1204
       },
       {
         "id": "0747",
