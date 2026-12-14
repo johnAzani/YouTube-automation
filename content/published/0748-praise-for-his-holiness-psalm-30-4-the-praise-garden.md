@@ -2,7 +2,7 @@
 id: 0748
 title: 'Praise for His Holiness: Psalm 30:4 | The Praise Garden'
 slug: praise-for-his-holiness-psalm-30-4-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T18:43:50Z"
+youtube_video_id: "TRxPKyoaRcE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:87bd2047aa83d25d226519d3b35069a6e767a25af2b9f00090f3ec330dc4a57e", "sha256:9187e883af3e3ca5ccfe17dc18626729fc7634ffd975fd0370417d414c8bf345", "sha256:ab3afb2fb51f160869c67b15c2db59433335df34ed09a1ad51ec83c9d697cc8a", "sha256:ad006d1ddb0a5b1443aebd075a4c7c45ce440ae8e68cc2efc05c7811b6a837e4", "sha256:dfe0b551cb99595afd12223cf4f1ed0528022e43f14cb3c2c26f20b315519d35", "sha256:fa9617c5f531353b89738b3699898564705149e3bc60652dce99b43f16822424", "url:3bf8ed58d708fdf20a31e03ac23921ffbcae6eb3aec74b45daf0667106b84d42", "url:43d1c5d177190c9485d7e09330a085b8a36f4ae5892da2133fd98af8497fb8ae", "url:8365e0db27e02d5ce54c01d5a3a5396407c3404b3d89533c2d97765510dbb279", "url:b7bb3e623b4a10a4203738fdc948a9cae41991405503a63571b14596f0d953d8", "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea", "url:f335be3d155e6944019759a3f99c27e85d429242189777eaf45d84082c6b648f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 390.25
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
