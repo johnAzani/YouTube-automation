@@ -72,8 +72,8 @@
       "workflow": "channel-analytics.yml"
     }
   ],
-  "generated_at": "2026-12-13T23:19:04.419138+00:00",
-  "last_run_at": "2026-12-13T23:18:12+00:00",
+  "generated_at": "2026-12-14T01:12:25.561697+00:00",
+  "last_run_at": "2026-12-14T01:11:37+00:00",
   "on_time": [
     {
       "late_minutes": 91,
@@ -90,17 +90,17 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 115,
+      "late_minutes": 44,
       "name": "Automation monitor",
-      "ran_at": "2026-12-13T23:18:12+00:00",
-      "slot": "2026-12-13T21:23:00+00:00",
+      "ran_at": "2026-12-14T01:07:47+00:00",
+      "slot": "2026-12-14T00:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 67,
+      "late_minutes": 24,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-13T22:54:00+00:00",
-      "slot": "2026-12-13T21:47:00+00:00",
+      "ran_at": "2026-12-14T01:11:37+00:00",
+      "slot": "2026-12-14T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
