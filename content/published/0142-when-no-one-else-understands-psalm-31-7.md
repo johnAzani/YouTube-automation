@@ -89,6 +89,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_966e4e598f941a87.mp4"
 thumbnail_backdrop_id: "url:d75c15ab138c077198bd1a7789af11b7584b5c01001bf5bc6bc71bb44665f529"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Unseen Burden
