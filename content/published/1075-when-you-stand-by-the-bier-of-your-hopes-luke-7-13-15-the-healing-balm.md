@@ -2,7 +2,7 @@
 id: '1075'
 title: 'When You Stand by the Bier of Your Hopes: Luke 7:13-15'
 slug: when-you-stand-by-the-bier-of-your-hopes-luke-7-13-15-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T09:26:13Z"
+youtube_video_id: "1pNQNBup1kU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:29e04f4e1783512315db1bec349e4cb4648910456a608e97b010639d58df9334", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:b743a8a9c23b88121f84a7250dc4ee01a273a9a88db0b21788285db607bcf54b", "sha256:f39a070137d803e33832beb628bb12c2592baf672c5f40697c846cfad20af55e", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:3e15a94efb438187dae9341eb9d8ddc0c6c153ad3bf8fc6c65531a18fb17be0e", "url:4296a9a17ff2aad3e4fb2b43d7a1a06c65168126ec010c9d967c300e8c7f1d83", "url:7604891aabd655566fc66129adc1de5e9c05178cd5af7953f6b0e280da11d80c", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 705.47
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_e7ed54dd9ba5ab41.mp4"
+thumbnail_backdrop_id: "url:3e15a94efb438187dae9341eb9d8ddc0c6c153ad3bf8fc6c65531a18fb17be0e"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:23:03Z",
+  "generated_at": "2026-12-14T09:27:18Z",
   "monitor_generated_at": "2026-12-14T05:10:59.578865+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1663,
-    "published_longform": 529,
+    "published_total": 1664,
+    "published_longform": 530,
     "published_shorts": 1134,
-    "public_total": 1661,
-    "queued_longform": 234,
+    "public_total": 1662,
+    "queued_longform": 233,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -333,28 +333,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 159,
-        "published_longform": 54,
+        "published_total": 160,
+        "published_longform": 55,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 159,
-        "queued_longform": 17,
+        "public_total": 160,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1074",
-        "title": "When Sight Fades Into Years of Darkness: John 9:1-7 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "IvpUB6AZnOE",
-        "watch_url": "https://youtu.be/IvpUB6AZnOE",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T22:34:26Z"
-      },
-      "next_queued_longform": {
         "id": "1075",
         "title": "When You Stand by the Bier of Your Hopes: Luke 7:13-15",
-        "words": 1785,
+        "format": "longform",
+        "youtube_video_id": "1pNQNBup1kU",
+        "watch_url": "https://youtu.be/1pNQNBup1kU",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T09:26:13Z"
+      },
+      "next_queued_longform": {
+        "id": "1076",
+        "title": "When Recovery Takes Thirty Years: John 5:6-8 | The Healing Balm",
+        "words": 1013,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1075",
+      "slug": "when-you-stand-by-the-bier-of-your-hopes-luke-7-13-15-the-healing-balm",
+      "file": "1075-when-you-stand-by-the-bier-of-your-hopes-luke-7-13-15-the-healing-balm.md",
+      "title": "When You Stand by the Bier of Your Hopes: Luke 7:13-15",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T09:26:13Z",
+      "youtube_video_id": "1pNQNBup1kU",
+      "watch_url": "https://youtu.be/1pNQNBup1kU",
+      "youtu_be_url": "https://youtu.be/1pNQNBup1kU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/1pNQNBup1kU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1pNQNBup1kU/hqdefault.jpg",
+      "thumb_text": "YOUNG MAN ARISE",
+      "thumbnail_pending": false,
+      "duration_label": "11m 45s",
+      "words": 1785
+    },
     {
       "id": "0142",
       "slug": "when-no-one-else-understands-psalm-31-7",
@@ -42230,19 +42254,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1075",
-        "slug": "when-you-stand-by-the-bier-of-your-hopes-luke-7-13-15-the-healing-balm",
-        "file": "1075-when-you-stand-by-the-bier-of-your-hopes-luke-7-13-15-the-healing-balm.md",
-        "title": "When You Stand by the Bier of Your Hopes: Luke 7:13-15",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1785
       },
       {
         "id": "1076",
