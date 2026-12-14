@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:55:53Z",
+  "generated_at": "2026-12-14T01:58:52Z",
   "monitor_generated_at": "2026-12-14T01:09:37.472061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1655,
-    "published_longform": 523,
+    "published_total": 1656,
+    "published_longform": 524,
     "published_shorts": 1132,
-    "public_total": 1653,
-    "queued_longform": 232,
+    "public_total": 1654,
+    "queued_longform": 231,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 169,
-        "published_longform": 59,
+        "published_total": 170,
+        "published_longform": 60,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 169,
-        "queued_longform": 19,
+        "public_total": 170,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1026",
-        "title": "Strength for a Hard Afternoon: Colossians 1:11 | The Midday Watch",
+        "id": "1027",
+        "title": "Peace Be Unto Thee and Strength: Daniel 10:19 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "_CF4b5VxfIM",
-        "watch_url": "https://youtu.be/_CF4b5VxfIM",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T17:15:40Z"
+        "youtube_video_id": "A6ev9HEs2V8",
+        "watch_url": "https://youtu.be/A6ev9HEs2V8",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T01:57:38Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1027",
+      "slug": "peace-be-unto-thee-and-strength-daniel-1019-the-midday-watch",
+      "file": "1027-peace-be-unto-thee-and-strength-daniel-1019-the-midday-watch.md",
+      "title": "Peace Be Unto Thee and Strength: Daniel 10:19 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T01:57:38Z",
+      "youtube_video_id": "A6ev9HEs2V8",
+      "watch_url": "https://youtu.be/A6ev9HEs2V8",
+      "youtu_be_url": "https://youtu.be/A6ev9HEs2V8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/A6ev9HEs2V8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/A6ev9HEs2V8/hqdefault.jpg",
+      "thumb_text": "BE STRONG, YEA, BE",
+      "thumbnail_pending": false,
+      "duration_label": "6m 10s",
+      "words": 919
+    },
     {
       "id": "1039",
       "slug": "staying-awake-in-the-dark-revelation-16-15-the-midnight-watch",
@@ -41708,19 +41732,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1027",
-        "slug": "peace-be-unto-thee-and-strength-daniel-1019-the-midday-watch",
-        "file": "1027-peace-be-unto-thee-and-strength-daniel-1019-the-midday-watch.md",
-        "title": "Peace Be Unto Thee and Strength: Daniel 10:19 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 919
       },
       {
         "id": "1028",

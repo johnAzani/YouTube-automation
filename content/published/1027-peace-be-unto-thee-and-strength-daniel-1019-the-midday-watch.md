@@ -2,7 +2,7 @@
 id: '1027'
 title: 'Peace Be Unto Thee and Strength: Daniel 10:19 | The Midday Watch'
 slug: peace-be-unto-thee-and-strength-daniel-1019-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T01:57:38Z"
+youtube_video_id: "A6ev9HEs2V8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:70c7f31945afcee89ed8fb534eef6528ce56655010484f9cafff0c5ad4102340", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:de219cefe9591c219fd5c9c2fc540c42c4e9fe6b32758ac290eeba3841127ed9", "sha256:f39a070137d803e33832beb628bb12c2592baf672c5f40697c846cfad20af55e", "url:08d6ae9c542566cb974c89d5a245ff9786a5404d89bf17bd52fc4c3980a0bba1", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:3e15a94efb438187dae9341eb9d8ddc0c6c153ad3bf8fc6c65531a18fb17be0e", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:bf3911fc151fbb2bfb5bf580d3f868cd76ced9ed5463af75cfce0e2312cfb1c3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 369.83
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_e7ed54dd9ba5ab41.mp4"
+thumbnail_backdrop_id: "url:3e15a94efb438187dae9341eb9d8ddc0c6c153ad3bf8fc6c65531a18fb17be0e"
 ---
 
 ## Scene 1 — The Noonday Pause and the Burden of the Shift
