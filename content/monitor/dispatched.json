@@ -167,6 +167,12 @@
     "code_id": "fb898e1372ada368",
     "result": "dispatched"
   },
+  "channel-analytics.yml@2026-12-14T03:37:00+00:00": {
+    "at": "2026-12-14T05:10:32.439289+00:00",
+    "attempts": 1,
+    "code_id": "fb898e1372ada368",
+    "result": "dispatched"
+  },
   "comments.yml@2026-11-02T07:14:00+00:00": {
     "at": "2026-11-02T08:44:44.213375+00:00",
     "result": "dispatched"
@@ -909,6 +915,12 @@
     "code_id": "9da0d2035fa2c02f",
     "result": "dispatched"
   },
+  "gemini_brain.yml@2026-12-14T03:14:00+00:00": {
+    "at": "2026-12-14T05:10:32.439289+00:00",
+    "attempts": 1,
+    "code_id": "9da0d2035fa2c02f",
+    "result": "dispatched"
+  },
   "growth-autopilot.yml@2026-11-06T02:14:00+00:00": {
     "at": "2026-11-06T08:00:29.583521+00:00",
     "attempts": 1,
@@ -1124,6 +1136,12 @@
     "code_id": "516762b8a5a89537",
     "result": "dispatched"
   },
+  "growth-autopilot.yml@2026-12-14T02:14:00+00:00": {
+    "at": "2026-12-14T05:10:32.439289+00:00",
+    "attempts": 1,
+    "code_id": "516762b8a5a89537",
+    "result": "dispatched"
+  },
   "growth-score.yml@2026-11-24T04:37:00+00:00": {
     "at": "2026-11-24T08:38:16.596501+00:00",
     "attempts": 1,
@@ -1252,6 +1270,12 @@
     "at": "2026-12-07T08:57:17.455891+00:00",
     "attempts": 1,
     "code_id": "44cccfad3e1303b8",
+    "result": "dispatched"
+  },
+  "keepalive.yml@2026-12-14T03:23:00+00:00": {
+    "at": "2026-12-14T05:10:32.439289+00:00",
+    "attempts": 1,
+    "code_id": "0ef84c80e5c34f3a",
     "result": "dispatched"
   },
   "metrics.yml@2026-11-13T18:41:00+00:00": {
@@ -3339,7 +3363,7 @@
     "result": "dispatched secret-place, prayer4, prayer7, prayer10"
   },
   "produce.yml@2026-12-13T23:14:00+00:00": {
-    "at": "2026-12-14T03:06:36.206952+00:00",
+    "at": "2026-12-14T05:10:32.439289+00:00",
     "attempted_channels": [
       "secret-place",
       "prayer2",
@@ -3354,7 +3378,7 @@
       "prayer6",
       "prayer7"
     ],
-    "attempts": 3,
+    "attempts": 4,
     "code_id": "e975d05a31741b8c",
     "result": "nothing dispatched: secret-place, prayer6, prayer7 already tried 2x for this slot"
   },
