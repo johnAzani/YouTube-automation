@@ -2,7 +2,7 @@
 id: 0844
 title: 'Unto Perfection: Psalm 138:8 | The Guided Path'
 slug: unto-perfection-psalm-138-8-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T10:14:42Z"
+youtube_video_id: "W29hMlwVZFA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:76d77fada91a788792e5872bb6faa37d63098392e5e554e4fa9d3306a678f530", "sha256:9cc41f984b01b90fa91d349b779c2822916d4e5ffc3dccf5a2c6ef77ee570732", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "url:112345f671c947494aa12dce8365e28221d33252d6c5d757072380d0f17c0fb5", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:499cbe0e61333ee85e81e78858c49965140fad76699ec20eb70b20558ea16736", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 573.94
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_c1e186b8dff1a64c.mp4"
+thumbnail_backdrop_id: "url:499cbe0e61333ee85e81e78858c49965140fad76699ec20eb70b20558ea16736"
 ---
 
 ## Scene 1 — The Unfinished Task and the Anchor of Grace

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:37:59Z",
+  "generated_at": "2026-12-14T10:15:55Z",
   "monitor_generated_at": "2026-12-14T05:10:59.578865+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1667,
-    "published_longform": 533,
+    "published_total": 1668,
+    "published_longform": 534,
     "published_shorts": 1134,
-    "public_total": 1665,
-    "queued_longform": 231,
+    "public_total": 1666,
+    "queued_longform": 230,
     "queued_shorts": 4,
     "automations_ok": 12,
     "automations_total": 15,
@@ -575,28 +575,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 149,
-        "published_longform": 44,
+        "published_total": 150,
+        "published_longform": 45,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 149,
-        "queued_longform": 30,
+        "public_total": 150,
+        "queued_longform": 29,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0843",
-        "title": "Walking Wisely in an Uncertain Hour: Ephesians 5:15-17",
-        "format": "longform",
-        "youtube_video_id": "tGL1qb7gsbk",
-        "watch_url": "https://youtu.be/tGL1qb7gsbk",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T23:16:45Z"
-      },
-      "next_queued_longform": {
         "id": "0844",
         "title": "Unto Perfection: Psalm 138:8 | The Guided Path",
-        "words": 1431,
+        "format": "longform",
+        "youtube_video_id": "W29hMlwVZFA",
+        "watch_url": "https://youtu.be/W29hMlwVZFA",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T10:14:42Z"
+      },
+      "next_queued_longform": {
+        "id": "0845",
+        "title": "Understanding for the Path Before You: Psalm 119:34 | The Guided Path",
+        "words": 892,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0844",
+      "slug": "unto-perfection-psalm-138-8-the-guided-path",
+      "file": "0844-unto-perfection-psalm-138-8-the-guided-path.md",
+      "title": "Unto Perfection: Psalm 138:8 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T10:14:42Z",
+      "youtube_video_id": "W29hMlwVZFA",
+      "watch_url": "https://youtu.be/W29hMlwVZFA",
+      "youtu_be_url": "https://youtu.be/W29hMlwVZFA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/W29hMlwVZFA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/W29hMlwVZFA/hqdefault.jpg",
+      "thumb_text": "HE WILL PERFECT IT",
+      "thumbnail_pending": false,
+      "duration_label": "9m 34s",
+      "words": 1431
+    },
     {
       "id": "1091",
       "slug": "when-honest-labour-feels-unseen-proverbs-13-11-the-provision-table",
@@ -41034,19 +41058,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0844",
-        "slug": "unto-perfection-psalm-138-8-the-guided-path",
-        "file": "0844-unto-perfection-psalm-138-8-the-guided-path.md",
-        "title": "Unto Perfection: Psalm 138:8 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1431
       },
       {
         "id": "0845",
