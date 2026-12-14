@@ -1,6 +1,6 @@
 ---
 id: '0243'
-title: 'When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch'
+title: "When Fear Threatens Your Peace: 1 Samuel 17:45-47 | The Midnight Watch"
 slug: when-giants-defy-your-peace-1-samuel-17-45-47-the-midnight-watch
 status: published
 channel: prayer4
@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-06"
 published_at: "2026-12-06T01:21:46Z"
 youtube_video_id: "U09ptWcHvD8"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
@@ -87,6 +87,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-13T02:32:25Z"
 thumbnail_retry_reason: "permission"
+title_before: "When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch"
+retitled_at: "2026-12-14"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
