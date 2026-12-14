@@ -2,7 +2,7 @@
 id: '1040'
 title: 'Courage to Finish What God Gave You: 1 Chronicles 28:20'
 slug: courage-to-finish-what-god-gave-you-1-chronicles-28-20
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T12:10:36Z"
+youtube_video_id: "YUbH-wHQ6lI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1aa3ee0e20405371272fc8803f9cf4759a79a90015a4b2cd92dcf86cf26a28c0", "sha256:6578f1006b917bc91b6d372b7f8853b1325120b270bab9627f900066222923d8", "sha256:848e1654578cd11599e5335e62a3d23b5aca171b0415103af11e38e675b8c7ad", "sha256:90d61c1fe528ca627d344169f21248bcabfb3d5bb9ee12f5ae344cb63b7b21a1", "sha256:9b50a48cd13520818f2496fc59997fcd763c501adbc33158152cc611cb30e66e", "sha256:df3c832502418cb1b30f97f23e7167fbd5dd9b09067be64dc8d2c340c1ecb3a7", "url:0567597b3af76234c7c96e945964f1bf0e823bfbcb42d29382e18319268e56ef", "url:3af2f196faac32e743b101cf3716778e7ead9fa024de39caaa5d686b025e0989", "url:430c4dd0b91d4a79301b07ff3f19afb2c88682b9fd968d1516dacfb063bc72ea", "url:7d086f7c0d6fac0b10102cc292e9ece21f4c27b58b772b9855b108d1dbf20364", "url:8a2cb2eacb1988700ae321b0ebed76e38d57491831c8d72d21ab120636748194", "url:8b2bf6bdfbf94c28874dacec8350b26a35726b4f2e466817a4f14c877a49d3ee"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 780.1
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Weight of the Unfinished Work

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:47:05Z",
+  "generated_at": "2026-12-14T12:11:58Z",
   "monitor_generated_at": "2026-12-14T10:17:32.540103+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1671,
-    "published_longform": 537,
+    "published_total": 1672,
+    "published_longform": 538,
     "published_shorts": 1134,
-    "public_total": 1669,
-    "queued_longform": 229,
+    "public_total": 1670,
+    "queued_longform": 228,
     "queued_shorts": 4,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
-        "published_longform": 55,
+        "published_total": 172,
+        "published_longform": 56,
         "published_shorts": 116,
-        "thumbnail_pending": 170,
-        "public_total": 171,
-        "queued_longform": 23,
+        "thumbnail_pending": 171,
+        "public_total": 172,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1039",
-        "title": "Staying Awake in the Dark: Revelation 16:15 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "a-DLGckOqsM",
-        "watch_url": "https://youtu.be/a-DLGckOqsM",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T01:54:55Z"
-      },
-      "next_queued_longform": {
         "id": "1040",
         "title": "Courage to Finish What God Gave You: 1 Chronicles 28:20",
-        "words": 1994,
+        "format": "longform",
+        "youtube_video_id": "YUbH-wHQ6lI",
+        "watch_url": "https://youtu.be/YUbH-wHQ6lI",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T12:10:36Z"
+      },
+      "next_queued_longform": {
+        "id": "1041",
+        "title": "Finding Strength in Midnight Vigil: Luke 6:12 | The Midnight Watch",
+        "words": 1157,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1040",
+      "slug": "courage-to-finish-what-god-gave-you-1-chronicles-28-20",
+      "file": "1040-courage-to-finish-what-god-gave-you-1-chronicles-28-20.md",
+      "title": "Courage to Finish What God Gave You: 1 Chronicles 28:20",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T12:10:36Z",
+      "youtube_video_id": "YUbH-wHQ6lI",
+      "watch_url": "https://youtu.be/YUbH-wHQ6lI",
+      "youtu_be_url": "https://youtu.be/YUbH-wHQ6lI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/YUbH-wHQ6lI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YUbH-wHQ6lI/hqdefault.jpg",
+      "thumb_text": "FEAR NOT, NOR BE",
+      "thumbnail_pending": true,
+      "duration_label": "13m 00s",
+      "words": 1994
+    },
     {
       "id": "1028",
       "slug": "thy-god-hath-commanded-thy-strength-psalm-68-28-the-midday-watch",
@@ -42092,19 +42116,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1905
-      },
-      {
-        "id": "1040",
-        "slug": "courage-to-finish-what-god-gave-you-1-chronicles-28-20",
-        "file": "1040-courage-to-finish-what-god-gave-you-1-chronicles-28-20.md",
-        "title": "Courage to Finish What God Gave You: 1 Chronicles 28:20",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1994
       },
       {
         "id": "1041",
