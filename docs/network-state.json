@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:53:21Z",
+  "generated_at": "2026-12-14T20:58:44Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1684,
-    "published_longform": 548,
+    "published_total": 1685,
+    "published_longform": 549,
     "published_shorts": 1136,
-    "public_total": 1682,
-    "queued_longform": 218,
+    "public_total": 1683,
+    "queued_longform": 217,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -401,28 +401,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 164,
-        "published_longform": 50,
+        "published_total": 165,
+        "published_longform": 51,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 164,
-        "queued_longform": 25,
+        "public_total": 165,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1092",
-        "title": "Steady Diligence in Your Work: Proverbs 21:5 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "4q7moFA3S0Y",
-        "watch_url": "https://youtu.be/4q7moFA3S0Y",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T11:34:44Z"
-      },
-      "next_queued_longform": {
         "id": "1093",
         "title": "He That Tilleth His Land Shall Have Plenty: Proverbs 28:19-20",
-        "words": 1416,
+        "format": "longform",
+        "youtube_video_id": "BJTaM8m4U0s",
+        "watch_url": "https://youtu.be/BJTaM8m4U0s",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T20:57:22Z"
+      },
+      "next_queued_longform": {
+        "id": "1094",
+        "title": "Finding Joy in Your Daily Work: Ecclesiastes 5:18-19",
+        "words": 1269,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1093",
+      "slug": "he-that-tilleth-his-land-shall-have-plenty-proverbs-28-19-20",
+      "file": "1093-he-that-tilleth-his-land-shall-have-plenty-proverbs-28-19-20.md",
+      "title": "He That Tilleth His Land Shall Have Plenty: Proverbs 28:19-20",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T20:57:22Z",
+      "youtube_video_id": "BJTaM8m4U0s",
+      "watch_url": "https://youtu.be/BJTaM8m4U0s",
+      "youtu_be_url": "https://youtu.be/BJTaM8m4U0s",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/BJTaM8m4U0s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BJTaM8m4U0s/hqdefault.jpg",
+      "thumb_text": "A FAITHFUL MAN SHALL",
+      "thumbnail_pending": false,
+      "duration_label": "9m 31s",
+      "words": 1416
+    },
     {
       "id": "1077",
       "slug": "strength-for-weak-limbs-and-weary-bones-acts-14-8-10",
@@ -42682,19 +42706,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1093",
-        "slug": "he-that-tilleth-his-land-shall-have-plenty-proverbs-28-19-20",
-        "file": "1093-he-that-tilleth-his-land-shall-have-plenty-proverbs-28-19-20.md",
-        "title": "He That Tilleth His Land Shall Have Plenty: Proverbs 28:19-20",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1416
       },
       {
         "id": "1094",

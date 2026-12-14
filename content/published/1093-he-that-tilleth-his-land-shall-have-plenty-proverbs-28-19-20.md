@@ -2,7 +2,7 @@
 id: '1093'
 title: 'He That Tilleth His Land Shall Have Plenty: Proverbs 28:19-20'
 slug: he-that-tilleth-his-land-shall-have-plenty-proverbs-28-19-20
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T20:57:22Z"
+youtube_video_id: "BJTaM8m4U0s"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1e7405e71afa525e552cdc4bd5d3f688659cdac3c64d5aac18c056e927c5ee14", "sha256:4097e419c96f4918beb4195239331f4ece7a94e4c7bf11078d55c0c9f5df50ec", "sha256:5a30412d6c2c1ba020e0102b7bba4f19174021e53c749ca27cc7d97f61e84b41", "sha256:b743a8a9c23b88121f84a7250dc4ee01a273a9a88db0b21788285db607bcf54b", "sha256:d920eaadcaeb56a4a44513d76b0b5cd000c3aae68e8580e7094d91f76c71777e", "sha256:f7f3dabfb7deec295518359487a058452f0fb7a9b1bd0ac4f6a7e336cfeab327", "url:3b9e4f35b619318581d1a0e9f7cae4b910dc82a05e564562f4dfc65507562d51", "url:451202abc9796f4002af6022ab19f2d89054d26ff0a5f6a44fa9fe3afb0cb1e4", "url:743fb9675a992aef81659e0690e929210e7c97bd576ab25505b60cbd8ac736d8", "url:7604891aabd655566fc66129adc1de5e9c05178cd5af7953f6b0e280da11d80c", "url:b947657a874e1f6213f6125d4c4d265621dc770fea4dd2755d587276904b344a", "url:ffd55922c380ea3927a7440f1f1be9c28ba96d341c675f21de9cd7ed119bf665"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 571.0
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_670bc868f23ca70e.jpg"
+thumbnail_backdrop_id: "url:ffd55922c380ea3927a7440f1f1be9c28ba96d341c675f21de9cd7ed119bf665"
 ---
 
 ## Scene 1 — The Honest Furrow and the Daily Bread
