@@ -2,7 +2,7 @@
 id: '0144'
 title: 'Secure in the Dark: Job 11:18 | The Secret Place'
 slug: secure-in-the-dark-job-11-18
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T20:34:49Z"
+youtube_video_id: "SDvB3FJQjGY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18cc1c72069ccdb2da44e329c02620239165ca12d925e784ab3a22d062678814", "sha256:43cc250bf9de78c89ab67996230b8ae6f370d27e904f0deca72c420347bd6138", "sha256:51f37801ea6b45eb899cad2a091b69ac1fb7447c2eecc7d2a02b7bf9ddbabf1f", "sha256:59edae8ff59212022bee471d342bb6eab03fb724bd03e8cb7b0a87e6ff40d23e", "sha256:6fd9d21bb3a016c4d827eb7da3e42ade47c3773e1096e33556a5de0c62acbab3", "sha256:8f32310cae3c36cdaef5be1203b0030713279b7a5c5d811c4f24d1b2b1d9c497", "url:0b9e804112f6be43e85c88446108073166dd2bcdc22a7a28f6383fb981f1bfbd", "url:96977f3cbae07509e9a45b085c78d912b3ad363f738d7485635ef5631a0631c6", "url:a40884ee50b52ec2b052c397135bc78d7861307bd2bc57778f7a650a2924ad6c", "url:ae5e49d2b277b0e53ef861cd7473da8453c3a6d4c1fe37c6cfd2c571abf52598", "url:c106b7d31391903d1652fd709c8aabb25c9b178b579bbb53d576d2d82e47167b", "url:d66e0ab7b75940bb492f06245306978ec16f7a6dcea05395abd1531e13f2d722"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 679.72
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7f11ed463c343a28.mp4"
+thumbnail_backdrop_id: "url:a40884ee50b52ec2b052c397135bc78d7861307bd2bc57778f7a650a2924ad6c"
 ---
 
 ## Scene 1 — The Weight of the Evening Hour

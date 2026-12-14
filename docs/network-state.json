@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:01:41Z",
+  "generated_at": "2026-12-14T20:36:15Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1681,
-    "published_longform": 545,
+    "published_total": 1682,
+    "published_longform": 546,
     "published_shorts": 1136,
-    "public_total": 1679,
-    "queued_longform": 221,
+    "public_total": 1680,
+    "queued_longform": 220,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 188,
-        "published_longform": 59,
+        "published_total": 189,
+        "published_longform": 60,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 187,
-        "queued_longform": 30,
+        "public_total": 188,
+        "queued_longform": 29,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0143",
-        "title": "Quiet Refuge From a Restless Mind: Isaiah 26:20 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "kQCGWpdxj60",
-        "watch_url": "https://youtu.be/kQCGWpdxj60",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T18:20:40Z"
-      },
-      "next_queued_longform": {
         "id": "0144",
         "title": "Secure in the Dark: Job 11:18 | The Secret Place",
-        "words": 1715,
+        "format": "longform",
+        "youtube_video_id": "SDvB3FJQjGY",
+        "watch_url": "https://youtu.be/SDvB3FJQjGY",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T20:34:49Z"
+      },
+      "next_queued_longform": {
+        "id": "0145",
+        "title": "Trusting in the Dark When You Cannot See the Way: Isaiah 50:10",
+        "words": 1264,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0144",
+      "slug": "secure-in-the-dark-job-11-18",
+      "file": "0144-secure-in-the-dark-job-11-18.md",
+      "title": "Secure in the Dark: Job 11:18 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T20:34:49Z",
+      "youtube_video_id": "SDvB3FJQjGY",
+      "watch_url": "https://youtu.be/SDvB3FJQjGY",
+      "youtu_be_url": "https://youtu.be/SDvB3FJQjGY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/SDvB3FJQjGY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SDvB3FJQjGY/hqdefault.jpg",
+      "thumb_text": "REST IN SAFETY",
+      "thumbnail_pending": false,
+      "duration_label": "11m 20s",
+      "words": 1715
+    },
     {
       "id": "1029",
       "slug": "strength-for-weak-hands-and-fainting-spirit-psalm-68-35",
@@ -40985,19 +41009,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0144",
-        "slug": "secure-in-the-dark-job-11-18",
-        "file": "0144-secure-in-the-dark-job-11-18.md",
-        "title": "Secure in the Dark: Job 11:18 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1715
       },
       {
         "id": "0145",
