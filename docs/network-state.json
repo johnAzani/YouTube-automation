@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:16:52Z",
+  "generated_at": "2026-12-14T18:21:51Z",
   "monitor_generated_at": "2026-12-14T12:13:20.311998+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1675,
-    "published_longform": 540,
+    "published_total": 1676,
+    "published_longform": 541,
     "published_shorts": 1135,
-    "public_total": 1673,
-    "queued_longform": 226,
+    "public_total": 1674,
+    "queued_longform": 225,
     "queued_shorts": 3,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 187,
-        "published_longform": 58,
+        "published_total": 188,
+        "published_longform": 59,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 186,
-        "queued_longform": 31,
+        "public_total": 187,
+        "queued_longform": 30,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0142",
-        "title": "Rest When No One Sees Your Pain: Psalm 31:7 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "bQ6z9l2w2Vs",
-        "watch_url": "https://youtu.be/bQ6z9l2w2Vs",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T09:21:48Z"
-      },
-      "next_queued_longform": {
         "id": "0143",
         "title": "Quiet Refuge From a Restless Mind: Isaiah 26:20 | The Secret Place",
-        "words": 1343,
+        "format": "longform",
+        "youtube_video_id": "kQCGWpdxj60",
+        "watch_url": "https://youtu.be/kQCGWpdxj60",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T18:20:40Z"
+      },
+      "next_queued_longform": {
+        "id": "0144",
+        "title": "Secure in the Dark: Job 11:18 | The Secret Place",
+        "words": 1715,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0143",
+      "slug": "when-the-world-is-too-loud-isaiah-26-20",
+      "file": "0143-when-the-world-is-too-loud-isaiah-26-20.md",
+      "title": "Quiet Refuge From a Restless Mind: Isaiah 26:20 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T18:20:40Z",
+      "youtube_video_id": "kQCGWpdxj60",
+      "watch_url": "https://youtu.be/kQCGWpdxj60",
+      "youtu_be_url": "https://youtu.be/kQCGWpdxj60",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/kQCGWpdxj60/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kQCGWpdxj60/hqdefault.jpg",
+      "thumb_text": "SHUT THE DOOR",
+      "thumbnail_pending": false,
+      "duration_label": "9m 04s",
+      "words": 1343
+    },
     {
       "id": "1076",
       "slug": "when-recovery-takes-thirty-years-john-5-6-8-the-healing-balm",
@@ -40841,19 +40865,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0143",
-        "slug": "when-the-world-is-too-loud-isaiah-26-20",
-        "file": "0143-when-the-world-is-too-loud-isaiah-26-20.md",
-        "title": "Quiet Refuge From a Restless Mind: Isaiah 26:20 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1343
       },
       {
         "id": "0144",

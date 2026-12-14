@@ -2,7 +2,7 @@
 id: '0143'
 title: "Quiet Refuge From a Restless Mind: Isaiah 26:20 | The Secret Place"
 slug: when-the-world-is-too-loud-isaiah-26-20
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   source_notes: true
 title_before: "When the World Is Too Loud: Isaiah 26:20 | The Secret Place"
 queue_title_fixed_at: "2026-12-11"
+published_on: "2026-12-14"
+published_at: "2026-12-14T18:20:40Z"
+youtube_video_id: "kQCGWpdxj60"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0687b59c17ab269cbac156d286dc906f9bc296a5a2277ad2fc5ee1531805b862", "sha256:34fc4605405960dfee13eb3c636bb680420741e3bfd9d021f70d48f68a48a7db", "sha256:6578f1006b917bc91b6d372b7f8853b1325120b270bab9627f900066222923d8", "sha256:949a04c92eaaa8bf93726a0cca9f9406f139c9df8f027a3149059c1bc4de92ab", "sha256:ba037b56d6f5a8a75025f0436574c873894208689fd59763792f057b5e2d384d", "sha256:d50a1734f440397ce8eba22a81a02c4a40aa72c135b0e926fd2793237e3953f6", "url:0d76bffc0aa879b183df90f5dcf4d665395d06955a219d1ed7ce1efa05db30ce", "url:18050cea18f204ce787d451d4f094a59e259e4f665c67d367a97b6df92d77c8f", "url:1d6852d4ef587f3857a80e2e69e34fdd771cc62464ed3233f5089762c60adc92", "url:281344f4467d3e93234c5197cf4996c37054f9ca7dc15f0d968462d2c231b287", "url:3af2f196faac32e743b101cf3716778e7ead9fa024de39caaa5d686b025e0989", "url:afd89b73c60304887ef90b45482e3728cf2ccc0887c1df0a127adbc733cb4956"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 544.43
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_1a0c526c49cd636e.jpg"
+thumbnail_backdrop_id: "url:1d6852d4ef587f3857a80e2e69e34fdd771cc62464ed3233f5089762c60adc92"
 ---
 
 ## Scene 1 — The Quiet Chamber
