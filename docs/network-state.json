@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:29:59Z",
+  "generated_at": "2026-12-14T09:35:09Z",
   "monitor_generated_at": "2026-12-14T05:10:59.578865+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1665,
-    "published_longform": 531,
+    "published_total": 1666,
+    "published_longform": 532,
     "published_shorts": 1134,
-    "public_total": 1663,
-    "queued_longform": 232,
+    "public_total": 1664,
+    "queued_longform": 231,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 196,
-        "published_longform": 65,
+        "published_total": 197,
+        "published_longform": 66,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 195,
-        "queued_longform": 36,
+        "public_total": 196,
+        "queued_longform": 35,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0981",
-        "title": "Starting Fresh Each Morning: Lamentations 3:23 | The Morning Altar",
+        "id": "0982",
+        "title": "Holding Fast to God's Faithfulness: Psalm 77:11 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "veZVEI9S_R4",
-        "watch_url": "https://youtu.be/veZVEI9S_R4",
+        "youtube_video_id": "wJzQK_tM6bg",
+        "watch_url": "https://youtu.be/wJzQK_tM6bg",
         "published_on": "2026-12-14",
-        "published_at": "2026-12-14T02:14:34Z"
+        "published_at": "2026-12-14T09:33:27Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0982",
+      "slug": "remembering-gods-wonders-of-old-psalm-77-11",
+      "file": "0982-remembering-gods-wonders-of-old-psalm-77-11.md",
+      "title": "Holding Fast to God's Faithfulness: Psalm 77:11 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T09:33:27Z",
+      "youtube_video_id": "wJzQK_tM6bg",
+      "watch_url": "https://youtu.be/wJzQK_tM6bg",
+      "youtu_be_url": "https://youtu.be/wJzQK_tM6bg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/wJzQK_tM6bg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wJzQK_tM6bg/hqdefault.jpg",
+      "thumb_text": "I WILL REMEMBER",
+      "thumbnail_pending": false,
+      "duration_label": "8m 27s",
+      "words": 1399
+    },
     {
       "id": "0747",
       "slug": "when-your-soul-longs-for-green-places-isaiah-51-3",
@@ -41394,19 +41418,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0982",
-        "slug": "remembering-gods-wonders-of-old-psalm-77-11",
-        "file": "0982-remembering-gods-wonders-of-old-psalm-77-11.md",
-        "title": "Holding Fast to God's Faithfulness: Psalm 77:11 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1399
       },
       {
         "id": "0983",
