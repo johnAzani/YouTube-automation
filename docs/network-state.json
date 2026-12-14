@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:25:01Z",
+  "generated_at": "2026-12-14T18:13:13Z",
   "monitor_generated_at": "2026-12-14T12:13:20.311998+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1673,
-    "published_longform": 538,
+    "published_total": 1674,
+    "published_longform": 539,
     "published_shorts": 1135,
-    "public_total": 1671,
-    "queued_longform": 228,
+    "public_total": 1672,
+    "queued_longform": 227,
     "queued_shorts": 3,
     "automations_ok": 12,
     "automations_total": 15,
@@ -66,7 +66,7 @@
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 8,
+            "videos": 7,
             "top_scripture": ""
           },
           {
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 197,
-        "published_longform": 66,
+        "published_total": 198,
+        "published_longform": 67,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 196,
-        "queued_longform": 35,
+        "public_total": 197,
+        "queued_longform": 34,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0982",
-        "title": "Holding Fast to God's Faithfulness: Psalm 77:11 | The Morning Altar",
+        "id": "0983",
+        "title": "Satisfied Early With Mercy: Psalm 90:14 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "wJzQK_tM6bg",
-        "watch_url": "https://youtu.be/wJzQK_tM6bg",
+        "youtube_video_id": "yJjVKAPMiFY",
+        "watch_url": "https://youtu.be/yJjVKAPMiFY",
         "published_on": "2026-12-14",
-        "published_at": "2026-12-14T09:33:27Z"
+        "published_at": "2026-12-14T18:11:48Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -125,7 +125,7 @@
         "available": true,
         "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 17,
+        "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
@@ -188,7 +188,7 @@
         "available": true,
         "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 17,
+        "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
@@ -197,7 +197,7 @@
           },
           {
             "theme": "stillness_refuge",
-            "videos": 6,
+            "videos": 7,
             "top_scripture": ""
           },
           {
@@ -251,11 +251,16 @@
         "available": true,
         "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 14,
+        "total_longform_videos": 15,
         "top_themes": [
           {
             "theme": "midnight_vigil",
             "videos": 14,
+            "top_scripture": ""
+          },
+          {
+            "theme": "light_courage",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -304,11 +309,11 @@
         "available": true,
         "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 14,
+            "videos": 15,
             "top_scripture": ""
           },
           {
@@ -366,7 +371,7 @@
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 16,
+            "videos": 15,
             "top_scripture": ""
           },
           {
@@ -425,11 +430,11 @@
         "available": true,
         "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 10,
+        "total_longform_videos": 12,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 10,
+            "videos": 12,
             "top_scripture": ""
           }
         ]
@@ -546,11 +551,11 @@
         "available": true,
         "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 17,
+            "videos": 18,
             "top_scripture": ""
           },
           {
@@ -604,7 +609,7 @@
         "available": true,
         "as_of": "2026-12-14",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
@@ -613,7 +618,7 @@
           },
           {
             "theme": "peace_rest",
-            "videos": 4,
+            "videos": 5,
             "top_scripture": ""
           }
         ]
@@ -621,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0983",
+      "slug": "satisfied-early-with-mercy-psalm-90-14",
+      "file": "0983-satisfied-early-with-mercy-psalm-90-14.md",
+      "title": "Satisfied Early With Mercy: Psalm 90:14 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T18:11:48Z",
+      "youtube_video_id": "yJjVKAPMiFY",
+      "watch_url": "https://youtu.be/yJjVKAPMiFY",
+      "youtu_be_url": "https://youtu.be/yJjVKAPMiFY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yJjVKAPMiFY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yJjVKAPMiFY/hqdefault.jpg",
+      "thumb_text": "SATISFIED AT DAYBREAK",
+      "thumbnail_pending": false,
+      "duration_label": "7m 06s",
+      "words": 1085
+    },
     {
       "id": "SHORT-SHIELDREVELATION3V10",
       "slug": "short-shieldrevelation3v10-protection-prayer",
@@ -7801,7 +7830,7 @@
       "id": "0131",
       "slug": "everlasting-arms-beneath-your-rest-deuteronomy-33-27",
       "file": "0131-everlasting-arms-beneath-your-rest-deuteronomy-33-27.md",
-      "title": "The Everlasting Arms Beneath Your Rest: Deuteronomy 33:27",
+      "title": "Weary Beyond Words: Deuteronomy 33:27 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -8113,7 +8142,7 @@
       "id": "0960",
       "slug": "when-your-hands-grow-heavy-exodus-17-11-12",
       "file": "0960-when-your-hands-grow-heavy-exodus-17-11-12.md",
-      "title": "When Your Hands Grow Heavy: Exodus 17:11-12 | The Midday Watch",
+      "title": "Carrying Weight in the Afternoon: Exodus 17:11-12 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -41568,19 +41597,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0983",
-        "slug": "satisfied-early-with-mercy-psalm-90-14",
-        "file": "0983-satisfied-early-with-mercy-psalm-90-14.md",
-        "title": "Satisfied Early With Mercy: Psalm 90:14 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1085
       },
       {
         "id": "0984",
