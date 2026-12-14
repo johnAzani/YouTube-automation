@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:22:37Z",
+  "generated_at": "2026-12-14T01:55:53Z",
   "monitor_generated_at": "2026-12-14T01:09:37.472061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1654,
-    "published_longform": 522,
+    "published_total": 1655,
+    "published_longform": 523,
     "published_shorts": 1132,
-    "public_total": 1652,
-    "queued_longform": 233,
+    "public_total": 1653,
+    "queued_longform": 232,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 170,
-        "published_longform": 54,
+        "published_total": 171,
+        "published_longform": 55,
         "published_shorts": 116,
-        "thumbnail_pending": 169,
-        "public_total": 170,
-        "queued_longform": 24,
+        "thumbnail_pending": 170,
+        "public_total": 171,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1038",
-        "title": "Standing Firm Against Adversity: Jeremiah 15:20 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "3Nqz8gxn8U0",
-        "watch_url": "https://youtu.be/3Nqz8gxn8U0",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T22:12:28Z"
-      },
-      "next_queued_longform": {
         "id": "1039",
         "title": "Staying Awake in the Dark: Revelation 16:15 | The Midnight Watch",
-        "words": 1631,
+        "format": "longform",
+        "youtube_video_id": "a-DLGckOqsM",
+        "watch_url": "https://youtu.be/a-DLGckOqsM",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T01:54:55Z"
+      },
+      "next_queued_longform": {
+        "id": "1040",
+        "title": "Courage to Finish What God Gave You: 1 Chronicles 28:20",
+        "words": 1994,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1039",
+      "slug": "staying-awake-in-the-dark-revelation-16-15-the-midnight-watch",
+      "file": "1039-staying-awake-in-the-dark-revelation-16-15-the-midnight-watch.md",
+      "title": "Staying Awake in the Dark: Revelation 16:15 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T01:54:55Z",
+      "youtube_video_id": "a-DLGckOqsM",
+      "watch_url": "https://youtu.be/a-DLGckOqsM",
+      "youtu_be_url": "https://youtu.be/a-DLGckOqsM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/a-DLGckOqsM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/a-DLGckOqsM/hqdefault.jpg",
+      "thumb_text": "BLESSED IS HE THAT",
+      "thumbnail_pending": true,
+      "duration_label": "10m 41s",
+      "words": 1631
+    },
     {
       "id": "0843",
       "slug": "walking-wisely-in-an-uncertain-hour-ephesians-5-15-17",
@@ -41801,19 +41825,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1905
-      },
-      {
-        "id": "1039",
-        "slug": "staying-awake-in-the-dark-revelation-16-15-the-midnight-watch",
-        "file": "1039-staying-awake-in-the-dark-revelation-16-15-the-midnight-watch.md",
-        "title": "Staying Awake in the Dark: Revelation 16:15 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1631
       },
       {
         "id": "1040",
