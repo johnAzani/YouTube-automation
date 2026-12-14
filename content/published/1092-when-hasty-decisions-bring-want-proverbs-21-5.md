@@ -2,7 +2,7 @@
 id: '1092'
 title: "Steady Diligence in Your Work: Proverbs 21:5 | The Provision Table"
 slug: when-hasty-decisions-bring-want-proverbs-21-5
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   source_notes: true
 title_before: "When Hasty Decisions Bring Want: Proverbs 21:5 | The Provision Table"
 queue_title_fixed_at: "2026-12-14"
+published_on: "2026-12-14"
+published_at: "2026-12-14T11:34:44Z"
+youtube_video_id: "4q7moFA3S0Y"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:9735fcbd8aa26396c8a52be4af54d421a0242546615dd7e33832e7377537586b", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:be5934abf6271b683ac84f91eae93a050e2a4381e3a5309a89d9471eb77b3cc9", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:28dff43660cb45e27d632c9cdb1b1da734a7864d76cb94c160bf641fd7f9833b", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:d3851f4bc1227ffba8b2d6d25b81506c23fe2f3adc790ea354502d136b4491a8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 569.99
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_8f269ec13dc447af.jpg"
+thumbnail_backdrop_id: "url:d3851f4bc1227ffba8b2d6d25b81506c23fe2f3adc790ea354502d136b4491a8"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
