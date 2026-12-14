@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:13:13Z",
+  "generated_at": "2026-12-14T18:16:52Z",
   "monitor_generated_at": "2026-12-14T12:13:20.311998+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1674,
-    "published_longform": 539,
+    "published_total": 1675,
+    "published_longform": 540,
     "published_shorts": 1135,
-    "public_total": 1672,
-    "queued_longform": 227,
+    "public_total": 1673,
+    "queued_longform": 226,
     "queued_shorts": 3,
     "automations_ok": 12,
     "automations_total": 15,
@@ -338,28 +338,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 160,
-        "published_longform": 55,
+        "published_total": 161,
+        "published_longform": 56,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 160,
-        "queued_longform": 16,
+        "public_total": 161,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1075",
-        "title": "When You Stand by the Bier of Your Hopes: Luke 7:13-15",
-        "format": "longform",
-        "youtube_video_id": "1pNQNBup1kU",
-        "watch_url": "https://youtu.be/1pNQNBup1kU",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T09:26:13Z"
-      },
-      "next_queued_longform": {
         "id": "1076",
         "title": "When Recovery Takes Thirty Years: John 5:6-8 | The Healing Balm",
-        "words": 1013,
+        "format": "longform",
+        "youtube_video_id": "fk1N1EN5sGI",
+        "watch_url": "https://youtu.be/fk1N1EN5sGI",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T18:15:41Z"
+      },
+      "next_queued_longform": {
+        "id": "1077",
+        "title": "When Chronic Weakness Weighs You Down: Acts 14:8-10 | The Healing Balm",
+        "words": 1354,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1076",
+      "slug": "when-recovery-takes-thirty-years-john-5-6-8-the-healing-balm",
+      "file": "1076-when-recovery-takes-thirty-years-john-5-6-8-the-healing-balm.md",
+      "title": "When Recovery Takes Thirty Years: John 5:6-8 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T18:15:41Z",
+      "youtube_video_id": "fk1N1EN5sGI",
+      "watch_url": "https://youtu.be/fk1N1EN5sGI",
+      "youtu_be_url": "https://youtu.be/fk1N1EN5sGI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/fk1N1EN5sGI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fk1N1EN5sGI/hqdefault.jpg",
+      "thumb_text": "WILT THOU BE MADE",
+      "thumbnail_pending": false,
+      "duration_label": "6m 51s",
+      "words": 1013
+    },
     {
       "id": "0983",
       "slug": "satisfied-early-with-mercy-psalm-90-14",
@@ -42403,19 +42427,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1076",
-        "slug": "when-recovery-takes-thirty-years-john-5-6-8-the-healing-balm",
-        "file": "1076-when-recovery-takes-thirty-years-john-5-6-8-the-healing-balm.md",
-        "title": "When Recovery Takes Thirty Years: John 5:6-8 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1013
       },
       {
         "id": "1077",
