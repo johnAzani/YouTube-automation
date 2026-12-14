@@ -2,7 +2,7 @@
 id: '0747'
 title: 'When Your Soul Longs for Green Places: Isaiah 51:3 | The Praise Garden'
 slug: when-your-soul-longs-for-green-places-isaiah-51-3
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -76,6 +76,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-14"
+published_at: "2026-12-14T09:28:47Z"
+youtube_video_id: "0hpMF2eYlkU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1ee978eb1eb3b171dab523472824be6dcccbcda00c899e5ee2c9ce4efb826795", "sha256:6c734e84d199e3d2e38d9d51064ce5bdd741def0b842fe4fb5dbb20d8c0f7f8f", "sha256:70c7f31945afcee89ed8fb534eef6528ce56655010484f9cafff0c5ad4102340", "sha256:84b9d83862b1087e2ce2cdac4a3fa5ff99dd05f72f81262129b5ff7c1d2fe288", "sha256:b0a94d801c9a26442ff702b4c662463f8f9fa85d0b673673fefc2335583d755a", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:08d6ae9c542566cb974c89d5a245ff9786a5404d89bf17bd52fc4c3980a0bba1", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:69821fabf47a106669af927ecb45cde863ee8bf298fc2f25c855e3c4e85929d2", "url:9f23426e2657198dc002a0855971060248209db0be2ce5c7bbc88b6932dc3bb3", "url:b261f90ea11ae87acdd17e5cb0075e794e3d203cc93b851f84dcc34b41a96f12", "url:ca9a929a69123a62954a3112c9584f7bea58e119a04163cae1d31caa6633a460"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 329.15
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

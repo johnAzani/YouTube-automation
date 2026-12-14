@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:27:18Z",
+  "generated_at": "2026-12-14T09:29:59Z",
   "monitor_generated_at": "2026-12-14T05:10:59.578865+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1664,
-    "published_longform": 530,
+    "published_total": 1665,
+    "published_longform": 531,
     "published_shorts": 1134,
-    "public_total": 1662,
-    "queued_longform": 233,
+    "public_total": 1663,
+    "queued_longform": 232,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -522,28 +522,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
-        "published_longform": 47,
+        "published_total": 154,
+        "published_longform": 48,
         "published_shorts": 106,
-        "thumbnail_pending": 153,
-        "public_total": 153,
-        "queued_longform": 23,
+        "thumbnail_pending": 154,
+        "public_total": 154,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0746",
-        "title": "Finding Quiet Joy in Routine Hours: Psalm 147:7 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "wvWkr_v-4_s",
-        "watch_url": "https://youtu.be/wvWkr_v-4_s",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T02:53:03Z"
-      },
-      "next_queued_longform": {
         "id": "0747",
         "title": "When Your Soul Longs for Green Places: Isaiah 51:3 | The Praise Garden",
-        "words": 893,
+        "format": "longform",
+        "youtube_video_id": "0hpMF2eYlkU",
+        "watch_url": "https://youtu.be/0hpMF2eYlkU",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T09:28:47Z"
+      },
+      "next_queued_longform": {
+        "id": "0748",
+        "title": "Praise for His Holiness: Psalm 30:4 | The Praise Garden",
+        "words": 1045,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0747",
+      "slug": "when-your-soul-longs-for-green-places-isaiah-51-3",
+      "file": "0747-when-your-soul-longs-for-green-places-isaiah-51-3.md",
+      "title": "When Your Soul Longs for Green Places: Isaiah 51:3 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T09:28:47Z",
+      "youtube_video_id": "0hpMF2eYlkU",
+      "watch_url": "https://youtu.be/0hpMF2eYlkU",
+      "youtu_be_url": "https://youtu.be/0hpMF2eYlkU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/0hpMF2eYlkU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0hpMF2eYlkU/hqdefault.jpg",
+      "thumb_text": "JOY AND GLADNESS",
+      "thumbnail_pending": true,
+      "duration_label": "5m 29s",
+      "words": 893
+    },
     {
       "id": "1075",
       "slug": "when-you-stand-by-the-bier-of-your-hopes-luke-7-13-15-the-healing-balm",
@@ -40681,19 +40705,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1284
-      },
-      {
-        "id": "0747",
-        "slug": "when-your-soul-longs-for-green-places-isaiah-51-3",
-        "file": "0747-when-your-soul-longs-for-green-places-isaiah-51-3.md",
-        "title": "When Your Soul Longs for Green Places: Isaiah 51:3 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 893
       },
       {
         "id": "0748",
