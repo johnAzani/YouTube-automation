@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:45:02Z",
+  "generated_at": "2026-12-14T20:01:41Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1136,
     "public_total": 1679,
     "queued_longform": 221,
-    "queued_shorts": 3,
+    "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -461,7 +461,7 @@
         "public_total": 160,
         "queued_longform": 5,
         "queued_other": 8,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "SHORT-SHIELDZECHARIAH9V8",
@@ -43864,17 +43864,6 @@
         "file": "0655-short-shieldpsalm141v8.yml",
         "companion_longform_id": "0655",
         "scripture": "Psalm 141:8-10",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldpsalm145v19",
-        "file": "0657-short-shieldpsalm145v19.yml",
-        "companion_longform_id": "0657",
-        "scripture": "Psalm 145:19-20",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
