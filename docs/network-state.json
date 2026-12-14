@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:57:58Z",
+  "generated_at": "2026-12-14T09:23:03Z",
   "monitor_generated_at": "2026-12-14T05:10:59.578865+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1662,
-    "published_longform": 528,
+    "published_total": 1663,
+    "published_longform": 529,
     "published_shorts": 1134,
-    "public_total": 1660,
-    "queued_longform": 235,
+    "public_total": 1661,
+    "queued_longform": 234,
     "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 186,
-        "published_longform": 57,
+        "published_total": 187,
+        "published_longform": 58,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 185,
-        "queued_longform": 32,
+        "public_total": 186,
+        "queued_longform": 31,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0141",
-        "title": "Release What You Cannot Carry: Psalm 62:8 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "_RTlOit5oEQ",
-        "watch_url": "https://youtu.be/_RTlOit5oEQ",
-        "published_on": "2026-12-13",
-        "published_at": "2026-12-13T22:21:11Z"
-      },
-      "next_queued_longform": {
         "id": "0142",
         "title": "Rest When No One Sees Your Pain: Psalm 31:7 | The Secret Place",
-        "words": 1295,
+        "format": "longform",
+        "youtube_video_id": "bQ6z9l2w2Vs",
+        "watch_url": "https://youtu.be/bQ6z9l2w2Vs",
+        "published_on": "2026-12-14",
+        "published_at": "2026-12-14T09:21:48Z"
+      },
+      "next_queued_longform": {
+        "id": "0143",
+        "title": "Quiet Refuge From a Restless Mind: Isaiah 26:20 | The Secret Place",
+        "words": 1343,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0142",
+      "slug": "when-no-one-else-understands-psalm-31-7",
+      "file": "0142-when-no-one-else-understands-psalm-31-7.md",
+      "title": "Rest When No One Sees Your Pain: Psalm 31:7 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T09:21:48Z",
+      "youtube_video_id": "bQ6z9l2w2Vs",
+      "watch_url": "https://youtu.be/bQ6z9l2w2Vs",
+      "youtu_be_url": "https://youtu.be/bQ6z9l2w2Vs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/bQ6z9l2w2Vs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bQ6z9l2w2Vs/hqdefault.jpg",
+      "thumb_text": "THOU HAST KNOWN ME",
+      "thumbnail_pending": false,
+      "duration_label": "9m 07s",
+      "words": 1295
+    },
     {
       "id": "SHORT-SHIELDPSALM7V1",
       "slug": "short-shieldpsalm7v1-protection-prayer",
@@ -40529,19 +40553,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0142",
-        "slug": "when-no-one-else-understands-psalm-31-7",
-        "file": "0142-when-no-one-else-understands-psalm-31-7.md",
-        "title": "Rest When No One Sees Your Pain: Psalm 31:7 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1295
       },
       {
         "id": "0143",

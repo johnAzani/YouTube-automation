@@ -2,7 +2,7 @@
 id: '0142'
 title: "Rest When No One Sees Your Pain: Psalm 31:7 | The Secret Place"
 slug: when-no-one-else-understands-psalm-31-7
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When No One Else Understands: Psalm 31:7 | The Secret Place"
 queue_title_fixed_at: "2026-12-11"
+published_on: "2026-12-14"
+published_at: "2026-12-14T09:21:48Z"
+youtube_video_id: "bQ6z9l2w2Vs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:90d61c1fe528ca627d344169f21248bcabfb3d5bb9ee12f5ae344cb63b7b21a1", "sha256:9e0dd233094ef2f01d3df9413c3b006117e06c4696700ecf26eb2ed7fb4e1958", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "sha256:bc51a89e674af20cb496cd9ef1dc2bb9b895a310c96fab75c2ca6e517cb9db97", "sha256:cf7b1a14b057136129ef9cae724faa26bb8a3515b77deb28c4d597e657ff4e70", "sha256:f01a6585e211b0e538396cee53d00575d900ccbee9e53c0f1c6eb5cc9f9ed77a", "url:04c4e83b4ca70c8a29fbf6f916226075cc51788a9ea6f1e789aa5e1ef933fe7b", "url:0567597b3af76234c7c96e945964f1bf0e823bfbcb42d29382e18319268e56ef", "url:1a0fea837a13a8fac73385a33d0b294abacc4e31b9f8ebcac748774a9b00a814", "url:459e48a2022eb787bb2187c077f58f9c847792efda0615f594a54fec68664984", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:d75c15ab138c077198bd1a7789af11b7584b5c01001bf5bc6bc71bb44665f529"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 547.01
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_966e4e598f941a87.mp4"
+thumbnail_backdrop_id: "url:d75c15ab138c077198bd1a7789af11b7584b5c01001bf5bc6bc71bb44665f529"
 ---
 
 ## Scene 1 — The Quiet Room and the Unseen Burden
