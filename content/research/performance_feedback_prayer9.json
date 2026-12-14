@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T05:20:41.880080+00:00",
+  "generated_at": "2026-12-14T17:27:32.144287+00:00",
   "as_of": "2026-12-14",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 18,
+  "total_longform_videos": 19,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 153,
+    "receipt_video_ids": 154,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 18,
+    "longform_below_view_threshold": 19,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 7,
+    "longform_too_young_or_undated": 8,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "thanksgiving_praise",
-      "videos": 17,
+      "videos": 18,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,84 +34,84 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 32,
-    "total_shorts": 32,
+    "measured_shorts": 31,
+    "total_shorts": 31,
     "sufficient_data": true,
-    "avg_views": 86.6,
-    "median_views": 31,
-    "total_views": 2770,
+    "avg_views": 88.1,
+    "median_views": 26,
+    "total_views": 2730,
     "minimum_age_days": 2,
     "by_book": {
       "1 peter": {
         "shorts": 1,
         "avg_views": 56.0,
-        "ratio": 0.882
+        "ratio": 0.879
       },
       "1 thessalonians": {
         "shorts": 1,
         "avg_views": 477.0,
-        "ratio": 2.503
+        "ratio": 2.472
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 874.0,
-        "ratio": 4.032
+        "ratio": 3.975
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 26.0,
-        "ratio": 0.767
+        "ratio": 0.765
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 16.0,
-        "ratio": 0.728
+        "ratio": 0.727
       },
       "ezra": {
         "shorts": 1,
         "avg_views": 19.0,
-        "ratio": 0.74
+        "ratio": 0.739
       },
       "isaiah": {
         "shorts": 4,
-        "avg_views": 103.5,
-        "ratio": 1.13
+        "avg_views": 104.0,
+        "ratio": 1.121
       },
       "jeremiah": {
         "shorts": 1,
         "avg_views": 14.0,
-        "ratio": 0.721
+        "ratio": 0.72
       },
       "jonah": {
         "shorts": 1,
         "avg_views": 97.0,
-        "ratio": 1.04
+        "ratio": 1.034
       },
       "nehemiah": {
         "shorts": 1,
         "avg_views": 16.0,
-        "ratio": 0.728
+        "ratio": 0.727
       },
       "psalm": {
-        "shorts": 15,
-        "avg_views": 45.1,
-        "ratio": 0.577
+        "shorts": 14,
+        "avg_views": 45.3,
+        "ratio": 0.575
       },
       "revelation": {
         "shorts": 3,
         "avg_views": 21.3,
-        "ratio": 0.548
+        "ratio": 0.545
       },
       "zephaniah": {
         "shorts": 1,
         "avg_views": 21.0,
-        "ratio": 0.748
+        "ratio": 0.746
       }
     },
     "by_theme": {
       "thanksgiving_praise": {
-        "shorts": 32,
-        "avg_views": 86.6,
+        "shorts": 31,
+        "avg_views": 88.1,
         "ratio": 1.0
       }
     },
