@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:14:57Z",
+  "generated_at": "2026-12-14T12:25:01Z",
   "monitor_generated_at": "2026-12-14T12:13:20.311998+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1672,
+    "published_total": 1673,
     "published_longform": 538,
-    "published_shorts": 1134,
-    "public_total": 1670,
+    "published_shorts": 1135,
+    "public_total": 1671,
     "queued_longform": 228,
-    "queued_shorts": 4,
+    "queued_shorts": 3,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -449,23 +449,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 158,
+        "published_total": 159,
         "published_longform": 46,
-        "published_shorts": 112,
+        "published_shorts": 113,
         "thumbnail_pending": 0,
-        "public_total": 158,
+        "public_total": 159,
         "queued_longform": 5,
         "queued_other": 7,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM7V1",
-        "title": "Pray This Psalm 7:1 Prayer for Divine Protection | Still Clutched In Your Palm #Shorts",
+        "id": "SHORT-SHIELDREVELATION3V10",
+        "title": "Pray This Revelation 3:10 Prayer for Divine Protection | The Hour Is Heavy #Shorts",
         "format": "short",
-        "youtube_video_id": "pLbW6HgI4Rk",
-        "watch_url": "https://www.youtube.com/shorts/pLbW6HgI4Rk",
+        "youtube_video_id": "-vKBMB0js04",
+        "watch_url": "https://www.youtube.com/shorts/-vKBMB0js04",
         "published_on": "2026-12-14",
-        "published_at": "2026-12-14T08:56:44Z"
+        "published_at": "2026-12-14T12:23:38Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -474,8 +474,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldrevelation3v10",
-        "scripture": "Revelation 3:10",
+        "short": "short-shieldzechariah9v8",
+        "scripture": "Zechariah 9:8",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDREVELATION3V10",
+      "slug": "short-shieldrevelation3v10-protection-prayer",
+      "file": "short-shieldrevelation3v10-protection-prayer.md",
+      "title": "Pray This Revelation 3:10 Prayer for Divine Protection | The Hour Is Heavy #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T12:23:38Z",
+      "youtube_video_id": "-vKBMB0js04",
+      "watch_url": "https://www.youtube.com/shorts/-vKBMB0js04",
+      "youtu_be_url": "https://youtu.be/-vKBMB0js04",
+      "shorts_url": "https://www.youtube.com/shorts/-vKBMB0js04",
+      "studio_url": "https://studio.youtube.com/video/-vKBMB0js04/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-vKBMB0js04/hqdefault.jpg",
+      "thumb_text": "WHEN TRIALS PRESS \u00b7 GOD REMEMBERS",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 641
+    },
     {
       "id": "1040",
       "slug": "courage-to-finish-what-god-gave-you-1-chronicles-28-20",
@@ -43718,17 +43742,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-shieldrevelation3v10",
-        "file": "0000-short-shieldrevelation3v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Revelation 3:10",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
       {
         "short": "short-shieldzechariah9v8",
         "file": "0000-short-shieldzechariah9v8.yml",
