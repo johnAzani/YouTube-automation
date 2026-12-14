@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE DEAD PRAISE NOT", "THE LORD", "BUT WE WILL BLESS HIS", "NAME", "PRAISE THE LORD FOREVER", "PSALM 115:17-18"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-13T23:11:46Z"
+thumbnail_retry_after: "2026-12-21T01:09:23Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The quiet in this room feels overwhelming today. Yet every breath given to you is a quiet mercy from God. In Psalm 115, scripture reminds us: The dead praise not the LORD, neither any that go down into silence. But we will bless the LORD from this time forth and for evermore. Praise the LORD. Heavenly Father, while breath remains in our lungs, we refuse to stay silent. We choose to give You thanks right now for Your steadfast love, from this moment into eternity. Fill our heart with praise even when the quiet in this room feels overwhelming today. Amen.
