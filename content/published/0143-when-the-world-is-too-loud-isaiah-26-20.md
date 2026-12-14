@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "photo:pixabay_1a0c526c49cd636e.jpg"
 thumbnail_backdrop_id: "url:1d6852d4ef587f3857a80e2e69e34fdd771cc62464ed3233f5089762c60adc92"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Chamber
