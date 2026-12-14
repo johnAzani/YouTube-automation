@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:21:51Z",
+  "generated_at": "2026-12-14T18:25:55Z",
   "monitor_generated_at": "2026-12-14T12:13:20.311998+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1676,
+    "published_total": 1677,
     "published_longform": 541,
-    "published_shorts": 1135,
-    "public_total": 1674,
+    "published_shorts": 1136,
+    "public_total": 1675,
     "queued_longform": 225,
-    "queued_shorts": 3,
+    "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -454,23 +454,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 159,
+        "published_total": 160,
         "published_longform": 46,
-        "published_shorts": 113,
+        "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 159,
+        "public_total": 160,
         "queued_longform": 5,
         "queued_other": 7,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-SHIELDREVELATION3V10",
-        "title": "Pray This Revelation 3:10 Prayer for Divine Protection | The Hour Is Heavy #Shorts",
+        "id": "SHORT-SHIELDZECHARIAH9V8",
+        "title": "Pray This Zechariah 9:8 Prayer for Divine Protection | The Unseen Danger Outside #Shorts",
         "format": "short",
-        "youtube_video_id": "-vKBMB0js04",
-        "watch_url": "https://www.youtube.com/shorts/-vKBMB0js04",
+        "youtube_video_id": "G3i7ahCYf2Q",
+        "watch_url": "https://www.youtube.com/shorts/G3i7ahCYf2Q",
         "published_on": "2026-12-14",
-        "published_at": "2026-12-14T12:23:38Z"
+        "published_at": "2026-12-14T18:24:46Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -479,8 +479,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldzechariah9v8",
-        "scripture": "Zechariah 9:8",
+        "short": "short-shield2samuel22v3",
+        "scripture": "2 Samuel 22:3",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDZECHARIAH9V8",
+      "slug": "short-shieldzechariah9v8-protection-prayer",
+      "file": "short-shieldzechariah9v8-protection-prayer.md",
+      "title": "Pray This Zechariah 9:8 Prayer for Divine Protection | The Unseen Danger Outside #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-14",
+      "published_at": "2026-12-14T18:24:46Z",
+      "youtube_video_id": "G3i7ahCYf2Q",
+      "watch_url": "https://www.youtube.com/shorts/G3i7ahCYf2Q",
+      "youtu_be_url": "https://youtu.be/G3i7ahCYf2Q",
+      "shorts_url": "https://www.youtube.com/shorts/G3i7ahCYf2Q",
+      "studio_url": "https://studio.youtube.com/video/G3i7ahCYf2Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/G3i7ahCYf2Q/hqdefault.jpg",
+      "thumb_text": "NO OPPRESSOR \u00b7 SHALL PASS THROUGH",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 639
+    },
     {
       "id": "0143",
       "slug": "when-the-world-is-too-loud-isaiah-26-20",
@@ -43780,17 +43804,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-shieldzechariah9v8",
-        "file": "0000-short-shieldzechariah9v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Zechariah 9:8",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
       {
         "short": "short-shield2samuel22v3",
         "file": "0649-short-shield2samuel22v3.yml",
