@@ -23,13 +23,6 @@
       "workflow": "comments.yml"
     },
     {
-      "late_minutes": 204,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-13T05:38:40+00:00",
-      "slot": "2026-12-13T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
-    {
       "late_minutes": 193,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-13T08:05:58+00:00",
@@ -72,8 +65,8 @@
       "workflow": "channel-analytics.yml"
     }
   ],
-  "generated_at": "2026-12-14T01:12:25.561697+00:00",
-  "last_run_at": "2026-12-14T01:11:37+00:00",
+  "generated_at": "2026-12-14T02:59:39.603811+00:00",
+  "last_run_at": "2026-12-14T02:58:44+00:00",
   "on_time": [
     {
       "late_minutes": 91,
@@ -95,6 +88,13 @@
       "ran_at": "2026-12-14T01:07:47+00:00",
       "slot": "2026-12-14T00:23:00+00:00",
       "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 118,
+      "name": "Produce video",
+      "ran_at": "2026-12-14T01:12:43+00:00",
+      "slot": "2026-12-13T23:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 24,
