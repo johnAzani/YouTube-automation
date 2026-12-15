@@ -2,7 +2,7 @@
 id: '1061'
 title: "For Every Step Your Children Take: Isaiah 49:22-23 | The Family Altar"
 slug: trusting-god-with-your-childrens-future-isaiah-49-22-23
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -77,6 +77,17 @@ originality:
   source_notes: true
 title_before: "When You Worry About Your Children: Isaiah 49:22-23 | The Family Altar"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-15"
+published_at: "2026-12-15T02:28:00Z"
+youtube_video_id: "U39QONWB0BY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4097e419c96f4918beb4195239331f4ece7a94e4c7bf11078d55c0c9f5df50ec", "sha256:6c9f052c00caaad0be3b148fdd4d85178747eb794f484d74b183a9836bd8e605", "sha256:927b1a1a7a0dbb1568a8ae946ef39a1e5a349485f3191bb78fa9ade05cb45a51", "sha256:9cc41f984b01b90fa91d349b779c2822916d4e5ffc3dccf5a2c6ef77ee570732", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:d59f71e232a496b9d197925286d789e2d79654800738b9a9a3adb1c9ef55d4b0", "url:008b83cd1a002f61bae9ed481379d95fce8aae76ce51357a02f98f5786539a58", "url:112345f671c947494aa12dce8365e28221d33252d6c5d757072380d0f17c0fb5", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:743fb9675a992aef81659e0690e929210e7c97bd576ab25505b60cbd8ac736d8", "url:f4415f7c8fd79f7258a1dd44a1c8326f935322e51491100ef6b2bcce0b3f156b", "url:feaf1aac25e467047930e5dbc23b6dbbabdd4e92479b49746cfa1a0dae6cf5f1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 550.15
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
