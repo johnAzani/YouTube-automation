@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:09:58Z",
+  "generated_at": "2026-12-15T12:18:44Z",
   "monitor_generated_at": "2026-12-15T08:55:17.895029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1701,
-    "published_longform": 563,
+    "published_total": 1702,
+    "published_longform": 564,
     "published_shorts": 1138,
-    "public_total": 1699,
-    "queued_longform": 208,
+    "public_total": 1700,
+    "queued_longform": 207,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -401,28 +401,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
-        "published_longform": 52,
+        "published_total": 167,
+        "published_longform": 53,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 166,
-        "queued_longform": 23,
+        "public_total": 167,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1094",
-        "title": "Finding Joy in Your Daily Work: Ecclesiastes 5:18-19",
-        "format": "longform",
-        "youtube_video_id": "oV4oacLvn7I",
-        "watch_url": "https://youtu.be/oV4oacLvn7I",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T08:27:14Z"
-      },
-      "next_queued_longform": {
         "id": "1095",
         "title": "The Bountiful Eye in Daily Work: Proverbs 22:9 | The Provision Table",
-        "words": 1197,
+        "format": "longform",
+        "youtube_video_id": "lEbigZOD2UE",
+        "watch_url": "https://youtu.be/lEbigZOD2UE",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T12:17:30Z"
+      },
+      "next_queued_longform": {
+        "id": "1096",
+        "title": "When Your Work Needs Rain: Leviticus 26:3-5 | The Provision Table",
+        "words": 1341,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1095",
+      "slug": "the-bountiful-eye-in-daily-work-proverbs-22-9",
+      "file": "1095-the-bountiful-eye-in-daily-work-proverbs-22-9.md",
+      "title": "The Bountiful Eye in Daily Work: Proverbs 22:9 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T12:17:30Z",
+      "youtube_video_id": "lEbigZOD2UE",
+      "watch_url": "https://youtu.be/lEbigZOD2UE",
+      "youtu_be_url": "https://youtu.be/lEbigZOD2UE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/lEbigZOD2UE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lEbigZOD2UE/hqdefault.jpg",
+      "thumb_text": "HE GIVETH",
+      "thumbnail_pending": false,
+      "duration_label": "7m 56s",
+      "words": 1197
+    },
     {
       "id": "1062",
       "slug": "bringing-your-children-to-christ-matthew-19-13-15",
@@ -42991,19 +43015,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1095",
-        "slug": "the-bountiful-eye-in-daily-work-proverbs-22-9",
-        "file": "1095-the-bountiful-eye-in-daily-work-proverbs-22-9.md",
-        "title": "The Bountiful Eye in Daily Work: Proverbs 22:9 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1197
       },
       {
         "id": "1096",

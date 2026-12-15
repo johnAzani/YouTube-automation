@@ -2,7 +2,7 @@
 id: '1095'
 title: 'The Bountiful Eye in Daily Work: Proverbs 22:9 | The Provision Table'
 slug: the-bountiful-eye-in-daily-work-proverbs-22-9
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T12:17:30Z"
+youtube_video_id: "lEbigZOD2UE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:045effb09955a02b7b281d9bb58e0cea61116e5550f21ea2ae6aedeb0d5e4c70", "sha256:33a59a8fa468fc264322dd76ee24bc47a306efce942cee16300af2ad0c600136", "sha256:5619c6cc87c8e76de91d40c6ab86b49ba55042bb64f6b99a4421a80a1f6c2339", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:d3188f0ee690d3492953d5a1245034dfe9af33cde3a929ae77f10c82228b0f9d", "sha256:f2ee69dc5cfba1aad6b686a04ff2ee6b466bcc5991a4672c32ea41d9d7dc6a3e", "url:3c8f7fcee14f5005e3e4e8155f7fd6c383fccedb0c9a4e3349c845749022b06d", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417", "url:d998a70f7d5cf00ac7f1867320a3fcbe9b0dc86c47f23986b12e399545f80cdc", "url:e6bf4f7ea03bd3dc2b970fc5d187b1679691b56043918f28d2366d460f98f5aa", "url:f66614e1ee547245d857ea2a89afe51e696bbfd9f0500f1b055e824cd114dd72"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 475.86
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_79522ae0f99a3bed.jpg"
+thumbnail_backdrop_id: "url:3c8f7fcee14f5005e3e4e8155f7fd6c383fccedb0c9a4e3349c845749022b06d"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
