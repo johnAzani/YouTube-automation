@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN YOU WORRY", "ABOUT THEIR FUTURE", "CLAIM GOD'S PROMISE"
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_9c3b6aae2a722f75.mp4"
 thumbnail_backdrop_id: "url:cbd40436998084c73bfc369b17755e3e5f4bfb3f2e064ca305f45763f4fd0726"
-thumbnail_retry_after: "2026-12-15T00:52:30Z"
+thumbnail_retry_after: "2026-12-22T03:21:45Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your heart aches for your children's future. When the noise of this shifting world troubles your household, hold fast to God's ancient promise: Thou shalt know also that thy seed shall be great, and thine offspring as the grass of the earth. Lord, quiet our anxious thoughts tonight. You know every child beneath this roof, and You see the paths awaiting them. Guide their steps when they walk into tomorrow. Root their spirits in Your enduring truth, and shelter them with Your grace. Guard this home across the generations, and let Your peace dwell among us. Amen. Rest here whenever your heart aches for your children's future.

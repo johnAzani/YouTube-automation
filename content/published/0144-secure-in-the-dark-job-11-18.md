@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_7f11ed463c343a28.mp4"
 thumbnail_backdrop_id: "url:a40884ee50b52ec2b052c397135bc78d7861307bd2bc57778f7a650a2924ad6c"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Weight of the Evening Hour

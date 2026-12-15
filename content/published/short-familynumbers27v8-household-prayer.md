@@ -32,9 +32,9 @@ thumbnail_poster: ["NUMBERS 27:8", "A PORTION FOR", "YOUR FAMILY", "PRAYER FOR H
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d995ca3c26c0a88b.mp4"
 thumbnail_backdrop_id: "url:c9b6ace809e72643db89c1982e70d01f2e6a4dd25fff72739578f0503dd40dbb"
-thumbnail_retry_after: "2026-12-15T00:52:32Z"
+thumbnail_retry_after: "2026-12-22T03:21:46Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You wonder what legacy your daughters will carry. In God's household, every child has a holy portion and a name that endures. Numbers 27:8 reminds us: And thou shalt speak unto the children of Israel, saying, If a man die, and have no son, then ye shall cause his inheritance to pass unto his daughter. Lord, cover our daughters today and guide our home. Protect their inheritance in your divine truth, and let no child in this family be forgotten or left without your blessing. Keep our household steadfast in your grace, Amen. You wonder what legacy your daughters will carry.
