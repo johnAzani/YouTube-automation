@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:23:18Z",
+  "generated_at": "2026-12-15T08:27:30Z",
   "monitor_generated_at": "2026-12-15T03:22:06.837291+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1695,
-    "published_longform": 557,
+    "published_total": 1696,
+    "published_longform": 558,
     "published_shorts": 1138,
-    "public_total": 1693,
-    "queued_longform": 212,
+    "public_total": 1694,
+    "queued_longform": 211,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -338,28 +338,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 162,
-        "published_longform": 57,
+        "published_total": 163,
+        "published_longform": 58,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 162,
-        "queued_longform": 14,
+        "public_total": 163,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1077",
-        "title": "When Chronic Weakness Weighs You Down: Acts 14:8-10 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "14_s1ww0AwI",
-        "watch_url": "https://youtu.be/14_s1ww0AwI",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T20:51:59Z"
-      },
-      "next_queued_longform": {
         "id": "1078",
         "title": "Mercy When You Cry Out From the Depths: Psalm 30:8-10",
-        "words": 1131,
+        "format": "longform",
+        "youtube_video_id": "G1p4eQuMI_8",
+        "watch_url": "https://youtu.be/G1p4eQuMI_8",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T08:26:15Z"
+      },
+      "next_queued_longform": {
+        "id": "1079",
+        "title": "Crying Out to God From Deep Distress: Psalm 102:1-5 | The Healing Balm",
+        "words": 956,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1078",
+      "slug": "mercy-when-you-cry-out-from-the-depths-psalm-30-8-10-the-healing-balm",
+      "file": "1078-mercy-when-you-cry-out-from-the-depths-psalm-30-8-10-the-healing-balm.md",
+      "title": "Mercy When You Cry Out From the Depths: Psalm 30:8-10",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T08:26:15Z",
+      "youtube_video_id": "G1p4eQuMI_8",
+      "watch_url": "https://youtu.be/G1p4eQuMI_8",
+      "youtu_be_url": "https://youtu.be/G1p4eQuMI_8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/G1p4eQuMI_8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/G1p4eQuMI_8/hqdefault.jpg",
+      "thumb_text": "HEAR O LORD",
+      "thumbnail_pending": false,
+      "duration_label": "7m 50s",
+      "words": 1131
+    },
     {
       "id": "0145",
       "slug": "trusting-in-the-dark-isaiah-50-10",
@@ -42746,19 +42770,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1078",
-        "slug": "mercy-when-you-cry-out-from-the-depths-psalm-30-8-10-the-healing-balm",
-        "file": "1078-mercy-when-you-cry-out-from-the-depths-psalm-30-8-10-the-healing-balm.md",
-        "title": "Mercy When You Cry Out From the Depths: Psalm 30:8-10",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1131
       },
       {
         "id": "1079",
