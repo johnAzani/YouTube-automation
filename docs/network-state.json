@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:29:09Z",
+  "generated_at": "2026-12-15T16:38:53Z",
   "monitor_generated_at": "2026-12-15T15:52:57.657554+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1709,
-    "published_longform": 571,
+    "published_total": 1710,
+    "published_longform": 572,
     "published_shorts": 1138,
-    "public_total": 1707,
-    "queued_longform": 206,
+    "public_total": 1708,
+    "queued_longform": 205,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
-        "published_longform": 69,
+        "published_total": 201,
+        "published_longform": 70,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 199,
-        "queued_longform": 32,
+        "public_total": 200,
+        "queued_longform": 31,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0985",
-        "title": "Quiet Moments Before the Rush: Luke 4:42 | The Morning Altar",
+        "id": "0986",
+        "title": "Exalted in His Strength: Psalm 21:13 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "-hN5UfpIOuM",
-        "watch_url": "https://youtu.be/-hN5UfpIOuM",
+        "youtube_video_id": "xHBustPVo8E",
+        "watch_url": "https://youtu.be/xHBustPVo8E",
         "published_on": "2026-12-15",
-        "published_at": "2026-12-15T08:26:28Z"
+        "published_at": "2026-12-15T16:37:43Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0986",
+      "slug": "exalted-in-his-strength-psalm-21-13-the-morning-altar",
+      "file": "0986-exalted-in-his-strength-psalm-21-13-the-morning-altar.md",
+      "title": "Exalted in His Strength: Psalm 21:13 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T16:37:43Z",
+      "youtube_video_id": "xHBustPVo8E",
+      "watch_url": "https://youtu.be/xHBustPVo8E",
+      "youtu_be_url": "https://youtu.be/xHBustPVo8E",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/xHBustPVo8E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xHBustPVo8E/hqdefault.jpg",
+      "thumb_text": "EXALTED IN STRENGTH",
+      "thumbnail_pending": false,
+      "duration_label": "8m 07s",
+      "words": 1326
+    },
     {
       "id": "0988",
       "slug": "rest-for-a-weary-heart-isaiah-57-2",
@@ -42437,19 +42461,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0986",
-        "slug": "exalted-in-his-strength-psalm-21-13-the-morning-altar",
-        "file": "0986-exalted-in-his-strength-psalm-21-13-the-morning-altar.md",
-        "title": "Exalted in His Strength: Psalm 21:13 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1326
       },
       {
         "id": "0987",
