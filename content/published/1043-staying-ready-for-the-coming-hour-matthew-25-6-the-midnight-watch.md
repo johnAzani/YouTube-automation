@@ -2,7 +2,7 @@
 id: '1043'
 title: "Waiting in the Dark for His Return: Matthew 25:6 | The Midnight Watch"
 slug: staying-ready-for-the-coming-hour-matthew-25-6-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T10:23:13Z"
+youtube_video_id: "TXxxMmn4rdc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:648d06147b656a936eddfa9407f0c6ec5aec80822c08a8bf182565278e7b4c0e", "sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:9f5c46c0c5cfe4c98099eb38692e0518e67996d44d9ed937f6d1f2d94eaa9174", "sha256:bf3bb0f2d320ae9832df9bf914b4d20e62a689c4195436dca862baa9e8c59d31", "sha256:d7a96a54999615fc0107c4fde5297d6c8f2a13303ca032ad424959ab071e2e13", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:77f476155425d2b4a7496b2e9d828e2422a0bb37e97e1beaa6d1c646ed0cb6d8", "url:a772a5648e5734e5f8bb0fc8b93f97f0cfbd054c01b79e0039c72e1154338739", "url:b5fa2a9b772ccb652584880b1e03f21523af608770c983d7b6730ed5d424fa5f", "url:c34f9b19d5335be76e78a9b8aa656b676fa1f06cea6c7be84db2050fb60ffa67", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 384.85
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Awakening Call

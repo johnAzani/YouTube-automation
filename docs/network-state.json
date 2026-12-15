@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:56:48Z",
+  "generated_at": "2026-12-15T10:24:37Z",
   "monitor_generated_at": "2026-12-15T08:55:17.895029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1699,
-    "published_longform": 561,
+    "published_total": 1700,
+    "published_longform": 562,
     "published_shorts": 1138,
-    "public_total": 1697,
-    "queued_longform": 208,
-    "queued_shorts": 0,
+    "public_total": 1698,
+    "queued_longform": 209,
+    "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -123,23 +123,23 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
-        "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "as_of": "2026-12-15",
+        "measured_longform_videos": 1,
+        "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 7,
+            "videos": 8,
+            "top_scripture": "Psalm 71"
+          },
+          {
+            "theme": "midday_strength_endurance",
+            "videos": 3,
             "top_scripture": ""
           },
           {
             "theme": "daily_guidance_wisdom",
             "videos": 1,
-            "top_scripture": ""
-          },
-          {
-            "theme": "midday_strength_endurance",
-            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -186,23 +186,23 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 9,
+            "videos": 8,
             "top_scripture": ""
           },
           {
             "theme": "stillness_refuge",
-            "videos": 7,
+            "videos": 8,
             "top_scripture": ""
           },
           {
             "theme": "peace_rest",
-            "videos": 2,
+            "videos": 3,
             "top_scripture": ""
           }
         ]
@@ -222,40 +222,40 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 174,
-        "published_longform": 58,
+        "published_total": 175,
+        "published_longform": 59,
         "published_shorts": 116,
-        "thumbnail_pending": 173,
-        "public_total": 174,
-        "queued_longform": 20,
+        "thumbnail_pending": 174,
+        "public_total": 175,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1042",
-        "title": "Staying Ready for the Coming Hour: Luke 21:36 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "tegeeODRnxg",
-        "watch_url": "https://youtu.be/tegeeODRnxg",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T02:22:18Z"
-      },
-      "next_queued_longform": {
         "id": "1043",
         "title": "Waiting in the Dark for His Return: Matthew 25:6 | The Midnight Watch",
-        "words": 1002,
+        "format": "longform",
+        "youtube_video_id": "TXxxMmn4rdc",
+        "watch_url": "https://youtu.be/TXxxMmn4rdc",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T10:23:13Z"
+      },
+      "next_queued_longform": {
+        "id": "1044",
+        "title": "When God Directs Your Steps at Night: Acts 16:9 | The Midnight Watch",
+        "words": 1479,
         "status": "approved"
       },
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 14,
+            "videos": 15,
             "top_scripture": ""
           },
           {
@@ -307,13 +307,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 15,
+            "videos": 17,
             "top_scripture": ""
           },
           {
@@ -365,13 +365,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 15,
+            "videos": 16,
             "top_scripture": ""
           },
           {
@@ -428,13 +428,18 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 12,
+        "total_longform_videos": 13,
         "top_themes": [
           {
             "theme": "provision_work",
             "videos": 12,
+            "top_scripture": ""
+          },
+          {
+            "theme": "general_prayer",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -459,9 +464,9 @@
         "published_shorts": 116,
         "thumbnail_pending": 0,
         "public_total": 163,
-        "queued_longform": 7,
+        "queued_longform": 9,
         "queued_other": 8,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "SHORT-SHIELDPSALM141V8",
@@ -478,16 +483,21 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-shieldluke12v32",
+        "scripture": "Luke 12:32",
+        "target_window_utc": "08:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "measured_longform_videos": 1,
         "total_longform_videos": 11,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 6,
+            "videos": 5,
             "top_scripture": "Isaiah 51"
           },
           {
@@ -544,13 +554,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 18,
+            "videos": 20,
             "top_scripture": ""
           },
           {
@@ -602,18 +612,18 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 11,
+            "videos": 12,
             "top_scripture": ""
           },
           {
             "theme": "peace_rest",
-            "videos": 5,
+            "videos": 6,
             "top_scripture": ""
           }
         ]
@@ -621,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1043",
+      "slug": "staying-ready-for-the-coming-hour-matthew-25-6-the-midnight-watch",
+      "file": "1043-staying-ready-for-the-coming-hour-matthew-25-6-the-midnight-watch.md",
+      "title": "Waiting in the Dark for His Return: Matthew 25:6 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T10:23:13Z",
+      "youtube_video_id": "TXxxMmn4rdc",
+      "watch_url": "https://youtu.be/TXxxMmn4rdc",
+      "youtu_be_url": "https://youtu.be/TXxxMmn4rdc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/TXxxMmn4rdc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TXxxMmn4rdc/hqdefault.jpg",
+      "thumb_text": "GO YE OUT",
+      "thumbnail_pending": true,
+      "duration_label": "6m 25s",
+      "words": 1002
+    },
     {
       "id": "0750",
       "slug": "rejoice-in-the-lord-ye-righteous-psalm-97-12",
@@ -7033,7 +7067,7 @@
       "id": "0442",
       "slug": "the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm",
       "file": "0442-the-great-physician-and-the-balm-of-gilead-jeremiah-8-22-the-healing-balm.md",
-      "title": "The Great Physician and the Balm of Gilead: Jeremiah 8:22",
+      "title": "Seeking Healing in Your Weary Season: Jeremiah 8:22 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -7321,7 +7355,7 @@
       "id": "0961",
       "slug": "peace-in-the-midday-storm-mark-4-38-40-the-midday-watch",
       "file": "0961-peace-in-the-midday-storm-mark-4-38-40-the-midday-watch.md",
-      "title": "Peace in the Midday Storm: Mark 4:38-40 | The Midday Watch",
+      "title": "Calm Amidst the Noise of the Day: Mark 4:38-40 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -9481,7 +9515,7 @@
       "id": "0244",
       "slug": "strength-for-the-midnight-watch-nehemiah-4-9",
       "file": "0244-strength-for-the-midnight-watch-nehemiah-4-9.md",
-      "title": "Strength for the Midnight Watch: Nehemiah 4:9 | The Midnight Watch",
+      "title": "When You Need Help to Keep Watch: Nehemiah 4:9 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -41505,6 +41539,32 @@
         "words": 1240
       },
       {
+        "id": "0661",
+        "slug": "peace-when-your-heart-is-overwhelmed-luke-12-32",
+        "file": "0661-peace-when-your-heart-is-overwhelmed-luke-12-32.md",
+        "title": "When Fear and Doubt Overwhelm You: Luke 12:32 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1712
+      },
+      {
+        "id": "0662",
+        "slug": "the-lord-stood-by-you-in-the-dark-acts-23-11-the-covenant-shield",
+        "file": "0662-the-lord-stood-by-you-in-the-dark-acts-23-11-the-covenant-shield.md",
+        "title": "The Lord Stood By You in the Dark: Acts 23:11 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1074
+      },
+      {
         "id": "0751",
         "slug": "extol-him-in-the-noise-of-the-day-psalm-68-4",
         "file": "0751-extol-him-in-the-noise-of-the-day-psalm-68-4.md",
@@ -42621,19 +42681,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1905
-      },
-      {
-        "id": "1043",
-        "slug": "staying-ready-for-the-coming-hour-matthew-25-6-the-midnight-watch",
-        "file": "1043-staying-ready-for-the-coming-hour-matthew-25-6-the-midnight-watch.md",
-        "title": "Waiting in the Dark for His Return: Matthew 25:6 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1002
       },
       {
         "id": "1044",
@@ -44105,7 +44152,30 @@
         "words": 1079
       }
     ],
-    "shorts": []
+    "shorts": [
+      {
+        "short": "short-shieldluke12v32",
+        "file": "0661-short-shieldluke12v32.yml",
+        "companion_longform_id": "0661",
+        "scripture": "Luke 12:32",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldacts23v11",
+        "file": "0662-short-shieldacts23v11.yml",
+        "companion_longform_id": "0662",
+        "scripture": "Acts 23:11",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      }
+    ]
   },
   "automations": [
     {
