@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:49:05Z",
+  "generated_at": "2026-12-15T22:54:09Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1715,
-    "published_longform": 577,
+    "published_total": 1716,
+    "published_longform": 578,
     "published_shorts": 1138,
-    "public_total": 1713,
-    "queued_longform": 204,
+    "public_total": 1714,
+    "queued_longform": 205,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -464,23 +464,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 164,
-        "published_longform": 48,
+        "published_total": 165,
+        "published_longform": 49,
         "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 164,
-        "queued_longform": 18,
+        "public_total": 165,
+        "queued_longform": 19,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0653",
-        "title": "God Remembers Every Tear You Shed: Psalm 56:8-11 | The Covenant Shield",
+        "id": "0655",
+        "title": "Eyes Unto the Lord: Psalm 141:8-10 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "iCNorZz-Pxg",
-        "watch_url": "https://youtu.be/iCNorZz-Pxg",
+        "youtube_video_id": "HfnhOxeeHk4",
+        "watch_url": "https://youtu.be/HfnhOxeeHk4",
         "published_on": "2026-12-15",
-        "published_at": "2026-12-15T12:30:53Z"
+        "published_at": "2026-12-15T22:52:41Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0655",
+      "slug": "eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield",
+      "file": "0655-eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield.md",
+      "title": "Eyes Unto the Lord: Psalm 141:8-10 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T22:52:41Z",
+      "youtube_video_id": "HfnhOxeeHk4",
+      "watch_url": "https://youtu.be/HfnhOxeeHk4",
+      "youtu_be_url": "https://youtu.be/HfnhOxeeHk4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/HfnhOxeeHk4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HfnhOxeeHk4/hqdefault.jpg",
+      "thumb_text": "KEEP ME",
+      "thumbnail_pending": false,
+      "duration_label": "7m 54s",
+      "words": 1284
+    },
     {
       "id": "1080",
       "slug": "rest-for-an-overwhelmed-spirit-psalm-143-4-7",
@@ -41834,19 +41858,6 @@
         "words": 777
       },
       {
-        "id": "0655",
-        "slug": "eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield",
-        "file": "0655-eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield.md",
-        "title": "Eyes Unto the Lord: Psalm 141:8-10 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1284
-      },
-      {
         "id": "0658",
         "slug": "deliverance-when-you-are-afraid-jeremiah-39-17-18",
         "file": "0658-deliverance-when-you-are-afraid-jeremiah-39-17-18.md",
@@ -42040,6 +42051,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1354
+      },
+      {
+        "id": "0673",
+        "slug": "when-opposition-surrounds-you-2-chronicles-32-11",
+        "file": "0673-when-opposition-surrounds-you-2-chronicles-32-11.md",
+        "title": "When Enemies Mock Your Trust: 2 Chronicles 32:11 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1294
+      },
+      {
+        "id": "0674",
+        "slug": "preserved-wherever-you-go-1-chronicles-18-6",
+        "file": "0674-preserved-wherever-you-go-1-chronicles-18-6.md",
+        "title": "Preserved Wherever You Go: 1 Chronicles 18:6 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1096
       },
       {
         "id": "0752",
