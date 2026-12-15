@@ -2,6 +2,13 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
+      "late_minutes": 560,
+      "name": "Weekly metrics snapshot",
+      "ran_at": "2026-12-12T04:01:40+00:00",
+      "slot": "2026-12-11T18:41:00+00:00",
+      "workflow": "metrics.yml"
+    },
+    {
       "late_minutes": 426,
       "name": "automation-health",
       "ran_at": "2026-12-15T03:20:51+00:00",
@@ -14,13 +21,6 @@
       "ran_at": "2026-12-15T08:54:48+00:00",
       "slot": "2026-12-15T02:14:00+00:00",
       "workflow": "growth-autopilot.yml"
-    },
-    {
-      "late_minutes": 354,
-      "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-12T00:35:10+00:00",
-      "slot": "2026-12-11T18:41:00+00:00",
-      "workflow": "metrics.yml"
     },
     {
       "late_minutes": 340,
@@ -72,8 +72,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-15T15:52:36.312470+00:00",
-  "last_run_at": "2026-12-15T15:51:38+00:00",
+  "generated_at": "2026-12-15T17:12:39.101625+00:00",
+  "last_run_at": "2026-12-15T17:11:46+00:00",
   "on_time": [
     {
       "late_minutes": 107,
