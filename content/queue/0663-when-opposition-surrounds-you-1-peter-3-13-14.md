@@ -1,6 +1,6 @@
 ---
 id: '0663'
-title: 'When Opposition Surrounds You: 1 Peter 3:13-14 | The Covenant Shield'
+title: "When Facing Sudden Pressure: 1 Peter 3:13-14 | The Covenant Shield"
 slug: when-opposition-surrounds-you-1-peter-3-13-14
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Opposition Surrounds You: 1 Peter 3:13-14 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-15"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
