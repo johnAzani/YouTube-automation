@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:32:19Z",
+  "generated_at": "2026-12-15T15:37:43Z",
   "monitor_generated_at": "2026-12-15T15:30:36.397122+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1705,
-    "published_longform": 567,
+    "published_total": 1706,
+    "published_longform": 568,
     "published_shorts": 1138,
-    "public_total": 1703,
-    "queued_longform": 208,
+    "public_total": 1704,
+    "queued_longform": 207,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 162,
-        "published_longform": 56,
+        "published_total": 163,
+        "published_longform": 57,
         "published_shorts": 106,
-        "thumbnail_pending": 162,
-        "public_total": 162,
-        "queued_longform": 23,
+        "thumbnail_pending": 163,
+        "public_total": 163,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1062",
-        "title": "Bringing Your Children to Christ: Matthew 19:13-15 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "gytT5X5MkqY",
-        "watch_url": "https://youtu.be/gytT5X5MkqY",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T12:08:34Z"
-      },
-      "next_queued_longform": {
         "id": "1063",
         "title": "Guarding the Little Ones in Your Care: Matthew 18:10",
-        "words": 1486,
+        "format": "longform",
+        "youtube_video_id": "zCCqN3SoUSg",
+        "watch_url": "https://youtu.be/zCCqN3SoUSg",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T15:36:38Z"
+      },
+      "next_queued_longform": {
+        "id": "1064",
+        "title": "Lifting Your Children to the Lord: Job 1:5 | The Family Altar",
+        "words": 1203,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1063",
+      "slug": "guarding-the-little-ones-in-your-care-matthew-18-10",
+      "file": "1063-guarding-the-little-ones-in-your-care-matthew-18-10.md",
+      "title": "Guarding the Little Ones in Your Care: Matthew 18:10",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T15:36:38Z",
+      "youtube_video_id": "zCCqN3SoUSg",
+      "watch_url": "https://youtu.be/zCCqN3SoUSg",
+      "youtu_be_url": "https://youtu.be/zCCqN3SoUSg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/zCCqN3SoUSg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zCCqN3SoUSg/hqdefault.jpg",
+      "thumb_text": "THEIR ANGELS BEHOLD",
+      "thumbnail_pending": true,
+      "duration_label": "9m 55s",
+      "words": 1486
+    },
     {
       "id": "0847",
       "slug": "prayer-for-peace-and-guidance-psalm-25-12",
@@ -42913,19 +42937,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1063",
-        "slug": "guarding-the-little-ones-in-your-care-matthew-18-10",
-        "file": "1063-guarding-the-little-ones-in-your-care-matthew-18-10.md",
-        "title": "Guarding the Little Ones in Your Care: Matthew 18:10",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1486
       },
       {
         "id": "1064",
