@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:28:24Z",
+  "generated_at": "2026-12-15T08:53:13Z",
   "monitor_generated_at": "2026-12-15T03:22:06.837291+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1698,
-    "published_longform": 560,
+    "published_total": 1699,
+    "published_longform": 561,
     "published_shorts": 1138,
-    "public_total": 1696,
-    "queued_longform": 209,
+    "public_total": 1697,
+    "queued_longform": 208,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -517,28 +517,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
-        "published_longform": 50,
+        "published_total": 157,
+        "published_longform": 51,
         "published_shorts": 106,
-        "thumbnail_pending": 156,
-        "public_total": 156,
-        "queued_longform": 20,
+        "thumbnail_pending": 157,
+        "public_total": 157,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0749",
-        "title": "A New Song When Your Heart Is Heavy: Psalm 144:9 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "Efco6xYIyL4",
-        "watch_url": "https://youtu.be/Efco6xYIyL4",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T02:38:23Z"
-      },
-      "next_queued_longform": {
         "id": "0750",
         "title": "Rejoice in the Lord, Ye Righteous: Psalm 97:12 | The Praise Garden",
-        "words": 985,
+        "format": "longform",
+        "youtube_video_id": "ASrjoeq_HVM",
+        "watch_url": "https://youtu.be/ASrjoeq_HVM",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T08:52:03Z"
+      },
+      "next_queued_longform": {
+        "id": "0751",
+        "title": "Extol Him in the Noise of the Day: Psalm 68:4 | The Praise Garden",
+        "words": 1412,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0750",
+      "slug": "rejoice-in-the-lord-ye-righteous-psalm-97-12",
+      "file": "0750-rejoice-in-the-lord-ye-righteous-psalm-97-12.md",
+      "title": "Rejoice in the Lord, Ye Righteous: Psalm 97:12 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T08:52:03Z",
+      "youtube_video_id": "ASrjoeq_HVM",
+      "watch_url": "https://youtu.be/ASrjoeq_HVM",
+      "youtu_be_url": "https://youtu.be/ASrjoeq_HVM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ASrjoeq_HVM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ASrjoeq_HVM/hqdefault.jpg",
+      "thumb_text": "REJOICE AND GIVE THANKS",
+      "thumbnail_pending": true,
+      "duration_label": "6m 39s",
+      "words": 985
+    },
     {
       "id": "1094",
       "slug": "finding-joy-in-your-daily-work-ecclesiastes-5-18-19",
@@ -41479,19 +41503,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1240
-      },
-      {
-        "id": "0750",
-        "slug": "rejoice-in-the-lord-ye-righteous-psalm-97-12",
-        "file": "0750-rejoice-in-the-lord-ye-righteous-psalm-97-12.md",
-        "title": "Rejoice in the Lord, Ye Righteous: Psalm 97:12 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 985
       },
       {
         "id": "0751",
