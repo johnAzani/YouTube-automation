@@ -72,9 +72,16 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-15T17:12:39.101625+00:00",
-  "last_run_at": "2026-12-15T17:11:46+00:00",
+  "generated_at": "2026-12-15T17:15:37.473333+00:00",
+  "last_run_at": "2026-12-15T17:14:49+00:00",
   "on_time": [
+    {
+      "late_minutes": 118,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-15T17:12:57+00:00",
+      "slot": "2026-12-15T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 107,
       "name": "Keepalive",
