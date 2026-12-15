@@ -2,7 +2,7 @@
 id: '0652'
 title: 'A Refuge When Overwhelmed by Trials: Psalm 71:1-2'
 slug: a-refuge-when-overwhelmed-by-trials-psalm-71-1-2
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T03:06:05Z"
+youtube_video_id: "QbukOTUFzxY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:1ba6a41d35f0c04f54e752f481fcd49d1859cb6b8363a4407d87cdf98ae43502", "sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:d920eaadcaeb56a4a44513d76b0b5cd000c3aae68e8580e7094d91f76c71777e", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:b947657a874e1f6213f6125d4c4d265621dc770fea4dd2755d587276904b344a", "url:d53ae3aa8520c2cdb2ccfc6386e895a3368837a1db6c33b2cde16a8b1f354f98", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 602.95
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_e680dc6e6f8f17dc.jpg"
+thumbnail_backdrop_id: "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d"
 ---
 
 ## Scene 1 — The Strong Tower of Unfailing Trust

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:54:25Z",
+  "generated_at": "2026-12-15T03:07:36Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1689,
-    "published_longform": 553,
-    "published_shorts": 1136,
-    "public_total": 1687,
+    "published_total": 1691,
+    "published_longform": 554,
+    "published_shorts": 1137,
+    "public_total": 1689,
     "queued_longform": 213,
-    "queued_shorts": 2,
+    "queued_shorts": 1,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -454,23 +454,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 160,
-        "published_longform": 46,
-        "published_shorts": 114,
+        "published_total": 162,
+        "published_longform": 47,
+        "published_shorts": 115,
         "thumbnail_pending": 0,
-        "public_total": 160,
+        "public_total": 162,
         "queued_longform": 5,
         "queued_other": 8,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-SHIELDZECHARIAH9V8",
-        "title": "Pray This Zechariah 9:8 Prayer for Divine Protection | The Unseen Danger Outside #Shorts",
-        "format": "short",
-        "youtube_video_id": "G3i7ahCYf2Q",
-        "watch_url": "https://www.youtube.com/shorts/G3i7ahCYf2Q",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T18:24:46Z"
+        "id": "0652",
+        "title": "A Refuge When Overwhelmed by Trials: Psalm 71:1-2",
+        "format": "longform",
+        "youtube_video_id": "QbukOTUFzxY",
+        "watch_url": "https://youtu.be/QbukOTUFzxY",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T03:06:05Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -479,8 +479,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield2samuel22v3",
-        "scripture": "2 Samuel 22:3",
+        "short": "short-shieldpsalm141v8",
+        "scripture": "Psalm 141:8-10",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -627,6 +627,30 @@
   ],
   "videos": [
     {
+      "id": "0652",
+      "slug": "a-refuge-when-overwhelmed-by-trials-psalm-71-1-2",
+      "file": "0652-a-refuge-when-overwhelmed-by-trials-psalm-71-1-2.md",
+      "title": "A Refuge When Overwhelmed by Trials: Psalm 71:1-2",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T03:06:05Z",
+      "youtube_video_id": "QbukOTUFzxY",
+      "watch_url": "https://youtu.be/QbukOTUFzxY",
+      "youtu_be_url": "https://youtu.be/QbukOTUFzxY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/QbukOTUFzxY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/QbukOTUFzxY/hqdefault.jpg",
+      "thumb_text": "DELIVER ME AND ESCAPE",
+      "thumbnail_pending": false,
+      "duration_label": "10m 03s",
+      "words": 1549
+    },
+    {
       "id": "0984",
       "slug": "joyful-in-glory-at-sunrise-psalm-149",
       "file": "0984-joyful-in-glory-at-sunrise-psalm-149.md",
@@ -721,6 +745,30 @@
       "thumbnail_pending": true,
       "duration_label": "7m 29s",
       "words": 1224
+    },
+    {
+      "id": "SHORT-SHIELD2SAMUEL22V3",
+      "slug": "short-shield2samuel22v3-protection-prayer",
+      "file": "short-shield2samuel22v3-protection-prayer.md",
+      "title": "Pray This 2 Samuel 22:3 Prayer for Divine Protection | Daily Protection Prayer #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T01:57:05Z",
+      "youtube_video_id": "W64Us5eCLqs",
+      "watch_url": "https://www.youtube.com/shorts/W64Us5eCLqs",
+      "youtu_be_url": "https://youtu.be/W64Us5eCLqs",
+      "shorts_url": "https://www.youtube.com/shorts/W64Us5eCLqs",
+      "studio_url": "https://studio.youtube.com/video/W64Us5eCLqs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/W64Us5eCLqs/hqdefault.jpg",
+      "thumb_text": "THE GOD OF MY ROCK \u00b7 HE IS MY SHIELD",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 635
     },
     {
       "id": "1093",
@@ -41218,19 +41266,6 @@
         "words": 777
       },
       {
-        "id": "0652",
-        "slug": "a-refuge-when-overwhelmed-by-trials-psalm-71-1-2",
-        "file": "0652-a-refuge-when-overwhelmed-by-trials-psalm-71-1-2.md",
-        "title": "A Refuge When Overwhelmed by Trials: Psalm 71:1-2",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1549
-      },
-      {
         "id": "0653",
         "slug": "god-remembers-every-tear-you-shed-psalm-56",
         "file": "0653-god-remembers-every-tear-you-shed-psalm-56.md",
@@ -41255,6 +41290,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1284
+      },
+      {
+        "id": "0658",
+        "slug": "deliverance-when-you-are-afraid-jeremiah-39-17-18",
+        "file": "0658-deliverance-when-you-are-afraid-jeremiah-39-17-18.md",
+        "title": "Deliverance When You Are Afraid: Jeremiah 39:17-18",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1931
       },
       {
         "id": "0750",
@@ -43936,17 +43984,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-shield2samuel22v3",
-        "file": "0649-short-shield2samuel22v3.yml",
-        "companion_longform_id": "0649",
-        "scripture": "2 Samuel 22:3",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
       {
         "short": "short-shieldpsalm141v8",
         "file": "0655-short-shieldpsalm141v8.yml",
