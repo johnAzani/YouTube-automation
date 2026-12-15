@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:04Z",
+  "generated_at": "2026-12-15T14:47:38Z",
   "monitor_generated_at": "2026-12-15T12:50:18.519464+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 567,
     "published_shorts": 1138,
     "public_total": 1703,
-    "queued_longform": 205,
+    "queued_longform": 208,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -464,7 +464,7 @@
         "published_shorts": 116,
         "thumbnail_pending": 0,
         "public_total": 164,
-        "queued_longform": 9,
+        "queued_longform": 12,
         "queued_other": 8,
         "queued_shorts": 0
       },
@@ -41678,6 +41678,45 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1289
+      },
+      {
+        "id": "0664",
+        "slug": "kept-from-the-hour-of-trial-revelation-310",
+        "file": "0664-kept-from-the-hour-of-trial-revelation-310.md",
+        "title": "Kept From the Hour of Trial: Revelation 3:10 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1394
+      },
+      {
+        "id": "0665",
+        "slug": "the-lord-is-my-rock-and-fortress-2-samuel-22-2",
+        "file": "0665-the-lord-is-my-rock-and-fortress-2-samuel-22-2.md",
+        "title": "The Lord Is My Rock and Fortress: 2 Samuel 22:2 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1106
+      },
+      {
+        "id": "0666",
+        "slug": "deliverance-when-opposition-surrounds-you-1-samuel-17-37-the-covenant-shield",
+        "file": "0666-deliverance-when-opposition-surrounds-you-1-samuel-17-37-the-covenant-shield.md",
+        "title": "Deliverance When Opposition Surrounds You: 1 Samuel 17:37",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1367
       },
       {
         "id": "0751",
