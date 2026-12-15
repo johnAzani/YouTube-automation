@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:39:38Z",
+  "generated_at": "2026-12-15T02:54:25Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1688,
-    "published_longform": 552,
+    "published_total": 1689,
+    "published_longform": 553,
     "published_shorts": 1136,
-    "public_total": 1686,
-    "queued_longform": 214,
+    "public_total": 1687,
+    "queued_longform": 213,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 198,
-        "published_longform": 67,
+        "published_total": 199,
+        "published_longform": 68,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 197,
-        "queued_longform": 34,
+        "public_total": 198,
+        "queued_longform": 33,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0983",
-        "title": "Satisfied Early With Mercy: Psalm 90:14 | The Morning Altar",
+        "id": "0984",
+        "title": "Joyful in Glory at Sunrise: Psalm 149:5-6 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "yJjVKAPMiFY",
-        "watch_url": "https://youtu.be/yJjVKAPMiFY",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T18:11:48Z"
+        "youtube_video_id": "NT1CvIMzmto",
+        "watch_url": "https://youtu.be/NT1CvIMzmto",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T02:53:03Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0984",
+      "slug": "joyful-in-glory-at-sunrise-psalm-149",
+      "file": "0984-joyful-in-glory-at-sunrise-psalm-149.md",
+      "title": "Joyful in Glory at Sunrise: Psalm 149:5-6 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T02:53:03Z",
+      "youtube_video_id": "NT1CvIMzmto",
+      "watch_url": "https://youtu.be/NT1CvIMzmto",
+      "youtu_be_url": "https://youtu.be/NT1CvIMzmto",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/NT1CvIMzmto/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NT1CvIMzmto/hqdefault.jpg",
+      "thumb_text": "JOYFUL IN GLORY",
+      "thumbnail_pending": false,
+      "duration_label": "9m 44s",
+      "words": 1469
+    },
     {
       "id": "0749",
       "slug": "a-new-song-when-your-heart-is-heavy-psalm-144-9",
@@ -41868,19 +41892,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0984",
-        "slug": "joyful-in-glory-at-sunrise-psalm-149",
-        "file": "0984-joyful-in-glory-at-sunrise-psalm-149.md",
-        "title": "Joyful in Glory at Sunrise: Psalm 149:5-6 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1469
       },
       {
         "id": "0985",

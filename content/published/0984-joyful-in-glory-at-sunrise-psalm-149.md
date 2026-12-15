@@ -2,7 +2,7 @@
 id: 0984
 title: 'Joyful in Glory at Sunrise: Psalm 149:5-6 | The Morning Altar'
 slug: joyful-in-glory-at-sunrise-psalm-149
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T02:53:03Z"
+youtube_video_id: "NT1CvIMzmto"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1f0b6f2e21554885276c1b452199b12d0edf0960174ad8a0607fb3a13f50f5d1", "sha256:41d6a7f1d95dbc40486dac5ba5d605edb2b7b4243f888990382a3123ee5fc8b5", "sha256:579714056dcadd145df90a1e6aaea4914633bf3fc0434a8c11c31eca1fbafc1e", "sha256:80debd4c3de95bd618211894320c5f04848ba1239c09bdddc1581caa8ccc9480", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:b9619a6ed7faac36b434e44d596796a89ee4d6c28e02b0aa9b661d4ad332acc0", "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad", "url:3036bd4be70e7eb9819e891f1e269be68528deb48c07a18720e5e23e6b45acdb", "url:430d429b99a7ef2ce3b43a44f1b4c68da1bf21c1e3f7e3d9ca5ae1f403a7c925", "url:6e5d0813c62cd09d04d5e830a20798e4a4557977a71b9827913b07a690aeccd4", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:c652c510ff966d974a59a07d09d2bd19a8366872fa365d3e108ac1db54fa7d6f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 584.43
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_9247d99c4de7760f.mp4"
+thumbnail_backdrop_id: "url:430d429b99a7ef2ce3b43a44f1b4c68da1bf21c1e3f7e3d9ca5ae1f403a7c925"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer
