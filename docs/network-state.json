@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:27:30Z",
+  "generated_at": "2026-12-15T08:27:50Z",
   "monitor_generated_at": "2026-12-15T03:22:06.837291+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1696,
-    "published_longform": 558,
+    "published_total": 1697,
+    "published_longform": 559,
     "published_shorts": 1138,
-    "public_total": 1694,
-    "queued_longform": 211,
+    "public_total": 1695,
+    "queued_longform": 210,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 199,
-        "published_longform": 68,
+        "published_total": 200,
+        "published_longform": 69,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 198,
-        "queued_longform": 33,
+        "public_total": 199,
+        "queued_longform": 32,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0984",
-        "title": "Joyful in Glory at Sunrise: Psalm 149:5-6 | The Morning Altar",
+        "id": "0985",
+        "title": "Quiet Moments Before the Rush: Luke 4:42 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "NT1CvIMzmto",
-        "watch_url": "https://youtu.be/NT1CvIMzmto",
+        "youtube_video_id": "-hN5UfpIOuM",
+        "watch_url": "https://youtu.be/-hN5UfpIOuM",
         "published_on": "2026-12-15",
-        "published_at": "2026-12-15T02:53:03Z"
+        "published_at": "2026-12-15T08:26:28Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0985",
+      "slug": "when-you-need-gods-presence-before-the-rush-luke-442",
+      "file": "0985-when-you-need-gods-presence-before-the-rush-luke-442.md",
+      "title": "Quiet Moments Before the Rush: Luke 4:42 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T08:26:28Z",
+      "youtube_video_id": "-hN5UfpIOuM",
+      "watch_url": "https://youtu.be/-hN5UfpIOuM",
+      "youtu_be_url": "https://youtu.be/-hN5UfpIOuM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/-hN5UfpIOuM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-hN5UfpIOuM/hqdefault.jpg",
+      "thumb_text": "HIM EARLY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 35s",
+      "words": 1334
+    },
     {
       "id": "1078",
       "slug": "mercy-when-you-cry-out-from-the-depths-psalm-30-8-10-the-healing-balm",
@@ -42055,19 +42079,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0985",
-        "slug": "when-you-need-gods-presence-before-the-rush-luke-442",
-        "file": "0985-when-you-need-gods-presence-before-the-rush-luke-442.md",
-        "title": "Quiet Moments Before the Rush: Luke 4:42 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1334
       },
       {
         "id": "0986",

@@ -2,7 +2,7 @@
 id: 0985
 title: "Quiet Moments Before the Rush: Luke 4:42 | The Morning Altar"
 slug: when-you-need-gods-presence-before-the-rush-luke-442
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -78,6 +78,19 @@ originality:
   source_notes: true
 title_before: "When You Need God's Presence Before the Rush: Luke 4:42"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-15"
+published_at: "2026-12-15T08:26:28Z"
+youtube_video_id: "-hN5UfpIOuM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:3d12a82f5e4a3d5fa09756007bab74b258c7d668abd7b0de576bf53e68fbcd34", "sha256:40a35800699018aaee8b5f550ed72a29f7bda20899224406581b52c6ca2d965f", "sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:fa9617c5f531353b89738b3699898564705149e3bc60652dce99b43f16822424", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:3bf8ed58d708fdf20a31e03ac23921ffbcae6eb3aec74b45daf0667106b84d42", "url:9e8d29bb30de6735d8912a80c7964c4c2f05053708cd7877b53c09f025eec2fe", "url:e4044365df8af8740fd55f49b435e851d7130fa1e69094ffa788a206980e0ebb", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 515.0
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_0afeb30102a14e10.mp4"
+thumbnail_backdrop_id: "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f"
 ---
 
 ## Scene 1 — The First Light and the Quiet Place
