@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:17:16Z",
+  "generated_at": "2026-12-15T22:36:57Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1711,
-    "published_longform": 573,
+    "published_total": 1712,
+    "published_longform": 574,
     "published_shorts": 1138,
-    "public_total": 1709,
-    "queued_longform": 208,
+    "public_total": 1710,
+    "queued_longform": 207,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 191,
-        "published_longform": 62,
+        "published_total": 192,
+        "published_longform": 63,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 190,
-        "queued_longform": 27,
+        "public_total": 191,
+        "queued_longform": 26,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0988",
-        "title": "Quiet Stillness for a Heavy Spirit: Isaiah 57:2 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "qS8wOPuyElo",
-        "watch_url": "https://youtu.be/qS8wOPuyElo",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T16:27:56Z"
-      },
-      "next_queued_longform": {
         "id": "0989",
         "title": "Delivered in Peace From the Battle: Psalm 55:18 | The Secret Place",
-        "words": 1732,
+        "format": "longform",
+        "youtube_video_id": "7OqbTZvrE3U",
+        "watch_url": "https://youtu.be/7OqbTZvrE3U",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T22:35:51Z"
+      },
+      "next_queued_longform": {
+        "id": "0990",
+        "title": "Guarded Through the Night Hours: Proverbs 6:22 | The Secret Place",
+        "words": 954,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -62,21 +62,21 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 8,
-            "top_scripture": ""
-          },
-          {
-            "theme": "light_courage",
-            "videos": 1,
+            "videos": 9,
             "top_scripture": ""
           },
           {
             "theme": "midday_strength_endurance",
             "videos": 2,
+            "top_scripture": ""
+          },
+          {
+            "theme": "light_courage",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -125,7 +125,7 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 1,
-        "total_longform_videos": 20,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
@@ -188,11 +188,11 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 8,
+            "videos": 10,
             "top_scripture": ""
           },
           {
@@ -201,8 +201,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "peace_rest",
-            "videos": 3,
+            "theme": "daily_guidance_wisdom",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -251,11 +251,11 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 16,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 15,
+            "videos": 16,
             "top_scripture": ""
           },
           {
@@ -309,7 +309,7 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 18,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "family_household",
@@ -318,6 +318,11 @@
           },
           {
             "theme": "anxiety_peace",
+            "videos": 1,
+            "top_scripture": ""
+          },
+          {
+            "theme": "protection",
             "videos": 1,
             "top_scripture": ""
           }
@@ -367,11 +372,11 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 21,
+        "total_longform_videos": 22,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 16,
+            "videos": 17,
             "top_scripture": ""
           },
           {
@@ -380,7 +385,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "anxiety_peace",
+            "theme": "general_prayer",
             "videos": 1,
             "top_scripture": ""
           }
@@ -430,11 +435,11 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 13,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 12,
+            "videos": 13,
             "top_scripture": ""
           },
           {
@@ -488,11 +493,11 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 1,
-        "total_longform_videos": 11,
+        "total_longform_videos": 12,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 5,
+            "videos": 6,
             "top_scripture": "Isaiah 51"
           },
           {
@@ -551,11 +556,11 @@
         "available": true,
         "as_of": "2026-12-15",
         "measured_longform_videos": 0,
-        "total_longform_videos": 21,
+        "total_longform_videos": 22,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 20,
+            "videos": 21,
             "top_scripture": ""
           },
           {
@@ -626,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0989",
+      "slug": "delivered-in-peace-from-the-battle-psalm-55-18",
+      "file": "0989-delivered-in-peace-from-the-battle-psalm-55-18.md",
+      "title": "Delivered in Peace From the Battle: Psalm 55:18 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T22:35:51Z",
+      "youtube_video_id": "7OqbTZvrE3U",
+      "watch_url": "https://youtu.be/7OqbTZvrE3U",
+      "youtu_be_url": "https://youtu.be/7OqbTZvrE3U",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7OqbTZvrE3U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7OqbTZvrE3U/hqdefault.jpg",
+      "thumb_text": "HE HATH DELIVERED",
+      "thumbnail_pending": false,
+      "duration_label": "11m 45s",
+      "words": 1732
+    },
     {
       "id": "0751",
       "slug": "extol-him-in-the-noise-of-the-day-psalm-68-4",
@@ -41814,7 +41843,7 @@
         "id": "0663",
         "slug": "when-opposition-surrounds-you-1-peter-3-13-14",
         "file": "0663-when-opposition-surrounds-you-1-peter-3-13-14.md",
-        "title": "When Opposition Surrounds You: 1 Peter 3:13-14 | The Covenant Shield",
+        "title": "When Facing Sudden Pressure: 1 Peter 3:13-14 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -42537,19 +42566,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1112
-      },
-      {
-        "id": "0989",
-        "slug": "delivered-in-peace-from-the-battle-psalm-55-18",
-        "file": "0989-delivered-in-peace-from-the-battle-psalm-55-18.md",
-        "title": "Delivered in Peace From the Battle: Psalm 55:18 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1732
       },
       {
         "id": "0990",
