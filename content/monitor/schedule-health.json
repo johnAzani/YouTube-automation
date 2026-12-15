@@ -65,8 +65,8 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-15T12:49:16.258678+00:00",
-  "last_run_at": "2026-12-15T12:48:26+00:00",
+  "generated_at": "2026-12-15T14:49:12.933330+00:00",
+  "last_run_at": "2026-12-15T14:48:26+00:00",
   "on_time": [
     {
       "late_minutes": 104,
@@ -97,10 +97,10 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 73,
+      "late_minutes": 25,
       "name": "Produce video",
-      "ran_at": "2026-12-15T11:27:06+00:00",
-      "slot": "2026-12-15T10:14:00+00:00",
+      "ran_at": "2026-12-15T14:39:23+00:00",
+      "slot": "2026-12-15T14:14:00+00:00",
       "workflow": "produce.yml"
     },
     {
