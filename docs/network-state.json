@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:36:57Z",
+  "generated_at": "2026-12-15T22:40:57Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1712,
-    "published_longform": 574,
+    "published_total": 1713,
+    "published_longform": 575,
     "published_shorts": 1138,
-    "public_total": 1710,
-    "queued_longform": 207,
+    "public_total": 1711,
+    "queued_longform": 206,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 175,
-        "published_longform": 59,
+        "published_total": 176,
+        "published_longform": 60,
         "published_shorts": 116,
-        "thumbnail_pending": 174,
-        "public_total": 175,
-        "queued_longform": 19,
+        "thumbnail_pending": 175,
+        "public_total": 176,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1043",
-        "title": "Waiting in the Dark for His Return: Matthew 25:6 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "TXxxMmn4rdc",
-        "watch_url": "https://youtu.be/TXxxMmn4rdc",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T10:23:13Z"
-      },
-      "next_queued_longform": {
         "id": "1044",
         "title": "When God Directs Your Steps at Night: Acts 16:9 | The Midnight Watch",
-        "words": 1479,
+        "format": "longform",
+        "youtube_video_id": "HON2na9wVfA",
+        "watch_url": "https://youtu.be/HON2na9wVfA",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T22:39:54Z"
+      },
+      "next_queued_longform": {
+        "id": "1045",
+        "title": "When Fear of Tomorrow Meets Midnight: Jeremiah 42:11",
+        "words": 1428,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1044",
+      "slug": "when-god-directs-your-steps-at-night-acts-16-9-the-midnight-watch",
+      "file": "1044-when-god-directs-your-steps-at-night-acts-16-9-the-midnight-watch.md",
+      "title": "When God Directs Your Steps at Night: Acts 16:9 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T22:39:54Z",
+      "youtube_video_id": "HON2na9wVfA",
+      "watch_url": "https://youtu.be/HON2na9wVfA",
+      "youtu_be_url": "https://youtu.be/HON2na9wVfA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/HON2na9wVfA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HON2na9wVfA/hqdefault.jpg",
+      "thumb_text": "COME OVER AND HELP",
+      "thumbnail_pending": true,
+      "duration_label": "9m 14s",
+      "words": 1479
+    },
     {
       "id": "0989",
       "slug": "delivered-in-peace-from-the-battle-psalm-55-18",
@@ -42995,19 +43019,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1905
-      },
-      {
-        "id": "1044",
-        "slug": "when-god-directs-your-steps-at-night-acts-16-9-the-midnight-watch",
-        "file": "1044-when-god-directs-your-steps-at-night-acts-16-9-the-midnight-watch.md",
-        "title": "When God Directs Your Steps at Night: Acts 16:9 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1479
       },
       {
         "id": "1045",

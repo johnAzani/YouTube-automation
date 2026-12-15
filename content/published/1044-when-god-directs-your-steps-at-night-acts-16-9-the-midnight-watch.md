@@ -2,7 +2,7 @@
 id: '1044'
 title: 'When God Directs Your Steps at Night: Acts 16:9 | The Midnight Watch'
 slug: when-god-directs-your-steps-at-night-acts-16-9-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T22:39:54Z"
+youtube_video_id: "HON2na9wVfA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:484ea99c2bb492f99c0f036e68d6c7a6dbaf6e5745a16fade7f776724c2918df", "sha256:6b6a7bacdac23590993b41fc6047e1b9f696b9fce8c1cb6893740d662b9aaee9", "sha256:8eabf960d82ec01291eb27bec5c8602e93bbda5d43876f37b7a08bf1ef90ade1", "sha256:92a9fa8cc5240d0cfd4a0ee80f455341b96332c845d5365ad4190758403ec595", "sha256:a87ca4272427ac0f29cb902ccba0be10c095e23f7762d789c8d0ff2e7469e6ec", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "url:016bcf371fb0da95fe8f195fa72fef3bf89888dcbbc9965c22b74494d3f4db93", "url:0427778ea53ac649de09f396790497369268ee6f71b48fb4d4258fc166e2a75c", "url:0ab7517f9d86d2074fb3ce52aaed749145e57c5b801bbababc5b3eefc24e792c", "url:6abcb70f00952f0e00e90315137687da44c33323915793981f9763283fd730c6", "url:86e969b8bf911bf8efe70ed4706baca37fdbcc223d437c589ddeb07c039a53c4", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 553.8
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Hour of Direction
