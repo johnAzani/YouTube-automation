@@ -2,7 +2,7 @@
 id: '1094'
 title: 'Finding Joy in Your Daily Work: Ecclesiastes 5:18-19'
 slug: finding-joy-in-your-daily-work-ecclesiastes-5-18-19
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T08:27:14Z"
+youtube_video_id: "oV4oacLvn7I"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2d021bd1da5c4ca2205180ad5b7be3d13049fa87c0f35c461c8b979ff522d10d", "sha256:442f627fda8fbe30dfb49712533fe2f2a5c34d63fcbcb627215ac5aa40a479bc", "sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:8fdef778771beec3cb3d74f55df8c3b25f15feeb905f0e6b5bdb9c1d41ddbaab", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340", "url:b1717896992595e04ee4379020f53298d02ff879d77dd54e2e8fc632c1d2eb6d", "url:c875f738eae65f6320ade38e58ea8820ecc6e8e6a8c488f0869a603cc0ffd47a", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:f2b2822b3584e14f0730c6112f3764c1c6bbe4e5f7506006d3d683035f8cfd30"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 485.9
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_187dcb686dfcf826.mp4"
+thumbnail_backdrop_id: "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"
 ---
 
 ## Scene 1 — Approaching the Prepared Table of Labour

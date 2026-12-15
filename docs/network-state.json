@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:27:50Z",
+  "generated_at": "2026-12-15T08:28:24Z",
   "monitor_generated_at": "2026-12-15T03:22:06.837291+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1697,
-    "published_longform": 559,
+    "published_total": 1698,
+    "published_longform": 560,
     "published_shorts": 1138,
-    "public_total": 1695,
-    "queued_longform": 210,
+    "public_total": 1696,
+    "queued_longform": 209,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -401,28 +401,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 165,
-        "published_longform": 51,
+        "published_total": 166,
+        "published_longform": 52,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 165,
-        "queued_longform": 24,
+        "public_total": 166,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1093",
-        "title": "He That Tilleth His Land Shall Have Plenty: Proverbs 28:19-20",
-        "format": "longform",
-        "youtube_video_id": "BJTaM8m4U0s",
-        "watch_url": "https://youtu.be/BJTaM8m4U0s",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T20:57:22Z"
-      },
-      "next_queued_longform": {
         "id": "1094",
         "title": "Finding Joy in Your Daily Work: Ecclesiastes 5:18-19",
-        "words": 1269,
+        "format": "longform",
+        "youtube_video_id": "oV4oacLvn7I",
+        "watch_url": "https://youtu.be/oV4oacLvn7I",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T08:27:14Z"
+      },
+      "next_queued_longform": {
+        "id": "1095",
+        "title": "The Bountiful Eye in Daily Work: Proverbs 22:9 | The Provision Table",
+        "words": 1197,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1094",
+      "slug": "finding-joy-in-your-daily-work-ecclesiastes-5-18-19",
+      "file": "1094-finding-joy-in-your-daily-work-ecclesiastes-5-18-19.md",
+      "title": "Finding Joy in Your Daily Work: Ecclesiastes 5:18-19",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T08:27:14Z",
+      "youtube_video_id": "oV4oacLvn7I",
+      "watch_url": "https://youtu.be/oV4oacLvn7I",
+      "youtu_be_url": "https://youtu.be/oV4oacLvn7I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/oV4oacLvn7I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/oV4oacLvn7I/hqdefault.jpg",
+      "thumb_text": "THE GIFT OF GOD",
+      "thumbnail_pending": false,
+      "duration_label": "8m 06s",
+      "words": 1269
+    },
     {
       "id": "0985",
       "slug": "when-you-need-gods-presence-before-the-rush-luke-442",
@@ -42898,19 +42922,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1094",
-        "slug": "finding-joy-in-your-daily-work-ecclesiastes-5-18-19",
-        "file": "1094-finding-joy-in-your-daily-work-ecclesiastes-5-18-19.md",
-        "title": "Finding Joy in Your Daily Work: Ecclesiastes 5:18-19",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1269
       },
       {
         "id": "1095",
