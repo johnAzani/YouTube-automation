@@ -9,11 +9,60 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 400,
+      "name": "Growth autopilot",
+      "ran_at": "2026-12-15T08:54:48+00:00",
+      "slot": "2026-12-15T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
+    },
+    {
+      "late_minutes": 340,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-12-15T08:54:50+00:00",
+      "slot": "2026-12-15T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 317,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2026-12-15T08:54:52+00:00",
+      "slot": "2026-12-15T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
+    },
+    {
+      "late_minutes": 257,
+      "name": "Growth score (where the watch hours come from)",
+      "ran_at": "2026-12-15T08:54:53+00:00",
+      "slot": "2026-12-15T04:37:00+00:00",
+      "workflow": "growth-score.yml"
+    },
+    {
+      "late_minutes": 242,
+      "name": "Tests on main (daily)",
+      "ran_at": "2026-12-15T08:54:55+00:00",
+      "slot": "2026-12-15T04:52:00+00:00",
+      "workflow": "tests-on-main.yml"
+    },
+    {
+      "late_minutes": 227,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2026-12-15T08:54:57+00:00",
+      "slot": "2026-12-15T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
+    },
+    {
       "late_minutes": 220,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-13T22:54:57+00:00",
       "slot": "2026-12-13T19:14:00+00:00",
       "workflow": "community.yml"
+    },
+    {
+      "late_minutes": 187,
+      "name": "YouTube reporting jobs (thumbnail impressions)",
+      "ran_at": "2026-12-15T08:54:59+00:00",
+      "slot": "2026-12-15T05:47:00+00:00",
+      "workflow": "reporting-jobs.yml"
     },
     {
       "late_minutes": 150,
@@ -30,8 +79,8 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-15T08:54:38.642682+00:00",
-  "last_run_at": "2026-12-15T08:53:33+00:00",
+  "generated_at": "2026-12-15T08:58:01.000288+00:00",
+  "last_run_at": "2026-12-15T08:56:55+00:00",
   "on_time": [
     {
       "late_minutes": 107,
