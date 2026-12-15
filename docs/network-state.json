@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:32:15Z",
+  "generated_at": "2026-12-15T12:48:04Z",
   "monitor_generated_at": "2026-12-15T08:55:17.895029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1704,
-    "published_longform": 566,
+    "published_total": 1705,
+    "published_longform": 567,
     "published_shorts": 1138,
-    "public_total": 1702,
-    "queued_longform": 206,
+    "public_total": 1703,
+    "queued_longform": 205,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -580,28 +580,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 152,
-        "published_longform": 47,
+        "published_total": 153,
+        "published_longform": 48,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 152,
-        "queued_longform": 27,
+        "public_total": 153,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0846",
-        "title": "Seeking Light and Truth: Psalm 43:3 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "K9K7DLHUwxA",
-        "watch_url": "https://youtu.be/K9K7DLHUwxA",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T03:19:04Z"
-      },
-      "next_queued_longform": {
         "id": "0847",
         "title": "Peace in the Midst of Uncertainty: Psalm 25:12 | The Guided Path",
-        "words": 1546,
+        "format": "longform",
+        "youtube_video_id": "Otk6bvUVBrY",
+        "watch_url": "https://youtu.be/Otk6bvUVBrY",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T12:46:48Z"
+      },
+      "next_queued_longform": {
+        "id": "0848",
+        "title": "A Prayer for a Teachable Spirit: Psalm 25:8 | The Guided Path",
+        "words": 1365,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0847",
+      "slug": "prayer-for-peace-and-guidance-psalm-25-12",
+      "file": "0847-prayer-for-peace-and-guidance-psalm-25-12.md",
+      "title": "Peace in the Midst of Uncertainty: Psalm 25:12 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T12:46:48Z",
+      "youtube_video_id": "Otk6bvUVBrY",
+      "watch_url": "https://youtu.be/Otk6bvUVBrY",
+      "youtu_be_url": "https://youtu.be/Otk6bvUVBrY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Otk6bvUVBrY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Otk6bvUVBrY/hqdefault.jpg",
+      "thumb_text": "THE WAY THAT HE",
+      "thumbnail_pending": false,
+      "duration_label": "10m 15s",
+      "words": 1546
+    },
     {
       "id": "0653",
       "slug": "god-remembers-every-tear-you-shed-psalm-56",
@@ -41901,19 +41925,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0847",
-        "slug": "prayer-for-peace-and-guidance-psalm-25-12",
-        "file": "0847-prayer-for-peace-and-guidance-psalm-25-12.md",
-        "title": "Peace in the Midst of Uncertainty: Psalm 25:12 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1546
       },
       {
         "id": "0848",

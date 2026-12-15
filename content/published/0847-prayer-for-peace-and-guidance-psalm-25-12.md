@@ -2,7 +2,7 @@
 id: 0847
 title: "Peace in the Midst of Uncertainty: Psalm 25:12 | The Guided Path"
 slug: prayer-for-peace-and-guidance-psalm-25-12
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "Prayer for Peace and Guidance: Psalm 25:12 | The Guided Path"
 queue_title_fixed_at: "2026-12-02"
+published_on: "2026-12-15"
+published_at: "2026-12-15T12:46:48Z"
+youtube_video_id: "Otk6bvUVBrY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:037853b46d15459048feec04af310a95c1a3ebf84440bec68d82853d18d28d0e", "sha256:29e04f4e1783512315db1bec349e4cb4648910456a608e97b010639d58df9334", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:d3188f0ee690d3492953d5a1245034dfe9af33cde3a929ae77f10c82228b0f9d", "url:4296a9a17ff2aad3e4fb2b43d7a1a06c65168126ec010c9d967c300e8c7f1d83", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:4f7ab3da05235fb1c6f9d6a30b6abec84b8245a863a88603a54c03032f3349a4", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 615.32
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_972813e83e63a3c4.mp4"
+thumbnail_backdrop_id: "url:4f7ab3da05235fb1c6f9d6a30b6abec84b8245a863a88603a54c03032f3349a4"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
