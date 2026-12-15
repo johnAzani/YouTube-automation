@@ -2,7 +2,7 @@
 id: '1079'
 title: "Crying Out to God From Deep Distress: Psalm 102:1-5 | The Healing Balm"
 slug: when-you-need-god-to-hear-your-cry-psalm-102
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ er:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T16:27:04Z"
+youtube_video_id: "kwHAOh4HfGg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:017c1d090cd4c83dc9e0b1c47331725190baf8d6e94d40e38f5fcaeed2d303db", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:3022336e7fd346281d4144c28b53eae37c5b730e90bbd5d1988d4ee6a11890c3", "sha256:4097e419c96f4918beb4195239331f4ece7a94e4c7bf11078d55c0c9f5df50ec", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:5ff9aae9b0f7ceaec7f161ca25bb6ccb135b529d0b35a0ab06e527ed5e6cd302", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:4ec23238ea4e212bcf088ef370a5a4d77344991a2701d40655d759b3e1d08383", "url:743fb9675a992aef81659e0690e929210e7c97bd576ab25505b60cbd8ac736d8", "url:ea4b757d667f20d199b1f77ac4dfa3d08db908363a83437f533fd0932401faff", "url:f25f686b0451748dfa247450675b41f02af1f71765020e2d90956f58ff1052c9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 363.74
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_29c6b83d4098ce83.mp4"
+thumbnail_backdrop_id: "url:743fb9675a992aef81659e0690e929210e7c97bd576ab25505b60cbd8ac736d8"
 ---
 
 ## Scene 1 — The Cry From the Depths

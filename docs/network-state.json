@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:00:18Z",
+  "generated_at": "2026-12-15T16:28:15Z",
   "monitor_generated_at": "2026-12-15T15:52:57.657554+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1707,
-    "published_longform": 569,
+    "published_total": 1708,
+    "published_longform": 570,
     "published_shorts": 1138,
-    "public_total": 1705,
-    "queued_longform": 208,
+    "public_total": 1706,
+    "queued_longform": 207,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -338,28 +338,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 163,
-        "published_longform": 58,
+        "published_total": 164,
+        "published_longform": 59,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 163,
-        "queued_longform": 13,
+        "public_total": 164,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1078",
-        "title": "Mercy When You Cry Out From the Depths: Psalm 30:8-10",
-        "format": "longform",
-        "youtube_video_id": "G1p4eQuMI_8",
-        "watch_url": "https://youtu.be/G1p4eQuMI_8",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T08:26:15Z"
-      },
-      "next_queued_longform": {
         "id": "1079",
         "title": "Crying Out to God From Deep Distress: Psalm 102:1-5 | The Healing Balm",
-        "words": 956,
+        "format": "longform",
+        "youtube_video_id": "kwHAOh4HfGg",
+        "watch_url": "https://youtu.be/kwHAOh4HfGg",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T16:27:04Z"
+      },
+      "next_queued_longform": {
+        "id": "1080",
+        "title": "Rest for an Overwhelmed Spirit: Psalm 143:4-7 | The Healing Balm",
+        "words": 1124,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1079",
+      "slug": "when-you-need-god-to-hear-your-cry-psalm-102",
+      "file": "1079-when-you-need-god-to-hear-your-cry-psalm-102.md",
+      "title": "Crying Out to God From Deep Distress: Psalm 102:1-5 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T16:27:04Z",
+      "youtube_video_id": "kwHAOh4HfGg",
+      "watch_url": "https://youtu.be/kwHAOh4HfGg",
+      "youtu_be_url": "https://youtu.be/kwHAOh4HfGg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/kwHAOh4HfGg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kwHAOh4HfGg/hqdefault.jpg",
+      "thumb_text": "HEAR MY CRY",
+      "thumbnail_pending": false,
+      "duration_label": "6m 04s",
+      "words": 956
+    },
     {
       "id": "1032",
       "slug": "your-work-of-faith-and-labour-of-love-1-thessalonians-1-3",
@@ -43026,19 +43050,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1079",
-        "slug": "when-you-need-god-to-hear-your-cry-psalm-102",
-        "file": "1079-when-you-need-god-to-hear-your-cry-psalm-102.md",
-        "title": "Crying Out to God From Deep Distress: Psalm 102:1-5 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 956
       },
       {
         "id": "1080",
