@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:29:01Z",
+  "generated_at": "2026-12-15T02:39:38Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1687,
-    "published_longform": 551,
+    "published_total": 1688,
+    "published_longform": 552,
     "published_shorts": 1136,
-    "public_total": 1685,
-    "queued_longform": 215,
+    "public_total": 1686,
+    "queued_longform": 214,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -522,28 +522,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 155,
-        "published_longform": 49,
+        "published_total": 156,
+        "published_longform": 50,
         "published_shorts": 106,
-        "thumbnail_pending": 155,
-        "public_total": 155,
-        "queued_longform": 21,
+        "thumbnail_pending": 156,
+        "public_total": 156,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0748",
-        "title": "Praise for His Holiness: Psalm 30:4 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "TRxPKyoaRcE",
-        "watch_url": "https://youtu.be/TRxPKyoaRcE",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T18:43:50Z"
-      },
-      "next_queued_longform": {
         "id": "0749",
         "title": "A New Song When Your Heart Is Heavy: Psalm 144:9 | The Praise Garden",
-        "words": 1262,
+        "format": "longform",
+        "youtube_video_id": "Efco6xYIyL4",
+        "watch_url": "https://youtu.be/Efco6xYIyL4",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T02:38:23Z"
+      },
+      "next_queued_longform": {
+        "id": "0750",
+        "title": "Rejoice in the Lord, Ye Righteous: Psalm 97:12 | The Praise Garden",
+        "words": 985,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0749",
+      "slug": "a-new-song-when-your-heart-is-heavy-psalm-144-9",
+      "file": "0749-a-new-song-when-your-heart-is-heavy-psalm-144-9.md",
+      "title": "A New Song When Your Heart Is Heavy: Psalm 144:9 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T02:38:23Z",
+      "youtube_video_id": "Efco6xYIyL4",
+      "watch_url": "https://youtu.be/Efco6xYIyL4",
+      "youtu_be_url": "https://youtu.be/Efco6xYIyL4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Efco6xYIyL4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Efco6xYIyL4/hqdefault.jpg",
+      "thumb_text": "SING UPON TEN STRINGS",
+      "thumbnail_pending": true,
+      "duration_label": "8m 01s",
+      "words": 1262
+    },
     {
       "id": "1061",
       "slug": "trusting-god-with-your-childrens-future-isaiah-49-22-23",
@@ -41207,19 +41231,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1284
-      },
-      {
-        "id": "0749",
-        "slug": "a-new-song-when-your-heart-is-heavy-psalm-144-9",
-        "file": "0749-a-new-song-when-your-heart-is-heavy-psalm-144-9.md",
-        "title": "A New Song When Your Heart Is Heavy: Psalm 144:9 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1262
       },
       {
         "id": "0750",

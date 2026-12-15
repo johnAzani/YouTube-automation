@@ -2,7 +2,7 @@
 id: 0749
 title: 'A New Song When Your Heart Is Heavy: Psalm 144:9 | The Praise Garden'
 slug: a-new-song-when-your-heart-is-heavy-psalm-144-9
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T02:38:23Z"
+youtube_video_id: "Efco6xYIyL4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:11735524e0729567ec47e43cd2db30d3d892920762489fa26e5cdffde6ec5d40", "sha256:33a59a8fa468fc264322dd76ee24bc47a306efce942cee16300af2ad0c600136", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:852f4b056c22d99705da98a64cbce0f3a5cca1dd0e410fcd0d864da3098797eb", "sha256:8f0835e73365ecf41fcc8c28dd46f04aabf498359504300d613208f0124cd16e", "sha256:e5bb05d8129b1b05dabc0fa3fa61fd4bbb7525acba3838167bbd72013031adba", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:12e1e5bafef59e33fb91e6ba98a91e2853c7850585262292b304b3af1c077458", "url:29b824e277019f8218e9c792584d2416f675e259a7b7554aab171015c3956d18", "url:541d9835c2031605419dff78258c19d9d59367a815af65ab183923c93f14617b", "url:9c9bb569adfca443f1bb4413f40396b200896ce95ba547c9af3f8d1bd9716fd9", "url:d998a70f7d5cf00ac7f1867320a3fcbe9b0dc86c47f23986b12e399545f80cdc"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 480.86
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
