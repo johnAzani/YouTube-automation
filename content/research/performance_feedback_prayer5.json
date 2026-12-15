@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T17:23:28.883452+00:00",
-  "as_of": "2026-12-14",
+  "generated_at": "2026-12-15T09:01:03.546095+00:00",
+  "as_of": "2026-12-15",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 16,
+  "total_longform_videos": 18,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 159,
+    "receipt_video_ids": 161,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 16,
+    "longform_below_view_threshold": 18,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 7,
     "minimum_views": 25,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 15,
+      "videos": 17,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,33 +34,28 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 34,
-    "total_shorts": 34,
+    "measured_shorts": 32,
+    "total_shorts": 32,
     "sufficient_data": true,
-    "avg_views": 52.1,
+    "avg_views": 54.1,
     "median_views": 9,
-    "total_views": 1770,
+    "total_views": 1732,
     "minimum_age_days": 2,
     "by_book": {
-      "1 chronicles": {
-        "shorts": 2,
-        "avg_views": 19.0,
-        "ratio": 0.682
-      },
       "1 kings": {
         "shorts": 1,
         "avg_views": 918.0,
-        "ratio": 6.545
+        "ratio": 6.32
       },
       "1 timothy": {
         "shorts": 1,
         "avg_views": 10.0,
-        "ratio": 0.731
+        "ratio": 0.728
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 47.0,
-        "ratio": 0.968
+        "ratio": 0.956
       },
       "2 timothy": {
         "shorts": 1,
@@ -70,17 +65,17 @@
       "acts": {
         "shorts": 1,
         "avg_views": 87.0,
-        "ratio": 1.224
+        "ratio": 1.202
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 24.0,
-        "ratio": 0.82
+        "ratio": 0.814
       },
       "ecclesiastes": {
         "shorts": 1,
         "avg_views": 27.0,
-        "ratio": 0.84
+        "ratio": 0.833
       },
       "ephesians": {
         "shorts": 1,
@@ -90,27 +85,27 @@
       "genesis": {
         "shorts": 2,
         "avg_views": 34.5,
-        "ratio": 0.831
+        "ratio": 0.819
       },
       "isaiah": {
         "shorts": 2,
         "avg_views": 73.5,
-        "ratio": 1.206
+        "ratio": 1.179
       },
       "jeremiah": {
         "shorts": 3,
         "avg_views": 84.7,
-        "ratio": 1.376
+        "ratio": 1.339
       },
       "job": {
         "shorts": 2,
         "avg_views": 5.0,
-        "ratio": 0.548
+        "ratio": 0.546
       },
       "joshua": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.711
+        "ratio": 0.71
       },
       "luke": {
         "shorts": 1,
@@ -120,27 +115,27 @@
       "matthew": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 0.524
+        "ratio": 0.523
       },
       "numbers": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.699
+        "ratio": 0.697
       },
       "proverbs": {
         "shorts": 5,
         "avg_views": 6.0,
-        "ratio": 0.368
+        "ratio": 0.365
       },
       "psalm": {
         "shorts": 2,
         "avg_views": 40.5,
-        "ratio": 0.889
+        "ratio": 0.874
       },
       "ruth": {
         "shorts": 2,
         "avg_views": 3.5,
-        "ratio": 0.534
+        "ratio": 0.532
       },
       "zechariah": {
         "shorts": 1,
@@ -150,13 +145,13 @@
     },
     "by_theme": {
       "family_household": {
-        "shorts": 34,
-        "avg_views": 52.1,
+        "shorts": 32,
+        "avg_views": 54.1,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Jeremiah runs 1.4x this channel's average Short (52 views over 34 Shorts); its passages are written first."
+      "Shorts: Jeremiah runs 1.3x this channel's average Short (54 views over 32 Shorts); its passages are written first."
     ]
   },
   "guidance": [
@@ -166,8 +161,8 @@
   "privacy": "Aggregate theme scores only; raw per-video snapshot stays an Actions artifact.",
   "lessons": [],
   "niche": {
-    "read_on": "2026-12-08",
+    "read_on": "2026-12-15",
     "phrases": [],
-    "typical_minutes": 53
+    "typical_minutes": 52
   }
 }
