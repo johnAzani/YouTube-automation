@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:18:44Z",
+  "generated_at": "2026-12-15T12:20:41Z",
   "monitor_generated_at": "2026-12-15T08:55:17.895029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1702,
-    "published_longform": 564,
+    "published_total": 1703,
+    "published_longform": 565,
     "published_shorts": 1138,
-    "public_total": 1700,
-    "queued_longform": 207,
+    "public_total": 1701,
+    "queued_longform": 206,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 173,
-        "published_longform": 63,
+        "published_total": 174,
+        "published_longform": 64,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 173,
-        "queued_longform": 15,
+        "public_total": 174,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1030",
-        "title": "The Law of Rest and Labor: Exodus 23:12 | The Midday Watch",
+        "id": "1031",
+        "title": "He Will Be Very Gracious Unto Thee: Isaiah 30:19-20 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "f1v_-LcnU2A",
-        "watch_url": "https://youtu.be/f1v_-LcnU2A",
+        "youtube_video_id": "91jHbVmuiZI",
+        "watch_url": "https://youtu.be/91jHbVmuiZI",
         "published_on": "2026-12-15",
-        "published_at": "2026-12-15T04:02:40Z"
+        "published_at": "2026-12-15T12:19:07Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1031",
+      "slug": "he-will-be-very-gracious-unto-thee-isaiah-30-19-20",
+      "file": "1031-he-will-be-very-gracious-unto-thee-isaiah-30-19-20.md",
+      "title": "He Will Be Very Gracious Unto Thee: Isaiah 30:19-20 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T12:19:07Z",
+      "youtube_video_id": "91jHbVmuiZI",
+      "watch_url": "https://youtu.be/91jHbVmuiZI",
+      "youtu_be_url": "https://youtu.be/91jHbVmuiZI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/91jHbVmuiZI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/91jHbVmuiZI/hqdefault.jpg",
+      "thumb_text": "HE WILL ANSWER THEE",
+      "thumbnail_pending": false,
+      "duration_label": "10m 32s",
+      "words": 1715
+    },
     {
       "id": "1095",
       "slug": "the-bountiful-eye-in-daily-work-proverbs-22-9",
@@ -42664,19 +42688,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1031",
-        "slug": "he-will-be-very-gracious-unto-thee-isaiah-30-19-20",
-        "file": "1031-he-will-be-very-gracious-unto-thee-isaiah-30-19-20.md",
-        "title": "He Will Be Very Gracious Unto Thee: Isaiah 30:19-20 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1715
       },
       {
         "id": "1032",

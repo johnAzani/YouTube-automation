@@ -2,7 +2,7 @@
 id: '1031'
 title: 'He Will Be Very Gracious Unto Thee: Isaiah 30:19-20 | The Midday Watch'
 slug: he-will-be-very-gracious-unto-thee-isaiah-30-19-20
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T12:19:07Z"
+youtube_video_id: "91jHbVmuiZI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:28142829ed1493ec824b62a1444f1822499e7c3e62af497e7703dc592651f60c", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:63e529448fe525377b2b5797d5f063720ce728169dad70680dac881f159a5da5", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:1c2749a252d9cb6fd97d481f8def23a29e3b638421a51be2c28e7dc2113dacad", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:8231d09cef013ac58a08a3cf0fae051e25a8f37c89176702f3db76f71721358c", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 631.72
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_15d1c48255f51823.mp4"
+thumbnail_backdrop_id: "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522"
 ---
 
 ## Scene 1 — The Noonday Pause
