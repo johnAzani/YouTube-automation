@@ -2,7 +2,7 @@
 id: 0846
 title: "Seeking Light and Truth: Psalm 43:3 | The Guided Path"
 slug: prayer-for-peace-and-guidance-psalm-43-3-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "Prayer for Peace and Guidance: Psalm 43:3 | The Guided Path"
 queue_title_fixed_at: "2026-12-02"
+published_on: "2026-12-15"
+published_at: "2026-12-15T03:19:04Z"
+youtube_video_id: "K9K7DLHUwxA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:010859305282260e1379184f6f75aec008948e9a98e44b4bfea149e73a7f2eb3", "sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "sha256:f2ee69dc5cfba1aad6b686a04ff2ee6b466bcc5991a4672c32ea41d9d7dc6a3e", "sha256:fa9617c5f531353b89738b3699898564705149e3bc60652dce99b43f16822424", "url:3bf8ed58d708fdf20a31e03ac23921ffbcae6eb3aec74b45daf0667106b84d42", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:d2616ed18b61d66717ef94065d0399a6a1d14f859be7e77d5e81be6d5f4c501c", "url:e6bf4f7ea03bd3dc2b970fc5d187b1679691b56043918f28d2366d460f98f5aa"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 586.26
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_cd27bd60fa0389fd.mp4"
+thumbnail_backdrop_id: "url:e6bf4f7ea03bd3dc2b970fc5d187b1679691b56043918f28d2366d460f98f5aa"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

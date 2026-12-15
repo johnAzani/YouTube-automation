@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:07:36Z",
+  "generated_at": "2026-12-15T03:20:27Z",
   "monitor_generated_at": "2026-12-14T19:43:24.194235+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1691,
-    "published_longform": 554,
+    "published_total": 1692,
+    "published_longform": 555,
     "published_shorts": 1137,
-    "public_total": 1689,
-    "queued_longform": 213,
+    "public_total": 1690,
+    "queued_longform": 212,
     "queued_shorts": 1,
     "automations_ok": 12,
     "automations_total": 15,
@@ -580,28 +580,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 151,
-        "published_longform": 46,
+        "published_total": 152,
+        "published_longform": 47,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 151,
-        "queued_longform": 28,
+        "public_total": 152,
+        "queued_longform": 27,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0845",
-        "title": "Understanding for the Path Before You: Psalm 119:34 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "rpAEju-UiV8",
-        "watch_url": "https://youtu.be/rpAEju-UiV8",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T18:55:33Z"
-      },
-      "next_queued_longform": {
         "id": "0846",
         "title": "Seeking Light and Truth: Psalm 43:3 | The Guided Path",
-        "words": 1492,
+        "format": "longform",
+        "youtube_video_id": "K9K7DLHUwxA",
+        "watch_url": "https://youtu.be/K9K7DLHUwxA",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T03:19:04Z"
+      },
+      "next_queued_longform": {
+        "id": "0847",
+        "title": "Peace in the Midst of Uncertainty: Psalm 25:12 | The Guided Path",
+        "words": 1546,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0846",
+      "slug": "prayer-for-peace-and-guidance-psalm-43-3-the-guided-path",
+      "file": "0846-prayer-for-peace-and-guidance-psalm-43-3-the-guided-path.md",
+      "title": "Seeking Light and Truth: Psalm 43:3 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T03:19:04Z",
+      "youtube_video_id": "K9K7DLHUwxA",
+      "watch_url": "https://youtu.be/K9K7DLHUwxA",
+      "youtu_be_url": "https://youtu.be/K9K7DLHUwxA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/K9K7DLHUwxA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/K9K7DLHUwxA/hqdefault.jpg",
+      "thumb_text": "LIGHT AND TRUTH SHALL",
+      "thumbnail_pending": false,
+      "duration_label": "9m 46s",
+      "words": 1492
+    },
     {
       "id": "0652",
       "slug": "a-refuge-when-overwhelmed-by-trials-psalm-71-1-2",
@@ -41563,19 +41587,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0846",
-        "slug": "prayer-for-peace-and-guidance-psalm-43-3-the-guided-path",
-        "file": "0846-prayer-for-peace-and-guidance-psalm-43-3-the-guided-path.md",
-        "title": "Seeking Light and Truth: Psalm 43:3 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1492
       },
       {
         "id": "0847",
