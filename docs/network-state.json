@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:59:17Z",
+  "generated_at": "2026-12-15T08:23:18Z",
   "monitor_generated_at": "2026-12-15T03:22:06.837291+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1694,
-    "published_longform": 556,
+    "published_total": 1695,
+    "published_longform": 557,
     "published_shorts": 1138,
-    "public_total": 1692,
-    "queued_longform": 213,
+    "public_total": 1693,
+    "queued_longform": 212,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 189,
-        "published_longform": 60,
+        "published_total": 190,
+        "published_longform": 61,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 188,
-        "queued_longform": 29,
+        "public_total": 189,
+        "queued_longform": 28,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0144",
-        "title": "Secure in the Dark: Job 11:18 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "SDvB3FJQjGY",
-        "watch_url": "https://youtu.be/SDvB3FJQjGY",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T20:34:49Z"
-      },
-      "next_queued_longform": {
         "id": "0145",
         "title": "Trusting in the Dark When You Cannot See the Way: Isaiah 50:10",
-        "words": 1264,
+        "format": "longform",
+        "youtube_video_id": "7DZ67dgtwlI",
+        "watch_url": "https://youtu.be/7DZ67dgtwlI",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T08:22:07Z"
+      },
+      "next_queued_longform": {
+        "id": "0988",
+        "title": "Quiet Stillness for a Heavy Spirit: Isaiah 57:2 | The Secret Place",
+        "words": 1327,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -621,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0145",
+      "slug": "trusting-in-the-dark-isaiah-50-10",
+      "file": "0145-trusting-in-the-dark-isaiah-50-10.md",
+      "title": "Trusting in the Dark When You Cannot See the Way: Isaiah 50:10",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T08:22:07Z",
+      "youtube_video_id": "7DZ67dgtwlI",
+      "watch_url": "https://youtu.be/7DZ67dgtwlI",
+      "youtu_be_url": "https://youtu.be/7DZ67dgtwlI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7DZ67dgtwlI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7DZ67dgtwlI/hqdefault.jpg",
+      "thumb_text": "TRUST IN THE DARK",
+      "thumbnail_pending": false,
+      "duration_label": "8m 25s",
+      "words": 1264
+    },
     {
       "id": "SHORT-SHIELDPSALM141V8",
       "slug": "short-shieldpsalm141v8-protection-prayer",
@@ -41292,19 +41316,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 780
-      },
-      {
-        "id": "0145",
-        "slug": "trusting-in-the-dark-isaiah-50-10",
-        "file": "0145-trusting-in-the-dark-isaiah-50-10.md",
-        "title": "Trusting in the Dark When You Cannot See the Way: Isaiah 50:10",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1264
       },
       {
         "id": "0634",
