@@ -9,13 +9,6 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 426,
-      "name": "automation-health",
-      "ran_at": "2026-12-15T03:20:51+00:00",
-      "slot": "2026-12-14T20:14:00+00:00",
-      "workflow": "automation-health.yml"
-    },
-    {
       "late_minutes": 400,
       "name": "Growth autopilot",
       "ran_at": "2026-12-15T08:54:48+00:00",
@@ -72,43 +65,15 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-15T17:15:37.473333+00:00",
-  "last_run_at": "2026-12-15T17:14:49+00:00",
+  "generated_at": "2026-12-15T21:47:13.184247+00:00",
+  "last_run_at": "2026-12-15T21:46:16+00:00",
   "on_time": [
-    {
-      "late_minutes": 118,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-15T17:12:57+00:00",
-      "slot": "2026-12-15T15:14:00+00:00",
-      "workflow": "comments.yml"
-    },
     {
       "late_minutes": 107,
       "name": "Keepalive",
       "ran_at": "2026-12-14T05:10:53+00:00",
       "slot": "2026-12-14T03:23:00+00:00",
       "workflow": "keepalive.yml"
-    },
-    {
-      "late_minutes": 6,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-15T15:29:18+00:00",
-      "slot": "2026-12-15T15:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 25,
-      "name": "Produce video",
-      "ran_at": "2026-12-15T14:39:23+00:00",
-      "slot": "2026-12-15T14:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 4,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-15T15:51:38+00:00",
-      "slot": "2026-12-15T15:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
     }
   ],
   "silence_minutes": 0,
