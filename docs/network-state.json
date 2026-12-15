@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:43:44Z",
+  "generated_at": "2026-12-15T22:49:05Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1714,
-    "published_longform": 576,
+    "published_total": 1715,
+    "published_longform": 577,
     "published_shorts": 1138,
-    "public_total": 1712,
-    "queued_longform": 205,
+    "public_total": 1713,
+    "queued_longform": 204,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 164,
-        "published_longform": 59,
+        "published_total": 165,
+        "published_longform": 60,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 164,
-        "queued_longform": 12,
+        "public_total": 165,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1079",
-        "title": "Crying Out to God From Deep Distress: Psalm 102:1-5 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "kwHAOh4HfGg",
-        "watch_url": "https://youtu.be/kwHAOh4HfGg",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T16:27:04Z"
-      },
-      "next_queued_longform": {
         "id": "1080",
         "title": "Rest for an Overwhelmed Spirit: Psalm 143:4-7 | The Healing Balm",
-        "words": 1124,
+        "format": "longform",
+        "youtube_video_id": "Q9KZkZztKBo",
+        "watch_url": "https://youtu.be/Q9KZkZztKBo",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T22:47:45Z"
+      },
+      "next_queued_longform": {
+        "id": "1081",
+        "title": "Laying Down Your Heavy Burden: Matthew 15:30-31 | The Healing Balm",
+        "words": 1278,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1080",
+      "slug": "rest-for-an-overwhelmed-spirit-psalm-143-4-7",
+      "file": "1080-rest-for-an-overwhelmed-spirit-psalm-143-4-7.md",
+      "title": "Rest for an Overwhelmed Spirit: Psalm 143:4-7 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T22:47:45Z",
+      "youtube_video_id": "Q9KZkZztKBo",
+      "watch_url": "https://youtu.be/Q9KZkZztKBo",
+      "youtu_be_url": "https://youtu.be/Q9KZkZztKBo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Q9KZkZztKBo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Q9KZkZztKBo/hqdefault.jpg",
+      "thumb_text": "HEAR ME SPEEDILY",
+      "thumbnail_pending": false,
+      "duration_label": "7m 57s",
+      "words": 1124
+    },
     {
       "id": "1096",
       "slug": "when-you-need-rain-for-labour-leviticus-26-3-5",
@@ -43186,19 +43210,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1080",
-        "slug": "rest-for-an-overwhelmed-spirit-psalm-143-4-7",
-        "file": "1080-rest-for-an-overwhelmed-spirit-psalm-143-4-7.md",
-        "title": "Rest for an Overwhelmed Spirit: Psalm 143:4-7 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1124
       },
       {
         "id": "1081",
