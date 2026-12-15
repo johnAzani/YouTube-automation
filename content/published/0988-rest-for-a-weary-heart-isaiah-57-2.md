@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_08fb56a299c663bc.mp4"
 thumbnail_backdrop_id: "url:e4d13c433982e24c78966f659210dfff80b21d6b0b8566575b4c22ca2990eb81"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and Evening Surrender
