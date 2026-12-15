@@ -2,7 +2,7 @@
 id: '1032'
 title: 'Your Work of Faith and Labour of Love: 1 Thessalonians 1:3'
 slug: your-work-of-faith-and-labour-of-love-1-thessalonians-1-3
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T15:49:41Z"
+youtube_video_id: "veNPFK9a1Y4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:33a59a8fa468fc264322dd76ee24bc47a306efce942cee16300af2ad0c600136", "sha256:3812b15fd31cccf50ba66ab9c56f2f3651011135be28dd4f0c870d0f7d562840", "sha256:7d4dc42893080a57d27e341f08345372ca0bb7648ffdf5f4b8eace2cfb42446d", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:9b5f7085cc8b7ef9df6260775a7db868bbab705092c6b0e6b08739123ef93386", "sha256:dbd530a4c3b5a71f0522dde23488a2372043171f1343fae3f15c822ac541c686", "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8", "url:63d17c508c0b598da76601a89a7fab55bd9b4575f1dccf7692cba579c256bb9a", "url:a02ac5b4704c1ff95f797031a8653d767864bde1981a6efd4b9610a8b9a0eccd", "url:b37743bf9e19ea76ea366851440d29f50c1aaf75b6435d36a15f373be20317bf", "url:d998a70f7d5cf00ac7f1867320a3fcbe9b0dc86c47f23986b12e399545f80cdc", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 514.77
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f0c04bb6969970bf.mp4"
+thumbnail_backdrop_id: "url:0c2e4cfdc6c282279f799b277a561819f7eec4a67e5c39add6d88195027a55b8"
 ---
 
 ## Scene 1 — The Noonday Pause

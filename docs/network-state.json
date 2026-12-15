@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:37:43Z",
+  "generated_at": "2026-12-15T15:51:05Z",
   "monitor_generated_at": "2026-12-15T15:30:36.397122+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1706,
-    "published_longform": 568,
+    "published_total": 1707,
+    "published_longform": 569,
     "published_shorts": 1138,
-    "public_total": 1704,
-    "queued_longform": 207,
+    "public_total": 1705,
+    "queued_longform": 206,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 174,
-        "published_longform": 64,
+        "published_total": 175,
+        "published_longform": 65,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 174,
-        "queued_longform": 14,
+        "public_total": 175,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1031",
-        "title": "He Will Be Very Gracious Unto Thee: Isaiah 30:19-20 | The Midday Watch",
+        "id": "1032",
+        "title": "Your Work of Faith and Labour of Love: 1 Thessalonians 1:3",
         "format": "longform",
-        "youtube_video_id": "91jHbVmuiZI",
-        "watch_url": "https://youtu.be/91jHbVmuiZI",
+        "youtube_video_id": "veNPFK9a1Y4",
+        "watch_url": "https://youtu.be/veNPFK9a1Y4",
         "published_on": "2026-12-15",
-        "published_at": "2026-12-15T12:19:07Z"
+        "published_at": "2026-12-15T15:49:41Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1032",
+      "slug": "your-work-of-faith-and-labour-of-love-1-thessalonians-1-3",
+      "file": "1032-your-work-of-faith-and-labour-of-love-1-thessalonians-1-3.md",
+      "title": "Your Work of Faith and Labour of Love: 1 Thessalonians 1:3",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T15:49:41Z",
+      "youtube_video_id": "veNPFK9a1Y4",
+      "watch_url": "https://youtu.be/veNPFK9a1Y4",
+      "youtu_be_url": "https://youtu.be/veNPFK9a1Y4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/veNPFK9a1Y4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/veNPFK9a1Y4/hqdefault.jpg",
+      "thumb_text": "LABOUR OF LOVE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 35s",
+      "words": 1402
+    },
     {
       "id": "1063",
       "slug": "guarding-the-little-ones-in-your-care-matthew-18-10",
@@ -42781,19 +42805,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1032",
-        "slug": "your-work-of-faith-and-labour-of-love-1-thessalonians-1-3",
-        "file": "1032-your-work-of-faith-and-labour-of-love-1-thessalonians-1-3.md",
-        "title": "Your Work of Faith and Labour of Love: 1 Thessalonians 1:3",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1402
       },
       {
         "id": "1033",
