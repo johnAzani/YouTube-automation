@@ -2,7 +2,7 @@
 id: '1062'
 title: 'Bringing Your Children to Christ: Matthew 19:13-15 | The Family Altar'
 slug: bringing-your-children-to-christ-matthew-19-13-15
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T12:08:34Z"
+youtube_video_id: "gytT5X5MkqY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:b743a8a9c23b88121f84a7250dc4ee01a273a9a88db0b21788285db607bcf54b", "sha256:cd96d27d0940dd3eaa320b63addcd78a6795a6206c9bfaa472829e1186f19436", "sha256:ef73f483cac964575c9b06ed4f00b8daa07567f027a47ce72ae6dfe973e50f8d", "sha256:f39a070137d803e33832beb628bb12c2592baf672c5f40697c846cfad20af55e", "url:3e15a94efb438187dae9341eb9d8ddc0c6c153ad3bf8fc6c65531a18fb17be0e", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:7604891aabd655566fc66129adc1de5e9c05178cd5af7953f6b0e280da11d80c", "url:7ace09cfdf2cacbb1b8b5f5361850dae417b5b8f20bb8e2498d9cffd77007f1c", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:cc0031fe4344455f1a5f61ecf9eca882a53273f6f0b8688749c03c3042e6d9d3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 338.85
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

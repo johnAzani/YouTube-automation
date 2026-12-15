@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:24:37Z",
+  "generated_at": "2026-12-15T12:09:58Z",
   "monitor_generated_at": "2026-12-15T08:55:17.895029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1700,
-    "published_longform": 562,
+    "published_total": 1701,
+    "published_longform": 563,
     "published_shorts": 1138,
-    "public_total": 1698,
-    "queued_longform": 209,
+    "public_total": 1699,
+    "queued_longform": 208,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 161,
-        "published_longform": 55,
+        "published_total": 162,
+        "published_longform": 56,
         "published_shorts": 106,
-        "thumbnail_pending": 161,
-        "public_total": 161,
-        "queued_longform": 24,
+        "thumbnail_pending": 162,
+        "public_total": 162,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1061",
-        "title": "For Every Step Your Children Take: Isaiah 49:22-23 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "U39QONWB0BY",
-        "watch_url": "https://youtu.be/U39QONWB0BY",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T02:28:00Z"
-      },
-      "next_queued_longform": {
         "id": "1062",
         "title": "Bringing Your Children to Christ: Matthew 19:13-15 | The Family Altar",
-        "words": 891,
+        "format": "longform",
+        "youtube_video_id": "gytT5X5MkqY",
+        "watch_url": "https://youtu.be/gytT5X5MkqY",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T12:08:34Z"
+      },
+      "next_queued_longform": {
+        "id": "1063",
+        "title": "Guarding the Little Ones in Your Care: Matthew 18:10",
+        "words": 1486,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1062",
+      "slug": "bringing-your-children-to-christ-matthew-19-13-15",
+      "file": "1062-bringing-your-children-to-christ-matthew-19-13-15.md",
+      "title": "Bringing Your Children to Christ: Matthew 19:13-15 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T12:08:34Z",
+      "youtube_video_id": "gytT5X5MkqY",
+      "watch_url": "https://youtu.be/gytT5X5MkqY",
+      "youtu_be_url": "https://youtu.be/gytT5X5MkqY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/gytT5X5MkqY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/gytT5X5MkqY/hqdefault.jpg",
+      "thumb_text": "FOR OF SUCH",
+      "thumbnail_pending": true,
+      "duration_label": "5m 39s",
+      "words": 891
+    },
     {
       "id": "1043",
       "slug": "staying-ready-for-the-coming-hour-matthew-25-6-the-midnight-watch",
@@ -42785,19 +42809,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1062",
-        "slug": "bringing-your-children-to-christ-matthew-19-13-15",
-        "file": "1062-bringing-your-children-to-christ-matthew-19-13-15.md",
-        "title": "Bringing Your Children to Christ: Matthew 19:13-15 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 891
       },
       {
         "id": "1063",
