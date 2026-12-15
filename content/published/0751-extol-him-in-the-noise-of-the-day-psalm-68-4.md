@@ -2,7 +2,7 @@
 id: '0751'
 title: 'Extol Him in the Noise of the Day: Psalm 68:4 | The Praise Garden'
 slug: extol-him-in-the-noise-of-the-day-psalm-68-4
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T17:05:12Z"
+youtube_video_id: "pOZMytgmcEs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:23375210568857def990e3195a62ad7d2191ee0b18d79f7513b3d3d1ab8d4516", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2", "url:fb0f23db65c0c1f767dc3e627a1ea55d6a6545070d363a16e86281284200eaca"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 545.43
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

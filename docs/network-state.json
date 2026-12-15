@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:38:53Z",
+  "generated_at": "2026-12-15T17:06:28Z",
   "monitor_generated_at": "2026-12-15T15:52:57.657554+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1710,
-    "published_longform": 572,
+    "published_total": 1711,
+    "published_longform": 573,
     "published_shorts": 1138,
-    "public_total": 1708,
-    "queued_longform": 205,
+    "public_total": 1709,
+    "queued_longform": 204,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -522,28 +522,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
-        "published_longform": 51,
+        "published_total": 158,
+        "published_longform": 52,
         "published_shorts": 106,
-        "thumbnail_pending": 157,
-        "public_total": 157,
-        "queued_longform": 19,
+        "thumbnail_pending": 158,
+        "public_total": 158,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0750",
-        "title": "Rejoice in the Lord, Ye Righteous: Psalm 97:12 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "ASrjoeq_HVM",
-        "watch_url": "https://youtu.be/ASrjoeq_HVM",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T08:52:03Z"
-      },
-      "next_queued_longform": {
         "id": "0751",
         "title": "Extol Him in the Noise of the Day: Psalm 68:4 | The Praise Garden",
-        "words": 1412,
+        "format": "longform",
+        "youtube_video_id": "pOZMytgmcEs",
+        "watch_url": "https://youtu.be/pOZMytgmcEs",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T17:05:12Z"
+      },
+      "next_queued_longform": {
+        "id": "0752",
+        "title": "Praise for His Goodness: Psalm 107:21-22 | The Praise Garden",
+        "words": 1638,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0751",
+      "slug": "extol-him-in-the-noise-of-the-day-psalm-68-4",
+      "file": "0751-extol-him-in-the-noise-of-the-day-psalm-68-4.md",
+      "title": "Extol Him in the Noise of the Day: Psalm 68:4 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T17:05:12Z",
+      "youtube_video_id": "pOZMytgmcEs",
+      "watch_url": "https://youtu.be/pOZMytgmcEs",
+      "youtu_be_url": "https://youtu.be/pOZMytgmcEs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/pOZMytgmcEs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/pOZMytgmcEs/hqdefault.jpg",
+      "thumb_text": "EXTOL HIM",
+      "thumbnail_pending": true,
+      "duration_label": "9m 05s",
+      "words": 1412
+    },
     {
       "id": "0986",
       "slug": "exalted-in-his-strength-psalm-21-13-the-morning-altar",
@@ -41863,19 +41887,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1362
-      },
-      {
-        "id": "0751",
-        "slug": "extol-him-in-the-noise-of-the-day-psalm-68-4",
-        "file": "0751-extol-him-in-the-noise-of-the-day-psalm-68-4.md",
-        "title": "Extol Him in the Noise of the Day: Psalm 68:4 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1412
       },
       {
         "id": "0752",
