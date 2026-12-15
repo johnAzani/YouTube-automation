@@ -65,16 +65,9 @@
       "workflow": "reporting-jobs.yml"
     }
   ],
-  "generated_at": "2026-12-15T14:49:12.933330+00:00",
-  "last_run_at": "2026-12-15T14:48:26+00:00",
+  "generated_at": "2026-12-15T15:33:26.022857+00:00",
+  "last_run_at": "2026-12-15T15:32:28+00:00",
   "on_time": [
-    {
-      "late_minutes": 104,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-15T08:58:05+00:00",
-      "slot": "2026-12-15T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
     {
       "late_minutes": 107,
       "name": "Keepalive",
@@ -90,10 +83,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 25,
+      "late_minutes": 6,
       "name": "Automation monitor",
-      "ran_at": "2026-12-15T12:48:26+00:00",
-      "slot": "2026-12-15T12:23:00+00:00",
+      "ran_at": "2026-12-15T15:29:18+00:00",
+      "slot": "2026-12-15T15:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
