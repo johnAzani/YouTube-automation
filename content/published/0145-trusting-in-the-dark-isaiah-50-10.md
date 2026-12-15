@@ -88,6 +88,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_cb3736a66a945f42.mp4"
 thumbnail_backdrop_id: "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Midnight Quiet and the Unseen Path
