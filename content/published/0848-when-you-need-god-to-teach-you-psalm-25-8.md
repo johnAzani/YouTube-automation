@@ -2,7 +2,7 @@
 id: 0848
 title: "A Prayer for a Teachable Spirit: Psalm 25:8 | The Guided Path"
 slug: when-you-need-god-to-teach-you-psalm-25-8
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need God to Teach You: Psalm 25:8 | The Guided Path"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-15"
+published_at: "2026-12-15T23:21:24Z"
+youtube_video_id: "nqRp5NHU0p0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:400ef0753250d7c464018a958b38d59e9394f558e7046d1488ceda0bc4e8ad84", "sha256:71a4a7e2c3cf935881241d69c182f277981ff9d970881b25cec6a92516d1df90", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:9d7a9855d8c73c072bc5a0a459d9d20898f8f7cd4c786ccc9b809fc14f15fb7a", "sha256:fc75ace771f04a622975ad64970f4173134f3d3bed478ce0c4f5aeb79ebfa464", "url:08eefd47aa538b40a593f1de267b404ff14a56219e5b9b6ff582399c62920351", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:2769ca4475df22850166790cd42bc03f7b5331a71a75a1b968115e56bde4f86f", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:50c3484d1a81ef63bdb5e3e79fdced64d19628cfc0e428f94e9cfe1200786686", "url:e2ce6266ef95c894bc3a1d22961e5aa82cc405907e91e6fb9c4ea64c1ed82a81"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 526.44
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_9043cc3454406bc5.mp4"
+thumbnail_backdrop_id: "url:08eefd47aa538b40a593f1de267b404ff14a56219e5b9b6ff582399c62920351"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

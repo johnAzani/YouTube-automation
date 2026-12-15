@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:54:09Z",
+  "generated_at": "2026-12-15T23:22:30Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1716,
-    "published_longform": 578,
+    "published_total": 1717,
+    "published_longform": 579,
     "published_shorts": 1138,
-    "public_total": 1714,
-    "queued_longform": 205,
+    "public_total": 1715,
+    "queued_longform": 204,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -585,28 +585,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 153,
-        "published_longform": 48,
+        "published_total": 154,
+        "published_longform": 49,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 153,
-        "queued_longform": 26,
+        "public_total": 154,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0847",
-        "title": "Peace in the Midst of Uncertainty: Psalm 25:12 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "Otk6bvUVBrY",
-        "watch_url": "https://youtu.be/Otk6bvUVBrY",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T12:46:48Z"
-      },
-      "next_queued_longform": {
         "id": "0848",
         "title": "A Prayer for a Teachable Spirit: Psalm 25:8 | The Guided Path",
-        "words": 1365,
+        "format": "longform",
+        "youtube_video_id": "nqRp5NHU0p0",
+        "watch_url": "https://youtu.be/nqRp5NHU0p0",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T23:21:24Z"
+      },
+      "next_queued_longform": {
+        "id": "0849",
+        "title": "Choosing the Right Path Ahead: Psalm 85:13 | The Guided Path",
+        "words": 1572,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0848",
+      "slug": "when-you-need-god-to-teach-you-psalm-25-8",
+      "file": "0848-when-you-need-god-to-teach-you-psalm-25-8.md",
+      "title": "A Prayer for a Teachable Spirit: Psalm 25:8 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T23:21:24Z",
+      "youtube_video_id": "nqRp5NHU0p0",
+      "watch_url": "https://youtu.be/nqRp5NHU0p0",
+      "youtu_be_url": "https://youtu.be/nqRp5NHU0p0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/nqRp5NHU0p0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nqRp5NHU0p0/hqdefault.jpg",
+      "thumb_text": "HE WILL TEACH",
+      "thumbnail_pending": false,
+      "duration_label": "8m 46s",
+      "words": 1365
+    },
     {
       "id": "0655",
       "slug": "eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield",
@@ -42311,19 +42335,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0848",
-        "slug": "when-you-need-god-to-teach-you-psalm-25-8",
-        "file": "0848-when-you-need-god-to-teach-you-psalm-25-8.md",
-        "title": "A Prayer for a Teachable Spirit: Psalm 25:8 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1365
       },
       {
         "id": "0849",
