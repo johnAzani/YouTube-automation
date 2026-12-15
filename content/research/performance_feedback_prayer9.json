@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T09:05:45.108863+00:00",
+  "generated_at": "2026-12-15T21:44:47.518816+00:00",
   "as_of": "2026-12-15",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 21,
+  "total_longform_videos": 22,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 157,
+    "receipt_video_ids": 158,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 21,
+    "longform_below_view_threshold": 22,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 8,
+    "longform_too_young_or_undated": 9,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "thanksgiving_praise",
-      "videos": 20,
+      "videos": 21,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,80 +34,78 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 29,
-    "total_shorts": 29,
+    "measured_shorts": 28,
+    "total_shorts": 28,
     "sufficient_data": true,
-    "avg_views": 62.3,
+    "avg_views": 56.2,
     "median_views": 24,
-    "total_views": 1808,
+    "total_views": 1574,
     "minimum_age_days": 2,
     "by_book": {
       "1 thessalonians": {
         "shorts": 1,
         "avg_views": 477.0,
-        "ratio": 3.217
+        "ratio": 3.495
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 26.0,
-        "ratio": 0.806
+        "ratio": 0.821
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 16.0,
-        "ratio": 0.752
+        "ratio": 0.762
       },
       "ezra": {
         "shorts": 1,
         "avg_views": 19.0,
-        "ratio": 0.768
+        "ratio": 0.779
       },
       "isaiah": {
-        "shorts": 4,
-        "avg_views": 104.2,
-        "ratio": 1.448
+        "shorts": 3,
+        "avg_views": 59.7,
+        "ratio": 1.037
       },
       "jeremiah": {
         "shorts": 1,
         "avg_views": 14.0,
-        "ratio": 0.742
+        "ratio": 0.75
       },
       "jonah": {
         "shorts": 1,
         "avg_views": 97.0,
-        "ratio": 1.185
+        "ratio": 1.242
       },
       "nehemiah": {
         "shorts": 1,
         "avg_views": 17.0,
-        "ratio": 0.758
+        "ratio": 0.767
       },
       "psalm": {
         "shorts": 14,
-        "avg_views": 45.7,
-        "ratio": 0.767
+        "avg_views": 46.0,
+        "ratio": 0.841
       },
       "revelation": {
         "shorts": 3,
         "avg_views": 21.3,
-        "ratio": 0.605
+        "ratio": 0.628
       },
       "zephaniah": {
         "shorts": 1,
         "avg_views": 21.0,
-        "ratio": 0.779
+        "ratio": 0.791
       }
     },
     "by_theme": {
       "thanksgiving_praise": {
-        "shorts": 29,
-        "avg_views": 62.3,
+        "shorts": 28,
+        "avg_views": 56.2,
         "ratio": 1.0
       }
     },
-    "guidance": [
-      "Shorts: Isaiah runs 1.4x this channel's average Short (62 views over 29 Shorts); its passages are written first."
-    ]
+    "guidance": []
   },
   "guidance": [
     "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real."
