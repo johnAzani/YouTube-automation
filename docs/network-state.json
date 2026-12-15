@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:20:41Z",
+  "generated_at": "2026-12-15T12:32:15Z",
   "monitor_generated_at": "2026-12-15T08:55:17.895029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1703,
-    "published_longform": 565,
+    "published_total": 1704,
+    "published_longform": 566,
     "published_shorts": 1138,
-    "public_total": 1701,
+    "public_total": 1702,
     "queued_longform": 206,
-    "queued_shorts": 2,
+    "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -459,23 +459,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 163,
-        "published_longform": 47,
+        "published_total": 164,
+        "published_longform": 48,
         "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 163,
+        "public_total": 164,
         "queued_longform": 9,
         "queued_other": 8,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM141V8",
-        "title": "Pray This Psalm 141:8-10 Prayer for Divine Protection | When Your Path Is Narrow #Shorts",
-        "format": "short",
-        "youtube_video_id": "HU-rQL4x8vo",
-        "watch_url": "https://www.youtube.com/shorts/HU-rQL4x8vo",
+        "id": "0653",
+        "title": "God Remembers Every Tear You Shed: Psalm 56:8-11 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "iCNorZz-Pxg",
+        "watch_url": "https://youtu.be/iCNorZz-Pxg",
         "published_on": "2026-12-15",
-        "published_at": "2026-12-15T07:57:34Z"
+        "published_at": "2026-12-15T12:30:53Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -483,12 +483,7 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shieldluke12v32",
-        "scripture": "Luke 12:32",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-15",
@@ -631,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0653",
+      "slug": "god-remembers-every-tear-you-shed-psalm-56",
+      "file": "0653-god-remembers-every-tear-you-shed-psalm-56.md",
+      "title": "God Remembers Every Tear You Shed: Psalm 56:8-11 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T12:30:53Z",
+      "youtube_video_id": "iCNorZz-Pxg",
+      "watch_url": "https://youtu.be/iCNorZz-Pxg",
+      "youtu_be_url": "https://youtu.be/iCNorZz-Pxg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iCNorZz-Pxg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iCNorZz-Pxg/hqdefault.jpg",
+      "thumb_text": "IN GOD I TRUST",
+      "thumbnail_pending": false,
+      "duration_label": "8m 46s",
+      "words": 1395
+    },
     {
       "id": "1031",
       "slug": "he-will-be-very-gracious-unto-thee-isaiah-30-19-20",
@@ -41546,19 +41565,6 @@
         "words": 777
       },
       {
-        "id": "0653",
-        "slug": "god-remembers-every-tear-you-shed-psalm-56",
-        "file": "0653-god-remembers-every-tear-you-shed-psalm-56.md",
-        "title": "God Remembers Every Tear You Shed: Psalm 56:8-11 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1395
-      },
-      {
         "id": "0655",
         "slug": "eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield",
         "file": "0655-eyes-unto-the-lord-psalm-141-8-10-the-covenant-shield.md",
@@ -41635,6 +41641,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1074
+      },
+      {
+        "id": "0663",
+        "slug": "when-opposition-surrounds-you-1-peter-3-13-14",
+        "file": "0663-when-opposition-surrounds-you-1-peter-3-13-14.md",
+        "title": "When Opposition Surrounds You: 1 Peter 3:13-14 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1289
       },
       {
         "id": "0751",
@@ -44185,30 +44204,7 @@
         "words": 1079
       }
     ],
-    "shorts": [
-      {
-        "short": "short-shieldluke12v32",
-        "file": "0661-short-shieldluke12v32.yml",
-        "companion_longform_id": "0661",
-        "scripture": "Luke 12:32",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldacts23v11",
-        "file": "0662-short-shieldacts23v11.yml",
-        "companion_longform_id": "0662",
-        "scripture": "Acts 23:11",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      }
-    ]
+    "shorts": []
   },
   "automations": [
     {
