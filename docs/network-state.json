@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:28:15Z",
+  "generated_at": "2026-12-15T16:29:09Z",
   "monitor_generated_at": "2026-12-15T15:52:57.657554+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1708,
-    "published_longform": 570,
+    "published_total": 1709,
+    "published_longform": 571,
     "published_shorts": 1138,
-    "public_total": 1706,
-    "queued_longform": 207,
+    "public_total": 1707,
+    "queued_longform": 206,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 190,
-        "published_longform": 61,
+        "published_total": 191,
+        "published_longform": 62,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 189,
-        "queued_longform": 28,
+        "public_total": 190,
+        "queued_longform": 27,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0145",
-        "title": "Trusting in the Dark When You Cannot See the Way: Isaiah 50:10",
-        "format": "longform",
-        "youtube_video_id": "7DZ67dgtwlI",
-        "watch_url": "https://youtu.be/7DZ67dgtwlI",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T08:22:07Z"
-      },
-      "next_queued_longform": {
         "id": "0988",
         "title": "Quiet Stillness for a Heavy Spirit: Isaiah 57:2 | The Secret Place",
-        "words": 1327,
+        "format": "longform",
+        "youtube_video_id": "qS8wOPuyElo",
+        "watch_url": "https://youtu.be/qS8wOPuyElo",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T16:27:56Z"
+      },
+      "next_queued_longform": {
+        "id": "0989",
+        "title": "Delivered in Peace From the Battle: Psalm 55:18 | The Secret Place",
+        "words": 1732,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0988",
+      "slug": "rest-for-a-weary-heart-isaiah-57-2",
+      "file": "0988-rest-for-a-weary-heart-isaiah-57-2.md",
+      "title": "Quiet Stillness for a Heavy Spirit: Isaiah 57:2 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T16:27:56Z",
+      "youtube_video_id": "qS8wOPuyElo",
+      "watch_url": "https://youtu.be/qS8wOPuyElo",
+      "youtu_be_url": "https://youtu.be/qS8wOPuyElo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qS8wOPuyElo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qS8wOPuyElo/hqdefault.jpg",
+      "thumb_text": "REST IN YOUR BED",
+      "thumbnail_pending": false,
+      "duration_label": "8m 39s",
+      "words": 1327
+    },
     {
       "id": "1079",
       "slug": "when-you-need-god-to-hear-your-cry-psalm-102",
@@ -42439,19 +42463,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1112
-      },
-      {
-        "id": "0988",
-        "slug": "rest-for-a-weary-heart-isaiah-57-2",
-        "file": "0988-rest-for-a-weary-heart-isaiah-57-2.md",
-        "title": "Quiet Stillness for a Heavy Spirit: Isaiah 57:2 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1327
       },
       {
         "id": "0989",

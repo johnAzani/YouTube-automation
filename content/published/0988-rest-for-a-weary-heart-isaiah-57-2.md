@@ -2,7 +2,7 @@
 id: 0988
 title: "Quiet Stillness for a Heavy Spirit: Isaiah 57:2 | The Secret Place"
 slug: rest-for-a-weary-heart-isaiah-57-2
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-15"
+published_at: "2026-12-15T16:27:56Z"
+youtube_video_id: "qS8wOPuyElo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:562bcfd6e6ecd979c3a10e4fe0d5a45712614af8495ff68e70ad45f1b8dbecb0", "sha256:56825fd4d8096d5212d74a18462e60651dfd58a8ae70bc0e05b286285f41c675", "sha256:601e2cff54581513990473e9676ce607ac3d62477d37b1adbe567ec8b81931af", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:bc03fd94fd2838ea20b355d4f272062cbb3f6ea182150ad72197564bb1302d69", "sha256:e7f5e67a8c2b4e7ea30ad2f23a1cb15db9638d2658f0e3a0b6a11713a2adc7a7", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:ad197f1c8fd1af4d84396707dd38c321d94c4094992f7b458054310d571a0f1f", "url:b90765c5346af15504f54fcbbb2bbb10cd359e9227362249dae4e04b9a0e6029", "url:c612992c9696ef3c4af777aff2f639626d1c2cc4e3da6ea49e7f8a0f1747e674", "url:e4d13c433982e24c78966f659210dfff80b21d6b0b8566575b4c22ca2990eb81", "url:ef6d8101c28289518aadc6a9aa47e519a133098efcebe655eeaed5a7f6c6f859"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 518.84
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_08fb56a299c663bc.mp4"
+thumbnail_backdrop_id: "url:e4d13c433982e24c78966f659210dfff80b21d6b0b8566575b4c22ca2990eb81"
 ---
 
 ## Scene 1 — The Quiet Room and Evening Surrender
