@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:40:57Z",
+  "generated_at": "2026-12-15T22:43:44Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1713,
-    "published_longform": 575,
+    "published_total": 1714,
+    "published_longform": 576,
     "published_shorts": 1138,
-    "public_total": 1711,
-    "queued_longform": 206,
+    "public_total": 1712,
+    "queued_longform": 205,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 167,
-        "published_longform": 53,
+        "published_total": 168,
+        "published_longform": 54,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 167,
-        "queued_longform": 22,
+        "public_total": 168,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1095",
-        "title": "The Bountiful Eye in Daily Work: Proverbs 22:9 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "lEbigZOD2UE",
-        "watch_url": "https://youtu.be/lEbigZOD2UE",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T12:17:30Z"
-      },
-      "next_queued_longform": {
         "id": "1096",
         "title": "When Your Work Needs Rain: Leviticus 26:3-5 | The Provision Table",
-        "words": 1341,
+        "format": "longform",
+        "youtube_video_id": "jJWhyZOiwiY",
+        "watch_url": "https://youtu.be/jJWhyZOiwiY",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T22:42:41Z"
+      },
+      "next_queued_longform": {
+        "id": "1097",
+        "title": "The Fruits of Your Honest Labour: Isaiah 62:8-9 | The Provision Table",
+        "words": 1002,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1096",
+      "slug": "when-you-need-rain-for-labour-leviticus-26-3-5",
+      "file": "1096-when-you-need-rain-for-labour-leviticus-26-3-5.md",
+      "title": "When Your Work Needs Rain: Leviticus 26:3-5 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T22:42:41Z",
+      "youtube_video_id": "jJWhyZOiwiY",
+      "watch_url": "https://youtu.be/jJWhyZOiwiY",
+      "youtu_be_url": "https://youtu.be/jJWhyZOiwiY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/jJWhyZOiwiY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jJWhyZOiwiY/hqdefault.jpg",
+      "thumb_text": "RAIN IN DUE SEASON",
+      "thumbnail_pending": false,
+      "duration_label": "8m 59s",
+      "words": 1341
+    },
     {
       "id": "1044",
       "slug": "when-god-directs-your-steps-at-night-acts-16-9-the-midnight-watch",
@@ -43266,19 +43290,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1096",
-        "slug": "when-you-need-rain-for-labour-leviticus-26-3-5",
-        "file": "1096-when-you-need-rain-for-labour-leviticus-26-3-5.md",
-        "title": "When Your Work Needs Rain: Leviticus 26:3-5 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1341
       },
       {
         "id": "1097",

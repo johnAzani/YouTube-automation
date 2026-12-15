@@ -2,7 +2,7 @@
 id: '1096'
 title: "When Your Work Needs Rain: Leviticus 26:3-5 | The Provision Table"
 slug: when-you-need-rain-for-labour-leviticus-26-3-5
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -79,6 +79,19 @@ originality:
   source_notes: true
 title_before: "When You Need Rain for Your Labour: Leviticus 26:3-5"
 queue_title_fixed_at: "2026-12-13"
+published_on: "2026-12-15"
+published_at: "2026-12-15T22:42:41Z"
+youtube_video_id: "jJWhyZOiwiY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:085eb0e9e8bdac0ba6f53ccbbd6cd26df45f859da832534b537e6dac7ce7ca74", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:98ac9e19872436bd89c7dd026aed4b8e9d215e4c81548d668e141a28a7e3325a", "sha256:9b75c92b892c94bf9a5dc2a34aa65ba6ae25792a4bfc15af70d8209fbf7e4f3a", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:2df99acbf8d2f55aef32505175dfd206b284494ebdba9373163db90181c8ddd7", "url:3a338859bf9d616c07a15ec9726a3d109e221b3d32d881ea22f09c0016607aee", "url:518d3aeb4a106238a9d858ac68adbf13ec8fb414752fbdf976c15b6c6f2ff7d4", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 539.46
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_0c9fd5b8c14964f4.jpg"
+thumbnail_backdrop_id: "url:2df99acbf8d2f55aef32505175dfd206b284494ebdba9373163db90181c8ddd7"
 ---
 
 ## Scene 1 — The Open Field of Honest Labour
