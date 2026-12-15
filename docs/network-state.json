@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:23:24Z",
+  "generated_at": "2026-12-15T04:03:51Z",
   "monitor_generated_at": "2026-12-15T03:22:06.837291+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1692,
-    "published_longform": 555,
+    "published_total": 1693,
+    "published_longform": 556,
     "published_shorts": 1137,
-    "public_total": 1690,
-    "queued_longform": 212,
+    "public_total": 1691,
+    "queued_longform": 211,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 172,
-        "published_longform": 62,
+        "published_total": 173,
+        "published_longform": 63,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 172,
-        "queued_longform": 16,
+        "public_total": 173,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1029",
-        "title": "Strength for Weak Hands and Fainting Spirit: Psalm 68:35",
+        "id": "1030",
+        "title": "The Law of Rest and Labor: Exodus 23:12 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "-d65zDkQYEU",
-        "watch_url": "https://youtu.be/-d65zDkQYEU",
-        "published_on": "2026-12-14",
-        "published_at": "2026-12-14T19:02:34Z"
+        "youtube_video_id": "f1v_-LcnU2A",
+        "watch_url": "https://youtu.be/f1v_-LcnU2A",
+        "published_on": "2026-12-15",
+        "published_at": "2026-12-15T04:02:40Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -626,6 +626,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1030",
+      "slug": "the-law-of-rest-and-labor-exodus-23-12",
+      "file": "1030-the-law-of-rest-and-labor-exodus-23-12.md",
+      "title": "The Law of Rest and Labor: Exodus 23:12 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T04:02:40Z",
+      "youtube_video_id": "f1v_-LcnU2A",
+      "watch_url": "https://youtu.be/f1v_-LcnU2A",
+      "youtu_be_url": "https://youtu.be/f1v_-LcnU2A",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/f1v_-LcnU2A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/f1v_-LcnU2A/hqdefault.jpg",
+      "thumb_text": "SIX DAYS, THEN REST",
+      "thumbnail_pending": false,
+      "duration_label": "6m 20s",
+      "words": 1020
+    },
     {
       "id": "0846",
       "slug": "prayer-for-peace-and-guidance-psalm-43-3-the-guided-path",
@@ -42406,19 +42430,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1030",
-        "slug": "the-law-of-rest-and-labor-exodus-23-12",
-        "file": "1030-the-law-of-rest-and-labor-exodus-23-12.md",
-        "title": "The Law of Rest and Labor: Exodus 23:12 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1020
       },
       {
         "id": "1031",
