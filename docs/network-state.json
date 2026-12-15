@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:03:51Z",
+  "generated_at": "2026-12-15T07:59:17Z",
   "monitor_generated_at": "2026-12-15T03:22:06.837291+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1693,
+    "published_total": 1694,
     "published_longform": 556,
-    "published_shorts": 1137,
-    "public_total": 1691,
-    "queued_longform": 211,
-    "queued_shorts": 1,
+    "published_shorts": 1138,
+    "public_total": 1692,
+    "queued_longform": 213,
+    "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -454,23 +454,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 162,
+        "published_total": 163,
         "published_longform": 47,
-        "published_shorts": 115,
+        "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 162,
-        "queued_longform": 5,
+        "public_total": 163,
+        "queued_longform": 7,
         "queued_other": 8,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0652",
-        "title": "A Refuge When Overwhelmed by Trials: Psalm 71:1-2",
-        "format": "longform",
-        "youtube_video_id": "QbukOTUFzxY",
-        "watch_url": "https://youtu.be/QbukOTUFzxY",
+        "id": "SHORT-SHIELDPSALM141V8",
+        "title": "Pray This Psalm 141:8-10 Prayer for Divine Protection | When Your Path Is Narrow #Shorts",
+        "format": "short",
+        "youtube_video_id": "HU-rQL4x8vo",
+        "watch_url": "https://www.youtube.com/shorts/HU-rQL4x8vo",
         "published_on": "2026-12-15",
-        "published_at": "2026-12-15T03:06:05Z"
+        "published_at": "2026-12-15T07:57:34Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -478,12 +478,7 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shieldpsalm141v8",
-        "scripture": "Psalm 141:8-10",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-14",
@@ -626,6 +621,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM141V8",
+      "slug": "short-shieldpsalm141v8-protection-prayer",
+      "file": "short-shieldpsalm141v8-protection-prayer.md",
+      "title": "Pray This Psalm 141:8-10 Prayer for Divine Protection | When Your Path Is Narrow #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-15",
+      "published_at": "2026-12-15T07:57:34Z",
+      "youtube_video_id": "HU-rQL4x8vo",
+      "watch_url": "https://www.youtube.com/shorts/HU-rQL4x8vo",
+      "youtu_be_url": "https://youtu.be/HU-rQL4x8vo",
+      "shorts_url": "https://www.youtube.com/shorts/HU-rQL4x8vo",
+      "studio_url": "https://studio.youtube.com/video/HU-rQL4x8vo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HU-rQL4x8vo/hqdefault.jpg",
+      "thumb_text": "THE \u00b7 COVENANT",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 631
+    },
     {
       "id": "1030",
       "slug": "the-law-of-rest-and-labor-exodus-23-12",
@@ -41353,6 +41372,32 @@
         "words": 1931
       },
       {
+        "id": "0659",
+        "slug": "faith-that-will-not-bow-daniel-3-16-18",
+        "file": "0659-faith-that-will-not-bow-daniel-3-16-18.md",
+        "title": "Faith That Will Not Bow: Daniel 3:16-18 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1879
+      },
+      {
+        "id": "0660",
+        "slug": "peace-when-the-storm-rises-around-you-matthew-8-23-27-the-covenant-shield",
+        "file": "0660-peace-when-the-storm-rises-around-you-matthew-8-23-27-the-covenant-shield.md",
+        "title": "Peace When the Storm Rises Around You: Matthew 8:23-27",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1240
+      },
+      {
         "id": "0750",
         "slug": "rejoice-in-the-lord-ye-righteous-psalm-97-12",
         "file": "0750-rejoice-in-the-lord-ye-righteous-psalm-97-12.md",
@@ -44005,19 +44050,7 @@
         "words": 1079
       }
     ],
-    "shorts": [
-      {
-        "short": "short-shieldpsalm141v8",
-        "file": "0655-short-shieldpsalm141v8.yml",
-        "companion_longform_id": "0655",
-        "scripture": "Psalm 141:8-10",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      }
-    ]
+    "shorts": []
   },
   "automations": [
     {
