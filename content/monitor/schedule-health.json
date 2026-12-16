@@ -16,13 +16,6 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 242,
-      "name": "Tests on main (daily)",
-      "ran_at": "2026-12-15T08:54:55+00:00",
-      "slot": "2026-12-15T04:52:00+00:00",
-      "workflow": "tests-on-main.yml"
-    },
-    {
       "late_minutes": 227,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-15T08:54:57+00:00",
@@ -58,8 +51,8 @@
       "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2026-12-16T04:51:51.939840+00:00",
-  "last_run_at": "2026-12-16T04:50:48+00:00",
+  "generated_at": "2026-12-16T04:55:43.389220+00:00",
+  "last_run_at": "2026-12-16T04:54:49+00:00",
   "on_time": [
     {
       "late_minutes": 95,
@@ -97,6 +90,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
