@@ -32,9 +32,9 @@ thumbnail_poster: ["WHERE JOY FEELS LOST", "A PRAYER FOR", "DESOLATE PLACES", "J
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_23b4f7f28ae86a7b.mp4"
 thumbnail_backdrop_id: "url:e655760ee088d3c56e985eb2f4436641233448ff9a0c1b6eb50ad7b47e8d2b44"
-thumbnail_retry_after: "2026-12-16T05:57:16Z"
+thumbnail_retry_after: "2026-12-23T08:09:30Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The loneliness in your quiet house. The Lord says in Jeremiah 33:10-11. Thus saith the LORD; Again there shall be heard in this place, the voice of joy, and the voice of gladness, the voice of the bridegroom, and the voice of the bride. The voice of them that shall say, Praise the LORD of hosts: for the LORD is good; for his mercy endureth for ever. Lord, restore the joy that seems absent from these halls today; let our hearts offer the sacrifice of praise even in the waiting. In this place of waiting, let your peace bloom like a garden, Amen. The loneliness in your quiet house.
