@@ -2,7 +2,7 @@
 id: 0992
 title: 'Rest for a Weary Mind After a Long Day: Ecclesiastes 5:12'
 slug: rest-for-a-weary-mind-after-a-long-day-ecclesiastes-5-12
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T21:04:25Z"
+youtube_video_id: "E42_ULGH5Dg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:026184532fd238064e4e14a4a33bca622dd20fee036031bf1277c3f14166bcc9", "sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:c39cbefc9cd8a886d683b64bf577c21f5741531e656280e932dd8705a94def04", "sha256:ca1da250be6706f22179dbbafe0e77432c07f3fdc9f7eb4f99d2d7bb404803a6", "sha256:dd091a4a7d85bd1994c3abb99e7926b5602186691b3ee986a26945925f6bd5bd", "sha256:f467f99ec7d57c5bc47cc9aa19d3760b2f7a1cc8f8688818ca21bbfaf43b9a4e", "url:2f88539885906967bd993127e1b22531769b3be6b9cb6ebe27ba0ad5c2d517a6", "url:3de3a844731dcdd086de0de4978732576fd80557f0abe37efcc4e83f56350e3a", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:6f0e93ef493927c1333d6f43a4ccdc8946ba15d5b5d79450efe100d4573723d2", "url:6f10eac6c3957c7ffe4c5248221826313bf9cf3d09f9309a13a7d3ba15e3bf24", "url:ecda1f5f9c189f001931f17a94b20c721a361d178d85510f97645a80f813cad0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 575.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_90b783ca184f21bd.mp4"
+thumbnail_backdrop_id: "url:3de3a844731dcdd086de0de4978732576fd80557f0abe37efcc4e83f56350e3a"
 ---
 
 ## Scene 1 — The Heavy Quiet of the Bedroom
