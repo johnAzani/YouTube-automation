@@ -58,8 +58,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-16T12:03:48.036098+00:00",
-  "last_run_at": "2026-12-16T12:02:55+00:00",
+  "generated_at": "2026-12-16T13:37:14.319978+00:00",
+  "last_run_at": "2026-12-16T13:36:15+00:00",
   "on_time": [
     {
       "late_minutes": 9,
@@ -83,13 +83,6 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 95,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-16T10:58:24+00:00",
-      "slot": "2026-12-16T09:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
       "late_minutes": 107,
       "name": "Produce video",
       "ran_at": "2026-12-16T12:01:43+00:00",
@@ -104,10 +97,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 71,
+      "late_minutes": 49,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-16T10:58:24+00:00",
-      "slot": "2026-12-16T09:47:00+00:00",
+      "ran_at": "2026-12-16T13:36:15+00:00",
+      "slot": "2026-12-16T12:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
