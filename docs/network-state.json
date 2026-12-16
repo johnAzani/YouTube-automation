@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:52:43Z",
+  "generated_at": "2026-12-16T00:55:10Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1719,
-    "published_longform": 581,
+    "published_total": 1720,
+    "published_longform": 582,
     "published_shorts": 1138,
-    "public_total": 1717,
-    "queued_longform": 204,
+    "public_total": 1718,
+    "queued_longform": 203,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 175,
-        "published_longform": 65,
+        "published_total": 176,
+        "published_longform": 66,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 175,
-        "queued_longform": 13,
+        "public_total": 176,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1032",
-        "title": "Your Work of Faith and Labour of Love: 1 Thessalonians 1:3",
+        "id": "1033",
+        "title": "When the Task Before You Is Too Great: Nehemiah 2:18",
         "format": "longform",
-        "youtube_video_id": "veNPFK9a1Y4",
-        "watch_url": "https://youtu.be/veNPFK9a1Y4",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T15:49:41Z"
+        "youtube_video_id": "Cwvf8Gn-J7I",
+        "watch_url": "https://youtu.be/Cwvf8Gn-J7I",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T00:53:41Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1033",
+      "slug": "when-the-task-before-you-is-too-great-nehemiah-2-18-the-midday-watch",
+      "file": "1033-when-the-task-before-you-is-too-great-nehemiah-2-18-the-midday-watch.md",
+      "title": "When the Task Before You Is Too Great: Nehemiah 2:18",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T00:53:41Z",
+      "youtube_video_id": "Cwvf8Gn-J7I",
+      "watch_url": "https://youtu.be/Cwvf8Gn-J7I",
+      "youtu_be_url": "https://youtu.be/Cwvf8Gn-J7I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Cwvf8Gn-J7I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Cwvf8Gn-J7I/hqdefault.jpg",
+      "thumb_text": "LET US RISE UP",
+      "thumbnail_pending": false,
+      "duration_label": "7m 25s",
+      "words": 1169
+    },
     {
       "id": "1064",
       "slug": "when-you-worry-about-your-children-job-1-5",
@@ -43142,19 +43166,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1033",
-        "slug": "when-the-task-before-you-is-too-great-nehemiah-2-18-the-midday-watch",
-        "file": "1033-when-the-task-before-you-is-too-great-nehemiah-2-18-the-midday-watch.md",
-        "title": "When the Task Before You Is Too Great: Nehemiah 2:18",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1169
       },
       {
         "id": "1034",
