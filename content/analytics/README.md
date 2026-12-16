@@ -37,7 +37,7 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 173 | 3,068 | 2% |
+| hook | 175 | 3,068 | 2% |
 | quiet | 58 | 1,055 | 1.5% |
 | poster | 27 | 697 | 1.4% |
 
@@ -184,7 +184,7 @@ Of 9,432 plays across the 47 most-viewed videos, **3,001 were engaged views** â€
 | [y7AnyoE8ZpU](https://youtu.be/y7AnyoE8ZpU) | 223 | 50 | 0:41 (96.2%) |
 | [c4EVIjtAmxo](https://youtu.be/c4EVIjtAmxo) | 219 | 67 | 0:45 (82.9%) |
 
-Thumbnails, 2026-10-15 to 2026-12-14 (57 days of YouTube's daily reach files): shown 25,775 times, clicked 331 times, a click rate of 1.3%.
+Thumbnails, 2026-10-15 to 2026-12-14 (58 days of YouTube's daily reach files): shown 25,777 times, clicked 331 times, a click rate of 1.3%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
