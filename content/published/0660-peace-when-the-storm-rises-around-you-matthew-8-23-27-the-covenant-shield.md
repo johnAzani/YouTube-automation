@@ -2,7 +2,7 @@
 id: '0660'
 title: 'Peace When the Storm Rises Around You: Matthew 8:23-27'
 slug: peace-when-the-storm-rises-around-you-matthew-8-23-27-the-covenant-shield
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T19:21:35Z"
+youtube_video_id: "hyRy41E6yCc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0febc28fb4b37470109b879fdb8cabbc9dc68ba749b413bb14bc7be14d973769", "sha256:3475dc5f5069b9c091ae457acff330b55ae3fec12862720dac48228f48682542", "sha256:741b0a36fa7914be8d8656e2b61c3ed8cd542b0b8f67ea13b3312acbc2846310", "sha256:7d6d9c88aea44ebffecbd23a6f26c2959f847aa8fbd8483e3aa7502ca1091306", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:ee56144b523c4b9ee0e0560ba0fa8b4ca6aba0294a1928e096d1d5c2f548c481", "url:3e0312106f162050bb715a3557e0f2420018d06752e2565cbf3631cabf65a844", "url:5c142aafff27ab55bdf981c4494cfed5a26100aeeb306041500894fe5f11da77", "url:6d6f263e98ad3ad0c7cf649e3c636446c29cc21a0ecc65f553aca7f10b0e5125", "url:84aef5d39e5ddb28b673a01343ae1784dd1edcdbaf703adb181ee53dbdbce02e", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:c59e06753732006a1d404c16e8128216a5b37400beb1866842b7aad9216b671a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 490.54
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_72ee36d9e2625ae2.jpg"
+thumbnail_backdrop_id: "url:6d6f263e98ad3ad0c7cf649e3c636446c29cc21a0ecc65f553aca7f10b0e5125"
 ---
 
 ## Scene 1 — The Sudden Tempest Upon the Deep
