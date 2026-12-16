@@ -32,9 +32,9 @@ thumbnail_poster: ["MIDNIGHT WATCH", "1 SAMUEL 4:13", "A PRAYER FOR ANXIOUS HOUR
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_7dabbf1ecaaa307b.mp4"
 thumbnail_backdrop_id: "url:575d5a04a37ee914912ef367e90f73055b14c0849e32e93528617060349474b1"
-thumbnail_retry_after: "2026-12-16T21:24:57Z"
+thumbnail_retry_after: "2026-12-23T22:24:17Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your heart trembles for what you love tonight. You sit in the dark, waiting for news you fear to hear. Scripture says, And when he came, lo, Eli sat upon a seat by the wayside watching: for his heart trembled for the ark of God. And when the man came into the city, and told it, all the city cried out. Lord, when our spirits tremble over what we cannot protect, keep our eyes fixed on Your presence. Grant us quiet faith to trust Your care when the night grows loud with fear. Amen. Rest knowing your heart trembles before the Lord tonight.

@@ -32,9 +32,9 @@ thumbnail_poster: ["WHAT WAS TAKEN", "WHILE YOU SLEPT", "GOD RESTORES IT", "AT M
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_8b19b0041a1fd1d1.jpg"
 thumbnail_backdrop_id: "url:f22bdcffe573c49091648c5052232f81570681f0f3735f44f1db75f3664b86c3"
-thumbnail_retry_after: "2026-12-16T21:24:57Z"
+thumbnail_retry_after: "2026-12-23T22:24:15Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Someone took what was yours while you slept. In the quiet darkness, fear traded your peace for heavy grief. In First Kings three verse twenty it is written: And she arose at midnight, and took my son from beside me, while thine handmaid slept, and laid it in her bosom, and laid her dead child in my bosom. Lord, at this hour, expose what was stolen in the dark. Restore the joy and truth that were replaced while we slept. We claim Your righteous restoration over every hidden theft tonight. Amen. Someone took what was yours while you slept.

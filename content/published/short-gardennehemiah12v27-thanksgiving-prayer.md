@@ -32,9 +32,9 @@ thumbnail_poster: ["WALLS OF THE HEART", "DEDICATION TO GOD", "FINDING CALM", "T
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_613d2cc19f4c3c96.mp4"
 thumbnail_backdrop_id: "url:4ced87e9d4d47ced37a254bf14464b13d5dc28e3d29f4b83528a189374f7118e"
-thumbnail_retry_after: "2026-12-16T21:25:27Z"
+thumbnail_retry_after: "2026-12-23T22:24:46Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That stubborn wall of worry stands tall. And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, to keep the dedication with gladness, both with thanksgivings, and with singing, with cymbals, psalteries, and with harps. Lord, help me dedicate this heavy heart to You just like the builders did. Replace the noise of my doubt with Your melody of thanksgiving and perfect peace. May my spirit find grace in Your presence, letting this day remain an offering. Amen, my stubborn wall of worry.
