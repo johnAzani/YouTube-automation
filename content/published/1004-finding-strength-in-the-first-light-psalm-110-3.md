@@ -2,7 +2,7 @@
 id: '1004'
 title: "When Morning Weight Feels Too Heavy: Psalm 110:3 | The Morning Altar"
 slug: finding-strength-in-the-first-light-psalm-110-3
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -68,6 +68,19 @@ originality:
   source_notes: true
 title_before: "Finding Strength in the First Light: Psalm 110:3 | The Morning Altar"
 queue_title_fixed_at: "2026-12-10"
+published_on: "2026-12-16"
+published_at: "2026-12-16T07:30:22Z"
+youtube_video_id: "mABr7RyeVMI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:520cc6974d5807faf010d0021e3aa29302bdbb9de0f8af1aa28869ea58b29a93", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:7e3499d0145e1ec833ba4e4f0a9cb8d8267e8af76b2fc0fb16863a472c26bf8f", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 454.29
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_19b5b0b35e695e0d.mp4"
+thumbnail_backdrop_id: "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer
