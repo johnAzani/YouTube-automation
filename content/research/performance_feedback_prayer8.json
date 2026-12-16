@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T21:43:44.411586+00:00",
-  "as_of": "2026-12-15",
+  "generated_at": "2026-12-16T04:57:36.907316+00:00",
+  "as_of": "2026-12-16",
   "sufficient_data": false,
   "measured_longform_videos": 1,
-  "total_longform_videos": 12,
+  "total_longform_videos": 13,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 164,
+    "receipt_video_ids": 166,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 11,
+    "longform_below_view_threshold": 12,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 5,
     "minimum_views": 25,
@@ -20,7 +20,7 @@
   "themes": [
     {
       "theme": "protection",
-      "videos": 6,
+      "videos": 7,
       "measured_videos": 1,
       "avg_score": 1.0,
       "avg_engagement": 0.1034,
@@ -60,38 +60,38 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 32,
-    "total_shorts": 38,
+    "measured_shorts": 35,
+    "total_shorts": 37,
     "sufficient_data": true,
-    "avg_views": 141.3,
-    "median_views": 36,
-    "total_views": 4523,
+    "avg_views": 141.7,
+    "median_views": 70,
+    "total_views": 4961,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 2,
         "avg_views": 14.0,
-        "ratio": 0.55
+        "ratio": 0.549
       },
       "1 peter": {
         "shorts": 1,
         "avg_views": 248.0,
-        "ratio": 1.252
+        "ratio": 1.25
       },
       "1 samuel": {
-        "shorts": 6,
-        "avg_views": 170.8,
-        "ratio": 1.156
+        "shorts": 5,
+        "avg_views": 174.8,
+        "ratio": 1.167
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 36.0,
-        "ratio": 0.752
+        "ratio": 0.751
       },
       "acts": {
         "shorts": 2,
         "avg_views": 50.5,
-        "ratio": 0.679
+        "ratio": 0.678
       },
       "daniel": {
         "shorts": 1,
@@ -111,7 +111,7 @@
       "hosea": {
         "shorts": 1,
         "avg_views": 141.0,
-        "ratio": 0.999
+        "ratio": 0.998
       },
       "jeremiah": {
         "shorts": 1,
@@ -121,12 +121,12 @@
       "job": {
         "shorts": 1,
         "avg_views": 511.0,
-        "ratio": 1.872
+        "ratio": 1.868
       },
       "luke": {
         "shorts": 2,
         "avg_views": 441.0,
-        "ratio": 2.06
+        "ratio": 2.056
       },
       "malachi": {
         "shorts": 1,
@@ -141,43 +141,58 @@
       "proverbs": {
         "shorts": 4,
         "avg_views": 8.8,
-        "ratio": 0.375
+        "ratio": 0.374
       },
       "psalm": {
-        "shorts": 6,
-        "avg_views": 224.2,
-        "ratio": 1.439
+        "shorts": 8,
+        "avg_views": 223.9,
+        "ratio": 1.464
+      },
+      "revelation": {
+        "shorts": 1,
+        "avg_views": 73.0,
+        "ratio": 0.838
+      },
+      "zechariah": {
+        "shorts": 1,
+        "avg_views": 70.0,
+        "ratio": 0.831
       }
     },
     "by_theme": {
       "daily_guidance_wisdom": {
         "shorts": 1,
         "avg_views": 183.0,
-        "ratio": 1.098
+        "ratio": 1.097
       },
       "midday_strength_endurance": {
         "shorts": 2,
         "avg_views": 221.0,
-        "ratio": 1.282
+        "ratio": 1.28
+      },
+      "morning_mercy_renewal": {
+        "shorts": 1,
+        "avg_views": 138.0,
+        "ratio": 0.991
       },
       "protection": {
-        "shorts": 27,
-        "avg_views": 119.2,
-        "ratio": 0.854
+        "shorts": 29,
+        "avg_views": 121.3,
+        "ratio": 0.865
       },
       "provision_work": {
         "shorts": 1,
         "avg_views": 552.0,
-        "ratio": 1.968
+        "ratio": 1.965
       },
       "trust_surrender": {
         "shorts": 1,
         "avg_views": 128.0,
-        "ratio": 0.969
+        "ratio": 0.968
       }
     },
     "guidance": [
-      "Shorts: Luke runs 2.1x this channel's average Short (141 views over 32 Shorts); its passages are written first."
+      "Shorts: Luke runs 2.1x this channel's average Short (142 views over 35 Shorts); its passages are written first."
     ]
   },
   "guidance": [
@@ -192,13 +207,13 @@
       "opened": "2026-11-24",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-11",
+      "counted_through": "2026-12-12",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 25,
-      "without_views": 111,
+      "without_videos": 26,
+      "without_views": 115,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 25 without it drew 111, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 26 without it drew 115, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "s protection",
@@ -206,13 +221,13 @@
       "opened": "2026-12-08",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-11",
+      "counted_through": "2026-12-12",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 4,
-      "without_views": 33,
+      "without_videos": 5,
+      "without_views": 37,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 4 without it drew 33, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 5 without it drew 37, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
