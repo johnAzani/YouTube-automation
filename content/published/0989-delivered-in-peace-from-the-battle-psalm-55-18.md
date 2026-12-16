@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_f1d72b3c70f3b377.mp4"
 thumbnail_backdrop_id: "url:3c018248fb2ec80e7119483decd307ee63464e18ea7840a008330d565ad062eb"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Heavy Quiet of the Bedroom
