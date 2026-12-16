@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:22:30Z",
+  "generated_at": "2026-12-16T00:36:57Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1717,
-    "published_longform": 579,
+    "published_total": 1718,
+    "published_longform": 580,
     "published_shorts": 1138,
-    "public_total": 1715,
-    "queued_longform": 204,
-    "queued_shorts": 0,
+    "public_total": 1716,
+    "queued_longform": 205,
+    "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 201,
-        "published_longform": 70,
+        "published_total": 202,
+        "published_longform": 71,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 200,
-        "queued_longform": 31,
+        "public_total": 201,
+        "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0986",
-        "title": "Exalted in His Strength: Psalm 21:13 | The Morning Altar",
+        "id": "0987",
+        "title": "When Your Faith Feels Weary: Psalm 77:12 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "xHBustPVo8E",
-        "watch_url": "https://youtu.be/xHBustPVo8E",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T16:37:43Z"
+        "youtube_video_id": "IQI0fJz492c",
+        "watch_url": "https://youtu.be/IQI0fJz492c",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T00:35:49Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -469,9 +469,9 @@
         "published_shorts": 116,
         "thumbnail_pending": 0,
         "public_total": 165,
-        "queued_longform": 19,
+        "queued_longform": 21,
         "queued_other": 8,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0655",
@@ -488,7 +488,12 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-shieldpsalm118v6",
+        "scripture": "Psalm 118:6",
+        "target_window_utc": "08:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-15",
@@ -631,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0987",
+      "slug": "when-you-need-to-see-gods-hand",
+      "file": "0987-when-you-need-to-see-gods-hand.md",
+      "title": "When Your Faith Feels Weary: Psalm 77:12 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T00:35:49Z",
+      "youtube_video_id": "IQI0fJz492c",
+      "watch_url": "https://youtu.be/IQI0fJz492c",
+      "youtu_be_url": "https://youtu.be/IQI0fJz492c",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/IQI0fJz492c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/IQI0fJz492c/hqdefault.jpg",
+      "thumb_text": "I WILL MEDITATE",
+      "thumbnail_pending": false,
+      "duration_label": "6m 57s",
+      "words": 1112
+    },
     {
       "id": "0848",
       "slug": "when-you-need-god-to-teach-you-psalm-25-8",
@@ -42103,6 +42132,32 @@
         "words": 1096
       },
       {
+        "id": "0675",
+        "slug": "courage-when-man-stands-against-you-psalm-118-6-the-covenant-shield",
+        "file": "0675-courage-when-man-stands-against-you-psalm-118-6-the-covenant-shield.md",
+        "title": "Courage When Man Stands Against You: Psalm 118:6 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1645
+      },
+      {
+        "id": "0676",
+        "slug": "keeping-your-soul-from-hidden-snares-proverbs-22-5-the-covenant-shield",
+        "file": "0676-keeping-your-soul-from-hidden-snares-proverbs-22-5-the-covenant-shield.md",
+        "title": "Keeping Your Soul From Hidden Snares: Proverbs 22:5",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1764
+      },
+      {
         "id": "0752",
         "slug": "praise-for-his-goodness-psalm-107",
         "file": "0752-praise-for-his-goodness-psalm-107.md",
@@ -42673,19 +42728,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0987",
-        "slug": "when-you-need-to-see-gods-hand",
-        "file": "0987-when-you-need-to-see-gods-hand.md",
-        "title": "When Your Faith Feels Weary: Psalm 77:12 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1112
       },
       {
         "id": "0990",
@@ -44495,7 +44537,30 @@
         "words": 1079
       }
     ],
-    "shorts": []
+    "shorts": [
+      {
+        "short": "short-shieldpsalm118v6",
+        "file": "0675-short-shieldpsalm118v6.yml",
+        "companion_longform_id": "0675",
+        "scripture": "Psalm 118:6",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldproverbs22v5",
+        "file": "0676-short-shieldproverbs22v5.yml",
+        "companion_longform_id": "0676",
+        "scripture": "Proverbs 22:5",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      }
+    ]
   },
   "automations": [
     {

@@ -2,7 +2,7 @@
 id: 0987
 title: "When Your Faith Feels Weary: Psalm 77:12 | The Morning Altar"
 slug: when-you-need-to-see-gods-hand
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need to See God's Hand: Psalm 77:12 | The Morning Altar"
 queue_title_fixed_at: "2026-11-29"
+published_on: "2026-12-16"
+published_at: "2026-12-16T00:35:49Z"
+youtube_video_id: "IQI0fJz492c"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:87d839c97911e2f764f177adbed6095805a68383fb983557260e040f8a13ff0e", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:a5e95ae7b21f60c94c747a98e133052f8e16a3e54d5562d49ed328829559e2be", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "sha256:e5bb05d8129b1b05dabc0fa3fa61fd4bbb7525acba3838167bbd72013031adba", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:8f220d121643a8c583022fa2a6a248a1a76618afab88d675494a2a46378272f2", "url:9c9bb569adfca443f1bb4413f40396b200896ce95ba547c9af3f8d1bd9716fd9", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:fa65916ac3c2cd2bdefaa248c6cac9acc6d303a239e870be416ee73d515337d8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 417.36
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_435b2225cd21e6e2.mp4"
+thumbnail_backdrop_id: "url:8f220d121643a8c583022fa2a6a248a1a76618afab88d675494a2a46378272f2"
 ---
 
 ## Scene 1 — The Sunrise Posture
