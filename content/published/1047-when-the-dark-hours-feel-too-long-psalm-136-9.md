@@ -2,7 +2,7 @@
 id: '1047'
 title: 'When the Dark Hours Feel Too Long: Psalm 136:9 | The Midnight Watch'
 slug: when-the-dark-hours-feel-too-long-psalm-136-9
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T18:28:59Z"
+youtube_video_id: "kXDCv5Cy2ao"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:14b205e47b9dcca6706078501a2db2525fdcaf045665cfc6b2c9a71fb1942ecb", "sha256:18504fd32c57156a478995601a4451cc073d9c2f14663365ee612a390a060436", "sha256:2b5a34c47b5f838013e0ea3c4c4cc6edfabe594d170aedece76aa98d45867d39", "sha256:42f7ca8f542566449e14319d5e66aeed8dad6be5a404b6a2b554dd8745ad472c", "sha256:54ee4a95a0b45dc62e26a390471aef3e606bbf165a82e4af06bfddbefd0df903", "sha256:d50a1734f440397ce8eba22a81a02c4a40aa72c135b0e926fd2793237e3953f6", "url:18050cea18f204ce787d451d4f094a59e259e4f665c67d367a97b6df92d77c8f", "url:2b4b2179883cd26f7f6600fb64962db60bfa70b04c7c77638d2a27109a717e63", "url:3c018248fb2ec80e7119483decd307ee63464e18ea7840a008330d565ad062eb", "url:5b45e766df389e2a4ee72780a8e4520074d346f8744a9fffaaf31a5ae65354ca", "url:eb00ed02a0bcae48c46b8e46821cde80dcc55bc04d2c9a914124149be5537bdf", "url:f46cd248361cb021dcacc7a2049e5675639697e0b3494833dd7798359a948475"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 611.24
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Silent Hours
