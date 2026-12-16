@@ -2,7 +2,7 @@
 id: '1082'
 title: 'Healed When You Come to Him: Luke 9:11 | The Healing Balm'
 slug: healed-when-you-come-to-him-luke-9-11
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T18:04:49Z"
+youtube_video_id: "jSHCo3JIR4Q"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2f5688071a0db6df2a1eff2981354d1ab1c675ee82848d80fe3899650062baa1", "sha256:3e68e9ede1f6d6087e3fafec722e90b5c2b523d3104ff952c78e24aee04413e1", "sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:9e0dd233094ef2f01d3df9413c3b006117e06c4696700ecf26eb2ed7fb4e1958", "sha256:b9619a6ed7faac36b434e44d596796a89ee4d6c28e02b0aa9b661d4ad332acc0", "sha256:cea45ab8ae90e84f1412e2c58b21e0328ba25f9e963f89957e9a8960fcc02d6e", "url:00aa539d21271ada6a4d4e58dd8fa33d5b99aaa30c4dac7a92add71eeed4029b", "url:09789a4f86a7aaddebdb196d6125905af92482e78ee46e8809896f99b5de49bc", "url:1531fc669fcb07040631362964ab1cf373c4a67c8d37bb6e090732dde2f6121e", "url:430d429b99a7ef2ce3b43a44f1b4c68da1bf21c1e3f7e3d9ca5ae1f403a7c925", "url:459e48a2022eb787bb2187c077f58f9c847792efda0615f594a54fec68664984", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 470.74
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_9247d99c4de7760f.mp4"
+thumbnail_backdrop_id: "url:430d429b99a7ef2ce3b43a44f1b4c68da1bf21c1e3f7e3d9ca5ae1f403a7c925"
 ---
 
 ## Scene 1 — Approaching the Great Physician

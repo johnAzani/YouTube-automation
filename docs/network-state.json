@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:50:04Z",
+  "generated_at": "2026-12-16T18:06:10Z",
   "monitor_generated_at": "2026-12-16T12:01:22.499885+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1740,
-    "published_longform": 602,
+    "published_total": 1741,
+    "published_longform": 603,
     "published_shorts": 1138,
-    "public_total": 1738,
-    "queued_longform": 185,
+    "public_total": 1739,
+    "queued_longform": 184,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
-        "published_longform": 61,
+        "published_total": 167,
+        "published_longform": 62,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 166,
-        "queued_longform": 10,
+        "public_total": 167,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1081",
-        "title": "Laying Down Your Heavy Burden: Matthew 15:30-31 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "4Gwa67VpRQg",
-        "watch_url": "https://youtu.be/4Gwa67VpRQg",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T09:02:03Z"
-      },
-      "next_queued_longform": {
         "id": "1082",
         "title": "Healed When You Come to Him: Luke 9:11 | The Healing Balm",
-        "words": 1084,
+        "format": "longform",
+        "youtube_video_id": "jSHCo3JIR4Q",
+        "watch_url": "https://youtu.be/jSHCo3JIR4Q",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T18:04:49Z"
+      },
+      "next_queued_longform": {
+        "id": "1083",
+        "title": "Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm",
+        "words": 1604,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1082",
+      "slug": "healed-when-you-come-to-him-luke-9-11",
+      "file": "1082-healed-when-you-come-to-him-luke-9-11.md",
+      "title": "Healed When You Come to Him: Luke 9:11 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T18:04:49Z",
+      "youtube_video_id": "jSHCo3JIR4Q",
+      "watch_url": "https://youtu.be/jSHCo3JIR4Q",
+      "youtu_be_url": "https://youtu.be/jSHCo3JIR4Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/jSHCo3JIR4Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jSHCo3JIR4Q/hqdefault.jpg",
+      "thumb_text": "HE RECEIVED THEM",
+      "thumbnail_pending": false,
+      "duration_label": "7m 51s",
+      "words": 1084
+    },
     {
       "id": "0754",
       "slug": "when-your-heart-is-steady-in-trouble-psalm-57-7",
@@ -43607,19 +43631,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1082",
-        "slug": "healed-when-you-come-to-him-luke-9-11",
-        "file": "1082-healed-when-you-come-to-him-luke-9-11.md",
-        "title": "Healed When You Come to Him: Luke 9:11 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1084
       },
       {
         "id": "1083",
