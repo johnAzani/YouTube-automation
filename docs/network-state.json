@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:05:53Z",
+  "generated_at": "2026-12-16T21:18:16Z",
   "monitor_generated_at": "2026-12-16T19:32:06.977722+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1746,
-    "published_longform": 608,
+    "published_total": 1747,
+    "published_longform": 609,
     "published_shorts": 1138,
-    "public_total": 1744,
-    "queued_longform": 179,
+    "public_total": 1745,
+    "queued_longform": 178,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 167,
-        "published_longform": 62,
+        "published_total": 168,
+        "published_longform": 63,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 167,
-        "queued_longform": 9,
+        "public_total": 168,
+        "queued_longform": 8,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1082",
-        "title": "Healed When You Come to Him: Luke 9:11 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "jSHCo3JIR4Q",
-        "watch_url": "https://youtu.be/jSHCo3JIR4Q",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T18:04:49Z"
-      },
-      "next_queued_longform": {
         "id": "1083",
         "title": "Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm",
-        "words": 1604,
+        "format": "longform",
+        "youtube_video_id": "GKHZnKfnGLU",
+        "watch_url": "https://youtu.be/GKHZnKfnGLU",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T21:16:49Z"
+      },
+      "next_queued_longform": {
+        "id": "1084",
+        "title": "Cleansing in the Humble Waters: 2 Kings 5:10-14 | The Healing Balm",
+        "words": 1370,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1083",
+      "slug": "jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm",
+      "file": "1083-jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm.md",
+      "title": "Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T21:16:49Z",
+      "youtube_video_id": "GKHZnKfnGLU",
+      "watch_url": "https://youtu.be/GKHZnKfnGLU",
+      "youtu_be_url": "https://youtu.be/GKHZnKfnGLU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GKHZnKfnGLU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GKHZnKfnGLU/hqdefault.jpg",
+      "thumb_text": "ARISE, AND MAKE",
+      "thumbnail_pending": false,
+      "duration_label": "10m 51s",
+      "words": 1604
+    },
     {
       "id": "0992",
       "slug": "rest-for-a-weary-mind-after-a-long-day-ecclesiastes-5-12",
@@ -43699,19 +43723,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1083",
-        "slug": "jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm",
-        "file": "1083-jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm.md",
-        "title": "Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1604
       },
       {
         "id": "1084",
