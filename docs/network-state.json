@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:55:10Z",
+  "generated_at": "2026-12-16T00:55:30Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1720,
-    "published_longform": 582,
+    "published_total": 1721,
+    "published_longform": 583,
     "published_shorts": 1138,
-    "public_total": 1718,
-    "queued_longform": 203,
+    "public_total": 1719,
+    "queued_longform": 202,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 176,
-        "published_longform": 60,
+        "published_total": 177,
+        "published_longform": 61,
         "published_shorts": 116,
-        "thumbnail_pending": 175,
-        "public_total": 176,
-        "queued_longform": 18,
+        "thumbnail_pending": 176,
+        "public_total": 177,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1044",
-        "title": "When God Directs Your Steps at Night: Acts 16:9 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "HON2na9wVfA",
-        "watch_url": "https://youtu.be/HON2na9wVfA",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T22:39:54Z"
-      },
-      "next_queued_longform": {
         "id": "1045",
         "title": "When Fear of Tomorrow Meets Midnight: Jeremiah 42:11",
-        "words": 1428,
+        "format": "longform",
+        "youtube_video_id": "mEVe5z8xdY0",
+        "watch_url": "https://youtu.be/mEVe5z8xdY0",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T00:53:56Z"
+      },
+      "next_queued_longform": {
+        "id": "1046",
+        "title": "When Waiting Feels Too Heavy: Psalm 33:20 | The Midnight Watch",
+        "words": 1232,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1045",
+      "slug": "when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch",
+      "file": "1045-when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch.md",
+      "title": "When Fear of Tomorrow Meets Midnight: Jeremiah 42:11",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T00:53:56Z",
+      "youtube_video_id": "mEVe5z8xdY0",
+      "watch_url": "https://youtu.be/mEVe5z8xdY0",
+      "youtu_be_url": "https://youtu.be/mEVe5z8xdY0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/mEVe5z8xdY0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mEVe5z8xdY0/hqdefault.jpg",
+      "thumb_text": "I AM WITH YOU",
+      "thumbnail_pending": true,
+      "duration_label": "9m 25s",
+      "words": 1428
+    },
     {
       "id": "1033",
       "slug": "when-the-task-before-you-is-too-great-nehemiah-2-18-the-midday-watch",
@@ -43192,19 +43216,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1905
-      },
-      {
-        "id": "1045",
-        "slug": "when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch",
-        "file": "1045-when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch.md",
-        "title": "When Fear of Tomorrow Meets Midnight: Jeremiah 42:11",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1428
       },
       {
         "id": "1046",

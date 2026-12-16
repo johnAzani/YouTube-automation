@@ -2,7 +2,7 @@
 id: '1045'
 title: 'When Fear of Tomorrow Meets Midnight: Jeremiah 42:11'
 slug: when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T00:53:56Z"
+youtube_video_id: "mEVe5z8xdY0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:026184532fd238064e4e14a4a33bca622dd20fee036031bf1277c3f14166bcc9", "sha256:23b356ad25cf87c13260b121e6a7eead86353e8c62210e249bae64bf9104a707", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:b5a9c7e9ca49f2a49e151b10151a1c5f5360f208ca54e0b5a07e9a6c349e7ffc", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:2f88539885906967bd993127e1b22531769b3be6b9cb6ebe27ba0ad5c2d517a6", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:b21e0ef9246347dad78838e0847f11e52edf750d6dc53c0f08b78ccafe56d04c", "url:c8adaac860ccd7e9833f7fa82d20e1542fe90e5893129ece90e018d0badc2fc1", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 564.67
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Hour and the Shadow of Tomorrow
