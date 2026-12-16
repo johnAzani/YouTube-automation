@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:15:17Z",
+  "generated_at": "2026-12-16T16:18:34Z",
   "monitor_generated_at": "2026-12-16T12:01:22.499885+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1736,
-    "published_longform": 598,
+    "published_total": 1737,
+    "published_longform": 599,
     "published_shorts": 1138,
-    "public_total": 1734,
-    "queued_longform": 189,
+    "public_total": 1735,
+    "queued_longform": 188,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 193,
-        "published_longform": 64,
+        "published_total": 194,
+        "published_longform": 65,
         "published_shorts": 129,
-        "thumbnail_pending": 1,
-        "public_total": 192,
-        "queued_longform": 25,
+        "thumbnail_pending": 2,
+        "public_total": 193,
+        "queued_longform": 24,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0990",
-        "title": "Guarded Through the Night Hours: Proverbs 6:22 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "JTZ8LpRmzIk",
-        "watch_url": "https://youtu.be/JTZ8LpRmzIk",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T07:43:34Z"
-      },
-      "next_queued_longform": {
         "id": "0991",
         "title": "Peace When Evil Rumors Come: Psalm 112:7 | The Secret Place",
-        "words": 1309,
+        "format": "longform",
+        "youtube_video_id": "CvkTgbqQmtU",
+        "watch_url": "https://youtu.be/CvkTgbqQmtU",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T16:17:34Z"
+      },
+      "next_queued_longform": {
+        "id": "0992",
+        "title": "Rest for a Weary Mind After a Long Day: Ecclesiastes 5:12",
+        "words": 1430,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0991",
+      "slug": "when-fearful-rumors-wake-you-psalm-112-7",
+      "file": "0991-when-fearful-rumors-wake-you-psalm-112-7.md",
+      "title": "Peace When Evil Rumors Come: Psalm 112:7 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T16:17:34Z",
+      "youtube_video_id": "CvkTgbqQmtU",
+      "watch_url": "https://youtu.be/CvkTgbqQmtU",
+      "youtu_be_url": "https://youtu.be/CvkTgbqQmtU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/CvkTgbqQmtU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/CvkTgbqQmtU/hqdefault.jpg",
+      "thumb_text": "HIS HEART IS FIXED",
+      "thumbnail_pending": true,
+      "duration_label": "8m 34s",
+      "words": 1309
+    },
     {
       "id": "1066",
       "slug": "blessing-of-generations-in-your-home-zechariah-8-4-5",
@@ -43108,19 +43132,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0991",
-        "slug": "when-fearful-rumors-wake-you-psalm-112-7",
-        "file": "0991-when-fearful-rumors-wake-you-psalm-112-7.md",
-        "title": "Peace When Evil Rumors Come: Psalm 112:7 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1309
       },
       {
         "id": "0992",

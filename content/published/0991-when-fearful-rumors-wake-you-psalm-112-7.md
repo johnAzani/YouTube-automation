@@ -2,7 +2,7 @@
 id: 0991
 title: "Peace When Evil Rumors Come: Psalm 112:7 | The Secret Place"
 slug: when-fearful-rumors-wake-you-psalm-112-7
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   source_notes: true
 title_before: "When Fearful Rumors Wake You: Psalm 112:7 | The Secret Place"
 queue_title_fixed_at: "2026-12-13"
+published_on: "2026-12-16"
+published_at: "2026-12-16T16:17:34Z"
+youtube_video_id: "CvkTgbqQmtU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:648c90b9cfaac3ebe5ac7992b0e6717eeca80760cf8f847f5147394dd21cf0c1", "sha256:648d06147b656a936eddfa9407f0c6ec5aec80822c08a8bf182565278e7b4c0e", "sha256:848e1654578cd11599e5335e62a3d23b5aca171b0415103af11e38e675b8c7ad", "sha256:8fdef778771beec3cb3d74f55df8c3b25f15feeb905f0e6b5bdb9c1d41ddbaab", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:9f5c46c0c5cfe4c98099eb38692e0518e67996d44d9ed937f6d1f2d94eaa9174", "url:8b2bf6bdfbf94c28874dacec8350b26a35726b4f2e466817a4f14c877a49d3ee", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:b5fa2a9b772ccb652584880b1e03f21523af608770c983d7b6730ed5d424fa5f", "url:c34f9b19d5335be76e78a9b8aa656b676fa1f06cea6c7be84db2050fb60ffa67", "url:dab64144bc46408fe1aa4da0eb25d2046e8ee4b31af5aeb6c74910f43c40caf6", "url:f2b2822b3584e14f0730c6112f3764c1c6bbe4e5f7506006d3d683035f8cfd30"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 513.72
+thumbnail_pending: true
+thumbnail_error: "failed: The thumbnail can't be set for the specified video. The request might not be properly authorized. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Awakening
