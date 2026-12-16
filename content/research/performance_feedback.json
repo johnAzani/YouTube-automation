@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T04:50:18.897244+00:00",
+  "generated_at": "2026-12-16T13:26:24.473829+00:00",
   "as_of": "2026-12-16",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 21,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 192,
+    "receipt_video_ids": 193,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 21,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 6,
+    "longform_too_young_or_undated": 7,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -57,16 +57,24 @@
       "top_scripture": ""
     },
     {
-      "theme": "anxiety_peace",
-      "videos": 2,
+      "theme": "daily_guidance_wisdom",
+      "videos": 3,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
       "top_scripture": ""
     },
     {
-      "theme": "daily_guidance_wisdom",
-      "videos": 3,
+      "theme": "anxiety_peace",
+      "videos": 1,
+      "measured_videos": 0,
+      "avg_score": 0.0,
+      "avg_engagement": 0.0,
+      "top_scripture": ""
+    },
+    {
+      "theme": "protection",
+      "videos": 1,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
