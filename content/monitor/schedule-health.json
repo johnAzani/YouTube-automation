@@ -16,13 +16,6 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 227,
-      "name": "Thumbnail campaign (which concept earns the click)",
-      "ran_at": "2026-12-15T08:54:57+00:00",
-      "slot": "2026-12-15T05:07:00+00:00",
-      "workflow": "thumbnail-campaign.yml"
-    },
-    {
       "late_minutes": 220,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-13T22:54:57+00:00",
@@ -30,30 +23,23 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 187,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-15T08:54:59+00:00",
-      "slot": "2026-12-15T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
-    },
-    {
       "late_minutes": 155,
       "name": "Growth autopilot",
       "ran_at": "2026-12-16T04:49:09+00:00",
       "slot": "2026-12-16T02:14:00+00:00",
       "workflow": "growth-autopilot.yml"
-    },
-    {
-      "late_minutes": 153,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-15T21:47:34+00:00",
-      "slot": "2026-12-15T19:14:00+00:00",
-      "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2026-12-16T04:55:43.389220+00:00",
-  "last_run_at": "2026-12-16T04:54:49+00:00",
+  "generated_at": "2026-12-16T07:31:35.073758+00:00",
+  "last_run_at": "2026-12-16T07:30:48+00:00",
   "on_time": [
+    {
+      "late_minutes": 9,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-16T07:23:10+00:00",
+      "slot": "2026-12-16T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 95,
       "name": "Gemini Brain Autonomous Queue Replenishment",
@@ -69,24 +55,17 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 85,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-16T04:48:00+00:00",
-      "slot": "2026-12-16T03:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 36,
+      "late_minutes": 44,
       "name": "Produce video",
-      "ran_at": "2026-12-15T23:50:48+00:00",
-      "slot": "2026-12-15T23:14:00+00:00",
+      "ran_at": "2026-12-16T06:58:22+00:00",
+      "slot": "2026-12-16T06:14:00+00:00",
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 61,
+      "late_minutes": 43,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-16T04:48:00+00:00",
-      "slot": "2026-12-16T03:47:00+00:00",
+      "ran_at": "2026-12-16T07:30:48+00:00",
+      "slot": "2026-12-16T06:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
