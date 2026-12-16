@@ -2,7 +2,7 @@
 id: '1035'
 title: "When the Day Tests Your Resolve: Proverbs 24:10 | The Midday Watch"
 slug: when-your-strength-slips-away-proverbs-2410-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "When Your Strength Slips Away: Proverbs 24:10 | The Midday Watch"
 queue_title_fixed_at: "2026-12-11"
+published_on: "2026-12-16"
+published_at: "2026-12-16T16:46:11Z"
+youtube_video_id: "4hUn89IVpXc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:085eb0e9e8bdac0ba6f53ccbbd6cd26df45f859da832534b537e6dac7ce7ca74", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:9e0dd233094ef2f01d3df9413c3b006117e06c4696700ecf26eb2ed7fb4e1958", "sha256:b0fdf2ffcb5404e3a053ccdcc52fd3d73974df99a2cf2a7d71e4c90e348ffb07", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:459e48a2022eb787bb2187c077f58f9c847792efda0615f594a54fec68664984", "url:518d3aeb4a106238a9d858ac68adbf13ec8fb414752fbdf976c15b6c6f2ff7d4", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 730.95
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:wikimedia_8cbd8ca075599cc8.webm"
+thumbnail_backdrop_id: "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839"
 ---
 
 ## Scene 1 — The Noonday Pause and the Heavy Hour
