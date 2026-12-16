@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:54:50Z",
+  "generated_at": "2026-12-16T08:07:43Z",
   "monitor_generated_at": "2026-12-16T02:24:44.507249+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1727,
-    "published_longform": 589,
+    "published_total": 1728,
+    "published_longform": 590,
     "published_shorts": 1138,
-    "public_total": 1725,
-    "queued_longform": 198,
+    "public_total": 1726,
+    "queued_longform": 197,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -590,28 +590,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 154,
-        "published_longform": 49,
+        "published_total": 155,
+        "published_longform": 50,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 154,
-        "queued_longform": 25,
+        "public_total": 155,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0848",
-        "title": "A Prayer for a Teachable Spirit: Psalm 25:8 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "nqRp5NHU0p0",
-        "watch_url": "https://youtu.be/nqRp5NHU0p0",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T23:21:24Z"
-      },
-      "next_queued_longform": {
         "id": "0849",
         "title": "Choosing the Right Path Ahead: Psalm 85:13 | The Guided Path",
-        "words": 1572,
+        "format": "longform",
+        "youtube_video_id": "iuX-fcDse08",
+        "watch_url": "https://youtu.be/iuX-fcDse08",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T08:06:23Z"
+      },
+      "next_queued_longform": {
+        "id": "0850",
+        "title": "Finding Strength for the Road Ahead: Psalm 18:32 | The Guided Path",
+        "words": 792,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0849",
+      "slug": "when-you-need-direction-for-the-next-decision-psalm-85-13",
+      "file": "0849-when-you-need-direction-for-the-next-decision-psalm-85-13.md",
+      "title": "Choosing the Right Path Ahead: Psalm 85:13 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T08:06:23Z",
+      "youtube_video_id": "iuX-fcDse08",
+      "watch_url": "https://youtu.be/iuX-fcDse08",
+      "youtu_be_url": "https://youtu.be/iuX-fcDse08",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iuX-fcDse08/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iuX-fcDse08/hqdefault.jpg",
+      "thumb_text": "THE WAY",
+      "thumbnail_pending": false,
+      "duration_label": "10m 11s",
+      "words": 1572
+    },
     {
       "id": "0753",
       "slug": "praise-when-you-see-his-unexpected-work-psalm-118-21-23-the-praise-garden",
@@ -42593,19 +42617,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1585
-      },
-      {
-        "id": "0849",
-        "slug": "when-you-need-direction-for-the-next-decision-psalm-85-13",
-        "file": "0849-when-you-need-direction-for-the-next-decision-psalm-85-13.md",
-        "title": "Choosing the Right Path Ahead: Psalm 85:13 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1572
       },
       {
         "id": "0850",
