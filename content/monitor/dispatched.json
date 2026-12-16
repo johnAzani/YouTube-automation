@@ -3560,7 +3560,7 @@
     "result": "dispatched secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10"
   },
   "produce.yml@2026-12-15T23:14:00+00:00": {
-    "at": "2026-12-16T02:23:42.673756+00:00",
+    "at": "2026-12-16T02:30:48.791312+00:00",
     "attempted_channels": [
       "secret-place",
       "prayer2",
@@ -3575,9 +3575,9 @@
       "prayer6",
       "prayer7"
     ],
-    "attempts": 2,
+    "attempts": 3,
     "code_id": "e975d05a31741b8c",
-    "result": "dispatched secret-place, prayer6, prayer7"
+    "result": "nothing dispatched: secret-place, prayer6, prayer7 already tried 2x for this slot"
   },
   "reporting-jobs.yml@2026-11-15T05:47:00+00:00": {
     "at": "2026-11-15T09:26:59.051436+00:00",
