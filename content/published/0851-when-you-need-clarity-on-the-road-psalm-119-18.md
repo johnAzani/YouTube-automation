@@ -2,7 +2,7 @@
 id: 0851
 title: "Clear Vision for the Next Step: Psalm 119:18 | The Guided Path"
 slug: when-you-need-clarity-on-the-road-psalm-119-18
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need Clarity on the Road: Psalm 119:18 | The Guided Path"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-16"
+published_at: "2026-12-16T11:48:42Z"
+youtube_video_id: "kPsxk-X4nm0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:1d9647b23c3570ecbbb7ddafe7d5259a132252abefc00d757669001eb33acfc4", "sha256:28142829ed1493ec824b62a1444f1822499e7c3e62af497e7703dc592651f60c", "sha256:579714056dcadd145df90a1e6aaea4914633bf3fc0434a8c11c31eca1fbafc1e", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "url:3036bd4be70e7eb9819e891f1e269be68528deb48c07a18720e5e23e6b45acdb", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:8231d09cef013ac58a08a3cf0fae051e25a8f37c89176702f3db76f71721358c", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:c9e1a56e6cb15e6cfd8462815485f3595f7402a8acfd81084f5e8735352579e3"]
+top_comment: "failed"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 515.7
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4988d5d8d2d47063.mp4"
+thumbnail_backdrop_id: "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
