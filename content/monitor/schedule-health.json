@@ -23,25 +23,11 @@
       "workflow": "channel-analytics.yml"
     },
     {
-      "late_minutes": 220,
-      "name": "Autonomous Community Tab Automation",
-      "ran_at": "2026-12-13T22:54:57+00:00",
-      "slot": "2026-12-13T19:14:00+00:00",
-      "workflow": "community.yml"
-    },
-    {
       "late_minutes": 174,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-12-16T07:31:41+00:00",
       "slot": "2026-12-16T04:37:00+00:00",
       "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 160,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-16T17:54:22+00:00",
-      "slot": "2026-12-16T15:14:00+00:00",
-      "workflow": "comments.yml"
     },
     {
       "late_minutes": 159,
@@ -63,17 +49,10 @@
       "ran_at": "2026-12-16T07:31:44+00:00",
       "slot": "2026-12-16T05:07:00+00:00",
       "workflow": "thumbnail-campaign.yml"
-    },
-    {
-      "late_minutes": 135,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-16T18:02:20+00:00",
-      "slot": "2026-12-16T15:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-16T18:31:38.179002+00:00",
-  "last_run_at": "2026-12-16T18:30:54+00:00",
+  "generated_at": "2026-12-16T19:34:32.047165+00:00",
+  "last_run_at": "2026-12-16T19:33:43+00:00",
   "on_time": [
     {
       "late_minutes": 95,
@@ -97,18 +76,18 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 51,
-      "name": "Produce video",
-      "ran_at": "2026-12-16T15:05:00+00:00",
-      "slot": "2026-12-16T14:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
       "late_minutes": 104,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-16T07:31:46+00:00",
       "slot": "2026-12-16T05:47:00+00:00",
       "workflow": "reporting-jobs.yml"
+    },
+    {
+      "late_minutes": 46,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-16T19:33:43+00:00",
+      "slot": "2026-12-16T18:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     }
   ],
   "silence_minutes": 0,
