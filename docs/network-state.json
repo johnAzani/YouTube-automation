@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:31:19Z",
+  "generated_at": "2026-12-16T01:49:09Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1722,
-    "published_longform": 584,
+    "published_total": 1723,
+    "published_longform": 585,
     "published_shorts": 1138,
-    "public_total": 1720,
-    "queued_longform": 202,
+    "public_total": 1721,
+    "queued_longform": 201,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -527,28 +527,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 158,
-        "published_longform": 52,
+        "published_total": 159,
+        "published_longform": 53,
         "published_shorts": 106,
-        "thumbnail_pending": 158,
-        "public_total": 158,
-        "queued_longform": 18,
+        "thumbnail_pending": 159,
+        "public_total": 159,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0751",
-        "title": "Extol Him in the Noise of the Day: Psalm 68:4 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "pOZMytgmcEs",
-        "watch_url": "https://youtu.be/pOZMytgmcEs",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T17:05:12Z"
-      },
-      "next_queued_longform": {
         "id": "0752",
         "title": "Praise for His Goodness: Psalm 107:21-22 | The Praise Garden",
-        "words": 1638,
+        "format": "longform",
+        "youtube_video_id": "lBP-PzqZo7o",
+        "watch_url": "https://youtu.be/lBP-PzqZo7o",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T01:47:38Z"
+      },
+      "next_queued_longform": {
+        "id": "0753",
+        "title": "Praise When You See His Unexpected Work: Psalm 118:21-23",
+        "words": 1316,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0752",
+      "slug": "praise-for-his-goodness-psalm-107",
+      "file": "0752-praise-for-his-goodness-psalm-107.md",
+      "title": "Praise for His Goodness: Psalm 107:21-22 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T01:47:38Z",
+      "youtube_video_id": "lBP-PzqZo7o",
+      "watch_url": "https://youtu.be/lBP-PzqZo7o",
+      "youtu_be_url": "https://youtu.be/lBP-PzqZo7o",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/lBP-PzqZo7o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lBP-PzqZo7o/hqdefault.jpg",
+      "thumb_text": "PRAISE FOR HIS GOODNESS",
+      "thumbnail_pending": true,
+      "duration_label": "11m 02s",
+      "words": 1638
+    },
     {
       "id": "0658",
       "slug": "deliverance-when-you-are-afraid-jeremiah-39-17-18",
@@ -42247,19 +42271,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1582
-      },
-      {
-        "id": "0752",
-        "slug": "praise-for-his-goodness-psalm-107",
-        "file": "0752-praise-for-his-goodness-psalm-107.md",
-        "title": "Praise for His Goodness: Psalm 107:21-22 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1638
       },
       {
         "id": "0753",
