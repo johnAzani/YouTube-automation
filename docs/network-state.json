@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:36:57Z",
+  "generated_at": "2026-12-16T00:52:43Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1718,
-    "published_longform": 580,
+    "published_total": 1719,
+    "published_longform": 581,
     "published_shorts": 1138,
-    "public_total": 1716,
-    "queued_longform": 205,
+    "public_total": 1717,
+    "queued_longform": 204,
     "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 163,
-        "published_longform": 57,
+        "published_total": 164,
+        "published_longform": 58,
         "published_shorts": 106,
-        "thumbnail_pending": 163,
-        "public_total": 163,
-        "queued_longform": 22,
+        "thumbnail_pending": 164,
+        "public_total": 164,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1063",
-        "title": "Guarding the Little Ones in Your Care: Matthew 18:10",
-        "format": "longform",
-        "youtube_video_id": "zCCqN3SoUSg",
-        "watch_url": "https://youtu.be/zCCqN3SoUSg",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T15:36:38Z"
-      },
-      "next_queued_longform": {
         "id": "1064",
         "title": "Lifting Your Children to the Lord: Job 1:5 | The Family Altar",
-        "words": 1203,
+        "format": "longform",
+        "youtube_video_id": "ZlsRXxYt0n0",
+        "watch_url": "https://youtu.be/ZlsRXxYt0n0",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T00:51:21Z"
+      },
+      "next_queued_longform": {
+        "id": "1065",
+        "title": "Restoration After Your Season of Trial: Job 42:12-15",
+        "words": 1346,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1064",
+      "slug": "when-you-worry-about-your-children-job-1-5",
+      "file": "1064-when-you-worry-about-your-children-job-1-5.md",
+      "title": "Lifting Your Children to the Lord: Job 1:5 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T00:51:21Z",
+      "youtube_video_id": "ZlsRXxYt0n0",
+      "watch_url": "https://youtu.be/ZlsRXxYt0n0",
+      "youtu_be_url": "https://youtu.be/ZlsRXxYt0n0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ZlsRXxYt0n0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZlsRXxYt0n0/hqdefault.jpg",
+      "thumb_text": "OFFERED FOR HIS CHILDREN",
+      "thumbnail_pending": true,
+      "duration_label": "7m 37s",
+      "words": 1203
+    },
     {
       "id": "0987",
       "slug": "when-you-need-to-see-gods-hand",
@@ -43248,19 +43272,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1064",
-        "slug": "when-you-worry-about-your-children-job-1-5",
-        "file": "1064-when-you-worry-about-your-children-job-1-5.md",
-        "title": "Lifting Your Children to the Lord: Job 1:5 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1203
       },
       {
         "id": "1065",

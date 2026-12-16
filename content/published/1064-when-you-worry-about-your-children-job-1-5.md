@@ -2,7 +2,7 @@
 id: '1064'
 title: "Lifting Your Children to the Lord: Job 1:5 | The Family Altar"
 slug: when-you-worry-about-your-children-job-1-5
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   source_notes: true
 title_before: "When You Worry About Your Children: Job 1:5 | The Family Altar"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-16"
+published_at: "2026-12-16T00:51:21Z"
+youtube_video_id: "ZlsRXxYt0n0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:5ff9aae9b0f7ceaec7f161ca25bb6ccb135b529d0b35a0ab06e527ed5e6cd302", "sha256:98ac9e19872436bd89c7dd026aed4b8e9d215e4c81548d668e141a28a7e3325a", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:9e0dd233094ef2f01d3df9413c3b006117e06c4696700ecf26eb2ed7fb4e1958", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:2df99acbf8d2f55aef32505175dfd206b284494ebdba9373163db90181c8ddd7", "url:459e48a2022eb787bb2187c077f58f9c847792efda0615f594a54fec68664984", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:ea4b757d667f20d199b1f77ac4dfa3d08db908363a83437f533fd0932401faff"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 457.23
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Burden of a Parent's Heart
