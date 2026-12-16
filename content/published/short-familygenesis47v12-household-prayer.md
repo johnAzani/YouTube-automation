@@ -32,9 +32,9 @@ thumbnail_poster: ["GOD NOURISHES", "YOUR FAMILY", "GENESIS 47:12", "PRAYER FOR 
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d420a0b13420755c.mp4"
 thumbnail_backdrop_id: "url:60ef01fc5cbc5e2a206a43030c7a69d4920502130aed4aa4968361c683b827ad"
-thumbnail_retry_after: "2026-12-16T08:48:31Z"
+thumbnail_retry_after: "2026-12-23T10:59:41Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your kitchen table holds tonight's heavy worries. Genesis 47:12 says, 'And Joseph nourished his father, and his brethren, and all his father’s household, with bread, according to their families.' Lord, when providing for our home feels overwhelming, remind us that You sustain every generation. You see the quiet sacrifices made in these rooms each day. Grant us daily bread, steady faith, and patient love for one another. Supply every need according to Your riches, and guard our family in Your peace. We trust You to feed and protect this household through every season. Amen. Your kitchen table holds tonight's heavy worries.

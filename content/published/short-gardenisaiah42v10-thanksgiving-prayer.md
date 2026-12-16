@@ -32,9 +32,9 @@ thumbnail_poster: ["THE PRAISE GARDEN", "ISAIAH 42:10", "A NEW SONG", "THANKSGIV
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_c8470f060f6f3233.mp4"
 thumbnail_backdrop_id: "url:cecfc5b760e9fdc8c3448551cf4ee920c1f3c660387711391114c1c14e436074"
-thumbnail_retry_after: "2026-12-16T08:48:42Z"
+thumbnail_retry_after: "2026-12-23T10:59:50Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That heavy silence in your room tonight feels heavier than it did this morning. Father, when our strength wears thin and words fail us, remind us that Your mercies are new every single day. As it is written in Isaiah forty-two, verse ten: Sing unto the LORD a new song, and his praise from the end of the earth, ye that go down to the sea, and all that is therein; the isles, and the inhabitants thereof. Lord, put a song of gratitude back on our lips. Amen, and that heavy silence in your room tonight.
