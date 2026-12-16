@@ -37,6 +37,13 @@
       "workflow": "growth-score.yml"
     },
     {
+      "late_minutes": 160,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-16T17:54:22+00:00",
+      "slot": "2026-12-16T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 159,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-16T07:31:43+00:00",
@@ -56,18 +63,18 @@
       "ran_at": "2026-12-16T07:31:44+00:00",
       "slot": "2026-12-16T05:07:00+00:00",
       "workflow": "thumbnail-campaign.yml"
+    },
+    {
+      "late_minutes": 135,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-16T18:02:20+00:00",
+      "slot": "2026-12-16T15:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-16T15:04:30.491718+00:00",
-  "last_run_at": "2026-12-16T15:03:27+00:00",
+  "generated_at": "2026-12-16T18:03:16.688541+00:00",
+  "last_run_at": "2026-12-16T18:02:20+00:00",
   "on_time": [
-    {
-      "late_minutes": 9,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-16T07:23:10+00:00",
-      "slot": "2026-12-16T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
     {
       "late_minutes": 95,
       "name": "Gemini Brain Autonomous Queue Replenishment",
@@ -83,20 +90,20 @@
       "workflow": "keepalive.yml"
     },
     {
+      "late_minutes": 51,
+      "name": "Produce video",
+      "ran_at": "2026-12-16T15:05:00+00:00",
+      "slot": "2026-12-16T14:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 104,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-16T07:31:46+00:00",
       "slot": "2026-12-16T05:47:00+00:00",
       "workflow": "reporting-jobs.yml"
-    },
-    {
-      "late_minutes": 49,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-16T13:36:15+00:00",
-      "slot": "2026-12-16T12:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
