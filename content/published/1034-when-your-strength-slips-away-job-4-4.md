@@ -2,7 +2,7 @@
 id: '1034'
 title: "When Your Knees Feel Weak: Job 4:4 | The Midday Watch"
 slug: when-your-strength-slips-away-job-4-4
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When Your Strength Slips Away: Job 4:4 | The Midday Watch"
 queue_title_fixed_at: "2026-12-11"
+published_on: "2026-12-16"
+published_at: "2026-12-16T09:44:01Z"
+youtube_video_id: "3a7_uSFhOzI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4097e419c96f4918beb4195239331f4ece7a94e4c7bf11078d55c0c9f5df50ec", "sha256:6dd599b1613996824eb8c17ea597b9ffe861663d2e6e9a7fccf8f6365e9f06bf", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:ad006d1ddb0a5b1443aebd075a4c7c45ce440ae8e68cc2efc05c7811b6a837e4", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "sha256:cfaa64abae9946873bf245a8dc1d1da64748a4156cd704cf00972054331d480f", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:743fb9675a992aef81659e0690e929210e7c97bd576ab25505b60cbd8ac736d8", "url:b7bb3e623b4a10a4203738fdc948a9cae41991405503a63571b14596f0d953d8", "url:d5b6a1e0831f13537581e8f7c704ec7146ea0118d777a83c8199ecb2013bef26", "url:df4d28bb80412746aa4ed139cf1e27ef5c6b68a6d0c51ee04aedc4b5b9a65ddd"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 670.16
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_bfcb606434d50f1b.jpg"
+thumbnail_backdrop_id: "url:d5b6a1e0831f13537581e8f7c704ec7146ea0118d777a83c8199ecb2013bef26"
 ---
 
 ## Scene 1 — The Noonday Pause and the Sinking Step

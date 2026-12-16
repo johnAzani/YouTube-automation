@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:03:22Z",
+  "generated_at": "2026-12-16T09:45:30Z",
   "monitor_generated_at": "2026-12-16T08:44:47.763592+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1731,
-    "published_longform": 593,
+    "published_total": 1732,
+    "published_longform": 594,
     "published_shorts": 1138,
-    "public_total": 1729,
-    "queued_longform": 194,
+    "public_total": 1730,
+    "queued_longform": 193,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 176,
-        "published_longform": 66,
+        "published_total": 177,
+        "published_longform": 67,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 176,
-        "queued_longform": 12,
+        "public_total": 177,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1033",
-        "title": "When the Task Before You Is Too Great: Nehemiah 2:18",
+        "id": "1034",
+        "title": "When Your Knees Feel Weak: Job 4:4 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "Cwvf8Gn-J7I",
-        "watch_url": "https://youtu.be/Cwvf8Gn-J7I",
+        "youtube_video_id": "3a7_uSFhOzI",
+        "watch_url": "https://youtu.be/3a7_uSFhOzI",
         "published_on": "2026-12-16",
-        "published_at": "2026-12-16T00:53:41Z"
+        "published_at": "2026-12-16T09:44:01Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1034",
+      "slug": "when-your-strength-slips-away-job-4-4",
+      "file": "1034-when-your-strength-slips-away-job-4-4.md",
+      "title": "When Your Knees Feel Weak: Job 4:4 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T09:44:01Z",
+      "youtube_video_id": "3a7_uSFhOzI",
+      "watch_url": "https://youtu.be/3a7_uSFhOzI",
+      "youtu_be_url": "https://youtu.be/3a7_uSFhOzI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/3a7_uSFhOzI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3a7_uSFhOzI/hqdefault.jpg",
+      "thumb_text": "WORDS THAT UPHOLD",
+      "thumbnail_pending": false,
+      "duration_label": "11m 10s",
+      "words": 1743
+    },
     {
       "id": "1081",
       "slug": "casting-every-burden-at-jesus-feet-matthew-15-30-31",
@@ -43378,19 +43402,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1034",
-        "slug": "when-your-strength-slips-away-job-4-4",
-        "file": "1034-when-your-strength-slips-away-job-4-4.md",
-        "title": "When Your Knees Feel Weak: Job 4:4 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1743
       },
       {
         "id": "1035",
