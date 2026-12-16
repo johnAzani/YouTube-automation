@@ -2,7 +2,7 @@
 id: 0658
 title: 'Deliverance When You Are Afraid: Jeremiah 39:17-18'
 slug: deliverance-when-you-are-afraid-jeremiah-39-17-18
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T01:30:04Z"
+youtube_video_id: "I5R4SEs2nPQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:045effb09955a02b7b281d9bb58e0cea61116e5550f21ea2ae6aedeb0d5e4c70", "sha256:36cf6d4df58b22f6f04444993d848f6b3f114de1a6d5ae3f6cafa9201daa460b", "sha256:8fdef778771beec3cb3d74f55df8c3b25f15feeb905f0e6b5bdb9c1d41ddbaab", "sha256:9a4f5f7a14b31e57ef2a595abd1d80a02968b16a04daddad27604f2a7240173e", "sha256:ad006d1ddb0a5b1443aebd075a4c7c45ce440ae8e68cc2efc05c7811b6a837e4", "sha256:bd448b0ccc49f5a18d3e92ab064eddacdbd1ef001a2a143456faeb26a2ea31f1", "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859", "url:3c8f7fcee14f5005e3e4e8155f7fd6c383fccedb0c9a4e3349c845749022b06d", "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4", "url:b7bb3e623b4a10a4203738fdc948a9cae41991405503a63571b14596f0d953d8", "url:f2b2822b3584e14f0730c6112f3764c1c6bbe4e5f7506006d3d683035f8cfd30", "url:f97c9263edc9e39ddbbbb5df8c55d0585d42fc5a86026ce924a7892bb201bc6a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 747.57
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_de064487ec199192.jpg"
+thumbnail_backdrop_id: "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859"
 ---
 
 ## Scene 1 — The Strong Tower of Deliverance

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:55:30Z",
+  "generated_at": "2026-12-16T01:31:19Z",
   "monitor_generated_at": "2026-12-15T17:13:03.366043+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1721,
-    "published_longform": 583,
+    "published_total": 1722,
+    "published_longform": 584,
     "published_shorts": 1138,
-    "public_total": 1719,
+    "public_total": 1720,
     "queued_longform": 202,
-    "queued_shorts": 2,
+    "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -464,23 +464,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 165,
-        "published_longform": 49,
+        "published_total": 166,
+        "published_longform": 50,
         "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 165,
+        "public_total": 166,
         "queued_longform": 21,
         "queued_other": 8,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0655",
-        "title": "Eyes Unto the Lord: Psalm 141:8-10 | The Covenant Shield",
+        "id": "0658",
+        "title": "Deliverance When You Are Afraid: Jeremiah 39:17-18",
         "format": "longform",
-        "youtube_video_id": "HfnhOxeeHk4",
-        "watch_url": "https://youtu.be/HfnhOxeeHk4",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T22:52:41Z"
+        "youtube_video_id": "I5R4SEs2nPQ",
+        "watch_url": "https://youtu.be/I5R4SEs2nPQ",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T01:30:04Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -488,12 +488,7 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shieldpsalm118v6",
-        "scripture": "Psalm 118:6",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-15",
@@ -636,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0658",
+      "slug": "deliverance-when-you-are-afraid-jeremiah-39-17-18",
+      "file": "0658-deliverance-when-you-are-afraid-jeremiah-39-17-18.md",
+      "title": "Deliverance When You Are Afraid: Jeremiah 39:17-18",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T01:30:04Z",
+      "youtube_video_id": "I5R4SEs2nPQ",
+      "watch_url": "https://youtu.be/I5R4SEs2nPQ",
+      "youtu_be_url": "https://youtu.be/I5R4SEs2nPQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/I5R4SEs2nPQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/I5R4SEs2nPQ/hqdefault.jpg",
+      "thumb_text": "DELIVERED IN THAT DAY",
+      "thumbnail_pending": false,
+      "duration_label": "12m 28s",
+      "words": 1931
+    },
     {
       "id": "1045",
       "slug": "when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch",
@@ -41983,19 +42002,6 @@
         "words": 777
       },
       {
-        "id": "0658",
-        "slug": "deliverance-when-you-are-afraid-jeremiah-39-17-18",
-        "file": "0658-deliverance-when-you-are-afraid-jeremiah-39-17-18.md",
-        "title": "Deliverance When You Are Afraid: Jeremiah 39:17-18",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1931
-      },
-      {
         "id": "0659",
         "slug": "faith-that-will-not-bow-daniel-3-16-18",
         "file": "0659-faith-that-will-not-bow-daniel-3-16-18.md",
@@ -42228,6 +42234,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1764
+      },
+      {
+        "id": "0677",
+        "slug": "finding-shelter-under-gods-wings-isaiah-31-5",
+        "file": "0677-finding-shelter-under-gods-wings-isaiah-31-5.md",
+        "title": "Finding Shelter Under God's Wings: Isaiah 31:5 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1582
       },
       {
         "id": "0752",
@@ -44570,30 +44589,7 @@
         "words": 1079
       }
     ],
-    "shorts": [
-      {
-        "short": "short-shieldpsalm118v6",
-        "file": "0675-short-shieldpsalm118v6.yml",
-        "companion_longform_id": "0675",
-        "scripture": "Psalm 118:6",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldproverbs22v5",
-        "file": "0676-short-shieldproverbs22v5.yml",
-        "companion_longform_id": "0676",
-        "scripture": "Proverbs 22:5",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      }
-    ]
+    "shorts": []
   },
   "automations": [
     {
