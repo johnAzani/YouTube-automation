@@ -2,7 +2,7 @@
 id: '0754'
 title: 'When Your Heart Is Steady in Trouble: Psalm 57:7 | The Praise Garden'
 slug: when-your-heart-is-steady-in-trouble-psalm-57-7
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T16:48:48Z"
+youtube_video_id: "7ct2PxX-r2I"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:6eb23c3c5584400cefc59bcd3a618f4413963807bd07b7e4e43e57c0e42cc2c0", "sha256:aaf6c6167555dbea78fc74bde1fa35e7ec1ed5b81360e0ef28175332a26f1704", "sha256:c3df2aeb4a0d4f2ee45437b299ace74b4d9075e5a59bc902888868cdc390d3e0", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:a52050511921f2fad700b1dcbe4efc761f3139d86b8b9017f91a9744aef0497d", "url:c166a6fcebcb61c4fa8db1709a418438dcf53bb827d609da23825a3e01534ffd", "url:ef63a873a986b904e021bf67055100fea4d3269b4ed3e9521c9e8732712055c5"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 500.68
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

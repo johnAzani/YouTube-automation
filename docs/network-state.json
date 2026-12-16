@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:47:21Z",
+  "generated_at": "2026-12-16T16:50:04Z",
   "monitor_generated_at": "2026-12-16T12:01:22.499885+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1739,
-    "published_longform": 601,
+    "published_total": 1740,
+    "published_longform": 602,
     "published_shorts": 1138,
-    "public_total": 1737,
-    "queued_longform": 186,
+    "public_total": 1738,
+    "queued_longform": 185,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -527,28 +527,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 160,
-        "published_longform": 54,
+        "published_total": 161,
+        "published_longform": 55,
         "published_shorts": 106,
-        "thumbnail_pending": 160,
-        "public_total": 160,
-        "queued_longform": 16,
+        "thumbnail_pending": 161,
+        "public_total": 161,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0753",
-        "title": "Praise When You See His Unexpected Work: Psalm 118:21-23",
-        "format": "longform",
-        "youtube_video_id": "L4jpuAeAQak",
-        "watch_url": "https://youtu.be/L4jpuAeAQak",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T07:53:41Z"
-      },
-      "next_queued_longform": {
         "id": "0754",
         "title": "When Your Heart Is Steady in Trouble: Psalm 57:7 | The Praise Garden",
-        "words": 1311,
+        "format": "longform",
+        "youtube_video_id": "7ct2PxX-r2I",
+        "watch_url": "https://youtu.be/7ct2PxX-r2I",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T16:48:48Z"
+      },
+      "next_queued_longform": {
+        "id": "0755",
+        "title": "When Hope Wears Thin: Psalm 71:14 | The Praise Garden",
+        "words": 1990,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0754",
+      "slug": "when-your-heart-is-steady-in-trouble-psalm-57-7",
+      "file": "0754-when-your-heart-is-steady-in-trouble-psalm-57-7.md",
+      "title": "When Your Heart Is Steady in Trouble: Psalm 57:7 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T16:48:48Z",
+      "youtube_video_id": "7ct2PxX-r2I",
+      "watch_url": "https://youtu.be/7ct2PxX-r2I",
+      "youtu_be_url": "https://youtu.be/7ct2PxX-r2I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7ct2PxX-r2I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7ct2PxX-r2I/hqdefault.jpg",
+      "thumb_text": "MY HEART IS FIXED",
+      "thumbnail_pending": true,
+      "duration_label": "8m 21s",
+      "words": 1311
+    },
     {
       "id": "1035",
       "slug": "when-your-strength-slips-away-proverbs-2410-the-midday-watch",
@@ -42660,19 +42684,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1317
-      },
-      {
-        "id": "0754",
-        "slug": "when-your-heart-is-steady-in-trouble-psalm-57-7",
-        "file": "0754-when-your-heart-is-steady-in-trouble-psalm-57-7.md",
-        "title": "When Your Heart Is Steady in Trouble: Psalm 57:7 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1311
       },
       {
         "id": "0755",
