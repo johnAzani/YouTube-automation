@@ -2,18 +2,11 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 1970,
+      "late_minutes": 2096,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-13T03:31:32+00:00",
+      "ran_at": "2026-12-13T05:37:51+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
-    },
-    {
-      "late_minutes": 368,
-      "name": "automation-health",
-      "ran_at": "2026-12-16T02:22:42+00:00",
-      "slot": "2026-12-15T20:14:00+00:00",
-      "workflow": "automation-health.yml"
     },
     {
       "late_minutes": 234,
@@ -51,9 +44,16 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-16T19:34:32.047165+00:00",
-  "last_run_at": "2026-12-16T19:33:43+00:00",
+  "generated_at": "2026-12-16T21:19:36.048346+00:00",
+  "last_run_at": "2026-12-16T21:18:43+00:00",
   "on_time": [
+    {
+      "late_minutes": 64,
+      "name": "automation-health",
+      "ran_at": "2026-12-16T21:18:43+00:00",
+      "slot": "2026-12-16T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
     {
       "late_minutes": 95,
       "name": "Gemini Brain Autonomous Queue Replenishment",
@@ -74,6 +74,13 @@
       "ran_at": "2026-12-16T18:30:54+00:00",
       "slot": "2026-12-16T18:23:00+00:00",
       "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 40,
+      "name": "Produce video",
+      "ran_at": "2026-12-16T19:54:18+00:00",
+      "slot": "2026-12-16T19:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 104,
