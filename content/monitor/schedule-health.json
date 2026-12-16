@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 827,
+      "late_minutes": 912,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-12T08:28:19+00:00",
+      "ran_at": "2026-12-12T09:53:46+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -14,27 +14,6 @@
       "ran_at": "2026-12-16T02:22:42+00:00",
       "slot": "2026-12-15T20:14:00+00:00",
       "workflow": "automation-health.yml"
-    },
-    {
-      "late_minutes": 340,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-15T08:54:50+00:00",
-      "slot": "2026-12-15T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
-      "late_minutes": 317,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-15T08:54:52+00:00",
-      "slot": "2026-12-15T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
-    },
-    {
-      "late_minutes": 257,
-      "name": "Growth score (where the watch hours come from)",
-      "ran_at": "2026-12-15T08:54:53+00:00",
-      "slot": "2026-12-15T04:37:00+00:00",
-      "workflow": "growth-score.yml"
     },
     {
       "late_minutes": 242,
@@ -72,8 +51,8 @@
       "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2026-12-16T02:23:42.673756+00:00",
-  "last_run_at": "2026-12-16T02:22:42+00:00",
+  "generated_at": "2026-12-16T04:48:56.113637+00:00",
+  "last_run_at": "2026-12-16T04:48:00+00:00",
   "on_time": [
     {
       "late_minutes": 107,
@@ -83,10 +62,10 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 119,
+      "late_minutes": 85,
       "name": "Automation monitor",
-      "ran_at": "2026-12-16T02:22:42+00:00",
-      "slot": "2026-12-16T00:23:00+00:00",
+      "ran_at": "2026-12-16T04:48:00+00:00",
+      "slot": "2026-12-16T03:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
@@ -97,13 +76,13 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 95,
+      "late_minutes": 61,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-16T02:22:42+00:00",
-      "slot": "2026-12-16T00:47:00+00:00",
+      "ran_at": "2026-12-16T04:48:00+00:00",
+      "slot": "2026-12-16T03:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
