@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:47:29Z",
+  "generated_at": "2026-12-16T20:43:50Z",
   "monitor_generated_at": "2026-12-16T19:32:06.977722+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1744,
-    "published_longform": 606,
+    "published_total": 1745,
+    "published_longform": 607,
     "published_shorts": 1138,
-    "public_total": 1742,
-    "queued_longform": 181,
+    "public_total": 1743,
+    "queued_longform": 180,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 170,
-        "published_longform": 56,
+        "published_total": 171,
+        "published_longform": 57,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 170,
-        "queued_longform": 19,
+        "public_total": 171,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1098",
-        "title": "The Seed Shall Be Prosperous: Zechariah 8:12 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "uEtFh7mkjn8",
-        "watch_url": "https://youtu.be/uEtFh7mkjn8",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T11:58:38Z"
-      },
-      "next_queued_longform": {
         "id": "1099",
         "title": "The River of God for Your Labour: Psalm 65:9-10 | The Provision Table",
-        "words": 942,
+        "format": "longform",
+        "youtube_video_id": "m1FowSbUHHg",
+        "watch_url": "https://youtu.be/m1FowSbUHHg",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T20:42:31Z"
+      },
+      "next_queued_longform": {
+        "id": "1100",
+        "title": "Honest Labour and Generous Provision: 2 Corinthians 9:6-7",
+        "words": 1583,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1099",
+      "slug": "the-river-of-god-for-your-labour-psalm-65-9-10",
+      "file": "1099-the-river-of-god-for-your-labour-psalm-65-9-10.md",
+      "title": "The River of God for Your Labour: Psalm 65:9-10 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T20:42:31Z",
+      "youtube_video_id": "m1FowSbUHHg",
+      "watch_url": "https://youtu.be/m1FowSbUHHg",
+      "youtu_be_url": "https://youtu.be/m1FowSbUHHg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/m1FowSbUHHg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/m1FowSbUHHg/hqdefault.jpg",
+      "thumb_text": "THE RIVER OF GOD",
+      "thumbnail_pending": false,
+      "duration_label": "6m 03s",
+      "words": 942
+    },
     {
       "id": "0852",
       "slug": "understanding-the-way-of-thy-precepts-psalm-119-27",
@@ -43729,19 +43753,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1099",
-        "slug": "the-river-of-god-for-your-labour-psalm-65-9-10",
-        "file": "1099-the-river-of-god-for-your-labour-psalm-65-9-10.md",
-        "title": "The River of God for Your Labour: Psalm 65:9-10 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 942
       },
       {
         "id": "1100",
