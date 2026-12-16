@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:02:49Z",
+  "generated_at": "2026-12-16T16:15:17Z",
   "monitor_generated_at": "2026-12-16T12:01:22.499885+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1735,
-    "published_longform": 597,
+    "published_total": 1736,
+    "published_longform": 598,
     "published_shorts": 1138,
-    "public_total": 1733,
-    "queued_longform": 190,
+    "public_total": 1734,
+    "queued_longform": 189,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -125,7 +125,7 @@
         "available": true,
         "as_of": "2026-12-16",
         "measured_longform_videos": 1,
-        "total_longform_videos": 22,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
@@ -133,13 +133,13 @@
             "top_scripture": "Psalm 71"
           },
           {
-            "theme": "midday_strength_endurance",
-            "videos": 3,
+            "theme": "general_prayer",
+            "videos": 6,
             "top_scripture": ""
           },
           {
-            "theme": "daily_guidance_wisdom",
-            "videos": 1,
+            "theme": "midday_strength_endurance",
+            "videos": 3,
             "top_scripture": ""
           }
         ]
@@ -188,11 +188,11 @@
         "available": true,
         "as_of": "2026-12-16",
         "measured_longform_videos": 0,
-        "total_longform_videos": 22,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 11,
+            "videos": 12,
             "top_scripture": ""
           },
           {
@@ -251,11 +251,11 @@
         "available": true,
         "as_of": "2026-12-16",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 17,
+            "videos": 18,
             "top_scripture": ""
           },
           {
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 165,
-        "published_longform": 59,
+        "published_total": 166,
+        "published_longform": 60,
         "published_shorts": 106,
-        "thumbnail_pending": 165,
-        "public_total": 165,
-        "queued_longform": 20,
+        "thumbnail_pending": 166,
+        "public_total": 166,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1065",
-        "title": "Restoration After Your Season of Trial: Job 42:12-15",
-        "format": "longform",
-        "youtube_video_id": "A-FexfjpwFA",
-        "watch_url": "https://youtu.be/A-FexfjpwFA",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T08:57:13Z"
-      },
-      "next_queued_longform": {
         "id": "1066",
         "title": "The Blessing of Generations in Your Home: Zechariah 8:4-5",
-        "words": 1031,
+        "format": "longform",
+        "youtube_video_id": "7NkU6yQey2I",
+        "watch_url": "https://youtu.be/7NkU6yQey2I",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T16:14:11Z"
+      },
+      "next_queued_longform": {
+        "id": "1067",
+        "title": "When Your Household Needs Quiet Rest: Isaiah 66:12 | The Family Altar",
+        "words": 926,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -309,7 +309,7 @@
         "available": true,
         "as_of": "2026-12-16",
         "measured_longform_videos": 0,
-        "total_longform_videos": 20,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "family_household",
@@ -322,7 +322,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "protection",
+            "theme": "peace_rest",
             "videos": 1,
             "top_scripture": ""
           }
@@ -435,11 +435,11 @@
         "available": true,
         "as_of": "2026-12-16",
         "measured_longform_videos": 0,
-        "total_longform_videos": 15,
+        "total_longform_videos": 17,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 14,
+            "videos": 16,
             "top_scripture": ""
           },
           {
@@ -493,11 +493,11 @@
         "available": true,
         "as_of": "2026-12-16",
         "measured_longform_videos": 1,
-        "total_longform_videos": 13,
+        "total_longform_videos": 14,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 7,
+            "videos": 8,
             "top_scripture": "Isaiah 51"
           },
           {
@@ -506,8 +506,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "light_courage",
-            "videos": 1,
+            "theme": "stillness_refuge",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -560,7 +560,7 @@
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 21,
+            "videos": 20,
             "top_scripture": ""
           },
           {
@@ -619,11 +619,11 @@
         "available": true,
         "as_of": "2026-12-16",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 13,
+            "videos": 15,
             "top_scripture": ""
           },
           {
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1066",
+      "slug": "blessing-of-generations-in-your-home-zechariah-8-4-5",
+      "file": "1066-blessing-of-generations-in-your-home-zechariah-8-4-5.md",
+      "title": "The Blessing of Generations in Your Home: Zechariah 8:4-5",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T16:14:11Z",
+      "youtube_video_id": "7NkU6yQey2I",
+      "watch_url": "https://youtu.be/7NkU6yQey2I",
+      "youtu_be_url": "https://youtu.be/7NkU6yQey2I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7NkU6yQey2I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7NkU6yQey2I/hqdefault.jpg",
+      "thumb_text": "BOYS AND GIRLS PLAYING",
+      "thumbnail_pending": true,
+      "duration_label": "6m 39s",
+      "words": 1031
+    },
     {
       "id": "1098",
       "slug": "the-seed-shall-be-prosperous-zechariah-8-12",
@@ -42543,7 +42567,7 @@
         "id": "0677",
         "slug": "finding-shelter-under-gods-wings-isaiah-31-5",
         "file": "0677-finding-shelter-under-gods-wings-isaiah-31-5.md",
-        "title": "Finding Shelter Under God's Wings: Isaiah 31:5 | The Covenant Shield",
+        "title": "Resting Safely Under God: Isaiah 31:5 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -43526,19 +43550,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1066",
-        "slug": "blessing-of-generations-in-your-home-zechariah-8-4-5",
-        "file": "1066-blessing-of-generations-in-your-home-zechariah-8-4-5.md",
-        "title": "The Blessing of Generations in Your Home: Zechariah 8:4-5",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1031
       },
       {
         "id": "1067",
