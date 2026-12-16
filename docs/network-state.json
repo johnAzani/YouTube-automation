@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:54:40Z",
+  "generated_at": "2026-12-16T08:58:20Z",
   "monitor_generated_at": "2026-12-16T08:44:47.763592+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1729,
-    "published_longform": 591,
+    "published_total": 1730,
+    "published_longform": 592,
     "published_shorts": 1138,
-    "public_total": 1727,
-    "queued_longform": 196,
+    "public_total": 1728,
+    "queued_longform": 195,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 164,
-        "published_longform": 58,
+        "published_total": 165,
+        "published_longform": 59,
         "published_shorts": 106,
-        "thumbnail_pending": 164,
-        "public_total": 164,
-        "queued_longform": 21,
+        "thumbnail_pending": 165,
+        "public_total": 165,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1064",
-        "title": "Lifting Your Children to the Lord: Job 1:5 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "ZlsRXxYt0n0",
-        "watch_url": "https://youtu.be/ZlsRXxYt0n0",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T00:51:21Z"
-      },
-      "next_queued_longform": {
         "id": "1065",
         "title": "Restoration After Your Season of Trial: Job 42:12-15",
-        "words": 1346,
+        "format": "longform",
+        "youtube_video_id": "A-FexfjpwFA",
+        "watch_url": "https://youtu.be/A-FexfjpwFA",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T08:57:13Z"
+      },
+      "next_queued_longform": {
+        "id": "1066",
+        "title": "The Blessing of Generations in Your Home: Zechariah 8:4-5",
+        "words": 1031,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1065",
+      "slug": "restoration-after-your-season-of-trial-job-42-12-15",
+      "file": "1065-restoration-after-your-season-of-trial-job-42-12-15.md",
+      "title": "Restoration After Your Season of Trial: Job 42:12-15",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T08:57:13Z",
+      "youtube_video_id": "A-FexfjpwFA",
+      "watch_url": "https://youtu.be/A-FexfjpwFA",
+      "youtu_be_url": "https://youtu.be/A-FexfjpwFA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/A-FexfjpwFA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/A-FexfjpwFA/hqdefault.jpg",
+      "thumb_text": "HE RESTORES ALL",
+      "thumbnail_pending": true,
+      "duration_label": "8m 08s",
+      "words": 1346
+    },
     {
       "id": "1046",
       "slug": "when-waiting-feels-too-heavy-psalm-33-20",
@@ -43421,19 +43445,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1065",
-        "slug": "restoration-after-your-season-of-trial-job-42-12-15",
-        "file": "1065-restoration-after-your-season-of-trial-job-42-12-15.md",
-        "title": "Restoration After Your Season of Trial: Job 42:12-15",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1346
       },
       {
         "id": "1066",
