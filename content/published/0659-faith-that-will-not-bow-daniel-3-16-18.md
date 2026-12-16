@@ -2,7 +2,7 @@
 id: 0659
 title: 'Faith That Will Not Bow: Daniel 3:16-18 | The Covenant Shield'
 slug: faith-that-will-not-bow-daniel-3-16-18
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T10:56:55Z"
+youtube_video_id: "_4A4TY_knD0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:02ef2845f488101c34aa254665f5c9c21b64a1d527c6865348d7cfc2908f54f3", "sha256:852f4b056c22d99705da98a64cbce0f3a5cca1dd0e410fcd0d864da3098797eb", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:9cc41f984b01b90fa91d349b779c2822916d4e5ffc3dccf5a2c6ef77ee570732", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:fbf694cf9557d7cc9aadcbf21d80936d5385752fb5c214f1c3e7fd7f21574a8f", "url:04e97ef8d72d2e85b94537a267342a78cb2af66a49899e708cedba95ef787bae", "url:112345f671c947494aa12dce8365e28221d33252d6c5d757072380d0f17c0fb5", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:541d9835c2031605419dff78258c19d9d59367a815af65ab183923c93f14617b", "url:aad60123d903b692b3cb1ac2d9520c7e79dab7a1de29a3c48194af97c094ad99", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 736.55
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_5cf0f33aa6fea8c1.mp4"
+thumbnail_backdrop_id: "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"
 ---
 
 ## Scene 1 — The Strong Tower in the Fire

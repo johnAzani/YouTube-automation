@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:45:30Z",
+  "generated_at": "2026-12-16T10:58:00Z",
   "monitor_generated_at": "2026-12-16T08:44:47.763592+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1732,
-    "published_longform": 594,
+    "published_total": 1733,
+    "published_longform": 595,
     "published_shorts": 1138,
-    "public_total": 1730,
-    "queued_longform": 193,
+    "public_total": 1731,
+    "queued_longform": 192,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -464,23 +464,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
-        "published_longform": 50,
+        "published_total": 167,
+        "published_longform": 51,
         "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 166,
-        "queued_longform": 22,
+        "public_total": 167,
+        "queued_longform": 21,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0658",
-        "title": "Deliverance When You Are Afraid: Jeremiah 39:17-18",
+        "id": "0659",
+        "title": "Faith That Will Not Bow: Daniel 3:16-18 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "I5R4SEs2nPQ",
-        "watch_url": "https://youtu.be/I5R4SEs2nPQ",
+        "youtube_video_id": "_4A4TY_knD0",
+        "watch_url": "https://youtu.be/_4A4TY_knD0",
         "published_on": "2026-12-16",
-        "published_at": "2026-12-16T01:30:04Z"
+        "published_at": "2026-12-16T10:56:55Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0659",
+      "slug": "faith-that-will-not-bow-daniel-3-16-18",
+      "file": "0659-faith-that-will-not-bow-daniel-3-16-18.md",
+      "title": "Faith That Will Not Bow: Daniel 3:16-18 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T10:56:55Z",
+      "youtube_video_id": "_4A4TY_knD0",
+      "watch_url": "https://youtu.be/_4A4TY_knD0",
+      "youtu_be_url": "https://youtu.be/_4A4TY_knD0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_4A4TY_knD0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_4A4TY_knD0/hqdefault.jpg",
+      "thumb_text": "BUT IF NOT",
+      "thumbnail_pending": false,
+      "duration_label": "12m 17s",
+      "words": 1879
+    },
     {
       "id": "1034",
       "slug": "when-your-strength-slips-away-job-4-4",
@@ -42245,19 +42269,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0659",
-        "slug": "faith-that-will-not-bow-daniel-3-16-18",
-        "file": "0659-faith-that-will-not-bow-daniel-3-16-18.md",
-        "title": "Faith That Will Not Bow: Daniel 3:16-18 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1879
       },
       {
         "id": "0660",
