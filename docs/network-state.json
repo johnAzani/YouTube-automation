@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:46:25Z",
+  "generated_at": "2026-12-16T08:54:40Z",
   "monitor_generated_at": "2026-12-16T08:44:47.763592+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1728,
-    "published_longform": 590,
+    "published_total": 1729,
+    "published_longform": 591,
     "published_shorts": 1138,
-    "public_total": 1726,
-    "queued_longform": 197,
+    "public_total": 1727,
+    "queued_longform": 196,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 177,
-        "published_longform": 61,
+        "published_total": 178,
+        "published_longform": 62,
         "published_shorts": 116,
-        "thumbnail_pending": 176,
-        "public_total": 177,
-        "queued_longform": 17,
+        "thumbnail_pending": 177,
+        "public_total": 178,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1045",
-        "title": "When Fear of Tomorrow Meets Midnight: Jeremiah 42:11",
-        "format": "longform",
-        "youtube_video_id": "mEVe5z8xdY0",
-        "watch_url": "https://youtu.be/mEVe5z8xdY0",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T00:53:56Z"
-      },
-      "next_queued_longform": {
         "id": "1046",
         "title": "When Waiting Feels Too Heavy: Psalm 33:20 | The Midnight Watch",
-        "words": 1232,
+        "format": "longform",
+        "youtube_video_id": "wSofdpmK_JE",
+        "watch_url": "https://youtu.be/wSofdpmK_JE",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T08:53:16Z"
+      },
+      "next_queued_longform": {
+        "id": "1047",
+        "title": "When the Dark Hours Feel Too Long: Psalm 136:9 | The Midnight Watch",
+        "words": 1566,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1046",
+      "slug": "when-waiting-feels-too-heavy-psalm-33-20",
+      "file": "1046-when-waiting-feels-too-heavy-psalm-33-20.md",
+      "title": "When Waiting Feels Too Heavy: Psalm 33:20 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T08:53:16Z",
+      "youtube_video_id": "wSofdpmK_JE",
+      "watch_url": "https://youtu.be/wSofdpmK_JE",
+      "youtu_be_url": "https://youtu.be/wSofdpmK_JE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/wSofdpmK_JE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wSofdpmK_JE/hqdefault.jpg",
+      "thumb_text": "OUR HELP AND SHIELD",
+      "thumbnail_pending": true,
+      "duration_label": "7m 53s",
+      "words": 1232
+    },
     {
       "id": "0849",
       "slug": "when-you-need-direction-for-the-next-decision-psalm-85-13",
@@ -43332,19 +43356,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1905
-      },
-      {
-        "id": "1046",
-        "slug": "when-waiting-feels-too-heavy-psalm-33-20",
-        "file": "1046-when-waiting-feels-too-heavy-psalm-33-20.md",
-        "title": "When Waiting Feels Too Heavy: Psalm 33:20 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1232
       },
       {
         "id": "1047",

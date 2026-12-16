@@ -2,7 +2,7 @@
 id: '1046'
 title: 'When Waiting Feels Too Heavy: Psalm 33:20 | The Midnight Watch'
 slug: when-waiting-feels-too-heavy-psalm-33-20
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T08:53:16Z"
+youtube_video_id: "wSofdpmK_JE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4af67b82c9fa4f241273e878975af6c8bd7a19b43ad887698eb20c65ecd66e96", "sha256:53ad087594bfd167cb48f4e2f41cd168503313b7b5363202ead3f0fc166210ca", "sha256:7b71237c818eca5eb58a78139de65791e1ddccd2714b02c97bcf7793e2cfb690", "sha256:be934de25de18a022f95b3205080ce487ee97189354989ea2d3fa330f4f946a0", "sha256:c39cbefc9cd8a886d683b64bf577c21f5741531e656280e932dd8705a94def04", "sha256:dd091a4a7d85bd1994c3abb99e7926b5602186691b3ee986a26945925f6bd5bd", "url:3de3a844731dcdd086de0de4978732576fd80557f0abe37efcc4e83f56350e3a", "url:53117a7c6a2f3b0c1ccddd5d6667d043dbbd32fcc8d7d7cffd76657dc3660162", "url:5db1837033f7d36076dcd357c916194c58fdf0fbc9bda3db7853af12a23c3b54", "url:6a07c28102349e485fb58a5a90b6165ea963a149c82f3ef0091e401d215d6523", "url:6f10eac6c3957c7ffe4c5248221826313bf9cf3d09f9309a13a7d3ba15e3bf24", "url:dfbaaa94e8fb66c18ca8babe80e78298ca5a8ef35a734bcabf2b9d4da651ad30"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 472.77
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower
