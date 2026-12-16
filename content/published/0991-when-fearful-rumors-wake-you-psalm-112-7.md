@@ -84,8 +84,12 @@ top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 513.72
-thumbnail_pending: true
-thumbnail_error: "failed: The thumbnail can't be set for the specified video. The request might not be properly authorized. [forbidden]"
+thumbnail_pending: false
+
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_backdrop: "photo:pixabay_0802413c39b66313.jpg"
+thumbnail_backdrop_id: "url:9d2406c3a876d79cb15d98112dbc6e85e28083a6498c15dafeb4cd9048283ec4"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Midnight Awakening
