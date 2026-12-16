@@ -2,7 +2,7 @@
 id: '1097'
 title: 'The Fruits of Your Honest Labour: Isaiah 62:8-9 | The Provision Table'
 slug: the-fruits-of-your-honest-labour-isaiah-62-8-9
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T07:40:32Z"
+youtube_video_id: "ivqPDo_3xn8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:29e04f4e1783512315db1bec349e4cb4648910456a608e97b010639d58df9334", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:76d77fada91a788792e5872bb6faa37d63098392e5e554e4fa9d3306a678f530", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:ad006d1ddb0a5b1443aebd075a4c7c45ce440ae8e68cc2efc05c7811b6a837e4", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:4296a9a17ff2aad3e4fb2b43d7a1a06c65168126ec010c9d967c300e8c7f1d83", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:499cbe0e61333ee85e81e78858c49965140fad76699ec20eb70b20558ea16736", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:b7bb3e623b4a10a4203738fdc948a9cae41991405503a63571b14596f0d953d8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 416.04
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_6e5455835432963e.mp4"
+thumbnail_backdrop_id: "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e"
 ---
 
 ## Scene 1 — The Weight of Unseen Toil
