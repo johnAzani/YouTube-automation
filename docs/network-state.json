@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:18:34Z",
+  "generated_at": "2026-12-16T16:23:06Z",
   "monitor_generated_at": "2026-12-16T12:01:22.499885+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1737,
-    "published_longform": 599,
+    "published_total": 1738,
+    "published_longform": 600,
     "published_shorts": 1138,
-    "public_total": 1735,
-    "queued_longform": 188,
+    "public_total": 1736,
+    "queued_longform": 187,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 203,
-        "published_longform": 72,
+        "published_total": 204,
+        "published_longform": 73,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 202,
-        "queued_longform": 29,
+        "public_total": 203,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1004",
-        "title": "When Morning Weight Feels Too Heavy: Psalm 110:3 | The Morning Altar",
+        "id": "1005",
+        "title": "Standing Before Him Early: Genesis 19:27 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "mABr7RyeVMI",
-        "watch_url": "https://youtu.be/mABr7RyeVMI",
+        "youtube_video_id": "5tKoeHSKRNg",
+        "watch_url": "https://youtu.be/5tKoeHSKRNg",
         "published_on": "2026-12-16",
-        "published_at": "2026-12-16T07:30:22Z"
+        "published_at": "2026-12-16T16:21:59Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1005",
+      "slug": "standing-before-him-early-genesis-19-27-the-morning-altar",
+      "file": "1005-standing-before-him-early-genesis-19-27-the-morning-altar.md",
+      "title": "Standing Before Him Early: Genesis 19:27 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T16:21:59Z",
+      "youtube_video_id": "5tKoeHSKRNg",
+      "watch_url": "https://youtu.be/5tKoeHSKRNg",
+      "youtu_be_url": "https://youtu.be/5tKoeHSKRNg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5tKoeHSKRNg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5tKoeHSKRNg/hqdefault.jpg",
+      "thumb_text": "STANDING BEFORE HIM EARLY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 19s",
+      "words": 1309
+    },
     {
       "id": "0991",
       "slug": "when-fearful-rumors-wake-you-psalm-112-7",
@@ -43288,19 +43312,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1257
-      },
-      {
-        "id": "1005",
-        "slug": "standing-before-him-early-genesis-19-27-the-morning-altar",
-        "file": "1005-standing-before-him-early-genesis-19-27-the-morning-altar.md",
-        "title": "Standing Before Him Early: Genesis 19:27 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1309
       },
       {
         "id": "1006",

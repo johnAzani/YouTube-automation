@@ -2,7 +2,7 @@
 id: '1005'
 title: 'Standing Before Him Early: Genesis 19:27 | The Morning Altar'
 slug: standing-before-him-early-genesis-19-27-the-morning-altar
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T16:21:59Z"
+youtube_video_id: "5tKoeHSKRNg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:11ccf7431fb21d1e1cdbe86dab312c0259462bc5a87c7305940ab74302b3c8c8", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:9d7a9855d8c73c072bc5a0a459d9d20898f8f7cd4c786ccc9b809fc14f15fb7a", "sha256:ab3afb2fb51f160869c67b15c2db59433335df34ed09a1ad51ec83c9d697cc8a", "sha256:b0fdf2ffcb5404e3a053ccdcc52fd3d73974df99a2cf2a7d71e4c90e348ffb07", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:08eefd47aa538b40a593f1de267b404ff14a56219e5b9b6ff582399c62920351", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:a180fafc4eedae8d1c719d6e487607c4e0d5aa1be8b5a0a85fb05ec4cdd10e1e", "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8", "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 498.92
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_9043cc3454406bc5.mp4"
+thumbnail_backdrop_id: "url:08eefd47aa538b40a593f1de267b404ff14a56219e5b9b6ff582399c62920351"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer
