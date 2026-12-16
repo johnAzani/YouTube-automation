@@ -2,7 +2,7 @@
 id: '0753'
 title: 'Praise When You See His Unexpected Work: Psalm 118:21-23'
 slug: praise-when-you-see-his-unexpected-work-psalm-118-21-23-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T07:53:41Z"
+youtube_video_id: "L4jpuAeAQak"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:10cdc47078af35ce3451449cad7d46cb7ddfedaf9886e919055e505397dad822", "sha256:1f0b6f2e21554885276c1b452199b12d0edf0960174ad8a0607fb3a13f50f5d1", "sha256:442f627fda8fbe30dfb49712533fe2f2a5c34d63fcbcb627215ac5aa40a479bc", "sha256:76d77fada91a788792e5872bb6faa37d63098392e5e554e4fa9d3306a678f530", "sha256:87d839c97911e2f764f177adbed6095805a68383fb983557260e040f8a13ff0e", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "url:499cbe0e61333ee85e81e78858c49965140fad76699ec20eb70b20558ea16736", "url:5825f0f43a46b94e2a72e29d88405791cb66764fc5cfe62ef8ef45593b5f2b92", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:b1717896992595e04ee4379020f53298d02ff879d77dd54e2e8fc632c1d2eb6d", "url:c652c510ff966d974a59a07d09d2bd19a8366872fa365d3e108ac1db54fa7d6f", "url:fa65916ac3c2cd2bdefaa248c6cac9acc6d303a239e870be416ee73d515337d8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 518.02
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
