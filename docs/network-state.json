@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:41:36Z",
+  "generated_at": "2026-12-16T07:45:06Z",
   "monitor_generated_at": "2026-12-16T02:24:44.507249+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1725,
-    "published_longform": 587,
+    "published_total": 1726,
+    "published_longform": 588,
     "published_shorts": 1138,
-    "public_total": 1723,
-    "queued_longform": 200,
+    "public_total": 1724,
+    "queued_longform": 199,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 192,
-        "published_longform": 63,
+        "published_total": 193,
+        "published_longform": 64,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 191,
-        "queued_longform": 26,
+        "public_total": 192,
+        "queued_longform": 25,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0989",
-        "title": "Delivered in Peace From the Battle: Psalm 55:18 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "7OqbTZvrE3U",
-        "watch_url": "https://youtu.be/7OqbTZvrE3U",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T22:35:51Z"
-      },
-      "next_queued_longform": {
         "id": "0990",
         "title": "Guarded Through the Night Hours: Proverbs 6:22 | The Secret Place",
-        "words": 954,
+        "format": "longform",
+        "youtube_video_id": "JTZ8LpRmzIk",
+        "watch_url": "https://youtu.be/JTZ8LpRmzIk",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T07:43:34Z"
+      },
+      "next_queued_longform": {
+        "id": "0991",
+        "title": "Peace When Evil Rumors Come: Psalm 112:7 | The Secret Place",
+        "words": 1309,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0990",
+      "slug": "guarded-through-the-night-hours-proverbs-6-22",
+      "file": "0990-guarded-through-the-night-hours-proverbs-6-22.md",
+      "title": "Guarded Through the Night Hours: Proverbs 6:22 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T07:43:34Z",
+      "youtube_video_id": "JTZ8LpRmzIk",
+      "watch_url": "https://youtu.be/JTZ8LpRmzIk",
+      "youtu_be_url": "https://youtu.be/JTZ8LpRmzIk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/JTZ8LpRmzIk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JTZ8LpRmzIk/hqdefault.jpg",
+      "thumb_text": "KEPT WHILE YOU SLEEP",
+      "thumbnail_pending": false,
+      "duration_label": "6m 10s",
+      "words": 954
+    },
     {
       "id": "1097",
       "slug": "the-fruits-of-your-honest-labour-isaiah-62-8-9",
@@ -42896,19 +42920,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0990",
-        "slug": "guarded-through-the-night-hours-proverbs-6-22",
-        "file": "0990-guarded-through-the-night-hours-proverbs-6-22.md",
-        "title": "Guarded Through the Night Hours: Proverbs 6:22 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 954
       },
       {
         "id": "0991",
