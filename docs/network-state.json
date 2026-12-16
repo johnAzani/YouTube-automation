@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:58:20Z",
+  "generated_at": "2026-12-16T09:03:22Z",
   "monitor_generated_at": "2026-12-16T08:44:47.763592+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1730,
-    "published_longform": 592,
+    "published_total": 1731,
+    "published_longform": 593,
     "published_shorts": 1138,
-    "public_total": 1728,
-    "queued_longform": 195,
+    "public_total": 1729,
+    "queued_longform": 194,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 165,
-        "published_longform": 60,
+        "published_total": 166,
+        "published_longform": 61,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 165,
-        "queued_longform": 11,
+        "public_total": 166,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1080",
-        "title": "Rest for an Overwhelmed Spirit: Psalm 143:4-7 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "Q9KZkZztKBo",
-        "watch_url": "https://youtu.be/Q9KZkZztKBo",
-        "published_on": "2026-12-15",
-        "published_at": "2026-12-15T22:47:45Z"
-      },
-      "next_queued_longform": {
         "id": "1081",
         "title": "Laying Down Your Heavy Burden: Matthew 15:30-31 | The Healing Balm",
-        "words": 1278,
+        "format": "longform",
+        "youtube_video_id": "4Gwa67VpRQg",
+        "watch_url": "https://youtu.be/4Gwa67VpRQg",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T09:02:03Z"
+      },
+      "next_queued_longform": {
+        "id": "1082",
+        "title": "Healed When You Come to Him: Luke 9:11 | The Healing Balm",
+        "words": 1084,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1081",
+      "slug": "casting-every-burden-at-jesus-feet-matthew-15-30-31",
+      "file": "1081-casting-every-burden-at-jesus-feet-matthew-15-30-31.md",
+      "title": "Laying Down Your Heavy Burden: Matthew 15:30-31 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T09:02:03Z",
+      "youtube_video_id": "4Gwa67VpRQg",
+      "watch_url": "https://youtu.be/4Gwa67VpRQg",
+      "youtu_be_url": "https://youtu.be/4Gwa67VpRQg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/4Gwa67VpRQg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4Gwa67VpRQg/hqdefault.jpg",
+      "thumb_text": "CAST THEM DOWN",
+      "thumbnail_pending": false,
+      "duration_label": "8m 42s",
+      "words": 1278
+    },
     {
       "id": "1065",
       "slug": "restoration-after-your-season-of-trial-job-42-12-15",
@@ -43471,19 +43495,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 926
-      },
-      {
-        "id": "1081",
-        "slug": "casting-every-burden-at-jesus-feet-matthew-15-30-31",
-        "file": "1081-casting-every-burden-at-jesus-feet-matthew-15-30-31.md",
-        "title": "Laying Down Your Heavy Burden: Matthew 15:30-31 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1278
       },
       {
         "id": "1082",
