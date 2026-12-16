@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 1660,
+      "late_minutes": 1970,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-12T22:21:16+00:00",
+      "ran_at": "2026-12-13T03:31:32+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -72,8 +72,8 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-16T18:03:16.688541+00:00",
-  "last_run_at": "2026-12-16T18:02:20+00:00",
+  "generated_at": "2026-12-16T18:31:38.179002+00:00",
+  "last_run_at": "2026-12-16T18:30:54+00:00",
   "on_time": [
     {
       "late_minutes": 95,
@@ -88,6 +88,13 @@
       "ran_at": "2026-12-14T05:10:53+00:00",
       "slot": "2026-12-14T03:23:00+00:00",
       "workflow": "keepalive.yml"
+    },
+    {
+      "late_minutes": 7,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-16T18:30:54+00:00",
+      "slot": "2026-12-16T18:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 51,
