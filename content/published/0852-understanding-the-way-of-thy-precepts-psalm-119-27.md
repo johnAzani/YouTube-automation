@@ -2,7 +2,7 @@
 id: 0852
 title: 'Understanding the Way of Thy Precepts: Psalm 119:27 | The Guided Path'
 slug: understanding-the-way-of-thy-precepts-psalm-119-27
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-16"
+published_at: "2026-12-16T19:46:22Z"
+youtube_video_id: "DbdT2xODRrg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1ba6a41d35f0c04f54e752f481fcd49d1859cb6b8363a4407d87cdf98ae43502", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:ab9c38d1817f74b6981fdb2abb210d90f5156ad03487b2a2aa404701ef07cd08", "sha256:b21bdea33ce7cba82704850bf3cb184b67d2397ec151acf5c0836967705da8ac", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:404afd52812739ad7228a4e8a6203f10542ebb6ac047a6062f240c170e2a0f23", "url:a9e1889118b4c056f245117c5d4692eb0ef9724f33d86e67fb9996c0c7da7bf7", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:d53ae3aa8520c2cdb2ccfc6386e895a3368837a1db6c33b2cde16a8b1f354f98", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 573.01
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_46679ea8d49587af.jpg"
+thumbnail_backdrop_id: "url:404afd52812739ad7228a4e8a6203f10542ebb6ac047a6062f240c170e2a0f23"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

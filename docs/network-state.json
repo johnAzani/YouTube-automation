@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:33:35Z",
+  "generated_at": "2026-12-16T19:47:29Z",
   "monitor_generated_at": "2026-12-16T19:32:06.977722+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1743,
-    "published_longform": 605,
+    "published_total": 1744,
+    "published_longform": 606,
     "published_shorts": 1138,
-    "public_total": 1741,
-    "queued_longform": 182,
+    "public_total": 1742,
+    "queued_longform": 181,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -590,23 +590,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 156,
-        "published_longform": 51,
+        "published_total": 157,
+        "published_longform": 52,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 156,
-        "queued_longform": 23,
+        "public_total": 157,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0851",
-        "title": "Clear Vision for the Next Step: Psalm 119:18 | The Guided Path",
+        "id": "0852",
+        "title": "Understanding the Way of Thy Precepts: Psalm 119:27 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "kPsxk-X4nm0",
-        "watch_url": "https://youtu.be/kPsxk-X4nm0",
+        "youtube_video_id": "DbdT2xODRrg",
+        "watch_url": "https://youtu.be/DbdT2xODRrg",
         "published_on": "2026-12-16",
-        "published_at": "2026-12-16T11:48:42Z"
+        "published_at": "2026-12-16T19:46:22Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0852",
+      "slug": "understanding-the-way-of-thy-precepts-psalm-119-27",
+      "file": "0852-understanding-the-way-of-thy-precepts-psalm-119-27.md",
+      "title": "Understanding the Way of Thy Precepts: Psalm 119:27 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T19:46:22Z",
+      "youtube_video_id": "DbdT2xODRrg",
+      "watch_url": "https://youtu.be/DbdT2xODRrg",
+      "youtu_be_url": "https://youtu.be/DbdT2xODRrg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/DbdT2xODRrg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DbdT2xODRrg/hqdefault.jpg",
+      "thumb_text": "MAKE ME",
+      "thumbnail_pending": false,
+      "duration_label": "9m 33s",
+      "words": 1444
+    },
     {
       "id": "0660",
       "slug": "peace-when-the-storm-rises-around-you-matthew-8-23-27-the-covenant-shield",
@@ -42951,19 +42975,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0852",
-        "slug": "understanding-the-way-of-thy-precepts-psalm-119-27",
-        "file": "0852-understanding-the-way-of-thy-precepts-psalm-119-27.md",
-        "title": "Understanding the Way of Thy Precepts: Psalm 119:27 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1444
       },
       {
         "id": "0853",
