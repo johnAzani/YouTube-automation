@@ -1,6 +1,6 @@
 ---
 id: '0677'
-title: 'Finding Shelter Under God''s Wings: Isaiah 31:5 | The Covenant Shield'
+title: "Resting Safely Under God: Isaiah 31:5 | The Covenant Shield"
 slug: finding-shelter-under-gods-wings-isaiah-31-5
 status: approved
 channel: prayer8
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Finding Shelter Under God's Wings: Isaiah 31:5 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-16"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Defense
