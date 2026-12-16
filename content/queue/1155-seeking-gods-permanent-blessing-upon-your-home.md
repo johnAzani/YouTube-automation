@@ -1,6 +1,6 @@
 ---
 id: '1155'
-title: 'Seeking God''s Permanent Blessing Upon Your Home: 1 Chronicles 17:27'
+title: "Praying Over Your Household: 1 Chronicles 17:27 | The Family Altar"
 slug: seeking-gods-permanent-blessing-upon-your-home
 status: approved
 channel: prayer5
@@ -77,6 +77,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Seeking God's Permanent Blessing Upon Your Home: 1 Chronicles 17:27"
+queue_title_fixed_at: "2026-12-16"
 ---
 
 ## Scene 1 — The Foundation of a Praying Home
