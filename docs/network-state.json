@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:49:42Z",
+  "generated_at": "2026-12-16T12:00:00Z",
   "monitor_generated_at": "2026-12-16T11:00:00.725682+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1734,
-    "published_longform": 596,
+    "published_total": 1735,
+    "published_longform": 597,
     "published_shorts": 1138,
-    "public_total": 1732,
-    "queued_longform": 191,
+    "public_total": 1733,
+    "queued_longform": 190,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 169,
-        "published_longform": 55,
+        "published_total": 170,
+        "published_longform": 56,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 169,
-        "queued_longform": 20,
+        "public_total": 170,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1097",
-        "title": "The Fruits of Your Honest Labour: Isaiah 62:8-9 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "ivqPDo_3xn8",
-        "watch_url": "https://youtu.be/ivqPDo_3xn8",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T07:40:32Z"
-      },
-      "next_queued_longform": {
         "id": "1098",
         "title": "The Seed Shall Be Prosperous: Zechariah 8:12 | The Provision Table",
-        "words": 1250,
+        "format": "longform",
+        "youtube_video_id": "uEtFh7mkjn8",
+        "watch_url": "https://youtu.be/uEtFh7mkjn8",
+        "published_on": "2026-12-16",
+        "published_at": "2026-12-16T11:58:38Z"
+      },
+      "next_queued_longform": {
+        "id": "1099",
+        "title": "The River of God for Your Labour: Psalm 65:9-10 | The Provision Table",
+        "words": 942,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1098",
+      "slug": "the-seed-shall-be-prosperous-zechariah-8-12",
+      "file": "1098-the-seed-shall-be-prosperous-zechariah-8-12.md",
+      "title": "The Seed Shall Be Prosperous: Zechariah 8:12 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-16",
+      "published_at": "2026-12-16T11:58:38Z",
+      "youtube_video_id": "uEtFh7mkjn8",
+      "watch_url": "https://youtu.be/uEtFh7mkjn8",
+      "youtu_be_url": "https://youtu.be/uEtFh7mkjn8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/uEtFh7mkjn8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uEtFh7mkjn8/hqdefault.jpg",
+      "thumb_text": "FRUIT FROM THE VINE",
+      "thumbnail_pending": false,
+      "duration_label": "7m 54s",
+      "words": 1250
+    },
     {
       "id": "0851",
       "slug": "when-you-need-clarity-on-the-road-psalm-119-18",
@@ -43606,19 +43630,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1098",
-        "slug": "the-seed-shall-be-prosperous-zechariah-8-12",
-        "file": "1098-the-seed-shall-be-prosperous-zechariah-8-12.md",
-        "title": "The Seed Shall Be Prosperous: Zechariah 8:12 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1250
       },
       {
         "id": "1099",
