@@ -2,7 +2,7 @@
 id: '1086'
 title: 'Touched and Made Perfectly Whole: Matthew 14:34-36 | The Healing Balm'
 slug: touched-and-made-perfectly-whole-matthew-14-34-36
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T20:27:10Z"
+youtube_video_id: "og1aQ9SZso4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:2cb46704715dc384482f07ade1b6f2ab8f0cc0bedc75b426355b2d96dc671db4", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:5a57f7279bc266099f6d71f66bac58cee091f46ba85213ef1a1588c931518a46", "sha256:bb37ad001ab4b18c9d13a9ca7969de89e0a7d9f81e6a00267321d8b35e86e25e", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "url:1386027551da64c95234a63e2202a1846cf996edef41fecfbf9b4beb7cc2ee5c", "url:3905c1c2b7acfa65a90b0663274258438ee0b6aede3790c5f40c9d765c9a315f", "url:44896ada6a499b5cbe4bf7e0a2c3c4b951caed5c36f253d6e806d838cdffebed", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 372.17
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_6a02c10159cc8b8c.jpg"
+thumbnail_backdrop_id: "url:1386027551da64c95234a63e2202a1846cf996edef41fecfbf9b4beb7cc2ee5c"
 ---
 
 ## Scene 1 — Approaching the Great Physician

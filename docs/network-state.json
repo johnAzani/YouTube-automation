@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:56:18Z",
+  "generated_at": "2026-12-17T20:28:13Z",
   "monitor_generated_at": "2026-12-17T19:54:51.323864+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1772,
-    "published_longform": 634,
+    "published_total": 1773,
+    "published_longform": 635,
     "published_shorts": 1138,
-    "public_total": 1770,
-    "queued_longform": 153,
+    "public_total": 1771,
+    "queued_longform": 152,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 170,
-        "published_longform": 65,
+        "published_total": 171,
+        "published_longform": 66,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 170,
-        "queued_longform": 6,
+        "public_total": 171,
+        "queued_longform": 5,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1085",
-        "title": "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "VgV14jwRaFE",
-        "watch_url": "https://youtu.be/VgV14jwRaFE",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T17:18:12Z"
-      },
-      "next_queued_longform": {
         "id": "1086",
         "title": "Touched and Made Perfectly Whole: Matthew 14:34-36 | The Healing Balm",
-        "words": 923,
+        "format": "longform",
+        "youtube_video_id": "og1aQ9SZso4",
+        "watch_url": "https://youtu.be/og1aQ9SZso4",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T20:27:10Z"
+      },
+      "next_queued_longform": {
+        "id": "1087",
+        "title": "When Weakness Presses Sore: Psalm 38:1-10 | The Healing Balm",
+        "words": 1079,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1086",
+      "slug": "touched-and-made-perfectly-whole-matthew-14-34-36",
+      "file": "1086-touched-and-made-perfectly-whole-matthew-14-34-36.md",
+      "title": "Touched and Made Perfectly Whole: Matthew 14:34-36 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T20:27:10Z",
+      "youtube_video_id": "og1aQ9SZso4",
+      "watch_url": "https://youtu.be/og1aQ9SZso4",
+      "youtu_be_url": "https://youtu.be/og1aQ9SZso4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/og1aQ9SZso4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/og1aQ9SZso4/hqdefault.jpg",
+      "thumb_text": "MADE WHOLE",
+      "thumbnail_pending": false,
+      "duration_label": "6m 12s",
+      "words": 923
+    },
     {
       "id": "1102",
       "slug": "finding-provision-in-unfamiliar-tasks-matthew-17-24-27",
@@ -44128,19 +44152,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1086",
-        "slug": "touched-and-made-perfectly-whole-matthew-14-34-36",
-        "file": "1086-touched-and-made-perfectly-whole-matthew-14-34-36.md",
-        "title": "Touched and Made Perfectly Whole: Matthew 14:34-36 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 923
       },
       {
         "id": "1087",
