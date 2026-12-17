@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:10:37Z",
+  "generated_at": "2026-12-17T17:04:34Z",
   "monitor_generated_at": "2026-12-17T13:08:40.451892+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1764,
-    "published_longform": 626,
+    "published_total": 1765,
+    "published_longform": 627,
     "published_shorts": 1138,
-    "public_total": 1762,
-    "queued_longform": 161,
+    "public_total": 1763,
+    "queued_longform": 160,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 168,
-        "published_longform": 62,
+        "published_total": 169,
+        "published_longform": 63,
         "published_shorts": 106,
-        "thumbnail_pending": 168,
-        "public_total": 168,
-        "queued_longform": 17,
+        "thumbnail_pending": 169,
+        "public_total": 169,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1155",
-        "title": "Praying Over Your Household: 1 Chronicles 17:27 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "ci5SYzfEZPY",
-        "watch_url": "https://youtu.be/ci5SYzfEZPY",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T10:52:08Z"
-      },
-      "next_queued_longform": {
         "id": "1156",
         "title": "When Your House Needs the Presence of God: 1 Chronicles 13:14",
-        "words": 1208,
+        "format": "longform",
+        "youtube_video_id": "zWV1AspiUjA",
+        "watch_url": "https://youtu.be/zWV1AspiUjA",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T17:03:25Z"
+      },
+      "next_queued_longform": {
+        "id": "1157",
+        "title": "When Your Family Needs God''s Peace: 2 Samuel 6:12 | The Family Altar",
+        "words": 1448,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1156",
+      "slug": "when-your-house-needs-the-presence-of-god-1-chronicles-13-14",
+      "file": "1156-when-your-house-needs-the-presence-of-god-1-chronicles-13-14.md",
+      "title": "When Your House Needs the Presence of God: 1 Chronicles 13:14",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T17:03:25Z",
+      "youtube_video_id": "zWV1AspiUjA",
+      "watch_url": "https://youtu.be/zWV1AspiUjA",
+      "youtu_be_url": "https://youtu.be/zWV1AspiUjA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/zWV1AspiUjA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zWV1AspiUjA/hqdefault.jpg",
+      "thumb_text": "HE BLESSED THAT HOUSE",
+      "thumbnail_pending": true,
+      "duration_label": "8m 05s",
+      "words": 1208
+    },
     {
       "id": "1128",
       "slug": "arise-o-lord-into-thy-rest-psalm-132-8",
@@ -44586,19 +44610,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1092
-      },
-      {
-        "id": "1156",
-        "slug": "when-your-house-needs-the-presence-of-god-1-chronicles-13-14",
-        "file": "1156-when-your-house-needs-the-presence-of-god-1-chronicles-13-14.md",
-        "title": "When Your House Needs the Presence of God: 1 Chronicles 13:14",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1208
       },
       {
         "id": "1157",

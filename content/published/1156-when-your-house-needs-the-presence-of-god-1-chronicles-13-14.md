@@ -2,7 +2,7 @@
 id: '1156'
 title: 'When Your House Needs the Presence of God: 1 Chronicles 13:14'
 slug: when-your-house-needs-the-presence-of-god-1-chronicles-13-14
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T17:03:25Z"
+youtube_video_id: "zWV1AspiUjA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 484.97
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Threshold of the Home
