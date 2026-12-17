@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:24:23Z",
+  "generated_at": "2026-12-17T09:25:18Z",
   "monitor_generated_at": "2026-12-17T05:17:36.014218+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1757,
-    "published_longform": 619,
+    "published_total": 1758,
+    "published_longform": 620,
     "published_shorts": 1138,
-    "public_total": 1755,
-    "queued_longform": 168,
+    "public_total": 1756,
+    "queued_longform": 167,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -527,28 +527,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 162,
-        "published_longform": 56,
+        "published_total": 163,
+        "published_longform": 57,
         "published_shorts": 106,
-        "thumbnail_pending": 162,
-        "public_total": 162,
-        "queued_longform": 14,
+        "thumbnail_pending": 163,
+        "public_total": 163,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0755",
-        "title": "When Hope Wears Thin: Psalm 71:14 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "hHJqTW_fJ3o",
-        "watch_url": "https://youtu.be/hHJqTW_fJ3o",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T02:56:15Z"
-      },
-      "next_queued_longform": {
         "id": "0756",
         "title": "When Your Praise Feels Quiet: Psalm 98:1-3 | The Praise Garden",
-        "words": 1567,
+        "format": "longform",
+        "youtube_video_id": "yHCyEMCnBFI",
+        "watch_url": "https://youtu.be/yHCyEMCnBFI",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T09:24:13Z"
+      },
+      "next_queued_longform": {
+        "id": "0757",
+        "title": "Praise Him in the Heights: Psalm 148:1-14 | The Praise Garden",
+        "words": 1528,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0756",
+      "slug": "a-new-song-when-your-spirit-is-quiet-psalm-98-1-3",
+      "file": "0756-a-new-song-when-your-spirit-is-quiet-psalm-98-1-3.md",
+      "title": "When Your Praise Feels Quiet: Psalm 98:1-3 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T09:24:13Z",
+      "youtube_video_id": "yHCyEMCnBFI",
+      "watch_url": "https://youtu.be/yHCyEMCnBFI",
+      "youtu_be_url": "https://youtu.be/yHCyEMCnBFI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yHCyEMCnBFI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yHCyEMCnBFI/hqdefault.jpg",
+      "thumb_text": "HIS HOLY ARM HATH",
+      "thumbnail_pending": true,
+      "duration_label": "10m 07s",
+      "words": 1567
+    },
     {
       "id": "1084",
       "slug": "cleansing-in-the-humble-waters-2-kings-5-10-14",
@@ -43066,19 +43090,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1317
-      },
-      {
-        "id": "0756",
-        "slug": "a-new-song-when-your-spirit-is-quiet-psalm-98-1-3",
-        "file": "0756-a-new-song-when-your-spirit-is-quiet-psalm-98-1-3.md",
-        "title": "When Your Praise Feels Quiet: Psalm 98:1-3 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1567
       },
       {
         "id": "0757",
