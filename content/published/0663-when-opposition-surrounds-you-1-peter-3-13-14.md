@@ -2,7 +2,7 @@
 id: '0663'
 title: "When Facing Sudden Pressure: 1 Peter 3:13-14 | The Covenant Shield"
 slug: when-opposition-surrounds-you-1-peter-3-13-14
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When Opposition Surrounds You: 1 Peter 3:13-14 | The Covenant Shield"
 queue_title_fixed_at: "2026-12-15"
+published_on: "2026-12-17"
+published_at: "2026-12-17T19:46:28Z"
+youtube_video_id: "2IlcraNCjTg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:515ae5396f4a2276f742a0d59dbc173ca315f3b190a932357db266f63141de4b", "sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:7addb3d6cc6a27be7fc6f912c5b8ccb18e955b82c411f0e3d8eb5097b62d8ab1", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:fb508e9e58cc089749e69fd9d3b8f7f7b63d3de47fa3ffd27795981a1713a630", "url:2f417c56856c5a7d0f3a6617469e138bd51fd0c0fcbcf0ea32d332dd88c1b95e", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:caadf3db336a60ba5900118f41c622ee22f21acb635571afdc1d134a7ade59ed", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:d9165ccf3aa9f91263ca23c784db16c77006f8d4c7bda9ed12d5c42d111b9787"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 524.19
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_c2509c80a4caa6c0.mp4"
+thumbnail_backdrop_id: "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
