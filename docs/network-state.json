@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:58:30Z",
+  "generated_at": "2026-12-17T05:15:52Z",
   "monitor_generated_at": "2026-12-17T02:58:58.953534+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1754,
-    "published_longform": 616,
+    "published_total": 1755,
+    "published_longform": 617,
     "published_shorts": 1138,
-    "public_total": 1752,
-    "queued_longform": 171,
+    "public_total": 1753,
+    "queued_longform": 170,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
-        "published_longform": 57,
+        "published_total": 172,
+        "published_longform": 58,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 171,
-        "queued_longform": 18,
+        "public_total": 172,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1099",
-        "title": "The River of God for Your Labour: Psalm 65:9-10 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "m1FowSbUHHg",
-        "watch_url": "https://youtu.be/m1FowSbUHHg",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T20:42:31Z"
-      },
-      "next_queued_longform": {
         "id": "1100",
         "title": "Honest Labour and Generous Provision: 2 Corinthians 9:6-7",
-        "words": 1583,
+        "format": "longform",
+        "youtube_video_id": "VHGBW19-SYU",
+        "watch_url": "https://youtu.be/VHGBW19-SYU",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T05:14:38Z"
+      },
+      "next_queued_longform": {
+        "id": "1101",
+        "title": "When Provision Feels Delayed: Joel 2:19 | The Provision Table",
+        "words": 1321,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1100",
+      "slug": "honest-labour-and-generous-provision-2-corinthians-9-6-7",
+      "file": "1100-honest-labour-and-generous-provision-2-corinthians-9-6-7.md",
+      "title": "Honest Labour and Generous Provision: 2 Corinthians 9:6-7",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T05:14:38Z",
+      "youtube_video_id": "VHGBW19-SYU",
+      "watch_url": "https://youtu.be/VHGBW19-SYU",
+      "youtu_be_url": "https://youtu.be/VHGBW19-SYU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/VHGBW19-SYU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VHGBW19-SYU/hqdefault.jpg",
+      "thumb_text": "REAP BLESSED",
+      "thumbnail_pending": false,
+      "duration_label": "10m 44s",
+      "words": 1583
+    },
     {
       "id": "0853",
       "slug": "examining-your-steps-in-quiet-reflection-psalm-119-59",
@@ -43865,19 +43889,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1100",
-        "slug": "honest-labour-and-generous-provision-2-corinthians-9-6-7",
-        "file": "1100-honest-labour-and-generous-provision-2-corinthians-9-6-7.md",
-        "title": "Honest Labour and Generous Provision: 2 Corinthians 9:6-7",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1583
       },
       {
         "id": "1101",
