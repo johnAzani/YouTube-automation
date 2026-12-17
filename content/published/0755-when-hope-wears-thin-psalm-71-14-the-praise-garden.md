@@ -2,7 +2,7 @@
 id: '0755'
 title: 'When Hope Wears Thin: Psalm 71:14 | The Praise Garden'
 slug: when-hope-wears-thin-psalm-71-14-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T02:56:15Z"
+youtube_video_id: "hHJqTW_fJ3o"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4097e419c96f4918beb4195239331f4ece7a94e4c7bf11078d55c0c9f5df50ec", "sha256:50ad761eeed25b29d8a4cef8502870dbeb67d7c43874a9a7bac8f6b1b77daf1f", "sha256:a5e95ae7b21f60c94c747a98e133052f8e16a3e54d5562d49ed328829559e2be", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:d312711b23fe58667f4bc140bcfbcbd2e7c4e49c22a39d1125d037e731c94d97", "sha256:f3f0c0befa8f4e38d90a4d7ae74d3346ddc0901992c85b7d999f2c225c3fed10", "url:743fb9675a992aef81659e0690e929210e7c97bd576ab25505b60cbd8ac736d8", "url:8f220d121643a8c583022fa2a6a248a1a76618afab88d675494a2a46378272f2", "url:b51726935ebd31f4fc0290371b9d11c14992240c94989275690d61bdc661077f", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:eac933e77bfd31cb6c8fe0423585008fb4609b4261dd5759d3cb74a07c767ba8", "url:ebda4737766751ff2d9cbb613c9f6d4f4747be2a0047bb3a3bdd5c9d4cb4dad7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 767.04
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

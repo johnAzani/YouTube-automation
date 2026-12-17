@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:12:58Z",
+  "generated_at": "2026-12-17T02:57:29Z",
   "monitor_generated_at": "2026-12-17T01:51:15.649021+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1752,
-    "published_longform": 614,
+    "published_total": 1753,
+    "published_longform": 615,
     "published_shorts": 1138,
-    "public_total": 1750,
-    "queued_longform": 173,
+    "public_total": 1751,
+    "queued_longform": 172,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -527,28 +527,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 161,
-        "published_longform": 55,
+        "published_total": 162,
+        "published_longform": 56,
         "published_shorts": 106,
-        "thumbnail_pending": 161,
-        "public_total": 161,
-        "queued_longform": 15,
+        "thumbnail_pending": 162,
+        "public_total": 162,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0754",
-        "title": "When Your Heart Is Steady in Trouble: Psalm 57:7 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "7ct2PxX-r2I",
-        "watch_url": "https://youtu.be/7ct2PxX-r2I",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T16:48:48Z"
-      },
-      "next_queued_longform": {
         "id": "0755",
         "title": "When Hope Wears Thin: Psalm 71:14 | The Praise Garden",
-        "words": 1990,
+        "format": "longform",
+        "youtube_video_id": "hHJqTW_fJ3o",
+        "watch_url": "https://youtu.be/hHJqTW_fJ3o",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T02:56:15Z"
+      },
+      "next_queued_longform": {
+        "id": "0756",
+        "title": "When Your Praise Feels Quiet: Psalm 98:1-3 | The Praise Garden",
+        "words": 1567,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0755",
+      "slug": "when-hope-wears-thin-psalm-71-14-the-praise-garden",
+      "file": "0755-when-hope-wears-thin-psalm-71-14-the-praise-garden.md",
+      "title": "When Hope Wears Thin: Psalm 71:14 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T02:56:15Z",
+      "youtube_video_id": "hHJqTW_fJ3o",
+      "watch_url": "https://youtu.be/hHJqTW_fJ3o",
+      "youtu_be_url": "https://youtu.be/hHJqTW_fJ3o",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hHJqTW_fJ3o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hHJqTW_fJ3o/hqdefault.jpg",
+      "thumb_text": "MORE AND MORE",
+      "thumbnail_pending": true,
+      "duration_label": "12m 47s",
+      "words": 1990
+    },
     {
       "id": "1127",
       "slug": "when-you-reach-the-midday-wall-2-samuel-16-14-the-midday-watch",
@@ -42946,19 +42970,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1317
-      },
-      {
-        "id": "0755",
-        "slug": "when-hope-wears-thin-psalm-71-14-the-praise-garden",
-        "file": "0755-when-hope-wears-thin-psalm-71-14-the-praise-garden.md",
-        "title": "When Hope Wears Thin: Psalm 71:14 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1990
       },
       {
         "id": "0756",
