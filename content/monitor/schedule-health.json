@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 2307,
+      "late_minutes": 2439,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-13T09:08:28+00:00",
+      "ran_at": "2026-12-13T11:20:29+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -30,13 +30,6 @@
       "workflow": "tests-on-main.yml"
     },
     {
-      "late_minutes": 155,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-16T04:49:09+00:00",
-      "slot": "2026-12-16T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
-    {
       "late_minutes": 144,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-16T07:31:44+00:00",
@@ -58,8 +51,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-17T01:53:46.291712+00:00",
-  "last_run_at": "2026-12-17T01:52:55+00:00",
+  "generated_at": "2026-12-17T02:58:53.537783+00:00",
+  "last_run_at": "2026-12-17T02:57:49+00:00",
   "on_time": [
     {
       "late_minutes": 64,
@@ -111,6 +104,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
