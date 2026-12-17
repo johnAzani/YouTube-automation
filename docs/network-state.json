@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:19:16Z",
+  "generated_at": "2026-12-17T09:23:12Z",
   "monitor_generated_at": "2026-12-17T05:17:36.014218+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1755,
-    "published_longform": 617,
+    "published_total": 1756,
+    "published_longform": 618,
     "published_shorts": 1138,
-    "public_total": 1753,
-    "queued_longform": 170,
+    "public_total": 1754,
+    "queued_longform": 169,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 195,
-        "published_longform": 66,
+        "published_total": 196,
+        "published_longform": 67,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 194,
-        "queued_longform": 23,
+        "public_total": 195,
+        "queued_longform": 22,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0992",
-        "title": "Rest for a Weary Mind After a Long Day: Ecclesiastes 5:12",
-        "format": "longform",
-        "youtube_video_id": "E42_ULGH5Dg",
-        "watch_url": "https://youtu.be/E42_ULGH5Dg",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T21:04:25Z"
-      },
-      "next_queued_longform": {
         "id": "0993",
         "title": "Rest for a Weary Spirit: Luke 2:29 | The Secret Place",
-        "words": 1464,
+        "format": "longform",
+        "youtube_video_id": "5mbc_FUikmo",
+        "watch_url": "https://youtu.be/5mbc_FUikmo",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T09:22:05Z"
+      },
+      "next_queued_longform": {
+        "id": "0994",
+        "title": "Finding God in the Quiet Hours: Matthew 14:23 | The Secret Place",
+        "words": 1387,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -123,18 +123,18 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "measured_longform_videos": 1,
-        "total_longform_videos": 23,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 8,
+            "videos": 7,
             "top_scripture": "Psalm 71"
           },
           {
             "theme": "general_prayer",
-            "videos": 6,
+            "videos": 9,
             "top_scripture": ""
           },
           {
@@ -186,13 +186,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "measured_longform_videos": 0,
-        "total_longform_videos": 23,
+        "total_longform_videos": 24,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 12,
+            "videos": 13,
             "top_scripture": ""
           },
           {
@@ -249,13 +249,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "measured_longform_videos": 0,
-        "total_longform_videos": 20,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 18,
+            "videos": 19,
             "top_scripture": ""
           },
           {
@@ -307,13 +307,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "measured_longform_videos": 0,
-        "total_longform_videos": 21,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 18,
+            "videos": 20,
             "top_scripture": ""
           },
           {
@@ -370,13 +370,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "measured_longform_videos": 0,
-        "total_longform_videos": 23,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 18,
+            "videos": 20,
             "top_scripture": ""
           },
           {
@@ -433,14 +433,14 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
-        "measured_longform_videos": 0,
-        "total_longform_videos": 17,
+        "as_of": "2026-12-17",
+        "measured_longform_videos": 2,
+        "total_longform_videos": 18,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 16,
-            "top_scripture": ""
+            "videos": 17,
+            "top_scripture": "Proverbs 21"
           },
           {
             "theme": "general_prayer",
@@ -491,13 +491,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "measured_longform_videos": 1,
-        "total_longform_videos": 14,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 8,
+            "videos": 10,
             "top_scripture": "Isaiah 51"
           },
           {
@@ -507,7 +507,7 @@
           },
           {
             "theme": "stillness_refuge",
-            "videos": 2,
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -554,14 +554,14 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
-        "measured_longform_videos": 0,
-        "total_longform_videos": 23,
+        "as_of": "2026-12-17",
+        "measured_longform_videos": 1,
+        "total_longform_videos": 24,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 20,
-            "top_scripture": ""
+            "videos": 21,
+            "top_scripture": "Psalm 89"
           },
           {
             "theme": "provision_work",
@@ -617,13 +617,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "measured_longform_videos": 0,
-        "total_longform_videos": 21,
+        "total_longform_videos": 22,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 15,
+            "videos": 16,
             "top_scripture": ""
           },
           {
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0993",
+      "slug": "rest-for-a-weary-heart-luke-2-29",
+      "file": "0993-rest-for-a-weary-heart-luke-2-29.md",
+      "title": "Rest for a Weary Spirit: Luke 2:29 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T09:22:05Z",
+      "youtube_video_id": "5mbc_FUikmo",
+      "watch_url": "https://youtu.be/5mbc_FUikmo",
+      "youtu_be_url": "https://youtu.be/5mbc_FUikmo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5mbc_FUikmo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5mbc_FUikmo/hqdefault.jpg",
+      "thumb_text": "DEPART IN PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "9m 28s",
+      "words": 1464
+    },
     {
       "id": "1100",
       "slug": "honest-labour-and-generous-provision-2-corinthians-9-6-7",
@@ -5872,7 +5896,7 @@
       "id": "1068",
       "slug": "the-nearness-of-god-in-sickness-acts-28-8-9",
       "file": "1068-the-nearness-of-god-in-sickness-acts-28-8-9.md",
-      "title": "The Nearness of God in Sickness: Acts 28:8-9 | The Healing Balm",
+      "title": "When Sickness Enters Your Home: Acts 28:8-9 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -6544,7 +6568,7 @@
       "id": "0445",
       "slug": "the-nearness-of-god-to-a-broken-heart-psalm-34-18",
       "file": "0445-the-nearness-of-god-to-a-broken-heart-psalm-34-18.md",
-      "title": "The Nearness of God to a Broken Heart: Psalm 34:18 | The Healing Balm",
+      "title": "When Your Heart Breaks in Silence: Psalm 34:18 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -6784,7 +6808,7 @@
       "id": "0247",
       "slug": "finding-a-song-in-the-dark-psalm-77-6",
       "file": "0247-finding-a-song-in-the-dark-psalm-77-6.md",
-      "title": "Finding a Song in the Dark: Psalm 77:6 | The Midnight Watch",
+      "title": "When Sleep Escapes Your Eyes: Psalm 77:6 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -6808,7 +6832,7 @@
       "id": "0644",
       "slug": "trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11",
       "file": "0644-trust-in-the-lord-when-you-need-a-refuge-psalm-115-9-11.md",
-      "title": "Trust in the LORD When You Need a Refuge: Psalm 115:9-11",
+      "title": "When You Need Safe Shelter: Psalm 115:9-11 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -7864,7 +7888,7 @@
       "id": "0915",
       "slug": "redeeming-the-time-today-ephesians-5-14-16",
       "file": "0915-redeeming-the-time-today-ephesians-5-14-16.md",
-      "title": "Redeeming the Time Today: Ephesians 5:14-16 | The Morning Altar",
+      "title": "Making Every Moment Count: Ephesians 5:14-16 | The Morning Altar",
       "channel": "prayer2",
       "channel_name": "The Morning Altar",
       "channel_handle": "@TheMorningAltarDaily",
@@ -42932,7 +42956,7 @@
         "id": "0672",
         "slug": "when-you-need-gods-deliverance-1-chronicles-16-35",
         "file": "0672-when-you-need-gods-deliverance-1-chronicles-16-35.md",
-        "title": "When You Need God's Deliverance: 1 Chronicles 16:35",
+        "title": "When You Feel Surrounded: 1 Chronicles 16:35 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -43486,19 +43510,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0993",
-        "slug": "rest-for-a-weary-heart-luke-2-29",
-        "file": "0993-rest-for-a-weary-heart-luke-2-29.md",
-        "title": "Rest for a Weary Spirit: Luke 2:29 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1464
       },
       {
         "id": "0994",
