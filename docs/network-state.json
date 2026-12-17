@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:07:48Z",
+  "generated_at": "2026-12-17T02:12:58Z",
   "monitor_generated_at": "2026-12-17T01:51:15.649021+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1751,
-    "published_longform": 613,
+    "published_total": 1752,
+    "published_longform": 614,
     "published_shorts": 1138,
-    "public_total": 1749,
-    "queued_longform": 174,
+    "public_total": 1750,
+    "queued_longform": 173,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 178,
-        "published_longform": 68,
+        "published_total": 179,
+        "published_longform": 69,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 178,
-        "queued_longform": 10,
+        "public_total": 179,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1035",
-        "title": "When the Day Tests Your Resolve: Proverbs 24:10 | The Midday Watch",
+        "id": "1127",
+        "title": "When You Reach the Midday Wall: 2 Samuel 16:14 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "4hUn89IVpXc",
-        "watch_url": "https://youtu.be/4hUn89IVpXc",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T16:46:11Z"
+        "youtube_video_id": "BmRqPnTajxY",
+        "watch_url": "https://youtu.be/BmRqPnTajxY",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T02:11:45Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1127",
+      "slug": "when-you-reach-the-midday-wall-2-samuel-16-14-the-midday-watch",
+      "file": "1127-when-you-reach-the-midday-wall-2-samuel-16-14-the-midday-watch.md",
+      "title": "When You Reach the Midday Wall: 2 Samuel 16:14 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T02:11:45Z",
+      "youtube_video_id": "BmRqPnTajxY",
+      "watch_url": "https://youtu.be/BmRqPnTajxY",
+      "youtu_be_url": "https://youtu.be/BmRqPnTajxY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/BmRqPnTajxY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BmRqPnTajxY/hqdefault.jpg",
+      "thumb_text": "WEARY, AND REFRESHED",
+      "thumbnail_pending": false,
+      "duration_label": "13m 42s",
+      "words": 2160
+    },
     {
       "id": "0661",
       "slug": "peace-when-your-heart-is-overwhelmed-luke-12-32",
@@ -44170,19 +44194,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1127",
-        "slug": "when-you-reach-the-midday-wall-2-samuel-16-14-the-midday-watch",
-        "file": "1127-when-you-reach-the-midday-wall-2-samuel-16-14-the-midday-watch.md",
-        "title": "When You Reach the Midday Wall: 2 Samuel 16:14 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2160
       },
       {
         "id": "1128",

@@ -2,7 +2,7 @@
 id: '1127'
 title: 'When You Reach the Midday Wall: 2 Samuel 16:14 | The Midday Watch'
 slug: when-you-reach-the-midday-wall-2-samuel-16-14-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T02:11:45Z"
+youtube_video_id: "BmRqPnTajxY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:18504fd32c57156a478995601a4451cc073d9c2f14663365ee612a390a060436", "sha256:3cdf27b4e2a34c35e0ea790b6c0d572a57e13189677c7090ea6f585476c56e49", "sha256:aaf6c6167555dbea78fc74bde1fa35e7ec1ed5b81360e0ef28175332a26f1704", "sha256:cd96d27d0940dd3eaa320b63addcd78a6795a6206c9bfaa472829e1186f19436", "sha256:fb508e9e58cc089749e69fd9d3b8f7f7b63d3de47fa3ffd27795981a1713a630", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:3c018248fb2ec80e7119483decd307ee63464e18ea7840a008330d565ad062eb", "url:6f410473ee818f7e0d99c9b97d949590e827224aa8c4a8b87b73f5aa02bfa6ad", "url:a52050511921f2fad700b1dcbe4efc761f3139d86b8b9017f91a9744aef0497d", "url:caadf3db336a60ba5900118f41c622ee22f21acb635571afdc1d134a7ade59ed", "url:cc0031fe4344455f1a5f61ecf9eca882a53273f6f0b8688749c03c3042e6d9d3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 821.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f1d72b3c70f3b377.mp4"
+thumbnail_backdrop_id: "url:3c018248fb2ec80e7119483decd307ee63464e18ea7840a008330d565ad062eb"
 ---
 
 ## Scene 1 — The Pause at Noon
