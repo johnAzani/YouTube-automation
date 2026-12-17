@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:14:46Z",
+  "generated_at": "2026-12-17T11:29:57Z",
   "monitor_generated_at": "2026-12-17T10:10:19.520666+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1763,
-    "published_longform": 625,
+    "published_total": 1764,
+    "published_longform": 626,
     "published_shorts": 1138,
-    "public_total": 1761,
-    "queued_longform": 162,
+    "public_total": 1762,
+    "queued_longform": 161,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
-        "published_longform": 69,
+        "published_total": 180,
+        "published_longform": 70,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 179,
-        "queued_longform": 9,
+        "public_total": 180,
+        "queued_longform": 8,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1127",
-        "title": "When You Reach the Midday Wall: 2 Samuel 16:14 | The Midday Watch",
+        "id": "1128",
+        "title": "Arise, O Lord, Into Thy Rest: Psalm 132:8 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "BmRqPnTajxY",
-        "watch_url": "https://youtu.be/BmRqPnTajxY",
+        "youtube_video_id": "sx2OM2lh9vg",
+        "watch_url": "https://youtu.be/sx2OM2lh9vg",
         "published_on": "2026-12-17",
-        "published_at": "2026-12-17T02:11:45Z"
+        "published_at": "2026-12-17T11:28:48Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1128",
+      "slug": "arise-o-lord-into-thy-rest-psalm-132-8",
+      "file": "1128-arise-o-lord-into-thy-rest-psalm-132-8.md",
+      "title": "Arise, O Lord, Into Thy Rest: Psalm 132:8 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T11:28:48Z",
+      "youtube_video_id": "sx2OM2lh9vg",
+      "watch_url": "https://youtu.be/sx2OM2lh9vg",
+      "youtu_be_url": "https://youtu.be/sx2OM2lh9vg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/sx2OM2lh9vg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sx2OM2lh9vg/hqdefault.jpg",
+      "thumb_text": "THE ARK",
+      "thumbnail_pending": false,
+      "duration_label": "15m 23s",
+      "words": 2397
+    },
     {
       "id": "0854",
       "slug": "crying-out-for-wisdom-and-understanding-proverbs-2-3-5",
@@ -44328,19 +44352,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1128",
-        "slug": "arise-o-lord-into-thy-rest-psalm-132-8",
-        "file": "1128-arise-o-lord-into-thy-rest-psalm-132-8.md",
-        "title": "Arise, O Lord, Into Thy Rest: Psalm 132:8 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2397
       },
       {
         "id": "1129",

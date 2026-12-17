@@ -2,7 +2,7 @@
 id: '1128'
 title: 'Arise, O Lord, Into Thy Rest: Psalm 132:8 | The Midday Watch'
 slug: arise-o-lord-into-thy-rest-psalm-132-8
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T11:28:48Z"
+youtube_video_id: "sx2OM2lh9vg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 922.62
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_090f73eae0cff443.mp4"
+thumbnail_backdrop_id: "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"
 ---
 
 ## Scene 1 — The Noonday Pause and The Cry for Presence
