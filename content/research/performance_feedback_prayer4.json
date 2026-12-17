@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T13:29:16.906648+00:00",
-  "as_of": "2026-12-16",
+  "generated_at": "2026-12-17T05:22:24.984867+00:00",
+  "as_of": "2026-12-17",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 20,
+  "total_longform_videos": 21,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 178,
+    "receipt_video_ids": 180,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 20,
+    "longform_below_view_threshold": 21,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 8,
+    "longform_too_young_or_undated": 7,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "midnight_vigil",
-      "videos": 18,
+      "videos": 19,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,33 +34,28 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 30,
-    "total_shorts": 30,
+    "measured_shorts": 29,
+    "total_shorts": 29,
     "sufficient_data": true,
-    "avg_views": 50.2,
+    "avg_views": 50.6,
     "median_views": 40,
-    "total_views": 1506,
+    "total_views": 1466,
     "minimum_age_days": 2,
     "by_book": {
-      "1 corinthians": {
-        "shorts": 1,
-        "avg_views": 40.0,
-        "ratio": 0.932
-      },
       "1 john": {
         "shorts": 1,
         "avg_views": 38.0,
-        "ratio": 0.919
+        "ratio": 0.917
       },
       "1 kings": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.687
+        "ratio": 0.686
       },
       "1 samuel": {
         "shorts": 2,
         "avg_views": 32.0,
-        "ratio": 0.819
+        "ratio": 0.817
       },
       "2 chronicles": {
         "shorts": 1,
@@ -75,7 +70,7 @@
       "acts": {
         "shorts": 1,
         "avg_views": 41.0,
-        "ratio": 0.939
+        "ratio": 0.937
       },
       "colossians": {
         "shorts": 1,
@@ -85,7 +80,7 @@
       "ezekiel": {
         "shorts": 1,
         "avg_views": 61.0,
-        "ratio": 1.072
+        "ratio": 1.069
       },
       "ezra": {
         "shorts": 1,
@@ -95,58 +90,58 @@
       "genesis": {
         "shorts": 1,
         "avg_views": 16.0,
-        "ratio": 0.773
+        "ratio": 0.772
       },
       "haggai": {
         "shorts": 1,
         "avg_views": 52.0,
-        "ratio": 1.012
+        "ratio": 1.01
       },
       "isaiah": {
         "shorts": 3,
         "avg_views": 60.0,
-        "ratio": 1.117
+        "ratio": 1.112
       },
       "jeremiah": {
         "shorts": 2,
         "avg_views": 23.0,
-        "ratio": 0.729
+        "ratio": 0.727
       },
       "luke": {
         "shorts": 1,
         "avg_views": 334.0,
-        "ratio": 2.884
+        "ratio": 2.869
       },
       "mark": {
         "shorts": 1,
         "avg_views": 28.0,
-        "ratio": 0.853
+        "ratio": 0.851
       },
       "matthew": {
         "shorts": 1,
         "avg_views": 52.0,
-        "ratio": 1.012
+        "ratio": 1.01
       },
       "psalm": {
         "shorts": 7,
         "avg_views": 70.4,
-        "ratio": 1.313
+        "ratio": 1.306
       },
       "revelation": {
         "shorts": 1,
         "avg_views": 40.0,
-        "ratio": 0.932
+        "ratio": 0.93
       }
     },
     "by_theme": {
       "midnight_vigil": {
-        "shorts": 30,
-        "avg_views": 50.2,
+        "shorts": 29,
+        "avg_views": 50.6,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Psalm runs 1.3x this channel's average Short (50 views over 30 Shorts); its passages are written first."
+      "Shorts: Psalm runs 1.3x this channel's average Short (51 views over 29 Shorts); its passages are written first."
     ]
   },
   "guidance": [
