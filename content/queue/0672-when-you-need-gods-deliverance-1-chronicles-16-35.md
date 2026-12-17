@@ -1,6 +1,6 @@
 ---
 id: '0672'
-title: 'When You Need God''s Deliverance: 1 Chronicles 16:35'
+title: "When You Feel Surrounded: 1 Chronicles 16:35 | The Covenant Shield"
 slug: when-you-need-gods-deliverance-1-chronicles-16-35
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need God's Deliverance: 1 Chronicles 16:35"
+queue_title_fixed_at: "2026-12-17"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
