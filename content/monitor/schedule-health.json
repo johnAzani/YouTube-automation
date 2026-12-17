@@ -58,8 +58,8 @@
       "workflow": "gemini_brain.yml"
     }
   ],
-  "generated_at": "2026-12-17T19:54:10.742192+00:00",
-  "last_run_at": "2026-12-17T19:53:43+00:00",
+  "generated_at": "2026-12-17T19:55:27.138876+00:00",
+  "last_run_at": "2026-12-17T19:54:23+00:00",
   "on_time": [
     {
       "late_minutes": 64,
@@ -97,6 +97,13 @@
       "workflow": "monitor.yml"
     },
     {
+      "late_minutes": 40,
+      "name": "Produce video",
+      "ran_at": "2026-12-17T19:54:23+00:00",
+      "slot": "2026-12-17T19:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 66,
       "name": "Scheduler supervisor",
       "ran_at": "2026-12-17T19:53:24+00:00",
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
