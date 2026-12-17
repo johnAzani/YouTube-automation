@@ -2,7 +2,7 @@
 id: '1067'
 title: 'When Your Household Needs Quiet Rest: Isaiah 66:12 | The Family Altar'
 slug: when-your-household-needs-quiet-rest-isaiah-66-12
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T01:39:52Z"
+youtube_video_id: "vpHtHEhIajU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0a9a81d7d0fea4ef70d20381e978f7b40bf29e1f5fbe55296ad6c802a00635ab", "sha256:44d646be3331a524c80c01902b3f4c5f272ce8c498a3053a2e25e30eaed1c6dd", "sha256:71a4a7e2c3cf935881241d69c182f277981ff9d970881b25cec6a92516d1df90", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:ae2641bc74e16f5a7482a5e422dbb9cf51d2d92ecfc9e4bab06746790d8d80bf", "url:211c04ffd4ce4e444f16122674f8e1ecba71bf016a128c8bc5c504259cb7b2ad", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:2769ca4475df22850166790cd42bc03f7b5331a71a75a1b968115e56bde4f86f", "url:434af9a8c989b71be4061043a9411aaca2569e64bfd230e969a7dd006b207e1d", "url:4b59abd302245e07cae0b5fb5645fbe7cd3a58e0db04e50700b935b5f44c3340", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 374.77
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

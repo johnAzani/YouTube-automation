@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:38:51Z",
+  "generated_at": "2026-12-17T01:41:23Z",
   "monitor_generated_at": "2026-12-16T22:24:57.174443+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1749,
-    "published_longform": 611,
+    "published_total": 1750,
+    "published_longform": 612,
     "published_shorts": 1138,
-    "public_total": 1747,
-    "queued_longform": 176,
+    "public_total": 1748,
+    "queued_longform": 175,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
-        "published_longform": 60,
+        "published_total": 167,
+        "published_longform": 61,
         "published_shorts": 106,
-        "thumbnail_pending": 166,
-        "public_total": 166,
-        "queued_longform": 19,
+        "thumbnail_pending": 167,
+        "public_total": 167,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1066",
-        "title": "The Blessing of Generations in Your Home: Zechariah 8:4-5",
-        "format": "longform",
-        "youtube_video_id": "7NkU6yQey2I",
-        "watch_url": "https://youtu.be/7NkU6yQey2I",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T16:14:11Z"
-      },
-      "next_queued_longform": {
         "id": "1067",
         "title": "When Your Household Needs Quiet Rest: Isaiah 66:12 | The Family Altar",
-        "words": 926,
+        "format": "longform",
+        "youtube_video_id": "vpHtHEhIajU",
+        "watch_url": "https://youtu.be/vpHtHEhIajU",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T01:39:52Z"
+      },
+      "next_queued_longform": {
+        "id": "1155",
+        "title": "Praying Over Your Household: 1 Chronicles 17:27 | The Family Altar",
+        "words": 1071,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1067",
+      "slug": "when-your-household-needs-quiet-rest-isaiah-66-12",
+      "file": "1067-when-your-household-needs-quiet-rest-isaiah-66-12.md",
+      "title": "When Your Household Needs Quiet Rest: Isaiah 66:12 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T01:39:52Z",
+      "youtube_video_id": "vpHtHEhIajU",
+      "watch_url": "https://youtu.be/vpHtHEhIajU",
+      "youtu_be_url": "https://youtu.be/vpHtHEhIajU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vpHtHEhIajU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vpHtHEhIajU/hqdefault.jpg",
+      "thumb_text": "PEACE LIKE A RIVER",
+      "thumbnail_pending": true,
+      "duration_label": "6m 15s",
+      "words": 926
+    },
     {
       "id": "1048",
       "slug": "calling-out-in-the-night-season-psalm-22-2",
@@ -43732,19 +43756,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1067",
-        "slug": "when-your-household-needs-quiet-rest-isaiah-66-12",
-        "file": "1067-when-your-household-needs-quiet-rest-isaiah-66-12.md",
-        "title": "When Your Household Needs Quiet Rest: Isaiah 66:12 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 926
       },
       {
         "id": "1084",
