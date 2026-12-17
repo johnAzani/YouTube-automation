@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T08:33:01.004032+00:00",
+  "generated_at": "2026-12-17T11:14:53.343759+00:00",
   "as_of": "2026-12-17",
   "window": {
     "first_day": "2026-11-19",
@@ -14,7 +14,7 @@
   "network": {
     "hours_by_source": {
       "suggested": 52.85,
-      "shorts_feed": 23.08,
+      "shorts_feed": 23.1,
       "yt_search": 1.48,
       "home_subs": 2.17,
       "other_pages": 3.95,
@@ -26,8 +26,8 @@
       "sound_pages": 0.0
     },
     "share_by_source": {
-      "suggested": 0.6238,
-      "shorts_feed": 0.2724,
+      "suggested": 0.6237,
+      "shorts_feed": 0.2726,
       "yt_search": 0.0175,
       "home_subs": 0.0256,
       "other_pages": 0.0466,
@@ -39,7 +39,7 @@
       "sound_pages": 0.0
     },
     "counted_hours": 54.53,
-    "counted_share": 0.6436,
+    "counted_share": 0.6435,
     "pace": {
       "days": 26,
       "hours_a_day": 3.25,
