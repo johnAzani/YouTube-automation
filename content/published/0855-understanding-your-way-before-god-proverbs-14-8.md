@@ -2,7 +2,7 @@
 id: 0855
 title: 'Understanding Your Way Before God: Proverbs 14:8 | The Guided Path'
 slug: understanding-your-way-before-god-proverbs-14-8
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T19:41:22Z"
+youtube_video_id: "0UQaZIsrZV0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:37ddcbdb8b38896c36fc1a001f79559a570a6e02097ada9f3b14c02b747a7917", "sha256:49592f1cdb04e70cbffce6b52566eebc3cbbf6229e0699b70460c2b82b4cbb9b", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:c6878942da460cd334233d3e16ba56db08cf6053376b87e9345ef5ebb7b00650", "sha256:ed060183874ae154058666f71284b57b71cbd3ccca71c3880020442121b69629", "url:30bd3c46108696f1956ef3dab3f1fd52d948a08d7637fa0c3b53844b48ead5c3", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:4e1e4d361724d372d5f620e8d468cccc1b18d2e33161eadd59e9b17c58e37947", "url:5426ecc5453f925dd36ca813703efaa412e9d2adf04fbf674208474b1fb5515d", "url:708372ab4e2a83b8ff2d4de0a62def59db30141b48b0cc1747f4b9765a8ce2e1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 604.96
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_520fe569695298f7.mp4"
+thumbnail_backdrop_id: "url:30bd3c46108696f1956ef3dab3f1fd52d948a08d7637fa0c3b53844b48ead5c3"
 ---
 
 ## Scene 1 — The Weight of Our Choices

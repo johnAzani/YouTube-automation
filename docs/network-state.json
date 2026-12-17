@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:00:31Z",
+  "generated_at": "2026-12-17T19:42:32Z",
   "monitor_generated_at": "2026-12-17T17:59:04.846496+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1769,
-    "published_longform": 631,
+    "published_total": 1770,
+    "published_longform": 632,
     "published_shorts": 1138,
-    "public_total": 1767,
-    "queued_longform": 156,
+    "public_total": 1768,
+    "queued_longform": 155,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -590,23 +590,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 159,
-        "published_longform": 54,
+        "published_total": 160,
+        "published_longform": 55,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 159,
-        "queued_longform": 20,
+        "public_total": 160,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0854",
-        "title": "Crying Out for Wisdom and Understanding: Proverbs 2:3-5",
+        "id": "0855",
+        "title": "Understanding Your Way Before God: Proverbs 14:8 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "iBApZxLlU6Y",
-        "watch_url": "https://youtu.be/iBApZxLlU6Y",
+        "youtube_video_id": "0UQaZIsrZV0",
+        "watch_url": "https://youtu.be/0UQaZIsrZV0",
         "published_on": "2026-12-17",
-        "published_at": "2026-12-17T11:13:43Z"
+        "published_at": "2026-12-17T19:41:22Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0855",
+      "slug": "understanding-your-way-before-god-proverbs-14-8",
+      "file": "0855-understanding-your-way-before-god-proverbs-14-8.md",
+      "title": "Understanding Your Way Before God: Proverbs 14:8 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T19:41:22Z",
+      "youtube_video_id": "0UQaZIsrZV0",
+      "watch_url": "https://youtu.be/0UQaZIsrZV0",
+      "youtu_be_url": "https://youtu.be/0UQaZIsrZV0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/0UQaZIsrZV0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0UQaZIsrZV0/hqdefault.jpg",
+      "thumb_text": "WISDOM OF THE PRUDENT",
+      "thumbnail_pending": false,
+      "duration_label": "10m 05s",
+      "words": 1454
+    },
     {
       "id": "1129",
       "slug": "when-the-task-before-you-is-greater-than-your-strength-deuteronomy-3-28-the-midday-watch",
@@ -43523,19 +43547,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0855",
-        "slug": "understanding-your-way-before-god-proverbs-14-8",
-        "file": "0855-understanding-your-way-before-god-proverbs-14-8.md",
-        "title": "Understanding Your Way Before God: Proverbs 14:8 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1454
       },
       {
         "id": "0856",
