@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:22:16Z",
+  "generated_at": "2026-12-17T17:22:46Z",
   "monitor_generated_at": "2026-12-17T13:08:40.451892+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1766,
-    "published_longform": 628,
+    "published_total": 1767,
+    "published_longform": 629,
     "published_shorts": 1138,
-    "public_total": 1764,
-    "queued_longform": 159,
+    "public_total": 1765,
+    "queued_longform": 158,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 206,
-        "published_longform": 75,
+        "published_total": 207,
+        "published_longform": 76,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 205,
-        "queued_longform": 26,
+        "public_total": 206,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1007",
-        "title": "Hungering for His Presence: Luke 21:38 | The Morning Altar",
+        "id": "1008",
+        "title": "The Day Is Thine: Psalm 74:16 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "TSw5Vs6wq4w",
-        "watch_url": "https://youtu.be/TSw5Vs6wq4w",
+        "youtube_video_id": "TNAFPwplVJk",
+        "watch_url": "https://youtu.be/TNAFPwplVJk",
         "published_on": "2026-12-17",
-        "published_at": "2026-12-17T09:32:33Z"
+        "published_at": "2026-12-17T17:21:34Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1008",
+      "slug": "the-day-is-thine-psalm-74-16",
+      "file": "1008-the-day-is-thine-psalm-74-16.md",
+      "title": "The Day Is Thine: Psalm 74:16 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T17:21:34Z",
+      "youtube_video_id": "TNAFPwplVJk",
+      "watch_url": "https://youtu.be/TNAFPwplVJk",
+      "youtu_be_url": "https://youtu.be/TNAFPwplVJk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/TNAFPwplVJk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TNAFPwplVJk/hqdefault.jpg",
+      "thumb_text": "THOU HAST PREPARED",
+      "thumbnail_pending": false,
+      "duration_label": "8m 48s",
+      "words": 1360
+    },
     {
       "id": "1085",
       "slug": "strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm",
@@ -43841,19 +43865,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1257
-      },
-      {
-        "id": "1008",
-        "slug": "the-day-is-thine-psalm-74-16",
-        "file": "1008-the-day-is-thine-psalm-74-16.md",
-        "title": "The Day Is Thine: Psalm 74:16 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1360
       },
       {
         "id": "1009",
