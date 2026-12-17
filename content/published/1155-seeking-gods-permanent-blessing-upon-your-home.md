@@ -2,7 +2,7 @@
 id: '1155'
 title: "Praying Over Your Household: 1 Chronicles 17:27 | The Family Altar"
 slug: seeking-gods-permanent-blessing-upon-your-home
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -79,6 +79,17 @@ originality:
   source_notes: true
 title_before: "Seeking God's Permanent Blessing Upon Your Home: 1 Chronicles 17:27"
 queue_title_fixed_at: "2026-12-16"
+published_on: "2026-12-17"
+published_at: "2026-12-17T10:52:08Z"
+youtube_video_id: "ci5SYzfEZPY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:53037a60f331a1296a8914b6d5dc3ca2e6f2a61cb0d05e65dc02a2a3e503d303", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:b58bd5edb97eba46c8a0382ba7bf5fa1d116d6c25db810f6ef038eaa49002a9a", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:d7950c4ecdd984fafab05e04fe886c04ce06746431a88f9fd928ffb52b0238df", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:f170d583d1a69de74b151e330c1b38f12c58f86c87a8cb4aa656210c078eaa49", "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 391.86
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Foundation of a Praying Home
