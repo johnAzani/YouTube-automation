@@ -2,7 +2,7 @@
 id: '1102'
 title: 'Finding Provision in Unfamiliar Tasks: Matthew 17:24-27'
 slug: finding-provision-in-unfamiliar-tasks-matthew-17-24-27
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T19:52:13Z"
+youtube_video_id: "306mPXBBvQ8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:024a79bf4181d1294dca62fd742ff9050a4820fb00525f167a09d566e75c8ab6", "sha256:38e26816a3a278229ac03015d28e772d2f7f90a5662d775881db1ae2eb29838c", "sha256:515ae5396f4a2276f742a0d59dbc173ca315f3b190a932357db266f63141de4b", "sha256:6c717a9af6bd2d1081dcff24df66e6e1b679860dacc183e727160fed62b58143", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:8160292dfa8c60e76cab8113cc88dd9a8047eaa82cf19e65a3dfa49797bb84a4", "url:86ab3546f3bf89dd68d332e4939790ad97ae2ea9d98d431747283756570825c5", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7", "url:d9165ccf3aa9f91263ca23c784db16c77006f8d4c7bda9ed12d5c42d111b9787"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 472.09
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_f2b8c036ecf0c46e.jpg"
+thumbnail_backdrop_id: "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

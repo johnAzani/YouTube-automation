@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:47:29Z",
+  "generated_at": "2026-12-17T19:53:19Z",
   "monitor_generated_at": "2026-12-17T17:59:04.846496+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1771,
-    "published_longform": 633,
+    "published_total": 1772,
+    "published_longform": 634,
     "published_shorts": 1138,
-    "public_total": 1769,
-    "queued_longform": 154,
+    "public_total": 1770,
+    "queued_longform": 153,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 173,
-        "published_longform": 59,
+        "published_total": 174,
+        "published_longform": 60,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 173,
-        "queued_longform": 16,
+        "public_total": 174,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1101",
-        "title": "When Provision Feels Delayed: Joel 2:19 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "no0rF-MbSac",
-        "watch_url": "https://youtu.be/no0rF-MbSac",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T11:10:09Z"
-      },
-      "next_queued_longform": {
         "id": "1102",
         "title": "Finding Provision in Unfamiliar Tasks: Matthew 17:24-27",
-        "words": 1200,
+        "format": "longform",
+        "youtube_video_id": "306mPXBBvQ8",
+        "watch_url": "https://youtu.be/306mPXBBvQ8",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T19:52:13Z"
+      },
+      "next_queued_longform": {
+        "id": "1103",
+        "title": "When Your Honest Labour Bears Fruit: 2 Chronicles 32:29",
+        "words": 1100,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1102",
+      "slug": "finding-provision-in-unfamiliar-tasks-matthew-17-24-27",
+      "file": "1102-finding-provision-in-unfamiliar-tasks-matthew-17-24-27.md",
+      "title": "Finding Provision in Unfamiliar Tasks: Matthew 17:24-27",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T19:52:13Z",
+      "youtube_video_id": "306mPXBBvQ8",
+      "watch_url": "https://youtu.be/306mPXBBvQ8",
+      "youtu_be_url": "https://youtu.be/306mPXBBvQ8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/306mPXBBvQ8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/306mPXBBvQ8/hqdefault.jpg",
+      "thumb_text": "A PIECE OF MONEY",
+      "thumbnail_pending": false,
+      "duration_label": "7m 52s",
+      "words": 1200
+    },
     {
       "id": "0663",
       "slug": "when-opposition-surrounds-you-1-peter-3-13-14",
@@ -44130,19 +44154,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1102",
-        "slug": "finding-provision-in-unfamiliar-tasks-matthew-17-24-27",
-        "file": "1102-finding-provision-in-unfamiliar-tasks-matthew-17-24-27.md",
-        "title": "Finding Provision in Unfamiliar Tasks: Matthew 17:24-27",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1200
       },
       {
         "id": "1103",
