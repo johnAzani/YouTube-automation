@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:26:34Z",
+  "generated_at": "2026-12-17T17:35:43Z",
   "monitor_generated_at": "2026-12-17T13:08:40.451892+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1768,
-    "published_longform": 630,
+    "published_total": 1769,
+    "published_longform": 631,
     "published_shorts": 1138,
-    "public_total": 1766,
-    "queued_longform": 157,
+    "public_total": 1767,
+    "queued_longform": 156,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 180,
-        "published_longform": 70,
+        "published_total": 181,
+        "published_longform": 71,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 180,
-        "queued_longform": 8,
+        "public_total": 181,
+        "queued_longform": 7,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1128",
-        "title": "Arise, O Lord, Into Thy Rest: Psalm 132:8 | The Midday Watch",
+        "id": "1129",
+        "title": "When the Task Before You Is Greater Than Your Strength: Deuteronomy",
         "format": "longform",
-        "youtube_video_id": "sx2OM2lh9vg",
-        "watch_url": "https://youtu.be/sx2OM2lh9vg",
+        "youtube_video_id": "jEGtYI1aRIM",
+        "watch_url": "https://youtu.be/jEGtYI1aRIM",
         "published_on": "2026-12-17",
-        "published_at": "2026-12-17T11:28:48Z"
+        "published_at": "2026-12-17T17:34:36Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1129",
+      "slug": "when-the-task-before-you-is-greater-than-your-strength-deuteronomy-3-28-the-midday-watch",
+      "file": "1129-when-the-task-before-you-is-greater-than-your-strength-deuteronomy-3-28-the-midday-watch.md",
+      "title": "When the Task Before You Is Greater Than Your Strength: Deuteronomy",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T17:34:36Z",
+      "youtube_video_id": "jEGtYI1aRIM",
+      "watch_url": "https://youtu.be/jEGtYI1aRIM",
+      "youtu_be_url": "https://youtu.be/jEGtYI1aRIM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/jEGtYI1aRIM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jEGtYI1aRIM/hqdefault.jpg",
+      "thumb_text": "THE TASK BEFORE",
+      "thumbnail_pending": false,
+      "duration_label": "11m 31s",
+      "words": 1802
+    },
     {
       "id": "0994",
       "slug": "finding-god-in-the-quiet-hours-matthew-14-23",
@@ -44409,19 +44433,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1129",
-        "slug": "when-the-task-before-you-is-greater-than-your-strength-deuteronomy-3-28-the-midday-watch",
-        "file": "1129-when-the-task-before-you-is-greater-than-your-strength-deuteronomy-3-28-the-midday-watch.md",
-        "title": "When the Task Before You Is Greater Than Your Strength: Deuteronomy",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1802
       },
       {
         "id": "1130",

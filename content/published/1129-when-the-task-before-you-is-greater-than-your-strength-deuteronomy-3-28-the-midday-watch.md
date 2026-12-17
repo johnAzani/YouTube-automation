@@ -2,7 +2,7 @@
 id: '1129'
 title: 'When the Task Before You Is Greater Than Your Strength: Deuteronomy'
 slug: when-the-task-before-you-is-greater-than-your-strength-deuteronomy-3-28-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T17:34:36Z"
+youtube_video_id: "jEGtYI1aRIM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:ccad712cde3f342af1685e23a8d576ac48bad6b673d126fa77f26cca13cfbc01", "sha256:e7916f3546503d202c1284737177d157ffd9773cd05473aa7c0773dc759bbcae", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:28088c38c41ce4e5c182857d2a58f95b7186ff2e0352428e84e8cea51aece0f5", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:9ea9f88c5ff784264892302f0d166893b1af4d7a50b73dd1035124a2378aca52", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 690.8
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_26ba7fa6dd89646a.mp4"
+thumbnail_backdrop_id: "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f"
 ---
 
 ## Scene 1 — The Midday Pause and the Burden of the Shift
