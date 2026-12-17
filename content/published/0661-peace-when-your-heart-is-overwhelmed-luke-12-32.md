@@ -2,7 +2,7 @@
 id: '0661'
 title: "When Fear and Doubt Overwhelm You: Luke 12:32 | The Covenant Shield"
 slug: peace-when-your-heart-is-overwhelmed-luke-12-32
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T02:06:42Z"
+youtube_video_id: "GJxw6RxcIUk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0a9a81d7d0fea4ef70d20381e978f7b40bf29e1f5fbe55296ad6c802a00635ab", "sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:42f7ca8f542566449e14319d5e66aeed8dad6be5a404b6a2b554dd8745ad472c", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:f2ee69dc5cfba1aad6b686a04ff2ee6b466bcc5991a4672c32ea41d9d7dc6a3e", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:211c04ffd4ce4e444f16122674f8e1ecba71bf016a128c8bc5c504259cb7b2ad", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:e6bf4f7ea03bd3dc2b970fc5d187b1679691b56043918f28d2366d460f98f5aa", "url:eb00ed02a0bcae48c46b8e46821cde80dcc55bc04d2c9a914124149be5537bdf"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 664.15
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4988d5d8d2d47063.mp4"
+thumbnail_backdrop_id: "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045"
 ---
 
 ## Scene 1 — The Gentle Voice in the Quiet Morning
