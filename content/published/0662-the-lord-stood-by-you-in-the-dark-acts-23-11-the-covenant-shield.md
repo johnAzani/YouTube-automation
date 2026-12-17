@@ -2,7 +2,7 @@
 id: '0662'
 title: 'The Lord Stood By You in the Dark: Acts 23:11 | The Covenant Shield'
 slug: the-lord-stood-by-you-in-the-dark-acts-23-11-the-covenant-shield
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T11:11:33Z"
+youtube_video_id: "RqxkSaQ5Dlo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:14658588743518f688ba75c54a9223449359693952c7d7c7b754db29b4502530", "sha256:17ea8987d5335857ae5646069f34eaf138986ec409b32bfba34ad393020b5cd4", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:d7950c4ecdd984fafab05e04fe886c04ce06746431a88f9fd928ffb52b0238df", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6", "url:8a30d6be56d8e64b4ae57abf7073a1b359dedccb93f34f81c9b18c0c993d2ee6", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:f170d583d1a69de74b151e330c1b38f12c58f86c87a8cb4aa656210c078eaa49", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 421.84
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_a618138db7e0dca7.mp4"
+thumbnail_backdrop_id: "url:8a30d6be56d8e64b4ae57abf7073a1b359dedccb93f34f81c9b18c0c993d2ee6"
 ---
 
 ## Scene 1 — The Night Following the Lord Stood By Him
