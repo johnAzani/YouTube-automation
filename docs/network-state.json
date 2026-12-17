@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:00:12Z",
+  "generated_at": "2026-12-17T03:58:30Z",
   "monitor_generated_at": "2026-12-17T02:58:58.953534+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1753,
-    "published_longform": 615,
+    "published_total": 1754,
+    "published_longform": 616,
     "published_shorts": 1138,
-    "public_total": 1751,
-    "queued_longform": 172,
+    "public_total": 1752,
+    "queued_longform": 171,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -590,23 +590,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 157,
-        "published_longform": 52,
+        "published_total": 158,
+        "published_longform": 53,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 157,
-        "queued_longform": 22,
+        "public_total": 158,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0852",
-        "title": "Understanding the Way of Thy Precepts: Psalm 119:27 | The Guided Path",
+        "id": "0853",
+        "title": "Examining Your Steps in Quiet Reflection: Psalm 119:59",
         "format": "longform",
-        "youtube_video_id": "DbdT2xODRrg",
-        "watch_url": "https://youtu.be/DbdT2xODRrg",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T19:46:22Z"
+        "youtube_video_id": "-1jq76Sp0x4",
+        "watch_url": "https://youtu.be/-1jq76Sp0x4",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T03:57:02Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0853",
+      "slug": "examining-your-steps-in-quiet-reflection-psalm-119-59",
+      "file": "0853-examining-your-steps-in-quiet-reflection-psalm-119-59.md",
+      "title": "Examining Your Steps in Quiet Reflection: Psalm 119:59",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T03:57:02Z",
+      "youtube_video_id": "-1jq76Sp0x4",
+      "watch_url": "https://youtu.be/-1jq76Sp0x4",
+      "youtu_be_url": "https://youtu.be/-1jq76Sp0x4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/-1jq76Sp0x4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-1jq76Sp0x4/hqdefault.jpg",
+      "thumb_text": "TURNED MY FEET",
+      "thumbnail_pending": false,
+      "duration_label": "8m 08s",
+      "words": 1257
+    },
     {
       "id": "0755",
       "slug": "when-hope-wears-thin-psalm-71-14-the-praise-garden",
@@ -43165,19 +43189,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0853",
-        "slug": "examining-your-steps-in-quiet-reflection-psalm-119-59",
-        "file": "0853-examining-your-steps-in-quiet-reflection-psalm-119-59.md",
-        "title": "Examining Your Steps in Quiet Reflection: Psalm 119:59",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1257
       },
       {
         "id": "0854",

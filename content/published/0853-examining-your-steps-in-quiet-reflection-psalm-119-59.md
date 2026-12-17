@@ -2,7 +2,7 @@
 id: 0853
 title: 'Examining Your Steps in Quiet Reflection: Psalm 119:59'
 slug: examining-your-steps-in-quiet-reflection-psalm-119-59
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T03:57:02Z"
+youtube_video_id: "-1jq76Sp0x4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:6170d0164991b63d615d303a37c4a1fc11bac880b20f72e85731894b3c4a89a1", "sha256:a98a18070daedd60aaca0e794ab31cbaba6796493a0a65493df14c3ef5d6b20a", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:0b5e93cc48efff122a3b1a9fca7a86c912d7575803afdd23c2e1c78172db4ed8", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:552f845f4ac90feeead2ee6a6a1d2377944f81cd223b37f5d7f7b00436909f14", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 488.0
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_576b3f40c663106b.mp4"
+thumbnail_backdrop_id: "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
