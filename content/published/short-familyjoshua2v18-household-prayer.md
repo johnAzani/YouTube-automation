@@ -32,9 +32,9 @@ thumbnail_poster: ["COVER YOUR HOUSE", "IN PRAYER", "JOSHUA 2:18", "THE FAMILY A
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_bb50a85429cb58f0.mp4"
 thumbnail_backdrop_id: "url:21735e53ebd4e79a94a4eb8193b69b7ef203b01e61dc1f91d16fc77f70dbf347"
-thumbnail_retry_after: "2026-12-16T22:21:19Z"
+thumbnail_retry_after: "2026-12-24T01:50:32Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 A red thread marks safety over your home. Scripture says, Behold, when we come into the land, thou shalt bind this line of scarlet thread in the window which thou didst let us down by: and thou shalt bring thy father, and thy mother, and thy brethren, and all thy father’s household, home unto thee. Lord, cover every room in this house with your mercy. We place our children, our parents, and our loved ones into your faithful hands. Protect this household from harm, guard our doors against fear, and draw every heart home to you. Keep our family safe under your covenant today. Amen. A red thread marks safety over your home.
