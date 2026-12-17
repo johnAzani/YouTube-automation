@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:12:43Z",
+  "generated_at": "2026-12-17T11:14:46Z",
   "monitor_generated_at": "2026-12-17T10:10:19.520666+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1762,
-    "published_longform": 624,
+    "published_total": 1763,
+    "published_longform": 625,
     "published_shorts": 1138,
-    "public_total": 1760,
-    "queued_longform": 163,
+    "public_total": 1761,
+    "queued_longform": 162,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -590,23 +590,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 158,
-        "published_longform": 53,
+        "published_total": 159,
+        "published_longform": 54,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 158,
-        "queued_longform": 21,
+        "public_total": 159,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0853",
-        "title": "Examining Your Steps in Quiet Reflection: Psalm 119:59",
+        "id": "0854",
+        "title": "Crying Out for Wisdom and Understanding: Proverbs 2:3-5",
         "format": "longform",
-        "youtube_video_id": "-1jq76Sp0x4",
-        "watch_url": "https://youtu.be/-1jq76Sp0x4",
+        "youtube_video_id": "iBApZxLlU6Y",
+        "watch_url": "https://youtu.be/iBApZxLlU6Y",
         "published_on": "2026-12-17",
-        "published_at": "2026-12-17T03:57:02Z"
+        "published_at": "2026-12-17T11:13:43Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0854",
+      "slug": "crying-out-for-wisdom-and-understanding-proverbs-2-3-5",
+      "file": "0854-crying-out-for-wisdom-and-understanding-proverbs-2-3-5.md",
+      "title": "Crying Out for Wisdom and Understanding: Proverbs 2:3-5",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T11:13:43Z",
+      "youtube_video_id": "iBApZxLlU6Y",
+      "watch_url": "https://youtu.be/iBApZxLlU6Y",
+      "youtu_be_url": "https://youtu.be/iBApZxLlU6Y",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iBApZxLlU6Y/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iBApZxLlU6Y/hqdefault.jpg",
+      "thumb_text": "CRY AFTER WISDOM",
+      "thumbnail_pending": false,
+      "duration_label": "9m 54s",
+      "words": 1503
+    },
     {
       "id": "0662",
       "slug": "the-lord-stood-by-you-in-the-dark-acts-23-11-the-covenant-shield",
@@ -43355,19 +43379,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0854",
-        "slug": "crying-out-for-wisdom-and-understanding-proverbs-2-3-5",
-        "file": "0854-crying-out-for-wisdom-and-understanding-proverbs-2-3-5.md",
-        "title": "Crying Out for Wisdom and Understanding: Proverbs 2:3-5",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1503
       },
       {
         "id": "0855",

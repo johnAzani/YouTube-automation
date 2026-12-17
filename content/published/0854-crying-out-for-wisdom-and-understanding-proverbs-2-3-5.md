@@ -2,7 +2,7 @@
 id: 0854
 title: 'Crying Out for Wisdom and Understanding: Proverbs 2:3-5'
 slug: crying-out-for-wisdom-and-understanding-proverbs-2-3-5
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T11:13:43Z"
+youtube_video_id: "iBApZxLlU6Y"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:4780e626856895757536ceeb4c3035f5477be062b5aeda50265f125e5e57b2a1", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:f86bd6fd335d2b89a7587ba0a3e3825fc1953d8f63410e6d041b31dc5f2dfdb7", "url:357a3aff6c178fe53008e13559f7535030716e2de06f70da7fb7b4fea4d4a8c1", "url:7909558b992095b01c07229cfc9bd0b5c1d3c22e57f44cb11ea0175df48cf371", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 594.15
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f4b46c4033cf18f9.mp4"
+thumbnail_backdrop_id: "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"
 ---
 
 ## Scene 1 — The Cry for Understanding
