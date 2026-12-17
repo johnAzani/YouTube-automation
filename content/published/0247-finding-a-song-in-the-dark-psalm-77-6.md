@@ -1,6 +1,6 @@
 ---
 id: '0247'
-title: 'Finding a Song in the Dark: Psalm 77:6 | The Midnight Watch'
+title: "When Sleep Escapes Your Eyes: Psalm 77:6 | The Midnight Watch"
 slug: finding-a-song-in-the-dark-psalm-77-6
 status: published
 channel: prayer4
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-10"
 published_at: "2026-12-10T02:19:57Z"
 youtube_video_id: "Cbk80tAP2ik"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:14b205e47b9dcca6706078501a2db2525fdcaf045665cfc6b2c9a71fb1942ecb", "sha256:313f9e0229237d02e151a2ab52b586f31d789182c876bf58870551b93f781d5e", "sha256:55d9297806a86ccbb8f035d66118ab5a234d960b439fd48fb9ec91ef633a5192", "sha256:77961069b8ff411a9d262bd01c63fc81ba3629856c53a0bb2465b92f266b20f2", "sha256:91fb72f4e72f24a06106c9bbe5f14293a41c60c11ff90368ab865b7d7477378e", "sha256:ba037b56d6f5a8a75025f0436574c873894208689fd59763792f057b5e2d384d", "url:281344f4467d3e93234c5197cf4996c37054f9ca7dc15f0d968462d2c231b287", "url:5a5bd52ab7b731e2d6129a5708c406ee0051f30fc6959eb09e6aba61884af1d6", "url:7a8169eef157d9cee3dcc2dcf3ebdb68abb5f27753723b23e179f1286a108d46", "url:7aaed86a14f2ebd29ac0b4f4a35f7d961f1ca3f7bcea0cb527bec9cbc91345b9", "url:b3a43e0d19c102b66fa5ad353644912a5984b9c464bb4d2ee173d0dad534e956", "url:f46cd248361cb021dcacc7a2049e5675639697e0b3494833dd7798359a948475"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -87,6 +87,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-17T02:22:32Z"
 thumbnail_retry_reason: "permission"
+title_before: "Finding a Song in the Dark: Psalm 77:6 | The Midnight Watch"
+retitled_at: "2026-12-17"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Heavy Quiet of the Twelfth Hour
