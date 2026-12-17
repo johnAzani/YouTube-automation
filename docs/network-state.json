@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:27:26Z",
+  "generated_at": "2026-12-17T01:38:51Z",
   "monitor_generated_at": "2026-12-16T22:24:57.174443+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1748,
-    "published_longform": 610,
+    "published_total": 1749,
+    "published_longform": 611,
     "published_shorts": 1138,
-    "public_total": 1746,
-    "queued_longform": 177,
+    "public_total": 1747,
+    "queued_longform": 176,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
-        "published_longform": 63,
+        "published_total": 180,
+        "published_longform": 64,
         "published_shorts": 116,
-        "thumbnail_pending": 178,
-        "public_total": 179,
-        "queued_longform": 15,
+        "thumbnail_pending": 179,
+        "public_total": 180,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1047",
-        "title": "When the Dark Hours Feel Too Long: Psalm 136:9 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "kXDCv5Cy2ao",
-        "watch_url": "https://youtu.be/kXDCv5Cy2ao",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T18:28:59Z"
-      },
-      "next_queued_longform": {
         "id": "1048",
         "title": "Calling Out in the Night Season: Psalm 22:2 | The Midnight Watch",
-        "words": 1036,
+        "format": "longform",
+        "youtube_video_id": "nDgbcCJWmGw",
+        "watch_url": "https://youtu.be/nDgbcCJWmGw",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T01:37:38Z"
+      },
+      "next_queued_longform": {
+        "id": "1049",
+        "title": "A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch",
+        "words": 3393,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1048",
+      "slug": "calling-out-in-the-night-season-psalm-22-2",
+      "file": "1048-calling-out-in-the-night-season-psalm-22-2.md",
+      "title": "Calling Out in the Night Season: Psalm 22:2 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T01:37:38Z",
+      "youtube_video_id": "nDgbcCJWmGw",
+      "watch_url": "https://youtu.be/nDgbcCJWmGw",
+      "youtu_be_url": "https://youtu.be/nDgbcCJWmGw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/nDgbcCJWmGw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nDgbcCJWmGw/hqdefault.jpg",
+      "thumb_text": "NOT SILENT",
+      "thumbnail_pending": true,
+      "duration_label": "6m 38s",
+      "words": 1036
+    },
     {
       "id": "1006",
       "slug": "morning-worship-and-your-day-with-god-1-samuel-1-19",
@@ -43669,19 +43693,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1048",
-        "slug": "calling-out-in-the-night-season-psalm-22-2",
-        "file": "1048-calling-out-in-the-night-season-psalm-22-2.md",
-        "title": "Calling Out in the Night Season: Psalm 22:2 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1036
       },
       {
         "id": "1049",
