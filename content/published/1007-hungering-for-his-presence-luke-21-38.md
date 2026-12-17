@@ -2,7 +2,7 @@
 id: '1007'
 title: 'Hungering for His Presence: Luke 21:38 | The Morning Altar'
 slug: hungering-for-his-presence-luke-21-38
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T09:32:33Z"
+youtube_video_id: "TSw5Vs6wq4w"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:712ddf49bc643af1a8df8765ff4cd9250105371ea16c4f540df0733df55bad08", "sha256:742d9529f80cad7d3bbf6f0cf83cf86825afb199f5333e16e054a597cba651aa", "sha256:c149ead39984438de46039bd5bef086a12766d4a010eb1fee2921ab2964ac95d", "sha256:d33bf09e084d1c510bbbd3aa6db4735147df95f04f6e26c16d2279db5970c955", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:43fa290b312db015bb01c1d75b6690ed42cb307a46e4b8c67a38f5e8e4bad93d", "url:7945635316b157869decdcb8ab5f9752be8f70161ce4c45411a9d385bfab7b3c", "url:a8f97ceb6e87e9a53d07b90a8fff628909c8d55a7254ffbfd503a1fec7c15ccb", "url:deace6ee7079acb1ce3907c4ae560ed7ca47c8b85edda8e3b588170cb1e86621", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 546.46
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_dc707b3867c85dbe.mp4"
+thumbnail_backdrop_id: "url:43fa290b312db015bb01c1d75b6690ed42cb307a46e4b8c67a38f5e8e4bad93d"
 ---
 
 ## Scene 1 — The Early Call

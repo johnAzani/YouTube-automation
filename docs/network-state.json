@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:25:18Z",
+  "generated_at": "2026-12-17T09:33:47Z",
   "monitor_generated_at": "2026-12-17T05:17:36.014218+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1758,
-    "published_longform": 620,
+    "published_total": 1759,
+    "published_longform": 621,
     "published_shorts": 1138,
-    "public_total": 1756,
-    "queued_longform": 167,
+    "public_total": 1757,
+    "queued_longform": 166,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
-        "published_longform": 74,
+        "published_total": 206,
+        "published_longform": 75,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 204,
-        "queued_longform": 27,
+        "public_total": 205,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1006",
-        "title": "Starting Your Day With Worship: 1 Samuel 1:19 | The Morning Altar",
+        "id": "1007",
+        "title": "Hungering for His Presence: Luke 21:38 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "mYYIhcCuQ18",
-        "watch_url": "https://youtu.be/mYYIhcCuQ18",
+        "youtube_video_id": "TSw5Vs6wq4w",
+        "watch_url": "https://youtu.be/TSw5Vs6wq4w",
         "published_on": "2026-12-17",
-        "published_at": "2026-12-17T01:26:22Z"
+        "published_at": "2026-12-17T09:32:33Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1007",
+      "slug": "hungering-for-his-presence-luke-21-38",
+      "file": "1007-hungering-for-his-presence-luke-21-38.md",
+      "title": "Hungering for His Presence: Luke 21:38 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T09:32:33Z",
+      "youtube_video_id": "TSw5Vs6wq4w",
+      "watch_url": "https://youtu.be/TSw5Vs6wq4w",
+      "youtu_be_url": "https://youtu.be/TSw5Vs6wq4w",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/TSw5Vs6wq4w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TSw5Vs6wq4w/hqdefault.jpg",
+      "thumb_text": "EARLY TO HEAR HIM",
+      "thumbnail_pending": false,
+      "duration_label": "9m 06s",
+      "words": 1474
+    },
     {
       "id": "0756",
       "slug": "a-new-song-when-your-spirit-is-quiet-psalm-98-1-3",
@@ -43675,19 +43699,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1257
-      },
-      {
-        "id": "1007",
-        "slug": "hungering-for-his-presence-luke-21-38",
-        "file": "1007-hungering-for-his-presence-luke-21-38.md",
-        "title": "Hungering for His Presence: Luke 21:38 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1474
       },
       {
         "id": "1008",
