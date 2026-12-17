@@ -2,7 +2,7 @@
 id: 0994
 title: 'Finding God in the Quiet Hours: Matthew 14:23 | The Secret Place'
 slug: finding-god-in-the-quiet-hours-matthew-14-23
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T17:25:27Z"
+youtube_video_id: "7aYxrkBLT00"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:306e3ffce8d81e8eb7ed5c588c43b37775cf73374c42aa3d6965239dd214e154", "sha256:418c70715a8bd90c12f33f386ba0a018a482e7c76a2f9ad04d5e1c48f7783217", "sha256:75b0e28a69c60deeae73737767175c50cb5c9b006084cfb8d25c27e322f6dd31", "sha256:79ac00e8c5e368fa0bd23f1aeda783b24aeb2eed212d504552f313bf6afe83c1", "sha256:9875c1dcc3b51ac93c33f2d6e17a96ed2121fbf498abd642e00183511a9c030c", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:01735ca2d7328b73c96c48d328c8c5c7e0129a3ed656819f1dd9cc31d476be82", "url:2a2f7c9b3f3ece1118530ca318ab1c33248977365b8de27b3f986229f1761ef5", "url:83f4cac6f79bdfa571732cb0a6bba996efb9db0330349f0854601dbf18b1ad23", "url:a4a756f276faa7bf9f836cc374df435ba45905ec3231a21c5f74725b07e3b595", "url:ddd88416d46edcd72eb7ea922b1d23ef65991b82e57717c99a37f66cf26c61bc", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 560.99
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_274b60625c594be3.mp4"
+thumbnail_backdrop_id: "url:a4a756f276faa7bf9f836cc374df435ba45905ec3231a21c5f74725b07e3b595"
 ---
 
 ## Scene 1 — The Evening Surrender

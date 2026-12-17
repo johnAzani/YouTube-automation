@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:22:46Z",
+  "generated_at": "2026-12-17T17:26:34Z",
   "monitor_generated_at": "2026-12-17T13:08:40.451892+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1767,
-    "published_longform": 629,
+    "published_total": 1768,
+    "published_longform": 630,
     "published_shorts": 1138,
-    "public_total": 1765,
-    "queued_longform": 158,
+    "public_total": 1766,
+    "queued_longform": 157,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 196,
-        "published_longform": 67,
+        "published_total": 197,
+        "published_longform": 68,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 195,
-        "queued_longform": 22,
+        "public_total": 196,
+        "queued_longform": 21,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0993",
-        "title": "Rest for a Weary Spirit: Luke 2:29 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "5mbc_FUikmo",
-        "watch_url": "https://youtu.be/5mbc_FUikmo",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T09:22:05Z"
-      },
-      "next_queued_longform": {
         "id": "0994",
         "title": "Finding God in the Quiet Hours: Matthew 14:23 | The Secret Place",
-        "words": 1387,
+        "format": "longform",
+        "youtube_video_id": "7aYxrkBLT00",
+        "watch_url": "https://youtu.be/7aYxrkBLT00",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T17:25:27Z"
+      },
+      "next_queued_longform": {
+        "id": "0995",
+        "title": "Peace Above the Roar of the Waters: Psalm 93:3-4 | The Secret Place",
+        "words": 1530,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0994",
+      "slug": "finding-god-in-the-quiet-hours-matthew-14-23",
+      "file": "0994-finding-god-in-the-quiet-hours-matthew-14-23.md",
+      "title": "Finding God in the Quiet Hours: Matthew 14:23 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T17:25:27Z",
+      "youtube_video_id": "7aYxrkBLT00",
+      "watch_url": "https://youtu.be/7aYxrkBLT00",
+      "youtu_be_url": "https://youtu.be/7aYxrkBLT00",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7aYxrkBLT00/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7aYxrkBLT00/hqdefault.jpg",
+      "thumb_text": "ALONE TO PRAY",
+      "thumbnail_pending": false,
+      "duration_label": "9m 21s",
+      "words": 1387
+    },
     {
       "id": "1008",
       "slug": "the-day-is-thine-psalm-74-16",
@@ -43735,19 +43759,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0994",
-        "slug": "finding-god-in-the-quiet-hours-matthew-14-23",
-        "file": "0994-finding-god-in-the-quiet-hours-matthew-14-23.md",
-        "title": "Finding God in the Quiet Hours: Matthew 14:23 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1387
       },
       {
         "id": "0995",
