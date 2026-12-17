@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:28:13Z",
+  "generated_at": "2026-12-17T20:52:42Z",
   "monitor_generated_at": "2026-12-17T19:54:51.323864+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1773,
-    "published_longform": 635,
+    "published_total": 1774,
+    "published_longform": 636,
     "published_shorts": 1138,
-    "public_total": 1771,
-    "queued_longform": 152,
+    "public_total": 1772,
+    "queued_longform": 151,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 197,
-        "published_longform": 68,
+        "published_total": 198,
+        "published_longform": 69,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 196,
-        "queued_longform": 21,
+        "public_total": 197,
+        "queued_longform": 20,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0994",
-        "title": "Finding God in the Quiet Hours: Matthew 14:23 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "7aYxrkBLT00",
-        "watch_url": "https://youtu.be/7aYxrkBLT00",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T17:25:27Z"
-      },
-      "next_queued_longform": {
         "id": "0995",
         "title": "Peace Above the Roar of the Waters: Psalm 93:3-4 | The Secret Place",
-        "words": 1530,
+        "format": "longform",
+        "youtube_video_id": "E9WFzYms7Do",
+        "watch_url": "https://youtu.be/E9WFzYms7Do",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T20:51:28Z"
+      },
+      "next_queued_longform": {
+        "id": "0996",
+        "title": "The Presence of God in the Quiet Hour: 2 Corinthians 13:11",
+        "words": 1345,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0995",
+      "slug": "peace-above-the-roar-of-the-waters-psalm-93-3-4",
+      "file": "0995-peace-above-the-roar-of-the-waters-psalm-93-3-4.md",
+      "title": "Peace Above the Roar of the Waters: Psalm 93:3-4 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T20:51:28Z",
+      "youtube_video_id": "E9WFzYms7Do",
+      "watch_url": "https://youtu.be/E9WFzYms7Do",
+      "youtu_be_url": "https://youtu.be/E9WFzYms7Do",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/E9WFzYms7Do/edit",
+      "thumb_url": "https://i.ytimg.com/vi/E9WFzYms7Do/hqdefault.jpg",
+      "thumb_text": "MIGHTIER THAN THE WAVES",
+      "thumbnail_pending": false,
+      "duration_label": "10m 02s",
+      "words": 1530
+    },
     {
       "id": "1086",
       "slug": "touched-and-made-perfectly-whole-matthew-14-34-36",
@@ -43853,19 +43877,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0995",
-        "slug": "peace-above-the-roar-of-the-waters-psalm-93-3-4",
-        "file": "0995-peace-above-the-roar-of-the-waters-psalm-93-3-4.md",
-        "title": "Peace Above the Roar of the Waters: Psalm 93:3-4 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1530
       },
       {
         "id": "0996",
