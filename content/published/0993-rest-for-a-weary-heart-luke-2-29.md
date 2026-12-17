@@ -90,6 +90,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_94d1c5ffbb2d3352.mp4"
 thumbnail_backdrop_id: "url:c982e9a65f8ccce618db22791d297cf2e8b69b671e70b295e19a5975aa375e49"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Midnight Quiet and the Weary Spirit
