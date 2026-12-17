@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 3508,
+      "late_minutes": 3815,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-14T05:09:42+00:00",
+      "ran_at": "2026-12-14T10:16:22+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -44,27 +44,6 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 143,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-17T17:37:25+00:00",
-      "slot": "2026-12-17T15:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
-      "late_minutes": 135,
-      "name": "Produce video",
-      "ran_at": "2026-12-17T16:29:38+00:00",
-      "slot": "2026-12-17T14:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 133,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-17T17:36:10+00:00",
-      "slot": "2026-12-17T15:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
       "late_minutes": 125,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-16T21:19:47+00:00",
@@ -79,8 +58,8 @@
       "workflow": "gemini_brain.yml"
     }
   ],
-  "generated_at": "2026-12-17T17:39:44.467874+00:00",
-  "last_run_at": "2026-12-17T17:38:54+00:00",
+  "generated_at": "2026-12-17T19:54:10.742192+00:00",
+  "last_run_at": "2026-12-17T19:53:43+00:00",
   "on_time": [
     {
       "late_minutes": 64,
@@ -97,6 +76,13 @@
       "workflow": "channel-analytics.yml"
     },
     {
+      "late_minutes": 31,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-17T19:45:11+00:00",
+      "slot": "2026-12-17T19:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 107,
       "name": "Keepalive",
       "ran_at": "2026-12-14T05:10:53+00:00",
@@ -104,10 +90,17 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 109,
+      "late_minutes": 90,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-17T19:53:43+00:00",
+      "slot": "2026-12-17T18:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 66,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-17T17:36:10+00:00",
-      "slot": "2026-12-17T15:47:00+00:00",
+      "ran_at": "2026-12-17T19:53:24+00:00",
+      "slot": "2026-12-17T18:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
