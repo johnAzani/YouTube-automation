@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:04:34Z",
+  "generated_at": "2026-12-17T17:19:31Z",
   "monitor_generated_at": "2026-12-17T13:08:40.451892+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1765,
-    "published_longform": 627,
+    "published_total": 1766,
+    "published_longform": 628,
     "published_shorts": 1138,
-    "public_total": 1763,
-    "queued_longform": 160,
+    "public_total": 1764,
+    "queued_longform": 159,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 169,
-        "published_longform": 64,
+        "published_total": 170,
+        "published_longform": 65,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 169,
-        "queued_longform": 7,
+        "public_total": 170,
+        "queued_longform": 6,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1084",
-        "title": "Cleansing in the Humble Waters: 2 Kings 5:10-14 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "jVRF_r6jR4U",
-        "watch_url": "https://youtu.be/jVRF_r6jR4U",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T09:23:25Z"
-      },
-      "next_queued_longform": {
         "id": "1085",
         "title": "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm",
-        "words": 903,
+        "format": "longform",
+        "youtube_video_id": "VgV14jwRaFE",
+        "watch_url": "https://youtu.be/VgV14jwRaFE",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T17:18:12Z"
+      },
+      "next_queued_longform": {
+        "id": "1086",
+        "title": "Touched and Made Perfectly Whole: Matthew 14:34-36 | The Healing Balm",
+        "words": 923,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1085",
+      "slug": "strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm",
+      "file": "1085-strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm.md",
+      "title": "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T17:18:12Z",
+      "youtube_video_id": "VgV14jwRaFE",
+      "watch_url": "https://youtu.be/VgV14jwRaFE",
+      "youtu_be_url": "https://youtu.be/VgV14jwRaFE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/VgV14jwRaFE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VgV14jwRaFE/hqdefault.jpg",
+      "thumb_text": "NOT ONE FEEBLE",
+      "thumbnail_pending": false,
+      "duration_label": "6m 23s",
+      "words": 903
+    },
     {
       "id": "1156",
       "slug": "when-your-house-needs-the-presence-of-god-1-chronicles-13-14",
@@ -44012,19 +44036,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1085",
-        "slug": "strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm",
-        "file": "1085-strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm.md",
-        "title": "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 903
       },
       {
         "id": "1086",
