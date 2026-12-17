@@ -1,8 +1,8 @@
 ---
 id: '1049'
-title: "A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch"
+title: 'A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch'
 slug: when-time-weighs-heavy-psalm-90-4
-status: approved
+status: quota_paused
 channel: prayer4
 privacy: public
 format: longform
@@ -48,32 +48,38 @@ asset_query_verification:
   - query: starry night sky milky way mountains
     verified: true
     usable: 4
-    evidence: 4x Public domain — NPS / NASA dark sky reserve astrophotography
+    evidence: "4x Public domain \u2014 NPS / NASA dark sky reserve astrophotography"
   - query: aurora borealis night sky mountains
     verified: true
     usable: 4
-    evidence: 4x Public domain — NASA / NOAA / NPS northern lights night-watch photography
+    evidence: "4x Public domain \u2014 NASA / NOAA / NPS northern lights night-watch\
+      \ photography"
   - query: ancient chapel interior candlelight peaceful sanctuary
     verified: true
     usable: 4
-    evidence: 4x Public domain — verified Wikimedia Commons / USGS / NPS / NASA imagery
+    evidence: "4x Public domain \u2014 verified Wikimedia Commons / USGS / NPS / NASA\
+      \ imagery"
   - query: star night sky over quiet countryside peaceful
     verified: true
     usable: 4
-    evidence: 4x Public domain — verified Wikimedia Commons / USGS / NPS / NASA imagery
+    evidence: "4x Public domain \u2014 verified Wikimedia Commons / USGS / NPS / NASA\
+      \ imagery"
   - query: peaceful night landscape moon over calm lake
     verified: true
     usable: 4
-    evidence: 4x Public domain — verified Wikimedia Commons / USGS / NPS / NASA imagery
+    evidence: "4x Public domain \u2014 verified Wikimedia Commons / USGS / NPS / NASA\
+      \ imagery"
   - query: calm mountain lake still water reflection nightfall
     verified: true
     usable: 4
-    evidence: 4x Public domain — NPS Mirror Lake and Crater Lake twilight scans
+    evidence: "4x Public domain \u2014 NPS Mirror Lake and Crater Lake twilight scans"
 originality:
   original_thesis: true
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+quota_reset_utc: '2026-12-18T08:00:00+00:00'
+pause_reason: gemini_api_daily_quota_exhausted
 ---
 
 ## Scene 1 — The Silence of the Watch

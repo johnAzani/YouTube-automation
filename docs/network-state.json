@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:11:57Z",
+  "generated_at": "2026-12-17T10:33:23Z",
   "monitor_generated_at": "2026-12-17T10:10:19.520666+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -244,7 +244,7 @@
         "id": "1049",
         "title": "A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch",
         "words": 3393,
-        "status": "approved"
+        "status": "quota_paused"
       },
       "next_queued_short": null,
       "feedback": {
@@ -43863,7 +43863,7 @@
         "title": "A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
-        "status": "approved",
+        "status": "quota_paused",
         "niche": "faith and prayer",
         "publishable": true,
         "target_minutes": 6,
