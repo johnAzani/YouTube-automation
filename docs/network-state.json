@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:19:31Z",
+  "generated_at": "2026-12-17T17:22:16Z",
   "monitor_generated_at": "2026-12-17T13:08:40.451892+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -549,7 +549,7 @@
         "id": "0757",
         "title": "Praise Him in the Heights: Psalm 148:1-14 | The Praise Garden",
         "words": 1528,
-        "status": "approved"
+        "status": "quota_paused"
       },
       "next_queued_short": null,
       "feedback": {
@@ -43277,7 +43277,7 @@
         "title": "Praise Him in the Heights: Psalm 148:1-14 | The Praise Garden",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
-        "status": "approved",
+        "status": "quota_paused",
         "niche": "faith and prayer",
         "publishable": true,
         "target_minutes": 6,
