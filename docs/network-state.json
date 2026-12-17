@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:26:21Z",
+  "generated_at": "2026-12-17T01:27:26Z",
   "monitor_generated_at": "2026-12-16T22:24:57.174443+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1747,
-    "published_longform": 609,
+    "published_total": 1748,
+    "published_longform": 610,
     "published_shorts": 1138,
-    "public_total": 1745,
-    "queued_longform": 178,
+    "public_total": 1746,
+    "queued_longform": 177,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 204,
-        "published_longform": 73,
+        "published_total": 205,
+        "published_longform": 74,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 203,
-        "queued_longform": 28,
+        "public_total": 204,
+        "queued_longform": 27,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1005",
-        "title": "Standing Before Him Early: Genesis 19:27 | The Morning Altar",
+        "id": "1006",
+        "title": "Starting Your Day With Worship: 1 Samuel 1:19 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "5tKoeHSKRNg",
-        "watch_url": "https://youtu.be/5tKoeHSKRNg",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T16:21:59Z"
+        "youtube_video_id": "mYYIhcCuQ18",
+        "watch_url": "https://youtu.be/mYYIhcCuQ18",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T01:26:22Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1006",
+      "slug": "morning-worship-and-your-day-with-god-1-samuel-1-19",
+      "file": "1006-morning-worship-and-your-day-with-god-1-samuel-1-19.md",
+      "title": "Starting Your Day With Worship: 1 Samuel 1:19 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T01:26:22Z",
+      "youtube_video_id": "mYYIhcCuQ18",
+      "watch_url": "https://youtu.be/mYYIhcCuQ18",
+      "youtu_be_url": "https://youtu.be/mYYIhcCuQ18",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/mYYIhcCuQ18/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mYYIhcCuQ18/hqdefault.jpg",
+      "thumb_text": "ROSE UP TO WORSHIP",
+      "thumbnail_pending": false,
+      "duration_label": "5m 47s",
+      "words": 942
+    },
     {
       "id": "1083",
       "slug": "jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm",
@@ -43476,19 +43500,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1257
-      },
-      {
-        "id": "1006",
-        "slug": "morning-worship-and-your-day-with-god-1-samuel-1-19",
-        "file": "1006-morning-worship-and-your-day-with-god-1-samuel-1-19.md",
-        "title": "Starting Your Day With Worship: 1 Samuel 1:19 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 942
       },
       {
         "id": "1007",

@@ -2,7 +2,7 @@
 id: '1006'
 title: "Starting Your Day With Worship: 1 Samuel 1:19 | The Morning Altar"
 slug: morning-worship-and-your-day-with-god-1-samuel-1-19
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T01:26:22Z"
+youtube_video_id: "mYYIhcCuQ18"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:23375210568857def990e3195a62ad7d2191ee0b18d79f7513b3d3d1ab8d4516", "sha256:84c6e7b9c1e6fdf7d0220540397ef2ae8be917af2fb1868e4ec35204f1e9b124", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:b0a94d801c9a26442ff702b4c662463f8f9fa85d0b673673fefc2335583d755a", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:9f23426e2657198dc002a0855971060248209db0be2ce5c7bbc88b6932dc3bb3", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:fb0f23db65c0c1f767dc3e627a1ea55d6a6545070d363a16e86281284200eaca", "url:fed9760d870537328e605f776eca9a05ef50778c1ca2748a15277c1d403d9f1f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 346.56
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_615d3312d78cd2f5.jpg"
+thumbnail_backdrop_id: "url:fb0f23db65c0c1f767dc3e627a1ea55d6a6545070d363a16e86281284200eaca"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer
