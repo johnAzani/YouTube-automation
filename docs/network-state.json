@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:23:12Z",
+  "generated_at": "2026-12-17T09:24:23Z",
   "monitor_generated_at": "2026-12-17T05:17:36.014218+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1756,
-    "published_longform": 618,
+    "published_total": 1757,
+    "published_longform": 619,
     "published_shorts": 1138,
-    "public_total": 1754,
-    "queued_longform": 169,
+    "public_total": 1755,
+    "queued_longform": 168,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 168,
-        "published_longform": 63,
+        "published_total": 169,
+        "published_longform": 64,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 168,
-        "queued_longform": 8,
+        "public_total": 169,
+        "queued_longform": 7,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1083",
-        "title": "Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "GKHZnKfnGLU",
-        "watch_url": "https://youtu.be/GKHZnKfnGLU",
-        "published_on": "2026-12-16",
-        "published_at": "2026-12-16T21:16:49Z"
-      },
-      "next_queued_longform": {
         "id": "1084",
         "title": "Cleansing in the Humble Waters: 2 Kings 5:10-14 | The Healing Balm",
-        "words": 1370,
+        "format": "longform",
+        "youtube_video_id": "jVRF_r6jR4U",
+        "watch_url": "https://youtu.be/jVRF_r6jR4U",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T09:23:25Z"
+      },
+      "next_queued_longform": {
+        "id": "1085",
+        "title": "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm",
+        "words": 903,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1084",
+      "slug": "cleansing-in-the-humble-waters-2-kings-5-10-14",
+      "file": "1084-cleansing-in-the-humble-waters-2-kings-5-10-14.md",
+      "title": "Cleansing in the Humble Waters: 2 Kings 5:10-14 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T09:23:25Z",
+      "youtube_video_id": "jVRF_r6jR4U",
+      "watch_url": "https://youtu.be/jVRF_r6jR4U",
+      "youtu_be_url": "https://youtu.be/jVRF_r6jR4U",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/jVRF_r6jR4U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jVRF_r6jR4U/hqdefault.jpg",
+      "thumb_text": "HIS FLESH CAME AGAIN",
+      "thumbnail_pending": false,
+      "duration_label": "9m 11s",
+      "words": 1370
+    },
     {
       "id": "0993",
       "slug": "rest-for-a-weary-heart-luke-2-29",
@@ -43848,19 +43872,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1084",
-        "slug": "cleansing-in-the-humble-waters-2-kings-5-10-14",
-        "file": "1084-cleansing-in-the-humble-waters-2-kings-5-10-14.md",
-        "title": "Cleansing in the Humble Waters: 2 Kings 5:10-14 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1370
       },
       {
         "id": "1085",
