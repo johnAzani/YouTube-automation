@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 3815,
+      "late_minutes": 3931,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-14T10:16:22+00:00",
+      "ran_at": "2026-12-14T12:12:19+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -44,6 +44,13 @@
       "workflow": "reporting-jobs.yml"
     },
     {
+      "late_minutes": 159,
+      "name": "automation-health",
+      "ran_at": "2026-12-17T22:53:35+00:00",
+      "slot": "2026-12-17T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
+    {
       "late_minutes": 125,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-16T21:19:47+00:00",
@@ -58,8 +65,8 @@
       "workflow": "gemini_brain.yml"
     }
   ],
-  "generated_at": "2026-12-17T22:19:52.725377+00:00",
-  "last_run_at": "2026-12-17T22:19:02+00:00",
+  "generated_at": "2026-12-17T22:54:40.003216+00:00",
+  "last_run_at": "2026-12-17T22:53:35+00:00",
   "on_time": [
     {
       "late_minutes": 100,
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
