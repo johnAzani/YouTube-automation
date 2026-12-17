@@ -2,7 +2,7 @@
 id: '1101'
 title: 'When Provision Feels Delayed: Joel 2:19 | The Provision Table'
 slug: when-provision-feels-delayed-joel-2-19
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-17"
+published_at: "2026-12-17T11:10:09Z"
+youtube_video_id: "no0rF-MbSac"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26f2a6159d77d93fa856a69246c2eb88032608899f1e2902644134a269bd2d68", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:a829989d64cb9c8f7374b9746b9bec31fb6353489aef7b76478eadebbe478827", "sha256:bb37ad001ab4b18c9d13a9ca7969de89e0a7d9f81e6a00267321d8b35e86e25e", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:fa17634d979cb94ac6eafacb265c2469fa7669e6107fcd2b34b703160cf6ba46", "url:00fe349a597f2e99d797c7c2d82730db5ad7bfdb827e86624ce31ddf6dfeac3e", "url:3905c1c2b7acfa65a90b0663274258438ee0b6aede3790c5f40c9d765c9a315f", "url:78ec34fc2c287ff7243277ddf38d7c36137534604322d7200c64a081d96587e5", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 506.16
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_fc20f19614085fe1.mp4"
+thumbnail_backdrop_id: "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

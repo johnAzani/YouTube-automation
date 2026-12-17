@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:53:07Z",
+  "generated_at": "2026-12-17T11:11:14Z",
   "monitor_generated_at": "2026-12-17T10:10:19.520666+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1760,
-    "published_longform": 622,
+    "published_total": 1761,
+    "published_longform": 623,
     "published_shorts": 1138,
-    "public_total": 1758,
-    "queued_longform": 165,
+    "public_total": 1759,
+    "queued_longform": 164,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 172,
-        "published_longform": 58,
+        "published_total": 173,
+        "published_longform": 59,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 172,
-        "queued_longform": 17,
+        "public_total": 173,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1100",
-        "title": "Honest Labour and Generous Provision: 2 Corinthians 9:6-7",
-        "format": "longform",
-        "youtube_video_id": "VHGBW19-SYU",
-        "watch_url": "https://youtu.be/VHGBW19-SYU",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T05:14:38Z"
-      },
-      "next_queued_longform": {
         "id": "1101",
         "title": "When Provision Feels Delayed: Joel 2:19 | The Provision Table",
-        "words": 1321,
+        "format": "longform",
+        "youtube_video_id": "no0rF-MbSac",
+        "watch_url": "https://youtu.be/no0rF-MbSac",
+        "published_on": "2026-12-17",
+        "published_at": "2026-12-17T11:10:09Z"
+      },
+      "next_queued_longform": {
+        "id": "1102",
+        "title": "Finding Provision in Unfamiliar Tasks: Matthew 17:24-27",
+        "words": 1200,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1101",
+      "slug": "when-provision-feels-delayed-joel-2-19",
+      "file": "1101-when-provision-feels-delayed-joel-2-19.md",
+      "title": "When Provision Feels Delayed: Joel 2:19 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-17",
+      "published_at": "2026-12-17T11:10:09Z",
+      "youtube_video_id": "no0rF-MbSac",
+      "watch_url": "https://youtu.be/no0rF-MbSac",
+      "youtu_be_url": "https://youtu.be/no0rF-MbSac",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/no0rF-MbSac/edit",
+      "thumb_url": "https://i.ytimg.com/vi/no0rF-MbSac/hqdefault.jpg",
+      "thumb_text": "I WILL SEND YOU",
+      "thumbnail_pending": false,
+      "duration_label": "8m 26s",
+      "words": 1321
+    },
     {
       "id": "1155",
       "slug": "seeking-gods-permanent-blessing-upon-your-home",
@@ -43957,19 +43981,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "1101",
-        "slug": "when-provision-feels-delayed-joel-2-19",
-        "file": "1101-when-provision-feels-delayed-joel-2-19.md",
-        "title": "When Provision Feels Delayed: Joel 2:19 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1321
       },
       {
         "id": "1102",
