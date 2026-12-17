@@ -90,6 +90,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_ea5af8761a6f7c2b.mp4"
 thumbnail_backdrop_id: "url:16d446f67e8a42092ec96d8799d070257670115c96878390ec335fda5094cb9e"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Room at Night and the Rising Tide
