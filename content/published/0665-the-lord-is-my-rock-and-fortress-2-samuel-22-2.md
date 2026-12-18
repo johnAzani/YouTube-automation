@@ -2,7 +2,7 @@
 id: '0665'
 title: 'The Lord Is My Rock and Fortress: 2 Samuel 22:2 | The Covenant Shield'
 slug: the-lord-is-my-rock-and-fortress-2-samuel-22-2
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T18:32:47Z"
+youtube_video_id: "SvLKU7WYna4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:3e68e9ede1f6d6087e3fafec722e90b5c2b523d3104ff952c78e24aee04413e1", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:b0fdf2ffcb5404e3a053ccdcc52fd3d73974df99a2cf2a7d71e4c90e348ffb07", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "url:09789a4f86a7aaddebdb196d6125905af92482e78ee46e8809896f99b5de49bc", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 468.16
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_bf9ede344ba08535.mp4"
+thumbnail_backdrop_id: "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD

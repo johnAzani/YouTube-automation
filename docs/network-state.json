@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:30:59Z",
+  "generated_at": "2026-12-18T18:34:04Z",
   "monitor_generated_at": "2026-12-18T17:36:57.030503+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1794,
-    "published_longform": 656,
+    "published_total": 1795,
+    "published_longform": 657,
     "published_shorts": 1138,
-    "public_total": 1792,
-    "queued_longform": 131,
+    "public_total": 1793,
+    "queued_longform": 130,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -464,23 +464,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 172,
-        "published_longform": 56,
+        "published_total": 173,
+        "published_longform": 57,
         "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 172,
-        "queued_longform": 16,
+        "public_total": 173,
+        "queued_longform": 15,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0664",
-        "title": "Kept From the Hour of Trial: Revelation 3:10 | The Covenant Shield",
+        "id": "0665",
+        "title": "The Lord Is My Rock and Fortress: 2 Samuel 22:2 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "FaI-bae_spg",
-        "watch_url": "https://youtu.be/FaI-bae_spg",
+        "youtube_video_id": "SvLKU7WYna4",
+        "watch_url": "https://youtu.be/SvLKU7WYna4",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T09:34:27Z"
+        "published_at": "2026-12-18T18:32:47Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0665",
+      "slug": "the-lord-is-my-rock-and-fortress-2-samuel-22-2",
+      "file": "0665-the-lord-is-my-rock-and-fortress-2-samuel-22-2.md",
+      "title": "The Lord Is My Rock and Fortress: 2 Samuel 22:2 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T18:32:47Z",
+      "youtube_video_id": "SvLKU7WYna4",
+      "watch_url": "https://youtu.be/SvLKU7WYna4",
+      "youtu_be_url": "https://youtu.be/SvLKU7WYna4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/SvLKU7WYna4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SvLKU7WYna4/hqdefault.jpg",
+      "thumb_text": "MY ROCK",
+      "thumbnail_pending": false,
+      "duration_label": "7m 48s",
+      "words": 1106
+    },
     {
       "id": "0758",
       "slug": "praise-god-in-his-sanctuary-psalm-150-psalm-150-1-5",
@@ -43733,19 +43757,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0665",
-        "slug": "the-lord-is-my-rock-and-fortress-2-samuel-22-2",
-        "file": "0665-the-lord-is-my-rock-and-fortress-2-samuel-22-2.md",
-        "title": "The Lord Is My Rock and Fortress: 2 Samuel 22:2 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1106
       },
       {
         "id": "0666",
