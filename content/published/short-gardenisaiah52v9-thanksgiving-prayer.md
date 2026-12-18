@@ -32,9 +32,9 @@ thumbnail_poster: ["WASTE PLACES", "SHALL SING", "CHRIST IS COMING", "ISAIAH 52:
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_6f002052fe729f82.mp4"
 thumbnail_backdrop_id: "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18"
-thumbnail_retry_after: "2026-12-18T03:34:13Z"
+thumbnail_retry_after: "2026-12-25T05:39:34Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Cold ruins in your heart can sing today. In this season of Advent, as we watch for the coming light, hear the promise of God from Isaiah 52:9: Break forth into joy, sing together, ye waste places of Jerusalem: for the LORD hath comforted his people, he hath redeemed Jerusalem. Father, we thank You that no quiet, broken corner of our lives is hidden from Your tender comfort. As the light of Christ draws near in our dark hours, redeem every worn path and restore our joy. Give us strength to praise You while we wait. Amen. Cold ruins in your heart can sing today.

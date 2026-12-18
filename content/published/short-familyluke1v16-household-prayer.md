@@ -32,9 +32,9 @@ thumbnail_poster: ["LUKE 1:16-17", "ADVENT PRAYER FOR", "YOUR HOME", "HEARTS TUR
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_d528d09d7918ba38.mp4"
 thumbnail_backdrop_id: "url:ac5885157796c2557da3a7fd028aa286a26e7624415986d8c063aa323e1b74e5"
-thumbnail_retry_after: "2026-12-18T03:34:05Z"
+thumbnail_retry_after: "2026-12-25T05:39:24Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your family waits in this quiet Advent season. You long to see peace and wisdom restored under your roof. And many of the children of Israel shall he turn to the Lord their God. And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord. Lord, prepare our home for your light this season. Turn our children to your wisdom, heal broken bonds, and gather our loved ones into your truth. Amen. Your family waits in this quiet Advent season.
