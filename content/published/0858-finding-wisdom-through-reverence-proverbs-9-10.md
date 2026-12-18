@@ -2,7 +2,7 @@
 id: 0858
 title: "A Quiet Heart That Trusts God: Proverbs 9:10 | The Guided Path"
 slug: finding-wisdom-through-reverence-proverbs-9-10
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "Finding Wisdom Through Reverence: Proverbs 9:10 | The Guided Path"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-18"
+published_at: "2026-12-18T19:37:45Z"
+youtube_video_id: "tSxUjqwOsXE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2d021bd1da5c4ca2205180ad5b7be3d13049fa87c0f35c461c8b979ff522d10d", "sha256:3274a847d3f2b5939726e064ebddf6d308c3d54d58b0b7bfe7b35bd275f779df", "sha256:88b7387b946d31fc6309427a805288e2d1cd704416a3bf7cc757a432fa8a2801", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:dbc8b16bfefe2ad9c5dcd9c341c7d12d7dd85f32059650edd6da1d015eb49123", "sha256:e294540823958cb8ff6bce72f1fc0cdafcbeee3c6e41ae8f436d9e16275b8151", "url:1ec2d70f4a96d91c8dcef2deb2a2eabed3d7162d179063f93e3f70b9ba626e82", "url:77b78ca703726a23946bc1fe2af336be7dcb29b5fbd75a85c058538d24faef8e", "url:83680e0274afbef8193dc9f6f0dfec94cff8c16907b20b8f0f0383e813b44a20", "url:86fe713aa2de221e61f68b0609318ab2162d38cacad27ff1910d1e9b12d951c3", "url:c875f738eae65f6320ade38e58ea8820ecc6e8e6a8c488f0869a603cc0ffd47a", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 465.34
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_187dcb686dfcf826.mp4"
+thumbnail_backdrop_id: "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

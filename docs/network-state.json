@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:34:04Z",
+  "generated_at": "2026-12-18T19:38:51Z",
   "monitor_generated_at": "2026-12-18T17:36:57.030503+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1795,
-    "published_longform": 657,
+    "published_total": 1796,
+    "published_longform": 658,
     "published_shorts": 1138,
-    "public_total": 1793,
-    "queued_longform": 130,
+    "public_total": 1794,
+    "queued_longform": 129,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -590,23 +590,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 162,
-        "published_longform": 57,
+        "published_total": 163,
+        "published_longform": 58,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 162,
-        "queued_longform": 17,
+        "public_total": 163,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0857",
-        "title": "When You Need God to Search Your Heart: Proverbs 21:2",
+        "id": "0858",
+        "title": "A Quiet Heart That Trusts God: Proverbs 9:10 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "FRDBsAZLdf0",
-        "watch_url": "https://youtu.be/FRDBsAZLdf0",
+        "youtube_video_id": "tSxUjqwOsXE",
+        "watch_url": "https://youtu.be/tSxUjqwOsXE",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T11:48:22Z"
+        "published_at": "2026-12-18T19:37:45Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0858",
+      "slug": "finding-wisdom-through-reverence-proverbs-9-10",
+      "file": "0858-finding-wisdom-through-reverence-proverbs-9-10.md",
+      "title": "A Quiet Heart That Trusts God: Proverbs 9:10 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T19:37:45Z",
+      "youtube_video_id": "tSxUjqwOsXE",
+      "watch_url": "https://youtu.be/tSxUjqwOsXE",
+      "youtu_be_url": "https://youtu.be/tSxUjqwOsXE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/tSxUjqwOsXE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tSxUjqwOsXE/hqdefault.jpg",
+      "thumb_text": "THE FEAR",
+      "thumbnail_pending": false,
+      "duration_label": "7m 45s",
+      "words": 1120
+    },
     {
       "id": "0665",
       "slug": "the-lord-is-my-rock-and-fortress-2-samuel-22-2",
@@ -44082,19 +44106,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0858",
-        "slug": "finding-wisdom-through-reverence-proverbs-9-10",
-        "file": "0858-finding-wisdom-through-reverence-proverbs-9-10.md",
-        "title": "A Quiet Heart That Trusts God: Proverbs 9:10 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1120
       },
       {
         "id": "0859",
