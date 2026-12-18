@@ -2,7 +2,7 @@
 id: '1105'
 title: "Blessing on Your Daily Work: Ephesians 4:28 | The Provision Table"
 slug: labour-and-generous-provision-ephesians-4-28
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "Labour and Generous Provision: Ephesians 4:28 | The Provision Table"
 queue_title_fixed_at: "2026-12-14"
+published_on: "2026-12-18"
+published_at: "2026-12-18T20:39:50Z"
+youtube_video_id: "BM-IdNMKv1g"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1322b3f5b32a20e7e97fc9607ff37fb01e858547e0cead6e386a8fa0e05493c2", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:17ea8987d5335857ae5646069f34eaf138986ec409b32bfba34ad393020b5cd4", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:6c9768bafb79bb9811b7eed42eae5f1a64e7b73c619ba0c744c40d3fbd0136f4", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:16e00c189a5fe6fb6c3e2b82fbb096ae1bfbca5de3354900b8f43333cf3422b3", "url:19d8fe4a11cc2d563771b958f008cda159964529c72337224e29f9fd908b2301", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 493.93
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_cd449331776faef2.mp4"
+thumbnail_backdrop_id: "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

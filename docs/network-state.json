@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:54:21Z",
+  "generated_at": "2026-12-18T20:41:13Z",
   "monitor_generated_at": "2026-12-18T19:52:49.789515+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1796,
-    "published_longform": 658,
+    "published_total": 1797,
+    "published_longform": 659,
     "published_shorts": 1138,
-    "public_total": 1794,
-    "queued_longform": 129,
+    "public_total": 1795,
+    "queued_longform": 128,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 176,
-        "published_longform": 62,
+        "published_total": 177,
+        "published_longform": 63,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 176,
-        "queued_longform": 13,
+        "public_total": 177,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1104",
-        "title": "Wisdom First, Then Riches: 2 Chronicles 1:12 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "Msqluk0dIdY",
-        "watch_url": "https://youtu.be/Msqluk0dIdY",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T12:02:18Z"
-      },
-      "next_queued_longform": {
         "id": "1105",
         "title": "Blessing on Your Daily Work: Ephesians 4:28 | The Provision Table",
-        "words": 1195,
+        "format": "longform",
+        "youtube_video_id": "BM-IdNMKv1g",
+        "watch_url": "https://youtu.be/BM-IdNMKv1g",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T20:39:50Z"
+      },
+      "next_queued_longform": {
+        "id": "1106",
+        "title": "Plenteous in Every Work of Thine Hand: Deuteronomy 30:9",
+        "words": 1360,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1105",
+      "slug": "labour-and-generous-provision-ephesians-4-28",
+      "file": "1105-labour-and-generous-provision-ephesians-4-28.md",
+      "title": "Blessing on Your Daily Work: Ephesians 4:28 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T20:39:50Z",
+      "youtube_video_id": "BM-IdNMKv1g",
+      "watch_url": "https://youtu.be/BM-IdNMKv1g",
+      "youtu_be_url": "https://youtu.be/BM-IdNMKv1g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/BM-IdNMKv1g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BM-IdNMKv1g/hqdefault.jpg",
+      "thumb_text": "THAT HE MAY HAVE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 14s",
+      "words": 1195
+    },
     {
       "id": "0858",
       "slug": "finding-wisdom-through-reverence-proverbs-9-10",
@@ -44535,19 +44559,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1105",
-        "slug": "labour-and-generous-provision-ephesians-4-28",
-        "file": "1105-labour-and-generous-provision-ephesians-4-28.md",
-        "title": "Blessing on Your Daily Work: Ephesians 4:28 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1195
       },
       {
         "id": "1106",
