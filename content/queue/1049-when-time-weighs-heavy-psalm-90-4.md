@@ -2,7 +2,7 @@
 id: '1049'
 title: 'A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch'
 slug: when-time-weighs-heavy-psalm-90-4
-status: quota_paused
+status: approved
 channel: prayer4
 privacy: public
 format: longform
@@ -78,8 +78,6 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-quota_reset_utc: '2026-12-18T08:00:00+00:00'
-pause_reason: gemini_api_daily_quota_exhausted
 ---
 
 ## Scene 1 — The Silence of the Watch
