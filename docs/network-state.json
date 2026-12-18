@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:04:15Z",
+  "generated_at": "2026-12-18T16:55:15Z",
   "monitor_generated_at": "2026-12-18T13:02:55.113678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1789,
-    "published_longform": 651,
+    "published_total": 1790,
+    "published_longform": 652,
     "published_shorts": 1138,
-    "public_total": 1787,
-    "queued_longform": 136,
+    "public_total": 1788,
+    "queued_longform": 135,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 199,
-        "published_longform": 70,
+        "published_total": 200,
+        "published_longform": 71,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 198,
-        "queued_longform": 19,
+        "public_total": 199,
+        "queued_longform": 18,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0996",
-        "title": "The Presence of God in the Quiet Hour: 2 Corinthians 13:11",
+        "id": "0998",
+        "title": "Rest From Every Enemy Round About: Deuteronomy 12:10",
         "format": "longform",
-        "youtube_video_id": "n5ZCy0kkRbI",
-        "watch_url": "https://youtu.be/n5ZCy0kkRbI",
+        "youtube_video_id": "OejSI9moULU",
+        "watch_url": "https://youtu.be/OejSI9moULU",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T08:55:33Z"
+        "published_at": "2026-12-18T16:53:57Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0998",
+      "slug": "rest-from-every-enemy-round-about-deuteronomy-12-10",
+      "file": "0998-rest-from-every-enemy-round-about-deuteronomy-12-10.md",
+      "title": "Rest From Every Enemy Round About: Deuteronomy 12:10",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T16:53:57Z",
+      "youtube_video_id": "OejSI9moULU",
+      "watch_url": "https://youtu.be/OejSI9moULU",
+      "youtu_be_url": "https://youtu.be/OejSI9moULU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/OejSI9moULU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/OejSI9moULU/hqdefault.jpg",
+      "thumb_text": "REST FROM EVERY ENEMY",
+      "thumbnail_pending": false,
+      "duration_label": "6m 37s",
+      "words": 997
+    },
     {
       "id": "1131",
       "slug": "arise-o-lord-into-thy-resting-place-2-chronicles-6-41",
@@ -44198,19 +44222,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 841
-      },
-      {
-        "id": "0998",
-        "slug": "rest-from-every-enemy-round-about-deuteronomy-12-10",
-        "file": "0998-rest-from-every-enemy-round-about-deuteronomy-12-10.md",
-        "title": "Rest From Every Enemy Round About: Deuteronomy 12:10",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 997
       },
       {
         "id": "0999",

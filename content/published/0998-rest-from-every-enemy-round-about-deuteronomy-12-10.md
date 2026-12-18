@@ -2,7 +2,7 @@
 id: 0998
 title: 'Rest From Every Enemy Round About: Deuteronomy 12:10'
 slug: rest-from-every-enemy-round-about-deuteronomy-12-10
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T16:53:57Z"
+youtube_video_id: "OejSI9moULU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0330ae69be3655b05c3e977882af7ff4b6867e42f57eeeb498cecd135c0b0404", "sha256:2677e1265c82fff9f5a189a18bc07d3b31571f56ed48fbe0c1265c7fcd796e1b", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:9cb237ccfb37f2031e904e94cb6f495462f4c1d906e197d9ad58c50081b36be8", "sha256:c398ed063aba43d237b2f2aa32f1604a01e0fa92aa9f21d69c517df44c086585", "sha256:f678837e9439e2c8e9bdfcd3476fa00df7814f76fe33918e65a727c3162747bc", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:2197c6224d26329a8d95086505691f5af667bdb1a2e9ec958c5edac692bc41b6", "url:53509e8240b3f79b5077008cd3729be6be1e85d7c793c426c604aab00324c1c5", "url:cbb93ab85d6a50f6a209e94282b19cf4342f70337e8d4fd2909188aac8a2cfe7", "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131", "url:f580c7b31943d38bcd88f4eec62e925d63d54393e220e663981b11bd2b97077a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 396.72
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1882a50bbfa333ec.mp4"
+thumbnail_backdrop_id: "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Surrender
