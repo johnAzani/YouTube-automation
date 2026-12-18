@@ -2,7 +2,7 @@
 id: 0758
 title: 'Praise God in His Sanctuary: Psalm 150:1-5 | The Praise Garden'
 slug: praise-god-in-his-sanctuary-psalm-150-psalm-150-1-5
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T18:29:52Z"
+youtube_video_id: "z_ISMf2HLYg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:1603ce8fa1a405ed3ae8bc0d0b5067bfa5b5e17a533edd9a234314eb9b9c854e", "sha256:37a84f25066b8d93fc1174bfd3fcd93d8f3b2dcc57d243f1e5c4f0fadd5c5e71", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:d2b152f33a622de5e04bc174269838fed5fb466b01aa1ae3ead0017ee5d25128", "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:e6e5c7ff0bba457d84f02d55db07ed19263107d6eef84e0ba23f27dfe647f2ad", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9", "url:f9389e6888c63822736b0ed03573019258ad7dcec8caa3d579061b48726a7f2f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 543.62
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

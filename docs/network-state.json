@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:38:45Z",
+  "generated_at": "2026-12-18T18:30:59Z",
   "monitor_generated_at": "2026-12-18T17:36:57.030503+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1793,
-    "published_longform": 655,
+    "published_total": 1794,
+    "published_longform": 656,
     "published_shorts": 1138,
-    "public_total": 1791,
-    "queued_longform": 132,
+    "public_total": 1792,
+    "queued_longform": 131,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -527,28 +527,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 164,
-        "published_longform": 58,
+        "published_total": 165,
+        "published_longform": 59,
         "published_shorts": 106,
-        "thumbnail_pending": 164,
-        "public_total": 164,
-        "queued_longform": 12,
+        "thumbnail_pending": 165,
+        "public_total": 165,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0757",
-        "title": "Praise Him in the Heights: Psalm 148:1-14 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "rKzPsATHBKs",
-        "watch_url": "https://youtu.be/rKzPsATHBKs",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T09:39:29Z"
-      },
-      "next_queued_longform": {
         "id": "0758",
         "title": "Praise God in His Sanctuary: Psalm 150:1-5 | The Praise Garden",
-        "words": 1371,
+        "format": "longform",
+        "youtube_video_id": "z_ISMf2HLYg",
+        "watch_url": "https://youtu.be/z_ISMf2HLYg",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T18:29:52Z"
+      },
+      "next_queued_longform": {
+        "id": "0759",
+        "title": "Rejoice With All the Heart: Zephaniah 3:14-15 | The Praise Garden",
+        "words": 1057,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0758",
+      "slug": "praise-god-in-his-sanctuary-psalm-150-psalm-150-1-5",
+      "file": "0758-praise-god-in-his-sanctuary-psalm-150-psalm-150-1-5.md",
+      "title": "Praise God in His Sanctuary: Psalm 150:1-5 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T18:29:52Z",
+      "youtube_video_id": "z_ISMf2HLYg",
+      "watch_url": "https://youtu.be/z_ISMf2HLYg",
+      "youtu_be_url": "https://youtu.be/z_ISMf2HLYg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/z_ISMf2HLYg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/z_ISMf2HLYg/hqdefault.jpg",
+      "thumb_text": "PRAISE HIM WITH TRUMPETS",
+      "thumbnail_pending": true,
+      "duration_label": "9m 04s",
+      "words": 1371
+    },
     {
       "id": "1179",
       "slug": "weary-minds-and-heavy-thoughts-hebrews-12-3",
@@ -43891,19 +43915,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1317
-      },
-      {
-        "id": "0758",
-        "slug": "praise-god-in-his-sanctuary-psalm-150-psalm-150-1-5",
-        "file": "0758-praise-god-in-his-sanctuary-psalm-150-psalm-150-1-5.md",
-        "title": "Praise God in His Sanctuary: Psalm 150:1-5 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1371
       },
       {
         "id": "0759",
