@@ -2,7 +2,7 @@
 id: '1179'
 title: 'Weary Minds and Heavy Thoughts: Hebrews 12:3 | The Midday Watch'
 slug: weary-minds-and-heavy-thoughts-hebrews-12-3
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -67,6 +67,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T17:33:07Z"
+youtube_video_id: "84Lm6Hxu-Vc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:28142829ed1493ec824b62a1444f1822499e7c3e62af497e7703dc592651f60c", "sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:49592f1cdb04e70cbffce6b52566eebc3cbbf6229e0699b70460c2b82b4cbb9b", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:80b767ae497480e12dd4e2a811066fc15549375b1a604abef9752c649b742cc8", "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:5426ecc5453f925dd36ca813703efaa412e9d2adf04fbf674208474b1fb5515d", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:8231d09cef013ac58a08a3cf0fae051e25a8f37c89176702f3db76f71721358c", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 655.93
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_5188bef61332bef2.mp4"
+thumbnail_backdrop_id: "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918"
 ---
 
 ## Scene 1 — The Noonday Pause and the Weary Mind

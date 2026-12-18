@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:13:53Z",
+  "generated_at": "2026-12-18T17:34:28Z",
   "monitor_generated_at": "2026-12-18T13:02:55.113678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1792,
-    "published_longform": 654,
+    "published_total": 1793,
+    "published_longform": 655,
     "published_shorts": 1138,
-    "public_total": 1790,
-    "queued_longform": 133,
+    "public_total": 1791,
+    "queued_longform": 132,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 183,
-        "published_longform": 73,
+        "published_total": 184,
+        "published_longform": 74,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 183,
-        "queued_longform": 5,
+        "public_total": 184,
+        "queued_longform": 4,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1131",
-        "title": "Arise, O Lord, Into Thy Resting Place: 2 Chronicles 6:41",
+        "id": "1179",
+        "title": "Weary Minds and Heavy Thoughts: Hebrews 12:3 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "OZh7bMxJfQg",
-        "watch_url": "https://youtu.be/OZh7bMxJfQg",
+        "youtube_video_id": "84Lm6Hxu-Vc",
+        "watch_url": "https://youtu.be/84Lm6Hxu-Vc",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T12:07:33Z"
+        "published_at": "2026-12-18T17:33:07Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1179",
+      "slug": "weary-minds-and-heavy-thoughts-hebrews-12-3",
+      "file": "1179-weary-minds-and-heavy-thoughts-hebrews-12-3.md",
+      "title": "Weary Minds and Heavy Thoughts: Hebrews 12:3 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T17:33:07Z",
+      "youtube_video_id": "84Lm6Hxu-Vc",
+      "watch_url": "https://youtu.be/84Lm6Hxu-Vc",
+      "youtu_be_url": "https://youtu.be/84Lm6Hxu-Vc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/84Lm6Hxu-Vc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/84Lm6Hxu-Vc/hqdefault.jpg",
+      "thumb_text": "WHEN THE MIND",
+      "thumbnail_pending": false,
+      "duration_label": "10m 56s",
+      "words": 1650
+    },
     {
       "id": "1159",
       "slug": "fruitful-branches-by-a-well-genesis-49-22-the-family-altar",
@@ -45206,19 +45230,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1114
-      },
-      {
-        "id": "1179",
-        "slug": "weary-minds-and-heavy-thoughts-hebrews-12-3",
-        "file": "1179-weary-minds-and-heavy-thoughts-hebrews-12-3.md",
-        "title": "Weary Minds and Heavy Thoughts: Hebrews 12:3 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1650
       },
       {
         "id": "1180",
