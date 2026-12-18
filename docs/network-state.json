@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:40:55Z",
+  "generated_at": "2026-12-18T11:46:56Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1784,
-    "published_longform": 646,
+    "published_total": 1785,
+    "published_longform": 647,
     "published_shorts": 1138,
-    "public_total": 1782,
-    "queued_longform": 141,
+    "public_total": 1783,
+    "queued_longform": 140,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 170,
-        "published_longform": 64,
+        "published_total": 171,
+        "published_longform": 65,
         "published_shorts": 106,
-        "thumbnail_pending": 170,
-        "public_total": 170,
-        "queued_longform": 15,
+        "thumbnail_pending": 171,
+        "public_total": 171,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1157",
-        "title": "When Your Family Needs God''s Peace: 2 Samuel 6:12 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "ZYhHWqgjtTM",
-        "watch_url": "https://youtu.be/ZYhHWqgjtTM",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T03:23:18Z"
-      },
-      "next_queued_longform": {
         "id": "1158",
         "title": "When Your Soul Longs for God: Psalm 84:4 | The Family Altar",
-        "words": 1262,
+        "format": "longform",
+        "youtube_video_id": "HpgIW0L9d7g",
+        "watch_url": "https://youtu.be/HpgIW0L9d7g",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T11:45:45Z"
+      },
+      "next_queued_longform": {
+        "id": "1159",
+        "title": "Fruitful Branches By a Well: Genesis 49:22 | The Family Altar",
+        "words": 1287,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1158",
+      "slug": "the-joy-of-dwelling-in-gods-house-psalm-84-4",
+      "file": "1158-the-joy-of-dwelling-in-gods-house-psalm-84-4.md",
+      "title": "When Your Soul Longs for God: Psalm 84:4 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T11:45:45Z",
+      "youtube_video_id": "HpgIW0L9d7g",
+      "watch_url": "https://youtu.be/HpgIW0L9d7g",
+      "youtu_be_url": "https://youtu.be/HpgIW0L9d7g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/HpgIW0L9d7g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HpgIW0L9d7g/hqdefault.jpg",
+      "thumb_text": "DWELL IN THY HOUSE",
+      "thumbnail_pending": true,
+      "duration_label": "8m 25s",
+      "words": 1262
+    },
     {
       "id": "0757",
       "slug": "praise-him-in-the-heights-psalm-148",
@@ -44832,19 +44856,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1092
-      },
-      {
-        "id": "1158",
-        "slug": "the-joy-of-dwelling-in-gods-house-psalm-84-4",
-        "file": "1158-the-joy-of-dwelling-in-gods-house-psalm-84-4.md",
-        "title": "When Your Soul Longs for God: Psalm 84:4 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1262
       },
       {
         "id": "1159",

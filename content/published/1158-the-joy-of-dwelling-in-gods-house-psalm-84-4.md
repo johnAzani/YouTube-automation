@@ -2,7 +2,7 @@
 id: '1158'
 title: "When Your Soul Longs for God: Psalm 84:4 | The Family Altar"
 slug: the-joy-of-dwelling-in-gods-house-psalm-84-4
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -77,6 +77,17 @@ originality:
   source_notes: true
 title_before: "The Joy of Dwelling in God's House: Psalm 84:4 | The Family Altar"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-18"
+published_at: "2026-12-18T11:45:45Z"
+youtube_video_id: "HpgIW0L9d7g"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:9173f485d5de01b0ea7a607e5c8ac6463b160b12a3d9e0faa34b80a84fd1cff5", "sha256:930c96920e1348eb52f2a894f15bc1eae54bbe59295ed83334d2a1a23d19c08f", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:ef73f483cac964575c9b06ed4f00b8daa07567f027a47ce72ae6dfe973e50f8d", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:555eedc9b7d7d2e3ce65b9e8aec63ecacb5b5c8656aa5b256df9aebc0c349c73", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:7ace09cfdf2cacbb1b8b5f5361850dae417b5b8f20bb8e2498d9cffd77007f1c", "url:7d62a637c8782930fc7f36cca3fb21f1d2297a5e235575bfef779fab6b4cc2b6", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 504.71
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Threshold of His Presence
