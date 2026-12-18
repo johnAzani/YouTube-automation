@@ -58,6 +58,13 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 142,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-18T17:36:20+00:00",
+      "slot": "2026-12-18T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 131,
       "name": "Automation monitor",
       "ran_at": "2026-12-18T17:34:58+00:00",
@@ -79,8 +86,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-18T17:36:03.221322+00:00",
-  "last_run_at": "2026-12-18T17:34:58+00:00",
+  "generated_at": "2026-12-18T17:39:47.989238+00:00",
+  "last_run_at": "2026-12-18T17:38:52+00:00",
   "on_time": [
     {
       "late_minutes": 107,
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
