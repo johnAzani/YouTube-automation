@@ -32,9 +32,9 @@ thumbnail_poster: ["A PRAYER FOR", "YOUR HOUSEHOLD", "RUTH 4:12", "THE FAMILY AL
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_797bc120e8fa8b97.mp4"
 thumbnail_backdrop_id: "url:fb97307037bdf5d91169928a97ac7369c566ee0aa14d686324909a0bb63f6361"
-thumbnail_retry_after: "2026-12-18T08:34:20Z"
+thumbnail_retry_after: "2026-12-25T13:02:38Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You carry quiet hope for your family's future. When the years feel uncertain, God remains faithful to every generation. Ruth chapter four, verse twelve declares: And let thy house be like the house of Pharez, whom Tamar bare unto Judah, of the seed which the LORD shall give thee of this young woman. Lord, build this household by Your unseen grace. Establish our children in Your truth, and let our family line honor You. Give us faith to trust the seeds You plant within our walls. May our home bear fruit for generations to come. Amen, for the quiet hope of your family's future.
