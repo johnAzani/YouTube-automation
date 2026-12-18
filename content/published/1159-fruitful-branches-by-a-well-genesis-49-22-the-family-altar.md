@@ -2,7 +2,7 @@
 id: '1159'
 title: 'Fruitful Branches By a Well: Genesis 49:22 | The Family Altar'
 slug: fruitful-branches-by-a-well-genesis-49-22-the-family-altar
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T17:12:35Z"
+youtube_video_id: "_gOiw5yQFoI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3022336e7fd346281d4144c28b53eae37c5b730e90bbd5d1988d4ee6a11890c3", "sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:deb9fc5b541a7c11690c0212123da82a4a1bb988fcb5491c20120a1e0d1cc1df", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:4ec23238ea4e212bcf088ef370a5a4d77344991a2701d40655d759b3e1d08383", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:96560ada6fa591bb9153b0b4e9a0135d10c5bb5aabc2e1b037d2cf74cb5415aa", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 524.77
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Dwelling Place by the Living Waters

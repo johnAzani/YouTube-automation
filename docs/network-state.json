@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:57:34Z",
+  "generated_at": "2026-12-18T17:13:53Z",
   "monitor_generated_at": "2026-12-18T13:02:55.113678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1791,
-    "published_longform": 653,
+    "published_total": 1792,
+    "published_longform": 654,
     "published_shorts": 1138,
-    "public_total": 1789,
-    "queued_longform": 134,
+    "public_total": 1790,
+    "queued_longform": 133,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
-        "published_longform": 65,
+        "published_total": 172,
+        "published_longform": 66,
         "published_shorts": 106,
-        "thumbnail_pending": 171,
-        "public_total": 171,
-        "queued_longform": 14,
+        "thumbnail_pending": 172,
+        "public_total": 172,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1158",
-        "title": "When Your Soul Longs for God: Psalm 84:4 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "HpgIW0L9d7g",
-        "watch_url": "https://youtu.be/HpgIW0L9d7g",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T11:45:45Z"
-      },
-      "next_queued_longform": {
         "id": "1159",
         "title": "Fruitful Branches By a Well: Genesis 49:22 | The Family Altar",
-        "words": 1287,
+        "format": "longform",
+        "youtube_video_id": "_gOiw5yQFoI",
+        "watch_url": "https://youtu.be/_gOiw5yQFoI",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T17:12:35Z"
+      },
+      "next_queued_longform": {
+        "id": "1160",
+        "title": "Hope for Your Future Generations: Jeremiah 31:17 | The Family Altar",
+        "words": 1229,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1159",
+      "slug": "fruitful-branches-by-a-well-genesis-49-22-the-family-altar",
+      "file": "1159-fruitful-branches-by-a-well-genesis-49-22-the-family-altar.md",
+      "title": "Fruitful Branches By a Well: Genesis 49:22 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T17:12:35Z",
+      "youtube_video_id": "_gOiw5yQFoI",
+      "watch_url": "https://youtu.be/_gOiw5yQFoI",
+      "youtu_be_url": "https://youtu.be/_gOiw5yQFoI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_gOiw5yQFoI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_gOiw5yQFoI/hqdefault.jpg",
+      "thumb_text": "A FRUITFUL BOUGH",
+      "thumbnail_pending": true,
+      "duration_label": "8m 45s",
+      "words": 1287
+    },
     {
       "id": "1011",
       "slug": "finding-light-in-the-first-hour-revelation-22-16",
@@ -44935,19 +44959,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1092
-      },
-      {
-        "id": "1159",
-        "slug": "fruitful-branches-by-a-well-genesis-49-22-the-family-altar",
-        "file": "1159-fruitful-branches-by-a-well-genesis-49-22-the-family-altar.md",
-        "title": "Fruitful Branches By a Well: Genesis 49:22 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1287
       },
       {
         "id": "1160",
