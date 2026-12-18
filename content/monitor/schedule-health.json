@@ -9,18 +9,18 @@
       "workflow": "metrics.yml"
     },
     {
+      "late_minutes": 208,
+      "name": "Growth autopilot",
+      "ran_at": "2026-12-18T05:42:26+00:00",
+      "slot": "2026-12-18T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
+    },
+    {
       "late_minutes": 178,
       "name": "Produce video",
       "ran_at": "2026-12-18T02:12:39+00:00",
       "slot": "2026-12-17T23:14:00+00:00",
       "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 165,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-17T08:32:25+00:00",
-      "slot": "2026-12-17T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
     },
     {
       "late_minutes": 159,
@@ -30,6 +30,20 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 148,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-12-18T05:42:28+00:00",
+      "slot": "2026-12-18T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 125,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2026-12-18T05:42:29+00:00",
+      "slot": "2026-12-18T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
+    },
+    {
       "late_minutes": 125,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-16T21:19:47+00:00",
@@ -37,8 +51,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-18T05:42:21.971786+00:00",
-  "last_run_at": "2026-12-18T05:41:19+00:00",
+  "generated_at": "2026-12-18T05:55:20.548364+00:00",
+  "last_run_at": "2026-12-18T05:54:26+00:00",
   "on_time": [
     {
       "late_minutes": 31,
@@ -69,6 +83,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
