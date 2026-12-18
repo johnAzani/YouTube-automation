@@ -2,7 +2,7 @@
 id: '1103'
 title: 'When Your Honest Labour Bears Fruit: 2 Chronicles 32:29'
 slug: when-your-honest-labour-bears-fruit-2-chronicles-32-29
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T04:20:56Z"
+youtube_video_id: "fQZ-dxxtcGQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3640da6c7db50afb2cf88b5f19ac4125d747d56d7b2d85c19b2db5a75bbf048f", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:f14b2221ae10645143555095596ecbfee24d4da5210214276d3ca04f0b452928", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 466.27
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4a0bc4525241b1a1.mp4"
+thumbnail_backdrop_id: "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

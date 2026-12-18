@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:57:41Z",
+  "generated_at": "2026-12-18T04:22:12Z",
   "monitor_generated_at": "2026-12-18T03:26:55.789933+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1778,
-    "published_longform": 640,
+    "published_total": 1779,
+    "published_longform": 641,
     "published_shorts": 1138,
-    "public_total": 1776,
-    "queued_longform": 147,
+    "public_total": 1777,
+    "queued_longform": 146,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 174,
-        "published_longform": 60,
+        "published_total": 175,
+        "published_longform": 61,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 174,
-        "queued_longform": 15,
+        "public_total": 175,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1102",
-        "title": "Finding Provision in Unfamiliar Tasks: Matthew 17:24-27",
-        "format": "longform",
-        "youtube_video_id": "306mPXBBvQ8",
-        "watch_url": "https://youtu.be/306mPXBBvQ8",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T19:52:13Z"
-      },
-      "next_queued_longform": {
         "id": "1103",
         "title": "When Your Honest Labour Bears Fruit: 2 Chronicles 32:29",
-        "words": 1100,
+        "format": "longform",
+        "youtube_video_id": "fQZ-dxxtcGQ",
+        "watch_url": "https://youtu.be/fQZ-dxxtcGQ",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T04:20:56Z"
+      },
+      "next_queued_longform": {
+        "id": "1104",
+        "title": "Wisdom First, Then Riches: 2 Chronicles 1:12 | The Provision Table",
+        "words": 1305,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1103",
+      "slug": "when-your-honest-labour-bears-fruit-2-chronicles-32-29",
+      "file": "1103-when-your-honest-labour-bears-fruit-2-chronicles-32-29.md",
+      "title": "When Your Honest Labour Bears Fruit: 2 Chronicles 32:29",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T04:20:56Z",
+      "youtube_video_id": "fQZ-dxxtcGQ",
+      "watch_url": "https://youtu.be/fQZ-dxxtcGQ",
+      "youtu_be_url": "https://youtu.be/fQZ-dxxtcGQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/fQZ-dxxtcGQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fQZ-dxxtcGQ/hqdefault.jpg",
+      "thumb_text": "SUBSTANCE VERY MUCH",
+      "thumbnail_pending": false,
+      "duration_label": "7m 46s",
+      "words": 1100
+    },
     {
       "id": "1087",
       "slug": "when-weakness-presses-sore-psalm-38-1-10-the-healing-balm",
@@ -44246,19 +44270,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1103",
-        "slug": "when-your-honest-labour-bears-fruit-2-chronicles-32-29",
-        "file": "1103-when-your-honest-labour-bears-fruit-2-chronicles-32-29.md",
-        "title": "When Your Honest Labour Bears Fruit: 2 Chronicles 32:29",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1100
       },
       {
         "id": "1104",
