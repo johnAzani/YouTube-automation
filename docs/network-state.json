@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:01:37Z",
+  "generated_at": "2026-12-18T12:03:55Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1787,
-    "published_longform": 649,
+    "published_total": 1788,
+    "published_longform": 650,
     "published_shorts": 1138,
-    "public_total": 1785,
-    "queued_longform": 138,
+    "public_total": 1786,
+    "queued_longform": 137,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 175,
-        "published_longform": 61,
+        "published_total": 176,
+        "published_longform": 62,
         "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 175,
-        "queued_longform": 14,
+        "public_total": 176,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1103",
-        "title": "When Your Honest Labour Bears Fruit: 2 Chronicles 32:29",
-        "format": "longform",
-        "youtube_video_id": "fQZ-dxxtcGQ",
-        "watch_url": "https://youtu.be/fQZ-dxxtcGQ",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T04:20:56Z"
-      },
-      "next_queued_longform": {
         "id": "1104",
         "title": "Wisdom First, Then Riches: 2 Chronicles 1:12 | The Provision Table",
-        "words": 1305,
+        "format": "longform",
+        "youtube_video_id": "Msqluk0dIdY",
+        "watch_url": "https://youtu.be/Msqluk0dIdY",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T12:02:18Z"
+      },
+      "next_queued_longform": {
+        "id": "1105",
+        "title": "Blessing on Your Daily Work: Ephesians 4:28 | The Provision Table",
+        "words": 1195,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1104",
+      "slug": "wisdom-first-then-riches-2-chronicles-1-12",
+      "file": "1104-wisdom-first-then-riches-2-chronicles-1-12.md",
+      "title": "Wisdom First, Then Riches: 2 Chronicles 1:12 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T12:02:18Z",
+      "youtube_video_id": "Msqluk0dIdY",
+      "watch_url": "https://youtu.be/Msqluk0dIdY",
+      "youtu_be_url": "https://youtu.be/Msqluk0dIdY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Msqluk0dIdY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Msqluk0dIdY/hqdefault.jpg",
+      "thumb_text": "WISDOM, THEN RICHES",
+      "thumbnail_pending": false,
+      "duration_label": "8m 50s",
+      "words": 1305
+    },
     {
       "id": "1183",
       "slug": "at-the-sunset-hour-luke-4-40-the-healing-balm",
@@ -44384,19 +44408,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1104",
-        "slug": "wisdom-first-then-riches-2-chronicles-1-12",
-        "file": "1104-wisdom-first-then-riches-2-chronicles-1-12.md",
-        "title": "Wisdom First, Then Riches: 2 Chronicles 1:12 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1305
       },
       {
         "id": "1105",

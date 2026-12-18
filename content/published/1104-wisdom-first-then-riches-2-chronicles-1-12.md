@@ -2,7 +2,7 @@
 id: '1104'
 title: 'Wisdom First, Then Riches: 2 Chronicles 1:12 | The Provision Table'
 slug: wisdom-first-then-riches-2-chronicles-1-12
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T12:02:18Z"
+youtube_video_id: "Msqluk0dIdY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:d764c27828f7b8370887ddb45e676a0a7a3cdbf16c352fdf33509e35b0499381", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:99fb1deac92d22711262834944bfaade697e4aa94753190221d594b87ca90f08", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 530.14
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_8c834fe74925bc8f.mp4"
+thumbnail_backdrop_id: "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
