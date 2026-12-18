@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 5172,
+      "late_minutes": 5407,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-15T08:53:33+00:00",
+      "ran_at": "2026-12-15T12:48:26+00:00",
       "slot": "2026-12-11T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -37,13 +37,6 @@
       "workflow": "thumbnail-campaign.yml"
     },
     {
-      "late_minutes": 191,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-18T10:25:25+00:00",
-      "slot": "2026-12-18T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 159,
       "name": "automation-health",
       "ran_at": "2026-12-17T22:53:35+00:00",
@@ -65,6 +58,13 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 131,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-18T17:34:58+00:00",
+      "slot": "2026-12-18T15:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 125,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-18T05:42:29+00:00",
@@ -79,8 +79,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-18T12:53:39.026545+00:00",
-  "last_run_at": "2026-12-18T12:52:49+00:00",
+  "generated_at": "2026-12-18T17:36:03.221322+00:00",
+  "last_run_at": "2026-12-18T17:34:58+00:00",
   "on_time": [
     {
       "late_minutes": 107,
@@ -90,27 +90,20 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 29,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-18T12:52:49+00:00",
-      "slot": "2026-12-18T12:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 11,
+      "late_minutes": 118,
       "name": "Produce video",
-      "ran_at": "2026-12-18T10:25:24+00:00",
-      "slot": "2026-12-18T10:14:00+00:00",
+      "ran_at": "2026-12-18T16:12:55+00:00",
+      "slot": "2026-12-18T14:14:00+00:00",
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 5,
+      "late_minutes": 107,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-18T12:52:49+00:00",
-      "slot": "2026-12-18T12:47:00+00:00",
+      "ran_at": "2026-12-18T17:34:58+00:00",
+      "slot": "2026-12-18T15:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
