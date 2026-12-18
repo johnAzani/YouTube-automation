@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:03:55Z",
+  "generated_at": "2026-12-18T12:09:10Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1788,
-    "published_longform": 650,
+    "published_total": 1789,
+    "published_longform": 651,
     "published_shorts": 1138,
-    "public_total": 1786,
-    "queued_longform": 137,
+    "public_total": 1787,
+    "queued_longform": 136,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 182,
-        "published_longform": 72,
+        "published_total": 183,
+        "published_longform": 73,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 182,
-        "queued_longform": 6,
+        "public_total": 183,
+        "queued_longform": 5,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1130",
-        "title": "Clothed in His Strength and Robe: Isaiah 22:21 | The Midday Watch",
+        "id": "1131",
+        "title": "Arise, O Lord, Into Thy Resting Place: 2 Chronicles 6:41",
         "format": "longform",
-        "youtube_video_id": "KYYw5rz9Q_A",
-        "watch_url": "https://youtu.be/KYYw5rz9Q_A",
+        "youtube_video_id": "OZh7bMxJfQg",
+        "watch_url": "https://youtu.be/OZh7bMxJfQg",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T03:18:16Z"
+        "published_at": "2026-12-18T12:07:33Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1131",
+      "slug": "arise-o-lord-into-thy-resting-place-2-chronicles-6-41",
+      "file": "1131-arise-o-lord-into-thy-resting-place-2-chronicles-6-41.md",
+      "title": "Arise, O Lord, Into Thy Resting Place: 2 Chronicles 6:41",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T12:07:33Z",
+      "youtube_video_id": "OZh7bMxJfQg",
+      "watch_url": "https://youtu.be/OZh7bMxJfQg",
+      "youtu_be_url": "https://youtu.be/OZh7bMxJfQg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/OZh7bMxJfQg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/OZh7bMxJfQg/hqdefault.jpg",
+      "thumb_text": "CLOTHED WITH SALVATION",
+      "thumbnail_pending": false,
+      "duration_label": "9m 17s",
+      "words": 1515
+    },
     {
       "id": "1104",
       "slug": "wisdom-first-then-riches-2-chronicles-1-12",
@@ -44694,19 +44718,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1131",
-        "slug": "arise-o-lord-into-thy-resting-place-2-chronicles-6-41",
-        "file": "1131-arise-o-lord-into-thy-resting-place-2-chronicles-6-41.md",
-        "title": "Arise, O Lord, Into Thy Resting Place: 2 Chronicles 6:41",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1515
       },
       {
         "id": "1132",
