@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:56:09.543303+00:00",
+  "generated_at": "2026-12-18T08:18:24.838171+00:00",
   "as_of": "2026-12-18",
   "sufficient_data": false,
   "measured_longform_videos": 0,
@@ -37,87 +37,87 @@
     "measured_shorts": 25,
     "total_shorts": 25,
     "sufficient_data": true,
-    "avg_views": 13.4,
+    "avg_views": 13.6,
     "median_views": 12,
-    "total_views": 336,
+    "total_views": 340,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 1.113
+        "ratio": 1.108
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 17.0,
-        "ratio": 1.088
+        "ratio": 1.083
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 9.0,
-        "ratio": 0.89
+        "ratio": 0.887
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 1.113
+        "ratio": 1.108
       },
       "luke": {
         "shorts": 1,
         "avg_views": 36.0,
-        "ratio": 1.56
+        "ratio": 1.549
       },
       "matthew": {
         "shorts": 1,
         "avg_views": 36.0,
-        "ratio": 1.56
+        "ratio": 1.549
       },
       "micah": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.741
+        "ratio": 0.74
       },
       "numbers": {
         "shorts": 1,
         "avg_views": 9.0,
-        "ratio": 0.89
+        "ratio": 0.887
       },
       "proverbs": {
         "shorts": 11,
-        "avg_views": 13.6,
-        "ratio": 1.012
+        "avg_views": 14.0,
+        "ratio": 1.025
       },
       "psalm": {
         "shorts": 6,
         "avg_views": 6.7,
-        "ratio": 0.622
+        "ratio": 0.618
       }
     },
     "by_theme": {
       "anxiety_peace": {
         "shorts": 2,
         "avg_views": 19.5,
-        "ratio": 1.225
+        "ratio": 1.217
       },
       "daily_guidance_wisdom": {
         "shorts": 17,
-        "avg_views": 13.4,
-        "ratio": 0.994
+        "avg_views": 13.6,
+        "ratio": 0.999
       },
       "light_courage": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.741
+        "ratio": 0.74
       },
       "midday_strength_endurance": {
         "shorts": 2,
         "avg_views": 16.5,
-        "ratio": 1.114
+        "ratio": 1.107
       },
       "trust_surrender": {
         "shorts": 3,
         "avg_views": 11.3,
-        "ratio": 0.906
+        "ratio": 0.9
       }
     },
     "guidance": []
