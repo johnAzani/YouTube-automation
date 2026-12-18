@@ -2,7 +2,7 @@
 id: 0996
 title: 'The Presence of God in the Quiet Hour: 2 Corinthians 13:11'
 slug: presence-of-god-in-the-quiet-hour-2-corinthians-13-11
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T08:55:33Z"
+youtube_video_id: "n5ZCy0kkRbI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:12e11f43451b395b017904f124d4a75cf7074af72c77a4add8804909ebbb508b", "sha256:5aee8c23b81daeea6214fc0195ea65965c9ac8e69b737bc663d52fedccfd1954", "sha256:5db1cab3daa18d57be0881cf4e763611dc0e4edc84d25b9a748942b2e60c608f", "sha256:6b6a7bacdac23590993b41fc6047e1b9f696b9fce8c1cb6893740d662b9aaee9", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:a1c91c80cb82de1091710086c7b8553e76bf40fd6a5c644b9c380f94a6d0eabf", "url:0427778ea53ac649de09f396790497369268ee6f71b48fb4d4258fc166e2a75c", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:5dcb0c2116eecd3dfb9938927454f22052eabd67f3c956adbaa44ed6c14ea391", "url:8a9c27f8f678e25488283cbcb57fc8adc1b0e8d49530eca5bf0d29daf27c74da", "url:c6227d7dc6e760b0a2eac9a6d4d5e52586e75344ccbf647507c558add2e520b5", "url:f98ca5f9ac9e324fb81e602413685ff0ba3bae40bab2ca217714b68c4d4cf859"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 536.57
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1e4097abe9ff895f.mp4"
+thumbnail_backdrop_id: "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e"
 ---
 
 ## Scene 1 — The Quiet Room and Evening Surrender

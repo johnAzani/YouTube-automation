@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:34:23Z",
+  "generated_at": "2026-12-18T08:56:32Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1780,
-    "published_longform": 642,
+    "published_total": 1781,
+    "published_longform": 643,
     "published_shorts": 1138,
-    "public_total": 1778,
-    "queued_longform": 145,
+    "public_total": 1779,
+    "queued_longform": 144,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,28 +33,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 198,
-        "published_longform": 69,
+        "published_total": 199,
+        "published_longform": 70,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 197,
-        "queued_longform": 20,
+        "public_total": 198,
+        "queued_longform": 19,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0995",
-        "title": "Peace Above the Roar of the Waters: Psalm 93:3-4 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "E9WFzYms7Do",
-        "watch_url": "https://youtu.be/E9WFzYms7Do",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T20:51:28Z"
-      },
-      "next_queued_longform": {
         "id": "0996",
         "title": "The Presence of God in the Quiet Hour: 2 Corinthians 13:11",
-        "words": 1345,
+        "format": "longform",
+        "youtube_video_id": "n5ZCy0kkRbI",
+        "watch_url": "https://youtu.be/n5ZCy0kkRbI",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T08:55:33Z"
+      },
+      "next_queued_longform": {
+        "id": "0997",
+        "title": "Rest for Your Dwelling Place: Job 5:24 | The Secret Place",
+        "words": 841,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0996",
+      "slug": "presence-of-god-in-the-quiet-hour-2-corinthians-13-11",
+      "file": "0996-presence-of-god-in-the-quiet-hour-2-corinthians-13-11.md",
+      "title": "The Presence of God in the Quiet Hour: 2 Corinthians 13:11",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T08:55:33Z",
+      "youtube_video_id": "n5ZCy0kkRbI",
+      "watch_url": "https://youtu.be/n5ZCy0kkRbI",
+      "youtu_be_url": "https://youtu.be/n5ZCy0kkRbI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/n5ZCy0kkRbI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/n5ZCy0kkRbI/hqdefault.jpg",
+      "thumb_text": "LIVE IN PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 57s",
+      "words": 1345
+    },
     {
       "id": "0856",
       "slug": "when-every-decision-weighs-heavy-proverbs-20-18",
@@ -44008,19 +44032,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 833
-      },
-      {
-        "id": "0996",
-        "slug": "presence-of-god-in-the-quiet-hour-2-corinthians-13-11",
-        "file": "0996-presence-of-god-in-the-quiet-hour-2-corinthians-13-11.md",
-        "title": "The Presence of God in the Quiet Hour: 2 Corinthians 13:11",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1345
       },
       {
         "id": "0997",
