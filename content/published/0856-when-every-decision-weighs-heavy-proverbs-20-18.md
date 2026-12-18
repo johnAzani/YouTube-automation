@@ -2,7 +2,7 @@
 id: 0856
 title: 'When Every Decision Weighs Heavy: Proverbs 20:18 | The Guided Path'
 slug: when-every-decision-weighs-heavy-proverbs-20-18
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T04:24:42Z"
+youtube_video_id: "H74SoJpuBzI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26f2a6159d77d93fa856a69246c2eb88032608899f1e2902644134a269bd2d68", "sha256:80debd4c3de95bd618211894320c5f04848ba1239c09bdddc1581caa8ccc9480", "sha256:9173f485d5de01b0ea7a607e5c8ac6463b160b12a3d9e0faa34b80a84fd1cff5", "sha256:be5934abf6271b683ac84f91eae93a050e2a4381e3a5309a89d9471eb77b3cc9", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:e0d980eac392085ccfec2c92b5c237bc9da7ff92a89575075381a52a8a5afd99", "url:00fe349a597f2e99d797c7c2d82730db5ad7bfdb827e86624ce31ddf6dfeac3e", "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad", "url:28dff43660cb45e27d632c9cdb1b1da734a7864d76cb94c160bf641fd7f9833b", "url:555eedc9b7d7d2e3ce65b9e8aec63ecacb5b5c8656aa5b256df9aebc0c349c73", "url:ebee86c62c22cf67dcde26f084346abc570e2946a862998f57cde6ca46b54845", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 488.58
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_ad03dc51bbf882b2.jpg"
+thumbnail_backdrop_id: "url:ebee86c62c22cf67dcde26f084346abc570e2946a862998f57cde6ca46b54845"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

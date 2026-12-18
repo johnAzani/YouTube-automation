@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:22:12Z",
+  "generated_at": "2026-12-18T04:26:08Z",
   "monitor_generated_at": "2026-12-18T03:26:55.789933+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1779,
-    "published_longform": 641,
+    "published_total": 1780,
+    "published_longform": 642,
     "published_shorts": 1138,
-    "public_total": 1777,
-    "queued_longform": 146,
+    "public_total": 1778,
+    "queued_longform": 145,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -590,23 +590,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 160,
-        "published_longform": 55,
+        "published_total": 161,
+        "published_longform": 56,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 160,
-        "queued_longform": 19,
+        "public_total": 161,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0855",
-        "title": "Understanding Your Way Before God: Proverbs 14:8 | The Guided Path",
+        "id": "0856",
+        "title": "When Every Decision Weighs Heavy: Proverbs 20:18 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "0UQaZIsrZV0",
-        "watch_url": "https://youtu.be/0UQaZIsrZV0",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T19:41:22Z"
+        "youtube_video_id": "H74SoJpuBzI",
+        "watch_url": "https://youtu.be/H74SoJpuBzI",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T04:24:42Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0856",
+      "slug": "when-every-decision-weighs-heavy-proverbs-20-18",
+      "file": "0856-when-every-decision-weighs-heavy-proverbs-20-18.md",
+      "title": "When Every Decision Weighs Heavy: Proverbs 20:18 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T04:24:42Z",
+      "youtube_video_id": "H74SoJpuBzI",
+      "watch_url": "https://youtu.be/H74SoJpuBzI",
+      "youtu_be_url": "https://youtu.be/H74SoJpuBzI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/H74SoJpuBzI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/H74SoJpuBzI/hqdefault.jpg",
+      "thumb_text": "PURPOSE BY COUNSEL",
+      "thumbnail_pending": false,
+      "duration_label": "8m 09s",
+      "words": 1195
+    },
     {
       "id": "1103",
       "slug": "when-your-honest-labour-bears-fruit-2-chronicles-32-29",
@@ -43750,19 +43774,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0856",
-        "slug": "when-every-decision-weighs-heavy-proverbs-20-18",
-        "file": "0856-when-every-decision-weighs-heavy-proverbs-20-18.md",
-        "title": "When Every Decision Weighs Heavy: Proverbs 20:18 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1195
       },
       {
         "id": "0857",
