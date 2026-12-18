@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:56:32Z",
+  "generated_at": "2026-12-18T09:09:49Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1781,
-    "published_longform": 643,
+    "published_total": 1782,
+    "published_longform": 644,
     "published_shorts": 1138,
-    "public_total": 1779,
-    "queued_longform": 144,
+    "public_total": 1780,
+    "queued_longform": 143,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 208,
-        "published_longform": 77,
+        "published_total": 209,
+        "published_longform": 78,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 207,
-        "queued_longform": 24,
+        "public_total": 208,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1009",
-        "title": "When Your Soul Cries Out For Mercy First Thing: Psalm 69:16",
+        "id": "1010",
+        "title": "When Adversaries Surround Your Path: Psalm 17:7 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "ZACNhFF9lE4",
-        "watch_url": "https://youtu.be/ZACNhFF9lE4",
+        "youtube_video_id": "vaI9V0c5uBo",
+        "watch_url": "https://youtu.be/vaI9V0c5uBo",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T02:55:14Z"
+        "published_at": "2026-12-18T09:08:13Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1010",
+      "slug": "when-adversaries-surround-your-path-psalm-17-7-the-morning-altar",
+      "file": "1010-when-adversaries-surround-your-path-psalm-17-7-the-morning-altar.md",
+      "title": "When Adversaries Surround Your Path: Psalm 17:7 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T09:08:13Z",
+      "youtube_video_id": "vaI9V0c5uBo",
+      "watch_url": "https://youtu.be/vaI9V0c5uBo",
+      "youtu_be_url": "https://youtu.be/vaI9V0c5uBo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vaI9V0c5uBo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vaI9V0c5uBo/hqdefault.jpg",
+      "thumb_text": "SAVED BY THY RIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "6m 40s",
+      "words": 988
+    },
     {
       "id": "0996",
       "slug": "presence-of-god-in-the-quiet-hour-2-corinthians-13-11",
@@ -44123,19 +44147,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1257
-      },
-      {
-        "id": "1010",
-        "slug": "when-adversaries-surround-your-path-psalm-17-7-the-morning-altar",
-        "file": "1010-when-adversaries-surround-your-path-psalm-17-7-the-morning-altar.md",
-        "title": "When Adversaries Surround Your Path: Psalm 17:7 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 988
       },
       {
         "id": "1011",

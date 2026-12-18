@@ -2,7 +2,7 @@
 id: '1010'
 title: 'When Adversaries Surround Your Path: Psalm 17:7 | The Morning Altar'
 slug: when-adversaries-surround-your-path-psalm-17-7-the-morning-altar
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T09:08:13Z"
+youtube_video_id: "vaI9V0c5uBo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:00133e553117d455070fb26c7ffb581592ac935b5ae308542c2b4e9e01ebf9da", "sha256:37a84f25066b8d93fc1174bfd3fcd93d8f3b2dcc57d243f1e5c4f0fadd5c5e71", "sha256:8d33b3aa3f06e07e823f655f8af947e0db0132173a3583fb1511e390aa5c19b2", "sha256:a98a18070daedd60aaca0e794ab31cbaba6796493a0a65493df14c3ef5d6b20a", "sha256:c3b84b51581fc1217ea890359ca190f0a52051df343e5f58168562330add350f", "sha256:c6878942da460cd334233d3e16ba56db08cf6053376b87e9345ef5ebb7b00650", "url:0b5e93cc48efff122a3b1a9fca7a86c912d7575803afdd23c2e1c78172db4ed8", "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f", "url:708372ab4e2a83b8ff2d4de0a62def59db30141b48b0cc1747f4b9765a8ce2e1", "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588", "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c", "url:fd4a2adf33aa539622fc6f41580ca28d56cb339bab4d58a3463bb88482548745"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 399.94
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_578c5de5a0f5e093.mp4"
+thumbnail_backdrop_id: "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c"
 ---
 
 ## Scene 1 — The First Light and the Cry for Mercy
