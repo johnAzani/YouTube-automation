@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:46:56Z",
+  "generated_at": "2026-12-18T11:49:35Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1785,
-    "published_longform": 647,
+    "published_total": 1786,
+    "published_longform": 648,
     "published_shorts": 1138,
-    "public_total": 1783,
-    "queued_longform": 140,
+    "public_total": 1784,
+    "queued_longform": 139,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -590,23 +590,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 161,
-        "published_longform": 56,
+        "published_total": 162,
+        "published_longform": 57,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 161,
-        "queued_longform": 18,
+        "public_total": 162,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0856",
-        "title": "When Every Decision Weighs Heavy: Proverbs 20:18 | The Guided Path",
+        "id": "0857",
+        "title": "When You Need God to Search Your Heart: Proverbs 21:2",
         "format": "longform",
-        "youtube_video_id": "H74SoJpuBzI",
-        "watch_url": "https://youtu.be/H74SoJpuBzI",
+        "youtube_video_id": "FRDBsAZLdf0",
+        "watch_url": "https://youtu.be/FRDBsAZLdf0",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T04:24:42Z"
+        "published_at": "2026-12-18T11:48:22Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0857",
+      "slug": "when-you-need-god-to-search-your-heart-proverbs-21-2",
+      "file": "0857-when-you-need-god-to-search-your-heart-proverbs-21-2.md",
+      "title": "When You Need God to Search Your Heart: Proverbs 21:2",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T11:48:22Z",
+      "youtube_video_id": "FRDBsAZLdf0",
+      "watch_url": "https://youtu.be/FRDBsAZLdf0",
+      "youtu_be_url": "https://youtu.be/FRDBsAZLdf0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/FRDBsAZLdf0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FRDBsAZLdf0/hqdefault.jpg",
+      "thumb_text": "THE LORD PONDERETH",
+      "thumbnail_pending": false,
+      "duration_label": "7m 23s",
+      "words": 1179
+    },
     {
       "id": "1158",
       "slug": "the-joy-of-dwelling-in-gods-house-psalm-84-4",
@@ -43868,19 +43892,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0857",
-        "slug": "when-you-need-god-to-search-your-heart-proverbs-21-2",
-        "file": "0857-when-you-need-god-to-search-your-heart-proverbs-21-2.md",
-        "title": "When You Need God to Search Your Heart: Proverbs 21:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1179
       },
       {
         "id": "0858",

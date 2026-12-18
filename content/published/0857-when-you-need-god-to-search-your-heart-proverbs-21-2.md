@@ -2,7 +2,7 @@
 id: 0857
 title: 'When You Need God to Search Your Heart: Proverbs 21:2'
 slug: when-you-need-god-to-search-your-heart-proverbs-21-2
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T11:48:22Z"
+youtube_video_id: "FRDBsAZLdf0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3381737813ca66c2d0776bb64a520db3b4d0f0a5439c4aeda713c28bd822f5aa", "sha256:368e272f44b678ecd9a1f22f5610f9d79e8646e7ba5b7cec58b7e55ab87e97bf", "sha256:37a84f25066b8d93fc1174bfd3fcd93d8f3b2dcc57d243f1e5c4f0fadd5c5e71", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "sha256:fee3ed038a8948130ba1c3dd58572dc41c42403512263eace8de70d6f99fae61", "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f", "url:4e0dccffbe27f81cfb002102c4dba9011f77251cd291b589ae709f13de16bb7a", "url:5053f7c61755f6302ff8a4d56838af9afccf0ef469775a0a5f9aab968db78a2b", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:f04404d8dd817830e3a38ff7df2edb9e58aed45d0ff79bb8cb68d9a8e962e5bf"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 442.96
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:wikimedia_8cbd8ca075599cc8.webm"
+thumbnail_backdrop_id: "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
