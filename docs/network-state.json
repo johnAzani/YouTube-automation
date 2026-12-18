@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:09:49Z",
+  "generated_at": "2026-12-18T09:35:59Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1782,
-    "published_longform": 644,
+    "published_total": 1783,
+    "published_longform": 645,
     "published_shorts": 1138,
-    "public_total": 1780,
-    "queued_longform": 143,
+    "public_total": 1781,
+    "queued_longform": 142,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -464,23 +464,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
-        "published_longform": 55,
+        "published_total": 172,
+        "published_longform": 56,
         "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 171,
-        "queued_longform": 17,
+        "public_total": 172,
+        "queued_longform": 16,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0663",
-        "title": "When Facing Sudden Pressure: 1 Peter 3:13-14 | The Covenant Shield",
+        "id": "0664",
+        "title": "Kept From the Hour of Trial: Revelation 3:10 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "2IlcraNCjTg",
-        "watch_url": "https://youtu.be/2IlcraNCjTg",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T19:46:28Z"
+        "youtube_video_id": "FaI-bae_spg",
+        "watch_url": "https://youtu.be/FaI-bae_spg",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T09:34:27Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0664",
+      "slug": "kept-from-the-hour-of-trial-revelation-310",
+      "file": "0664-kept-from-the-hour-of-trial-revelation-310.md",
+      "title": "Kept From the Hour of Trial: Revelation 3:10 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T09:34:27Z",
+      "youtube_video_id": "FaI-bae_spg",
+      "watch_url": "https://youtu.be/FaI-bae_spg",
+      "youtu_be_url": "https://youtu.be/FaI-bae_spg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/FaI-bae_spg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FaI-bae_spg/hqdefault.jpg",
+      "thumb_text": "I WILL KEEP THEE",
+      "thumbnail_pending": false,
+      "duration_label": "9m 34s",
+      "words": 1394
+    },
     {
       "id": "1010",
       "slug": "when-adversaries-surround-your-path-psalm-17-7-the-morning-altar",
@@ -43445,19 +43469,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0664",
-        "slug": "kept-from-the-hour-of-trial-revelation-310",
-        "file": "0664-kept-from-the-hour-of-trial-revelation-310.md",
-        "title": "Kept From the Hour of Trial: Revelation 3:10 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "quota_paused",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1394
       },
       {
         "id": "0665",
