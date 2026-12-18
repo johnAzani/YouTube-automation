@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:35:59Z",
+  "generated_at": "2026-12-18T09:40:55Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1783,
-    "published_longform": 645,
+    "published_total": 1784,
+    "published_longform": 646,
     "published_shorts": 1138,
-    "public_total": 1781,
-    "queued_longform": 142,
+    "public_total": 1782,
+    "queued_longform": 141,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -527,29 +527,29 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 163,
-        "published_longform": 57,
+        "published_total": 164,
+        "published_longform": 58,
         "published_shorts": 106,
-        "thumbnail_pending": 163,
-        "public_total": 163,
-        "queued_longform": 13,
+        "thumbnail_pending": 164,
+        "public_total": 164,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0756",
-        "title": "When Your Praise Feels Quiet: Psalm 98:1-3 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "yHCyEMCnBFI",
-        "watch_url": "https://youtu.be/yHCyEMCnBFI",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T09:24:13Z"
-      },
-      "next_queued_longform": {
         "id": "0757",
         "title": "Praise Him in the Heights: Psalm 148:1-14 | The Praise Garden",
-        "words": 1528,
-        "status": "quota_paused"
+        "format": "longform",
+        "youtube_video_id": "rKzPsATHBKs",
+        "watch_url": "https://youtu.be/rKzPsATHBKs",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T09:39:29Z"
+      },
+      "next_queued_longform": {
+        "id": "0758",
+        "title": "Praise God in His Sanctuary: Psalm 150:1-5 | The Praise Garden",
+        "words": 1371,
+        "status": "approved"
       },
       "next_queued_short": null,
       "feedback": {
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0757",
+      "slug": "praise-him-in-the-heights-psalm-148",
+      "file": "0757-praise-him-in-the-heights-psalm-148.md",
+      "title": "Praise Him in the Heights: Psalm 148:1-14 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T09:39:29Z",
+      "youtube_video_id": "rKzPsATHBKs",
+      "watch_url": "https://youtu.be/rKzPsATHBKs",
+      "youtu_be_url": "https://youtu.be/rKzPsATHBKs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/rKzPsATHBKs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rKzPsATHBKs/hqdefault.jpg",
+      "thumb_text": "PRAISE HIM",
+      "thumbnail_pending": true,
+      "duration_label": "10m 12s",
+      "words": 1528
+    },
     {
       "id": "0664",
       "slug": "kept-from-the-hour-of-trial-revelation-310",
@@ -43651,19 +43675,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1317
-      },
-      {
-        "id": "0757",
-        "slug": "praise-him-in-the-heights-psalm-148",
-        "file": "0757-praise-him-in-the-heights-psalm-148.md",
-        "title": "Praise Him in the Heights: Psalm 148:1-14 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "quota_paused",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1528
       },
       {
         "id": "0758",

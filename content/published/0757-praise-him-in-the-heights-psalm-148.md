@@ -2,7 +2,7 @@
 id: '0757'
 title: 'Praise Him in the Heights: Psalm 148:1-14 | The Praise Garden'
 slug: praise-him-in-the-heights-psalm-148
-status: quota_paused
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -79,8 +79,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-quota_reset_utc: '2026-12-18T08:00:00+00:00'
-pause_reason: gemini_api_daily_quota_exhausted
+published_on: "2026-12-18"
+published_at: "2026-12-18T09:39:29Z"
+youtube_video_id: "rKzPsATHBKs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:742d9529f80cad7d3bbf6f0cf83cf86825afb199f5333e16e054a597cba651aa", "sha256:89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8", "sha256:d6c41863783fbf206fb063d2511162457ee51c80d3382d05dfa57c4a8645125f", "url:0c36d431ee2b7ca071cd86cc758f8a70331d534928aa6c63f97b96b0d82259b3", "url:23968d837f9f1f70ced41039e0e5ce03e3157e1b97fbbf0b1448919daf979547", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:7945635316b157869decdcb8ab5f9752be8f70161ce4c45411a9d385bfab7b3c", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 612.42
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
