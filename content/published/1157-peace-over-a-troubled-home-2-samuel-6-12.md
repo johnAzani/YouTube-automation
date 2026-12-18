@@ -2,7 +2,7 @@
 id: '1157'
 title: "When Your Family Needs God''s Peace: 2 Samuel 6:12 | The Family Altar"
 slug: peace-over-a-troubled-home-2-samuel-6-12
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   source_notes: true
 title_before: "Peace Over a Troubled Home: 2 Samuel 6:12 | The Family Altar"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-18"
+published_at: "2026-12-18T03:23:18Z"
+youtube_video_id: "ZYhHWqgjtTM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:80b767ae497480e12dd4e2a811066fc15549375b1a604abef9752c649b742cc8", "sha256:bd8f034826ca007c3a8078b45b26e960d7909bf4140b06d621f4816fa96b001b", "sha256:c1eac1a00b727090a520a7348b87bf2723d1cd8f2bfa034a22b14fb78eb6048e", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918", "url:7359ce25d2669bb17803e480293b258f834d30c7eeb23ff5b98259a4ed5e4022", "url:82fa28247c6bd48ace2118ab61d151229e0f519f11e4870a1e0e014cd496a056", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 592.22
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

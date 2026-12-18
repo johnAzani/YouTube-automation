@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:19:36Z",
+  "generated_at": "2026-12-18T03:24:50Z",
   "monitor_generated_at": "2026-12-17T22:54:44.616172+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1776,
-    "published_longform": 638,
+    "published_total": 1777,
+    "published_longform": 639,
     "published_shorts": 1138,
-    "public_total": 1774,
-    "queued_longform": 149,
+    "public_total": 1775,
+    "queued_longform": 148,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 169,
-        "published_longform": 63,
+        "published_total": 170,
+        "published_longform": 64,
         "published_shorts": 106,
-        "thumbnail_pending": 169,
-        "public_total": 169,
-        "queued_longform": 16,
+        "thumbnail_pending": 170,
+        "public_total": 170,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1156",
-        "title": "When Your House Needs the Presence of God: 1 Chronicles 13:14",
-        "format": "longform",
-        "youtube_video_id": "zWV1AspiUjA",
-        "watch_url": "https://youtu.be/zWV1AspiUjA",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T17:03:25Z"
-      },
-      "next_queued_longform": {
         "id": "1157",
         "title": "When Your Family Needs God''s Peace: 2 Samuel 6:12 | The Family Altar",
-        "words": 1448,
+        "format": "longform",
+        "youtube_video_id": "ZYhHWqgjtTM",
+        "watch_url": "https://youtu.be/ZYhHWqgjtTM",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T03:23:18Z"
+      },
+      "next_queued_longform": {
+        "id": "1158",
+        "title": "When Your Soul Longs for God: Psalm 84:4 | The Family Altar",
+        "words": 1262,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1157",
+      "slug": "peace-over-a-troubled-home-2-samuel-6-12",
+      "file": "1157-peace-over-a-troubled-home-2-samuel-6-12.md",
+      "title": "When Your Family Needs God''s Peace: 2 Samuel 6:12 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T03:23:18Z",
+      "youtube_video_id": "ZYhHWqgjtTM",
+      "watch_url": "https://youtu.be/ZYhHWqgjtTM",
+      "youtu_be_url": "https://youtu.be/ZYhHWqgjtTM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ZYhHWqgjtTM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZYhHWqgjtTM/hqdefault.jpg",
+      "thumb_text": "THE LORD HATH BLESSED",
+      "thumbnail_pending": true,
+      "duration_label": "9m 52s",
+      "words": 1448
+    },
     {
       "id": "1130",
       "slug": "clothed-in-his-strength-and-robe-isaiah-22-21",
@@ -44731,19 +44755,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1092
-      },
-      {
-        "id": "1157",
-        "slug": "peace-over-a-troubled-home-2-samuel-6-12",
-        "file": "1157-peace-over-a-troubled-home-2-samuel-6-12.md",
-        "title": "When Your Family Needs God''s Peace: 2 Samuel 6:12 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1448
       },
       {
         "id": "1158",
