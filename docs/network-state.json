@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:41:13Z",
+  "generated_at": "2026-12-18T20:42:58Z",
   "monitor_generated_at": "2026-12-18T19:52:49.789515+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1797,
-    "published_longform": 659,
+    "published_total": 1798,
+    "published_longform": 660,
     "published_shorts": 1138,
-    "public_total": 1795,
-    "queued_longform": 128,
+    "public_total": 1796,
+    "queued_longform": 127,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 173,
-        "published_longform": 68,
+        "published_total": 174,
+        "published_longform": 69,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 173,
-        "queued_longform": 3,
+        "public_total": 174,
+        "queued_longform": 2,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1183",
-        "title": "At the Sunset Hour: Luke 4:40 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "bPMCSCydp8k",
-        "watch_url": "https://youtu.be/bPMCSCydp8k",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T12:00:20Z"
-      },
-      "next_queued_longform": {
         "id": "1184",
         "title": "Mercy in a Season of Sickness: Philippians 2:27 | The Healing Balm",
-        "words": 1224,
+        "format": "longform",
+        "youtube_video_id": "O5e6rYMTMmA",
+        "watch_url": "https://youtu.be/O5e6rYMTMmA",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T20:41:21Z"
+      },
+      "next_queued_longform": {
+        "id": "1185",
+        "title": "When Crying Makes Us Weary: Psalm 69:3 | The Healing Balm",
+        "words": 1947,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1184",
+      "slug": "mercy-in-a-season-of-sickness-philippians-2-27",
+      "file": "1184-mercy-in-a-season-of-sickness-philippians-2-27.md",
+      "title": "Mercy in a Season of Sickness: Philippians 2:27 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T20:41:21Z",
+      "youtube_video_id": "O5e6rYMTMmA",
+      "watch_url": "https://youtu.be/O5e6rYMTMmA",
+      "youtu_be_url": "https://youtu.be/O5e6rYMTMmA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/O5e6rYMTMmA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/O5e6rYMTMmA/hqdefault.jpg",
+      "thumb_text": "MERCY IN SICKNESS",
+      "thumbnail_pending": false,
+      "duration_label": "8m 19s",
+      "words": 1224
+    },
     {
       "id": "1105",
       "slug": "labour-and-generous-provision-ephesians-4-28",
@@ -45313,19 +45337,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1858
-      },
-      {
-        "id": "1184",
-        "slug": "mercy-in-a-season-of-sickness-philippians-2-27",
-        "file": "1184-mercy-in-a-season-of-sickness-philippians-2-27.md",
-        "title": "Mercy in a Season of Sickness: Philippians 2:27 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1224
       },
       {
         "id": "1185",
