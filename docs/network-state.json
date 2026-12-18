@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:42:58Z",
+  "generated_at": "2026-12-18T23:30:43Z",
   "monitor_generated_at": "2026-12-18T19:52:49.789515+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1798,
-    "published_longform": 660,
+    "published_total": 1799,
+    "published_longform": 661,
     "published_shorts": 1138,
-    "public_total": 1796,
-    "queued_longform": 127,
+    "public_total": 1797,
+    "queued_longform": 126,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
-        "published_longform": 71,
+        "published_total": 201,
+        "published_longform": 72,
         "published_shorts": 129,
         "thumbnail_pending": 1,
-        "public_total": 199,
-        "queued_longform": 18,
+        "public_total": 200,
+        "queued_longform": 17,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0998",
-        "title": "Rest From Every Enemy Round About: Deuteronomy 12:10",
+        "id": "0999",
+        "title": "Where God Dwells in the Quiet: Psalm 132:14 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "OejSI9moULU",
-        "watch_url": "https://youtu.be/OejSI9moULU",
+        "youtube_video_id": "HsZYt_u8Hls",
+        "watch_url": "https://youtu.be/HsZYt_u8Hls",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T16:53:57Z"
+        "published_at": "2026-12-18T23:29:27Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0999",
+      "slug": "where-god-dwells-in-the-quiet-psalm-132-14",
+      "file": "0999-where-god-dwells-in-the-quiet-psalm-132-14.md",
+      "title": "Where God Dwells in the Quiet: Psalm 132:14 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T23:29:27Z",
+      "youtube_video_id": "HsZYt_u8Hls",
+      "watch_url": "https://youtu.be/HsZYt_u8Hls",
+      "youtu_be_url": "https://youtu.be/HsZYt_u8Hls",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/HsZYt_u8Hls/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HsZYt_u8Hls/hqdefault.jpg",
+      "thumb_text": "HERE WILL I DWELL",
+      "thumbnail_pending": false,
+      "duration_label": "8m 03s",
+      "words": 1243
+    },
     {
       "id": "1184",
       "slug": "mercy-in-a-season-of-sickness-philippians-2-27",
@@ -44375,19 +44399,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 841
-      },
-      {
-        "id": "0999",
-        "slug": "where-god-dwells-in-the-quiet-psalm-132-14",
-        "file": "0999-where-god-dwells-in-the-quiet-psalm-132-14.md",
-        "title": "Where God Dwells in the Quiet: Psalm 132:14 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1243
       },
       {
         "id": "1000",
