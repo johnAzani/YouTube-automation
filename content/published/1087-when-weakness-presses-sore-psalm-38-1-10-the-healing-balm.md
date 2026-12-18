@@ -2,7 +2,7 @@
 id: '1087'
 title: 'When Weakness Presses Sore: Psalm 38:1-10 | The Healing Balm'
 slug: when-weakness-presses-sore-psalm-38-1-10-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T03:56:40Z"
+youtube_video_id: "d9D4PZD7hvU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:c171e7da4ac7c52a0b27dbdd616464f09e5918b62e26e8ec033f18c64fe0d508", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:7c8998390a3c66c90f01402ae914a3c685b07d9933ff89f13be13559269f292b", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 439.84
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1e271d97f762f9aa.mp4"
+thumbnail_backdrop_id: "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:28:33Z",
+  "generated_at": "2026-12-18T03:57:41Z",
   "monitor_generated_at": "2026-12-18T03:26:55.789933+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1777,
-    "published_longform": 639,
+    "published_total": 1778,
+    "published_longform": 640,
     "published_shorts": 1138,
-    "public_total": 1775,
-    "queued_longform": 148,
+    "public_total": 1776,
+    "queued_longform": 147,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
-        "published_longform": 66,
+        "published_total": 172,
+        "published_longform": 67,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 171,
-        "queued_longform": 5,
+        "public_total": 172,
+        "queued_longform": 4,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1086",
-        "title": "Touched and Made Perfectly Whole: Matthew 14:34-36 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "og1aQ9SZso4",
-        "watch_url": "https://youtu.be/og1aQ9SZso4",
-        "published_on": "2026-12-17",
-        "published_at": "2026-12-17T20:27:10Z"
-      },
-      "next_queued_longform": {
         "id": "1087",
         "title": "When Weakness Presses Sore: Psalm 38:1-10 | The Healing Balm",
-        "words": 1079,
+        "format": "longform",
+        "youtube_video_id": "d9D4PZD7hvU",
+        "watch_url": "https://youtu.be/d9D4PZD7hvU",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T03:56:40Z"
+      },
+      "next_queued_longform": {
+        "id": "1183",
+        "title": "At the Sunset Hour: Luke 4:40 | The Healing Balm",
+        "words": 1548,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1087",
+      "slug": "when-weakness-presses-sore-psalm-38-1-10-the-healing-balm",
+      "file": "1087-when-weakness-presses-sore-psalm-38-1-10-the-healing-balm.md",
+      "title": "When Weakness Presses Sore: Psalm 38:1-10 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T03:56:40Z",
+      "youtube_video_id": "d9D4PZD7hvU",
+      "watch_url": "https://youtu.be/d9D4PZD7hvU",
+      "youtu_be_url": "https://youtu.be/d9D4PZD7hvU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/d9D4PZD7hvU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/d9D4PZD7hvU/hqdefault.jpg",
+      "thumb_text": "MY STRENGTH FAILETH",
+      "thumbnail_pending": false,
+      "duration_label": "7m 20s",
+      "words": 1079
+    },
     {
       "id": "1157",
       "slug": "peace-over-a-troubled-home-2-samuel-6-12",
@@ -44222,19 +44246,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1087",
-        "slug": "when-weakness-presses-sore-psalm-38-1-10-the-healing-balm",
-        "file": "1087-when-weakness-presses-sore-psalm-38-1-10-the-healing-balm.md",
-        "title": "When Weakness Presses Sore: Psalm 38:1-10 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1079
       },
       {
         "id": "1103",
