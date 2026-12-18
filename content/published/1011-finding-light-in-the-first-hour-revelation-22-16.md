@@ -2,7 +2,7 @@
 id: '1011'
 title: "Morning Worship at Sunrise: Revelation 22:16 | The Morning Altar"
 slug: finding-light-in-the-first-hour-revelation-22-16
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   source_notes: true
 title_before: "Finding Light in the First Hour: Revelation 22:16 | The Morning Altar"
 queue_title_fixed_at: "2026-12-10"
+published_on: "2026-12-18"
+published_at: "2026-12-18T16:56:27Z"
+youtube_video_id: "0oK3cWeMm3k"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4a93675a02dd0b5d7af92bce1db474eefc124987b0219b8445ff7648cabbbc0a", "sha256:58289f1b8c4582bb245459384442e99b27b3a0335a2ff2d3d8e1e095020e4aba", "sha256:7e7d0b05201ec2c0fa346639457d7c9c79e263ff1c72ce31944870907cc3f703", "sha256:80debd4c3de95bd618211894320c5f04848ba1239c09bdddc1581caa8ccc9480", "sha256:87bd2047aa83d25d226519d3b35069a6e767a25af2b9f00090f3ec330dc4a57e", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad", "url:69490757b5ecc8a1fe9b82bc785ec4bc50705f1f24ae4ec5b184031178b80032", "url:73b8b9b6d5611c5f8247e5128b956c9cd47f86d8c43bb3dad06f2d1f73630bd0", "url:8365e0db27e02d5ce54c01d5a3a5396407c3404b3d89533c2d97765510dbb279", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:9383b5ad7575b97a6780922d6763420085ed4eced5cf5a7d878a8dc040155977"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 610.96
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_65e2dee149b68f6e.mp4"
+thumbnail_backdrop_id: "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer

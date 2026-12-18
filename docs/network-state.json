@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:55:15Z",
+  "generated_at": "2026-12-18T16:57:34Z",
   "monitor_generated_at": "2026-12-18T13:02:55.113678+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1790,
-    "published_longform": 652,
+    "published_total": 1791,
+    "published_longform": 653,
     "published_shorts": 1138,
-    "public_total": 1788,
-    "queued_longform": 135,
+    "public_total": 1789,
+    "queued_longform": 134,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 209,
-        "published_longform": 78,
+        "published_total": 210,
+        "published_longform": 79,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 208,
-        "queued_longform": 23,
+        "public_total": 209,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1010",
-        "title": "When Adversaries Surround Your Path: Psalm 17:7 | The Morning Altar",
+        "id": "1011",
+        "title": "Morning Worship at Sunrise: Revelation 22:16 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "vaI9V0c5uBo",
-        "watch_url": "https://youtu.be/vaI9V0c5uBo",
+        "youtube_video_id": "0oK3cWeMm3k",
+        "watch_url": "https://youtu.be/0oK3cWeMm3k",
         "published_on": "2026-12-18",
-        "published_at": "2026-12-18T09:08:13Z"
+        "published_at": "2026-12-18T16:56:27Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1011",
+      "slug": "finding-light-in-the-first-hour-revelation-22-16",
+      "file": "1011-finding-light-in-the-first-hour-revelation-22-16.md",
+      "title": "Morning Worship at Sunrise: Revelation 22:16 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T16:56:27Z",
+      "youtube_video_id": "0oK3cWeMm3k",
+      "watch_url": "https://youtu.be/0oK3cWeMm3k",
+      "youtu_be_url": "https://youtu.be/0oK3cWeMm3k",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/0oK3cWeMm3k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0oK3cWeMm3k/hqdefault.jpg",
+      "thumb_text": "THE BRIGHT AND MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "10m 11s",
+      "words": 1588
+    },
     {
       "id": "0998",
       "slug": "rest-from-every-enemy-round-about-deuteronomy-12-10",
@@ -44287,19 +44311,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1257
-      },
-      {
-        "id": "1011",
-        "slug": "finding-light-in-the-first-hour-revelation-22-16",
-        "file": "1011-finding-light-in-the-first-hour-revelation-22-16.md",
-        "title": "Morning Worship at Sunrise: Revelation 22:16 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1588
       },
       {
         "id": "1012",
