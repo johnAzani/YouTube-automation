@@ -2,7 +2,7 @@
 id: '1009'
 title: 'When Your Soul Cries Out For Mercy First Thing: Psalm 69:16'
 slug: when-your-soul-cries-out-for-mercy-first-thing
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T02:55:14Z"
+youtube_video_id: "ZACNhFF9lE4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5802b366b59be406670cd2b441c540641c8420d5bc5255f4ce8223f85ec3dfb1", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:d9eefd80899a0b18f7ee418c0be6541c3b18e60e40547ed19e2a6d1414de653b", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "url:1abad03b3fd4ceeae1a44f73b39c15ba7642ad4230b15da24febcce7e8377e37", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:c3b3c50d1932d85bf517e635601fb2e8419d085cb8fad62d24741d4afe368127", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 492.19
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_9af158d0cac43cb1.mp4"
+thumbnail_backdrop_id: "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer
