@@ -9,6 +9,13 @@
       "workflow": "metrics.yml"
     },
     {
+      "late_minutes": 222,
+      "name": "Growth score (where the watch hours come from)",
+      "ran_at": "2026-12-18T08:19:39+00:00",
+      "slot": "2026-12-18T04:37:00+00:00",
+      "workflow": "growth-score.yml"
+    },
+    {
       "late_minutes": 208,
       "name": "Growth autopilot",
       "ran_at": "2026-12-18T05:42:26+00:00",
@@ -16,11 +23,32 @@
       "workflow": "growth-autopilot.yml"
     },
     {
+      "late_minutes": 207,
+      "name": "Tests on main (daily)",
+      "ran_at": "2026-12-18T08:19:41+00:00",
+      "slot": "2026-12-18T04:52:00+00:00",
+      "workflow": "tests-on-main.yml"
+    },
+    {
+      "late_minutes": 192,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2026-12-18T08:19:42+00:00",
+      "slot": "2026-12-18T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
+    },
+    {
       "late_minutes": 159,
       "name": "automation-health",
       "ran_at": "2026-12-17T22:53:35+00:00",
       "slot": "2026-12-17T20:14:00+00:00",
       "workflow": "automation-health.yml"
+    },
+    {
+      "late_minutes": 152,
+      "name": "YouTube reporting jobs (thumbnail impressions)",
+      "ran_at": "2026-12-18T08:19:44+00:00",
+      "slot": "2026-12-18T05:47:00+00:00",
+      "workflow": "reporting-jobs.yml"
     },
     {
       "late_minutes": 148,
@@ -44,8 +72,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-18T08:19:27.166733+00:00",
-  "last_run_at": "2026-12-18T08:18:39+00:00",
+  "generated_at": "2026-12-18T10:25:09.362916+00:00",
+  "last_run_at": "2026-12-18T10:24:14+00:00",
   "on_time": [
     {
       "late_minutes": 107,
@@ -55,10 +83,10 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 91,
+      "late_minutes": 37,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-18T08:18:39+00:00",
-      "slot": "2026-12-18T06:47:00+00:00",
+      "ran_at": "2026-12-18T10:24:14+00:00",
+      "slot": "2026-12-18T09:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
