@@ -2,7 +2,7 @@
 id: '1183'
 title: 'At the Sunset Hour: Luke 4:40 | The Healing Balm'
 slug: at-the-sunset-hour-luke-4-40-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-18"
+published_at: "2026-12-18T12:00:20Z"
+youtube_video_id: "bPMCSCydp8k"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26f2a6159d77d93fa856a69246c2eb88032608899f1e2902644134a269bd2d68", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:b58bd5edb97eba46c8a0382ba7bf5fa1d116d6c25db810f6ef038eaa49002a9a", "sha256:d2b152f33a622de5e04bc174269838fed5fb466b01aa1ae3ead0017ee5d25128", "url:00fe349a597f2e99d797c7c2d82730db5ad7bfdb827e86624ce31ddf6dfeac3e", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:e6e5c7ff0bba457d84f02d55db07ed19263107d6eef84e0ba23f27dfe647f2ad"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 666.42
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_43d5af6965d7a5da.mp4"
+thumbnail_backdrop_id: "url:e6e5c7ff0bba457d84f02d55db07ed19263107d6eef84e0ba23f27dfe647f2ad"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

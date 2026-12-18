@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:49:35Z",
+  "generated_at": "2026-12-18T12:01:37Z",
   "monitor_generated_at": "2026-12-18T05:39:45.317061+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1786,
-    "published_longform": 648,
+    "published_total": 1787,
+    "published_longform": 649,
     "published_shorts": 1138,
-    "public_total": 1784,
-    "queued_longform": 139,
+    "public_total": 1785,
+    "queued_longform": 138,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 172,
-        "published_longform": 67,
+        "published_total": 173,
+        "published_longform": 68,
         "published_shorts": 105,
         "thumbnail_pending": 0,
-        "public_total": 172,
-        "queued_longform": 4,
+        "public_total": 173,
+        "queued_longform": 3,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1087",
-        "title": "When Weakness Presses Sore: Psalm 38:1-10 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "d9D4PZD7hvU",
-        "watch_url": "https://youtu.be/d9D4PZD7hvU",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T03:56:40Z"
-      },
-      "next_queued_longform": {
         "id": "1183",
         "title": "At the Sunset Hour: Luke 4:40 | The Healing Balm",
-        "words": 1548,
+        "format": "longform",
+        "youtube_video_id": "bPMCSCydp8k",
+        "watch_url": "https://youtu.be/bPMCSCydp8k",
+        "published_on": "2026-12-18",
+        "published_at": "2026-12-18T12:00:20Z"
+      },
+      "next_queued_longform": {
+        "id": "1184",
+        "title": "Mercy in a Season of Sickness: Philippians 2:27 | The Healing Balm",
+        "words": 1224,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1183",
+      "slug": "at-the-sunset-hour-luke-4-40-the-healing-balm",
+      "file": "1183-at-the-sunset-hour-luke-4-40-the-healing-balm.md",
+      "title": "At the Sunset Hour: Luke 4:40 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-18",
+      "published_at": "2026-12-18T12:00:20Z",
+      "youtube_video_id": "bPMCSCydp8k",
+      "watch_url": "https://youtu.be/bPMCSCydp8k",
+      "youtu_be_url": "https://youtu.be/bPMCSCydp8k",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/bPMCSCydp8k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bPMCSCydp8k/hqdefault.jpg",
+      "thumb_text": "AT THE SUNSET HOUR",
+      "thumbnail_pending": false,
+      "duration_label": "11m 06s",
+      "words": 1548
+    },
     {
       "id": "0857",
       "slug": "when-you-need-god-to-search-your-heart-proverbs-21-2",
@@ -45179,19 +45203,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1858
-      },
-      {
-        "id": "1183",
-        "slug": "at-the-sunset-hour-luke-4-40-the-healing-balm",
-        "file": "1183-at-the-sunset-hour-luke-4-40-the-healing-balm.md",
-        "title": "At the Sunset Hour: Luke 4:40 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1548
       },
       {
         "id": "1184",
