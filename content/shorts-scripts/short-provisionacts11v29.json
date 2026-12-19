@@ -1,0 +1,312 @@
+{
+  "key": "short-provisionacts11v29",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "WHEN SOMEONE ASKS",
+    "FOR YOUR HELP"
+  ],
+  "poster": [
+    "ACCORDING TO",
+    "YOUR ABILITY",
+    "DAILY PROVISION",
+    "ACTS 11:29"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "morning sunlight over quiet village valley mist",
+    "sunlit wooden table by window mountain cottage",
+    "ancient stone mountain path golden sunrise",
+    "peaceful mountain river flowing through calm forest",
+    "golden wheat field breeze warm morning light",
+    "sunlit stone sanctuary table warm peaceful lighting",
+    "serene valley sunrise glowing mountain ridge"
+  ],
+  "scenes": [
+    {
+      "a": "A quiet need reached your door today.",
+      "img": "short-provisionacts11v29-scene-01.jpg",
+      "kicker": "A QUIET NEED",
+      "sub": "WHAT REACHED YOUR DOOR TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "wonder if your measure is enough.",
+      "img": "short-provisionacts11v29-scene-02.jpg",
+      "kicker": "WHAT REMAINS",
+      "sub": "WEIGHING YOUR OWN PORTION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "determined to send relief",
+      "img": "short-provisionacts11v29-scene-03.jpg",
+      "kicker": "EVERY MAN'S SHARE",
+      "sub": "ACCORDING TO HIS ABILITY",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "withholding out of fear.",
+      "img": "short-provisionacts11v29-scene-04.jpg",
+      "kicker": "FREE FROM FEAR",
+      "sub": "UNCLENCHING WEARY HANDS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "bless what we offer in faith.",
+      "img": "short-provisionacts11v29-scene-05.jpg",
+      "kicker": "OFFERED IN FAITH",
+      "sub": "HE MULTIPLIES THE MEASURE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "peace in Your daily care.",
+      "img": "short-provisionacts11v29-scene-06.jpg",
+      "kicker": "DAILY CARE",
+      "sub": "PEACE IN HIS STEWARDSHIP",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Step forward in grace,",
+      "img": "short-provisionacts11v29-scene-07.jpg",
+      "kicker": "WALK IN GRACE",
+      "sub": "TRUSTING HIS SUFFICIENCY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A quiet need reached your door today."
+    ],
+    [
+      3,
+      9,
+      "You look at what remains in your hands and wonder if your measure is enough."
+    ],
+    [
+      9,
+      18,
+      "Then the disciples, every man according to his ability, determined to send relief unto the brethren which dwelt in Judaea:"
+    ],
+    [
+      18,
+      23,
+      "Lord, deliver us from withholding out of fear."
+    ],
+    [
+      23,
+      30,
+      "Teach us that You do not demand what we do not possess, but bless what we offer in faith."
+    ],
+    [
+      30,
+      37,
+      "Grant us generous hearts to strengthen others, clear wisdom to steward our work, and peace in Your daily care."
+    ],
+    [
+      37,
+      44,
+      "Amen. Step forward in grace, even as a quiet need reached your door today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A QUIET NEED",
+        "REACHED YOUR DOOR TODAY"
+      ],
+      [
+        "QUIET NEED"
+      ],
+      "ACTS 11:29"
+    ],
+    [
+      3,
+      9,
+      [
+        "YOU LOOK AT WHAT REMAINS",
+        "IN YOUR HANDS AND WONDER",
+        "IF YOUR MEASURE IS ENOUGH"
+      ],
+      [
+        "YOUR MEASURE"
+      ],
+      "ACTS 11:29"
+    ],
+    [
+      9,
+      18,
+      [
+        "THEN THE DISCIPLES",
+        "EVERY MAN ACCORDING",
+        "TO HIS ABILITY",
+        "DETERMINED TO SEND RELIEF",
+        "UNTO THE BRETHREN"
+      ],
+      [
+        "SEND RELIEF"
+      ],
+      "ACTS 11:29"
+    ],
+    [
+      18,
+      23,
+      [
+        "LORD DELIVER US",
+        "FROM WITHHOLDING",
+        "OUT OF FEAR"
+      ],
+      [
+        "DELIVER US"
+      ],
+      "ACTS 11:29"
+    ],
+    [
+      23,
+      30,
+      [
+        "TEACH US THAT YOU DO NOT DEMAND",
+        "WHAT WE DO NOT POSSESS",
+        "BUT BLESS WHAT WE OFFER IN FAITH"
+      ],
+      [
+        "OFFER IN FAITH"
+      ],
+      "ACTS 11:29"
+    ],
+    [
+      30,
+      37,
+      [
+        "GRANT US GENEROUS HEARTS",
+        "CLEAR WISDOM TO STEWARD",
+        "AND PEACE IN YOUR DAILY CARE"
+      ],
+      [
+        "GENEROUS HEARTS"
+      ],
+      "ACTS 11:29"
+    ],
+    [
+      37,
+      44,
+      [
+        "STEP FORWARD IN GRACE",
+        "EVEN AS A QUIET NEED",
+        "REACHED YOUR DOOR TODAY"
+      ],
+      [
+        "IN GRACE"
+      ],
+      "ACTS 11:29"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "A quiet need reached your door today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "NEED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "what remains in your hands",
+      "kind": "phrase",
+      "words": [
+        "WHAT",
+        "REMAINS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "determined to send relief",
+      "kind": "phrase",
+      "words": [
+        "SEND",
+        "RELIEF"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "withholding out of fear.",
+      "kind": "phrase",
+      "words": [
+        "DELIVER",
+        "US"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "bless what we offer in faith.",
+      "kind": "phrase",
+      "words": [
+        "OFFER",
+        "IN FAITH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "peace in Your daily care.",
+      "kind": "phrase",
+      "words": [
+        "DAILY",
+        "CARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Step forward in grace,",
+      "kind": "phrase",
+      "words": [
+        "FORWARD",
+        "IN GRACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 11:29",
+  "scripture_translation": "kjv"
+}

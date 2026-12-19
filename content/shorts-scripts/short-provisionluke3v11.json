@@ -1,0 +1,299 @@
+{
+  "key": "short-provisionluke3v11",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "THAT SPARE COAT",
+    "THE PROVISION TABLE"
+  ],
+  "poster": [
+    "THAT SPARE COAT",
+    "IN YOUR CLOSET",
+    "GOD SEES THE NEED",
+    "HIS DAILY PROVISION"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit sanctuary stone table wooden bowl",
+    "peaceful river at dawn calm water",
+    "morning light on ancient stone wall",
+    "golden sunlit valley through window",
+    "calm mountain lake at sunrise",
+    "quiet wooden table with morning light",
+    "gentle river stones soft mist dawn"
+  ],
+  "scenes": [
+    {
+      "a": "That spare coat hanging in your quiet hallway.",
+      "img": "short-provisionluke3v11-scene-01.jpg",
+      "kicker": "THAT SPARE COAT",
+      "sub": "IN YOUR QUIET HALLWAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You look at it and wonder if someone nearby might need the warmth.",
+      "img": "short-provisionluke3v11-scene-02.jpg",
+      "kicker": "QUIET WONDER",
+      "sub": "WHO MIGHT NEED WARMTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God nudges our hearts to share what we hold instead of hoarding it away.",
+      "img": "short-provisionluke3v11-scene-03.jpg",
+      "kicker": "GENTLE NUDGE",
+      "sub": "SHARE WHAT WE HOLD",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the instruction given in Luke 3:11.",
+      "img": "short-provisionluke3v11-scene-04.jpg",
+      "kicker": "HOLY WORD",
+      "sub": "LUKE THREE ELEVEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "He answereth and saith unto them, He that hath two coats, let him impart to him that hath none; and he that hath meat, let him do likewise.",
+      "img": "short-provisionluke3v11-scene-05.jpg",
+      "kicker": "THE SCRIPTURE",
+      "sub": "TWO COATS AND MEAT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, make us willing vessels of your daily provision for our neighbors.",
+      "img": "short-provisionluke3v11-scene-06.jpg",
+      "kicker": "WILLING VESSELS",
+      "sub": "DAILY PROVISION",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Help us notice the empty hands around us and give freely with joy, amen, that spare coat.",
+      "img": "short-provisionluke3v11-scene-07.jpg",
+      "kicker": "GIVE FREELY",
+      "sub": "AMEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That spare coat hanging in your quiet hallway."
+    ],
+    [
+      3,
+      7,
+      "You look at it and wonder if someone nearby might need the warmth."
+    ],
+    [
+      7,
+      12,
+      "God nudges our hearts to share what we hold instead of hoarding it away."
+    ],
+    [
+      12,
+      16,
+      "Listen to the instruction given in Luke 3:11."
+    ],
+    [
+      16,
+      25,
+      "He answereth and saith unto them, He that hath two coats, let him impart to him that hath none; and he that hath meat, let him do likewise."
+    ],
+    [
+      25,
+      31,
+      "Father, make us willing vessels of your daily provision for our neighbors."
+    ],
+    [
+      31,
+      38,
+      "Help us notice the empty hands around us and give freely with joy, amen, that spare coat."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SPARE",
+        "COAT HANGING",
+        "IN YOUR HALLWAY"
+      ],
+      "SPARE",
+      "LUKE 3 : 11"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU LOOK",
+        "AND WONDER",
+        "SOMEONE NEEDS"
+      ],
+      "WONDER",
+      "LUKE 3 : 11"
+    ],
+    [
+      7,
+      12,
+      [
+        "GOD NUDGES",
+        "OUR HEARTS",
+        "TO SHARE"
+      ],
+      "SHARE",
+      "LUKE 3 : 11"
+    ],
+    [
+      12,
+      16,
+      [
+        "LISTEN TO",
+        "THE INSTRUCTION",
+        "IN SCRIPTURE"
+      ],
+      "INSTRUCTION",
+      "LUKE 3 : 11"
+    ],
+    [
+      16,
+      25,
+      [
+        "HE THAT HATH",
+        "TWO COATS",
+        "LET HIM IMPART"
+      ],
+      "IMPART",
+      "LUKE 3 : 11"
+    ],
+    [
+      25,
+      31,
+      [
+        "FATHER MAKE US",
+        "WILLING VESSELS",
+        "OF PROVISION"
+      ],
+      "VESSELS",
+      "LUKE 3 : 11"
+    ],
+    [
+      31,
+      38,
+      [
+        "NOTICE EMPTY",
+        "HANDS AND GIVE",
+        "FREELY AMEN"
+      ],
+      "FREELY",
+      "LUKE 3 : 11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That spare coat hanging in your quiet hallway.",
+      "kind": "phrase",
+      "words": [
+        "SPARE",
+        "COAT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You look at it and wonder if someone nearby might need the warmth.",
+      "kind": "phrase",
+      "words": [
+        "WONDER",
+        "WARMTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "God nudges our hearts to share what we hold instead of hoarding it away.",
+      "kind": "phrase",
+      "words": [
+        "NUDGES",
+        "SHARE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to the instruction given in Luke 3:11.",
+      "kind": "phrase",
+      "words": [
+        "INSTRUCTION",
+        "LUKE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "He answereth and saith unto them, He that hath two coats, let him impart to him that hath none; and he that hath meat, let him do likewise.",
+      "kind": "phrase",
+      "words": [
+        "TWO",
+        "COATS",
+        "IMPART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, make us willing vessels of your daily provision for our neighbors.",
+      "kind": "phrase",
+      "words": [
+        "WILLING",
+        "VESSELS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help us notice the empty hands around us and give freely with joy, amen, that spare coat.",
+      "kind": "phrase",
+      "words": [
+        "GIVE",
+        "FREELY",
+        "AMEN"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 3:11",
+  "scripture_translation": "kjv"
+}
