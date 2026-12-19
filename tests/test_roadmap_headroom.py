@@ -379,3 +379,36 @@ class TheHealthCheckRunsIt(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class QueueTopUpForecast(unittest.TestCase):
+    def test_forecast_does_not_change_the_actual_floor(self):
+        r = rh.Row('prayer6', 'The Healing Balm', 97, 25, queue_gap=3)
+        self.assertEqual((r.left, r.projected, r.refill_needed), (25, 22, 1))
+        self.assertTrue(r.low)
+        self.assertFalse(r.below_floor)
+        self.assertIn('22 would remain', rh.describe(r, NOW))
+        empty = rh.Row('prayer6', 'The Healing Balm', 97, 1, queue_gap=6)
+        self.assertEqual((empty.projected, empty.refill_needed), (0, 28))
+
+    def test_unfilled_slots_are_channel_specific(self):
+        with mock.patch('pipeline.supply.publishable_longform', side_effect=[['a'] * 3, ['b'] * 7]):
+            rows = rh.headroom(channels=('prayer6', 'prayer3'), queue_target=6)
+        self.assertEqual([r.queue_gap for r in rows], [3, 0])
+
+    def test_changed_gap_updates_issue_without_repeating_notification(self):
+        old = rh.Row('prayer6', 'The Healing Balm', 97, 25, queue_gap=3)
+        new = rh.Row('prayer6', 'The Healing Balm', 97, 25, queue_gap=4)
+        gh = FakeGitHub([{'number': 42, 'title': rh.ISSUE_TITLE, 'body': rh.issue_body([old], NOW)}])
+        with mock.patch.object(rh, '_gh', gh), mock.patch.object(rh, 'gh_available', return_value=True):
+            self.assertEqual(rh.sync_issue([new], NOW), 'updated')
+        self.assertEqual(gh.verbs(), ['issue list', 'issue edit'])
+        self.assertIn('21 would remain', gh.arg_after('issue edit', '--body'))
+
+    def test_health_forecasts_the_brain_queue_target(self):
+        import re
+        workflows = ROOT / '.github/workflows'
+        brain = (workflows / 'gemini_brain.yml').read_text()
+        target = re.search(r'--ensure-supply-for .*?--min-publishable (\d+)', brain)[1]
+        health = (workflows / 'automation-health.yml').read_text()
+        self.assertIn(f'--sync-issue --queue-target {target}', health)
