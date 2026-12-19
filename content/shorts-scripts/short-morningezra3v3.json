@@ -1,0 +1,268 @@
+{
+  "key": "short-morningezra3v3",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "REBUILDING THE ALTAR",
+    "PRAYER FOR COURAGE AT DAWN"
+  ],
+  "poster": [
+    "DAWN PRAYER",
+    "EZRA 3:3",
+    "THE MORNING ALTAR",
+    "START HERE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dawn light on ancient stone ruins",
+    "mist rising over a silent mountain valley at sunrise",
+    "first rays of morning sun hitting a wooden altar table",
+    "golden morning light filling a quiet empty room",
+    "sun breaking through heavy grey clouds at daybreak",
+    "peaceful river at dawn with soft golden reflections"
+  ],
+  "scenes": [
+    {
+      "a": "The unknown ahead feels heavy today.",
+      "img": "short-morningezra3v3-scene-01.jpg",
+      "kicker": "HEAVY DAWN",
+      "sub": "THE UNKNOWN AHEAD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Fear of what others might do presses on you in the quiet.",
+      "img": "short-morningezra3v3-scene-02.jpg",
+      "kicker": "QUIET FEAR",
+      "sub": "PRESSING IN",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the word given to the exiles who rebuilt what was broken.",
+      "img": "short-morningezra3v3-scene-03.jpg",
+      "kicker": "EXILE WORD",
+      "sub": "REBUILDING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And they set the altar upon his bases; for fear was upon them because of the people of those countries: and they offered burnt offerings thereon unto the LORD, even burnt offerings morning and evening.",
+      "img": "short-morningezra3v3-scene-04.jpg",
+      "kicker": "THE ALTAR",
+      "sub": "MORNING AND EVENING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when fear surrounds us and the ground feels uncertain, give us the courage to build our altar right where we stand.",
+      "img": "short-morningezra3v3-scene-05.jpg",
+      "kicker": "OUR ALTAR",
+      "sub": "WHERE WE STAND",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Help us to offer our morning praise before we look at the trouble, trusting you through the day.",
+      "img": "short-morningezra3v3-scene-06.jpg",
+      "kicker": "MORNING PRAISE",
+      "sub": "TRUSTING YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The unknown ahead feels heavy today."
+    ],
+    [
+      3,
+      7,
+      "Fear of what others might do presses on you in the quiet."
+    ],
+    [
+      7,
+      12,
+      "Listen to the word given to the exiles who rebuilt what was broken."
+    ],
+    [
+      12,
+      22,
+      "And they set the altar upon his bases; for fear was upon them because of the people of those countries: and they offered burnt offerings thereon unto the LORD, even burnt offerings morning and evening."
+    ],
+    [
+      22,
+      28,
+      "Lord, when fear surrounds us and the ground feels uncertain, give us the courage to build our altar right where we stand."
+    ],
+    [
+      28,
+      34,
+      "Help us to offer our morning praise before we look at the trouble, trusting you through the day."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE UNKNOWN AHEAD",
+        "FEELS HEAVY TODAY"
+      ],
+      [
+        "HEAVY"
+      ],
+      "EZRA 3 : 3"
+    ],
+    [
+      3,
+      7,
+      [
+        "FEAR PRESSES ON YOU",
+        "IN THE QUIET"
+      ],
+      [
+        "QUIET"
+      ],
+      "EZRA 3 : 3"
+    ],
+    [
+      7,
+      12,
+      [
+        "LISTEN TO THE WORD",
+        "OF THE EXILES"
+      ],
+      [
+        "WORD"
+      ],
+      "EZRA 3 : 3"
+    ],
+    [
+      12,
+      22,
+      [
+        "THEY SET THE ALTAR",
+        "UPON HIS BASES"
+      ],
+      [
+        "ALTAR"
+      ],
+      "EZRA 3 : 3"
+    ],
+    [
+      22,
+      28,
+      [
+        "GIVE US COURAGE",
+        "TO BUILD OUR ALTAR"
+      ],
+      [
+        "COURAGE"
+      ],
+      "EZRA 3 : 3"
+    ],
+    [
+      28,
+      34,
+      [
+        "MORNING PRAISE",
+        "BEFORE THE TROUBLE"
+      ],
+      [
+        "PRAISE"
+      ],
+      "EZRA 3 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The unknown ahead feels heavy today.",
+      "kind": "phrase",
+      "words": [
+        "UNKNOWN",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Fear of what others might do presses on you in the quiet.",
+      "kind": "phrase",
+      "words": [
+        "FEAR",
+        "QUIET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to the word given to the exiles who rebuilt what was broken.",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "REBUILT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And they set the altar upon his bases; for fear was upon them because of the people of those countries: and they offered burnt offerings thereon unto the LORD, even burnt offerings morning and evening.",
+      "kind": "phrase",
+      "words": [
+        "ALTAR",
+        "LORD",
+        "MORNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when fear surrounds us and the ground feels uncertain, give us the courage to build our altar right where we stand.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "COURAGE",
+        "STAND"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help us to offer our morning praise before we look at the trouble, trusting you through the day.",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "TROUBLE",
+        "TRUSTING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ezra 3:3",
+  "scripture_translation": "kjv"
+}
