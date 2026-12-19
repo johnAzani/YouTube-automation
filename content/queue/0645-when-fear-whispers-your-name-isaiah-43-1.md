@@ -1,6 +1,6 @@
 ---
 id: '0645'
-title: 'When Fear Whispers Your Name: Isaiah 43:1 | The Covenant Shield'
+title: "Peace When Sudden Fear Whispers: Isaiah 43:1 | The Covenant Shield"
 slug: when-fear-whispers-your-name-isaiah-43-1
 status: approved
 channel: prayer8
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Fear Whispers Your Name: Isaiah 43:1 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-19"
 ---
 
 ## Scene 1 — The Strong Tower of the Maker

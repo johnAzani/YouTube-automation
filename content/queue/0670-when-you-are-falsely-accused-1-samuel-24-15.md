@@ -1,6 +1,6 @@
 ---
 id: '0670'
-title: 'When You Are Falsely Accused: 1 Samuel 24:15 | The Covenant Shield'
+title: "Resting in God When Slandered: 1 Samuel 24:15 | The Covenant Shield"
 slug: when-you-are-falsely-accused-1-samuel-24-15
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Are Falsely Accused: 1 Samuel 24:15 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-19"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Judgment

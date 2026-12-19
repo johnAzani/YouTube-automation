@@ -1,6 +1,6 @@
 ---
 id: 0678
-title: "When Your Name Is Slandered: Psalm 7:1 | The Covenant Shield"
+title: "Finding Safety From False Accusations: Psalm 7:1 | The Covenant Shield"
 slug: when-you-are-falsely-accused-psalm-7-1
 status: approved
 channel: prayer8
@@ -77,6 +77,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Your Name Is Slandered: Psalm 7:1 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-19"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
