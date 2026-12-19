@@ -1,0 +1,284 @@
+{
+  "key": "short-healingpsalm31v9",
+  "channel": "prayer6",
+  "psalm": 31,
+  "title": [
+    "WHEN GRIEF WEARS",
+    "DOWN YOUR BODY"
+  ],
+  "poster": [
+    "HEALING PRAYER",
+    "FOR TIRED BODIES",
+    "PSALM 31:9",
+    "REST IN GOD'S BALM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "calm turquoise waters gentle mountain brook peaceful nature",
+    "warm golden sanctuary light soft glowing candles sacred calm",
+    "soft rays of light through clouds over tranquil turquoise lake",
+    "warm golden morning light filtering through quiet olive grove",
+    "crystal clear living water stream flowing gently over smooth stones",
+    "white dove flying gently over calm water golden sunset"
+  ],
+  "scenes": [
+    {
+      "a": "Sorrow has worn down your strength today.",
+      "img": "short-healingpsalm31v9-scene-01.jpg",
+      "kicker": "WEARY STRENGTH",
+      "sub": "WHEN GRIEF SETTLES IN THE BODY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When heavy distress leaves you hollow and aching inside",
+      "img": "short-healingpsalm31v9-scene-02.jpg",
+      "kicker": "UNSPOKEN ACHE",
+      "sub": "A CRY BEFORE THE LORD",
+      "cam": "pan_right",
+      "focus": [
+        0.45,
+        0.55
+      ]
+    },
+    {
+      "a": "Have mercy upon me, O LORD, for I am in trouble",
+      "img": "short-healingpsalm31v9-scene-03.jpg",
+      "kicker": "PSALM 31:9",
+      "sub": "HAVE MERCY UPON ME O LORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, You see where heartache settles in the body",
+      "img": "short-healingpsalm31v9-scene-04.jpg",
+      "kicker": "SEEN BY GOD",
+      "sub": "HE KNOWS YOUR EXHAUSTION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Pour Your gentle living water into this weary frame",
+      "img": "short-healingpsalm31v9-scene-05.jpg",
+      "kicker": "LIVING WATER",
+      "sub": "LOOSENING EVERY HEAVY KNOT",
+      "cam": "push_in",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "Grant quiet renewal to this resting soul",
+      "img": "short-healingpsalm31v9-scene-06.jpg",
+      "kicker": "QUIET RENEWAL",
+      "sub": "HEALING PEACE FOR YOUR SOUL",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Sorrow has worn down your strength today."
+    ],
+    [
+      3,
+      14,
+      "When heavy distress leaves you hollow and aching inside, let God's word give voice to your unspoken ache."
+    ],
+    [
+      14,
+      29,
+      "Have mercy upon me, O LORD, for I am in trouble: mine eye is consumed with grief, yea, my soul and my belly."
+    ],
+    [
+      29,
+      42,
+      "Lord, You see where heartache settles in the body, and how prolonged weeping drains every ounce of strength."
+    ],
+    [
+      42,
+      54,
+      "Pour Your gentle living water into this weary frame, unraveling every tight knot of sorrow, heaviness, and silent pain."
+    ],
+    [
+      54,
+      66,
+      "Grant quiet renewal to this resting soul, holding tenderly the place where sorrow has worn down your strength today. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "SORROW HAS WORN DOWN",
+        "YOUR STRENGTH TODAY"
+      ],
+      [
+        "SORROW",
+        "STRENGTH"
+      ],
+      "PSALM 31 : 9"
+    ],
+    [
+      3,
+      14,
+      [
+        "WHEN HEAVY DISTRESS",
+        "LEAVES YOU HOLLOW",
+        "AND ACHING INSIDE",
+        "LET GOD'S WORD SPEAK"
+      ],
+      [
+        "HOLLOW",
+        "ACHING"
+      ],
+      "PSALM 31 : 9"
+    ],
+    [
+      14,
+      29,
+      [
+        "HAVE MERCY UPON ME",
+        "O LORD FOR I AM",
+        "IN TROUBLE MINE EYE",
+        "CONSUMED WITH GRIEF",
+        "SOUL AND BELLY"
+      ],
+      [
+        "MERCY",
+        "LORD",
+        "GRIEF"
+      ],
+      "PSALM 31 : 9"
+    ],
+    [
+      29,
+      42,
+      [
+        "LORD YOU SEE WHERE",
+        "HEARTACHE SETTLES IN",
+        "THE BODY AND WEEPING",
+        "DRAINS YOUR STRENGTH"
+      ],
+      [
+        "LORD",
+        "HEARTACHE"
+      ],
+      "THE HEALING BALM"
+    ],
+    [
+      42,
+      54,
+      [
+        "POUR YOUR GENTLE",
+        "LIVING WATER INTO",
+        "THIS WEARY FRAME",
+        "LOOSENING EVERY KNOT"
+      ],
+      [
+        "LIVING",
+        "WATER"
+      ],
+      "THE HEALING BALM"
+    ],
+    [
+      54,
+      66,
+      [
+        "GRANT QUIET RENEWAL",
+        "HOLDING TENDERLY",
+        "WHERE SORROW WORE",
+        "DOWN YOUR STRENGTH"
+      ],
+      [
+        "QUIET",
+        "RENEWAL",
+        "AMEN"
+      ],
+      "THE HEALING BALM"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Sorrow has worn down your strength today.",
+      "kind": "phrase",
+      "words": [
+        "SORROW",
+        "STRENGTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When heavy distress leaves you hollow and aching inside",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "DISTRESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Have mercy upon me, O LORD, for I am in trouble",
+      "kind": "phrase",
+      "words": [
+        "HAVE",
+        "MERCY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, You see where heartache settles in the body",
+      "kind": "phrase",
+      "words": [
+        "HEARTACHE",
+        "SETTLES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Pour Your gentle living water into this weary frame",
+      "kind": "phrase",
+      "words": [
+        "LIVING",
+        "WATER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant quiet renewal to this resting soul",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "RENEWAL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 31:9",
+  "scripture_translation": "kjv"
+}
