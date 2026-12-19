@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:43:05Z",
+  "generated_at": "2026-12-19T10:44:05Z",
   "monitor_generated_at": "2026-12-19T09:28:10.909845+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1811,
+    "published_total": 1812,
     "published_longform": 667,
-    "published_shorts": 1144,
-    "public_total": 1809,
+    "published_shorts": 1145,
+    "public_total": 1810,
     "queued_longform": 123,
-    "queued_shorts": 43,
+    "queued_shorts": 42,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 201,
+        "published_total": 202,
         "published_longform": 72,
-        "published_shorts": 129,
+        "published_shorts": 130,
         "thumbnail_pending": 1,
-        "public_total": 200,
+        "public_total": 201,
         "queued_longform": 17,
         "queued_other": 5,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "0999",
-        "title": "Where God Dwells in the Quiet: Psalm 132:14 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "HsZYt_u8Hls",
-        "watch_url": "https://youtu.be/HsZYt_u8Hls",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T23:29:27Z"
+        "id": "SHORT-COLOSSIANS1V20",
+        "title": "Say This Colossians 1:20 Prayer Before You Sleep | Weighing On Your Heart Tonight #Shorts",
+        "format": "short",
+        "youtube_video_id": "E96OoeepbgE",
+        "watch_url": "https://www.youtube.com/shorts/E96OoeepbgE",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T10:42:24Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-colossians1v20",
-        "scripture": "Colossians 1:20",
+        "short": "short-exodus20v11",
+        "scripture": "Exodus 20:11",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-COLOSSIANS1V20",
+      "slug": "short-colossians1v20-pre-sleep-prayer",
+      "file": "short-colossians1v20-pre-sleep-prayer.md",
+      "title": "Say This Colossians 1:20 Prayer Before You Sleep | Weighing On Your Heart Tonight #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T10:42:24Z",
+      "youtube_video_id": "E96OoeepbgE",
+      "watch_url": "https://www.youtube.com/shorts/E96OoeepbgE",
+      "youtu_be_url": "https://youtu.be/E96OoeepbgE",
+      "shorts_url": "https://www.youtube.com/shorts/E96OoeepbgE",
+      "studio_url": "https://studio.youtube.com/video/E96OoeepbgE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/E96OoeepbgE/hqdefault.jpg",
+      "thumb_text": "UNSPOKEN CONFLICT \u00b7 WEIGHS HEAVY",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 600
+    },
     {
       "id": "SHORT-MIDDAY1CORINTHIANS3V6",
       "slug": "short-midday1corinthians3v6-midday-prayer",
@@ -45754,17 +45778,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-colossians1v20",
-        "file": "0000-short-colossians1v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Colossians 1:20",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-exodus20v11",
         "file": "0000-short-exodus20v11.yml",
