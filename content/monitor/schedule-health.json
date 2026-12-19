@@ -44,8 +44,8 @@
       "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2026-12-19T17:15:30.069220+00:00",
-  "last_run_at": "2026-12-19T17:15:17+00:00",
+  "generated_at": "2026-12-19T17:44:40.816556+00:00",
+  "last_run_at": "2026-12-19T17:43:38+00:00",
   "on_time": [
     {
       "late_minutes": 71,
@@ -99,7 +99,7 @@
     {
       "late_minutes": 4,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-19T15:51:46+00:00",
+      "ran_at": "2026-12-19T15:51:59+00:00",
       "slot": "2026-12-19T15:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
@@ -111,6 +111,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
