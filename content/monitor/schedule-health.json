@@ -16,6 +16,13 @@
       "workflow": "thumbnail-campaign.yml"
     },
     {
+      "late_minutes": 170,
+      "name": "Growth autopilot",
+      "ran_at": "2026-12-19T05:04:39+00:00",
+      "slot": "2026-12-19T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
+    },
+    {
       "late_minutes": 152,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-18T08:19:44+00:00",
@@ -30,8 +37,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T05:04:27.680551+00:00",
-  "last_run_at": "2026-12-19T05:04:01+00:00",
+  "generated_at": "2026-12-19T05:05:41.511252+00:00",
+  "last_run_at": "2026-12-19T05:04:40+00:00",
   "on_time": [
     {
       "late_minutes": 71,
@@ -46,6 +53,13 @@
       "ran_at": "2026-12-18T19:46:15+00:00",
       "slot": "2026-12-18T19:14:00+00:00",
       "workflow": "comments.yml"
+    },
+    {
+      "late_minutes": 110,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-12-19T05:04:40+00:00",
+      "slot": "2026-12-19T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
     },
     {
       "late_minutes": 11,
@@ -97,6 +111,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
