@@ -561,3 +561,21 @@ def test_the_family_altar_has_headroom_above_the_floor():
     rows = roadmap_for_channel("prayer5")
     assert len(rows) >= 26, f"The Family Altar has only {len(rows)} rows"
     assert FLOOR == 15, "the headroom floor moved; this test names the number"
+
+
+def test_midday_and_healing_reserves_fit_the_thumbnail_and_short():
+    from pipeline.passage_short import build_spec
+    from pipeline.short_script import authoring_defects, validate_spec
+    from pipeline.thumbnail_ctr import hero_fit, MIN_HERO_PX
+
+    rows = {int(row['id']): (channel, row) for channel, row in _every_row()}
+    for job in range(2201, 2223):
+        channel, row = rows[job]
+        assert channel == ('prayer3' if job <= 2212 else 'prayer6')
+        size, dropped = hero_fit(row['hook'])
+        assert size >= MIN_HERO_PX and dropped == 0, row['hook']
+        ref = row['scripture']
+        spec = validate_spec(build_spec(channel, ref))
+        assert not spec.problems, (ref, spec.problems)
+        assert not authoring_defects(spec), ref
+        assert not st.quote_problems(spec.narration_text, ref), ref
