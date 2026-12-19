@@ -44,8 +44,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T09:39:28.389025+00:00",
-  "last_run_at": "2026-12-19T09:38:17+00:00",
+  "generated_at": "2026-12-19T11:16:10.547038+00:00",
+  "last_run_at": "2026-12-19T11:15:50+00:00",
   "on_time": [
     {
       "late_minutes": 71,
@@ -90,17 +90,10 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 108,
-      "name": "Produce video",
-      "ran_at": "2026-12-19T08:02:05+00:00",
-      "slot": "2026-12-19T06:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 73,
+      "late_minutes": 88,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-19T08:00:38+00:00",
-      "slot": "2026-12-19T06:47:00+00:00",
+      "ran_at": "2026-12-19T11:15:11+00:00",
+      "slot": "2026-12-19T09:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
@@ -111,6 +104,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
