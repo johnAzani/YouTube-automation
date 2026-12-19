@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:30:43Z",
+  "generated_at": "2026-12-19T00:27:34Z",
   "monitor_generated_at": "2026-12-18T19:52:49.789515+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1799,
-    "published_longform": 661,
+    "published_total": 1800,
+    "published_longform": 662,
     "published_shorts": 1138,
-    "public_total": 1797,
-    "queued_longform": 126,
+    "public_total": 1798,
+    "queued_longform": 125,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -464,23 +464,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 173,
-        "published_longform": 57,
+        "published_total": 174,
+        "published_longform": 58,
         "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 173,
-        "queued_longform": 15,
+        "public_total": 174,
+        "queued_longform": 14,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0665",
-        "title": "The Lord Is My Rock and Fortress: 2 Samuel 22:2 | The Covenant Shield",
+        "id": "0666",
+        "title": "Deliverance When Opposition Surrounds You: 1 Samuel 17:37",
         "format": "longform",
-        "youtube_video_id": "SvLKU7WYna4",
-        "watch_url": "https://youtu.be/SvLKU7WYna4",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T18:32:47Z"
+        "youtube_video_id": "cCquXgjEVpI",
+        "watch_url": "https://youtu.be/cCquXgjEVpI",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T00:26:12Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0666",
+      "slug": "deliverance-when-opposition-surrounds-you-1-samuel-17-37-the-covenant-shield",
+      "file": "0666-deliverance-when-opposition-surrounds-you-1-samuel-17-37-the-covenant-shield.md",
+      "title": "Deliverance When Opposition Surrounds You: 1 Samuel 17:37",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T00:26:12Z",
+      "youtube_video_id": "cCquXgjEVpI",
+      "watch_url": "https://youtu.be/cCquXgjEVpI",
+      "youtu_be_url": "https://youtu.be/cCquXgjEVpI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/cCquXgjEVpI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cCquXgjEVpI/hqdefault.jpg",
+      "thumb_text": "HE WILL DELIVER ME",
+      "thumbnail_pending": false,
+      "duration_label": "9m 09s",
+      "words": 1367
+    },
     {
       "id": "0999",
       "slug": "where-god-dwells-in-the-quiet-psalm-132-14",
@@ -43853,19 +43877,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0666",
-        "slug": "deliverance-when-opposition-surrounds-you-1-samuel-17-37-the-covenant-shield",
-        "file": "0666-deliverance-when-opposition-surrounds-you-1-samuel-17-37-the-covenant-shield.md",
-        "title": "Deliverance When Opposition Surrounds You: 1 Samuel 17:37",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1367
       },
       {
         "id": "0667",
