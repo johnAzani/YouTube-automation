@@ -1,0 +1,311 @@
+{
+  "key": "short-healingmark5v33",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "TELL HIM ALL",
+    "YOUR TRUTH"
+  ],
+  "poster": [
+    "WHEN PAIN HAS",
+    "KEPT YOU SILENT",
+    "BRING YOUR WHOLE",
+    "TRUTH TO GOD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters soft light",
+    "warm golden sanctuary light glow",
+    "white dove peace light background",
+    "calm reflective lake warm morning light",
+    "soft golden sunlight shimmering water",
+    "tranquil sanctuary interior gentle light"
+  ],
+  "scenes": [
+    {
+      "a": "You come trembling with what you cannot hide.",
+      "img": "short-healingmark5v33-scene-01.jpg",
+      "kicker": "TREMBLING IN SILENCE",
+      "sub": "YOU CANNOT HIDE YOUR PAIN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Years of secret pain have left your body weary and your spirit heavy.",
+      "img": "short-healingmark5v33-scene-02.jpg",
+      "kicker": "WEARY SPIRIT",
+      "sub": "LAYING DOWN THE HIDDEN WEIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God's Word declares in Mark five, verse thirty-three, 'But the woman fearing and trembling, knowing what was done in her, came and fell down before him, and told him all the truth.'",
+      "img": "short-healingmark5v33-scene-03.jpg",
+      "kicker": "MARK 5:33",
+      "sub": "FEARING AND TREMBLING BEFORE HIM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord Jesus, we lay this silent burden at Your feet without holding anything back today.",
+      "img": "short-healingmark5v33-scene-04.jpg",
+      "kicker": "AT HIS FEET",
+      "sub": "HOLDING NOTHING BACK TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "You know every hidden ache and every tear shed in the deep quiet.",
+      "img": "short-healingmark5v33-scene-05.jpg",
+      "kicker": "EVERY HIDDEN TEAR",
+      "sub": "HE SEES YOUR DEEPEST QUIET",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Reach into this fragile place, release Your restoring touch, and grant gentle healing.",
+      "img": "short-healingmark5v33-scene-06.jpg",
+      "kicker": "RESTORING TOUCH",
+      "sub": "RECEIVE HIS GENTLE HEALING PEACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You come trembling with what you cannot hide."
+    ],
+    [
+      3,
+      9,
+      "Years of secret pain have left your body weary and your spirit heavy."
+    ],
+    [
+      9,
+      19,
+      "God's Word declares in Mark five, verse thirty-three, 'But the woman fearing and trembling, knowing what was done in her, came and fell down before him, and told him all the truth.'"
+    ],
+    [
+      19,
+      26,
+      "Lord Jesus, we lay this silent burden at Your feet without holding anything back today."
+    ],
+    [
+      26,
+      33,
+      "You know every hidden ache and every tear shed in the deep quiet."
+    ],
+    [
+      33,
+      40,
+      "Reach into this fragile place, release Your restoring touch, and grant gentle healing."
+    ],
+    [
+      40,
+      45,
+      "Amen. You come trembling with what you cannot hide."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU COME TREMBLING",
+        "WITH WHAT YOU CANNOT HIDE"
+      ],
+      [
+        "TREMBLING",
+        "CANNOT HIDE"
+      ],
+      "MARK 5 : 33"
+    ],
+    [
+      3,
+      9,
+      [
+        "YEARS OF SECRET PAIN",
+        "LEFT YOUR BODY WEARY",
+        "AND SPIRIT HEAVY"
+      ],
+      [
+        "SECRET PAIN",
+        "HEAVY"
+      ],
+      "MARK 5 : 33"
+    ],
+    [
+      9,
+      19,
+      [
+        "THE WOMAN FELL DOWN",
+        "BEFORE HIM AND TOLD HIM",
+        "ALL THE TRUTH"
+      ],
+      [
+        "FELL DOWN",
+        "ALL THE TRUTH"
+      ],
+      "MARK 5 : 33"
+    ],
+    [
+      19,
+      26,
+      [
+        "WE LAY THIS BURDEN",
+        "AT YOUR FEET WITHOUT",
+        "HOLDING BACK TODAY"
+      ],
+      [
+        "BURDEN",
+        "YOUR FEET"
+      ],
+      "MARK 5 : 33"
+    ],
+    [
+      26,
+      33,
+      [
+        "YOU KNOW EVERY ACHE",
+        "AND EVERY TEAR SHED",
+        "IN DEEP QUIET"
+      ],
+      [
+        "EVERY ACHE",
+        "TEAR SHED"
+      ],
+      "MARK 5 : 33"
+    ],
+    [
+      33,
+      40,
+      [
+        "RELEASE YOUR TOUCH",
+        "AND GRANT GENTLE",
+        "HEALING PEACE"
+      ],
+      [
+        "YOUR TOUCH",
+        "HEALING"
+      ],
+      "MARK 5 : 33"
+    ],
+    [
+      40,
+      45,
+      [
+        "AMEN YOU COME TREMBLING",
+        "WITH WHAT YOU CANNOT HIDE"
+      ],
+      [
+        "TREMBLING",
+        "CANNOT HIDE"
+      ],
+      "MARK 5 : 33"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You come trembling with what you cannot hide.",
+      "kind": "phrase",
+      "words": [
+        "TREMBLING",
+        "CANNOT",
+        "HIDE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Years of secret pain have left your body weary and your spirit heavy.",
+      "kind": "phrase",
+      "words": [
+        "SECRET",
+        "PAIN",
+        "WEARY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "God's Word declares in Mark five, verse thirty-three, 'But the woman fearing and trembling, knowing what was done in her, came and fell down before him, and told him all the truth.'",
+      "kind": "phrase",
+      "words": [
+        "FEARING",
+        "TREMBLING",
+        "TRUTH"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord Jesus, we lay this silent burden at Your feet without holding anything back today.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "BURDEN",
+        "FEET"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You know every hidden ache and every tear shed in the deep quiet.",
+      "kind": "phrase",
+      "words": [
+        "HIDDEN",
+        "ACHE",
+        "TEAR"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Reach into this fragile place, release Your restoring touch, and grant gentle healing.",
+      "kind": "phrase",
+      "words": [
+        "RESTORING",
+        "TOUCH",
+        "HEALING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. You come trembling with what you cannot hide.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "TREMBLING",
+        "HIDE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Mark 5:33",
+  "scripture_translation": "kjv"
+}
