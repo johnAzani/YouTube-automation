@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:14:12Z",
+  "generated_at": "2026-12-19T05:15:05Z",
   "monitor_generated_at": "2026-12-19T05:04:43.504204+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1805,
+    "published_total": 1806,
     "published_longform": 666,
-    "published_shorts": 1139,
-    "public_total": 1803,
-    "queued_longform": 121,
+    "published_shorts": 1140,
+    "public_total": 1804,
+    "queued_longform": 122,
     "queued_shorts": 20,
     "automations_ok": 13,
     "automations_total": 15,
@@ -368,23 +368,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 174,
+        "published_total": 175,
         "published_longform": 69,
-        "published_shorts": 105,
+        "published_shorts": 106,
         "thumbnail_pending": 0,
-        "public_total": 174,
-        "queued_longform": 2,
+        "public_total": 175,
+        "queued_longform": 3,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "1184",
-        "title": "Mercy in a Season of Sickness: Philippians 2:27 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "O5e6rYMTMmA",
-        "watch_url": "https://youtu.be/O5e6rYMTMmA",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T20:41:21Z"
+        "id": "SHORT-HEALINGJOHN11V19",
+        "title": "Pray This John 11:19 Healing Prayer for Peace & Strength | When Visitors Go Home #Shorts",
+        "format": "short",
+        "youtube_video_id": "9_bvvNH9U7M",
+        "watch_url": "https://www.youtube.com/shorts/9_bvvNH9U7M",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T05:13:49Z"
       },
       "next_queued_longform": {
         "id": "1185",
@@ -393,8 +393,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingjohn11v19",
-        "scripture": "John 11:19",
+        "short": "short-healingjohn11v33",
+        "scripture": "John 11:33",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -526,22 +526,22 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-19",
         "measured_longform_videos": 1,
-        "total_longform_videos": 17,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 11,
+            "videos": 14,
             "top_scripture": "Isaiah 51"
           },
           {
-            "theme": "midday_strength_endurance",
-            "videos": 2,
+            "theme": "stillness_refuge",
+            "videos": 1,
             "top_scripture": ""
           },
           {
-            "theme": "stillness_refuge",
+            "theme": "light_courage",
             "videos": 1,
             "top_scripture": ""
           }
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGJOHN11V19",
+      "slug": "short-healingjohn11v19-restoration-prayer",
+      "file": "short-healingjohn11v19-restoration-prayer.md",
+      "title": "Pray This John 11:19 Healing Prayer for Peace & Strength | When Visitors Go Home #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T05:13:49Z",
+      "youtube_video_id": "9_bvvNH9U7M",
+      "watch_url": "https://www.youtube.com/shorts/9_bvvNH9U7M",
+      "youtu_be_url": "https://youtu.be/9_bvvNH9U7M",
+      "shorts_url": "https://www.youtube.com/shorts/9_bvvNH9U7M",
+      "studio_url": "https://studio.youtube.com/video/9_bvvNH9U7M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9_bvvNH9U7M/hqdefault.jpg",
+      "thumb_text": "JOHN 11:19 PRAYER \u00b7 JOHN 11:19",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 594
+    },
     {
       "id": "SHORT-GUIDEDEXODUS18V24",
       "slug": "short-guidedexodus18v24-guidance-prayer",
@@ -44034,7 +44058,7 @@
         "id": "0645",
         "slug": "when-fear-whispers-your-name-isaiah-43-1",
         "file": "0645-when-fear-whispers-your-name-isaiah-43-1.md",
-        "title": "When Fear Whispers Your Name: Isaiah 43:1 | The Covenant Shield",
+        "title": "Peace When Sudden Fear Whispers: Isaiah 43:1 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -44086,7 +44110,7 @@
         "id": "0670",
         "slug": "when-you-are-falsely-accused-1-samuel-24-15",
         "file": "0670-when-you-are-falsely-accused-1-samuel-24-15.md",
-        "title": "When You Are Falsely Accused: 1 Samuel 24:15 | The Covenant Shield",
+        "title": "Resting in God When Slandered: 1 Samuel 24:15 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -44190,7 +44214,7 @@
         "id": "0678",
         "slug": "when-you-are-falsely-accused-psalm-7-1",
         "file": "0678-when-you-are-falsely-accused-psalm-7-1.md",
-        "title": "When Your Name Is Slandered: Psalm 7:1 | The Covenant Shield",
+        "title": "Finding Safety From False Accusations: Psalm 7:1 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -45576,6 +45600,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
+      },
+      {
+        "id": "2085",
+        "slug": "when-silence-is-all-thats-left-job-2-13",
+        "file": "2085-when-silence-is-all-thats-left-job-2-13.md",
+        "title": "When Silence Is All That's Left: Job 2:13 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1517
       }
     ],
     "shorts": [
@@ -45644,17 +45681,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingjohn11v19",
-        "file": "0000-short-healingjohn11v19.yml",
-        "companion_longform_id": "",
-        "scripture": "John 11:19",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingjohn11v33",
@@ -45798,6 +45824,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-healingjob2v13",
+        "file": "2085-short-healingjob2v13.yml",
+        "companion_longform_id": "2085",
+        "scripture": "Job 2:13",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
       }
     ]
   },

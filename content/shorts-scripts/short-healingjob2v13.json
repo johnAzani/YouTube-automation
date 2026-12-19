@@ -1,0 +1,284 @@
+{
+  "key": "short-healingjob2v13",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "WHEN GRIEF IS TOO HEAVY",
+    "GOD SITS WITH YOU IN SILENCE"
+  ],
+  "poster": [
+    "WHEN SILENCE IS",
+    "YOUR ONLY PRAYER",
+    "GOD IS STILL",
+    "PRESENT WITH YOU"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters sunset calm",
+    "warm golden sanctuary light soft glow",
+    "white dove peace imagery glowing rays",
+    "calm turquoise water gentle ripples reflection",
+    "golden light beam peaceful sanctuary interior",
+    "tranquil turquoise water glowing warm sunlight"
+  ],
+  "scenes": [
+    {
+      "a": "When grief leaves you with nothing to say.",
+      "img": "short-healingjob2v13-scene-01.jpg",
+      "kicker": "SILENT GRIEF",
+      "sub": "WHEN NO WORDS REMAIN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "So they sat down with him upon the ground seven days and seven nights, and none spake a word unto him: for they saw that his grief was very great.",
+      "img": "short-healingjob2v13-scene-02.jpg",
+      "kicker": "JOB 2:13",
+      "sub": "GOD STAYS IN THE QUIET",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when sorrow fills the room and no words come, sit with this weary heart.",
+      "img": "short-healingjob2v13-scene-03.jpg",
+      "kicker": "HEARS YOUR SILENCE",
+      "sub": "PRESENCE IN HEAVY HOURS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Hold every broken piece in Your gentlest light and carry the heavy weight we cannot bear.",
+      "img": "short-healingjob2v13-scene-04.jpg",
+      "kicker": "GENTLE LIGHT",
+      "sub": "CARRYING WHAT YOU CANNOT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Bring quiet comfort to the deepest wounds, and let Your healing peace restore this weary spirit today.",
+      "img": "short-healingjob2v13-scene-05.jpg",
+      "kicker": "HEALING PEACE",
+      "sub": "RESTORE THE WEARY SPIRIT",
+      "cam": "pull_out",
+      "focus": [
+        0.45,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. When grief leaves you with nothing to say.",
+      "img": "short-healingjob2v13-scene-06.jpg",
+      "kicker": "STILL HERE",
+      "sub": "GOD RESTS WITH YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "When grief leaves you with nothing to say."
+    ],
+    [
+      3,
+      14,
+      "Job two verse thirteen says, 'So they sat down with him upon the ground seven days and seven nights, and none spake a word unto him: for they saw that his grief was very great.'"
+    ],
+    [
+      14,
+      23,
+      "Lord, when sorrow fills the room and no words come, sit with this weary heart."
+    ],
+    [
+      23,
+      32,
+      "Hold every broken piece in Your gentlest light and carry the heavy weight we cannot bear."
+    ],
+    [
+      32,
+      42,
+      "Bring quiet comfort to the deepest wounds, and let Your healing peace restore this weary spirit today."
+    ],
+    [
+      42,
+      48,
+      "Amen. When grief leaves you with nothing to say."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHEN GRIEF LEAVES YOU",
+        "WITH NOTHING TO SAY."
+      ],
+      [
+        "NOTHING",
+        "SAY"
+      ],
+      "JOB 2 : 13"
+    ],
+    [
+      3,
+      14,
+      [
+        "SO THEY SAT DOWN",
+        "WITH HIM UPON THE GROUND",
+        "SEVEN DAYS AND NIGHTS"
+      ],
+      [
+        "SAT",
+        "GROUND",
+        "NIGHTS"
+      ],
+      "JOB 2 : 13"
+    ],
+    [
+      14,
+      23,
+      [
+        "LORD WHEN SORROW FILLS",
+        "THE ROOM AND NO WORDS COME",
+        "SIT WITH THIS WEARY HEART"
+      ],
+      [
+        "SORROW",
+        "SIT",
+        "HEART"
+      ],
+      "JOB 2 : 13"
+    ],
+    [
+      23,
+      32,
+      [
+        "HOLD EVERY BROKEN PIECE",
+        "IN YOUR GENTLEST LIGHT",
+        "CARRY THE HEAVY WEIGHT"
+      ],
+      [
+        "BROKEN",
+        "LIGHT",
+        "WEIGHT"
+      ],
+      "JOB 2 : 13"
+    ],
+    [
+      32,
+      42,
+      [
+        "BRING QUIET COMFORT TO",
+        "THE DEEPEST WOUNDS AND",
+        "RESTORE THIS WEARY SPIRIT"
+      ],
+      [
+        "COMFORT",
+        "WOUNDS",
+        "RESTORE"
+      ],
+      "JOB 2 : 13"
+    ],
+    [
+      42,
+      48,
+      [
+        "AMEN WHEN GRIEF LEAVES",
+        "YOU WITH NOTHING TO SAY."
+      ],
+      [
+        "AMEN",
+        "GRIEF"
+      ],
+      "JOB 2 : 13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "When grief leaves you with nothing to say.",
+      "kind": "phrase",
+      "words": [
+        "GRIEF",
+        "NOTHING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "So they sat down with him upon the ground seven days and seven nights, and none spake a word unto him: for they saw that his grief was very great.",
+      "kind": "phrase",
+      "words": [
+        "SAT",
+        "DOWN",
+        "GRIEF"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when sorrow fills the room and no words come, sit with this weary heart.",
+      "kind": "phrase",
+      "words": [
+        "SORROW",
+        "WEARY",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hold every broken piece in Your gentlest light and carry the heavy weight we cannot bear.",
+      "kind": "phrase",
+      "words": [
+        "BROKEN",
+        "PIECE",
+        "WEIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Bring quiet comfort to the deepest wounds, and let Your healing peace restore this weary spirit today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "COMFORT",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. When grief leaves you with nothing to say.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "NOTHING",
+        "SAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Job 2:13",
+  "scripture_translation": "kjv"
+}
