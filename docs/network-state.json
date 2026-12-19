@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:30:13Z",
+  "generated_at": "2026-12-19T10:42:26Z",
   "monitor_generated_at": "2026-12-19T09:28:10.909845+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1809,
+    "published_total": 1810,
     "published_longform": 667,
-    "published_shorts": 1142,
-    "public_total": 1807,
+    "published_shorts": 1143,
+    "public_total": 1808,
     "queued_longform": 123,
-    "queued_shorts": 33,
+    "queued_shorts": 44,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 211,
+        "published_total": 212,
         "published_longform": 80,
-        "published_shorts": 131,
+        "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 210,
+        "public_total": 211,
         "queued_longform": 21,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "1013",
-        "title": "Rising Early to Seek His Face: 2 Chronicles 29:20 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "g6zjN0O2XNk",
-        "watch_url": "https://youtu.be/g6zjN0O2XNk",
+        "id": "SHORT-MORNING1CHRONICLES9V27",
+        "title": "Say This 1 Chronicles 9:27 Prayer for Fresh Start at Sunrise | The Door You Must Open #Shorts",
+        "format": "short",
+        "youtube_video_id": "PQBh2xJm1SU",
+        "watch_url": "https://www.youtube.com/shorts/PQBh2xJm1SU",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T01:16:59Z"
+        "published_at": "2026-12-19T10:41:06Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morning1chronicles9v27",
-        "scripture": "1 Chronicles 9:27",
+        "short": "short-morningexodus34v2",
+        "scripture": "Exodus 34:2",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -501,7 +501,7 @@
         "public_total": 174,
         "queued_longform": 14,
         "queued_other": 8,
-        "queued_shorts": 2
+        "queued_shorts": 9
       },
       "latest_video": {
         "id": "0666",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldgenesis7v16",
-        "scripture": "Genesis 7:16",
+        "short": "short-shield1samuel23v14",
+        "scripture": "1 Samuel 23:14",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -637,7 +637,7 @@
         "public_total": 164,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 7
       },
       "latest_video": {
         "id": "SHORT-GUIDEDEXODUS18V24",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedjohn7v24",
-        "scripture": "John 7:24",
+        "short": "short-guided1samuel23v4",
+        "scripture": "1 Samuel 23:4",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNING1CHRONICLES9V27",
+      "slug": "short-morning1chronicles9v27-sunrise-prayer",
+      "file": "short-morning1chronicles9v27-sunrise-prayer.md",
+      "title": "Say This 1 Chronicles 9:27 Prayer for Fresh Start at Sunrise | The Door You Must Open #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T10:41:06Z",
+      "youtube_video_id": "PQBh2xJm1SU",
+      "watch_url": "https://www.youtube.com/shorts/PQBh2xJm1SU",
+      "youtu_be_url": "https://youtu.be/PQBh2xJm1SU",
+      "shorts_url": "https://www.youtube.com/shorts/PQBh2xJm1SU",
+      "studio_url": "https://studio.youtube.com/video/PQBh2xJm1SU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PQBh2xJm1SU/hqdefault.jpg",
+      "thumb_text": "THE KEYS \u00b7 TO THE",
+      "thumbnail_pending": false,
+      "duration_label": "39s",
+      "words": 591
+    },
     {
       "id": "1049",
       "slug": "when-time-weighs-heavy-psalm-90-4",
@@ -45784,6 +45808,50 @@
         "target_window_utc": "14:14"
       },
       {
+        "short": "short-guided1samuel23v4",
+        "file": "0000-short-guided1samuel23v4.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 23:4",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guided2chronicles1v10",
+        "file": "0000-short-guided2chronicles1v10.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Chronicles 1:10",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidedecclesiastes3v7",
+        "file": "0000-short-guidedecclesiastes3v7.yml",
+        "companion_longform_id": "",
+        "scripture": "Ecclesiastes 3:7",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidedezra7v10",
+        "file": "0000-short-guidedezra7v10.yml",
+        "companion_longform_id": "",
+        "scripture": "Ezra 7:10",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
         "short": "short-guidedjohn7v24",
         "file": "0000-short-guidedjohn7v24.yml",
         "companion_longform_id": "",
@@ -45799,6 +45867,17 @@
         "file": "0000-short-guidedluke14v28.yml",
         "companion_longform_id": "",
         "scripture": "Luke 14:28",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidedproverbs18v13",
+        "file": "0000-short-guidedproverbs18v13.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 18:13",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
@@ -45916,17 +45995,6 @@
         "target_window_utc": "23:14"
       },
       {
-        "short": "short-morning1chronicles9v27",
-        "file": "0000-short-morning1chronicles9v27.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 9:27",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
         "short": "short-morningexodus34v2",
         "file": "0000-short-morningexodus34v2.yml",
         "companion_longform_id": "",
@@ -46037,10 +46105,87 @@
         "target_window_utc": "14:14"
       },
       {
+        "short": "short-shield1samuel23v14",
+        "file": "0000-short-shield1samuel23v14.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 23:14",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shielddeuteronomy32v11",
+        "file": "0000-short-shielddeuteronomy32v11.yml",
+        "companion_longform_id": "",
+        "scripture": "Deuteronomy 32:11",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldexodus14v19",
+        "file": "0000-short-shieldexodus14v19.yml",
+        "companion_longform_id": "",
+        "scripture": "Exodus 14:19",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldexodus33v22",
+        "file": "0000-short-shieldexodus33v22.yml",
+        "companion_longform_id": "",
+        "scripture": "Exodus 33:22",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldezra8v31",
+        "file": "0000-short-shieldezra8v31.yml",
+        "companion_longform_id": "",
+        "scripture": "Ezra 8:31",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldgenesis31v5",
+        "file": "0000-short-shieldgenesis31v5.yml",
+        "companion_longform_id": "",
+        "scripture": "Genesis 31:5",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
         "short": "short-shieldgenesis7v16",
         "file": "0000-short-shieldgenesis7v16.yml",
         "companion_longform_id": "",
         "scripture": "Genesis 7:16",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldjohn17v12",
+        "file": "0000-short-shieldjohn17v12.yml",
+        "companion_longform_id": "",
+        "scripture": "John 17:12",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
