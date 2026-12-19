@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:53:10Z",
+  "generated_at": "2026-12-19T10:55:05Z",
   "monitor_generated_at": "2026-12-19T09:28:10.909845+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1815,
+    "published_total": 1816,
     "published_longform": 667,
-    "published_shorts": 1148,
-    "public_total": 1813,
+    "published_shorts": 1149,
+    "public_total": 1814,
     "queued_longform": 123,
     "queued_shorts": 41,
     "automations_ok": 12,
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 166,
+        "published_total": 167,
         "published_longform": 60,
-        "published_shorts": 106,
-        "thumbnail_pending": 166,
-        "public_total": 166,
+        "published_shorts": 107,
+        "thumbnail_pending": 167,
+        "public_total": 167,
         "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0759",
-        "title": "Rejoice With All the Heart: Zephaniah 3:14-15 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "bfwWOGtV_r4",
-        "watch_url": "https://youtu.be/bfwWOGtV_r4",
+        "id": "SHORT-GARDEN2CHRONICLES5V13",
+        "title": "Pray This 2 Chronicles 5:13 Prayer of Thanksgiving | One Song Of Mercy #Shorts",
+        "format": "short",
+        "youtube_video_id": "XCQR5lXujI8",
+        "watch_url": "https://www.youtube.com/shorts/XCQR5lXujI8",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T02:31:19Z"
+        "published_at": "2026-12-19T10:53:45Z"
       },
       "next_queued_longform": {
         "id": "0760",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden2chronicles5v13",
-        "scripture": "2 Chronicles 5:13",
+        "short": "short-gardenexodus15v21",
+        "scripture": "Exodus 15:21",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN2CHRONICLES5V13",
+      "slug": "short-garden2chronicles5v13-thanksgiving-prayer",
+      "file": "short-garden2chronicles5v13-thanksgiving-prayer.md",
+      "title": "Pray This 2 Chronicles 5:13 Prayer of Thanksgiving | One Song Of Mercy #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T10:53:45Z",
+      "youtube_video_id": "XCQR5lXujI8",
+      "watch_url": "https://www.youtube.com/shorts/XCQR5lXujI8",
+      "youtu_be_url": "https://youtu.be/XCQR5lXujI8",
+      "shorts_url": "https://www.youtube.com/shorts/XCQR5lXujI8",
+      "studio_url": "https://studio.youtube.com/video/XCQR5lXujI8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XCQR5lXujI8/hqdefault.jpg",
+      "thumb_text": "2 CHRONICLES 5:13 \u00b7 PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "62s",
+      "words": 668
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL23V14",
       "slug": "short-shield1samuel23v14-protection-prayer",
@@ -45884,10 +45908,10 @@
         "target_window_utc": "17:14"
       },
       {
-        "short": "short-garden2chronicles5v13",
-        "file": "0000-short-garden2chronicles5v13.yml",
+        "short": "short-gardenexodus15v21",
+        "file": "0000-short-gardenexodus15v21.yml",
         "companion_longform_id": "",
-        "scripture": "2 Chronicles 5:13",
+        "scripture": "Exodus 15:21",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
@@ -45895,10 +45919,10 @@
         "target_window_utc": "09:44"
       },
       {
-        "short": "short-gardenexodus15v21",
-        "file": "0000-short-gardenexodus15v21.yml",
+        "short": "short-gardenpsalm22v25",
+        "file": "0000-short-gardenpsalm22v25.yml",
         "companion_longform_id": "",
-        "scripture": "Exodus 15:21",
+        "scripture": "Psalm 22:25",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",

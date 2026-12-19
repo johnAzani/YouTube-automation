@@ -1,0 +1,297 @@
+{
+  "key": "short-gardenpsalm22v25",
+  "channel": "prayer9",
+  "psalm": 22,
+  "title": [
+    "PRAISE IN THE CONGREGATION",
+    "A PRAYER OF THANKSGIVING"
+  ],
+  "poster": [
+    "THE GREAT ASSEMBLY",
+    "PAYING YOUR VOWS",
+    "HEAR MY PRAYER",
+    "PSALM 22:25"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "golden morning sunlight filtering through ancient trees in a peaceful forest glade",
+    "misty countryside in soft morning light over quiet green fields",
+    "gentle river flowing through a serene sunlit valley",
+    "soft golden light over a calm misty landscape at dawn",
+    "sunlit woodland path with dappled light on quiet green grass",
+    "peaceful morning mist rising over a quiet reflective woodland lake",
+    "warm golden hour light across a calm grassy field with distant trees"
+  ],
+  "scenes": [
+    {
+      "a": "That unfinished song in your heart today.",
+      "img": "short-gardenpsalm22v25-scene-01.jpg",
+      "kicker": "THE SONG",
+      "sub": "THE UNFINISHED NOTE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It can feel lonely when gratitude struggles to find its voice in a crowded room.",
+      "img": "short-gardenpsalm22v25-scene-02.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "FINDING YOUR VOICE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, when our words fail us, Your grace meets us right where we stand.",
+      "img": "short-gardenpsalm22v25-scene-03.jpg",
+      "kicker": "GRACE MEETS US",
+      "sub": "WHERE WE STAND",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "My praise shall be of thee in the great congregation: I will pay my vows before them that fear him.",
+      "img": "short-gardenpsalm22v25-scene-04.jpg",
+      "kicker": "PSALM 22",
+      "sub": "GREAT CONGREGATION",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We thank You that we never have to offer our thanks in secret or alone.",
+      "img": "short-gardenpsalm22v25-scene-05.jpg",
+      "kicker": "NOT ALONE",
+      "sub": "OFFERING THANKS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Help us to remember Your faithfulness when the days grow long and quiet.",
+      "img": "short-gardenpsalm22v25-scene-06.jpg",
+      "kicker": "FAITHFULNESS",
+      "sub": "LONG DAYS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen, Lord, let our praise remain honest in Your sight.",
+      "img": "short-gardenpsalm22v25-scene-07.jpg",
+      "kicker": "AMEN",
+      "sub": "HONEST PRAISE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That unfinished song in your heart today."
+    ],
+    [
+      3,
+      6,
+      "It can feel lonely when gratitude struggles to find its voice in a crowded room."
+    ],
+    [
+      6,
+      10,
+      "Father, when our words fail us, Your grace meets us right where we stand."
+    ],
+    [
+      10,
+      16,
+      "My praise shall be of thee in the great congregation: I will pay my vows before them that fear him."
+    ],
+    [
+      16,
+      21,
+      "We thank You that we never have to offer our thanks in secret or alone."
+    ],
+    [
+      21,
+      25,
+      "Help us to remember Your faithfulness when the days grow long and quiet."
+    ],
+    [
+      25,
+      29,
+      "Amen, Lord, let our praise remain honest in Your sight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT UNFINISHED",
+        "SONG IN YOUR",
+        "HEART TODAY."
+      ],
+      "SONG",
+      "PSALM 22 : 25"
+    ],
+    [
+      3,
+      6,
+      [
+        "GRATITUDE STRUGGLES",
+        "TO FIND ITS",
+        "VOICE."
+      ],
+      "VOICE",
+      "PSALM 22 : 25"
+    ],
+    [
+      6,
+      10,
+      [
+        "WHEN OUR",
+        "WORDS FAIL US,",
+        "GRACE MEETS US."
+      ],
+      "GRACE",
+      "PSALM 22 : 25"
+    ],
+    [
+      10,
+      16,
+      [
+        "MY PRAISE SHALL",
+        "BE OF THEE",
+        "IN THE GREAT"
+      ],
+      "PRAISE",
+      "PSALM 22 : 25"
+    ],
+    [
+      16,
+      21,
+      [
+        "WE NEVER HAVE",
+        "TO OFFER OUR",
+        "THANKS ALONE."
+      ],
+      "THANKS",
+      "PSALM 22 : 25"
+    ],
+    [
+      21,
+      25,
+      [
+        "REMEMBER YOUR",
+        "FAITHFULNESS WHEN",
+        "DAYS GROW LONG."
+      ],
+      "FAITHFULNESS",
+      "PSALM 22 : 25"
+    ],
+    [
+      25,
+      29,
+      [
+        "LET OUR",
+        "PRAISE REMAIN",
+        "HONEST TODAY."
+      ],
+      "HONEST",
+      "PSALM 22 : 25"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That unfinished song in your heart today.",
+      "kind": "phrase",
+      "words": [
+        "UNFINISHED",
+        "SONG"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "It can feel lonely when gratitude struggles to find its voice in a crowded room.",
+      "kind": "phrase",
+      "words": [
+        "GRATITUDE",
+        "VOICE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, when our words fail us, Your grace meets us right where we stand.",
+      "kind": "phrase",
+      "words": [
+        "WORDS",
+        "FAIL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "My praise shall be of thee in the great congregation: I will pay my vows before them that fear him.",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "CONGREGATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We thank You that we never have to offer our thanks in secret or alone.",
+      "kind": "phrase",
+      "words": [
+        "OFFER",
+        "THANKS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Help us to remember Your faithfulness when the days grow long and quiet.",
+      "kind": "phrase",
+      "words": [
+        "REMEMBER",
+        "FAITHFULNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen, Lord, let our praise remain honest in Your sight.",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "HONEST"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 22:25",
+  "scripture_translation": "kjv"
+}
