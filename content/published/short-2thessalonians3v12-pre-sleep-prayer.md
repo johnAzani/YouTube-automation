@@ -32,6 +32,7 @@ thumbnail_poster: ["STILL YOUR MIND", "ACCEPT HIS PEACE", "2 THESSALONIANS 3:12"
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_e372625e4272b97b.mp4"
 thumbnail_backdrop_id: "url:8160292dfa8c60e76cab8113cc88dd9a8047eaa82cf19e65a3dfa49797bb84a4"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your hands are tired from carrying today. The worries of tomorrow keep pushing into this quiet night. Hear the words of Second Thessalonians chapter three, verse twelve. Now them that are such we command and exhort by our Lord Jesus Christ, that with quietness they work, and eat their own bread. Lord, help us lay down the restless urge to fix everything before morning. Give us steady hearts, satisfied with the honest daily bread You provide. Quiet our minds, grant us restful sleep, and settle our spirit. Amen. May quiet peace rest upon your hands tired from carrying today.
