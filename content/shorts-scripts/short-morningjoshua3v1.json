@@ -1,0 +1,318 @@
+{
+  "key": "short-morningjoshua3v1",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "EARLY RISING",
+    "THE RIVER AHEAD"
+  ],
+  "poster": [
+    "EARLY",
+    "MORNING",
+    "RIVER",
+    "CROSSING"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dawn mist over river bank",
+    "sunrise over quiet wilderness",
+    "early morning light on dusty trail",
+    "mist rising from calm river water",
+    "golden dawn light touching river reeds",
+    "morning fog clearing over water",
+    "sunrise casting long shadows on riverbank"
+  ],
+  "scenes": [
+    {
+      "a": "The river is wide this morning.",
+      "img": "short-morningjoshua3v1-scene-01.jpg",
+      "kicker": "THE RIVER",
+      "sub": "THE WATER AHEAD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You stand at the edge before the sun is fully up, wondering how you will cross what lies ahead.",
+      "img": "short-morningjoshua3v1-scene-02.jpg",
+      "kicker": "THE EDGE",
+      "sub": "WONDERING HOW TO CROSS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture remembers another early morning when the camp packed up and moved toward the water.",
+      "img": "short-morningjoshua3v1-scene-03.jpg",
+      "kicker": "THE CAMP",
+      "sub": "MOVING TO THE WATER",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And Joshua rose early in the morning; and they removed from Shittim, and came to Jordan, he and all the children of Israel, and lodged there before they passed over.",
+      "img": "short-morningjoshua3v1-scene-04.jpg",
+      "kicker": "JOSHUA 3:1",
+      "sub": "THEY CAME TO JORDAN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when the waters before us look too deep to wade through, give us the courage to rise early and move where You lead.",
+      "img": "short-morningjoshua3v1-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "GIVE US COURAGE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Help us to lodge in the quiet place of preparation instead of letting fear turn us back.",
+      "img": "short-morningjoshua3v1-scene-06.jpg",
+      "kicker": "PREPARATION",
+      "sub": "INSTEAD OF FEAR",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Steady our feet for the crossing today, until we reach the other side.",
+      "img": "short-morningjoshua3v1-scene-07.jpg",
+      "kicker": "STEADY FEET",
+      "sub": "UNTIL WE CROSS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The river is wide this morning."
+    ],
+    [
+      3,
+      12,
+      "You stand at the edge before the sun is fully up, wondering how you will cross what lies ahead."
+    ],
+    [
+      12,
+      21,
+      "Scripture remembers another early morning when the camp packed up and moved toward the water."
+    ],
+    [
+      21,
+      35,
+      "And Joshua rose early in the morning; and they removed from Shittim, and came to Jordan, he and all the children of Israel, and lodged there before they passed over."
+    ],
+    [
+      35,
+      48,
+      "Lord, when the waters before us look too deep to wade through, give us the courage to rise early and move where You lead."
+    ],
+    [
+      48,
+      57,
+      "Help us to lodge in the quiet place of preparation instead of letting fear turn us back."
+    ],
+    [
+      57,
+      66,
+      "Steady our feet for the crossing today, until we reach the other side."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE RIVER IS",
+        "WIDE THIS MORNING"
+      ],
+      [
+        "RIVER",
+        "WIDE"
+      ],
+      "JOSHUA 3 : 1"
+    ],
+    [
+      3,
+      12,
+      [
+        "STAND AT THE EDGE",
+        "BEFORE THE SUN",
+        "WONDERING HOW TO CROSS"
+      ],
+      [
+        "EDGE",
+        "CROSS"
+      ],
+      "JOSHUA 3 : 1"
+    ],
+    [
+      12,
+      21,
+      [
+        "ANOTHER EARLY MORNING",
+        "CAMP PACKED UP",
+        "MOVED TOWARD WATER"
+      ],
+      [
+        "EARLY",
+        "WATER"
+      ],
+      "JOSHUA 3 : 1"
+    ],
+    [
+      21,
+      35,
+      [
+        "JOSHUA ROSE EARLY",
+        "REMOVED FROM SHITTIM",
+        "CAME TO JORDAN",
+        "CHILDREN OF ISRAEL"
+      ],
+      [
+        "JOSHUA",
+        "JORDAN"
+      ],
+      "JOSHUA 3 : 1"
+    ],
+    [
+      35,
+      48,
+      [
+        "WATERS LOOK DEEP",
+        "GIVE US COURAGE",
+        "MOVE WHERE YOU LEAD"
+      ],
+      [
+        "DEEP",
+        "COURAGE"
+      ],
+      "JOSHUA 3 : 1"
+    ],
+    [
+      48,
+      57,
+      [
+        "QUIET PLACE",
+        "OF PREPARATION",
+        "INSTEAD OF FEAR"
+      ],
+      [
+        "PREPARATION",
+        "FEAR"
+      ],
+      "JOSHUA 3 : 1"
+    ],
+    [
+      57,
+      66,
+      [
+        "STEADY OUR FEET",
+        "FOR THE CROSSING",
+        "UNTIL WE REACH"
+      ],
+      [
+        "FEET",
+        "CROSSING"
+      ],
+      "JOSHUA 3 : 1"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The river is wide this morning.",
+      "kind": "phrase",
+      "words": [
+        "RIVER",
+        "WIDE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You stand at the edge before the sun is fully up, wondering how you will cross what lies ahead.",
+      "kind": "phrase",
+      "words": [
+        "EDGE",
+        "CROSS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture remembers another early morning when the camp packed up and moved toward the water.",
+      "kind": "phrase",
+      "words": [
+        "EARLY",
+        "WATER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And Joshua rose early in the morning; and they removed from Shittim, and came to Jordan, he and all the children of Israel, and lodged there before they passed over.",
+      "kind": "phrase",
+      "words": [
+        "JOSHUA",
+        "JORDAN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when the waters before us look too deep to wade through, give us the courage to rise early and move where You lead.",
+      "kind": "phrase",
+      "words": [
+        "DEEP",
+        "COURAGE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help us to lodge in the quiet place of preparation instead of letting fear turn us back.",
+      "kind": "phrase",
+      "words": [
+        "PREPARATION",
+        "FEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Steady our feet for the crossing today, until we reach the other side.",
+      "kind": "phrase",
+      "words": [
+        "FEET",
+        "CROSSING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Joshua 3:1",
+  "scripture_translation": "kjv"
+}

@@ -1,0 +1,230 @@
+{
+  "key": "short-morning1chronicles9v27",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "LOCKED DOORS",
+    "GOD'S GATES"
+  ],
+  "poster": [
+    "THE KEYS",
+    "TO THE",
+    "HOUSE OF",
+    "GOD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "misty morning temple courtyard",
+    "ancient stone gate at dawn",
+    "sunlight hitting golden door latch",
+    "soft light on quiet stone altar",
+    "morning dew on old iron key",
+    "calm horizon sunrise light"
+  ],
+  "scenes": [
+    {
+      "a": "The lock feels heavy in your hand.",
+      "img": "short-morning1chronicles9v27-scene-01.jpg",
+      "kicker": "THE HEAVY LOCK",
+      "sub": "THE DOOR YOU MUST OPEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Maybe you wonder if you have the strength to open what has been closed for so long.",
+      "img": "short-morning1chronicles9v27-scene-02.jpg",
+      "kicker": "WAVERING FAITH",
+      "sub": "STRENGTH FOR THE TASK",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the promise of 1 Chronicles 9:27:",
+      "img": "short-morning1chronicles9v27-scene-03.jpg",
+      "kicker": "ANCIENT VOW",
+      "sub": "A CHARGE UPON THEM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "And they lodged round about the house of God, because the charge was upon them, and the opening thereof every morning pertained to them.",
+      "img": "short-morning1chronicles9v27-scene-04.jpg",
+      "kicker": "THE DAILY CALL",
+      "sub": "EVERY MORNING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, the weight of this responsibility feels immense today.",
+      "img": "short-morning1chronicles9v27-scene-05.jpg",
+      "kicker": "A HUMBLE PRAYER",
+      "sub": "HELP ME HOLD THE KEY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Grant me the grace to watch over what You have placed in my care, ensuring I open the way for Your light to enter, and let the lock feel light in my hand.",
+      "img": "short-morning1chronicles9v27-scene-06.jpg",
+      "kicker": "TRUSTING THE CHARGE",
+      "sub": "AMEN",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The lock feels heavy in your hand."
+    ],
+    [
+      3,
+      8,
+      "Maybe you wonder if you have the strength to open what has been closed for so long."
+    ],
+    [
+      8,
+      11,
+      "Hear the promise of 1 Chronicles 9:27:"
+    ],
+    [
+      11,
+      23,
+      "And they lodged round about the house of God, because the charge was upon them, and the opening thereof every morning pertained to them."
+    ],
+    [
+      23,
+      27,
+      "Father, the weight of this responsibility feels immense today."
+    ],
+    [
+      27,
+      36,
+      "Grant me the grace to watch over what You have placed in my care, ensuring I open the way for Your light to enter, and let the lock feel light in my hand."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE LOCK",
+        "FEELS HEAVY",
+        "IN YOUR HAND"
+      ],
+      [
+        "HEAVY"
+      ],
+      "1 CHRONICLES 9 : 27"
+    ],
+    [
+      3,
+      8,
+      [
+        "STRENGTH TO OPEN",
+        "WHAT HAS BEEN",
+        "CLOSED"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "1 CHRONICLES 9 : 27"
+    ],
+    [
+      8,
+      11,
+      [
+        "HEAR THE",
+        "PROMISE"
+      ],
+      [
+        "PROMISE"
+      ],
+      "1 CHRONICLES 9 : 27"
+    ],
+    [
+      11,
+      23,
+      [
+        "LODGED ROUND ABOUT",
+        "HOUSE OF GOD",
+        "CHARGE UPON THEM",
+        "OPENING PERTAINED TO THEM"
+      ],
+      [
+        "CHARGE"
+      ],
+      "1 CHRONICLES 9 : 27"
+    ],
+    [
+      23,
+      27,
+      [
+        "RESPONSIBILITY",
+        "FEELS IMMENSE"
+      ],
+      [
+        "IMMENSE"
+      ],
+      "1 CHRONICLES 9 : 27"
+    ],
+    [
+      27,
+      36,
+      [
+        "GRANT ME GRACE",
+        "WATCH OVER",
+        "OPEN THE WAY"
+      ],
+      [
+        "GRACE"
+      ],
+      "1 CHRONICLES 9 : 27"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The lock feels heavy in your hand.",
+      "kind": "phrase",
+      "words": [
+        "THE LOCK",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And they lodged round about the house of God, because the charge was upon them, and the opening thereof every morning pertained to them.",
+      "kind": "phrase",
+      "words": [
+        "CHARGE",
+        "EVERY MORNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Chronicles 9:27",
+  "scripture_translation": "kjv"
+}
