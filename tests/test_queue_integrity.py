@@ -73,6 +73,10 @@ class QueueIntegrityTests(unittest.TestCase):
             with self.subTest(job=path.name):
                 doc = parse_script(path)
                 self.assertTrue(doc.scenes, f"{path.name} has no scenes")
+                # Job 1049 contained another entire script after its closing prayer.
+                numbers = [scene.index for scene in doc.scenes]
+                self.assertEqual(len(numbers), len(set(numbers)),
+                                 f"{path.name} repeats scene numbers; check for an appended script")
                 self.assertGreaterEqual(doc.word_count, 60, f"{path.name} is too thin to render")
                 self.assertTrue(doc.meta.get("originality"), f"{path.name} lacks the originality checklist")
 

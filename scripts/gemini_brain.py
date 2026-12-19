@@ -159,16 +159,23 @@ def cmd_author_shorts(brain: GeminiBrain) -> int:
     from pipeline.supply import SHORTS_READY_TARGET
 
     rows.extend(brain.replenish_shorts_queue(min_ready=SHORTS_READY_TARGET))
-    if not rows:
-        print("[gemini-brain] Shorts queue is empty. Nothing to author.")
-        return 0
     for row in rows:
         print(f"[gemini-brain]   {row['file']}: {row['verdict']} — {row['reason']}")
     authored = [r for r in rows if r["verdict"] == "authored"]
     failed = [r for r in rows if r["verdict"] in {"failed", "no_source", "unreadable", "no_key"}]
     print(f"[gemini-brain] Authored {len(authored)} Short spec(s); {len(failed)} still blocked.")
-    if failed and not authored and any(r["verdict"] == "failed" for r in failed):
-        # A brain that cannot author is a real fault; a missing source is not.
+    # Rows describe attempts, not what the renderer can actually pick today.
+    from pipeline.short_release import count_ready_shorts
+    from pipeline.shorts_supply import READY_FLOOR
+
+    ready = count_ready_shorts(channel_id=brain.channel_id)
+    print(f"[gemini-brain] {brain.channel_id}: {ready} ready Shorts; "
+          f"minimum {READY_FLOOR}, target {SHORTS_READY_TARGET}.")
+    if ready < READY_FLOOR:
+        print(f"::error title=Shorts runway below minimum::{brain.channel_id} needs "
+              f"{READY_FLOOR - ready} more approved, renderable Short(s) for today.")
+        return 1
+    if not authored and any(r["verdict"] == "failed" for r in failed):
         return 1
     return 0
 

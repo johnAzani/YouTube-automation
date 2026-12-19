@@ -208,3 +208,21 @@ def test_a_failing_passage_does_not_stop_the_pass():
         ShortSpecError("176 narration words; keep within 90-165")) is True
     assert _is_passage_defect(RuntimeError("429 RESOURCE_EXHAUSTED")) is False
     assert _is_passage_defect(TimeoutError("timed out")) is False
+
+
+def test_roadmap_openings_fit_the_swipe_window_and_keep_the_verse():
+    from pipeline.short_script import authoring_defects, validate_spec
+    from pipeline.scripture_text import quote_problems
+
+    for channel, reference, opening in [
+        ('prayer2', 'Acts 28:23', 'Teaching from dawn to evening'),
+        ('prayer6', 'Acts 9:39', 'The clothes Dorcas made'),
+        ('prayer10', 'Acts 15:28', 'Deciding together in faith'),
+        ('prayer10', 'Hebrews 5:14', 'Learning to discern'),
+    ]:
+        spec = validate_spec(ps.build_spec(channel, reference))
+        assert not spec.problems
+        assert not authoring_defects(spec)
+        assert spec.captions[0] == [0, 3, opening]
+        assert spec.scenes[0]['sub'] == opening.upper()
+        assert not quote_problems(spec.narration_text, reference)

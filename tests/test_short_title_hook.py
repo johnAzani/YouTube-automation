@@ -351,3 +351,17 @@ def test_the_upload_looks_for_the_earlier_title_too(monkeypatch):
     result = up.upload(doc, Path("/tmp/fake.mp4"))
     assert asked["also"] == (old,)
     assert (result.video_id, result.privacy_status) == ("abc123", "duplicate_prevented")
+
+
+def test_format_label_gives_way_to_the_actual_need(monkeypatch, tmp_path):
+    edition = _saved(monkeypatch, tmp_path, poster_last="A SHORT PRAYER",
+                     subs=("BEFORE THE FIRST ALERT",))
+    assert edition.title.endswith("| Before The First Alert #Shorts")
+    assert any(t.endswith("| A Short Prayer #Shorts") for t in edition.earlier_titles)
+
+
+def test_question_leads_without_losing_the_previous_upload_title(monkeypatch, tmp_path):
+    edition = _saved(monkeypatch, tmp_path, poster_last="WILL I SPEAK UP?")
+    stem = "Say This Psalm 55:22 Prayer for Fresh Start at Sunrise"
+    assert edition.title == f"Will I Speak Up? | {stem} #Shorts"
+    assert f"{stem} | Will I Speak Up? #Shorts" in edition.earlier_titles

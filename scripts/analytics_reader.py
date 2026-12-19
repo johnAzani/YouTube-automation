@@ -220,14 +220,20 @@ def read_channel(channel, token, today, get=None):
     # Secret Place's own 64 Shorts were absent, and the newest measured Short was
     # six days old. Sorted by views, with engaged views beside them, the report is
     # about what was actually published.
-    video_rows, _ = question('videos by watch time, 365 days', year,
-                             'metrics=estimatedMinutesWatched,views,engagedViews,'
-                             'averageViewDuration,averageViewPercentage'
-                             '&dimensions=video&sort=-estimatedMinutesWatched&maxResults=%d' % MAX_VIDEOS)
-    by_views_rows, _ = question('videos by views, 365 days', year,
-                                'metrics=views,engagedViews,estimatedMinutesWatched,'
-                                'averageViewDuration,averageViewPercentage'
-                                '&dimensions=video&sort=-views&maxResults=%d' % MAX_VIDEOS)
+    def ranked_videos(label, metrics, sort):
+        suffix = '&dimensions=video&sort=-%s&maxResults=%d' % (sort, MAX_VIDEOS)
+        rows, error = question(label, year, 'metrics=' + metrics + ',subscribersGained' + suffix)
+        if error:
+            # Keep the original retention report if the extra metric is refused.
+            rows, _ = question(label, year, 'metrics=' + metrics + suffix)
+        return rows
+
+    video_rows = ranked_videos('videos by watch time, 365 days',
+                              'estimatedMinutesWatched,views,engagedViews,averageViewDuration,averageViewPercentage',
+                              'estimatedMinutesWatched')
+    by_views_rows = ranked_videos('videos by views, 365 days',
+                                 'views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage',
+                                 'views')
 
     # The detail report must name its source, be sorted, and ask for 25 rows or fewer.
     term_rows, _ = question('what viewers typed into YouTube search, 90 days', quarter,
@@ -304,6 +310,12 @@ def read_channel(channel, token, today, get=None):
                          'scripts/reach_reader.py into %s.reach.json' % channel],
         'coverage': coverage,
     }
+    # Persist cohort aggregates only, never individual subscriber counts per video.
+    gains = {r['video']: int(r['subscribersGained']) for r in video_rows + by_views_rows
+             if r.get('video') and str(r.get('subscribersGained')).isdigit()}
+    groups = {}
+    report['short_title_comparison'] = title_comparison(channel, report, gains=gains, aggregates=groups)
+    report['short_title_groups'] = groups
     return report, ''
 
 
@@ -733,6 +745,7 @@ def summary(reports, published_dir=None, reach=None, lessons=None):
                     count(row['views']), clock(row['average_view_seconds']), amount(row['average_view_percent'])))
             lines.append('')
         lines += views_lines(report)
+        lines += report.get('short_title_comparison') or title_comparison(channel, report, published_dir)
         if channel in reach:
             lines += reach_lines(reach[channel], known)
         refused = ['%s (%s)' % (label, answer) for label, answer in sorted(report.get('coverage', {}).items())
@@ -741,6 +754,67 @@ def summary(reports, published_dir=None, reach=None, lessons=None):
             lines += ['Not answered on the last read: %s.' % cell('; '.join(refused), 400), '']
     lines += lesson_lines(lessons)
     return '\n'.join(lines).rstrip('\n') + '\n'
+
+
+def title_comparison(channel, report, published_dir=None, gains=None, aggregates=None):
+    """Compare original upload titles, not inferred current titles or causal effects."""
+    from statistics import median
+
+    if report.get('channel') != channel:
+        return []
+    videos = {r['video_id']: r for key in ('videos_365d', 'videos_by_views_365d')
+              for r in report.get(key, []) if r.get('video_id') and r.get('views', 0) > 0}
+    groups = {'Question first': [], 'Prayer first': []}
+    for path in Path(published_dir or PUBLISHED_DIR).glob('short-*.md'):
+        try:
+            head = path.read_text(encoding='utf-8').split('\n---', 1)[0]
+        except (OSError, UnicodeError):
+            continue
+        fields = {k: v.strip().strip('"\'') for k, v in re.findall(r'^([a-z_]+):[ \t]*(.*)$', head, re.M)}
+        if (fields.get('channel') != channel or fields.get('format') != 'short'
+                or fields.get('privacy_status') != 'public' or fields.get('status') != 'published'):
+            continue
+        first = fields.get('title', '').split('|')[0].strip()
+        if first.endswith('?'):
+            group = 'Question first'
+        elif first.lower().startswith(('pray this ', 'say this ')):
+            group = 'Prayer first'
+        else:
+            continue
+        video = fields.get('youtube_video_id')
+        if video in videos:
+            groups[group].append(videos.pop(video))
+    if not any(groups.values()):
+        return []
+    lines = ['### Shorts by upload title, 365 days', '',
+             '| Opening | Shorts | Median views | Median % viewed | Subscribers gained / 1,000 views |',
+             '| :--- | ---: | ---: | ---: | ---: |']
+    for label, rows in groups.items():
+        views = [r['views'] for r in rows]
+        retention = [r['average_view_percent'] for r in rows if r.get('average_view_percent') is not None]
+        rate = None
+        if rows and gains and all(r['video_id'] in gains for r in rows):
+            rate = 1000 * sum(gains[r['video_id']] for r in rows) / sum(views)
+        if aggregates is not None:
+            aggregates[label] = {
+                'count': len(rows), 'median_views': median(views) if views else None,
+                'median_percent': median(retention) if rows and len(retention) == len(rows) else None,
+                'gained_per_1000': rate,
+            }
+        lines.append('| %s | %d | %s | %s | %s |' % (
+            label, len(rows), median(views) if views else '—',
+            '%.1f%%' % median(retention) if len(retention) == len(rows) and rows else '—',
+            '%.2f' % rate if rate is not None else '—'))
+    lines += ['', 'Only matched public Shorts in the top lists. Age, topic and selection can skew '
+              'these results. A dash means unavailable, not zero.']
+    from pipeline.title_signal import MIN_SHORTS, preference
+    style = preference(aggregates)
+    if style:
+        lines.append(f'New Shorts may try a {style} on the poster. Median views led by at least '
+                     '20% without lower retention or subscriber conversion. This is not a causal result.')
+    if min(map(len, groups.values())) < MIN_SHORTS:
+        lines.append('Too few examples to compare: wait for at least 10 Shorts per opening.')
+    return lines + ['']
 
 
 def views_lines(report):

@@ -1,0 +1,234 @@
+{
+  "key": "short-morningexodus8v20",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "EXODUS 8:20 PRAYER",
+    "A SHORT PRAYER"
+  ],
+  "poster": [
+    "EXODUS 8:20 PRAYER",
+    "EXODUS 8:20",
+    "FACING PHARAOH",
+    "WILL I SPEAK UP?"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "soft golden sunrise over misty valley calm",
+    "sun rays through pine trees dawn mist peaceful",
+    "quiet lake reflection first light of morning",
+    "warm sunrise horizon over calm hills",
+    "dew on grass in early morning light close up",
+    "sunlight breaking through morning fog on a ridge",
+    "calm sky with pink and gold clouds at dawn"
+  ],
+  "scenes": [
+    {
+      "a": "A difficult conversation awaits me.",
+      "img": "short-morningexodus8v20-scene-01.jpg",
+      "kicker": "CONVERSATION",
+      "sub": "A DIFFICULT CONVERSATION AWAITS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "And the LORD said unto Moses, Rise up early in the morning, and stand before Pharaoh; lo, he cometh forth to the water; and say unto him, Thus saith the LORD, Let my people go, that they may serve me.",
+      "img": "short-morningexodus8v20-scene-02.jpg",
+      "kicker": "EXODUS 8:20",
+      "sub": "AND THE LORD SAID UNTO MOSES",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Moses was sent to speak for people in bondage. He had to face power directly.",
+      "img": "short-morningexodus8v20-scene-03.jpg",
+      "kicker": "DIRECTLY",
+      "sub": "MOSES WAS SENT TO SPEAK FOR PEOPLE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God, give me courage this morning when silence would protect only my comfort.",
+      "img": "short-morningexodus8v20-scene-04.jpg",
+      "kicker": "COURAGE",
+      "sub": "GOD, GIVE ME COURAGE THIS MORNING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Keep me from making someone else's difficulty into a story about my own bravery.",
+      "img": "short-morningexodus8v20-scene-05.jpg",
+      "kicker": "DIFFICULTY",
+      "sub": "KEEP ME FROM MAKING SOMEONE ELSE'S",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Help me hear the person whose voice has been missing from the conversation.",
+      "img": "short-morningexodus8v20-scene-06.jpg",
+      "kicker": "CONVERSATION",
+      "sub": "HELP ME HEAR THE PERSON WHOSE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give me steady words, a patient ear and the humility to accept correction. Amen.",
+      "img": "short-morningexodus8v20-scene-07.jpg",
+      "kicker": "CORRECTION",
+      "sub": "GIVE ME STEADY WORDS, A PATIENT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A difficult conversation awaits me."
+    ],
+    [
+      3,
+      17,
+      "And the LORD said unto Moses, Rise up early in the morning, and stand before Pharaoh; lo, he cometh forth to the water; and say unto him, Thus saith the LORD, Let my people go, that they may serve me."
+    ],
+    [
+      17,
+      23,
+      "Moses was sent to speak for people in bondage. He had to face power directly."
+    ],
+    [
+      23,
+      28,
+      "God, give me courage this morning when silence would protect only my comfort."
+    ],
+    [
+      28,
+      33,
+      "Keep me from making someone else's difficulty into a story about my own bravery."
+    ],
+    [
+      33,
+      38,
+      "Help me hear the person whose voice has been missing from the conversation."
+    ],
+    [
+      38,
+      43,
+      "Give me steady words, a patient ear and the humility to accept correction. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A DIFFICULT",
+        "CONVERSATION AWAITS ME"
+      ],
+      [
+        "CONVERSATION"
+      ],
+      "EXODUS 8:20"
+    ],
+    [
+      3,
+      17,
+      [
+        "EARLY IN THE MORNING",
+        "AND STAND BEFORE"
+      ],
+      [
+        "MORNING"
+      ],
+      "EXODUS 8:20"
+    ],
+    [
+      17,
+      23,
+      [
+        "TO FACE POWER DIRECTLY"
+      ],
+      [
+        "DIRECTLY"
+      ],
+      "EXODUS 8:20"
+    ],
+    [
+      23,
+      28,
+      [
+        "GOD GIVE ME COURAGE",
+        "THIS MORNING WHEN"
+      ],
+      [
+        "COURAGE"
+      ],
+      "EXODUS 8:20"
+    ],
+    [
+      28,
+      33,
+      [
+        "MAKING SOMEONE ELSE'S",
+        "DIFFICULTY INTO A",
+        "STORY"
+      ],
+      [
+        "DIFFICULTY"
+      ],
+      "EXODUS 8:20"
+    ],
+    [
+      33,
+      38,
+      [
+        "MISSING FROM THE",
+        "CONVERSATION"
+      ],
+      [
+        "CONVERSATION"
+      ],
+      "EXODUS 8:20"
+    ],
+    [
+      38,
+      43,
+      [
+        "HUMILITY TO ACCEPT",
+        "CORRECTION AMEN"
+      ],
+      [
+        "CORRECTION"
+      ],
+      "EXODUS 8:20"
+    ]
+  ],
+  "beats": [],
+  "scripture": "Exodus 8:20",
+  "authored_by": "editorial-ai",
+  "scripture_translation": "kjv"
+}

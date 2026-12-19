@@ -715,9 +715,11 @@ def build_prompt(scripture: str, key: str = "short-psalmNN", words: int = TARGET
     scripture_block = prompt_block(scripture, translation=scripture_translation)
     if scripture_translation == "webp" and not scripture_block:
         raise ShortSpecError(f"{scripture!r} is unavailable in the selected WEBP text")
+    from .title_signal import poster_hint
+    hint = poster_hint(brand.channel_id) if not occasion else ""
     return PROMPT.format(
         spoken_prayer_guidance=SPOKEN_PRAYER_GUIDANCE,
-        key=key, scripture=scripture, words=words, foreign_block=foreign_block,
+        key=key, scripture=scripture, words=words, foreign_block=foreign_block + hint,
         scripture_block=scripture_block + occasion_block,
         floor=max(MIN_WORDS, TARGET_WORDS_RANGE[0]), ceiling=TARGET_WORDS_RANGE[1],
         hook_words=MAX_HOOK_WORDS, first_end=MAX_FIRST_CAPTION_END,

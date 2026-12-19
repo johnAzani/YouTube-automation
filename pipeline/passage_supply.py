@@ -297,6 +297,7 @@ CORPUS: dict[str, tuple[str, ...]] = {
     ),
     # The Midday Watch: strength for the work in front of you.
     "prayer3": (
+        "Philippians 2:14", "Romans 12:11", "1 Corinthians 16:14",
         "Psalm 89:21", "2 Chronicles 24:13", "Revelation 3:2", "Ezra 7:28",
         "2 Chronicles 1:1", "Zechariah 10:6", "Isaiah 54:2",
         # Read and added 1 December 2026.

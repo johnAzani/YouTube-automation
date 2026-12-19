@@ -2463,6 +2463,20 @@ def main(key):
                 fallback=False,
                 file='',
             ))
+        elif sc.get('used_fallback'):
+            # A video can fail partway through. Record the actual still as well
+            # as the attempted stock source, so both licences are checked.
+            report.append(dict(
+                scene=si + 1, media='authored photo fallback',
+                provider='existing story archive', file=sc['img'],
+                license=LICENCE_NOTE(sc['img']), fallback=True,
+            ))
+            report.append(dict(
+                scene=si + 1, media='video', provider=sc.get('source', 'stock'),
+                source_url=sc.get('source_url', ''), file=sc['media_path'],
+                license=sc.get('license_note'), fallback=False,
+                source_fingerprints=sc.get('source_fingerprints', []),
+            ))
         else:
             report.append(dict(
                 scene=si + 1,

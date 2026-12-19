@@ -58,3 +58,17 @@ def test_language_audit_reads_linked_captions_and_reports_errors(tmp_path):
     assert not result["errors"]
     (tmp_path / "shorts-scripts" / "short-a.json").unlink()
     assert audit(tmp_path)["errors"]
+
+
+def test_language_audit_continues_after_invalid_channels(tmp_path):
+    from scripts.audit_prayer_language import audit
+
+    for name in ("queue", "shorts-queue", "shorts-scripts"):
+        (tmp_path / name).mkdir()
+    (tmp_path / "queue/legacy.md").write_text("---\nstatus: draft\nniche: finance and business\n---\nDraft")
+    (tmp_path / "queue/a.md").write_text("---\nchannel: [prayer3]\n---\nHello")
+    (tmp_path / "queue/b.md").write_text("---\nchannel: prayer3\n---\nThy peace")
+    (tmp_path / "shorts-queue/a.yml").write_text("short: short-a")
+    result = audit(tmp_path)
+    assert [e["reason"] for e in result["errors"]] == ["missing or invalid channel"] * 2
+    assert result["counts"]["longform_flagged"] == 1

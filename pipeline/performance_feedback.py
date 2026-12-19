@@ -65,6 +65,7 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "the lord is my light",
     ],
     "trust_surrender": [
+        "he bowed to listen", "holding fast to god's faithfulness",
         "psalm 31", "psalm 16", "commit", "trust", "surrender", "into your hand",
         "counsel in the night", "my rock", "my fortress", "psalm 18",
     ],
@@ -112,6 +113,8 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "asking god to bless your day", "redeeming the time today",
         "waking up to a new purpose", "the dayspring from on high",
         "morning worship and your day with god",
+        "praising god every single day", "asking for mercy every morning",
+        "quiet moments before the rush",
     ],
     "daily_guidance_wisdom": [
         "psalm 25", "psalm 119", "psalm 118", "psalm 19", "proverbs 4",
@@ -184,6 +187,7 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "blessing for every", "words we leave", "leave our children",
     ],
     "provision_work": [
+        "he that tilleth his land",
         "provision prayer", "the provision table", "open doors", "open door",
         "your daily work", "daily affairs", "provision",
         # The Provision Table's own subject matter, exclusive to this channel.
@@ -210,6 +214,7 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "unspeakable gift", "gift beyond", "all words",
     ],
     "healing_recovery": [
+        "stand by the bier of your hopes",
         "healing prayer", "the healing balm", "healing balm",
         "prayer of faith for healing", "for healing", "healing when",
         "healing prayer for peace", "healing prayer for strength",
@@ -263,6 +268,14 @@ def classify_theme(title: str, tags: Iterable[str] = ()) -> str:
     # The TITLE only. Tags are the channel's shared SEO vocabulary — "midnight
     # prayer" is a tag on The Secret Place's own night videos as well as on
     # The Midnight Watch's — so a tag cannot say whose video this is either.
+    # Explicit branding outranks shared language such as “goodness”, “open
+    # hand” and “daily work”. Don't infer a different ministry from those.
+    if "the praise garden" in hay:
+        return "thanksgiving_praise"
+    if "prayer for divine protection" in hay:
+        return "protection"
+    if "the morning altar" in hay and "your daily work" in hay:
+        return "morning_mercy_renewal"
     for theme in MINISTRY_THEMES:
         for kw in THEME_KEYWORDS[theme]:
             if kw in hay:

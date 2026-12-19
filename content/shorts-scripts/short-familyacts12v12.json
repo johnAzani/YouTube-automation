@@ -1,0 +1,235 @@
+{
+  "key": "short-familyacts12v12",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "ACTS 12:12 PRAYER",
+    "A SHORT PRAYER"
+  ],
+  "poster": [
+    "ACTS 12:12 PRAYER",
+    "ACTS 12:12",
+    "OPEN YOUR HOME",
+    "WHO NEEDS A CHAIR?"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "soft golden sunrise over misty valley calm",
+    "sun rays through pine trees dawn mist peaceful",
+    "quiet lake reflection first light of morning",
+    "warm sunrise horizon over calm hills",
+    "dew on grass in early morning light close up",
+    "sunlight breaking through morning fog on a ridge",
+    "calm sky with pink and gold clouds at dawn"
+  ],
+  "scenes": [
+    {
+      "a": "Whose door could open tonight?",
+      "img": "short-familyacts12v12-scene-01.jpg",
+      "kicker": "TONIGHT",
+      "sub": "WHOSE DOOR COULD OPEN TONIGHT?",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying.",
+      "img": "short-familyacts12v12-scene-02.jpg",
+      "kicker": "ACTS 12:12",
+      "sub": "AND WHEN HE HAD CONSIDERED THE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "While Peter was imprisoned, people came together in Mary's house to pray for him.",
+      "img": "short-familyacts12v12-scene-03.jpg",
+      "kicker": "IMPRISONED",
+      "sub": "WHILE PETER WAS IMPRISONED, PEOPLE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, I picture the space those visitors made for one another in that crowded room.",
+      "img": "short-familyacts12v12-scene-04.jpg",
+      "kicker": "VISITORS",
+      "sub": "FATHER, I PICTURE THE SPACE THOSE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Our home can feel too busy or too untidy to welcome anyone inside.",
+      "img": "short-familyacts12v12-scene-05.jpg",
+      "kicker": "WELCOME",
+      "sub": "OUR HOME CAN FEEL TOO BUSY OR TOO",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Show us who might need a chair, a cup of water and a few minutes of company.",
+      "img": "short-familyacts12v12-scene-06.jpg",
+      "kicker": "MINUTES",
+      "sub": "SHOW US WHO MIGHT NEED A CHAIR, A",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let the people who walk through our door know their burdens are welcome here too. Amen.",
+      "img": "short-familyacts12v12-scene-07.jpg",
+      "kicker": "THROUGH",
+      "sub": "LET THE PEOPLE WHO WALK THROUGH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Whose door could open tonight?"
+    ],
+    [
+      3,
+      14,
+      "And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying."
+    ],
+    [
+      14,
+      19,
+      "While Peter was imprisoned, people came together in Mary's house to pray for him."
+    ],
+    [
+      19,
+      25,
+      "Father, I picture the space those visitors made for one another in that crowded room."
+    ],
+    [
+      25,
+      30,
+      "Our home can feel too busy or too untidy to welcome anyone inside."
+    ],
+    [
+      30,
+      36,
+      "Show us who might need a chair, a cup of water and a few minutes of company."
+    ],
+    [
+      36,
+      42,
+      "Let the people who walk through our door know their burdens are welcome here too. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "DOOR COULD OPEN",
+        "TONIGHT"
+      ],
+      [
+        "TONIGHT"
+      ],
+      "ACTS 12:12"
+    ],
+    [
+      3,
+      14,
+      [
+        "WHEN HE HAD CONSIDERED",
+        "THE THING HE"
+      ],
+      [
+        "CONSIDERED"
+      ],
+      "ACTS 12:12"
+    ],
+    [
+      14,
+      19,
+      [
+        "WHILE PETER WAS",
+        "IMPRISONED PEOPLE CAME",
+        "TOGETHER"
+      ],
+      [
+        "IMPRISONED"
+      ],
+      "ACTS 12:12"
+    ],
+    [
+      19,
+      25,
+      [
+        "THE SPACE THOSE",
+        "VISITORS MADE FOR ONE"
+      ],
+      [
+        "VISITORS"
+      ],
+      "ACTS 12:12"
+    ],
+    [
+      25,
+      30,
+      [
+        "TOO UNTIDY TO WELCOME",
+        "ANYONE INSIDE"
+      ],
+      [
+        "WELCOME"
+      ],
+      "ACTS 12:12"
+    ],
+    [
+      30,
+      36,
+      [
+        "AND A FEW MINUTES OF",
+        "COMPANY"
+      ],
+      [
+        "MINUTES"
+      ],
+      "ACTS 12:12"
+    ],
+    [
+      36,
+      42,
+      [
+        "PEOPLE WHO WALK",
+        "THROUGH OUR DOOR KNOW"
+      ],
+      [
+        "THROUGH"
+      ],
+      "ACTS 12:12"
+    ]
+  ],
+  "beats": [],
+  "scripture": "Acts 12:12",
+  "authored_by": "editorial-ai",
+  "scripture_translation": "kjv"
+}

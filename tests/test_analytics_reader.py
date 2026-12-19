@@ -440,3 +440,25 @@ def test_the_engaged_share_is_shown_and_called_a_proxy():
 
 def test_a_report_with_no_by_views_rows_says_nothing_new():
     assert reader.views_lines({"videos_365d": [{"video_id": "x", "views": 3}]}) == []
+
+
+def test_title_comparison_matches_public_receipts_once_and_keeps_missing_distinct(tmp_path):
+    rows = []
+    for index, (channel, title, privacy) in enumerate([
+        ('prayer2', 'Will I speak up? | Morning prayer', 'public'),
+        ('prayer2', 'Say This Morning Prayer | Listen', 'public'),
+        ('prayer3', 'Who planted it? | Noon prayer', 'public'),
+        ('prayer2', 'Is this private? | Prayer', 'private'),
+    ]):
+        video = str(index).zfill(11)
+        (tmp_path / f'short-{index}.md').write_text(
+            f'---\nchannel: {channel}\nformat: short\nstatus: published\nprivacy_status: {privacy}\n'
+            f'title: "{title}"\nyoutube_video_id: "{video}"\n---\n')
+        rows.append({'video_id': video, 'views': 200, 'average_view_percent': 72})
+    report = {'channel': 'prayer2', 'videos_365d': rows, 'videos_by_views_365d': rows}
+    lines = reader.title_comparison('prayer2', report, tmp_path, {rows[0]['video_id']: 2})
+    assert '| Question first | 1 | 200 | 72.0% | 10.00 |' in lines
+    assert '| Prayer first | 1 | 200 | 72.0% | — |' in lines
+    assert any('Too few' in line for line in lines)
+    assert not reader.title_comparison('prayer3', report, tmp_path)
+    assert not any(row['video_id'] in str(lines) for row in rows)
