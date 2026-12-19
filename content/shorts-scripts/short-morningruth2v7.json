@@ -1,0 +1,298 @@
+{
+  "key": "short-morningruth2v7",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN THE WORK",
+    "FEELS SMALL"
+  ],
+  "poster": [
+    "FAITHFUL IN THE FIELD",
+    "A SUNRISE PRAYER FOR THE WEARY",
+    "FIND STRENGTH TO CONTINUE",
+    "RUTH 2:7"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "golden sunrise wheat field fog",
+    "morning light over calm field",
+    "sunlight shining through golden grain dawn",
+    "misty morning meadow golden hour",
+    "soft morning sunlight misty fields",
+    "peaceful sunrise golden harvest field"
+  ],
+  "scenes": [
+    {
+      "a": "You have been working since the first light.",
+      "img": "short-morningruth2v7-scene-01.jpg",
+      "kicker": "EARLY LABOR",
+      "sub": "WORKING SINCE THE FIRST LIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Picking up what others left behind",
+      "img": "short-morningruth2v7-scene-02.jpg",
+      "kicker": "SMALL STEPS",
+      "sub": "FAITHFUL IN THE LITTLE THINGS",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture says in Ruth 2:7",
+      "img": "short-morningruth2v7-scene-03.jpg",
+      "kicker": "GOD SEES YOU",
+      "sub": "CONTINUED FROM THE MORNING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, see the quiet work of our hands today.",
+      "img": "short-morningruth2v7-scene-04.jpg",
+      "kicker": "MORNING PRAYER",
+      "sub": "LORD SEE OUR HANDS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Strengthen every weary step",
+      "img": "short-morningruth2v7-scene-05.jpg",
+      "kicker": "DAILY STRENGTH",
+      "sub": "TRUST YOUR PROVISION",
+      "cam": "push_in",
+      "focus": [
+        0.45,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. You have been working since the first light.",
+      "img": "short-morningruth2v7-scene-06.jpg",
+      "kicker": "FAITHFUL GOD",
+      "sub": "STILL WORKING IN THE LIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You have been working since the first light."
+    ],
+    [
+      3,
+      8,
+      "Picking up what others left behind, wondering if your small effort matters to anyone."
+    ],
+    [
+      8,
+      20,
+      "Scripture says in Ruth 2:7, \"And she said, I pray you, let me glean and gather after the reapers among the sheaves: so she came, and hath continued even from the morning until now, that she tarried a little in the house.\""
+    ],
+    [
+      20,
+      26,
+      "Lord, see the quiet work of our hands today. Give us grace to keep standing when the yield seems small."
+    ],
+    [
+      26,
+      32,
+      "Strengthen every weary step, and teach us to trust your faithful provision in this harvest."
+    ],
+    [
+      32,
+      36,
+      "Amen. You have been working since the first light."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU HAVE BEEN WORKING",
+        "SINCE THE FIRST LIGHT"
+      ],
+      [
+        "WORKING",
+        "FIRST",
+        "LIGHT"
+      ],
+      "RUTH 2:7"
+    ],
+    [
+      3,
+      8,
+      [
+        "PICKING UP WHAT OTHERS LEFT",
+        "WONDERING IF YOUR SMALL EFFORT",
+        "MATTERS TO ANYONE"
+      ],
+      [
+        "SMALL",
+        "EFFORT",
+        "MATTERS"
+      ],
+      "RUTH 2:7"
+    ],
+    [
+      8,
+      20,
+      [
+        "LET ME GLEAN AND GATHER",
+        "AFTER THE REAPERS",
+        "HATH CONTINUED EVEN FROM",
+        "THE MORNING UNTIL NOW"
+      ],
+      [
+        "GLEAN",
+        "GATHER",
+        "MORNING"
+      ],
+      "RUTH 2:7"
+    ],
+    [
+      20,
+      26,
+      [
+        "SEE THE QUIET WORK",
+        "OF OUR HANDS TODAY",
+        "GIVE US GRACE TO STAND"
+      ],
+      [
+        "QUIET",
+        "WORK",
+        "GRACE"
+      ],
+      "RUTH 2:7"
+    ],
+    [
+      26,
+      32,
+      [
+        "STRENGTHEN EVERY WEARY STEP",
+        "TRUST YOUR FAITHFUL PROVISION",
+        "IN THIS HARVEST"
+      ],
+      [
+        "STRENGTHEN",
+        "WEARY",
+        "PROVISION"
+      ],
+      "RUTH 2:7"
+    ],
+    [
+      32,
+      36,
+      [
+        "AMEN",
+        "YOU HAVE BEEN WORKING",
+        "SINCE THE FIRST LIGHT"
+      ],
+      [
+        "WORKING",
+        "FIRST",
+        "LIGHT"
+      ],
+      "RUTH 2:7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You have been working since the first light.",
+      "kind": "phrase",
+      "words": [
+        "WORKING",
+        "FIRST",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "wondering if your small effort matters",
+      "kind": "phrase",
+      "words": [
+        "SMALL",
+        "EFFORT",
+        "MATTERS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "let me glean and gather",
+      "kind": "phrase",
+      "words": [
+        "GLEAN",
+        "GATHER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "continued even from the morning until now",
+      "kind": "phrase",
+      "words": [
+        "CONTINUED",
+        "MORNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, see the quiet work of our hands today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "WORK",
+        "HANDS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Strengthen every weary step",
+      "kind": "phrase",
+      "words": [
+        "STRENGTHEN",
+        "WEARY",
+        "STEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You have been working since the first light.",
+      "kind": "phrase",
+      "words": [
+        "WORKING",
+        "FIRST",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ruth 2:7",
+  "scripture_translation": "kjv"
+}

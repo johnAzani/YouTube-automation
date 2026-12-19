@@ -1,0 +1,296 @@
+{
+  "key": "short-morningacts28v23",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "EARLY HOURS",
+    "THE KINGDOM OF GOD"
+  ],
+  "poster": [
+    "EARLY HOURS",
+    "THE KINGDOM OF GOD",
+    "ACTS 28:23",
+    "THE MORNING ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "sunrise mist over quiet hills",
+    "golden morning light through window blinds",
+    "soft dawn clouds over horizon",
+    "early morning mist on mountain valley",
+    "quiet sunrise over calm countryside",
+    "morning sun shining through trees",
+    "golden hour light filling quiet room"
+  ],
+  "scenes": [
+    {
+      "a": "That chair sits empty while the house sleeps.",
+      "img": "short-morningacts28v23-scene-01.jpg",
+      "kicker": "SILENT ROOM",
+      "sub": "THE CHAIR WAITS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You brought a question you could not answer yesterday.",
+      "img": "short-morningacts28v23-scene-02.jpg",
+      "kicker": "UNANSWERED",
+      "sub": "THE UNSPOKEN WEIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Listen to the record of how truth was shared long ago.",
+      "img": "short-morningacts28v23-scene-03.jpg",
+      "kicker": "ACTS TWENTY EIGHT",
+      "sub": "THE SCRIPTURE SPEAKS",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.",
+      "img": "short-morningacts28v23-scene-04.jpg",
+      "kicker": "FROM MORNING",
+      "sub": "TILL EVENING",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, grant us patience when the answers take their time.",
+      "img": "short-morningacts28v23-scene-05.jpg",
+      "kicker": "PATIENT HOPE",
+      "sub": "OUR DAILY PRAYER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Open our hearts to receive Your word in this quiet hour.",
+      "img": "short-morningacts28v23-scene-06.jpg",
+      "kicker": "OPEN HEARTS",
+      "sub": "QUIET HOUR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. That chair waits.",
+      "img": "short-morningacts28v23-scene-07.jpg",
+      "kicker": "REST",
+      "sub": "AMEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That chair sits empty while the house sleeps."
+    ],
+    [
+      3,
+      7,
+      "You brought a question you could not answer yesterday."
+    ],
+    [
+      7,
+      12,
+      "Listen to the record of how truth was shared long ago."
+    ],
+    [
+      12,
+      25,
+      "And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening."
+    ],
+    [
+      25,
+      32,
+      "Lord, grant us patience when the answers take their time."
+    ],
+    [
+      32,
+      38,
+      "Open our hearts to receive Your word in this quiet hour."
+    ],
+    [
+      38,
+      42,
+      "Amen. That chair waits."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT CHAIR SITS",
+        "EMPTY WHILE",
+        "THE HOUSE SLEEPS"
+      ],
+      "CHAIR",
+      "ACTS 28 : 23"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU BROUGHT A",
+        "QUESTION YOU COULD",
+        "NOT ANSWER YESTERDAY"
+      ],
+      "QUESTION",
+      "ACTS 28 : 23"
+    ],
+    [
+      7,
+      12,
+      [
+        "LISTEN TO THE",
+        "RECORD OF HOW",
+        "TRUTH WAS SHARED"
+      ],
+      "TRUTH",
+      "ACTS 28 : 23"
+    ],
+    [
+      12,
+      25,
+      [
+        "AND WHEN THEY",
+        "HAD APPOINTED HIM",
+        "A DAY THERE"
+      ],
+      "APPOINTED",
+      "ACTS 28 : 23"
+    ],
+    [
+      25,
+      32,
+      [
+        "LORD GRANT US",
+        "PATIENCE WHEN THE",
+        "ANSWERS TAKE TIME"
+      ],
+      "PATIENCE",
+      "ACTS 28 : 23"
+    ],
+    [
+      32,
+      38,
+      [
+        "OPEN OUR HEARTS",
+        "TO RECEIVE WORD",
+        "IN QUIET HOUR"
+      ],
+      "HEARTS",
+      "ACTS 28 : 23"
+    ],
+    [
+      38,
+      42,
+      [
+        "AMEN THAT",
+        "CHAIR WAITS"
+      ],
+      "AMEN",
+      "ACTS 28 : 23"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That chair sits empty while the house sleeps.",
+      "kind": "phrase",
+      "words": [
+        "CHAIR",
+        "SLEEPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You brought a question you could not answer yesterday.",
+      "kind": "phrase",
+      "words": [
+        "QUESTION",
+        "YESTERDAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to the record of how truth was shared long ago.",
+      "kind": "phrase",
+      "words": [
+        "TRUTH",
+        "SHARED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.",
+      "kind": "phrase",
+      "words": [
+        "KINGDOM",
+        "JESUS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, grant us patience when the answers take their time.",
+      "kind": "phrase",
+      "words": [
+        "PATIENCE",
+        "TIME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Open our hearts to receive Your word in this quiet hour.",
+      "kind": "phrase",
+      "words": [
+        "HEARTS",
+        "HOUR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That chair waits.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "WAITS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 28:23",
+  "scripture_translation": "kjv"
+}
