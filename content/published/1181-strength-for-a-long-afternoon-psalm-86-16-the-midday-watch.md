@@ -2,7 +2,7 @@
 id: '1181'
 title: "Strength for the Afternoon Hours: Psalm 86:16 | The Midday Watch"
 slug: strength-for-a-long-afternoon-psalm-86-16-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T17:11:24Z"
+youtube_video_id: "DOiMp88JeB8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1bd4081e475d0506f0953e1dce05a8ec8fd5fcd2ce0375a95e5b8ec098de0e49", "sha256:53037a60f331a1296a8914b6d5dc3ca2e6f2a61cb0d05e65dc02a2a3e503d303", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:6c717a9af6bd2d1081dcff24df66e6e1b679860dacc183e727160fed62b58143", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296", "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7", "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 661.0
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_f2b8c036ecf0c46e.jpg"
+thumbnail_backdrop_id: "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7"
 ---
 
 ## Scene 1 — The Pause at Noon
