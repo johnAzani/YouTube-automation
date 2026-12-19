@@ -2,7 +2,7 @@
 id: 0759
 title: 'Rejoice With All the Heart: Zephaniah 3:14-15 | The Praise Garden'
 slug: rejoice-with-all-the-heart-zephaniah-3-14-15
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T02:31:19Z"
+youtube_video_id: "bfwWOGtV_r4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0b893a7fda146a2e8ce053ef47249f6a7ba19efbcf10842a31727045d5000d49", "sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:772e2f9cb0822eddc8f00183e4fcc179157a798ae20c67a27c01b6a6c04309e3", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:81574b38d54bebf1308664c2af5171e4a6a4893d788fc82b19ddd14cbff831b0", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:ab48d0f0f0e3964c89366e2b7da207061e847a5cc261a21c39651205b2f70a56"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 423.85
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

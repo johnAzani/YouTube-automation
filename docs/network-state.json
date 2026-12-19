@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:36:58Z",
+  "generated_at": "2026-12-19T02:32:41Z",
   "monitor_generated_at": "2026-12-19T00:43:56.551242+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1803,
-    "published_longform": 665,
+    "published_total": 1804,
+    "published_longform": 666,
     "published_shorts": 1138,
-    "public_total": 1801,
-    "queued_longform": 122,
+    "public_total": 1802,
+    "queued_longform": 121,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -527,28 +527,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 165,
-        "published_longform": 59,
+        "published_total": 166,
+        "published_longform": 60,
         "published_shorts": 106,
-        "thumbnail_pending": 165,
-        "public_total": 165,
-        "queued_longform": 11,
+        "thumbnail_pending": 166,
+        "public_total": 166,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0758",
-        "title": "Praise God in His Sanctuary: Psalm 150:1-5 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "z_ISMf2HLYg",
-        "watch_url": "https://youtu.be/z_ISMf2HLYg",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T18:29:52Z"
-      },
-      "next_queued_longform": {
         "id": "0759",
         "title": "Rejoice With All the Heart: Zephaniah 3:14-15 | The Praise Garden",
-        "words": 1057,
+        "format": "longform",
+        "youtube_video_id": "bfwWOGtV_r4",
+        "watch_url": "https://youtu.be/bfwWOGtV_r4",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T02:31:19Z"
+      },
+      "next_queued_longform": {
+        "id": "0760",
+        "title": "Garments of Salvation: Isaiah 61:10-11 | The Praise Garden",
+        "words": 1152,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0759",
+      "slug": "rejoice-with-all-the-heart-zephaniah-3-14-15",
+      "file": "0759-rejoice-with-all-the-heart-zephaniah-3-14-15.md",
+      "title": "Rejoice With All the Heart: Zephaniah 3:14-15 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T02:31:19Z",
+      "youtube_video_id": "bfwWOGtV_r4",
+      "watch_url": "https://youtu.be/bfwWOGtV_r4",
+      "youtu_be_url": "https://youtu.be/bfwWOGtV_r4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/bfwWOGtV_r4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bfwWOGtV_r4/hqdefault.jpg",
+      "thumb_text": "WITH ALL THE HEART",
+      "thumbnail_pending": true,
+      "duration_label": "7m 04s",
+      "words": 1057
+    },
     {
       "id": "1180",
       "slug": "the-labour-of-love-in-the-midday-hours-hebrews-610",
@@ -44105,19 +44129,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1317
-      },
-      {
-        "id": "0759",
-        "slug": "rejoice-with-all-the-heart-zephaniah-3-14-15",
-        "file": "0759-rejoice-with-all-the-heart-zephaniah-3-14-15.md",
-        "title": "Rejoice With All the Heart: Zephaniah 3:14-15 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1057
       },
       {
         "id": "0760",
