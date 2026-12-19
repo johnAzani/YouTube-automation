@@ -53,6 +53,12 @@ def is_new(channel: str, row_id: str) -> bool:
     if int(row_id) >= FIRST_NEW_ID:
         return True
     span = OWNED_RANGES.get(channel)
+    if channel == "prayer8" and "0695" <= row_id <= "0699":
+        return True
+    if channel == "prayer9" and "0786" <= row_id <= "0794":
+        return True
+    if channel == "prayer10" and "0890" <= row_id <= "0898":
+        return True
     return bool(span) and span[0] <= row_id <= span[1]
 
 
@@ -144,7 +150,10 @@ def test_every_channel_got_at_least_sixteen_rows_and_the_ids_are_new(new_rows):
         assert sum(1 for owner, row in new_rows if owner == channel) >= 16, channel
         span = OWNED_RANGES.get(channel)
         if span:  # the Shield, the Garden and the Path: every id in its own hundreds
-            assert all(row["id"].startswith(span[0][:2]) for row in roadmap_for_channel(channel)), channel
+            prefixes = ("06", "26") if channel == "prayer8" else (span[0][:2],)
+            assert all(row["id"].startswith(prefixes) for row in roadmap_for_channel(channel)), channel
+            assert not any(row["id"].startswith(prefixes) for owner, row in _every_row()
+                           if owner != channel), channel
     # A roadmap row that has since been written carries that row's own id and
     # that row's own passage: the brain wrote it from the roadmap and published
     # it under the id the roadmap gave it. That is the design working, not a
@@ -574,6 +583,27 @@ def test_midday_and_healing_reserves_fit_the_thumbnail_and_short():
         assert channel == ('prayer3' if job <= 2212 else 'prayer6')
         size, dropped = hero_fit(row['hook'])
         assert size >= MIN_HERO_PX and dropped == 0, row['hook']
+        ref = row['scripture']
+        spec = validate_spec(build_spec(channel, ref))
+        assert not spec.problems, (ref, spec.problems)
+        assert not authoring_defects(spec), ref
+        assert not st.quote_problems(spec.narration_text, ref), ref
+
+
+def test_eight_channel_refill_fits_both_formats():
+    from pipeline.passage_short import build_spec
+    from pipeline.short_script import authoring_defects, validate_spec
+    from pipeline.thumbnail_ctr import hero_fit, MIN_HERO_PX
+
+    ids = {n for start, count in [(2300, 7), (2310, 8), (2320, 9), (2330, 7),
+                                  (2340, 9), (695, 5), (2600, 4), (786, 9), (890, 9)]
+           for n in range(start, start + count)}
+    rows = {int(row['id']): (channel, row) for channel, row in _every_row()}
+    assert len({rows[n][0] for n in ids}) == 8
+    for n in sorted(ids):
+        channel, row = rows[n]
+        size, dropped = hero_fit(row['hook'])
+        assert size >= MIN_HERO_PX and not dropped, row['hook']
         ref = row['scripture']
         spec = validate_spec(build_spec(channel, ref))
         assert not spec.problems, (ref, spec.problems)
