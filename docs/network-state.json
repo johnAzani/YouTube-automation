@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:47:42Z",
+  "generated_at": "2026-12-19T16:51:33Z",
   "monitor_generated_at": "2026-12-19T16:10:45.339712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1829,
-    "published_longform": 670,
-    "published_shorts": 1159,
-    "public_total": 1827,
-    "queued_longform": 122,
-    "queued_shorts": 69,
+    "published_total": 1831,
+    "published_longform": 671,
+    "published_shorts": 1160,
+    "public_total": 1829,
+    "queued_longform": 121,
+    "queued_shorts": 68,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -300,33 +300,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 174,
-        "published_longform": 67,
-        "published_shorts": 107,
-        "thumbnail_pending": 174,
-        "public_total": 174,
-        "queued_longform": 12,
+        "published_total": 176,
+        "published_longform": 68,
+        "published_shorts": 108,
+        "thumbnail_pending": 176,
+        "public_total": 176,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-FAMILYACTS12V12",
-        "title": "Who Needs A Chair? | Pray This Acts 12:12 Family Prayer Over Your Home #Shorts",
-        "format": "short",
-        "youtube_video_id": "d5bfSPFpF5Q",
-        "watch_url": "https://www.youtube.com/shorts/d5bfSPFpF5Q",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T10:45:27Z"
-      },
-      "next_queued_longform": {
         "id": "1161",
         "title": "When You Pray for Your Children: Acts 3:25 | The Family Altar",
-        "words": 1342,
+        "format": "longform",
+        "youtube_video_id": "7RPidcZqwHA",
+        "watch_url": "https://youtu.be/7RPidcZqwHA",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T16:50:01Z"
+      },
+      "next_queued_longform": {
+        "id": "1162",
+        "title": "Honouring Those Who Went Before Us: Deuteronomy 5:16",
+        "words": 1338,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family1samuel2v19",
-        "scripture": "1 Samuel 2:19",
+        "short": "short-familygenesis33v4",
+        "scripture": "Genesis 33:4",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1161",
+      "slug": "the-blessing-of-generations-in-your-home-acts-3-25",
+      "file": "1161-the-blessing-of-generations-in-your-home-acts-3-25.md",
+      "title": "When You Pray for Your Children: Acts 3:25 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T16:50:01Z",
+      "youtube_video_id": "7RPidcZqwHA",
+      "watch_url": "https://youtu.be/7RPidcZqwHA",
+      "youtu_be_url": "https://youtu.be/7RPidcZqwHA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7RPidcZqwHA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7RPidcZqwHA/hqdefault.jpg",
+      "thumb_text": "IN THY SEED SHALL",
+      "thumbnail_pending": true,
+      "duration_label": "8m 36s",
+      "words": 1342
+    },
+    {
       "id": "1050",
       "slug": "children-of-the-day-1-thessalonians-5-5-8",
       "file": "1050-children-of-the-day-1-thessalonians-5-5-8.md",
@@ -853,6 +877,30 @@
       "thumbnail_pending": false,
       "duration_label": "48s",
       "words": 598
+    },
+    {
+      "id": "SHORT-FAMILY1SAMUEL2V19",
+      "slug": "short-family1samuel2v19-household-prayer",
+      "file": "short-family1samuel2v19-household-prayer.md",
+      "title": "Pray This 1 Samuel 2:19 Family Prayer Over Your Home | Your Quiet Labors Matter To God #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T16:02:25Z",
+      "youtube_video_id": "4swWiQN2fgQ",
+      "watch_url": "https://www.youtube.com/shorts/4swWiQN2fgQ",
+      "youtu_be_url": "https://youtu.be/4swWiQN2fgQ",
+      "shorts_url": "https://www.youtube.com/shorts/4swWiQN2fgQ",
+      "studio_url": "https://studio.youtube.com/video/4swWiQN2fgQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4swWiQN2fgQ/hqdefault.jpg",
+      "thumb_text": "COVER YOUR HOME \u00b7 IN DAILY PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 631
     },
     {
       "id": "SHORT-MORNING1SAMUEL3V15",
@@ -45743,19 +45791,6 @@
         "words": 1092
       },
       {
-        "id": "1161",
-        "slug": "the-blessing-of-generations-in-your-home-acts-3-25",
-        "file": "1161-the-blessing-of-generations-in-your-home-acts-3-25.md",
-        "title": "When You Pray for Your Children: Acts 3:25 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1342
-      },
-      {
         "id": "1162",
         "slug": "honouring-those-who-went-before-us-deuteronomy-5-16",
         "file": "1162-honouring-those-who-went-before-us-deuteronomy-5-16.md",
@@ -46183,17 +46218,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-family1samuel2v19",
-        "file": "0000-short-family1samuel2v19.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 2:19",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familygenesis33v4",
