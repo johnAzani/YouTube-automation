@@ -1,175 +1,209 @@
 {
  "channels": [
   {
-   "binding": "enough ready Shorts",
+   "binding": "two-day target met",
    "channel": "secret-place",
    "companion_longforms": 0,
-   "ready": 8,
-   "sources": 10,
-   "standalone_examples": [
-    "2 Thessalonians 3:12",
-    "Numbers 10:36",
-    "Mark 6:32",
-    "Luke 5:16",
-    "Luke 10:39"
-   ],
-   "standalone_passages": 10,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer2",
-   "companion_longforms": 0,
-   "ready": 8,
-   "sources": 9,
-   "standalone_examples": [
-    "1 Samuel 3:15",
-    "Acts 28:23",
-    "Ruth 2:7",
-    "Ezra 3:3",
-    "Ezekiel 12:8"
-   ],
-   "standalone_passages": 9,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer3",
-   "companion_longforms": 0,
-   "ready": 3,
-   "sources": 12,
-   "standalone_examples": [
-    "Philippians 2:13",
-    "Galatians 6:4",
-    "1 Thessalonians 4:11",
-    "2 Thessalonians 3:13",
-    "Hebrews 6:11"
-   ],
-   "standalone_passages": 12,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer4",
-   "companion_longforms": 0,
-   "ready": 2,
-   "sources": 13,
-   "standalone_examples": [
-    "1 Samuel 15:11",
-    "1 Thessalonians 3:10",
-    "1 Timothy 5:5",
-    "Exodus 12:42",
-    "Exodus 14:21"
-   ],
-   "standalone_passages": 13,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer5",
-   "companion_longforms": 0,
-   "ready": 2,
-   "sources": 16,
-   "standalone_examples": [
-    "Genesis 45:15",
-    "1 Samuel 2:19",
-    "Romans 16:13",
-    "Philemon 1:7",
-    "Genesis 45:14"
-   ],
-   "standalone_passages": 16,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer6",
-   "companion_longforms": 0,
-   "ready": 2,
-   "sources": 13,
-   "standalone_examples": [
-    "Matthew 25:36",
-    "Job 6:14",
-    "Psalm 31:9",
-    "Psalm 69:20",
-    "Isaiah 38:3"
-   ],
-   "standalone_passages": 13,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer7",
-   "companion_longforms": 0,
-   "ready": 2,
-   "sources": 13,
-   "standalone_examples": [
-    "Deuteronomy 24:19",
-    "Ruth 2:14",
-    "Ruth 2:18",
-    "1 Kings 17:11",
-    "2 Kings 4:42"
-   ],
-   "standalone_passages": 13,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer8",
-   "companion_longforms": 0,
-   "ready": 9,
-   "sources": 8,
-   "standalone_examples": [
-    "2 Corinthians 1:10",
-    "Exodus 2:3",
-    "Joshua 2:6",
-    "1 Samuel 19:12",
-    "2 Kings 11:3"
-   ],
-   "standalone_passages": 8,
-   "verdict": "enough"
-  },
-  {
-   "binding": "enough ready Shorts",
-   "channel": "prayer9",
-   "companion_longforms": 0,
-   "ready": 2,
+   "full_days": 2,
+   "needed_for_day": 0,
+   "needed_for_target": 0,
+   "ready": 10,
    "sources": 14,
    "standalone_examples": [
-    "Psalm 22:25",
-    "Psalm 35:18",
-    "Psalm 66:16",
-    "Psalm 50:14",
-    "Romans 15:9"
+    "Luke 5:16",
+    "Luke 10:39",
+    "John 13:23",
+    "John 20:21",
+    "Romans 15:33"
    ],
    "standalone_passages": 14,
    "verdict": "enough"
   },
   {
-   "binding": "enough ready Shorts",
+   "binding": "two-day target met",
+   "channel": "prayer2",
+   "companion_longforms": 0,
+   "full_days": 2,
+   "needed_for_day": 0,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 14,
+   "standalone_examples": [
+    "Ezra 3:3",
+    "Ezekiel 12:8",
+    "Jeremiah 21:12",
+    "1 Chronicles 16:40",
+    "Amos 4:13"
+   ],
+   "standalone_passages": 14,
+   "verdict": "enough"
+  },
+  {
+   "binding": "one day covered; below the two-day target",
+   "channel": "prayer3",
+   "companion_longforms": 0,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 5,
+   "ready": 5,
+   "sources": 23,
+   "standalone_examples": [
+    "2 Thessalonians 3:13",
+    "Hebrews 6:11",
+    "Titus 3:14",
+    "Acts 20:34",
+    "Nehemiah 4:6"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
+  },
+  {
+   "binding": "one day covered; below the two-day target",
+   "channel": "prayer4",
+   "companion_longforms": 0,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 5,
+   "ready": 5,
+   "sources": 19,
+   "standalone_examples": [
+    "1 Samuel 15:11",
+    "Exodus 12:42",
+    "Exodus 14:21",
+    "Exodus 40:38",
+    "Genesis 1:16"
+   ],
+   "standalone_passages": 19,
+   "verdict": "enough"
+  },
+  {
+   "binding": "one day covered; below the two-day target",
+   "channel": "prayer5",
+   "companion_longforms": 0,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 4,
+   "ready": 6,
+   "sources": 18,
+   "standalone_examples": [
+    "Genesis 50:21",
+    "Exodus 2:4",
+    "John 11:28",
+    "Ephesians 2:19",
+    "Deuteronomy 5:14"
+   ],
+   "standalone_passages": 18,
+   "verdict": "enough"
+  },
+  {
+   "binding": "one day covered; below the two-day target",
+   "channel": "prayer6",
+   "companion_longforms": 0,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 19,
+   "standalone_examples": [
+    "Mark 5:33",
+    "Romans 12:15",
+    "2 Corinthians 1:7",
+    "2 Timothy 4:20",
+    "Mark 2:3"
+   ],
+   "standalone_passages": 19,
+   "verdict": "enough"
+  },
+  {
+   "binding": "one day covered; below the two-day target",
+   "channel": "prayer7",
+   "companion_longforms": 0,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 5,
+   "ready": 5,
+   "sources": 18,
+   "standalone_examples": [
+    "Ruth 2:18",
+    "Luke 3:11",
+    "Acts 4:35",
+    "Acts 11:29",
+    "2 Corinthians 8:14"
+   ],
+   "standalone_passages": 18,
+   "verdict": "enough"
+  },
+  {
+   "binding": "two-day target met",
+   "channel": "prayer8",
+   "companion_longforms": 0,
+   "full_days": 2,
+   "needed_for_day": 0,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 15,
+   "standalone_examples": [
+    "Joshua 2:6",
+    "1 Samuel 19:12",
+    "2 Kings 11:3",
+    "Acts 9:25",
+    "Acts 23:16"
+   ],
+   "standalone_passages": 15,
+   "verdict": "enough"
+  },
+  {
+   "binding": "one day covered; below the two-day target",
+   "channel": "prayer9",
+   "companion_longforms": 0,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 16,
+   "standalone_examples": [
+    "2 Corinthians 4:15",
+    "Acts 2:47",
+    "Acts 3:9",
+    "Luke 24:53",
+    "Nehemiah 11:17"
+   ],
+   "standalone_passages": 16,
+   "verdict": "enough"
+  },
+  {
+   "binding": "two-day target met",
    "channel": "prayer10",
    "companion_longforms": 0,
-   "ready": 2,
+   "full_days": 2,
+   "needed_for_day": 0,
+   "needed_for_target": 0,
+   "ready": 10,
    "sources": 13,
    "standalone_examples": [
-    "1 Samuel 23:4",
-    "2 Chronicles 1:10",
-    "Ezra 7:10",
-    "Proverbs 18:13",
-    "Ecclesiastes 3:7"
+    "Acts 15:6",
+    "Acts 17:11",
+    "1 Corinthians 10:24",
+    "Hebrews 5:14",
+    "1 Kings 3:28"
    ],
    "standalone_passages": 13,
    "verdict": "enough"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
+ "daily_slots": 5,
  "dry": [],
- "generated_at": "2026-12-19T10:17:30.239416+00:00",
+ "generated_at": "2026-12-19T15:53:08.803450+00:00",
+ "needed_for_target": 23,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
+ "ready_target": 10,
  "schema": 1,
- "sentence": "Every channel holds at least 2 ready Shorts.",
- "total_sources": 121,
+ "sentence": "Every channel holds at least 2 ready Shorts. Additional Shorts needed for the two-day target: 23.",
+ "total_sources": 169,
+ "under_day": [],
  "under_floor": []
 }
