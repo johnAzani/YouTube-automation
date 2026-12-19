@@ -1,0 +1,248 @@
+{
+  "key": "short-gardenephesians1v16",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "A PRAYER FOR",
+    "UNSPOKEN GRATITUDE"
+  ],
+  "poster": [
+    "GIVE THANKS",
+    "FOR THOSE",
+    "WHO REMAIN",
+    "BY YOUR SIDE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty morning forest light",
+    "golden sun rays through trees",
+    "soft focus river landscape",
+    "dew drops on leaves at sunrise",
+    "peaceful countryside meadow",
+    "warm light on autumn field"
+  ],
+  "scenes": [
+    {
+      "a": "That unfinished worry",
+      "img": "short-gardenephesians1v16-scene-01.jpg",
+      "kicker": "UNFINISHED WORRY",
+      "sub": "THE THOUGHT THAT LINGERS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Cease not to give thanks",
+      "img": "short-gardenephesians1v16-scene-02.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "EPHESIANS ONE SIXTEEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord I thank You",
+      "img": "short-gardenephesians1v16-scene-03.jpg",
+      "kicker": "A HEART AT REST",
+      "sub": "PRAYING FOR OTHERS",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "a": "I bring to You",
+      "img": "short-gardenephesians1v16-scene-04.jpg",
+      "kicker": "THE SILENT NEED",
+      "sub": "BRINGING IT TO GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Even if this day",
+      "img": "short-gardenephesians1v16-scene-05.jpg",
+      "kicker": "STEADFAST GRACE",
+      "sub": "TRUSTING THE PROCESS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "That unfinished worry",
+      "img": "short-gardenephesians1v16-scene-06.jpg",
+      "kicker": "STILL WAITING",
+      "sub": "RETURN TO THE QUIET",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That unfinished worry is still here."
+    ],
+    [
+      3,
+      10,
+      "Cease not to give thanks for you, making mention of you in my prayers;"
+    ],
+    [
+      10,
+      22,
+      "Lord I thank You for the people who have stayed beside me through every shifting season of my life."
+    ],
+    [
+      22,
+      35,
+      "I bring to You my gratitude for their presence and for the love that keeps showing up when I am weary."
+    ],
+    [
+      35,
+      48,
+      "Even if this day feels heavy or nothing seems to change, I choose to see the grace written in their kindness."
+    ],
+    [
+      48,
+      58,
+      "Help me hold onto this hope and trust that Your work continues quietly within us. Amen. That unfinished worry."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT UNFINISHED",
+        "WORRY IS",
+        "STILL HERE"
+      ],
+      [
+        "STILL",
+        "HERE"
+      ],
+      "EPHESIANS 1:16"
+    ],
+    [
+      3,
+      10,
+      [
+        "CEASE NOT",
+        "TO GIVE THANKS",
+        "FOR YOU"
+      ],
+      [
+        "GIVE",
+        "THANKS"
+      ],
+      "EPHESIANS 1:16"
+    ],
+    [
+      10,
+      22,
+      [
+        "LORD I THANK",
+        "YOU FOR THE",
+        "PEOPLE WHO",
+        "HAVE STAYED"
+      ],
+      [
+        "THANK",
+        "YOU"
+      ],
+      "EPHESIANS 1:16"
+    ],
+    [
+      22,
+      35,
+      [
+        "I BRING TO",
+        "YOU MY",
+        "GRATITUDE FOR",
+        "THEIR PRESENCE"
+      ],
+      [
+        "GRATITUDE"
+      ],
+      "EPHESIANS 1:16"
+    ],
+    [
+      35,
+      48,
+      [
+        "I CHOOSE TO",
+        "SEE THE",
+        "GRACE WRITTEN",
+        "IN KINDNESS"
+      ],
+      [
+        "GRACE"
+      ],
+      "EPHESIANS 1:16"
+    ],
+    [
+      48,
+      58,
+      [
+        "HELP ME",
+        "TRUST THAT",
+        "YOUR WORK",
+        "STILL CONTINUES"
+      ],
+      [
+        "TRUST"
+      ],
+      "EPHESIANS 1:16"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That unfinished worry",
+      "kind": "phrase",
+      "words": [
+        "UNFINISHED",
+        "WORRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Cease not to give thanks",
+      "kind": "phrase",
+      "words": [
+        "GIVE",
+        "THANKS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord I thank You",
+      "kind": "phrase",
+      "words": [
+        "THANK",
+        "YOU"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ephesians 1:16",
+  "scripture_translation": "kjv"
+}
