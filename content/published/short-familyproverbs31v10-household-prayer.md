@@ -32,9 +32,9 @@ thumbnail_poster: ["PROVERBS", "THIRTY", "ONE", "TEN"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_a2fc30cf05030c79.mp4"
 thumbnail_backdrop_id: "url:d0a7f236658e7783e0876e76bb393a5896ba1b3e2e8e2458c93a1aefe3551e96"
-thumbnail_retry_after: "2026-12-19T04:02:42Z"
+thumbnail_retry_after: "2026-12-26T05:33:20Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 When quiet devotion anchors your household, trust fills the rooms where you live. Hear the wisdom written for those who labor in love within their families today. Who can find a virtuous woman? for her price is far above rubies. The heart of her husband doth safely trust in her, so that he shall have no need of spoil. She will do him good and not evil all the days of her life. Lord, strengthen every wife and mother whose steady hands sustain our homes. Grant us grace to walk in integrity, amen.
