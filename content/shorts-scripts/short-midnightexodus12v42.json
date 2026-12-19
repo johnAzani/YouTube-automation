@@ -1,0 +1,393 @@
+{
+  "key": "short-midnightexodus12v42",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "THE MIDNIGHT EXODUS",
+    "YOUR NIGHT OF DELIVERANCE"
+  ],
+  "poster": [
+    "THE MIDNIGHT WATCH",
+    "EXODUS 12:42",
+    "NIGHT OF DELIVERANCE",
+    "STAND IN PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "deep starry night over ancient desert mountains watchtower silhouette",
+    "midnight starry sky over calm wilderness lake dark horizon",
+    "illuminated sanctuary window glowing at midnight deep blue sky",
+    "ancient iron gate silhouette open under starlight night horizon",
+    "dark night sky glowing with brilliant distant stars above mountain peak",
+    "lamp lighting a stone doorway at midnight quiet sanctuary",
+    "narrow glowing path through dark night wilderness starlight",
+    "calm night horizon rising starlight silver moon beam"
+  ],
+  "scenes": [
+    {
+      "a": "Your long night of waiting ends here.",
+      "img": "short-midnightexodus12v42-scene-01.jpg",
+      "kicker": "NIGHT OF WAITING",
+      "sub": "FREEDOM BEGINS AT MIDNIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It is a night to be much observed unto the LORD for bringing them out from the land of Egypt:",
+      "img": "short-midnightexodus12v42-scene-02.jpg",
+      "kicker": "THE NIGHT OF THE LORD",
+      "sub": "OBSERVED THROUGH GENERATIONS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "this is that night of the LORD to be observed of all the children of Israel in their generations.",
+      "img": "short-midnightexodus12v42-scene-03.jpg",
+      "kicker": "REMEMBERED FOREVER",
+      "sub": "HE LEADS HIS PEOPLE OUT",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, in this midnight hour, we remember how You broke the chains of bondage while the world slept.",
+      "img": "short-midnightexodus12v42-scene-04.jpg",
+      "kicker": "CHAINS BROKEN",
+      "sub": "WHILE THE WORLD SLEPT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "You lead Your people out of dark seasons with a mighty hand.",
+      "img": "short-midnightexodus12v42-scene-05.jpg",
+      "kicker": "MIGHTY HAND",
+      "sub": "OUT OF DARK SEASONS",
+      "cam": "push_in",
+      "focus": [
+        0.55,
+        0.45
+      ]
+    },
+    {
+      "a": "Break every hidden chain holding this heart bound tonight.",
+      "img": "short-midnightexodus12v42-scene-06.jpg",
+      "kicker": "SET FREE TONIGHT",
+      "sub": "BREAK EVERY HIDDEN BOND",
+      "cam": "pan_left",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "a": "Clear a pathway through the dark and set them free.",
+      "img": "short-midnightexodus12v42-scene-07.jpg",
+      "kicker": "PATH IN THE DARK",
+      "sub": "WALK INTO DIVINE FREEDOM",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Make this hour the moment old fears lose their power.",
+      "img": "short-midnightexodus12v42-scene-08.jpg",
+      "kicker": "FEARS LOSE POWER",
+      "sub": "A NEW DAWN AT MIDNIGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your long night of waiting ends here."
+    ],
+    [
+      3,
+      10,
+      "It is a night to be much observed unto the LORD for bringing them out from the land of Egypt:"
+    ],
+    [
+      10,
+      18,
+      "this is that night of the LORD to be observed of all the children of Israel in their generations."
+    ],
+    [
+      18,
+      25,
+      "Lord, in this midnight hour, we remember how You broke the chains of bondage while the world slept."
+    ],
+    [
+      25,
+      31,
+      "You lead Your people out of dark seasons with a mighty hand."
+    ],
+    [
+      31,
+      37,
+      "Break every hidden chain holding this heart bound tonight."
+    ],
+    [
+      37,
+      43,
+      "Clear a pathway through the dark and set them free."
+    ],
+    [
+      43,
+      49,
+      "Make this hour the moment old fears lose their power."
+    ],
+    [
+      49,
+      54,
+      "Amen. Your long night of waiting ends here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR LONG NIGHT",
+        "OF WAITING",
+        "ENDS HERE"
+      ],
+      [
+        "WAITING",
+        "ENDS"
+      ],
+      "EXODUS 12 : 42"
+    ],
+    [
+      3,
+      10,
+      [
+        "IT IS A NIGHT TO BE",
+        "MUCH OBSERVED UNTO THE LORD",
+        "FOR BRINGING THEM OUT"
+      ],
+      [
+        "OBSERVED",
+        "LORD"
+      ],
+      "EXODUS 12 : 42"
+    ],
+    [
+      10,
+      18,
+      [
+        "THIS IS THAT NIGHT",
+        "OF THE LORD TO BE OBSERVED",
+        "IN THEIR GENERATIONS"
+      ],
+      [
+        "NIGHT",
+        "GENERATIONS"
+      ],
+      "EXODUS 12 : 42"
+    ],
+    [
+      18,
+      25,
+      [
+        "LORD IN THIS MIDNIGHT HOUR",
+        "WE REMEMBER HOW YOU BROKE",
+        "THE CHAINS OF BONDAGE"
+      ],
+      [
+        "MIDNIGHT",
+        "BROKE"
+      ],
+      "EXODUS 12 : 42"
+    ],
+    [
+      25,
+      31,
+      [
+        "YOU LEAD YOUR PEOPLE",
+        "OUT OF DARK SEASONS",
+        "WITH A MIGHTY HAND"
+      ],
+      [
+        "DARK",
+        "MIGHTY"
+      ],
+      "EXODUS 12 : 42"
+    ],
+    [
+      31,
+      37,
+      [
+        "BREAK EVERY HIDDEN CHAIN",
+        "HOLDING THIS HEART",
+        "BOUND TONIGHT"
+      ],
+      [
+        "BREAK",
+        "CHAIN"
+      ],
+      "EXODUS 12 : 42"
+    ],
+    [
+      37,
+      43,
+      [
+        "CLEAR A PATHWAY",
+        "THROUGH THE DARK",
+        "AND SET THEM FREE"
+      ],
+      [
+        "PATHWAY",
+        "FREE"
+      ],
+      "EXODUS 12 : 42"
+    ],
+    [
+      43,
+      49,
+      [
+        "MAKE THIS HOUR THE MOMENT",
+        "OLD FEARS LOSE",
+        "THEIR POWER"
+      ],
+      [
+        "MOMENT",
+        "POWER"
+      ],
+      "EXODUS 12 : 42"
+    ],
+    [
+      49,
+      54,
+      [
+        "AMEN YOUR LONG NIGHT",
+        "OF WAITING",
+        "ENDS HERE"
+      ],
+      [
+        "AMEN",
+        "WAITING"
+      ],
+      "EXODUS 12 : 42"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your long night of waiting ends here.",
+      "kind": "phrase",
+      "words": [
+        "LONG",
+        "NIGHT",
+        "ENDS"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "It is a night to be much observed unto the LORD for bringing them out from the land of Egypt:",
+      "kind": "phrase",
+      "words": [
+        "OBSERVED",
+        "LORD",
+        "BRINGING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "this is that night of the LORD to be observed of all the children of Israel in their generations.",
+      "kind": "phrase",
+      "words": [
+        "NIGHT",
+        "GENERATIONS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, in this midnight hour, we remember how You broke the chains of bondage while the world slept.",
+      "kind": "phrase",
+      "words": [
+        "MIDNIGHT",
+        "CHAINS",
+        "BROKE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "You lead Your people out of dark seasons with a mighty hand.",
+      "kind": "phrase",
+      "words": [
+        "DARK",
+        "MIGHTY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Break every hidden chain holding this heart bound tonight.",
+      "kind": "phrase",
+      "words": [
+        "BREAK",
+        "CHAIN",
+        "TONIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Clear a pathway through the dark and set them free.",
+      "kind": "phrase",
+      "words": [
+        "PATHWAY",
+        "FREE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Make this hour the moment old fears lose their power.",
+      "kind": "phrase",
+      "words": [
+        "HOUR",
+        "POWER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your long night of waiting ends here.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "ENDS",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Exodus 12:42",
+  "scripture_translation": "kjv"
+}
