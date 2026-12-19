@@ -9,11 +9,25 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 174,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2026-12-19T08:01:56+00:00",
+      "slot": "2026-12-19T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
+    },
+    {
       "late_minutes": 170,
       "name": "Growth autopilot",
       "ran_at": "2026-12-19T05:04:39+00:00",
       "slot": "2026-12-19T02:14:00+00:00",
       "workflow": "growth-autopilot.yml"
+    },
+    {
+      "late_minutes": 134,
+      "name": "YouTube reporting jobs (thumbnail impressions)",
+      "ran_at": "2026-12-19T08:01:58+00:00",
+      "slot": "2026-12-19T05:47:00+00:00",
+      "workflow": "reporting-jobs.yml"
     },
     {
       "late_minutes": 125,
@@ -23,8 +37,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T08:01:47.391974+00:00",
-  "last_run_at": "2026-12-19T08:00:38+00:00",
+  "generated_at": "2026-12-19T09:31:14.617981+00:00",
+  "last_run_at": "2026-12-19T09:30:19+00:00",
   "on_time": [
     {
       "late_minutes": 71,
@@ -62,6 +76,20 @@
       "workflow": "metrics.yml"
     },
     {
+      "late_minutes": 3,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-19T09:26:37+00:00",
+      "slot": "2026-12-19T09:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 108,
+      "name": "Produce video",
+      "ran_at": "2026-12-19T08:02:05+00:00",
+      "slot": "2026-12-19T06:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 73,
       "name": "Scheduler supervisor",
       "ran_at": "2026-12-19T08:00:38+00:00",
@@ -76,6 +104,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
