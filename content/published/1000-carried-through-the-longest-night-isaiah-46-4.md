@@ -2,7 +2,7 @@
 id: '1000'
 title: 'Carried Through the Longest Night: Isaiah 46:4 | The Secret Place'
 slug: carried-through-the-longest-night-isaiah-46-4
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T20:20:18Z"
+youtube_video_id: "bWpDwK7L6Io"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:289ef890b9270388c1f83af804a84681c9e58b407dc5c3f310c000f1e3c5ea65", "sha256:6ec63183b9cf86e33fe684da3bd32d5ce235e7c9e8355a437022afb5d7d1f3a2", "sha256:b21bdea33ce7cba82704850bf3cb184b67d2397ec151acf5c0836967705da8ac", "sha256:c171e7da4ac7c52a0b27dbdd616464f09e5918b62e26e8ec033f18c64fe0d508", "sha256:c3ab9cbda061812749a71b56c5c1bfca1b59fcfaee51ede7159310329a03aef7", "sha256:fec5f48607d6c05fff849aa8cac313c61879690058f59a9a6a2e4dc68d0f744e", "url:3d93fd3c459faf72799af62cf29d6e7651c70744b8b18d8fe074f28d86c54f49", "url:76e198ee9755d70663cf176e191c072e4f1356bedd94d7f07a24e0bb58695428", "url:7c8998390a3c66c90f01402ae914a3c685b07d9933ff89f13be13559269f292b", "url:895c2ad63137961d6bacb0d69306f5841bc92692e511b16dcd37c729b19f95d6", "url:a67c1af767ee511a81eeb15c030a2dd5f71205d7ec4ce559319a296bcdb1c52a", "url:a9e1889118b4c056f245117c5d4692eb0ef9724f33d86e67fb9996c0c7da7bf7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 548.07
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_2284c88eb24c82f1.mp4"
+thumbnail_backdrop_id: "url:a67c1af767ee511a81eeb15c030a2dd5f71205d7ec4ce559319a296bcdb1c52a"
 ---
 
 ## Scene 1 — The Sacred Hook & Evening Surrender
