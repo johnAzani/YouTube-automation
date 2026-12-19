@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:23:52Z",
+  "generated_at": "2026-12-19T19:24:11Z",
   "monitor_generated_at": "2026-12-19T17:57:57.173842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1836,
+    "published_total": 1837,
     "published_longform": 672,
-    "published_shorts": 1164,
-    "public_total": 1834,
+    "published_shorts": 1165,
+    "public_total": 1835,
     "queued_longform": 122,
-    "queued_shorts": 92,
+    "queued_shorts": 91,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 176,
+        "published_total": 177,
         "published_longform": 68,
-        "published_shorts": 108,
-        "thumbnail_pending": 176,
-        "public_total": 176,
+        "published_shorts": 109,
+        "thumbnail_pending": 177,
+        "public_total": 177,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "1161",
-        "title": "When You Pray for Your Children: Acts 3:25 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "7RPidcZqwHA",
-        "watch_url": "https://youtu.be/7RPidcZqwHA",
+        "id": "SHORT-FAMILYDEUTERONOMY5V14",
+        "title": "Pray This Deuteronomy 5:14 Family Prayer Over Your Home | Put The Chores Down Tonight #Shorts",
+        "format": "short",
+        "youtube_video_id": "WiPt9ueptuA",
+        "watch_url": "https://www.youtube.com/shorts/WiPt9ueptuA",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T16:50:01Z"
+        "published_at": "2026-12-19T19:22:18Z"
       },
       "next_queued_longform": {
         "id": "1162",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familydeuteronomy5v14",
-        "scripture": "Deuteronomy 5:14",
+        "short": "short-familyephesians2v19",
+        "scripture": "Ephesians 2:19",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -709,6 +709,30 @@
       "thumbnail_pending": false,
       "duration_label": "42s",
       "words": 612
+    },
+    {
+      "id": "SHORT-FAMILYDEUTERONOMY5V14",
+      "slug": "short-familydeuteronomy5v14-household-prayer",
+      "file": "short-familydeuteronomy5v14-household-prayer.md",
+      "title": "Pray This Deuteronomy 5:14 Family Prayer Over Your Home | Put The Chores Down Tonight #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T19:22:18Z",
+      "youtube_video_id": "WiPt9ueptuA",
+      "watch_url": "https://www.youtube.com/shorts/WiPt9ueptuA",
+      "youtu_be_url": "https://youtu.be/WiPt9ueptuA",
+      "shorts_url": "https://www.youtube.com/shorts/WiPt9ueptuA",
+      "studio_url": "https://studio.youtube.com/video/WiPt9ueptuA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/WiPt9ueptuA/hqdefault.jpg",
+      "thumb_text": "TIRED HANDS \u00b7 IN A BUSY HOME",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 641
     },
     {
       "id": "SHORT-MIDNIGHT1SAMUEL15V11",
@@ -46351,17 +46375,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-familydeuteronomy5v14",
-        "file": "0000-short-familydeuteronomy5v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 5:14",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familyephesians2v19",
