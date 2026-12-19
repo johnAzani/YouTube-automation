@@ -3,78 +3,78 @@
   "channel": "prayer9",
   "psalm": 50,
   "title": [
-    "PSALM 50:14 PRAYER",
-    "A PROMISE KEPT"
+    "WHEN STRIVING EXHAUSTS YOU",
+    "OFFER GOD THANKSGIVING"
   ],
   "poster": [
-    "PSALM 50:14 PRAYER",
-    "PSALM 50:14",
-    "A PROMISE KEPT",
-    "AFTER SAYING THANK YOU"
+    "UNFINISHED PROMISES",
+    "OFFER UNTO GOD",
+    "THANKSGIVING",
+    "PSALM 50:14"
   ],
   "end": [
     "SUBSCRIBE",
-    "Pray with us again tomorrow"
+    "The Praise Garden — enter His gates with thanksgiving"
   ],
   "stock_queries": [
-    "hands tying parcel in soft light",
-    "sunlit path through green trees midday",
-    "clear blue sky above quiet hillside",
-    "afternoon light on still water peaceful",
-    "warm sunlight across an open meadow",
-    "shade of a large tree at noon quiet",
-    "distant mountains under a bright sky"
+    "misty countryside in soft light evening",
+    "golden light over calm mountain lake",
+    "sunlit forest glades with soft rays",
+    "peaceful river flowing through quiet valley",
+    "calm meadow at golden sunset glow",
+    "gentle stream in quiet green woodland",
+    "calm lake reflection at dusk evening"
   ],
   "scenes": [
     {
-      "a": "What follows a thank you?",
+      "a": "Unfinished promises pull at your mind tonight.",
       "img": "short-gardenpsalm50v14-scene-01.jpg",
-      "kicker": "A PROMISE KEPT",
-      "sub": "AFTER SAYING THANK YOU",
+      "kicker": "UNFINISHED VOWS",
+      "sub": "WHEN STRIVING CLOUDS YOUR EVENING",
       "cam": "push_in",
       "focus": [
         0.5,
-        0.42
+        0.5
+      ]
+    },
+    {
+      "a": "Hear what Scripture asks first in Psalm 50, verse 14:",
+      "img": "short-gardenpsalm50v14-scene-02.jpg",
+      "kicker": "ANCIENT WISDOM",
+      "sub": "THE FIRST CALL OF WORSHIP",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
       ]
     },
     {
       "a": "Offer unto God thanksgiving; and pay thy vows unto the most High:",
-      "img": "short-gardenpsalm50v14-scene-02.jpg",
-      "kicker": "PSALM 50:14",
-      "sub": "OFFER UNTO GOD THANKSGIVING; AND",
+      "img": "short-gardenpsalm50v14-scene-03.jpg",
+      "kicker": "SACRIFICE OF PRAISE",
+      "sub": "PSALM 50 VERSE 14",
       "cam": "tilt_up",
       "focus": [
         0.5,
-        0.5
+        0.6
       ]
     },
     {
-      "a": "In this psalm, an offering of thanks sits right beside the call to keep a promise.",
-      "img": "short-gardenpsalm50v14-scene-03.jpg",
-      "kicker": "OFFERING",
-      "sub": "IN THIS PSALM, AN OFFERING OF",
-      "cam": "push_in",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
-      "a": "God, I remember how readily I offered to help when I felt grateful for another person's kindness.",
+      "a": "Lord, before we strive to fix everything, we bring our genuine gratitude.",
       "img": "short-gardenpsalm50v14-scene-04.jpg",
-      "kicker": "REMEMBER",
-      "sub": "GOD, I REMEMBER HOW READILY I",
-      "cam": "pull_out",
+      "kicker": "GENUINE GRATITUDE",
+      "sub": "LAYING DOWN OUR ANXIOUS EFFORTS",
+      "cam": "pan_right",
       "focus": [
-        0.5,
+        0.4,
         0.5
       ]
     },
     {
-      "a": "Now the day has come and my calendar looks much fuller than it did then.",
+      "a": "We thank You for sustained breath, daily mercy, and shelter through every trial.",
       "img": "short-gardenpsalm50v14-scene-05.jpg",
-      "kicker": "CALENDAR",
-      "sub": "NOW THE DAY HAS COME AND MY",
+      "kicker": "DAILY MERCY",
+      "sub": "COUNTING UNNOTICED MERCIES",
       "cam": "pan_left",
       "focus": [
         0.5,
@@ -82,22 +82,22 @@
       ]
     },
     {
-      "a": "Bring that promise back to the front of my mind. Let my gratitude have a place in my schedule.",
+      "a": "Teach us to honor the promises we made to You with glad and faithful hearts.",
       "img": "short-gardenpsalm50v14-scene-06.jpg",
-      "kicker": "GRATITUDE",
-      "sub": "BRING THAT PROMISE BACK TO THE",
-      "cam": "pan_right",
+      "kicker": "KEEPING OUR WORD",
+      "sub": "WALKING IN FAITHFUL SURRENDER",
+      "cam": "push_in",
       "focus": [
         0.5,
-        0.5
+        0.45
       ]
     },
     {
-      "a": "May the words I sang this morning become something faithful I do before evening. Amen.",
+      "a": "Quiet our striving now, and receive our honest praise in this evening hour.",
       "img": "short-gardenpsalm50v14-scene-07.jpg",
-      "kicker": "SOMETHING",
-      "sub": "MAY THE WORDS I SANG THIS MORNING",
-      "cam": "tilt_up",
+      "kicker": "QUIET REST",
+      "sub": "RESTING IN THE HIGHEST GRACE",
+      "cam": "pull_out",
       "focus": [
         0.5,
         0.5
@@ -108,37 +108,47 @@
     [
       0,
       3,
-      "What follows a thank you?"
+      "Unfinished promises pull at your mind tonight."
     ],
     [
       3,
-      8,
+      10,
+      "You rush to settle debts and finish what you started, yet the soul feels hurried."
+    ],
+    [
+      10,
+      16,
+      "Hear what Scripture asks first in Psalm 50, verse 14:"
+    ],
+    [
+      16,
+      24,
       "Offer unto God thanksgiving; and pay thy vows unto the most High:"
     ],
     [
-      8,
-      14,
-      "In this psalm, an offering of thanks sits right beside the call to keep a promise."
+      24,
+      32,
+      "Lord, before we strive to fix everything, we bring our genuine gratitude."
     ],
     [
-      14,
-      20,
-      "God, I remember how readily I offered to help when I felt grateful for another person's kindness."
+      32,
+      40,
+      "We thank You for sustained breath, daily mercy, and shelter through every trial."
     ],
     [
-      20,
-      26,
-      "Now the day has come and my calendar looks much fuller than it did then."
+      40,
+      48,
+      "Teach us to honor the promises we made to You with glad and faithful hearts."
     ],
     [
-      26,
-      33,
-      "Bring that promise back to the front of my mind. Let my gratitude have a place in my schedule."
+      48,
+      56,
+      "Quiet our striving now, and receive our honest praise in this evening hour."
     ],
     [
-      33,
-      39,
-      "May the words I sang this morning become something faithful I do before evening. Amen."
+      56,
+      62,
+      "Amen. Lay down unfinished promises tonight."
     ]
   ],
   "kinetic_phrases": [
@@ -146,91 +156,171 @@
       0,
       3,
       [
-        "WHAT FOLLOWS A THANK",
-        "YOU?"
+        "UNFINISHED PROMISES PULL",
+        "AT YOUR MIND TONIGHT"
       ],
       [
-        "FOLLOWS"
+        "UNFINISHED",
+        "PROMISES"
       ],
-      "PSALM 50:14"
+      "PSALM 50 : 14"
     ],
     [
       3,
-      8,
+      10,
       [
-        "OFFER UNTO GOD",
-        "THANKSGIVING AND PAY",
-        "THY"
+        "YOU RUSH TO SETTLE DEBTS",
+        "AND FINISH WHAT YOU STARTED",
+        "YET THE SOUL FEELS HURRIED"
       ],
       [
-        "THANKSGIVING"
+        "SOUL",
+        "FEELS",
+        "HURRIED"
       ],
-      "PSALM 50:14"
+      "PSALM 50 : 14"
     ],
     [
-      8,
-      14,
+      10,
+      16,
       [
-        "THIS PSALM AN OFFERING",
-        "OF THANKS SITS"
+        "HEAR WHAT SCRIPTURE ASKS FIRST",
+        "IN PSALM 50 VERSE 14"
       ],
       [
-        "OFFERING"
+        "SCRIPTURE",
+        "ASKS",
+        "FIRST"
       ],
-      "PSALM 50:14"
+      "PSALM 50 : 14"
     ],
     [
-      14,
-      20,
+      16,
+      24,
       [
-        "GOD I REMEMBER HOW",
-        "READILY I"
+        "OFFER UNTO GOD THANKSGIVING",
+        "AND PAY THY VOWS",
+        "UNTO THE MOST HIGH"
       ],
       [
-        "REMEMBER"
+        "THANKSGIVING",
+        "MOST",
+        "HIGH"
       ],
-      "PSALM 50:14"
+      "PSALM 50 : 14"
     ],
     [
-      20,
-      26,
+      24,
+      32,
       [
-        "COME AND MY CALENDAR",
-        "LOOKS MUCH FULLER"
+        "LORD BEFORE WE STRIVE",
+        "TO FIX EVERYTHING WE BRING",
+        "OUR GENUINE GRATITUDE"
       ],
       [
-        "CALENDAR"
-      ],
-      "PSALM 50:14"
-    ],
-    [
-      26,
-      33,
-      [
-        "MIND LET MY GRATITUDE",
-        "HAVE A PLACE"
-      ],
-      [
+        "GENUINE",
         "GRATITUDE"
       ],
-      "PSALM 50:14"
+      "PSALM 50 : 14"
     ],
     [
-      33,
-      39,
+      32,
+      40,
       [
-        "THIS MORNING BECOME",
-        "SOMETHING FAITHFUL I",
-        "DO"
+        "WE THANK YOU FOR SUSTAINED BREATH",
+        "DAILY MERCY AND SHELTER",
+        "THROUGH EVERY TRIAL"
       ],
       [
-        "SOMETHING"
+        "DAILY",
+        "MERCY"
       ],
-      "PSALM 50:14"
+      "PSALM 50 : 14"
+    ],
+    [
+      40,
+      48,
+      [
+        "TEACH US TO HONOR THE PROMISES",
+        "WE MADE TO YOU WITH GLAD",
+        "AND FAITHFUL HEARTS"
+      ],
+      [
+        "FAITHFUL",
+        "HEARTS"
+      ],
+      "PSALM 50 : 14"
+    ],
+    [
+      48,
+      56,
+      [
+        "QUIET OUR STRIVING NOW",
+        "AND RECEIVE OUR HONEST PRAISE",
+        "IN THIS EVENING HOUR"
+      ],
+      [
+        "HONEST",
+        "PRAISE"
+      ],
+      "PSALM 50 : 14"
+    ],
+    [
+      56,
+      62,
+      [
+        "AMEN LAY DOWN",
+        "UNFINISHED PROMISES TONIGHT"
+      ],
+      [
+        "AMEN",
+        "UNFINISHED"
+      ],
+      "PSALM 50 : 14"
     ]
   ],
-  "beats": [],
+  "beats": [
+    {
+      "a": "Unfinished promises pull at your mind tonight.",
+      "kind": "phrase",
+      "words": [
+        "UNFINISHED",
+        "PROMISES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Offer unto God thanksgiving; and pay thy vows unto the most High:",
+      "kind": "quote",
+      "words": [
+        "OFFER",
+        "THANKSGIVING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, before we strive to fix everything, we bring our genuine gratitude.",
+      "kind": "phrase",
+      "words": [
+        "GENUINE",
+        "GRATITUDE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Quiet our striving now, and receive our honest praise in this evening hour.",
+      "kind": "phrase",
+      "words": [
+        "HONEST",
+        "PRAISE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
   "scripture": "Psalm 50:14",
-  "authored_by": "editorial-ai",
   "scripture_translation": "kjv"
 }

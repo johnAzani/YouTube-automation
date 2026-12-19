@@ -3,67 +3,57 @@
   "channel": "prayer9",
   "psalm": 66,
   "title": [
-    "PSALM 66:16 PRAYER",
-    "COME AND HEAR"
+    "DECLARING HIS GOODNESS",
+    "A PRAYER OF THANKSGIVING"
   ],
   "poster": [
-    "PSALM 66:16 PRAYER",
-    "PSALM 66:16",
-    "COME AND HEAR",
-    "WHAT HAS GOD DONE?"
+    "WHAT GOD HAS DONE",
+    "A PRAYER OF THANKS",
+    "DECLARING HIS GRACE",
+    "PSALM 66:16"
   ],
   "end": [
     "SUBSCRIBE",
-    "Pray with us again tomorrow"
+    "The Praise Garden — enter His gates with thanksgiving"
   ],
   "stock_queries": [
-    "morning garden bench birds",
-    "sunlit path through green trees midday",
-    "clear blue sky above quiet hillside",
-    "afternoon light on still water peaceful",
-    "warm sunlight across an open meadow",
-    "shade of a large tree at noon quiet",
-    "distant mountains under a bright sky"
+    "sunlit forest glade soft golden light peaceful",
+    "misty countryside hill morning light calm",
+    "golden light over calm lake tranquil reflection",
+    "peaceful river flowing gentle morning mist",
+    "soft sunlight filtering through pine trees quiet",
+    "calm valley meadow golden hour nature",
+    "misty forest trail peaceful sunrise light",
+    "serene lake shore calm water golden horizon"
   ],
   "scenes": [
     {
-      "a": "One small story is worth telling.",
+      "a": "You carry a quiet story of God's kindness.",
       "img": "short-gardenpsalm66v16-scene-01.jpg",
-      "kicker": "COME AND HEAR",
-      "sub": "WHAT HAS GOD DONE?",
+      "kicker": "A QUIET STORY",
+      "sub": "GOD'S KINDNESS IN YOUR LIFE",
       "cam": "push_in",
       "focus": [
         0.5,
-        0.42
+        0.45
       ]
     },
     {
-      "a": "Come and hear, all ye that fear God, and I will declare what he hath done for my soul.",
+      "a": "When He answers a prayer in secret, the heart longs to speak His praise.",
       "img": "short-gardenpsalm66v16-scene-02.jpg",
-      "kicker": "PSALM 66:16",
-      "sub": "COME AND HEAR",
-      "cam": "tilt_up",
+      "kicker": "HEAR HIS PRAISE",
+      "sub": "DECLARING WHAT HE HAS DONE",
+      "cam": "pan_right",
       "focus": [
-        0.5,
+        0.4,
         0.5
       ]
     },
     {
-      "a": "The invitation in this psalm is personal. Come close enough to hear what happened to one soul.",
+      "a": "Scripture says, Come and hear, all ye that fear God, and I will declare what he hath done for my soul.",
       "img": "short-gardenpsalm66v16-scene-03.jpg",
-      "kicker": "INVITATION",
-      "sub": "THE INVITATION IN THIS PSALM IS",
-      "cam": "push_in",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
-      "a": "God, I remember how angry I was before a conversation I expected to go badly.",
-      "img": "short-gardenpsalm66v16-scene-04.jpg",
-      "kicker": "CONVERSATION",
-      "sub": "GOD, I REMEMBER HOW ANGRY I WAS",
+      "kicker": "PSALM 66:16",
+      "sub": "DECLARING HIS WORKS",
       "cam": "pull_out",
       "focus": [
         0.5,
@@ -71,36 +61,58 @@
       ]
     },
     {
-      "a": "Thank you for the moment I stopped rehearsing my reply and heard the hurt behind those words.",
-      "img": "short-gardenpsalm66v16-scene-05.jpg",
-      "kicker": "REHEARSING",
-      "sub": "THANK YOU FOR THE MOMENT I STOPPED",
-      "cam": "pan_left",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
-      "a": "I nearly forgot that small mercy because it made so little noise.",
-      "img": "short-gardenpsalm66v16-scene-06.jpg",
-      "kicker": "BECAUSE",
-      "sub": "I NEARLY FORGOT THAT SMALL MERCY",
-      "cam": "pan_right",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
-      "a": "Give me a chance to tell it simply, with gratitude rather than pride. Amen.",
-      "img": "short-gardenpsalm66v16-scene-07.jpg",
-      "kicker": "GRATITUDE",
-      "sub": "GIVE ME A CHANCE TO TELL IT",
+      "a": "Heavenly Father, we thank You for every quiet mercy and every unseen rescue.",
+      "img": "short-gardenpsalm66v16-scene-04.jpg",
+      "kicker": "UNSEEN MERCY",
+      "sub": "THANKING GOD FOR HIS RESCUE",
       "cam": "tilt_up",
       "focus": [
         0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "You have held us through silent struggles and granted peace beyond our understanding.",
+      "img": "short-gardenpsalm66v16-scene-05.jpg",
+      "kicker": "STEADY PEACE",
+      "sub": "HELD THROUGH SILENT TRIALS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Help us remember Your faithful work and share Your light with a grateful heart.",
+      "img": "short-gardenpsalm66v16-scene-06.jpg",
+      "kicker": "GRATEFUL HEART",
+      "sub": "SHARING HIS LIGHT TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
         0.5
+      ]
+    },
+    {
+      "a": "We praise You today for Your constant goodness and unfailing love.",
+      "img": "short-gardenpsalm66v16-scene-07.jpg",
+      "kicker": "CONSTANT GOODNESS",
+      "sub": "PRAISING HIS UNFAILING LOVE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. You carry a quiet story of God's kindness.",
+      "img": "short-gardenpsalm66v16-scene-08.jpg",
+      "kicker": "EVERLASTING GRACE",
+      "sub": "ENTER HIS GATES WITH THANKS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
       ]
     }
   ],
@@ -108,37 +120,42 @@
     [
       0,
       3,
-      "One small story is worth telling."
+      "You carry a quiet story of God's kindness."
     ],
     [
       3,
-      10,
-      "Come and hear, all ye that fear God, and I will declare what he hath done for my soul."
+      8,
+      "When He answers a prayer in secret, the heart longs to speak His praise."
     ],
     [
-      10,
+      8,
       16,
-      "The invitation in this psalm is personal. Come close enough to hear what happened to one soul."
+      "Scripture says, Come and hear, all ye that fear God, and I will declare what he hath done for my soul."
     ],
     [
       16,
       22,
-      "God, I remember how angry I was before a conversation I expected to go badly."
+      "Heavenly Father, we thank You for every quiet mercy and every unseen rescue."
     ],
     [
       22,
       28,
-      "Thank you for the moment I stopped rehearsing my reply and heard the hurt behind those words."
+      "You have held us through silent struggles and granted peace beyond our understanding."
     ],
     [
       28,
-      33,
-      "I nearly forgot that small mercy because it made so little noise."
+      34,
+      "Help us remember Your faithful work and share Your light with a grateful heart."
     ],
     [
-      33,
-      38,
-      "Give me a chance to tell it simply, with gratitude rather than pride. Amen."
+      34,
+      39,
+      "We praise You today for Your constant goodness and unfailing love."
+    ],
+    [
+      39,
+      44,
+      "Amen. You carry a quiet story of God's kindness."
     ]
   ],
   "kinetic_phrases": [
@@ -146,92 +163,189 @@
       0,
       3,
       [
-        "ONE SMALL STORY IS",
-        "WORTH TELLING."
+        "YOU CARRY A QUIET STORY",
+        "OF GOD'S KINDNESS"
       ],
       [
-        "TELLING"
+        "QUIET",
+        "KINDNESS"
       ],
-      "PSALM 66:16"
+      "PSALM 66 : 16"
     ],
     [
       3,
-      10,
+      8,
       [
-        "AND I WILL DECLARE",
-        "WHAT HE HATH"
+        "WHEN HE ANSWERS A PRAYER",
+        "THE HEART LONGS TO PRAISE"
       ],
       [
-        "DECLARE"
+        "ANSWERS",
+        "PRAISE"
       ],
-      "PSALM 66:16"
+      "PSALM 66 : 16"
     ],
     [
-      10,
+      8,
       16,
       [
-        "THE INVITATION IN THIS",
-        "PSALM"
+        "COME AND HEAR ALL YE THAT FEAR GOD",
+        "I WILL DECLARE WHAT HE HATH DONE"
       ],
       [
-        "INVITATION"
+        "DECLARE",
+        "DONE"
       ],
-      "PSALM 66:16"
+      "PSALM 66 : 16"
     ],
     [
       16,
       22,
       [
-        "WAS BEFORE A",
-        "CONVERSATION I",
-        "EXPECTED TO"
+        "THANK YOU FOR QUIET MERCY",
+        "AND EVERY UNSEEN RESCUE"
       ],
       [
-        "CONVERSATION"
+        "MERCY",
+        "RESCUE"
       ],
-      "PSALM 66:16"
+      "PSALM 66 : 16"
     ],
     [
       22,
       28,
       [
-        "MOMENT I STOPPED",
-        "REHEARSING MY REPLY",
-        "AND"
+        "HELD THROUGH SILENT STRUGGLES",
+        "GRANTED PEACE BEYOND MEASURE"
       ],
       [
-        "REHEARSING"
+        "PEACE",
+        "HELD"
       ],
-      "PSALM 66:16"
+      "PSALM 66 : 16"
     ],
     [
       28,
-      33,
+      34,
       [
-        "THAT SMALL MERCY",
-        "BECAUSE IT MADE SO"
+        "REMEMBER YOUR FAITHFUL WORK",
+        "SHARE YOUR LIGHT WITH JOY"
       ],
       [
-        "BECAUSE"
+        "FAITHFUL",
+        "LIGHT"
       ],
-      "PSALM 66:16"
+      "PSALM 66 : 16"
     ],
     [
-      33,
-      38,
+      34,
+      39,
       [
-        "IT SIMPLY WITH",
-        "GRATITUDE RATHER THAN",
-        "PRIDE"
+        "WE PRAISE YOU TODAY",
+        "FOR YOUR UNFAILING LOVE"
       ],
       [
-        "GRATITUDE"
+        "PRAISE",
+        "LOVE"
       ],
-      "PSALM 66:16"
+      "PSALM 66 : 16"
+    ],
+    [
+      39,
+      44,
+      [
+        "AMEN YOU CARRY A QUIET STORY",
+        "OF GOD'S KINDNESS"
+      ],
+      [
+        "AMEN",
+        "KINDNESS"
+      ],
+      "PSALM 66 : 16"
     ]
   ],
-  "beats": [],
+  "beats": [
+    {
+      "a": "You carry a quiet story of God's kindness.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "KINDNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When He answers a prayer in secret, the heart longs to speak His praise.",
+      "kind": "phrase",
+      "words": [
+        "ANSWERS",
+        "PRAISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Come and hear, all ye that fear God, and I will declare what he hath done for my soul.",
+      "kind": "phrase",
+      "words": [
+        "DECLARE",
+        "DONE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Heavenly Father, we thank You for every quiet mercy and every unseen rescue.",
+      "kind": "phrase",
+      "words": [
+        "THANK",
+        "RESCUE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You have held us through silent struggles and granted peace beyond our understanding.",
+      "kind": "phrase",
+      "words": [
+        "HELD",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help us remember Your faithful work and share Your light with a grateful heart.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "GRATEFUL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We praise You today for Your constant goodness and unfailing love.",
+      "kind": "phrase",
+      "words": [
+        "GOODNESS",
+        "LOVE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. You carry a quiet story of God's kindness.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "KINDNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
   "scripture": "Psalm 66:16",
-  "authored_by": "editorial-ai",
   "scripture_translation": "kjv"
 }

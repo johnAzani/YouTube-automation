@@ -3,101 +3,113 @@
   "channel": "prayer9",
   "psalm": 35,
   "title": [
-    "PSALM 35:18 PRAYER",
-    "AMONG MANY PEOPLE"
+    "PRAISE IN THE",
+    "GATHERING"
   ],
   "poster": [
-    "PSALM 35:18 PRAYER",
-    "PSALM 35:18",
-    "AMONG MANY PEOPLE",
-    "GRATITUDE IN PUBLIC"
+    "WHEN LONELINESS",
+    "BINDS YOUR VOICE",
+    "FIND COURAGE TO PRAISE",
+    "PSALM 35:18"
   ],
   "end": [
     "SUBSCRIBE",
-    "Pray with us again tomorrow"
+    "The Praise Garden — enter His gates with thanksgiving"
   ],
   "stock_queries": [
-    "sunlit chapel benches",
-    "sunlit path through green trees midday",
-    "clear blue sky above quiet hillside",
-    "afternoon light on still water peaceful",
-    "warm sunlight across an open meadow",
-    "shade of a large tree at noon quiet",
-    "distant mountains under a bright sky"
+    "misty sunrise over quiet mountain valley",
+    "sunlit forest glade soft golden rays",
+    "golden morning light over calm river",
+    "tranquil meadow bathed in morning sun",
+    "soft golden light filtering through autumn trees",
+    "peaceful river flowing through sunlit countryside",
+    "sunbeams through misty forest trees",
+    "calm lake reflecting golden evening light"
   ],
   "scenes": [
     {
-      "a": "My voice shakes in a crowd.",
+      "a": "Loneliness kept your voice quiet today.",
       "img": "short-gardenpsalm35v18-scene-01.jpg",
-      "kicker": "AMONG MANY PEOPLE",
-      "sub": "GRATITUDE IN PUBLIC",
+      "kicker": "QUIET VOICES",
+      "sub": "WHEN LONELINESS BINDS YOUR HEART",
       "cam": "push_in",
       "focus": [
         0.5,
-        0.42
+        0.45
+      ]
+    },
+    {
+      "a": "Turn your heart toward the light of God's sanctuary, where His Word speaks:",
+      "img": "short-gardenpsalm35v18-scene-02.jpg",
+      "kicker": "HIS SANCTUARY",
+      "sub": "LIGHT IN THE QUIET",
+      "cam": "pan_right",
+      "focus": [
+        0.48,
+        0.5
       ]
     },
     {
       "a": "I will give thee thanks in the great congregation: I will praise thee among much people.",
-      "img": "short-gardenpsalm35v18-scene-02.jpg",
+      "img": "short-gardenpsalm35v18-scene-03.jpg",
       "kicker": "PSALM 35:18",
-      "sub": "I WILL GIVE THEE THANKS IN THE",
+      "sub": "THANKS AMONG MUCH PEOPLE",
+      "cam": "pull_out",
+      "focus": [
+        0.52,
+        0.42
+      ]
+    },
+    {
+      "a": "Lord, when isolation tempts us to hold back our praise, give us courage to testify of Your goodness.",
+      "img": "short-gardenpsalm35v18-scene-04.jpg",
+      "kicker": "BOLD PRAISE",
+      "sub": "COURAGE TO TESTIFY",
       "cam": "tilt_up",
       "focus": [
         0.5,
-        0.5
+        0.4
       ]
     },
     {
-      "a": "The psalmist speaks of public thanks in a song that also contains a great deal of pain.",
-      "img": "short-gardenpsalm35v18-scene-03.jpg",
-      "kicker": "PSALMIST",
-      "sub": "THE PSALMIST SPEAKS OF PUBLIC",
+      "a": "We thank You for walking beside us through hidden battles when no one else saw our grief.",
+      "img": "short-gardenpsalm35v18-scene-05.jpg",
+      "kicker": "HE WALKS BESIDE",
+      "sub": "SEEN IN THE HIDDEN HOUR",
       "cam": "push_in",
       "focus": [
-        0.5,
-        0.5
+        0.45,
+        0.52
       ]
     },
     {
-      "a": "Lord, sometimes I think I must have a happy ending before I can speak of your goodness.",
-      "img": "short-gardenpsalm35v18-scene-04.jpg",
-      "kicker": "SOMETIMES",
-      "sub": "LORD, SOMETIMES I THINK I MUST",
-      "cam": "pull_out",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
-      "a": "Yet I can name the friend who stood beside me while the difficulty was still unfolding.",
-      "img": "short-gardenpsalm35v18-scene-05.jpg",
-      "kicker": "DIFFICULTY",
-      "sub": "YET I CAN NAME THE FRIEND WHO",
+      "a": "You tenderly lift us from solitary shadows into genuine gratitude and sweet fellowship.",
+      "img": "short-gardenpsalm35v18-scene-06.jpg",
+      "kicker": "LIFTED UP",
+      "sub": "SWEET FELLOWSHIP AND PRAISE",
       "cam": "pan_left",
       "focus": [
         0.5,
-        0.5
+        0.48
       ]
     },
     {
-      "a": "Thank you for that kindness. Help me say it clearly without pretending the struggle is over.",
-      "img": "short-gardenpsalm35v18-scene-06.jpg",
-      "kicker": "PRETENDING",
-      "sub": "THANK YOU FOR THAT KINDNESS. HELP",
-      "cam": "pan_right",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
-      "a": "Even if my voice trembles, there is something true I can share today. Amen.",
+      "a": "Give us grace to speak openly of Your wondrous mercy, proclaiming Your steadfast love to all.",
       "img": "short-gardenpsalm35v18-scene-07.jpg",
-      "kicker": "SOMETHING",
-      "sub": "EVEN IF MY VOICE TREMBLES, THERE",
-      "cam": "tilt_up",
+      "kicker": "STEADFAST LOVE",
+      "sub": "PROCLAIMING HIS MERCY",
+      "cam": "pull_out",
+      "focus": [
+        0.55,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. Even when loneliness kept your voice quiet today.",
+      "img": "short-gardenpsalm35v18-scene-08.jpg",
+      "kicker": "STILL FAITHFUL",
+      "sub": "RETURN TO HIS COURTS",
+      "cam": "push_in",
       "focus": [
         0.5,
         0.5
@@ -108,37 +120,42 @@
     [
       0,
       3,
-      "My voice shakes in a crowd."
+      "Loneliness kept your voice quiet today."
     ],
     [
       3,
-      9,
+      8,
+      "Turn your heart toward the light of God's sanctuary, where His Word speaks:"
+    ],
+    [
+      8,
+      16,
       "I will give thee thanks in the great congregation: I will praise thee among much people."
     ],
     [
-      9,
-      15,
-      "The psalmist speaks of public thanks in a song that also contains a great deal of pain."
+      16,
+      23,
+      "Lord, when isolation tempts us to hold back our praise, give us courage to testify of Your goodness."
     ],
     [
-      15,
-      21,
-      "Lord, sometimes I think I must have a happy ending before I can speak of your goodness."
+      23,
+      30,
+      "We thank You for walking beside us through hidden battles when no one else saw our grief."
     ],
     [
-      21,
-      27,
-      "Yet I can name the friend who stood beside me while the difficulty was still unfolding."
+      30,
+      36,
+      "You tenderly lift us from solitary shadows into genuine gratitude and sweet fellowship."
     ],
     [
-      27,
-      33,
-      "Thank you for that kindness. Help me say it clearly without pretending the struggle is over."
+      36,
+      43,
+      "Give us grace to speak openly of Your wondrous mercy, proclaiming Your steadfast love to all."
     ],
     [
-      33,
-      38,
-      "Even if my voice trembles, there is something true I can share today. Amen."
+      43,
+      48,
+      "Amen. Even when loneliness kept your voice quiet today."
     ]
   ],
   "kinetic_phrases": [
@@ -146,92 +163,197 @@
       0,
       3,
       [
-        "MY VOICE SHAKES IN A",
-        "CROWD."
+        "LONELINESS KEPT YOUR",
+        "VOICE QUIET TODAY"
       ],
       [
-        "SHAKES"
+        "LONELINESS",
+        "QUIET"
       ],
-      "PSALM 35:18"
+      "PSALM 35 : 18"
     ],
     [
       3,
-      9,
+      8,
       [
-        "IN THE GREAT",
-        "CONGREGATION I WILL",
+        "TURN YOUR HEART TOWARD",
+        "THE LIGHT OF GOD'S SANCTUARY",
+        "WHERE HIS WORD SPEAKS"
+      ],
+      [
+        "LIGHT",
+        "WORD"
+      ],
+      "PSALM 35 : 18"
+    ],
+    [
+      8,
+      16,
+      [
+        "I WILL GIVE THEE THANKS",
+        "IN THE GREAT CONGREGATION",
+        "I WILL PRAISE THEE",
+        "AMONG MUCH PEOPLE"
+      ],
+      [
+        "THANKS",
         "PRAISE"
       ],
-      [
-        "CONGREGATION"
-      ],
-      "PSALM 35:18"
+      "PSALM 35 : 18"
     ],
     [
-      9,
-      15,
+      16,
+      23,
       [
-        "THE PSALMIST SPEAKS OF",
-        "PUBLIC"
+        "LORD WHEN ISOLATION TEMPTS US",
+        "TO HOLD BACK OUR PRAISE",
+        "GIVE US COURAGE TO TESTIFY",
+        "OF YOUR GOODNESS"
       ],
       [
-        "PSALMIST"
+        "COURAGE",
+        "GOODNESS"
       ],
-      "PSALM 35:18"
+      "PSALM 35 : 18"
     ],
     [
-      15,
-      21,
+      23,
+      30,
       [
-        "LORD SOMETIMES I THINK",
-        "I"
+        "WE THANK YOU FOR WALKING",
+        "BESIDE US THROUGH HIDDEN BATTLES",
+        "WHEN NO ONE ELSE SAW OUR GRIEF"
       ],
       [
-        "SOMETIMES"
+        "THANK",
+        "BESIDE"
       ],
-      "PSALM 35:18"
+      "PSALM 35 : 18"
     ],
     [
-      21,
-      27,
+      30,
+      36,
       [
-        "ME WHILE THE",
-        "DIFFICULTY WAS STILL",
-        "UNFOLDING"
+        "YOU TENDERLY LIFT US",
+        "FROM SOLITARY SHADOWS INTO",
+        "GENUINE GRATITUDE AND SWEET FELLOWSHIP"
       ],
       [
-        "DIFFICULTY"
+        "LIFT",
+        "GRATITUDE"
       ],
-      "PSALM 35:18"
+      "PSALM 35 : 18"
     ],
     [
-      27,
-      33,
+      36,
+      43,
       [
-        "IT CLEARLY WITHOUT",
-        "PRETENDING THE",
-        "STRUGGLE IS"
+        "GIVE US GRACE TO SPEAK",
+        "OPENLY OF YOUR WONDROUS MERCY",
+        "PROCLAIMING YOUR STEADFAST LOVE"
       ],
       [
-        "PRETENDING"
+        "GRACE",
+        "MERCY"
       ],
-      "PSALM 35:18"
+      "PSALM 35 : 18"
     ],
     [
-      33,
-      38,
+      43,
+      48,
       [
-        "TREMBLES THERE IS",
-        "SOMETHING TRUE I CAN"
+        "AMEN EVEN WHEN LONELINESS",
+        "KEPT YOUR VOICE QUIET TODAY"
       ],
       [
-        "SOMETHING"
+        "AMEN",
+        "VOICE"
       ],
-      "PSALM 35:18"
+      "PSALM 35 : 18"
     ]
   ],
-  "beats": [],
+  "beats": [
+    {
+      "a": "Loneliness kept your voice quiet today.",
+      "kind": "phrase",
+      "words": [
+        "VOICE",
+        "QUIET"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "where His Word speaks:",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "SPEAKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I will give thee thanks in the great congregation:",
+      "kind": "phrase",
+      "words": [
+        "GREAT",
+        "CONGREGATION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "give us courage to testify of Your goodness.",
+      "kind": "phrase",
+      "words": [
+        "COURAGE",
+        "GOODNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "through hidden battles when no one else saw our grief.",
+      "kind": "phrase",
+      "words": [
+        "HIDDEN",
+        "BATTLES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "genuine gratitude and sweet fellowship.",
+      "kind": "phrase",
+      "words": [
+        "SWEET",
+        "FELLOWSHIP"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "proclaiming Your steadfast love to all.",
+      "kind": "phrase",
+      "words": [
+        "STEADFAST",
+        "LOVE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Even when loneliness kept your voice quiet today.",
+      "kind": "phrase",
+      "words": [
+        "EVEN",
+        "WHEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
   "scripture": "Psalm 35:18",
-  "authored_by": "editorial-ai",
   "scripture_translation": "kjv"
 }
