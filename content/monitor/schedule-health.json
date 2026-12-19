@@ -23,6 +23,13 @@
       "workflow": "growth-autopilot.yml"
     },
     {
+      "late_minutes": 137,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-19T09:31:19+00:00",
+      "slot": "2026-12-19T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 134,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-19T08:01:58+00:00",
@@ -37,8 +44,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T09:31:14.617981+00:00",
-  "last_run_at": "2026-12-19T09:30:19+00:00",
+  "generated_at": "2026-12-19T09:39:28.389025+00:00",
+  "last_run_at": "2026-12-19T09:38:17+00:00",
   "on_time": [
     {
       "late_minutes": 71,
@@ -104,6 +111,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
