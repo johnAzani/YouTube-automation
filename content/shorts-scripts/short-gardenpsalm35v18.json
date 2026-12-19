@@ -1,0 +1,237 @@
+{
+  "key": "short-gardenpsalm35v18",
+  "channel": "prayer9",
+  "psalm": 35,
+  "title": [
+    "PSALM 35:18 PRAYER",
+    "AMONG MANY PEOPLE"
+  ],
+  "poster": [
+    "PSALM 35:18 PRAYER",
+    "PSALM 35:18",
+    "AMONG MANY PEOPLE",
+    "GRATITUDE IN PUBLIC"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "sunlit chapel benches",
+    "sunlit path through green trees midday",
+    "clear blue sky above quiet hillside",
+    "afternoon light on still water peaceful",
+    "warm sunlight across an open meadow",
+    "shade of a large tree at noon quiet",
+    "distant mountains under a bright sky"
+  ],
+  "scenes": [
+    {
+      "a": "My voice shakes in a crowd.",
+      "img": "short-gardenpsalm35v18-scene-01.jpg",
+      "kicker": "AMONG MANY PEOPLE",
+      "sub": "GRATITUDE IN PUBLIC",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "I will give thee thanks in the great congregation: I will praise thee among much people.",
+      "img": "short-gardenpsalm35v18-scene-02.jpg",
+      "kicker": "PSALM 35:18",
+      "sub": "I WILL GIVE THEE THANKS IN THE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The psalmist speaks of public thanks in a song that also contains a great deal of pain.",
+      "img": "short-gardenpsalm35v18-scene-03.jpg",
+      "kicker": "PSALMIST",
+      "sub": "THE PSALMIST SPEAKS OF PUBLIC",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, sometimes I think I must have a happy ending before I can speak of your goodness.",
+      "img": "short-gardenpsalm35v18-scene-04.jpg",
+      "kicker": "SOMETIMES",
+      "sub": "LORD, SOMETIMES I THINK I MUST",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Yet I can name the friend who stood beside me while the difficulty was still unfolding.",
+      "img": "short-gardenpsalm35v18-scene-05.jpg",
+      "kicker": "DIFFICULTY",
+      "sub": "YET I CAN NAME THE FRIEND WHO",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Thank you for that kindness. Help me say it clearly without pretending the struggle is over.",
+      "img": "short-gardenpsalm35v18-scene-06.jpg",
+      "kicker": "PRETENDING",
+      "sub": "THANK YOU FOR THAT KINDNESS. HELP",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Even if my voice trembles, there is something true I can share today. Amen.",
+      "img": "short-gardenpsalm35v18-scene-07.jpg",
+      "kicker": "SOMETHING",
+      "sub": "EVEN IF MY VOICE TREMBLES, THERE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "My voice shakes in a crowd."
+    ],
+    [
+      3,
+      9,
+      "I will give thee thanks in the great congregation: I will praise thee among much people."
+    ],
+    [
+      9,
+      15,
+      "The psalmist speaks of public thanks in a song that also contains a great deal of pain."
+    ],
+    [
+      15,
+      21,
+      "Lord, sometimes I think I must have a happy ending before I can speak of your goodness."
+    ],
+    [
+      21,
+      27,
+      "Yet I can name the friend who stood beside me while the difficulty was still unfolding."
+    ],
+    [
+      27,
+      33,
+      "Thank you for that kindness. Help me say it clearly without pretending the struggle is over."
+    ],
+    [
+      33,
+      38,
+      "Even if my voice trembles, there is something true I can share today. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "MY VOICE SHAKES IN A",
+        "CROWD."
+      ],
+      [
+        "SHAKES"
+      ],
+      "PSALM 35:18"
+    ],
+    [
+      3,
+      9,
+      [
+        "IN THE GREAT",
+        "CONGREGATION I WILL",
+        "PRAISE"
+      ],
+      [
+        "CONGREGATION"
+      ],
+      "PSALM 35:18"
+    ],
+    [
+      9,
+      15,
+      [
+        "THE PSALMIST SPEAKS OF",
+        "PUBLIC"
+      ],
+      [
+        "PSALMIST"
+      ],
+      "PSALM 35:18"
+    ],
+    [
+      15,
+      21,
+      [
+        "LORD SOMETIMES I THINK",
+        "I"
+      ],
+      [
+        "SOMETIMES"
+      ],
+      "PSALM 35:18"
+    ],
+    [
+      21,
+      27,
+      [
+        "ME WHILE THE",
+        "DIFFICULTY WAS STILL",
+        "UNFOLDING"
+      ],
+      [
+        "DIFFICULTY"
+      ],
+      "PSALM 35:18"
+    ],
+    [
+      27,
+      33,
+      [
+        "IT CLEARLY WITHOUT",
+        "PRETENDING THE",
+        "STRUGGLE IS"
+      ],
+      [
+        "PRETENDING"
+      ],
+      "PSALM 35:18"
+    ],
+    [
+      33,
+      38,
+      [
+        "TREMBLES THERE IS",
+        "SOMETHING TRUE I CAN"
+      ],
+      [
+        "SOMETHING"
+      ],
+      "PSALM 35:18"
+    ]
+  ],
+  "beats": [],
+  "scripture": "Psalm 35:18",
+  "authored_by": "editorial-ai",
+  "scripture_translation": "kjv"
+}

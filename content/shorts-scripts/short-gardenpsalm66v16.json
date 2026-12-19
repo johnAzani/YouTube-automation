@@ -1,0 +1,237 @@
+{
+  "key": "short-gardenpsalm66v16",
+  "channel": "prayer9",
+  "psalm": 66,
+  "title": [
+    "PSALM 66:16 PRAYER",
+    "COME AND HEAR"
+  ],
+  "poster": [
+    "PSALM 66:16 PRAYER",
+    "PSALM 66:16",
+    "COME AND HEAR",
+    "WHAT HAS GOD DONE?"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "morning garden bench birds",
+    "sunlit path through green trees midday",
+    "clear blue sky above quiet hillside",
+    "afternoon light on still water peaceful",
+    "warm sunlight across an open meadow",
+    "shade of a large tree at noon quiet",
+    "distant mountains under a bright sky"
+  ],
+  "scenes": [
+    {
+      "a": "One small story is worth telling.",
+      "img": "short-gardenpsalm66v16-scene-01.jpg",
+      "kicker": "COME AND HEAR",
+      "sub": "WHAT HAS GOD DONE?",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "Come and hear, all ye that fear God, and I will declare what he hath done for my soul.",
+      "img": "short-gardenpsalm66v16-scene-02.jpg",
+      "kicker": "PSALM 66:16",
+      "sub": "COME AND HEAR",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The invitation in this psalm is personal. Come close enough to hear what happened to one soul.",
+      "img": "short-gardenpsalm66v16-scene-03.jpg",
+      "kicker": "INVITATION",
+      "sub": "THE INVITATION IN THIS PSALM IS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God, I remember how angry I was before a conversation I expected to go badly.",
+      "img": "short-gardenpsalm66v16-scene-04.jpg",
+      "kicker": "CONVERSATION",
+      "sub": "GOD, I REMEMBER HOW ANGRY I WAS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Thank you for the moment I stopped rehearsing my reply and heard the hurt behind those words.",
+      "img": "short-gardenpsalm66v16-scene-05.jpg",
+      "kicker": "REHEARSING",
+      "sub": "THANK YOU FOR THE MOMENT I STOPPED",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I nearly forgot that small mercy because it made so little noise.",
+      "img": "short-gardenpsalm66v16-scene-06.jpg",
+      "kicker": "BECAUSE",
+      "sub": "I NEARLY FORGOT THAT SMALL MERCY",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give me a chance to tell it simply, with gratitude rather than pride. Amen.",
+      "img": "short-gardenpsalm66v16-scene-07.jpg",
+      "kicker": "GRATITUDE",
+      "sub": "GIVE ME A CHANCE TO TELL IT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "One small story is worth telling."
+    ],
+    [
+      3,
+      10,
+      "Come and hear, all ye that fear God, and I will declare what he hath done for my soul."
+    ],
+    [
+      10,
+      16,
+      "The invitation in this psalm is personal. Come close enough to hear what happened to one soul."
+    ],
+    [
+      16,
+      22,
+      "God, I remember how angry I was before a conversation I expected to go badly."
+    ],
+    [
+      22,
+      28,
+      "Thank you for the moment I stopped rehearsing my reply and heard the hurt behind those words."
+    ],
+    [
+      28,
+      33,
+      "I nearly forgot that small mercy because it made so little noise."
+    ],
+    [
+      33,
+      38,
+      "Give me a chance to tell it simply, with gratitude rather than pride. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "ONE SMALL STORY IS",
+        "WORTH TELLING."
+      ],
+      [
+        "TELLING"
+      ],
+      "PSALM 66:16"
+    ],
+    [
+      3,
+      10,
+      [
+        "AND I WILL DECLARE",
+        "WHAT HE HATH"
+      ],
+      [
+        "DECLARE"
+      ],
+      "PSALM 66:16"
+    ],
+    [
+      10,
+      16,
+      [
+        "THE INVITATION IN THIS",
+        "PSALM"
+      ],
+      [
+        "INVITATION"
+      ],
+      "PSALM 66:16"
+    ],
+    [
+      16,
+      22,
+      [
+        "WAS BEFORE A",
+        "CONVERSATION I",
+        "EXPECTED TO"
+      ],
+      [
+        "CONVERSATION"
+      ],
+      "PSALM 66:16"
+    ],
+    [
+      22,
+      28,
+      [
+        "MOMENT I STOPPED",
+        "REHEARSING MY REPLY",
+        "AND"
+      ],
+      [
+        "REHEARSING"
+      ],
+      "PSALM 66:16"
+    ],
+    [
+      28,
+      33,
+      [
+        "THAT SMALL MERCY",
+        "BECAUSE IT MADE SO"
+      ],
+      [
+        "BECAUSE"
+      ],
+      "PSALM 66:16"
+    ],
+    [
+      33,
+      38,
+      [
+        "IT SIMPLY WITH",
+        "GRATITUDE RATHER THAN",
+        "PRIDE"
+      ],
+      [
+        "GRATITUDE"
+      ],
+      "PSALM 66:16"
+    ]
+  ],
+  "beats": [],
+  "scripture": "Psalm 66:16",
+  "authored_by": "editorial-ai",
+  "scripture_translation": "kjv"
+}
