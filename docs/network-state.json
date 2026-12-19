@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:21:24Z",
+  "generated_at": "2026-12-19T16:24:31Z",
   "monitor_generated_at": "2026-12-19T16:10:45.339712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1825,
+    "published_total": 1826,
     "published_longform": 669,
-    "published_shorts": 1156,
-    "public_total": 1823,
+    "published_shorts": 1157,
+    "public_total": 1824,
     "queued_longform": 123,
-    "queued_shorts": 72,
+    "queued_shorts": 71,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 167,
+        "published_total": 168,
         "published_longform": 60,
-        "published_shorts": 107,
-        "thumbnail_pending": 167,
-        "public_total": 167,
+        "published_shorts": 108,
+        "thumbnail_pending": 168,
+        "public_total": 168,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GARDEN2CHRONICLES5V13",
-        "title": "Pray This 2 Chronicles 5:13 Prayer of Thanksgiving | One Song Of Mercy #Shorts",
+        "id": "SHORT-GARDENCOLOSSIANS1V12",
+        "title": "Pray This Colossians 1:12 Prayer of Thanksgiving | When Doubts Say You Cannot Belong #Shorts",
         "format": "short",
-        "youtube_video_id": "XCQR5lXujI8",
-        "watch_url": "https://www.youtube.com/shorts/XCQR5lXujI8",
+        "youtube_video_id": "Q1hnXMlRmI8",
+        "watch_url": "https://www.youtube.com/shorts/Q1hnXMlRmI8",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T10:53:45Z"
+        "published_at": "2026-12-19T16:23:01Z"
       },
       "next_queued_longform": {
         "id": "0760",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardencolossians1v12",
-        "scripture": "Colossians 1:12",
+        "short": "short-gardenephesians1v16",
+        "scripture": "Ephesians 1:16",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENCOLOSSIANS1V12",
+      "slug": "short-gardencolossians1v12-thanksgiving-prayer",
+      "file": "short-gardencolossians1v12-thanksgiving-prayer.md",
+      "title": "Pray This Colossians 1:12 Prayer of Thanksgiving | When Doubts Say You Cannot Belong #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T16:23:01Z",
+      "youtube_video_id": "Q1hnXMlRmI8",
+      "watch_url": "https://www.youtube.com/shorts/Q1hnXMlRmI8",
+      "youtu_be_url": "https://youtu.be/Q1hnXMlRmI8",
+      "shorts_url": "https://www.youtube.com/shorts/Q1hnXMlRmI8",
+      "studio_url": "https://studio.youtube.com/video/Q1hnXMlRmI8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Q1hnXMlRmI8/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FEEL \u00b7 UNWORTHY AND UNFIT",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 637
+    },
     {
       "id": "SHORT-SHIELD2CORINTHIANS1V10",
       "slug": "short-shield2corinthians1v10-protection-prayer",
@@ -46166,17 +46190,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardencolossians1v12",
-        "file": "0000-short-gardencolossians1v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Colossians 1:12",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenephesians1v16",
