@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:24:11Z",
+  "generated_at": "2026-12-19T19:31:42Z",
   "monitor_generated_at": "2026-12-19T17:57:57.173842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1837,
+    "published_total": 1838,
     "published_longform": 672,
-    "published_shorts": 1165,
-    "public_total": 1835,
+    "published_shorts": 1166,
+    "public_total": 1836,
     "queued_longform": 122,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 168,
+        "published_total": 169,
         "published_longform": 60,
-        "published_shorts": 108,
-        "thumbnail_pending": 168,
-        "public_total": 168,
+        "published_shorts": 109,
+        "thumbnail_pending": 169,
+        "public_total": 169,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENCOLOSSIANS1V12",
-        "title": "Pray This Colossians 1:12 Prayer of Thanksgiving | When Doubts Say You Cannot Belong #Shorts",
+        "id": "SHORT-GARDEN2CORINTHIANS4V15",
+        "title": "Pray This 2 Corinthians 4:15 Prayer of Thanksgiving | The Stray Bill #Shorts",
         "format": "short",
-        "youtube_video_id": "Q1hnXMlRmI8",
-        "watch_url": "https://www.youtube.com/shorts/Q1hnXMlRmI8",
+        "youtube_video_id": "TU7dhJVJY5g",
+        "watch_url": "https://www.youtube.com/shorts/TU7dhJVJY5g",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T16:23:01Z"
+        "published_at": "2026-12-19T19:30:27Z"
       },
       "next_queued_longform": {
         "id": "0760",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden2corinthians4v15",
-        "scripture": "2 Corinthians 4:15",
+        "short": "short-gardenacts2v47",
+        "scripture": "Acts 2:47",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN2CORINTHIANS4V15",
+      "slug": "short-garden2corinthians4v15-thanksgiving-prayer",
+      "file": "short-garden2corinthians4v15-thanksgiving-prayer.md",
+      "title": "Pray This 2 Corinthians 4:15 Prayer of Thanksgiving | The Stray Bill #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T19:30:27Z",
+      "youtube_video_id": "TU7dhJVJY5g",
+      "watch_url": "https://www.youtube.com/shorts/TU7dhJVJY5g",
+      "youtu_be_url": "https://youtu.be/TU7dhJVJY5g",
+      "shorts_url": "https://www.youtube.com/shorts/TU7dhJVJY5g",
+      "studio_url": "https://studio.youtube.com/video/TU7dhJVJY5g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TU7dhJVJY5g/hqdefault.jpg",
+      "thumb_text": "THE ABUNDANT GRACE \u00b7 OF GOD",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 641
+    },
     {
       "id": "SHORT-MIDDAY1THESSALONIANS4V11",
       "slug": "short-midday1thessalonians4v11-midday-prayer",
@@ -46474,17 +46498,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden2corinthians4v15",
-        "file": "0000-short-garden2corinthians4v15.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 4:15",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenacts2v47",
