@@ -2,7 +2,7 @@
 id: '1160'
 title: "Hope for Your Future Generations: Jeremiah 31:17 | The Family Altar"
 slug: when-you-worry-about-the-future-jeremiah-31-17
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -66,6 +66,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T01:24:35Z"
+youtube_video_id: "xBe7ePyvEGo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:9875c1dcc3b51ac93c33f2d6e17a96ed2121fbf498abd642e00183511a9c030c", "sha256:d2b152f33a622de5e04bc174269838fed5fb466b01aa1ae3ead0017ee5d25128", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:ddd88416d46edcd72eb7ea922b1d23ef65991b82e57717c99a37f66cf26c61bc", "url:e6e5c7ff0bba457d84f02d55db07ed19263107d6eef84e0ba23f27dfe647f2ad", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 465.63
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Gathering at the Altar

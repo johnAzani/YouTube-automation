@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:18:23Z",
+  "generated_at": "2026-12-19T01:25:51Z",
   "monitor_generated_at": "2026-12-19T00:43:56.551242+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1801,
-    "published_longform": 663,
+    "published_total": 1802,
+    "published_longform": 664,
     "published_shorts": 1138,
-    "public_total": 1799,
-    "queued_longform": 124,
+    "public_total": 1800,
+    "queued_longform": 123,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -280,28 +280,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 172,
-        "published_longform": 66,
+        "published_total": 173,
+        "published_longform": 67,
         "published_shorts": 106,
-        "thumbnail_pending": 172,
-        "public_total": 172,
-        "queued_longform": 13,
+        "thumbnail_pending": 173,
+        "public_total": 173,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1159",
-        "title": "Fruitful Branches By a Well: Genesis 49:22 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "_gOiw5yQFoI",
-        "watch_url": "https://youtu.be/_gOiw5yQFoI",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T17:12:35Z"
-      },
-      "next_queued_longform": {
         "id": "1160",
         "title": "Hope for Your Future Generations: Jeremiah 31:17 | The Family Altar",
-        "words": 1229,
+        "format": "longform",
+        "youtube_video_id": "xBe7ePyvEGo",
+        "watch_url": "https://youtu.be/xBe7ePyvEGo",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T01:24:35Z"
+      },
+      "next_queued_longform": {
+        "id": "1161",
+        "title": "When You Pray for Your Children: Acts 3:25 | The Family Altar",
+        "words": 1342,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1160",
+      "slug": "when-you-worry-about-the-future-jeremiah-31-17",
+      "file": "1160-when-you-worry-about-the-future-jeremiah-31-17.md",
+      "title": "Hope for Your Future Generations: Jeremiah 31:17 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T01:24:35Z",
+      "youtube_video_id": "xBe7ePyvEGo",
+      "watch_url": "https://youtu.be/xBe7ePyvEGo",
+      "youtu_be_url": "https://youtu.be/xBe7ePyvEGo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/xBe7ePyvEGo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xBe7ePyvEGo/hqdefault.jpg",
+      "thumb_text": "THERE IS HOPE",
+      "thumbnail_pending": true,
+      "duration_label": "7m 46s",
+      "words": 1229
+    },
     {
       "id": "1013",
       "slug": "rising-early-to-seek-his-face",
@@ -45084,19 +45108,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1092
-      },
-      {
-        "id": "1160",
-        "slug": "when-you-worry-about-the-future-jeremiah-31-17",
-        "file": "1160-when-you-worry-about-the-future-jeremiah-31-17.md",
-        "title": "Hope for Your Future Generations: Jeremiah 31:17 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1229
       },
       {
         "id": "1161",
