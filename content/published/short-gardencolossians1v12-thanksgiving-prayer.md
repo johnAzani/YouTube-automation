@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOU FEEL", "UNWORTHY AND UNFIT", "HE MADE US MEET", "COLOSSIANS 1:12"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_af160f398d6b1a3a.mp4"
 thumbnail_backdrop_id: "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"
+thumbnail_retry_after: "2026-12-26T17:13:32Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Unworthiness whispers that you do not belong. Hear what Scripture promises: Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light: Father, thank You that our standing does not rest upon our flawed efforts or secret fears. You alone have made us fit to share in the radiant inheritance of Your holy people. We praise You for calling us out of darkness and anchoring our spirits in Your grace. Quiet every lingering doubt today, reminding us that we are securely held in Your love. Amen. Rest here, whenever unworthiness whispers that you do not belong.

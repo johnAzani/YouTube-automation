@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["COVER YOUR HOME", "IN DAILY PRAYER", "1 SAMUEL 2:19", "THE FAMILY ALTAR"]
 thumbnail_kicker: ""
 thumbnail_plate: "photo:pixabay_03a27cd804bb9d10.jpg"
 thumbnail_backdrop_id: "url:abc0be3e4da10a6ccced2538949e4c1b9762c8475a3a0d7a34bbd000d1876cae"
+thumbnail_retry_after: "2026-12-26T17:13:25Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You wonder if your quiet care still matters. Scripture remembers: 'Moreover his mother made him a little coat, and brought it to him from year to year, when she came up with her husband to offer the yearly sacrifice.' Lord, bless every unseen act of love within this home. As we stitch truth, patience, and daily prayer into small moments, cover our children in your lasting grace. When they outgrow our arms, hold them close in yours. Keep our hearts faithful in every passing season, trusting that no quiet gift is lost to you. Amen. You wonder if your quiet care still matters.
