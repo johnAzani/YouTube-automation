@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T06:20:15Z",
-  "monitor_generated_at": "2026-12-19T05:52:51.510478+00:00",
+  "generated_at": "2026-12-19T09:30:13Z",
+  "monitor_generated_at": "2026-12-19T09:28:10.909845+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
     "paid_tiers": 0,
@@ -12,11 +12,11 @@
     "published_longform": 667,
     "published_shorts": 1142,
     "public_total": 1807,
-    "queued_longform": 121,
-    "queued_shorts": 20,
+    "queued_longform": 123,
+    "queued_shorts": 33,
     "automations_ok": 12,
     "automations_total": 15,
-    "network_healthy": false
+    "network_healthy": true
   },
   "channels": [
     {
@@ -40,7 +40,7 @@
         "public_total": 200,
         "queued_longform": 17,
         "queued_other": 5,
-        "queued_shorts": 2
+        "queued_shorts": 8
       },
       "latest_video": {
         "id": "0999",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-isaiah14v7",
-        "scripture": "Isaiah 14:7",
+        "short": "short-colossians1v20",
+        "scripture": "Colossians 1:20",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -108,7 +108,7 @@
         "public_total": 210,
         "queued_longform": 21,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 8
       },
       "latest_video": {
         "id": "1013",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningexodus34v2",
-        "scripture": "Exodus 34:2",
+        "short": "short-morning1chronicles9v27",
+        "scripture": "1 Chronicles 9:27",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -174,9 +174,9 @@
         "published_shorts": 110,
         "thumbnail_pending": 0,
         "public_total": 185,
-        "queued_longform": 3,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "1180",
@@ -271,11 +271,11 @@
         "available": true,
         "as_of": "2026-12-19",
         "measured_longform_videos": 0,
-        "total_longform_videos": 21,
+        "total_longform_videos": 22,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 19,
+            "videos": 20,
             "top_scripture": ""
           },
           {
@@ -668,7 +668,7 @@
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 19,
+            "videos": 18,
             "top_scripture": ""
           },
           {
@@ -5370,7 +5370,7 @@
       "id": "0742",
       "slug": "thanksgiving-worship-when-god-restores-psalm-126-2-3",
       "file": "0742-thanksgiving-worship-when-god-restores-psalm-126-2-3.md",
-      "title": "Thanksgiving Worship When God Restores: Psalm 126:2-3",
+      "title": "When God Restores Your Joy: Psalm 126:2-3 | The Praise Garden",
       "channel": "prayer9",
       "channel_name": "The Praise Garden",
       "channel_handle": "@ThePraiseGardenDaily",
@@ -45666,6 +45666,32 @@
         "words": 1079
       },
       {
+        "id": "2036",
+        "slug": "strength-for-the-struggle-colossians-1-29-the-midday-watch",
+        "file": "2036-strength-for-the-struggle-colossians-1-29-the-midday-watch.md",
+        "title": "Strength for the Struggle: Colossians 1:29 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1460
+      },
+      {
+        "id": "2037",
+        "slug": "watering-what-another-planted-1-corinthians-3-6-the-midday-watch",
+        "file": "2037-watering-what-another-planted-1-corinthians-3-6-the-midday-watch.md",
+        "title": "Watering What Another Planted: 1 Corinthians 3:6 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1151
+      },
+      {
         "id": "2085",
         "slug": "when-silence-is-all-thats-left-job-2-13",
         "file": "2085-when-silence-is-all-thats-left-job-2-13.md",
@@ -45680,6 +45706,28 @@
       }
     ],
     "shorts": [
+      {
+        "short": "short-colossians1v20",
+        "file": "0000-short-colossians1v20.yml",
+        "companion_longform_id": "",
+        "scripture": "Colossians 1:20",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-exodus20v11",
+        "file": "0000-short-exodus20v11.yml",
+        "companion_longform_id": "",
+        "scripture": "Exodus 20:11",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
       {
         "short": "short-familyacts12v12",
         "file": "0000-short-familyacts12v12.yml",
@@ -45725,6 +45773,17 @@
         "target_window_utc": "09:44"
       },
       {
+        "short": "short-genesis2v2",
+        "file": "0000-short-genesis2v2.yml",
+        "companion_longform_id": "",
+        "scripture": "Genesis 2:2",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
         "short": "short-guidedjohn7v24",
         "file": "0000-short-guidedjohn7v24.yml",
         "companion_longform_id": "",
@@ -45758,6 +45817,17 @@
         "target_window_utc": "15:44"
       },
       {
+        "short": "short-hebrews4v10",
+        "file": "0000-short-hebrews4v10.yml",
+        "companion_longform_id": "",
+        "scripture": "Hebrews 4:10",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
         "short": "short-isaiah14v7",
         "file": "0000-short-isaiah14v7.yml",
         "companion_longform_id": "",
@@ -45780,10 +45850,32 @@
         "target_window_utc": "14:14"
       },
       {
+        "short": "short-luke8v24",
+        "file": "0000-short-luke8v24.yml",
+        "companion_longform_id": "",
+        "scripture": "Luke 8:24",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
         "short": "short-midday1corinthians3v6",
         "file": "0000-short-midday1corinthians3v6.yml",
         "companion_longform_id": "",
         "scripture": "1 Corinthians 3:6",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
+        "short": "short-midday1corinthians3v9",
+        "file": "0000-short-midday1corinthians3v9.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Corinthians 3:9",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
@@ -45824,6 +45916,17 @@
         "target_window_utc": "23:14"
       },
       {
+        "short": "short-morning1chronicles9v27",
+        "file": "0000-short-morning1chronicles9v27.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Chronicles 9:27",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
         "short": "short-morningexodus34v2",
         "file": "0000-short-morningexodus34v2.yml",
         "companion_longform_id": "",
@@ -45839,6 +45942,61 @@
         "file": "0000-short-morningexodus8v20.yml",
         "companion_longform_id": "",
         "scripture": "Exodus 8:20",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningjohn21v12",
+        "file": "0000-short-morningjohn21v12.yml",
+        "companion_longform_id": "",
+        "scripture": "John 21:12",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningjohn21v4",
+        "file": "0000-short-morningjohn21v4.yml",
+        "companion_longform_id": "",
+        "scripture": "John 21:4",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningjoshua3v1",
+        "file": "0000-short-morningjoshua3v1.yml",
+        "companion_longform_id": "",
+        "scripture": "Joshua 3:1",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningjoshua6v12",
+        "file": "0000-short-morningjoshua6v12.yml",
+        "companion_longform_id": "",
+        "scripture": "Joshua 6:12",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningluke24v1",
+        "file": "0000-short-morningluke24v1.yml",
+        "companion_longform_id": "",
+        "scripture": "Luke 24:1",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
@@ -45866,6 +46024,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-romans5v1",
+        "file": "0000-short-romans5v1.yml",
+        "companion_longform_id": "",
+        "scripture": "Romans 5:1",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
       },
       {
         "short": "short-shieldgenesis7v16",
@@ -45922,7 +46091,7 @@
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 0.8h ago",
+      "detail": "last success 4.4h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-19T05:03:58+00:00",
       "last_success": "2026-12-19T05:03:58+00:00",
@@ -45936,7 +46105,7 @@
       "name": "Autonomous Comment Replies",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 7.1h ago",
+      "detail": "last success 10.7h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-18T22:46:24+00:00",
       "last_success": "2026-12-18T22:46:24+00:00",
@@ -45950,7 +46119,7 @@
       "name": "Autonomous Community Tab Automation",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 52.9h ago",
+      "detail": "last success 56.5h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-17T00:56:45+00:00",
       "last_success": "2026-12-17T00:56:45+00:00",
@@ -45964,9 +46133,9 @@
       "name": "Gemini Brain Autonomous Queue Replenishment",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 19.5h ago",
+      "detail": "last success 23.1h ago",
       "last_conclusion": "",
-      "last_run": "2026-12-19T05:04:40+00:00",
+      "last_run": "2026-12-19T09:10:09+00:00",
       "last_success": "2026-12-18T10:25:14+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -45978,10 +46147,10 @@
       "name": "Growth autopilot",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 0.8h ago",
+      "detail": "last success 1.6h ago",
       "last_conclusion": "success",
-      "last_run": "2026-12-19T05:04:39+00:00",
-      "last_success": "2026-12-19T05:04:39+00:00",
+      "last_run": "2026-12-19T07:49:29+00:00",
+      "last_success": "2026-12-19T07:49:29+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -45992,7 +46161,7 @@
       "name": "Growth score (where the watch hours come from)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 0.8h ago",
+      "detail": "last success 4.4h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-19T05:03:58+00:00",
       "last_success": "2026-12-19T05:03:58+00:00",
@@ -46006,7 +46175,7 @@
       "name": "Keepalive",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 106.2h ago",
+      "detail": "last success 109.8h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-14T19:40:18+00:00",
       "last_success": "2026-12-14T19:40:18+00:00",
@@ -46020,7 +46189,7 @@
       "name": "Weekly metrics snapshot",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 3.3h ago",
+      "detail": "last success 6.9h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-19T02:33:01+00:00",
       "last_success": "2026-12-19T02:33:01+00:00",
@@ -46036,7 +46205,7 @@
       "severity": "info",
       "detail": "its red runs are the verdicts below, not failures of it",
       "last_conclusion": "",
-      "last_run": "2026-12-19T05:51:34+00:00",
+      "last_run": "2026-12-19T09:26:37+00:00",
       "last_success": "",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -46048,10 +46217,10 @@
       "name": "Produce video",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 26.4h ago",
+      "detail": "last success 4.4h ago",
       "last_conclusion": "",
-      "last_run": "2026-12-19T05:04:37+00:00",
-      "last_success": "2026-12-18T03:26:42+00:00",
+      "last_run": "2026-12-19T08:02:05+00:00",
+      "last_success": "2026-12-19T05:04:37+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -46062,10 +46231,10 @@
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 18.3h ago",
+      "detail": "last success 1.4h ago",
       "last_conclusion": "success",
-      "last_run": "2026-12-18T11:37:50+00:00",
-      "last_success": "2026-12-18T11:37:50+00:00",
+      "last_run": "2026-12-19T08:01:58+00:00",
+      "last_success": "2026-12-19T08:01:58+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -46076,10 +46245,10 @@
       "name": "Scheduler supervisor",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 0.0h ago",
+      "detail": "last success 1.5h ago",
       "last_conclusion": "success",
-      "last_run": "2026-12-19T05:51:34+00:00",
-      "last_success": "2026-12-19T05:51:34+00:00",
+      "last_run": "2026-12-19T08:00:38+00:00",
+      "last_success": "2026-12-19T08:00:38+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -46091,9 +46260,9 @@
       "verdict": "FLAKY",
       "severity": "warning",
       "detail": "3 of its last 5 runs failed",
-      "last_conclusion": "",
+      "last_conclusion": "success",
       "last_run": "2026-12-19T05:36:32+00:00",
-      "last_success": "2026-12-19T05:03:58+00:00",
+      "last_success": "2026-12-19T05:36:32+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 3,
@@ -46104,10 +46273,10 @@
       "name": "Thumbnail campaign (which concept earns the click)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 18.7h ago",
+      "detail": "last success 1.4h ago",
       "last_conclusion": "success",
-      "last_run": "2026-12-18T11:10:10+00:00",
-      "last_success": "2026-12-18T11:10:10+00:00",
+      "last_run": "2026-12-19T08:01:56+00:00",
+      "last_success": "2026-12-19T08:01:56+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
