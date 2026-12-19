@@ -2,7 +2,7 @@
 id: '1049'
 title: 'A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch'
 slug: when-time-weighs-heavy-psalm-90-4
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -78,6 +78,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T06:18:36Z"
+youtube_video_id: "qqLIAPeuaZQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0687b59c17ab269cbac156d286dc906f9bc296a5a2277ad2fc5ee1531805b862", "sha256:2677e1265c82fff9f5a189a18bc07d3b31571f56ed48fbe0c1265c7fcd796e1b", "sha256:61d64ae4103f41c4fd561375aefa0f8e5dc5223fc6d88a6e1398467fbf464d74", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:82d0f93573a281af46d5aba17cd2e4256fc586b6952453067aa51f5e146e58f8", "sha256:f678837e9439e2c8e9bdfcd3476fa00df7814f76fe33918e65a727c3162747bc", "url:0d76bffc0aa879b183df90f5dcf4d665395d06955a219d1ed7ce1efa05db30ce", "url:2197c6224d26329a8d95086505691f5af667bdb1a2e9ec958c5edac692bc41b6", "url:3f86c4acbf65013e9df275d6747b92087b05dfc2384740c9e722a7ed579c7034", "url:53509e8240b3f79b5077008cd3729be6be1e85d7c793c426c604aab00324c1c5", "url:67a93768c2d563331c8a57849efe50b827f1fe64853fd25590b509ccaa8f518e", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 558.92
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Silence of the Watch
