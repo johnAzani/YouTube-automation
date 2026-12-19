@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE ABUNDANT GRACE", "OF GOD", "THROUGH THANKSGIVING", "2 CORINTHIANS 4:15"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_3588fbc8ed9c9e53.mp4"
 thumbnail_backdrop_id: "url:9fea7d7d1f2eb41a9dfe19e7cda33057208689a043dc00caef508c9a8a7a236d"
+thumbnail_retry_after: "2026-12-26T20:23:05Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That stray bill left on the counter. You look at it and wonder how everything will stretch to cover what is needed. Let us bring this honest need to God and remember His word. For all things are for your sakes, that the abundant grace might through the thanksgiving of many redound to the glory of God. Lord, when our resources feel small and the math does not balance out, we thank You. We are grateful that Your grace reaches down into this exact room and this exact bill. Teach our hearts to give thanks before we see the answer. May our praise bring glory to Your name today.

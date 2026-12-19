@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["SOMEONE PRAYED", "FOR YOU TODAY", "1 THESSALONIANS 1:2", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-19T18:35:41Z"
+thumbnail_retry_after: "2026-12-26T20:23:04Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Someone held your name before the Lord today. When the day ends without notice or praise, remember that grace still surrounds your quiet room. The apostle writes in First Thessalonians chapter one, verse two: We give thanks to God always for you all, making mention of you in our prayers; Father, we thank You for the people who pray for us in secret, and for Your watchful care over our unseen labors. Teach us to offer thanks for those You have placed in our lives, and fill this heart with quiet gratitude today. Amen. Someone held your name before the Lord today.

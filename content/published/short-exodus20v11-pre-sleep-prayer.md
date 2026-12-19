@@ -32,6 +32,7 @@ thumbnail_poster: ["STILL CARRYING", "TODAY?", "GOD CREATED REST FOR", "YOU", "E
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_f58982b4ae47197b.mp4"
 thumbnail_backdrop_id: "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You are still carrying today's unfinished work. Scripture declares, For in six days the LORD made heaven and earth, the sea, and all that in them is, and rested the seventh day: wherefore the LORD blessed the sabbath day, and hallowed it. Lord, You set boundaries for labor and blessed the stillness of rest. Tonight, I surrender my endless list of tasks, worries, and plans into Your sovereign hands. Quiet my heart as the darkness falls over this room. Grant my mind permission to sleep, knowing You never slumber. Protect this house in peace. Amen. Rest from today's unfinished work.

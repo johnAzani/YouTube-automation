@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE FAMILY ALTAR", "A PRAYER FOR", "YOUR CHILDREN", "1 KINGS 2:4"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-19T18:35:25Z"
+thumbnail_retry_after: "2026-12-26T20:22:51Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 The quiet fear for your children rests here. You pray for their steps long after they fall asleep. Scripture promises, That the LORD may continue his word which he spake concerning me, saying, If thy children take heed to their way, to walk before me in truth with all their heart and with all their soul, there shall not fail thee (said he) a man on the throne of Israel. Father, guard their young hearts when they walk alone. Anchor their souls in your eternal truth today. Give our home grace to model faithful walking. Amen. The quiet fear for your children rests here.
