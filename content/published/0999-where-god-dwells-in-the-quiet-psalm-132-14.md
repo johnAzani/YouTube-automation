@@ -88,6 +88,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_89402d1cfd2173d4.mp4"
 thumbnail_backdrop_id: "url:7e05ae64df2f642f27b46e8ff34915d72051eb1e441fe6d4680afeff29e07686"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room at Day's End
