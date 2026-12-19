@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:31:13Z",
+  "generated_at": "2026-12-19T16:47:42Z",
   "monitor_generated_at": "2026-12-19T16:10:45.339712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1827,
-    "published_longform": 669,
-    "published_shorts": 1158,
-    "public_total": 1825,
-    "queued_longform": 123,
-    "queued_shorts": 70,
+    "published_total": 1829,
+    "published_longform": 670,
+    "published_shorts": 1159,
+    "public_total": 1827,
+    "queued_longform": 122,
+    "queued_shorts": 69,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -237,33 +237,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 182,
-        "published_longform": 65,
-        "published_shorts": 117,
-        "thumbnail_pending": 181,
-        "public_total": 182,
-        "queued_longform": 13,
+        "published_total": 184,
+        "published_longform": 66,
+        "published_shorts": 118,
+        "thumbnail_pending": 183,
+        "public_total": 184,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "1049",
-        "title": "A Thousand Years Like Yesterday: Psalm 90:4 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "qqLIAPeuaZQ",
-        "watch_url": "https://youtu.be/qqLIAPeuaZQ",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T06:18:36Z"
-      },
-      "next_queued_longform": {
         "id": "1050",
         "title": "Children of the Day: 1 Thessalonians 5:5-8 | The Midnight Watch",
-        "words": 1403,
+        "format": "longform",
+        "youtube_video_id": "aHUIqYY7CsI",
+        "watch_url": "https://youtu.be/aHUIqYY7CsI",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T16:46:28Z"
+      },
+      "next_queued_longform": {
+        "id": "1051",
+        "title": "When Faith Demands Endurance: 1 Timothy 6:12 | The Midnight Watch",
+        "words": 1279,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnight1samuel3v4",
-        "scripture": "1 Samuel 3:4",
+        "short": "short-midnight1thessalonians3v10",
+        "scripture": "1 Thessalonians 3:10",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1050",
+      "slug": "children-of-the-day-1-thessalonians-5-5-8",
+      "file": "1050-children-of-the-day-1-thessalonians-5-5-8.md",
+      "title": "Children of the Day: 1 Thessalonians 5:5-8 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T16:46:28Z",
+      "youtube_video_id": "aHUIqYY7CsI",
+      "watch_url": "https://youtu.be/aHUIqYY7CsI",
+      "youtu_be_url": "https://youtu.be/aHUIqYY7CsI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/aHUIqYY7CsI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aHUIqYY7CsI/hqdefault.jpg",
+      "thumb_text": "CHILDREN OF THE DAY",
+      "thumbnail_pending": true,
+      "duration_label": "9m 16s",
+      "words": 1403
+    },
+    {
       "id": "SHORT-GUIDED2CHRONICLES1V10",
       "slug": "short-guided2chronicles1v10-guidance-prayer",
       "file": "short-guided2chronicles1v10-guidance-prayer.md",
@@ -853,6 +877,30 @@
       "thumbnail_pending": false,
       "duration_label": "47s",
       "words": 609
+    },
+    {
+      "id": "SHORT-MIDNIGHT1SAMUEL3V4",
+      "slug": "short-midnight1samuel3v4-midnight-prayer",
+      "file": "short-midnight1samuel3v4-midnight-prayer.md",
+      "title": "What Keeps Waking You? | Pray This 1 Samuel 3:4 Midnight Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T15:52:55Z",
+      "youtube_video_id": "IRjRjedOsww",
+      "watch_url": "https://www.youtube.com/shorts/IRjRjedOsww",
+      "youtu_be_url": "https://youtu.be/IRjRjedOsww",
+      "shorts_url": "https://www.youtube.com/shorts/IRjRjedOsww",
+      "studio_url": "https://studio.youtube.com/video/IRjRjedOsww/edit",
+      "thumb_url": "https://i.ytimg.com/vi/IRjRjedOsww/hqdefault.jpg",
+      "thumb_text": "1 SAMUEL 3:4 PRAYER \u00b7 1 SAMUEL 3:4",
+      "thumbnail_pending": true,
+      "duration_label": "<60s",
+      "words": 21
     },
     {
       "id": "1106",
@@ -45227,19 +45275,6 @@
         "words": 967
       },
       {
-        "id": "1050",
-        "slug": "children-of-the-day-1-thessalonians-5-5-8",
-        "file": "1050-children-of-the-day-1-thessalonians-5-5-8.md",
-        "title": "Children of the Day: 1 Thessalonians 5:5-8 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1403
-      },
-      {
         "id": "1051",
         "slug": "when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch",
         "file": "1051-when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch.md",
@@ -46555,17 +46590,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnight1samuel3v4",
-        "file": "0000-short-midnight1samuel3v4.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 3:4",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnight1thessalonians3v10",
