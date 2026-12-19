@@ -1,0 +1,337 @@
+{
+  "key": "short-familyphilemon1v7",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "PRAYER TO REFRESH",
+    "A WEARY HOUSEHOLD"
+  ],
+  "poster": [
+    "WHEN CARES WEIGH DOWN",
+    "THE ONES YOU LOVE",
+    "FIND PEACE TOGETHER",
+    "IN CHRIST TODAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp lit wooden table open bible evening glow",
+    "cozy rustic living room open bible olive branch gentle light",
+    "open scripture page soft candlelight peaceful country cottage",
+    "steaming teacups on wooden kitchen table morning sun",
+    "olive leaves beside open bible warm amber candlelight",
+    "peaceful rural cottage window overlooking quiet green hills sunset"
+  ],
+  "scenes": [
+    {
+      "a": "Someone in your home feels weary today.",
+      "img": "short-familyphilemon1v7-scene-01.jpg",
+      "kicker": "WEARY HEARTS",
+      "sub": "PEACE FOR YOUR HOUSEHOLD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "For we have great joy and consolation in thy love,",
+      "img": "short-familyphilemon1v7-scene-02.jpg",
+      "kicker": "PHILEMON 1:7",
+      "sub": "REFRESHED IN LOVE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, bless the quiet kindness offered every day under this roof.",
+      "img": "short-familyphilemon1v7-scene-03.jpg",
+      "kicker": "HOUSEHOLD PRAYER",
+      "sub": "BLESS OUR SIMPLE CARE",
+      "cam": "pan_right",
+      "focus": [
+        0.48,
+        0.52
+      ]
+    },
+    {
+      "a": "When patience runs thin and familiar burdens press down,",
+      "img": "short-familyphilemon1v7-scene-04.jpg",
+      "kicker": "PATIENCE AND GRACE",
+      "sub": "GENUINE RELIEF IN CHRIST",
+      "cam": "pan_left",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "Make our kitchen table and living rooms places of enduring peace,",
+      "img": "short-familyphilemon1v7-scene-05.jpg",
+      "kicker": "PEACEFUL DWELLING",
+      "sub": "ROOM FOR COMFORT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Give us strength to restore one another",
+      "img": "short-familyphilemon1v7-scene-06.jpg",
+      "kicker": "SACRED REST",
+      "sub": "RESTORE EVERY WEARY HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Someone in your home feels weary today."
+    ],
+    [
+      3,
+      7,
+      "In the quiet corners of family life, Scripture speaks with warmth:"
+    ],
+    [
+      7,
+      17,
+      "For we have great joy and consolation in thy love, because the bowels of the saints are refreshed by thee, brother."
+    ],
+    [
+      17,
+      22,
+      "Lord, bless the quiet kindness offered every day under this roof."
+    ],
+    [
+      22,
+      29,
+      "When patience runs thin and familiar burdens press down, let our love bring genuine relief to weary hearts."
+    ],
+    [
+      29,
+      35,
+      "Make our kitchen table and living rooms places of enduring peace, encouragement, and holy rest."
+    ],
+    [
+      35,
+      42,
+      "Give us strength to restore one another through gentle listening and faithful, unselfish care."
+    ],
+    [
+      42,
+      48,
+      "Amen. Let Christ refresh whoever in your home feels weary today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "SOMEONE IN YOUR HOME",
+        "FEELS WEARY TODAY."
+      ],
+      [
+        "WEARY",
+        "TODAY"
+      ],
+      "PHILEMON 1:7"
+    ],
+    [
+      3,
+      7,
+      [
+        "IN THE QUIET CORNERS",
+        "OF FAMILY LIFE,",
+        "SCRIPTURE SPEAKS WITH WARMTH:"
+      ],
+      [
+        "SCRIPTURE",
+        "WARMTH"
+      ],
+      "PHILEMON 1:7"
+    ],
+    [
+      7,
+      17,
+      [
+        "FOR WE HAVE GREAT JOY",
+        "AND CONSOLATION IN THY LOVE,",
+        "BECAUSE THE BOWELS OF THE SAINTS",
+        "ARE REFRESHED BY THEE, BROTHER."
+      ],
+      [
+        "GREAT JOY",
+        "REFRESHED"
+      ],
+      "PHILEMON 1:7"
+    ],
+    [
+      17,
+      22,
+      [
+        "LORD, BLESS THE QUIET KINDNESS",
+        "OFFERED EVERY DAY",
+        "UNDER THIS ROOF."
+      ],
+      [
+        "BLESS",
+        "QUIET KINDNESS"
+      ],
+      "THE FAMILY ALTAR"
+    ],
+    [
+      22,
+      29,
+      [
+        "WHEN PATIENCE RUNS THIN",
+        "AND FAMILIAR BURDENS PRESS DOWN,",
+        "LET OUR LOVE BRING GENUINE RELIEF",
+        "TO WEARY HEARTS."
+      ],
+      [
+        "GENUINE RELIEF",
+        "WEARY HEARTS"
+      ],
+      "THE FAMILY ALTAR"
+    ],
+    [
+      29,
+      35,
+      [
+        "MAKE OUR KITCHEN TABLE",
+        "AND LIVING ROOMS PLACES",
+        "OF ENDURING PEACE, ENCOURAGEMENT,",
+        "AND HOLY REST."
+      ],
+      [
+        "ENDURING PEACE",
+        "HOLY REST"
+      ],
+      "THE FAMILY ALTAR"
+    ],
+    [
+      35,
+      42,
+      [
+        "GIVE US STRENGTH TO RESTORE",
+        "ONE ANOTHER THROUGH GENTLE LISTENING",
+        "AND FAITHFUL, UNSELFISH CARE."
+      ],
+      [
+        "RESTORE",
+        "FAITHFUL"
+      ],
+      "THE FAMILY ALTAR"
+    ],
+    [
+      42,
+      48,
+      [
+        "AMEN. LET CHRIST REFRESH",
+        "WHOEVER IN YOUR HOME",
+        "FEELS WEARY TODAY."
+      ],
+      [
+        "CHRIST",
+        "REFRESH"
+      ],
+      "PHILEMON 1:7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Someone in your home feels weary today.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "TODAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "For we have great joy and consolation in thy love,",
+      "kind": "phrase",
+      "words": [
+        "GREAT JOY",
+        "CONSOLATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "because the bowels of the saints are refreshed by thee, brother.",
+      "kind": "phrase",
+      "words": [
+        "REFRESHED",
+        "BROTHER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, bless the quiet kindness offered every day under this roof.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "KINDNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "let our love bring genuine relief to weary hearts.",
+      "kind": "phrase",
+      "words": [
+        "GENUINE",
+        "RELIEF"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "places of enduring peace, encouragement, and holy rest.",
+      "kind": "phrase",
+      "words": [
+        "ENDURING",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Give us strength to restore one another",
+      "kind": "phrase",
+      "words": [
+        "RESTORE",
+        "ONE ANOTHER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Let Christ refresh whoever in your home feels weary today.",
+      "kind": "phrase",
+      "words": [
+        "CHRIST",
+        "REFRESH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Philemon 1:7",
+  "scripture_translation": "kjv"
+}
