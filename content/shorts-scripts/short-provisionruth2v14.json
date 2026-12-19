@@ -1,0 +1,234 @@
+{
+  "key": "short-provisionruth2v14",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "RUTH 2:14 PRAYER",
+    "BESIDE THE REAPERS"
+  ],
+  "poster": [
+    "RUTH 2:14 PRAYER",
+    "RUTH 2:14",
+    "BESIDE THE REAPERS",
+    "A SEAT FOR RUTH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "barley field harvest bread on cloth",
+    "sunset clouds over quiet hills silhouette",
+    "warm evening light through window curtains",
+    "still lake at dusk with soft reflections",
+    "long shadows across an empty field at sunset",
+    "quiet room lit by low evening light",
+    "sky turning amber over distant mountains"
+  ],
+  "scenes": [
+    {
+      "a": "A place beside the workers.",
+      "img": "short-provisionruth2v14-scene-01.jpg",
+      "kicker": "BESIDE THE REAPERS",
+      "sub": "A SEAT FOR RUTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "And Boaz said unto her, At mealtime come thou hither, and eat of the bread, and dip thy morsel in the vinegar. And she sat beside the reapers: and he reached her parched corn, and she did eat, and was sufficed, and left.",
+      "img": "short-provisionruth2v14-scene-02.jpg",
+      "kicker": "RUTH 2:14",
+      "sub": "AND BOAZ SAID UNTO HER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Ruth came to gather what was left in the field. At mealtime she was invited to sit down.",
+      "img": "short-provisionruth2v14-scene-03.jpg",
+      "kicker": "MEALTIME",
+      "sub": "RUTH CAME TO GATHER WHAT WAS LEFT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God, thank you for the difference between handing someone food and making room beside us.",
+      "img": "short-provisionruth2v14-scene-04.jpg",
+      "kicker": "DIFFERENCE",
+      "sub": "GOD, THANK YOU FOR THE DIFFERENCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Forgive the times I have offered help in a way that made another person feel small.",
+      "img": "short-provisionruth2v14-scene-05.jpg",
+      "kicker": "FORGIVE",
+      "sub": "FORGIVE THE TIMES I HAVE OFFERED",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "May there be a seat at our table where a newcomer can eat without explaining their need.",
+      "img": "short-provisionruth2v14-scene-06.jpg",
+      "kicker": "EXPLAINING",
+      "sub": "MAY THERE BE A SEAT AT OUR TABLE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach us the kindness of a shared meal. Amen.",
+      "img": "short-provisionruth2v14-scene-07.jpg",
+      "kicker": "KINDNESS",
+      "sub": "TEACH US THE KINDNESS OF A SHARED",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A place beside the workers."
+    ],
+    [
+      3,
+      19,
+      "And Boaz said unto her, At mealtime come thou hither, and eat of the bread, and dip thy morsel in the vinegar. And she sat beside the reapers: and he reached her parched corn, and she did eat, and was sufficed, and left."
+    ],
+    [
+      19,
+      26,
+      "Ruth came to gather what was left in the field. At mealtime she was invited to sit down."
+    ],
+    [
+      26,
+      32,
+      "God, thank you for the difference between handing someone food and making room beside us."
+    ],
+    [
+      32,
+      38,
+      "Forgive the times I have offered help in a way that made another person feel small."
+    ],
+    [
+      38,
+      44,
+      "May there be a seat at our table where a newcomer can eat without explaining their need."
+    ],
+    [
+      44,
+      48,
+      "Teach us the kindness of a shared meal. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A PLACE BESIDE THE",
+        "WORKERS."
+      ],
+      [
+        "WORKERS"
+      ],
+      "RUTH 2:14"
+    ],
+    [
+      3,
+      19,
+      [
+        "UNTO HER AT MEALTIME",
+        "COME THOU HITHER"
+      ],
+      [
+        "MEALTIME"
+      ],
+      "RUTH 2:14"
+    ],
+    [
+      19,
+      26,
+      [
+        "THE FIELD AT MEALTIME",
+        "SHE WAS INVITED"
+      ],
+      [
+        "MEALTIME"
+      ],
+      "RUTH 2:14"
+    ],
+    [
+      26,
+      32,
+      [
+        "YOU FOR THE DIFFERENCE",
+        "BETWEEN HANDING",
+        "SOMEONE"
+      ],
+      [
+        "DIFFERENCE"
+      ],
+      "RUTH 2:14"
+    ],
+    [
+      32,
+      38,
+      [
+        "FORGIVE THE TIMES I"
+      ],
+      [
+        "FORGIVE"
+      ],
+      "RUTH 2:14"
+    ],
+    [
+      38,
+      44,
+      [
+        "CAN EAT WITHOUT",
+        "EXPLAINING THEIR NEED"
+      ],
+      [
+        "EXPLAINING"
+      ],
+      "RUTH 2:14"
+    ],
+    [
+      44,
+      48,
+      [
+        "TEACH US THE KINDNESS",
+        "OF A SHARED"
+      ],
+      [
+        "KINDNESS"
+      ],
+      "RUTH 2:14"
+    ]
+  ],
+  "beats": [],
+  "scripture": "Ruth 2:14",
+  "authored_by": "editorial-ai",
+  "scripture_translation": "kjv"
+}

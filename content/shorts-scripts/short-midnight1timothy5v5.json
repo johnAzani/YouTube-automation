@@ -1,0 +1,235 @@
+{
+  "key": "short-midnight1timothy5v5",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "1 TIMOTHY 5:5 PRAYER",
+    "ONE EMPTY CHAIR"
+  ],
+  "poster": [
+    "1 TIMOTHY 5:5 PRAYER",
+    "1 TIMOTHY 5:5",
+    "ONE EMPTY CHAIR",
+    "AFTER THE HOUSE GOES QUIET"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "warm light empty chair beside window",
+    "sun rays through pine trees dawn mist peaceful",
+    "quiet lake reflection first light of morning",
+    "warm sunrise horizon over calm hills",
+    "dew on grass in early morning light close up",
+    "sunlight breaking through morning fog on a ridge",
+    "calm sky with pink and gold clouds at dawn"
+  ],
+  "scenes": [
+    {
+      "a": "The other chair is empty.",
+      "img": "short-midnight1timothy5v5-scene-01.jpg",
+      "kicker": "ONE EMPTY CHAIR",
+      "sub": "AFTER THE HOUSE GOES QUIET",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "Now she that is a widow indeed, and desolate, trusteth in God, and continueth in supplications and prayers night and day.",
+      "img": "short-midnight1timothy5v5-scene-02.jpg",
+      "kicker": "1 TIMOTHY 5:5",
+      "sub": "NOW SHE THAT IS A WIDOW INDEED",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "This letter speaks about a widow who has no one to depend on. It also calls families to care.",
+      "img": "short-midnight1timothy5v5-scene-03.jpg",
+      "kicker": "FAMILIES",
+      "sub": "THIS LETTER SPEAKS ABOUT A WIDOW",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God, the quiet after supper can stretch a long way into the night.",
+      "img": "short-midnight1timothy5v5-scene-04.jpg",
+      "kicker": "STRETCH",
+      "sub": "GOD, THE QUIET AFTER SUPPER CAN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be near to the person who still reaches for a second cup without thinking.",
+      "img": "short-midnight1timothy5v5-scene-05.jpg",
+      "kicker": "THINKING",
+      "sub": "BE NEAR TO THE PERSON WHO STILL",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Bring to mind someone I have stopped calling because I thought enough time had passed.",
+      "img": "short-midnight1timothy5v5-scene-06.jpg",
+      "kicker": "SOMEONE",
+      "sub": "BRING TO MIND SOMEONE I HAVE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When morning comes, help me offer company that lasts longer than a single polite visit. Amen.",
+      "img": "short-midnight1timothy5v5-scene-07.jpg",
+      "kicker": "MORNING",
+      "sub": "WHEN MORNING COMES, HELP ME OFFER",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The other chair is empty."
+    ],
+    [
+      3,
+      11,
+      "Now she that is a widow indeed, and desolate, trusteth in God, and continueth in supplications and prayers night and day."
+    ],
+    [
+      11,
+      18,
+      "This letter speaks about a widow who has no one to depend on. It also calls families to care."
+    ],
+    [
+      18,
+      23,
+      "God, the quiet after supper can stretch a long way into the night."
+    ],
+    [
+      23,
+      28,
+      "Be near to the person who still reaches for a second cup without thinking."
+    ],
+    [
+      28,
+      34,
+      "Bring to mind someone I have stopped calling because I thought enough time had passed."
+    ],
+    [
+      34,
+      40,
+      "When morning comes, help me offer company that lasts longer than a single polite visit. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE OTHER CHAIR IS",
+        "EMPTY."
+      ],
+      [
+        "OTHER"
+      ],
+      "1 TIMOTHY 5:5"
+    ],
+    [
+      3,
+      11,
+      [
+        "AND CONTINUETH IN",
+        "SUPPLICATIONS AND",
+        "PRAYERS NIGHT"
+      ],
+      [
+        "SUPPLICATIONS"
+      ],
+      "1 TIMOTHY 5:5"
+    ],
+    [
+      11,
+      18,
+      [
+        "IT ALSO CALLS FAMILIES",
+        "TO CARE"
+      ],
+      [
+        "FAMILIES"
+      ],
+      "1 TIMOTHY 5:5"
+    ],
+    [
+      18,
+      23,
+      [
+        "AFTER SUPPER CAN",
+        "STRETCH A LONG WAY"
+      ],
+      [
+        "STRETCH"
+      ],
+      "1 TIMOTHY 5:5"
+    ],
+    [
+      23,
+      28,
+      [
+        "SECOND CUP WITHOUT",
+        "THINKING"
+      ],
+      [
+        "THINKING"
+      ],
+      "1 TIMOTHY 5:5"
+    ],
+    [
+      28,
+      34,
+      [
+        "BRING TO MIND SOMEONE",
+        "I HAVE STOPPED"
+      ],
+      [
+        "SOMEONE"
+      ],
+      "1 TIMOTHY 5:5"
+    ],
+    [
+      34,
+      40,
+      [
+        "WHEN MORNING COMES",
+        "HELP ME"
+      ],
+      [
+        "MORNING"
+      ],
+      "1 TIMOTHY 5:5"
+    ]
+  ],
+  "beats": [],
+  "scripture": "1 Timothy 5:5",
+  "authored_by": "editorial-ai",
+  "scripture_translation": "kjv"
+}

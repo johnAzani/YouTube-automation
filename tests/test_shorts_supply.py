@@ -162,3 +162,18 @@ def test_the_sentence_never_makes_a_channel_look_able_when_it_is_not():
         sentence = sup._sentence(names, names)
         assert "cannot make another Short" in sentence
         assert "can make another Short" not in sentence.replace("cannot", "")
+
+
+def test_two_ready_is_not_a_day_and_surplus_cannot_transfer(monkeypatch):
+    from pipeline.supply import SHORTS_PER_DAY, SHORTS_READY_TARGET
+    counts = {'prayer3': 2, 'prayer4': SHORTS_PER_DAY, 'prayer7': SHORTS_READY_TARGET + 8}
+    monkeypatch.setattr(sup, '_ready_count', counts.get)
+    monkeypatch.setattr(sup, '_companion_left', lambda _: [])
+    monkeypatch.setattr('pipeline.evergreen_shorts.candidates', lambda *args, **kwargs: [])
+    report = sup.build_report(list(counts))
+    assert report['under_floor'] == []
+    assert report['under_day'] == ['prayer3']
+    assert [r['full_days'] for r in report['channels']] == [0, 1, 3]
+    assert report['needed_for_target'] == 2 * SHORTS_READY_TARGET - 2 - SHORTS_PER_DAY
+    assert 'Less than one full day ready: prayer3.' in report['sentence']
+    assert report['channels'][0]['needed_for_day'] == SHORTS_PER_DAY - 2

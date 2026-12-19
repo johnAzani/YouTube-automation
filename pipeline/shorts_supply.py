@@ -15,7 +15,7 @@ A channel makes a Short from one of three things, in this order (see
 ``GeminiBrain.replenish_shorts_queue``): a seasonal Short for the day, a
 companion Short for a queued long-form that has none, or a standalone Short on a
 passage from ``EVERGREEN`` or the channel's own roadmap ahead of the long-form.
-When all three are empty, the runway falls one video a day and nothing in the
+When all three are empty, the runway falls one video per publishing slot and nothing in the
 pipeline stops it.
 
 This module counts all three, per channel, and says which one is the binding
@@ -36,14 +36,14 @@ from pathlib import Path
 from typing import Any
 
 from pipeline.books import split_reference
+from pipeline.supply import SHORTS_PER_DAY, SHORTS_READY_TARGET
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT_PATH = ROOT / "content" / "research" / "shorts_supply.json"
 QUEUE_DIR = ROOT / "content" / "queue"
 PUBLISHED_DIR = ROOT / "content" / "published"
 
-#: How many ready Shorts a channel should hold. Matches
-#: ``tests/test_multi_channel_resilience.py`` and ``supply.SHORTS_READY_TARGET``.
+#: Emergency minimum, distinct from the daily schedule and two-day target.
 READY_FLOOR = 2
 
 
@@ -202,6 +202,9 @@ def measure(channel_id: str) -> dict[str, Any]:
     return {
         "channel": channel_id,
         "ready": ready,
+        "full_days": ready // SHORTS_PER_DAY,
+        "needed_for_day": max(0, SHORTS_PER_DAY - ready),
+        "needed_for_target": max(0, SHORTS_READY_TARGET - ready),
         "standalone_passages": len(standalone),
         "standalone_examples": standalone[:5],
         "companion_longforms": len(companions),
@@ -209,10 +212,12 @@ def measure(channel_id: str) -> dict[str, Any]:
         "verdict": verdict,
         # The one to fix first, when there is one.
         "binding": (
-            "enough ready Shorts" if verdict == "enough"
+            "two-day target met" if ready >= SHORTS_READY_TARGET
+            else "one day covered; below the two-day target" if ready >= SHORTS_PER_DAY
+            else "minimum met but less than one day ready" if verdict == "enough"
             else "no passage and no companion: this channel cannot make another Short"
             if verdict == "dry"
-            else "authorable, and will be on the next pass"
+            else "sources available; authoring still required"
         ),
     }
 
@@ -236,11 +241,9 @@ def _sentence(thin: list[str], dry: list[str]) -> str:
                      "is free and no queued long-form is waiting for its companion"
                      % ", ".join(dry))
     elif len(thin) == 1:
-        parts.append("but it has passages to author from, so the next scheduled "
-                     "pass fills it")
+        parts.append("but it has passages to author from; replenishment is not guaranteed")
     else:
-        parts.append("but they have passages to author from, so the next scheduled "
-                     "pass fills them")
+        parts.append("but they have passages to author from; replenishment is not guaranteed")
     return "; ".join(parts) + "."
 
 
@@ -251,15 +254,27 @@ def build_report(channels: list[str] | None = None) -> dict[str, Any]:
     rows = [measure(name) for name in names]
     dry = [r["channel"] for r in rows if r["verdict"] == "dry"]
     thin = [r["channel"] for r in rows if r["ready"] < READY_FLOOR]
+    # A surplus on one channel cannot cover another channel's release slots.
+    under_day = [r["channel"] for r in rows if r["needed_for_day"]]
+    gap = sum(r["needed_for_target"] for r in rows)
+    sentence = _sentence(thin, dry)
+    if under_day:
+        sentence += f" Less than one full day ready: {', '.join(under_day)}."
+    if gap:
+        sentence += f" Additional Shorts needed for the two-day target: {gap}."
     return {
         "schema": 1,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "channels": rows,
         "ready_floor": READY_FLOOR,
         "under_floor": thin,
+        "daily_slots": SHORTS_PER_DAY,
+        "ready_target": SHORTS_READY_TARGET,
+        "under_day": under_day,
+        "needed_for_target": gap,
         "dry": dry,
         "total_sources": sum(r["sources"] for r in rows),
-        "sentence": _sentence(thin, dry),
+        "sentence": sentence,
         "not_claimed": [
             "that more passages would produce more views. The supply reading says what "
             "can be authored, not what will be watched.",
@@ -286,10 +301,11 @@ def main(argv: list[str] | None = None) -> int:
     if args.json:
         print(json.dumps(report, indent=1, sort_keys=True))
     else:
-        print(f'{"channel":14}{"ready":>7}{"passages":>10}{"companions":>12}  verdict')
+        print(f'{"channel":14}{"ready":>7}{"days":>6}{"gap":>6}{"passages":>10}{"companions":>12}  supply')
         for row in report["channels"]:
-            print(f'{row["channel"]:14}{row["ready"]:7}{row["standalone_passages"]:10}'
-                  f'{row["companion_longforms"]:12}  {row["verdict"]}')
+            print(f'{row["channel"]:14}{row["ready"]:7}{row["full_days"]:6}{row["needed_for_target"]:6}'
+                  f'{row["standalone_passages"]:10}'
+                  f'{row["companion_longforms"]:12}  {row["binding"]}')
         print()
         print(report["sentence"])
     if not args.no_write:
