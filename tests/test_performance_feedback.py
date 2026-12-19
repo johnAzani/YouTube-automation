@@ -627,3 +627,14 @@ class TestBrainIntegration:
         assert cand.get("scripture")
         assert seen_channels == ["prayer3"]
 
+
+
+def test_truncated_published_reference_requires_consistent_evidence():
+    from types import SimpleNamespace
+    from pipeline.performance_feedback import receipt_scripture
+    doc = SimpleNamespace(title='A hard task: Deuteronomy', status='published',
+                          tags=['deuteronomy 3:28'], meta={'seo_hook': 'Deuteronomy 3:28',
+                                                          'description': 'Deuteronomy 3:28'})
+    assert receipt_scripture(doc) == 'Deuteronomy 3'
+    doc.meta['description'] = 'Deuteronomy 3:280'
+    assert not receipt_scripture(doc)

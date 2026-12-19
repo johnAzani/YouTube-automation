@@ -315,7 +315,31 @@ def classify_theme(title: str, tags: Iterable[str] = ()) -> str:
         for kw in kws:
             if kw in tag_hay:
                 return theme
+    # Use explicit branding only after specific themes have had their turn.
+    if "the morning altar" in hay or "mercy first thing" in hay:
+        return "morning_mercy_renewal"
+    if "honest labour bears fruit" in hay:
+        return "provision_work"
+    if "your house needs the presence of god" in hay:
+        return "family_household"
     return "general_prayer"
+
+
+def receipt_scripture(doc) -> str:
+    """Recover a truncated book ending only with matching independent metadata."""
+    chapter = extract_scripture(doc.title)
+    if chapter or doc.status != "published":
+        return chapter
+    book = doc.title.rsplit(":", 1)[-1].strip()
+    refs = {tag.strip().lower() for tag in doc.tags
+            if re.fullmatch(re.escape(book) + r" \d+:\d+(?:-\d+)?", tag.strip(), re.I)}
+    if len(refs) != 1:
+        return ""
+    ref = refs.pop()
+    for field in ("seo_hook", "description"):
+        if not re.search(r"\b" + re.escape(ref) + r"(?![\d-])", str(doc.meta.get(field, "")), re.I):
+            return ""
+    return extract_scripture(ref)
 
 
 def extract_scripture(title: str) -> str:
@@ -401,7 +425,7 @@ def load_published_index(
             "title": title,
             "format": doc.format,
             "channel": doc.channel,
-            "scripture": extract_scripture(title),
+            "scripture": receipt_scripture(doc),
             "theme": classify_theme(title, doc.tags),
             "published_on": str(doc.meta.get("published_on", "") or ""),
         }
