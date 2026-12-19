@@ -169,6 +169,7 @@ class TestVerseLevelClassification:
     ("When You Have Seen Great and Sore Troubles: Psalm 71:20-21", "healing_recovery"),
     ("Healing Every Sickness and Every Disease: Matthew 9:35", "healing_recovery"),
     ("Gathering the Fragments of Honest Labour: John 6:11-13", "provision_work"),
+    ("Plenteous in Every Work of Thine Hand: Deuteronomy 30:9", "provision_work"),
     ("The God Who Sustains You in the Wilderness: Deuteronomy 2:7", "provision_work"),
 ])
 def test_specific_ministry_titles_are_ranked(title, theme):

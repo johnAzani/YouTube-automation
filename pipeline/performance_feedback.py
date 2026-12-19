@@ -195,6 +195,7 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "bread", "bills", "discretion", "blessings chase", "chase you down",
         # Specific published titles, not their passages or broad shared words.
         "gathering the fragments of honest labour",
+        "plenteous in every work of thine hand",
         "the god who sustains you in the wilderness",
         # "The LORD shall give that which is good" (Psalm 85:12) — the
         # provision this channel prays for, in the words the channel's own
