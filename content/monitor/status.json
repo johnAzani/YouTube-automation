@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:02:29.215421+00:00",
+  "generated_at": "2026-12-19T22:05:54.739398+00:00",
   "healthy": true,
   "automations": [
     {
@@ -8,8 +8,8 @@
       "crons": [
         "14 20 * * *"
       ],
-      "last_run": "2026-12-19T20:21:54+00:00",
-      "last_conclusion": "success",
+      "last_run": "2026-12-19T22:05:18+00:00",
+      "last_conclusion": null,
       "last_success": "2026-12-19T20:21:54+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-19T12:02:52+00:00",
@@ -77,7 +77,7 @@
       "failures_5": 0,
       "effect": "writes content/community/<id>-READY.md",
       "verdict": "OK",
-      "detail": "last success 69.1h ago",
+      "detail": "last success 69.2h ago",
       "severity": "ok"
     },
     {
@@ -96,7 +96,7 @@
       "failures_5": 0,
       "effect": "writes content/queue/ or content/shorts-scripts/",
       "verdict": "OK",
-      "detail": "last success 6.3h ago",
+      "detail": "last success 6.4h ago",
       "severity": "ok"
     },
     {
@@ -115,7 +115,7 @@
       "failures_5": 0,
       "effect": "",
       "verdict": "OK",
-      "detail": "last success 14.2h ago",
+      "detail": "last success 14.3h ago",
       "severity": "ok"
     },
     {
@@ -162,8 +162,8 @@
       "crons": [
         "41 18 * * 5"
       ],
-      "last_run": "2026-12-19T20:21:54+00:00",
-      "last_conclusion": "success",
+      "last_run": "2026-12-19T22:04:24+00:00",
+      "last_conclusion": null,
       "last_success": "2026-12-19T20:21:54+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-04T02:04:57+00:00",
@@ -181,9 +181,9 @@
       "crons": [
         "23 */3 * * *"
       ],
-      "last_run": "2026-12-19T22:00:55+00:00",
+      "last_run": "2026-12-19T22:05:18+00:00",
       "last_conclusion": null,
-      "last_success": "2026-12-19T21:29:32+00:00",
+      "last_success": "2026-12-19T22:00:55+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-05T06:53:17+00:00",
       "last_slot": "2026-12-19T21:23:00+00:00",
@@ -191,7 +191,7 @@
       "failures_5": 0,
       "effect": "this report",
       "verdict": "OK",
-      "detail": "last success 0.6h ago",
+      "detail": "last success 0.1h ago",
       "severity": "ok"
     },
     {
@@ -204,9 +204,9 @@
         "14 19 * * *",
         "14 23 * * *"
       ],
-      "last_run": "2026-12-19T18:26:02+00:00",
+      "last_run": "2026-12-19T22:03:54+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-19T18:26:02+00:00",
+      "last_success": "2026-12-19T22:03:54+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-19T05:10:15+00:00",
       "last_slot": "2026-12-19T19:14:00+00:00",
@@ -214,7 +214,7 @@
       "failures_5": 1,
       "effect": "publishes a video: content/published/ gains a receipt with a video id",
       "verdict": "OK",
-      "detail": "last success 3.6h ago",
+      "detail": "last success 0.0h ago",
       "severity": "ok"
     },
     {
@@ -233,7 +233,7 @@
       "failures_5": 0,
       "effect": "",
       "verdict": "OK",
-      "detail": "last success 11.0h ago",
+      "detail": "last success 11.1h ago",
       "severity": "ok"
     },
     {
@@ -242,9 +242,9 @@
       "crons": [
         "47 0,3,6,9,12,15,18,21 * * *"
       ],
-      "last_run": "2026-12-19T22:00:55+00:00",
-      "last_conclusion": "success",
-      "last_success": "2026-12-19T22:00:55+00:00",
+      "last_run": "2026-12-19T22:05:21+00:00",
+      "last_conclusion": null,
+      "last_success": "2026-12-19T22:04:06+00:00",
       "runs_14d": 20,
       "last_edited": "2026-11-07T19:31:06+00:00",
       "last_slot": "2026-12-19T21:47:00+00:00",
@@ -261,8 +261,8 @@
       "crons": [
         "52 4 * * *"
       ],
-      "last_run": "2026-12-19T17:38:00+00:00",
-      "last_conclusion": "success",
+      "last_run": "2026-12-19T22:05:18+00:00",
+      "last_conclusion": null,
       "last_success": "2026-12-19T17:38:00+00:00",
       "runs_14d": 20,
       "last_edited": "2026-11-23T08:33:22+00:00",
@@ -271,7 +271,7 @@
       "failures_5": 1,
       "effect": "proves main still passes its own unit tests (queue and publish commits skip them)",
       "verdict": "OK",
-      "detail": "last success 4.4h ago",
+      "detail": "last success 4.5h ago",
       "severity": "ok"
     },
     {
@@ -290,7 +290,7 @@
       "failures_5": 0,
       "effect": "writes content/research/thumbnail_campaign.json: which thumbnail concept earns the click",
       "verdict": "OK",
-      "detail": "last success 11.4h ago",
+      "detail": "last success 11.5h ago",
       "severity": "ok"
     }
   ],
@@ -337,7 +337,7 @@
     },
     {
       "outcome": "last upload (prayer8)",
-      "detail": "The Covenant Shield: 2026-12-19 (2h ago \u2014 short-shielddeuteronomy32v11-protection-prayer.md)",
+      "detail": "The Covenant Shield: 2026-12-19 (3h ago \u2014 short-shielddeuteronomy32v11-protection-prayer.md)",
       "severity": "ok"
     },
     {
