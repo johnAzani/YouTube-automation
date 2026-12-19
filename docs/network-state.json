@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:14:20Z",
+  "generated_at": "2026-12-19T16:21:24Z",
   "monitor_generated_at": "2026-12-19T16:10:45.339712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1824,
+    "published_total": 1825,
     "published_longform": 669,
-    "published_shorts": 1155,
-    "public_total": 1822,
+    "published_shorts": 1156,
+    "public_total": 1823,
     "queued_longform": 123,
-    "queued_shorts": 73,
+    "queued_shorts": 72,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 175,
+        "published_total": 176,
         "published_longform": 58,
-        "published_shorts": 117,
+        "published_shorts": 118,
         "thumbnail_pending": 0,
-        "public_total": 175,
+        "public_total": 176,
         "queued_longform": 14,
         "queued_other": 8,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1SAMUEL23V14",
-        "title": "Pray This 1 Samuel 23:14 Prayer for Divine Protection | God Delivered Him Not #Shorts",
+        "id": "SHORT-SHIELD2CORINTHIANS1V10",
+        "title": "Pray This 2 Corinthians 1:10 Prayer for Divine Protection | God Will Yet Deliver #Shorts",
         "format": "short",
-        "youtube_video_id": "PXy3564Ln2o",
-        "watch_url": "https://www.youtube.com/shorts/PXy3564Ln2o",
+        "youtube_video_id": "Ya4WO3eKZ8I",
+        "watch_url": "https://www.youtube.com/shorts/Ya4WO3eKZ8I",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T10:51:46Z"
+        "published_at": "2026-12-19T16:20:05Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield2corinthians1v10",
-        "scripture": "2 Corinthians 1:10",
+        "short": "short-shielddeuteronomy32v11",
+        "scripture": "Deuteronomy 32:11",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD2CORINTHIANS1V10",
+      "slug": "short-shield2corinthians1v10-protection-prayer",
+      "file": "short-shield2corinthians1v10-protection-prayer.md",
+      "title": "Pray This 2 Corinthians 1:10 Prayer for Divine Protection | God Will Yet Deliver #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T16:20:05Z",
+      "youtube_video_id": "Ya4WO3eKZ8I",
+      "watch_url": "https://www.youtube.com/shorts/Ya4WO3eKZ8I",
+      "youtu_be_url": "https://youtu.be/Ya4WO3eKZ8I",
+      "shorts_url": "https://www.youtube.com/shorts/Ya4WO3eKZ8I",
+      "studio_url": "https://studio.youtube.com/video/Ya4WO3eKZ8I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Ya4WO3eKZ8I/hqdefault.jpg",
+      "thumb_text": "THE COVENANT SHIELD \u00b7 DIVINE PROTECTION",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 598
+    },
     {
       "id": "SHORT-HEALINGISAIAH38V3",
       "slug": "short-healingisaiah38v3-restoration-prayer",
@@ -46725,17 +46749,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield2corinthians1v10",
-        "file": "0000-short-shield2corinthians1v10.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 1:10",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shielddeuteronomy32v11",
