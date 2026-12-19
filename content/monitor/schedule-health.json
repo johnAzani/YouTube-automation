@@ -9,13 +9,6 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 192,
-      "name": "Thumbnail campaign (which concept earns the click)",
-      "ran_at": "2026-12-18T08:19:42+00:00",
-      "slot": "2026-12-18T05:07:00+00:00",
-      "workflow": "thumbnail-campaign.yml"
-    },
-    {
       "late_minutes": 170,
       "name": "Growth autopilot",
       "ran_at": "2026-12-19T05:04:39+00:00",
@@ -37,8 +30,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T05:05:41.511252+00:00",
-  "last_run_at": "2026-12-19T05:04:40+00:00",
+  "generated_at": "2026-12-19T05:07:37.017162+00:00",
+  "last_run_at": "2026-12-19T05:06:37+00:00",
   "on_time": [
     {
       "late_minutes": 71,
