@@ -2,7 +2,7 @@
 id: '1106'
 title: 'Plenteous in Every Work of Thine Hand: Deuteronomy 30:9'
 slug: plenteous-in-every-work-of-thine-hand-deuteronomy-30-9
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T11:52:50Z"
+youtube_video_id: "XMsfMsmBFiM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3a71d6e5d7afed77e6f0e0951b3b82a28be57baa9f4d109519c54234f38c6d26", "sha256:53037a60f331a1296a8914b6d5dc3ca2e6f2a61cb0d05e65dc02a2a3e503d303", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "url:0c36d431ee2b7ca071cd86cc758f8a70331d534928aa6c63f97b96b0d82259b3", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522", "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 536.89
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1b64c788cf5f808d.mp4"
+thumbnail_backdrop_id: "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

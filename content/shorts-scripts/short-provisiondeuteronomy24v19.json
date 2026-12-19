@@ -1,0 +1,233 @@
+{
+  "key": "short-provisiondeuteronomy24v19",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "PROVISION IN",
+    "THE FIELD"
+  ],
+  "poster": [
+    "THE LEFTOVERS",
+    "OF YOUR LABOR",
+    "REVEAL GODS",
+    "CARE FOR YOU"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit golden wheat field at harvest",
+    "close up of lone sheaf of wheat in field",
+    "soft morning light on rustic stone table",
+    "wide view of peaceful valley at dawn",
+    "gentle stream flowing through autumn woods",
+    "close up of open ancient manuscript on wood"
+  ],
+  "scenes": [
+    {
+      "a": "That forgotten sheaf remains in your field.",
+      "img": "short-provisiondeuteronomy24v19-scene-01.jpg",
+      "kicker": "THE FORGOTTEN SHEAF",
+      "sub": "GRACE IN THE REMNANTS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Consider the provision found in this ancient instruction.",
+      "img": "short-provisiondeuteronomy24v19-scene-02.jpg",
+      "kicker": "HIS PROMISE",
+      "sub": "A WORD OF TRUTH",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When thou cuttest down thine harvest in thy field, and hast forgot a sheaf in the field, thou shalt not go again to fetch it: it shall be for the stranger, for the fatherless, and for the widow: that the LORD thy God may bless thee in all the work of thine hands.",
+      "img": "short-provisiondeuteronomy24v19-scene-03.jpg",
+      "kicker": "THE SCRIPTURE",
+      "sub": "DEUTERONOMY 24:19",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, teach me to trust that what I leave behind is in Your hands.",
+      "img": "short-provisiondeuteronomy24v19-scene-04.jpg",
+      "kicker": "A HUMBLE PRAYER",
+      "sub": "SURRENDERING CONTROL",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let my work honor You, knowing You provide for the needs of all.",
+      "img": "short-provisiondeuteronomy24v19-scene-05.jpg",
+      "kicker": "DAILY STEWARDSHIP",
+      "sub": "RESTING IN HIS CARE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That forgotten sheaf remains in your field.",
+      "img": "short-provisiondeuteronomy24v19-scene-06.jpg",
+      "kicker": "HIS FAITHFULNESS",
+      "sub": "HIS PROVISION ENDURES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That forgotten sheaf remains in your field."
+    ],
+    [
+      3,
+      7,
+      "Consider the provision found in this ancient instruction."
+    ],
+    [
+      7,
+      25,
+      "When thou cuttest down thine harvest in thy field, and hast forgot a sheaf in the field, thou shalt not go again to fetch it: it shall be for the stranger, for the fatherless, and for the widow: that the LORD thy God may bless thee in all the work of thine hands."
+    ],
+    [
+      25,
+      30,
+      "Lord, teach me to trust that what I leave behind is in Your hands."
+    ],
+    [
+      30,
+      35,
+      "Let my work honor You, knowing You provide for the needs of all."
+    ],
+    [
+      35,
+      40,
+      "Amen. That forgotten sheaf remains in your field."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT FORGOTTEN",
+        "SHEAF REMAINS",
+        "IN YOUR FIELD"
+      ],
+      [
+        "FORGOTTEN",
+        "SHEAF"
+      ],
+      "DEUT 24 : 19"
+    ],
+    [
+      3,
+      7,
+      [
+        "CONSIDER THE",
+        "PROVISION FOUND",
+        "IN HIS WORD"
+      ],
+      [
+        "PROVISION"
+      ],
+      "DEUT 24 : 19"
+    ],
+    [
+      7,
+      25,
+      [
+        "THOU SHALT NOT",
+        "GO AGAIN",
+        "TO FETCH IT"
+      ],
+      [
+        "THOU SHALT NOT"
+      ],
+      "DEUT 24 : 19"
+    ],
+    [
+      25,
+      30,
+      [
+        "LORD TEACH ME",
+        "TO TRUST",
+        "YOUR HANDS"
+      ],
+      [
+        "TRUST"
+      ],
+      "DEUT 24 : 19"
+    ],
+    [
+      30,
+      35,
+      [
+        "LET MY WORK",
+        "HONOR YOU",
+        "DAILY"
+      ],
+      [
+        "HONOR"
+      ],
+      "DEUT 24 : 19"
+    ],
+    [
+      35,
+      40,
+      [
+        "AMEN",
+        "THAT FORGOTTEN",
+        "SHEAF REMAINS"
+      ],
+      [
+        "AMEN"
+      ],
+      "DEUT 24 : 19"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That forgotten sheaf remains in your field.",
+      "kind": "phrase",
+      "words": [
+        "FORGOTTEN",
+        "SHEAF"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When thou cuttest down thine harvest in thy field, and hast forgot a sheaf in the field, thou shalt not go again to fetch it: it shall be for the stranger, for the fatherless, and for the widow: that the LORD thy God may bless thee in all the work of thine hands.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "BLESS",
+        "THEE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 24:19",
+  "scripture_translation": "kjv"
+}

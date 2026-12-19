@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:53:26Z",
+  "generated_at": "2026-12-19T11:54:23Z",
   "monitor_generated_at": "2026-12-19T11:48:41.438177+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1818,
-    "published_longform": 668,
-    "published_shorts": 1150,
-    "public_total": 1816,
-    "queued_longform": 122,
+    "published_total": 1820,
+    "published_longform": 669,
+    "published_shorts": 1151,
+    "public_total": 1818,
+    "queued_longform": 121,
     "queued_shorts": 40,
     "automations_ok": 15,
     "automations_total": 15,
@@ -436,28 +436,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 178,
-        "published_longform": 63,
-        "published_shorts": 115,
+        "published_total": 180,
+        "published_longform": 64,
+        "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 178,
-        "queued_longform": 12,
+        "public_total": 180,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONEXODUS16V18",
-        "title": "Pray This Exodus 16:18 Prayer for Open Doors & Provision | Enough For Each Home #Shorts",
-        "format": "short",
-        "youtube_video_id": "ZJ64aE3ojTs",
-        "watch_url": "https://www.youtube.com/shorts/ZJ64aE3ojTs",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T05:16:26Z"
-      },
-      "next_queued_longform": {
         "id": "1106",
         "title": "Plenteous in Every Work of Thine Hand: Deuteronomy 30:9",
-        "words": 1360,
+        "format": "longform",
+        "youtube_video_id": "XMsfMsmBFiM",
+        "watch_url": "https://youtu.be/XMsfMsmBFiM",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T11:52:50Z"
+      },
+      "next_queued_longform": {
+        "id": "1107",
+        "title": "When Work Goes Unrecognized: Isaiah 3:10 | The Provision Table",
+        "words": 1285,
         "status": "approved"
       },
       "next_queued_short": {
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1106",
+      "slug": "plenteous-in-every-work-of-thine-hand-deuteronomy-30-9",
+      "file": "1106-plenteous-in-every-work-of-thine-hand-deuteronomy-30-9.md",
+      "title": "Plenteous in Every Work of Thine Hand: Deuteronomy 30:9",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T11:52:50Z",
+      "youtube_video_id": "XMsfMsmBFiM",
+      "watch_url": "https://youtu.be/XMsfMsmBFiM",
+      "youtu_be_url": "https://youtu.be/XMsfMsmBFiM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/XMsfMsmBFiM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XMsfMsmBFiM/hqdefault.jpg",
+      "thumb_text": "PLENTEOUS IN EVERY WORK",
+      "thumbnail_pending": false,
+      "duration_label": "8m 57s",
+      "words": 1360
+    },
+    {
       "id": "0859",
       "slug": "the-spirit-of-wisdom-and-counsel-isaiah-11-2",
       "file": "0859-the-spirit-of-wisdom-and-counsel-isaiah-11-2.md",
@@ -781,6 +805,30 @@
       "thumbnail_pending": false,
       "duration_label": "50s",
       "words": 606
+    },
+    {
+      "id": "SHORT-PROVISIONDEUTERONOMY24V19",
+      "slug": "short-provisiondeuteronomy24v19-stewardship-prayer",
+      "file": "short-provisiondeuteronomy24v19-stewardship-prayer.md",
+      "title": "Pray This Deuteronomy 24:19 Prayer for Open Doors & Provision | Care For You #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T10:50:56Z",
+      "youtube_video_id": "9NO6XRfqY-0",
+      "watch_url": "https://www.youtube.com/shorts/9NO6XRfqY-0",
+      "youtu_be_url": "https://youtu.be/9NO6XRfqY-0",
+      "shorts_url": "https://www.youtube.com/shorts/9NO6XRfqY-0",
+      "studio_url": "https://studio.youtube.com/video/9NO6XRfqY-0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9NO6XRfqY-0/hqdefault.jpg",
+      "thumb_text": "THE LEFTOVERS \u00b7 OF YOUR LABOR",
+      "thumbnail_pending": false,
+      "duration_label": "42s",
+      "words": 594
     },
     {
       "id": "SHORT-HEALINGJOHN11V33",
@@ -45035,19 +45083,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1279
-      },
-      {
-        "id": "1106",
-        "slug": "plenteous-in-every-work-of-thine-hand-deuteronomy-30-9",
-        "file": "1106-plenteous-in-every-work-of-thine-hand-deuteronomy-30-9.md",
-        "title": "Plenteous in Every Work of Thine Hand: Deuteronomy 30:9",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1360
       },
       {
         "id": "1107",
