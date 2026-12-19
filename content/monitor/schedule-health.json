@@ -65,8 +65,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T00:31:29.006649+00:00",
-  "last_run_at": "2026-12-19T00:30:39+00:00",
+  "generated_at": "2026-12-19T00:53:59.781326+00:00",
+  "last_run_at": "2026-12-19T00:53:05+00:00",
   "on_time": [
     {
       "late_minutes": 32,
@@ -104,10 +104,10 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 45,
+      "late_minutes": 6,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-18T22:32:56+00:00",
-      "slot": "2026-12-18T21:47:00+00:00",
+      "ran_at": "2026-12-19T00:53:05+00:00",
+      "slot": "2026-12-19T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
