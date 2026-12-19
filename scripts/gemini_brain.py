@@ -168,7 +168,11 @@ def cmd_author_shorts(brain: GeminiBrain) -> int:
     from pipeline.short_release import count_ready_shorts
     from pipeline.shorts_supply import READY_FLOOR
 
+    from pipeline.gemini_client import authoring_fits
     ready = count_ready_shorts(channel_id=brain.channel_id)
+    if ready < SHORTS_READY_TARGET and not authoring_fits():
+        print(f"::warning title=Shorts top-up deferred::{brain.channel_id}: {ready} ready; "
+              "reserving time to save finished work. The next pass can resume.")
     print(f"[gemini-brain] {brain.channel_id}: {ready} ready Shorts; "
           f"minimum {READY_FLOOR}, target {SHORTS_READY_TARGET}.")
     if ready < READY_FLOOR:

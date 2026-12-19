@@ -109,6 +109,11 @@ jobs:
       GEMINI_API_KEY: ${{ contains(fromJSON('["secret-place","prayer2","prayer3","prayer4","prayer5","prayer6","prayer7","prayer8","prayer9","prayer10"]'), matrix.channel) && secrets[format('{0}GEMINI_API_KEY', fromJSON('{"secret-place":"","prayer2":"PRAYER2_","prayer3":"PRAYER3_","prayer4":"PRAYER4_","prayer5":"PRAYER5_","prayer6":"PRAYER6_","prayer7":"PRAYER7_","prayer8":"PRAYER8_","prayer9":"PRAYER9_","prayer10":"PRAYER10_"}')[matrix.channel])] || '' }}
       GH_TOKEN: ${{ github.token }}
     steps:
+      # One deadline for setup, long-form and Shorts, not a fresh budget per
+      # process. Leave the last five minutes for worksheets and guarded pushes.
+      - name: Reserve time to commit finished scripts
+        run: echo "BRAIN_WRITE_DEADLINE=$(( $(date +%s) + 25 * 60 ))" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -162,6 +167,8 @@ jobs:
           python scripts/gemini_brain.py --author-shorts 2>&1 | tee shorts.log
 
       - name: Force one more authored edition (manual dispatch only)
+        id: forced
+        continue-on-error: true
         if: ${{ inputs.force_generate == true }}
         run: |
           set -o pipefail
@@ -237,5 +244,5 @@ jobs:
           exit 1
 
       - name: Report long-form and Shorts supply outcomes
-        if: ${{ steps.supply.outcome == 'failure' || steps.shorts.outcome == 'failure' }}
+        if: ${{ steps.supply.outcome == 'failure' || steps.shorts.outcome == 'failure' || steps.forced.outcome == 'failure' }}
         run: exit 1

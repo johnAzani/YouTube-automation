@@ -278,3 +278,18 @@ class TestUsableTextIsNotThrownAway(AuthoringCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_shared_deadline_preserves_commit_reserve(monkeypatch):
+    from pipeline import gemini_client
+    brain, calls = _brain(lambda m, c, n: COMPLETE)
+    monkeypatch.setenv('BRAIN_WRITE_DEADLINE', '1500')
+    monkeypatch.setenv('GEMINI_HTTP_TIMEOUT_SECONDS', '180')
+    monkeypatch.setattr(gemini_client.time, 'time', lambda: 1319)
+    assert brain._call_model('test', 'prompt')
+    assert not gemini_client.authoring_fits(wait=2)
+    monkeypatch.setattr(gemini_client.time, 'time', lambda: 1320)
+    with unittest.TestCase().assertRaisesRegex(BrainAuthoringError, 'saving completed'):
+        brain._call_model('test', 'prompt')
+    assert len(calls) == brain.calls_made == 1
+    assert brain.author_missing_shorts() == []
