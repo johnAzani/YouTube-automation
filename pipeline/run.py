@@ -20,7 +20,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import CONFIG, OUTPUT_DIR, QUEUE_DIR, PUBLISHED_DIR, REPO_ROOT
-from .originality import enforce, OriginalityError
+from .originality import enforce, OriginalityError, scene_problem
 from .script_doc import MIN_LONGFORM_WORDS, ScriptDoc, _load_yaml_mapping, parse_script
 
 try:
@@ -443,6 +443,10 @@ def select_jobs(all_flag: bool, job_path: str | None, next_flag: bool) -> list[P
             if fmt == "longform" and doc.word_count < MIN_LONGFORM_WORDS:
                 _log(f"⏳ {j.name} is {doc.word_count} words, under the {MIN_LONGFORM_WORDS} floor; "
                      f"waiting for the brain to lengthen it.")
+                continue
+            issue = scene_problem(doc)
+            if issue:
+                _log(f"skip {j.name}: {issue}")
                 continue
             approved.append(j)
         elif all_flag:

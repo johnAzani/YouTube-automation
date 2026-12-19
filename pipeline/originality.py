@@ -40,9 +40,37 @@ class OriginalityError(RuntimeError):
     pass
 
 
+def scene_problem(doc: ScriptDoc) -> str:
+    """Reject concatenated scripts and incomplete visual plans before paying for speech.
+
+    Job 1049 contained a second script starting at scene 1. A later scene 4
+    fell back to searching for its heading rather than a licensed visual.
+    Keep parsing permissive so historic receipts and drafts remain readable.
+    """
+    seen = set()
+    for scene in doc.scenes:
+        if scene.index in seen:
+            return f"repeated scene {scene.index}; check for an appended script"
+        seen.add(scene.index)
+    # Scripts without a query plan may use headings. Once a plan is supplied,
+    # never silently switch to headings halfway through a render.
+    queries = doc.meta.get("asset_queries")
+    if queries is None or queries == []:
+        return ""
+    if not isinstance(queries, list):
+        return "asset_queries must be a list of visual searches"
+    for i, scene in enumerate(doc.scenes):
+        if i >= len(queries) or not isinstance(queries[i], str) or not queries[i].strip():
+            return f"missing visual search in asset_queries for scene {scene.index}"
+    return ""
+
+
 def check(doc: ScriptDoc) -> list[str]:
     """Return a list of violations; empty list means the job may proceed."""
     problems: list[str] = []
+    issue = scene_problem(doc)
+    if issue:
+        problems.append(issue)
     flags = doc.meta.get("originality")
 
     if not isinstance(flags, dict):
