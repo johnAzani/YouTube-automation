@@ -23,6 +23,13 @@
       "workflow": "tests-on-main.yml"
     },
     {
+      "late_minutes": 204,
+      "name": "automation-health",
+      "ran_at": "2026-12-18T23:38:49+00:00",
+      "slot": "2026-12-18T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
+    {
       "late_minutes": 192,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-18T08:19:42+00:00",
@@ -58,8 +65,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-18T22:33:48.290773+00:00",
-  "last_run_at": "2026-12-18T22:32:56+00:00",
+  "generated_at": "2026-12-19T00:29:21.446957+00:00",
+  "last_run_at": "2026-12-19T00:27:55+00:00",
   "on_time": [
     {
       "late_minutes": 32,
@@ -83,11 +90,11 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 26,
-      "name": "Produce video",
-      "ran_at": "2026-12-18T19:40:24+00:00",
-      "slot": "2026-12-18T19:14:00+00:00",
-      "workflow": "produce.yml"
+      "late_minutes": 4,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-19T00:27:55+00:00",
+      "slot": "2026-12-19T00:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 45,
@@ -97,6 +104,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
