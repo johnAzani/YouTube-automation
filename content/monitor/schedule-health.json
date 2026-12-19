@@ -16,13 +16,6 @@
       "workflow": "growth-autopilot.yml"
     },
     {
-      "late_minutes": 152,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-18T08:19:44+00:00",
-      "slot": "2026-12-18T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
-    },
-    {
       "late_minutes": 125,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-16T21:19:47+00:00",
@@ -30,8 +23,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T05:07:37.017162+00:00",
-  "last_run_at": "2026-12-19T05:06:37+00:00",
+  "generated_at": "2026-12-19T05:52:44.944875+00:00",
+  "last_run_at": "2026-12-19T05:51:34+00:00",
   "on_time": [
     {
       "late_minutes": 71,
