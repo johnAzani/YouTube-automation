@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:32:29Z",
+  "generated_at": "2026-12-19T19:35:04Z",
   "monitor_generated_at": "2026-12-19T17:57:57.173842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1839,
+    "published_total": 1840,
     "published_longform": 672,
-    "published_shorts": 1167,
-    "public_total": 1837,
+    "published_shorts": 1168,
+    "public_total": 1838,
     "queued_longform": 122,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 176,
+        "published_total": 177,
         "published_longform": 58,
-        "published_shorts": 118,
+        "published_shorts": 119,
         "thumbnail_pending": 0,
-        "public_total": 176,
+        "public_total": 177,
         "queued_longform": 14,
         "queued_other": 8,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELD2CORINTHIANS1V10",
-        "title": "Pray This 2 Corinthians 1:10 Prayer for Divine Protection | God Will Yet Deliver #Shorts",
+        "id": "SHORT-SHIELDDEUTERONOMY32V11",
+        "title": "Pray This Deuteronomy 32:11 Prayer for Divine Protection | Safe-keeping Covering #Shorts",
         "format": "short",
-        "youtube_video_id": "Ya4WO3eKZ8I",
-        "watch_url": "https://www.youtube.com/shorts/Ya4WO3eKZ8I",
+        "youtube_video_id": "xBt-0ISC9Ok",
+        "watch_url": "https://www.youtube.com/shorts/xBt-0ISC9Ok",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T16:20:05Z"
+        "published_at": "2026-12-19T19:33:36Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shielddeuteronomy32v11",
-        "scripture": "Deuteronomy 32:11",
+        "short": "short-shieldexodus14v19",
+        "scripture": "Exodus 14:19",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDDEUTERONOMY32V11",
+      "slug": "short-shielddeuteronomy32v11-protection-prayer",
+      "file": "short-shielddeuteronomy32v11-protection-prayer.md",
+      "title": "Pray This Deuteronomy 32:11 Prayer for Divine Protection | Safe-keeping Covering #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T19:33:36Z",
+      "youtube_video_id": "xBt-0ISC9Ok",
+      "watch_url": "https://www.youtube.com/shorts/xBt-0ISC9Ok",
+      "youtu_be_url": "https://youtu.be/xBt-0ISC9Ok",
+      "shorts_url": "https://www.youtube.com/shorts/xBt-0ISC9Ok",
+      "studio_url": "https://studio.youtube.com/video/xBt-0ISC9Ok/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xBt-0ISC9Ok/hqdefault.jpg",
+      "thumb_text": "DEUTERONOMY 32:11 \u00b7 DIVINE PROTECTION",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 612
+    },
     {
       "id": "SHORT-PROVISION2CORINTHIANS8V14",
       "slug": "short-provision2corinthians8v14-stewardship-prayer",
@@ -47248,17 +47272,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shielddeuteronomy32v11",
-        "file": "0000-short-shielddeuteronomy32v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 32:11",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldexodus14v19",
