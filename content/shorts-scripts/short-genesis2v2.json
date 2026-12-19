@@ -1,0 +1,351 @@
+{
+  "key": "short-genesis2v2",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "WHEN WORK",
+    "WON'T LET YOU REST"
+  ],
+  "poster": [
+    "BEDTIME PRAYER",
+    "GENESIS 2:2",
+    "RELEASE UNFINISHED DAYS",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm dark room dim lamp cozy warm",
+    "misty forest dusk calm trees",
+    "calm mountain lake night stars reflection",
+    "quiet candle glowing night warm",
+    "peaceful night sky clouds moon light",
+    "slow calm river water night reflections",
+    "soft glowing lantern dark quiet room"
+  ],
+  "scenes": [
+    {
+      "a": "Unfinished work is keeping your mind awake tonight.",
+      "img": "short-genesis2v2-scene-01.jpg",
+      "kicker": "UNFINISHED WORK",
+      "sub": "WHEN YOUR MIND RACES AT NIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You carried every burden to the very edge of your strength today.",
+      "img": "short-genesis2v2-scene-02.jpg",
+      "kicker": "WEARY STRENGTH",
+      "sub": "SET DOWN THE HEAVY BURDEN",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "And on the seventh day God ended his work which he had made;",
+      "img": "short-genesis2v2-scene-03.jpg",
+      "kicker": "GENESIS 2:2",
+      "sub": "GOD RESTED FROM HIS WORK",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, teach my restless heart to set down what remains undone.",
+      "img": "short-genesis2v2-scene-04.jpg",
+      "kicker": "SET IT DOWN",
+      "sub": "RELEASE WHAT REMAINS UNDONE",
+      "cam": "tilt_up",
+      "focus": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "a": "You ceased your labor not from weakness, but to show us that quiet stillness is holy.",
+      "img": "short-genesis2v2-scene-05.jpg",
+      "kicker": "STILLNESS IS HOLY",
+      "sub": "REST IS NOT WEAKNESS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I lay down my effort into your peaceful hands.",
+      "img": "short-genesis2v2-scene-06.jpg",
+      "kicker": "PEACEFUL HANDS",
+      "sub": "TRUST GOD WITH YOUR EFFORTS",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen, as unfinished work keeps your mind awake.",
+      "img": "short-genesis2v2-scene-07.jpg",
+      "kicker": "PERFECT PEACE",
+      "sub": "REST IN GOD TONIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Unfinished work is keeping your mind awake tonight."
+    ],
+    [
+      3,
+      8,
+      "You carried every burden to the very edge of your strength today."
+    ],
+    [
+      8,
+      12,
+      "Hear the word of God in Genesis two verse two:"
+    ],
+    [
+      12,
+      22,
+      "And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made."
+    ],
+    [
+      22,
+      28,
+      "Lord, teach my restless heart to set down what remains undone."
+    ],
+    [
+      28,
+      35,
+      "You ceased your labor not from weakness, but to show us that quiet stillness is holy."
+    ],
+    [
+      35,
+      40,
+      "I lay down my effort into your peaceful hands."
+    ],
+    [
+      40,
+      44,
+      "Guard my sleep with your perfect peace."
+    ],
+    [
+      44,
+      48,
+      "Amen, as unfinished work keeps your mind awake."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "UNFINISHED WORK",
+        "IS KEEPING YOUR MIND",
+        "AWAKE TONIGHT"
+      ],
+      [
+        "UNFINISHED",
+        "AWAKE"
+      ],
+      "GENESIS 2 : 2"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU CARRIED EVERY BURDEN",
+        "TO THE VERY EDGE OF",
+        "YOUR STRENGTH TODAY"
+      ],
+      [
+        "BURDEN",
+        "STRENGTH"
+      ],
+      "GENESIS 2 : 2"
+    ],
+    [
+      8,
+      12,
+      [
+        "HEAR THE WORD OF GOD",
+        "IN GENESIS TWO",
+        "VERSE TWO"
+      ],
+      [
+        "WORD",
+        "GENESIS"
+      ],
+      "GENESIS 2 : 2"
+    ],
+    [
+      12,
+      22,
+      [
+        "AND ON THE SEVENTH DAY",
+        "GOD ENDED HIS WORK",
+        "AND HE RESTED"
+      ],
+      [
+        "RESTED",
+        "WORK"
+      ],
+      "GENESIS 2 : 2"
+    ],
+    [
+      22,
+      28,
+      [
+        "LORD TEACH MY RESTLESS HEART",
+        "TO SET DOWN WHAT",
+        "REMAINS UNDONE"
+      ],
+      [
+        "RESTLESS",
+        "UNDONE"
+      ],
+      "GENESIS 2 : 2"
+    ],
+    [
+      28,
+      35,
+      [
+        "YOU CEASED YOUR LABOR",
+        "STILLNESS IS HOLY"
+      ],
+      [
+        "LABOR",
+        "HOLY"
+      ],
+      "GENESIS 2 : 2"
+    ],
+    [
+      35,
+      40,
+      [
+        "I LAY DOWN MY EFFORT",
+        "INTO YOUR PEACEFUL HANDS"
+      ],
+      [
+        "EFFORT",
+        "PEACEFUL"
+      ],
+      "GENESIS 2 : 2"
+    ],
+    [
+      40,
+      44,
+      [
+        "GUARD MY SLEEP WITH",
+        "YOUR PERFECT PEACE"
+      ],
+      [
+        "GUARD",
+        "PEACE"
+      ],
+      "GENESIS 2 : 2"
+    ],
+    [
+      44,
+      48,
+      [
+        "AMEN AS UNFINISHED WORK",
+        "KEEPS YOUR MIND AWAKE"
+      ],
+      [
+        "AMEN",
+        "AWAKE"
+      ],
+      "GENESIS 2 : 2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Unfinished work is keeping your mind awake tonight.",
+      "kind": "phrase",
+      "words": [
+        "UNFINISHED",
+        "WORK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You carried every burden to the very edge of your strength today.",
+      "kind": "phrase",
+      "words": [
+        "BURDEN",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.",
+      "kind": "phrase",
+      "words": [
+        "GOD",
+        "RESTED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, teach my restless heart to set down what remains undone.",
+      "kind": "phrase",
+      "words": [
+        "SET",
+        "DOWN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You ceased your labor not from weakness, but to show us that quiet stillness is holy.",
+      "kind": "phrase",
+      "words": [
+        "STILLNESS",
+        "HOLY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I lay down my effort into your peaceful hands.",
+      "kind": "phrase",
+      "words": [
+        "PEACEFUL",
+        "HANDS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen, as unfinished work keeps your mind awake.",
+      "kind": "phrase",
+      "words": [
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Genesis 2:2",
+  "scripture_translation": "kjv"
+}

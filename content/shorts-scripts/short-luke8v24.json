@@ -1,0 +1,241 @@
+{
+  "key": "short-luke8v24",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "STORM IN",
+    "THE BEDROOM"
+  ],
+  "poster": [
+    "THE THING",
+    "YOU CARRIED",
+    "IS STILL",
+    "HERE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "glowing candle in dark room",
+    "ripples on dark water",
+    "soft moonlight on pine trees",
+    "empty chair in dim bedroom",
+    "dark velvet sky with stars"
+  ],
+  "scenes": [
+    {
+      "a": "The thing you carried is still here.",
+      "img": "short-luke8v24-scene-01.jpg",
+      "kicker": "STILL HERE",
+      "sub": "THE THING YOU CARRIED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It hides in the corners of your thoughts while the house stays quiet.",
+      "img": "short-luke8v24-scene-02.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "THOUGHTS THAT PERSIST",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The disciples knew this weight too: And they came to him, and awoke him, saying, Master, master, we perish.",
+      "img": "short-luke8v24-scene-03.jpg",
+      "kicker": "LUKE 8:24",
+      "sub": "THE DISCIPLES KNEW",
+      "cam": "tilt_up",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Then he arose, and rebuked the wind and the raging of the water: and they ceased, and there was a calm.",
+      "img": "short-luke8v24-scene-04.jpg",
+      "kicker": "HE SPOKE CALM",
+      "sub": "THE WIND CEASED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, meet me in this exhaustion and bring that same stillness to my spirit now.",
+      "img": "short-luke8v24-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "STILLNESS IN SPIRIT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, the thing you carried is still here, but now it is in your hands.",
+      "img": "short-luke8v24-scene-06.jpg",
+      "kicker": "REST",
+      "sub": "HANDING IT OVER",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The thing you carried is still here."
+    ],
+    [
+      3,
+      8,
+      "It hides in the corners of your thoughts while the house stays quiet."
+    ],
+    [
+      8,
+      16,
+      "The disciples knew this weight too: And they came to him, and awoke him, saying, Master, master, we perish."
+    ],
+    [
+      16,
+      24,
+      "Then he arose, and rebuked the wind and the raging of the water: and they ceased, and there was a calm."
+    ],
+    [
+      24,
+      30,
+      "Lord, meet me in this exhaustion and bring that same stillness to my spirit now."
+    ],
+    [
+      30,
+      35,
+      "Amen, the thing you carried is still here, but now it is in your hands."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "STILL HERE"
+      ],
+      [
+        "HERE"
+      ],
+      "LUKE 8 : 24"
+    ],
+    [
+      3,
+      8,
+      [
+        "HIDES IN",
+        "YOUR THOUGHTS",
+        "HOUSE IS QUIET"
+      ],
+      [
+        "QUIET"
+      ],
+      "LUKE 8 : 24"
+    ],
+    [
+      8,
+      16,
+      [
+        "DISCIPLES KNEW",
+        "MASTER MASTER",
+        "WE PERISH"
+      ],
+      [
+        "MASTER"
+      ],
+      "LUKE 8 : 24"
+    ],
+    [
+      16,
+      24,
+      [
+        "WIND CEASED",
+        "RAGING WATER",
+        "THERE WAS A CALM"
+      ],
+      [
+        "CALM"
+      ],
+      "LUKE 8 : 24"
+    ],
+    [
+      24,
+      30,
+      [
+        "MEET ME",
+        "IN EXHAUSTION",
+        "STILLNESS NOW"
+      ],
+      [
+        "STILLNESS"
+      ],
+      "LUKE 8 : 24"
+    ],
+    [
+      30,
+      35,
+      [
+        "AMEN",
+        "STILL HERE",
+        "IN YOUR HANDS"
+      ],
+      [
+        "HANDS"
+      ],
+      "LUKE 8 : 24"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The thing you carried is still here.",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And they came to him, and awoke him, saying, Master, master, we perish.",
+      "kind": "phrase",
+      "words": [
+        "MASTER",
+        "MASTER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Then he arose, and rebuked the wind and the raging of the water: and they ceased, and there was a calm.",
+      "kind": "phrase",
+      "words": [
+        "THERE",
+        "WAS",
+        "A",
+        "CALM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 8:24",
+  "scripture_translation": "kjv"
+}
