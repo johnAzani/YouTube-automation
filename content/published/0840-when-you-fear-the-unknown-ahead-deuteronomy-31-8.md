@@ -1,6 +1,6 @@
 ---
 id: 0840
-title: "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path"
+title: "When Fearful of Tomorrow: Deuteronomy 31:8 | The Guided Path"
 slug: when-you-fear-the-unknown-ahead-deuteronomy-31-8
 status: published
 channel: prayer10
@@ -72,12 +72,12 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "When You Fear the Unknown Ahead: Deuteronomy 31:8 | The Guided Path"
+title_before: "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path"
 queue_title_fixed_at: "2026-12-12"
 published_on: "2026-12-12"
 published_at: "2026-12-12T19:49:57Z"
 youtube_video_id: "vzMDdVGsoew"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:56c2306036c7fed6266c9ac95f3cf9fa289cb22a632f218104af131b6276a8fe", "sha256:6eb23c3c5584400cefc59bcd3a618f4413963807bd07b7e4e43e57c0e42cc2c0", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:8d314a1498698ff9549366fbe2d8098064a0d61577bd77db824bf6c27d14d959", "sha256:9735fcbd8aa26396c8a52be4af54d421a0242546615dd7e33832e7377537586b", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:72e289042df135795ae007146ce51abe15b76f323b122154e8d63dc27fd98ab6", "url:d3851f4bc1227ffba8b2d6d25b81506c23fe2f3adc790ea354502d136b4491a8", "url:ef63a873a986b904e021bf67055100fea4d3269b4ed3e9521c9e8732712055c5", "url:f07b1385118845256bfb9e50a4b176e9fae1b5fb936bea3d9c737d6a8d86ce9c"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -87,6 +87,8 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_3a3314762b5fff2a.mp4"
 thumbnail_backdrop_id: "url:72e289042df135795ae007146ce51abe15b76f323b122154e8d63dc27fd98ab6"
+retitled_at: "2026-12-19"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Bringing the Unknown Tomorrow to the Lord
