@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:06:30Z",
+  "generated_at": "2026-12-19T05:14:12Z",
   "monitor_generated_at": "2026-12-19T05:04:43.504204+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1804,
+    "published_total": 1805,
     "published_longform": 666,
-    "published_shorts": 1138,
-    "public_total": 1802,
+    "published_shorts": 1139,
+    "public_total": 1803,
     "queued_longform": 121,
     "queued_shorts": 20,
     "automations_ok": 13,
@@ -133,23 +133,23 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-19",
         "measured_longform_videos": 1,
-        "total_longform_videos": 27,
+        "total_longform_videos": 30,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 6,
+            "videos": 20,
             "top_scripture": "Psalm 71"
-          },
-          {
-            "theme": "general_prayer",
-            "videos": 12,
-            "top_scripture": ""
           },
           {
             "theme": "midday_strength_endurance",
             "videos": 3,
+            "top_scripture": ""
+          },
+          {
+            "theme": "daily_guidance_wisdom",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -201,18 +201,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
-        "measured_longform_videos": 0,
-        "total_longform_videos": 27,
+        "as_of": "2026-12-19",
+        "measured_longform_videos": 1,
+        "total_longform_videos": 29,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 13,
-            "top_scripture": ""
+            "videos": 15,
+            "top_scripture": "Job 4"
           },
           {
             "theme": "stillness_refuge",
-            "videos": 10,
+            "videos": 9,
             "top_scripture": ""
           },
           {
@@ -269,7 +269,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-19",
         "measured_longform_videos": 0,
         "total_longform_videos": 21,
         "top_themes": [
@@ -332,13 +332,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-19",
         "measured_longform_videos": 0,
-        "total_longform_videos": 25,
+        "total_longform_videos": 27,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 21,
+            "videos": 24,
             "top_scripture": ""
           },
           {
@@ -347,7 +347,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "general_prayer",
+            "theme": "peace_rest",
             "videos": 1,
             "top_scripture": ""
           }
@@ -400,22 +400,22 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-19",
         "measured_longform_videos": 0,
-        "total_longform_videos": 28,
+        "total_longform_videos": 30,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 24,
-            "top_scripture": ""
-          },
-          {
-            "theme": "general_prayer",
-            "videos": 1,
+            "videos": 27,
             "top_scripture": ""
           },
           {
             "theme": "anxiety_peace",
+            "videos": 1,
+            "top_scripture": ""
+          },
+          {
+            "theme": "morning_mercy_renewal",
             "videos": 1,
             "top_scripture": ""
           }
@@ -468,19 +468,14 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-19",
         "measured_longform_videos": 2,
-        "total_longform_videos": 21,
+        "total_longform_videos": 22,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 19,
+            "videos": 22,
             "top_scripture": "Proverbs 21"
-          },
-          {
-            "theme": "general_prayer",
-            "videos": 2,
-            "top_scripture": ""
           }
         ]
       }
@@ -635,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 163,
+        "published_total": 164,
         "published_longform": 58,
-        "published_shorts": 105,
+        "published_shorts": 106,
         "thumbnail_pending": 0,
-        "public_total": 163,
+        "public_total": 164,
         "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0858",
-        "title": "A Quiet Heart That Trusts God: Proverbs 9:10 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "tSxUjqwOsXE",
-        "watch_url": "https://youtu.be/tSxUjqwOsXE",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T19:37:45Z"
+        "id": "SHORT-GUIDEDEXODUS18V24",
+        "title": "Pray This Exodus 18:24 Prayer for God's Guidance | Wisdom In Action #Shorts",
+        "format": "short",
+        "youtube_video_id": "ofsFmM_NGCw",
+        "watch_url": "https://www.youtube.com/shorts/ofsFmM_NGCw",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T05:12:49Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -686,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDEXODUS18V24",
+      "slug": "short-guidedexodus18v24-guidance-prayer",
+      "file": "short-guidedexodus18v24-guidance-prayer.md",
+      "title": "Pray This Exodus 18:24 Prayer for God's Guidance | Wisdom In Action #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T05:12:49Z",
+      "youtube_video_id": "ofsFmM_NGCw",
+      "watch_url": "https://www.youtube.com/shorts/ofsFmM_NGCw",
+      "youtu_be_url": "https://youtu.be/ofsFmM_NGCw",
+      "shorts_url": "https://www.youtube.com/shorts/ofsFmM_NGCw",
+      "studio_url": "https://studio.youtube.com/video/ofsFmM_NGCw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ofsFmM_NGCw/hqdefault.jpg",
+      "thumb_text": "FINDING CLEAR \u00b7 DIRECTION",
+      "thumbnail_pending": false,
+      "duration_label": "42s",
+      "words": 588
+    },
     {
       "id": "0759",
       "slug": "rejoice-with-all-the-heart-zephaniah-3-14-15",
