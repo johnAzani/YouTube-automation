@@ -9,13 +9,6 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 208,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-18T05:42:26+00:00",
-      "slot": "2026-12-18T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
-    {
       "late_minutes": 207,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-18T08:19:41+00:00",
@@ -65,8 +58,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T00:53:59.781326+00:00",
-  "last_run_at": "2026-12-19T00:53:05+00:00",
+  "generated_at": "2026-12-19T02:34:02.977188+00:00",
+  "last_run_at": "2026-12-19T02:33:01+00:00",
   "on_time": [
     {
       "late_minutes": 32,
@@ -111,6 +104,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
