@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:45:23Z",
+  "generated_at": "2026-12-19T01:18:23Z",
   "monitor_generated_at": "2026-12-19T00:43:56.551242+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1800,
-    "published_longform": 662,
+    "published_total": 1801,
+    "published_longform": 663,
     "published_shorts": 1138,
-    "public_total": 1798,
-    "queued_longform": 125,
+    "public_total": 1799,
+    "queued_longform": 124,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 210,
-        "published_longform": 79,
+        "published_total": 211,
+        "published_longform": 80,
         "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 209,
-        "queued_longform": 22,
+        "public_total": 210,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1011",
-        "title": "Morning Worship at Sunrise: Revelation 22:16 | The Morning Altar",
+        "id": "1013",
+        "title": "Rising Early to Seek His Face: 2 Chronicles 29:20 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "0oK3cWeMm3k",
-        "watch_url": "https://youtu.be/0oK3cWeMm3k",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T16:56:27Z"
+        "youtube_video_id": "g6zjN0O2XNk",
+        "watch_url": "https://youtu.be/g6zjN0O2XNk",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T01:16:59Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1013",
+      "slug": "rising-early-to-seek-his-face",
+      "file": "1013-rising-early-to-seek-his-face.md",
+      "title": "Rising Early to Seek His Face: 2 Chronicles 29:20 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T01:16:59Z",
+      "youtube_video_id": "g6zjN0O2XNk",
+      "watch_url": "https://youtu.be/g6zjN0O2XNk",
+      "youtu_be_url": "https://youtu.be/g6zjN0O2XNk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/g6zjN0O2XNk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/g6zjN0O2XNk/hqdefault.jpg",
+      "thumb_text": "ROSE EARLY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 08s",
+      "words": 1248
+    },
     {
       "id": "0666",
       "slug": "deliverance-when-opposition-surrounds-you-1-samuel-17-37-the-covenant-shield",
@@ -44475,19 +44499,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 793
-      },
-      {
-        "id": "1013",
-        "slug": "rising-early-to-seek-his-face",
-        "file": "1013-rising-early-to-seek-his-face.md",
-        "title": "Rising Early to Seek His Face: 2 Chronicles 29:20 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1248
       },
       {
         "id": "1014",

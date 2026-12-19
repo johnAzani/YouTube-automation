@@ -2,7 +2,7 @@
 id: '1013'
 title: 'Rising Early to Seek His Face: 2 Chronicles 29:20 | The Morning Altar'
 slug: rising-early-to-seek-his-face
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T01:16:59Z"
+youtube_video_id: "g6zjN0O2XNk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1603ce8fa1a405ed3ae8bc0d0b5067bfa5b5e17a533edd9a234314eb9b9c854e", "sha256:41d6a7f1d95dbc40486dac5ba5d605edb2b7b4243f888990382a3123ee5fc8b5", "sha256:6170d0164991b63d615d303a37c4a1fc11bac880b20f72e85731894b3c4a89a1", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "sha256:dd1d33f96f186e6c4e809c89536e6d191da2909da5459954a5599ebd120aab79", "url:552f845f4ac90feeead2ee6a6a1d2377944f81cd223b37f5d7f7b00436909f14", "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0", "url:6e5d0813c62cd09d04d5e830a20798e4a4557977a71b9827913b07a690aeccd4", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:f9389e6888c63822736b0ed03573019258ad7dcec8caa3d579061b48726a7f2f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 487.59
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7cbbb55a4af11c31.mp4"
+thumbnail_backdrop_id: "url:552f845f4ac90feeead2ee6a6a1d2377944f81cd223b37f5d7f7b00436909f14"
 ---
 
 ## Scene 1 — The First Light and the Early Rising
