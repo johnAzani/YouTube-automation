@@ -2,7 +2,7 @@
 id: '1180'
 title: 'The Labour of Love in the Midday Hours: Hebrews 6:10'
 slug: the-labour-of-love-in-the-midday-hours-hebrews-610
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T01:35:57Z"
+youtube_video_id: "o13ekvdqLEE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2cb46704715dc384482f07ade1b6f2ab8f0cc0bedc75b426355b2d96dc671db4", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:798a6725fb81d32140b90dc0816424bc601082d256f0bed3884cbb5c184bac86", "sha256:7addb3d6cc6a27be7fc6f912c5b8ccb18e955b82c411f0e3d8eb5097b62d8ab1", "sha256:b9adbe7692be48556c3168e7ba81a36dc2472122f1ad8faa07ebbccd068f6b27", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:2f417c56856c5a7d0f3a6617469e138bd51fd0c0fcbcf0ea32d332dd88c1b95e", "url:44896ada6a499b5cbe4bf7e0a2c3c4b951caed5c36f253d6e806d838cdffebed", "url:53a9fb80875aba1ace1d73b38d51b27d802b3b5f9b40f83b69394a352326de48", "url:a58492b717d41863b82974ecaa408289adc64f67cef0177775bdff795d60de08", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 712.62
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_fe6cf4341d191a30.mp4"
+thumbnail_backdrop_id: "url:a58492b717d41863b82974ecaa408289adc64f67cef0177775bdff795d60de08"
 ---
 
 ## Scene 1 — The Noonday Pause and the Unseen Ledger

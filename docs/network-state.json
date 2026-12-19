@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:25:51Z",
+  "generated_at": "2026-12-19T01:36:58Z",
   "monitor_generated_at": "2026-12-19T00:43:56.551242+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1802,
-    "published_longform": 664,
+    "published_total": 1803,
+    "published_longform": 665,
     "published_shorts": 1138,
-    "public_total": 1800,
-    "queued_longform": 123,
+    "public_total": 1801,
+    "queued_longform": 122,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 184,
-        "published_longform": 74,
+        "published_total": 185,
+        "published_longform": 75,
         "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 184,
-        "queued_longform": 4,
+        "public_total": 185,
+        "queued_longform": 3,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1179",
-        "title": "Weary Minds and Heavy Thoughts: Hebrews 12:3 | The Midday Watch",
+        "id": "1180",
+        "title": "The Labour of Love in the Midday Hours: Hebrews 6:10",
         "format": "longform",
-        "youtube_video_id": "84Lm6Hxu-Vc",
-        "watch_url": "https://youtu.be/84Lm6Hxu-Vc",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T17:33:07Z"
+        "youtube_video_id": "o13ekvdqLEE",
+        "watch_url": "https://youtu.be/o13ekvdqLEE",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T01:35:57Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1180",
+      "slug": "the-labour-of-love-in-the-midday-hours-hebrews-610",
+      "file": "1180-the-labour-of-love-in-the-midday-hours-hebrews-610.md",
+      "title": "The Labour of Love in the Midday Hours: Hebrews 6:10",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T01:35:57Z",
+      "youtube_video_id": "o13ekvdqLEE",
+      "watch_url": "https://youtu.be/o13ekvdqLEE",
+      "youtu_be_url": "https://youtu.be/o13ekvdqLEE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/o13ekvdqLEE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/o13ekvdqLEE/hqdefault.jpg",
+      "thumb_text": "GOD SEES YOUR WORK",
+      "thumbnail_pending": false,
+      "duration_label": "11m 53s",
+      "words": 1814
+    },
     {
       "id": "1160",
       "slug": "when-you-worry-about-the-future-jeremiah-31-17",
@@ -45342,19 +45366,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1114
-      },
-      {
-        "id": "1180",
-        "slug": "the-labour-of-love-in-the-midday-hours-hebrews-610",
-        "file": "1180-the-labour-of-love-in-the-midday-hours-hebrews-610.md",
-        "title": "The Labour of Love in the Midday Hours: Hebrews 6:10",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1814
       },
       {
         "id": "1181",
