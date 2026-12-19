@@ -4,48 +4,48 @@
    "binding": "enough ready Shorts",
    "channel": "secret-place",
    "companion_longforms": 0,
-   "ready": 2,
-   "sources": 16,
+   "ready": 8,
+   "sources": 10,
    "standalone_examples": [
-    "Luke 8:24",
-    "Romans 5:1",
-    "Colossians 1:20",
-    "Hebrews 4:10",
-    "Exodus 20:11"
+    "2 Thessalonians 3:12",
+    "Numbers 10:36",
+    "Mark 6:32",
+    "Luke 5:16",
+    "Luke 10:39"
    ],
-   "standalone_passages": 16,
+   "standalone_passages": 10,
    "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer2",
    "companion_longforms": 0,
-   "ready": 2,
-   "sources": 15,
+   "ready": 8,
+   "sources": 9,
    "standalone_examples": [
-    "Exodus 16:12",
-    "Joshua 3:1",
-    "Joshua 6:12",
-    "Mark 16:2",
-    "Luke 24:1"
+    "1 Samuel 3:15",
+    "Acts 28:23",
+    "Ruth 2:7",
+    "Ezra 3:3",
+    "Ezekiel 12:8"
    ],
-   "standalone_passages": 15,
+   "standalone_passages": 9,
    "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer3",
    "companion_longforms": 0,
-   "ready": 2,
-   "sources": 13,
+   "ready": 3,
+   "sources": 12,
    "standalone_examples": [
-    "1 Corinthians 3:9",
     "Philippians 2:13",
     "Galatians 6:4",
     "1 Thessalonians 4:11",
-    "2 Thessalonians 3:13"
+    "2 Thessalonians 3:13",
+    "Hebrews 6:11"
    ],
-   "standalone_passages": 13,
+   "standalone_passages": 12,
    "verdict": "enough"
   },
   {
@@ -53,15 +53,15 @@
    "channel": "prayer4",
    "companion_longforms": 0,
    "ready": 2,
-   "sources": 14,
+   "sources": 13,
    "standalone_examples": [
-    "1 Samuel 3:10",
     "1 Samuel 15:11",
     "1 Thessalonians 3:10",
     "1 Timothy 5:5",
-    "Exodus 12:42"
+    "Exodus 12:42",
+    "Exodus 14:21"
    ],
-   "standalone_passages": 14,
+   "standalone_passages": 13,
    "verdict": "enough"
   },
   {
@@ -72,10 +72,10 @@
    "sources": 16,
    "standalone_examples": [
     "Genesis 45:15",
-    "Genesis 45:14",
-    "Genesis 50:21",
     "1 Samuel 2:19",
-    "Romans 16:13"
+    "Romans 16:13",
+    "Philemon 1:7",
+    "Genesis 45:14"
    ],
    "standalone_passages": 16,
    "verdict": "enough"
@@ -85,15 +85,15 @@
    "channel": "prayer6",
    "companion_longforms": 0,
    "ready": 2,
-   "sources": 14,
+   "sources": 13,
    "standalone_examples": [
-    "Job 2:13",
+    "Matthew 25:36",
     "Job 6:14",
     "Psalm 31:9",
     "Psalm 69:20",
     "Isaiah 38:3"
    ],
-   "standalone_passages": 14,
+   "standalone_passages": 13,
    "verdict": "enough"
   },
   {
@@ -101,31 +101,31 @@
    "channel": "prayer7",
    "companion_longforms": 0,
    "ready": 2,
-   "sources": 14,
+   "sources": 13,
    "standalone_examples": [
-    "Leviticus 19:10",
     "Deuteronomy 24:19",
     "Ruth 2:14",
     "Ruth 2:18",
-    "1 Kings 17:11"
+    "1 Kings 17:11",
+    "2 Kings 4:42"
    ],
-   "standalone_passages": 14,
+   "standalone_passages": 13,
    "verdict": "enough"
   },
   {
    "binding": "enough ready Shorts",
    "channel": "prayer8",
    "companion_longforms": 0,
-   "ready": 2,
-   "sources": 15,
+   "ready": 9,
+   "sources": 8,
    "standalone_examples": [
-    "1 Samuel 23:14",
+    "2 Corinthians 1:10",
+    "Exodus 2:3",
+    "Joshua 2:6",
     "1 Samuel 19:12",
-    "Genesis 31:5",
-    "Exodus 14:19",
-    "Exodus 33:22"
+    "2 Kings 11:3"
    ],
-   "standalone_passages": 15,
+   "standalone_passages": 8,
    "verdict": "enough"
   },
   {
@@ -138,8 +138,8 @@
     "Psalm 22:25",
     "Psalm 35:18",
     "Psalm 66:16",
-    "Romans 15:9",
-    "Ephesians 1:16"
+    "Psalm 50:14",
+    "Romans 15:9"
    ],
    "standalone_passages": 14,
    "verdict": "enough"
@@ -149,27 +149,27 @@
    "channel": "prayer10",
    "companion_longforms": 0,
    "ready": 2,
-   "sources": 14,
+   "sources": 13,
    "standalone_examples": [
-    "Exodus 18:24",
     "1 Samuel 23:4",
     "2 Chronicles 1:10",
     "Ezra 7:10",
-    "Proverbs 18:13"
+    "Proverbs 18:13",
+    "Ecclesiastes 3:7"
    ],
-   "standalone_passages": 14,
+   "standalone_passages": 13,
    "verdict": "enough"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "dry": [],
- "generated_at": "2026-12-19T05:04:47.058842+00:00",
+ "generated_at": "2026-12-19T10:17:30.239416+00:00",
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "schema": 1,
  "sentence": "Every channel holds at least 2 ready Shorts.",
- "total_sources": 145,
+ "total_sources": 121,
  "under_floor": []
 }
