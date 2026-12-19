@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:15:05Z",
+  "generated_at": "2026-12-19T05:17:56Z",
   "monitor_generated_at": "2026-12-19T05:04:43.504204+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1806,
+    "published_total": 1807,
     "published_longform": 666,
-    "published_shorts": 1140,
-    "public_total": 1804,
+    "published_shorts": 1141,
+    "public_total": 1805,
     "queued_longform": 122,
     "queued_shorts": 20,
     "automations_ok": 13,
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 177,
+        "published_total": 178,
         "published_longform": 63,
-        "published_shorts": 114,
+        "published_shorts": 115,
         "thumbnail_pending": 0,
-        "public_total": 177,
+        "public_total": 178,
         "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "1105",
-        "title": "Blessing on Your Daily Work: Ephesians 4:28 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "BM-IdNMKv1g",
-        "watch_url": "https://youtu.be/BM-IdNMKv1g",
-        "published_on": "2026-12-18",
-        "published_at": "2026-12-18T20:39:50Z"
+        "id": "SHORT-PROVISIONEXODUS16V18",
+        "title": "Pray This Exodus 16:18 Prayer for Open Doors & Provision | Enough For Each Home #Shorts",
+        "format": "short",
+        "youtube_video_id": "ZJ64aE3ojTs",
+        "watch_url": "https://www.youtube.com/shorts/ZJ64aE3ojTs",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T05:16:26Z"
       },
       "next_queued_longform": {
         "id": "1106",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionexodus16v18",
-        "scripture": "Exodus 16:18",
+        "short": "short-provisionleviticus19v10",
+        "scripture": "Leviticus 19:10",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -594,22 +594,22 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-19",
         "measured_longform_videos": 1,
-        "total_longform_videos": 25,
+        "total_longform_videos": 27,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 22,
+            "videos": 25,
             "top_scripture": "Psalm 89"
           },
           {
-            "theme": "provision_work",
+            "theme": "peace_rest",
             "videos": 1,
             "top_scripture": ""
           },
           {
-            "theme": "peace_rest",
+            "theme": "daily_guidance_wisdom",
             "videos": 1,
             "top_scripture": ""
           }
@@ -662,9 +662,9 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-19",
         "measured_longform_videos": 0,
-        "total_longform_videos": 25,
+        "total_longform_videos": 26,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
@@ -675,12 +675,41 @@
             "theme": "peace_rest",
             "videos": 6,
             "top_scripture": ""
+          },
+          {
+            "theme": "trust_surrender",
+            "videos": 1,
+            "top_scripture": ""
           }
         ]
       }
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONEXODUS16V18",
+      "slug": "short-provisionexodus16v18-stewardship-prayer",
+      "file": "short-provisionexodus16v18-stewardship-prayer.md",
+      "title": "Pray This Exodus 16:18 Prayer for Open Doors & Provision | Enough For Each Home #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T05:16:26Z",
+      "youtube_video_id": "ZJ64aE3ojTs",
+      "watch_url": "https://www.youtube.com/shorts/ZJ64aE3ojTs",
+      "youtu_be_url": "https://youtu.be/ZJ64aE3ojTs",
+      "shorts_url": "https://www.youtube.com/shorts/ZJ64aE3ojTs",
+      "studio_url": "https://studio.youtube.com/video/ZJ64aE3ojTs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZJ64aE3ojTs/hqdefault.jpg",
+      "thumb_text": "EXODUS 16:18 PRAYER \u00b7 EXODUS 16:18",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 597
+    },
     {
       "id": "SHORT-HEALINGJOHN11V19",
       "slug": "short-healingjohn11v19-restoration-prayer",
@@ -5269,7 +5298,7 @@
       "id": "0840",
       "slug": "when-you-fear-the-unknown-ahead-deuteronomy-31-8",
       "file": "0840-when-you-fear-the-unknown-ahead-deuteronomy-31-8.md",
-      "title": "Facing an Uncertain Future Alone: Deuteronomy 31:8 | The Guided Path",
+      "title": "When Fearful of Tomorrow: Deuteronomy 31:8 | The Guided Path",
       "channel": "prayer10",
       "channel_name": "The Guided Path",
       "channel_handle": "@TheGuidedPathPrayer",
@@ -5653,7 +5682,7 @@
       "id": "0741",
       "slug": "strength-and-song-in-weary-days-exodus-15-2",
       "file": "0741-strength-and-song-in-weary-days-exodus-15-2.md",
-      "title": "Strength and Song in Weary Days: Exodus 15:2 | The Praise Garden",
+      "title": "When You Feel Too Weary to Pray: Exodus 15:2 | The Praise Garden",
       "channel": "prayer9",
       "channel_name": "The Praise Garden",
       "channel_handle": "@ThePraiseGardenDaily",
@@ -45782,10 +45811,10 @@
         "target_window_utc": "06:14"
       },
       {
-        "short": "short-provisionexodus16v18",
-        "file": "0000-short-provisionexodus16v18.yml",
+        "short": "short-provisionleviticus19v10",
+        "file": "0000-short-provisionleviticus19v10.yml",
         "companion_longform_id": "",
-        "scripture": "Exodus 16:18",
+        "scripture": "Leviticus 19:10",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
