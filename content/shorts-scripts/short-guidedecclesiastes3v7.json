@@ -1,0 +1,328 @@
+{
+  "key": "short-guidedecclesiastes3v7",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "WHEN TO SPEAK",
+    "AND WHEN TO BE SILENT"
+  ],
+  "poster": [
+    "WISDOM FOR YOUR WORDS",
+    "A PRAYER FOR DISCERNMENT",
+    "ECCLESIASTES 3:7",
+    "THE GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "calm alpine valley mist morning",
+    "quiet mountain pass early dawn",
+    "peaceful river soft light morning",
+    "misty forest river early light",
+    "still lake reflections dawn",
+    "peaceful alpine valley sunrise"
+  ],
+  "scenes": [
+    {
+      "a": "You hold back words that burn inside.",
+      "img": "short-guidedecclesiastes3v7-scene-01.jpg",
+      "kicker": "UNSPOKEN WORDS",
+      "sub": "WISDOM FOR WHEN TO SPEAK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "A time to rend, and a time to sew",
+      "img": "short-guidedecclesiastes3v7-scene-02.jpg",
+      "kicker": "GODS TIMING",
+      "sub": "ECCLESIASTES 3:7",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, give me the quiet wisdom",
+      "img": "short-guidedecclesiastes3v7-scene-03.jpg",
+      "kicker": "SEEK WISDOM",
+      "sub": "BRING YOUR TONGUE TO GOD",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "When I must speak, let my words",
+      "img": "short-guidedecclesiastes3v7-scene-04.jpg",
+      "kicker": "WORDS OF GRACE",
+      "sub": "SPEAKING IN HIS TIMING",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "When I must hold my peace",
+      "img": "short-guidedecclesiastes3v7-scene-05.jpg",
+      "kicker": "HOLY RESTRAINT",
+      "sub": "GUARDING YOUR HEART",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. You hold back words that burn inside.",
+      "img": "short-guidedecclesiastes3v7-scene-06.jpg",
+      "kicker": "WALK IN WISDOM",
+      "sub": "THE GUIDED PATH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You hold back words that burn inside."
+    ],
+    [
+      3,
+      9,
+      "Ecclesiastes three verse seven says, A time to rend, and a time to sew; a time to keep silence, and a time to speak;"
+    ],
+    [
+      9,
+      13,
+      "Father, give me the quiet wisdom to discern this present moment clearly."
+    ],
+    [
+      13,
+      18,
+      "Deliver me from reacting in haste, and free me from staying silent out of fear."
+    ],
+    [
+      18,
+      23,
+      "When I must speak, let my words build up and reveal your grace."
+    ],
+    [
+      23,
+      28,
+      "When I must hold my peace, guard my heart against resentment and pride."
+    ],
+    [
+      28,
+      32,
+      "Lead every conversation today according to your perfect timing."
+    ],
+    [
+      32,
+      35,
+      "Amen. You hold back words that burn inside."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU HOLD BACK WORDS",
+        "THAT BURN INSIDE"
+      ],
+      [
+        "BURN",
+        "INSIDE"
+      ],
+      "ECCLESIASTES 3:7"
+    ],
+    [
+      3,
+      9,
+      [
+        "A TIME TO REND AND SEW",
+        "A TIME TO KEEP SILENCE",
+        "AND A TIME TO SPEAK"
+      ],
+      [
+        "SILENCE",
+        "SPEAK"
+      ],
+      "ECCLESIASTES 3:7"
+    ],
+    [
+      9,
+      13,
+      [
+        "GIVE ME QUIET WISDOM",
+        "TO DISCERN CLEARLY"
+      ],
+      [
+        "QUIET",
+        "WISDOM"
+      ],
+      "ECCLESIASTES 3:7"
+    ],
+    [
+      13,
+      18,
+      [
+        "DELIVER ME FROM HASTE",
+        "FREE ME FROM FEAR"
+      ],
+      [
+        "HASTE",
+        "FEAR"
+      ],
+      "ECCLESIASTES 3:7"
+    ],
+    [
+      18,
+      23,
+      [
+        "WHEN I MUST SPEAK",
+        "LET WORDS REVEAL GRACE"
+      ],
+      [
+        "SPEAK",
+        "GRACE"
+      ],
+      "ECCLESIASTES 3:7"
+    ],
+    [
+      23,
+      28,
+      [
+        "WHEN I HOLD MY PEACE",
+        "GUARD MY HEART"
+      ],
+      [
+        "GUARD",
+        "HEART"
+      ],
+      "ECCLESIASTES 3:7"
+    ],
+    [
+      28,
+      32,
+      [
+        "LEAD EVERY CONVERSATION",
+        "IN YOUR TIMING"
+      ],
+      [
+        "LEAD",
+        "TIMING"
+      ],
+      "ECCLESIASTES 3:7"
+    ],
+    [
+      32,
+      35,
+      [
+        "YOU HOLD BACK WORDS",
+        "THAT BURN INSIDE"
+      ],
+      [
+        "WORDS",
+        "INSIDE"
+      ],
+      "ECCLESIASTES 3:7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You hold back words that burn inside.",
+      "kind": "phrase",
+      "words": [
+        "WORDS",
+        "BURN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "a time to keep silence, and a time to speak;",
+      "kind": "phrase",
+      "words": [
+        "SILENCE",
+        "SPEAK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, give me the quiet wisdom to discern this present moment clearly.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "WISDOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Deliver me from reacting in haste, and free me from staying silent out of fear.",
+      "kind": "phrase",
+      "words": [
+        "HASTE",
+        "FEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When I must speak, let my words build up and reveal your grace.",
+      "kind": "phrase",
+      "words": [
+        "SPEAK",
+        "GRACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When I must hold my peace, guard my heart against resentment and pride.",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lead every conversation today according to your perfect timing.",
+      "kind": "phrase",
+      "words": [
+        "LEAD",
+        "TIMING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. You hold back words that burn inside.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "INSIDE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ecclesiastes 3:7",
+  "scripture_translation": "kjv"
+}
