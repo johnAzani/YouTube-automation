@@ -1,0 +1,257 @@
+{
+  "key": "short-gardenacts3v9",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "ACTS 3:9 PRAYER",
+    "WALKING AND PRAISING GOD"
+  ],
+  "poster": [
+    "ACTS 3:9 PRAYER",
+    "ACTS 3:9",
+    "WHEN JOY SPILLS INTO THE STREET",
+    "A SHORT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "bright midday sun over open field calm",
+    "sunlit path through green trees midday",
+    "clear blue sky above quiet hillside",
+    "afternoon light on still water peaceful",
+    "warm sunlight across an open meadow",
+    "shade of a large tree at noon quiet",
+    "distant mountains under a bright sky"
+  ],
+  "scenes": [
+    {
+      "a": "When joy spills into the street",
+      "img": "short-gardenacts3v9-scene-01.jpg",
+      "kicker": "THANKSGIVING",
+      "sub": "WHEN JOY SPILLS INTO THE STREET",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "The Praise Garden reads: And all the people saw him walking and praising God:",
+      "img": "short-gardenacts3v9-scene-02.jpg",
+      "kicker": "ACTS 3:9",
+      "sub": "AND ALL THE PEOPLE SAW HIM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, the people saw a man on his feet and heard his praise.",
+      "img": "short-gardenacts3v9-scene-03.jpg",
+      "kicker": "PEOPLE",
+      "sub": "LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I picture the familiar gate and the surprise of hearing that voice in the crowd.",
+      "img": "short-gardenacts3v9-scene-04.jpg",
+      "kicker": "FAMILIAR",
+      "sub": "I PICTURE THE FAMILIAR GATE AND",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give me a generous heart when someone else has wonderful news to share.",
+      "img": "short-gardenacts3v9-scene-05.jpg",
+      "kicker": "WONDERFUL",
+      "sub": "GIVE ME A GENEROUS HEART WHEN",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let me stop long enough to hear the whole story and rejoice with them.",
+      "img": "short-gardenacts3v9-scene-06.jpg",
+      "kicker": "REJOICE",
+      "sub": "LET ME STOP LONG ENOUGH TO HEAR",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "May my voice join theirs in giving You thanks for the joy we share this day. Amen.",
+      "img": "short-gardenacts3v9-scene-07.jpg",
+      "kicker": "THEIRS",
+      "sub": "MAY MY VOICE JOIN THEIRS IN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "When joy spills into the street"
+    ],
+    [
+      3,
+      8,
+      "The Praise Garden reads: And all the people saw him walking and praising God:"
+    ],
+    [
+      8,
+      13,
+      "Lord, the people saw a man on his feet and heard his praise."
+    ],
+    [
+      13,
+      19,
+      "I picture the familiar gate and the surprise of hearing that voice in the crowd."
+    ],
+    [
+      19,
+      24,
+      "Give me a generous heart when someone else has wonderful news to share."
+    ],
+    [
+      24,
+      29,
+      "Let me stop long enough to hear the whole story and rejoice with them."
+    ],
+    [
+      29,
+      36,
+      "May my voice join theirs in giving You thanks for the joy we share this day. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHEN JOY SPILLS INTO",
+        "THE STREET"
+      ],
+      [
+        "STREET",
+        "SPILLS"
+      ],
+      "ACTS 3:9"
+    ],
+    [
+      3,
+      8,
+      [
+        "THE PRAISE GARDEN",
+        "READS AND ALL THE",
+        "PEOPLE SAW HIM WALKING",
+        "AND PRAISING GOD"
+      ],
+      [
+        "PRAISING",
+        "WALKING",
+        "GARDEN"
+      ],
+      "ACTS 3:9"
+    ],
+    [
+      8,
+      13,
+      [
+        "LORD THE PEOPLE SAW A",
+        "MAN ON HIS FEET AND",
+        "HEARD HIS PRAISE"
+      ],
+      [
+        "PRAISE",
+        "PEOPLE",
+        "HEARD"
+      ],
+      "ACTS 3:9"
+    ],
+    [
+      13,
+      19,
+      [
+        "I PICTURE THE FAMILIAR",
+        "GATE AND THE SURPRISE",
+        "OF HEARING THAT VOICE",
+        "IN THE CROWD"
+      ],
+      [
+        "SURPRISE",
+        "FAMILIAR",
+        "HEARING"
+      ],
+      "ACTS 3:9"
+    ],
+    [
+      19,
+      24,
+      [
+        "GIVE ME A GENEROUS",
+        "HEART WHEN SOMEONE",
+        "ELSE HAS WONDERFUL",
+        "NEWS TO SHARE"
+      ],
+      [
+        "WONDERFUL",
+        "GENEROUS",
+        "SOMEONE"
+      ],
+      "ACTS 3:9"
+    ],
+    [
+      24,
+      29,
+      [
+        "LET ME STOP LONG",
+        "ENOUGH TO HEAR THE",
+        "WHOLE STORY AND",
+        "REJOICE WITH THEM"
+      ],
+      [
+        "REJOICE",
+        "ENOUGH",
+        "STORY"
+      ],
+      "ACTS 3:9"
+    ],
+    [
+      29,
+      36,
+      [
+        "MAY MY VOICE JOIN",
+        "THEIRS IN GIVING YOU",
+        "THANKS FOR THE JOY WE",
+        "SHARE THIS DAY AMEN"
+      ],
+      [
+        "GIVING",
+        "THANKS",
+        "THEIRS"
+      ],
+      "ACTS 3:9"
+    ]
+  ],
+  "beats": [],
+  "scripture": "Acts 3:9",
+  "authored_by": "editorial"
+}

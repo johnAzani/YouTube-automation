@@ -1,0 +1,255 @@
+{
+  "key": "short-middayromans16v12",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "ROMANS 16:12 PRAYER",
+    "HONOUR FOR UNSEEN LABOUR"
+  ],
+  "poster": [
+    "ROMANS 16:12 PRAYER",
+    "ROMANS 16:12",
+    "WHO GETS LEFT OUT OF THANKS?",
+    "A SHORT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "bright midday sun over open field calm",
+    "sunlit path through green trees midday",
+    "clear blue sky above quiet hillside",
+    "afternoon light on still water peaceful",
+    "warm sunlight across an open meadow",
+    "shade of a large tree at noon quiet",
+    "distant mountains under a bright sky"
+  ],
+  "scenes": [
+    {
+      "a": "Who gets left out of thanks?",
+      "img": "short-middayromans16v12-scene-01.jpg",
+      "kicker": "NOONDAY STRENGTH",
+      "sub": "WHO GETS LEFT OUT OF THANKS?",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "The Midday Watch reads: Salute Tryphena and Tryphosa, who labor in the Lord. Salute the beloved Persis, which labored much in the Lord.",
+      "img": "short-middayromans16v12-scene-02.jpg",
+      "kicker": "ROMANS 16:12",
+      "sub": "SALUTE TRYPHENA AND TRYPHOSA",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, Paul made room in his letter for women whose work mattered to him.",
+      "img": "short-middayromans16v12-scene-03.jpg",
+      "kicker": "MATTERED",
+      "sub": "FATHER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Bring to mind the one who came early and set out every chair.",
+      "img": "short-middayromans16v12-scene-04.jpg",
+      "kicker": "BRING",
+      "sub": "BRING TO MIND THE ONE WHO CAME",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I remember the speaker. I hardly noticed who stayed behind to sweep the floor.",
+      "img": "short-middayromans16v12-scene-05.jpg",
+      "kicker": "REMEMBER",
+      "sub": "I REMEMBER THE SPEAKER. I HARDLY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let me learn a name this afternoon and say exactly what I appreciated.",
+      "img": "short-middayromans16v12-scene-06.jpg",
+      "kicker": "APPRECIATED",
+      "sub": "LET ME LEARN A NAME THIS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Receive my thanks for faithful hands that made a place for us. Amen.",
+      "img": "short-middayromans16v12-scene-07.jpg",
+      "kicker": "FAITHFUL",
+      "sub": "RECEIVE MY THANKS FOR FAITHFUL",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Who gets left out of thanks?"
+    ],
+    [
+      3,
+      12,
+      "The Midday Watch reads: Salute Tryphena and Tryphosa, who labor in the Lord. Salute the beloved Persis, which labored much in the Lord."
+    ],
+    [
+      12,
+      17,
+      "Father, Paul made room in his letter for women whose work mattered to him."
+    ],
+    [
+      17,
+      22,
+      "Bring to mind the one who came early and set out every chair."
+    ],
+    [
+      22,
+      27,
+      "I remember the speaker. I hardly noticed who stayed behind to sweep the floor."
+    ],
+    [
+      27,
+      32,
+      "Let me learn a name this afternoon and say exactly what I appreciated."
+    ],
+    [
+      32,
+      37,
+      "Receive my thanks for faithful hands that made a place for us. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "WHO GETS LEFT OUT OF",
+        "THANKS"
+      ],
+      [
+        "THANKS"
+      ],
+      "ROMANS 16:12"
+    ],
+    [
+      3,
+      12,
+      [
+        "THE MIDDAY WATCH READS",
+        "SALUTE TRYPHENA AND",
+        "TRYPHOSA WHO LABOR IN",
+        "THE LORD SALUTE THE"
+      ],
+      [
+        "TRYPHOSA",
+        "TRYPHENA"
+      ],
+      "ROMANS 16:12"
+    ],
+    [
+      12,
+      17,
+      [
+        "FATHER PAUL MADE ROOM",
+        "IN HIS LETTER FOR",
+        "WOMEN WHOSE WORK",
+        "MATTERED TO HIM"
+      ],
+      [
+        "MATTERED",
+        "FATHER",
+        "LETTER"
+      ],
+      "ROMANS 16:12"
+    ],
+    [
+      17,
+      22,
+      [
+        "BRING TO MIND THE ONE",
+        "WHO CAME EARLY AND SET",
+        "OUT EVERY CHAIR"
+      ],
+      [
+        "EVERY",
+        "BRING",
+        "EARLY"
+      ],
+      "ROMANS 16:12"
+    ],
+    [
+      22,
+      27,
+      [
+        "I REMEMBER THE SPEAKER",
+        "I HARDLY NOTICED WHO",
+        "STAYED BEHIND TO SWEEP",
+        "THE FLOOR"
+      ],
+      [
+        "REMEMBER",
+        "SPEAKER",
+        "NOTICED"
+      ],
+      "ROMANS 16:12"
+    ],
+    [
+      27,
+      32,
+      [
+        "LET ME LEARN A NAME",
+        "THIS AFTERNOON AND SAY",
+        "EXACTLY WHAT I",
+        "APPRECIATED"
+      ],
+      [
+        "APPRECIATED",
+        "AFTERNOON",
+        "EXACTLY"
+      ],
+      "ROMANS 16:12"
+    ],
+    [
+      32,
+      37,
+      [
+        "RECEIVE MY THANKS FOR",
+        "FAITHFUL HANDS THAT",
+        "MADE A PLACE FOR US",
+        "AMEN"
+      ],
+      [
+        "FAITHFUL",
+        "RECEIVE",
+        "THANKS"
+      ],
+      "ROMANS 16:12"
+    ]
+  ],
+  "beats": [],
+  "scripture": "Romans 16:12",
+  "authored_by": "editorial"
+}
