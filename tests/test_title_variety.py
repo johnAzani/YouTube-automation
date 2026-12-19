@@ -470,3 +470,8 @@ def test_the_real_repository_is_measured_without_error():
     assert len(rows) == 10
     assert sum(row.need_titles for row in rows) > 0
     json.dumps([row.needs_alike_elsewhere for row in rows])
+
+
+def test_yaml_apostrophes_match_the_parsed_queue_title():
+    assert tv._field("title: 'God''s Wings: Isaiah 31:5'", 'title') == "God's Wings: Isaiah 31:5"
+    assert tv._field('title: "Two single quotes: \'\'"', 'title') == "Two single quotes: ''"

@@ -347,3 +347,20 @@ class ShortLockedNarrationTests(unittest.TestCase):
             self.assertEqual(_synthesise_narration("words", Path(tmp) / "short.mp3"), DEFAULT_MODEL)
             self.assertEqual(gemini.call_args.kwargs['voice'], 'Charon')
             self.assertEqual(gemini.call_args.kwargs['model'], DEFAULT_MODEL)
+
+
+def test_clearance_does_not_transfer_to_different_bytes(tmp_path, monkeypatch):
+    import pytest
+    from types import SimpleNamespace
+    from pipeline import short_release as sr
+
+    monkeypatch.setattr(sr, 'LEDGER_PATH', tmp_path / 'image-search' / 'LICENSES.yml')
+    monkeypatch.setattr(sr, 'probe_media', lambda _: SimpleNamespace(
+        has_video=True, has_audio=True, width=720, height=1280, duration_seconds=40))
+    name = 'houston-skyline-plate-1.png'
+    sources = tmp_path / 'sources.json'
+    sources.write_text(json.dumps([{'fallback': True, 'file': name}]))
+    (tmp_path / 'image-search').mkdir()
+    (tmp_path / 'image-search' / name).write_bytes(b'different image')
+    with pytest.raises(RuntimeError, match='cleared bytes'):
+        sr.verify_short_render(tmp_path / 'clip.mp4', sources, load_ledger())

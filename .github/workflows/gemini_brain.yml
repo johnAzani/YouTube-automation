@@ -156,7 +156,10 @@ jobs:
         # A blocked spec must not stop the long-form replenishment in the same run;
         # the step summary and automation_health both report what stayed blocked.
         continue-on-error: true
-        run: python scripts/gemini_brain.py --author-shorts 2>&1 | tee shorts.log
+        id: shorts
+        run: |
+          set -o pipefail
+          python scripts/gemini_brain.py --author-shorts 2>&1 | tee shorts.log
 
       - name: Force one more authored edition (manual dispatch only)
         if: ${{ inputs.force_generate == true }}
@@ -202,7 +205,7 @@ jobs:
           } | sort -u > /tmp/brain-touched.txt
           if [ ! -s /tmp/brain-deleted.txt ] && [ ! -s /tmp/brain-touched.txt ]; then
             echo "### 🧠 Gemini Brain Queue Audit" >> "$GITHUB_STEP_SUMMARY"
-            echo "Queue runway is healthy. No replenishment needed." >> "$GITHUB_STEP_SUMMARY"
+            echo "No queue changes to commit. See supply and authoring results above." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           for attempt in 1 2 3 4 5; do
@@ -220,7 +223,7 @@ jobs:
             done < /tmp/brain-touched.txt
             if git diff --cached --quiet; then
               echo "### 🧠 Gemini Brain Queue Audit" >> "$GITHUB_STEP_SUMMARY"
-              echo "Queue runway is healthy. No replenishment needed." >> "$GITHUB_STEP_SUMMARY"
+              echo "No queue changes to commit. See supply and authoring results above." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
             git commit -m "chore(brain): autonomous scripture queue replenishment [skip ci]"
@@ -233,6 +236,6 @@ jobs:
           done
           exit 1
 
-      - name: Report long-form supply outcome
-        if: ${{ steps.supply.outcome == 'failure' }}
+      - name: Report long-form and Shorts supply outcomes
+        if: ${{ steps.supply.outcome == 'failure' || steps.shorts.outcome == 'failure' }}
         run: exit 1

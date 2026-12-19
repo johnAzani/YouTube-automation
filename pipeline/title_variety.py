@@ -77,6 +77,10 @@ def _field(head: str, name: str) -> str:
         return ""
     value = re.sub(r"\s+#.*$", "", match.group(1)).strip()
     if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+        # YAML doubles apostrophes only in single-quoted scalars. Compare
+        # the same text parse_script sees so a queued title excludes itself.
+        if value[0] == "'":
+            return value[1:-1].replace("''", "'").strip()
         value = value[1:-1].replace('\\"', '"')
     return value.strip()
 

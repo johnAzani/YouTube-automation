@@ -129,6 +129,8 @@ def _ready_count(channel_id: str) -> int:
     importing it: that module needs PyYAML, and the daily reading runs with no
     dependencies installed. The test suite asserts the two agree.
     """
+    from .seasonal import manifest_window
+
     renderable = _renderable_keys() | _shorts_scripts()
     count = 0
     for manifest in (ROOT / "content" / "shorts-queue").glob("*.yml"):
@@ -137,7 +139,10 @@ def _ready_count(channel_id: str) -> int:
         key = _manifest_field(manifest, "short") or _manifest_field(manifest, "edition")
         status = _manifest_field(manifest, "status").lower()
         if key in renderable and status == "approved":
-            count += 1
+            dates = {field: _manifest_field(manifest, field)
+                     for field in ("not_before", "not_after")}
+            if manifest_window(dates) in ("none", "open"):
+                count += 1
     return count
 
 

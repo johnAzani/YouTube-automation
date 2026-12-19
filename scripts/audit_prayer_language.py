@@ -26,6 +26,13 @@ ARCHAIC = re.compile(
 CHANNELS = frozenset(known_channels())
 
 
+def _known_channel(meta: dict) -> bool:
+    channel = meta.get("channel")
+    if not isinstance(channel, str) or not channel.strip():
+        raise ValueError("missing or invalid channel")
+    return channel in CHANNELS
+
+
 def audit(content_dir: Path) -> dict:
     """Return counts and filenames, including unreadable items; never write files."""
     counts: Counter = Counter()
@@ -42,7 +49,11 @@ def audit(content_dir: Path) -> dict:
             meta = yaml.safe_load(parts[1]) or {}
             if not isinstance(meta, dict):
                 raise ValueError("front matter is not a mapping")
-            if meta.get("channel") not in CHANNELS:
+            # Pre-channel business documentaries are not prayer scripts.
+            if ("channel" not in meta and meta.get("status") == "draft"
+                    and meta.get("niche") == "finance and business"):
+                continue
+            if not _known_channel(meta):
                 continue
             counts["longform"] += 1
             if ARCHAIC.search(parts[2]):
@@ -55,7 +66,7 @@ def audit(content_dir: Path) -> dict:
             data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
             if not isinstance(data, dict):
                 raise ValueError("manifest is not a mapping")
-            if data.get("channel") not in CHANNELS:
+            if not _known_channel(data):
                 continue
             counts["shorts"] += 1
             key = data.get("short")

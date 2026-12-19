@@ -28,7 +28,7 @@ import yaml
 
 from .assemble import ffmpeg_bin
 from .config import CONFIG, CONTENT_DIR, OUTPUT_DIR, PUBLISHED_DIR, REPO_ROOT
-from .licences import load_ledger, uncleared_stills, unsafe_stills
+from .licences import LEDGER_PATH, load_ledger, uncleared_stills, unsafe_stills
 from .run import _open_release_ticket, _require_production_prerequisites
 from .script_doc import Scene, ScriptDoc
 
@@ -365,6 +365,19 @@ def verify_short_render(
                 f"Refusing to upload Short with uncleared fallback still(s): {details}"
             )
 
+        # Clearance belongs to the recorded bytes, not just a reused filename.
+        from hashlib import sha256
+        for name in set(fallback_files):
+            entry = active_ledger[name]
+            if not all(str(entry.get(k) or '').strip() for k in ('license', 'source_url')):
+                raise RuntimeError(f"Missing licence or source for fallback still: {name}")
+            try:
+                digest = sha256((LEDGER_PATH.parent / name).read_bytes()).hexdigest()
+            except OSError as exc:
+                raise RuntimeError(f"Cannot verify fallback still: {name}") from exc
+            if entry.get('sha256') != digest:
+                raise RuntimeError(f"Fallback still no longer matches cleared bytes: {name}")
+
     return probe
 
 
@@ -427,6 +440,8 @@ def hook_adds_nothing(candidate: str, brand, label: str) -> str:
     from .channel_capabilities import off_brand_phrase
 
     words = _hook_words(candidate)
+    if words in (["a", "short", "prayer"], ["short", "prayer"]):
+        return "format label, not a hook"
     if len(words) < 2:
         return "fewer than two words"
     if words[0] in _DANGLING_OPENERS:
@@ -537,6 +552,16 @@ def resolve_edition(key: str, channel_id: str | None = None) -> ShortEdition | N
     last_line = spec.poster[3] if len(spec.poster) >= 4 and spec.poster[3] else "Divine Peace"
     before = brand.short_title_template.format(label=label, hook=last_line.title())
     before = f"{smart_truncate_title(before, SHORT_TITLE_LIMIT)} #Shorts"
+    # A complete question is the invitation. Keep the channel's own wording
+    # and reference intact, and remember the old order for duplicate checks.
+    aliases = [before, previous_fitted]
+    if hook.endswith("?") and raw_title.endswith(f" | {hook}"):
+        stem = raw_title.removesuffix(f" | {hook}")
+        aliases.append(clean_title)
+        clean_title = f"{hook} | {stem} #Shorts"
+    if getattr(spec, "authored_by", "") == "editorial-ai":
+        original = brand.short_title_template.format(label=label, hook="A Short Prayer")
+        aliases.append(f"{smart_truncate_title(original, SHORT_TITLE_LIMIT)} #Shorts")
     tag_key = re.sub(r"[^a-zA-Z0-9]+", "", label)
     translation_label = {
         "webp": "World English Bible, Protestant Edition / Public Domain",
@@ -559,7 +584,7 @@ def resolve_edition(key: str, channel_id: str | None = None) -> ShortEdition | N
             f"{brand.short_hashtags.format(tag_key=tag_key)}"
         ),
         channel=owner,
-        earlier_titles=tuple(t for t in dict.fromkeys((before, previous_fitted)) if t != clean_title),
+        earlier_titles=tuple(t for t in dict.fromkeys(aliases) if t != clean_title),
     )
 
 
@@ -601,7 +626,11 @@ def queue_report(queue_dir: Path | None = None,
         else:
             verdict, reason = "ready", "will render on the next run"
             from .seasonal import manifest_window
-            if manifest_window(data) == "early":
+            window = manifest_window(data)
+            if window == "closed":
+                verdict, reason = "expired", f"season ended on {data.get('not_after')}"
+            elif window == "early":
+                verdict = "scheduled"
                 reason = f"written for {data.get('season') or 'a season'}; publishes from {data.get('not_before')}"
         rows.append({"file": path.name, "short": key, "channel": owner,
                      "status": status, "verdict": verdict, "reason": reason})

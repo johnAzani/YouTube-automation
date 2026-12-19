@@ -1,0 +1,238 @@
+{
+  "key": "short-shieldpsalm64v1",
+  "channel": "prayer8",
+  "psalm": 64,
+  "title": [
+    "PSALM 64:1-2 PRAYER",
+    "A SHORT PRAYER"
+  ],
+  "poster": [
+    "PSALM 64:1-2 PRAYER",
+    "PSALM 64:1-2",
+    "HEAR MY VOICE",
+    "WHEN FEAR SPEAKS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "starry night sky over calm hills",
+    "moonlight on still water at night",
+    "quiet city lights blurred at night",
+    "night sky with soft clouds and stars",
+    "lamp light in a dark quiet room",
+    "silhouette of trees against a deep blue night",
+    "calm sea under moonlight at night"
+  ],
+  "scenes": [
+    {
+      "a": "Fear has been speaking loudly.",
+      "img": "short-shieldpsalm64v1-scene-01.jpg",
+      "kicker": "SPEAKING",
+      "sub": "FEAR HAS BEEN SPEAKING LOUDLY.",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "Hear my voice, O God, in my prayer: preserve my life from fear of the enemy. Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:",
+      "img": "short-shieldpsalm64v1-scene-02.jpg",
+      "kicker": "PSALM 64:1-2",
+      "sub": "HEAR MY VOICE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The psalm begins by asking God to hear a voice that fear could easily silence.",
+      "img": "short-shieldpsalm64v1-scene-03.jpg",
+      "kicker": "SILENCE",
+      "sub": "THE PSALM BEGINS BY ASKING GOD TO",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "My protector, you know which concerns are real and which ones I have imagined.",
+      "img": "short-shieldpsalm64v1-scene-04.jpg",
+      "kicker": "PROTECTOR",
+      "sub": "MY PROTECTOR, YOU KNOW WHICH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When I cannot tell the difference, keep me from treating suspicion as proof against a neighbour.",
+      "img": "short-shieldpsalm64v1-scene-05.jpg",
+      "kicker": "DIFFERENCE",
+      "sub": "WHEN I CANNOT TELL THE DIFFERENCE,",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Help me find trustworthy support and speak plainly about any danger I face.",
+      "img": "short-shieldpsalm64v1-scene-06.jpg",
+      "kicker": "TRUSTWORTHY",
+      "sub": "HELP ME FIND TRUSTWORTHY SUPPORT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Shelter my mind from the endless rehearsal of what might happen next. Amen.",
+      "img": "short-shieldpsalm64v1-scene-07.jpg",
+      "kicker": "REHEARSAL",
+      "sub": "SHELTER MY MIND FROM THE ENDLESS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Fear has been speaking loudly."
+    ],
+    [
+      3,
+      15,
+      "Hear my voice, O God, in my prayer: preserve my life from fear of the enemy. Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity:"
+    ],
+    [
+      15,
+      21,
+      "The psalm begins by asking God to hear a voice that fear could easily silence."
+    ],
+    [
+      21,
+      26,
+      "My protector, you know which concerns are real and which ones I have imagined."
+    ],
+    [
+      26,
+      32,
+      "When I cannot tell the difference, keep me from treating suspicion as proof against a neighbour."
+    ],
+    [
+      32,
+      37,
+      "Help me find trustworthy support and speak plainly about any danger I face."
+    ],
+    [
+      37,
+      42,
+      "Shelter my mind from the endless rehearsal of what might happen next. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "FEAR HAS BEEN SPEAKING",
+        "LOUDLY"
+      ],
+      [
+        "SPEAKING"
+      ],
+      "PSALM 64:1-2"
+    ],
+    [
+      3,
+      15,
+      [
+        "WICKED FROM THE",
+        "INSURRECTION OF THE",
+        "WORKERS"
+      ],
+      [
+        "INSURRECTION"
+      ],
+      "PSALM 64:1-2"
+    ],
+    [
+      15,
+      21,
+      [
+        "FEAR COULD EASILY",
+        "SILENCE"
+      ],
+      [
+        "SILENCE"
+      ],
+      "PSALM 64:1-2"
+    ],
+    [
+      21,
+      26,
+      [
+        "MY PROTECTOR YOU KNOW",
+        "WHICH"
+      ],
+      [
+        "PROTECTOR"
+      ],
+      "PSALM 64:1-2"
+    ],
+    [
+      26,
+      32,
+      [
+        "CANNOT TELL THE",
+        "DIFFERENCE KEEP ME",
+        "FROM"
+      ],
+      [
+        "DIFFERENCE"
+      ],
+      "PSALM 64:1-2"
+    ],
+    [
+      32,
+      37,
+      [
+        "HELP ME FIND",
+        "TRUSTWORTHY SUPPORT",
+        "AND SPEAK"
+      ],
+      [
+        "TRUSTWORTHY"
+      ],
+      "PSALM 64:1-2"
+    ],
+    [
+      37,
+      42,
+      [
+        "FROM THE ENDLESS",
+        "REHEARSAL OF WHAT",
+        "MIGHT"
+      ],
+      [
+        "REHEARSAL"
+      ],
+      "PSALM 64:1-2"
+    ]
+  ],
+  "beats": [],
+  "scripture": "Psalm 64:1-2",
+  "authored_by": "editorial-ai",
+  "scripture_translation": "kjv"
+}

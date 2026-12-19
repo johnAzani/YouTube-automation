@@ -220,31 +220,22 @@ def _need_for(reference: str, theme: str) -> tuple[str, str]:
     return kicker, sub
 
 
-#: The words the Short says that are not the quotation: the greeting, the
-#: channel's own name in each line, the promise, and the closing. Measured
-#: from `build_spec` itself rather than guessed, so a change to the frame is
-#: noticed here instead of turning into a queue that cannot fill.
-def _frame_words(channel_id: str) -> int:
-    """How many words the fixed part of the narration costs for this channel.
+def _roadmap_opening(channel_id: str, reference: str) -> str:
+    """Prefer the channel's own editorial phrase when it fits the swipe window."""
+    from scripts.continuous_research import roadmap_for_channel
+    from .short_script import (MAX_FIRST_CAPTION_WORDS, MIN_FIRST_CAPTION_WORDS,
+                               WORN_HOOK_PREFIXES, VERSE_KICKER_RE)
 
-    The greeting, the channel's own name in each line, the promise and the
-    closing. Measured from the same lines `build_spec` speaks rather than
-    guessed, so a change to the frame is noticed here instead of turning into
-    a queue that cannot fill.
-    """
-    name = _brand_name(channel_id)
-    promise = _brand_theme(channel_id)
-    greeting = _brand_opening(channel_id)
-    frame = [
-        f"{greeting.capitalize()}. This is {name}, and this is the hour we keep.",
-        f"{name} reads it again, slowly:",
-        f"Lord, {name} comes to You about {promise}.",
-        f"What this verse promises is what {name} is asking for on this channel.",
-        f"Where {promise} has gone wrong in our lives, stand in for us.",
-        f"We are not asking for an easier hour at {name}, but for Your hand in it.",
-        f"Take what {name} just prayed into the rest of your day.",
-    ]
-    return sum(len(line.split()) for line in frame)
+    for row in roadmap_for_channel(channel_id):
+        if row.get("scripture") != reference:
+            continue
+        for field in ("theme", "hook"):
+            text = str(row.get(field) or "").strip()
+            if (MIN_FIRST_CAPTION_WORDS <= len(text.split()) <= MAX_FIRST_CAPTION_WORDS
+                    and len(text) <= 34 and not VERSE_KICKER_RE.search(text)
+                    and not text.lower().startswith(WORN_HOOK_PREFIXES)):
+                return text
+    return ""
 
 
 def _quotation_that_fits(reference: str, budget: int) -> str:
@@ -340,29 +331,34 @@ def build_spec(channel_id: str, reference: str, *, theme: str = "",
     # passage's own, in a part that fits.
     from pipeline.short_script import MAX_WORDS, MIN_WORDS, ShortSpecError
 
-    budget = MAX_WORDS - _frame_words(channel_id)
-    quoted = _quotation_that_fits(reference, budget)
-    if not quoted:
-        raise ShortSpecError(
-            f"no part of {reference} can be quoted within {budget} words")
-    verse = quoted
-
+    opening = _roadmap_opening(channel_id, reference)
+    if opening:
+        theme = opening
+        need_sub = opening.upper()
+        need_kicker = _upper(promise, 22)
     spoken = [
-        f"{greeting.capitalize()}. This is {name}, and this is the hour we keep.",
-        f"{name} reads it again, slowly: {verse}",
+        opening or f"{greeting.capitalize()}. This is {name}, and this is the hour we keep.",
+        f"{name} reads it again, slowly:",
         f"Lord, {name} comes to You about {promise}.",
-        f"What this verse promises is what {name} is asking for on this channel.",
+        f"Help us at {name} to hear these words in their setting and respond with humility.",
         f"Where {promise} has gone wrong in our lives, stand in for us.",
         f"We are not asking for an easier hour at {name}, but for Your hand in it.",
         f"Take what {name} just prayed into the rest of your day.",
     ]
+    # Budget from the actual lines, including the passage-specific first frame.
+    frame_words = sum(len(line.split()) for line in spoken)
+    budget = MAX_WORDS - frame_words
+    verse = _quotation_that_fits(reference, budget)
+    if not verse:
+        raise ShortSpecError(
+            f"no part of {reference} can be quoted within {budget} words")
+    spoken[1] += f" {verse}"
 
     # A short passage leaves the narration under the 90-word floor. The frame
     # is not padding — it is the same prayer said a little more fully, so the
     # Short still lands in the length the renderer and the viewer expect.
     # The verse is spoken once and the closing line is a scene of its own (see
     # below), so the narration is the frame plus the verse.
-    frame_words = sum(len(line.split()) for line in spoken) - len(verse.split())
     if frame_words + len(verse.split()) < MIN_WORDS:
         spoken[5] = (
             f"We are not asking for an easier hour at {name}, but for Your hand "
@@ -372,7 +368,7 @@ def build_spec(channel_id: str, reference: str, *, theme: str = "",
     t = 0
     for index, line in enumerate(spoken):
         words = len(line.split())
-        seconds = max(5, min(9, round(words / 2.6))) if index else 7
+        seconds = max(5, min(9, round(words / 2.6))) if index else (3 if opening else 7)
         captions.append([t, t + seconds, line])
         t += seconds
     total = captions[-1][1]

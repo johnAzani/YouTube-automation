@@ -178,6 +178,14 @@ def test_every_channel_got_at_least_sixteen_rows_and_the_ids_are_new(new_rows):
         found = re.search(r'^title:\s*["\']?(.*?)["\']?\s*$', head, re.M)
         title = found.group(1) if found else ""
         got = extract_scripture(title)
+        if not got and matches[0].parent == published_dir:
+            # A live title can end at the book name. Require the exact planned
+            # verse in the receipt, never silently repair the published title.
+            from pipeline.performance_feedback import receipt_scripture
+            from pipeline.script_doc import parse_script
+            doc = parse_script(matches[0])
+            assert wanted.lower() in {tag.lower() for tag in doc.tags}
+            got = receipt_scripture(doc)
         assert got and got.lower() == wanted.split(":")[0].strip().lower(), (
             f"roadmap row {row['id']} names {wanted!r} but the script published "
             f"under that id prays {got!r}"
