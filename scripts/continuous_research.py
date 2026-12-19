@@ -6430,6 +6430,28 @@ GUIDED_PATH_ROADMAP += [
              "Tier 2 (A heart wide as the shore)"),
 ]
 
+# Cover the gap between available scripts and the six-script writing target.
+MIDDAY_WATCH_ROADMAP += [
+    _planned("2350", "Galatians 6:2", "A load we can share", "SHARE THE LOAD",
+             "Verse 2 (Exposition)", "Noticing the colleague carrying a task alone and asking what help would be welcome",
+             "Tier 2 (Shared burdens)"),
+    _planned("2351", "Romans 16:6", "Remembering the work of Mary", "MARY WORKED HARD",
+             "Verse 6 (Exposition)", "Pausing at midday to thank someone whose work is usually taken for granted",
+             "Tier 2 (Unseen service)"),
+]
+
+HEALING_BALM_ROADMAP += [
+    _planned("2352", "Luke 10:35", "Care beyond the first day", "CARE CONTINUES",
+             "Verse 35 (Exposition)", "Remembering the innkeeper entrusted with ongoing care after the Samaritan left",
+             "Tier 2 (Sustained care)"),
+    _planned("2353", "Mark 6:55", "Neighbours carrying the sick", "CARRIED IN BEDS",
+             "Verse 55 (Exposition)", "Praying for people who need help travelling while ill and the neighbours who accompany them",
+             "Tier 2 (Practical kindness)"),
+    _planned("2354", "Acts 16:40", "Comfort after confinement", "AT LYDIA'S HOME",
+             "Verse 40 (Exposition)", "Reflecting on Paul and Silas comforting the community at Lydia's home after prison",
+             "Tier 2 (After confinement)"),
+]
+
 ROADMAPS = {
     "secret-place": SCRIPTURE_ROADMAP,
     "prayer2": MORNING_ALTAR_ROADMAP,

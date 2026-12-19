@@ -107,7 +107,8 @@ jobs:
         # warning and the counts are still printed.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m scripts.roadmap_headroom --sync-issue
+        # Forecast the same six-script target as gemini_brain.yml.
+        run: python -m scripts.roadmap_headroom --sync-issue --queue-target 6
 
       - name: Measure how alike the channels look
         if: ${{ always() && !cancelled() && github.event_name != 'push' }}
