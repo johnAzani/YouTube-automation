@@ -2,7 +2,7 @@
 id: 0859
 title: 'The Spirit of Wisdom and Counsel: Isaiah 11:2 | The Guided Path'
 slug: the-spirit-of-wisdom-and-counsel-isaiah-11-2
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T11:52:05Z"
+youtube_video_id: "-azI1l9gIUY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:120096dd341c7f6fc2316b67d39a60c3bb5a0f4af2063bbd9a47d5693eade312", "sha256:1abee542a48b50f019f85176471c043f75983d6deea5b40cea9ecbec480cb933", "sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:930c96920e1348eb52f2a894f15bc1eae54bbe59295ed83334d2a1a23d19c08f", "sha256:dd1d33f96f186e6c4e809c89536e6d191da2909da5459954a5599ebd120aab79", "url:3489bb10b1ecca448ce6184ddea72e78fa1a1b4b8c55bd5013e7c7e232e7ba14", "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0", "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483", "url:7d62a637c8782930fc7f36cca3fb21f1d2297a5e235575bfef779fab6b4cc2b6", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 515.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_179e35829824308b.mp4"
+thumbnail_backdrop_id: "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
