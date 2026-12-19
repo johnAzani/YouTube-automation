@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:12:23Z",
+  "generated_at": "2026-12-19T16:12:58Z",
   "monitor_generated_at": "2026-12-19T16:10:45.339712+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1822,
+    "published_total": 1823,
     "published_longform": 669,
-    "published_shorts": 1153,
-    "public_total": 1820,
+    "published_shorts": 1154,
+    "public_total": 1821,
     "queued_longform": 123,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 180,
+        "published_total": 181,
         "published_longform": 64,
-        "published_shorts": 116,
+        "published_shorts": 117,
         "thumbnail_pending": 0,
-        "public_total": 180,
+        "public_total": 181,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "1106",
-        "title": "Plenteous in Every Work of Thine Hand: Deuteronomy 30:9",
-        "format": "longform",
-        "youtube_video_id": "XMsfMsmBFiM",
-        "watch_url": "https://youtu.be/XMsfMsmBFiM",
+        "id": "SHORT-PROVISION1KINGS17V11",
+        "title": "Can I Ask For Bread? | Pray This 1 Kings 17:11 Prayer for Open Doors & Provision #Shorts",
+        "format": "short",
+        "youtube_video_id": "fjsqUMGDiMw",
+        "watch_url": "https://www.youtube.com/shorts/fjsqUMGDiMw",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T11:52:50Z"
+        "published_at": "2026-12-19T16:11:42Z"
       },
       "next_queued_longform": {
         "id": "1107",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision1kings17v11",
-        "scripture": "1 Kings 17:11",
+        "short": "short-provision2kings4v42",
+        "scripture": "2 Kings 4:42",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION1KINGS17V11",
+      "slug": "short-provision1kings17v11-stewardship-prayer",
+      "file": "short-provision1kings17v11-stewardship-prayer.md",
+      "title": "Can I Ask For Bread? | Pray This 1 Kings 17:11 Prayer for Open Doors & Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T16:11:42Z",
+      "youtube_video_id": "fjsqUMGDiMw",
+      "watch_url": "https://www.youtube.com/shorts/fjsqUMGDiMw",
+      "youtu_be_url": "https://youtu.be/fjsqUMGDiMw",
+      "shorts_url": "https://www.youtube.com/shorts/fjsqUMGDiMw",
+      "studio_url": "https://studio.youtube.com/video/fjsqUMGDiMw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fjsqUMGDiMw/hqdefault.jpg",
+      "thumb_text": "1 KINGS 17:11 PRAYER \u00b7 1 KINGS 17:11",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 609
+    },
     {
       "id": "SHORT-2THESSALONIANS3V12",
       "slug": "short-2thessalonians3v12-pre-sleep-prayer",
@@ -46633,17 +46657,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provision1kings17v11",
-        "file": "0000-short-provision1kings17v11.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Kings 17:11",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision2kings4v42",
