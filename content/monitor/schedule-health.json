@@ -23,13 +23,6 @@
       "workflow": "growth-autopilot.yml"
     },
     {
-      "late_minutes": 137,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-19T09:31:19+00:00",
-      "slot": "2026-12-19T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 134,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-19T08:01:58+00:00",
@@ -44,8 +37,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-19T15:12:01.663963+00:00",
-  "last_run_at": "2026-12-19T15:10:33+00:00",
+  "generated_at": "2026-12-19T15:33:59.990927+00:00",
+  "last_run_at": "2026-12-19T15:33:04+00:00",
   "on_time": [
     {
       "late_minutes": 71,
@@ -85,9 +78,16 @@
     {
       "late_minutes": 10,
       "name": "Automation monitor",
-      "ran_at": "2026-12-19T12:33:29+00:00",
-      "slot": "2026-12-19T12:23:00+00:00",
+      "ran_at": "2026-12-19T15:33:01+00:00",
+      "slot": "2026-12-19T15:23:00+00:00",
       "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 73,
+      "name": "Produce video",
+      "ran_at": "2026-12-19T15:27:07+00:00",
+      "slot": "2026-12-19T14:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 10,
@@ -104,6 +104,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
