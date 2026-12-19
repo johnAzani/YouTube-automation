@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["ACTS 12:12 PRAYER", "ACTS 12:12", "OPEN YOUR HOME", "WHO NEEDS A CHAIR?"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_9407ca90c533855e.mp4"
 thumbnail_backdrop_id: "url:4a2f75ac42ab2a0b1b79f3af4df50b5790037bc34848013da7bea410ec1eb37b"
+thumbnail_retry_after: "2026-12-26T11:16:04Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Whose door could open tonight? And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying. While Peter was imprisoned, people came together in Mary's house to pray for him. Father, I picture the space those visitors made for one another in that crowded room. Our home can feel too busy or too untidy to welcome anyone inside. Show us who might need a chair, a cup of water and a few minutes of company. Let the people who walk through our door know their burdens are welcome here too. Amen.

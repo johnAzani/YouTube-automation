@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["2 CHRONICLES 5:13", "PRAYER", "2 CHRONICLES 5:13", "MANY VOICES", "ONE SONG OF MERCY"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_4b1f5fdb27125558.mp4"
 thumbnail_backdrop_id: "url:95b77c6f79cdf110c96304ed5a6a1d648ef2d22196997f34b6dcd4ac0e7b8bf7"
+thumbnail_retry_after: "2026-12-26T11:16:09Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Many instruments, one sound. It came even to pass, as the trumpeters and singers were as one, to make one sound to be heard in praising and thanking the LORD; and when they lifted up their voice with the trumpets and cymbals and instruments of music, and praised the LORD, saying, For he is good; for his mercy endureth for ever: that then the house was filled with a cloud, even the house of the LORD; At the temple, different voices carried a single confession of mercy. God, I am grateful for the quiet singer who helps a nervous neighbour find the note. Thank you for the steady hands keeping time while other voices rise above them. Free me from the wish to be heard above everybody else. Let my voice join theirs in praise of your goodness. Amen.

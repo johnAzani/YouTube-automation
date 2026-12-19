@@ -32,6 +32,7 @@ thumbnail_poster: ["UNSPOKEN CONFLICT", "WEIGHS HEAVY", "TONIGHT", "COLOSSIANS 1
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_6e03a7d299023053.mp4"
 thumbnail_backdrop_id: "url:6f7e49abb8118bc9aad824e2dcad9793570e27959ba29d6557bb2f75cfc7ec7c"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Unspoken conflict weighs heavy on your heart tonight. You lie awake wondering how broken things will ever turn back to peace. God's Word says, "And, having made peace through the blood of his cross, by him to reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven." Lord, you have already made lasting peace where we see only broken pieces. We hand you every fractured conversation and unresolved worry of this day. Reconcile our restless thoughts and wrap this quiet room in your deep, healing stillness. Amen. Unspoken conflict weighs heavy on your heart.
