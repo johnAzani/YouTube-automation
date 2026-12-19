@@ -139,6 +139,7 @@ def publishable_longform(queue_dir: Path | None = None,
     that channel's: a healthy Secret Place queue must never make a starving
     Morning Altar queue look supplied (and vice versa).
     """
+    from .originality import scene_problem
     from .channels import normalize_channel_id
     from .script_doc import MIN_LONGFORM_WORDS, parse_script
 
@@ -155,7 +156,7 @@ def publishable_longform(queue_dir: Path | None = None,
                 continue
             if wanted and doc.channel != wanted:
                 continue
-            if str(doc.status).strip().lower() == "approved" and doc.word_count >= MIN_LONGFORM_WORDS:
+            if str(doc.status).strip().lower() == "approved" and doc.word_count >= MIN_LONGFORM_WORDS and not scene_problem(doc):
                 out.append(path)
         return out
 
@@ -175,7 +176,7 @@ def publishable_longform(queue_dir: Path | None = None,
             continue
         if doc.channel != wanted:
             continue
-        if str(doc.status).strip().lower() == "approved" and doc.word_count >= MIN_LONGFORM_WORDS:
+        if str(doc.status).strip().lower() == "approved" and doc.word_count >= MIN_LONGFORM_WORDS and not scene_problem(doc):
             out.append(path)
     return out
 
