@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:35:04Z",
+  "generated_at": "2026-12-19T19:42:47Z",
   "monitor_generated_at": "2026-12-19T17:57:57.173842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1840,
+    "published_total": 1841,
     "published_longform": 672,
-    "published_shorts": 1168,
-    "public_total": 1838,
+    "published_shorts": 1169,
+    "public_total": 1839,
     "queued_longform": 122,
-    "queued_shorts": 88,
+    "queued_shorts": 87,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 167,
+        "published_total": 168,
         "published_longform": 59,
-        "published_shorts": 108,
+        "published_shorts": 109,
         "thumbnail_pending": 0,
-        "public_total": 167,
+        "public_total": 168,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDED2CHRONICLES1V10",
-        "title": "Pray This 2 Chronicles 1:10 Prayer for God's Guidance | When Understanding Feels Small #Shorts",
+        "id": "SHORT-GUIDEDACTS13V2",
+        "title": "Pray This Acts 13:2 Prayer for God's Guidance | Where God Wants Your Strength #Shorts",
         "format": "short",
-        "youtube_video_id": "AgmRkPIqgSQ",
-        "watch_url": "https://www.youtube.com/shorts/AgmRkPIqgSQ",
+        "youtube_video_id": "UrLkorkiS0M",
+        "watch_url": "https://www.youtube.com/shorts/UrLkorkiS0M",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T16:29:53Z"
+        "published_at": "2026-12-19T19:41:01Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedacts13v2",
-        "scripture": "Acts 13:2",
+        "short": "short-guidedacts15v28",
+        "scripture": "Acts 15:28",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDACTS13V2",
+      "slug": "short-guidedacts13v2-guidance-prayer",
+      "file": "short-guidedacts13v2-guidance-prayer.md",
+      "title": "Pray This Acts 13:2 Prayer for God's Guidance | Where God Wants Your Strength #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T19:41:01Z",
+      "youtube_video_id": "UrLkorkiS0M",
+      "watch_url": "https://www.youtube.com/shorts/UrLkorkiS0M",
+      "youtu_be_url": "https://youtu.be/UrLkorkiS0M",
+      "shorts_url": "https://www.youtube.com/shorts/UrLkorkiS0M",
+      "studio_url": "https://studio.youtube.com/video/UrLkorkiS0M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UrLkorkiS0M/hqdefault.jpg",
+      "thumb_text": "UNSETTLED STEPS \u00b7 WAITING ON DIRECTION",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 609
+    },
     {
       "id": "SHORT-SHIELDDEUTERONOMY32V11",
       "slug": "short-shielddeuteronomy32v11-protection-prayer",
@@ -46645,17 +46669,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-guidedacts13v2",
-        "file": "0000-short-guidedacts13v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 13:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedacts15v28",
