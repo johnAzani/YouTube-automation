@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T05:12:19.514150+00:00",
+  "generated_at": "2026-12-19T07:56:25.878426+00:00",
   "as_of": "2026-12-19",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 30,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 174,
+    "receipt_video_ids": 175,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 30,
     "longform_missing_view_count": 0,
@@ -50,12 +50,12 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 20,
+    "measured_shorts": 19,
     "total_shorts": 20,
     "sufficient_data": true,
-    "avg_views": 6.5,
-    "median_views": 4,
-    "total_views": 131,
+    "avg_views": 5.9,
+    "median_views": 3,
+    "total_views": 113,
     "minimum_age_days": 2,
     "by_book": {
       "acts": {
@@ -66,48 +66,48 @@
       "isaiah": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.718
+        "ratio": 0.723
       },
       "john": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.718
+        "ratio": 0.723
       },
       "luke": {
-        "shorts": 2,
-        "avg_views": 9.0,
-        "ratio": 1.187
+        "shorts": 1,
+        "avg_views": 0.0,
+        "ratio": 0.667
       },
       "mark": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.768
+        "ratio": 0.779
       },
       "matthew": {
         "shorts": 6,
         "avg_views": 10.7,
-        "ratio": 1.471
+        "ratio": 1.595
       },
       "proverbs": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.718
+        "ratio": 0.723
       },
       "psalm": {
         "shorts": 7,
         "avg_views": 6.3,
-        "ratio": 0.969
+        "ratio": 1.044
       }
     },
     "by_theme": {
       "healing_recovery": {
-        "shorts": 20,
-        "avg_views": 6.5,
+        "shorts": 19,
+        "avg_views": 5.9,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Matthew runs 1.5x this channel's average Short (6 views over 20 Shorts); its passages are written first."
+      "Shorts: Matthew runs 1.6x this channel's average Short (6 views over 19 Shorts); its passages are written first."
     ]
   },
   "guidance": [
