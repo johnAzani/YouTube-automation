@@ -35,10 +35,17 @@
       "ran_at": "2026-12-16T21:19:47+00:00",
       "slot": "2026-12-16T19:14:00+00:00",
       "workflow": "community.yml"
+    },
+    {
+      "late_minutes": 120,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-19T17:14:32+00:00",
+      "slot": "2026-12-19T15:14:00+00:00",
+      "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2026-12-19T15:52:37.391392+00:00",
-  "last_run_at": "2026-12-19T15:52:34+00:00",
+  "generated_at": "2026-12-19T17:15:30.069220+00:00",
+  "last_run_at": "2026-12-19T17:15:17+00:00",
   "on_time": [
     {
       "late_minutes": 71,
