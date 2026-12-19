@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:03:40Z",
+  "generated_at": "2026-12-19T16:04:32Z",
   "monitor_generated_at": "2026-12-19T15:56:12.215572+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1821,
+    "published_total": 1822,
     "published_longform": 669,
-    "published_shorts": 1152,
-    "public_total": 1819,
+    "published_shorts": 1153,
+    "public_total": 1820,
     "queued_longform": 123,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 202,
+        "published_total": 203,
         "published_longform": 72,
-        "published_shorts": 130,
+        "published_shorts": 131,
         "thumbnail_pending": 1,
-        "public_total": 201,
+        "public_total": 202,
         "queued_longform": 17,
         "queued_other": 5,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-COLOSSIANS1V20",
-        "title": "Say This Colossians 1:20 Prayer Before You Sleep | Weighing On Your Heart Tonight #Shorts",
+        "id": "SHORT-2THESSALONIANS3V12",
+        "title": "Say This 2 Thessalonians 3:12 Prayer Before You Sleep | Night Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "E96OoeepbgE",
-        "watch_url": "https://www.youtube.com/shorts/E96OoeepbgE",
+        "youtube_video_id": "bhAwLpX0WwI",
+        "watch_url": "https://www.youtube.com/shorts/bhAwLpX0WwI",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T10:42:24Z"
+        "published_at": "2026-12-19T16:02:50Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-2thessalonians3v12",
-        "scripture": "2 Thessalonians 3:12",
+        "short": "short-exodus20v11",
+        "scripture": "Exodus 20:11",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-2THESSALONIANS3V12",
+      "slug": "short-2thessalonians3v12-pre-sleep-prayer",
+      "file": "short-2thessalonians3v12-pre-sleep-prayer.md",
+      "title": "Say This 2 Thessalonians 3:12 Prayer Before You Sleep | Night Prayer #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T16:02:50Z",
+      "youtube_video_id": "bhAwLpX0WwI",
+      "watch_url": "https://www.youtube.com/shorts/bhAwLpX0WwI",
+      "youtu_be_url": "https://youtu.be/bhAwLpX0WwI",
+      "shorts_url": "https://www.youtube.com/shorts/bhAwLpX0WwI",
+      "studio_url": "https://studio.youtube.com/video/bhAwLpX0WwI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bhAwLpX0WwI/hqdefault.jpg",
+      "thumb_text": "STILL YOUR MIND \u00b7 ACCEPT HIS PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 598
+    },
     {
       "id": "SHORT-MORNING1SAMUEL3V15",
       "slug": "short-morning1samuel3v15-sunrise-prayer",
@@ -45994,17 +46018,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-2thessalonians3v12",
-        "file": "0000-short-2thessalonians3v12.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Thessalonians 3:12",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-exodus20v11",
         "file": "0000-short-exodus20v11.yml",
