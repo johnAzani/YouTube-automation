@@ -38,6 +38,7 @@ not writing, and this tool exists to stop padding from reaching production.
 """
 from __future__ import annotations
 
+import os
 import argparse
 import difflib
 import json
@@ -364,7 +365,7 @@ def gemini_provider(job: Job, target: int) -> str:
     from pipeline.channel_capabilities import brand_for
     from pipeline.channels import gemini_api_key
     from pipeline.gemini_brain import is_model_retired, report_retired_model, text_model_candidates
-    from pipeline.gemini_client import make_client
+    from pipeline.gemini_client import authoring_fits, make_client
     from pipeline.gemini_tts import get_gemini_api_key  # local import: offline tests
 
     declared_channel = str(job.meta.get("channel") or "").strip()
@@ -372,7 +373,7 @@ def gemini_provider(job: Job, target: int) -> str:
     key = (gemini_api_key(brand.channel_id) if declared_channel else "") or get_gemini_api_key()
     if not key:
         raise ExpandError("GEMINI_API_KEY is not set; refusing to write")
-    client = make_client(key)
+    client = make_client(key, attempts=1) if "BRAIN_WRITE_DEADLINE" in os.environ else make_client(key)
     need, per_scene = budget_for(job, target)
     forbidden_rule = ""
     if brand.forbidden_phrases:
@@ -387,6 +388,8 @@ def gemini_provider(job: Job, target: int) -> str:
     )
     last_err: Exception | None = None
     for model in text_model_candidates():
+        if not authoring_fits():
+            raise ExpandError("Expansion deferred to leave time for the queue commit")
         try:
             response = client.models.generate_content(model=model, contents=prompt)
             text = (getattr(response, "text", "") or "").strip()

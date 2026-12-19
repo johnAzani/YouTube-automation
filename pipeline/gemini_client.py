@@ -29,6 +29,7 @@ the release reports as `✗ speech synthesis …` instead of dying as a blank
 from __future__ import annotations
 
 import os
+import time
 from contextlib import contextmanager
 
 #: Per-request ceiling. A single Gemini TTS call for one ~450-character chunk
@@ -55,6 +56,22 @@ def http_timeout_seconds() -> int:
     except ValueError:
         return DEFAULT_HTTP_TIMEOUT_SECONDS
     return value if value > 0 else DEFAULT_HTTP_TIMEOUT_SECONDS
+
+
+def authoring_fits(wait: float = 0) -> bool:
+    """Can one more text request finish before the workflow's commit reserve?
+
+    The absolute cutoff is shared across separate runner steps. Other workflows
+    have no cutoff and retain their existing per-call and quota limits.
+    """
+    raw = os.environ.get("BRAIN_WRITE_DEADLINE")
+    if raw is None:
+        return True
+    try:
+        cutoff = int(raw)
+    except ValueError:
+        raise ValueError("BRAIN_WRITE_DEADLINE must be Unix seconds") from None
+    return time.time() + wait + http_timeout_seconds() < cutoff
 
 
 def http_options(attempts: int | None = None):

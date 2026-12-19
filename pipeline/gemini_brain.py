@@ -22,6 +22,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .books import BOOK_RE
+from .gemini_client import authoring_fits
 from .script_doc import (CHARON_WORDS_PER_MINUTE, MIN_LONGFORM_WORDS,
                          MIN_NARRATION_SECONDS)
 from typing import Any, Optional
@@ -946,6 +947,12 @@ class BrainAuthoringError(RuntimeError):
     """Raised when the brain cannot faithfully author the requested scripture."""
 
 
+def _require_authoring_time(wait: float = 0) -> None:
+    if not authoring_fits(wait):
+        raise BrainAuthoringError("Authoring time reserved for saving completed queue items; "
+                                  "defer remaining requests to the next pass")
+
+
 class GeminiBrain:
     """Master Autonomous Creative & Editorial Director powered by Google Gemini."""
 
@@ -1403,6 +1410,7 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
         """
         attempts_allowed = model_attempt_limit(model)
         for attempt in range(attempts_allowed):
+            _require_authoring_time()
             if self.calls_made >= MAX_CALLS_PER_RUN:
                 raise BrainAuthoringError(
                     f"this pass has already made {self.calls_made} Gemini requests "
@@ -1476,7 +1484,9 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
         remaining = MAX_TRANSIENT_SLEEP_SECONDS - self.transient_slept
         if remaining < base * 0.5:
             return None
-        return round(min(jittered, remaining), 1)
+        wait = round(min(jittered, remaining), 1)
+        _require_authoring_time(wait)
+        return wait
 
     def _enforce_channel_metadata(self, text: str, scripture_data: dict[str, Any] | None = None) -> None:
         """Refuse model output that is branded for the wrong channel.
@@ -1578,6 +1588,7 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
                               f"{wait:.0f}s...", flush=True)
                         self._sleep(wait)
                         self.transient_slept += wait
+                    _require_authoring_time()
                     try:
                         self.calls_made += 1
                         if self.calls_made > MAX_CALLS_PER_RUN:
@@ -1855,7 +1866,7 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
         used = used_references(self.channel_id)
         made = 0
         for item in wanted:
-            if made >= MAX_SEASONAL_PER_PASS:
+            if not authoring_fits() or made >= MAX_SEASONAL_PER_PASS:
                 break
             key = short_key_for_reference(self.channel_id, item.reference)
             manifest_path = SHORTS_QUEUE_DIR / f"{STANDALONE_PREFIX}-{key}.yml"
@@ -1972,6 +1983,8 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
         requotes_left = MAX_REQUOTES_PER_PASS
 
         for path in sorted(Path(SHORTS_QUEUE_DIR).glob("*.yml")):
+            if not authoring_fits():
+                break
             try:
                 data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
             except Exception as exc:  # noqa: BLE001
@@ -2059,13 +2072,13 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
         """
         from .evergreen_shorts import LOW_POOL, candidates
 
-        if state["ready"] >= min_ready or state["budget"] <= 0:
+        if not authoring_fits() or state["ready"] >= min_ready or state["budget"] <= 0:
             return
         pool = candidates(self.channel_id, taken_longform_ids=self._existing_job_ids())
         mine = [ref for ref, src in pool if src == source]
         failures = 0
         for reference in mine:
-            if state["ready"] >= min_ready or state["budget"] <= 0 or failures >= 2:
+            if not authoring_fits() or state["ready"] >= min_ready or state["budget"] <= 0 or failures >= 2:
                 break
             key = short_key_for_reference(self.channel_id, reference)
             if key in state["covered"]:
@@ -2185,7 +2198,7 @@ Output the full, raw Markdown file with frontmatter and all 6 scenes. Do not inc
             *sorted(Path(PUBLISHED_DIR).glob("[0-9]*.md")),
         ]
         for qpath in candidate_paths:
-            if ready_count >= min_ready:
+            if not authoring_fits() or ready_count >= min_ready:
                 break
             try:
                 qdoc = parse_script(qpath)
