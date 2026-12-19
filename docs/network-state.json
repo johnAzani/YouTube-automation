@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:42:47Z",
+  "generated_at": "2026-12-19T20:16:03Z",
   "monitor_generated_at": "2026-12-19T17:57:57.173842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1841,
-    "published_longform": 672,
-    "published_shorts": 1169,
-    "public_total": 1839,
-    "queued_longform": 122,
-    "queued_shorts": 87,
+    "published_total": 1843,
+    "published_longform": 673,
+    "published_shorts": 1170,
+    "public_total": 1841,
+    "queued_longform": 121,
+    "queued_shorts": 86,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -368,33 +368,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 177,
-        "published_longform": 69,
-        "published_shorts": 108,
+        "published_total": 179,
+        "published_longform": 70,
+        "published_shorts": 109,
         "thumbnail_pending": 0,
-        "public_total": 177,
-        "queued_longform": 6,
+        "public_total": 179,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-HEALINGISAIAH38V3",
-        "title": "Pray This Isaiah 38:3 Healing Prayer for Peace & Strength | The Cry Of King Hezekiah #Shorts",
-        "format": "short",
-        "youtube_video_id": "XRvTSE_tXdk",
-        "watch_url": "https://www.youtube.com/shorts/XRvTSE_tXdk",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T16:13:01Z"
-      },
-      "next_queued_longform": {
         "id": "1185",
         "title": "When Crying Makes Us Weary: Psalm 69:3 | The Healing Balm",
-        "words": 1947,
+        "format": "longform",
+        "youtube_video_id": "0Sr1KROSVjg",
+        "watch_url": "https://youtu.be/0Sr1KROSVjg",
+        "published_on": "2026-12-19",
+        "published_at": "2026-12-19T20:14:53Z"
+      },
+      "next_queued_longform": {
+        "id": "1186",
+        "title": "Comfort When Grief Is Like the Sea: Lamentations 2:13",
+        "words": 1269,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healing2corinthians1v7",
-        "scripture": "2 Corinthians 1:7",
+        "short": "short-healingmark1v31",
+        "scripture": "Mark 1:31",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1185",
+      "slug": "when-crying-makes-us-weary-psalm-69-3",
+      "file": "1185-when-crying-makes-us-weary-psalm-69-3.md",
+      "title": "When Crying Makes Us Weary: Psalm 69:3 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T20:14:53Z",
+      "youtube_video_id": "0Sr1KROSVjg",
+      "watch_url": "https://youtu.be/0Sr1KROSVjg",
+      "youtu_be_url": "https://youtu.be/0Sr1KROSVjg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/0Sr1KROSVjg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0Sr1KROSVjg/hqdefault.jpg",
+      "thumb_text": "WEARY OF CRYING",
+      "thumbnail_pending": false,
+      "duration_label": "12m 48s",
+      "words": 1947
+    },
+    {
       "id": "SHORT-GUIDEDACTS13V2",
       "slug": "short-guidedacts13v2-guidance-prayer",
       "file": "short-guidedacts13v2-guidance-prayer.md",
@@ -781,6 +805,30 @@
       "thumbnail_pending": true,
       "duration_label": "46s",
       "words": 641
+    },
+    {
+      "id": "SHORT-HEALING2CORINTHIANS1V7",
+      "slug": "short-healing2corinthians1v7-restoration-prayer",
+      "file": "short-healing2corinthians1v7-restoration-prayer.md",
+      "title": "Pray This 2 Corinthians 1:7 Healing Prayer for Peace & Strength | That Heavy Grief #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T19:28:27Z",
+      "youtube_video_id": "ak4HKzZZFyw",
+      "watch_url": "https://www.youtube.com/shorts/ak4HKzZZFyw",
+      "youtu_be_url": "https://youtu.be/ak4HKzZZFyw",
+      "shorts_url": "https://www.youtube.com/shorts/ak4HKzZZFyw",
+      "studio_url": "https://studio.youtube.com/video/ak4HKzZZFyw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ak4HKzZZFyw/hqdefault.jpg",
+      "thumb_text": "RESTORE \u00b7 YOUR WEARY",
+      "thumbnail_pending": false,
+      "duration_label": "61s",
+      "words": 623
     },
     {
       "id": "SHORT-MIDDAY1THESSALONIANS4V11",
@@ -46265,19 +46313,6 @@
         "words": 1858
       },
       {
-        "id": "1185",
-        "slug": "when-crying-makes-us-weary-psalm-69-3",
-        "file": "1185-when-crying-makes-us-weary-psalm-69-3.md",
-        "title": "When Crying Makes Us Weary: Psalm 69:3 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1947
-      },
-      {
         "id": "1186",
         "slug": "comfort-when-grief-is-like-the-sea-lamentations-2-13",
         "file": "1186-comfort-when-grief-is-like-the-sea-lamentations-2-13.md",
@@ -46768,17 +46803,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healing2corinthians1v7",
-        "file": "0000-short-healing2corinthians1v7.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 1:7",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmark1v31",

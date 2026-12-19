@@ -2,7 +2,7 @@
 id: '1185'
 title: 'When Crying Makes Us Weary: Psalm 69:3 | The Healing Balm'
 slug: when-crying-makes-us-weary-psalm-69-3
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-19"
+published_at: "2026-12-19T20:14:53Z"
+youtube_video_id: "0Sr1KROSVjg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:14658588743518f688ba75c54a9223449359693952c7d7c7b754db29b4502530", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:f86bd6fd335d2b89a7587ba0a3e3825fc1953d8f63410e6d041b31dc5f2dfdb7", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:7909558b992095b01c07229cfc9bd0b5c1d3c22e57f44cb11ea0175df48cf371", "url:8a30d6be56d8e64b4ae57abf7073a1b359dedccb93f34f81c9b18c0c993d2ee6", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 768.26
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_e680dc6e6f8f17dc.jpg"
+thumbnail_backdrop_id: "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
