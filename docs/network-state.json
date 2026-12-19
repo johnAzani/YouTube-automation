@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:31:42Z",
+  "generated_at": "2026-12-19T19:32:29Z",
   "monitor_generated_at": "2026-12-19T17:57:57.173842+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1838,
+    "published_total": 1839,
     "published_longform": 672,
-    "published_shorts": 1166,
-    "public_total": 1836,
+    "published_shorts": 1167,
+    "public_total": 1837,
     "queued_longform": 122,
-    "queued_shorts": 90,
+    "queued_shorts": 89,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 181,
+        "published_total": 182,
         "published_longform": 64,
-        "published_shorts": 117,
+        "published_shorts": 118,
         "thumbnail_pending": 0,
-        "public_total": 181,
+        "public_total": 182,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1KINGS17V11",
-        "title": "Can I Ask For Bread? | Pray This 1 Kings 17:11 Prayer for Open Doors & Provision #Shorts",
+        "id": "SHORT-PROVISION2CORINTHIANS8V14",
+        "title": "Pray This 2 Corinthians 8:14 Prayer for Open Doors & Provision | When Provision Feels #Shorts",
         "format": "short",
-        "youtube_video_id": "fjsqUMGDiMw",
-        "watch_url": "https://www.youtube.com/shorts/fjsqUMGDiMw",
+        "youtube_video_id": "mPJLKE-55vU",
+        "watch_url": "https://www.youtube.com/shorts/mPJLKE-55vU",
         "published_on": "2026-12-19",
-        "published_at": "2026-12-19T16:11:42Z"
+        "published_at": "2026-12-19T19:31:04Z"
       },
       "next_queued_longform": {
         "id": "1107",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2corinthians8v14",
-        "scripture": "2 Corinthians 8:14",
+        "short": "short-provision2kings4v42",
+        "scripture": "2 Kings 4:42",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION2CORINTHIANS8V14",
+      "slug": "short-provision2corinthians8v14-stewardship-prayer",
+      "file": "short-provision2corinthians8v14-stewardship-prayer.md",
+      "title": "Pray This 2 Corinthians 8:14 Prayer for Open Doors & Provision | When Provision Feels #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-19",
+      "published_at": "2026-12-19T19:31:04Z",
+      "youtube_video_id": "mPJLKE-55vU",
+      "watch_url": "https://www.youtube.com/shorts/mPJLKE-55vU",
+      "youtu_be_url": "https://youtu.be/mPJLKE-55vU",
+      "shorts_url": "https://www.youtube.com/shorts/mPJLKE-55vU",
+      "studio_url": "https://studio.youtube.com/video/mPJLKE-55vU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mPJLKE-55vU/hqdefault.jpg",
+      "thumb_text": "GOD'S SUPPLY \u00b7 NEVER RUNS DRY",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 608
+    },
     {
       "id": "SHORT-GARDEN2CORINTHIANS4V15",
       "slug": "short-garden2corinthians4v15-thanksgiving-prayer",
@@ -47114,17 +47138,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provision2corinthians8v14",
-        "file": "0000-short-provision2corinthians8v14.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 8:14",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provision2kings4v42",
