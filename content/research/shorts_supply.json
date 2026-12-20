@@ -8,15 +8,15 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 11,
+   "sources": 10,
    "standalone_examples": [
-    "John 20:21",
     "Romans 15:33",
     "Ephesians 2:14",
     "Hebrews 4:9",
-    "1 Samuel 1:17"
+    "1 Samuel 1:17",
+    "1 Kings 5:4"
    ],
-   "standalone_passages": 11,
+   "standalone_passages": 10,
    "verdict": "enough"
   },
   {
@@ -27,15 +27,15 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 11,
+   "sources": 10,
    "standalone_examples": [
-    "Jeremiah 21:12",
     "1 Chronicles 16:40",
     "Amos 4:13",
     "Exodus 14:24",
-    "Deuteronomy 16:7"
+    "Deuteronomy 16:7",
+    "Ezekiel 46:13"
    ],
-   "standalone_passages": 11,
+   "standalone_passages": 10,
    "verdict": "enough"
   },
   {
@@ -65,15 +65,15 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 11,
+   "sources": 10,
    "standalone_examples": [
-    "1 Chronicles 17:3",
     "1 Corinthians 11:23",
     "1 Thessalonians 2:9",
     "Acts 26:7",
-    "Judges 6:27"
+    "Judges 6:27",
+    "John 19:39"
    ],
-   "standalone_passages": 11,
+   "standalone_passages": 10,
    "verdict": "enough"
   },
   {
@@ -84,15 +84,15 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 11,
+   "sources": 10,
    "standalone_examples": [
-    "Ruth 2:11",
     "Ruth 4:16",
     "Proverbs 17:17",
     "Luke 2:51",
-    "Luke 1:58"
+    "Luke 1:58",
+    "Luke 2:48"
    ],
-   "standalone_passages": 11,
+   "standalone_passages": 10,
    "verdict": "enough"
   },
   {
@@ -103,15 +103,15 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 15,
+   "sources": 13,
    "standalone_examples": [
-    "Mark 2:3",
-    "2 Corinthians 7:6",
     "John 11:3",
     "Mark 2:4",
-    "Proverbs 13:12"
+    "Proverbs 13:12",
+    "Philippians 2:26",
+    "1 Thessalonians 3:7"
    ],
-   "standalone_passages": 15,
+   "standalone_passages": 13,
    "verdict": "enough"
   },
   {
@@ -122,15 +122,15 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 10,
+   "sources": 9,
    "standalone_examples": [
-    "Acts 9:36",
     "Acts 27:35",
     "1 Kings 18:4",
     "Acts 2:42",
-    "Deuteronomy 8:3"
+    "Deuteronomy 8:3",
+    "Ecclesiastes 9:7"
    ],
-   "standalone_passages": 10,
+   "standalone_passages": 9,
    "verdict": "enough"
   },
   {
@@ -141,15 +141,15 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 12,
+   "sources": 11,
    "standalone_examples": [
-    "Acts 9:25",
     "Acts 23:16",
     "Hebrews 11:23",
     "2 Kings 19:32",
-    "1 Samuel 23:11"
+    "1 Samuel 23:11",
+    "Genesis 31:24"
    ],
-   "standalone_passages": 12,
+   "standalone_passages": 11,
    "verdict": "enough"
   },
   {
@@ -160,15 +160,15 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 11,
+   "sources": 10,
    "standalone_examples": [
-    "Nehemiah 12:46",
     "1 Timothy 4:3",
     "1 Chronicles 16:33",
     "1 Corinthians 14:15",
-    "1 Thessalonians 3:9"
+    "1 Thessalonians 3:9",
+    "2 Corinthians 8:16"
    ],
-   "standalone_passages": 11,
+   "standalone_passages": 10,
    "verdict": "enough"
   },
   {
@@ -179,22 +179,22 @@
    "needed_for_day": 0,
    "needed_for_target": 0,
    "ready": 10,
-   "sources": 10,
+   "sources": 9,
    "standalone_examples": [
-    "Hebrews 5:14",
     "1 Kings 3:28",
     "1 Corinthians 2:5",
     "1 Chronicles 22:12",
-    "Colossians 1:28"
+    "Colossians 1:28",
+    "Daniel 1:17"
    ],
-   "standalone_passages": 10,
+   "standalone_passages": 9,
    "verdict": "enough"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "daily_slots": 5,
  "dry": [],
- "generated_at": "2026-12-20T08:13:09.916179+00:00",
+ "generated_at": "2026-12-20T10:23:59.533247+00:00",
  "needed_for_target": 0,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
@@ -203,7 +203,7 @@
  "ready_target": 10,
  "schema": 1,
  "sentence": "Every channel holds at least 2 ready Shorts.",
- "total_sources": 117,
+ "total_sources": 107,
  "under_day": [],
  "under_floor": []
 }

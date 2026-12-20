@@ -28,7 +28,7 @@
     {
       "a": "That song trapped in your throat is ready.",
       "img": "short-gardennehemiah12v46-scene-01.jpg",
-      "kicker": "SONG IN THE THROAT",
+      "kicker": "WAITING TO BE RELEASED",
       "sub": "WAITING TO BE RELEASED",
       "cam": "push_in",
       "focus": [
@@ -145,5 +145,10 @@
     }
   ],
   "scripture": "Nehemiah 12:46",
-  "scripture_translation": "kjv"
+  "scripture_translation": "kjv",
+  "first_frame_repair": {
+    "moved": "SONG IN THE THROAT",
+    "to": "WAITING TO BE RELEASED",
+    "why": "the first frame must name the need; the citation belongs on the scene that reads the verse (pipeline/first_frame.py)"
+  }
 }

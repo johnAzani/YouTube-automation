@@ -5,7 +5,7 @@
   "days_until_the_threshold_doubles": 42,
   "hours_a_day_needed": 95.24,
   "measured": {
-    "impressions_a_day": 440.5,
+    "impressions_a_day": 462.8,
     "click_rate_percent": 1.31,
     "watch_seconds_a_view": 527.0,
     "views_a_day": 300.3,
@@ -15,26 +15,26 @@
   "levers": [
     {
       "lever": "as it stands",
-      "hours_a_day": 0.845,
+      "hours_a_day": 0.888,
       "note": "the measured impressions, click rate and watch time"
     },
     {
       "lever": "click rate to 4%",
-      "hours_a_day": 2.579,
+      "hours_a_day": 2.71,
       "note": "the bottom of the 4-8% band prayer and sleep channels report"
     },
     {
       "lever": "watch time to 3 minutes and a 4% click rate",
-      "hours_a_day": 2.579,
+      "hours_a_day": 2.71,
       "note": "both format levers at their documented levels, impressions unchanged"
     }
   ],
   "verdict": {
     "reachable_on_impressions_alone": false,
-    "times_the_pace_must_rise": 112.7,
+    "times_the_pace_must_rise": 107.3,
     "impressions_a_day_needed": 16265,
-    "impressions_multiple_needed": 36.9,
-    "sentence": "The threshold asks 95.24 hours a day; the channels produce 0.845. With both format levers at their documented levels it would be 2.579. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 16,265 impressions a day where it serves 440. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
+    "impressions_multiple_needed": 35.1,
+    "sentence": "The threshold asks 95.24 hours a day; the channels produce 0.888. With both format levers at their documented levels it would be 2.71. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 16,265 impressions a day where it serves 462. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
   },
   "not_claimed": [
     "any particular view count on any particular video",
