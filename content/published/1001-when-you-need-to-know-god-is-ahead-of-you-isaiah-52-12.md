@@ -89,6 +89,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_8ad1eb20f6a3a91f.mp4"
 thumbnail_backdrop_id: "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Day

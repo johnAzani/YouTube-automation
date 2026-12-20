@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["LIVE JOYFULLY", "WITH YOUR SPOUSE", "DAILY HOME PRAYER", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-20T23:19:05Z"
+thumbnail_retry_after: "2026-12-27T23:22:56Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 The ordinary days with your spouse feel heavy. In the rush of work and weariness, God's Word says, Live joyfully with the wife whom thou lovest all the days of the life of thy vanity, which he hath given thee under the sun, all the days of thy vanity: for that is thy portion in this life, and in thy labor which thou takest under the sun. Lord, help us cherish the companion You gave us for this short life. Give our home soft hearts, patient words, and real joy in the daily work. Amen. When ordinary days with your spouse feel heavy.

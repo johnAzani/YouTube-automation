@@ -32,6 +32,7 @@ thumbnail_poster: ["STILL AWAKE", "HEAVY THOUGHTS", "REST IN HIS LOVE", "JOHN 13
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_1386a32a36114498.mp4"
 thumbnail_backdrop_id: "url:5f58a536a4105c4bea521054f8660cfe5a279701939a32436c71e40e9546abf6"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 You are still awake with your heavy thoughts. The day is finished, yet your mind refuses to settle. Listen to the words of John 13:23: Now there was leaning on Jesus’ bosom one of his disciples, whom Jesus loved. Lord, in the quiet of this dark room, we come seeking that same closeness. When the weight of tomorrow feels too great, help us to lean on your love. Silence the restless fears that keep us awake tonight. Guard our hearts in your presence, and fill this space with your stillness. Amen. Rest now, even with your heavy thoughts.

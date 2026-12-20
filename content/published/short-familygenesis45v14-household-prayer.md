@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A PRAYER TO HEAL", "BROKEN FAMILY BONDS", "AND RESTORE LOVE", "GENESIS 45:14"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "photo:pixabay_e137f3bbc72c5934.jpg"
 thumbnail_backdrop_id: "url:9c8ac6cdee82849e6f288f7248789741ab91a4e9ffed2bf9694fe7cab17f604c"
+thumbnail_retry_after: "2026-12-27T23:22:58Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Someone in your family feels distant tonight. Years of unspoken hurt can settle like stone across a household. Yet Scripture records how reconciliation breaks through silence. In Genesis forty-five, verse fourteen: And he fell upon his brother Benjamin’s neck, and wept; and Benjamin wept upon his neck. Lord, heal the quiet estrangement between brothers, sisters, and kin. Soften every proud defense with genuine tears of restoration. Melt old grievances that keep loved ones guarded and apart. Bring tender humility into our rooms, mending what broke long ago. Teach us to embrace where we once withheld love. Amen. Bring peace where family feels distant tonight.

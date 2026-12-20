@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["EXODUS 15:21 PRAYER", "EXODUS 15:21", "MIRIAM SINGS", "WHO SHARED YOUR JOY?"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_5e0a5974658755ec.mp4"
 thumbnail_backdrop_id: "url:5efad5fde184107a620f3dba66b18fb9c9640e8dc3636adb1cd8d2879f128b55"
+thumbnail_retry_after: "2026-12-27T23:23:18Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Miriam answered with a song. And Miriam answered them, Sing ye to the LORD, for he hath triumphed gloriously; the horse and his rider hath he thrown into the sea. On the far shore, Miriam gave a whole community words for the relief of being free. Lord, I remember a day when I finally stepped out of a season of fear. There was someone beside me then who knew exactly why I was smiling. Thank you for the people who recognise our relief and help us find a song again. Let my joy today make room for those who are still waiting for freedom. Amen.
