@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:09:21Z",
+  "generated_at": "2026-12-20T00:10:27Z",
   "monitor_generated_at": "2026-12-19T22:32:10.468812+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1846,
+    "published_total": 1847,
     "published_longform": 674,
-    "published_shorts": 1172,
-    "public_total": 1844,
+    "published_shorts": 1173,
+    "public_total": 1845,
     "queued_longform": 120,
-    "queued_shorts": 99,
+    "queued_shorts": 98,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 189,
+        "published_total": 190,
         "published_longform": 76,
-        "published_shorts": 113,
+        "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 189,
+        "public_total": 190,
         "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY1THESSALONIANS4V11",
-        "title": "Say This 1 Thessalonians 4:11 Prayer for Strength at Noon | Work Without Applause #Shorts",
+        "id": "SHORT-MIDDAY2THESSALONIANS3V13",
+        "title": "Say This 2 Thessalonians 3:13 Prayer for Strength at Noon | The Noon Duty You Carry #Shorts",
         "format": "short",
-        "youtube_video_id": "lIM6ZhR02NU",
-        "watch_url": "https://www.youtube.com/shorts/lIM6ZhR02NU",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T19:22:34Z"
+        "youtube_video_id": "jY8uvt31i-g",
+        "watch_url": "https://www.youtube.com/shorts/jY8uvt31i-g",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T00:09:20Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midday2thessalonians3v13",
-        "scripture": "2 Thessalonians 3:13",
+        "short": "short-middayacts20v34",
+        "scripture": "Acts 20:34",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY2THESSALONIANS3V13",
+      "slug": "short-midday2thessalonians3v13-midday-prayer",
+      "file": "short-midday2thessalonians3v13-midday-prayer.md",
+      "title": "Say This 2 Thessalonians 3:13 Prayer for Strength at Noon | The Noon Duty You Carry #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T00:09:20Z",
+      "youtube_video_id": "jY8uvt31i-g",
+      "watch_url": "https://www.youtube.com/shorts/jY8uvt31i-g",
+      "youtu_be_url": "https://youtu.be/jY8uvt31i-g",
+      "shorts_url": "https://www.youtube.com/shorts/jY8uvt31i-g",
+      "studio_url": "https://studio.youtube.com/video/jY8uvt31i-g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jY8uvt31i-g/hqdefault.jpg",
+      "thumb_text": "THE MIDDAY WATCH \u00b7 2 THESSALONIANS 3:13",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 617
+    },
     {
       "id": "SHORT-MORNINGEXODUS34V2",
       "slug": "short-morningexodus34v2-sunrise-prayer",
@@ -47049,17 +47073,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midday2thessalonians3v13",
-        "file": "0000-short-midday2thessalonians3v13.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Thessalonians 3:13",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayacts20v34",
