@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:32:27Z",
+  "generated_at": "2026-12-20T15:48:44Z",
   "monitor_generated_at": "2026-12-20T13:30:59.527862+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1880,
+    "published_total": 1881,
     "published_longform": 680,
-    "published_shorts": 1200,
-    "public_total": 1878,
+    "published_shorts": 1201,
+    "public_total": 1879,
     "queued_longform": 118,
-    "queued_shorts": 90,
+    "queued_shorts": 89,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 218,
+        "published_total": 219,
         "published_longform": 81,
-        "published_shorts": 137,
+        "published_shorts": 138,
         "thumbnail_pending": 0,
-        "public_total": 217,
+        "public_total": 218,
         "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MORNINGEZEKIEL12V8",
-        "title": "Say This Ezekiel 12:8 Prayer for Fresh Start at Sunrise | Before The First Notificatio #Shorts",
+        "id": "SHORT-MORNINGEZRA3V3",
+        "title": "Say This Ezra 3:3 Prayer for Fresh Start at Sunrise | Start Here #Shorts",
         "format": "short",
-        "youtube_video_id": "NhSNV1tp8I4",
-        "watch_url": "https://www.youtube.com/shorts/NhSNV1tp8I4",
+        "youtube_video_id": "fpe_Hkl3CVQ",
+        "watch_url": "https://www.youtube.com/shorts/fpe_Hkl3CVQ",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T12:22:08Z"
+        "published_at": "2026-12-20T15:47:01Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningezra3v3",
-        "scripture": "Ezra 3:3",
+        "short": "short-morninggenesis1v8",
+        "scripture": "Genesis 1:8",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGEZRA3V3",
+      "slug": "short-morningezra3v3-sunrise-prayer",
+      "file": "short-morningezra3v3-sunrise-prayer.md",
+      "title": "Say This Ezra 3:3 Prayer for Fresh Start at Sunrise | Start Here #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T15:47:01Z",
+      "youtube_video_id": "fpe_Hkl3CVQ",
+      "watch_url": "https://www.youtube.com/shorts/fpe_Hkl3CVQ",
+      "youtu_be_url": "https://youtu.be/fpe_Hkl3CVQ",
+      "shorts_url": "https://www.youtube.com/shorts/fpe_Hkl3CVQ",
+      "studio_url": "https://studio.youtube.com/video/fpe_Hkl3CVQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fpe_Hkl3CVQ/hqdefault.jpg",
+      "thumb_text": "DAWN PRAYER \u00b7 EZRA 3:3",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 631
+    },
     {
       "id": "1107",
       "slug": "when-righteous-labour-feels-unseen-isaiah-3-10",
@@ -47982,17 +48006,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningezra3v3",
-        "file": "0000-short-morningezra3v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezra 3:3",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morninggenesis1v8",
