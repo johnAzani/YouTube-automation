@@ -1,6 +1,6 @@
 ---
 id: '1037'
-title: 'The Promise When Opposition Rises: Jeremiah 1:19 | The Midnight Watch'
+title: "When People Rise Against You: Jeremiah 1:19 | The Midnight Watch"
 slug: the-promise-when-opposition-rises-jeremiah-1-19
 status: published
 channel: prayer4
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-13"
 published_at: "2026-12-13T12:31:37Z"
 youtube_video_id: "2SpLoZrSgFs"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:54ee4a95a0b45dc62e26a390471aef3e606bbf165a82e4af06bfddbefd0df903", "sha256:805aeacfc816d7b6e85d2a69dc9add9f8114488cd400fbc2cae7a2d6f177a9a6", "sha256:885fbd34f5d75cc88f9bc9adc07612dd7adaba058094439e5107ca1ad19e2c3a", "sha256:bc51a89e674af20cb496cd9ef1dc2bb9b895a310c96fab75c2ca6e517cb9db97", "sha256:f5fc5eff67ea815ab7ce98e3df45b36651b4d230e7141282fe98f3e6e0d8a8bf", "url:12ed0d7b2c89d102efa4053f354747f1d743d89eb87f762ed3e40c3d8c99b4b4", "url:1a0fea837a13a8fac73385a33d0b294abacc4e31b9f8ebcac748774a9b00a814", "url:2b4b2179883cd26f7f6600fb64962db60bfa70b04c7c77638d2a27109a717e63", "url:61c81705f8459703f578d620e739594b236eb118ab74d5947dfc3cf3cdeb8e40", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:eb5bdb19e25c74a114d680c53d2cc6530030cb07b9ce7bbfcc5e676ea4e2646a"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -85,6 +85,9 @@ narration_voice: "Charon"
 duration_seconds: 739.24
 thumbnail_pending: true
 thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
+title_before: "The Promise When Opposition Rises: Jeremiah 1:19 | The Midnight Watch"
+retitled_at: "2026-12-20"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Watcher at the Midnight Hour
