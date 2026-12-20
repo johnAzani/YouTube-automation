@@ -1,6 +1,6 @@
 ---
 id: '1089'
-title: "When You Need Rain for Your Labour: Isaiah 30:23 | The Provision Table"
+title: "When Your Daily Labour Needs Rain: Isaiah 30:23 | The Provision Table"
 slug: when-your-labour-needs-heavens-rain-isaiah-30-23
 status: published
 channel: prayer7
@@ -75,12 +75,12 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "When Your Labour Needs Heaven's Rain: Isaiah 30:23"
+title_before: "When You Need Rain for Your Labour: Isaiah 30:23 | The Provision Table"
 queue_title_fixed_at: "2026-12-01"
 published_on: "2026-12-13"
 published_at: "2026-12-13T12:25:23Z"
 youtube_video_id: "-adzBHo_Fb8"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:18504fd32c57156a478995601a4451cc073d9c2f14663365ee612a390a060436", "sha256:4af67b82c9fa4f241273e878975af6c8bd7a19b43ad887698eb20c65ecd66e96", "sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:a5ef4fa795d8d2144a173b214727b2a5ea428a36b0170db354fbbcbe1afb0e58", "sha256:b9619a6ed7faac36b434e44d596796a89ee4d6c28e02b0aa9b661d4ad332acc0", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "url:3c018248fb2ec80e7119483decd307ee63464e18ea7840a008330d565ad062eb", "url:430d429b99a7ef2ce3b43a44f1b4c68da1bf21c1e3f7e3d9ca5ae1f403a7c925", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:9d3343b105511da0ed46dbeb3047059fc0db6a3174c357c8505c59880c5b86cb", "url:dfbaaa94e8fb66c18ca8babe80e78298ca5a8ef35a734bcabf2b9d4da651ad30", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -90,6 +90,8 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_f1d72b3c70f3b377.mp4"
 thumbnail_backdrop_id: "url:3c018248fb2ec80e7119483decd307ee63464e18ea7840a008330d565ad062eb"
+retitled_at: "2026-12-20"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Prepared Table at Dawn
