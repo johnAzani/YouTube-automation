@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:28:42Z",
+  "generated_at": "2026-12-20T22:35:42Z",
   "monitor_generated_at": "2026-12-20T19:25:53.151207+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1895,
+    "published_total": 1896,
     "published_longform": 682,
-    "published_shorts": 1213,
-    "public_total": 1893,
+    "published_shorts": 1214,
+    "public_total": 1894,
     "queued_longform": 116,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 219,
+        "published_total": 220,
         "published_longform": 81,
-        "published_shorts": 138,
+        "published_shorts": 139,
         "thumbnail_pending": 0,
-        "public_total": 218,
+        "public_total": 219,
         "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MORNINGEZRA3V3",
-        "title": "Say This Ezra 3:3 Prayer for Fresh Start at Sunrise | Start Here #Shorts",
+        "id": "SHORT-MORNINGGENESIS1V8",
+        "title": "Say This Genesis 1:8 Prayer for Fresh Start at Sunrise | When Prayers Feel Distant #Shorts",
         "format": "short",
-        "youtube_video_id": "fpe_Hkl3CVQ",
-        "watch_url": "https://www.youtube.com/shorts/fpe_Hkl3CVQ",
+        "youtube_video_id": "-w6mRfv_4BM",
+        "watch_url": "https://www.youtube.com/shorts/-w6mRfv_4BM",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T15:47:01Z"
+        "published_at": "2026-12-20T22:33:53Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morninggenesis1v8",
-        "scripture": "Genesis 1:8",
+        "short": "short-morningjeremiah21v12",
+        "scripture": "Jeremiah 21:12",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGGENESIS1V8",
+      "slug": "short-morninggenesis1v8-sunrise-prayer",
+      "file": "short-morninggenesis1v8-sunrise-prayer.md",
+      "title": "Say This Genesis 1:8 Prayer for Fresh Start at Sunrise | When Prayers Feel Distant #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T22:33:53Z",
+      "youtube_video_id": "-w6mRfv_4BM",
+      "watch_url": "https://www.youtube.com/shorts/-w6mRfv_4BM",
+      "youtu_be_url": "https://youtu.be/-w6mRfv_4BM",
+      "shorts_url": "https://www.youtube.com/shorts/-w6mRfv_4BM",
+      "studio_url": "https://studio.youtube.com/video/-w6mRfv_4BM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-w6mRfv_4BM/hqdefault.jpg",
+      "thumb_text": "HEAVEN IS NOT \u00b7 TOO FAR TO REACH",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 630
+    },
     {
       "id": "SHORT-FAMILYGENESIS45V14",
       "slug": "short-familygenesis45v14-household-prayer",
@@ -48206,17 +48230,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morninggenesis1v8",
-        "file": "0000-short-morninggenesis1v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 1:8",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningjeremiah21v12",
