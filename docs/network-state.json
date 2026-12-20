@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:21:40Z",
+  "generated_at": "2026-12-20T08:21:51Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1859,
+    "published_total": 1860,
     "published_longform": 676,
-    "published_shorts": 1183,
-    "public_total": 1857,
+    "published_shorts": 1184,
+    "public_total": 1858,
     "queued_longform": 121,
-    "queued_shorts": 98,
+    "queued_shorts": 97,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 190,
+        "published_total": 191,
         "published_longform": 76,
-        "published_shorts": 114,
+        "published_shorts": 115,
         "thumbnail_pending": 0,
-        "public_total": 190,
+        "public_total": 191,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY2THESSALONIANS3V13",
-        "title": "Say This 2 Thessalonians 3:13 Prayer for Strength at Noon | The Noon Duty You Carry #Shorts",
+        "id": "SHORT-MIDDAY3JOHN1V5",
+        "title": "Say This 3 John 1:5 Prayer for Strength at Noon | Pause At Noon #Shorts",
         "format": "short",
-        "youtube_video_id": "jY8uvt31i-g",
-        "watch_url": "https://www.youtube.com/shorts/jY8uvt31i-g",
+        "youtube_video_id": "6Py5IYvOaTI",
+        "watch_url": "https://www.youtube.com/shorts/6Py5IYvOaTI",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T00:09:20Z"
+        "published_at": "2026-12-20T08:20:21Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midday3john1v5",
-        "scripture": "3 John 1:5",
+        "short": "short-middayacts20v34",
+        "scripture": "Acts 20:34",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY3JOHN1V5",
+      "slug": "short-midday3john1v5-midday-prayer",
+      "file": "short-midday3john1v5-midday-prayer.md",
+      "title": "Say This 3 John 1:5 Prayer for Strength at Noon | Pause At Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T08:20:21Z",
+      "youtube_video_id": "6Py5IYvOaTI",
+      "watch_url": "https://www.youtube.com/shorts/6Py5IYvOaTI",
+      "youtu_be_url": "https://youtu.be/6Py5IYvOaTI",
+      "shorts_url": "https://www.youtube.com/shorts/6Py5IYvOaTI",
+      "studio_url": "https://studio.youtube.com/video/6Py5IYvOaTI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6Py5IYvOaTI/hqdefault.jpg",
+      "thumb_text": "SERVE WITH \u00b7 FAITHFULNESS",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 616
+    },
     {
       "id": "SHORT-FAMILYEPHESIANS2V19",
       "slug": "short-familyephesians2v19-household-prayer",
@@ -47352,17 +47376,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midday3john1v5",
-        "file": "0000-short-midday3john1v5.yml",
-        "companion_longform_id": "",
-        "scripture": "3 John 1:5",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayacts20v34",
