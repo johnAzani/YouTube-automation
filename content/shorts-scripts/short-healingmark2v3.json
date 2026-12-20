@@ -1,0 +1,315 @@
+{
+  "key": "short-healingmark2v3",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "WHEN YOU CANNOT",
+    "CARRY YOURSELF"
+  ],
+  "poster": [
+    "WHEN YOUR STRENGTH FAILS",
+    "CHRIST CARRIES YOU",
+    "A HEALING PRAYER",
+    "MARK 2:3"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "calm turquoise waters gentle stream morning sunlight",
+    "warm golden sanctuary light soft shadows quiet chapel",
+    "gentle turquoise mountain spring flowing pure living water",
+    "white dove flying in warm golden sunlight morning rays",
+    "soft turquoise ocean waves rolling slowly peaceful shore",
+    "warm golden light beam shining through sanctuary window",
+    "tranquil turquoise pool still reflection peaceful evening light"
+  ],
+  "scenes": [
+    {
+      "a": "You cannot carry yourself today.",
+      "img": "short-healingmark2v3-scene-01.jpg",
+      "kicker": "NO STRENGTH LEFT",
+      "sub": "CARRIED BEFORE THE LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Exhaustion has pinned your strength to the bed.",
+      "img": "short-healingmark2v3-scene-02.jpg",
+      "kicker": "EXHAUSTED BODY",
+      "sub": "WHEN YOU CANNOT WALK",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The Gospel of Mark records, And they come unto him, bringing one sick of the palsy, which was borne of four.",
+      "img": "short-healingmark2v3-scene-03.jpg",
+      "kicker": "BORNE OF FOUR",
+      "sub": "MARK 2:3",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord Jesus, when our own hands fail and this body cannot walk, send faithful hands of mercy.",
+      "img": "short-healingmark2v3-scene-04.jpg",
+      "kicker": "HANDS OF MERCY",
+      "sub": "SURROUNDED BY COMPASSION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lift what feels impossible to bear alone, and let your restorative grace sustain every weakened joint.",
+      "img": "short-healingmark2v3-scene-05.jpg",
+      "kicker": "RESTORATIVE GRACE",
+      "sub": "HEALING FOR THE WEAK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Quiet the deep fear that whispers help will never come, and pour living peace into this aching room.",
+      "img": "short-healingmark2v3-scene-06.jpg",
+      "kicker": "LIVING WATERS",
+      "sub": "PEACE FOR THE ACHING ROOM",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Set down this heavy mat into your healing presence. Amen. You cannot carry yourself today.",
+      "img": "short-healingmark2v3-scene-07.jpg",
+      "kicker": "HEALING PRESENCE",
+      "sub": "REST RESTORED",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You cannot carry yourself today."
+    ],
+    [
+      3,
+      8,
+      "Exhaustion has pinned your strength to the bed."
+    ],
+    [
+      8,
+      17,
+      "The Gospel of Mark records, And they come unto him, bringing one sick of the palsy, which was borne of four."
+    ],
+    [
+      17,
+      25,
+      "Lord Jesus, when our own hands fail and this body cannot walk, send faithful hands of mercy."
+    ],
+    [
+      25,
+      33,
+      "Lift what feels impossible to bear alone, and let your restorative grace sustain every weakened joint."
+    ],
+    [
+      33,
+      42,
+      "Quiet the deep fear that whispers help will never come, and pour living peace into this aching room."
+    ],
+    [
+      42,
+      50,
+      "Set down this heavy mat into your healing presence. Amen. You cannot carry yourself today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU CANNOT CARRY",
+        "YOURSELF TODAY"
+      ],
+      [
+        "CARRY"
+      ],
+      "MARK 2 : 3"
+    ],
+    [
+      3,
+      8,
+      [
+        "EXHAUSTION HAS PINNED",
+        "YOUR STRENGTH TO",
+        "THE BED"
+      ],
+      [
+        "EXHAUSTION",
+        "STRENGTH"
+      ],
+      "MARK 2 : 3"
+    ],
+    [
+      8,
+      17,
+      [
+        "THE GOSPEL OF MARK RECORDS",
+        "AND THEY COME UNTO HIM",
+        "BRINGING ONE SICK OF THE PALSY",
+        "WHICH WAS BORNE OF FOUR"
+      ],
+      [
+        "BORNE OF FOUR"
+      ],
+      "MARK 2 : 3"
+    ],
+    [
+      17,
+      25,
+      [
+        "LORD JESUS WHEN OUR OWN HANDS FAIL",
+        "AND THIS BODY CANNOT WALK",
+        "SEND FAITHFUL HANDS OF MERCY"
+      ],
+      [
+        "HANDS OF MERCY"
+      ],
+      "MARK 2 : 3"
+    ],
+    [
+      25,
+      33,
+      [
+        "LIFT WHAT FEELS IMPOSSIBLE",
+        "TO BEAR ALONE AND LET",
+        "YOUR RESTORATIVE GRACE SUSTAIN",
+        "EVERY WEAKENED JOINT"
+      ],
+      [
+        "RESTORATIVE GRACE"
+      ],
+      "MARK 2 : 3"
+    ],
+    [
+      33,
+      42,
+      [
+        "QUIET THE DEEP FEAR THAT WHISPERS",
+        "HELP WILL NEVER COME",
+        "AND POUR LIVING PEACE INTO",
+        "THIS ACHING ROOM"
+      ],
+      [
+        "LIVING PEACE"
+      ],
+      "MARK 2 : 3"
+    ],
+    [
+      42,
+      50,
+      [
+        "SET DOWN THIS HEAVY MAT",
+        "INTO YOUR HEALING PRESENCE",
+        "AMEN YOU CANNOT CARRY",
+        "YOURSELF TODAY"
+      ],
+      [
+        "HEALING PRESENCE"
+      ],
+      "MARK 2 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You cannot carry yourself today.",
+      "kind": "phrase",
+      "words": [
+        "CANNOT",
+        "CARRY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Exhaustion has pinned your strength to the bed.",
+      "kind": "phrase",
+      "words": [
+        "PINNED",
+        "STRENGTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "The Gospel of Mark records, And they come unto him, bringing one sick of the palsy, which was borne of four.",
+      "kind": "phrase",
+      "words": [
+        "BORNE",
+        "FOUR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord Jesus, when our own hands fail and this body cannot walk, send faithful hands of mercy.",
+      "kind": "phrase",
+      "words": [
+        "HANDS",
+        "MERCY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lift what feels impossible to bear alone, and let your restorative grace sustain every weakened joint.",
+      "kind": "phrase",
+      "words": [
+        "RESTORATIVE",
+        "GRACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Quiet the deep fear that whispers help will never come, and pour living peace into this aching room.",
+      "kind": "phrase",
+      "words": [
+        "LIVING",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Set down this heavy mat into your healing presence. Amen. You cannot carry yourself today.",
+      "kind": "phrase",
+      "words": [
+        "HEALING",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Mark 2:3",
+  "scripture_translation": "kjv"
+}
