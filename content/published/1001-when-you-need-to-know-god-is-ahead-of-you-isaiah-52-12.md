@@ -2,7 +2,7 @@
 id: '1001'
 title: 'When You Need to Know God Is Ahead of You: Isaiah 52:12'
 slug: when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-20"
+published_at: "2026-12-20T23:15:17Z"
+youtube_video_id: "NztQjwxWHhk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4a70aab1953ba5d87dd7f4ed7c8d89fccff6d342c2337064727e2b526dddb73e", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:9efed90b8e8d39a9df28b979fddd4b423ba80cf5b55a3dc8ca1f1bd6dd0f6ff8", "sha256:d9eecb864296856677ebe12225612780d032566b5b1ab376b7f113106b16f6e2", "sha256:ecb88fb19cc9c0455563c293cff794addcfc02d5027bd1a0a7bbee7b732acee8", "sha256:f39a3d54505d5bbe5986599206f8f431ff0929b7f4c73cedb5900add27429162", "url:3a484b0d81325d1158e294b51b99d6f54d485f242fcdba5e9583885135bfd266", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:9052d553bd1e7d64f811d7f1f02b673ed611c4ce09cd36d9be80e8d459915aa7", "url:da61c7979c3aeb5234e66cb2993be3b3996e63e368bc6f325b906622166c383d", "url:f93e6aa05fe5d15d3ca70291db47f128466e974f8bdbda9246931c86933d8d6a", "url:fbc1ee691c41dafc59af2741c628bcc9ec7cab27fcd8da575ed6f4b96ad7b86b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 536.76
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_8ad1eb20f6a3a91f.mp4"
+thumbnail_backdrop_id: "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Day

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:45:02Z",
+  "generated_at": "2026-12-20T23:16:52Z",
   "monitor_generated_at": "2026-12-20T19:25:53.151207+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1900,
-    "published_longform": 682,
-    "published_shorts": 1218,
-    "public_total": 1898,
-    "queued_longform": 116,
-    "queued_shorts": 72,
+    "published_total": 1902,
+    "published_longform": 683,
+    "published_shorts": 1219,
+    "public_total": 1900,
+    "queued_longform": 115,
+    "queued_shorts": 71,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 209,
-        "published_longform": 73,
-        "published_shorts": 136,
+        "published_total": 211,
+        "published_longform": 74,
+        "published_shorts": 137,
         "thumbnail_pending": 1,
-        "public_total": 208,
-        "queued_longform": 16,
+        "public_total": 210,
+        "queued_longform": 15,
         "queued_other": 5,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-JOB11V19",
-        "title": "Say This Job 11:19 Prayer Before You Sleep | When Fear Lingers #Shorts",
-        "format": "short",
-        "youtube_video_id": "nZ-nStQYuhw",
-        "watch_url": "https://www.youtube.com/shorts/nZ-nStQYuhw",
+        "id": "1001",
+        "title": "When You Need to Know God Is Ahead of You: Isaiah 52:12",
+        "format": "longform",
+        "youtube_video_id": "NztQjwxWHhk",
+        "watch_url": "https://youtu.be/NztQjwxWHhk",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T15:48:08Z"
+        "published_at": "2026-12-20T23:15:17Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-john13v23",
-        "scripture": "John 13:23",
+        "short": "short-john20v21",
+        "scripture": "John 20:21",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1001",
+      "slug": "when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12",
+      "file": "1001-when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12.md",
+      "title": "When You Need to Know God Is Ahead of You: Isaiah 52:12",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T23:15:17Z",
+      "youtube_video_id": "NztQjwxWHhk",
+      "watch_url": "https://youtu.be/NztQjwxWHhk",
+      "youtu_be_url": "https://youtu.be/NztQjwxWHhk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/NztQjwxWHhk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NztQjwxWHhk/hqdefault.jpg",
+      "thumb_text": "THE LORD GOES BEFORE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 57s",
+      "words": 1435
+    },
+    {
       "id": "SHORT-GUIDEDACTS17V11",
       "slug": "short-guidedacts17v11-guidance-prayer",
       "file": "short-guidedacts17v11-guidance-prayer.md",
@@ -853,6 +877,30 @@
       "thumbnail_pending": true,
       "duration_label": "58s",
       "words": 642
+    },
+    {
+      "id": "SHORT-JOHN13V23",
+      "slug": "short-john13v23-pre-sleep-prayer",
+      "file": "short-john13v23-pre-sleep-prayer.md",
+      "title": "Say This John 13:23 Prayer Before You Sleep | Heavy Thoughts At Night #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T22:26:28Z",
+      "youtube_video_id": "Iwgmr9OBRss",
+      "watch_url": "https://www.youtube.com/shorts/Iwgmr9OBRss",
+      "youtu_be_url": "https://youtu.be/Iwgmr9OBRss",
+      "shorts_url": "https://www.youtube.com/shorts/Iwgmr9OBRss",
+      "studio_url": "https://studio.youtube.com/video/Iwgmr9OBRss/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Iwgmr9OBRss/hqdefault.jpg",
+      "thumb_text": "STILL AWAKE \u00b7 HEAVY THOUGHTS",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 610
     },
     {
       "id": "SHORT-MIDDAYGALATIANS6V4",
@@ -46797,19 +46845,6 @@
         "words": 841
       },
       {
-        "id": "1001",
-        "slug": "when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12",
-        "file": "1001-when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12.md",
-        "title": "When You Need to Know God Is Ahead of You: Isaiah 52:12",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1435
-      },
-      {
         "id": "1002",
         "slug": "found-of-him-in-peace-2-peter-3-14",
         "file": "1002-found-of-him-in-peace-2-peter-3-14.md",
@@ -48095,17 +48130,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-john13v23",
-        "file": "0000-short-john13v23.yml",
-        "companion_longform_id": "",
-        "scripture": "John 13:23",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-john20v21",
