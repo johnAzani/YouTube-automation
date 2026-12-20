@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:59:02Z",
+  "generated_at": "2026-12-20T15:59:39Z",
   "monitor_generated_at": "2026-12-20T13:30:59.527862+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1885,
+    "published_total": 1886,
     "published_longform": 680,
-    "published_shorts": 1205,
-    "public_total": 1883,
+    "published_shorts": 1206,
+    "public_total": 1884,
     "queued_longform": 118,
-    "queued_shorts": 85,
+    "queued_shorts": 84,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 181,
+        "published_total": 182,
         "published_longform": 59,
-        "published_shorts": 122,
+        "published_shorts": 123,
         "thumbnail_pending": 0,
-        "public_total": 181,
+        "public_total": 182,
         "queued_longform": 13,
         "queued_other": 8,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELDACTS9V25",
-        "title": "Pray This Acts 9:25 Prayer for Divine Protection | When Every Exit Is Blocked #Shorts",
+        "id": "SHORT-SHIELDEXODUS14V19",
+        "title": "Pray This Exodus 14:19 Prayer for Divine Protection | God Stands Behind You Now #Shorts",
         "format": "short",
-        "youtube_video_id": "ZSLn2Amh10w",
-        "watch_url": "https://www.youtube.com/shorts/ZSLn2Amh10w",
+        "youtube_video_id": "zhhs0njpsgE",
+        "watch_url": "https://www.youtube.com/shorts/zhhs0njpsgE",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T12:29:58Z"
+        "published_at": "2026-12-20T15:58:10Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldexodus14v19",
-        "scripture": "Exodus 14:19",
+        "short": "short-shieldexodus2v3",
+        "scripture": "Exodus 2:3",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDEXODUS14V19",
+      "slug": "short-shieldexodus14v19-protection-prayer",
+      "file": "short-shieldexodus14v19-protection-prayer.md",
+      "title": "Pray This Exodus 14:19 Prayer for Divine Protection | God Stands Behind You Now #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T15:58:10Z",
+      "youtube_video_id": "zhhs0njpsgE",
+      "watch_url": "https://www.youtube.com/shorts/zhhs0njpsgE",
+      "youtu_be_url": "https://youtu.be/zhhs0njpsgE",
+      "shorts_url": "https://www.youtube.com/shorts/zhhs0njpsgE",
+      "studio_url": "https://studio.youtube.com/video/zhhs0njpsgE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zhhs0njpsgE/hqdefault.jpg",
+      "thumb_text": "THE ANGLE OF GOD \u00b7 MOVING BEHIND YOU",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 609
+    },
     {
       "id": "SHORT-PROVISIONACTS4V35",
       "slug": "short-provisionacts4v35-stewardship-prayer",
@@ -48267,17 +48291,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldexodus14v19",
-        "file": "0000-short-shieldexodus14v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 14:19",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldexodus2v3",
