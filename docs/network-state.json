@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:10:27Z",
+  "generated_at": "2026-12-20T00:10:57Z",
   "monitor_generated_at": "2026-12-19T22:32:10.468812+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1847,
+    "published_total": 1848,
     "published_longform": 674,
-    "published_shorts": 1173,
-    "public_total": 1845,
+    "published_shorts": 1174,
+    "public_total": 1846,
     "queued_longform": 120,
-    "queued_shorts": 98,
+    "queued_shorts": 97,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 177,
+        "published_total": 178,
         "published_longform": 68,
-        "published_shorts": 109,
-        "thumbnail_pending": 177,
-        "public_total": 177,
+        "published_shorts": 110,
+        "thumbnail_pending": 178,
+        "public_total": 178,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYDEUTERONOMY5V14",
-        "title": "Pray This Deuteronomy 5:14 Family Prayer Over Your Home | Put The Chores Down Tonight #Shorts",
+        "id": "SHORT-FAMILY2SAMUEL6V11",
+        "title": "Pray This 2 Samuel 6:11 Family Prayer Over Your Home | Making Room At Home #Shorts",
         "format": "short",
-        "youtube_video_id": "WiPt9ueptuA",
-        "watch_url": "https://www.youtube.com/shorts/WiPt9ueptuA",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T19:22:18Z"
+        "youtube_video_id": "hDJL1LrDPb0",
+        "watch_url": "https://www.youtube.com/shorts/hDJL1LrDPb0",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T00:09:31Z"
       },
       "next_queued_longform": {
         "id": "1162",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family2samuel6v11",
-        "scripture": "2 Samuel 6:11",
+        "short": "short-familyephesians2v19",
+        "scripture": "Ephesians 2:19",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILY2SAMUEL6V11",
+      "slug": "short-family2samuel6v11-household-prayer",
+      "file": "short-family2samuel6v11-household-prayer.md",
+      "title": "Pray This 2 Samuel 6:11 Family Prayer Over Your Home | Making Room At Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T00:09:31Z",
+      "youtube_video_id": "hDJL1LrDPb0",
+      "watch_url": "https://www.youtube.com/shorts/hDJL1LrDPb0",
+      "youtu_be_url": "https://youtu.be/hDJL1LrDPb0",
+      "shorts_url": "https://www.youtube.com/shorts/hDJL1LrDPb0",
+      "studio_url": "https://studio.youtube.com/video/hDJL1LrDPb0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hDJL1LrDPb0/hqdefault.jpg",
+      "thumb_text": "2 SAMUEL 6:11 PRAYER \u00b7 2 SAMUEL 6:11",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 653
+    },
     {
       "id": "SHORT-MIDDAY2THESSALONIANS3V13",
       "slug": "short-midday2thessalonians3v13-midday-prayer",
@@ -46579,17 +46603,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-family2samuel6v11",
-        "file": "0000-short-family2samuel6v11.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Samuel 6:11",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyephesians2v19",
         "file": "0000-short-familyephesians2v19.yml",
