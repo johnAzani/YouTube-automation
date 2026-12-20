@@ -32,6 +32,7 @@ thumbnail_poster: ["HEBREWS 4:10", "CEASE STRIVING", "REST IN GOD", "BEDTIME PRA
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_29f977c24534454a.mp4"
 thumbnail_backdrop_id: "url:f22c5f57fb622f51e3a3eb1d1b30440ed3443b555a33d54da1b7fbedade56eea"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Put down the work you carried into bed. You spent every hour trying to finish what feels incomplete tonight. Scripture says, "For he that is entered into his rest, he also hath ceased from his own works, as God did from his." Lord, as the darkness fills this bedroom, help me stop striving. I surrender the tasks left undone and trust Your faithful care. Quiet my restless heart and teach me how to truly rest in You. Let Your quiet peace cover my mind while I sleep tonight. Amen. Put down the work you carried into bed.

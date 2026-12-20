@@ -32,6 +32,7 @@ thumbnail_poster: ["ISAIAH 14:7 PRAYER", "ISAIAH 14:7", "A QUIET EVENING", "CAN 
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "photo:pixabay_b6ce5b0facfef6eb.jpg"
 thumbnail_backdrop_id: "url:3999791fd1155912cc065bafa65115ea657c0335d1151541a509d0bedb4ca83f"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Can silence turn into singing? The whole earth is at rest, and is quiet: they break forth into singing. Isaiah pictures the end of an oppressor's rule. Even the ground seems to breathe again. God of peace, I bring you the noise that follows me into bed tonight. Remember the people who cannot sleep because their streets are still unsafe. Give them refuge. When my room grows quiet, let me notice the gift of an ordinary evening. I leave the unfinished arguments of this day with you. Let my last breath before sleep be thankful. Amen.

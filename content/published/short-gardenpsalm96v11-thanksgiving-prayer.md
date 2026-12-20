@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["GOD COMES", "TO JUDGE", "THE WORLD", "WITH TRUTH"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-20T09:09:21Z"
+thumbnail_retry_after: "2026-12-27T12:39:53Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 3
+thumbnail_attempts: 4
 ---
 
 That sharp chill of morning remains. Let the heavens rejoice, and let the earth be glad; let the sea roar, and the fulness thereof. Let the field be joyful, and all that is therein: then shall all the trees of the wood rejoice Before the LORD: for he cometh, for he cometh to judge the earth: he shall judge the world with righteousness, and the people with his truth. Lord we thank You for this season of Advent when light finds its way into the dark. Help us trust that justice and truth are coming even when the waiting remains.

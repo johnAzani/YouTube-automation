@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["ACTS 3:9 PRAYER", "ACTS 3:9", "WHEN JOY SPILLS INTO THE STREET", "A SHORT PRAYER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_1b64c788cf5f808d.mp4"
 thumbnail_backdrop_id: "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e"
+thumbnail_retry_after: "2026-12-27T12:39:51Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 When joy spills into the street The Praise Garden reads: And all the people saw him walking and praising God: Lord, the people saw a man on his feet and heard his praise. I picture the familiar gate and the surprise of hearing that voice in the crowd. Give me a generous heart when someone else has wonderful news to share. Let me stop long enough to hear the whole story and rejoice with them. May my voice join theirs in giving You thanks for the joy we share this day. Amen.

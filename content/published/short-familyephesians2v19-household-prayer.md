@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["FEELING LIKE", "AN OUTSIDER", "IN YOUR OWN HOME", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_1fba5fa01485c4d6.mp4"
 thumbnail_backdrop_id: "url:0786f952d854ff0151b9e104bcf9591cd0304442a605363d944eecb4c3ad5b76"
+thumbnail_retry_after: "2026-12-27T12:39:37Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You feel like a stranger at home. Maybe conversations felt distant today, or an unspoken hurt left a quiet ache in your chest. Scripture promises, Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints, and of the household of God; Heavenly Father, pour Your gentle peace into every quiet corner of this dwelling tonight. When distance creeps between family members, knit our hearts together in true forgiveness. Remind every soul under this roof that we belong securely in Your eternal care. Mend what feels fractured, and restore warm, patient fellowship around our table. Amen. You are never a stranger at home.

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOU", "CANNOT HOLD", "THEM ALL", "TODAY"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_319ff89e94a41831.mp4"
 thumbnail_backdrop_id: "url:99b108019c0cd7d518716ae882d01f717cbc69351050afb1f77e6ceceb4eaed0"
+thumbnail_retry_after: "2026-12-27T12:39:37Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your hands cannot hold them everywhere today. When someone you love steps into currents you cannot steer, watching from afar brings quiet ache. Scripture reminds us of young Miriam: And his sister stood afar off, to wit what would be done to him. Lord, when we must release our family into an uncertain world, settle our anxious thoughts with faith. Where our reach ends, let Your mercy surround them. Guard their going out and coming in, guide their path, and protect them in every hidden danger. We entrust our home and loved ones to You. Amen. Your hands cannot hold them everywhere today.
