@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:02:43Z",
+  "generated_at": "2026-12-20T01:09:17Z",
   "monitor_generated_at": "2026-12-19T22:32:10.468812+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1855,
-    "published_longform": 675,
-    "published_shorts": 1180,
-    "public_total": 1853,
-    "queued_longform": 119,
-    "queued_shorts": 91,
+    "published_total": 1857,
+    "published_longform": 676,
+    "published_shorts": 1181,
+    "public_total": 1855,
+    "queued_longform": 118,
+    "queued_shorts": 90,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -237,33 +237,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 185,
-        "published_longform": 66,
-        "published_shorts": 119,
-        "thumbnail_pending": 184,
-        "public_total": 185,
-        "queued_longform": 12,
+        "published_total": 187,
+        "published_longform": 67,
+        "published_shorts": 120,
+        "thumbnail_pending": 186,
+        "public_total": 187,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT1SAMUEL15V11",
-        "title": "Pray This 1 Samuel 15:11 Midnight Prayer | When Someone You Prayed For Left #Shorts",
-        "format": "short",
-        "youtube_video_id": "_fPf95xruqg",
-        "watch_url": "https://www.youtube.com/shorts/_fPf95xruqg",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T19:21:04Z"
-      },
-      "next_queued_longform": {
         "id": "1051",
         "title": "When Faith Demands Endurance: 1 Timothy 6:12 | The Midnight Watch",
-        "words": 1279,
+        "format": "longform",
+        "youtube_video_id": "sS8jUXsYhik",
+        "watch_url": "https://youtu.be/sS8jUXsYhik",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T01:07:56Z"
+      },
+      "next_queued_longform": {
+        "id": "1132",
+        "title": "Courage to Stand in the Midnight Watch: 1 Chronicles 19:13",
+        "words": 1325,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnight1thessalonians3v10",
-        "scripture": "1 Thessalonians 3:10",
+        "short": "short-midnight1timothy5v5",
+        "scripture": "1 Timothy 5:5",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1051",
+      "slug": "when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch",
+      "file": "1051-when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch.md",
+      "title": "When Faith Demands Endurance: 1 Timothy 6:12 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T01:07:56Z",
+      "youtube_video_id": "sS8jUXsYhik",
+      "watch_url": "https://youtu.be/sS8jUXsYhik",
+      "youtu_be_url": "https://youtu.be/sS8jUXsYhik",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/sS8jUXsYhik/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sS8jUXsYhik/hqdefault.jpg",
+      "thumb_text": "LAY HOLD ON ETERNAL",
+      "thumbnail_pending": true,
+      "duration_label": "8m 37s",
+      "words": 1279
+    },
+    {
       "id": "0667",
       "slug": "constant-strength-in-a-trying-hour-daniel-6-16",
       "file": "0667-constant-strength-in-a-trying-hour-daniel-6-16.md",
@@ -829,6 +853,30 @@
       "thumbnail_pending": false,
       "duration_label": "48s",
       "words": 621
+    },
+    {
+      "id": "SHORT-MIDNIGHT1THESSALONIANS3V10",
+      "slug": "short-midnight1thessalonians3v10-midnight-prayer",
+      "file": "short-midnight1thessalonians3v10-midnight-prayer.md",
+      "title": "Pray This 1 Thessalonians 3:10 Midnight Prayer | Missing A Face #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T00:10:11Z",
+      "youtube_video_id": "O15XL4GjtWQ",
+      "watch_url": "https://www.youtube.com/shorts/O15XL4GjtWQ",
+      "youtu_be_url": "https://youtu.be/O15XL4GjtWQ",
+      "shorts_url": "https://www.youtube.com/shorts/O15XL4GjtWQ",
+      "studio_url": "https://studio.youtube.com/video/O15XL4GjtWQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/O15XL4GjtWQ/hqdefault.jpg",
+      "thumb_text": "1 THESSALONIANS 3:10 \u00b7 PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 640
     },
     {
       "id": "SHORT-GENESIS2V2",
@@ -45873,19 +45921,6 @@
         "words": 967
       },
       {
-        "id": "1051",
-        "slug": "when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch",
-        "file": "1051-when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch.md",
-        "title": "When Faith Demands Endurance: 1 Timothy 6:12 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1279
-      },
-      {
         "id": "1107",
         "slug": "when-righteous-labour-feels-unseen-isaiah-3-10",
         "file": "1107-when-righteous-labour-feels-unseen-isaiah-3-10.md",
@@ -47296,17 +47331,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnight1thessalonians3v10",
-        "file": "0000-short-midnight1thessalonians3v10.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Thessalonians 3:10",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnight1timothy5v5",

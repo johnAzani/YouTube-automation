@@ -2,7 +2,7 @@
 id: '1051'
 title: 'When Faith Demands Endurance: 1 Timothy 6:12 | The Midnight Watch'
 slug: when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-20"
+published_at: "2026-12-20T01:07:56Z"
+youtube_video_id: "sS8jUXsYhik"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:3fe69bf48f6f32bfe18d8f727ddf65bf4280b90e18aa500e97b0b509e8fc5443", "sha256:4f00f2e72352d53188941e0a8ead900c8cf6d63771878f1ac0f61de2abfd11b7", "sha256:515ae5396f4a2276f742a0d59dbc173ca315f3b190a932357db266f63141de4b", "sha256:620a52a79135a3540d8b287776fea44794229d2f1bf11512c0e3bf20b742a67a", "sha256:cfc6887ea622fde3d4aa8fdcebc92739751719ba4d5436130a83011ff8d14dee", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:6296c9ae614f7102d23a9f4010ecbbd7338afa391f27c8f3e4aebf192cacdfff", "url:6704cef8d43a2ff4879c9afcf5f9dc81913c1523ae7f37e175a0c9f6ff4447bc", "url:d9165ccf3aa9f91263ca23c784db16c77006f8d4c7bda9ed12d5c42d111b9787", "url:d935e1bf557b1d0c7cbdc26cdb48af0f896cca299b0f020c4b7663e53f84b4a8", "url:ebf9f6e43a3de1e61aee3340a54fe0f292a209e0a0cb1d355ed2aee25515f94a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 517.36
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Call to Vigilance
