@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:07:08Z",
+  "generated_at": "2026-12-20T12:22:50Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1869,
+    "published_total": 1870,
     "published_longform": 678,
-    "published_shorts": 1191,
-    "public_total": 1867,
+    "published_shorts": 1192,
+    "public_total": 1868,
     "queued_longform": 120,
-    "queued_shorts": 100,
+    "queued_shorts": 99,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 188,
+        "published_total": 189,
         "published_longform": 67,
-        "published_shorts": 121,
-        "thumbnail_pending": 187,
-        "public_total": 188,
+        "published_shorts": 122,
+        "thumbnail_pending": 188,
+        "public_total": 189,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT1TIMOTHY5V5",
-        "title": "Pray This 1 Timothy 5:5 Midnight Prayer | After The House Goes Quiet #Shorts",
+        "id": "SHORT-MIDNIGHT1CHRONICLES17V3",
+        "title": "Pray This 1 Chronicles 17:3 Midnight Prayer | Waiting In The Darkness #Shorts",
         "format": "short",
-        "youtube_video_id": "hOwmYclEKBQ",
-        "watch_url": "https://www.youtube.com/shorts/hOwmYclEKBQ",
+        "youtube_video_id": "UOBflBi5kYs",
+        "watch_url": "https://www.youtube.com/shorts/UOBflBi5kYs",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T08:20:09Z"
+        "published_at": "2026-12-20T12:21:34Z"
       },
       "next_queued_longform": {
         "id": "1132",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnight1chronicles17v3",
-        "scripture": "1 Chronicles 17:3",
+        "short": "short-midnightexodus12v42",
+        "scripture": "Exodus 12:42",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHT1CHRONICLES17V3",
+      "slug": "short-midnight1chronicles17v3-midnight-prayer",
+      "file": "short-midnight1chronicles17v3-midnight-prayer.md",
+      "title": "Pray This 1 Chronicles 17:3 Midnight Prayer | Waiting In The Darkness #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T12:21:34Z",
+      "youtube_video_id": "UOBflBi5kYs",
+      "watch_url": "https://www.youtube.com/shorts/UOBflBi5kYs",
+      "youtu_be_url": "https://youtu.be/UOBflBi5kYs",
+      "shorts_url": "https://www.youtube.com/shorts/UOBflBi5kYs",
+      "studio_url": "https://studio.youtube.com/video/UOBflBi5kYs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UOBflBi5kYs/hqdefault.jpg",
+      "thumb_text": "1 CHRONICLES 17:3 \u00b7 GOD SPEAKS IN THE",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 639
+    },
     {
       "id": "0760",
       "slug": "garments-of-salvation-isaiah-61-10-11",
@@ -47700,17 +47724,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnight1chronicles17v3",
-        "file": "0000-short-midnight1chronicles17v3.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 17:3",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightexodus12v42",
