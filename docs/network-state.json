@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:36:47Z",
+  "generated_at": "2026-12-20T22:38:28Z",
   "monitor_generated_at": "2026-12-20T19:25:53.151207+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1897,
+    "published_total": 1898,
     "published_longform": 682,
-    "published_shorts": 1215,
-    "public_total": 1895,
+    "published_shorts": 1216,
+    "public_total": 1896,
     "queued_longform": 116,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 182,
+        "published_total": 183,
         "published_longform": 59,
-        "published_shorts": 123,
+        "published_shorts": 124,
         "thumbnail_pending": 0,
-        "public_total": 182,
+        "public_total": 183,
         "queued_longform": 13,
         "queued_other": 8,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-SHIELDEXODUS14V19",
-        "title": "Pray This Exodus 14:19 Prayer for Divine Protection | God Stands Behind You Now #Shorts",
+        "id": "SHORT-SHIELDEXODUS2V3",
+        "title": "Pray This Exodus 2:3 Prayer for Divine Protection | Releasing What You Cannot Hold #Shorts",
         "format": "short",
-        "youtube_video_id": "zhhs0njpsgE",
-        "watch_url": "https://www.youtube.com/shorts/zhhs0njpsgE",
+        "youtube_video_id": "GJOyGvuUmVU",
+        "watch_url": "https://www.youtube.com/shorts/GJOyGvuUmVU",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T15:58:10Z"
+        "published_at": "2026-12-20T22:37:00Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldexodus2v3",
-        "scripture": "Exodus 2:3",
+        "short": "short-shieldexodus33v22",
+        "scripture": "Exodus 33:22",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDEXODUS2V3",
+      "slug": "short-shieldexodus2v3-protection-prayer",
+      "file": "short-shieldexodus2v3-protection-prayer.md",
+      "title": "Pray This Exodus 2:3 Prayer for Divine Protection | Releasing What You Cannot Hold #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T22:37:00Z",
+      "youtube_video_id": "GJOyGvuUmVU",
+      "watch_url": "https://www.youtube.com/shorts/GJOyGvuUmVU",
+      "youtu_be_url": "https://youtu.be/GJOyGvuUmVU",
+      "shorts_url": "https://www.youtube.com/shorts/GJOyGvuUmVU",
+      "studio_url": "https://studio.youtube.com/video/GJOyGvuUmVU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GJOyGvuUmVU/hqdefault.jpg",
+      "thumb_text": "EXODUS 2:3 \u00b7 PROTECTION",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 639
+    },
     {
       "id": "SHORT-PROVISIONACTS9V36",
       "slug": "short-provisionacts9v36-stewardship-prayer",
@@ -48430,17 +48454,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldexodus2v3",
-        "file": "0000-short-shieldexodus2v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 2:3",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldexodus33v22",
