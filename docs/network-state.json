@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:20:14Z",
+  "generated_at": "2026-12-20T00:27:50Z",
   "monitor_generated_at": "2026-12-19T22:32:10.468812+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1852,
+    "published_total": 1853,
     "published_longform": 674,
-    "published_shorts": 1178,
-    "public_total": 1850,
+    "published_shorts": 1179,
+    "public_total": 1851,
     "queued_longform": 120,
-    "queued_shorts": 93,
+    "queued_shorts": 92,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 168,
+        "published_total": 169,
         "published_longform": 59,
-        "published_shorts": 109,
+        "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 168,
+        "public_total": 169,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDACTS13V2",
-        "title": "Pray This Acts 13:2 Prayer for God's Guidance | Where God Wants Your Strength #Shorts",
+        "id": "SHORT-GUIDEDACTS15V28",
+        "title": "Pray This Acts 15:28 Prayer for God's Guidance | When Expectations Weigh Heavy #Shorts",
         "format": "short",
-        "youtube_video_id": "UrLkorkiS0M",
-        "watch_url": "https://www.youtube.com/shorts/UrLkorkiS0M",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T19:41:01Z"
+        "youtube_video_id": "VkwyoMN894o",
+        "watch_url": "https://www.youtube.com/shorts/VkwyoMN894o",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T00:26:24Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedacts15v28",
-        "scripture": "Acts 15:28",
+        "short": "short-guidedacts15v6",
+        "scripture": "Acts 15:6",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDACTS15V28",
+      "slug": "short-guidedacts15v28-guidance-prayer",
+      "file": "short-guidedacts15v28-guidance-prayer.md",
+      "title": "Pray This Acts 15:28 Prayer for God's Guidance | When Expectations Weigh Heavy #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T00:26:24Z",
+      "youtube_video_id": "VkwyoMN894o",
+      "watch_url": "https://www.youtube.com/shorts/VkwyoMN894o",
+      "youtu_be_url": "https://youtu.be/VkwyoMN894o",
+      "shorts_url": "https://www.youtube.com/shorts/VkwyoMN894o",
+      "studio_url": "https://studio.youtube.com/video/VkwyoMN894o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VkwyoMN894o/hqdefault.jpg",
+      "thumb_text": "GOD REQUIRES NO \u00b7 EXTRA BURDENS",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 608
+    },
     {
       "id": "SHORT-PROVISION2KINGS4V42",
       "slug": "short-provision2kings4v42-stewardship-prayer",
@@ -46896,17 +46920,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedacts15v28",
-        "file": "0000-short-guidedacts15v28.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 15:28",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedacts15v6",
