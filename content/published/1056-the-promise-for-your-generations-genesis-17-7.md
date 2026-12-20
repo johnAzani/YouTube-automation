@@ -1,6 +1,6 @@
 ---
 id: '1056'
-title: 'The Promise for Your Generations: Genesis 17:7 | The Family Altar'
+title: "When Praying for Your Children: Genesis 17:7 | The Family Altar"
 slug: the-promise-for-your-generations-genesis-17-7
 status: published
 channel: prayer5
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-13"
 published_at: "2026-12-13T10:44:40Z"
 youtube_video_id: "YYuv9tyYKUk"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:11735524e0729567ec47e43cd2db30d3d892920762489fa26e5cdffde6ec5d40", "sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:400ef0753250d7c464018a958b38d59e9394f558e7046d1488ceda0bc4e8ad84", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:cc1e9cff1dccab1ab54e817eff237e7a5b35dd59ad0cdf9a533d87969b87e10b", "sha256:d3188f0ee690d3492953d5a1245034dfe9af33cde3a929ae77f10c82228b0f9d", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:29b824e277019f8218e9c792584d2416f675e259a7b7554aab171015c3956d18", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:ad9dd25da9fa5a494988240310f475f59b4cc39377b58b0bf04df36bcfa7f417", "url:d0f56593391d874a5bbeb90bd07a9431907b199af1098a126f2f2687adbe9dbe", "url:e2ce6266ef95c894bc3a1d22961e5aa82cc405907e91e6fb9c4ea64c1ed82a81"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -87,6 +87,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-20T11:21:28Z"
 thumbnail_retry_reason: "permission"
+title_before: "The Promise for Your Generations: Genesis 17:7 | The Family Altar"
+retitled_at: "2026-12-20"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Gathering at the Altar
