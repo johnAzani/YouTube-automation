@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:59:39Z",
+  "generated_at": "2026-12-20T16:06:10Z",
   "monitor_generated_at": "2026-12-20T13:30:59.527862+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1886,
+    "published_total": 1887,
     "published_longform": 680,
-    "published_shorts": 1206,
-    "public_total": 1884,
+    "published_shorts": 1207,
+    "public_total": 1885,
     "queued_longform": 118,
-    "queued_shorts": 84,
+    "queued_shorts": 83,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 172,
+        "published_total": 173,
         "published_longform": 61,
-        "published_shorts": 111,
-        "thumbnail_pending": 172,
-        "public_total": 172,
+        "published_shorts": 112,
+        "thumbnail_pending": 173,
+        "public_total": 173,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0760",
-        "title": "Garments of Salvation: Isaiah 61:10-11 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "0L62hQoCAlQ",
-        "watch_url": "https://youtu.be/0L62hQoCAlQ",
+        "id": "SHORT-GARDENEPHESIANS1V16",
+        "title": "Pray This Ephesians 1:16 Prayer of Thanksgiving | The Thought That Lingers #Shorts",
+        "format": "short",
+        "youtube_video_id": "UYkahz-9M7U",
+        "watch_url": "https://www.youtube.com/shorts/UYkahz-9M7U",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T11:05:38Z"
+        "published_at": "2026-12-20T16:05:05Z"
       },
       "next_queued_longform": {
         "id": "0761",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenephesians1v16",
-        "scripture": "Ephesians 1:16",
+        "short": "short-gardenexodus15v21",
+        "scripture": "Exodus 15:21",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENEPHESIANS1V16",
+      "slug": "short-gardenephesians1v16-thanksgiving-prayer",
+      "file": "short-gardenephesians1v16-thanksgiving-prayer.md",
+      "title": "Pray This Ephesians 1:16 Prayer of Thanksgiving | The Thought That Lingers #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T16:05:05Z",
+      "youtube_video_id": "UYkahz-9M7U",
+      "watch_url": "https://www.youtube.com/shorts/UYkahz-9M7U",
+      "youtu_be_url": "https://youtu.be/UYkahz-9M7U",
+      "shorts_url": "https://www.youtube.com/shorts/UYkahz-9M7U",
+      "studio_url": "https://studio.youtube.com/video/UYkahz-9M7U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UYkahz-9M7U/hqdefault.jpg",
+      "thumb_text": "GIVE THANKS \u00b7 FOR THOSE",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 631
+    },
     {
       "id": "SHORT-SHIELDEXODUS14V19",
       "slug": "short-shieldexodus14v19-protection-prayer",
@@ -47587,17 +47611,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenephesians1v16",
-        "file": "0000-short-gardenephesians1v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Ephesians 1:16",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenexodus15v21",
