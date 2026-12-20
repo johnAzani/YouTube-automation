@@ -1,0 +1,273 @@
+{
+  "key": "short-familyruth1v16",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "FAITHFULNESS IN",
+    "HARD SEASONS"
+  ],
+  "poster": [
+    "STANDING FIRM",
+    "WHEN CHANGE",
+    "FEELS SUDDEN",
+    "AND UNCERTAIN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp-lit wooden table with open Bible",
+    "peaceful golden hour countryside home exterior",
+    "soft focus indoor scene with olive branches",
+    "still life of tea and a leather journal",
+    "morning light streaming through kitchen window",
+    "empty wooden prayer bench by a window"
+  ],
+  "scenes": [
+    {
+      "a": "That loyalty inside your chest is still here.",
+      "img": "short-familyruth1v16-scene-01.jpg",
+      "kicker": "STEADFAST HEART",
+      "sub": "FAITHFULNESS IN HARD SEASONS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It aches because you are standing by your people.",
+      "img": "short-familyruth1v16-scene-02.jpg",
+      "kicker": "STANDING FIRM",
+      "sub": "CHOSING THE HARD PATH",
+      "cam": "pan_right",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to these ancient words for your commitment.",
+      "img": "short-familyruth1v16-scene-03.jpg",
+      "kicker": "ANCIENT PROMISE",
+      "sub": "RUTH 1:16",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God:",
+      "img": "short-familyruth1v16-scene-04.jpg",
+      "kicker": "THE COMMITMENT",
+      "sub": "YOUR GOD MY GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, give me that same quiet resolve today.",
+      "img": "short-familyruth1v16-scene-05.jpg",
+      "kicker": "PRAYER FOR STRENGTH",
+      "sub": "GRANT ME RESOLVE",
+      "cam": "pan_left",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "Help me love my family with this steady, humble devotion that lasts through every shift in the wind. Amen. That loyalty inside your chest is still here.",
+      "img": "short-familyruth1v16-scene-06.jpg",
+      "kicker": "STEADY LOVE",
+      "sub": "DEVOTION THAT LASTS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That loyalty inside your chest is still here."
+    ],
+    [
+      3,
+      7,
+      "It aches because you are standing by your people."
+    ],
+    [
+      7,
+      10,
+      "Listen to these ancient words for your commitment."
+    ],
+    [
+      10,
+      20,
+      "And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God:"
+    ],
+    [
+      20,
+      24,
+      "Lord, give me that same quiet resolve today."
+    ],
+    [
+      24,
+      30,
+      "Help me love my family with this steady, humble devotion that lasts through every shift in the wind. Amen. That loyalty inside your chest is still here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT LOYALTY INSIDE",
+        "YOUR CHEST IS",
+        "STILL HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "RUTH 1:16"
+    ],
+    [
+      3,
+      7,
+      [
+        "IT ACHES BECAUSE",
+        "YOU ARE STANDING",
+        "BY YOUR PEOPLE"
+      ],
+      [
+        "STANDING"
+      ],
+      "RUTH 1:16"
+    ],
+    [
+      7,
+      10,
+      [
+        "LISTEN TO THESE",
+        "ANCIENT WORDS FOR",
+        "YOUR COMMITMENT"
+      ],
+      [
+        "ANCIENT"
+      ],
+      "RUTH 1:16"
+    ],
+    [
+      10,
+      20,
+      [
+        "THY PEOPLE SHALL",
+        "BE MY PEOPLE",
+        "THY GOD MY GOD"
+      ],
+      [
+        "MY GOD"
+      ],
+      "RUTH 1:16"
+    ],
+    [
+      20,
+      24,
+      [
+        "GIVE ME THAT",
+        "SAME QUIET RESOLVE",
+        "TODAY"
+      ],
+      [
+        "RESOLVE"
+      ],
+      "RUTH 1:16"
+    ],
+    [
+      24,
+      30,
+      [
+        "STEADY HUMBLE DEVOTION",
+        "THAT LASTS THROUGH",
+        "EVERY SHIFT"
+      ],
+      [
+        "STEADY"
+      ],
+      "RUTH 1:16"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That loyalty inside your chest is still here.",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "It aches because you are standing by your people.",
+      "kind": "phrase",
+      "words": [
+        "STANDING",
+        "BY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to these ancient words for your commitment.",
+      "kind": "phrase",
+      "words": [
+        "ANCIENT",
+        "WORDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God:",
+      "kind": "phrase",
+      "words": [
+        "THY",
+        "GOD",
+        "MY",
+        "GOD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, give me that same quiet resolve today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "RESOLVE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help me love my family with this steady, humble devotion that lasts through every shift in the wind. Amen. That loyalty inside your chest is still here.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "DEVOTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ruth 1:16",
+  "scripture_translation": "kjv"
+}
