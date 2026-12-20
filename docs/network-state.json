@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:22:06Z",
+  "generated_at": "2026-12-20T08:28:14Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1861,
+    "published_total": 1862,
     "published_longform": 676,
-    "published_shorts": 1185,
-    "public_total": 1859,
+    "published_shorts": 1186,
+    "public_total": 1860,
     "queued_longform": 121,
-    "queued_shorts": 96,
+    "queued_shorts": 95,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 183,
+        "published_total": 184,
         "published_longform": 64,
-        "published_shorts": 119,
+        "published_shorts": 120,
         "thumbnail_pending": 0,
-        "public_total": 183,
+        "public_total": 184,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISION2KINGS4V42",
-        "title": "Pray This 2 Kings 4:42 Prayer for Open Doors & Provision | The First Loaves #Shorts",
+        "id": "SHORT-PROVISION1JOHN3V17",
+        "title": "Pray This 1 John 3:17 Prayer for Open Doors & Provision | Waiting On Your Desk #Shorts",
         "format": "short",
-        "youtube_video_id": "C2SPiD17Sfc",
-        "watch_url": "https://www.youtube.com/shorts/C2SPiD17Sfc",
+        "youtube_video_id": "uA_TaUhJO1o",
+        "watch_url": "https://www.youtube.com/shorts/uA_TaUhJO1o",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T00:18:52Z"
+        "published_at": "2026-12-20T08:27:04Z"
       },
       "next_queued_longform": {
         "id": "1107",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision1john3v17",
-        "scripture": "1 John 3:17",
+        "short": "short-provisionacts11v29",
+        "scripture": "Acts 11:29",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION1JOHN3V17",
+      "slug": "short-provision1john3v17-stewardship-prayer",
+      "file": "short-provision1john3v17-stewardship-prayer.md",
+      "title": "Pray This 1 John 3:17 Prayer for Open Doors & Provision | Waiting On Your Desk #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T08:27:04Z",
+      "youtube_video_id": "uA_TaUhJO1o",
+      "watch_url": "https://www.youtube.com/shorts/uA_TaUhJO1o",
+      "youtu_be_url": "https://youtu.be/uA_TaUhJO1o",
+      "shorts_url": "https://www.youtube.com/shorts/uA_TaUhJO1o",
+      "studio_url": "https://studio.youtube.com/video/uA_TaUhJO1o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uA_TaUhJO1o/hqdefault.jpg",
+      "thumb_text": "GOD'S HAND \u00b7 IN YOUR",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 611
+    },
     {
       "id": "SHORT-HEBREWS4V10",
       "slug": "short-hebrews4v10-pre-sleep-prayer",
@@ -47708,17 +47732,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provision1john3v17",
-        "file": "0000-short-provision1john3v17.yml",
-        "companion_longform_id": "",
-        "scripture": "1 John 3:17",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionacts11v29",
