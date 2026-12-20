@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:35:22Z",
+  "generated_at": "2026-12-20T08:36:42Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1865,
+    "published_total": 1866,
     "published_longform": 676,
-    "published_shorts": 1189,
-    "public_total": 1863,
+    "published_shorts": 1190,
+    "public_total": 1864,
     "queued_longform": 121,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 170,
+        "published_total": 171,
         "published_longform": 60,
-        "published_shorts": 110,
-        "thumbnail_pending": 170,
-        "public_total": 170,
+        "published_shorts": 111,
+        "thumbnail_pending": 171,
+        "public_total": 171,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GARDENACTS2V47",
-        "title": "Pray This Acts 2:47 Prayer of Thanksgiving | When Loneliness Weighs Heavy #Shorts",
+        "id": "SHORT-GARDENACTS3V9",
+        "title": "Pray This Acts 3:9 Prayer of Thanksgiving | When Joy Spills Into The Street #Shorts",
         "format": "short",
-        "youtube_video_id": "KCt2B9uEYss",
-        "watch_url": "https://www.youtube.com/shorts/KCt2B9uEYss",
+        "youtube_video_id": "gS-55jRbrwY",
+        "watch_url": "https://www.youtube.com/shorts/gS-55jRbrwY",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T00:18:33Z"
+        "published_at": "2026-12-20T08:30:19Z"
       },
       "next_queued_longform": {
         "id": "0760",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenacts3v9",
-        "scripture": "Acts 3:9",
+        "short": "short-gardenephesians1v16",
+        "scripture": "Ephesians 1:16",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -709,6 +709,30 @@
       "thumbnail_pending": false,
       "duration_label": "47s",
       "words": 622
+    },
+    {
+      "id": "SHORT-GARDENACTS3V9",
+      "slug": "short-gardenacts3v9-thanksgiving-prayer",
+      "file": "short-gardenacts3v9-thanksgiving-prayer.md",
+      "title": "Pray This Acts 3:9 Prayer of Thanksgiving | When Joy Spills Into The Street #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T08:30:19Z",
+      "youtube_video_id": "gS-55jRbrwY",
+      "watch_url": "https://www.youtube.com/shorts/gS-55jRbrwY",
+      "youtu_be_url": "https://youtu.be/gS-55jRbrwY",
+      "shorts_url": "https://www.youtube.com/shorts/gS-55jRbrwY",
+      "studio_url": "https://studio.youtube.com/video/gS-55jRbrwY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/gS-55jRbrwY/hqdefault.jpg",
+      "thumb_text": "ACTS 3:9 PRAYER \u00b7 ACTS 3:9",
+      "thumbnail_pending": true,
+      "duration_label": "45s",
+      "words": 627
     },
     {
       "id": "SHORT-SHIELD2KINGS11V3",
@@ -47122,17 +47146,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenacts3v9",
-        "file": "0000-short-gardenacts3v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 3:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenephesians1v16",
