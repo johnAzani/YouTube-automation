@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:49:49Z",
+  "generated_at": "2026-12-20T15:50:35Z",
   "monitor_generated_at": "2026-12-20T13:30:59.527862+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1882,
+    "published_total": 1883,
     "published_longform": 680,
-    "published_shorts": 1202,
-    "public_total": 1880,
+    "published_shorts": 1203,
+    "public_total": 1881,
     "queued_longform": 118,
-    "queued_shorts": 88,
+    "queued_shorts": 87,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 189,
+        "published_total": 190,
         "published_longform": 67,
-        "published_shorts": 122,
-        "thumbnail_pending": 188,
-        "public_total": 189,
+        "published_shorts": 123,
+        "thumbnail_pending": 189,
+        "public_total": 190,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT1CHRONICLES17V3",
-        "title": "Pray This 1 Chronicles 17:3 Midnight Prayer | Waiting In The Darkness #Shorts",
+        "id": "SHORT-MIDNIGHTEXODUS12V42",
+        "title": "Pray This Exodus 12:42 Midnight Prayer | Stand In Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "UOBflBi5kYs",
-        "watch_url": "https://www.youtube.com/shorts/UOBflBi5kYs",
+        "youtube_video_id": "NMbfZOeskvQ",
+        "watch_url": "https://www.youtube.com/shorts/NMbfZOeskvQ",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T12:21:34Z"
+        "published_at": "2026-12-20T15:48:59Z"
       },
       "next_queued_longform": {
         "id": "1132",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightexodus12v42",
-        "scripture": "Exodus 12:42",
+        "short": "short-midnightexodus14v21",
+        "scripture": "Exodus 14:21",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTEXODUS12V42",
+      "slug": "short-midnightexodus12v42-midnight-prayer",
+      "file": "short-midnightexodus12v42-midnight-prayer.md",
+      "title": "Pray This Exodus 12:42 Midnight Prayer | Stand In Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T15:48:59Z",
+      "youtube_video_id": "NMbfZOeskvQ",
+      "watch_url": "https://www.youtube.com/shorts/NMbfZOeskvQ",
+      "youtu_be_url": "https://youtu.be/NMbfZOeskvQ",
+      "shorts_url": "https://www.youtube.com/shorts/NMbfZOeskvQ",
+      "studio_url": "https://studio.youtube.com/video/NMbfZOeskvQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NMbfZOeskvQ/hqdefault.jpg",
+      "thumb_text": "THE MIDNIGHT WATCH \u00b7 EXODUS 12:42",
+      "thumbnail_pending": true,
+      "duration_label": "55s",
+      "words": 646
+    },
     {
       "id": "SHORT-JOB11V19",
       "slug": "short-job11v19-pre-sleep-prayer",
@@ -47920,17 +47944,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightexodus12v42",
-        "file": "0000-short-midnightexodus12v42.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 12:42",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightexodus14v21",
