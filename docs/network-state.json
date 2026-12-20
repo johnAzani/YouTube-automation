@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:27:49Z",
+  "generated_at": "2026-12-20T22:26:26Z",
   "monitor_generated_at": "2026-12-20T19:25:53.151207+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1892,
+    "published_total": 1893,
     "published_longform": 682,
-    "published_shorts": 1210,
-    "public_total": 1890,
+    "published_shorts": 1211,
+    "public_total": 1891,
     "queued_longform": 116,
-    "queued_shorts": 80,
+    "queued_shorts": 79,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 194,
+        "published_total": 195,
         "published_longform": 77,
-        "published_shorts": 117,
+        "published_shorts": 118,
         "thumbnail_pending": 0,
-        "public_total": 194,
+        "public_total": 195,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "1182",
-        "title": "Rain Upon a Weary Inheritance: Psalm 68:9 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "hPwq1ZZhRSs",
-        "watch_url": "https://youtu.be/hPwq1ZZhRSs",
+        "id": "SHORT-MIDDAYGALATIANS6V4",
+        "title": "Say This Galatians 6:4 Prayer for Strength at Noon | Leave The Scoreboard #Shorts",
+        "format": "short",
+        "youtube_video_id": "NOuWKNl8p9M",
+        "watch_url": "https://www.youtube.com/shorts/NOuWKNl8p9M",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T16:45:25Z"
+        "published_at": "2026-12-20T22:25:15Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaygalatians6v4",
-        "scripture": "Galatians 6:4",
+        "short": "short-middayhebrews6v11",
+        "scripture": "Hebrews 6:11",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYGALATIANS6V4",
+      "slug": "short-middaygalatians6v4-midday-prayer",
+      "file": "short-middaygalatians6v4-midday-prayer.md",
+      "title": "Say This Galatians 6:4 Prayer for Strength at Noon | Leave The Scoreboard #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T22:25:15Z",
+      "youtube_video_id": "NOuWKNl8p9M",
+      "watch_url": "https://www.youtube.com/shorts/NOuWKNl8p9M",
+      "youtu_be_url": "https://youtu.be/NOuWKNl8p9M",
+      "shorts_url": "https://www.youtube.com/shorts/NOuWKNl8p9M",
+      "studio_url": "https://studio.youtube.com/video/NOuWKNl8p9M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NOuWKNl8p9M/hqdefault.jpg",
+      "thumb_text": "GALATIANS 6:4 PRAYER \u00b7 GALATIANS 6:4",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 629
+    },
     {
       "id": "1162",
       "slug": "honouring-those-who-went-before-us-deuteronomy-5-16",
@@ -48002,17 +48026,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middaygalatians6v4",
-        "file": "0000-short-middaygalatians6v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Galatians 6:4",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayhebrews6v11",
