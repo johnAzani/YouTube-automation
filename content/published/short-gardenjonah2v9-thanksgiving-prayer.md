@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE VOICE OF", "THANKSGIVING", "JONAH 2:9", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-20T03:32:34Z"
+thumbnail_retry_after: "2026-12-27T05:21:01Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 That bitter doubt is lingering still. You look at the path ahead and wonder if the light will ever truly reach this place. In the middle of the trial, hear these words from Jonah two verse nine: But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD. Lord, help me to offer a sacrifice of praise even when my heart feels heavy and small. Let my voice rise to You, trusting that You hold my life and my future in Your hands, amen, even when that bitter doubt is lingering still.

@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN THEY STEP OUT", "INTO THE WORLD", "GOD CARRIES", "YOUR CHILDREN"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-20T03:32:22Z"
+thumbnail_retry_after: "2026-12-27T05:20:48Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You wonder who will carry your children tomorrow. The world feels loud, and their future feels far beyond your hands. Hear what God promises in Isaiah: Thus saith the Lord GOD, Behold, I will lift up mine hand to the Gentiles, and set up my standard to the people: and they shall bring thy sons in their arms, and thy daughters shall be carried upon their shoulders. Lord, when we cannot reach our children, lift up Your standard over their lives. Gather them in Your arms, protect their steps, and keep their faith unshaken. Amen. We trust You to carry our children.
