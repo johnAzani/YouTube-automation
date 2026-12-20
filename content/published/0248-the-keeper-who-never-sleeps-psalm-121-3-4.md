@@ -1,6 +1,6 @@
 ---
 id: 0248
-title: 'The Keeper Who Never Sleeps: Psalm 121:3-4 | The Midnight Watch'
+title: "When Rest Won't Come at Night: Psalm 121:3-4 | The Midnight Watch"
 slug: the-keeper-who-never-sleeps-psalm-121-3-4
 status: published
 channel: prayer4
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-11"
 published_at: "2026-12-11T01:22:09Z"
 youtube_video_id: "uNKrF9l52nk"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:374fa8350c2550d7df7108c607bfe110ee2ec5ff631e9f404e0c218f7217ce74", "sha256:4af67b82c9fa4f241273e878975af6c8bd7a19b43ad887698eb20c65ecd66e96", "sha256:b27890062d0070781a63673c1cacedcf760285b525f93dbe912e0db3d5f986f6", "sha256:bcee4a3f048b41a12a4d1484ae983f6ac264351c83f8660e3e456d3361662f70", "sha256:cf7b1a14b057136129ef9cae724faa26bb8a3515b77deb28c4d597e657ff4e70", "sha256:e92097d3a05f048648e157c8d38b7e330b762e3cb23dca732da1965525188f29", "url:04c4e83b4ca70c8a29fbf6f916226075cc51788a9ea6f1e789aa5e1ef933fe7b", "url:0d0ca0d9406df31dbec4a0055fcfbec9e3a789eb83e151d097d054f85441ea45", "url:7a04b27fbb1eaaf6dd1c6cd1519518cabf3803e5b693987a340792e9eec3ac5f", "url:7aa7b08aa34699e0f3eda608bc22e05726fcab212551a718825e522f95237644", "url:97e7d0fc57e16f769ee514e1ee0b555221bc494ee5e303266fd749385b53591c", "url:dfbaaa94e8fb66c18ca8babe80e78298ca5a8ef35a734bcabf2b9d4da651ad30"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -87,6 +87,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-18T03:33:54Z"
 thumbnail_retry_reason: "permission"
+title_before: "The Keeper Who Never Sleeps: Psalm 121:3-4 | The Midnight Watch"
+retitled_at: "2026-12-20"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Quiet Hour and the Unfailing Watch

@@ -1,6 +1,6 @@
 ---
 id: '1036'
-title: 'Strength for the Fourth Watch: Mark 6:47-48 | The Midnight Watch'
+title: "Toiling Against Contrary Winds: Mark 6:47-48 | The Midnight Watch"
 slug: strength-for-the-fourth-watch-mark-6-47-48
 status: published
 channel: prayer4
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-13"
 published_at: "2026-12-13T03:22:51Z"
 youtube_video_id: "bvxDAwn0wRo"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:3475dc5f5069b9c091ae457acff330b55ae3fec12862720dac48228f48682542", "sha256:514fae559f48a41b9e603c2b515c48cf6f1dc37eea09005483375bf3fe5921d1", "sha256:82f48e7a289659c3bcd2124be85018549f53c559d61f0ad2a7a3a56777940bc4", "sha256:8ffadfe538d929ed322705d3264ec6415ad37bccfd0c93840a20e52f2a23384f", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:d50a1734f440397ce8eba22a81a02c4a40aa72c135b0e926fd2793237e3953f6", "url:18050cea18f204ce787d451d4f094a59e259e4f665c67d367a97b6df92d77c8f", "url:3e0312106f162050bb715a3557e0f2420018d06752e2565cbf3631cabf65a844", "url:93c802e1d1e2eba0e996b5e4c2da1f337ea88dd29eb2420d6615382d3912bfd5", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:d5e5c8a151c3ad838430009e1b8fa96d734339a5c1c295a5390d04ffec304ce7", "url:ed5675f0ce91844e91b176506af50bc206a09f825787f5a29f51bb5772c106f0"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -84,6 +84,9 @@ narration_voice: "Charon"
 duration_seconds: 715.94
 thumbnail_pending: true
 thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
+title_before: "Strength for the Fourth Watch: Mark 6:47-48 | The Midnight Watch"
+retitled_at: "2026-12-20"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Midnight Sea
