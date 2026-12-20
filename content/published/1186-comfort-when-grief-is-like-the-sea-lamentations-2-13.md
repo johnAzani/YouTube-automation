@@ -2,7 +2,7 @@
 id: '1186'
 title: 'Comfort When Grief Is Like the Sea: Lamentations 2:13'
 slug: comfort-when-grief-is-like-the-sea-lamentations-2-13
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-20"
+published_at: "2026-12-20T23:20:02Z"
+youtube_video_id: "31q5zxqK1Ms"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:5fd409323ba4f7532170ace90ba8c8c8873bee14f4134a21c6256582f373d614", "sha256:6dd599b1613996824eb8c17ea597b9ffe861663d2e6e9a7fccf8f6365e9f06bf", "sha256:9173f485d5de01b0ea7a607e5c8ac6463b160b12a3d9e0faa34b80a84fd1cff5", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "sha256:e5dca9bf709568285d34a7f1133008a0ec6e6a8b3c9703ab59b4f36da6381f1b", "url:0454221b3513e4d14d015186920e4732bd29d077892f9d161f9c9dd0a033edbd", "url:555eedc9b7d7d2e3ce65b9e8aec63ecacb5b5c8656aa5b256df9aebc0c349c73", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:b3ed20d450dcdf629e7aa920c5de85fe906db137623be7fcd8201736bd9f6c06", "url:d5b6a1e0831f13537581e8f7c704ec7146ea0118d777a83c8199ecb2013bef26", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 509.78
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_8869d5edd0983a65.jpg"
+thumbnail_backdrop_id: "url:0454221b3513e4d14d015186920e4732bd29d077892f9d161f9c9dd0a033edbd"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

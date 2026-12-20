@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:16:52Z",
+  "generated_at": "2026-12-20T23:21:13Z",
   "monitor_generated_at": "2026-12-20T19:25:53.151207+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1902,
-    "published_longform": 683,
-    "published_shorts": 1219,
-    "public_total": 1900,
-    "queued_longform": 115,
-    "queued_shorts": 71,
+    "published_total": 1904,
+    "published_longform": 684,
+    "published_shorts": 1220,
+    "public_total": 1902,
+    "queued_longform": 114,
+    "queued_shorts": 70,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -368,33 +368,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 183,
-        "published_longform": 70,
-        "published_shorts": 113,
+        "published_total": 185,
+        "published_longform": 71,
+        "published_shorts": 114,
         "thumbnail_pending": 0,
-        "public_total": 183,
-        "queued_longform": 6,
+        "public_total": 185,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMARK2V3",
-        "title": "Pray This Mark 2:3 Healing Prayer for Peace & Strength | Carried Before The Lord #Shorts",
-        "format": "short",
-        "youtube_video_id": "Xr3JGsC-Row",
-        "watch_url": "https://www.youtube.com/shorts/Xr3JGsC-Row",
-        "published_on": "2026-12-20",
-        "published_at": "2026-12-20T15:55:27Z"
-      },
-      "next_queued_longform": {
         "id": "1186",
         "title": "Comfort When Grief Is Like the Sea: Lamentations 2:13",
-        "words": 1269,
+        "format": "longform",
+        "youtube_video_id": "31q5zxqK1Ms",
+        "watch_url": "https://youtu.be/31q5zxqK1Ms",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T23:20:02Z"
+      },
+      "next_queued_longform": {
+        "id": "2085",
+        "title": "When Silence Is All That's Left: Job 2:13 | The Healing Balm",
+        "words": 1517,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmark5v33",
-        "scripture": "Mark 5:33",
+        "short": "short-healingmatthew25v36",
+        "scripture": "Matthew 25:36",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1186",
+      "slug": "comfort-when-grief-is-like-the-sea-lamentations-2-13",
+      "file": "1186-comfort-when-grief-is-like-the-sea-lamentations-2-13.md",
+      "title": "Comfort When Grief Is Like the Sea: Lamentations 2:13",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T23:20:02Z",
+      "youtube_video_id": "31q5zxqK1Ms",
+      "watch_url": "https://youtu.be/31q5zxqK1Ms",
+      "youtu_be_url": "https://youtu.be/31q5zxqK1Ms",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/31q5zxqK1Ms/edit",
+      "thumb_url": "https://i.ytimg.com/vi/31q5zxqK1Ms/hqdefault.jpg",
+      "thumb_text": "GRIEF LIKE THE SEA",
+      "thumbnail_pending": false,
+      "duration_label": "8m 30s",
+      "words": 1269
+    },
+    {
       "id": "1001",
       "slug": "when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12",
       "file": "1001-when-you-need-to-know-god-is-ahead-of-you-isaiah-52-12.md",
@@ -829,6 +853,30 @@
       "thumbnail_pending": false,
       "duration_label": "44s",
       "words": 630
+    },
+    {
+      "id": "SHORT-HEALINGMARK5V33",
+      "slug": "short-healingmark5v33-restoration-prayer",
+      "file": "short-healingmark5v33-restoration-prayer.md",
+      "title": "Pray This Mark 5:33 Healing Prayer for Peace & Strength | Truth To God #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T22:33:19Z",
+      "youtube_video_id": "UtRRCzb2rgg",
+      "watch_url": "https://www.youtube.com/shorts/UtRRCzb2rgg",
+      "youtu_be_url": "https://youtu.be/UtRRCzb2rgg",
+      "shorts_url": "https://www.youtube.com/shorts/UtRRCzb2rgg",
+      "studio_url": "https://studio.youtube.com/video/UtRRCzb2rgg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UtRRCzb2rgg/hqdefault.jpg",
+      "thumb_text": "WHEN PAIN HAS \u00b7 KEPT YOU SILENT",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 640
     },
     {
       "id": "SHORT-FAMILYGENESIS45V14",
@@ -47599,19 +47647,6 @@
         "words": 1114
       },
       {
-        "id": "1186",
-        "slug": "comfort-when-grief-is-like-the-sea-lamentations-2-13",
-        "file": "1186-comfort-when-grief-is-like-the-sea-lamentations-2-13.md",
-        "title": "Comfort When Grief Is Like the Sea: Lamentations 2:13",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1269
-      },
-      {
         "id": "1187",
         "slug": "when-you-desire-to-share-and-serve-isaiah-58-7",
         "file": "1187-when-you-desire-to-share-and-serve-isaiah-58-7.md",
@@ -48075,17 +48110,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmark5v33",
-        "file": "0000-short-healingmark5v33.yml",
-        "companion_longform_id": "",
-        "scripture": "Mark 5:33",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmatthew25v36",
