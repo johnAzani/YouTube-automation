@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:25:05Z",
+  "generated_at": "2026-12-20T12:31:19Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1874,
+    "published_total": 1875,
     "published_longform": 678,
-    "published_shorts": 1196,
-    "public_total": 1872,
+    "published_shorts": 1197,
+    "public_total": 1873,
     "queued_longform": 120,
-    "queued_shorts": 94,
+    "queued_shorts": 93,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 180,
+        "published_total": 181,
         "published_longform": 59,
-        "published_shorts": 121,
+        "published_shorts": 122,
         "thumbnail_pending": 0,
-        "public_total": 180,
+        "public_total": 181,
         "queued_longform": 13,
         "queued_other": 8,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELD2KINGS11V3",
-        "title": "Pray This 2 Kings 11:3 Prayer for Divine Protection | God's Refuge #Shorts",
+        "id": "SHORT-SHIELDACTS9V25",
+        "title": "Pray This Acts 9:25 Prayer for Divine Protection | When Every Exit Is Blocked #Shorts",
         "format": "short",
-        "youtube_video_id": "G8jZHSuLxhE",
-        "watch_url": "https://www.youtube.com/shorts/G8jZHSuLxhE",
+        "youtube_video_id": "ZSLn2Amh10w",
+        "watch_url": "https://www.youtube.com/shorts/ZSLn2Amh10w",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T08:30:09Z"
+        "published_at": "2026-12-20T12:29:58Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldacts9v25",
-        "scripture": "Acts 9:25",
+        "short": "short-shieldexodus14v19",
+        "scripture": "Exodus 14:19",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDACTS9V25",
+      "slug": "short-shieldacts9v25-protection-prayer",
+      "file": "short-shieldacts9v25-protection-prayer.md",
+      "title": "Pray This Acts 9:25 Prayer for Divine Protection | When Every Exit Is Blocked #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T12:29:58Z",
+      "youtube_video_id": "ZSLn2Amh10w",
+      "watch_url": "https://www.youtube.com/shorts/ZSLn2Amh10w",
+      "youtu_be_url": "https://youtu.be/ZSLn2Amh10w",
+      "shorts_url": "https://www.youtube.com/shorts/ZSLn2Amh10w",
+      "studio_url": "https://studio.youtube.com/video/ZSLn2Amh10w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZSLn2Amh10w/hqdefault.jpg",
+      "thumb_text": "WHEN THE GATES \u00b7 ARE WATCHED",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 623
+    },
     {
       "id": "SHORT-FAMILYEXODUS2V4",
       "slug": "short-familyexodus2v4-household-prayer",
@@ -48117,17 +48141,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldacts9v25",
-        "file": "0000-short-shieldacts9v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 9:25",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldexodus14v19",
