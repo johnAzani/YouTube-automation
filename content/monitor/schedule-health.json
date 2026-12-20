@@ -37,8 +37,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-20T00:01:03.728969+00:00",
-  "last_run_at": "2026-12-20T00:00:00+00:00",
+  "generated_at": "2026-12-20T01:53:15.877923+00:00",
+  "last_run_at": "2026-12-20T01:52:15+00:00",
   "on_time": [
     {
       "late_minutes": 7,
@@ -83,17 +83,24 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 6,
+      "late_minutes": 89,
       "name": "Automation monitor",
-      "ran_at": "2026-12-19T21:29:32+00:00",
-      "slot": "2026-12-19T21:23:00+00:00",
+      "ran_at": "2026-12-20T01:52:15+00:00",
+      "slot": "2026-12-20T00:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 13,
+      "late_minutes": 47,
+      "name": "Produce video",
+      "ran_at": "2026-12-20T00:01:29+00:00",
+      "slot": "2026-12-19T23:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 65,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-19T22:00:55+00:00",
-      "slot": "2026-12-19T21:47:00+00:00",
+      "ran_at": "2026-12-20T01:52:15+00:00",
+      "slot": "2026-12-20T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
