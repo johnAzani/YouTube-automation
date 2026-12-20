@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:23:54Z",
+  "generated_at": "2026-12-20T12:24:45Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1872,
+    "published_total": 1873,
     "published_longform": 678,
-    "published_shorts": 1194,
-    "public_total": 1870,
+    "published_shorts": 1195,
+    "public_total": 1871,
     "queued_longform": 120,
-    "queued_shorts": 96,
+    "queued_shorts": 95,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
+        "published_total": 180,
         "published_longform": 68,
-        "published_shorts": 111,
-        "thumbnail_pending": 179,
-        "public_total": 179,
+        "published_shorts": 112,
+        "thumbnail_pending": 180,
+        "public_total": 180,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYEPHESIANS2V19",
-        "title": "Pray This Ephesians 2:19 Family Prayer Over Your Home | Own Home #Shorts",
+        "id": "SHORT-FAMILYEXODUS2V4",
+        "title": "Pray This Exodus 2:4 Family Prayer Over Your Home | When You Must Let Them Go #Shorts",
         "format": "short",
-        "youtube_video_id": "udGebwX5Iw0",
-        "watch_url": "https://www.youtube.com/shorts/udGebwX5Iw0",
+        "youtube_video_id": "JrAtnZyessI",
+        "watch_url": "https://www.youtube.com/shorts/JrAtnZyessI",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T08:20:16Z"
+        "published_at": "2026-12-20T12:23:23Z"
       },
       "next_queued_longform": {
         "id": "1162",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyexodus2v4",
-        "scripture": "Exodus 2:4",
+        "short": "short-familygenesis33v4",
+        "scripture": "Genesis 33:4",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYEXODUS2V4",
+      "slug": "short-familyexodus2v4-household-prayer",
+      "file": "short-familyexodus2v4-household-prayer.md",
+      "title": "Pray This Exodus 2:4 Family Prayer Over Your Home | When You Must Let Them Go #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T12:23:23Z",
+      "youtube_video_id": "JrAtnZyessI",
+      "watch_url": "https://www.youtube.com/shorts/JrAtnZyessI",
+      "youtu_be_url": "https://youtu.be/JrAtnZyessI",
+      "shorts_url": "https://www.youtube.com/shorts/JrAtnZyessI",
+      "studio_url": "https://studio.youtube.com/video/JrAtnZyessI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JrAtnZyessI/hqdefault.jpg",
+      "thumb_text": "WHEN YOU \u00b7 CANNOT HOLD",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 652
+    },
     {
       "id": "SHORT-MIDDAYACTS20V34",
       "slug": "short-middayacts20v34-midday-prayer",
@@ -47179,17 +47203,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyexodus2v4",
-        "file": "0000-short-familyexodus2v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 2:4",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familygenesis33v4",
         "file": "0000-short-familygenesis33v4.yml",
