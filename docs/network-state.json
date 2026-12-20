@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:11:16Z",
+  "generated_at": "2026-12-20T00:17:30Z",
   "monitor_generated_at": "2026-12-19T22:32:10.468812+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1849,
+    "published_total": 1850,
     "published_longform": 674,
-    "published_shorts": 1175,
-    "public_total": 1847,
+    "published_shorts": 1176,
+    "public_total": 1848,
     "queued_longform": 120,
-    "queued_shorts": 96,
+    "queued_shorts": 95,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -368,23 +368,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
+        "published_total": 180,
         "published_longform": 70,
-        "published_shorts": 109,
+        "published_shorts": 110,
         "thumbnail_pending": 0,
-        "public_total": 179,
+        "public_total": 180,
         "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "1185",
-        "title": "When Crying Makes Us Weary: Psalm 69:3 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "0Sr1KROSVjg",
-        "watch_url": "https://youtu.be/0Sr1KROSVjg",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T20:14:53Z"
+        "id": "SHORT-HEALING2TIMOTHY4V20",
+        "title": "Pray This 2 Timothy 4:20 Healing Prayer for Peace & Strength | When A Friend Stays Beh #Shorts",
+        "format": "short",
+        "youtube_video_id": "jlRb3b27kq4",
+        "watch_url": "https://www.youtube.com/shorts/jlRb3b27kq4",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T00:16:21Z"
       },
       "next_queued_longform": {
         "id": "1186",
@@ -393,8 +393,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healing2timothy4v20",
-        "scripture": "2 Timothy 4:20",
+        "short": "short-healingmark1v31",
+        "scripture": "Mark 1:31",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALING2TIMOTHY4V20",
+      "slug": "short-healing2timothy4v20-restoration-prayer",
+      "file": "short-healing2timothy4v20-restoration-prayer.md",
+      "title": "Pray This 2 Timothy 4:20 Healing Prayer for Peace & Strength | When A Friend Stays Beh #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T00:16:21Z",
+      "youtube_video_id": "jlRb3b27kq4",
+      "watch_url": "https://www.youtube.com/shorts/jlRb3b27kq4",
+      "youtu_be_url": "https://youtu.be/jlRb3b27kq4",
+      "shorts_url": "https://www.youtube.com/shorts/jlRb3b27kq4",
+      "studio_url": "https://studio.youtube.com/video/jlRb3b27kq4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jlRb3b27kq4/hqdefault.jpg",
+      "thumb_text": "2 TIMOTHY 4:20 \u00b7 PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 621
+    },
     {
       "id": "SHORT-GENESIS2V2",
       "slug": "short-genesis2v2-pre-sleep-prayer",
@@ -46945,17 +46969,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healing2timothy4v20",
-        "file": "0000-short-healing2timothy4v20.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Timothy 4:20",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmark1v31",
