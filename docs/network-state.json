@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:22:50Z",
+  "generated_at": "2026-12-20T12:23:39Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1870,
+    "published_total": 1871,
     "published_longform": 678,
-    "published_shorts": 1192,
-    "public_total": 1868,
+    "published_shorts": 1193,
+    "public_total": 1869,
     "queued_longform": 120,
-    "queued_shorts": 99,
+    "queued_shorts": 98,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 217,
+        "published_total": 218,
         "published_longform": 81,
-        "published_shorts": 136,
+        "published_shorts": 137,
         "thumbnail_pending": 0,
-        "public_total": 216,
+        "public_total": 217,
         "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "1014",
-        "title": "Rising Early to Ascend With Him: Exodus 34:4 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "izjyJvYiUQY",
-        "watch_url": "https://youtu.be/izjyJvYiUQY",
+        "id": "SHORT-MORNINGEZEKIEL12V8",
+        "title": "Say This Ezekiel 12:8 Prayer for Fresh Start at Sunrise | Before The First Notificatio #Shorts",
+        "format": "short",
+        "youtube_video_id": "NhSNV1tp8I4",
+        "watch_url": "https://www.youtube.com/shorts/NhSNV1tp8I4",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T08:54:39Z"
+        "published_at": "2026-12-20T12:22:08Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningezekiel12v8",
-        "scripture": "Ezekiel 12:8",
+        "short": "short-morningezra3v3",
+        "scripture": "Ezra 3:3",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGEZEKIEL12V8",
+      "slug": "short-morningezekiel12v8-sunrise-prayer",
+      "file": "short-morningezekiel12v8-sunrise-prayer.md",
+      "title": "Say This Ezekiel 12:8 Prayer for Fresh Start at Sunrise | Before The First Notificatio #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T12:22:08Z",
+      "youtube_video_id": "NhSNV1tp8I4",
+      "watch_url": "https://www.youtube.com/shorts/NhSNV1tp8I4",
+      "youtu_be_url": "https://youtu.be/NhSNV1tp8I4",
+      "shorts_url": "https://www.youtube.com/shorts/NhSNV1tp8I4",
+      "studio_url": "https://studio.youtube.com/video/NhSNV1tp8I4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NhSNV1tp8I4/hqdefault.jpg",
+      "thumb_text": "EZEKIEL 12:8 PRAYER \u00b7 EZEKIEL 12:8",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 616
+    },
     {
       "id": "SHORT-MIDNIGHT1CHRONICLES17V3",
       "slug": "short-midnight1chronicles17v3-midnight-prayer",
@@ -47823,17 +47847,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningezekiel12v8",
-        "file": "0000-short-morningezekiel12v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezekiel 12:8",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningezra3v3",
