@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:35:42Z",
+  "generated_at": "2026-12-20T22:36:47Z",
   "monitor_generated_at": "2026-12-20T19:25:53.151207+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1896,
+    "published_total": 1897,
     "published_longform": 682,
-    "published_shorts": 1214,
-    "public_total": 1894,
+    "published_shorts": 1215,
+    "public_total": 1895,
     "queued_longform": 116,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 187,
+        "published_total": 188,
         "published_longform": 65,
-        "published_shorts": 122,
+        "published_shorts": 123,
         "thumbnail_pending": 0,
-        "public_total": 187,
+        "public_total": 188,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONACTS4V35",
-        "title": "Pray This Acts 4:35 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+        "id": "SHORT-PROVISIONACTS9V36",
+        "title": "Pray This Acts 9:36 Prayer for Open Doors & Provision | Your Quiet Work Is Remembered #Shorts",
         "format": "short",
-        "youtube_video_id": "UmyeDSKjW3o",
-        "watch_url": "https://www.youtube.com/shorts/UmyeDSKjW3o",
+        "youtube_video_id": "uM2jAoTl3hI",
+        "watch_url": "https://www.youtube.com/shorts/uM2jAoTl3hI",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T15:57:47Z"
+        "published_at": "2026-12-20T22:35:40Z"
       },
       "next_queued_longform": {
         "id": "1140",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionacts9v36",
-        "scripture": "Acts 9:36",
+        "short": "short-provisionjames2v16",
+        "scripture": "James 2:16",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONACTS9V36",
+      "slug": "short-provisionacts9v36-stewardship-prayer",
+      "file": "short-provisionacts9v36-stewardship-prayer.md",
+      "title": "Pray This Acts 9:36 Prayer for Open Doors & Provision | Your Quiet Work Is Remembered #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T22:35:40Z",
+      "youtube_video_id": "uM2jAoTl3hI",
+      "watch_url": "https://www.youtube.com/shorts/uM2jAoTl3hI",
+      "youtu_be_url": "https://youtu.be/uM2jAoTl3hI",
+      "shorts_url": "https://www.youtube.com/shorts/uM2jAoTl3hI",
+      "studio_url": "https://studio.youtube.com/video/uM2jAoTl3hI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uM2jAoTl3hI/hqdefault.jpg",
+      "thumb_text": "FULL OF GOOD WORKS \u00b7 FAITHFUL IN SECRET",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 630
+    },
     {
       "id": "SHORT-MORNINGGENESIS1V8",
       "slug": "short-morninggenesis1v8-sunrise-prayer",
@@ -48318,17 +48342,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provisionacts9v36",
-        "file": "0000-short-provisionacts9v36.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 9:36",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionjames2v16",
