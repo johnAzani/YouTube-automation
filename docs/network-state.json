@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:28:30Z",
+  "generated_at": "2026-12-20T22:28:42Z",
   "monitor_generated_at": "2026-12-20T19:25:53.151207+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1894,
+    "published_total": 1895,
     "published_longform": 682,
-    "published_shorts": 1212,
-    "public_total": 1892,
+    "published_shorts": 1213,
+    "public_total": 1893,
     "queued_longform": 116,
-    "queued_shorts": 78,
+    "queued_shorts": 77,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 182,
+        "published_total": 183,
         "published_longform": 69,
-        "published_shorts": 113,
-        "thumbnail_pending": 182,
-        "public_total": 182,
+        "published_shorts": 114,
+        "thumbnail_pending": 183,
+        "public_total": 183,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "1162",
-        "title": "Honouring Those Who Went Before Us: Deuteronomy 5:16",
-        "format": "longform",
-        "youtube_video_id": "gSu8FIR8Ups",
-        "watch_url": "https://youtu.be/gSu8FIR8Ups",
+        "id": "SHORT-FAMILYGENESIS45V14",
+        "title": "Pray This Genesis 45:14 Family Prayer Over Your Home | When Siblings Grow Apart #Shorts",
+        "format": "short",
+        "youtube_video_id": "vpM_UhkwZpQ",
+        "watch_url": "https://www.youtube.com/shorts/vpM_UhkwZpQ",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T16:48:19Z"
+        "published_at": "2026-12-20T22:27:26Z"
       },
       "next_queued_longform": {
         "id": "1163",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familygenesis45v14",
-        "scripture": "Genesis 45:14",
+        "short": "short-familygenesis45v15",
+        "scripture": "Genesis 45:15",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYGENESIS45V14",
+      "slug": "short-familygenesis45v14-household-prayer",
+      "file": "short-familygenesis45v14-household-prayer.md",
+      "title": "Pray This Genesis 45:14 Family Prayer Over Your Home | When Siblings Grow Apart #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T22:27:26Z",
+      "youtube_video_id": "vpM_UhkwZpQ",
+      "watch_url": "https://www.youtube.com/shorts/vpM_UhkwZpQ",
+      "youtu_be_url": "https://youtu.be/vpM_UhkwZpQ",
+      "shorts_url": "https://www.youtube.com/shorts/vpM_UhkwZpQ",
+      "studio_url": "https://studio.youtube.com/video/vpM_UhkwZpQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vpM_UhkwZpQ/hqdefault.jpg",
+      "thumb_text": "A PRAYER TO HEAL \u00b7 BROKEN FAMILY BONDS",
+      "thumbnail_pending": true,
+      "duration_label": "57s",
+      "words": 658
+    },
     {
       "id": "SHORT-MIDNIGHTEXODUS14V21",
       "slug": "short-midnightexodus14v21-midnight-prayer",
@@ -47655,17 +47679,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familygenesis45v14",
-        "file": "0000-short-familygenesis45v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 45:14",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familygenesis45v15",
         "file": "0000-short-familygenesis45v15.yml",
