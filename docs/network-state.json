@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:55:40Z",
+  "generated_at": "2026-12-20T11:07:08Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1868,
-    "published_longform": 677,
+    "published_total": 1869,
+    "published_longform": 678,
     "published_shorts": 1191,
-    "public_total": 1866,
+    "public_total": 1867,
     "queued_longform": 120,
-    "queued_shorts": 89,
+    "queued_shorts": 100,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -40,7 +40,7 @@
         "public_total": 206,
         "queued_longform": 16,
         "queued_other": 5,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-HEBREWS4V10",
@@ -108,7 +108,7 @@
         "public_total": 216,
         "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "1014",
@@ -174,9 +174,9 @@
         "published_shorts": 115,
         "thumbnail_pending": 0,
         "public_total": 191,
-        "queued_longform": 7,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-MIDDAY3JOHN1V5",
@@ -244,7 +244,7 @@
         "public_total": 188,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-MIDNIGHT1TIMOTHY5V5",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightexodus12v42",
-        "scripture": "Exodus 12:42",
+        "short": "short-midnight1chronicles17v3",
+        "scripture": "1 Chronicles 17:3",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -307,7 +307,7 @@
         "public_total": 179,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-FAMILYEPHESIANS2V19",
@@ -375,7 +375,7 @@
         "public_total": 181,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-HEALINGMARK1V31",
@@ -393,8 +393,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmark5v33",
-        "scripture": "Mark 5:33",
+        "short": "short-healing2corinthians7v6",
+        "scripture": "2 Corinthians 7:6",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -443,7 +443,7 @@
         "public_total": 184,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-PROVISION1JOHN3V17",
@@ -501,7 +501,7 @@
         "public_total": 180,
         "queued_longform": 13,
         "queued_other": 8,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-SHIELD2KINGS11V3",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldexodus14v19",
-        "scripture": "Exodus 14:19",
+        "short": "short-shieldacts9v25",
+        "scripture": "Acts 9:25",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -562,28 +562,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 171,
-        "published_longform": 60,
+        "published_total": 172,
+        "published_longform": 61,
         "published_shorts": 111,
-        "thumbnail_pending": 171,
-        "public_total": 171,
-        "queued_longform": 10,
+        "thumbnail_pending": 172,
+        "public_total": 172,
+        "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-GARDENACTS3V9",
-        "title": "Pray This Acts 3:9 Prayer of Thanksgiving | When Joy Spills Into The Street #Shorts",
-        "format": "short",
-        "youtube_video_id": "gS-55jRbrwY",
-        "watch_url": "https://www.youtube.com/shorts/gS-55jRbrwY",
-        "published_on": "2026-12-20",
-        "published_at": "2026-12-20T08:30:19Z"
-      },
-      "next_queued_longform": {
         "id": "0760",
         "title": "Garments of Salvation: Isaiah 61:10-11 | The Praise Garden",
-        "words": 1152,
+        "format": "longform",
+        "youtube_video_id": "0L62hQoCAlQ",
+        "watch_url": "https://youtu.be/0L62hQoCAlQ",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T11:05:38Z"
+      },
+      "next_queued_longform": {
+        "id": "0761",
+        "title": "Joining the Chorus of Creation: Psalm 103:20-22 | The Praise Garden",
+        "words": 1326,
         "status": "approved"
       },
       "next_queued_short": {
@@ -637,7 +637,7 @@
         "public_total": 170,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-GUIDED1CORINTHIANS10V24",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0760",
+      "slug": "garments-of-salvation-isaiah-61-10-11",
+      "file": "0760-garments-of-salvation-isaiah-61-10-11.md",
+      "title": "Garments of Salvation: Isaiah 61:10-11 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T11:05:38Z",
+      "youtube_video_id": "0L62hQoCAlQ",
+      "watch_url": "https://youtu.be/0L62hQoCAlQ",
+      "youtu_be_url": "https://youtu.be/0L62hQoCAlQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/0L62hQoCAlQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0L62hQoCAlQ/hqdefault.jpg",
+      "thumb_text": "GARMENTS OF SALVATION",
+      "thumbnail_pending": true,
+      "duration_label": "7m 51s",
+      "words": 1152
+    },
     {
       "id": "1014",
       "slug": "rising-early-to-ascend-with-him-exodus-34-4",
@@ -45704,19 +45728,6 @@
         "words": 1317
       },
       {
-        "id": "0760",
-        "slug": "garments-of-salvation-isaiah-61-10-11",
-        "file": "0760-garments-of-salvation-isaiah-61-10-11.md",
-        "title": "Garments of Salvation: Isaiah 61:10-11 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1152
-      },
-      {
         "id": "0761",
         "slug": "joining-the-chorus-of-creation-psalm-103-20-22",
         "file": "0761-joining-the-chorus-of-creation-psalm-103-20-22.md",
@@ -47017,6 +47028,19 @@
         "words": 1328
       },
       {
+        "id": "2041",
+        "slug": "quiet-labour-of-the-afternoon-hours-1-thessalonians-4-11",
+        "file": "2041-quiet-labour-of-the-afternoon-hours-1-thessalonians-4-11.md",
+        "title": "The Quiet Labour of the Afternoon Hours: 1 Thessalonians 4:11",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1570
+      },
+      {
         "id": "2085",
         "slug": "when-silence-is-all-thats-left-job-2-13",
         "file": "2085-when-silence-is-all-thats-left-job-2-13.md",
@@ -47183,6 +47207,17 @@
         "target_window_utc": "17:14"
       },
       {
+        "short": "short-familyruth2v11",
+        "file": "0000-short-familyruth2v11.yml",
+        "companion_longform_id": "",
+        "scripture": "Ruth 2:11",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
         "short": "short-gardenephesians1v16",
         "file": "0000-short-gardenephesians1v16.yml",
         "companion_longform_id": "",
@@ -47220,6 +47255,17 @@
         "file": "0000-short-gardennehemiah11v17.yml",
         "companion_longform_id": "",
         "scripture": "Nehemiah 11:17",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardennehemiah12v46",
+        "file": "0000-short-gardennehemiah12v46.yml",
+        "companion_longform_id": "",
+        "scripture": "Nehemiah 12:46",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",
@@ -47337,6 +47383,17 @@
         "target_window_utc": "18:44"
       },
       {
+        "short": "short-guidedhebrews5v14",
+        "file": "0000-short-guidedhebrews5v14.yml",
+        "companion_longform_id": "",
+        "scripture": "Hebrews 5:14",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
         "short": "short-guidedjohn7v24",
         "file": "0000-short-guidedjohn7v24.yml",
         "companion_longform_id": "",
@@ -47379,6 +47436,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-healing2corinthians7v6",
+        "file": "0000-short-healing2corinthians7v6.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Corinthians 7:6",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingmark2v3",
+        "file": "0000-short-healingmark2v3.yml",
+        "companion_longform_id": "",
+        "scripture": "Mark 2:3",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmark5v33",
@@ -47462,6 +47541,17 @@
         "file": "0000-short-john13v23.yml",
         "companion_longform_id": "",
         "scripture": "John 13:23",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-john20v21",
+        "file": "0000-short-john20v21.yml",
+        "companion_longform_id": "",
+        "scripture": "John 20:21",
         "channel": "secret-place",
         "channel_name": "The Secret Place",
         "status": "approved",
@@ -47612,6 +47702,17 @@
         "target_window_utc": "12:14"
       },
       {
+        "short": "short-midnight1chronicles17v3",
+        "file": "0000-short-midnight1chronicles17v3.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Chronicles 17:3",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
         "short": "short-midnightexodus12v42",
         "file": "0000-short-midnightexodus12v42.yml",
         "companion_longform_id": "",
@@ -47744,6 +47845,17 @@
         "target_window_utc": "06:14"
       },
       {
+        "short": "short-morningjeremiah21v12",
+        "file": "0000-short-morningjeremiah21v12.yml",
+        "companion_longform_id": "",
+        "scripture": "Jeremiah 21:12",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
         "short": "short-morningjohn21v12",
         "file": "0000-short-morningjohn21v12.yml",
         "companion_longform_id": "",
@@ -47843,6 +47955,17 @@
         "target_window_utc": "10:44"
       },
       {
+        "short": "short-provisionacts9v36",
+        "file": "0000-short-provisionacts9v36.yml",
+        "companion_longform_id": "",
+        "scripture": "Acts 9:36",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
         "short": "short-provisionjames2v16",
         "file": "0000-short-provisionjames2v16.yml",
         "companion_longform_id": "",
@@ -47929,6 +48052,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-shieldacts9v25",
+        "file": "0000-short-shieldacts9v25.yml",
+        "companion_longform_id": "",
+        "scripture": "Acts 9:25",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldexodus14v19",
@@ -48028,6 +48162,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-midday1thessalonians4v11",
+        "file": "2041-short-midday1thessalonians4v11.yml",
+        "companion_longform_id": "2041",
+        "scripture": "1 Thessalonians 4:11",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
       },
       {
         "short": "short-healingjob2v13",

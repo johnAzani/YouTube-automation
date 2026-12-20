@@ -2,7 +2,7 @@
 id: '0760'
 title: 'Garments of Salvation: Isaiah 61:10-11 | The Praise Garden'
 slug: garments-of-salvation-isaiah-61-10-11
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-20"
+published_at: "2026-12-20T11:05:38Z"
+youtube_video_id: "0L62hQoCAlQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:170a91da51c617a6e456f42c27d0a7ef49231099812d0342d348e72ba35851cd", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:8121ca650376246bc75ec72792036d58ffab528a5df0e5b4dd32143acf79f47c", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:2a60c84e1f3fc6513d2a68f66ec2721123dab283cdc63ef32927229bd1bbb718", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:b025cc518b657a69ccf0104012e11b35030aea3e38d3d93c16901800f39ee4f1", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 470.67
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
