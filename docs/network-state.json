@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:10:57Z",
+  "generated_at": "2026-12-20T00:11:16Z",
   "monitor_generated_at": "2026-12-19T22:32:10.468812+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1848,
+    "published_total": 1849,
     "published_longform": 674,
-    "published_shorts": 1174,
-    "public_total": 1846,
+    "published_shorts": 1175,
+    "public_total": 1847,
     "queued_longform": 120,
-    "queued_shorts": 97,
+    "queued_shorts": 96,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
+        "published_total": 206,
         "published_longform": 73,
-        "published_shorts": 132,
+        "published_shorts": 133,
         "thumbnail_pending": 1,
-        "public_total": 204,
+        "public_total": 205,
         "queued_longform": 16,
         "queued_other": 5,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "1000",
-        "title": "Carried Through the Longest Night: Isaiah 46:4 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "bWpDwK7L6Io",
-        "watch_url": "https://youtu.be/bWpDwK7L6Io",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T20:20:18Z"
+        "id": "SHORT-GENESIS2V2",
+        "title": "Say This Genesis 2:2 Prayer Before You Sleep | When Your Mind Races At Night #Shorts",
+        "format": "short",
+        "youtube_video_id": "g3jMebOTqNw",
+        "watch_url": "https://www.youtube.com/shorts/g3jMebOTqNw",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T00:09:38Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-genesis2v2",
-        "scripture": "Genesis 2:2",
+        "short": "short-hebrews4v10",
+        "scripture": "Hebrews 4:10",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GENESIS2V2",
+      "slug": "short-genesis2v2-pre-sleep-prayer",
+      "file": "short-genesis2v2-pre-sleep-prayer.md",
+      "title": "Say This Genesis 2:2 Prayer Before You Sleep | When Your Mind Races At Night #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T00:09:38Z",
+      "youtube_video_id": "g3jMebOTqNw",
+      "watch_url": "https://www.youtube.com/shorts/g3jMebOTqNw",
+      "youtu_be_url": "https://youtu.be/g3jMebOTqNw",
+      "shorts_url": "https://www.youtube.com/shorts/g3jMebOTqNw",
+      "studio_url": "https://studio.youtube.com/video/g3jMebOTqNw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/g3jMebOTqNw/hqdefault.jpg",
+      "thumb_text": "BEDTIME PRAYER \u00b7 GENESIS 2:2",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 612
+    },
     {
       "id": "SHORT-FAMILY2SAMUEL6V11",
       "slug": "short-family2samuel6v11-household-prayer",
@@ -46811,17 +46835,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-genesis2v2",
-        "file": "0000-short-genesis2v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 2:2",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-guidedacts15v28",
