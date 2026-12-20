@@ -51,8 +51,8 @@
       "workflow": "community.yml"
     }
   ],
-  "generated_at": "2026-12-20T16:51:13.942863+00:00",
-  "last_run_at": "2026-12-20T16:49:57+00:00",
+  "generated_at": "2026-12-20T16:54:13.386108+00:00",
+  "last_run_at": "2026-12-20T16:53:09+00:00",
   "on_time": [
     {
       "late_minutes": 7,
@@ -67,6 +67,13 @@
       "ran_at": "2026-12-20T05:24:09+00:00",
       "slot": "2026-12-20T03:37:00+00:00",
       "workflow": "channel-analytics.yml"
+    },
+    {
+      "late_minutes": 97,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-20T16:51:22+00:00",
+      "slot": "2026-12-20T15:14:00+00:00",
+      "workflow": "comments.yml"
     },
     {
       "late_minutes": 107,
