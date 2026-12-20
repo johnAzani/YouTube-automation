@@ -2,7 +2,7 @@
 id: '0667'
 title: 'Constant Strength in a Trying Hour: Daniel 6:16 | The Covenant Shield'
 slug: constant-strength-in-a-trying-hour-daniel-6-16
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -69,6 +69,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-20"
+published_at: "2026-12-20T01:01:14Z"
+youtube_video_id: "hw3yhk1WJLE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:7e7d0b05201ec2c0fa346639457d7c9c79e263ff1c72ce31944870907cc3f703", "sha256:930c96920e1348eb52f2a894f15bc1eae54bbe59295ed83334d2a1a23d19c08f", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:73b8b9b6d5611c5f8247e5128b956c9cd47f86d8c43bb3dad06f2d1f73630bd0", "url:7d62a637c8782930fc7f36cca3fb21f1d2297a5e235575bfef779fab6b4cc2b6", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 367.98
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_35f832fb5bfcc0bf.mp4"
+thumbnail_backdrop_id: "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b"
 ---
 
 ## Scene 1 — The Unchanging Tower of Refuge
