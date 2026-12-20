@@ -2,7 +2,7 @@
 id: '1162'
 title: 'Honouring Those Who Went Before Us: Deuteronomy 5:16'
 slug: honouring-those-who-went-before-us-deuteronomy-5-16
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -77,6 +77,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-20"
+published_at: "2026-12-20T16:48:19Z"
+youtube_video_id: "gSu8FIR8Ups"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:024a79bf4181d1294dca62fd742ff9050a4820fb00525f167a09d566e75c8ab6", "sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:703bd912e79064ba852c42c387f2051f17245d6c21ac641be3b49401bb3c3a30", "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:8160292dfa8c60e76cab8113cc88dd9a8047eaa82cf19e65a3dfa49797bb84a4", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 531.89
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
