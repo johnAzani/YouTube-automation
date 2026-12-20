@@ -1,0 +1,149 @@
+{
+  "key": "short-gardennehemiah12v46",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "SINGING IN THE",
+    "MIDST OF WAITING"
+  ],
+  "poster": [
+    "THE ANCIENT SONG",
+    "STILL ECHOES NOW",
+    "A HEART OF THANKS",
+    "FOR EVERY SEASON"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty morning forest clearing",
+    "soft light on river reeds",
+    "golden sunrise over distant hills",
+    "calm garden path in early light",
+    "sunlight filtering through oak leaves",
+    "dew on petals in quiet meadow"
+  ],
+  "scenes": [
+    {
+      "a": "That song trapped in your throat is ready.",
+      "img": "short-gardennehemiah12v46-scene-01.jpg",
+      "kicker": "SONG IN THE THROAT",
+      "sub": "WAITING TO BE RELEASED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels heavy to hold onto a melody when the days turn gray and quiet.",
+      "img": "short-gardennehemiah12v46-scene-02.jpg",
+      "kicker": "HEAVY MELODIES",
+      "sub": "FINDING GRACE IN QUIET",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "For in the days of David and Asaph of old there were chief of the singers, and songs of praise and thanksgiving unto God.",
+      "img": "short-gardennehemiah12v46-scene-03.jpg",
+      "kicker": "THE ANCIENT PROMISE",
+      "sub": "GOD HEARS EVERY PRAISE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, teach me to lift my voice even when the path ahead is obscured by uncertainty.",
+      "img": "short-gardennehemiah12v46-scene-04.jpg",
+      "kicker": "LIFTING THE VOICE",
+      "sub": "TRUSTING IN THE UNKNOWN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let these songs of thanksgiving soften the sharp edges of my current struggle today.",
+      "img": "short-gardennehemiah12v46-scene-05.jpg",
+      "kicker": "SOFTENING THE STRUGGLE",
+      "sub": "GRACE IN EVERY STRIDE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "May the weight of this silence finally lift as I offer my heart back to You.",
+      "img": "short-gardennehemiah12v46-scene-06.jpg",
+      "kicker": "SILENCE LIFTING",
+      "sub": "OFFERING A THANKFUL HEART",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That song trapped in your throat is ready."
+    ],
+    [
+      3,
+      15,
+      "It feels heavy to hold onto a melody when the days turn gray and quiet. For in the days of David and Asaph of old there were chief of the singers, and songs of praise and thanksgiving unto God. Lord, teach me to lift my voice even when the path ahead is obscured by uncertainty. Let these songs of thanksgiving soften the sharp edges of my current struggle today. May the weight of this silence finally lift as I offer my heart back to You, that song trapped in your throat."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SONG TRAPPED",
+        "IN YOUR THROAT",
+        "IS READY"
+      ],
+      [
+        "READY"
+      ],
+      "NEHEMIAH 12:46"
+    ],
+    [
+      3,
+      15,
+      [
+        "HEAVY MELODY",
+        "GOD HEARS PRAISE",
+        "SOFTEN THE STRUGGLE",
+        "SILENCE LIFTING"
+      ],
+      [
+        "PRAISE"
+      ],
+      "NEHEMIAH 12:46"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That song trapped in your throat is ready.",
+      "kind": "phrase",
+      "words": [
+        "READY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Nehemiah 12:46",
+  "scripture_translation": "kjv"
+}
