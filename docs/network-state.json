@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:48:44Z",
+  "generated_at": "2026-12-20T15:49:49Z",
   "monitor_generated_at": "2026-12-20T13:30:59.527862+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1881,
+    "published_total": 1882,
     "published_longform": 680,
-    "published_shorts": 1201,
-    "public_total": 1879,
+    "published_shorts": 1202,
+    "public_total": 1880,
     "queued_longform": 118,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 208,
+        "published_total": 209,
         "published_longform": 73,
-        "published_shorts": 135,
+        "published_shorts": 136,
         "thumbnail_pending": 1,
-        "public_total": 207,
+        "public_total": 208,
         "queued_longform": 16,
         "queued_other": 5,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-ISAIAH14V7",
-        "title": "Can Silence Turn To Song? | Say This Isaiah 14:7 Prayer Before You Sleep #Shorts",
+        "id": "SHORT-JOB11V19",
+        "title": "Say This Job 11:19 Prayer Before You Sleep | When Fear Lingers #Shorts",
         "format": "short",
-        "youtube_video_id": "tuWtfF31BTs",
-        "watch_url": "https://www.youtube.com/shorts/tuWtfF31BTs",
+        "youtube_video_id": "nZ-nStQYuhw",
+        "watch_url": "https://www.youtube.com/shorts/nZ-nStQYuhw",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T12:23:18Z"
+        "published_at": "2026-12-20T15:48:08Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-job11v19",
-        "scripture": "Job 11:19",
+        "short": "short-john13v23",
+        "scripture": "John 13:23",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-JOB11V19",
+      "slug": "short-job11v19-pre-sleep-prayer",
+      "file": "short-job11v19-pre-sleep-prayer.md",
+      "title": "Say This Job 11:19 Prayer Before You Sleep | When Fear Lingers #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T15:48:08Z",
+      "youtube_video_id": "nZ-nStQYuhw",
+      "watch_url": "https://www.youtube.com/shorts/nZ-nStQYuhw",
+      "youtu_be_url": "https://youtu.be/nZ-nStQYuhw",
+      "shorts_url": "https://www.youtube.com/shorts/nZ-nStQYuhw",
+      "studio_url": "https://studio.youtube.com/video/nZ-nStQYuhw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nZ-nStQYuhw/hqdefault.jpg",
+      "thumb_text": "JOB 11:19 PRAYER \u00b7 JOB 11:19",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 609
+    },
     {
       "id": "SHORT-MORNINGEZRA3V3",
       "slug": "short-morningezra3v3-sunrise-prayer",
@@ -47742,17 +47766,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-job11v19",
-        "file": "0000-short-job11v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 11:19",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-john13v23",
