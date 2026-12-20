@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:19:46Z",
+  "generated_at": "2026-12-20T00:20:14Z",
   "monitor_generated_at": "2026-12-19T22:32:10.468812+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1851,
+    "published_total": 1852,
     "published_longform": 674,
-    "published_shorts": 1177,
-    "public_total": 1849,
+    "published_shorts": 1178,
+    "public_total": 1850,
     "queued_longform": 120,
-    "queued_shorts": 94,
+    "queued_shorts": 93,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 182,
+        "published_total": 183,
         "published_longform": 64,
-        "published_shorts": 118,
+        "published_shorts": 119,
         "thumbnail_pending": 0,
-        "public_total": 182,
+        "public_total": 183,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISION2CORINTHIANS8V14",
-        "title": "Pray This 2 Corinthians 8:14 Prayer for Open Doors & Provision | When Provision Feels #Shorts",
+        "id": "SHORT-PROVISION2KINGS4V42",
+        "title": "Pray This 2 Kings 4:42 Prayer for Open Doors & Provision | The First Loaves #Shorts",
         "format": "short",
-        "youtube_video_id": "mPJLKE-55vU",
-        "watch_url": "https://www.youtube.com/shorts/mPJLKE-55vU",
-        "published_on": "2026-12-19",
-        "published_at": "2026-12-19T19:31:04Z"
+        "youtube_video_id": "C2SPiD17Sfc",
+        "watch_url": "https://www.youtube.com/shorts/C2SPiD17Sfc",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T00:18:52Z"
       },
       "next_queued_longform": {
         "id": "1107",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2kings4v42",
-        "scripture": "2 Kings 4:42",
+        "short": "short-provisionacts11v29",
+        "scripture": "Acts 11:29",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION2KINGS4V42",
+      "slug": "short-provision2kings4v42-stewardship-prayer",
+      "file": "short-provision2kings4v42-stewardship-prayer.md",
+      "title": "Pray This 2 Kings 4:42 Prayer for Open Doors & Provision | The First Loaves #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T00:18:52Z",
+      "youtube_video_id": "C2SPiD17Sfc",
+      "watch_url": "https://www.youtube.com/shorts/C2SPiD17Sfc",
+      "youtu_be_url": "https://youtu.be/C2SPiD17Sfc",
+      "shorts_url": "https://www.youtube.com/shorts/C2SPiD17Sfc",
+      "studio_url": "https://studio.youtube.com/video/C2SPiD17Sfc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/C2SPiD17Sfc/hqdefault.jpg",
+      "thumb_text": "2 KINGS 4:42 PRAYER \u00b7 2 KINGS 4:42",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 631
+    },
     {
       "id": "SHORT-GARDENACTS2V47",
       "slug": "short-gardenacts2v47-thanksgiving-prayer",
@@ -47444,17 +47468,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provision2kings4v42",
-        "file": "0000-short-provision2kings4v42.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Kings 4:42",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionacts11v29",
