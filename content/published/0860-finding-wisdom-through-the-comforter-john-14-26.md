@@ -2,7 +2,7 @@
 id: 0860
 title: "Peace for a Troubled Spirit: John 14:26 | The Guided Path"
 slug: finding-wisdom-through-the-comforter-john-14-26
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   source_notes: true
 title_before: "Finding Wisdom Through the Comforter: John 14:26 | The Guided Path"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-20"
+published_at: "2026-12-20T13:07:19Z"
+youtube_video_id: "tj0tjmG2K3g"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:276a0cdf38e6575ce1addbd778644011e5a114dd0943cf44c91664b0e8138160", "sha256:32d8def68ad0a650929ecc80f3a1b612c301a248e82c3a1742ab1cb4ae168bd2", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:ede7494783427edb6129b265b79d2dce8ac32243264b7ea6c6e7654d9bd4a965", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:213bffc55c533652ce3e05b1784177132f93b692e46b0731ef5e9c3f86180885", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:80d04a57512574215344e36789a7e654679720b41afb5758702c3dceb2566b8b", "url:9e84af48e7e23066b3af4599352ba396747e20ccdfa7e4759a67e20d4f7d577e", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 593.52
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_65f28e0cd25801d3.mp4"
+thumbnail_backdrop_id: "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

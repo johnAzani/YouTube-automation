@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:41:48Z",
+  "generated_at": "2026-12-20T13:08:37Z",
   "monitor_generated_at": "2026-12-20T12:40:12.553646+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1876,
-    "published_longform": 678,
-    "published_shorts": 1198,
-    "public_total": 1874,
-    "queued_longform": 120,
-    "queued_shorts": 92,
+    "published_total": 1878,
+    "published_longform": 679,
+    "published_shorts": 1199,
+    "public_total": 1876,
+    "queued_longform": 119,
+    "queued_shorts": 91,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 170,
-        "published_longform": 59,
-        "published_shorts": 111,
+        "published_total": 172,
+        "published_longform": 60,
+        "published_shorts": 112,
         "thumbnail_pending": 0,
-        "public_total": 170,
-        "queued_longform": 15,
+        "public_total": 172,
+        "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDED1CORINTHIANS10V24",
-        "title": "Pray This 1 Corinthians 10:24 Prayer for God's Guidance | Seek Another's Wealth #Shorts",
-        "format": "short",
-        "youtube_video_id": "kmk8HdQv9B0",
-        "watch_url": "https://www.youtube.com/shorts/kmk8HdQv9B0",
+        "id": "0860",
+        "title": "Peace for a Troubled Spirit: John 14:26 | The Guided Path",
+        "format": "longform",
+        "youtube_video_id": "tj0tjmG2K3g",
+        "watch_url": "https://youtu.be/tj0tjmG2K3g",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T08:34:03Z"
+        "published_at": "2026-12-20T13:07:19Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedacts15v6",
-        "scripture": "Acts 15:6",
+        "short": "short-guidedacts16v10",
+        "scripture": "Acts 16:10",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "0860",
+      "slug": "finding-wisdom-through-the-comforter-john-14-26",
+      "file": "0860-finding-wisdom-through-the-comforter-john-14-26.md",
+      "title": "Peace for a Troubled Spirit: John 14:26 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T13:07:19Z",
+      "youtube_video_id": "tj0tjmG2K3g",
+      "watch_url": "https://youtu.be/tj0tjmG2K3g",
+      "youtu_be_url": "https://youtu.be/tj0tjmG2K3g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/tj0tjmG2K3g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tj0tjmG2K3g/hqdefault.jpg",
+      "thumb_text": "HE SHALL TEACH YOU",
+      "thumbnail_pending": false,
+      "duration_label": "9m 54s",
+      "words": 1513
+    },
+    {
+      "id": "SHORT-GUIDEDACTS15V6",
+      "slug": "short-guidedacts15v6-guidance-prayer",
+      "file": "short-guidedacts15v6-guidance-prayer.md",
+      "title": "Pray This Acts 15:6 Prayer for God's Guidance | Unresolved Before You #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T12:30:33Z",
+      "youtube_video_id": "khyw5KeGRcI",
+      "watch_url": "https://www.youtube.com/shorts/khyw5KeGRcI",
+      "youtu_be_url": "https://youtu.be/khyw5KeGRcI",
+      "shorts_url": "https://www.youtube.com/shorts/khyw5KeGRcI",
+      "studio_url": "https://studio.youtube.com/video/khyw5KeGRcI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/khyw5KeGRcI/hqdefault.jpg",
+      "thumb_text": "A PRAYER FOR \u00b7 GOD'S WISDOM",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 623
+    },
     {
       "id": "SHORT-HEALING2CORINTHIANS7V6",
       "slug": "short-healing2corinthians7v6-restoration-prayer",
@@ -46026,19 +46074,6 @@
         "words": 792
       },
       {
-        "id": "0860",
-        "slug": "finding-wisdom-through-the-comforter-john-14-26",
-        "file": "0860-finding-wisdom-through-the-comforter-john-14-26.md",
-        "title": "Peace for a Troubled Spirit: John 14:26 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1513
-      },
-      {
         "id": "0861",
         "slug": "asking-for-the-path-we-should-take-jeremiah-423-the-guided-path",
         "file": "0861-asking-for-the-path-we-should-take-jeremiah-423-the-guided-path.md",
@@ -47483,17 +47518,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedacts15v6",
-        "file": "0000-short-guidedacts15v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 15:6",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedacts16v10",
