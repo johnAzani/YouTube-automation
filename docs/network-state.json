@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:07:26Z",
+  "generated_at": "2026-12-20T16:46:27Z",
   "monitor_generated_at": "2026-12-20T13:30:59.527862+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1888,
-    "published_longform": 680,
-    "published_shorts": 1208,
-    "public_total": 1886,
-    "queued_longform": 118,
-    "queued_shorts": 82,
+    "published_total": 1890,
+    "published_longform": 681,
+    "published_shorts": 1209,
+    "public_total": 1888,
+    "queued_longform": 117,
+    "queued_shorts": 81,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 192,
-        "published_longform": 76,
-        "published_shorts": 116,
+        "published_total": 194,
+        "published_longform": 77,
+        "published_shorts": 117,
         "thumbnail_pending": 0,
-        "public_total": 192,
-        "queued_longform": 8,
+        "public_total": 194,
+        "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYACTS20V34",
-        "title": "Say This Acts 20:34 Prayer for Strength at Noon | Carrying Everyone At Noon #Shorts",
-        "format": "short",
-        "youtube_video_id": "LH_swbygE48",
-        "watch_url": "https://www.youtube.com/shorts/LH_swbygE48",
+        "id": "1182",
+        "title": "Rain Upon a Weary Inheritance: Psalm 68:9 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "hPwq1ZZhRSs",
+        "watch_url": "https://youtu.be/hPwq1ZZhRSs",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T12:22:28Z"
+        "published_at": "2026-12-20T16:45:25Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaycolossians1v29",
-        "scripture": "Colossians 1:29",
+        "short": "short-middaygalatians6v4",
+        "scripture": "Galatians 6:4",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1182",
+      "slug": "rain-upon-a-weary-inheritance-psalm-68-9-the-midday-watch",
+      "file": "1182-rain-upon-a-weary-inheritance-psalm-68-9-the-midday-watch.md",
+      "title": "Rain Upon a Weary Inheritance: Psalm 68:9 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T16:45:25Z",
+      "youtube_video_id": "hPwq1ZZhRSs",
+      "watch_url": "https://youtu.be/hPwq1ZZhRSs",
+      "youtu_be_url": "https://youtu.be/hPwq1ZZhRSs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hPwq1ZZhRSs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hPwq1ZZhRSs/hqdefault.jpg",
+      "thumb_text": "RAIN FOR THE WEARY",
+      "thumbnail_pending": false,
+      "duration_label": "11m 48s",
+      "words": 1858
+    },
+    {
       "id": "SHORT-GUIDEDACTS16V10",
       "slug": "short-guidedacts16v10-guidance-prayer",
       "file": "short-guidedacts16v10-guidance-prayer.md",
@@ -853,6 +877,30 @@
       "thumbnail_pending": false,
       "duration_label": "44s",
       "words": 609
+    },
+    {
+      "id": "SHORT-MIDDAYCOLOSSIANS1V29",
+      "slug": "short-middaycolossians1v29-midday-prayer",
+      "file": "short-middaycolossians1v29-midday-prayer.md",
+      "title": "Say This Colossians 1:29 Prayer for Strength at Noon | A Tiring Shift #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T15:47:35Z",
+      "youtube_video_id": "drkY_pP8htU",
+      "watch_url": "https://www.youtube.com/shorts/drkY_pP8htU",
+      "youtu_be_url": "https://youtu.be/drkY_pP8htU",
+      "shorts_url": "https://www.youtube.com/shorts/drkY_pP8htU",
+      "studio_url": "https://studio.youtube.com/video/drkY_pP8htU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/drkY_pP8htU/hqdefault.jpg",
+      "thumb_text": "COLOSSIANS 1:29 \u00b7 PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 618
     },
     {
       "id": "SHORT-MORNINGEZRA3V3",
@@ -47289,19 +47337,6 @@
         "words": 1114
       },
       {
-        "id": "1182",
-        "slug": "rain-upon-a-weary-inheritance-psalm-68-9-the-midday-watch",
-        "file": "1182-rain-upon-a-weary-inheritance-psalm-68-9-the-midday-watch.md",
-        "title": "Rain Upon a Weary Inheritance: Psalm 68:9 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1858
-      },
-      {
         "id": "1186",
         "slug": "comfort-when-grief-is-like-the-sea-lamentations-2-13",
         "file": "1186-comfort-when-grief-is-like-the-sea-lamentations-2-13.md",
@@ -47943,17 +47978,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middaycolossians1v29",
-        "file": "0000-short-middaycolossians1v29.yml",
-        "companion_longform_id": "",
-        "scripture": "Colossians 1:29",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaygalatians6v4",
