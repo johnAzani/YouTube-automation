@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:31:49Z",
+  "generated_at": "2026-12-20T08:35:22Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1864,
+    "published_total": 1865,
     "published_longform": 676,
-    "published_shorts": 1188,
-    "public_total": 1862,
+    "published_shorts": 1189,
+    "public_total": 1863,
     "queued_longform": 121,
-    "queued_shorts": 92,
+    "queued_shorts": 91,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 169,
+        "published_total": 170,
         "published_longform": 59,
-        "published_shorts": 110,
+        "published_shorts": 111,
         "thumbnail_pending": 0,
-        "public_total": 169,
+        "public_total": 170,
         "queued_longform": 15,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDACTS15V28",
-        "title": "Pray This Acts 15:28 Prayer for God's Guidance | When Expectations Weigh Heavy #Shorts",
+        "id": "SHORT-GUIDED1CORINTHIANS10V24",
+        "title": "Pray This 1 Corinthians 10:24 Prayer for God's Guidance | Seek Another's Wealth #Shorts",
         "format": "short",
-        "youtube_video_id": "VkwyoMN894o",
-        "watch_url": "https://www.youtube.com/shorts/VkwyoMN894o",
+        "youtube_video_id": "kmk8HdQv9B0",
+        "watch_url": "https://www.youtube.com/shorts/kmk8HdQv9B0",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T00:26:24Z"
+        "published_at": "2026-12-20T08:34:03Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guided1corinthians10v24",
-        "scripture": "1 Corinthians 10:24",
+        "short": "short-guidedacts15v6",
+        "scripture": "Acts 15:6",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDED1CORINTHIANS10V24",
+      "slug": "short-guided1corinthians10v24-guidance-prayer",
+      "file": "short-guided1corinthians10v24-guidance-prayer.md",
+      "title": "Pray This 1 Corinthians 10:24 Prayer for God's Guidance | Seek Another's Wealth #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T08:34:03Z",
+      "youtube_video_id": "kmk8HdQv9B0",
+      "watch_url": "https://www.youtube.com/shorts/kmk8HdQv9B0",
+      "youtu_be_url": "https://youtu.be/kmk8HdQv9B0",
+      "shorts_url": "https://www.youtube.com/shorts/kmk8HdQv9B0",
+      "studio_url": "https://studio.youtube.com/video/kmk8HdQv9B0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kmk8HdQv9B0/hqdefault.jpg",
+      "thumb_text": "A PRAYER FOR \u00b7 MOMENTS WHEN",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 622
+    },
     {
       "id": "SHORT-SHIELD2KINGS11V3",
       "slug": "short-shield2kings11v3-protection-prayer",
@@ -47208,17 +47232,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guided1corinthians10v24",
-        "file": "0000-short-guided1corinthians10v24.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Corinthians 10:24",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedacts15v6",
