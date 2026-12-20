@@ -2,7 +2,7 @@
 id: '1014'
 title: 'Rising Early to Ascend With Him: Exodus 34:4 | The Morning Altar'
 slug: rising-early-to-ascend-with-him-exodus-34-4
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-20"
+published_at: "2026-12-20T08:54:39Z"
+youtube_video_id: "izjyJvYiUQY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:32d8def68ad0a650929ecc80f3a1b612c301a248e82c3a1742ab1cb4ae168bd2", "sha256:8121ca650376246bc75ec72792036d58ffab528a5df0e5b4dd32143acf79f47c", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:d6c41863783fbf206fb063d2511162457ee51c80d3382d05dfa57c4a8645125f", "url:213bffc55c533652ce3e05b1784177132f93b692e46b0731ef5e9c3f86180885", "url:23968d837f9f1f70ced41039e0e5ce03e3157e1b97fbbf0b1448919daf979547", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:b025cc518b657a69ccf0104012e11b35030aea3e38d3d93c16901800f39ee4f1", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 544.67
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_eaae50ae09d5791d.mp4"
+thumbnail_backdrop_id: "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1"
 ---
 
 ## Scene 1 — The First Light and the Call to Ascend
