@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:26:26Z",
+  "generated_at": "2026-12-20T22:28:30Z",
   "monitor_generated_at": "2026-12-20T19:25:53.151207+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1893,
+    "published_total": 1894,
     "published_longform": 682,
-    "published_shorts": 1211,
-    "public_total": 1891,
+    "published_shorts": 1212,
+    "public_total": 1892,
     "queued_longform": 116,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 190,
+        "published_total": 191,
         "published_longform": 67,
-        "published_shorts": 123,
-        "thumbnail_pending": 189,
-        "public_total": 190,
+        "published_shorts": 124,
+        "thumbnail_pending": 190,
+        "public_total": 191,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTEXODUS12V42",
-        "title": "Pray This Exodus 12:42 Midnight Prayer | Stand In Prayer #Shorts",
+        "id": "SHORT-MIDNIGHTEXODUS14V21",
+        "title": "Pray This Exodus 14:21 Midnight Prayer | No Way Forward Tonight #Shorts",
         "format": "short",
-        "youtube_video_id": "NMbfZOeskvQ",
-        "watch_url": "https://www.youtube.com/shorts/NMbfZOeskvQ",
+        "youtube_video_id": "YMwK6k_wB8U",
+        "watch_url": "https://www.youtube.com/shorts/YMwK6k_wB8U",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T15:48:59Z"
+        "published_at": "2026-12-20T22:27:05Z"
       },
       "next_queued_longform": {
         "id": "1132",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightexodus14v21",
-        "scripture": "Exodus 14:21",
+        "short": "short-midnightexodus40v38",
+        "scripture": "Exodus 40:38",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTEXODUS14V21",
+      "slug": "short-midnightexodus14v21-midnight-prayer",
+      "file": "short-midnightexodus14v21-midnight-prayer.md",
+      "title": "Pray This Exodus 14:21 Midnight Prayer | No Way Forward Tonight #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T22:27:05Z",
+      "youtube_video_id": "YMwK6k_wB8U",
+      "watch_url": "https://www.youtube.com/shorts/YMwK6k_wB8U",
+      "youtu_be_url": "https://youtu.be/YMwK6k_wB8U",
+      "shorts_url": "https://www.youtube.com/shorts/YMwK6k_wB8U",
+      "studio_url": "https://studio.youtube.com/video/YMwK6k_wB8U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YMwK6k_wB8U/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FACE \u00b7 AN IMPOSSIBLE SEA",
+      "thumbnail_pending": true,
+      "duration_label": "58s",
+      "words": 642
+    },
     {
       "id": "SHORT-MIDDAYGALATIANS6V4",
       "slug": "short-middaygalatians6v4-midday-prayer",
@@ -48092,17 +48116,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightexodus14v21",
-        "file": "0000-short-midnightexodus14v21.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 14:21",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightexodus40v38",
