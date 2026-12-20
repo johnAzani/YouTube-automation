@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:56:45Z",
+  "generated_at": "2026-12-20T15:59:02Z",
   "monitor_generated_at": "2026-12-20T13:30:59.527862+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1884,
+    "published_total": 1885,
     "published_longform": 680,
-    "published_shorts": 1204,
-    "public_total": 1882,
+    "published_shorts": 1205,
+    "public_total": 1883,
     "queued_longform": 118,
-    "queued_shorts": 86,
+    "queued_shorts": 85,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 186,
+        "published_total": 187,
         "published_longform": 65,
-        "published_shorts": 121,
+        "published_shorts": 122,
         "thumbnail_pending": 0,
-        "public_total": 186,
+        "public_total": 187,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "1107",
-        "title": "When Work Goes Unrecognized: Isaiah 3:10 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "B9ROUtzPDsg",
-        "watch_url": "https://youtu.be/B9ROUtzPDsg",
+        "id": "SHORT-PROVISIONACTS4V35",
+        "title": "Pray This Acts 4:35 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+        "format": "short",
+        "youtube_video_id": "UmyeDSKjW3o",
+        "watch_url": "https://www.youtube.com/shorts/UmyeDSKjW3o",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T13:27:55Z"
+        "published_at": "2026-12-20T15:57:47Z"
       },
       "next_queued_longform": {
         "id": "1140",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionacts4v35",
-        "scripture": "Acts 4:35",
+        "short": "short-provisionacts9v36",
+        "scripture": "Acts 9:36",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONACTS4V35",
+      "slug": "short-provisionacts4v35-stewardship-prayer",
+      "file": "short-provisionacts4v35-stewardship-prayer.md",
+      "title": "Pray This Acts 4:35 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T15:57:47Z",
+      "youtube_video_id": "UmyeDSKjW3o",
+      "watch_url": "https://www.youtube.com/shorts/UmyeDSKjW3o",
+      "youtu_be_url": "https://youtu.be/UmyeDSKjW3o",
+      "shorts_url": "https://www.youtube.com/shorts/UmyeDSKjW3o",
+      "studio_url": "https://studio.youtube.com/video/UmyeDSKjW3o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UmyeDSKjW3o/hqdefault.jpg",
+      "thumb_text": "FEARING LACK \u00b7 SURRENDER YOUR GRIP",
+      "thumbnail_pending": false,
+      "duration_label": "57s",
+      "words": 628
+    },
     {
       "id": "SHORT-HEALINGMARK2V3",
       "slug": "short-healingmark2v3-restoration-prayer",
@@ -48144,17 +48168,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provisionacts4v35",
-        "file": "0000-short-provisionacts4v35.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 4:35",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionacts9v36",
