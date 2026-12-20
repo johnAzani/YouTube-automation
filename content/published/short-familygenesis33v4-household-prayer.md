@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GENESIS 33:4 PRAYER", "GENESIS 33:4", "BROTHERS REUNITED", "AFTER YEARS APART"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_af160f398d6b1a3a.mp4"
 thumbnail_backdrop_id: "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"
+thumbnail_retry_after: "2026-12-27T16:51:02Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Brothers with years between them. And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept. Jacob had been afraid of this meeting. Esau ran towards him and both men cried. God, there are names in our family that change the mood around the table. Help us own the harm we have caused without asking the injured person to hurry. Where contact is safe and welcome, give us words that leave room for an honest reply. When distance is still needed, teach us to respect it without bitterness. Amen.

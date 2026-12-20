@@ -32,6 +32,7 @@ thumbnail_poster: ["JOB 11:19 PRAYER", "JOB 11:19", "WIDE AWAKE", "WHEN FEAR LIN
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_a8fe5fcbd58fcfde.mp4"
 thumbnail_backdrop_id: "url:ffea7cc5d489d7344aa6211184f15185713a5f7f22ba00128a0d26a24e6a4706"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 My body is still on guard. Also thou shalt lie down, and none shall make thee afraid; yea, many shall make suit unto thee. Those are words from Zophar, a friend who misunderstood Job. Fear is no proof of wrongdoing. Father, tonight I need tenderness more than I need another explanation for my troubles. I can hear the house settling. I can feel the weight of the blanket around me. Stay close as I settle down, even if sleep takes longer than I hoped. Hold my unanswered questions through the dark. I do not have to solve them tonight. Amen.
