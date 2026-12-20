@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:31:31Z",
+  "generated_at": "2026-12-20T08:31:49Z",
   "monitor_generated_at": "2026-12-20T05:21:13.501134+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1863,
+    "published_total": 1864,
     "published_longform": 676,
-    "published_shorts": 1187,
-    "public_total": 1861,
+    "published_shorts": 1188,
+    "public_total": 1862,
     "queued_longform": 121,
-    "queued_shorts": 93,
+    "queued_shorts": 92,
     "automations_ok": 14,
     "automations_total": 15,
     "network_healthy": false
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
+        "published_total": 180,
         "published_longform": 59,
-        "published_shorts": 120,
+        "published_shorts": 121,
         "thumbnail_pending": 0,
-        "public_total": 179,
+        "public_total": 180,
         "queued_longform": 13,
         "queued_other": 8,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0667",
-        "title": "Constant Strength in a Trying Hour: Daniel 6:16 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "hw3yhk1WJLE",
-        "watch_url": "https://youtu.be/hw3yhk1WJLE",
+        "id": "SHORT-SHIELD2KINGS11V3",
+        "title": "Pray This 2 Kings 11:3 Prayer for Divine Protection | God's Refuge #Shorts",
+        "format": "short",
+        "youtube_video_id": "G8jZHSuLxhE",
+        "watch_url": "https://www.youtube.com/shorts/G8jZHSuLxhE",
         "published_on": "2026-12-20",
-        "published_at": "2026-12-20T01:01:14Z"
+        "published_at": "2026-12-20T08:30:09Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield2kings11v3",
-        "scripture": "2 Kings 11:3",
+        "short": "short-shieldexodus14v19",
+        "scripture": "Exodus 14:19",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD2KINGS11V3",
+      "slug": "short-shield2kings11v3-protection-prayer",
+      "file": "short-shield2kings11v3-protection-prayer.md",
+      "title": "Pray This 2 Kings 11:3 Prayer for Divine Protection | God's Refuge #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T08:30:09Z",
+      "youtube_video_id": "G8jZHSuLxhE",
+      "watch_url": "https://www.youtube.com/shorts/G8jZHSuLxhE",
+      "youtu_be_url": "https://youtu.be/G8jZHSuLxhE",
+      "shorts_url": "https://www.youtube.com/shorts/G8jZHSuLxhE",
+      "studio_url": "https://studio.youtube.com/video/G8jZHSuLxhE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/G8jZHSuLxhE/hqdefault.jpg",
+      "thumb_text": "THE COVENANT SHIELD \u00b7 2 KINGS 11:3",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 619
+    },
     {
       "id": "SHORT-HEALINGMARK1V31",
       "slug": "short-healingmark1v31-restoration-prayer",
@@ -47855,17 +47879,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield2kings11v3",
-        "file": "0000-short-shield2kings11v3.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Kings 11:3",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldexodus14v19",
