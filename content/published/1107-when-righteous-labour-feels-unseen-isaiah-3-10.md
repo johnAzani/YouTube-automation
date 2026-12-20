@@ -2,7 +2,7 @@
 id: '1107'
 title: "When Work Goes Unrecognized: Isaiah 3:10 | The Provision Table"
 slug: when-righteous-labour-feels-unseen-isaiah-3-10
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -78,6 +78,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-20"
+published_at: "2026-12-20T13:27:55Z"
+youtube_video_id: "B9ROUtzPDsg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18cc1c72069ccdb2da44e329c02620239165ca12d925e784ab3a22d062678814", "sha256:3a17b7486d29e2243b982daf21a70d6dd6c6d65abae07eeb5ebe24cf0dbe8f9d", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:7e7d0b05201ec2c0fa346639457d7c9c79e263ff1c72ce31944870907cc3f703", "sha256:ab9c38d1817f74b6981fdb2abb210d90f5156ad03487b2a2aa404701ef07cd08", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "url:0b9e804112f6be43e85c88446108073166dd2bcdc22a7a28f6383fb981f1bfbd", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:404afd52812739ad7228a4e8a6203f10542ebb6ac047a6062f240c170e2a0f23", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:73b8b9b6d5611c5f8247e5128b956c9cd47f86d8c43bb3dad06f2d1f73630bd0", "url:ec6ad21fe5135b4cb9f9ecebb88143af92b90557c45fe5021c1a3067a69a450e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 523.21
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_24288b434d2dad92.mp4"
+thumbnail_backdrop_id: "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd"
 ---
 
 ## Scene 1 — Approaching the Prepared Table in Quiet Labour

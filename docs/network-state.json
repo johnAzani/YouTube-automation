@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:08:37Z",
+  "generated_at": "2026-12-20T13:29:22Z",
   "monitor_generated_at": "2026-12-20T12:40:12.553646+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1878,
-    "published_longform": 679,
-    "published_shorts": 1199,
-    "public_total": 1876,
-    "queued_longform": 119,
-    "queued_shorts": 91,
+    "published_total": 1880,
+    "published_longform": 680,
+    "published_shorts": 1200,
+    "public_total": 1878,
+    "queued_longform": 118,
+    "queued_shorts": 90,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -436,33 +436,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 184,
-        "published_longform": 64,
-        "published_shorts": 120,
+        "published_total": 186,
+        "published_longform": 65,
+        "published_shorts": 121,
         "thumbnail_pending": 0,
-        "public_total": 184,
-        "queued_longform": 11,
+        "public_total": 186,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1JOHN3V17",
-        "title": "Pray This 1 John 3:17 Prayer for Open Doors & Provision | Waiting On Your Desk #Shorts",
-        "format": "short",
-        "youtube_video_id": "uA_TaUhJO1o",
-        "watch_url": "https://www.youtube.com/shorts/uA_TaUhJO1o",
-        "published_on": "2026-12-20",
-        "published_at": "2026-12-20T08:27:04Z"
-      },
-      "next_queued_longform": {
         "id": "1107",
         "title": "When Work Goes Unrecognized: Isaiah 3:10 | The Provision Table",
-        "words": 1285,
+        "format": "longform",
+        "youtube_video_id": "B9ROUtzPDsg",
+        "watch_url": "https://youtu.be/B9ROUtzPDsg",
+        "published_on": "2026-12-20",
+        "published_at": "2026-12-20T13:27:55Z"
+      },
+      "next_queued_longform": {
+        "id": "1140",
+        "title": "Finding Provision in Unexpected Places: 1 Samuel 10:4",
+        "words": 1124,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionacts11v29",
-        "scripture": "Acts 11:29",
+        "short": "short-provisionacts4v35",
+        "scripture": "Acts 4:35",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1107",
+      "slug": "when-righteous-labour-feels-unseen-isaiah-3-10",
+      "file": "1107-when-righteous-labour-feels-unseen-isaiah-3-10.md",
+      "title": "When Work Goes Unrecognized: Isaiah 3:10 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T13:27:55Z",
+      "youtube_video_id": "B9ROUtzPDsg",
+      "watch_url": "https://youtu.be/B9ROUtzPDsg",
+      "youtu_be_url": "https://youtu.be/B9ROUtzPDsg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/B9ROUtzPDsg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/B9ROUtzPDsg/hqdefault.jpg",
+      "thumb_text": "IT SHALL BE WELL",
+      "thumbnail_pending": false,
+      "duration_label": "8m 43s",
+      "words": 1285
+    },
+    {
       "id": "0860",
       "slug": "finding-wisdom-through-the-comforter-john-14-26",
       "file": "0860-finding-wisdom-through-the-comforter-john-14-26.md",
@@ -709,6 +733,30 @@
       "thumbnail_pending": false,
       "duration_label": "9m 54s",
       "words": 1513
+    },
+    {
+      "id": "SHORT-PROVISIONACTS11V29",
+      "slug": "short-provisionacts11v29-stewardship-prayer",
+      "file": "short-provisionacts11v29-stewardship-prayer.md",
+      "title": "Pray This Acts 11:29 Prayer for Open Doors & Provision | What Reached Your Door Today #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-20",
+      "published_at": "2026-12-20T12:31:35Z",
+      "youtube_video_id": "ho5H7mwqikg",
+      "watch_url": "https://www.youtube.com/shorts/ho5H7mwqikg",
+      "youtu_be_url": "https://youtu.be/ho5H7mwqikg",
+      "shorts_url": "https://www.youtube.com/shorts/ho5H7mwqikg",
+      "studio_url": "https://studio.youtube.com/video/ho5H7mwqikg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ho5H7mwqikg/hqdefault.jpg",
+      "thumb_text": "ACCORDING TO \u00b7 YOUR ABILITY",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 622
     },
     {
       "id": "SHORT-GUIDEDACTS15V6",
@@ -46386,19 +46434,6 @@
         "words": 967
       },
       {
-        "id": "1107",
-        "slug": "when-righteous-labour-feels-unseen-isaiah-3-10",
-        "file": "1107-when-righteous-labour-feels-unseen-isaiah-3-10.md",
-        "title": "When Work Goes Unrecognized: Isaiah 3:10 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1285
-      },
-      {
         "id": "1108",
         "slug": "rest-for-a-restless-mind-leviticus-26-6-the-secret-place",
         "file": "1108-rest-for-a-restless-mind-leviticus-26-6-the-secret-place.md",
@@ -48057,17 +48092,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provisionacts11v29",
-        "file": "0000-short-provisionacts11v29.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 11:29",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionacts4v35",
