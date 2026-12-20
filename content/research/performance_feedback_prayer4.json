@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:28:50.987974+00:00",
+  "generated_at": "2026-12-20T08:04:48.064582+00:00",
   "as_of": "2026-12-20",
   "sufficient_data": false,
   "measured_longform_videos": 0,
@@ -37,9 +37,9 @@
     "measured_shorts": 23,
     "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 51.0,
+    "avg_views": 51.1,
     "median_views": 29,
-    "total_views": 1173,
+    "total_views": 1175,
     "minimum_age_days": 2,
     "by_book": {
       "1 kings": {
@@ -50,7 +50,7 @@
       "1 samuel": {
         "shorts": 2,
         "avg_views": 32.0,
-        "ratio": 0.814
+        "ratio": 0.813
       },
       "2 chronicles": {
         "shorts": 1,
@@ -85,7 +85,7 @@
       "isaiah": {
         "shorts": 1,
         "avg_views": 52.0,
-        "ratio": 1.007
+        "ratio": 1.006
       },
       "jeremiah": {
         "shorts": 1,
@@ -95,7 +95,7 @@
       "luke": {
         "shorts": 1,
         "avg_views": 334.0,
-        "ratio": 2.85
+        "ratio": 2.846
       },
       "mark": {
         "shorts": 1,
@@ -105,12 +105,12 @@
       "matthew": {
         "shorts": 1,
         "avg_views": 52.0,
-        "ratio": 1.007
+        "ratio": 1.006
       },
       "psalm": {
         "shorts": 7,
-        "avg_views": 71.0,
-        "ratio": 1.305
+        "avg_views": 71.3,
+        "ratio": 1.308
       },
       "revelation": {
         "shorts": 1,
@@ -121,7 +121,7 @@
     "by_theme": {
       "midnight_vigil": {
         "shorts": 23,
-        "avg_views": 51.0,
+        "avg_views": 51.1,
         "ratio": 1.0
       }
     },
