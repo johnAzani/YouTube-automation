@@ -32,6 +32,7 @@ thumbnail_poster: ["BEDTIME PRAYER", "GENESIS 2:2", "RELEASE UNFINISHED DAYS", "
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "photo:pixabay_7a93344c4c21d5af.jpg"
 thumbnail_backdrop_id: "url:f55c492b4d5f7d0659daa539b328401297c483aa25c83ee6b2a390da36552640"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Unfinished work is keeping your mind awake tonight. You carried every burden to the very edge of your strength today. Hear the word of God in Genesis two verse two: And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made. Lord, teach my restless heart to set down what remains undone. You ceased your labor not from weakness, but to show us that quiet stillness is holy. I lay down my effort into your peaceful hands. Guard my sleep with your perfect peace. Amen, as unfinished work keeps your mind awake.
