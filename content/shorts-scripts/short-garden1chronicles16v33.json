@@ -1,0 +1,322 @@
+{
+  "key": "short-garden1chronicles16v33",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "WHEN STILLNESS FALLS",
+    "PRAISE IN THE WOODS"
+  ],
+  "poster": [
+    "WHEN THE ROOM",
+    "GROWS STILL",
+    "HEAR CREATION PRAISE",
+    "THE RIGHTEOUS LORD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "dim sunlit forest glade evening shadows",
+    "golden sunlight through ancient tall forest trees",
+    "sunbeams shining down through misty woodland canopy",
+    "peaceful river winding through misty green forest",
+    "dewdrops on pine branches in golden morning light",
+    "calm woodland lake reflecting golden sunset sky",
+    "soft twilight glowing over quiet forest landscape"
+  ],
+  "scenes": [
+    {
+      "a": "A heavy stillness settles over your room.",
+      "img": "short-garden1chronicles16v33-scene-01.jpg",
+      "kicker": "HEAVY STILLNESS",
+      "sub": "WHEN THE ROOM GROWS QUIET",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Yet even here, creation remembers who governs this hour.",
+      "img": "short-garden1chronicles16v33-scene-02.jpg",
+      "kicker": "CREATION REMEMBERS",
+      "sub": "WHO GOVERNS THIS HOUR",
+      "cam": "pan_right",
+      "focus": [
+        0.45,
+        0.4
+      ]
+    },
+    {
+      "a": "Scripture reminds us, Then shall the trees of the wood sing out at the presence of the LORD, because he cometh to judge the earth.",
+      "img": "short-garden1chronicles16v33-scene-03.jpg",
+      "kicker": "1 CHRONICLES 16:33",
+      "sub": "THE WOOD SINGS OUT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, teach my weary heart to join the praise of the forest.",
+      "img": "short-garden1chronicles16v33-scene-04.jpg",
+      "kicker": "A PRAISING HEART",
+      "sub": "JOINING CREATION IN WORSHIP",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "When worries crowd my mind, I thank You that Your justice and mercy hold every fragile branch.",
+      "img": "short-garden1chronicles16v33-scene-05.jpg",
+      "kicker": "HELD IN MERCY",
+      "sub": "EVERY FRAGILE BRANCH SECURE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You are setting all things right, and in Your holy presence, I can rest without fear.",
+      "img": "short-garden1chronicles16v33-scene-06.jpg",
+      "kicker": "REST IN HIS PRESENCE",
+      "sub": "SETTING ALL THINGS RIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.55,
+        0.45
+      ]
+    },
+    {
+      "a": "Thank You for Your righteous care always. Amen. Even as heavy stillness settles over your room.",
+      "img": "short-garden1chronicles16v33-scene-07.jpg",
+      "kicker": "GENTLE REIGN",
+      "sub": "PRAISE IN THE STILLNESS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A heavy stillness settles over your room."
+    ],
+    [
+      3,
+      8,
+      "Yet even here, creation remembers who governs this hour."
+    ],
+    [
+      8,
+      17,
+      "Scripture reminds us, Then shall the trees of the wood sing out at the presence of the LORD, because he cometh to judge the earth."
+    ],
+    [
+      17,
+      23,
+      "Lord, teach my weary heart to join the praise of the forest."
+    ],
+    [
+      23,
+      31,
+      "When worries crowd my mind, I thank You that Your justice and mercy hold every fragile branch."
+    ],
+    [
+      31,
+      38,
+      "You are setting all things right, and in Your holy presence, I can rest without fear."
+    ],
+    [
+      38,
+      44,
+      "Thank You for Your righteous care always. Amen. Even as heavy stillness settles over your room."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A HEAVY STILLNESS",
+        "SETTLES OVER YOUR ROOM"
+      ],
+      [
+        "STILLNESS",
+        "ROOM"
+      ],
+      "1 CHRONICLES 16 : 33"
+    ],
+    [
+      3,
+      8,
+      [
+        "YET EVEN HERE",
+        "CREATION REMEMBERS WHO",
+        "GOVERNS THIS HOUR"
+      ],
+      [
+        "CREATION",
+        "GOVERNS"
+      ],
+      "1 CHRONICLES 16 : 33"
+    ],
+    [
+      8,
+      17,
+      [
+        "SCRIPTURE REMINDS US THEN SHALL",
+        "THE TREES OF THE WOOD",
+        "SING OUT AT THE PRESENCE",
+        "OF THE LORD BECAUSE HE COMETH",
+        "TO JUDGE THE EARTH"
+      ],
+      [
+        "TREES OF THE WOOD",
+        "SING OUT",
+        "PRESENCE OF THE LORD"
+      ],
+      "1 CHRONICLES 16 : 33"
+    ],
+    [
+      17,
+      23,
+      [
+        "LORD TEACH MY WEARY HEART",
+        "TO JOIN THE PRAISE",
+        "OF THE FOREST"
+      ],
+      [
+        "WEARY HEART",
+        "PRAISE"
+      ],
+      "1 CHRONICLES 16 : 33"
+    ],
+    [
+      23,
+      31,
+      [
+        "WHEN WORRIES CROWD MY MIND",
+        "I THANK YOU THAT YOUR JUSTICE",
+        "AND MERCY HOLD EVERY FRAGILE BRANCH"
+      ],
+      [
+        "JUSTICE",
+        "MERCY",
+        "BRANCH"
+      ],
+      "1 CHRONICLES 16 : 33"
+    ],
+    [
+      31,
+      38,
+      [
+        "YOU ARE SETTING ALL THINGS RIGHT",
+        "AND IN YOUR HOLY PRESENCE",
+        "I CAN REST WITHOUT FEAR"
+      ],
+      [
+        "HOLY PRESENCE",
+        "REST"
+      ],
+      "1 CHRONICLES 16 : 33"
+    ],
+    [
+      38,
+      44,
+      [
+        "THANK YOU FOR YOUR RIGHTEOUS CARE",
+        "ALWAYS AMEN EVEN AS HEAVY",
+        "STILLNESS SETTLES OVER YOUR ROOM"
+      ],
+      [
+        "RIGHTEOUS CARE",
+        "AMEN"
+      ],
+      "1 CHRONICLES 16 : 33"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "A heavy stillness",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "STILLNESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "who governs this hour",
+      "kind": "phrase",
+      "words": [
+        "GOVERNS",
+        "HOUR"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "trees of the wood sing out",
+      "kind": "phrase",
+      "words": [
+        "WOOD",
+        "SING",
+        "OUT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "praise of the forest",
+      "kind": "phrase",
+      "words": [
+        "PRAISE",
+        "FOREST"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "justice and mercy",
+      "kind": "phrase",
+      "words": [
+        "JUSTICE",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "holy presence",
+      "kind": "phrase",
+      "words": [
+        "HOLY",
+        "PRESENCE"
+      ],
+      "hi": 1,
+      "slot": "B"
+    },
+    {
+      "a": "righteous care always",
+      "kind": "phrase",
+      "words": [
+        "RIGHTEOUS",
+        "CARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Chronicles 16:33",
+  "scripture_translation": "kjv"
+}
