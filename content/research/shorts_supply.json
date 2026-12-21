@@ -1,79 +1,79 @@
 {
  "channels": [
   {
-   "binding": "one day covered; below the two-day target",
+   "binding": "two-day target met",
    "channel": "secret-place",
    "companion_longforms": 0,
-   "full_days": 1,
+   "full_days": 2,
    "needed_for_day": 0,
-   "needed_for_target": 3,
-   "ready": 7,
-   "sources": 10,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 6,
    "standalone_examples": [
-    "Romans 15:33",
-    "Ephesians 2:14",
-    "Hebrews 4:9",
-    "1 Samuel 1:17",
-    "1 Kings 5:4"
+    "1 Kings 5:4",
+    "1 Corinthians 14:33",
+    "1 Peter 5:14",
+    "2 Chronicles 15:15",
+    "1 Kings 8:56"
    ],
-   "standalone_passages": 10,
+   "standalone_passages": 6,
    "verdict": "enough"
   },
   {
-   "binding": "one day covered; below the two-day target",
+   "binding": "two-day target met",
    "channel": "prayer2",
    "companion_longforms": 0,
-   "full_days": 1,
+   "full_days": 2,
    "needed_for_day": 0,
-   "needed_for_target": 4,
-   "ready": 6,
-   "sources": 10,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 5,
    "standalone_examples": [
-    "1 Chronicles 16:40",
-    "Amos 4:13",
-    "Exodus 14:24",
-    "Deuteronomy 16:7",
-    "Ezekiel 46:13"
+    "Ezekiel 46:13",
+    "Exodus 16:23",
+    "2 Chronicles 31:3",
+    "Leviticus 24:3",
+    "Amos 4:13"
    ],
-   "standalone_passages": 10,
+   "standalone_passages": 5,
    "verdict": "enough"
   },
   {
-   "binding": "one day covered; below the two-day target",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer3",
    "companion_longforms": 0,
-   "full_days": 1,
-   "needed_for_day": 0,
-   "needed_for_target": 5,
-   "ready": 5,
+   "full_days": 0,
+   "needed_for_day": 2,
+   "needed_for_target": 7,
+   "ready": 3,
    "sources": 15,
    "standalone_examples": [
-    "2 Timothy 2:6",
-    "Acts 18:3",
+    "1 Thessalonians 3:2",
     "1 Corinthians 4:12",
-    "John 13:14",
-    "1 Corinthians 12:21"
+    "1 Corinthians 12:21",
+    "2 Timothy 2:6",
+    "Acts 18:3"
    ],
    "standalone_passages": 15,
    "verdict": "enough"
   },
   {
-   "binding": "one day covered; below the two-day target",
+   "binding": "two-day target met",
    "channel": "prayer4",
    "companion_longforms": 0,
-   "full_days": 1,
+   "full_days": 2,
    "needed_for_day": 0,
-   "needed_for_target": 3,
-   "ready": 7,
-   "sources": 10,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 6,
    "standalone_examples": [
-    "1 Corinthians 11:23",
-    "1 Thessalonians 2:9",
-    "Acts 26:7",
     "Judges 6:27",
-    "John 19:39"
+    "John 19:39",
+    "1 Kings 3:5",
+    "1 Kings 8:29",
+    "1 Kings 8:59"
    ],
-   "standalone_passages": 10,
+   "standalone_passages": 6,
    "verdict": "enough"
   },
   {
@@ -82,17 +82,17 @@
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 4,
-   "ready": 6,
-   "sources": 10,
+   "needed_for_target": 1,
+   "ready": 9,
+   "sources": 6,
    "standalone_examples": [
-    "Ruth 4:16",
-    "Proverbs 17:17",
+    "1 Thessalonians 2:11",
     "Luke 2:51",
     "Luke 1:58",
-    "Luke 2:48"
+    "Luke 2:48",
+    "Ruth 4:16"
    ],
-   "standalone_passages": 10,
+   "standalone_passages": 6,
    "verdict": "enough"
   },
   {
@@ -103,107 +103,107 @@
    "needed_for_day": 0,
    "needed_for_target": 3,
    "ready": 7,
-   "sources": 13,
+   "sources": 12,
    "standalone_examples": [
     "John 11:3",
-    "Mark 2:4",
     "Proverbs 13:12",
     "Philippians 2:26",
-    "1 Thessalonians 3:7"
+    "1 Thessalonians 3:7",
+    "Proverbs 12:25"
    ],
-   "standalone_passages": 13,
+   "standalone_passages": 12,
    "verdict": "enough"
   },
   {
-   "binding": "one day covered; below the two-day target",
+   "binding": "two-day target met",
    "channel": "prayer7",
    "companion_longforms": 0,
-   "full_days": 1,
+   "full_days": 2,
    "needed_for_day": 0,
-   "needed_for_target": 4,
-   "ready": 6,
-   "sources": 9,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 4,
    "standalone_examples": [
-    "Acts 27:35",
-    "1 Kings 18:4",
-    "Acts 2:42",
-    "Deuteronomy 8:3",
-    "Ecclesiastes 9:7"
+    "Exodus 16:15",
+    "Exodus 16:32",
+    "Exodus 18:12",
+    "1 Corinthians 10:16"
    ],
-   "standalone_passages": 9,
+   "standalone_passages": 4,
    "verdict": "enough"
   },
   {
-   "binding": "one day covered; below the two-day target",
+   "binding": "two-day target met",
    "channel": "prayer8",
    "companion_longforms": 0,
-   "full_days": 1,
+   "full_days": 2,
    "needed_for_day": 0,
-   "needed_for_target": 3,
-   "ready": 7,
-   "sources": 11,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 7,
    "standalone_examples": [
-    "Acts 23:16",
-    "Hebrews 11:23",
-    "2 Kings 19:32",
-    "1 Samuel 23:11",
-    "Genesis 31:24"
+    "Genesis 31:24",
+    "1 Samuel 19:2",
+    "Jeremiah 38:13",
+    "2 Kings 17:39",
+    "1 Samuel 12:10"
    ],
-   "standalone_passages": 11,
+   "standalone_passages": 7,
    "verdict": "enough"
   },
   {
-   "binding": "one day covered; below the two-day target",
+   "binding": "two-day target met",
    "channel": "prayer9",
    "companion_longforms": 0,
-   "full_days": 1,
+   "full_days": 2,
    "needed_for_day": 0,
-   "needed_for_target": 3,
-   "ready": 7,
-   "sources": 10,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 6,
    "standalone_examples": [
-    "1 Timothy 4:3",
-    "1 Chronicles 16:33",
     "1 Corinthians 14:15",
     "1 Thessalonians 3:9",
-    "2 Corinthians 8:16"
+    "Daniel 2:23",
+    "Genesis 29:35",
+    "James 5:13"
    ],
-   "standalone_passages": 10,
+   "standalone_passages": 6,
    "verdict": "enough"
   },
   {
-   "binding": "one day covered; below the two-day target",
+   "binding": "two-day target met",
    "channel": "prayer10",
    "companion_longforms": 0,
-   "full_days": 1,
+   "full_days": 2,
    "needed_for_day": 0,
-   "needed_for_target": 4,
-   "ready": 6,
-   "sources": 9,
+   "needed_for_target": 0,
+   "ready": 10,
+   "sources": 4,
    "standalone_examples": [
-    "1 Kings 3:28",
-    "1 Corinthians 2:5",
-    "1 Chronicles 22:12",
-    "Colossians 1:28",
-    "Daniel 1:17"
+    "Deuteronomy 34:9",
+    "1 John 5:20",
+    "2 Corinthians 1:12",
+    "1 Kings 4:29"
    ],
-   "standalone_passages": 9,
+   "standalone_passages": 4,
    "verdict": "enough"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "daily_slots": 5,
  "dry": [],
- "generated_at": "2026-12-21T06:22:50.462501+00:00",
- "needed_for_target": 36,
+ "generated_at": "2026-12-21T12:19:36.654806+00:00",
+ "needed_for_target": 11,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "ready_target": 10,
  "schema": 1,
- "sentence": "Every channel holds at least 2 ready Shorts. Additional Shorts needed for the two-day target: 36.",
- "total_sources": 107,
- "under_day": [],
+ "sentence": "Every channel holds at least 2 ready Shorts. Less than one full day ready: prayer3. Additional Shorts needed for the two-day target: 11.",
+ "total_sources": 71,
+ "under_day": [
+  "prayer3"
+ ],
  "under_floor": []
 }

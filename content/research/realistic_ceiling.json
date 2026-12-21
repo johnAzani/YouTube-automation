@@ -5,36 +5,36 @@
   "days_until_the_threshold_doubles": 41,
   "hours_a_day_needed": 97.56,
   "measured": {
-    "impressions_a_day": 462.8,
+    "impressions_a_day": 450.5,
     "click_rate_percent": 1.31,
-    "watch_seconds_a_view": 527.0,
-    "views_a_day": 300.3,
+    "watch_seconds_a_view": 421.0,
+    "views_a_day": 296.3,
     "reach_sufficient": true,
     "watch_sufficient": true
   },
   "levers": [
     {
       "lever": "as it stands",
-      "hours_a_day": 0.888,
+      "hours_a_day": 0.69,
       "note": "the measured impressions, click rate and watch time"
     },
     {
       "lever": "click rate to 4%",
-      "hours_a_day": 2.71,
+      "hours_a_day": 2.107,
       "note": "the bottom of the 4-8% band prayer and sleep channels report"
     },
     {
       "lever": "watch time to 3 minutes and a 4% click rate",
-      "hours_a_day": 2.71,
+      "hours_a_day": 2.107,
       "note": "both format levers at their documented levels, impressions unchanged"
     }
   ],
   "verdict": {
     "reachable_on_impressions_alone": false,
-    "times_the_pace_must_rise": 109.9,
-    "impressions_a_day_needed": 16661,
-    "impressions_multiple_needed": 36.0,
-    "sentence": "The threshold asks 97.56 hours a day; the channels produce 0.888. With both format levers at their documented levels it would be 2.71. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 16,661 impressions a day where it serves 462. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
+    "times_the_pace_must_rise": 141.4,
+    "impressions_a_day_needed": 20856,
+    "impressions_multiple_needed": 46.3,
+    "sentence": "The threshold asks 97.56 hours a day; the channels produce 0.69. With both format levers at their documented levels it would be 2.107. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 20,856 impressions a day where it serves 450. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
   },
   "not_claimed": [
     "any particular view count on any particular video",
