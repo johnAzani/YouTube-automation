@@ -1,0 +1,294 @@
+{
+  "key": "short-provisionexodus16v15",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "WHEN PROVISION LOOKS",
+    "UNFAMILIAR TODAY"
+  ],
+  "poster": [
+    "MANNA",
+    "IN THE",
+    "MORNING",
+    "LIGHT"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "morning sun rays hitting empty wooden table in rustic room",
+    "golden morning mist rising over desert wilderness valley",
+    "dew drops glistening on mountain meadows at dawn",
+    "sunlit stone sanctuary table with morning light stream",
+    "calm mountain river flowing through peaceful sunlit valley",
+    "golden sunrise over majestic quiet mountain pass"
+  ],
+  "scenes": [
+    {
+      "a": "Morning begins, and your cupboards look bare.",
+      "img": "short-provisionexodus16v15-scene-01.jpg",
+      "kicker": "EMPTY CUPBOARDS",
+      "sub": "MORNING PROVISION UNSEEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Exodus sixteen fifteen declares: And when the children of Israel saw it",
+      "img": "short-provisionexodus16v15-scene-02.jpg",
+      "kicker": "BREAD FROM HEAVEN",
+      "sub": "EXODUS SIXTEEN FIFTEEN",
+      "cam": "pan_right",
+      "focus": [
+        0.48,
+        0.52
+      ]
+    },
+    {
+      "a": "for they wist not what it was.",
+      "img": "short-provisionexodus16v15-scene-03.jpg",
+      "kicker": "DAILY BREAD",
+      "sub": "GIVEN UNTO YOU TO EAT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord God, our daily needs lie open before You.",
+      "img": "short-provisionexodus16v15-scene-04.jpg",
+      "kicker": "DAILY NEEDS",
+      "sub": "SURRENDERED IN PRAYER",
+      "cam": "pull_out",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "Quiet our anxious calculations, and teach us to gather",
+      "img": "short-provisionexodus16v15-scene-05.jpg",
+      "kicker": "ANXIOUS HEARTS",
+      "sub": "LEARNING TO GATHER PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We place our labor and our household in Your care",
+      "img": "short-provisionexodus16v15-scene-06.jpg",
+      "kicker": "FAITHFUL CARE",
+      "sub": "TRUSTING GOD FOR TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.48,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Morning begins, and your cupboards look bare."
+    ],
+    [
+      3,
+      11,
+      "Exodus sixteen fifteen declares: And when the children of Israel saw it, they said one to another, It is manna:"
+    ],
+    [
+      11,
+      23,
+      "for they wist not what it was. And Moses said unto them, This is the bread which the LORD hath given you to eat."
+    ],
+    [
+      23,
+      31,
+      "Lord God, our daily needs lie open before You. We confess that Your answers often arrive in forms we do not recognize."
+    ],
+    [
+      31,
+      41,
+      "Quiet our anxious calculations, and teach us to gather what You provide with grateful hands."
+    ],
+    [
+      41,
+      52,
+      "We place our labor and our household in Your care, trusting Your hand today. Amen, even as morning begins."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "MORNING BEGINS AND",
+        "YOUR CUPBOARDS LOOK BARE"
+      ],
+      [
+        "CUPBOARDS",
+        "BARE"
+      ],
+      "EXODUS 16 : 15"
+    ],
+    [
+      3,
+      11,
+      [
+        "EXODUS SIXTEEN FIFTEEN DECLARES",
+        "AND WHEN THE CHILDREN",
+        "OF ISRAEL SAW IT THEY",
+        "SAID ONE TO ANOTHER",
+        "IT IS MANNA"
+      ],
+      [
+        "MANNA",
+        "ISRAEL"
+      ],
+      "EXODUS 16 : 15"
+    ],
+    [
+      11,
+      23,
+      [
+        "FOR THEY WIST NOT",
+        "WHAT IT WAS AND MOSES",
+        "SAID UNTO THEM THIS IS",
+        "THE BREAD WHICH THE LORD",
+        "HATH GIVEN YOU TO EAT"
+      ],
+      [
+        "BREAD",
+        "LORD",
+        "GIVEN"
+      ],
+      "EXODUS 16 : 15"
+    ],
+    [
+      23,
+      31,
+      [
+        "LORD GOD OUR DAILY NEEDS",
+        "LIE OPEN BEFORE YOU WE",
+        "CONFESS THAT YOUR ANSWERS",
+        "OFTEN ARRIVE IN FORMS",
+        "WE DO NOT RECOGNIZE"
+      ],
+      [
+        "DAILY",
+        "NEEDS",
+        "ANSWERS"
+      ],
+      "EXODUS 16 : 15"
+    ],
+    [
+      31,
+      41,
+      [
+        "QUIET OUR ANXIOUS CALCULATIONS",
+        "AND TEACH US TO",
+        "GATHER WHAT YOU PROVIDE",
+        "WITH GRATEFUL HANDS"
+      ],
+      [
+        "QUIET",
+        "GATHER",
+        "GRATEFUL"
+      ],
+      "EXODUS 16 : 15"
+    ],
+    [
+      41,
+      52,
+      [
+        "WE PLACE OUR LABOR AND",
+        "OUR HOUSEHOLD IN YOUR CARE",
+        "TRUSTING YOUR HAND TODAY",
+        "AMEN EVEN AS MORNING BEGINS"
+      ],
+      [
+        "LABOR",
+        "TRUSTING",
+        "MORNING"
+      ],
+      "EXODUS 16 : 15"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Morning begins, and your cupboards look bare.",
+      "kind": "phrase",
+      "words": [
+        "CUPBOARDS",
+        "LOOK",
+        "BARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "they said one to another, It is manna:",
+      "kind": "phrase",
+      "words": [
+        "IT",
+        "IS",
+        "MANNA"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "This is the bread which the LORD hath given you to eat.",
+      "kind": "phrase",
+      "words": [
+        "BREAD",
+        "GIVEN",
+        "YOU"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord God, our daily needs lie open before You.",
+      "kind": "phrase",
+      "words": [
+        "DAILY",
+        "NEEDS",
+        "OPEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Quiet our anxious calculations, and teach us to gather what You provide with grateful hands.",
+      "kind": "phrase",
+      "words": [
+        "GATHER",
+        "GRATEFUL",
+        "HANDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We place our labor and our household in Your care, trusting Your hand today.",
+      "kind": "phrase",
+      "words": [
+        "TRUSTING",
+        "YOUR",
+        "HAND"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Exodus 16:15",
+  "scripture_translation": "kjv"
+}
