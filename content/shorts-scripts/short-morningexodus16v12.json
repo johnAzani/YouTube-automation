@@ -1,0 +1,365 @@
+{
+  "key": "short-morningexodus16v12",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN YOU WONDER IF",
+    "THERE WILL BE ENOUGH"
+  ],
+  "poster": [
+    "EXODUS 16:12",
+    "MORNING BREAD",
+    "FOR WEARY",
+    "HANDS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "quiet dawn light on kitchen windowsill empty cup",
+    "soft morning sun rays through sheer curtains stillness",
+    "golden sunrise over dry desert landscape morning mist",
+    "warm morning light glowing over peaceful mountain valley",
+    "gentle sunrise illumination over wide grassy horizon",
+    "early dawn light reflecting in calm still water",
+    "warm sunlight touching wild wheat field at dawn",
+    "peaceful golden sunrise breaking over quiet hills"
+  ],
+  "scenes": [
+    {
+      "a": "today's bread will be enough",
+      "img": "short-morningexodus16v12-scene-01.jpg",
+      "kicker": "EMPTY HANDS",
+      "sub": "WONDERING IF IT WILL BE ENOUGH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "the Lord heard the quiet ache",
+      "img": "short-morningexodus16v12-scene-02.jpg",
+      "kicker": "HEARD IN SECRET",
+      "sub": "GOD KNOWS YOUR QUIET ACHE",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "God answered His weary people",
+      "img": "short-morningexodus16v12-scene-03.jpg",
+      "kicker": "EXODUS 16:12",
+      "sub": "PROMISE IN THE WILDERNESS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "I have heard the murmurings",
+      "img": "short-morningexodus16v12-scene-04.jpg",
+      "kicker": "EXODUS 16:12",
+      "sub": "I HAVE HEARD YOUR MURMURINGS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "in the morning ye shall be filled with bread",
+      "img": "short-morningexodus16v12-scene-05.jpg",
+      "kicker": "EXODUS 16:12",
+      "sub": "FILLED IN THE MORNING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "silence the panic",
+      "img": "short-morningexodus16v12-scene-06.jpg",
+      "kicker": "A MORNING PRAYER",
+      "sub": "SILENCE THE PANIC",
+      "cam": "pan_left",
+      "focus": [
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "a": "Fill my hands with today's portion",
+      "img": "short-morningexodus16v12-scene-07.jpg",
+      "kicker": "DAILY BREAD",
+      "sub": "REST IN HIS FAITHFUL PORTION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Rest here when you wonder",
+      "img": "short-morningexodus16v12-scene-08.jpg",
+      "kicker": "ENOUGH FOR TODAY",
+      "sub": "HE FEEDS YOU THIS MORNING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You wonder if today's bread will be enough."
+    ],
+    [
+      3,
+      8,
+      "Before you spoke, the Lord heard the quiet ache in your chest."
+    ],
+    [
+      8,
+      12,
+      "God answered His weary people in the desert:"
+    ],
+    [
+      12,
+      18,
+      "I have heard the murmurings of the children of Israel: speak unto them, saying,"
+    ],
+    [
+      18,
+      30,
+      "At even ye shall eat flesh, and in the morning ye shall be filled with bread; and ye shall know that I am the LORD your God."
+    ],
+    [
+      30,
+      35,
+      "Lord, silence the panic that counts tomorrow's losses before sunrise."
+    ],
+    [
+      35,
+      42,
+      "Fill my hands with today's portion, and let me rest in your daily faithfulness."
+    ],
+    [
+      42,
+      48,
+      "Amen. Rest here when you wonder if today's bread will be enough."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU WONDER IF",
+        "TODAY'S BREAD WILL",
+        "BE ENOUGH."
+      ],
+      [
+        "BREAD",
+        "ENOUGH"
+      ],
+      "EXODUS 16 : 12"
+    ],
+    [
+      3,
+      8,
+      [
+        "BEFORE YOU SPOKE,",
+        "THE LORD HEARD",
+        "THE QUIET ACHE",
+        "IN YOUR CHEST."
+      ],
+      [
+        "HEARD",
+        "QUIET"
+      ],
+      "EXODUS 16 : 12"
+    ],
+    [
+      8,
+      12,
+      [
+        "GOD ANSWERED HIS",
+        "WEARY PEOPLE IN",
+        "THE DESERT:"
+      ],
+      [
+        "ANSWERED",
+        "PEOPLE"
+      ],
+      "EXODUS 16 : 12"
+    ],
+    [
+      12,
+      18,
+      [
+        "I HAVE HEARD THE",
+        "MURMURINGS OF THE",
+        "CHILDREN OF ISRAEL:",
+        "SPEAK UNTO THEM, SAYING,"
+      ],
+      [
+        "HEARD",
+        "ISRAEL"
+      ],
+      "EXODUS 16 : 12"
+    ],
+    [
+      18,
+      30,
+      [
+        "AT EVEN YE SHALL EAT FLESH,",
+        "AND IN THE MORNING",
+        "YE SHALL BE FILLED WITH BREAD;",
+        "AND YE SHALL KNOW THAT",
+        "I AM THE LORD YOUR GOD."
+      ],
+      [
+        "FILLED",
+        "LORD"
+      ],
+      "EXODUS 16 : 12"
+    ],
+    [
+      30,
+      35,
+      [
+        "LORD, SILENCE THE PANIC",
+        "THAT COUNTS TOMORROW'S",
+        "LOSSES BEFORE SUNRISE."
+      ],
+      [
+        "SILENCE",
+        "SUNRISE"
+      ],
+      "EXODUS 16 : 12"
+    ],
+    [
+      35,
+      42,
+      [
+        "FILL MY HANDS WITH",
+        "TODAY'S PORTION, AND LET ME",
+        "REST IN YOUR DAILY",
+        "FAITHFULNESS."
+      ],
+      [
+        "PORTION",
+        "REST"
+      ],
+      "EXODUS 16 : 12"
+    ],
+    [
+      42,
+      48,
+      [
+        "AMEN. REST HERE",
+        "WHEN YOU WONDER IF",
+        "TODAY'S BREAD WILL",
+        "BE ENOUGH."
+      ],
+      [
+        "REST",
+        "ENOUGH"
+      ],
+      "EXODUS 16 : 12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "today's bread will be enough",
+      "kind": "phrase",
+      "words": [
+        "TODAY'S",
+        "BREAD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "the Lord heard the quiet ache",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "HEARD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "God answered His weary people",
+      "kind": "phrase",
+      "words": [
+        "GOD",
+        "ANSWERED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I have heard the murmurings",
+      "kind": "phrase",
+      "words": [
+        "HEARD",
+        "MURMURINGS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "in the morning ye shall be filled with bread",
+      "kind": "phrase",
+      "words": [
+        "FILLED",
+        "BREAD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "silence the panic",
+      "kind": "phrase",
+      "words": [
+        "SILENCE",
+        "PANIC"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Fill my hands with today's portion",
+      "kind": "phrase",
+      "words": [
+        "TODAY'S",
+        "PORTION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Rest here when you wonder",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Exodus 16:12",
+  "scripture_translation": "kjv"
+}

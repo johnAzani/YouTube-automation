@@ -1,0 +1,215 @@
+{
+  "key": "short-morningexodus14v24",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "THE MORNING WATCH",
+    "LOOKING UNTO GOD"
+  ],
+  "poster": [
+    "GOD SEES",
+    "THE WATCH",
+    "THE LIGHT",
+    "THE WAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "misty sunrise mountain ridge",
+    "soft morning light through window",
+    "golden sun breaking over horizon",
+    "calm clouds reflecting early light",
+    "dew on grass at dawn",
+    "glowing sky over quiet valley"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy fog refuses to lift.",
+      "img": "short-morningexodus14v24-scene-01.jpg",
+      "kicker": "FOG REFUSES LIFT",
+      "sub": "THE HEAVINESS IN THE AIR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It settles over your thoughts like a thick, gray blanket you cannot shake away.",
+      "img": "short-morningexodus14v24-scene-02.jpg",
+      "kicker": "GRAY BLANKET",
+      "sub": "SIGHT IS CLOUDED",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And it came to pass, that in the morning watch the LORD looked unto the host of the Egyptians through the pillar of fire and of the cloud, and troubled the host of the Egyptians.",
+      "img": "short-morningexodus14v24-scene-03.jpg",
+      "kicker": "THE MORNING WATCH",
+      "sub": "GOD IS LOOKING",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Father, look upon the obstacles that trouble my heart today just as You looked then.",
+      "img": "short-morningexodus14v24-scene-04.jpg",
+      "kicker": "LOOK UPON ME",
+      "sub": "DISPEL THE TROUBLE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "When the way forward is blocked by fear, let Your light pierce the confusion.",
+      "img": "short-morningexodus14v24-scene-05.jpg",
+      "kicker": "PIERCE CONFUSION",
+      "sub": "BRING ME CLARITY",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. That heavy fog refuses to lift.",
+      "img": "short-morningexodus14v24-scene-06.jpg",
+      "kicker": "STILL WAITING",
+      "sub": "YOUR LIGHT REMAINS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy fog refuses to lift."
+    ],
+    [
+      3,
+      10,
+      "It settles over your thoughts like a thick, gray blanket you cannot shake away."
+    ],
+    [
+      10,
+      22,
+      "And it came to pass, that in the morning watch the LORD looked unto the host of the Egyptians through the pillar of fire and of the cloud, and troubled the host of the Egyptians."
+    ],
+    [
+      22,
+      35,
+      "Father, look upon the obstacles that trouble my heart today just as You looked then."
+    ],
+    [
+      35,
+      45,
+      "When the way forward is blocked by fear, let Your light pierce the confusion."
+    ],
+    [
+      45,
+      52,
+      "Amen. That heavy fog refuses to lift."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY FOG",
+        "REFUSES TO LIFT"
+      ],
+      [
+        "HEAVY FOG"
+      ],
+      "EXODUS 14:24"
+    ],
+    [
+      3,
+      10,
+      [
+        "SETTLES OVER THOUGHTS",
+        "LIKE A THICK BLANKET"
+      ],
+      [
+        "THICK BLANKET"
+      ],
+      "EXODUS 14:24"
+    ],
+    [
+      10,
+      22,
+      [
+        "IN THE MORNING WATCH",
+        "THE LORD LOOKED UNTO"
+      ],
+      [
+        "THE LORD LOOKED"
+      ],
+      "EXODUS 14:24"
+    ],
+    [
+      22,
+      35,
+      [
+        "LOOK UPON OBSTACLES",
+        "TROUBLE MY HEART"
+      ],
+      [
+        "LOOK UPON"
+      ],
+      "EXODUS 14:24"
+    ],
+    [
+      35,
+      45,
+      [
+        "WAY FORWARD BLOCKED",
+        "LET LIGHT PIERCE"
+      ],
+      [
+        "PIERCE"
+      ],
+      "EXODUS 14:24"
+    ],
+    [
+      45,
+      52,
+      [
+        "AMEN",
+        "FOG REFUSES LIFT"
+      ],
+      [
+        "AMEN"
+      ],
+      "EXODUS 14:24"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy fog refuses to lift.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY FOG",
+        "REFUSES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Exodus 14:24",
+  "scripture_translation": "kjv"
+}

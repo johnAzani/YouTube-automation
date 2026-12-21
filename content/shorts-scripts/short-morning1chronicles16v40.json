@@ -1,0 +1,275 @@
+{
+  "key": "short-morning1chronicles16v40",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "THE ALTAR OF",
+    "MORNING DEVOTION"
+  ],
+  "poster": [
+    "THE RITUAL OF",
+    "THE MORNING",
+    "CONSISTENCY IN",
+    "THE QUIET"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "golden sunrise mist over lake",
+    "morning sunlight hitting wooden table",
+    "soft light through window curtains",
+    "dew on grass at sunrise",
+    "calm ocean waves at dawn",
+    "glowing horizon over hills",
+    "peaceful forest trail at sunrise"
+  ],
+  "scenes": [
+    {
+      "a": "That persistent worry follows you into the light.",
+      "img": "short-morning1chronicles16v40-scene-01.jpg",
+      "kicker": "PERSISTENT WORRY",
+      "sub": "FOLLOWS INTO THE LIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It sits heavy in your hands as the sun starts to climb.",
+      "img": "short-morning1chronicles16v40-scene-02.jpg",
+      "kicker": "HEAVY HANDS",
+      "sub": "SUN CLIMBING HIGH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the mandate given to those who seek Him in the dawn hours.",
+      "img": "short-morning1chronicles16v40-scene-03.jpg",
+      "kicker": "THE MANDATE",
+      "sub": "SEEKING HIM AT DAWN",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "To offer burnt offerings unto the LORD upon the altar of the burnt offering continually morning and evening, and to do according to all that is written in the law of the LORD, which he commanded Israel.",
+      "img": "short-morning1chronicles16v40-scene-04.jpg",
+      "kicker": "THE ALTAR",
+      "sub": "CONTINUAL OFFERING",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me to bring this worry to your altar, just as you once commanded.",
+      "img": "short-morning1chronicles16v40-scene-05.jpg",
+      "kicker": "BRING THE WORRY",
+      "sub": "TO YOUR ALTAR",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "I want to offer my morning to you, making space for your grace today.",
+      "img": "short-morning1chronicles16v40-scene-06.jpg",
+      "kicker": "MAKE SPACE",
+      "sub": "FOR YOUR GRACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Amen, letting this persistent worry find its place upon your altar once again.",
+      "img": "short-morning1chronicles16v40-scene-07.jpg",
+      "kicker": "AMEN",
+      "sub": "PERSISTENT WORRY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That persistent worry follows you into the light."
+    ],
+    [
+      3,
+      8,
+      "It sits heavy in your hands as the sun starts to climb."
+    ],
+    [
+      8,
+      15,
+      "Listen to the mandate given to those who seek Him in the dawn hours."
+    ],
+    [
+      15,
+      38,
+      "To offer burnt offerings unto the LORD upon the altar of the burnt offering continually morning and evening, and to do according to all that is written in the law of the LORD, which he commanded Israel."
+    ],
+    [
+      38,
+      48,
+      "Lord, help me to bring this worry to your altar, just as you once commanded."
+    ],
+    [
+      48,
+      55,
+      "I want to offer my morning to you, making space for your grace today."
+    ],
+    [
+      55,
+      60,
+      "Amen, letting this persistent worry find its place upon your altar once again."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT PERSISTENT WORRY",
+        "FOLLOWS YOU INTO",
+        "THE LIGHT"
+      ],
+      [
+        "PERSISTENT",
+        "WORRY"
+      ],
+      "1 CHRONICLES 16 : 40"
+    ],
+    [
+      3,
+      8,
+      [
+        "HEAVY IN YOUR HANDS",
+        "AS THE SUN",
+        "STARTS TO CLIMB"
+      ],
+      [
+        "HEAVY",
+        "HANDS"
+      ],
+      "1 CHRONICLES 16 : 40"
+    ],
+    [
+      8,
+      15,
+      [
+        "MANDATE GIVEN",
+        "SEEK HIM",
+        "IN THE DAWN"
+      ],
+      [
+        "MANDATE"
+      ],
+      "1 CHRONICLES 16 : 40"
+    ],
+    [
+      15,
+      38,
+      [
+        "OFFER BURNT OFFERINGS",
+        "UNTO THE LORD",
+        "CONTINUALLY MORNING",
+        "AND EVENING"
+      ],
+      [
+        "CONTINUALLY",
+        "MORNING"
+      ],
+      "1 CHRONICLES 16 : 40"
+    ],
+    [
+      38,
+      48,
+      [
+        "BRING THIS WORRY",
+        "TO YOUR ALTAR",
+        "AS YOU COMMANDED"
+      ],
+      [
+        "ALTAR"
+      ],
+      "1 CHRONICLES 16 : 40"
+    ],
+    [
+      48,
+      55,
+      [
+        "OFFER MY MORNING",
+        "MAKE SPACE",
+        "FOR YOUR GRACE"
+      ],
+      [
+        "OFFER",
+        "MORNING"
+      ],
+      "1 CHRONICLES 16 : 40"
+    ],
+    [
+      55,
+      60,
+      [
+        "AMEN",
+        "PERSISTENT WORRY",
+        "FIND ITS PLACE"
+      ],
+      [
+        "AMEN"
+      ],
+      "1 CHRONICLES 16 : 40"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That persistent worry follows you into the light.",
+      "kind": "phrase",
+      "words": [
+        "PERSISTENT",
+        "WORRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "To offer burnt offerings unto the LORD upon the altar of the burnt offering continually morning and evening, and to do according to all that is written in the law of the LORD, which he commanded Israel.",
+      "kind": "phrase",
+      "words": [
+        "CONTINUALLY",
+        "MORNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen, letting this persistent worry find its place upon your altar once again.",
+      "kind": "phrase",
+      "words": [
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Chronicles 16:40",
+  "scripture_translation": "kjv"
+}

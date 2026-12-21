@@ -1,0 +1,304 @@
+{
+  "key": "short-morningmark16v2",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN THE DAWN",
+    "FEELS HEAVY"
+  ],
+  "poster": [
+    "EARLY MORNING PRAYER",
+    "MARK 16:2",
+    "FAITH AT FIRST LIGHT",
+    "THE MORNING ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dark misty lake horizon early dawn light",
+    "mountains at sunrise golden light morning sky",
+    "soft dawn light through forest trees fog",
+    "empty road in morning fog sunrise light",
+    "serene lake reflection sunrise golden hour",
+    "scenic mountain valley dawn first light"
+  ],
+  "scenes": [
+    {
+      "a": "You walk toward grief before the sun rises.",
+      "img": "short-morningmark16v2-scene-01.jpg",
+      "kicker": "BEFORE THE DAWN",
+      "sub": "STEPPING INTO HEAVY MORNING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Hear the word of God from Mark sixteen, verse two: And very early in the morning the first day of the week, they came unto the sepulchre at the rising of the sun.",
+      "img": "short-morningmark16v2-scene-02.jpg",
+      "kicker": "MARK 16:2",
+      "sub": "AT THE RISING OF THE SUN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, when we step toward heavy places expecting only loss, meet us in the quiet dawn.",
+      "img": "short-morningmark16v2-scene-03.jpg",
+      "kicker": "MEET US HERE",
+      "sub": "IN THE QUIET OF MORNING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give us quiet courage to keep walking, even when the road ahead feels cold and uncertain.",
+      "img": "short-morningmark16v2-scene-04.jpg",
+      "kicker": "QUIET COURAGE",
+      "sub": "FAITH FOR THE ROAD AHEAD",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lift the heavy weight from our minds, remind us of your mercy, and shine your living light into our day.",
+      "img": "short-morningmark16v2-scene-05.jpg",
+      "kicker": "LIVING LIGHT",
+      "sub": "RENEWED MERCY AT SUNRISE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. You walk toward grief before the sun rises.",
+      "img": "short-morningmark16v2-scene-06.jpg",
+      "kicker": "STILL WALKING",
+      "sub": "BEGIN EVERY SUNRISE IN PRAYER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You walk toward grief before the sun rises."
+    ],
+    [
+      3,
+      7,
+      "Hear the word of God from Mark sixteen, verse two:"
+    ],
+    [
+      7,
+      15,
+      "And very early in the morning the first day of the week, they came unto the sepulchre at the rising of the sun."
+    ],
+    [
+      15,
+      23,
+      "Lord, when we step toward heavy places expecting only loss, meet us in the quiet dawn."
+    ],
+    [
+      23,
+      31,
+      "Give us quiet courage to keep walking, even when the road ahead feels cold and uncertain."
+    ],
+    [
+      31,
+      39,
+      "Lift the heavy weight from our minds, remind us of your mercy, and shine your living light into our day."
+    ],
+    [
+      39,
+      45,
+      "Amen. You walk toward grief before the sun rises."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU WALK TOWARD GRIEF",
+        "BEFORE THE SUN RISES"
+      ],
+      [
+        "GRIEF",
+        "RISES"
+      ],
+      "MARK 16 : 2"
+    ],
+    [
+      3,
+      7,
+      [
+        "HEAR THE WORD OF GOD",
+        "FROM MARK 16:2"
+      ],
+      [
+        "WORD",
+        "MARK"
+      ],
+      "MARK 16 : 2"
+    ],
+    [
+      7,
+      15,
+      [
+        "VERY EARLY IN THE MORNING",
+        "THEY CAME UNTO THE SEPULCHRE",
+        "AT THE RISING OF THE SUN"
+      ],
+      [
+        "MORNING",
+        "SEPULCHRE",
+        "RISING"
+      ],
+      "MARK 16 : 2"
+    ],
+    [
+      15,
+      23,
+      [
+        "WHEN WE STEP TOWARD LOSS",
+        "MEET US IN THE QUIET DAWN"
+      ],
+      [
+        "LOSS",
+        "DAWN"
+      ],
+      "MARK 16 : 2"
+    ],
+    [
+      23,
+      31,
+      [
+        "GIVE US QUIET COURAGE",
+        "EVEN WHEN THE ROAD",
+        "FEELS COLD AND UNCERTAIN"
+      ],
+      [
+        "COURAGE",
+        "COLD"
+      ],
+      "MARK 16 : 2"
+    ],
+    [
+      31,
+      39,
+      [
+        "LIFT THE HEAVY WEIGHT",
+        "SHINE YOUR LIVING LIGHT",
+        "INTO OUR DAY"
+      ],
+      [
+        "WEIGHT",
+        "LIGHT"
+      ],
+      "MARK 16 : 2"
+    ],
+    [
+      39,
+      45,
+      [
+        "AMEN",
+        "YOU WALK TOWARD GRIEF",
+        "BEFORE THE SUN RISES"
+      ],
+      [
+        "GRIEF",
+        "RISES"
+      ],
+      "MARK 16 : 2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You walk toward grief before the sun rises.",
+      "kind": "phrase",
+      "words": [
+        "GRIEF",
+        "RISES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the word of God from Mark sixteen, verse two:",
+      "kind": "phrase",
+      "words": [
+        "MARK",
+        "SIXTEEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And very early in the morning the first day of the week, they came unto the sepulchre at the rising of the sun.",
+      "kind": "phrase",
+      "words": [
+        "VERY",
+        "EARLY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when we step toward heavy places expecting only loss, meet us in the quiet dawn.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "DAWN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Give us quiet courage to keep walking, even when the road ahead feels cold and uncertain.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "COURAGE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lift the heavy weight from our minds, remind us of your mercy, and shine your living light into our day.",
+      "kind": "phrase",
+      "words": [
+        "LIVING",
+        "LIGHT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. You walk toward grief before the sun rises.",
+      "kind": "phrase",
+      "words": [
+        "BEFORE",
+        "SUN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Mark 16:2",
+  "scripture_translation": "kjv"
+}
