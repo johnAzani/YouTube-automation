@@ -2,7 +2,7 @@
 id: '1015'
 title: 'Worship in the First Light: Psalm 19:1-2 | The Morning Altar'
 slug: worship-in-the-first-light-psalm-19-1-2-the-morning-altar
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T09:58:51Z"
+youtube_video_id: "MIyOVRVJc5Q"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:20cfee7960052028dd620c08c77aa77478c40560a58d43dc429551c16cb6bc3e", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:88b7387b946d31fc6309427a805288e2d1cd704416a3bf7cc757a432fa8a2801", "sha256:beea20c8f1ab645086a53ee5ceb30bae2f9dfa21e6e9b9c8f9add6d3a9ddfdea", "sha256:c5d9922b7c6d6bf59604832795fb0ed2c0ca2804d3a7dba5f2ce94847e74198c", "url:30cb0917a1b13ce800b9505291156dbf87db694d36cbe2c96aa1575d110d02f2", "url:77b78ca703726a23946bc1fe2af336be7dcb29b5fbd75a85c058538d24faef8e", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:9d11b960928f03fecbeba829157b7b581c84440b556f1e8626261e46e7fbcea4", "url:ea228aa443d1d0e0ab07f449ad0e25d1bc8c46692188e60bd9d5dff6d7a9863e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 583.75
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_0d5711666f53011f.mp4"
+thumbnail_backdrop_id: "url:77b78ca703726a23946bc1fe2af336be7dcb29b5fbd75a85c058538d24faef8e"
 ---
 
 ## Scene 1 — The Silent Witness of the Dawn

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:52:52Z",
+  "generated_at": "2026-12-21T10:00:07Z",
   "monitor_generated_at": "2026-12-21T02:17:45.236665+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1922,
-    "published_longform": 687,
-    "published_shorts": 1235,
-    "public_total": 1920,
-    "queued_longform": 113,
-    "queued_shorts": 81,
+    "published_total": 1924,
+    "published_longform": 688,
+    "published_shorts": 1236,
+    "public_total": 1922,
+    "queued_longform": 112,
+    "queued_shorts": 80,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 221,
-        "published_longform": 81,
-        "published_shorts": 140,
+        "published_total": 223,
+        "published_longform": 82,
+        "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 220,
-        "queued_longform": 20,
+        "public_total": 222,
+        "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MORNINGJEREMIAH21V12",
-        "title": "Say This Jeremiah 21:12 Prayer for Fresh Start at Sunrise | That Unsettled Score #Shorts",
-        "format": "short",
-        "youtube_video_id": "vAPeieh0Em4",
-        "watch_url": "https://www.youtube.com/shorts/vAPeieh0Em4",
+        "id": "1015",
+        "title": "Worship in the First Light: Psalm 19:1-2 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "MIyOVRVJc5Q",
+        "watch_url": "https://youtu.be/MIyOVRVJc5Q",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T02:07:12Z"
+        "published_at": "2026-12-21T09:58:51Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morning1chronicles16v40",
-        "scripture": "1 Chronicles 16:40",
+        "short": "short-morningexodus14v24",
+        "scripture": "Exodus 14:24",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1015",
+      "slug": "worship-in-the-first-light-psalm-19-1-2-the-morning-altar",
+      "file": "1015-worship-in-the-first-light-psalm-19-1-2-the-morning-altar.md",
+      "title": "Worship in the First Light: Psalm 19:1-2 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T09:58:51Z",
+      "youtube_video_id": "MIyOVRVJc5Q",
+      "watch_url": "https://youtu.be/MIyOVRVJc5Q",
+      "youtu_be_url": "https://youtu.be/MIyOVRVJc5Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/MIyOVRVJc5Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MIyOVRVJc5Q/hqdefault.jpg",
+      "thumb_text": "HEAVENS DECLARE HIS GLORY",
+      "thumbnail_pending": false,
+      "duration_label": "9m 44s",
+      "words": 1498
+    },
+    {
       "id": "0761",
       "slug": "joining-the-chorus-of-creation-psalm-103-20-22",
       "file": "0761-joining-the-chorus-of-creation-psalm-103-20-22.md",
@@ -877,6 +901,30 @@
       "thumbnail_pending": false,
       "duration_label": "56s",
       "words": 623
+    },
+    {
+      "id": "SHORT-MORNING1CHRONICLES16V40",
+      "slug": "short-morning1chronicles16v40-sunrise-prayer",
+      "file": "short-morning1chronicles16v40-sunrise-prayer.md",
+      "title": "Say This 1 Chronicles 16:40 Prayer for Fresh Start at Sunrise | The Quiet #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T09:10:21Z",
+      "youtube_video_id": "DSDXTdF08U8",
+      "watch_url": "https://www.youtube.com/shorts/DSDXTdF08U8",
+      "youtu_be_url": "https://youtu.be/DSDXTdF08U8",
+      "shorts_url": "https://www.youtube.com/shorts/DSDXTdF08U8",
+      "studio_url": "https://studio.youtube.com/video/DSDXTdF08U8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DSDXTdF08U8/hqdefault.jpg",
+      "thumb_text": "THE RITUAL OF \u00b7 THE MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 653
     },
     {
       "id": "SHORT-MIDNIGHT1CORINTHIANS11V23",
@@ -47338,19 +47386,6 @@
         "words": 793
       },
       {
-        "id": "1015",
-        "slug": "worship-in-the-first-light-psalm-19-1-2-the-morning-altar",
-        "file": "1015-worship-in-the-first-light-psalm-19-1-2-the-morning-altar.md",
-        "title": "Worship in the First Light: Psalm 19:1-2 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1498
-      },
-      {
         "id": "1016",
         "slug": "beginning-your-day-with-god-psalm-113-1-2",
         "file": "1016-beginning-your-day-with-god-psalm-113-1-2.md",
@@ -48804,17 +48839,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morning1chronicles16v40",
-        "file": "0000-short-morning1chronicles16v40.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 16:40",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningexodus14v24",
