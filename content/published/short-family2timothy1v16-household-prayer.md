@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PRAYER FOR", "THE ONES WHO", "COMFORT OTHERS", "2 TIMOTHY 1:16"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d50793cbc9bdb76a.mp4"
 thumbnail_backdrop_id: "url:3bfe9b9646f7390b80cc00693f452af80726e7bd69244238a894f756143a1c42"
+thumbnail_retry_after: "2026-12-28T16:33:25Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You quietly refreshed a weary soul today. When you stand by those who suffer, God takes notice of your household. Second Timothy one sixteen reminds us: The Lord give mercy unto the house of Onesiphorus; for he oft refreshed me, and was not ashamed of my chain: Lord, pour Your rich mercy over this home. When we pour out our strength to comfort another, renew our own weary spirits. Give our family grace to remain faithful companions, never turning away from someone in trouble. Let Your quiet peace guard our doors and rest upon our children tonight. Amen, as you quietly refreshed a weary soul.

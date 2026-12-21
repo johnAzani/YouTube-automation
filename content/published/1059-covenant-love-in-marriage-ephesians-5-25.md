@@ -86,7 +86,7 @@ narration_voice: "Charon"
 duration_seconds: 629.03
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-21T12:13:08Z"
+thumbnail_retry_after: "2026-12-28T16:33:20Z"
 thumbnail_retry_reason: "permission"
 title_before: "Covenant Love in Marriage: Ephesians 5:25 | The Family Altar"
 retitled_at: "2026-12-21"

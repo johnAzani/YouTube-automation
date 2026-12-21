@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN THE ROOM", "GROWS STILL", "HEAR CREATION PRAISE", "THE RIGHTEOUS LORD"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_b5d2ad1ea773e0e3.mp4"
 thumbnail_backdrop_id: "url:833f64031ebaf76bdce242cfcb393a00a35aa8c5fd2da3122a5baf32f51b1bf9"
+thumbnail_retry_after: "2026-12-28T16:33:34Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 A heavy stillness settles over your room. Yet even here, creation remembers who governs this hour. Scripture reminds us, Then shall the trees of the wood sing out at the presence of the LORD, because he cometh to judge the earth. Lord, teach my weary heart to join the praise of the forest. When worries crowd my mind, I thank You that Your justice and mercy hold every fragile branch. You are setting all things right, and in Your holy presence, I can rest without fear. Thank You for Your righteous care always. Amen. Even as heavy stillness settles over your room.

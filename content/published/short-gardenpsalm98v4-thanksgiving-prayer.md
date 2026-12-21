@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A PRAYER OF PRAISE", "THE PRAISE GARDEN", "PSALM 98:4", "FOR YOUR HEART"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-21T02:59:44Z"
+thumbnail_retry_after: "2026-12-28T16:33:36Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 4
+thumbnail_attempts: 5
 ---
 
 If that heavy decision weighing on your mind feels impossible to resolve, stay right here. Lord, we quiet our racing thoughts and turn our attention to Your sovereign goodness today. As we look to You, we remember Your word that says: Make a joyful noise unto the LORD, all the earth: make a loud noise, and rejoice, and sing praise. We choose to lift a shout of gladness, even when the path ahead seems obscured. May our weary spirits find renewed strength as we offer this sacrifice of thanksgiving now.

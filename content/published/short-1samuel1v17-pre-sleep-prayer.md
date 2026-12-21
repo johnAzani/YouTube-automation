@@ -32,6 +32,7 @@ thumbnail_poster: ["PEACE FOR", "THE UNSPOKEN", "PRAYER TONIGHT", "1 SAMUEL 1:17
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_2e13a2a1cf290ed8.mp4"
 thumbnail_backdrop_id: "url:c68f52c023ac7d031eb378698781be88967f47ad761f0560515b4dc69c2310b4"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The unspoken prayer still aches tonight. You poured out your quiet sorrow where no one else could see the tears you hid. Scripture speaks peace into that secret ache: Then Eli answered and said, Go in peace: and the God of Israel grant thee thy petition that thou hast asked of him. Lord, You know the heavy longing I could not find the human words to explain. Calm my restless heart with Your gentle presence, and grant me sleep knowing You hold every whispered plea. I release this heavy weight into Your tender hands tonight, resting safely in Your love. Amen, even when the unspoken prayer still aches.
