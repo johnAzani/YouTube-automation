@@ -1,6 +1,6 @@
 ---
 id: '0745'
-title: "Giving Thanks Through Ordinary Hours: Psalm 106:1 | The Praise Garden"
+title: "When Everyday Life Feels Heavy: Psalm 106:1 | The Praise Garden"
 slug: thanksgiving-worship-in-ordinary-hours-psalm-106-1
 status: published
 channel: prayer9
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-13"
 published_at: "2026-12-13T17:23:48Z"
 youtube_video_id: "kQZslBWKK5U"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:03b127862ab6617535fe410489b1e985852665011b9c4085074dba5963926850", "sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:41d6a7f1d95dbc40486dac5ba5d605edb2b7b4243f888990382a3123ee5fc8b5", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:9e0dd233094ef2f01d3df9413c3b006117e06c4696700ecf26eb2ed7fb4e1958", "sha256:efbc618993c99ac08233512cfcc7a408de31201185b982cb085f62503bf3462c", "url:1ba53e71c9b345367b3e30413ef6b6856f66fe57d457ca21112e9ddb15fe2653", "url:459e48a2022eb787bb2187c077f58f9c847792efda0615f594a54fec68664984", "url:6e5d0813c62cd09d04d5e830a20798e4a4557977a71b9827913b07a690aeccd4", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:8dbd61a23fe02f1a9c498958b0f019a105be6ae9a5086a21b1cadb5192af5cbd", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -86,6 +86,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-28T02:17:35Z"
 thumbnail_retry_reason: "permission"
+title_before: "Giving Thanks Through Ordinary Hours: Psalm 106:1 | The Praise Garden"
+retitled_at: "2026-12-21"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
