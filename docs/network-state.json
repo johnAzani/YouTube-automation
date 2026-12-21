@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:22:52Z",
+  "generated_at": "2026-12-21T01:37:37Z",
   "monitor_generated_at": "2026-12-21T00:31:56.599999+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1905,
-    "published_longform": 685,
+    "published_total": 1906,
+    "published_longform": 686,
     "published_shorts": 1220,
-    "public_total": 1903,
-    "queued_longform": 113,
+    "public_total": 1904,
+    "queued_longform": 112,
     "queued_shorts": 70,
     "automations_ok": 15,
     "automations_total": 15,
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 183,
-        "published_longform": 59,
+        "published_total": 184,
+        "published_longform": 60,
         "published_shorts": 124,
         "thumbnail_pending": 0,
-        "public_total": 183,
-        "queued_longform": 13,
+        "public_total": 184,
+        "queued_longform": 12,
         "queued_other": 8,
         "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-SHIELDEXODUS2V3",
-        "title": "Pray This Exodus 2:3 Prayer for Divine Protection | Releasing What You Cannot Hold #Shorts",
-        "format": "short",
-        "youtube_video_id": "GJOyGvuUmVU",
-        "watch_url": "https://www.youtube.com/shorts/GJOyGvuUmVU",
-        "published_on": "2026-12-20",
-        "published_at": "2026-12-20T22:37:00Z"
+        "id": "0668",
+        "title": "Finding Courage When You Are Afraid: Deuteronomy 3:22",
+        "format": "longform",
+        "youtube_video_id": "P59jmfa5u9g",
+        "watch_url": "https://youtu.be/P59jmfa5u9g",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T01:36:10Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0668",
+      "slug": "finding-courage-when-you-are-afraid-deuteronomy-3-22",
+      "file": "0668-finding-courage-when-you-are-afraid-deuteronomy-3-22.md",
+      "title": "Finding Courage When You Are Afraid: Deuteronomy 3:22",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T01:36:10Z",
+      "youtube_video_id": "P59jmfa5u9g",
+      "watch_url": "https://youtu.be/P59jmfa5u9g",
+      "youtu_be_url": "https://youtu.be/P59jmfa5u9g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/P59jmfa5u9g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/P59jmfa5u9g/hqdefault.jpg",
+      "thumb_text": "HE SHALL FIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "8m 41s",
+      "words": 1362
+    },
     {
       "id": "1132",
       "slug": "courage-to-stand-in-the-midnight-watch-1-chronicles-19-13",
@@ -46447,19 +46471,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0668",
-        "slug": "finding-courage-when-you-are-afraid-deuteronomy-3-22",
-        "file": "0668-finding-courage-when-you-are-afraid-deuteronomy-3-22.md",
-        "title": "Finding Courage When You Are Afraid: Deuteronomy 3:22",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1362
       },
       {
         "id": "0669",

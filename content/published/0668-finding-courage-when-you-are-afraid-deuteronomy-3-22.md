@@ -2,7 +2,7 @@
 id: 0668
 title: 'Finding Courage When You Are Afraid: Deuteronomy 3:22'
 slug: finding-courage-when-you-are-afraid-deuteronomy-3-22
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T01:36:10Z"
+youtube_video_id: "P59jmfa5u9g"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:024a79bf4181d1294dca62fd742ff9050a4820fb00525f167a09d566e75c8ab6", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:9735fcbd8aa26396c8a52be4af54d421a0242546615dd7e33832e7377537586b", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:d764c27828f7b8370887ddb45e676a0a7a3cdbf16c352fdf33509e35b0499381", "sha256:e7916f3546503d202c1284737177d157ffd9773cd05473aa7c0773dc759bbcae", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:28088c38c41ce4e5c182857d2a58f95b7186ff2e0352428e84e8cea51aece0f5", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:8160292dfa8c60e76cab8113cc88dd9a8047eaa82cf19e65a3dfa49797bb84a4", "url:99fb1deac92d22711262834944bfaade697e4aa94753190221d594b87ca90f08", "url:d3851f4bc1227ffba8b2d6d25b81506c23fe2f3adc790ea354502d136b4491a8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 520.92
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_24288b434d2dad92.mp4"
+thumbnail_backdrop_id: "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd"
 ---
 
 ## Scene 1 — The Call to the Strong Tower
