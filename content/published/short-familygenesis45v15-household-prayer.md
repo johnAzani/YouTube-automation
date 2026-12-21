@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GENESIS 45:15", "A PRAYER FOR", "FAMILY RECONCILIATION", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_a7ec3b31be889695.mp4"
 thumbnail_backdrop_id: "url:65524091a11a7971ad2f5626e648ca2c726fdfa8ba5790f7e05cbe7193106032"
+thumbnail_retry_after: "2026-12-28T02:17:25Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Old family wounds still ache at your table. Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him. Lord, Joseph chose to embrace the very brothers who hurt him. When quiet distance or old bitterness settles in our home, soften our hearts. Grant us courage to speak in grace and mend what was broken. Where silence built walls between loved ones, break them down with mercy. Fill our living rooms with honest words, true forgiveness, and steady peace. Guard our household in your tender love. Amen. Forgive those who hurt you at home.

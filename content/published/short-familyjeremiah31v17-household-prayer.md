@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["HOPE FOR YOUR", "WANDERING CHILD", "JEREMIAH 31:17", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-21T01:09:08Z"
+thumbnail_retry_after: "2026-12-28T02:17:25Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your wandering child is not beyond God's reach. You look into an empty bedroom tonight and wonder if they will ever turn back toward home. Hear this promise of comfort from the Lord in scripture: And there is hope in thine end, saith the LORD, that thy children shall come again to their own border. Lord, we place our sons and daughters into Your strong and merciful hands today. Quiet the anxious fears in our hearts and guard their steps through every distance. Soften their spirit, draw them back to Your truth, and restore peace under this roof. Amen. Remember that your wandering child is not beyond God's reach.

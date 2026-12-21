@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["LUKE 24:53 PRAYER", "LUKE 24:53", "PRAISE ON AN ORDINARY DAY", "A SHORT PRAYER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_8064bb4f6f53d6a0.mp4"
 thumbnail_backdrop_id: "url:56b6a3e1113c42543c03fd484152be4ec8fd23103f569cbd5e4e2bc3c6dc9a7a"
+thumbnail_retry_after: "2026-12-28T02:17:35Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Praise on an ordinary day The Praise Garden reads: And were continually in the temple, praising and blessing God. Amen. Jesus, Your friends went back to a familiar place with such joy after Your ascension. I often save my loudest thanks for the day something extraordinary happens. Today I have the same road home, the same errands and the same dishes waiting. Put a song of gratitude on my lips as I turn the familiar corner. Let the sound of praise find a home in the ordinary routines of my week. Amen.
