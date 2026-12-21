@@ -1,13 +1,13 @@
 {
  "channels": [
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "secret-place",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 3,
+   "ready": 7,
    "sources": 10,
    "standalone_examples": [
     "Romans 15:33",
@@ -20,13 +20,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer2",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 4,
+   "ready": 6,
    "sources": 10,
    "standalone_examples": [
     "1 Chronicles 16:40",
@@ -39,13 +39,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer3",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 5,
+   "ready": 5,
    "sources": 15,
    "standalone_examples": [
     "2 Timothy 2:6",
@@ -58,13 +58,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer4",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 3,
+   "ready": 7,
    "sources": 10,
    "standalone_examples": [
     "1 Corinthians 11:23",
@@ -77,13 +77,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer5",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 4,
+   "ready": 6,
    "sources": 10,
    "standalone_examples": [
     "Ruth 4:16",
@@ -96,13 +96,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer6",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 3,
+   "ready": 7,
    "sources": 13,
    "standalone_examples": [
     "John 11:3",
@@ -115,13 +115,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer7",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 4,
+   "ready": 6,
    "sources": 9,
    "standalone_examples": [
     "Acts 27:35",
@@ -134,13 +134,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer8",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 3,
+   "ready": 7,
    "sources": 11,
    "standalone_examples": [
     "Acts 23:16",
@@ -153,13 +153,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer9",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 3,
+   "ready": 7,
    "sources": 10,
    "standalone_examples": [
     "1 Timothy 4:3",
@@ -172,13 +172,13 @@
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer10",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
+   "needed_for_target": 4,
+   "ready": 6,
    "sources": 9,
    "standalone_examples": [
     "1 Kings 3:28",
@@ -194,15 +194,15 @@
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "daily_slots": 5,
  "dry": [],
- "generated_at": "2026-12-20T10:23:59.533247+00:00",
- "needed_for_target": 0,
+ "generated_at": "2026-12-21T06:22:50.462501+00:00",
+ "needed_for_target": 36,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "ready_target": 10,
  "schema": 1,
- "sentence": "Every channel holds at least 2 ready Shorts.",
+ "sentence": "Every channel holds at least 2 ready Shorts. Additional Shorts needed for the two-day target: 36.",
  "total_sources": 107,
  "under_day": [],
  "under_floor": []
