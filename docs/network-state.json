@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:55:03Z",
+  "generated_at": "2026-12-21T19:56:20Z",
   "monitor_generated_at": "2026-12-21T16:33:50.189742+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1940,
+    "published_total": 1941,
     "published_longform": 692,
-    "published_shorts": 1248,
-    "public_total": 1938,
+    "published_shorts": 1249,
+    "public_total": 1939,
     "queued_longform": 109,
-    "queued_shorts": 86,
+    "queued_shorts": 85,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 187,
+        "published_total": 188,
         "published_longform": 70,
-        "published_shorts": 117,
-        "thumbnail_pending": 187,
-        "public_total": 187,
+        "published_shorts": 118,
+        "thumbnail_pending": 188,
+        "public_total": 188,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "1163",
-        "title": "Blessing Over Your Descendants: Job 5:25 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "lmMNZrt16Hk",
-        "watch_url": "https://youtu.be/lmMNZrt16Hk",
+        "id": "SHORT-FAMILYDEUTERONOMY16V11",
+        "title": "Pray This Deuteronomy 16:11 Family Prayer Over Your Home | Your God #Shorts",
+        "format": "short",
+        "youtube_video_id": "PA_h71RXJHk",
+        "watch_url": "https://www.youtube.com/shorts/PA_h71RXJHk",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T16:01:27Z"
+        "published_at": "2026-12-21T19:54:56Z"
       },
       "next_queued_longform": {
         "id": "1164",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familydeuteronomy16v11",
-        "scripture": "Deuteronomy 16:11",
+        "short": "short-familygenesis24v23",
+        "scripture": "Genesis 24:23",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYDEUTERONOMY16V11",
+      "slug": "short-familydeuteronomy16v11-household-prayer",
+      "file": "short-familydeuteronomy16v11-household-prayer.md",
+      "title": "Pray This Deuteronomy 16:11 Family Prayer Over Your Home | Your God #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T19:54:56Z",
+      "youtube_video_id": "PA_h71RXJHk",
+      "watch_url": "https://www.youtube.com/shorts/PA_h71RXJHk",
+      "youtu_be_url": "https://youtu.be/PA_h71RXJHk",
+      "shorts_url": "https://www.youtube.com/shorts/PA_h71RXJHk",
+      "studio_url": "https://studio.youtube.com/video/PA_h71RXJHk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PA_h71RXJHk/hqdefault.jpg",
+      "thumb_text": "REJOICE \u00b7 BEFORE THE",
+      "thumbnail_pending": true,
+      "duration_label": "42s",
+      "words": 662
+    },
     {
       "id": "SHORT-MIDNIGHT2TIMOTHY1V3",
       "slug": "short-midnight2timothy1v3-midnight-prayer",
@@ -48678,17 +48702,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-familydeuteronomy16v11",
-        "file": "0000-short-familydeuteronomy16v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 16:11",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familygenesis24v23",
