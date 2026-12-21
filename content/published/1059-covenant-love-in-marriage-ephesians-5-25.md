@@ -1,6 +1,6 @@
 ---
 id: '1059'
-title: 'Covenant Love in Marriage: Ephesians 5:25 | The Family Altar'
+title: "When Your Marriage Needs Renewal: Ephesians 5:25 | The Family Altar"
 slug: covenant-love-in-marriage-ephesians-5-25
 status: published
 channel: prayer5
@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-14"
 published_at: "2026-12-14T11:41:15Z"
 youtube_video_id: "XTZjMQYJ8mk"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:037853b46d15459048feec04af310a95c1a3ebf84440bec68d82853d18d28d0e", "sha256:10cdc47078af35ce3451449cad7d46cb7ddfedaf9886e919055e505397dad822", "sha256:5641f67f099b327cc996385b555b7b9c93cb1bd7276d605fa0b35eac6b47d0cc", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:4f7ab3da05235fb1c6f9d6a30b6abec84b8245a863a88603a54c03032f3349a4", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:5825f0f43a46b94e2a72e29d88405791cb66764fc5cfe62ef8ef45593b5f2b92", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522", "url:e94c7f0298cff8bbedab3292525af4e9dbb73f7dbe510bd22edd3d7b43862056"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -88,6 +88,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-21T12:13:08Z"
 thumbnail_retry_reason: "permission"
+title_before: "Covenant Love in Marriage: Ephesians 5:25 | The Family Altar"
+retitled_at: "2026-12-21"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Foundation of Covenant Marriage
