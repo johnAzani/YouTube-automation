@@ -2,7 +2,7 @@
 id: 0862
 title: "Seeing Through Spiritual Darkness: Ephesians 1:17-18 | The Guided Path"
 slug: clarity-when-the-path-is-unclear-ephesians-1-17-18
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T20:42:46Z"
+youtube_video_id: "9SPCbLX7q00"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1642212ae8f0903b758d2a224e19f218d6f480b955e786a120bff449ccc5bfde", "sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:28142829ed1493ec824b62a1444f1822499e7c3e62af497e7703dc592651f60c", "sha256:8d33b3aa3f06e07e823f655f8af947e0db0132173a3583fb1511e390aa5c19b2", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "sha256:e7916f3546503d202c1284737177d157ffd9773cd05473aa7c0773dc759bbcae", "url:28088c38c41ce4e5c182857d2a58f95b7186ff2e0352428e84e8cea51aece0f5", "url:4a63bb27be10dc54e890b203f38d462e1c87c0ea1345d1d6ce6923996dfeb5b8", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:8231d09cef013ac58a08a3cf0fae051e25a8f37c89176702f3db76f71721358c", "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 340.92
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_2ee7b4eee237d0a1.mp4"
+thumbnail_backdrop_id: "url:28088c38c41ce4e5c182857d2a58f95b7186ff2e0352428e84e8cea51aece0f5"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
