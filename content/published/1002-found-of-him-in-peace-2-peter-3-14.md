@@ -2,7 +2,7 @@
 id: '1002'
 title: 'Found of Him in Peace: 2 Peter 3:14 | The Secret Place'
 slug: found-of-him-in-peace-2-peter-3-14
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T20:46:50Z"
+youtube_video_id: "yg7qBtiSeR4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0c3f780e8f203567e16162a9c828aa51aa2fe5bf51158a1af3f5326dfdfeda3a", "sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:2ab07f71e095876feecdfe0a9f312593376f9933f9d8a5dfce719ecc66a458ef", "sha256:4f00f2e72352d53188941e0a8ead900c8cf6d63771878f1ac0f61de2abfd11b7", "sha256:6c9d3c6da6b0dd70eeca0bc91efd97537e524e39b5e89922ef5963171a61cd46", "sha256:91244a5f0fe711362cddf62a04b5525716105f287fe5fd15dd1794277eab3d71", "url:0e8c4bdfebc9b812a1a982c1991143534f53b7063ef1b9ff8fb9336586a57132", "url:52b514388d831c1e99fb26389c610f5fe70082421ada3fae3db320deca02e480", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:bfb5ce86ad98e489541f201649db22687092f5146728ab613b97187df15da871", "url:d935e1bf557b1d0c7cbdc26cdb48af0f896cca299b0f020c4b7663e53f84b4a8", "url:e4389760c27aaf8150d0d247b6f70484287d4cf78adcf4b6217c358326a02454"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 574.68
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_40a209e2fdc988d5.mp4"
+thumbnail_backdrop_id: "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00"
 ---
 
 ## Scene 1 — The Midnight Silence and the Waiting Heart
