@@ -2,7 +2,7 @@
 id: '1140'
 title: 'Finding Provision in Unexpected Places: 1 Samuel 10:4'
 slug: finding-provision-in-unexpected-places-1-samuel-10-4
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T12:58:55Z"
+youtube_video_id: "2mWRiiMGzk4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:66b3c2f39007bc657c4cac892171c7a406a94f139f34f540bcb5088b7b01a68c", "sha256:703bd912e79064ba852c42c387f2051f17245d6c21ac641be3b49401bb3c3a30", "sha256:7f7a2d8ee0905d74f13897b822f55bb74f59a2d8c0b47466081f00f9c6ddf858", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:b3c51626367c75d6e1739a62fc0629b36daec36f0e67ef45217b49b397ed23b0", "url:c188ee22e7fea9fdab56fcc7e4e4ee40cc636acb4812df5dcde04cc6dee2d59b", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 419.46
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_5d37cde438a7138e.mp4"
+thumbnail_backdrop_id: "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07"
 ---
 
 ## Scene 1 — The Unexpected Gift

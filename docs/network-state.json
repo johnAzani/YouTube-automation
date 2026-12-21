@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:19:08Z",
+  "generated_at": "2026-12-21T13:00:29Z",
   "monitor_generated_at": "2026-12-21T10:56:05.974025+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1925,
-    "published_longform": 688,
+    "published_total": 1926,
+    "published_longform": 689,
     "published_shorts": 1237,
-    "public_total": 1923,
-    "queued_longform": 112,
+    "public_total": 1924,
+    "queued_longform": 111,
     "queued_shorts": 89,
     "automations_ok": 15,
     "automations_total": 15,
@@ -436,28 +436,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 190,
-        "published_longform": 65,
+        "published_total": 191,
+        "published_longform": 66,
         "published_shorts": 125,
         "thumbnail_pending": 0,
-        "public_total": 190,
-        "queued_longform": 10,
+        "public_total": 191,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1KINGS18V4",
-        "title": "Pray This 1 Kings 18:4 Prayer for Open Doors & Provision | Sustained In Shelter #Shorts",
-        "format": "short",
-        "youtube_video_id": "V_KE65HpIFY",
-        "watch_url": "https://www.youtube.com/shorts/V_KE65HpIFY",
-        "published_on": "2026-12-21",
-        "published_at": "2026-12-21T09:18:22Z"
-      },
-      "next_queued_longform": {
         "id": "1140",
         "title": "Finding Provision in Unexpected Places: 1 Samuel 10:4",
-        "words": 1124,
+        "format": "longform",
+        "youtube_video_id": "2mWRiiMGzk4",
+        "watch_url": "https://youtu.be/2mWRiiMGzk4",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T12:58:55Z"
+      },
+      "next_queued_longform": {
+        "id": "1141",
+        "title": "When You Have Enough: Deuteronomy 8:10 | The Provision Table",
+        "words": 1295,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1140",
+      "slug": "finding-provision-in-unexpected-places-1-samuel-10-4",
+      "file": "1140-finding-provision-in-unexpected-places-1-samuel-10-4.md",
+      "title": "Finding Provision in Unexpected Places: 1 Samuel 10:4",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T12:58:55Z",
+      "youtube_video_id": "2mWRiiMGzk4",
+      "watch_url": "https://youtu.be/2mWRiiMGzk4",
+      "youtu_be_url": "https://youtu.be/2mWRiiMGzk4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/2mWRiiMGzk4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2mWRiiMGzk4/hqdefault.jpg",
+      "thumb_text": "TWO LOAVES PROVISION",
+      "thumbnail_pending": false,
+      "duration_label": "6m 59s",
+      "words": 1124
+    },
     {
       "id": "SHORT-MIDDAYPHILIPPIANS2V13",
       "slug": "short-middayphilippians2v13-midday-prayer",
@@ -47798,19 +47822,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1532
-      },
-      {
-        "id": "1140",
-        "slug": "finding-provision-in-unexpected-places-1-samuel-10-4",
-        "file": "1140-finding-provision-in-unexpected-places-1-samuel-10-4.md",
-        "title": "Finding Provision in Unexpected Places: 1 Samuel 10:4",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1124
       },
       {
         "id": "1141",
