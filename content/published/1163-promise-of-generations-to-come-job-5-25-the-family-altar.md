@@ -2,7 +2,7 @@
 id: '1163'
 title: "Blessing Over Your Descendants: Job 5:25 | The Family Altar"
 slug: promise-of-generations-to-come-job-5-25-the-family-altar
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T16:01:27Z"
+youtube_video_id: "lmMNZrt16Hk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:170a91da51c617a6e456f42c27d0a7ef49231099812d0342d348e72ba35851cd", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "sha256:e7916f3546503d202c1284737177d157ffd9773cd05473aa7c0773dc759bbcae", "url:28088c38c41ce4e5c182857d2a58f95b7186ff2e0352428e84e8cea51aece0f5", "url:2a60c84e1f3fc6513d2a68f66ec2721123dab283cdc63ef32927229bd1bbb718", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 369.62
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

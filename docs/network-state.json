@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:46:00Z",
+  "generated_at": "2026-12-21T16:03:02Z",
   "monitor_generated_at": "2026-12-21T10:56:05.974025+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1935,
-    "published_longform": 690,
-    "published_shorts": 1245,
-    "public_total": 1933,
-    "queued_longform": 110,
-    "queued_shorts": 81,
+    "published_total": 1937,
+    "published_longform": 691,
+    "published_shorts": 1246,
+    "public_total": 1935,
+    "queued_longform": 109,
+    "queued_shorts": 80,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -300,33 +300,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 185,
-        "published_longform": 69,
-        "published_shorts": 116,
-        "thumbnail_pending": 185,
-        "public_total": 185,
-        "queued_longform": 10,
+        "published_total": 187,
+        "published_longform": 70,
+        "published_shorts": 117,
+        "thumbnail_pending": 187,
+        "public_total": 187,
+        "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-FAMILY2KINGS8V2",
-        "title": "Pray This 2 Kings 8:2 Family Prayer Over Your Home | When Your Household Must Move #Shorts",
-        "format": "short",
-        "youtube_video_id": "7bWY3aKyJVE",
-        "watch_url": "https://www.youtube.com/shorts/7bWY3aKyJVE",
-        "published_on": "2026-12-21",
-        "published_at": "2026-12-21T09:11:28Z"
-      },
-      "next_queued_longform": {
         "id": "1163",
         "title": "Blessing Over Your Descendants: Job 5:25 | The Family Altar",
-        "words": 972,
+        "format": "longform",
+        "youtube_video_id": "lmMNZrt16Hk",
+        "watch_url": "https://youtu.be/lmMNZrt16Hk",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T16:01:27Z"
+      },
+      "next_queued_longform": {
+        "id": "1164",
+        "title": "Guidance for Raising Your Children: Proverbs 23:24 | The Family Altar",
+        "words": 893,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family2timothy1v16",
-        "scripture": "2 Timothy 1:16",
+        "short": "short-familydeuteronomy16v11",
+        "scripture": "Deuteronomy 16:11",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1163",
+      "slug": "promise-of-generations-to-come-job-5-25-the-family-altar",
+      "file": "1163-promise-of-generations-to-come-job-5-25-the-family-altar.md",
+      "title": "Blessing Over Your Descendants: Job 5:25 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T16:01:27Z",
+      "youtube_video_id": "lmMNZrt16Hk",
+      "watch_url": "https://youtu.be/lmMNZrt16Hk",
+      "youtu_be_url": "https://youtu.be/lmMNZrt16Hk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/lmMNZrt16Hk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lmMNZrt16Hk/hqdefault.jpg",
+      "thumb_text": "THY SEED SHALL BE",
+      "thumbnail_pending": true,
+      "duration_label": "6m 10s",
+      "words": 972
+    },
+    {
       "id": "SHORT-GUIDED1CORINTHIANS2V5",
       "slug": "short-guided1corinthians2v5-guidance-prayer",
       "file": "short-guided1corinthians2v5-guidance-prayer.md",
@@ -877,6 +901,30 @@
       "thumbnail_pending": true,
       "duration_label": "51s",
       "words": 646
+    },
+    {
+      "id": "SHORT-FAMILY2TIMOTHY1V16",
+      "slug": "short-family2timothy1v16-household-prayer",
+      "file": "short-family2timothy1v16-household-prayer.md",
+      "title": "Pray This 2 Timothy 1:16 Family Prayer Over Your Home | When You Gave Comfort Today #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T15:26:22Z",
+      "youtube_video_id": "PvQlWnDtAWY",
+      "watch_url": "https://www.youtube.com/shorts/PvQlWnDtAWY",
+      "youtu_be_url": "https://youtu.be/PvQlWnDtAWY",
+      "shorts_url": "https://www.youtube.com/shorts/PvQlWnDtAWY",
+      "studio_url": "https://studio.youtube.com/video/PvQlWnDtAWY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PvQlWnDtAWY/hqdefault.jpg",
+      "thumb_text": "PRAYER FOR \u00b7 THE ONES WHO",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 674
     },
     {
       "id": "0861",
@@ -48105,19 +48153,6 @@
         "words": 1092
       },
       {
-        "id": "1163",
-        "slug": "promise-of-generations-to-come-job-5-25-the-family-altar",
-        "file": "1163-promise-of-generations-to-come-job-5-25-the-family-altar.md",
-        "title": "Blessing Over Your Descendants: Job 5:25 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 972
-      },
-      {
         "id": "1164",
         "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-24",
         "file": "1164-the-joy-of-parenting-in-gods-wisdom-proverbs-23-24.md",
@@ -48561,17 +48596,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-family2timothy1v16",
-        "file": "0000-short-family2timothy1v16.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Timothy 1:16",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familydeuteronomy16v11",
         "file": "0000-short-familydeuteronomy16v11.yml",
