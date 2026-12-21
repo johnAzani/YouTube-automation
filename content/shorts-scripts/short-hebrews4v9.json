@@ -1,0 +1,281 @@
+{
+  "key": "short-hebrews4v9",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "A REST REMAINS",
+    "FOR YOUR WEARY MIND"
+  ],
+  "poster": [
+    "NIGHT PRAYER",
+    "HEBREWS 4:9",
+    "FIND REST TONIGHT",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm dark lake night stars mist",
+    "single candle burning in dark quiet room",
+    "moonlight on calm ocean water night",
+    "peaceful forest night moonlight canopy",
+    "gentle night sky starry night calm mountains",
+    "soft candle glow night quiet still water"
+  ],
+  "scenes": [
+    {
+      "a": "The weight of today won't let you sleep.",
+      "img": "short-hebrews4v9-scene-01.jpg",
+      "kicker": "HEAVY NIGHT",
+      "sub": "THE WEIGHT STILL IN YOUR HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You carried tasks, hard conversations, and unanswered questions through every single hour until your pillow felt heavy.",
+      "img": "short-hebrews4v9-scene-02.jpg",
+      "kicker": "RESTLESS HOUR",
+      "sub": "CARRYING THE DAY INTO THE DARK",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the promise of Scripture tonight: There remaineth therefore a rest to the people of God.",
+      "img": "short-hebrews4v9-scene-03.jpg",
+      "kicker": "PROMISED REST",
+      "sub": "HEBREWS 4:9",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, we bring you the unfinished work, the tired body, and the thoughts that refuse to quiet down in the dark.",
+      "img": "short-hebrews4v9-scene-04.jpg",
+      "kicker": "LAY IT DOWN",
+      "sub": "TURNING TO GOD IN THE QUIET",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant this weary soul your sacred stillness, release every knot of anxiety, and guard our minds in true peace.",
+      "img": "short-hebrews4v9-scene-05.jpg",
+      "kicker": "SACRED STILLNESS",
+      "sub": "PEACE FOR THE WEARY MIND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We rest secure in your endless care, Amen, even when the weight of today won't let you sleep.",
+      "img": "short-hebrews4v9-scene-06.jpg",
+      "kicker": "SLEEP IN PEACE",
+      "sub": "RESTING IN HIS FAITHFUL CARE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The weight of today won't let you sleep."
+    ],
+    [
+      3,
+      11,
+      "You carried tasks, hard conversations, and unanswered questions through every single hour until your pillow felt heavy."
+    ],
+    [
+      11,
+      20,
+      "Hear the promise of Scripture tonight: There remaineth therefore a rest to the people of God."
+    ],
+    [
+      20,
+      31,
+      "Father, we bring you the unfinished work, the tired body, and the thoughts that refuse to quiet down in the dark."
+    ],
+    [
+      31,
+      45,
+      "Grant this weary soul your sacred stillness, release every knot of anxiety, and guard our minds in true peace."
+    ],
+    [
+      45,
+      56,
+      "We rest secure in your endless care, Amen, even when the weight of today won't let you sleep."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE WEIGHT OF TODAY",
+        "WON'T LET YOU SLEEP"
+      ],
+      [
+        "WEIGHT",
+        "SLEEP"
+      ],
+      "HEBREWS 4:9"
+    ],
+    [
+      3,
+      11,
+      [
+        "YOU CARRIED TASKS AND WORRIES",
+        "THROUGH EVERY SINGLE HOUR",
+        "UNTIL YOUR PILLOW FELT HEAVY"
+      ],
+      [
+        "CARRIED",
+        "PILLOW",
+        "HEAVY"
+      ],
+      "HEBREWS 4:9"
+    ],
+    [
+      11,
+      20,
+      [
+        "THERE REMAINETH THEREFORE",
+        "A REST TO THE PEOPLE",
+        "OF GOD"
+      ],
+      [
+        "REMAINETH",
+        "REST",
+        "GOD"
+      ],
+      "HEBREWS 4:9"
+    ],
+    [
+      20,
+      31,
+      [
+        "FATHER WE BRING YOU",
+        "THE UNFINISHED WORK AND THOUGHTS",
+        "THAT REFUSE TO QUIET DOWN"
+      ],
+      [
+        "UNFINISHED",
+        "QUIET",
+        "DARK"
+      ],
+      "HEBREWS 4:9"
+    ],
+    [
+      31,
+      45,
+      [
+        "GRANT THIS WEARY SOUL",
+        "YOUR SACRED STILLNESS AND PEACE",
+        "GUARDING OUR MINDS TONIGHT"
+      ],
+      [
+        "STILLNESS",
+        "PEACE",
+        "GUARD"
+      ],
+      "HEBREWS 4:9"
+    ],
+    [
+      45,
+      56,
+      [
+        "WE REST SECURE IN YOUR CARE",
+        "EVEN WHEN THE WEIGHT OF TODAY",
+        "WON'T LET YOU SLEEP"
+      ],
+      [
+        "REST",
+        "WEIGHT",
+        "SLEEP"
+      ],
+      "HEBREWS 4:9"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The weight of today won't let you sleep.",
+      "kind": "phrase",
+      "words": [
+        "WEIGHT",
+        "SLEEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "until your pillow felt heavy.",
+      "kind": "phrase",
+      "words": [
+        "PILLOW",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "There remaineth therefore a rest to the people of God.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "PEOPLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "the thoughts that refuse to quiet down in the dark.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "DARK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "guard our minds in true peace.",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "even when the weight of today won't let you sleep.",
+      "kind": "phrase",
+      "words": [
+        "WEIGHT",
+        "SLEEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Hebrews 4:9",
+  "scripture_translation": "kjv"
+}
