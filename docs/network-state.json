@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:09:36Z",
+  "generated_at": "2026-12-21T02:10:46Z",
   "monitor_generated_at": "2026-12-21T00:31:56.599999+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1910,
+    "published_total": 1911,
     "published_longform": 686,
-    "published_shorts": 1224,
-    "public_total": 1908,
+    "published_shorts": 1225,
+    "public_total": 1909,
     "queued_longform": 112,
-    "queued_shorts": 66,
+    "queued_shorts": 65,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 195,
+        "published_total": 196,
         "published_longform": 77,
-        "published_shorts": 118,
+        "published_shorts": 119,
         "thumbnail_pending": 0,
-        "public_total": 195,
+        "public_total": 196,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYGALATIANS6V4",
-        "title": "Say This Galatians 6:4 Prayer for Strength at Noon | Leave The Scoreboard #Shorts",
+        "id": "SHORT-MIDDAYHEBREWS6V11",
+        "title": "Say This Hebrews 6:11 Prayer for Strength at Noon | Heavy This Afternoon #Shorts",
         "format": "short",
-        "youtube_video_id": "NOuWKNl8p9M",
-        "watch_url": "https://www.youtube.com/shorts/NOuWKNl8p9M",
-        "published_on": "2026-12-20",
-        "published_at": "2026-12-20T22:25:15Z"
+        "youtube_video_id": "MwDBTiwYRzk",
+        "watch_url": "https://www.youtube.com/shorts/MwDBTiwYRzk",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T02:09:07Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayhebrews6v11",
-        "scripture": "Hebrews 6:11",
+        "short": "short-middaynehemiah4v6",
+        "scripture": "Nehemiah 4:6",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYHEBREWS6V11",
+      "slug": "short-middayhebrews6v11-midday-prayer",
+      "file": "short-middayhebrews6v11-midday-prayer.md",
+      "title": "Say This Hebrews 6:11 Prayer for Strength at Noon | Heavy This Afternoon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T02:09:07Z",
+      "youtube_video_id": "MwDBTiwYRzk",
+      "watch_url": "https://www.youtube.com/shorts/MwDBTiwYRzk",
+      "youtu_be_url": "https://youtu.be/MwDBTiwYRzk",
+      "shorts_url": "https://www.youtube.com/shorts/MwDBTiwYRzk",
+      "studio_url": "https://studio.youtube.com/video/MwDBTiwYRzk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MwDBTiwYRzk/hqdefault.jpg",
+      "thumb_text": "WHEN EFFORT FEELS \u00b7 HEAVY",
+      "thumbnail_pending": false,
+      "duration_label": "58s",
+      "words": 631
+    },
     {
       "id": "SHORT-PROVISIONJAMES2V16",
       "slug": "short-provisionjames2v16-stewardship-prayer",
@@ -48305,17 +48329,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayhebrews6v11",
-        "file": "0000-short-middayhebrews6v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Hebrews 6:11",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaynehemiah4v6",
