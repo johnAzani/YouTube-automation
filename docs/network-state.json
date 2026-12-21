@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:57:18Z",
+  "generated_at": "2026-12-21T19:58:01Z",
   "monitor_generated_at": "2026-12-21T16:33:50.189742+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1942,
+    "published_total": 1943,
     "published_longform": 692,
-    "published_shorts": 1250,
-    "public_total": 1940,
+    "published_shorts": 1251,
+    "public_total": 1941,
     "queued_longform": 109,
-    "queued_shorts": 84,
+    "queued_shorts": 82,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
+        "published_total": 201,
         "published_longform": 78,
-        "published_shorts": 122,
+        "published_shorts": 123,
         "thumbnail_pending": 0,
-        "public_total": 200,
+        "public_total": 201,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "2036",
-        "title": "Strength for the Struggle: Colossians 1:29 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "op7AcMhLSCE",
-        "watch_url": "https://youtu.be/op7AcMhLSCE",
+        "id": "SHORT-MIDDAY1CORINTHIANS4V12",
+        "title": "Say This 1 Corinthians 4:12 Prayer for Strength at Noon | When Criticized #Shorts",
+        "format": "short",
+        "youtube_video_id": "u8I-9gxIOo4",
+        "watch_url": "https://www.youtube.com/shorts/u8I-9gxIOo4",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T16:30:03Z"
+        "published_at": "2026-12-21T19:56:34Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midday1corinthians4v12",
-        "scripture": "1 Corinthians 4:12",
+        "short": "short-middayromans16v12",
+        "scripture": "Romans 16:12",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY1CORINTHIANS4V12",
+      "slug": "short-midday1corinthians4v12-midday-prayer",
+      "file": "short-midday1corinthians4v12-midday-prayer.md",
+      "title": "Say This 1 Corinthians 4:12 Prayer for Strength at Noon | When Criticized #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T19:56:34Z",
+      "youtube_video_id": "u8I-9gxIOo4",
+      "watch_url": "https://www.youtube.com/shorts/u8I-9gxIOo4",
+      "youtu_be_url": "https://youtu.be/u8I-9gxIOo4",
+      "shorts_url": "https://www.youtube.com/shorts/u8I-9gxIOo4",
+      "studio_url": "https://studio.youtube.com/video/u8I-9gxIOo4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/u8I-9gxIOo4/hqdefault.jpg",
+      "thumb_text": "PRAYER AT NOON \u00b7 FOR PATIENCE",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 639
+    },
     {
       "id": "SHORT-MORNINGEXODUS14V24",
       "slug": "short-morningexodus14v24-sunrise-prayer",
@@ -49124,17 +49148,6 @@
         "target_window_utc": "14:14"
       },
       {
-        "short": "short-midday1corinthians4v12",
-        "file": "0000-short-midday1corinthians4v12.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Corinthians 4:12",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
         "short": "short-middayromans16v12",
         "file": "0000-short-middayromans16v12.yml",
         "companion_longform_id": "",
@@ -49595,17 +49608,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-middayhebrews6v11",
-        "file": "2043-short-middayhebrews6v11.yml",
-        "companion_longform_id": "2043",
-        "scripture": "Hebrews 6:11",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-healingjob2v13",
