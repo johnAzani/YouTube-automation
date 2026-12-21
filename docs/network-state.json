@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:08:28Z",
+  "generated_at": "2026-12-21T02:08:53Z",
   "monitor_generated_at": "2026-12-21T00:31:56.599999+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1908,
+    "published_total": 1909,
     "published_longform": 686,
-    "published_shorts": 1222,
-    "public_total": 1906,
+    "published_shorts": 1223,
+    "public_total": 1907,
     "queued_longform": 112,
-    "queued_shorts": 68,
+    "queued_shorts": 67,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 174,
+        "published_total": 175,
         "published_longform": 61,
-        "published_shorts": 113,
-        "thumbnail_pending": 174,
-        "public_total": 174,
+        "published_shorts": 114,
+        "thumbnail_pending": 175,
+        "public_total": 175,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GARDENEXODUS15V21",
-        "title": "Who Shared Your Joy? | Pray This Exodus 15:21 Prayer of Thanksgiving #Shorts",
+        "id": "SHORT-GARDENLUKE24V53",
+        "title": "Pray This Luke 24:53 Prayer of Thanksgiving | Praise On An Ordinary Day #Shorts",
         "format": "short",
-        "youtube_video_id": "iSN9WIItYtY",
-        "watch_url": "https://www.youtube.com/shorts/iSN9WIItYtY",
-        "published_on": "2026-12-20",
-        "published_at": "2026-12-20T22:41:24Z"
+        "youtube_video_id": "ucp9XweE240",
+        "watch_url": "https://www.youtube.com/shorts/ucp9XweE240",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T02:07:15Z"
       },
       "next_queued_longform": {
         "id": "0761",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenluke24v53",
-        "scripture": "Luke 24:53",
+        "short": "short-gardennehemiah11v17",
+        "scripture": "Nehemiah 11:17",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENLUKE24V53",
+      "slug": "short-gardenluke24v53-thanksgiving-prayer",
+      "file": "short-gardenluke24v53-thanksgiving-prayer.md",
+      "title": "Pray This Luke 24:53 Prayer of Thanksgiving | Praise On An Ordinary Day #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T02:07:15Z",
+      "youtube_video_id": "ucp9XweE240",
+      "watch_url": "https://www.youtube.com/shorts/ucp9XweE240",
+      "youtu_be_url": "https://youtu.be/ucp9XweE240",
+      "shorts_url": "https://www.youtube.com/shorts/ucp9XweE240",
+      "studio_url": "https://studio.youtube.com/video/ucp9XweE240/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ucp9XweE240/hqdefault.jpg",
+      "thumb_text": "LUKE 24:53 PRAYER \u00b7 LUKE 24:53",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 631
+    },
     {
       "id": "SHORT-MORNINGJEREMIAH21V12",
       "slug": "short-morningjeremiah21v12-sunrise-prayer",
@@ -48004,17 +48028,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenluke24v53",
-        "file": "0000-short-gardenluke24v53.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 24:53",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardennehemiah11v17",
