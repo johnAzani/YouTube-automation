@@ -2,7 +2,7 @@
 id: 0861
 title: 'Asking for the Path We Should Take: Jeremiah 42:3 | The Guided Path'
 slug: asking-for-the-path-we-should-take-jeremiah-423-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T13:03:50Z"
+youtube_video_id: "nD8yK9ExQSA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:6dd599b1613996824eb8c17ea597b9ffe861663d2e6e9a7fccf8f6365e9f06bf", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:f7f3dabfb7deec295518359487a058452f0fb7a9b1bd0ac4f6a7e336cfeab327", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:d5b6a1e0831f13537581e8f7c704ec7146ea0118d777a83c8199ecb2013bef26", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e", "url:ffd55922c380ea3927a7440f1f1be9c28ba96d341c675f21de9cd7ed119bf665"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 607.94
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4cd91747468bacc6.mp4"
+thumbnail_backdrop_id: "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

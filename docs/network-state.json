@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:00:29Z",
+  "generated_at": "2026-12-21T13:04:58Z",
   "monitor_generated_at": "2026-12-21T10:56:05.974025+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1926,
-    "published_longform": 689,
+    "published_total": 1927,
+    "published_longform": 690,
     "published_shorts": 1237,
-    "public_total": 1924,
-    "queued_longform": 111,
+    "public_total": 1925,
+    "queued_longform": 110,
     "queued_shorts": 89,
     "automations_ok": 15,
     "automations_total": 15,
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 176,
-        "published_longform": 60,
+        "published_total": 177,
+        "published_longform": 61,
         "published_shorts": 116,
         "thumbnail_pending": 0,
-        "public_total": 176,
-        "queued_longform": 14,
+        "public_total": 177,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-GUIDED1CHRONICLES22V12",
-        "title": "Pray This 1 Chronicles 22:12 Prayer for God's Guidance | Unbalanced Numbers #Shorts",
-        "format": "short",
-        "youtube_video_id": "w-jhIdtz4Mw",
-        "watch_url": "https://www.youtube.com/shorts/w-jhIdtz4Mw",
+        "id": "0861",
+        "title": "Asking for the Path We Should Take: Jeremiah 42:3 | The Guided Path",
+        "format": "longform",
+        "youtube_video_id": "nD8yK9ExQSA",
+        "watch_url": "https://youtu.be/nD8yK9ExQSA",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T09:27:52Z"
+        "published_at": "2026-12-21T13:03:50Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0861",
+      "slug": "asking-for-the-path-we-should-take-jeremiah-423-the-guided-path",
+      "file": "0861-asking-for-the-path-we-should-take-jeremiah-423-the-guided-path.md",
+      "title": "Asking for the Path We Should Take: Jeremiah 42:3 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T13:03:50Z",
+      "youtube_video_id": "nD8yK9ExQSA",
+      "watch_url": "https://youtu.be/nD8yK9ExQSA",
+      "youtu_be_url": "https://youtu.be/nD8yK9ExQSA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/nD8yK9ExQSA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nD8yK9ExQSA/hqdefault.jpg",
+      "thumb_text": "SHEW US THE WAY",
+      "thumbnail_pending": false,
+      "duration_label": "10m 08s",
+      "words": 1587
+    },
     {
       "id": "1140",
       "slug": "finding-provision-in-unexpected-places-1-samuel-10-4",
@@ -47198,19 +47222,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0861",
-        "slug": "asking-for-the-path-we-should-take-jeremiah-423-the-guided-path",
-        "file": "0861-asking-for-the-path-we-should-take-jeremiah-423-the-guided-path.md",
-        "title": "Asking for the Path We Should Take: Jeremiah 42:3 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1587
       },
       {
         "id": "0862",
