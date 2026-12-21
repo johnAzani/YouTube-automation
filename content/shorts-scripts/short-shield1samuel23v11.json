@@ -1,0 +1,244 @@
+{
+  "key": "short-shield1samuel23v11",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "SEEKING CLARITY",
+    "IN UNCERTAINTY"
+  ],
+  "poster": [
+    "THE UNKNOWN PATH",
+    "GOD IS YOUR REFUGE",
+    "A PRAYER FOR TRUTH",
+    "HIS WORD STANDS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "ancient stone watchtower dawn",
+    "golden light rays through clouds",
+    "peaceful river at twilight",
+    "starlit valley silhouette",
+    "glowing embers in dark room"
+  ],
+  "scenes": [
+    {
+      "a": "That question weighs heavy upon your spirit tonight.",
+      "img": "short-shield1samuel23v11-scene-01.jpg",
+      "kicker": "HEAVY QUESTIONS",
+      "sub": "THE WEIGHT ON YOUR HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You are wondering if what you fear will truly come to pass.",
+      "img": "short-shield1samuel23v11-scene-02.jpg",
+      "kicker": "FEARFUL OUTCOMES",
+      "sub": "SEARCHING FOR THE TRUTH",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Will the men of Keilah deliver me up into his hand? will Saul come down, as thy servant hath heard? O LORD God of Israel, I beseech thee, tell thy servant. And the LORD said, He will come down.",
+      "img": "short-shield1samuel23v11-scene-03.jpg",
+      "kicker": "DIVINE GUIDANCE",
+      "sub": "THE SCRIPTURE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Lord, in this moment of doubt, I bring my uncertainty to you.",
+      "img": "short-shield1samuel23v11-scene-04.jpg",
+      "kicker": "BRINGING DOUBT",
+      "sub": "PRAYING FOR DIRECTION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Speak to my heart as you did your servant of old.",
+      "img": "short-shield1samuel23v11-scene-05.jpg",
+      "kicker": "HEAR HIS VOICE",
+      "sub": "SEEKING HIS COVERING",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant me the strength to walk in your light, even when the path ahead remains shadowed, so that my peace is found in your presence. That question weighs heavy upon your spirit tonight. Amen.",
+      "img": "short-shield1samuel23v11-scene-06.jpg",
+      "kicker": "HIS PEACE",
+      "sub": "RESTING IN HIM",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That question weighs heavy upon your spirit tonight."
+    ],
+    [
+      3,
+      8,
+      "You are wondering if what you fear will truly come to pass."
+    ],
+    [
+      8,
+      25,
+      "Will the men of Keilah deliver me up into his hand? will Saul come down, as thy servant hath heard? O LORD God of Israel, I beseech thee, tell thy servant. And the LORD said, He will come down."
+    ],
+    [
+      25,
+      35,
+      "Lord, in this moment of doubt, I bring my uncertainty to you."
+    ],
+    [
+      35,
+      45,
+      "Speak to my heart as you did your servant of old."
+    ],
+    [
+      45,
+      60,
+      "Grant me the strength to walk in your light, even when the path ahead remains shadowed, so that my peace is found in your presence. That question weighs heavy upon your spirit tonight. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT QUESTION",
+        "WEIGHS HEAVY",
+        "UPON YOUR SPIRIT",
+        "TONIGHT"
+      ],
+      [
+        "QUESTION",
+        "WEIGHS"
+      ],
+      "1 SAMUEL 23:11"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU ARE",
+        "WONDERING IF",
+        "WHAT YOU FEAR",
+        "WILL COME TO PASS"
+      ],
+      [
+        "WONDERING",
+        "FEAR"
+      ],
+      "1 SAMUEL 23:11"
+    ],
+    [
+      8,
+      25,
+      [
+        "WILL THE MEN",
+        "DELIVER ME",
+        "O LORD GOD",
+        "TELL THY SERVANT"
+      ],
+      [
+        "DELIVER",
+        "TELL"
+      ],
+      "1 SAMUEL 23:11"
+    ],
+    [
+      25,
+      35,
+      [
+        "LORD IN",
+        "THIS MOMENT",
+        "OF DOUBT",
+        "I BRING MY",
+        "UNCERTAINTY TO YOU"
+      ],
+      [
+        "DOUBT",
+        "UNCERTAINTY"
+      ],
+      "1 SAMUEL 23:11"
+    ],
+    [
+      35,
+      45,
+      [
+        "SPEAK TO",
+        "MY HEART",
+        "AS YOU DID",
+        "YOUR SERVANT"
+      ],
+      [
+        "SPEAK",
+        "HEART"
+      ],
+      "1 SAMUEL 23:11"
+    ],
+    [
+      45,
+      60,
+      [
+        "GRANT ME",
+        "THE STRENGTH",
+        "MY PEACE",
+        "TONIGHT"
+      ],
+      [
+        "STRENGTH",
+        "PEACE"
+      ],
+      "1 SAMUEL 23:11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That question weighs heavy upon your spirit tonight.",
+      "kind": "phrase",
+      "words": [
+        "QUESTION",
+        "WEIGHS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Will the men of Keilah deliver me up into his hand? will Saul come down, as thy servant hath heard? O LORD God of Israel, I beseech thee, tell thy servant. And the LORD said, He will come down.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "TELL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Samuel 23:11",
+  "scripture_translation": "kjv"
+}
