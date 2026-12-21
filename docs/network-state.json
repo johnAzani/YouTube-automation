@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:06:48Z",
+  "generated_at": "2026-12-21T20:07:41Z",
   "monitor_generated_at": "2026-12-21T16:33:50.189742+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1945,
+    "published_total": 1946,
     "published_longform": 692,
-    "published_shorts": 1253,
-    "public_total": 1943,
+    "published_shorts": 1254,
+    "public_total": 1944,
     "queued_longform": 109,
-    "queued_shorts": 80,
+    "queued_shorts": 79,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 178,
+        "published_total": 179,
         "published_longform": 62,
-        "published_shorts": 116,
-        "thumbnail_pending": 178,
-        "public_total": 178,
+        "published_shorts": 117,
+        "thumbnail_pending": 179,
+        "public_total": 179,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GARDEN1CHRONICLES16V33",
-        "title": "Pray This 1 Chronicles 16:33 Prayer of Thanksgiving | The Righteous Lord #Shorts",
+        "id": "SHORT-GARDEN1CORINTHIANS14V15",
+        "title": "Pray This 1 Corinthians 14:15 Prayer of Thanksgiving | The Thoughts Linger #Shorts",
         "format": "short",
-        "youtube_video_id": "CKKmi0nRwvw",
-        "watch_url": "https://www.youtube.com/shorts/CKKmi0nRwvw",
+        "youtube_video_id": "mzJkfG_JSoI",
+        "watch_url": "https://www.youtube.com/shorts/mzJkfG_JSoI",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T15:43:13Z"
+        "published_at": "2026-12-21T20:06:06Z"
       },
       "next_queued_longform": {
         "id": "0762",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden1corinthians14v15",
-        "scripture": "1 Corinthians 14:15",
+        "short": "short-garden2corinthians1v11",
+        "scripture": "2 Corinthians 1:11",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN1CORINTHIANS14V15",
+      "slug": "short-garden1corinthians14v15-thanksgiving-prayer",
+      "file": "short-garden1corinthians14v15-thanksgiving-prayer.md",
+      "title": "Pray This 1 Corinthians 14:15 Prayer of Thanksgiving | The Thoughts Linger #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T20:06:06Z",
+      "youtube_video_id": "mzJkfG_JSoI",
+      "watch_url": "https://www.youtube.com/shorts/mzJkfG_JSoI",
+      "youtu_be_url": "https://youtu.be/mzJkfG_JSoI",
+      "shorts_url": "https://www.youtube.com/shorts/mzJkfG_JSoI",
+      "studio_url": "https://studio.youtube.com/video/mzJkfG_JSoI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mzJkfG_JSoI/hqdefault.jpg",
+      "thumb_text": "THE HEART \u00b7 THAT LONGS",
+      "thumbnail_pending": true,
+      "duration_label": "43s",
+      "words": 640
+    },
     {
       "id": "SHORT-SHIELDACTS23V16",
       "slug": "short-shieldacts23v16-protection-prayer",
@@ -48875,17 +48899,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden1corinthians14v15",
-        "file": "0000-short-garden1corinthians14v15.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Corinthians 14:15",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-garden2corinthians1v11",
