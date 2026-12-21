@@ -23,7 +23,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 **Counted: 20.8 hours (42% of all watch hours read).**
 
-The threshold asks 93.1 hours a day for the 42 days left before it doubles; the channels run at 1.9 a day.
+The threshold asks 95.4 hours a day for the 41 days left before it doubles; the channels run at 1.9 a day.
 
 **Release length: 8 minutes.** the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that
 
@@ -37,11 +37,11 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 242 | 4,899 | 2% |
-| quiet | 58 | 1,066 | 1.5% |
+| hook | 248 | 4,986 | 1.9% |
+| quiet | 58 | 1,067 | 1.5% |
 | poster | 27 | 699 | 1.4% |
 
-Leader: **hook** at 2% click rate.
+Leader: **hook** at 1.9% click rate.
 
 ### How long a release should be
 
@@ -59,13 +59,13 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | click rate to 4% | 2.7 |
 | watch time to 3 minutes and a 4% click rate | 2.7 |
 
-The threshold asks 95.24 hours a day; the channels produce 0.888. With both format levers at their documented levels it would be 2.71. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 16,265 impressions a day where it serves 462. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 97.56 hours a day; the channels produce 0.888. With both format levers at their documented levels it would be 2.71. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 16,661 impressions a day where it serves 462. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
 | Channel | Subscribers (need 1,000) | Watch hours, 365 days (need 4,000) | Shorts views, 90 days (need 10,000,000) | Long-form hours a day, last 28 days (need 11) | Read |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| The Secret Place | 1,310 | 88.8 | 12,731 | 0.92 | 2026-12-20 |
+| The Secret Place | 1,310 | 89.6 | 12,731 | 0.45 | 2026-12-21 |
 
 Ads need the subscribers and either the watch hours or the Shorts views. Watch hours counted here are long-form and live only: time watched in the Shorts feed does not count. A year of the daily figure in the last column is what the 365-day total becomes. YouTube Studio's Earn page holds the official count.
 
@@ -73,20 +73,20 @@ Not granted Analytics access yet: The Morning Altar, The Midday Watch, The Midni
 
 ## The Secret Place
 
-Last 28 days (2026-11-22 to 2026-12-20): 7,809 views, 49.6 watch hours (25.8 long-form and live, 23.8 Shorts). Over 365 days: 88.8 hours long-form and live, 99.8 hours Shorts.
+Last 28 days (2026-11-23 to 2026-12-21): 7,705 views, 36.1 watch hours (12.5 long-form and live, 23.6 Shorts). Over 365 days: 89.6 hours long-form and live, 99.8 hours Shorts.
 
 Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 7,165 | 22.7 |
-| YouTube search | 350 | 1.4 |
-| Suggested videos | 162 | 19.2 |
-| Home and subscriptions | 61 | 1.3 |
-| Other YouTube pages | 36 | 4 |
-| Other sites and apps | 22 | 0.4 |
+| Shorts feed | 7,086 | 22.6 |
+| YouTube search | 340 | 1.4 |
+| Suggested videos | 152 | 8.9 |
+| Home and subscriptions | 56 | 1.3 |
+| Other YouTube pages | 36 | 0.93 |
+| Other sites and apps | 23 | 0.42 |
 | Direct or unknown | 5 | 0.15 |
-| Playlists | 4 | 0.2 |
+| Playlists | 3 | 0.18 |
 | Channel page | 2 | 0.17 |
 | Notifications | 1 | 0 |
 | Shorts sound pages | 1 | 0 |
@@ -162,10 +162,11 @@ Videos by watch time, 365 days (up to 50):
 | [Say This 1 Peter 5:7 Prayer Before You Sleep / 1 Peter 5:7 #Shorts](https://youtu.be/GQT7eKz9MAE) | 0.57 | 120 | 0:35 (81.3%) |
 | [Say This Psalm 37:7 Prayer Before You Sleep / The Secret Place #Shorts](https://youtu.be/5ekShDmycic) | 0.53 | 55 | 1:24 (124%) |
 | [Say This Psalm 34 Prayer Before You Sleep / Angels Stand Watch #Shorts](https://youtu.be/fTYu1V5GHUE) | 0.53 | 129 | 0:49 (91.9%) |
+| [Return Unto Thy Rest: Psalm 116:7 / The Secret Place](https://youtu.be/x5k-dNPB00A) | 0.52 | 8 | 5:15 (64.8%) |
 
 #### What was started, and what was actually watched
 
-Of 9,626 plays across the 49 most-viewed videos, **3,074 were engaged views** — plays that lasted rather than started. That 31.9% is the nearest thing the Analytics API offers to YouTube Studio's "viewed vs swiped away"; Studio does not expose that figure to any API, so it is a proxy, not the number itself.
+Of 9,720 plays across the 50 most-viewed videos, **3,084 were engaged views** — plays that lasted rather than started. That 31.7% is the nearest thing the Analytics API offers to YouTube Studio's "viewed vs swiped away"; Studio does not expose that figure to any API, so it is a proxy, not the number itself.
 
 | Video | Views | Engaged | Average watched |
 | :--- | ---: | ---: | ---: |
@@ -190,12 +191,12 @@ Of 9,626 plays across the 49 most-viewed videos, **3,074 were engaged views** �
 | Opening | Shorts | Median views | Median % viewed | Subscribers gained / 1,000 views |
 | :--- | ---: | ---: | ---: | ---: |
 | Question first | 0 | — | — | — |
-| Prayer first | 46 | 169.0 | 65.1% | 5.02 |
+| Prayer first | 47 | 168 | 64.2% | 4.97 |
 
 Only matched public Shorts in the top lists. Age, topic and selection can skew these results. A dash means unavailable, not zero.
 Too few examples to compare: wait for at least 10 Shorts per opening.
 
-Thumbnails, 2026-10-15 to 2026-12-19 (60 days of YouTube's daily reach files): shown 27,479 times, clicked 359 times, a click rate of 1.3%.
+Thumbnails, 2026-10-16 to 2026-12-19 (61 days of YouTube's daily reach files): shown 27,481 times, clicked 359 times, a click rate of 1.3%.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -234,23 +235,23 @@ A phrase comes from the words viewers typed into YouTube search, or from wording
 
 | Channel | Phrase | Where it came from | Now | Long prayers with / without | Views with / without | Since |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- |
-| The Secret Place | s presence | titles of the most-watched videos of this kind | being tried | 0 / 19 | 0 / 92 | 2026-12-08 |
-| The Morning Altar | day with god | titles of the most-watched videos of this kind | kept | 5 / 43 | 88 / 261 | 2026-11-17 |
-| The Morning Altar | morning worship | titles of the most-watched videos of this kind | being tried | 1 / 47 | 35 / 314 | 2026-11-17 |
-| The Morning Altar | worship songs | titles of the most-watched videos of this kind | being tried | 0 / 29 | 0 / 219 | 2026-12-01 |
-| The Midday Watch | morning prayer | titles of the most-watched videos of this kind | being tried | 0 / 50 | 0 / 225 | 2026-11-17 |
-| The Midday Watch | start your day | titles of the most-watched videos of this kind | being tried | 0 / 50 | 0 / 225 | 2026-11-17 |
-| The Midday Watch | blessed morning | titles of the most-watched videos of this kind | being tried | 0 / 43 | 0 / 184 | 2026-11-24 |
-| The Midnight Watch | apostle joshua | titles of the most-watched videos of this kind | being tried | 0 / 6 | 0 / 10 | 2026-12-15 |
-| The Healing Balm | while you sleep | titles of the most-watched videos of this kind | being tried | 0 / 6 | 0 / 7 | 2026-12-15 |
-| The Provision Table | financial breakthrough | titles of the most-watched videos of this kind | being tried | 0 / 45 | 0 / 287 | 2026-11-17 |
-| The Provision Table | carry this scripture | titles of the most-watched videos of this kind | being tried | 0 / 45 | 0 / 287 | 2026-11-17 |
-| The Provision Table | breakthrough comes | titles of the most-watched videos of this kind | being tried | 0 / 45 | 0 / 287 | 2026-11-17 |
-| The Covenant Shield | holy spirit | titles of the most-watched videos of this kind | being tried | 0 / 35 | 0 / 129 | 2026-11-24 |
-| The Covenant Shield | s protection | titles of the most-watched videos of this kind | being tried | 0 / 14 | 0 / 51 | 2026-12-08 |
-| The Praise Garden | thanksgiving worship | titles of the most-watched videos of this kind | kept | 8 / 40 | 43 / 239 | 2026-11-17 |
-| The Praise Garden | day with jesus | titles of the most-watched videos of this kind | being tried | 0 / 30 | 0 / 177 | 2026-12-01 |
-| The Praise Garden | music for prayer | titles of the most-watched videos of this kind | being tried | 0 / 30 | 0 / 177 | 2026-12-01 |
-| The Praise Garden | bible study | titles of the most-watched videos of this kind | being tried | 0 / 26 | 0 / 141 | 2026-12-04 |
-| The Guided Path | prayer for peace | titles of the most-watched videos of this kind | being tried | 2 / 36 | 10 / 264 | 2026-11-24 |
-| The Guided Path | train your spirit | titles of the most-watched videos of this kind | being tried | 0 / 19 | 0 / 150 | 2026-12-08 |
+| The Secret Place | s presence | titles of the most-watched videos of this kind | being tried | 0 / 22 | 0 / 97 | 2026-12-08 |
+| The Morning Altar | day with god | titles of the most-watched videos of this kind | kept | 5 / 46 | 88 / 279 | 2026-11-17 |
+| The Morning Altar | morning worship | titles of the most-watched videos of this kind | being tried | 2 / 49 | 38 / 329 | 2026-11-17 |
+| The Morning Altar | worship songs | titles of the most-watched videos of this kind | being tried | 0 / 32 | 0 / 237 | 2026-12-01 |
+| The Midday Watch | morning prayer | titles of the most-watched videos of this kind | being tried | 0 / 53 | 0 / 243 | 2026-11-17 |
+| The Midday Watch | start your day | titles of the most-watched videos of this kind | being tried | 0 / 53 | 0 / 243 | 2026-11-17 |
+| The Midday Watch | blessed morning | titles of the most-watched videos of this kind | being tried | 0 / 46 | 0 / 202 | 2026-11-24 |
+| The Midnight Watch | apostle joshua | titles of the most-watched videos of this kind | being tried | 0 / 7 | 0 / 11 | 2026-12-15 |
+| The Healing Balm | while you sleep | titles of the most-watched videos of this kind | being tried | 0 / 9 | 0 / 9 | 2026-12-15 |
+| The Provision Table | financial breakthrough | titles of the most-watched videos of this kind | being tried | 0 / 48 | 0 / 297 | 2026-11-17 |
+| The Provision Table | carry this scripture | titles of the most-watched videos of this kind | being tried | 0 / 48 | 0 / 297 | 2026-11-17 |
+| The Provision Table | breakthrough comes | titles of the most-watched videos of this kind | being tried | 0 / 48 | 0 / 297 | 2026-11-17 |
+| The Covenant Shield | holy spirit | titles of the most-watched videos of this kind | being tried | 0 / 38 | 0 / 144 | 2026-11-24 |
+| The Covenant Shield | s protection | titles of the most-watched videos of this kind | being tried | 0 / 17 | 0 / 66 | 2026-12-08 |
+| The Praise Garden | thanksgiving worship | titles of the most-watched videos of this kind | kept | 8 / 42 | 43 / 250 | 2026-11-17 |
+| The Praise Garden | day with jesus | titles of the most-watched videos of this kind | being tried | 0 / 32 | 0 / 188 | 2026-12-01 |
+| The Praise Garden | music for prayer | titles of the most-watched videos of this kind | being tried | 0 / 32 | 0 / 188 | 2026-12-01 |
+| The Praise Garden | bible study | titles of the most-watched videos of this kind | being tried | 0 / 28 | 0 / 152 | 2026-12-04 |
+| The Guided Path | prayer for peace | titles of the most-watched videos of this kind | being tried | 2 / 39 | 10 / 275 | 2026-11-24 |
+| The Guided Path | train your spirit | titles of the most-watched videos of this kind | being tried | 0 / 22 | 0 / 161 | 2026-12-08 |
