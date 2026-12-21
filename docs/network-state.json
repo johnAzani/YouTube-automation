@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:36:36Z",
+  "generated_at": "2026-12-21T15:36:56Z",
   "monitor_generated_at": "2026-12-21T10:56:05.974025+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1932,
+    "published_total": 1933,
     "published_longform": 690,
-    "published_shorts": 1242,
-    "public_total": 1930,
+    "published_shorts": 1243,
+    "public_total": 1931,
     "queued_longform": 110,
-    "queued_shorts": 84,
+    "queued_shorts": 83,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 191,
+        "published_total": 192,
         "published_longform": 66,
-        "published_shorts": 125,
+        "published_shorts": 126,
         "thumbnail_pending": 0,
-        "public_total": 191,
+        "public_total": 192,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "1140",
-        "title": "Finding Provision in Unexpected Places: 1 Samuel 10:4",
-        "format": "longform",
-        "youtube_video_id": "2mWRiiMGzk4",
-        "watch_url": "https://youtu.be/2mWRiiMGzk4",
+        "id": "SHORT-PROVISIONACTS27V35",
+        "title": "Pray This Acts 27:35 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+        "format": "short",
+        "youtube_video_id": "NRX9vwGwnK8",
+        "watch_url": "https://www.youtube.com/shorts/NRX9vwGwnK8",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T12:58:55Z"
+        "published_at": "2026-12-21T15:35:22Z"
       },
       "next_queued_longform": {
         "id": "1141",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionacts27v35",
-        "scripture": "Acts 27:35",
+        "short": "short-provisionacts2v42",
+        "scripture": "Acts 2:42",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONACTS27V35",
+      "slug": "short-provisionacts27v35-stewardship-prayer",
+      "file": "short-provisionacts27v35-stewardship-prayer.md",
+      "title": "Pray This Acts 27:35 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T15:35:22Z",
+      "youtube_video_id": "NRX9vwGwnK8",
+      "watch_url": "https://www.youtube.com/shorts/NRX9vwGwnK8",
+      "youtu_be_url": "https://youtu.be/NRX9vwGwnK8",
+      "shorts_url": "https://www.youtube.com/shorts/NRX9vwGwnK8",
+      "studio_url": "https://studio.youtube.com/video/NRX9vwGwnK8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NRX9vwGwnK8/hqdefault.jpg",
+      "thumb_text": "THE STORM \u00b7 THE BROKEN BREAD",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 645
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL23V11",
       "slug": "short-shield1samuel23v11-protection-prayer",
@@ -49148,17 +49172,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provisionacts27v35",
-        "file": "0000-short-provisionacts27v35.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 27:35",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionacts2v42",
