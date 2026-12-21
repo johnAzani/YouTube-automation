@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:04:37Z",
+  "generated_at": "2026-12-21T20:06:48Z",
   "monitor_generated_at": "2026-12-21T16:33:50.189742+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1944,
+    "published_total": 1945,
     "published_longform": 692,
-    "published_shorts": 1252,
-    "public_total": 1942,
+    "published_shorts": 1253,
+    "public_total": 1943,
     "queued_longform": 109,
-    "queued_shorts": 81,
+    "queued_shorts": 80,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": false
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 186,
+        "published_total": 187,
         "published_longform": 60,
-        "published_shorts": 126,
+        "published_shorts": 127,
         "thumbnail_pending": 0,
-        "public_total": 186,
+        "public_total": 187,
         "queued_longform": 12,
         "queued_other": 8,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1SAMUEL23V11",
-        "title": "Pray This 1 Samuel 23:11 Prayer for Divine Protection | His Word Stands #Shorts",
+        "id": "SHORT-SHIELDACTS23V16",
+        "title": "Pray This Acts 23:16 Prayer for Divine Protection | Secret Schemes Cannot Hide #Shorts",
         "format": "short",
-        "youtube_video_id": "VvjZtzQSia4",
-        "watch_url": "https://www.youtube.com/shorts/VvjZtzQSia4",
+        "youtube_video_id": "lQfiYwT7Zxk",
+        "watch_url": "https://www.youtube.com/shorts/lQfiYwT7Zxk",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T15:35:11Z"
+        "published_at": "2026-12-21T20:05:30Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldacts23v16",
-        "scripture": "Acts 23:16",
+        "short": "short-shieldexodus33v22",
+        "scripture": "Exodus 33:22",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDACTS23V16",
+      "slug": "short-shieldacts23v16-protection-prayer",
+      "file": "short-shieldacts23v16-protection-prayer.md",
+      "title": "Pray This Acts 23:16 Prayer for Divine Protection | Secret Schemes Cannot Hide #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T20:05:30Z",
+      "youtube_video_id": "lQfiYwT7Zxk",
+      "watch_url": "https://www.youtube.com/shorts/lQfiYwT7Zxk",
+      "youtu_be_url": "https://youtu.be/lQfiYwT7Zxk",
+      "shorts_url": "https://www.youtube.com/shorts/lQfiYwT7Zxk",
+      "studio_url": "https://studio.youtube.com/video/lQfiYwT7Zxk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/lQfiYwT7Zxk/hqdefault.jpg",
+      "thumb_text": "WHEN SECRET \u00b7 SCHEMES LURK",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 633
+    },
     {
       "id": "SHORT-PROVISIONACTS2V42",
       "slug": "short-provisionacts2v42-stewardship-prayer",
@@ -49511,17 +49535,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldacts23v16",
-        "file": "0000-short-shieldacts23v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 23:16",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldexodus33v22",
