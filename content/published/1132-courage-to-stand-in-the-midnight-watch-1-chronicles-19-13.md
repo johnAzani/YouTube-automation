@@ -2,7 +2,7 @@
 id: '1132'
 title: 'Courage to Stand in the Midnight Watch: 1 Chronicles 19:13'
 slug: courage-to-stand-in-the-midnight-watch-1-chronicles-19-13
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -70,6 +70,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T01:21:41Z"
+youtube_video_id: "rBm5uLcy8pY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18cc1c72069ccdb2da44e329c02620239165ca12d925e784ab3a22d062678814", "sha256:4e42c8afa472a5daad7fa4c4504ab7a1e3687dcd6e8ba0a7bc7152a989fe5429", "sha256:b21bdea33ce7cba82704850bf3cb184b67d2397ec151acf5c0836967705da8ac", "sha256:bf3bb0f2d320ae9832df9bf914b4d20e62a689c4195436dca862baa9e8c59d31", "sha256:da0099e83d8fe4b9542567bed5fa850a8858211e8a0a6361565221ff34e9cca7", "sha256:fec5f48607d6c05fff849aa8cac313c61879690058f59a9a6a2e4dc68d0f744e", "url:0b9e804112f6be43e85c88446108073166dd2bcdc22a7a28f6383fb981f1bfbd", "url:76e198ee9755d70663cf176e191c072e4f1356bedd94d7f07a24e0bb58695428", "url:a772a5648e5734e5f8bb0fc8b93f97f0cfbd054c01b79e0039c72e1154338739", "url:a9e1889118b4c056f245117c5d4692eb0ef9724f33d86e67fb9996c0c7da7bf7", "url:c1a62e28e9f1f0ed52c08452efd12b0e4b718b30c48132b299599f413f3ea792", "url:d06eb04939cdd679e2f96cbb4b8634fdc4e6c50557960903853a2658afe578f1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 537.97
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:33:36Z",
+  "generated_at": "2026-12-21T01:22:52Z",
   "monitor_generated_at": "2026-12-21T00:31:56.599999+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1904,
-    "published_longform": 684,
+    "published_total": 1905,
+    "published_longform": 685,
     "published_shorts": 1220,
-    "public_total": 1902,
-    "queued_longform": 114,
+    "public_total": 1903,
+    "queued_longform": 113,
     "queued_shorts": 70,
     "automations_ok": 15,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 191,
-        "published_longform": 67,
+        "published_total": 192,
+        "published_longform": 68,
         "published_shorts": 124,
-        "thumbnail_pending": 190,
-        "public_total": 191,
-        "queued_longform": 11,
+        "thumbnail_pending": 191,
+        "public_total": 192,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTEXODUS14V21",
-        "title": "Pray This Exodus 14:21 Midnight Prayer | No Way Forward Tonight #Shorts",
-        "format": "short",
-        "youtube_video_id": "YMwK6k_wB8U",
-        "watch_url": "https://www.youtube.com/shorts/YMwK6k_wB8U",
-        "published_on": "2026-12-20",
-        "published_at": "2026-12-20T22:27:05Z"
-      },
-      "next_queued_longform": {
         "id": "1132",
         "title": "Courage to Stand in the Midnight Watch: 1 Chronicles 19:13",
-        "words": 1325,
+        "format": "longform",
+        "youtube_video_id": "rBm5uLcy8pY",
+        "watch_url": "https://youtu.be/rBm5uLcy8pY",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T01:21:41Z"
+      },
+      "next_queued_longform": {
+        "id": "1133",
+        "title": "Unwavering Courage for Unknown Roads: Joshua 1:5 | The Midnight Watch",
+        "words": 874,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1132",
+      "slug": "courage-to-stand-in-the-midnight-watch-1-chronicles-19-13",
+      "file": "1132-courage-to-stand-in-the-midnight-watch-1-chronicles-19-13.md",
+      "title": "Courage to Stand in the Midnight Watch: 1 Chronicles 19:13",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T01:21:41Z",
+      "youtube_video_id": "rBm5uLcy8pY",
+      "watch_url": "https://youtu.be/rBm5uLcy8pY",
+      "youtu_be_url": "https://youtu.be/rBm5uLcy8pY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/rBm5uLcy8pY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rBm5uLcy8pY/hqdefault.jpg",
+      "thumb_text": "BE OF GOOD COURAGE",
+      "thumbnail_pending": true,
+      "duration_label": "8m 58s",
+      "words": 1325
+    },
     {
       "id": "1186",
       "slug": "comfort-when-grief-is-like-the-sea-lamentations-2-13",
@@ -47242,19 +47266,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1132",
-        "slug": "courage-to-stand-in-the-midnight-watch-1-chronicles-19-13",
-        "file": "1132-courage-to-stand-in-the-midnight-watch-1-chronicles-19-13.md",
-        "title": "Courage to Stand in the Midnight Watch: 1 Chronicles 19:13",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1325
       },
       {
         "id": "1133",
