@@ -1,0 +1,318 @@
+{
+  "key": "short-guided1chronicles22v12",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "SEEKING WISDOM",
+    "FOR THE PATH"
+  ],
+  "poster": [
+    "SEEK",
+    "WISDOM",
+    "AND",
+    "GUIDANCE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "calm mountain lake early morning mist",
+    "peaceful alpine valley soft morning light",
+    "quiet river winding through green hills",
+    "serene mountain pass under clear sky",
+    "tranquil forest stream morning sunlight",
+    "distant mountain peaks in quiet mist",
+    "hazy valley at sunrise peaceful nature"
+  ],
+  "scenes": [
+    {
+      "a": "That ledger on your desk remains unbalanced tonight.",
+      "img": "short-guided1chronicles22v12-scene-01.jpg",
+      "kicker": "THE LEDGER",
+      "sub": "UNBALANCED NUMBERS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "The figures do not match what you expected.",
+      "img": "short-guided1chronicles22v12-scene-02.jpg",
+      "kicker": "THE FIGURES",
+      "sub": "UNEXPECTED TOTALS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Every calculation brings up the exact same shortfall.",
+      "img": "short-guided1chronicles22v12-scene-03.jpg",
+      "kicker": "CALCULATION",
+      "sub": "THE SAME SHORTFALL",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, we look to Your word for the direction we lack.",
+      "img": "short-guided1chronicles22v12-scene-04.jpg",
+      "kicker": "LOOKING UP",
+      "sub": "SEEKING DIRECTION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Only the LORD give thee wisdom and understanding, and give thee charge concerning Israel, that thou mayest keep the law of the LORD thy God.",
+      "img": "short-guided1chronicles22v12-scene-05.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "1 CHRONICLES 22:12",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant us that precise insight when the numbers fail to add up.",
+      "img": "short-guided1chronicles22v12-scene-06.jpg",
+      "kicker": "INSIGHT",
+      "sub": "WHEN NUMBERS FAIL",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Help us manage what You have placed in our hands today, Amen. That ledger on your desk remains unbalanced.",
+      "img": "short-guided1chronicles22v12-scene-07.jpg",
+      "kicker": "MANAGEMENT",
+      "sub": "THE LEDGER REMAINS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That ledger on your desk remains unbalanced tonight."
+    ],
+    [
+      3,
+      7,
+      "The figures do not match what you expected."
+    ],
+    [
+      7,
+      11,
+      "Every calculation brings up the exact same shortfall."
+    ],
+    [
+      11,
+      15,
+      "Lord, we look to Your word for the direction we lack."
+    ],
+    [
+      15,
+      23,
+      "Only the LORD give thee wisdom and understanding, and give thee charge concerning Israel, that thou mayest keep the law of the LORD thy God."
+    ],
+    [
+      23,
+      27,
+      "Grant us that precise insight when the numbers fail to add up."
+    ],
+    [
+      27,
+      32,
+      "Help us manage what You have placed in our hands today, Amen. That ledger on your desk remains unbalanced."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT LEDGER",
+        "ON YOUR DESK",
+        "REMAINS UNBALANCED"
+      ],
+      [
+        "UNBALANCED"
+      ],
+      "1 CHRONICLES 22:12"
+    ],
+    [
+      3,
+      7,
+      [
+        "THE FIGURES",
+        "DO NOT MATCH",
+        "WHAT YOU EXPECTED"
+      ],
+      [
+        "EXPECTED"
+      ],
+      "1 CHRONICLES 22:12"
+    ],
+    [
+      7,
+      11,
+      [
+        "EVERY CALCULATION",
+        "BRINGS UP THE",
+        "EXACT SHORTFALL"
+      ],
+      [
+        "SHORTFALL"
+      ],
+      "1 CHRONICLES 22:12"
+    ],
+    [
+      11,
+      15,
+      [
+        "LORD WE LOOK",
+        "TO YOUR WORD",
+        "FOR THE DIRECTION"
+      ],
+      [
+        "DIRECTION"
+      ],
+      "1 CHRONICLES 22:12"
+    ],
+    [
+      15,
+      23,
+      [
+        "ONLY THE LORD",
+        "GIVE THEE WISDOM",
+        "AND UNDERSTANDING"
+      ],
+      [
+        "WISDOM"
+      ],
+      "1 CHRONICLES 22:12"
+    ],
+    [
+      23,
+      27,
+      [
+        "GRANT US THAT",
+        "PRECISE INSIGHT",
+        "WHEN NUMBERS FAIL"
+      ],
+      [
+        "INSIGHT"
+      ],
+      "1 CHRONICLES 22:12"
+    ],
+    [
+      27,
+      32,
+      [
+        "HELP US MANAGE",
+        "WHAT YOU PLACED",
+        "IN OUR HANDS AMEN"
+      ],
+      [
+        "AMEN"
+      ],
+      "1 CHRONICLES 22:12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That ledger on your desk remains unbalanced tonight.",
+      "kind": "phrase",
+      "words": [
+        "LEDGER",
+        "DESK",
+        "UNBALANCED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The figures do not match what you expected.",
+      "kind": "phrase",
+      "words": [
+        "FIGURES",
+        "MATCH",
+        "EXPECTED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Every calculation brings up the exact same shortfall.",
+      "kind": "phrase",
+      "words": [
+        "CALCULATION",
+        "EXACT",
+        "SHORTFALL"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we look to Your word for the direction we lack.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "WORD",
+        "DIRECTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Only the LORD give thee wisdom and understanding, and give thee charge concerning Israel, that thou mayest keep the law of the LORD thy God.",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "UNDERSTANDING",
+        "LAW"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us that precise insight when the numbers fail to add up.",
+      "kind": "phrase",
+      "words": [
+        "GRANT",
+        "INSIGHT",
+        "NUMBERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help us manage what You have placed in our hands today, Amen. That ledger on your desk remains unbalanced.",
+      "kind": "phrase",
+      "words": [
+        "HELP",
+        "MANAGE",
+        "AMEN"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Chronicles 22:12",
+  "scripture_translation": "kjv"
+}

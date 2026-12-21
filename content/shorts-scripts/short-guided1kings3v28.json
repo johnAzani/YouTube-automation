@@ -1,0 +1,280 @@
+{
+  "key": "short-guided1kings3v28",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "PRAYER FOR DISCERNMENT",
+    "ASKING GOD FOR WISDOM"
+  ],
+  "poster": [
+    "SEEKING GOD'S WISDOM",
+    "THE GUIDED PATH",
+    "PRAYER FOR GUIDANCE",
+    "KJV WISDOM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "calm mountain lake early morning mist",
+    "peaceful alpine valley soft sunrise light",
+    "quiet winding river valley peaceful morning",
+    "tranquil forest stream morning fog",
+    "distant misty mountains calm nature serene",
+    "sunrise over quiet mountain valley landscape"
+  ],
+  "scenes": [
+    {
+      "a": "That complex puzzle",
+      "img": "short-guided1kings3v28-scene-01.jpg",
+      "kicker": "COMPLEX PUZZLE",
+      "sub": "THE DECISION BEFORE YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "And all Israel heard",
+      "img": "short-guided1kings3v28-scene-02.jpg",
+      "kicker": "DIVINE WISDOM",
+      "sub": "1 KINGS 3:28",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, grant this discernment",
+      "img": "short-guided1kings3v28-scene-03.jpg",
+      "kicker": "SEEKING TRUTH",
+      "sub": "GUIDANCE IN THE RIDDLE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When the right path",
+      "img": "short-guided1kings3v28-scene-04.jpg",
+      "kicker": "PATIENT STEPS",
+      "sub": "WALKING IN FAITH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "a": "Father, let your wisdom",
+      "img": "short-guided1kings3v28-scene-05.jpg",
+      "kicker": "HEAVENLY COUNSEL",
+      "sub": "LIGHT FOR TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "That complex puzzle",
+      "img": "short-guided1kings3v28-scene-06.jpg",
+      "kicker": "THAT COMPLEX PUZZLE",
+      "sub": "STILL WAITING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That complex puzzle is on your mind."
+    ],
+    [
+      3,
+      8,
+      "You hold a tangled question that requires true discernment today."
+    ],
+    [
+      8,
+      17,
+      "Scripture records how God granted extraordinary insight to lead His people with justice."
+    ],
+    [
+      17,
+      27,
+      "And all Israel heard of the judgment which the king had judged; and they feared the king: for they saw that the wisdom of God was in him, to do judgment."
+    ],
+    [
+      27,
+      37,
+      "Lord, grant this discernment to us right now as we weigh our own uncertain choices."
+    ],
+    [
+      37,
+      48,
+      "When the right path is hidden behind competing voices, give us patience to wait on your counsel."
+    ],
+    [
+      48,
+      57,
+      "Father, let your wisdom guide our daily actions so we walk uprightly before you."
+    ],
+    [
+      57,
+      63,
+      "Amen. That complex puzzle remains."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT COMPLEX",
+        "PUZZLE IS ON",
+        "YOUR MIND"
+      ],
+      "PUZZLE",
+      "1 KINGS 3:28"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU HOLD A TANGLED",
+        "QUESTION THAT REQUIRES",
+        "TRUE DISCERNMENT"
+      ],
+      "DISCERNMENT",
+      "1 KINGS 3:28"
+    ],
+    [
+      8,
+      17,
+      [
+        "SCRIPTURE RECORDS",
+        "HOW GOD GRANTED",
+        "EXTRAORDINARY INSIGHT"
+      ],
+      "INSIGHT",
+      "1 KINGS 3:28"
+    ],
+    [
+      17,
+      27,
+      [
+        "AND ALL ISRAEL HEARD",
+        "OF THE JUDGMENT",
+        "WHICH THE KING HAD JUDGED"
+      ],
+      "JUDGMENT",
+      "1 KINGS 3:28"
+    ],
+    [
+      27,
+      37,
+      [
+        "LORD GRANT THIS",
+        "DISCERNMENT TO US",
+        "AS WE WEIGH CHOICES"
+      ],
+      "DISCERNMENT",
+      "1 KINGS 3:28"
+    ],
+    [
+      37,
+      48,
+      [
+        "WHEN THE RIGHT PATH",
+        "IS HIDDEN BEHIND VOICES",
+        "GIVE US PATIENCE"
+      ],
+      "PATIENCE",
+      "1 KINGS 3:28"
+    ],
+    [
+      48,
+      57,
+      [
+        "FATHER LET YOUR",
+        "WISDOM GUIDE OUR",
+        "DAILY ACTIONS"
+      ],
+      "WISDOM",
+      "1 KINGS 3:28"
+    ],
+    [
+      57,
+      63,
+      [
+        "AMEN THAT COMPLEX",
+        "PUZZLE REMAINS"
+      ],
+      "REMAINS",
+      "1 KINGS 3:28"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That complex puzzle",
+      "kind": "phrase",
+      "words": [
+        "COMPLEX",
+        "PUZZLE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And all Israel heard",
+      "kind": "phrase",
+      "words": [
+        "ISRAEL",
+        "HEARD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, grant this discernment",
+      "kind": "phrase",
+      "words": [
+        "GRANT",
+        "DISCERNMENT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "When the right path",
+      "kind": "phrase",
+      "words": [
+        "RIGHT",
+        "PATH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Father, let your wisdom",
+      "kind": "phrase",
+      "words": [
+        "YOUR",
+        "WISDOM"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Kings 3:28",
+  "scripture_translation": "kjv"
+}
