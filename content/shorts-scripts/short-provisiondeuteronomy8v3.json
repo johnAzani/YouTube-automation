@@ -1,0 +1,227 @@
+{
+  "key": "short-provisiondeuteronomy8v3",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "DAILY PROVISION",
+    "IN EVERY SEASON"
+  ],
+  "poster": [
+    "THE PROVISION TABLE",
+    "WISDOM FOR PROVISION",
+    "GOD IS YOUR SOURCE",
+    "DAILY PRAYER GUIDANCE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "golden morning light hitting stone table",
+    "vast misty mountain valley at dawn",
+    "flowing river over smooth river stones",
+    "sunlight filtering through ancient forest canopy",
+    "close up of weathered grain in wooden surface",
+    "serene horizon at dusk"
+  ],
+  "scenes": [
+    {
+      "a": "That hunger you carry is still here.",
+      "img": "short-provisiondeuteronomy8v3-scene-01.jpg",
+      "kicker": "THE HUNGER",
+      "sub": "THE NEED IN YOUR HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels heavy as you look at your accounts.",
+      "img": "short-provisiondeuteronomy8v3-scene-02.jpg",
+      "kicker": "THE BURDEN",
+      "sub": "STILL WEIGHING YOUR MIND",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the word of the Lord today.",
+      "img": "short-provisiondeuteronomy8v3-scene-03.jpg",
+      "kicker": "HEAR HIS VOICE",
+      "sub": "THE PROMISE REMAINS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live.",
+      "img": "short-provisiondeuteronomy8v3-scene-04.jpg",
+      "kicker": "DEUTERONOMY 8:3",
+      "sub": "GOD'S DIVINE PROVISION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, grant us the grace to trust Your hand for our daily bread.",
+      "img": "short-provisiondeuteronomy8v3-scene-05.jpg",
+      "kicker": "A HUMBLE PRAYER",
+      "sub": "GUIDE OUR STEWARDSHIP",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Provide for every need as we rest in Your word, amen, the hunger you carry.",
+      "img": "short-provisiondeuteronomy8v3-scene-06.jpg",
+      "kicker": "STILL HERE",
+      "sub": "HIS PROVISION REMAINS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That hunger you carry is still here."
+    ],
+    [
+      3,
+      8,
+      "It feels heavy as you look at your accounts."
+    ],
+    [
+      8,
+      12,
+      "Listen to the word of the Lord today."
+    ],
+    [
+      12,
+      28,
+      "And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live."
+    ],
+    [
+      28,
+      35,
+      "Father, grant us the grace to trust Your hand for our daily bread."
+    ],
+    [
+      35,
+      42,
+      "Provide for every need as we rest in Your word, amen, the hunger you carry."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HUNGER",
+        "YOU CARRY",
+        "IS STILL HERE"
+      ],
+      [
+        "HUNGER",
+        "STILL HERE"
+      ],
+      "DEUTERONOMY 8 : 3"
+    ],
+    [
+      3,
+      8,
+      [
+        "HEAVY AS YOU",
+        "LOOK AT",
+        "YOUR ACCOUNTS"
+      ],
+      [
+        "HEAVY",
+        "ACCOUNTS"
+      ],
+      "DEUTERONOMY 8 : 3"
+    ],
+    [
+      8,
+      12,
+      [
+        "LISTEN TO THE",
+        "WORD OF THE",
+        "LORD TODAY"
+      ],
+      [
+        "LISTEN",
+        "LORD"
+      ],
+      "DEUTERONOMY 8 : 3"
+    ],
+    [
+      12,
+      28,
+      [
+        "HE FED THEE",
+        "WITH MANNA",
+        "BY EVERY WORD"
+      ],
+      [
+        "MANNA",
+        "EVERY WORD"
+      ],
+      "DEUTERONOMY 8 : 3"
+    ],
+    [
+      28,
+      35,
+      [
+        "TRUST YOUR HAND",
+        "FOR OUR",
+        "DAILY BREAD"
+      ],
+      [
+        "TRUST",
+        "DAILY BREAD"
+      ],
+      "DEUTERONOMY 8 : 3"
+    ],
+    [
+      35,
+      42,
+      [
+        "REST IN",
+        "YOUR WORD",
+        "AMEN"
+      ],
+      [
+        "REST",
+        "WORD"
+      ],
+      "DEUTERONOMY 8 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That hunger you carry is still here.",
+      "kind": "phrase",
+      "words": [
+        "HUNGER",
+        "STILL HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 8:3",
+  "scripture_translation": "kjv"
+}

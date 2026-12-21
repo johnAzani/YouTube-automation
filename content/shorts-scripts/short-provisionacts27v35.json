@@ -1,0 +1,297 @@
+{
+  "key": "short-provisionacts27v35",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "THAT MEAL AMID",
+    "THE STORM"
+  ],
+  "poster": [
+    "THE STORM",
+    "THE BROKEN BREAD",
+    "GRATITUDE IN CHAOS",
+    "DAILY PROVISION"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "stormy ocean waves grey light distant sun",
+    "shipwreck wood planks crashing sea waves",
+    "calm sunlight breaking through dark storm clouds",
+    "simple wooden table with loaf of bread sunlight",
+    "peaceful morning sunlight over calm water",
+    "golden sun rays piercing through heavy clouds",
+    "tranquil coastal horizon after the storm"
+  ],
+  "scenes": [
+    {
+      "a": "That rising storm around you feels heavy today.",
+      "img": "short-provisionacts27v35-scene-01.jpg",
+      "kicker": "THE RISING STORM",
+      "sub": "THAT FEELS HEAVY TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When panic presses in on every side, God offers a steady place to anchor your heart.",
+      "img": "short-provisionacts27v35-scene-02.jpg",
+      "kicker": "STEADY PLACE",
+      "sub": "ANCHOR YOUR HEART",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the record left for us in Acts twenty-seven verse thirty-five.",
+      "img": "short-provisionacts27v35-scene-03.jpg",
+      "kicker": "THE RECORD",
+      "sub": "ACTS TWENTY SEVEN",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And when he had thus spoken, he took bread, and gave thanks to God in presence of them all: and when he had broken it, he began to eat.",
+      "img": "short-provisionacts27v35-scene-04.jpg",
+      "kicker": "GAVE THANKS",
+      "sub": "HE TOOK BREAD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, grant us that same quiet courage when uncertainty surrounds our table.",
+      "img": "short-provisionacts27v35-scene-05.jpg",
+      "kicker": "QUIET COURAGE",
+      "sub": "WHEN UNCERTAINTY SURROUNDS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Remind us to receive our daily portion with gratitude, trusting your hand for what comes next.",
+      "img": "short-provisionacts27v35-scene-06.jpg",
+      "kicker": "DAILY PORTION",
+      "sub": "TRUSTING YOUR HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That rising storm around you.",
+      "img": "short-provisionacts27v35-scene-07.jpg",
+      "kicker": "STILL HERE",
+      "sub": "THAT RISING STORM",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That rising storm around you feels heavy today."
+    ],
+    [
+      3,
+      7,
+      "When panic presses in on every side, God offers a steady place to anchor your heart."
+    ],
+    [
+      7,
+      11,
+      "Hear the record left for us in Acts twenty-seven verse thirty-five."
+    ],
+    [
+      11,
+      22,
+      "And when he had thus spoken, he took bread, and gave thanks to God in presence of them all: and when he had broken it, he began to eat."
+    ],
+    [
+      22,
+      28,
+      "Father, grant us that same quiet courage when uncertainty surrounds our table."
+    ],
+    [
+      28,
+      35,
+      "Remind us to receive our daily portion with gratitude, trusting your hand for what comes next."
+    ],
+    [
+      35,
+      38,
+      "Amen. That rising storm around you."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT RISING",
+        "STORM AROUND",
+        "YOU FEELS"
+      ],
+      "HEAVY",
+      "ACTS 27 : 35"
+    ],
+    [
+      3,
+      7,
+      [
+        "WHEN PANIC",
+        "PRESSES IN",
+        "GOD OFFERS"
+      ],
+      "STEADY",
+      "ACTS 27 : 35"
+    ],
+    [
+      7,
+      11,
+      [
+        "HEAR THE",
+        "RECORD LEFT",
+        "FOR US"
+      ],
+      "RECORD",
+      "ACTS 27 : 35"
+    ],
+    [
+      11,
+      22,
+      [
+        "HE TOOK BREAD",
+        "AND GAVE THANKS",
+        "IN PRESENCE"
+      ],
+      "BROKEN",
+      "ACTS 27 : 35"
+    ],
+    [
+      22,
+      28,
+      [
+        "GRANT US",
+        "THAT SAME",
+        "QUIET COURAGE"
+      ],
+      "COURAGE",
+      "ACTS 27 : 35"
+    ],
+    [
+      28,
+      35,
+      [
+        "REMIND US",
+        "DAILY PORTION",
+        "WITH GRATITUDE"
+      ],
+      "GRATITUDE",
+      "ACTS 27 : 35"
+    ],
+    [
+      35,
+      38,
+      [
+        "AMEN",
+        "THAT RISING",
+        "STORM AROUND"
+      ],
+      "STORM",
+      "ACTS 27 : 35"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That rising storm around you feels heavy today.",
+      "kind": "phrase",
+      "words": [
+        "RISING",
+        "STORM"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "When panic presses in on every side, God offers a steady place to anchor your heart.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "PLACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the record left for us in Acts twenty-seven verse thirty-five.",
+      "kind": "phrase",
+      "words": [
+        "RECORD",
+        "LEFT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And when he had thus spoken, he took bread, and gave thanks to God in presence of them all: and when he had broken it, he began to eat.",
+      "kind": "phrase",
+      "words": [
+        "BROKEN",
+        "IT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, grant us that same quiet courage when uncertainty surrounds our table.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "COURAGE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Remind us to receive our daily portion with gratitude, trusting your hand for what comes next.",
+      "kind": "phrase",
+      "words": [
+        "DAILY",
+        "PORTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That rising storm around you.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "STORM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 27:35",
+  "scripture_translation": "kjv"
+}
