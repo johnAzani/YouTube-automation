@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["GIVE THANKS", "WHEN WEARY", "HIS MERCY", "ENDURES"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-21T19:43:13Z"
+thumbnail_retry_after: "2026-12-28T21:11:15Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Unopened mail sits heavy beside your keys. Set down the worry of this demanding afternoon, and hear God speak. O give thanks unto the LORD; for he is good: because his mercy endureth for ever. Lord, we bring our genuine thanksgiving to You in this quiet room. Thank You that Your constant goodness outlasts every demand pressed upon us. When our resources run low, Your tender mercy never runs dry. Teach our weary hearts to lean fully upon Your unchanging strength. We release every outcome into Your care, knowing You are faithful. In Jesus' name, Amen. Rest securely, even while unopened mail sits heavy beside your keys.

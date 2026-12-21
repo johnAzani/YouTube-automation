@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_40a209e2fdc988d5.mp4"
 thumbnail_backdrop_id: "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Midnight Silence and the Waiting Heart

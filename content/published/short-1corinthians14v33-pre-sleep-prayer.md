@@ -32,6 +32,7 @@ thumbnail_poster: ["WHEN YOUR MIND", "WILL NOT REST", "BEDTIME PRAYER", "THE SEC
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_a6ccbf10d78af5a7.mp4"
 thumbnail_backdrop_id: "url:b8bba375443b016b66eaf470519afd8331f4f296bbac921e2ed2ddeb74930bcf"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The noise inside your mind will not rest. You replay every conversation from today and worry about what comes tomorrow. Scripture says in First Corinthians fourteen thirty-three, For God is not the author of confusion, but of peace, as in all churches of the saints. Lord, replace this inner storm with your holy stillness tonight. Clear away the tangled thoughts, the fear of making wrong choices, and the endless questions keeping this heart awake. We hand over every messy detail into your faithful hands, trusting you to bring quiet order where everything feels scattered. Cover this room in deep calm, so true sleep can finally come. Amen.

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["REJOICE", "BEFORE THE", "LORD", "YOUR GOD"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_e53bc8c61d69a899.mp4"
 thumbnail_backdrop_id: "url:00a9f31f3a783a7640a6c0ee387e80b0c28161c7492b7bf237b59292a3d7061c"
+thumbnail_retry_after: "2026-12-28T21:11:01Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 When the kitchen table is quiet again. and the evening brings everyone beneath one roof we bring our shared life before Your presence as it is written And thou shalt rejoice before the LORD thy God thou and thy son and thy daughter and thy manservant and thy maidservant and the Levite that is within thy gates and the stranger and the fatherless and the widow that are among you in the place which the LORD thy God hath chosen to place his name there, Amen. When the kitchen table is quiet again.
