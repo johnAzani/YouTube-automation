@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:29:25Z",
+  "generated_at": "2026-12-21T09:52:52Z",
   "monitor_generated_at": "2026-12-21T02:17:45.236665+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1920,
-    "published_longform": 686,
-    "published_shorts": 1234,
-    "public_total": 1918,
-    "queued_longform": 114,
-    "queued_shorts": 82,
+    "published_total": 1922,
+    "published_longform": 687,
+    "published_shorts": 1235,
+    "public_total": 1920,
+    "queued_longform": 113,
+    "queued_shorts": 81,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -562,33 +562,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 175,
-        "published_longform": 61,
-        "published_shorts": 114,
-        "thumbnail_pending": 175,
-        "public_total": 175,
-        "queued_longform": 9,
+        "published_total": 177,
+        "published_longform": 62,
+        "published_shorts": 115,
+        "thumbnail_pending": 177,
+        "public_total": 177,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GARDENLUKE24V53",
-        "title": "Pray This Luke 24:53 Prayer of Thanksgiving | Praise On An Ordinary Day #Shorts",
-        "format": "short",
-        "youtube_video_id": "ucp9XweE240",
-        "watch_url": "https://www.youtube.com/shorts/ucp9XweE240",
-        "published_on": "2026-12-21",
-        "published_at": "2026-12-21T02:07:15Z"
-      },
-      "next_queued_longform": {
         "id": "0761",
         "title": "Joining the Chorus of Creation: Psalm 103:20-22 | The Praise Garden",
-        "words": 1326,
+        "format": "longform",
+        "youtube_video_id": "AaqkpfJ1KlU",
+        "watch_url": "https://youtu.be/AaqkpfJ1KlU",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T09:51:38Z"
+      },
+      "next_queued_longform": {
+        "id": "0762",
+        "title": "When You Wonder If You Belong: 1 Peter 2:9 | The Praise Garden",
+        "words": 1353,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden1timothy4v3",
-        "scripture": "1 Timothy 4:3",
+        "short": "short-garden2corinthians1v11",
+        "scripture": "2 Corinthians 1:11",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "0761",
+      "slug": "joining-the-chorus-of-creation-psalm-103-20-22",
+      "file": "0761-joining-the-chorus-of-creation-psalm-103-20-22.md",
+      "title": "Joining the Chorus of Creation: Psalm 103:20-22 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T09:51:38Z",
+      "youtube_video_id": "AaqkpfJ1KlU",
+      "watch_url": "https://youtu.be/AaqkpfJ1KlU",
+      "youtu_be_url": "https://youtu.be/AaqkpfJ1KlU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/AaqkpfJ1KlU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/AaqkpfJ1KlU/hqdefault.jpg",
+      "thumb_text": "ALL HIS HOSTS",
+      "thumbnail_pending": true,
+      "duration_label": "8m 48s",
+      "words": 1326
+    },
+    {
       "id": "SHORT-GUIDED1CHRONICLES22V12",
       "slug": "short-guided1chronicles22v12-guidance-prayer",
       "file": "short-guided1chronicles22v12-guidance-prayer.md",
@@ -781,6 +805,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 650
+    },
+    {
+      "id": "SHORT-GARDEN1TIMOTHY4V3",
+      "slug": "short-garden1timothy4v3-thanksgiving-prayer",
+      "file": "short-garden1timothy4v3-thanksgiving-prayer.md",
+      "title": "Pray This 1 Timothy 4:3 Prayer of Thanksgiving | A Quiet Guilt In The Heart #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T09:18:18Z",
+      "youtube_video_id": "JwcsYXUfC2o",
+      "watch_url": "https://www.youtube.com/shorts/JwcsYXUfC2o",
+      "youtu_be_url": "https://youtu.be/JwcsYXUfC2o",
+      "shorts_url": "https://www.youtube.com/shorts/JwcsYXUfC2o",
+      "studio_url": "https://studio.youtube.com/video/JwcsYXUfC2o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JwcsYXUfC2o/hqdefault.jpg",
+      "thumb_text": "RECEIVED WITH \u00b7 THANKSGIVING",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 643
     },
     {
       "id": "SHORT-FAMILY2KINGS8V2",
@@ -46939,19 +46987,6 @@
         "words": 1317
       },
       {
-        "id": "0761",
-        "slug": "joining-the-chorus-of-creation-psalm-103-20-22",
-        "file": "0761-joining-the-chorus-of-creation-psalm-103-20-22.md",
-        "title": "Joining the Chorus of Creation: Psalm 103:20-22 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1326
-      },
-      {
         "id": "0762",
         "slug": "when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden",
         "file": "0762-when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden.md",
@@ -48340,17 +48375,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden1timothy4v3",
-        "file": "0000-short-garden1timothy4v3.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Timothy 4:3",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-garden2corinthians1v11",
