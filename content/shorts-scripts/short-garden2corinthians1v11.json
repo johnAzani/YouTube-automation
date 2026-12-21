@@ -1,0 +1,216 @@
+{
+  "key": "short-garden2corinthians1v11",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "A GRATEFUL HEART",
+    "FOR HELP RECEIVED"
+  ],
+  "poster": [
+    "PRAYER FOR",
+    "THE HELP OF",
+    "MANY VOICES",
+    "IN THANKSGIVING"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest mountain sunrise",
+    "golden morning meadow landscape",
+    "soft light over calm river",
+    "peaceful dew on morning grass",
+    "sunlit meadow with gentle breeze",
+    "golden hour over quiet valley"
+  ],
+  "scenes": [
+    {
+      "a": "The confusion behind you hasn't left.",
+      "img": "short-garden2corinthians1v11-scene-01.jpg",
+      "kicker": "LINGERING CONFUSION",
+      "sub": "THE UNSETTLED MIND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Sometimes it feels like an anchor dragging against your progress.",
+      "img": "short-garden2corinthians1v11-scene-02.jpg",
+      "kicker": "DRAGGING ANCHOR",
+      "sub": "FEELING HELD BACK",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "a": "In this space, we acknowledge that God sees the complexity of the weight you carry.",
+      "img": "short-garden2corinthians1v11-scene-03.jpg",
+      "kicker": "GOD SEES",
+      "sub": "THE WEIGHT YOU CARRY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "2 Corinthians 1:11 says: Ye also helping together by prayer for us, that for the gift bestowed upon us by the means of many persons thanks may be given by many on our behalf.",
+      "img": "short-garden2corinthians1v11-scene-04.jpg",
+      "kicker": "THE SCRIPTURE",
+      "sub": "2 CORINTHIANS 1:11",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, thank You for the community of faith that stands beside us in our trial.",
+      "img": "short-garden2corinthians1v11-scene-05.jpg",
+      "kicker": "COMMUNITY PRAYER",
+      "sub": "THE GIFT OF OTHERS",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "Help us remain thankful for every person who intercedes, even when our own hearts feel clouded, still carrying the confusion behind us.",
+      "img": "short-garden2corinthians1v11-scene-06.jpg",
+      "kicker": "STAYING THANKFUL",
+      "sub": "CLARITY THROUGH PRAYER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The confusion behind you hasn't left."
+    ],
+    [
+      3,
+      9,
+      "Sometimes it feels like an anchor dragging against your progress."
+    ],
+    [
+      9,
+      18,
+      "In this space, we acknowledge that God sees the complexity of the weight you carry."
+    ],
+    [
+      18,
+      38,
+      "2 Corinthians 1:11 says: Ye also helping together by prayer for us, that for the gift bestowed upon us by the means of many persons thanks may be given by many on our behalf."
+    ],
+    [
+      38,
+      50,
+      "Lord, thank You for the community of faith that stands beside us in our trial."
+    ],
+    [
+      50,
+      62,
+      "Help us remain thankful for every person who intercedes, even when our own hearts feel clouded, still carrying the confusion behind us."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CONFUSION",
+        "BEHIND YOU",
+        "HASN'T LEFT"
+      ],
+      [
+        "CONFUSION"
+      ],
+      "2 CORINTHIANS 1:11"
+    ],
+    [
+      3,
+      9,
+      [
+        "ANCHOR DRAGGING"
+      ],
+      [
+        "ANCHOR"
+      ],
+      "2 CORINTHIANS 1:11"
+    ],
+    [
+      9,
+      18,
+      [
+        "GOD SEES",
+        "THE WEIGHT"
+      ],
+      [
+        "GOD SEES"
+      ],
+      "2 CORINTHIANS 1:11"
+    ],
+    [
+      18,
+      38,
+      [
+        "HELPING TOGETHER",
+        "THANKSGIVING",
+        "ON OUR BEHALF"
+      ],
+      [
+        "THANKSGIVING"
+      ],
+      "2 CORINTHIANS 1:11"
+    ],
+    [
+      38,
+      50,
+      [
+        "THANK YOU",
+        "FOR COMMUNITY"
+      ],
+      [
+        "THANK YOU"
+      ],
+      "2 CORINTHIANS 1:11"
+    ],
+    [
+      50,
+      62,
+      [
+        "REMAIN THANKFUL",
+        "INTERCEDE"
+      ],
+      [
+        "THANKFUL"
+      ],
+      "2 CORINTHIANS 1:11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The confusion behind you hasn't left.",
+      "kind": "phrase",
+      "words": [
+        "CONFUSION",
+        "STILL HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Corinthians 1:11",
+  "scripture_translation": "kjv"
+}

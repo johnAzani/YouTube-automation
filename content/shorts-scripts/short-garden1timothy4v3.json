@@ -1,0 +1,284 @@
+{
+  "key": "short-garden1timothy4v3",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "RECEIVE WITH",
+    "THANKSGIVING"
+  ],
+  "poster": [
+    "RECEIVED WITH",
+    "THANKSGIVING",
+    "1 TIMOTHY 4:3",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit wooden table near window morning light",
+    "misty countryside field soft morning light",
+    "sunlit forest glade morning light",
+    "calm river flowing through sunlit forest",
+    "golden sunlight beaming through forest trees",
+    "peaceful lake at sunrise gentle water"
+  ],
+  "scenes": [
+    {
+      "a": "A quiet guilt hangs over your daily table.",
+      "img": "short-garden1timothy4v3-scene-01.jpg",
+      "kicker": "DAILY TABLE",
+      "sub": "A QUIET GUILT IN THE HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You hesitate to enjoy simple provisions, wondering if holiness requires denying every humble earthly comfort.",
+      "img": "short-garden1timothy4v3-scene-02.jpg",
+      "kicker": "SIMPLE PROVISIONS",
+      "sub": "HESITATING TO RECEIVE GRACE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Paul wrote in First Timothy four, verse three: Forbidding to marry, and commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth.",
+      "img": "short-garden1timothy4v3-scene-03.jpg",
+      "kicker": "GOD'S GOOD CREATION",
+      "sub": "CREATED TO BE RECEIVED",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Heavenly Father, deliver us from heavy rules that turn Your good gifts into sources of unspoken fear.",
+      "img": "short-garden1timothy4v3-scene-04.jpg",
+      "kicker": "FREE FROM GUILT",
+      "sub": "TURNING TO GOD IN PRAYER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We receive our simple blessings with grateful hearts, trusting Your truth and praising Your constant goodness.",
+      "img": "short-garden1timothy4v3-scene-05.jpg",
+      "kicker": "GRATEFUL HEARTS",
+      "sub": "PRAISING HIS CONSTANT GOODNESS",
+      "cam": "pull_out",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Let peace replace the quiet guilt over your table.",
+      "img": "short-garden1timothy4v3-scene-06.jpg",
+      "kicker": "PEACE AT YOUR TABLE",
+      "sub": "RESTING IN HIS TRUTH TODAY",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A quiet guilt hangs over your daily table."
+    ],
+    [
+      3,
+      8,
+      "You hesitate to enjoy simple provisions, wondering if holiness requires denying every humble earthly comfort."
+    ],
+    [
+      8,
+      17,
+      "Paul wrote in First Timothy four, verse three: Forbidding to marry, and commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth."
+    ],
+    [
+      17,
+      23,
+      "Heavenly Father, deliver us from heavy rules that turn Your good gifts into sources of unspoken fear."
+    ],
+    [
+      23,
+      29,
+      "We receive our simple blessings with grateful hearts, trusting Your truth and praising Your constant goodness."
+    ],
+    [
+      29,
+      35,
+      "Amen. Let peace replace the quiet guilt over your table."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A QUIET GUILT HANGS",
+        "OVER YOUR DAILY TABLE"
+      ],
+      [
+        "GUILT",
+        "TABLE"
+      ],
+      "1 TIMOTHY 4:3"
+    ],
+    [
+      3,
+      8,
+      [
+        "YOU HESITATE TO ENJOY",
+        "SIMPLE PROVISIONS,",
+        "WONDERING IF HOLINESS",
+        "REQUIRES DENYING COMFORT"
+      ],
+      [
+        "PROVISIONS",
+        "HOLINESS"
+      ],
+      "1 TIMOTHY 4:3"
+    ],
+    [
+      8,
+      17,
+      [
+        "GOD CREATED GIFTS TO BE",
+        "RECEIVED WITH THANKSGIVING",
+        "OF THEM WHICH BELIEVE",
+        "AND KNOW THE TRUTH"
+      ],
+      [
+        "THANKSGIVING",
+        "TRUTH"
+      ],
+      "1 TIMOTHY 4:3"
+    ],
+    [
+      17,
+      23,
+      [
+        "HEAVENLY FATHER, DELIVER US",
+        "FROM HEAVY RULES THAT TURN",
+        "YOUR GIFTS INTO FEAR"
+      ],
+      [
+        "DELIVER",
+        "GIFTS"
+      ],
+      "1 TIMOTHY 4:3"
+    ],
+    [
+      23,
+      29,
+      [
+        "WE RECEIVE OUR BLESSINGS",
+        "WITH GRATEFUL HEARTS,",
+        "PRAISING YOUR GOODNESS"
+      ],
+      [
+        "GRATEFUL",
+        "GOODNESS"
+      ],
+      "1 TIMOTHY 4:3"
+    ],
+    [
+      29,
+      35,
+      [
+        "AMEN. LET PEACE REPLACE",
+        "THE QUIET GUILT",
+        "OVER YOUR TABLE."
+      ],
+      [
+        "PEACE",
+        "TABLE"
+      ],
+      "1 TIMOTHY 4:3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "A quiet guilt hangs over your daily table.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "GUILT",
+        "TABLE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You hesitate to enjoy simple provisions, wondering if holiness requires denying every humble earthly comfort.",
+      "kind": "phrase",
+      "words": [
+        "SIMPLE",
+        "PROVISIONS",
+        "HOLINESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Paul wrote in First Timothy four, verse three: Forbidding to marry, and commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth.",
+      "kind": "phrase",
+      "words": [
+        "RECEIVED",
+        "THANKSGIVING",
+        "TRUTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Heavenly Father, deliver us from heavy rules that turn Your good gifts into sources of unspoken fear.",
+      "kind": "phrase",
+      "words": [
+        "DELIVER",
+        "GOOD",
+        "GIFTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We receive our simple blessings with grateful hearts, trusting Your truth and praising Your constant goodness.",
+      "kind": "phrase",
+      "words": [
+        "GRATEFUL",
+        "HEARTS",
+        "GOODNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Let peace replace the quiet guilt over your table.",
+      "kind": "phrase",
+      "words": [
+        "PEACE",
+        "QUIET",
+        "GUILT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Timothy 4:3",
+  "scripture_translation": "kjv"
+}
