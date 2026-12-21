@@ -1,0 +1,251 @@
+{
+  "key": "short-healingmark2v4",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "FAITH IN THE CROWD",
+    "RESTORATION AT THE ROOF"
+  ],
+  "poster": [
+    "FINDING THE WAY",
+    "THROUGH THE CROWD",
+    "REACHING FOR CHRIST",
+    "A PRAYER FOR HELP"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "soft golden sunlight on old stone floor",
+    "empty wooden rafters in sunlit room",
+    "dappled light filtering through wooden slats",
+    "tranquil dust motes dancing in sunbeams",
+    "calm view of ancient architectural light",
+    "peaceful textured wood grain close up",
+    "soft blurred interior of quiet sanctuary"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy ceiling blocks your view.",
+      "img": "short-healingmark2v4-scene-01.jpg",
+      "kicker": "THE HEAVY CEILING",
+      "sub": "YOU FEEL BLOCKED TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Life feels like a press of people.",
+      "img": "short-healingmark2v4-scene-02.jpg",
+      "kicker": "THE PRESSING CROWD",
+      "sub": "TOO MANY PEOPLE AROUND",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It is hard to reach the Master.",
+      "img": "short-healingmark2v4-scene-03.jpg",
+      "kicker": "HARD TO REACH",
+      "sub": "SEEKING A WAY TO HIM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "And when they could not come nigh unto him for the press, they uncovered the roof where he was: and when they had broken it up, they let down the bed wherein the sick of the palsy lay.",
+      "img": "short-healingmark2v4-scene-04.jpg",
+      "kicker": "MARK 2:4",
+      "sub": "THEY OPENED THE WAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, make a way through the barriers.",
+      "img": "short-healingmark2v4-scene-05.jpg",
+      "kicker": "PRAYING FOR ACCESS",
+      "sub": "BREAK THROUGH THE BARRIERS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "When the crowd is too dense to bear, let your light shine through the roof of my weary heart.",
+      "img": "short-healingmark2v4-scene-06.jpg",
+      "kicker": "SHINE ON ME",
+      "sub": "HEAL THE WEARY HEART",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That heavy ceiling blocks your view.",
+      "img": "short-healingmark2v4-scene-07.jpg",
+      "kicker": "AMEN",
+      "sub": "PEACE IN THE QUIET",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy ceiling blocks your view."
+    ],
+    [
+      3,
+      10,
+      "Life feels like a press of people."
+    ],
+    [
+      10,
+      16,
+      "It is hard to reach the Master."
+    ],
+    [
+      16,
+      45,
+      "And when they could not come nigh unto him for the press, they uncovered the roof where he was: and when they had broken it up, they let down the bed wherein the sick of the palsy lay."
+    ],
+    [
+      45,
+      55,
+      "Lord, make a way through the barriers."
+    ],
+    [
+      55,
+      75,
+      "When the crowd is too dense to bear, let your light shine through the roof of my weary heart."
+    ],
+    [
+      75,
+      80,
+      "Amen. That heavy ceiling blocks your view."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY CEILING",
+        "BLOCKS YOUR VIEW"
+      ],
+      [
+        "HEAVY",
+        "CEILING"
+      ],
+      "MARK 2:4"
+    ],
+    [
+      3,
+      10,
+      [
+        "LIFE FEELS LIKE",
+        "A PRESS OF PEOPLE"
+      ],
+      [
+        "PRESS",
+        "PEOPLE"
+      ],
+      "MARK 2:4"
+    ],
+    [
+      10,
+      16,
+      [
+        "IT IS HARD",
+        "TO REACH THE MASTER"
+      ],
+      [
+        "HARD",
+        "REACH"
+      ],
+      "MARK 2:4"
+    ],
+    [
+      16,
+      45,
+      [
+        "THEY UNCOVERED THE ROOF",
+        "WHERE HE WAS"
+      ],
+      [
+        "UNCOVERED",
+        "ROOF"
+      ],
+      "MARK 2:4"
+    ],
+    [
+      45,
+      55,
+      [
+        "MAKE A WAY",
+        "THROUGH THE BARRIERS"
+      ],
+      [
+        "WAY",
+        "BARRIERS"
+      ],
+      "MARK 2:4"
+    ],
+    [
+      55,
+      75,
+      [
+        "SHINE THROUGH THE ROOF",
+        "OF MY WEARY HEART"
+      ],
+      [
+        "SHINE",
+        "WEARY"
+      ],
+      "MARK 2:4"
+    ],
+    [
+      75,
+      80,
+      [
+        "AMEN",
+        "THAT HEAVY CEILING"
+      ],
+      [
+        "AMEN",
+        "HEAVY"
+      ],
+      "MARK 2:4"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy ceiling blocks your view.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "CEILING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Mark 2:4",
+  "scripture_translation": "kjv"
+}
