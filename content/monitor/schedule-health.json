@@ -58,8 +58,8 @@
       "workflow": "gemini_brain.yml"
     }
   ],
-  "generated_at": "2026-12-20T23:22:36.976196+00:00",
-  "last_run_at": "2026-12-20T23:21:35+00:00",
+  "generated_at": "2026-12-21T00:34:43.912692+00:00",
+  "last_run_at": "2026-12-21T00:33:42+00:00",
   "on_time": [
     {
       "late_minutes": 107,
@@ -90,10 +90,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 118,
+      "late_minutes": 7,
       "name": "Automation monitor",
-      "ran_at": "2026-12-20T23:21:35+00:00",
-      "slot": "2026-12-20T21:23:00+00:00",
+      "ran_at": "2026-12-21T00:30:48+00:00",
+      "slot": "2026-12-21T00:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
