@@ -1,6 +1,6 @@
 ---
 id: '0743'
-title: 'Finding Joy When Hearts Are Heavy: Psalm 135:3 | The Praise Garden'
+title: "When Tears And Sorrows Fill Your Days: Psalm 135:3 | The Praise Garden"
 slug: finding-joy-when-hearts-are-heavy-psalm-135-3
 status: published
 channel: prayer9
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-13"
 published_at: "2026-12-13T03:21:24Z"
 youtube_video_id: "RkRDRcpxqkM"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:a7a6b40c814911005aa8224e36ecab7678caa757cf2388ba3ef06ea9d3cdd000", "sha256:c72b020655401f013e8e09e964c8d3a605146714bcc5f5d0d4dd7b045430f7fe", "sha256:d1f4085b41b0588e060da23098729a927ebc98fffa39e6d4981720296aa735ed", "sha256:e93fad13d879c97f405a7ac406c42b14d80fb2bd2e34e33fa1cc27aa504998cc", "url:27cc54a9e7af946669fc6d82434aeed79848a0ad19cf9e0d88d20911be5f1ba1", "url:2ec3794374b66a36544a32cae30a6c831889cd05881440ac1f67598b42f0ca3b", "url:4511a91700a668706fa2473032cab4a2f84cd92b873e1885ceb403109a613028", "url:60ef01fc5cbc5e2a206a43030c7a69d4920502130aed4aa4968361c683b827ad", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -86,6 +86,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-27T05:21:00Z"
 thumbnail_retry_reason: "permission"
+title_before: "Finding Joy When Hearts Are Heavy: Psalm 135:3 | The Praise Garden"
+retitled_at: "2026-12-21"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Gentle Invitation to Approach

@@ -1,6 +1,6 @@
 ---
 id: '0740'
-title: 'Exalting the Risen Lamb: Revelation 5:12-13 | The Praise Garden'
+title: "When Worship Is All You Have: Revelation 5:12-13 | The Praise Garden"
 slug: exalting-the-risen-lamb-revelation-5-12-13-the-praise-garden
 status: published
 channel: prayer9
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-12"
 published_at: "2026-12-12T03:50:56Z"
 youtube_video_id: "y0nz10yZZ78"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:037853b46d15459048feec04af310a95c1a3ebf84440bec68d82853d18d28d0e", "sha256:08f62ca78374c57d46971f1fc56192698f412be11b09227f0642b2ac2f260328", "sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:1f0b6f2e21554885276c1b452199b12d0edf0960174ad8a0607fb3a13f50f5d1", "sha256:5ce07d7bb168c98a3a0b22507c249ce77bfe67aa95234bd6167d673400b986bc", "sha256:69d23af6ae26b795c5bc36bb8843976c77a0667e275f6df7c1415c0dca41f221", "url:04dc2af0acea20eb08d60f0be10e2829e9280b36819f7fa83bc55b6f14e09f25", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:227690403907b87a10ac213e0645b8304372f9d7830eb9448027bb1f331f9215", "url:4f7ab3da05235fb1c6f9d6a30b6abec84b8245a863a88603a54c03032f3349a4", "url:7a76732e4b4ee7757a35342b5bbacdd857812cee2bfb6101c55f2018eb224c95", "url:c652c510ff966d974a59a07d09d2bd19a8366872fa365d3e108ac1db54fa7d6f"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -87,6 +87,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-26T05:33:30Z"
 thumbnail_retry_reason: "permission"
+title_before: "Exalting the Risen Lamb: Revelation 5:12-13 | The Praise Garden"
+retitled_at: "2026-12-21"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
