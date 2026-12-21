@@ -2,7 +2,7 @@
 id: '2036'
 title: 'Strength for the Struggle: Colossians 1:29 | The Midday Watch'
 slug: strength-for-the-struggle-colossians-1-29-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T16:30:03Z"
+youtube_video_id: "op7AcMhLSCE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:32d8def68ad0a650929ecc80f3a1b612c301a248e82c3a1742ab1cb4ae168bd2", "sha256:930c96920e1348eb52f2a894f15bc1eae54bbe59295ed83334d2a1a23d19c08f", "sha256:b40912d10a7dfc8c83c1976b323c3eaa507c9cc960ee4a70a80ea60e278dc53b", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "sha256:f4909b23bf58ac0ac0e286fd7fabf1bb53bdd736edbbef01801eb741d7ed8785", "url:213bffc55c533652ce3e05b1784177132f93b692e46b0731ef5e9c3f86180885", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:5113edcc34285ae174839eef8f58f8ce03f41e3d730cac4994ea3363d17ad675", "url:7d62a637c8782930fc7f36cca3fb21f1d2297a5e235575bfef779fab6b4cc2b6", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:df2f0899a9e09dc5dd67b5a876d59f5ec98d88d00a8926caf63160d636f244f2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 590.71
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_96c4ca54ebc4f830.mp4"
+thumbnail_backdrop_id: "url:7d62a637c8782930fc7f36cca3fb21f1d2297a5e235575bfef779fab6b4cc2b6"
 ---
 
 ## Scene 1 — The Midday Pause
