@@ -1,6 +1,6 @@
 ---
 id: '1076'
-title: 'When Recovery Takes Thirty Years: John 5:6-8 | The Healing Balm'
+title: "Waiting for Decades of Healing: John 5:6-8 | The Healing Balm"
 slug: when-recovery-takes-thirty-years-john-5-6-8-the-healing-balm
 status: published
 channel: prayer6
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-14"
 published_at: "2026-12-14T18:15:41Z"
 youtube_video_id: "fk1N1EN5sGI"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:36cf6d4df58b22f6f04444993d848f6b3f114de1a6d5ae3f6cafa9201daa460b", "sha256:abcfd65b4ce8830c03a334481cd9f5aa742e7a1018d63edb15c00a45fafe5f4d", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "sha256:cd96d27d0940dd3eaa320b63addcd78a6795a6206c9bfaa472829e1186f19436", "sha256:f3f0c0befa8f4e38d90a4d7ae74d3346ddc0901992c85b7d999f2c225c3fed10", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:c804acdef068f514b0c46da2885437ee88c60c6c1b7f1e05f4bc2055c05a61be", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:cc0031fe4344455f1a5f61ecf9eca882a53273f6f0b8688749c03c3042e6d9d3", "url:eac933e77bfd31cb6c8fe0423585008fb4609b4261dd5759d3cb74a07c767ba8", "url:f97c9263edc9e39ddbbbb5df8c55d0585d42fc5a86026ce924a7892bb201bc6a"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -87,6 +87,9 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_ac606a22c9624abd.mp4"
 thumbnail_backdrop_id: "url:f97c9263edc9e39ddbbbb5df8c55d0585d42fc5a86026ce924a7892bb201bc6a"
+title_before: "When Recovery Takes Thirty Years: John 5:6-8 | The Healing Balm"
+retitled_at: "2026-12-21"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Pool of Bethesda in Weariness
