@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:36:56Z",
+  "generated_at": "2026-12-21T15:44:47Z",
   "monitor_generated_at": "2026-12-21T10:56:05.974025+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1933,
+    "published_total": 1934,
     "published_longform": 690,
-    "published_shorts": 1243,
-    "public_total": 1931,
+    "published_shorts": 1244,
+    "public_total": 1932,
     "queued_longform": 110,
-    "queued_shorts": 83,
+    "queued_shorts": 82,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 177,
+        "published_total": 178,
         "published_longform": 62,
-        "published_shorts": 115,
-        "thumbnail_pending": 177,
-        "public_total": 177,
+        "published_shorts": 116,
+        "thumbnail_pending": 178,
+        "public_total": 178,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0761",
-        "title": "Joining the Chorus of Creation: Psalm 103:20-22 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "AaqkpfJ1KlU",
-        "watch_url": "https://youtu.be/AaqkpfJ1KlU",
+        "id": "SHORT-GARDEN1CHRONICLES16V33",
+        "title": "Pray This 1 Chronicles 16:33 Prayer of Thanksgiving | The Righteous Lord #Shorts",
+        "format": "short",
+        "youtube_video_id": "CKKmi0nRwvw",
+        "watch_url": "https://www.youtube.com/shorts/CKKmi0nRwvw",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T09:51:38Z"
+        "published_at": "2026-12-21T15:43:13Z"
       },
       "next_queued_longform": {
         "id": "0762",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden1chronicles16v33",
-        "scripture": "1 Chronicles 16:33",
+        "short": "short-garden2corinthians1v11",
+        "scripture": "2 Corinthians 1:11",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN1CHRONICLES16V33",
+      "slug": "short-garden1chronicles16v33-thanksgiving-prayer",
+      "file": "short-garden1chronicles16v33-thanksgiving-prayer.md",
+      "title": "Pray This 1 Chronicles 16:33 Prayer of Thanksgiving | The Righteous Lord #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T15:43:13Z",
+      "youtube_video_id": "CKKmi0nRwvw",
+      "watch_url": "https://www.youtube.com/shorts/CKKmi0nRwvw",
+      "youtu_be_url": "https://youtu.be/CKKmi0nRwvw",
+      "shorts_url": "https://www.youtube.com/shorts/CKKmi0nRwvw",
+      "studio_url": "https://studio.youtube.com/video/CKKmi0nRwvw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/CKKmi0nRwvw/hqdefault.jpg",
+      "thumb_text": "WHEN THE ROOM \u00b7 GROWS STILL",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 648
+    },
     {
       "id": "SHORT-PROVISIONACTS27V35",
       "slug": "short-provisionacts27v35-stewardship-prayer",
@@ -48611,17 +48635,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden1chronicles16v33",
-        "file": "0000-short-garden1chronicles16v33.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 16:33",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-garden2corinthians1v11",
