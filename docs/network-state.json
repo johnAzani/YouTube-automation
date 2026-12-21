@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:10:46Z",
+  "generated_at": "2026-12-21T02:16:20Z",
   "monitor_generated_at": "2026-12-21T00:31:56.599999+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1911,
+    "published_total": 1912,
     "published_longform": 686,
-    "published_shorts": 1225,
-    "public_total": 1909,
+    "published_shorts": 1226,
+    "public_total": 1910,
     "queued_longform": 112,
-    "queued_shorts": 65,
+    "queued_shorts": 64,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 174,
+        "published_total": 175,
         "published_longform": 60,
-        "published_shorts": 114,
+        "published_shorts": 115,
         "thumbnail_pending": 0,
-        "public_total": 174,
+        "public_total": 175,
         "queued_longform": 14,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDACTS17V11",
-        "title": "That Sounded Convincing. Was It? | Pray This Acts 17:11 Prayer for God's Guidance #Shorts",
+        "id": "SHORT-GUIDEDECCLESIASTES3V7",
+        "title": "Pray This Ecclesiastes 3:7 Prayer for God's Guidance | Wisdom For When To Speak #Shorts",
         "format": "short",
-        "youtube_video_id": "JAodsnCKnAs",
-        "watch_url": "https://www.youtube.com/shorts/JAodsnCKnAs",
-        "published_on": "2026-12-20",
-        "published_at": "2026-12-20T22:43:26Z"
+        "youtube_video_id": "vX7leE_q73c",
+        "watch_url": "https://www.youtube.com/shorts/vX7leE_q73c",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T02:15:03Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedecclesiastes3v7",
-        "scripture": "Ecclesiastes 3:7",
+        "short": "short-guidedezra7v10",
+        "scripture": "Ezra 7:10",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDECCLESIASTES3V7",
+      "slug": "short-guidedecclesiastes3v7-guidance-prayer",
+      "file": "short-guidedecclesiastes3v7-guidance-prayer.md",
+      "title": "Pray This Ecclesiastes 3:7 Prayer for God's Guidance | Wisdom For When To Speak #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T02:15:03Z",
+      "youtube_video_id": "vX7leE_q73c",
+      "watch_url": "https://www.youtube.com/shorts/vX7leE_q73c",
+      "youtu_be_url": "https://youtu.be/vX7leE_q73c",
+      "shorts_url": "https://www.youtube.com/shorts/vX7leE_q73c",
+      "studio_url": "https://studio.youtube.com/video/vX7leE_q73c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vX7leE_q73c/hqdefault.jpg",
+      "thumb_text": "WISDOM FOR YOUR \u00b7 WORDS",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 627
+    },
     {
       "id": "SHORT-MIDDAYHEBREWS6V11",
       "slug": "short-middayhebrews6v11-midday-prayer",
@@ -48153,17 +48177,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedecclesiastes3v7",
-        "file": "0000-short-guidedecclesiastes3v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Ecclesiastes 3:7",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedezra7v10",
