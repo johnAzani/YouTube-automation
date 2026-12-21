@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:20:41Z",
+  "generated_at": "2026-12-21T09:20:59Z",
   "monitor_generated_at": "2026-12-21T02:17:45.236665+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1918,
+    "published_total": 1919,
     "published_longform": 686,
-    "published_shorts": 1232,
-    "public_total": 1916,
+    "published_shorts": 1233,
+    "public_total": 1917,
     "queued_longform": 114,
-    "queued_shorts": 84,
+    "queued_shorts": 83,
     "automations_ok": 15,
     "automations_total": 15,
     "network_healthy": true
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 184,
+        "published_total": 185,
         "published_longform": 60,
-        "published_shorts": 124,
+        "published_shorts": 125,
         "thumbnail_pending": 0,
-        "public_total": 184,
+        "public_total": 185,
         "queued_longform": 12,
         "queued_other": 8,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0668",
-        "title": "Finding Courage When You Are Afraid: Deuteronomy 3:22",
-        "format": "longform",
-        "youtube_video_id": "P59jmfa5u9g",
-        "watch_url": "https://youtu.be/P59jmfa5u9g",
+        "id": "SHORT-SHIELD2KINGS19V32",
+        "title": "Pray This 2 Kings 19:32 Prayer for Divine Protection | When Strikes Seem Near #Shorts",
+        "format": "short",
+        "youtube_video_id": "2rsYkSzbHuA",
+        "watch_url": "https://www.youtube.com/shorts/2rsYkSzbHuA",
         "published_on": "2026-12-21",
-        "published_at": "2026-12-21T01:36:10Z"
+        "published_at": "2026-12-21T09:19:32Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield2kings19v32",
-        "scripture": "2 Kings 19:32",
+        "short": "short-shieldacts23v16",
+        "scripture": "Acts 23:16",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD2KINGS19V32",
+      "slug": "short-shield2kings19v32-protection-prayer",
+      "file": "short-shield2kings19v32-protection-prayer.md",
+      "title": "Pray This 2 Kings 19:32 Prayer for Divine Protection | When Strikes Seem Near #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T09:19:32Z",
+      "youtube_video_id": "2rsYkSzbHuA",
+      "watch_url": "https://www.youtube.com/shorts/2rsYkSzbHuA",
+      "youtu_be_url": "https://youtu.be/2rsYkSzbHuA",
+      "shorts_url": "https://www.youtube.com/shorts/2rsYkSzbHuA",
+      "studio_url": "https://studio.youtube.com/video/2rsYkSzbHuA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2rsYkSzbHuA/hqdefault.jpg",
+      "thumb_text": "2 KINGS 19:32 \u00b7 THE THREAT WILL NOT",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 621
+    },
     {
       "id": "SHORT-HEALINGMATTHEW25V36",
       "slug": "short-healingmatthew25v36-restoration-prayer",
@@ -48985,17 +49009,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield2kings19v32",
-        "file": "0000-short-shield2kings19v32.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Kings 19:32",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldacts23v16",
