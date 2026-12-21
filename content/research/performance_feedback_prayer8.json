@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:31:17.756684+00:00",
+  "generated_at": "2026-12-21T08:56:41.617072+00:00",
   "as_of": "2026-12-21",
   "sufficient_data": false,
   "measured_longform_videos": 1,
@@ -23,7 +23,7 @@
       "videos": 14,
       "measured_videos": 1,
       "avg_score": 1.0,
-      "avg_engagement": 0.0968,
+      "avg_engagement": 0.125,
       "top_scripture": "Isaiah 51"
     },
     {
@@ -63,9 +63,9 @@
     "measured_shorts": 25,
     "total_shorts": 30,
     "sufficient_data": true,
-    "avg_views": 232.0,
+    "avg_views": 232.1,
     "median_views": 141,
-    "total_views": 5801,
+    "total_views": 5802,
     "minimum_age_days": 2,
     "by_book": {
       "1 peter": {
@@ -75,7 +75,7 @@
       },
       "1 samuel": {
         "shorts": 5,
-        "avg_views": 226.8,
+        "avg_views": 227.0,
         "ratio": 0.984
       },
       "2 corinthians": {
@@ -142,7 +142,7 @@
     "by_theme": {
       "protection": {
         "shorts": 25,
-        "avg_views": 232.0,
+        "avg_views": 232.1,
         "ratio": 1.0
       }
     },
