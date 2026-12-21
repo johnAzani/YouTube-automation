@@ -1,0 +1,259 @@
+{
+  "key": "short-guided1john5v20",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "THE TRUE GOD",
+    "SEEKING TRUTH"
+  ],
+  "poster": [
+    "THAT WE MAY KNOW",
+    "THE TRUTH",
+    "HIS SON JESUS CHRIST",
+    "ETERNAL LIFE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty mountain forest at dawn soft light",
+    "peaceful alpine valley river in morning sun",
+    "quiet mountain pass under morning clouds",
+    "serene pine forest with gentle morning rays",
+    "tranquil highland stream in early light",
+    "distant mountain peaks through morning mist"
+  ],
+  "scenes": [
+    {
+      "a": "That quiet search for truth in your heart.",
+      "img": "short-guided1john5v20-scene-01.jpg",
+      "kicker": "QUIET SEARCH",
+      "sub": "TRUTH IN YOUR HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You might be questioning what is real right now.",
+      "img": "short-guided1john5v20-scene-02.jpg",
+      "kicker": "WHAT IS REAL",
+      "sub": "QUESTIONING AROUND YOU",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let us bring that uncertainty before the Lord today.",
+      "img": "short-guided1john5v20-scene-03.jpg",
+      "kicker": "BRING TO GOD",
+      "sub": "LAY IT BEFORE HIM",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Your word tells us this:",
+      "img": "short-guided1john5v20-scene-04.jpg",
+      "kicker": "HIS WORD",
+      "sub": "TRUTH SPOKEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And we know that the Son of God is come, and hath given us an understanding, that we may know him that is true, and we are in him that is true, even in his Son Jesus Christ. This is the true God, and eternal life.",
+      "img": "short-guided1john5v20-scene-05.jpg",
+      "kicker": "TRUE GOD",
+      "sub": "ETERNAL LIFE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord grant us that discernment when the world feels loud.",
+      "img": "short-guided1john5v20-scene-06.jpg",
+      "kicker": "DISCERNMENT",
+      "sub": "STEADY YOUR MIND",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That quiet search for truth in your heart."
+    ],
+    [
+      3,
+      6,
+      "You might be questioning what is real right now."
+    ],
+    [
+      6,
+      10,
+      "Let us bring that uncertainty before the Lord today."
+    ],
+    [
+      10,
+      13,
+      "Your word tells us this:"
+    ],
+    [
+      13,
+      25,
+      "And we know that the Son of God is come, and hath given us an understanding, that we may know him that is true, and we are in him that is true, even in his Son Jesus Christ. This is the true God, and eternal life."
+    ],
+    [
+      25,
+      31,
+      "Lord grant us that discernment when the world feels loud. Amen. That quiet search."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT QUIET SEARCH",
+        "FOR TRUTH",
+        "IN YOUR HEART"
+      ],
+      "SEARCH",
+      "1 JOHN 5 : 20"
+    ],
+    [
+      3,
+      6,
+      [
+        "QUESTIONING WHAT IS",
+        "REAL RIGHT NOW"
+      ],
+      "REAL",
+      "1 JOHN 5 : 20"
+    ],
+    [
+      6,
+      10,
+      [
+        "BRING THAT UNCERTAINTY",
+        "BEFORE THE LORD"
+      ],
+      "LORD",
+      "1 JOHN 5 : 20"
+    ],
+    [
+      10,
+      13,
+      [
+        "YOUR WORD TELLS",
+        "US THIS"
+      ],
+      "WORD",
+      "1 JOHN 5 : 20"
+    ],
+    [
+      13,
+      25,
+      [
+        "SON OF GOD IS COME",
+        "AN UNDERSTANDING",
+        "HIM THAT IS TRUE",
+        "TRUE GOD AND ETERNAL LIFE"
+      ],
+      "TRUE",
+      "1 JOHN 5 : 20"
+    ],
+    [
+      25,
+      31,
+      [
+        "GRANT US DISCERNMENT",
+        "WHEN WORLD FEELS LOUD",
+        "AMEN"
+      ],
+      "DISCERNMENT",
+      "1 JOHN 5 : 20"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That quiet search for truth in your heart.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "SEARCH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You might be questioning what is real right now.",
+      "kind": "phrase",
+      "words": [
+        "QUESTIONING",
+        "REAL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Let us bring that uncertainty before the Lord today.",
+      "kind": "phrase",
+      "words": [
+        "UNCERTAINTY",
+        "LORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your word tells us this:",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "TELLS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And we know that the Son of God is come, and hath given us an understanding, that we may know him that is true, and we are in him that is true, even in his Son Jesus Christ. This is the true God, and eternal life.",
+      "kind": "phrase",
+      "words": [
+        "SON",
+        "TRUE",
+        "GOD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord grant us that discernment when the world feels loud. Amen. That quiet search.",
+      "kind": "phrase",
+      "words": [
+        "DISCERNMENT",
+        "LOUD",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 John 5:20",
+  "scripture_translation": "kjv"
+}
