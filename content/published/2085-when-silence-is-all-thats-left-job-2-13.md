@@ -2,7 +2,7 @@
 id: '2085'
 title: 'When Silence Is All That''s Left: Job 2:13 | The Healing Balm'
 slug: when-silence-is-all-thats-left-job-2-13
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-21"
+published_at: "2026-12-21T21:12:46Z"
+youtube_video_id: "i5IF-5UOqgs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4a70aab1953ba5d87dd7f4ed7c8d89fccff6d342c2337064727e2b526dddb73e", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:6c717a9af6bd2d1081dcff24df66e6e1b679860dacc183e727160fed62b58143", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:7f7a2d8ee0905d74f13897b822f55bb74f59a2d8c0b47466081f00f9c6ddf858", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:c188ee22e7fea9fdab56fcc7e4e4ee40cc636acb4812df5dcde04cc6dee2d59b", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9", "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7", "url:f93e6aa05fe5d15d3ca70291db47f128466e974f8bdbda9246931c86933d8d6a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 639.33
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7b7dfe665ab918b8.mp4"
+thumbnail_backdrop_id: "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

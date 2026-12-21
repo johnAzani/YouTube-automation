@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:13:02Z",
+  "generated_at": "2026-12-21T21:14:10Z",
   "monitor_generated_at": "2026-12-21T21:11:23.908344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1949,
-    "published_longform": 694,
-    "published_shorts": 1255,
-    "public_total": 1947,
-    "queued_longform": 107,
-    "queued_shorts": 78,
+    "published_total": 1951,
+    "published_longform": 695,
+    "published_shorts": 1256,
+    "public_total": 1949,
+    "queued_longform": 106,
+    "queued_shorts": 77,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -368,33 +368,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 187,
-        "published_longform": 71,
-        "published_shorts": 116,
+        "published_total": 189,
+        "published_longform": 72,
+        "published_shorts": 117,
         "thumbnail_pending": 0,
-        "public_total": 187,
-        "queued_longform": 6,
+        "public_total": 189,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMARK2V4",
-        "title": "Pray This Mark 2:4 Healing Prayer for Peace & Strength | A Prayer For Help #Shorts",
-        "format": "short",
-        "youtube_video_id": "Jwjo_8Andg0",
-        "watch_url": "https://www.youtube.com/shorts/Jwjo_8Andg0",
-        "published_on": "2026-12-21",
-        "published_at": "2026-12-21T15:33:27Z"
-      },
-      "next_queued_longform": {
         "id": "2085",
         "title": "When Silence Is All That's Left: Job 2:13 | The Healing Balm",
-        "words": 1517,
+        "format": "longform",
+        "youtube_video_id": "i5IF-5UOqgs",
+        "watch_url": "https://youtu.be/i5IF-5UOqgs",
+        "published_on": "2026-12-21",
+        "published_at": "2026-12-21T21:12:46Z"
+      },
+      "next_queued_longform": {
+        "id": "2086",
+        "title": "When You Need Kindness in Affliction: Job 6:14 | The Healing Balm",
+        "words": 965,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmatthew5v4",
-        "scripture": "Matthew 5:4",
+        "short": "short-healingpsalm69v20",
+        "scripture": "Psalm 69:20",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "2085",
+      "slug": "when-silence-is-all-thats-left-job-2-13",
+      "file": "2085-when-silence-is-all-thats-left-job-2-13.md",
+      "title": "When Silence Is All That's Left: Job 2:13 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T21:12:46Z",
+      "youtube_video_id": "i5IF-5UOqgs",
+      "watch_url": "https://youtu.be/i5IF-5UOqgs",
+      "youtu_be_url": "https://youtu.be/i5IF-5UOqgs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/i5IF-5UOqgs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/i5IF-5UOqgs/hqdefault.jpg",
+      "thumb_text": "SEVEN DAYS OF SILENT",
+      "thumbnail_pending": false,
+      "duration_label": "10m 39s",
+      "words": 1517
+    },
+    {
       "id": "1002",
       "slug": "found-of-him-in-peace-2-peter-3-14",
       "file": "1002-found-of-him-in-peace-2-peter-3-14.md",
@@ -805,6 +829,30 @@
       "thumbnail_pending": false,
       "duration_label": "53s",
       "words": 650
+    },
+    {
+      "id": "SHORT-HEALINGMATTHEW5V4",
+      "slug": "short-healingmatthew5v4-restoration-prayer",
+      "file": "short-healingmatthew5v4-restoration-prayer.md",
+      "title": "Pray This Matthew 5:4 Healing Prayer for Peace & Strength | His Comfort #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-21",
+      "published_at": "2026-12-21T20:02:38Z",
+      "youtube_video_id": "cbRTfa5hkus",
+      "watch_url": "https://www.youtube.com/shorts/cbRTfa5hkus",
+      "youtu_be_url": "https://youtu.be/cbRTfa5hkus",
+      "shorts_url": "https://www.youtube.com/shorts/cbRTfa5hkus",
+      "studio_url": "https://studio.youtube.com/video/cbRTfa5hkus/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cbRTfa5hkus/hqdefault.jpg",
+      "thumb_text": "WHEN GRIEF \u00b7 FEELS HEAVY",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 660
     },
     {
       "id": "SHORT-MIDDAY1CORINTHIANS4V12",
@@ -48779,19 +48827,6 @@
         "words": 1791
       },
       {
-        "id": "2085",
-        "slug": "when-silence-is-all-thats-left-job-2-13",
-        "file": "2085-when-silence-is-all-thats-left-job-2-13.md",
-        "title": "When Silence Is All That's Left: Job 2:13 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1517
-      },
-      {
         "id": "2086",
         "slug": "when-you-need-kindness-in-affliction-job-6-14",
         "file": "2086-when-you-need-kindness-in-affliction-job-6-14.md",
@@ -49143,17 +49178,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingmatthew5v4",
-        "file": "0000-short-healingmatthew5v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 5:4",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingpsalm69v20",
