@@ -79,7 +79,7 @@ queue_title_fixed_at: "2026-12-03"
 published_on: "2026-12-14"
 published_at: "2026-12-14T02:03:57Z"
 youtube_video_id: "BMEGWjvnpHE"
-metadata_revision: "retitle-pending"
+metadata_revision: "selar-seo-v1"
 longform_visual_fingerprints: ["sha256:1ee978eb1eb3b171dab523472824be6dcccbcda00c899e5ee2c9ce4efb826795", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:400ef0753250d7c464018a958b38d59e9394f558e7046d1488ceda0bc4e8ad84", "sha256:89ed7c6a41c7c3667df9fabcdc4a881bcf6f2c2f6b8d6a83fefe2e8a225cbfbe", "sha256:de219cefe9591c219fd5c9c2fc540c42c4e9fe6b32758ac290eeba3841127ed9", "sha256:ef73f483cac964575c9b06ed4f00b8daa07567f027a47ce72ae6dfe973e50f8d", "url:69821fabf47a106669af927ecb45cde863ee8bf298fc2f25c855e3c4e85929d2", "url:7ace09cfdf2cacbb1b8b5f5361850dae417b5b8f20bb8e2498d9cffd77007f1c", "url:bf3911fc151fbb2bfb5bf580d3f868cd76ced9ed5463af75cfce0e2312cfb1c3", "url:e2ce6266ef95c894bc3a1d22961e5aa82cc405907e91e6fb9c4ea64c1ed82a81", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8", "url:f6eaf31b1007da5beeabe18a9a35141481a09b59a77b0c16261a5bf985781614"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"

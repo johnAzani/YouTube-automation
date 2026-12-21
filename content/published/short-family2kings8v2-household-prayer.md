@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A PRAYER FOR", "UNCERTAIN SEASONS", "STRENGTH FOR YOUR", "HOUSEHOLD", "2 KINGS 8:2", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d9b976194c2cb70c.mp4"
 thumbnail_backdrop_id: "url:9637851c83d2be656cf1495dd65d994c6c5e1c0074b72df5f5d876205f172863"
+thumbnail_retry_after: "2026-12-28T10:55:13Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your household faces an unfamiliar season of change. God's word reminds us in Second Kings chapter eight, verse two: And the woman arose, and did after the saying of the man of God: and she went with her household, and sojourned in the land of the Philistines seven years. Lord, when obedience requires us to move our families into uncertain places, protect our home. Guard our hearts from fear when the path is long and the surroundings are unfamiliar. Provide daily bread and peace for every room under our care. Keep our faith steady through every year of waiting. Amen. Your household faces an unfamiliar season of change.

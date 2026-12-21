@@ -32,6 +32,7 @@ thumbnail_poster: ["WHEN WALLS", "DIVIDE YOUR NIGHT", "FIND PEACE", "IN HIS PRES
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_487b8f7d6d728e2d.mp4"
 thumbnail_backdrop_id: "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 A wall of tension divides your night. For he is our peace, who hath made both one, and hath broken down the middle wall of partition between us; Lord, quiet the estrangement that lingers in this room. Where sharp words built a barrier today, dismantle it with Your calm presence. You break down every partition we cannot cross on our own. Soften the stubborn defenses guarding my heart tonight. Fill the quiet distance with Your reconciling grace. Disarm every anxious argument still racing in the dark. You are our peace, holding us together through these silent hours. Amen. Be still, though a wall of tension divides your night.

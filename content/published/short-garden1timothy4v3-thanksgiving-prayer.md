@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["RECEIVED WITH", "THANKSGIVING", "1 TIMOTHY 4:3", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_65e2dee149b68f6e.mp4"
 thumbnail_backdrop_id: "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad"
+thumbnail_retry_after: "2026-12-28T10:55:40Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 A quiet guilt hangs over your daily table. You hesitate to enjoy simple provisions, wondering if holiness requires denying every humble earthly comfort. Paul wrote in First Timothy four, verse three: Forbidding to marry, and commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth. Heavenly Father, deliver us from heavy rules that turn Your good gifts into sources of unspoken fear. We receive our simple blessings with grateful hearts, trusting Your truth and praising Your constant goodness. Amen. Let peace replace the quiet guilt over your table.

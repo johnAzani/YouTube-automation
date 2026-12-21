@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-14"
 published_at: "2026-12-14T02:12:15Z"
 youtube_video_id: "8p-Xb9qOzMU"
-metadata_revision: "retitle-pending"
+metadata_revision: "selar-seo-v1"
 longform_visual_fingerprints: ["sha256:3cdf27b4e2a34c35e0ea790b6c0d572a57e13189677c7090ea6f585476c56e49", "sha256:70c7f31945afcee89ed8fb534eef6528ce56655010484f9cafff0c5ad4102340", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:8ebd27c83d446e995a395b7c350afd27186ab11d7c3eeec62ae43d51a65b62e6", "sha256:c72b020655401f013e8e09e964c8d3a605146714bcc5f5d0d4dd7b045430f7fe", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "url:08d6ae9c542566cb974c89d5a245ff9786a5404d89bf17bd52fc4c3980a0bba1", "url:4511a91700a668706fa2473032cab4a2f84cd92b873e1885ceb403109a613028", "url:6f410473ee818f7e0d99c9b97d949590e827224aa8c4a8b87b73f5aa02bfa6ad", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:d89a75ca874ac066c038872a2009d5939ab84ea5541f15660ea5cc5356527873"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -84,7 +84,7 @@ narration_voice: "Charon"
 duration_seconds: 497.15
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-21T02:59:35Z"
+thumbnail_retry_after: "2026-12-28T10:55:12Z"
 thumbnail_retry_reason: "permission"
 title_before: "Honoring a Godly Wife and Mother: Proverbs 31:10-12 | The Family Altar"
 retitled_at: "2026-12-21"
