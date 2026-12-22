@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:26:42Z",
+  "generated_at": "2026-12-22T15:27:12Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1976,
+    "published_total": 1977,
     "published_longform": 699,
-    "published_shorts": 1277,
-    "public_total": 1974,
+    "published_shorts": 1278,
+    "public_total": 1975,
     "queued_longform": 103,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 198,
+        "published_total": 199,
         "published_longform": 69,
-        "published_shorts": 129,
-        "thumbnail_pending": 197,
-        "public_total": 198,
+        "published_shorts": 130,
+        "thumbnail_pending": 198,
+        "public_total": 199,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT2CHRONICLES7V12",
-        "title": "Pray This 2 Chronicles 7:12 Midnight Prayer | Your Silent Prayer Is Not Lost #Shorts",
+        "id": "SHORT-MIDNIGHT1KINGS3V5",
+        "title": "Pray This 1 Kings 3:5 Midnight Prayer | Waits In The Dark Tonight #Shorts",
         "format": "short",
-        "youtube_video_id": "kY5fYhpFXfs",
-        "watch_url": "https://www.youtube.com/shorts/kY5fYhpFXfs",
+        "youtube_video_id": "OJs6qHgLIEI",
+        "watch_url": "https://www.youtube.com/shorts/OJs6qHgLIEI",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T11:40:51Z"
+        "published_at": "2026-12-22T15:25:52Z"
       },
       "next_queued_longform": {
         "id": "1134",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHT1KINGS3V5",
+      "slug": "short-midnight1kings3v5-midnight-prayer",
+      "file": "short-midnight1kings3v5-midnight-prayer.md",
+      "title": "Pray This 1 Kings 3:5 Midnight Prayer | Waits In The Dark Tonight #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T15:25:52Z",
+      "youtube_video_id": "OJs6qHgLIEI",
+      "watch_url": "https://www.youtube.com/shorts/OJs6qHgLIEI",
+      "youtu_be_url": "https://youtu.be/OJs6qHgLIEI",
+      "shorts_url": "https://www.youtube.com/shorts/OJs6qHgLIEI",
+      "studio_url": "https://studio.youtube.com/video/OJs6qHgLIEI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/OJs6qHgLIEI/hqdefault.jpg",
+      "thumb_text": "WHEN GOD ASKS WHAT \u00b7 YOU NEED",
+      "thumbnail_pending": true,
+      "duration_label": "54s",
+      "words": 643
+    },
     {
       "id": "SHORT-1PETER5V14",
       "slug": "short-1peter5v14-pre-sleep-prayer",
@@ -49910,17 +49934,6 @@
         "file": "0000-short-midnight1john3v8.yml",
         "companion_longform_id": "",
         "scripture": "1 John 3:8",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnight1kings3v5",
-        "file": "0000-short-midnight1kings3v5.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Kings 3:5",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
