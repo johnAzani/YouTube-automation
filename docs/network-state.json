@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:10:16Z",
+  "generated_at": "2026-12-22T01:10:34Z",
   "monitor_generated_at": "2026-12-21T22:06:27.680552+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1953,
+    "published_total": 1954,
     "published_longform": 695,
-    "published_shorts": 1258,
-    "public_total": 1951,
+    "published_shorts": 1259,
+    "public_total": 1952,
     "queued_longform": 106,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 188,
+        "published_total": 189,
         "published_longform": 70,
-        "published_shorts": 118,
-        "thumbnail_pending": 188,
-        "public_total": 188,
+        "published_shorts": 119,
+        "thumbnail_pending": 189,
+        "public_total": 189,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-FAMILYDEUTERONOMY16V11",
-        "title": "Pray This Deuteronomy 16:11 Family Prayer Over Your Home | Your God #Shorts",
+        "id": "SHORT-FAMILYGENESIS24V23",
+        "title": "Pray This Genesis 24:23 Family Prayer Over Your Home | A Prayer For Hospitality #Shorts",
         "format": "short",
-        "youtube_video_id": "PA_h71RXJHk",
-        "watch_url": "https://www.youtube.com/shorts/PA_h71RXJHk",
-        "published_on": "2026-12-21",
-        "published_at": "2026-12-21T19:54:56Z"
+        "youtube_video_id": "oVF53t7xACQ",
+        "watch_url": "https://www.youtube.com/shorts/oVF53t7xACQ",
+        "published_on": "2026-12-22",
+        "published_at": "2026-12-22T01:09:14Z"
       },
       "next_queued_longform": {
         "id": "1164",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familygenesis24v23",
-        "scripture": "Genesis 24:23",
+        "short": "short-familygenesis50v21",
+        "scripture": "Genesis 50:21",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYGENESIS24V23",
+      "slug": "short-familygenesis24v23-household-prayer",
+      "file": "short-familygenesis24v23-household-prayer.md",
+      "title": "Pray This Genesis 24:23 Family Prayer Over Your Home | A Prayer For Hospitality #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T01:09:14Z",
+      "youtube_video_id": "oVF53t7xACQ",
+      "watch_url": "https://www.youtube.com/shorts/oVF53t7xACQ",
+      "youtu_be_url": "https://youtu.be/oVF53t7xACQ",
+      "shorts_url": "https://www.youtube.com/shorts/oVF53t7xACQ",
+      "studio_url": "https://studio.youtube.com/video/oVF53t7xACQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/oVF53t7xACQ/hqdefault.jpg",
+      "thumb_text": "GENESIS 24:23 \u00b7 IS THERE ROOM FOR",
+      "thumbnail_pending": true,
+      "duration_label": "57s",
+      "words": 680
+    },
     {
       "id": "SHORT-MORNINGEXODUS16V12",
       "slug": "short-morningexodus16v12-sunrise-prayer",
@@ -48941,17 +48965,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familygenesis24v23",
-        "file": "0000-short-familygenesis24v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 24:23",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familygenesis50v21",
         "file": "0000-short-familygenesis50v21.yml",
