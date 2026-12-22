@@ -2,7 +2,7 @@
 id: '1164'
 title: "Guidance for Raising Your Children: Proverbs 23:24 | The Family Altar"
 slug: the-joy-of-parenting-in-gods-wisdom-proverbs-23-24
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -76,6 +76,17 @@ originality:
   source_notes: true
 title_before: "The Joy of Parenting in God's Wisdom: Proverbs 23:24"
 queue_title_fixed_at: "2026-12-13"
+published_on: "2026-12-22"
+published_at: "2026-12-22T15:56:43Z"
+youtube_video_id: "UABGLevhw6o"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:554597878a8f699cbd16b65f7aca4634ca266afc7459d5c93780b106f0bcd734", "sha256:83f2c2ed4c7521a73260b400cf1218a99592fcb90daaf12c781ab148c6ee4eba", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:ccad712cde3f342af1685e23a8d576ac48bad6b673d126fa77f26cca13cfbc01", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:28fda1c9121a2d849768dd742e3afcaf8d7c002856ea1480d2e7f29ecbf0036a", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:915c55bf3b434a92997f6c81f989032319c56ead5f3cf74d8cb921763f71c671", "url:9ea9f88c5ff784264892302f0d166893b1af4d7a50b73dd1035124a2378aca52", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 338.57
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

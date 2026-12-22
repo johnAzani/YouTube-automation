@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:49:41Z",
+  "generated_at": "2026-12-22T15:58:09Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1981,
-    "published_longform": 699,
-    "published_shorts": 1282,
-    "public_total": 1979,
-    "queued_longform": 103,
-    "queued_shorts": 86,
+    "published_total": 1983,
+    "published_longform": 700,
+    "published_shorts": 1283,
+    "public_total": 1981,
+    "queued_longform": 102,
+    "queued_shorts": 85,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -300,33 +300,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 190,
-        "published_longform": 70,
-        "published_shorts": 120,
-        "thumbnail_pending": 190,
-        "public_total": 190,
-        "queued_longform": 9,
+        "published_total": 192,
+        "published_longform": 71,
+        "published_shorts": 121,
+        "thumbnail_pending": 192,
+        "public_total": 192,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-FAMILYGENESIS50V21",
-        "title": "Pray This Genesis 50:21 Family Prayer Over Your Home | Peace For Anxious Parents #Shorts",
-        "format": "short",
-        "youtube_video_id": "4gBdgPwOCzI",
-        "watch_url": "https://www.youtube.com/shorts/4gBdgPwOCzI",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T11:42:02Z"
-      },
-      "next_queued_longform": {
         "id": "1164",
         "title": "Guidance for Raising Your Children: Proverbs 23:24 | The Family Altar",
-        "words": 893,
+        "format": "longform",
+        "youtube_video_id": "UABGLevhw6o",
+        "watch_url": "https://youtu.be/UABGLevhw6o",
+        "published_on": "2026-12-22",
+        "published_at": "2026-12-22T15:56:43Z"
+      },
+      "next_queued_longform": {
+        "id": "1165",
+        "title": "Calling Upon God As Father: Jeremiah 3:19 | The Family Altar",
+        "words": 1556,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyjohn11v28",
-        "scripture": "John 11:28",
+        "short": "short-familyluke1v58",
+        "scripture": "Luke 1:58",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1164",
+      "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-24",
+      "file": "1164-the-joy-of-parenting-in-gods-wisdom-proverbs-23-24.md",
+      "title": "Guidance for Raising Your Children: Proverbs 23:24 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T15:56:43Z",
+      "youtube_video_id": "UABGLevhw6o",
+      "watch_url": "https://youtu.be/UABGLevhw6o",
+      "youtu_be_url": "https://youtu.be/UABGLevhw6o",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/UABGLevhw6o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UABGLevhw6o/hqdefault.jpg",
+      "thumb_text": "THE FATHER SHALL REJOICE",
+      "thumbnail_pending": true,
+      "duration_label": "5m 39s",
+      "words": 893
+    },
+    {
       "id": "SHORT-GUIDED2CORINTHIANS1V12",
       "slug": "short-guided2corinthians1v12-guidance-prayer",
       "file": "short-guided2corinthians1v12-guidance-prayer.md",
@@ -805,6 +829,30 @@
       "thumbnail_pending": true,
       "duration_label": "54s",
       "words": 643
+    },
+    {
+      "id": "SHORT-FAMILYJOHN11V28",
+      "slug": "short-familyjohn11v28-household-prayer",
+      "file": "short-familyjohn11v28-household-prayer.md",
+      "title": "Pray This John 11:28 Family Prayer Over Your Home | When Sorrow Sits With You #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T15:25:51Z",
+      "youtube_video_id": "Ww8zKj3m7G8",
+      "watch_url": "https://www.youtube.com/shorts/Ww8zKj3m7G8",
+      "youtu_be_url": "https://youtu.be/Ww8zKj3m7G8",
+      "shorts_url": "https://www.youtube.com/shorts/Ww8zKj3m7G8",
+      "studio_url": "https://studio.youtube.com/video/Ww8zKj3m7G8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Ww8zKj3m7G8/hqdefault.jpg",
+      "thumb_text": "THE MASTER \u00b7 HAS COME",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 680
     },
     {
       "id": "SHORT-1PETER5V14",
@@ -49131,19 +49179,6 @@
         "words": 1092
       },
       {
-        "id": "1164",
-        "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-24",
-        "file": "1164-the-joy-of-parenting-in-gods-wisdom-proverbs-23-24.md",
-        "title": "Guidance for Raising Your Children: Proverbs 23:24 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 893
-      },
-      {
         "id": "1165",
         "slug": "calling-upon-god-as-father-jeremiah-3-19",
         "file": "1165-calling-upon-god-as-father-jeremiah-3-19.md",
@@ -49584,17 +49619,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-familyjohn11v28",
-        "file": "0000-short-familyjohn11v28.yml",
-        "companion_longform_id": "",
-        "scripture": "John 11:28",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familyluke1v58",
