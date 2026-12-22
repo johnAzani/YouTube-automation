@@ -30,25 +30,11 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 187,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-21T06:21:53+00:00",
-      "slot": "2026-12-21T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
       "late_minutes": 178,
       "name": "Keepalive",
       "ran_at": "2026-12-21T06:21:54+00:00",
       "slot": "2026-12-21T03:23:00+00:00",
       "workflow": "keepalive.yml"
-    },
-    {
-      "late_minutes": 164,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-21T06:21:56+00:00",
-      "slot": "2026-12-21T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
     },
     {
       "late_minutes": 120,
@@ -58,8 +44,8 @@
       "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2026-12-22T02:48:42.492921+00:00",
-  "last_run_at": "2026-12-22T02:47:38+00:00",
+  "generated_at": "2026-12-22T03:53:52.253931+00:00",
+  "last_run_at": "2026-12-22T03:52:59+00:00",
   "on_time": [
     {
       "late_minutes": 60,
@@ -83,10 +69,10 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 100,
+      "late_minutes": 29,
       "name": "Automation monitor",
-      "ran_at": "2026-12-22T02:03:45+00:00",
-      "slot": "2026-12-22T00:23:00+00:00",
+      "ran_at": "2026-12-22T03:52:59+00:00",
+      "slot": "2026-12-22T03:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
@@ -97,13 +83,13 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 12,
+      "late_minutes": 5,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-22T00:59:25+00:00",
-      "slot": "2026-12-22T00:47:00+00:00",
+      "ran_at": "2026-12-22T03:52:59+00:00",
+      "slot": "2026-12-22T03:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
