@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T08:54:36.151004+00:00",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T04:03:14.576015+00:00",
+  "as_of": "2026-12-22",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 29,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 185,
+    "receipt_video_ids": 190,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 29,
     "longform_missing_view_count": 0,
@@ -50,18 +50,23 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 16,
+    "measured_shorts": 17,
     "total_shorts": 21,
     "sufficient_data": true,
-    "avg_views": 3.0,
-    "median_views": 2,
-    "total_views": 48,
+    "avg_views": 1.7,
+    "median_views": 1,
+    "total_views": 29,
     "minimum_age_days": 2,
     "by_book": {
       "2 corinthians": {
+        "shorts": 2,
+        "avg_views": 1.0,
+        "ratio": 0.793
+      },
+      "2 timothy": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.778
+        "ratio": 0.862
       },
       "acts": {
         "shorts": 1,
@@ -70,13 +75,13 @@
       },
       "isaiah": {
         "shorts": 2,
-        "avg_views": 2.0,
-        "ratio": 0.833
+        "avg_views": 2.5,
+        "ratio": 1.233
       },
       "john": {
         "shorts": 3,
         "avg_views": 3.3,
-        "ratio": 1.067
+        "ratio": 1.572
       },
       "luke": {
         "shorts": 1,
@@ -84,9 +89,9 @@
         "ratio": 0.667
       },
       "mark": {
-        "shorts": 1,
-        "avg_views": 2.0,
-        "ratio": 0.889
+        "shorts": 3,
+        "avg_views": 1.7,
+        "ratio": 0.986
       },
       "matthew": {
         "shorts": 2,
@@ -94,20 +99,20 @@
         "ratio": 0.5
       },
       "psalm": {
-        "shorts": 5,
-        "avg_views": 6.2,
-        "ratio": 1.762
+        "shorts": 2,
+        "avg_views": 3.0,
+        "ratio": 1.379
       }
     },
     "by_theme": {
       "healing_recovery": {
-        "shorts": 16,
-        "avg_views": 3.0,
+        "shorts": 17,
+        "avg_views": 1.7,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Psalm runs 1.8x this channel's average Short (3 views over 16 Shorts); its passages are written first."
+      "Shorts: John runs 1.6x this channel's average Short (2 views over 17 Shorts); its passages are written first."
     ]
   },
   "guidance": [
@@ -122,21 +127,22 @@
       "opened": "2026-12-15",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-17",
+      "counted_through": "2026-12-18",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 9,
-      "without_views": 9,
+      "without_videos": 12,
+      "without_views": 10,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 9 without it drew 9, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 12 without it drew 10, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
-    "read_on": "2026-12-15",
+    "read_on": "2026-12-22",
     "phrases": [
       "holy spirit",
-      "while you sleep"
+      "while you sleep",
+      "morning prayer"
     ],
-    "typical_minutes": 73
+    "typical_minutes": 76
   }
 }
