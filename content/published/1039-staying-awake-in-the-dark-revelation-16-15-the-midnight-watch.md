@@ -1,6 +1,6 @@
 ---
 id: '1039'
-title: 'Staying Awake in the Dark: Revelation 16:15 | The Midnight Watch'
+title: "When Spiritual Sleep Creeps In: Revelation 16:15 | The Midnight Watch"
 slug: staying-awake-in-the-dark-revelation-16-15-the-midnight-watch
 status: published
 channel: prayer4
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-14"
 published_at: "2026-12-14T01:54:55Z"
 youtube_video_id: "a-DLGckOqsM"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:02ef2845f488101c34aa254665f5c9c21b64a1d527c6865348d7cfc2908f54f3", "sha256:0c8f306bf037e8e58e20aad8b0223680575375972b1a2cdc8cdcdfeb29d12346", "sha256:11735524e0729567ec47e43cd2db30d3d892920762489fa26e5cdffde6ec5d40", "sha256:43c434b24b5316be61cc6b0f6e5c4fb2e721c6e8c55f574e0decc947104b9ee6", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:e871d4cef82d12d3d330bc3c6e7ceebc6a5b8f98fdb45b19fab498c835268c12", "url:29b824e277019f8218e9c792584d2416f675e259a7b7554aab171015c3956d18", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:66a5ce6dbf6ec1aecc8b12228831a1aa5e5ede5a55a38651652a43e95f1863e2", "url:9969de936062f306850d8187dff1efb4730fba64e4d2f2e4515e1da741a3b91f", "url:aad60123d903b692b3cb1ac2d9520c7e79dab7a1de29a3c48194af97c094ad99", "url:cbaa38e43b3b93a38526cc9263f671f65c02965088efd9518267b0c6dfeb931f"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -85,6 +85,9 @@ narration_voice: "Charon"
 duration_seconds: 640.77
 thumbnail_pending: true
 thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
+title_before: "Staying Awake in the Dark: Revelation 16:15 | The Midnight Watch"
+retitled_at: "2026-12-22"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour

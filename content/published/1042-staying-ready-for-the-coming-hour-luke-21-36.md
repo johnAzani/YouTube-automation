@@ -1,6 +1,6 @@
 ---
 id: '1042'
-title: 'Staying Ready for the Coming Hour: Luke 21:36 | The Midnight Watch'
+title: "When Spiritual Alertness Fades: Luke 21:36 | The Midnight Watch"
 slug: staying-ready-for-the-coming-hour-luke-21-36
 status: published
 channel: prayer4
@@ -68,7 +68,7 @@ originality:
 published_on: "2026-12-15"
 published_at: "2026-12-15T02:22:18Z"
 youtube_video_id: "tegeeODRnxg"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:18cc1c72069ccdb2da44e329c02620239165ca12d925e784ab3a22d062678814", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:5c40609a83f25f93204cf6d8b9e65866e29d5722b35be5b059b5f72e08f44cb8", "sha256:949a04c92eaaa8bf93726a0cca9f9406f139c9df8f027a3149059c1bc4de92ab", "sha256:b4dd18b861aa0b201e7613891716fd1977e6fb3aec71ace4121be2cc2bd3e4f2", "sha256:cf7b1a14b057136129ef9cae724faa26bb8a3515b77deb28c4d597e657ff4e70", "url:04c4e83b4ca70c8a29fbf6f916226075cc51788a9ea6f1e789aa5e1ef933fe7b", "url:0b9e804112f6be43e85c88446108073166dd2bcdc22a7a28f6383fb981f1bfbd", "url:244bc0f59e0244800b39e787d3338852b055f4ea275a35c3a3db83cad806a16f", "url:366406029b3b6d53b5cfc4f7c8a1e891b80e4c3723e07356fa9caeb0b2d45287", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:afd89b73c60304887ef90b45482e3728cf2ccc0887c1df0a127adbc733cb4956"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -76,6 +76,9 @@ narration_voice: "Charon"
 duration_seconds: 448.99
 thumbnail_pending: true
 thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
+title_before: "Staying Ready for the Coming Hour: Luke 21:36 | The Midnight Watch"
+retitled_at: "2026-12-22"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
