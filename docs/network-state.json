@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:43:32Z",
+  "generated_at": "2026-12-22T11:50:50Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1968,
+    "published_total": 1969,
     "published_longform": 697,
-    "published_shorts": 1271,
-    "public_total": 1966,
+    "published_shorts": 1272,
+    "public_total": 1967,
     "queued_longform": 105,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 180,
+        "published_total": 181,
         "published_longform": 62,
-        "published_shorts": 118,
-        "thumbnail_pending": 180,
-        "public_total": 180,
+        "published_shorts": 119,
+        "thumbnail_pending": 181,
+        "public_total": 181,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GARDEN2CORINTHIANS1V11",
-        "title": "Pray This 2 Corinthians 1:11 Prayer of Thanksgiving | The Unsettled Mind #Shorts",
+        "id": "SHORT-GARDEN1THESSALONIANS3V9",
+        "title": "Pray This 1 Thessalonians 3:9 Prayer of Thanksgiving | A Heart Overflowing With Thanks #Shorts",
         "format": "short",
-        "youtube_video_id": "rSE0Fy2k5jY",
-        "watch_url": "https://www.youtube.com/shorts/rSE0Fy2k5jY",
+        "youtube_video_id": "Ku15_ejrSno",
+        "watch_url": "https://www.youtube.com/shorts/Ku15_ejrSno",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T01:26:05Z"
+        "published_at": "2026-12-22T11:49:30Z"
       },
       "next_queued_longform": {
         "id": "0762",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden1thessalonians3v9",
-        "scripture": "1 Thessalonians 3:9",
+        "short": "short-garden2corinthians8v16",
+        "scripture": "2 Corinthians 8:16",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN1THESSALONIANS3V9",
+      "slug": "short-garden1thessalonians3v9-thanksgiving-prayer",
+      "file": "short-garden1thessalonians3v9-thanksgiving-prayer.md",
+      "title": "Pray This 1 Thessalonians 3:9 Prayer of Thanksgiving | A Heart Overflowing With Thanks #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T11:49:30Z",
+      "youtube_video_id": "Ku15_ejrSno",
+      "watch_url": "https://www.youtube.com/shorts/Ku15_ejrSno",
+      "youtu_be_url": "https://youtu.be/Ku15_ejrSno",
+      "shorts_url": "https://www.youtube.com/shorts/Ku15_ejrSno",
+      "studio_url": "https://studio.youtube.com/video/Ku15_ejrSno/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Ku15_ejrSno/hqdefault.jpg",
+      "thumb_text": "CAN WE THANK GOD \u00b7 ENOUGH?",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 659
+    },
     {
       "id": "SHORT-FAMILYGENESIS50V21",
       "slug": "short-familygenesis50v21-household-prayer",
@@ -49353,17 +49377,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden1thessalonians3v9",
-        "file": "0000-short-garden1thessalonians3v9.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Thessalonians 3:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-garden2corinthians8v16",
