@@ -1,6 +1,6 @@
 ---
 id: '1080'
-title: 'Rest for an Overwhelmed Spirit: Psalm 143:4-7 | The Healing Balm'
+title: "A Quiet Place for a Weary Heart: Psalm 143:4-7 | The Healing Balm"
 slug: rest-for-an-overwhelmed-spirit-psalm-143-4-7
 status: published
 channel: prayer6
@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-15"
 published_at: "2026-12-15T22:47:45Z"
 youtube_video_id: "Q9KZkZztKBo"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:87bd2047aa83d25d226519d3b35069a6e767a25af2b9f00090f3ec330dc4a57e", "sha256:aaf6c6167555dbea78fc74bde1fa35e7ec1ed5b81360e0ef28175332a26f1704", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "sha256:fabf0cf2a8b56ce957a4a16b0ce174d5c49f39c5246cd13ac7f2d53322db8807", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:4b23236ed51927d68092f3b91b224850c952870d91530ea313d1ccd3ede01568", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:8365e0db27e02d5ce54c01d5a3a5396407c3404b3d89533c2d97765510dbb279", "url:a52050511921f2fad700b1dcbe4efc761f3139d86b8b9017f91a9744aef0497d", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -88,6 +88,9 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_741b3ba735a7e9e6.mp4"
 thumbnail_backdrop_id: "url:a52050511921f2fad700b1dcbe4efc761f3139d86b8b9017f91a9744aef0497d"
+title_before: "Rest for an Overwhelmed Spirit: Psalm 143:4-7 | The Healing Balm"
+retitled_at: "2026-12-22"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
