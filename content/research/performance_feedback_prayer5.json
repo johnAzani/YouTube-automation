@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:01:46.864256+00:00",
+  "generated_at": "2026-12-22T08:53:37.216309+00:00",
   "as_of": "2026-12-22",
   "sufficient_data": false,
   "measured_longform_videos": 0,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 24,
+      "videos": 25,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -26,14 +26,6 @@
     },
     {
       "theme": "peace_rest",
-      "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "protection",
       "videos": 1,
       "measured_videos": 0,
       "avg_score": 0.0,
@@ -53,30 +45,30 @@
     "measured_shorts": 18,
     "total_shorts": 23,
     "sufficient_data": true,
-    "avg_views": 62.3,
+    "avg_views": 62.5,
     "median_views": 8,
-    "total_views": 1122,
+    "total_views": 1125,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
         "shorts": 1,
         "avg_views": 147.0,
-        "ratio": 1.453
+        "ratio": 1.451
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 197.0,
-        "ratio": 1.72
+        "ratio": 1.717
       },
       "acts": {
         "shorts": 1,
         "avg_views": 170.0,
-        "ratio": 1.576
+        "ratio": 1.573
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 161.0,
-        "ratio": 1.528
+        "ratio": 1.525
       },
       "ephesians": {
         "shorts": 2,
@@ -86,12 +78,12 @@
       "exodus": {
         "shorts": 1,
         "avg_views": 130.0,
-        "ratio": 1.362
+        "ratio": 1.36
       },
       "genesis": {
         "shorts": 2,
-        "avg_views": 134.0,
-        "ratio": 1.575
+        "avg_views": 135.5,
+        "ratio": 1.584
       },
       "joshua": {
         "shorts": 1,
@@ -127,7 +119,7 @@
     "by_theme": {
       "family_household": {
         "shorts": 18,
-        "avg_views": 62.3,
+        "avg_views": 62.5,
         "ratio": 1.0
       }
     },
