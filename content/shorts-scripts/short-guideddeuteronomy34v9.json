@@ -1,0 +1,256 @@
+{
+  "key": "short-guideddeuteronomy34v9",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "WISDOM FOR TRANSITION",
+    "SEEKING GODLY COUNSEL"
+  ],
+  "poster": [
+    "THE SPIRIT OF WISDOM",
+    "LEADERSHIP AND GRACE",
+    "CALLED TO SERVE",
+    "TRUSTING THE PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty mountain pass dawn",
+    "calm alpine lake reflection",
+    "quiet valley morning light",
+    "serene river flowing rocks",
+    "soft sunlight through trees",
+    "distant mountain peaks",
+    "peaceful forest trail morning"
+  ],
+  "scenes": [
+    {
+      "a": "That lingering hesitation about your next steps.",
+      "img": "scene-01.jpg",
+      "kicker": "LINGERING DOUBT",
+      "sub": "YOUR NEXT STEPS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You are sensing a change that demands more than your own understanding.",
+      "img": "scene-02.jpg",
+      "kicker": "SENSING CHANGE",
+      "sub": "BEYOND UNDERSTANDING",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him: and the children of Israel hearkened unto him, and did as the LORD commanded Moses.",
+      "img": "scene-03.jpg",
+      "kicker": "SCRIPTURE TRUTH",
+      "sub": "DEUTERONOMY 34:9",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Lord, fill me with that same spirit of discernment as I navigate this new season.",
+      "img": "scene-04.jpg",
+      "kicker": "PRAYER FOR WISDOM",
+      "sub": "GUIDE MY HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "Let my ears be attuned to Your commands rather than my own fleeting desires.",
+      "img": "scene-05.jpg",
+      "kicker": "ATTUNED EARS",
+      "sub": "HEARING YOUR VOICE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant me the courage to lead where You place me, trusting in Your timing.",
+      "img": "scene-06.jpg",
+      "kicker": "COURAGEOUS LEAD",
+      "sub": "TRUSTING YOUR TIMING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That lingering hesitation about your next steps.",
+      "img": "scene-07.jpg",
+      "kicker": "AMEN",
+      "sub": "STILL LINGERING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That lingering hesitation about your next steps."
+    ],
+    [
+      3,
+      7,
+      "You are sensing a change that demands more than your own understanding."
+    ],
+    [
+      7,
+      16,
+      "And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him: and the children of Israel hearkened unto him, and did as the LORD commanded Moses."
+    ],
+    [
+      16,
+      22,
+      "Lord, fill me with that same spirit of discernment as I navigate this new season."
+    ],
+    [
+      22,
+      27,
+      "Let my ears be attuned to Your commands rather than my own fleeting desires."
+    ],
+    [
+      27,
+      33,
+      "Grant me the courage to lead where You place me, trusting in Your timing."
+    ],
+    [
+      33,
+      36,
+      "Amen. That lingering hesitation about your next steps."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "LINGERING",
+        "HESITATION",
+        "NEXT STEPS"
+      ],
+      [
+        "HESITATION"
+      ],
+      "DEUTERONOMY 34:9"
+    ],
+    [
+      3,
+      7,
+      [
+        "SENSING CHANGE",
+        "DEMANDS MORE"
+      ],
+      [
+        "CHANGE"
+      ],
+      "DEUTERONOMY 34:9"
+    ],
+    [
+      7,
+      16,
+      [
+        "FULL OF THE",
+        "SPIRIT OF WISDOM"
+      ],
+      [
+        "WISDOM"
+      ],
+      "DEUTERONOMY 34:9"
+    ],
+    [
+      16,
+      22,
+      [
+        "FILL ME",
+        "DISCERNMENT"
+      ],
+      [
+        "DISCERNMENT"
+      ],
+      "DEUTERONOMY 34:9"
+    ],
+    [
+      22,
+      27,
+      [
+        "ATTUNED EARS",
+        "YOUR COMMANDS"
+      ],
+      [
+        "COMMANDS"
+      ],
+      "DEUTERONOMY 34:9"
+    ],
+    [
+      27,
+      33,
+      [
+        "COURAGE TO LEAD",
+        "TRUSTING TIMING"
+      ],
+      [
+        "COURAGE"
+      ],
+      "DEUTERONOMY 34:9"
+    ],
+    [
+      33,
+      36,
+      [
+        "AMEN",
+        "LINGERING HESITATION"
+      ],
+      [
+        "AMEN"
+      ],
+      "DEUTERONOMY 34:9"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That lingering hesitation about your next steps.",
+      "kind": "phrase",
+      "words": [
+        "LINGERING",
+        "HESITATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him: and the children of Israel hearkened unto him, and did as the LORD commanded Moses.",
+      "kind": "phrase",
+      "words": [
+        "SPIRIT",
+        "OF",
+        "WISDOM"
+      ],
+      "hi": 4,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 34:9",
+  "scripture_translation": "kjv"
+}
