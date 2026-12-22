@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:41:01Z",
+  "generated_at": "2026-12-22T11:41:57Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1964,
+    "published_total": 1965,
     "published_longform": 697,
-    "published_shorts": 1267,
-    "public_total": 1962,
+    "published_shorts": 1268,
+    "public_total": 1963,
     "queued_longform": 105,
-    "queued_shorts": 83,
+    "queued_shorts": 82,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 216,
+        "published_total": 217,
         "published_longform": 75,
-        "published_shorts": 141,
+        "published_shorts": 142,
         "thumbnail_pending": 1,
-        "public_total": 215,
+        "public_total": 216,
         "queued_longform": 14,
         "queued_other": 5,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-HEBREWS4V9",
-        "title": "Say This Hebrews 4:9 Prayer Before You Sleep | The Weight Still In Your Hand #Shorts",
+        "id": "SHORT-JOHN20V21",
+        "title": "Say This John 20:21 Prayer Before You Sleep | Bedtime Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "dp6l3_vH9xk",
-        "watch_url": "https://www.youtube.com/shorts/dp6l3_vH9xk",
+        "youtube_video_id": "yHX1YzB00OA",
+        "watch_url": "https://www.youtube.com/shorts/yHX1YzB00OA",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T01:08:23Z"
+        "published_at": "2026-12-22T11:40:24Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-john20v21",
-        "scripture": "John 20:21",
+        "short": "short-luke10v39",
+        "scripture": "Luke 10:39",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-JOHN20V21",
+      "slug": "short-john20v21-pre-sleep-prayer",
+      "file": "short-john20v21-pre-sleep-prayer.md",
+      "title": "Say This John 20:21 Prayer Before You Sleep | Bedtime Prayer #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T11:40:24Z",
+      "youtube_video_id": "yHX1YzB00OA",
+      "watch_url": "https://www.youtube.com/shorts/yHX1YzB00OA",
+      "youtu_be_url": "https://youtu.be/yHX1YzB00OA",
+      "shorts_url": "https://www.youtube.com/shorts/yHX1YzB00OA",
+      "studio_url": "https://studio.youtube.com/video/yHX1YzB00OA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yHX1YzB00OA/hqdefault.jpg",
+      "thumb_text": "JOHN 20:21 \u00b7 PEACE BE",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 636
+    },
     {
       "id": "SHORT-MORNINGAMOS4V13",
       "slug": "short-morningamos4v13-sunrise-prayer",
@@ -49510,17 +49534,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-john20v21",
-        "file": "0000-short-john20v21.yml",
-        "companion_longform_id": "",
-        "scripture": "John 20:21",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-luke10v39",
