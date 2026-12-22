@@ -2,7 +2,7 @@
 id: '1141'
 title: 'When You Have Enough: Deuteronomy 8:10 | The Provision Table'
 slug: when-you-have-enough-deuteronomy-8-10-the-provision-table
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-22"
+published_at: "2026-12-22T12:47:03Z"
+youtube_video_id: "ItWu9-dZPyU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:bd8f034826ca007c3a8078b45b26e960d7909bf4140b06d621f4816fa96b001b", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:82fa28247c6bd48ace2118ab61d151229e0f519f11e4870a1e0e014cd496a056", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 497.55
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d2dae930e097b7bd.mp4"
+thumbnail_backdrop_id: "url:82fa28247c6bd48ace2118ab61d151229e0f519f11e4870a1e0e014cd496a056"
 ---
 
 ## Scene 1 — The Table Prepared in the Midst of Daily Labour

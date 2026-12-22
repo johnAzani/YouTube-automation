@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:35:03Z",
+  "generated_at": "2026-12-22T12:48:40Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1973,
-    "published_longform": 698,
-    "published_shorts": 1275,
-    "public_total": 1971,
-    "queued_longform": 104,
-    "queued_shorts": 74,
+    "published_total": 1975,
+    "published_longform": 699,
+    "published_shorts": 1276,
+    "public_total": 1973,
+    "queued_longform": 103,
+    "queued_shorts": 73,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -436,28 +436,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 194,
-        "published_longform": 66,
-        "published_shorts": 128,
+        "published_total": 196,
+        "published_longform": 67,
+        "published_shorts": 129,
         "thumbnail_pending": 0,
-        "public_total": 194,
-        "queued_longform": 9,
+        "public_total": 196,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONDEUTERONOMY8V3",
-        "title": "Pray This Deuteronomy 8:3 Prayer for Open Doors & Provision | Daily Prayer Guidance #Shorts",
-        "format": "short",
-        "youtube_video_id": "TGgl38gIv74",
-        "watch_url": "https://www.youtube.com/shorts/TGgl38gIv74",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T01:16:45Z"
-      },
-      "next_queued_longform": {
         "id": "1141",
         "title": "When You Have Enough: Deuteronomy 8:10 | The Provision Table",
-        "words": 1295,
+        "format": "longform",
+        "youtube_video_id": "ItWu9-dZPyU",
+        "watch_url": "https://youtu.be/ItWu9-dZPyU",
+        "published_on": "2026-12-22",
+        "published_at": "2026-12-22T12:47:03Z"
+      },
+      "next_queued_longform": {
+        "id": "1142",
+        "title": "Sustained Through the Workday: 1 Kings 4:22 | The Provision Table",
+        "words": 1377,
         "status": "approved"
       },
       "next_queued_short": {
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1141",
+      "slug": "when-you-have-enough-deuteronomy-8-10-the-provision-table",
+      "file": "1141-when-you-have-enough-deuteronomy-8-10-the-provision-table.md",
+      "title": "When You Have Enough: Deuteronomy 8:10 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T12:47:03Z",
+      "youtube_video_id": "ItWu9-dZPyU",
+      "watch_url": "https://youtu.be/ItWu9-dZPyU",
+      "youtu_be_url": "https://youtu.be/ItWu9-dZPyU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ItWu9-dZPyU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ItWu9-dZPyU/hqdefault.jpg",
+      "thumb_text": "THOU SHALT BLESS",
+      "thumbnail_pending": false,
+      "duration_label": "8m 18s",
+      "words": 1295
+    },
+    {
       "id": "0863",
       "slug": "seeking-direction-when-everything-is-lost",
       "file": "0863-seeking-direction-when-everything-is-lost.md",
@@ -733,6 +757,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 661
+    },
+    {
+      "id": "SHORT-PROVISIONECCLESIASTES9V7",
+      "slug": "short-provisionecclesiastes9v7-stewardship-prayer",
+      "file": "short-provisionecclesiastes9v7-stewardship-prayer.md",
+      "title": "Pray This Ecclesiastes 9:7 Prayer for Open Doors & Provision | Restore Our Daily Joy #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T11:50:12Z",
+      "youtube_video_id": "Eo0lkmr95Tk",
+      "watch_url": "https://www.youtube.com/shorts/Eo0lkmr95Tk",
+      "youtu_be_url": "https://youtu.be/Eo0lkmr95Tk",
+      "shorts_url": "https://www.youtube.com/shorts/Eo0lkmr95Tk",
+      "studio_url": "https://studio.youtube.com/video/Eo0lkmr95Tk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Eo0lkmr95Tk/hqdefault.jpg",
+      "thumb_text": "ACCEPT YOUR DAILY \u00b7 PORTION",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 657
     },
     {
       "id": "SHORT-SHIELDEZRA8V31",
@@ -48874,19 +48922,6 @@
         "words": 1532
       },
       {
-        "id": "1141",
-        "slug": "when-you-have-enough-deuteronomy-8-10-the-provision-table",
-        "file": "1141-when-you-have-enough-deuteronomy-8-10-the-provision-table.md",
-        "title": "When You Have Enough: Deuteronomy 8:10 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1295
-      },
-      {
         "id": "1142",
         "slug": "the-measure-of-daily-bread-1-kings-4-22",
         "file": "1142-the-measure-of-daily-bread-1-kings-4-22.md",
@@ -49950,17 +49985,6 @@
         "file": "0000-short-provision2corinthians8v9.yml",
         "companion_longform_id": "",
         "scripture": "2 Corinthians 8:9",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionecclesiastes9v7",
-        "file": "0000-short-provisionecclesiastes9v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Ecclesiastes 9:7",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
