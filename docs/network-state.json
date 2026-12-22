@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:41:57Z",
+  "generated_at": "2026-12-22T11:42:13Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1965,
+    "published_total": 1966,
     "published_longform": 697,
-    "published_shorts": 1268,
-    "public_total": 1963,
+    "published_shorts": 1269,
+    "public_total": 1964,
     "queued_longform": 105,
-    "queued_shorts": 82,
+    "queued_shorts": 81,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 202,
+        "published_total": 203,
         "published_longform": 78,
-        "published_shorts": 124,
+        "published_shorts": 125,
         "thumbnail_pending": 0,
-        "public_total": 202,
+        "public_total": 203,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY1THESSALONIANS3V2",
-        "title": "Say This 1 Thessalonians 3:2 Prayer for Strength at Noon | Pause And Pray At Noon #Shorts",
+        "id": "SHORT-MIDDAY1CORINTHIANS12V21",
+        "title": "Say This 1 Corinthians 12:21 Prayer for Strength at Noon | Need Of You #Shorts",
         "format": "short",
-        "youtube_video_id": "DxhpQ45_fdA",
-        "watch_url": "https://www.youtube.com/shorts/DxhpQ45_fdA",
+        "youtube_video_id": "GjInBkWyNGM",
+        "watch_url": "https://www.youtube.com/shorts/GjInBkWyNGM",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T01:16:00Z"
+        "published_at": "2026-12-22T11:40:45Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midday1corinthians12v21",
-        "scripture": "1 Corinthians 12:21",
+        "short": "short-middayromans16v12",
+        "scripture": "Romans 16:12",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY1CORINTHIANS12V21",
+      "slug": "short-midday1corinthians12v21-midday-prayer",
+      "file": "short-midday1corinthians12v21-midday-prayer.md",
+      "title": "Say This 1 Corinthians 12:21 Prayer for Strength at Noon | Need Of You #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T11:40:45Z",
+      "youtube_video_id": "GjInBkWyNGM",
+      "watch_url": "https://www.youtube.com/shorts/GjInBkWyNGM",
+      "youtu_be_url": "https://youtu.be/GjInBkWyNGM",
+      "shorts_url": "https://www.youtube.com/shorts/GjInBkWyNGM",
+      "studio_url": "https://studio.youtube.com/video/GjInBkWyNGM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GjInBkWyNGM/hqdefault.jpg",
+      "thumb_text": "THE EYE \u00b7 CANNOT SAY",
+      "thumbnail_pending": false,
+      "duration_label": "38s",
+      "words": 637
+    },
     {
       "id": "SHORT-JOHN20V21",
       "slug": "short-john20v21-pre-sleep-prayer",
@@ -49589,17 +49613,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midday1corinthians12v21",
-        "file": "0000-short-midday1corinthians12v21.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Corinthians 12:21",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayromans16v12",
