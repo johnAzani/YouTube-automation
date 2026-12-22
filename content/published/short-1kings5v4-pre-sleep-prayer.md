@@ -32,6 +32,7 @@ thumbnail_poster: ["THE HOUSE IS STILL", "NO ADVERSARY", "REST ON EVERY SIDE", "
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_019724f71dabae7f.mp4"
 thumbnail_backdrop_id: "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The house is finally still. Yet your mind keeps turning over tomorrow's demands. You need an untroubled spirit before you can truly close your eyes. Listen to the promise recorded in 1 Kings 5:4. But now the LORD my God hath given me rest on every side, so that there is neither adversary nor evil occurrent. Lord, grant this quiet rest to the one listening tonight, easing every heavy burden from their thoughts. When the room goes dark, let your peace stand guard over their weary heart until morning. Amen. The house is finally still.

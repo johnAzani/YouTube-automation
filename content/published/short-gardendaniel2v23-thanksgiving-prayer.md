@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["HIS LIGHT IS REVEALED", "GRACE IN THE", "UNCERTAIN", "PRAYER FOR GUIDANCE", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_0ee184afe2bfe391.mp4"
 thumbnail_backdrop_id: "url:9c9bb569adfca443f1bb4413f40396b200896ce95ba547c9af3f8d1bd9716fd9"
+thumbnail_retry_after: "2026-12-29T21:35:27Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That persistent doubt stays right there. It hides in the corners of your mind. I thank thee, and praise thee, O thou God of my fathers, who hast given me wisdom and might, and hast made known unto me now what we desired of thee: for thou hast now made known unto us the king’s matter. Lord, we bring that uncertainty to You. Grant us the wisdom to see Your hand moving even when the path is hidden. We rest in Your sovereignty, trusting that You hold every detail of this life. Amen, that persistent doubt stays right there.
