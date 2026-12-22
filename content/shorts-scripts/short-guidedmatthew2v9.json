@@ -1,0 +1,243 @@
+{
+  "key": "short-guidedmatthew2v9",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "FOLLOW THE LIGHT",
+    "FIND THE KING"
+  ],
+  "poster": [
+    "THE STAR ABOVE",
+    "LEADS THE WAY",
+    "CHRISTMAS MORNING",
+    "GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "snowy mountain peak at dawn",
+    "glowing star in night sky",
+    "peaceful valley mist",
+    "ancient path in winter forest",
+    "candlelight on dark wooden table",
+    "soft golden light through window",
+    "quiet winter morning landscape"
+  ],
+  "scenes": [
+    {
+      "a": "The long search for certainty ends here.",
+      "img": "scene1.jpg",
+      "kicker": "THE SEARCH ENDS",
+      "sub": "FINDING CERTAINTY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "On this Christmas morning, we look for His sign.",
+      "img": "scene2.jpg",
+      "kicker": "CHRISTMAS LIGHT",
+      "sub": "LOOKING FOR HIS SIGN",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The Scripture says, When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was.",
+      "img": "scene3.jpg",
+      "kicker": "GOD'S WORD",
+      "sub": "MATTHEW 2:9",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When they saw the star, they rejoiced with exceeding great joy.",
+      "img": "scene4.jpg",
+      "kicker": "PURE JOY",
+      "sub": "MATTHEW 2:10",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, guide my feet to the place of Your presence today.",
+      "img": "scene5.jpg",
+      "kicker": "PRAYER FOR GUIDANCE",
+      "sub": "HIS PRESENCE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Remove the fog from my decision and let Your light settle over the path I must take.",
+      "img": "scene6.jpg",
+      "kicker": "CLEAR DIRECTION",
+      "sub": "TRUSTING HIM",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, the long search for certainty ends here.",
+      "img": "scene7.jpg",
+      "kicker": "THE SEARCH ENDS",
+      "sub": "RESTING IN HIM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The long search for certainty ends here."
+    ],
+    [
+      3,
+      8,
+      "On this Christmas morning, we look for His sign."
+    ],
+    [
+      8,
+      28,
+      "The Scripture says, When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was. When they saw the star, they rejoiced with exceeding great joy."
+    ],
+    [
+      28,
+      40,
+      "Lord, guide my feet to the place of Your presence today."
+    ],
+    [
+      40,
+      50,
+      "Remove the fog from my decision and let Your light settle over the path I must take."
+    ],
+    [
+      50,
+      54,
+      "Amen, the long search for certainty ends here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE LONG SEARCH",
+        "FOR CERTAINTY",
+        "ENDS HERE"
+      ],
+      [
+        "CERTAINTY"
+      ],
+      "MATTHEW 2:9"
+    ],
+    [
+      3,
+      8,
+      [
+        "CHRISTMAS MORNING",
+        "LOOK FOR",
+        "HIS SIGN"
+      ],
+      [
+        "HIS SIGN"
+      ],
+      "MATTHEW 2:9"
+    ],
+    [
+      8,
+      28,
+      [
+        "THE STAR",
+        "WENT BEFORE THEM",
+        "REJOICED WITH JOY"
+      ],
+      [
+        "REJOICED"
+      ],
+      "MATTHEW 2:10"
+    ],
+    [
+      28,
+      40,
+      [
+        "GUIDE MY FEET",
+        "TO YOUR",
+        "PRESENCE TODAY"
+      ],
+      [
+        "PRESENCE"
+      ],
+      "MATTHEW 2:10"
+    ],
+    [
+      40,
+      50,
+      [
+        "REMOVE THE FOG",
+        "LET YOUR LIGHT",
+        "SETTLE THE PATH"
+      ],
+      [
+        "LIGHT"
+      ],
+      "MATTHEW 2:10"
+    ],
+    [
+      50,
+      54,
+      [
+        "AMEN",
+        "THE SEARCH",
+        "ENDS HERE"
+      ],
+      [
+        "ENDS"
+      ],
+      "MATTHEW 2:10"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The long search for certainty ends here.",
+      "kind": "phrase",
+      "words": [
+        "CERTAINTY",
+        "ENDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, guide my feet to the place of Your presence today.",
+      "kind": "phrase",
+      "words": [
+        "GUIDE",
+        "MY FEET"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 2:9-10",
+  "scripture_translation": "kjv"
+}
