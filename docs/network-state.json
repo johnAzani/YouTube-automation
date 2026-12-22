@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:37:50Z",
+  "generated_at": "2026-12-22T20:42:59Z",
   "monitor_generated_at": "2026-12-22T19:29:39.956685+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1993,
+    "published_total": 1994,
     "published_longform": 703,
-    "published_shorts": 1290,
-    "public_total": 1991,
+    "published_shorts": 1291,
+    "public_total": 1992,
     "queued_longform": 101,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 197,
+        "published_total": 198,
         "published_longform": 67,
-        "published_shorts": 130,
+        "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 197,
+        "public_total": 198,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISION1CORINTHIANS10V16",
-        "title": "Pray This 1 Corinthians 10:16 Prayer for Open Doors & Provision | Communion Of Christ #Shorts",
+        "id": "SHORT-PROVISIONEXODUS16V15",
+        "title": "Pray This Exodus 16:15 Prayer for Open Doors & Provision | Morning Provision Unseen #Shorts",
         "format": "short",
-        "youtube_video_id": "gFXCq-vPJXA",
-        "watch_url": "https://www.youtube.com/shorts/gFXCq-vPJXA",
+        "youtube_video_id": "WWJvTHCBnVI",
+        "watch_url": "https://www.youtube.com/shorts/WWJvTHCBnVI",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T15:33:10Z"
+        "published_at": "2026-12-22T20:41:34Z"
       },
       "next_queued_longform": {
         "id": "1142",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONEXODUS16V15",
+      "slug": "short-provisionexodus16v15-stewardship-prayer",
+      "file": "short-provisionexodus16v15-stewardship-prayer.md",
+      "title": "Pray This Exodus 16:15 Prayer for Open Doors & Provision | Morning Provision Unseen #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T20:41:34Z",
+      "youtube_video_id": "WWJvTHCBnVI",
+      "watch_url": "https://www.youtube.com/shorts/WWJvTHCBnVI",
+      "youtu_be_url": "https://youtu.be/WWJvTHCBnVI",
+      "shorts_url": "https://www.youtube.com/shorts/WWJvTHCBnVI",
+      "studio_url": "https://studio.youtube.com/video/WWJvTHCBnVI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/WWJvTHCBnVI/hqdefault.jpg",
+      "thumb_text": "MANNA \u00b7 IN THE",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 652
+    },
     {
       "id": "SHORT-MIDNIGHT1KINGS8V29",
       "slug": "short-midnight1kings8v29-midnight-prayer",
@@ -50556,17 +50580,6 @@
         "file": "0000-short-provision2corinthians8v9.yml",
         "companion_longform_id": "",
         "scripture": "2 Corinthians 8:9",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionexodus16v15",
-        "file": "0000-short-provisionexodus16v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 16:15",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
