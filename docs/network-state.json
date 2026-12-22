@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:50:50Z",
+  "generated_at": "2026-12-22T11:50:59Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1969,
+    "published_total": 1970,
     "published_longform": 697,
-    "published_shorts": 1272,
-    "public_total": 1967,
+    "published_shorts": 1273,
+    "public_total": 1968,
     "queued_longform": 105,
-    "queued_shorts": 78,
+    "queued_shorts": 77,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 189,
+        "published_total": 190,
         "published_longform": 61,
-        "published_shorts": 128,
+        "published_shorts": 129,
         "thumbnail_pending": 0,
-        "public_total": 189,
+        "public_total": 190,
         "queued_longform": 11,
         "queued_other": 8,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0669",
-        "title": "Facing Fierce Opposition Today: Ezekiel 3:9 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "rZHsqrloV_U",
-        "watch_url": "https://youtu.be/rZHsqrloV_U",
+        "id": "SHORT-SHIELDEZRA8V31",
+        "title": "Pray This Ezra 8:31 Prayer for Divine Protection | God's Hand Delivers You #Shorts",
+        "format": "short",
+        "youtube_video_id": "WYMBt9Duf0U",
+        "watch_url": "https://www.youtube.com/shorts/WYMBt9Duf0U",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T02:01:01Z"
+        "published_at": "2026-12-22T11:49:49Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldezra8v31",
-        "scripture": "Ezra 8:31",
+        "short": "short-shieldgenesis31v24",
+        "scripture": "Genesis 31:24",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDEZRA8V31",
+      "slug": "short-shieldezra8v31-protection-prayer",
+      "file": "short-shieldezra8v31-protection-prayer.md",
+      "title": "Pray This Ezra 8:31 Prayer for Divine Protection | God's Hand Delivers You #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T11:49:49Z",
+      "youtube_video_id": "WYMBt9Duf0U",
+      "watch_url": "https://www.youtube.com/shorts/WYMBt9Duf0U",
+      "youtu_be_url": "https://youtu.be/WYMBt9Duf0U",
+      "shorts_url": "https://www.youtube.com/shorts/WYMBt9Duf0U",
+      "studio_url": "https://studio.youtube.com/video/WYMBt9Duf0U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/WYMBt9Duf0U/hqdefault.jpg",
+      "thumb_text": "THE COVENANT SHIELD \u00b7 PROTECTION ON THE",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 637
+    },
     {
       "id": "SHORT-GARDEN1THESSALONIANS3V9",
       "slug": "short-garden1thessalonians3v9-thanksgiving-prayer",
@@ -50026,17 +50050,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldezra8v31",
-        "file": "0000-short-shieldezra8v31.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezra 8:31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldgenesis31v24",
