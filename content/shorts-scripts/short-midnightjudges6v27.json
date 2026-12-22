@@ -1,0 +1,225 @@
+{
+  "key": "short-midnightjudges6v27",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "COURAGE IN THE DARK",
+    "ACTING BY NIGHT"
+  ],
+  "poster": [
+    "THE MIDNIGHT WATCH",
+    "BEYOND THE FEAR",
+    "A SILENT VIGIL",
+    "PRAYING JUDGES 6:27"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "midnight mountain silhouette under stars",
+    "dusk prayer candle flickering in darkness",
+    "lone stone archway in deep moonlight",
+    "glowing embers in dark fireplace",
+    "still mountain lake reflecting stars",
+    "ancient stone door in shadows"
+  ],
+  "scenes": [
+    {
+      "a": "That task you hide is waiting here.",
+      "img": "short-midnightjudges6v27-scene-01.jpg",
+      "kicker": "TASK WAITS",
+      "sub": "HIDDEN WORK OF FAITH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Sometimes the courage to obey comes under the cloak of deep, midnight shadows.",
+      "img": "short-midnightjudges6v27-scene-02.jpg",
+      "kicker": "BEYOND FEAR",
+      "sub": "COURAGE IN SHADOWS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Judges 6:27 tells us: Then Gideon took ten men of his servants, and did as the LORD had said unto him: and so it was, because he feared his father’s household, and the men of the city, that he could not do it by day, that he did it by night.",
+      "img": "short-midnightjudges6v27-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "JUDGES 6:27",
+      "cam": "pan_left",
+      "focus": [
+        0.2,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, grant the strength to step forward even when human eyes are closed in sleep.",
+      "img": "short-midnightjudges6v27-scene-04.jpg",
+      "kicker": "STEP FORWARD",
+      "sub": "STRENGTH TO OBEY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "When the world demands compliance, let your quiet conviction hold firm against the current.",
+      "img": "short-midnightjudges6v27-scene-05.jpg",
+      "kicker": "HOLD FIRM",
+      "sub": "UNSHAKEN CONVICTION",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Your secret obedience is seen by you alone, Amen, that task you hide is waiting here.",
+      "img": "short-midnightjudges6v27-scene-06.jpg",
+      "kicker": "WATCHFUL HEART",
+      "sub": "SEEN BY GOD ALONE",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That task you hide is waiting here."
+    ],
+    [
+      3,
+      10,
+      "Sometimes the courage to obey comes under the cloak of deep, midnight shadows."
+    ],
+    [
+      10,
+      24,
+      "Then Gideon took ten men of his servants, and did as the LORD had said unto him: and so it was, because he feared his father’s household, and the men of the city, that he could not do it by day, that he did it by night."
+    ],
+    [
+      24,
+      30,
+      "Lord, grant the strength to step forward even when human eyes are closed in sleep."
+    ],
+    [
+      30,
+      35,
+      "When the world demands compliance, let your quiet conviction hold firm against the current."
+    ],
+    [
+      35,
+      42,
+      "Your secret obedience is seen by you alone, Amen, that task you hide is waiting here."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT TASK",
+        "YOU HIDE",
+        "IS WAITING",
+        "HERE"
+      ],
+      [
+        "TASK",
+        "WAITING"
+      ],
+      "JUDGES 6:27"
+    ],
+    [
+      3,
+      10,
+      [
+        "COURAGE TO OBEY",
+        "COMES UNDER",
+        "MIDNIGHT SHADOWS"
+      ],
+      [
+        "COURAGE"
+      ],
+      "JUDGES 6:27"
+    ],
+    [
+      10,
+      24,
+      [
+        "THEN GIDEON TOOK",
+        "SERVVANTS",
+        "DID AS THE LORD",
+        "SAID UNTO HIM",
+        "HE DID IT BY NIGHT"
+      ],
+      [
+        "GIDEON"
+      ],
+      "JUDGES 6:27"
+    ],
+    [
+      24,
+      30,
+      [
+        "GRANT THE STRENGTH",
+        "TO STEP FORWARD",
+        "WHEN EYES CLOSE"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "JUDGES 6:27"
+    ],
+    [
+      30,
+      35,
+      [
+        "HOLD FIRM",
+        "AGAINST THE",
+        "CURRENT"
+      ],
+      [
+        "FIRM"
+      ],
+      "JUDGES 6:27"
+    ],
+    [
+      35,
+      42,
+      [
+        "SECRET OBEDIENCE",
+        "SEEN BY GOD",
+        "THAT TASK WAITS"
+      ],
+      [
+        "OBEDIENCE"
+      ],
+      "JUDGES 6:27"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That task you hide is waiting here.",
+      "kind": "phrase",
+      "words": [
+        "TASK",
+        "WAITING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Judges 6:27",
+  "scripture_translation": "kjv"
+}
