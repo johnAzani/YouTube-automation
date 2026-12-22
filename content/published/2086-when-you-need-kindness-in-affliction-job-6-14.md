@@ -2,7 +2,7 @@
 id: '2086'
 title: 'When You Need Kindness in Affliction: Job 6:14 | The Healing Balm'
 slug: when-you-need-kindness-in-affliction-job-6-14
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-22"
+published_at: "2026-12-22T21:30:43Z"
+youtube_video_id: "kkqnzD1Yc5c"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:120096dd341c7f6fc2316b67d39a60c3bb5a0f4af2063bbd9a47d5693eade312", "sha256:89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:f93c69dcd8f6a63b2db6513c2f898a5a31530eaa94bee8813e90bc7abfe03557", "url:0c36d431ee2b7ca071cd86cc758f8a70331d534928aa6c63f97b96b0d82259b3", "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:8eb968193e672bd9b394aebab0d820fc6cfb68b019b6a318b027643f13303ec8", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 399.64
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_090f73eae0cff443.mp4"
+thumbnail_backdrop_id: "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

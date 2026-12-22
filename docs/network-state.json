@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:51:45Z",
+  "generated_at": "2026-12-22T21:32:11Z",
   "monitor_generated_at": "2026-12-22T19:29:39.956685+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1997,
-    "published_longform": 703,
-    "published_shorts": 1294,
-    "public_total": 1995,
-    "queued_longform": 101,
-    "queued_shorts": 87,
+    "published_total": 1999,
+    "published_longform": 704,
+    "published_shorts": 1295,
+    "public_total": 1997,
+    "queued_longform": 100,
+    "queued_shorts": 86,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -368,33 +368,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 192,
-        "published_longform": 72,
-        "published_shorts": 120,
+        "published_total": 194,
+        "published_longform": 73,
+        "published_shorts": 121,
         "thumbnail_pending": 0,
-        "public_total": 192,
-        "queued_longform": 6,
+        "public_total": 194,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-HEALINGJOHN11V3",
-        "title": "Pray This John 11:3 Healing Prayer for Peace & Strength | Someone You Love Is Hurting #Shorts",
-        "format": "short",
-        "youtube_video_id": "KXnUjGM52Ig",
-        "watch_url": "https://www.youtube.com/shorts/KXnUjGM52Ig",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T15:34:19Z"
-      },
-      "next_queued_longform": {
         "id": "2086",
         "title": "When You Need Kindness in Affliction: Job 6:14 | The Healing Balm",
-        "words": 965,
+        "format": "longform",
+        "youtube_video_id": "kkqnzD1Yc5c",
+        "watch_url": "https://youtu.be/kkqnzD1Yc5c",
+        "published_on": "2026-12-22",
+        "published_at": "2026-12-22T21:30:43Z"
+      },
+      "next_queued_longform": {
+        "id": "2087",
+        "title": "Carrying Grief Through the Night: Psalm 31:9 | The Healing Balm",
+        "words": 1388,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healing1thessalonians3v7",
-        "scripture": "1 Thessalonians 3:7",
+        "short": "short-healingjohn3v16",
+        "scripture": "John 3:16-17",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "2086",
+      "slug": "when-you-need-kindness-in-affliction-job-6-14",
+      "file": "2086-when-you-need-kindness-in-affliction-job-6-14.md",
+      "title": "When You Need Kindness in Affliction: Job 6:14 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T21:30:43Z",
+      "youtube_video_id": "kkqnzD1Yc5c",
+      "watch_url": "https://youtu.be/kkqnzD1Yc5c",
+      "youtu_be_url": "https://youtu.be/kkqnzD1Yc5c",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/kkqnzD1Yc5c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kkqnzD1Yc5c/hqdefault.jpg",
+      "thumb_text": "PITY FOR THE AFFLICTED",
+      "thumbnail_pending": false,
+      "duration_label": "6m 40s",
+      "words": 965
+    },
+    {
       "id": "SHORT-GUIDED1KINGS4V29",
       "slug": "short-guided1kings4v29-guidance-prayer",
       "file": "short-guided1kings4v29-guidance-prayer.md",
@@ -709,6 +733,30 @@
       "thumbnail_pending": false,
       "duration_label": "56s",
       "words": 630
+    },
+    {
+      "id": "SHORT-HEALING1THESSALONIANS3V7",
+      "slug": "short-healing1thessalonians3v7-restoration-prayer",
+      "file": "short-healing1thessalonians3v7-restoration-prayer.md",
+      "title": "Pray This 1 Thessalonians 3:7 Healing Prayer for Peace & Strength | Comfort In Every W #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T20:47:59Z",
+      "youtube_video_id": "5mqUxIla_Iw",
+      "watch_url": "https://www.youtube.com/shorts/5mqUxIla_Iw",
+      "youtu_be_url": "https://youtu.be/5mqUxIla_Iw",
+      "shorts_url": "https://www.youtube.com/shorts/5mqUxIla_Iw",
+      "studio_url": "https://studio.youtube.com/video/5mqUxIla_Iw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5mqUxIla_Iw/hqdefault.jpg",
+      "thumb_text": "HEAVY DISTRESS? \u00b7 FIND COMFORT",
+      "thumbnail_pending": false,
+      "duration_label": "58s",
+      "words": 656
     },
     {
       "id": "SHORT-GARDENDANIEL2V23",
@@ -49853,19 +49901,6 @@
         "words": 1367
       },
       {
-        "id": "2086",
-        "slug": "when-you-need-kindness-in-affliction-job-6-14",
-        "file": "2086-when-you-need-kindness-in-affliction-job-6-14.md",
-        "title": "When You Need Kindness in Affliction: Job 6:14 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 965
-      },
-      {
         "id": "2087",
         "slug": "when-grief-drains-the-body-psalm-31-9",
         "file": "2087-when-grief-drains-the-body-psalm-31-9.md",
@@ -50250,17 +50285,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healing1thessalonians3v7",
-        "file": "0000-short-healing1thessalonians3v7.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Thessalonians 3:7",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingjohn3v16",
