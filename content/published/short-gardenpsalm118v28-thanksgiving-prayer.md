@@ -32,9 +32,9 @@ thumbnail_poster: ["THOU ART MY GOD", "AND I WILL PRAISE THEE", "GIVE THANKS UNT
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_77524782488089f2.mp4"
 thumbnail_backdrop_id: "url:5c872c6f2c31f9043bcfe0acd72574b619a6c3460a7771468a59adfaadc281a0"
-thumbnail_retry_after: "2026-12-22T03:21:57Z"
+thumbnail_retry_after: "2026-12-29T03:54:35Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You carried a quiet burden into this hour. Yet in the still room, grace meets you right where you are. His word says, Thou art my God, and I will praise thee: thou art my God, I will exalt thee. O give thanks unto the LORD; for he is good: for his mercy endureth for ever. Lord, when our hearts grow weary, we still place our trust in Your constant goodness. Your mercy does not fade with the day, nor does Your love fail when night falls. We praise You for being our everlasting rock and faithful refuge. Amen. Rest now, knowing God watches over every quiet burden.

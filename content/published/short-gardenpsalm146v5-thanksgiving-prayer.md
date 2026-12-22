@@ -32,9 +32,9 @@ thumbnail_poster: ["THE GOD OF JACOB", "IS YOUR HELP", "HIS WORD STANDS", "FOREV
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_f7b37c123a173fd8.mp4"
 thumbnail_backdrop_id: "url:d6ce86bc9a887c18c4406296e22c477c34789723a4a6eb2876262f0def2e7172"
-thumbnail_retry_after: "2026-12-22T03:21:59Z"
+thumbnail_retry_after: "2026-12-29T03:54:36Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 That stubborn doubt you harbor is waiting here. Happy is he that hath the God of Jacob for his help, whose hope is in the LORD his God: Which made heaven, and earth, the sea, and all that therein is: which keepeth truth for ever: The LORD openeth the eyes of the blind: the LORD raiseth them that are bowed down: the LORD loveth the righteous: Lord, may this truth settle deep within my restless soul while the world rushes past. Amen, in the hope of the God of Jacob, that stubborn doubt is silenced.
