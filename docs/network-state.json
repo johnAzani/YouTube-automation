@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:47:01Z",
+  "generated_at": "2026-12-22T20:48:33Z",
   "monitor_generated_at": "2026-12-22T19:29:39.956685+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1995,
+    "published_total": 1996,
     "published_longform": 703,
-    "published_shorts": 1292,
-    "public_total": 1993,
+    "published_shorts": 1293,
+    "public_total": 1994,
     "queued_longform": 101,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 183,
+        "published_total": 184,
         "published_longform": 63,
-        "published_shorts": 120,
-        "thumbnail_pending": 183,
-        "public_total": 183,
+        "published_shorts": 121,
+        "thumbnail_pending": 184,
+        "public_total": 184,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "0762",
-        "title": "When You Wonder If You Belong: 1 Peter 2:9 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "Vj9Hj2-p4hQ",
-        "watch_url": "https://youtu.be/Vj9Hj2-p4hQ",
+        "id": "SHORT-GARDENDANIEL2V23",
+        "title": "Pray This Daniel 2:23 Prayer of Thanksgiving | It Stays Right There #Shorts",
+        "format": "short",
+        "youtube_video_id": "6H-fl_1yHZY",
+        "watch_url": "https://www.youtube.com/shorts/6H-fl_1yHZY",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T16:38:21Z"
+        "published_at": "2026-12-22T20:47:13Z"
       },
       "next_queued_longform": {
         "id": "0763",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardendaniel2v23",
-        "scripture": "Daniel 2:23",
+        "short": "short-gardengenesis29v35",
+        "scripture": "Genesis 29:35",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENDANIEL2V23",
+      "slug": "short-gardendaniel2v23-thanksgiving-prayer",
+      "file": "short-gardendaniel2v23-thanksgiving-prayer.md",
+      "title": "Pray This Daniel 2:23 Prayer of Thanksgiving | It Stays Right There #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T20:47:13Z",
+      "youtube_video_id": "6H-fl_1yHZY",
+      "watch_url": "https://www.youtube.com/shorts/6H-fl_1yHZY",
+      "youtu_be_url": "https://youtu.be/6H-fl_1yHZY",
+      "shorts_url": "https://www.youtube.com/shorts/6H-fl_1yHZY",
+      "studio_url": "https://studio.youtube.com/video/6H-fl_1yHZY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6H-fl_1yHZY/hqdefault.jpg",
+      "thumb_text": "HIS LIGHT IS REVEALED \u00b7 GRACE IN THE",
+      "thumbnail_pending": true,
+      "duration_label": "41s",
+      "words": 651
+    },
     {
       "id": "SHORT-SHIELD1SAMUEL12V10",
       "slug": "short-shield1samuel12v10-protection-prayer",
@@ -49982,17 +50006,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardendaniel2v23",
-        "file": "0000-short-gardendaniel2v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Daniel 2:23",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardengenesis29v35",
