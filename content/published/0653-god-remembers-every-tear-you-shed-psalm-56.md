@@ -1,6 +1,6 @@
 ---
 id: '0653'
-title: 'God Remembers Every Tear You Shed: Psalm 56:8-11 | The Covenant Shield'
+title: "When Every Tear Feels Unnoticed: Psalm 56:8-11 | The Covenant Shield"
 slug: god-remembers-every-tear-you-shed-psalm-56
 status: published
 channel: prayer8
@@ -79,7 +79,7 @@ originality:
 published_on: "2026-12-15"
 published_at: "2026-12-15T12:30:53Z"
 youtube_video_id: "iCNorZz-Pxg"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:579714056dcadd145df90a1e6aaea4914633bf3fc0434a8c11c31eca1fbafc1e", "sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:3036bd4be70e7eb9819e891f1e269be68528deb48c07a18720e5e23e6b45acdb", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -89,6 +89,9 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_305108d837ce842f.mp4"
 thumbnail_backdrop_id: "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e"
+title_before: "God Remembers Every Tear You Shed: Psalm 56:8-11 | The Covenant Shield"
+retitled_at: "2026-12-22"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Keeper of Our Tears
