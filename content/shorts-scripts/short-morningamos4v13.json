@@ -1,0 +1,326 @@
+{
+  "key": "short-morningamos4v13",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN YOUR THOUGHTS RACE",
+    "HE FORMED THE MOUNTAINS"
+  ],
+  "poster": [
+    "A MORNING PRAYER",
+    "FOR ANXIOUS THOUGHTS",
+    "HE WHO SHAPED DAWN",
+    "HOLDS YOUR MIND"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "misty mountain valley at early blue hour dawn",
+    "dramatic mountain peaks catching golden sunrise light",
+    "golden morning light breaking through mountain darkness",
+    "calm alpine ridge glowing under morning sun",
+    "serene pine forest shrouded in peaceful morning sunlight",
+    "sunbeams streaming across peaceful mountain landscape at dawn"
+  ],
+  "scenes": [
+    {
+      "a": "A tangled thought woke up with you.",
+      "img": "short-morningamos4v13-scene-01.jpg",
+      "kicker": "TANGLED THOUGHTS",
+      "sub": "BEFORE THE SUN RISES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "For, lo, he that formeth the mountains,",
+      "img": "short-morningamos4v13-scene-02.jpg",
+      "kicker": "AMOS 4:13",
+      "sub": "HE WHO FORMED THE MOUNTAINS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "that maketh the morning darkness,",
+      "img": "short-morningamos4v13-scene-03.jpg",
+      "kicker": "THE GOD OF HOSTS",
+      "sub": "LIGHT OVER THE HIGH PLACES",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord of hosts, You shaped the high ridges,",
+      "img": "short-morningamos4v13-scene-04.jpg",
+      "kicker": "MORNING PRAYER",
+      "sub": "SURRENDER EVERY UNKNOWN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Quiet the restless storm inside my mind.",
+      "img": "short-morningamos4v13-scene-05.jpg",
+      "kicker": "PEACE AT DAWN",
+      "sub": "HE KNOWS YOUR THOUGHTS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Steady my hands for the work ahead,",
+      "img": "short-morningamos4v13-scene-06.jpg",
+      "kicker": "A STEADY SPIRIT",
+      "sub": "WALKING INTO THE DAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A tangled thought woke up with you."
+    ],
+    [
+      3,
+      6,
+      "Hear what the prophet Amos wrote:"
+    ],
+    [
+      6,
+      12,
+      "For, lo, he that formeth the mountains, and createth the wind, and declareth unto man what is his thought,"
+    ],
+    [
+      12,
+      19,
+      "that maketh the morning darkness, and treadeth upon the high places of the earth, The LORD, The God of hosts, is his name."
+    ],
+    [
+      19,
+      25,
+      "Lord of hosts, You shaped the high ridges, and You guide the wind."
+    ],
+    [
+      25,
+      31,
+      "You already know every unspoken fear stirring in my chest today."
+    ],
+    [
+      31,
+      37,
+      "Quiet the restless storm inside my mind."
+    ],
+    [
+      37,
+      44,
+      "Steady my hands for the work ahead, and reign over this sunrise."
+    ],
+    [
+      44,
+      49,
+      "Amen. Whenever a tangled thought woke up with you."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A TANGLED THOUGHT",
+        "WOKE UP WITH YOU"
+      ],
+      [
+        "TANGLED",
+        "THOUGHT"
+      ],
+      "AMOS 4:13"
+    ],
+    [
+      3,
+      6,
+      [
+        "HEAR WHAT THE PROPHET",
+        "AMOS WROTE"
+      ],
+      [
+        "HEAR",
+        "PROPHET"
+      ],
+      "AMOS 4:13"
+    ],
+    [
+      6,
+      12,
+      [
+        "FOR LO HE THAT FORMETH",
+        "THE MOUNTAINS AND CREATETH",
+        "THE WIND AND DECLARETH",
+        "UNTO MAN HIS THOUGHT"
+      ],
+      [
+        "FORMETH",
+        "MOUNTAINS",
+        "WIND"
+      ],
+      "AMOS 4:13"
+    ],
+    [
+      12,
+      19,
+      [
+        "THAT MAKETH MORNING DARKNESS",
+        "AND TREADETH UPON",
+        "THE HIGH PLACES",
+        "THE LORD IS HIS NAME"
+      ],
+      [
+        "MORNING",
+        "LORD",
+        "HOSTS"
+      ],
+      "AMOS 4:13"
+    ],
+    [
+      19,
+      25,
+      [
+        "LORD OF HOSTS YOU SHAPED",
+        "THE HIGH RIDGES AND",
+        "YOU GUIDE THE WIND"
+      ],
+      [
+        "SHAPED",
+        "GUIDE"
+      ],
+      "THE MORNING ALTAR"
+    ],
+    [
+      25,
+      31,
+      [
+        "YOU ALREADY KNOW EVERY",
+        "UNSPOKEN FEAR STIRRING",
+        "IN MY CHEST TODAY"
+      ],
+      [
+        "UNSPOKEN",
+        "FEAR"
+      ],
+      "THE MORNING ALTAR"
+    ],
+    [
+      31,
+      37,
+      [
+        "QUIET THE RESTLESS STORM",
+        "INSIDE MY MIND"
+      ],
+      [
+        "QUIET",
+        "STORM"
+      ],
+      "THE MORNING ALTAR"
+    ],
+    [
+      37,
+      44,
+      [
+        "STEADY MY HANDS FOR",
+        "THE WORK AHEAD AND REIGN",
+        "OVER THIS SUNRISE"
+      ],
+      [
+        "STEADY",
+        "REIGN",
+        "SUNRISE"
+      ],
+      "THE MORNING ALTAR"
+    ],
+    [
+      44,
+      49,
+      [
+        "AMEN WHENEVER A",
+        "TANGLED THOUGHT",
+        "WOKE UP WITH YOU"
+      ],
+      [
+        "AMEN",
+        "TANGLED"
+      ],
+      "THE MORNING ALTAR"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "A tangled thought woke up with you.",
+      "kind": "phrase",
+      "words": [
+        "TANGLED",
+        "THOUGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "formeth the mountains, and createth the wind,",
+      "kind": "phrase",
+      "words": [
+        "FORMETH",
+        "MOUNTAINS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The LORD, The God of hosts, is his name.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "HOSTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Quiet the restless storm inside my mind.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "RESTLESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "reign over this sunrise.",
+      "kind": "phrase",
+      "words": [
+        "REIGN",
+        "SUNRISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Amos 4:13",
+  "scripture_translation": "kjv"
+}
