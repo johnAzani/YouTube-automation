@@ -1,0 +1,242 @@
+{
+  "key": "short-shield1samuel12v10",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "DIVINE PROTECTION",
+    "PRAYER OF DELIVERANCE"
+  ],
+  "poster": [
+    "FINDING REFUGE",
+    "IN THE STORM",
+    "GOD IS YOUR",
+    "STRONG TOWER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "majestic mountain peak at dawn",
+    "ancient stone tower in mist",
+    "golden sun rays through storm clouds",
+    "calm river flowing through valley",
+    "serene field of wheat at sunset",
+    "serene lake reflecting soft light"
+  ],
+  "scenes": [
+    {
+      "a": "That stubborn anxiety is",
+      "img": "scene1.jpg",
+      "kicker": "ANXIETY PERSISTS",
+      "sub": "THAT STUBBORN ANXIETY IS HERE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It lingers in",
+      "img": "scene2.jpg",
+      "kicker": "CONSTANT PRESSURE",
+      "sub": "IT LINGERS IN EVERY CORNER",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "And they cried",
+      "img": "scene3.jpg",
+      "kicker": "SCRIPTURE OF TRUTH",
+      "sub": "HEAR THIS WORD OF DELIVERANCE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Lord, the weight",
+      "img": "scene4.jpg",
+      "kicker": "PRAYER FOR RELIEF",
+      "sub": "HAND OVER THE HEAVY BURDEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Deliver my soul",
+      "img": "scene5.jpg",
+      "kicker": "YOUR REFUGE",
+      "sub": "SEEK SHELTER IN THE ALMIGHTY",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, that stubborn",
+      "img": "scene6.jpg",
+      "kicker": "STILL PROTECTED",
+      "sub": "THE REFUGE REMAINS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That stubborn anxiety is still here."
+    ],
+    [
+      3,
+      8,
+      "It lingers in the quiet room."
+    ],
+    [
+      8,
+      25,
+      "And they cried unto the LORD, and said, We have sinned, because we have forsaken the LORD, and have served Baalim and Ashtaroth: but now deliver us out of the hand of our enemies, and we will serve thee."
+    ],
+    [
+      25,
+      45,
+      "Lord, the weight of this opposition feels heavy. I turn to You. Deliver my soul from the hands of the enemies that gather against my peace. I rest in Your strength."
+    ],
+    [
+      45,
+      55,
+      "Deliver my soul to the place of safety. You are my fortress and my shield. Amen, that stubborn anxiety."
+    ],
+    [
+      55,
+      60,
+      "is still here in Your care."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT STUBBORN",
+        "ANXIETY IS",
+        "STILL HERE"
+      ],
+      [
+        "STILL HERE"
+      ],
+      "1 SAMUEL 12:10"
+    ],
+    [
+      3,
+      8,
+      [
+        "IT LINGERS IN",
+        "THE QUIET",
+        "ROOM"
+      ],
+      [
+        "QUIET ROOM"
+      ],
+      "1 SAMUEL 12:10"
+    ],
+    [
+      8,
+      25,
+      [
+        "THEY CRIED",
+        "UNTO THE",
+        "LORD"
+      ],
+      [
+        "THE LORD"
+      ],
+      "1 SAMUEL 12:10"
+    ],
+    [
+      25,
+      45,
+      [
+        "DELIVER US",
+        "FROM THE",
+        "HANDS"
+      ],
+      [
+        "DELIVER"
+      ],
+      "1 SAMUEL 12:10"
+    ],
+    [
+      45,
+      55,
+      [
+        "MY SHIELD",
+        "AND MY",
+        "FORTRESS"
+      ],
+      [
+        "FORTRESS"
+      ],
+      "1 SAMUEL 12:10"
+    ],
+    [
+      55,
+      60,
+      [
+        "STILL HERE",
+        "IN YOUR",
+        "CARE"
+      ],
+      [
+        "CARE"
+      ],
+      "1 SAMUEL 12:10"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That stubborn anxiety is",
+      "kind": "phrase",
+      "words": [
+        "STUBBORN",
+        "ANXIETY"
+      ],
+      "hi": 0,
+      "slot": "A"
+    },
+    {
+      "a": "And they cried",
+      "kind": "phrase",
+      "words": [
+        "THEY",
+        "CRIED"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "Deliver my soul",
+      "kind": "phrase",
+      "words": [
+        "DELIVER",
+        "MY",
+        "SOUL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Samuel 12:10",
+  "scripture_translation": "kjv"
+}
