@@ -9,6 +9,13 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 346,
+      "name": "Weekly metrics snapshot",
+      "ran_at": "2026-12-19T00:27:55+00:00",
+      "slot": "2026-12-18T18:41:00+00:00",
+      "workflow": "metrics.yml"
+    },
+    {
       "late_minutes": 323,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-22T09:00:37+00:00",
@@ -37,13 +44,6 @@
       "workflow": "thumbnail-campaign.yml"
     },
     {
-      "late_minutes": 223,
-      "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-18T22:24:03+00:00",
-      "slot": "2026-12-18T18:41:00+00:00",
-      "workflow": "metrics.yml"
-    },
-    {
       "late_minutes": 193,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-22T09:00:45+00:00",
@@ -65,9 +65,16 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-22T21:02:25.117530+00:00",
-  "last_run_at": "2026-12-22T21:01:10+00:00",
+  "generated_at": "2026-12-22T21:35:22.072144+00:00",
+  "last_run_at": "2026-12-22T21:34:22+00:00",
   "on_time": [
+    {
+      "late_minutes": 80,
+      "name": "automation-health",
+      "ran_at": "2026-12-22T21:34:22+00:00",
+      "slot": "2026-12-22T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
     {
       "late_minutes": 97,
       "name": "Autonomous Comment Replies",
@@ -83,10 +90,10 @@
       "workflow": "growth-autopilot.yml"
     },
     {
-      "late_minutes": 65,
+      "late_minutes": 11,
       "name": "Automation monitor",
-      "ran_at": "2026-12-22T19:28:03+00:00",
-      "slot": "2026-12-22T18:23:00+00:00",
+      "ran_at": "2026-12-22T21:34:22+00:00",
+      "slot": "2026-12-22T21:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
