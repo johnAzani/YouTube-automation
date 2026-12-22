@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:19:55Z",
+  "generated_at": "2026-12-22T01:26:49Z",
   "monitor_generated_at": "2026-12-21T22:06:27.680552+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1957,
+    "published_total": 1958,
     "published_longform": 695,
-    "published_shorts": 1262,
-    "public_total": 1955,
+    "published_shorts": 1263,
+    "public_total": 1956,
     "queued_longform": 106,
-    "queued_shorts": 72,
+    "queued_shorts": 71,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
+        "published_total": 180,
         "published_longform": 62,
-        "published_shorts": 117,
+        "published_shorts": 118,
         "thumbnail_pending": 0,
-        "public_total": 179,
+        "public_total": 180,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0862",
-        "title": "Seeing Through Spiritual Darkness: Ephesians 1:17-18 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "9SPCbLX7q00",
-        "watch_url": "https://youtu.be/9SPCbLX7q00",
-        "published_on": "2026-12-21",
-        "published_at": "2026-12-21T20:42:46Z"
+        "id": "SHORT-GUIDED1JOHN5V20",
+        "title": "Pray This 1 John 5:20 Prayer for God's Guidance | Eternal Life #Shorts",
+        "format": "short",
+        "youtube_video_id": "KTEROLdZlEk",
+        "watch_url": "https://www.youtube.com/shorts/KTEROLdZlEk",
+        "published_on": "2026-12-22",
+        "published_at": "2026-12-22T01:25:14Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guided1john5v20",
-        "scripture": "1 John 5:20",
+        "short": "short-guided1kings3v28",
+        "scripture": "1 Kings 3:28",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDED1JOHN5V20",
+      "slug": "short-guided1john5v20-guidance-prayer",
+      "file": "short-guided1john5v20-guidance-prayer.md",
+      "title": "Pray This 1 John 5:20 Prayer for God's Guidance | Eternal Life #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T01:25:14Z",
+      "youtube_video_id": "KTEROLdZlEk",
+      "watch_url": "https://www.youtube.com/shorts/KTEROLdZlEk",
+      "youtu_be_url": "https://youtu.be/KTEROLdZlEk",
+      "shorts_url": "https://www.youtube.com/shorts/KTEROLdZlEk",
+      "studio_url": "https://studio.youtube.com/video/KTEROLdZlEk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/KTEROLdZlEk/hqdefault.jpg",
+      "thumb_text": "THAT WE MAY KNOW \u00b7 THE TRUTH",
+      "thumbnail_pending": false,
+      "duration_label": "41s",
+      "words": 623
+    },
     {
       "id": "SHORT-HEALINGPSALM69V20",
       "slug": "short-healingpsalm69v20-restoration-prayer",
@@ -49201,17 +49225,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guided1john5v20",
-        "file": "0000-short-guided1john5v20.yml",
-        "companion_longform_id": "",
-        "scripture": "1 John 5:20",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guided1kings3v28",
