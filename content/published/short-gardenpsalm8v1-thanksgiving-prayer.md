@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["PSALM 8:1", "EXCELLENT IS THY NAME", "A PRAYER OF THANKS", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-22T12:50:01Z"
+thumbnail_retry_after: "2026-12-29T17:53:54Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 4
+thumbnail_attempts: 5
 ---
 
 When the evening sky dwarfs your heavy thoughts, remember that the Maker of every star still knows your name. As written in Psalm eight verse one, "O LORD, our Lord, how excellent is thy name in all the earth! who hast set thy glory above the heavens." Heavenly Father, we pause to thank You for the boundless majesty of Your creation. You set glory above the stars, yet You listen gently to every quiet prayer we breathe. Anchor our hearts in Your quiet peace, knowing Your light covers every step of our path. Amen. Peace remains when the evening sky dwarfs your heavy thoughts.
