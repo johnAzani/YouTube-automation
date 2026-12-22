@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:26:49Z",
+  "generated_at": "2026-12-22T01:27:38Z",
   "monitor_generated_at": "2026-12-21T22:06:27.680552+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1958,
+    "published_total": 1959,
     "published_longform": 695,
-    "published_shorts": 1263,
-    "public_total": 1956,
+    "published_shorts": 1264,
+    "public_total": 1957,
     "queued_longform": 106,
-    "queued_shorts": 71,
+    "queued_shorts": 70,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 179,
+        "published_total": 180,
         "published_longform": 62,
-        "published_shorts": 117,
-        "thumbnail_pending": 179,
-        "public_total": 179,
+        "published_shorts": 118,
+        "thumbnail_pending": 180,
+        "public_total": 180,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDEN1CORINTHIANS14V15",
-        "title": "Pray This 1 Corinthians 14:15 Prayer of Thanksgiving | The Thoughts Linger #Shorts",
+        "id": "SHORT-GARDEN2CORINTHIANS1V11",
+        "title": "Pray This 2 Corinthians 1:11 Prayer of Thanksgiving | The Unsettled Mind #Shorts",
         "format": "short",
-        "youtube_video_id": "mzJkfG_JSoI",
-        "watch_url": "https://www.youtube.com/shorts/mzJkfG_JSoI",
-        "published_on": "2026-12-21",
-        "published_at": "2026-12-21T20:06:06Z"
+        "youtube_video_id": "rSE0Fy2k5jY",
+        "watch_url": "https://www.youtube.com/shorts/rSE0Fy2k5jY",
+        "published_on": "2026-12-22",
+        "published_at": "2026-12-22T01:26:05Z"
       },
       "next_queued_longform": {
         "id": "0762",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden2corinthians1v11",
-        "scripture": "2 Corinthians 1:11",
+        "short": "short-garden2corinthians8v16",
+        "scripture": "2 Corinthians 8:16",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN2CORINTHIANS1V11",
+      "slug": "short-garden2corinthians1v11-thanksgiving-prayer",
+      "file": "short-garden2corinthians1v11-thanksgiving-prayer.md",
+      "title": "Pray This 2 Corinthians 1:11 Prayer of Thanksgiving | The Unsettled Mind #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T01:26:05Z",
+      "youtube_video_id": "rSE0Fy2k5jY",
+      "watch_url": "https://www.youtube.com/shorts/rSE0Fy2k5jY",
+      "youtu_be_url": "https://youtu.be/rSE0Fy2k5jY",
+      "shorts_url": "https://www.youtube.com/shorts/rSE0Fy2k5jY",
+      "studio_url": "https://studio.youtube.com/video/rSE0Fy2k5jY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rSE0Fy2k5jY/hqdefault.jpg",
+      "thumb_text": "PRAYER FOR \u00b7 THE HELP OF",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 652
+    },
     {
       "id": "SHORT-GUIDED1JOHN5V20",
       "slug": "short-guided1john5v20-guidance-prayer",
@@ -49126,17 +49150,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden2corinthians1v11",
-        "file": "0000-short-garden2corinthians1v11.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 1:11",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-garden2corinthians8v16",
