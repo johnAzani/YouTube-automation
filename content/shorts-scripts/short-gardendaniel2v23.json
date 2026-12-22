@@ -1,0 +1,239 @@
+{
+  "key": "short-gardendaniel2v23",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "GOD IS OUR WISDOM",
+    "IN THE UNKNOWN"
+  ],
+  "poster": [
+    "HIS LIGHT IS REVEALED",
+    "GRACE IN THE UNCERTAIN",
+    "PRAYER FOR GUIDANCE",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "soft golden sunrise over forest canopy",
+    "misty morning meadow with dew",
+    "slow moving stream in quiet woods",
+    "sunlight filtering through ancient oak trees",
+    "peaceful lake reflection at dawn",
+    "gentle light in a wild garden"
+  ],
+  "scenes": [
+    {
+      "a": "That persistent doubt stays right there.",
+      "img": "short-gardendaniel2v23-scene-01.jpg",
+      "kicker": "PERSISTENT DOUBT",
+      "sub": "IT STAYS RIGHT THERE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It hides in the corners of your mind.",
+      "img": "short-gardendaniel2v23-scene-02.jpg",
+      "kicker": "QUIET FEARS",
+      "sub": "HIDING IN THE SHADOWS",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "I thank thee, and praise thee, O thou God of my fathers, who hast given me wisdom and might, and hast made known unto me now what we desired of thee: for thou hast now made known unto us the king’s matter.",
+      "img": "short-gardendaniel2v23-scene-03.jpg",
+      "kicker": "DANIEL 2:23",
+      "sub": "THE WORD OF TRUTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, we bring that uncertainty to You.",
+      "img": "short-gardendaniel2v23-scene-04.jpg",
+      "kicker": "BRINGING THE WEIGHT",
+      "sub": "HANDING OVER THE UNKNOWN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Grant us the wisdom to see Your hand moving even when the path is hidden.",
+      "img": "short-gardendaniel2v23-scene-05.jpg",
+      "kicker": "SEEKING WISDOM",
+      "sub": "GUIDANCE FOR THE PATH",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "We rest in Your sovereignty, trusting that You hold every detail of this life. Amen, that persistent doubt stays right there.",
+      "img": "short-gardendaniel2v23-scene-06.jpg",
+      "kicker": "RESTING IN HIM",
+      "sub": "TRUSTING THE UNKNOWN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That persistent doubt stays right there."
+    ],
+    [
+      3,
+      7,
+      "It hides in the corners of your mind."
+    ],
+    [
+      7,
+      23,
+      "I thank thee, and praise thee, O thou God of my fathers, who hast given me wisdom and might, and hast made known unto me now what we desired of thee: for thou hast now made known unto us the king’s matter."
+    ],
+    [
+      23,
+      29,
+      "Lord, we bring that uncertainty to You."
+    ],
+    [
+      29,
+      36,
+      "Grant us the wisdom to see Your hand moving even when the path is hidden."
+    ],
+    [
+      36,
+      45,
+      "We rest in Your sovereignty, trusting that You hold every detail of this life. Amen, that persistent doubt stays right there."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT PERSISTENT",
+        "DOUBT STAYS",
+        "RIGHT THERE"
+      ],
+      [
+        "PERSISTENT",
+        "DOUBT"
+      ],
+      "DANIEL 2:23"
+    ],
+    [
+      3,
+      7,
+      [
+        "IT HIDES IN",
+        "THE CORNERS OF",
+        "YOUR MIND"
+      ],
+      [
+        "HIDES",
+        "CORNERS"
+      ],
+      "DANIEL 2:23"
+    ],
+    [
+      7,
+      23,
+      [
+        "I THANK THEE",
+        "AND PRAISE THEE",
+        "GOD OF MY FATHERS"
+      ],
+      [
+        "THANK",
+        "PRAISE",
+        "WISDOM"
+      ],
+      "DANIEL 2:23"
+    ],
+    [
+      23,
+      29,
+      [
+        "LORD WE BRING",
+        "THAT UNCERTAINTY",
+        "TO YOU"
+      ],
+      [
+        "BRING",
+        "UNCERTAINTY"
+      ],
+      "DANIEL 2:23"
+    ],
+    [
+      29,
+      36,
+      [
+        "GRANT US THE WISDOM",
+        "TO SEE YOUR HAND",
+        "MOVING"
+      ],
+      [
+        "WISDOM",
+        "HAND"
+      ],
+      "DANIEL 2:23"
+    ],
+    [
+      36,
+      45,
+      [
+        "WE REST IN",
+        "YOUR SOVEREIGNTY",
+        "AMEN"
+      ],
+      [
+        "REST",
+        "SOVEREIGNTY"
+      ],
+      "DANIEL 2:23"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That persistent doubt stays right there.",
+      "kind": "phrase",
+      "words": [
+        "PERSISTENT",
+        "DOUBT"
+      ],
+      "hi": 1,
+      "slot": "A"
+    },
+    {
+      "a": "I thank thee, and praise thee, O thou God of my fathers, who hast given me wisdom and might, and hast made known unto me now what we desired of thee: for thou hast now made known unto us the king’s matter.",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "AND",
+        "MIGHT"
+      ],
+      "hi": 6,
+      "slot": "B"
+    }
+  ],
+  "scripture": "Daniel 2:23",
+  "scripture_translation": "kjv"
+}
