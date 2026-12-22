@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:42:13Z",
+  "generated_at": "2026-12-22T11:42:36Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1966,
+    "published_total": 1967,
     "published_longform": 697,
-    "published_shorts": 1269,
-    "public_total": 1964,
+    "published_shorts": 1270,
+    "public_total": 1965,
     "queued_longform": 105,
-    "queued_shorts": 81,
+    "queued_shorts": 80,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 197,
+        "published_total": 198,
         "published_longform": 69,
-        "published_shorts": 128,
-        "thumbnail_pending": 196,
-        "public_total": 197,
+        "published_shorts": 129,
+        "thumbnail_pending": 197,
+        "public_total": 198,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "1133",
-        "title": "Unwavering Courage for Unknown Roads: Joshua 1:5 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "wnGIb8jDDos",
-        "watch_url": "https://youtu.be/wnGIb8jDDos",
+        "id": "SHORT-MIDNIGHT2CHRONICLES7V12",
+        "title": "Pray This 2 Chronicles 7:12 Midnight Prayer | Your Silent Prayer Is Not Lost #Shorts",
+        "format": "short",
+        "youtube_video_id": "kY5fYhpFXfs",
+        "watch_url": "https://www.youtube.com/shorts/kY5fYhpFXfs",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T01:30:58Z"
+        "published_at": "2026-12-22T11:40:51Z"
       },
       "next_queued_longform": {
         "id": "1134",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHT2CHRONICLES7V12",
+      "slug": "short-midnight2chronicles7v12-midnight-prayer",
+      "file": "short-midnight2chronicles7v12-midnight-prayer.md",
+      "title": "Pray This 2 Chronicles 7:12 Midnight Prayer | Your Silent Prayer Is Not Lost #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T11:40:51Z",
+      "youtube_video_id": "kY5fYhpFXfs",
+      "watch_url": "https://www.youtube.com/shorts/kY5fYhpFXfs",
+      "youtu_be_url": "https://youtu.be/kY5fYhpFXfs",
+      "shorts_url": "https://www.youtube.com/shorts/kY5fYhpFXfs",
+      "studio_url": "https://studio.youtube.com/video/kY5fYhpFXfs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kY5fYhpFXfs/hqdefault.jpg",
+      "thumb_text": "GOD HEARS YOUR \u00b7 MIDNIGHT PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "53s",
+      "words": 652
+    },
     {
       "id": "SHORT-MIDDAY1CORINTHIANS12V21",
       "slug": "short-midday1corinthians12v21-midday-prayer",
@@ -49641,17 +49665,6 @@
         "file": "0000-short-midnight1john3v8.yml",
         "companion_longform_id": "",
         "scripture": "1 John 3:8",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnight2chronicles7v12",
-        "file": "0000-short-midnight2chronicles7v12.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 7:12",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
