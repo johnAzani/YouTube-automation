@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:33:47Z",
+  "generated_at": "2026-12-22T20:34:02Z",
   "monitor_generated_at": "2026-12-22T19:29:39.956685+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1990,
+    "published_total": 1991,
     "published_longform": 703,
-    "published_shorts": 1287,
-    "public_total": 1988,
+    "published_shorts": 1288,
+    "public_total": 1989,
     "queued_longform": 101,
-    "queued_shorts": 95,
+    "queued_shorts": 94,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 229,
+        "published_total": 230,
         "published_longform": 83,
-        "published_shorts": 146,
+        "published_shorts": 147,
         "thumbnail_pending": 0,
-        "public_total": 228,
+        "public_total": 229,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "1016",
-        "title": "Beginning Your Day with God: Psalm 113:1-2 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "77Nvnn-vQQw",
-        "watch_url": "https://youtu.be/77Nvnn-vQQw",
+        "id": "SHORT-MORNING2CHRONICLES31V3",
+        "title": "Say This 2 Chronicles 31:3 Prayer for Fresh Start at Sunrise | The Ledger On The Table #Shorts",
+        "format": "short",
+        "youtube_video_id": "-p5LO9GiTrA",
+        "watch_url": "https://www.youtube.com/shorts/-p5LO9GiTrA",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T16:24:17Z"
+        "published_at": "2026-12-22T20:32:25Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morning2chronicles31v3",
-        "scripture": "2 Chronicles 31:3",
+        "short": "short-morningezekiel46v13",
+        "scripture": "Ezekiel 46:13",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -709,6 +709,30 @@
       "thumbnail_pending": true,
       "duration_label": "40s",
       "words": 658
+    },
+    {
+      "id": "SHORT-MORNING2CHRONICLES31V3",
+      "slug": "short-morning2chronicles31v3-sunrise-prayer",
+      "file": "short-morning2chronicles31v3-sunrise-prayer.md",
+      "title": "Say This 2 Chronicles 31:3 Prayer for Fresh Start at Sunrise | The Ledger On The Table #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T20:32:25Z",
+      "youtube_video_id": "-p5LO9GiTrA",
+      "watch_url": "https://www.youtube.com/shorts/-p5LO9GiTrA",
+      "youtu_be_url": "https://youtu.be/-p5LO9GiTrA",
+      "shorts_url": "https://www.youtube.com/shorts/-p5LO9GiTrA",
+      "studio_url": "https://studio.youtube.com/video/-p5LO9GiTrA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-p5LO9GiTrA/hqdefault.jpg",
+      "thumb_text": "MORNING \u00b7 PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "59s",
+      "words": 686
     },
     {
       "id": "0762",
@@ -50379,17 +50403,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morning2chronicles31v3",
-        "file": "0000-short-morning2chronicles31v3.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Chronicles 31:3",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningezekiel46v13",
