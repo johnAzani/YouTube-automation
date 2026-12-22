@@ -1,0 +1,271 @@
+{
+  "key": "short-familyluke2v51",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "THE WEIGHT OF",
+    "QUIET OBEDIENCE"
+  ],
+  "poster": [
+    "COVER YOUR HOME",
+    "IN PRAYER WITH",
+    "LUKE 2:51",
+    "THE FAMILY ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp lit wooden table with open Bible and olive branch",
+    "quiet rustic kitchen at dusk through window with warm light",
+    "peaceful country home interior with soft evening glow on walls",
+    "simple wooden family table with ceramic teacup and evening light",
+    "cozy living room corner with open book and soft warm shadows",
+    "peaceful countryside home exterior at dusk with window light"
+  ],
+  "scenes": [
+    {
+      "a": "The kitchen is quiet now.",
+      "img": "short-familyluke2v51-scene-01.jpg",
+      "kicker": "THE KITCHEN",
+      "sub": "THE QUIET EVENING HOURS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You sit with the long day behind you and wonder if the unseen labor of raising your family truly matters.",
+      "img": "short-familyluke2v51-scene-02.jpg",
+      "kicker": "UNSEEN LABOR",
+      "sub": "EVERYDAY FAITHFULNESS",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture reminds us of ordinary obedience in a quiet home.",
+      "img": "short-familyluke2v51-scene-03.jpg",
+      "kicker": "GOD'S WORD",
+      "sub": "SCRIPTURE IN YOUR HOME",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And he went down with them, and came to Nazareth, and was subject unto them: but his mother kept all these sayings in her heart.",
+      "img": "short-familyluke2v51-scene-04.jpg",
+      "kicker": "LUKE 2:51",
+      "sub": "KEPT IN THE HEART",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, give us grace to honor the quiet places you have placed us.",
+      "img": "short-familyluke2v51-scene-05.jpg",
+      "kicker": "A PRAYER",
+      "sub": "GRACE FOR TODAY",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Help us treasure what matters most as we keep walking in your truth. Amen. The kitchen is quiet now.",
+      "img": "short-familyluke2v51-scene-06.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "THE KITCHEN IS QUIET NOW",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The kitchen is quiet now."
+    ],
+    [
+      3,
+      8,
+      "You sit with the long day behind you and wonder if the unseen labor of raising your family truly matters."
+    ],
+    [
+      8,
+      13,
+      "Scripture reminds us of ordinary obedience in a quiet home."
+    ],
+    [
+      13,
+      23,
+      "And he went down with them, and came to Nazareth, and was subject unto them: but his mother kept all these sayings in her heart."
+    ],
+    [
+      23,
+      30,
+      "Lord, give us grace to honor the quiet places you have placed us."
+    ],
+    [
+      30,
+      38,
+      "Help us treasure what matters most as we keep walking in your truth. Amen. The kitchen is quiet now."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE KITCHEN",
+        "IS QUIET",
+        "NOW"
+      ],
+      [
+        "QUIET"
+      ],
+      "LUKE 2 : 51"
+    ],
+    [
+      3,
+      8,
+      [
+        "UNSEEN LABOR",
+        "OF RAISING",
+        "YOUR FAMILY"
+      ],
+      [
+        "UNSEEN"
+      ],
+      "LUKE 2 : 51"
+    ],
+    [
+      8,
+      13,
+      [
+        "ORDINARY OBEDIENCE",
+        "IN A",
+        "QUIET HOME"
+      ],
+      [
+        "OBEDIENCE"
+      ],
+      "LUKE 2 : 51"
+    ],
+    [
+      13,
+      23,
+      [
+        "AND HE WENT DOWN",
+        "WITH THEM",
+        "TO NAZARETH"
+      ],
+      [
+        "NAZARETH"
+      ],
+      "LUKE 2 : 51"
+    ],
+    [
+      23,
+      30,
+      [
+        "LORD GIVE US",
+        "GRACE TO HONOR",
+        "THE QUIET PLACES"
+      ],
+      [
+        "GRACE"
+      ],
+      "LUKE 2 : 51"
+    ],
+    [
+      30,
+      38,
+      [
+        "HELP US TREASURE",
+        "WHAT MATTERS",
+        "AMEN"
+      ],
+      [
+        "TREASURE"
+      ],
+      "LUKE 2 : 51"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The kitchen is quiet now.",
+      "kind": "phrase",
+      "words": [
+        "KITCHEN",
+        "QUIET"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You sit with the long day behind you and wonder if the unseen labor of raising your family truly matters.",
+      "kind": "phrase",
+      "words": [
+        "UNSEEN",
+        "LABOR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture reminds us of ordinary obedience in a quiet home.",
+      "kind": "phrase",
+      "words": [
+        "ORDINARY",
+        "OBEDIENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And he went down with them, and came to Nazareth, and was subject unto them: but his mother kept all these sayings in her heart.",
+      "kind": "phrase",
+      "words": [
+        "NAZARETH",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, give us grace to honor the quiet places you have placed us.",
+      "kind": "phrase",
+      "words": [
+        "GRACE",
+        "HONOR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help us treasure what matters most as we keep walking in your truth. Amen. The kitchen is quiet now.",
+      "kind": "phrase",
+      "words": [
+        "TREASURE",
+        "AMEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 2:51",
+  "scripture_translation": "kjv"
+}
