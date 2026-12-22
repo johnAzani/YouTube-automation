@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T08:53:34.978370+00:00",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T04:01:46.864256+00:00",
+  "as_of": "2026-12-22",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 27,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 184,
+    "receipt_video_ids": 189,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 27,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 3,
+    "longform_too_young_or_undated": 2,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -50,88 +50,90 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 17,
+    "measured_shorts": 18,
     "total_shorts": 23,
     "sufficient_data": true,
-    "avg_views": 31.5,
-    "median_views": 4,
-    "total_views": 536,
+    "avg_views": 62.3,
+    "median_views": 8,
+    "total_views": 1122,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
         "shorts": 1,
-        "avg_views": 145.0,
-        "ratio": 2.2
+        "avg_views": 147.0,
+        "ratio": 1.453
+      },
+      "2 samuel": {
+        "shorts": 1,
+        "avg_views": 197.0,
+        "ratio": 1.72
       },
       "acts": {
         "shorts": 1,
         "avg_views": 170.0,
-        "ratio": 2.464
+        "ratio": 1.576
       },
       "deuteronomy": {
         "shorts": 1,
-        "avg_views": 160.0,
-        "ratio": 2.358
+        "avg_views": 161.0,
+        "ratio": 1.528
       },
       "ephesians": {
+        "shorts": 2,
+        "avg_views": 4.5,
+        "ratio": 0.536
+      },
+      "exodus": {
         "shorts": 1,
-        "avg_views": 2.0,
-        "ratio": 0.688
+        "avg_views": 130.0,
+        "ratio": 1.362
       },
       "genesis": {
-        "shorts": 1,
-        "avg_views": 4.0,
-        "ratio": 0.709
-      },
-      "jeremiah": {
-        "shorts": 1,
-        "avg_views": 9.0,
-        "ratio": 0.762
+        "shorts": 2,
+        "avg_views": 134.0,
+        "ratio": 1.575
       },
       "joshua": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 0.741
+        "ratio": 0.704
       },
       "luke": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.677
-      },
-      "matthew": {
-        "shorts": 2,
-        "avg_views": 3.0,
-        "ratio": 0.548
+        "ratio": 0.672
       },
       "proverbs": {
         "shorts": 3,
         "avg_views": 5.0,
-        "ratio": 0.495
+        "ratio": 0.448
       },
       "psalm": {
         "shorts": 1,
         "avg_views": 9.0,
-        "ratio": 0.762
+        "ratio": 0.715
       },
       "ruth": {
         "shorts": 2,
         "avg_views": 3.5,
-        "ratio": 0.556
+        "ratio": 0.528
       },
       "zechariah": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.677
+        "ratio": 0.672
       }
     },
     "by_theme": {
       "family_household": {
-        "shorts": 17,
-        "avg_views": 31.5,
+        "shorts": 18,
+        "avg_views": 62.3,
         "ratio": 1.0
       }
     },
-    "guidance": []
+    "guidance": [
+      "Shorts: Genesis runs 1.6x this channel's average Short (62 views over 18 Shorts); its passages are written first."
+    ]
   },
   "guidance": [
     "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real."
@@ -140,8 +142,8 @@
   "privacy": "Aggregate theme scores only; raw per-video snapshot stays an Actions artifact.",
   "lessons": [],
   "niche": {
-    "read_on": "2026-12-15",
+    "read_on": "2026-12-22",
     "phrases": [],
-    "typical_minutes": 52
+    "typical_minutes": 56
   }
 }
