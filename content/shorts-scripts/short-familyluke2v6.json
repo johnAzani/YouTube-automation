@@ -1,0 +1,247 @@
+{
+  "key": "short-familyluke2v6",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "THE MANGER SPACE",
+    "HEAVENLY ARRIVAL"
+  ],
+  "poster": [
+    "A SILENT STABLE",
+    "THE BIRTH OF LIGHT",
+    "A MANGER FOR HIM",
+    "OUR FAMILY FAITH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm candlelight on wooden table with open Bible",
+    "peaceful countryside stable silhouette at night",
+    "soft glowing lantern light on stone floor",
+    "close up of olive branches near a candle",
+    "dimly lit humble manger scene artistic",
+    "flickering candlelight shadows on rustic walls"
+  ],
+  "scenes": [
+    {
+      "a": "The crowded heart finds no room tonight.",
+      "img": "short-familyluke2v6-scene-01.jpg",
+      "kicker": "NO ROOM FOUND",
+      "sub": "THE CROWDED HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "This Christmas, you hold that quiet tension.",
+      "img": "short-familyluke2v6-scene-02.jpg",
+      "kicker": "CHRISTMAS TENSION",
+      "sub": "HELD QUIETLY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And so it was, that, while they were there, the days were accomplished that she should be delivered.",
+      "img": "short-familyluke2v6-scene-03.jpg",
+      "kicker": "LUKE 2:6",
+      "sub": "THE DAYS ACCOMPLISHED",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.",
+      "img": "short-familyluke2v6-scene-04.jpg",
+      "kicker": "LUKE 2:7",
+      "sub": "LAID IN A MANGER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, make space in our restless home.",
+      "img": "short-familyluke2v6-scene-05.jpg",
+      "kicker": "DIVINE SPACE",
+      "sub": "RESTLESS HOME",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "When the world feels full, let your presence be the place where we belong, Amen, the crowded heart finds no room tonight.",
+      "img": "short-familyluke2v6-scene-06.jpg",
+      "kicker": "HIS PRESENCE",
+      "sub": "WHERE WE BELONG",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The crowded heart finds no room tonight."
+    ],
+    [
+      3,
+      8,
+      "This Christmas, you hold that quiet tension."
+    ],
+    [
+      8,
+      16,
+      "And so it was, that, while they were there, the days were accomplished that she should be delivered."
+    ],
+    [
+      16,
+      26,
+      "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn."
+    ],
+    [
+      26,
+      30,
+      "Lord, make space in our restless home."
+    ],
+    [
+      30,
+      36,
+      "When the world feels full, let your presence be the place where we belong, Amen, the crowded heart finds no room tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CROWDED HEART",
+        "FINDS NO ROOM",
+        "TONIGHT"
+      ],
+      [
+        "CROWDED",
+        "ROOM"
+      ],
+      "LUKE 2:6-7"
+    ],
+    [
+      3,
+      8,
+      [
+        "THIS CHRISTMAS",
+        "YOU HOLD",
+        "THAT QUIET",
+        "TENSION"
+      ],
+      [
+        "CHRISTMAS",
+        "TENSION"
+      ],
+      "LUKE 2:6-7"
+    ],
+    [
+      8,
+      16,
+      [
+        "AND SO IT WAS",
+        "WHILE THEY WERE THERE",
+        "DAYS WERE ACCOMPLISHED",
+        "SHE SHOULD BE DELIVERED"
+      ],
+      [
+        "ACCOMPLISHED"
+      ],
+      "LUKE 2:6"
+    ],
+    [
+      16,
+      26,
+      [
+        "BROUGHT FORTH SON",
+        "WRAPPED IN CLOTHES",
+        "LAID IN A MANGER",
+        "NO ROOM IN INN"
+      ],
+      [
+        "MANGER"
+      ],
+      "LUKE 2:7"
+    ],
+    [
+      26,
+      30,
+      [
+        "LORD MAKE SPACE",
+        "IN OUR",
+        "RESTLESS HOME"
+      ],
+      [
+        "SPACE"
+      ],
+      "LUKE 2:7"
+    ],
+    [
+      30,
+      36,
+      [
+        "WORLD FEELS FULL",
+        "YOUR PRESENCE IS",
+        "WHERE WE BELONG",
+        "AMEN"
+      ],
+      [
+        "PRESENCE"
+      ],
+      "LUKE 2:7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The crowded heart finds no room tonight.",
+      "kind": "phrase",
+      "words": [
+        "CROWDED",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "This Christmas, you hold that quiet tension.",
+      "kind": "phrase",
+      "words": [
+        "CHRISTMAS",
+        "TENSION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, make space in our restless home.",
+      "kind": "phrase",
+      "words": [
+        "MAKE",
+        "SPACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 2:6-7",
+  "scripture_translation": "kjv"
+}
