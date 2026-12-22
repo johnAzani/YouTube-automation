@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:50:59Z",
+  "generated_at": "2026-12-22T11:53:13Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1970,
+    "published_total": 1971,
     "published_longform": 697,
-    "published_shorts": 1273,
-    "public_total": 1968,
+    "published_shorts": 1274,
+    "public_total": 1969,
     "queued_longform": 105,
-    "queued_shorts": 77,
+    "queued_shorts": 75,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -368,23 +368,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 190,
+        "published_total": 191,
         "published_longform": 72,
-        "published_shorts": 118,
+        "published_shorts": 119,
         "thumbnail_pending": 0,
-        "public_total": 190,
+        "public_total": 191,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPSALM69V20",
-        "title": "Pray This Psalm 69:20 Healing Prayer for Peace & Strength | When Human Comfort Fails #Shorts",
+        "id": "SHORT-HEALINGROMANS12V15",
+        "title": "Pray This Romans 12:15 Healing Prayer for Peace & Strength | When Grief Feels Isolated #Shorts",
         "format": "short",
-        "youtube_video_id": "xsOk_p8EMq0",
-        "watch_url": "https://www.youtube.com/shorts/xsOk_p8EMq0",
+        "youtube_video_id": "cWJk1-IdIC8",
+        "watch_url": "https://www.youtube.com/shorts/cWJk1-IdIC8",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T01:18:25Z"
+        "published_at": "2026-12-22T11:51:57Z"
       },
       "next_queued_longform": {
         "id": "2086",
@@ -393,8 +393,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingromans12v15",
-        "scripture": "Romans 12:15",
+        "short": "short-healingjob2v13",
+        "scripture": "Job 2:13",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGROMANS12V15",
+      "slug": "short-healingromans12v15-restoration-prayer",
+      "file": "short-healingromans12v15-restoration-prayer.md",
+      "title": "Pray This Romans 12:15 Healing Prayer for Peace & Strength | When Grief Feels Isolated #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T11:51:57Z",
+      "youtube_video_id": "cWJk1-IdIC8",
+      "watch_url": "https://www.youtube.com/shorts/cWJk1-IdIC8",
+      "youtu_be_url": "https://youtu.be/cWJk1-IdIC8",
+      "shorts_url": "https://www.youtube.com/shorts/cWJk1-IdIC8",
+      "studio_url": "https://studio.youtube.com/video/cWJk1-IdIC8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cWJk1-IdIC8/hqdefault.jpg",
+      "thumb_text": "ROMANS 12:15 \u00b7 GOD SEES YOUR",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 661
+    },
     {
       "id": "SHORT-SHIELDEZRA8V31",
       "slug": "short-shieldezra8v31-protection-prayer",
@@ -49623,17 +49647,6 @@
         "target_window_utc": "18:44"
       },
       {
-        "short": "short-healingromans12v15",
-        "file": "0000-short-healingromans12v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Romans 12:15",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
         "short": "short-luke10v39",
         "file": "0000-short-luke10v39.yml",
         "companion_longform_id": "",
@@ -50166,17 +50179,6 @@
         "file": "2087-short-healingpsalm31v9.yml",
         "companion_longform_id": "2087",
         "scripture": "Psalm 31:9",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingmark1v31",
-        "file": "2091-short-healingmark1v31.yml",
-        "companion_longform_id": "2091",
-        "scripture": "Mark 1:31",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
