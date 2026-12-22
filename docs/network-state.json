@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:56:29Z",
+  "generated_at": "2026-12-22T23:56:42Z",
   "monitor_generated_at": "2026-12-22T21:35:35.828677+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2002,
+    "published_total": 2003,
     "published_longform": 705,
-    "published_shorts": 1297,
-    "public_total": 2000,
+    "published_shorts": 1298,
+    "public_total": 2001,
     "queued_longform": 99,
-    "queued_shorts": 84,
+    "queued_shorts": 83,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 220,
+        "published_total": 221,
         "published_longform": 76,
-        "published_shorts": 144,
+        "published_shorts": 145,
         "thumbnail_pending": 1,
-        "public_total": 219,
+        "public_total": 220,
         "queued_longform": 13,
         "queued_other": 5,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "1003",
-        "title": "When You Carry the Weight of Many: Exodus 18:23 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "tlsVZcZo7dQ",
-        "watch_url": "https://youtu.be/tlsVZcZo7dQ",
+        "id": "SHORT-1KINGS8V56",
+        "title": "Say This 1 Kings 8:56 Prayer Before You Sleep | Your Soul #Shorts",
+        "format": "short",
+        "youtube_video_id": "JyK6c-Z7qYs",
+        "watch_url": "https://www.youtube.com/shorts/JyK6c-Z7qYs",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T21:32:19Z"
+        "published_at": "2026-12-22T23:55:23Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-1kings8v56",
-        "scripture": "1 Kings 8:56",
+        "short": "short-2chronicles15v15",
+        "scripture": "2 Chronicles 15:15",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-1KINGS8V56",
+      "slug": "short-1kings8v56-pre-sleep-prayer",
+      "file": "short-1kings8v56-pre-sleep-prayer.md",
+      "title": "Say This 1 Kings 8:56 Prayer Before You Sleep | Your Soul #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T23:55:23Z",
+      "youtube_video_id": "JyK6c-Z7qYs",
+      "watch_url": "https://www.youtube.com/shorts/JyK6c-Z7qYs",
+      "youtu_be_url": "https://youtu.be/JyK6c-Z7qYs",
+      "shorts_url": "https://www.youtube.com/shorts/JyK6c-Z7qYs",
+      "studio_url": "https://studio.youtube.com/video/JyK6c-Z7qYs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JyK6c-Z7qYs/hqdefault.jpg",
+      "thumb_text": "GOD KEEPS HIS \u00b7 WORD",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 634
+    },
     {
       "id": "SHORT-FAMILYLUKE2V51",
       "slug": "short-familyluke2v51-household-prayer",
@@ -50026,17 +50050,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-1kings8v56",
-        "file": "0000-short-1kings8v56.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Kings 8:56",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
       {
         "short": "short-2chronicles15v15",
         "file": "0000-short-2chronicles15v15.yml",
