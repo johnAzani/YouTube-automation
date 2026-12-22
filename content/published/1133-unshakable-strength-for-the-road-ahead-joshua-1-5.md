@@ -2,7 +2,7 @@
 id: '1133'
 title: "Unwavering Courage for Unknown Roads: Joshua 1:5 | The Midnight Watch"
 slug: unshakable-strength-for-the-road-ahead-joshua-1-5
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   source_notes: true
 title_before: "Unshakable Strength for the Road Ahead: Joshua 1:5"
 queue_title_fixed_at: "2026-12-13"
+published_on: "2026-12-22"
+published_at: "2026-12-22T01:30:58Z"
+youtube_video_id: "wnGIb8jDDos"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:bb37ad001ab4b18c9d13a9ca7969de89e0a7d9f81e6a00267321d8b35e86e25e", "sha256:c398ed063aba43d237b2f2aa32f1604a01e0fa92aa9f21d69c517df44c086585", "sha256:d7d2429e7ff828e3b2b3852a2172ae1c238226a5004085b9e6e7555c7811312c", "sha256:f50b79c2e56397f2e6844db03287e2268dbf54b418f324e6f03f8db2f7bb9ef5", "sha256:fee3ed038a8948130ba1c3dd58572dc41c42403512263eace8de70d6f99fae61", "url:2240315a220872c53f01847859fe51ff7c40b45d90ebfaa0915a9a97287c89ae", "url:3905c1c2b7acfa65a90b0663274258438ee0b6aede3790c5f40c9d765c9a315f", "url:45569c11b075a263c6f1efeac7f0a02334389ec5a1d38eda54732b9841b78753", "url:5053f7c61755f6302ff8a4d56838af9afccf0ef469775a0a5f9aab968db78a2b", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 344.72
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
