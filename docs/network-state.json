@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:25:57Z",
+  "generated_at": "2026-12-22T16:39:38Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1987,
-    "published_longform": 702,
-    "published_shorts": 1285,
-    "public_total": 1985,
-    "queued_longform": 100,
-    "queued_shorts": 84,
+    "published_total": 1989,
+    "published_longform": 703,
+    "published_shorts": 1286,
+    "public_total": 1987,
+    "queued_longform": 99,
+    "queued_shorts": 83,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -562,33 +562,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 181,
-        "published_longform": 62,
-        "published_shorts": 119,
-        "thumbnail_pending": 181,
-        "public_total": 181,
-        "queued_longform": 8,
+        "published_total": 183,
+        "published_longform": 63,
+        "published_shorts": 120,
+        "thumbnail_pending": 183,
+        "public_total": 183,
+        "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-GARDEN1THESSALONIANS3V9",
-        "title": "Pray This 1 Thessalonians 3:9 Prayer of Thanksgiving | A Heart Overflowing With Thanks #Shorts",
-        "format": "short",
-        "youtube_video_id": "Ku15_ejrSno",
-        "watch_url": "https://www.youtube.com/shorts/Ku15_ejrSno",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T11:49:30Z"
-      },
-      "next_queued_longform": {
         "id": "0762",
         "title": "When You Wonder If You Belong: 1 Peter 2:9 | The Praise Garden",
-        "words": 1353,
+        "format": "longform",
+        "youtube_video_id": "Vj9Hj2-p4hQ",
+        "watch_url": "https://youtu.be/Vj9Hj2-p4hQ",
+        "published_on": "2026-12-22",
+        "published_at": "2026-12-22T16:38:21Z"
+      },
+      "next_queued_longform": {
+        "id": "0763",
+        "title": "Calling Upon His Name in Every Season: Psalm 105:1-5",
+        "words": 1476,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden2corinthians8v16",
-        "scripture": "2 Corinthians 8:16",
+        "short": "short-gardendaniel2v23",
+        "scripture": "Daniel 2:23",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "0762",
+      "slug": "when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden",
+      "file": "0762-when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden.md",
+      "title": "When You Wonder If You Belong: 1 Peter 2:9 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T16:38:21Z",
+      "youtube_video_id": "Vj9Hj2-p4hQ",
+      "watch_url": "https://youtu.be/Vj9Hj2-p4hQ",
+      "youtu_be_url": "https://youtu.be/Vj9Hj2-p4hQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Vj9Hj2-p4hQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Vj9Hj2-p4hQ/hqdefault.jpg",
+      "thumb_text": "SHEW FORTH HIS PRAISES",
+      "thumbnail_pending": true,
+      "duration_label": "9m 20s",
+      "words": 1353
+    },
+    {
       "id": "1016",
       "slug": "beginning-your-day-with-god-psalm-113-1-2",
       "file": "1016-beginning-your-day-with-god-psalm-113-1-2.md",
@@ -781,6 +805,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 637
+    },
+    {
+      "id": "SHORT-GARDEN2CORINTHIANS8V16",
+      "slug": "short-garden2corinthians8v16-thanksgiving-prayer",
+      "file": "short-garden2corinthians8v16-thanksgiving-prayer.md",
+      "title": "Pray This 2 Corinthians 8:16 Prayer of Thanksgiving | Genuine Care In Quiet Hours #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T15:47:04Z",
+      "youtube_video_id": "dSNRtMr5MnQ",
+      "watch_url": "https://www.youtube.com/shorts/dSNRtMr5MnQ",
+      "youtu_be_url": "https://youtu.be/dSNRtMr5MnQ",
+      "shorts_url": "https://www.youtube.com/shorts/dSNRtMr5MnQ",
+      "studio_url": "https://studio.youtube.com/video/dSNRtMr5MnQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dSNRtMr5MnQ/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FEEL \u00b7 UNNOTICED",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 660
     },
     {
       "id": "SHORT-SHIELD1SAMUEL19V2",
@@ -48534,19 +48582,6 @@
         "words": 1317
       },
       {
-        "id": "0762",
-        "slug": "when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden",
-        "file": "0762-when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden.md",
-        "title": "When You Wonder If You Belong: 1 Peter 2:9 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1353
-      },
-      {
         "id": "0763",
         "slug": "calling-upon-his-name-psalm-105-1-5",
         "file": "0763-calling-upon-his-name-psalm-105-1-5.md",
@@ -49766,17 +49801,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden2corinthians8v16",
-        "file": "0000-short-garden2corinthians8v16.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 8:16",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardendaniel2v23",
