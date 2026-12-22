@@ -2,7 +2,7 @@
 id: '1016'
 title: 'Beginning Your Day with God: Psalm 113:1-2 | The Morning Altar'
 slug: beginning-your-day-with-god-psalm-113-1-2
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -78,6 +78,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-22"
+published_at: "2026-12-22T16:24:17Z"
+youtube_video_id: "77Nvnn-vQQw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:37ddcbdb8b38896c36fc1a001f79559a570a6e02097ada9f3b14c02b747a7917", "sha256:64d03459813267df628af5231da4649c8f07fabec77a0683c863b4520a820ab9", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:e93fad13d879c97f405a7ac406c42b14d80fb2bd2e34e33fa1cc27aa504998cc", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:27cc54a9e7af946669fc6d82434aeed79848a0ad19cf9e0d88d20911be5f1ba1", "url:30bd3c46108696f1956ef3dab3f1fd52d948a08d7637fa0c3b53844b48ead5c3", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:d1087d8cf56976dbe2fdd10c7ebb142b3d20f96c4002e668f9ed392cd8642627"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 495.3
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_666629fcabf6f709.jpg"
+thumbnail_backdrop_id: "url:d1087d8cf56976dbe2fdd10c7ebb142b3d20f96c4002e668f9ed392cd8642627"
 ---
 
 ## Scene 1 — Directing Your First Breath to the Lord
