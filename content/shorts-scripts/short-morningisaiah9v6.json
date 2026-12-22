@@ -1,0 +1,338 @@
+{
+  "key": "short-morningisaiah9v6",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "THE CHILD IS BORN",
+    "CHRISTMAS MORNING PRAYER"
+  ],
+  "poster": [
+    "CHRISTMAS",
+    "MORNING",
+    "ISAIAH 9:6",
+    "PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "golden winter sunrise over frosted pines",
+    "soft morning light through frosted glass window",
+    "quiet snowy landscape at dawn peaceful",
+    "warm sunbeams breaking over mountain ridge winter",
+    "gentle morning fog rising over silent valley",
+    "first light touching a quiet snowy woodland",
+    "calm winter morning sky glowing softly"
+  ],
+  "scenes": [
+    {
+      "a": "On this Christmas morning, the room is still.",
+      "img": "short-morningisaiah9v6-scene-01.jpg",
+      "kicker": "CHRISTMAS DAWN",
+      "sub": "THE ROOM IS STILL",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You sit with a quiet weight in your chest, wondering how to hold the joy of the day.",
+      "img": "short-morningisaiah9v6-scene-02.jpg",
+      "kicker": "QUIET HEART",
+      "sub": "HOLDING THE JOY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture tells us where our hope truly rests.",
+      "img": "short-morningisaiah9v6-scene-03.jpg",
+      "kicker": "HOLY WORD",
+      "sub": "WHERE HOPE RESTS",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder:",
+      "img": "short-morningisaiah9v6-scene-04.jpg",
+      "kicker": "THE PROMISE",
+      "sub": "A CHILD IS BORN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "and his name shall be called Wonderful, Counselor, The mighty God, The everlasting Father, The Prince of Peace.",
+      "img": "short-morningisaiah9v6-scene-05.jpg",
+      "kicker": "HIS NAME",
+      "sub": "PRINCE OF PEACE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, carry the heavy things we cannot fix today.",
+      "img": "short-morningisaiah9v6-scene-06.jpg",
+      "kicker": "PRAYER",
+      "sub": "CARRY OUR BURDENS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Let Your peace steady every anxious thought this morning. Amen.",
+      "img": "short-morningisaiah9v6-scene-07.jpg",
+      "kicker": "PEACE",
+      "sub": "STEADY OUR HEARTS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "On this Christmas morning, the room is still."
+    ],
+    [
+      3,
+      7,
+      "You sit with a quiet weight in your chest,"
+    ],
+    [
+      7,
+      11,
+      "wondering how to hold the joy of the day."
+    ],
+    [
+      11,
+      16,
+      "Scripture tells us where our hope truly rests."
+    ],
+    [
+      16,
+      25,
+      "For unto us a child is born, unto us a son is given:"
+    ],
+    [
+      25,
+      32,
+      "and the government shall be upon his shoulder:"
+    ],
+    [
+      32,
+      44,
+      "and his name shall be called Wonderful, Counselor, The mighty God, The everlasting Father, The Prince of Peace."
+    ],
+    [
+      44,
+      50,
+      "Lord, carry the heavy things we cannot fix today."
+    ],
+    [
+      50,
+      58,
+      "Let Your peace steady every anxious thought this morning. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "CHRISTMAS MORNING",
+        "THE ROOM IS STILL"
+      ],
+      [
+        "STILL"
+      ],
+      "ISAIAH 9:6"
+    ],
+    [
+      3,
+      7,
+      [
+        "A QUIET WEIGHT",
+        "IN YOUR CHEST"
+      ],
+      [
+        "WEIGHT"
+      ],
+      "ISAIAH 9:6"
+    ],
+    [
+      7,
+      11,
+      [
+        "HOLDING THE JOY",
+        "OF THE DAY"
+      ],
+      [
+        "JOY"
+      ],
+      "ISAIAH 9:6"
+    ],
+    [
+      11,
+      16,
+      [
+        "WHERE OUR HOPE",
+        "TRULY RESTS"
+      ],
+      [
+        "HOPE"
+      ],
+      "ISAIAH 9:6"
+    ],
+    [
+      16,
+      25,
+      [
+        "UNTO US A CHILD",
+        "IS BORN TODAY"
+      ],
+      [
+        "CHILD"
+      ],
+      "ISAIAH 9:6"
+    ],
+    [
+      25,
+      32,
+      [
+        "UPON HIS",
+        "SHOULDER"
+      ],
+      [
+        "SHOULDER"
+      ],
+      "ISAIAH 9:6"
+    ],
+    [
+      32,
+      44,
+      [
+        "WONDERFUL COUNSELOR",
+        "PRINCE OF PEACE"
+      ],
+      [
+        "PEACE"
+      ],
+      "ISAIAH 9:6"
+    ],
+    [
+      44,
+      50,
+      [
+        "CARRY THE HEAVY",
+        "THINGS WE CARRY"
+      ],
+      [
+        "CARRY"
+      ],
+      "ISAIAH 9:6"
+    ],
+    [
+      50,
+      58,
+      [
+        "STEADY EVERY",
+        "ANXIOUS THOUGHT"
+      ],
+      [
+        "STEADY"
+      ],
+      "ISAIAH 9:6"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "On this Christmas morning, the room is still.",
+      "kind": "phrase",
+      "words": [
+        "CHRISTMAS",
+        "MORNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You sit with a quiet weight in your chest, wondering how to hold the joy of the day.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "WEIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture tells us where our hope truly rests.",
+      "kind": "phrase",
+      "words": [
+        "HOPE",
+        "RESTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder:",
+      "kind": "phrase",
+      "words": [
+        "CHILD",
+        "BORN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and his name shall be called Wonderful, Counselor, The mighty God, The everlasting Father, The Prince of Peace.",
+      "kind": "phrase",
+      "words": [
+        "PRINCE",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, carry the heavy things we cannot fix today.",
+      "kind": "phrase",
+      "words": [
+        "CARRY",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let Your peace steady every anxious thought this morning. Amen.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 9:6",
+  "scripture_translation": "kjv"
+}

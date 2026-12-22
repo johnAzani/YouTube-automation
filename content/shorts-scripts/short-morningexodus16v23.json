@@ -1,0 +1,293 @@
+{
+  "key": "short-morningexodus16v23",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "BREAD FOR TODAY",
+    "GRACE FOR TOMORROW"
+  ],
+  "poster": [
+    "EXODUS 16:23",
+    "MORNING PRAYER",
+    "TRUST THE MANNA",
+    "THE MORNING ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "soft morning sunlight through kitchen window",
+    "calm golden sunrise over distant hills",
+    "quiet morning light on wooden table",
+    "peaceful dawn mist rising over quiet meadow",
+    "gentle morning rays warming an empty room",
+    "serene sunrise light filtering through trees",
+    "quiet morning light resting on morning bread"
+  ],
+  "scenes": [
+    {
+      "a": "That loaf sitting on your counter.",
+      "img": "short-morningexodus16v23-scene-01.jpg",
+      "kicker": "THE DAILY BREAD",
+      "sub": "THAT LOAF ON YOUR COUNTER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You baked enough for today, yet tomorrow's empty kitchen still haunts your thoughts before dawn.",
+      "img": "short-morningexodus16v23-scene-02.jpg",
+      "kicker": "ANXIOUS DAWN",
+      "sub": "TOMORROW STILL HAUNTS YOU",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Scripture meets this exact worry in Exodus 16:23.",
+      "img": "short-morningexodus16v23-scene-03.jpg",
+      "kicker": "HIS WORD",
+      "sub": "EXODUS 16:23",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And he said unto them, This is that which the LORD hath said, To morrow is the rest of the holy sabbath unto the LORD: bake that which ye will bake to day, and seethe that ye will seethe; and that which remaineth over lay up for you to be kept until the morning.",
+      "img": "short-morningexodus16v23-scene-04.jpg",
+      "kicker": "THE HOLY SABBATH",
+      "sub": "BAKE THAT WHICH YE WILL BAKE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, teach us to trust your provision for this single sunrise.",
+      "img": "short-morningexodus16v23-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "TEACH US TO TRUST",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "We let go of tomorrow's heavy calculations and receive the daily portion you supply right now.",
+      "img": "short-morningexodus16v23-scene-06.jpg",
+      "kicker": "DAILY PORTION",
+      "sub": "RECEIVE WHAT YOU SUPPLY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. That loaf on your counter.",
+      "img": "short-morningexodus16v23-scene-07.jpg",
+      "kicker": "REST",
+      "sub": "THAT LOAF ON YOUR COUNTER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That loaf sitting on your counter."
+    ],
+    [
+      3,
+      12,
+      "You baked enough for today, yet tomorrow's empty kitchen still haunts your thoughts before dawn."
+    ],
+    [
+      12,
+      18,
+      "Scripture meets this exact worry in Exodus 16:23."
+    ],
+    [
+      18,
+      45,
+      "And he said unto them, This is that which the LORD hath said, To morrow is the rest of the holy sabbath unto the LORD: bake that which ye will bake to day, and seethe that ye will seethe; and that which remaineth over lay up for you to be kept until the morning."
+    ],
+    [
+      45,
+      60,
+      "Lord, teach us to trust your provision for this single sunrise."
+    ],
+    [
+      60,
+      76,
+      "We let go of tomorrow's heavy calculations and receive the daily portion you supply right now."
+    ],
+    [
+      76,
+      82,
+      "Amen. That loaf on your counter."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT LOAF SITTING",
+        "ON YOUR COUNTER"
+      ],
+      "COUNTER",
+      "EXODUS 16 : 23"
+    ],
+    [
+      3,
+      12,
+      [
+        "BAKED ENOUGH FOR TODAY",
+        "TOMORROW STILL HAUNTS",
+        "BEFORE DAWN"
+      ],
+      "DAWN",
+      "EXODUS 16 : 23"
+    ],
+    [
+      12,
+      18,
+      [
+        "SCRIPTURE MEETS",
+        "THIS EXACT WORRY"
+      ],
+      "WORRY",
+      "EXODUS 16 : 23"
+    ],
+    [
+      18,
+      45,
+      [
+        "THIS IS THAT WHICH",
+        "THE LORD HATH SAID",
+        "BAKE THAT TO DAY",
+        "KEPT UNTIL THE MORNING"
+      ],
+      "MORNING",
+      "EXODUS 16 : 23"
+    ],
+    [
+      45,
+      60,
+      [
+        "TEACH US TO TRUST",
+        "YOUR PROVISION"
+      ],
+      "TRUST",
+      "EXODUS 16 : 23"
+    ],
+    [
+      60,
+      76,
+      [
+        "LET GO OF TOMORROW",
+        "RECEIVE THE PORTION"
+      ],
+      "PORTION",
+      "EXODUS 16 : 23"
+    ],
+    [
+      76,
+      82,
+      [
+        "AMEN",
+        "THAT LOAF"
+      ],
+      "LOAF",
+      "EXODUS 16 : 23"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That loaf sitting on your counter.",
+      "kind": "phrase",
+      "words": [
+        "THAT",
+        "COUNTER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You baked enough for today, yet tomorrow's empty kitchen still haunts your thoughts before dawn.",
+      "kind": "phrase",
+      "words": [
+        "TODAY",
+        "DAWN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture meets this exact worry in Exodus 16:23.",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "WORRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And he said unto them, This is that which the LORD hath said, To morrow is the rest of the holy sabbath unto the LORD: bake that which ye will bake to day, and seethe that ye will seethe; and that which remaineth over lay up for you to be kept until the morning.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "MORNING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, teach us to trust your provision for this single sunrise.",
+      "kind": "phrase",
+      "words": [
+        "TEACH",
+        "SUNRISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We let go of tomorrow's heavy calculations and receive the daily portion you supply right now.",
+      "kind": "phrase",
+      "words": [
+        "CALCULATIONS",
+        "PORTION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That loaf on your counter.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "COUNTER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Exodus 16:23",
+  "scripture_translation": "kjv"
+}

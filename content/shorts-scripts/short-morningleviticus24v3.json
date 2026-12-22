@@ -1,0 +1,339 @@
+{
+  "key": "short-morningleviticus24v3",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "WHEN THE OIL",
+    "RUNS LOW"
+  ],
+  "poster": [
+    "TENDING THE FLAME",
+    "THROUGH THE NIGHT",
+    "LEVITICUS 24:3",
+    "THE MORNING ALTAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "faint golden dawn light window dark room",
+    "gentle morning sun rays through fog forest",
+    "golden sunrise horizon calm morning hills",
+    "warm sunrise light breaking over calm lake",
+    "early morning light streaming through sheer curtains",
+    "glowing sunrise morning sky golden clouds"
+  ],
+  "scenes": [
+    {
+      "a": "The oil ran low before dawn came.",
+      "img": "short-morningleviticus24v3-scene-01.jpg",
+      "kicker": "OIL RAN LOW",
+      "sub": "BEFORE THE DAWN CAME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Without the vail of the testimony, in the tabernacle of the congregation,",
+      "img": "short-morningleviticus24v3-scene-02.jpg",
+      "kicker": "LEVITICUS 24:3",
+      "sub": "TENDING THE LIGHT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "shall Aaron order it from the evening unto the morning before the LORD continually:",
+      "img": "short-morningleviticus24v3-scene-03.jpg",
+      "kicker": "CONTINUALLY",
+      "sub": "THROUGH THE LONG NIGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, when quiet strength flickers low through the night, You still keep watch over the flame.",
+      "img": "short-morningleviticus24v3-scene-04.jpg",
+      "kicker": "HE KEEPS WATCH",
+      "sub": "OVER EVERY FLAME",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Tend the tired spirit in this quiet room today.",
+      "img": "short-morningleviticus24v3-scene-05.jpg",
+      "kicker": "POUR YOUR MERCY",
+      "sub": "INTO AN EMPTY VESSEL",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Steady our steps for the tasks ahead. Amen, even when the oil ran low.",
+      "img": "short-morningleviticus24v3-scene-06.jpg",
+      "kicker": "STILL BURNING",
+      "sub": "AS SUNRISE BREAKS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The oil ran low before dawn came."
+    ],
+    [
+      3,
+      9,
+      "In Leviticus it is written, Without the vail of the testimony, in the tabernacle of the congregation,"
+    ],
+    [
+      9,
+      16,
+      "shall Aaron order it from the evening unto the morning before the LORD continually:"
+    ],
+    [
+      16,
+      21,
+      "it shall be a statute for ever in your generations."
+    ],
+    [
+      21,
+      28,
+      "Lord, when quiet strength flickers low through the night, You still keep watch over the flame."
+    ],
+    [
+      28,
+      33,
+      "Tend the tired spirit in this quiet room today."
+    ],
+    [
+      33,
+      40,
+      "Pour Your mercy into what feels emptied out, and keep hope burning as morning breaks across the earth."
+    ],
+    [
+      40,
+      46,
+      "Steady our steps for the tasks ahead. Amen, even when the oil ran low."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE OIL RAN LOW",
+        "BEFORE DAWN CAME"
+      ],
+      [
+        "RAN LOW",
+        "DAWN"
+      ],
+      "LEVITICUS 24 : 3"
+    ],
+    [
+      3,
+      9,
+      [
+        "IN LEVITICUS IT IS WRITTEN",
+        "WITHOUT THE VAIL OF THE TESTIMONY",
+        "IN THE TABERNACLE OF THE CONGREGATION"
+      ],
+      [
+        "WITHOUT THE VAIL",
+        "TABERNACLE"
+      ],
+      "LEVITICUS 24 : 3"
+    ],
+    [
+      9,
+      16,
+      [
+        "SHALL AARON ORDER IT",
+        "FROM THE EVENING UNTO THE MORNING",
+        "BEFORE THE LORD CONTINUALLY"
+      ],
+      [
+        "ORDER IT",
+        "CONTINUALLY"
+      ],
+      "LEVITICUS 24 : 3"
+    ],
+    [
+      16,
+      21,
+      [
+        "IT SHALL BE A STATUTE",
+        "FOR EVER IN YOUR GENERATIONS"
+      ],
+      [
+        "STATUTE FOR EVER",
+        "GENERATIONS"
+      ],
+      "LEVITICUS 24 : 3"
+    ],
+    [
+      21,
+      28,
+      [
+        "LORD WHEN QUIET STRENGTH",
+        "FLICKERS LOW THROUGH THE NIGHT",
+        "YOU STILL KEEP WATCH",
+        "OVER THE FLAME"
+      ],
+      [
+        "QUIET STRENGTH",
+        "KEEP WATCH"
+      ],
+      "LEVITICUS 24 : 3"
+    ],
+    [
+      28,
+      33,
+      [
+        "TEND THE TIRED SPIRIT",
+        "IN THIS QUIET ROOM TODAY"
+      ],
+      [
+        "TEND",
+        "TIRED SPIRIT"
+      ],
+      "LEVITICUS 24 : 3"
+    ],
+    [
+      33,
+      40,
+      [
+        "POUR YOUR MERCY",
+        "INTO WHAT FEELS EMPTIED OUT",
+        "AND KEEP HOPE BURNING",
+        "AS MORNING BREAKS ACROSS THE EARTH"
+      ],
+      [
+        "POUR YOUR MERCY",
+        "KEEP HOPE BURNING"
+      ],
+      "LEVITICUS 24 : 3"
+    ],
+    [
+      40,
+      46,
+      [
+        "STEADY OUR STEPS",
+        "FOR THE TASKS AHEAD",
+        "AMEN EVEN WHEN",
+        "THE OIL RAN LOW"
+      ],
+      [
+        "STEADY OUR STEPS",
+        "OIL RAN LOW"
+      ],
+      "LEVITICUS 24 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The oil ran low before dawn came.",
+      "kind": "phrase",
+      "words": [
+        "OIL",
+        "RAN",
+        "LOW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Without the vail of the testimony, in the tabernacle of the congregation,",
+      "kind": "phrase",
+      "words": [
+        "TABERNACLE",
+        "CONGREGATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "shall Aaron order it from the evening unto the morning before the LORD continually:",
+      "kind": "phrase",
+      "words": [
+        "ORDER",
+        "CONTINUALLY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "it shall be a statute for ever in your generations.",
+      "kind": "phrase",
+      "words": [
+        "STATUTE",
+        "FOR",
+        "EVER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when quiet strength flickers low through the night, You still keep watch over the flame.",
+      "kind": "phrase",
+      "words": [
+        "KEEP",
+        "WATCH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Tend the tired spirit in this quiet room today.",
+      "kind": "phrase",
+      "words": [
+        "TEND",
+        "TIRED",
+        "SPIRIT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Pour Your mercy into what feels emptied out, and keep hope burning as morning breaks across the earth.",
+      "kind": "phrase",
+      "words": [
+        "POUR",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Steady our steps for the tasks ahead. Amen, even when the oil ran low.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "OUR",
+        "STEPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Leviticus 24:3",
+  "scripture_translation": "kjv"
+}

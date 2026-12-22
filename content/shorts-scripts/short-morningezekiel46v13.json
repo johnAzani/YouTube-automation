@@ -1,0 +1,274 @@
+{
+  "key": "short-morningezekiel46v13",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "DAILY OFFERINGS",
+    "OF THE HEART"
+  ],
+  "poster": [
+    "THE MORNING ALTAR",
+    "EZEKIEL 46:13",
+    "MORNING PRAYER",
+    "THE NEW OFFERING"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "soft morning light through window",
+    "mist over calm meadow at sunrise",
+    "dew on morning grass close up",
+    "golden sun rays over horizon",
+    "serene lake reflection at dawn",
+    "single bird flying in morning light",
+    "open field at first light"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy task remains waiting.",
+      "img": "short-morningezekiel46v13-scene-01.jpg",
+      "kicker": "THAT HEAVY TASK",
+      "sub": "IT REMAINS WAITING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It sits there untouched.",
+      "img": "short-morningezekiel46v13-scene-02.jpg",
+      "kicker": "STILL UNTOUCHED",
+      "sub": "BEFORE THE DAY STARTS",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Thou shalt daily prepare a burnt offering unto the LORD of a lamb of the first year without blemish: thou shalt prepare it every morning.",
+      "img": "short-morningezekiel46v13-scene-03.jpg",
+      "kicker": "EZEKIEL 46:13",
+      "sub": "THE MORNING PREPARATION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, my hands are tired.",
+      "img": "short-morningezekiel46v13-scene-04.jpg",
+      "kicker": "TIRED HANDS",
+      "sub": "BRINGING THE WEIGHT TO YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Grant me the grace to offer this day.",
+      "img": "short-morningezekiel46v13-scene-05.jpg",
+      "kicker": "OFFERING THE DAY",
+      "sub": "NOT MY WILL BUT THINE",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "May my sacrifice be whole today.",
+      "img": "short-morningezekiel46v13-scene-06.jpg",
+      "kicker": "WHOLE SACRIFICE",
+      "sub": "GUIDED BY YOUR LIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That heavy task remains waiting.",
+      "img": "short-morningezekiel46v13-scene-07.jpg",
+      "kicker": "AMEN",
+      "sub": "THE OFFERING CONTINUES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy task remains waiting."
+    ],
+    [
+      3,
+      6,
+      "It sits there untouched."
+    ],
+    [
+      6,
+      22,
+      "Thou shalt daily prepare a burnt offering unto the LORD of a lamb of the first year without blemish: thou shalt prepare it every morning."
+    ],
+    [
+      22,
+      35,
+      "Lord, my hands are tired. I struggle to begin this cycle again, yet I come to you now with this burden."
+    ],
+    [
+      35,
+      48,
+      "Grant me the grace to offer this day as a sacrifice of trust, laying down my own expectations before your wisdom."
+    ],
+    [
+      48,
+      60,
+      "May my sacrifice be whole today, knowing your strength sustains the work I cannot carry alone."
+    ],
+    [
+      60,
+      68,
+      "Amen. That heavy task remains waiting."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY TASK",
+        "REMAINS WAITING"
+      ],
+      [
+        "HEAVY TASK"
+      ],
+      "EZEKIEL 46:13"
+    ],
+    [
+      3,
+      6,
+      [
+        "IT SITS THERE",
+        "UNTOUCHED"
+      ],
+      [
+        "UNTOUCHED"
+      ],
+      "EZEKIEL 46:13"
+    ],
+    [
+      6,
+      22,
+      [
+        "THOU SHALT DAILY PREPARE",
+        "A BURNT OFFERING",
+        "UNTO THE LORD"
+      ],
+      [
+        "DAILY PREPARE"
+      ],
+      "EZEKIEL 46:13"
+    ],
+    [
+      22,
+      35,
+      [
+        "LORD MY HANDS",
+        "ARE TIRED"
+      ],
+      [
+        "TIRED"
+      ],
+      "EZEKIEL 46:13"
+    ],
+    [
+      35,
+      48,
+      [
+        "GRANT ME THE GRACE",
+        "TO OFFER THIS DAY"
+      ],
+      [
+        "OFFER"
+      ],
+      "EZEKIEL 46:13"
+    ],
+    [
+      48,
+      60,
+      [
+        "MAY MY SACRIFICE",
+        "BE WHOLE TODAY"
+      ],
+      [
+        "WHOLE"
+      ],
+      "EZEKIEL 46:13"
+    ],
+    [
+      60,
+      68,
+      [
+        "AMEN",
+        "THAT HEAVY TASK",
+        "REMAINS WAITING"
+      ],
+      [
+        "WAITING"
+      ],
+      "EZEKIEL 46:13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy task remains waiting.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "TASK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Thou shalt daily prepare a burnt offering unto the LORD of a lamb of the first year without blemish: thou shalt prepare it every morning.",
+      "kind": "phrase",
+      "words": [
+        "DAILY",
+        "PREPARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, my hands are tired.",
+      "kind": "phrase",
+      "words": [
+        "TIRED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "May my sacrifice be whole today.",
+      "kind": "phrase",
+      "words": [
+        "WHOLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ezekiel 46:13",
+  "scripture_translation": "kjv"
+}
