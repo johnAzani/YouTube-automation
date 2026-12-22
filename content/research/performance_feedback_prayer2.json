@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T08:50:17.726704+00:00",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T03:57:22.306220+00:00",
+  "as_of": "2026-12-22",
   "sufficient_data": false,
   "measured_longform_videos": 2,
   "total_longform_videos": 29,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 221,
+    "receipt_video_ids": 226,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 27,
     "longform_missing_view_count": 0,
@@ -20,23 +20,23 @@
   "themes": [
     {
       "theme": "morning_mercy_renewal",
-      "videos": 22,
+      "videos": 21,
       "measured_videos": 2,
-      "avg_score": 0.6964,
+      "avg_score": 0.7087,
       "avg_engagement": 0.0818,
       "top_scripture": "Psalm 69"
     },
     {
-      "theme": "midday_strength_endurance",
-      "videos": 3,
+      "theme": "daily_guidance_wisdom",
+      "videos": 2,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
       "top_scripture": ""
     },
     {
-      "theme": "daily_guidance_wisdom",
-      "videos": 1,
+      "theme": "midday_strength_endurance",
+      "videos": 3,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -68,84 +68,94 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 15,
+    "measured_shorts": 16,
     "total_shorts": 21,
     "sufficient_data": true,
-    "avg_views": 83.1,
-    "median_views": 14,
-    "total_views": 1247,
+    "avg_views": 181.7,
+    "median_views": 204,
+    "total_views": 2907,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
-        "shorts": 2,
-        "avg_views": 176.5,
-        "ratio": 1.562
+        "shorts": 1,
+        "avg_views": 349.0,
+        "ratio": 1.307
       },
       "1 samuel": {
         "shorts": 1,
-        "avg_views": 199.0,
-        "ratio": 1.465
+        "avg_views": 204.0,
+        "ratio": 1.041
       },
       "acts": {
         "shorts": 1,
         "avg_views": 136.0,
-        "ratio": 1.212
+        "ratio": 0.916
       },
-      "amos": {
+      "exodus": {
+        "shorts": 2,
+        "avg_views": 350.0,
+        "ratio": 1.463
+      },
+      "ezekiel": {
         "shorts": 1,
-        "avg_views": 7.0,
-        "ratio": 0.695
+        "avg_views": 204.0,
+        "ratio": 1.041
+      },
+      "ezra": {
+        "shorts": 1,
+        "avg_views": 392.0,
+        "ratio": 1.386
       },
       "genesis": {
         "shorts": 1,
-        "avg_views": 12.0,
-        "ratio": 0.715
+        "avg_views": 387.0,
+        "ratio": 1.377
       },
       "hosea": {
         "shorts": 1,
-        "avg_views": 27.0,
-        "ratio": 0.775
+        "avg_views": 28.0,
+        "ratio": 0.718
       },
       "john": {
         "shorts": 1,
         "avg_views": 8.0,
-        "ratio": 0.699
+        "ratio": 0.681
       },
       "psalm": {
-        "shorts": 5,
-        "avg_views": 96.6,
-        "ratio": 1.116
+        "shorts": 4,
+        "avg_views": 119.2,
+        "ratio": 0.771
       },
       "revelation": {
         "shorts": 2,
         "avg_views": 11.0,
-        "ratio": 0.566
+        "ratio": 0.53
       }
     },
     "by_theme": {
       "light_courage": {
-        "shorts": 2,
-        "avg_views": 10.0,
-        "ratio": 0.56
+        "shorts": 1,
+        "avg_views": 8.0,
+        "ratio": 0.681
       },
       "midday_strength_endurance": {
         "shorts": 1,
         "avg_views": 428.0,
-        "ratio": 2.383
+        "ratio": 1.452
       },
       "morning_mercy_renewal": {
-        "shorts": 11,
-        "avg_views": 70.8,
-        "ratio": 0.875
+        "shorts": 13,
+        "avg_views": 188.5,
+        "ratio": 1.033
       },
       "peace_rest": {
         "shorts": 1,
         "avg_views": 20.0,
-        "ratio": 0.747
+        "ratio": 0.703
       }
     },
     "guidance": [
-      "Shorts: 1 Chronicles runs 1.6x this channel's average Short (83 views over 15 Shorts); its passages are written first."
+      "Shorts: Exodus runs 1.5x this channel's average Short (182 views over 16 Shorts); its passages are written first."
     ]
   },
   "guidance": [
@@ -160,13 +170,13 @@
       "opened": "2026-11-17",
       "status": "kept",
       "decided": "2026-12-16",
-      "counted_through": "2026-12-17",
+      "counted_through": "2026-12-18",
       "with_videos": 5,
       "with_views": 88,
-      "without_videos": 46,
-      "without_views": 279,
-      "ratio": 2.9,
-      "note": "2.90 times the views a video; 5 long prayer(s) titled with it drew 88 views and 46 without it drew 279, each counted at 4 days old"
+      "without_videos": 49,
+      "without_views": 338,
+      "ratio": 2.55,
+      "note": "2.55 times the views a video; 5 long prayer(s) titled with it drew 88 views and 49 without it drew 338, each counted at 4 days old"
     },
     {
       "phrase": "morning worship",
@@ -174,13 +184,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-17",
-      "with_videos": 2,
-      "with_views": 38,
-      "without_videos": 49,
-      "without_views": 329,
+      "counted_through": "2026-12-18",
+      "with_videos": 3,
+      "with_views": 48,
+      "without_videos": 51,
+      "without_views": 378,
       "ratio": null,
-      "note": "2 long prayer(s) titled with it drew 38 views and 49 without it drew 329, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "3 long prayer(s) titled with it drew 48 views and 51 without it drew 378, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "worship songs",
@@ -188,18 +198,20 @@
       "opened": "2026-12-01",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-17",
+      "counted_through": "2026-12-18",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 32,
-      "without_views": 237,
+      "without_videos": 35,
+      "without_views": 296,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 32 without it drew 237, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 35 without it drew 296, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
-    "read_on": "2026-12-15",
-    "phrases": [],
-    "typical_minutes": 58
+    "read_on": "2026-12-22",
+    "phrases": [
+      "start your day"
+    ],
+    "typical_minutes": 49
   }
 }
