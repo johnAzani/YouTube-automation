@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:09:59Z",
+  "generated_at": "2026-12-22T01:10:16Z",
   "monitor_generated_at": "2026-12-21T22:06:27.680552+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1952,
+    "published_total": 1953,
     "published_longform": 695,
-    "published_shorts": 1257,
-    "public_total": 1950,
+    "published_shorts": 1258,
+    "public_total": 1951,
     "queued_longform": 106,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 225,
+        "published_total": 226,
         "published_longform": 82,
-        "published_shorts": 143,
+        "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 224,
+        "public_total": 225,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MORNINGEXODUS14V24",
-        "title": "Say This Exodus 14:24 Prayer for Fresh Start at Sunrise | The Way #Shorts",
+        "id": "SHORT-MORNINGEXODUS16V12",
+        "title": "Say This Exodus 16:12 Prayer for Fresh Start at Sunrise | God Knows Your Quiet Ache #Shorts",
         "format": "short",
-        "youtube_video_id": "ZhA9cOL9hug",
-        "watch_url": "https://www.youtube.com/shorts/ZhA9cOL9hug",
-        "published_on": "2026-12-21",
-        "published_at": "2026-12-21T19:55:29Z"
+        "youtube_video_id": "a-G-X0AIil8",
+        "watch_url": "https://www.youtube.com/shorts/a-G-X0AIil8",
+        "published_on": "2026-12-22",
+        "published_at": "2026-12-22T01:08:23Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morningexodus16v12",
-        "scripture": "Exodus 16:12",
+        "short": "short-morningjohn21v12",
+        "scripture": "John 21:12",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGEXODUS16V12",
+      "slug": "short-morningexodus16v12-sunrise-prayer",
+      "file": "short-morningexodus16v12-sunrise-prayer.md",
+      "title": "Say This Exodus 16:12 Prayer for Fresh Start at Sunrise | God Knows Your Quiet Ache #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T01:08:23Z",
+      "youtube_video_id": "a-G-X0AIil8",
+      "watch_url": "https://www.youtube.com/shorts/a-G-X0AIil8",
+      "youtu_be_url": "https://youtu.be/a-G-X0AIil8",
+      "shorts_url": "https://www.youtube.com/shorts/a-G-X0AIil8",
+      "studio_url": "https://studio.youtube.com/video/a-G-X0AIil8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/a-G-X0AIil8/hqdefault.jpg",
+      "thumb_text": "EXODUS 16:12 \u00b7 MORNING BREAD",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 657
+    },
     {
       "id": "SHORT-HEBREWS4V9",
       "slug": "short-hebrews4v9-pre-sleep-prayer",
@@ -49400,17 +49424,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningexodus16v12",
-        "file": "0000-short-morningexodus16v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 16:12",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morningjohn21v12",
