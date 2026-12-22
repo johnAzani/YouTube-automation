@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:58:03Z",
+  "generated_at": "2026-12-22T23:59:54Z",
   "monitor_generated_at": "2026-12-22T21:35:35.828677+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2004,
+    "published_total": 2005,
     "published_longform": 705,
-    "published_shorts": 1299,
-    "public_total": 2002,
-    "queued_longform": 99,
-    "queued_shorts": 82,
+    "published_shorts": 1300,
+    "public_total": 2003,
+    "queued_longform": 100,
+    "queued_shorts": 81,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 206,
+        "published_total": 207,
         "published_longform": 79,
-        "published_shorts": 127,
+        "published_shorts": 128,
         "thumbnail_pending": 0,
-        "public_total": 206,
-        "queued_longform": 9,
+        "public_total": 207,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYACTS18V3",
-        "title": "Say This Acts 18:3 Prayer for Strength at Noon | The Weight You Carry #Shorts",
+        "id": "SHORT-MIDDAYROMANS16V12",
+        "title": "Who Gets Left Out Of Thanks? | Say This Romans 16:12 Prayer for Strength at Noon #Shorts",
         "format": "short",
-        "youtube_video_id": "9CZU1eq347w",
-        "watch_url": "https://www.youtube.com/shorts/9CZU1eq347w",
+        "youtube_video_id": "NX89XMgkz0A",
+        "watch_url": "https://www.youtube.com/shorts/NX89XMgkz0A",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T20:33:30Z"
+        "published_at": "2026-12-22T23:58:23Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayromans16v12",
-        "scripture": "Romans 16:12",
+        "short": "short-middaytitus2v11",
+        "scripture": "Titus 2:11",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYROMANS16V12",
+      "slug": "short-middayromans16v12-midday-prayer",
+      "file": "short-middayromans16v12-midday-prayer.md",
+      "title": "Who Gets Left Out Of Thanks? | Say This Romans 16:12 Prayer for Strength at Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T23:58:23Z",
+      "youtube_video_id": "NX89XMgkz0A",
+      "watch_url": "https://www.youtube.com/shorts/NX89XMgkz0A",
+      "youtu_be_url": "https://youtu.be/NX89XMgkz0A",
+      "shorts_url": "https://www.youtube.com/shorts/NX89XMgkz0A",
+      "studio_url": "https://studio.youtube.com/video/NX89XMgkz0A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NX89XMgkz0A/hqdefault.jpg",
+      "thumb_text": "ROMANS 16:12 PRAYER \u00b7 ROMANS 16:12",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 634
+    },
     {
       "id": "SHORT-MORNINGEZEKIEL46V13",
       "slug": "short-morningezekiel46v13-sunrise-prayer",
@@ -50008,6 +50032,19 @@
         "words": 1367
       },
       {
+        "id": "2046",
+        "slug": "the-midday-resolve-nehemiah-46",
+        "file": "2046-the-midday-resolve-nehemiah-46.md",
+        "title": "The Midday Resolve: Nehemiah 4:6 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1176
+      },
+      {
         "id": "2087",
         "slug": "when-grief-drains-the-body-psalm-31-9",
         "file": "2087-when-grief-drains-the-body-psalm-31-9.md",
@@ -50458,17 +50495,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayromans16v12",
-        "file": "0000-short-middayromans16v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Romans 16:12",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middaytitus2v11",
