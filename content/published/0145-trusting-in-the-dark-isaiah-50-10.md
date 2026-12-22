@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-15"
 published_at: "2026-12-15T08:22:07Z"
 youtube_video_id: "7DZ67dgtwlI"
-metadata_revision: "retitle-pending"
+metadata_revision: "selar-seo-v1"
 longform_visual_fingerprints: ["sha256:11735524e0729567ec47e43cd2db30d3d892920762489fa26e5cdffde6ec5d40", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:6798acc6c5cb1d41c657314a360e3570ae9f1fff7e87869c95f3d4a7fa88c2d0", "sha256:cc1e9cff1dccab1ab54e817eff237e7a5b35dd59ad0cdf9a533d87969b87e10b", "sha256:e4d9c95228c10cc9772ca9ca5d07e9c2f93b3831d7a079a89a102601f9e31e71", "sha256:f097cfbbe23ee805d1afc3beaccc3926872754748703d23352fb4b3b35e817a8", "url:049df6389a4a42b31dfe044847916d0e7f4417b16cc0274c278ee536fcb23634", "url:29b824e277019f8218e9c792584d2416f675e259a7b7554aab171015c3956d18", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:c6604b312baa083e5e7c7246e979546370b0485c168139fed3c1905affcbd915", "url:d0f56593391d874a5bbeb90bd07a9431907b199af1098a126f2f2687adbe9dbe", "url:eb819ef1c1e9cd14c5a4da695dc7e9a9bd45a379381af87f980b5b9c85d4869a"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"

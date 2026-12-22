@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-15"
 published_at: "2026-12-15T08:52:03Z"
 youtube_video_id: "ASrjoeq_HVM"
-metadata_revision: "retitle-pending"
+metadata_revision: "selar-seo-v1"
 longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:68f516e728a41d4ceec161ea1daa8724cbc410c057858ec7ee1622ac33c759fa", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "sha256:f39a070137d803e33832beb628bb12c2592baf672c5f40697c846cfad20af55e", "url:1ad648e7d0d654bc6768a1f2e92bccbc9b282946391db8daeecf552fbba81ddb", "url:3e15a94efb438187dae9341eb9d8ddc0c6c153ad3bf8fc6c65531a18fb17be0e", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -85,7 +85,7 @@ narration_voice: "Charon"
 duration_seconds: 398.98
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-22T08:55:06Z"
+thumbnail_retry_after: "2026-12-29T10:31:52Z"
 thumbnail_retry_reason: "permission"
 title_before: "Rejoice in the Lord, Ye Righteous: Psalm 97:12 | The Praise Garden"
 retitled_at: "2026-12-22"

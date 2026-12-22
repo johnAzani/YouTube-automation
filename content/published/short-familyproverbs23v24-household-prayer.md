@@ -32,9 +32,9 @@ thumbnail_poster: ["YOUR QUIET PRAYERS", "FOR YOUR CHILD", "ARE HEARD TODAY", "P
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_59e5c2b010c186e9.mp4"
 thumbnail_backdrop_id: "url:0c36d431ee2b7ca071cd86cc758f8a70331d534928aa6c63f97b96b0d82259b3"
-thumbnail_retry_after: "2026-12-22T08:54:54Z"
+thumbnail_retry_after: "2026-12-29T10:31:40Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your quiet prayers over your child are heard. Proverbs 23:24 says, 'The father of the righteous shall greatly rejoice: and he that begetteth a wise child shall have joy of him.' Heavenly Father, in the quiet corners of this home, we place our children into Your hands. Teach us to guide them with grace and patience when the days feel long and heavy. Protect their young hearts from confusion, and anchor their steps in Your eternal wisdom. May our home overflow with the lasting joy of seeing them walk in truth. Amen. Your quiet prayers over your child are heard.

@@ -32,9 +32,9 @@ thumbnail_poster: ["PROVERBS 1:8", "A PRAYER FOR", "OUR CHILDREN", "THE FAMILY A
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_daa55bd47539f7df.mp4"
 thumbnail_backdrop_id: "url:e662ec70246de7a2f1317d2ea1a01ed441c13c6d03d6af636782c50887e75be8"
-thumbnail_retry_after: "2026-12-22T08:54:54Z"
+thumbnail_retry_after: "2026-12-29T10:31:40Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your child's quiet heart weighs on you tonight. You wonder if the simple words you speak at home will truly stay with them. Scripture speaks to every home: My son, hear the instruction of thy father, and forsake not the law of thy mother: Lord, plant your lasting truth deep inside our children's hearts today. When gentle teaching feels unnoticed, let your Holy Spirit bring those quiet lessons back to mind in testing times. Give us patient grace to guide our household with steady wisdom. Shield their steps, and keep your holy instruction close to them. Amen, as your child's quiet heart weighs on you tonight.
