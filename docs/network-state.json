@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:31:37Z",
+  "generated_at": "2026-12-22T20:33:47Z",
   "monitor_generated_at": "2026-12-22T19:29:39.956685+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1989,
+    "published_total": 1990,
     "published_longform": 703,
-    "published_shorts": 1286,
-    "public_total": 1987,
+    "published_shorts": 1287,
+    "public_total": 1988,
     "queued_longform": 101,
-    "queued_shorts": 96,
+    "queued_shorts": 95,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 192,
+        "published_total": 193,
         "published_longform": 71,
-        "published_shorts": 121,
-        "thumbnail_pending": 192,
-        "public_total": 192,
+        "published_shorts": 122,
+        "thumbnail_pending": 193,
+        "public_total": 193,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "1164",
-        "title": "Guidance for Raising Your Children: Proverbs 23:24 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "UABGLevhw6o",
-        "watch_url": "https://youtu.be/UABGLevhw6o",
+        "id": "SHORT-FAMILYLUKE1V58",
+        "title": "Pray This Luke 1:58 Family Prayer Over Your Home | Joy Comes At Last #Shorts",
+        "format": "short",
+        "youtube_video_id": "HwiHv1GryXM",
+        "watch_url": "https://www.youtube.com/shorts/HwiHv1GryXM",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T15:56:43Z"
+        "published_at": "2026-12-22T20:32:29Z"
       },
       "next_queued_longform": {
         "id": "1165",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyluke1v58",
-        "scripture": "Luke 1:58",
+        "short": "short-familyluke2v51",
+        "scripture": "Luke 2:51",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYLUKE1V58",
+      "slug": "short-familyluke1v58-household-prayer",
+      "file": "short-familyluke1v58-household-prayer.md",
+      "title": "Pray This Luke 1:58 Family Prayer Over Your Home | Joy Comes At Last #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T20:32:29Z",
+      "youtube_video_id": "HwiHv1GryXM",
+      "watch_url": "https://www.youtube.com/shorts/HwiHv1GryXM",
+      "youtu_be_url": "https://youtu.be/HwiHv1GryXM",
+      "shorts_url": "https://www.youtube.com/shorts/HwiHv1GryXM",
+      "studio_url": "https://studio.youtube.com/video/HwiHv1GryXM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HwiHv1GryXM/hqdefault.jpg",
+      "thumb_text": "GOD IS AT WORK \u00b7 IN THE QUIET MOMENTS",
+      "thumbnail_pending": true,
+      "duration_label": "40s",
+      "words": 658
+    },
     {
       "id": "0762",
       "slug": "when-you-wonder-if-you-belong-1-peter-2-9-the-praise-garden",
@@ -49772,17 +49796,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-familyluke1v58",
-        "file": "0000-short-familyluke1v58.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 1:58",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familyluke2v51",
