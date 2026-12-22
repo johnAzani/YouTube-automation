@@ -1,0 +1,298 @@
+{
+  "key": "short-midday1corinthians12v21",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "FELT OVERLOOKED",
+    "AT MIDDAY"
+  ],
+  "poster": [
+    "THE EYE",
+    "CANNOT SAY",
+    "I HAVE NO",
+    "NEED OF YOU"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "sunlight streaming through church window midday",
+    "dust motes floating in afternoon light quiet room",
+    "empty wooden church pew lit by bright sun",
+    "shadows stretching across quiet wooden floor at noon",
+    "bright midday light on stone wall interior",
+    "calm empty sanctuary illuminated by soft daylight",
+    "peaceful sunlit hallway in quiet building at noon"
+  ],
+  "scenes": [
+    {
+      "a": "Feeling overlooked in your work today?",
+      "img": "short-midday1corinthians12v21-scene-01.jpg",
+      "kicker": "FEELING UNSEEN",
+      "sub": "THE QUIET WORK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It is easy to wonder if your small part truly matters to anyone at all.",
+      "img": "short-midday1corinthians12v21-scene-02.jpg",
+      "kicker": "QUIET DOUBT",
+      "sub": "DOES IT MATTER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture reminds us how every single member is knit together in the body.",
+      "img": "short-midday1corinthians12v21-scene-03.jpg",
+      "kicker": "THE BODY",
+      "sub": "KNIT TOGETHER",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And the eye cannot say unto the hand, I have no need of thee: nor again the head to the feet, I have no need of you.",
+      "img": "short-midday1corinthians12v21-scene-04.jpg",
+      "kicker": "1 CORINTHIANS",
+      "sub": "EVERY PART FITS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help us trust that no contribution is ever hidden from your sight.",
+      "img": "short-midday1corinthians12v21-scene-05.jpg",
+      "kicker": "A PRAYER",
+      "sub": "NOT HIDDEN",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Grant us grace to value the quiet hands beside us in this very hour.",
+      "img": "short-midday1corinthians12v21-scene-06.jpg",
+      "kicker": "GRANT GRACE",
+      "sub": "VALUE OTHERS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Feeling overlooked in your work today?",
+      "img": "short-midday1corinthians12v21-scene-07.jpg",
+      "kicker": "PAUSE AND PRAY",
+      "sub": "AMEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Feeling overlooked in your work today?"
+    ],
+    [
+      3,
+      7,
+      "It is easy to wonder if your small part truly matters to anyone at all."
+    ],
+    [
+      7,
+      12,
+      "Scripture reminds us how every single member is knit together in the body."
+    ],
+    [
+      12,
+      21,
+      "And the eye cannot say unto the hand, I have no need of thee: nor again the head to the feet, I have no need of you."
+    ],
+    [
+      21,
+      27,
+      "Lord, help us trust that no contribution is ever hidden from your sight."
+    ],
+    [
+      27,
+      33,
+      "Grant us grace to value the quiet hands beside us in this very hour."
+    ],
+    [
+      33,
+      37,
+      "Amen. Feeling overlooked in your work today?"
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "FEELING",
+        "OVERLOOKED",
+        "IN YOUR WORK"
+      ],
+      "OVERLOOKED",
+      "1 CORINTHIANS 12:21"
+    ],
+    [
+      3,
+      7,
+      [
+        "IT IS",
+        "EASY TO WONDER",
+        "IF YOUR PART MATTERS"
+      ],
+      "WONDER",
+      "1 CORINTHIANS 12:21"
+    ],
+    [
+      7,
+      12,
+      [
+        "SCRIPTURE REMINDS US",
+        "EVERY MEMBER",
+        "IS KNIT TOGETHER"
+      ],
+      "REMINDS",
+      "1 CORINTHIANS 12:21"
+    ],
+    [
+      12,
+      21,
+      [
+        "AND THE EYE",
+        "CANNOT SAY UNTO THE HAND",
+        "I HAVE NO NEED"
+      ],
+      "EYE",
+      "1 CORINTHIANS 12:21"
+    ],
+    [
+      21,
+      27,
+      [
+        "LORD HELP US TRUST",
+        "NO CONTRIBUTION",
+        "IS HIDDEN FROM SIGHT"
+      ],
+      "TRUST",
+      "1 CORINTHIANS 12:21"
+    ],
+    [
+      27,
+      33,
+      [
+        "GRANT US GRACE",
+        "TO VALUE",
+        "THE QUIET HANDS"
+      ],
+      "GRACE",
+      "1 CORINTHIANS 12:21"
+    ],
+    [
+      33,
+      37,
+      [
+        "AMEN",
+        "FEELING OVERLOOKED",
+        "IN YOUR WORK TODAY"
+      ],
+      "AMEN",
+      "1 CORINTHIANS 12:21"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Feeling overlooked in your work today?",
+      "kind": "phrase",
+      "words": [
+        "FEELING",
+        "OVERLOOKED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "It is easy to wonder if your small part truly matters to anyone at all.",
+      "kind": "phrase",
+      "words": [
+        "EASY",
+        "WONDER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture reminds us how every single member is knit together in the body.",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "REMINDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And the eye cannot say unto the hand, I have no need of thee: nor again the head to the feet, I have no need of you.",
+      "kind": "phrase",
+      "words": [
+        "EYE",
+        "HAND",
+        "NEED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, help us trust that no contribution is ever hidden from your sight.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "SIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us grace to value the quiet hands beside us in this very hour.",
+      "kind": "phrase",
+      "words": [
+        "GRACE",
+        "VALUE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Feeling overlooked in your work today?",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "OVERLOOKED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Corinthians 12:21",
+  "scripture_translation": "kjv"
+}
