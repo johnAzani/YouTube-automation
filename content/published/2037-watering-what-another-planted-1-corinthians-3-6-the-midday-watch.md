@@ -2,7 +2,7 @@
 id: '2037'
 title: 'Watering What Another Planted: 1 Corinthians 3:6 | The Midday Watch'
 slug: watering-what-another-planted-1-corinthians-3-6-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-22"
+published_at: "2026-12-22T16:09:42Z"
+youtube_video_id: "V46PEaPQXRM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:38e26816a3a278229ac03015d28e772d2f7f90a5662d775881db1ae2eb29838c", "sha256:51b9ea34ca4a206ae882d16eb0ecd1eba78cefa78e086efbbd84c4faad5cc242", "sha256:6f5c1b5b12b797253c0bf64df3c2d3922a383264bf8e98f82f07dc98557274ca", "sha256:bd8f034826ca007c3a8078b45b26e960d7909bf4140b06d621f4816fa96b001b", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:1934dd8a0de5f75f1404e55bdf357df5e87ebf27d3bb936523b470fa4031bc5e", "url:1d9f0a9b8a5c5fd0136238767d6ab2da427872cf5f93c201745931065ed5583b", "url:82fa28247c6bd48ace2118ab61d151229e0f519f11e4870a1e0e014cd496a056", "url:86ab3546f3bf89dd68d332e4939790ad97ae2ea9d98d431747283756570825c5", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 449.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_edb864a1bdaf6af6.mp4"
+thumbnail_backdrop_id: "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"
 ---
 
 ## Scene 1 — The Middle of the Field

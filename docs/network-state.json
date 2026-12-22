@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:58:09Z",
+  "generated_at": "2026-12-22T16:10:53Z",
   "monitor_generated_at": "2026-12-22T10:32:20.252056+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1983,
-    "published_longform": 700,
-    "published_shorts": 1283,
-    "public_total": 1981,
-    "queued_longform": 102,
+    "published_total": 1985,
+    "published_longform": 701,
+    "published_shorts": 1284,
+    "public_total": 1983,
+    "queued_longform": 101,
     "queued_shorts": 85,
     "automations_ok": 11,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 203,
-        "published_longform": 78,
-        "published_shorts": 125,
+        "published_total": 205,
+        "published_longform": 79,
+        "published_shorts": 126,
         "thumbnail_pending": 0,
-        "public_total": 203,
-        "queued_longform": 8,
+        "public_total": 205,
+        "queued_longform": 7,
         "queued_other": 0,
         "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY1CORINTHIANS12V21",
-        "title": "Say This 1 Corinthians 12:21 Prayer for Strength at Noon | Need Of You #Shorts",
-        "format": "short",
-        "youtube_video_id": "GjInBkWyNGM",
-        "watch_url": "https://www.youtube.com/shorts/GjInBkWyNGM",
+        "id": "2037",
+        "title": "Watering What Another Planted: 1 Corinthians 3:6 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "V46PEaPQXRM",
+        "watch_url": "https://youtu.be/V46PEaPQXRM",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T11:40:45Z"
+        "published_at": "2026-12-22T16:09:42Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "2037",
+      "slug": "watering-what-another-planted-1-corinthians-3-6-the-midday-watch",
+      "file": "2037-watering-what-another-planted-1-corinthians-3-6-the-midday-watch.md",
+      "title": "Watering What Another Planted: 1 Corinthians 3:6 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T16:09:42Z",
+      "youtube_video_id": "V46PEaPQXRM",
+      "watch_url": "https://youtu.be/V46PEaPQXRM",
+      "youtu_be_url": "https://youtu.be/V46PEaPQXRM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/V46PEaPQXRM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/V46PEaPQXRM/hqdefault.jpg",
+      "thumb_text": "WATERING WHAT ANOTHER PLANTED",
+      "thumbnail_pending": false,
+      "duration_label": "7m 29s",
+      "words": 1151
+    },
+    {
       "id": "1164",
       "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-24",
       "file": "1164-the-joy-of-parenting-in-gods-wisdom-proverbs-23-24.md",
@@ -805,6 +829,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 652
+    },
+    {
+      "id": "SHORT-MIDDAY2TIMOTHY2V6",
+      "slug": "short-midday2timothy2v6-midday-prayer",
+      "file": "short-midday2timothy2v6-midday-prayer.md",
+      "title": "Say This 2 Timothy 2:6 Prayer for Strength at Noon | Midday Labor And Weariness #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T15:31:24Z",
+      "youtube_video_id": "z7BApCUSba0",
+      "watch_url": "https://www.youtube.com/shorts/z7BApCUSba0",
+      "youtu_be_url": "https://youtu.be/z7BApCUSba0",
+      "shorts_url": "https://www.youtube.com/shorts/z7BApCUSba0",
+      "studio_url": "https://studio.youtube.com/video/z7BApCUSba0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/z7BApCUSba0/hqdefault.jpg",
+      "thumb_text": "THE LABOURER MUST \u00b7 BE FIRST PARTAKER",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 644
     },
     {
       "id": "SHORT-MIDNIGHT1KINGS3V5",
@@ -49437,19 +49485,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
-      },
-      {
-        "id": "2037",
-        "slug": "watering-what-another-planted-1-corinthians-3-6-the-midday-watch",
-        "file": "2037-watering-what-another-planted-1-corinthians-3-6-the-midday-watch.md",
-        "title": "Watering What Another Planted: 1 Corinthians 3:6 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1151
       },
       {
         "id": "2038",
