@@ -2,7 +2,7 @@
 id: 0669
 title: "Facing Fierce Opposition Today: Ezekiel 3:9 | The Covenant Shield"
 slug: when-opposition-surrounds-you-ezekiel-3-9
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-22"
+published_at: "2026-12-22T02:01:01Z"
+youtube_video_id: "rZHsqrloV_U"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18cc1c72069ccdb2da44e329c02620239165ca12d925e784ab3a22d062678814", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:bba48c8788fc49a7cffb8a110b22341a19186bbc06148b5031f2bf193c87c1ec", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "sha256:f7f3dabfb7deec295518359487a058452f0fb7a9b1bd0ac4f6a7e336cfeab327", "url:0b9e804112f6be43e85c88446108073166dd2bcdc22a7a28f6383fb981f1bfbd", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:6c7e6fb2a6f7f9dc0183fa0e9ee30213bd41e18e6244de2d4c70c73952340547", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:ffd55922c380ea3927a7440f1f1be9c28ba96d341c675f21de9cd7ed119bf665"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 473.5
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_b1a859b39c2dfda8.jpg"
+thumbnail_backdrop_id: "url:6c7e6fb2a6f7f9dc0183fa0e9ee30213bd41e18e6244de2d4c70c73952340547"
 ---
 
 ## Scene 1 — The Strong Tower of Unyielding Strength
