@@ -32,6 +32,7 @@ thumbnail_poster: ["JOHN 20:21", "PEACE BE", "UNTO YOU", "BEDTIME PRAYER"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_083cf413a68a6723.mp4"
 thumbnail_backdrop_id: "url:930c940216bf30acd41f80a7bcdb0c794bd033c128edf49443fc3ddcb94e05ab"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your quiet room holds a heavy assignment. You wonder if you have enough strength for what lies ahead tomorrow. Hear the Lord speak into your quiet heart tonight: Then said Jesus to them again, Peace be unto you: as my Father hath sent me, even so send I you. Lord Jesus, receive the anxiety resting in my heart tonight. Replace my lingering fear with your gentle, abiding peace. As you send me into tomorrow, go before my steps. Grant me peaceful rest, knowing I walk in your secure purpose. Quiet every anxious thought so I may sleep safely now. Amen. Your quiet room holds a heavy assignment.

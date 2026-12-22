@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["CAN WE THANK GOD", "ENOUGH?", "A PRAYER OF JOYFUL", "THANKSGIVING", "THE PRAISE GARDEN", "1 THESSALONIANS 3:9"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_2870d073296510a7.mp4"
 thumbnail_backdrop_id: "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"
+thumbnail_retry_after: "2026-12-29T16:41:39Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You carry a gratitude too deep for words. Someone brought light into your life, and you wonder how to thank God enough for them. The word of God says, For what thanks can we render to God again for you, for all the joy wherewith we joy for your sakes before our God; Father, we bring You our humble thanks today for the precious souls who anchor our spirit. Fill our hearts with holy joy as we remember every kindness, mercy, and quiet encouragement. May our love for one another always point back to Your goodness. Amen. You carry a gratitude too deep for words.

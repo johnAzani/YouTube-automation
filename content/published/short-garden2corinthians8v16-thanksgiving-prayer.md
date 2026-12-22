@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOU FEEL", "UNNOTICED", "GOD SENDS SINCERE", "CARE", "THANKSGIVING & PRAISE", "2 CORINTHIANS 8:16"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_82a52652ca943d11.mp4"
 thumbnail_backdrop_id: "url:bf3911fc151fbb2bfb5bf580d3f868cd76ced9ed5463af75cfce0e2312cfb1c3"
+thumbnail_retry_after: "2026-12-29T16:41:40Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You wonder if anyone genuinely cares for you. When labor feels unnoticed, God places earnest concern in another heart for your sake. Second Corinthians eight verse sixteen says, But thanks be to God, which put the same earnest care into the heart of Titus for you. Father, thank You for placing sincere care into the lives of those who walk beside us. When our strength runs thin, remind us that Your grace raises quiet helpers in our daily trouble. Teach us to praise You for every gentle hand and faithful heart You send our way. Amen. We thank You when someone genuinely cares for us.

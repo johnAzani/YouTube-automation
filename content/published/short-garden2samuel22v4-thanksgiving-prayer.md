@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN FEAR", "SURROUNDS", "CALL UPON HIM", "HE IS WORTHY OF P
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_6e8ed701bab21dcc.mp4"
 thumbnail_backdrop_id: "url:73bdb510ae59163fa995326a3d0ba853a3816a3c7c48082db338440974e6a7bb"
-thumbnail_retry_after: "2026-12-22T12:49:59Z"
+thumbnail_retry_after: "2026-12-29T16:41:40Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 When enemies of fear surround your thoughts today, you do not have to fight in your own strength. The Scripture promises, I will call on the LORD, who is worthy to be praised: so shall I be saved from mine enemies. Lord, we turn our eyes to You in praise before the victory is even seen. You are worthy of every thanksgiving, and You shield the soul that calls upon Your name. Deliver us from the quiet worries that crowd our peace today. We rest in Your faithful protection and give You praise. Amen. Stand steady when enemies of fear surround your thoughts.

@@ -32,9 +32,9 @@ thumbnail_poster: ["PIETY AT HOME", "LEARNING TO CARE", "HONORING OUR OWN", "THE
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_0743604665020c61.mp4"
 thumbnail_backdrop_id: "url:39d6b4e8b75faeeb4793f0e13d4568d310ce240f00e9b0dc6a5dcbe3912c61cb"
-thumbnail_retry_after: "2026-12-22T12:49:40Z"
+thumbnail_retry_after: "2026-12-29T16:41:21Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 That old burden is still here. 1 Timothy 5:4 says, But if any widow have children or nephews, let them learn first to show piety at home, and to requite their parents: for that is good and acceptable before God. We ask for your grace to flow through these rooms, teaching us to honor those who raised us with true, steady love. Give us strength to serve with patience when the days feel long and our own spirits grow weary of the work. That the care we offer may be a sweet sacrifice, pleasing in your sight as we live out our faith today. Amen. That old burden remains, but it is now held by you.

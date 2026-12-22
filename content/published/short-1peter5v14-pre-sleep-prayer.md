@@ -32,6 +32,7 @@ thumbnail_poster: ["1 PETER 5:14", "PEACE IN CHRIST", "NIGHTTIME PRAYER", "THE S
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_ddaa6fda7b70c7e5.mp4"
 thumbnail_backdrop_id: "url:4b2d87cd1b16241d952962d595393c59eb3ab8dd76a1f44540001e1a3473b909"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Unclench your hands beneath the heavy blanket. The friction from today still echoes in your quiet bedroom. Scripture reminds us in First Peter five fourteen: Greet ye one another with a kiss of charity. Peace be with you all that are in Christ Jesus. Amen. Father, where sharp words left wounds tonight, cover our hearts with your quiet love. Soften every tense memory between us and those we hold dear. Grant us rest in your presence and calm our restless thoughts. Wrap this house in quiet grace until morning light breaks. Lord, let your genuine love wash over us now. Amen. Unclench your hands beneath the heavy blanket.
