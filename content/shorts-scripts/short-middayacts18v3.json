@@ -1,0 +1,233 @@
+{
+  "key": "short-middayacts18v3",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "THE WEIGHT OF YOUR WORK",
+    "FINDING PURPOSE AT MIDDAY"
+  ],
+  "poster": [
+    "THE DAILY LABOR",
+    "PRAYING THROUGH TASKS",
+    "MIDDAY GRACE",
+    "ACTS 18:3"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "bright midday light through office window",
+    "empty wooden workbench sunlight",
+    "worn tools on desk table",
+    "sunlight reflecting off metal surface",
+    "calm dusty air in sunlit room",
+    "still workplace midday atmosphere"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy workload feels like a permanent weight.",
+      "img": "short-middayacts18v3-scene-01.jpg",
+      "kicker": "HEAVY WORKLOAD",
+      "sub": "THE WEIGHT YOU CARRY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It lingers in your hands while the hours pass slowly.",
+      "img": "short-middayacts18v3-scene-02.jpg",
+      "kicker": "LONG HOURS",
+      "sub": "THE FLOW OF TIME",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Consider these words from Acts 18:3: And because he was of the same craft, he abode with them, and wrought: for by their occupation they were tentmakers.",
+      "img": "short-middayacts18v3-scene-03.jpg",
+      "kicker": "SCRIPTURE",
+      "sub": "ACTS 18:3",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, help me see my daily tasks as more than just a burden to bear.",
+      "img": "short-middayacts18v3-scene-04.jpg",
+      "kicker": "PRAYER",
+      "sub": "OFFERING LABOR",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Let the work of my hands be aligned with your purpose for this season.",
+      "img": "short-middayacts18v3-scene-05.jpg",
+      "kicker": "PURPOSE",
+      "sub": "FINDING MEANING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant me the grace to abide in you while I labor today, keeping that heavy workload quieted in your peace, Amen.",
+      "img": "short-middayacts18v3-scene-06.jpg",
+      "kicker": "MIDDAY PEACE",
+      "sub": "RESTING IN LABOR",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy workload feels like a permanent weight."
+    ],
+    [
+      3,
+      10,
+      "It lingers in your hands while the hours pass slowly."
+    ],
+    [
+      10,
+      20,
+      "Consider these words from Acts 18:3: And because he was of the same craft, he abode with them, and wrought: for by their occupation they were tentmakers."
+    ],
+    [
+      20,
+      30,
+      "Lord, help me see my daily tasks as more than just a burden to bear."
+    ],
+    [
+      30,
+      40,
+      "Let the work of my hands be aligned with your purpose for this season."
+    ],
+    [
+      40,
+      52,
+      "Grant me the grace to abide in you while I labor today, keeping that heavy workload quieted in your peace, Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY",
+        "WORKLOAD FEELS",
+        "LIKE A",
+        "PERMANENT WEIGHT"
+      ],
+      [
+        "PERMANENT",
+        "WEIGHT"
+      ],
+      "ACTS 18:3"
+    ],
+    [
+      3,
+      10,
+      [
+        "IT LINGERS",
+        "IN YOUR",
+        "HANDS WHILE",
+        "HOURS PASS SLOWLY"
+      ],
+      [
+        "LINGERS",
+        "HOURS"
+      ],
+      "ACTS 18:3"
+    ],
+    [
+      10,
+      20,
+      [
+        "AND BECAUSE HE WAS OF THE SAME CRAFT",
+        "HE ABODE WITH THEM AND WROUGHT",
+        "FOR BY THEIR OCCUPATION",
+        "THEY WERE TENTMAKERS"
+      ],
+      [
+        "CRAFT",
+        "TENTMAKERS"
+      ],
+      "ACTS 18:3"
+    ],
+    [
+      20,
+      30,
+      [
+        "HELP ME SEE",
+        "MY DAILY TASKS",
+        "AS MORE THAN",
+        "JUST A BURDEN"
+      ],
+      [
+        "BURDEN",
+        "DAILY"
+      ],
+      "ACTS 18:3"
+    ],
+    [
+      30,
+      40,
+      [
+        "WORK OF MY HANDS",
+        "ALIGNED WITH YOUR",
+        "PURPOSE FOR",
+        "THIS SEASON"
+      ],
+      [
+        "PURPOSE",
+        "HANDS"
+      ],
+      "ACTS 18:3"
+    ],
+    [
+      40,
+      52,
+      [
+        "GRACE TO ABIDE",
+        "WHILE I LABOR",
+        "KEEPING THAT HEAVY",
+        "WORKLOAD QUIETED"
+      ],
+      [
+        "ABIDE",
+        "QUIETED"
+      ],
+      "ACTS 18:3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy workload feels like a permanent weight.",
+      "kind": "phrase",
+      "words": [
+        "PERMANENT",
+        "WEIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 18:3",
+  "scripture_translation": "kjv"
+}
