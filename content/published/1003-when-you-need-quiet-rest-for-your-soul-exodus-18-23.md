@@ -2,7 +2,7 @@
 id: '1003'
 title: "When You Carry the Weight of Many: Exodus 18:23 | The Secret Place"
 slug: when-you-need-quiet-rest-for-your-soul-exodus-18-23
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-22"
+published_at: "2026-12-22T21:32:19Z"
+youtube_video_id: "tlsVZcZo7dQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1aa3ee0e20405371272fc8803f9cf4759a79a90015a4b2cd92dcf86cf26a28c0", "sha256:2ed91b031fcdba938fb8d6578a2066f31ac38ccb75b03c1d87b6b0b62d13c69c", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:5641d691e549dab5446973b25510990755cf5c4e2462e7e1a1ecca6621971a93", "sha256:61e2b0cf8c322b414bacc588f64467577f3cf214e5702ee428ba3ccdd2d92214", "sha256:703bd912e79064ba852c42c387f2051f17245d6c21ac641be3b49401bb3c3a30", "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07", "url:26d8734293a6b4abe35ec5d9261f432b9fbfc2fb4f86f0a7469a12d696b0d9b0", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:7f0fa303ccfa681b94d76506ae2455a5003b8b28f4c97b0ed1a56b66378cd410", "url:8a2cb2eacb1988700ae321b0ebed76e38d57491831c8d72d21ab120636748194", "url:90f2c06c2637c5033dcb23b27ad66f0f22a31a2b4ce7b19e0e352ea320d6984e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 516.78
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_5d37cde438a7138e.mp4"
+thumbnail_backdrop_id: "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07"
 ---
 
 ## Scene 1 — The Quiet Room and the Weight of the Day
