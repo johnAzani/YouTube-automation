@@ -32,6 +32,7 @@ thumbnail_poster: ["NIGHT PRAYER", "HEBREWS 4:9", "FIND REST TONIGHT", "THE SECR
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_404e5ec08b9554e4.mp4"
 thumbnail_backdrop_id: "url:1ff025a5bb23bff7cd7083d6407a650b6dec8ad00027225c93c88966f91b8163"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The weight of today won't let you sleep. You carried tasks, hard conversations, and unanswered questions through every single hour until your pillow felt heavy. Hear the promise of Scripture tonight: There remaineth therefore a rest to the people of God. Father, we bring you the unfinished work, the tired body, and the thoughts that refuse to quiet down in the dark. Grant this weary soul your sacred stillness, release every knot of anxiety, and guard our minds in true peace. We rest secure in your endless care, Amen, even when the weight of today won't let you sleep.

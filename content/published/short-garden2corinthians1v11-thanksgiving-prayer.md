@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["PRAYER FOR", "THE HELP OF", "MANY VOICES", "IN THANKSGIVING"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_693ff3113da635de.mp4"
 thumbnail_backdrop_id: "url:7f4937f8f76777d6078aa6e2f60b0c83afc1268789e970391e4f2a43daa322ef"
+thumbnail_retry_after: "2026-12-29T02:04:56Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The confusion behind you hasn't left. Sometimes it feels like an anchor dragging against your progress. In this space, we acknowledge that God sees the complexity of the weight you carry. 2 Corinthians 1:11 says: Ye also helping together by prayer for us, that for the gift bestowed upon us by the means of many persons thanks may be given by many on our behalf. Lord, thank You for the community of faith that stands beside us in our trial. Help us remain thankful for every person who intercedes, even when our own hearts feel clouded, still carrying the confusion behind us.
