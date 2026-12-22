@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T08:59:21.385166+00:00",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T04:08:34.567063+00:00",
+  "as_of": "2026-12-22",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 26,
+  "total_longform_videos": 28,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 175,
+    "receipt_video_ids": 180,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 26,
+    "longform_below_view_threshold": 28,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "daily_guidance_wisdom",
-      "videos": 18,
+      "videos": 20,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -59,83 +59,83 @@
   ],
   "shorts": {
     "measured_shorts": 18,
-    "total_shorts": 24,
+    "total_shorts": 22,
     "sufficient_data": true,
-    "avg_views": 10.9,
-    "median_views": 8,
-    "total_views": 196,
+    "avg_views": 7.1,
+    "median_views": 3,
+    "total_views": 127,
     "minimum_age_days": 2,
     "by_book": {
+      "1 corinthians": {
+        "shorts": 1,
+        "avg_views": 12.0,
+        "ratio": 1.234
+      },
       "1 samuel": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.697
+        "ratio": 0.714
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.82
+        "ratio": 0.903
       },
       "acts": {
-        "shorts": 1,
-        "avg_views": 3.0,
-        "ratio": 0.759
+        "shorts": 5,
+        "avg_views": 1.0,
+        "ratio": 0.387
       },
       "exodus": {
-        "shorts": 2,
-        "avg_views": 27.5,
-        "ratio": 1.763
+        "shorts": 1,
+        "avg_views": 38.0,
+        "ratio": 2.462
       },
       "micah": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.759
+        "ratio": 0.808
       },
       "proverbs": {
-        "shorts": 6,
-        "avg_views": 14.7,
-        "ratio": 1.26
+        "shorts": 2,
+        "avg_views": 11.0,
+        "ratio": 1.28
       },
       "psalm": {
         "shorts": 6,
         "avg_views": 6.8,
-        "ratio": 0.721
+        "ratio": 0.976
       }
     },
     "by_theme": {
       "anxiety_peace": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.759
+        "ratio": 0.808
       },
       "daily_guidance_wisdom": {
-        "shorts": 13,
-        "avg_views": 13.0,
-        "ratio": 1.168
+        "shorts": 14,
+        "avg_views": 7.9,
+        "ratio": 1.099
       },
       "light_courage": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.759
-      },
-      "midday_strength_endurance": {
-        "shorts": 1,
-        "avg_views": 10.0,
-        "ratio": 0.973
+        "ratio": 0.808
       },
       "stillness_refuge": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.759
+        "ratio": 0.808
       },
       "trust_surrender": {
         "shorts": 1,
         "avg_views": 8.0,
-        "ratio": 0.912
+        "ratio": 1.045
       }
     },
     "guidance": [
-      "Shorts: Exodus runs 1.8x this channel's average Short (11 views over 18 Shorts); its passages are written first."
+      "Shorts: Proverbs runs 1.3x this channel's average Short (7 views over 18 Shorts); its passages are written first."
     ]
   },
   "guidance": [
@@ -150,13 +150,13 @@
       "opened": "2026-11-24",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-17",
+      "counted_through": "2026-12-18",
       "with_videos": 2,
       "with_views": 10,
-      "without_videos": 39,
-      "without_views": 275,
+      "without_videos": 42,
+      "without_views": 322,
       "ratio": null,
-      "note": "2 long prayer(s) titled with it drew 10 views and 39 without it drew 275, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "2 long prayer(s) titled with it drew 10 views and 42 without it drew 322, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "train your spirit",
@@ -164,21 +164,21 @@
       "opened": "2026-12-08",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-17",
+      "counted_through": "2026-12-18",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 22,
-      "without_views": 161,
+      "without_videos": 25,
+      "without_views": 208,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 22 without it drew 161, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 25 without it drew 208, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
-    "read_on": "2026-12-15",
+    "read_on": "2026-12-22",
     "phrases": [
       "morning prayer",
       "holy spirit"
     ],
-    "typical_minutes": 40
+    "typical_minutes": 42
   }
 }
