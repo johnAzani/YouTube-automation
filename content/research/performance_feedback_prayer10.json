@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:08:34.567063+00:00",
+  "generated_at": "2026-12-22T08:59:11.411066+00:00",
   "as_of": "2026-12-22",
   "sufficient_data": false,
   "measured_longform_videos": 0,
@@ -63,13 +63,13 @@
     "sufficient_data": true,
     "avg_views": 7.1,
     "median_views": 3,
-    "total_views": 127,
+    "total_views": 128,
     "minimum_age_days": 2,
     "by_book": {
       "1 corinthians": {
         "shorts": 1,
         "avg_views": 12.0,
-        "ratio": 1.234
+        "ratio": 1.229
       },
       "1 samuel": {
         "shorts": 1,
@@ -79,59 +79,59 @@
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.903
+        "ratio": 0.901
       },
       "acts": {
         "shorts": 5,
-        "avg_views": 1.0,
-        "ratio": 0.387
+        "avg_views": 1.2,
+        "ratio": 0.406
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 38.0,
-        "ratio": 2.462
+        "ratio": 2.448
       },
       "micah": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.808
+        "ratio": 0.807
       },
       "proverbs": {
         "shorts": 2,
         "avg_views": 11.0,
-        "ratio": 1.28
+        "ratio": 1.273
       },
       "psalm": {
         "shorts": 6,
         "avg_views": 6.8,
-        "ratio": 0.976
+        "ratio": 0.971
       }
     },
     "by_theme": {
       "anxiety_peace": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.808
+        "ratio": 0.807
       },
       "daily_guidance_wisdom": {
         "shorts": 14,
         "avg_views": 7.9,
-        "ratio": 1.099
+        "ratio": 1.101
       },
       "light_courage": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.808
+        "ratio": 0.807
       },
       "stillness_refuge": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.808
+        "ratio": 0.807
       },
       "trust_surrender": {
         "shorts": 1,
         "avg_views": 8.0,
-        "ratio": 1.045
+        "ratio": 1.042
       }
     },
     "guidance": [
