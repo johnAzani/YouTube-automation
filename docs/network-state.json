@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:42:59Z",
+  "generated_at": "2026-12-22T20:47:01Z",
   "monitor_generated_at": "2026-12-22T19:29:39.956685+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 1994,
+    "published_total": 1995,
     "published_longform": 703,
-    "published_shorts": 1291,
-    "public_total": 1992,
+    "published_shorts": 1292,
+    "public_total": 1993,
     "queued_longform": 101,
-    "queued_shorts": 90,
+    "queued_shorts": 89,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 191,
+        "published_total": 192,
         "published_longform": 61,
-        "published_shorts": 130,
+        "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 191,
+        "public_total": 192,
         "queued_longform": 11,
         "queued_other": 8,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-SHIELD1SAMUEL19V2",
-        "title": "Pray This 1 Samuel 19:2 Prayer for Divine Protection | Peace Within #Shorts",
+        "id": "SHORT-SHIELD1SAMUEL12V10",
+        "title": "Pray This 1 Samuel 12:10 Prayer for Divine Protection | Strong Tower #Shorts",
         "format": "short",
-        "youtube_video_id": "uBAUo6UBNbU",
-        "watch_url": "https://www.youtube.com/shorts/uBAUo6UBNbU",
+        "youtube_video_id": "UPFr34Bf1Rw",
+        "watch_url": "https://www.youtube.com/shorts/UPFr34Bf1Rw",
         "published_on": "2026-12-22",
-        "published_at": "2026-12-22T15:40:20Z"
+        "published_at": "2026-12-22T20:45:46Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shield1samuel12v10",
-        "scripture": "1 Samuel 12:10",
+        "short": "short-shield2kings17v39",
+        "scripture": "2 Kings 17:39",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELD1SAMUEL12V10",
+      "slug": "short-shield1samuel12v10-protection-prayer",
+      "file": "short-shield1samuel12v10-protection-prayer.md",
+      "title": "Pray This 1 Samuel 12:10 Prayer for Divine Protection | Strong Tower #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T20:45:46Z",
+      "youtube_video_id": "UPFr34Bf1Rw",
+      "watch_url": "https://www.youtube.com/shorts/UPFr34Bf1Rw",
+      "youtu_be_url": "https://youtu.be/UPFr34Bf1Rw",
+      "shorts_url": "https://www.youtube.com/shorts/UPFr34Bf1Rw",
+      "studio_url": "https://studio.youtube.com/video/UPFr34Bf1Rw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UPFr34Bf1Rw/hqdefault.jpg",
+      "thumb_text": "FINDING REFUGE \u00b7 IN THE STORM",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 637
+    },
     {
       "id": "SHORT-PROVISIONEXODUS16V15",
       "slug": "short-provisionexodus16v15-stewardship-prayer",
@@ -50695,17 +50719,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shield1samuel12v10",
-        "file": "0000-short-shield1samuel12v10.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 12:10",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shield2kings17v39",
