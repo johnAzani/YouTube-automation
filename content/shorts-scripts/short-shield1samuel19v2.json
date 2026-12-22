@@ -1,0 +1,167 @@
+{
+  "key": "short-shield1samuel19v2",
+  "channel": "prayer8",
+  "psalm": null,
+  "title": [
+    "A SECRET PLACE",
+    "DIVINE PROTECTION"
+  ],
+  "poster": [
+    "THE HIDING PLACE",
+    "GOD AS REFUGE",
+    "STRENGTH IN DANGER",
+    "PEACE WITHIN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Covenant Shield — walk under God's daily covering"
+  ],
+  "stock_queries": [
+    "misty mountain cliff side",
+    "ancient stone watchtower at dawn",
+    "soft light rays hitting valley floor",
+    "flowing river between rocks",
+    "golden light through forest canopy",
+    "serene lake at sunrise"
+  ],
+  "scenes": [
+    {
+      "a": "That sharp sense of danger is real.",
+      "img": "short-shield1samuel19v2-scene-01.jpg",
+      "kicker": "DANGER IS REAL",
+      "sub": "FEELING THE THREAT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "God knows the path the opposition takes toward you.",
+      "img": "short-shield1samuel19v2-scene-02.jpg",
+      "kicker": "GOD KNOWS",
+      "sub": "WATCHING OVER YOU",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "1 Samuel 19:2",
+      "img": "short-shield1samuel19v2-scene-03.jpg",
+      "kicker": "DIVINE WORD",
+      "sub": "A WORD FOR TODAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "So abide in a secret place, and hide thyself.",
+      "img": "short-shield1samuel19v2-scene-04.jpg",
+      "kicker": "SEEK REFUGE",
+      "sub": "STAY HIDDEN IN HIM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, make Your presence a wall of fire around this situation.",
+      "img": "short-shield1samuel19v2-scene-05.jpg",
+      "kicker": "WALL OF FIRE",
+      "sub": "COVERED BY THE SHIELD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, that sense of danger is real.",
+      "img": "short-shield1samuel19v2-scene-06.jpg",
+      "kicker": "HE IS YOUR SHIELD",
+      "sub": "THE COVENANT SHIELD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That sharp sense of danger is real."
+    ],
+    [
+      3,
+      15,
+      "God knows the path the opposition takes toward you. In 1 Samuel 19:2 it says: Saul my father seeketh to kill thee: now therefore, I pray thee, take heed to thyself until the morning, and abide in a secret place, and hide thyself. Lord, make Your presence a wall of fire around this situation. Let no harm come near the dwelling of those You love. Hide them deep within the shelter of Your wings as they wait for the morning light. Amen, that sense of danger is real."
+    ],
+    [
+      15,
+      20,
+      "The Covenant Shield — walk under God's daily covering."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT SHARP",
+        "SENSE OF",
+        "DANGER",
+        "IS REAL"
+      ],
+      [
+        "DANGER"
+      ],
+      "1 SAMUEL 19 : 2"
+    ],
+    [
+      3,
+      15,
+      [
+        "GOD KNOWS",
+        "THE PATH",
+        "HIDE THYSELF"
+      ],
+      [
+        "HIDE"
+      ],
+      "1 SAMUEL 19 : 2"
+    ],
+    [
+      15,
+      20,
+      [
+        "THE COVENANT",
+        "SHIELD"
+      ],
+      [
+        "SHIELD"
+      ],
+      "1 SAMUEL 19 : 2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That sharp sense of danger is real.",
+      "kind": "phrase",
+      "words": [
+        "SHARP",
+        "DANGER"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Samuel 19:2",
+  "scripture_translation": "kjv"
+}
