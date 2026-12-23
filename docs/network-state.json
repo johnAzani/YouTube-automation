@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:17:52Z",
+  "generated_at": "2026-12-23T20:30:00Z",
   "monitor_generated_at": "2026-12-23T19:11:09.679477+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2041,
+    "published_total": 2042,
     "published_longform": 711,
-    "published_shorts": 1330,
-    "public_total": 2039,
+    "published_shorts": 1331,
+    "public_total": 2040,
     "queued_longform": 98,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 196,
+        "published_total": 197,
         "published_longform": 62,
-        "published_shorts": 134,
+        "published_shorts": 135,
         "thumbnail_pending": 0,
-        "public_total": 196,
+        "public_total": 197,
         "queued_longform": 10,
         "queued_other": 8,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-SHIELD2CHRONICLES14V11",
-        "title": "Pray This 2 Chronicles 14:11 Prayer for Divine Protection | That Surrounds You #Shorts",
+        "id": "SHORT-SHIELDGENESIS31V5",
+        "title": "Pray This Genesis 31:5 Prayer for Divine Protection | When Approval Fades #Shorts",
         "format": "short",
-        "youtube_video_id": "eXY7pHFENQQ",
-        "watch_url": "https://www.youtube.com/shorts/eXY7pHFENQQ",
+        "youtube_video_id": "aLBmOC2nV1s",
+        "watch_url": "https://www.youtube.com/shorts/aLBmOC2nV1s",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T15:18:35Z"
+        "published_at": "2026-12-23T20:28:42Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -519,8 +519,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldgenesis31v5",
-        "scripture": "Genesis 31:5",
+        "short": "short-shieldgenesis7v16",
+        "scripture": "Genesis 7:16",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDGENESIS31V5",
+      "slug": "short-shieldgenesis31v5-protection-prayer",
+      "file": "short-shieldgenesis31v5-protection-prayer.md",
+      "title": "Pray This Genesis 31:5 Prayer for Divine Protection | When Approval Fades #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:28:42Z",
+      "youtube_video_id": "aLBmOC2nV1s",
+      "watch_url": "https://www.youtube.com/shorts/aLBmOC2nV1s",
+      "youtu_be_url": "https://youtu.be/aLBmOC2nV1s",
+      "shorts_url": "https://www.youtube.com/shorts/aLBmOC2nV1s",
+      "studio_url": "https://studio.youtube.com/video/aLBmOC2nV1s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aLBmOC2nV1s/hqdefault.jpg",
+      "thumb_text": "GENESIS 31:5 \u00b7 WHEN FACES TURN",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 634
+    },
     {
       "id": "SHORT-MIDDAYPHILIPPIANS2V4",
       "slug": "short-middayphilippians2v4-midday-prayer",
@@ -51663,17 +51687,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldgenesis31v5",
-        "file": "0000-short-shieldgenesis31v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 31:5",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldgenesis7v16",
