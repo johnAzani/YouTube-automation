@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:34:55Z",
+  "generated_at": "2026-12-23T10:42:13Z",
   "monitor_generated_at": "2026-12-23T10:30:39.286928+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2017,
+    "published_total": 2018,
     "published_longform": 707,
-    "published_shorts": 1310,
-    "public_total": 2015,
+    "published_shorts": 1311,
+    "public_total": 2016,
     "queued_longform": 99,
-    "queued_shorts": 86,
+    "queued_shorts": 84,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -368,23 +368,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 195,
+        "published_total": 196,
         "published_longform": 73,
-        "published_shorts": 122,
+        "published_shorts": 123,
         "thumbnail_pending": 0,
-        "public_total": 195,
+        "public_total": 196,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPHILIPPIANS2V26",
-        "title": "Pray This Philippians 2:26 Healing Prayer for Peace & Strength | When Someone You Love #Shorts",
+        "id": "SHORT-HEALINGLUKE10V34",
+        "title": "Pray This Luke 10:34 Healing Prayer for Peace & Strength | The Inn #Shorts",
         "format": "short",
-        "youtube_video_id": "VHc3mZ-BJJ4",
-        "watch_url": "https://www.youtube.com/shorts/VHc3mZ-BJJ4",
+        "youtube_video_id": "wnKD5zzvT2w",
+        "watch_url": "https://www.youtube.com/shorts/wnKD5zzvT2w",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T00:03:29Z"
+        "published_at": "2026-12-23T10:41:00Z"
       },
       "next_queued_longform": {
         "id": "2087",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGLUKE10V34",
+      "slug": "short-healingluke10v34-restoration-prayer",
+      "file": "short-healingluke10v34-restoration-prayer.md",
+      "title": "Pray This Luke 10:34 Healing Prayer for Peace & Strength | The Inn #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T10:41:00Z",
+      "youtube_video_id": "wnKD5zzvT2w",
+      "watch_url": "https://www.youtube.com/shorts/wnKD5zzvT2w",
+      "youtu_be_url": "https://youtu.be/wnKD5zzvT2w",
+      "shorts_url": "https://www.youtube.com/shorts/wnKD5zzvT2w",
+      "studio_url": "https://studio.youtube.com/video/wnKD5zzvT2w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wnKD5zzvT2w/hqdefault.jpg",
+      "thumb_text": "THE OIL \u00b7 THE WINE",
+      "thumbnail_pending": false,
+      "duration_label": "43s",
+      "words": 640
+    },
     {
       "id": "SHORT-2CHRONICLES15V15",
       "slug": "short-2chronicles15v15-pre-sleep-prayer",
@@ -50684,17 +50708,6 @@
         "target_window_utc": "15:44"
       },
       {
-        "short": "short-healingluke10v34",
-        "file": "0000-short-healingluke10v34.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 10:34",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
         "short": "short-healingmark6v55",
         "file": "0000-short-healingmark6v55.yml",
         "companion_longform_id": "",
@@ -51315,17 +51328,6 @@
         "file": "2087-short-healingpsalm31v9.yml",
         "companion_longform_id": "2087",
         "scripture": "Psalm 31:9",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingmark5v33",
-        "file": "2092-short-healingmark5v33.yml",
-        "companion_longform_id": "2092",
-        "scripture": "Mark 5:33",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
