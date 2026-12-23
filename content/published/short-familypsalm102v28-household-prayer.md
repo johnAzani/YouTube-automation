@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A PRAYER", "FOR YOUR", "CHILDREN'S", "FUTURE"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-23T08:44:29Z"
+thumbnail_retry_after: "2026-12-30T17:14:45Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 3
+thumbnail_attempts: 4
 ---
 
 Quiet worry for your children fills this room. You wonder how their faith will stand as the world changes around them. Hear what God speaks over your household: The children of thy servants shall continue, and their seed shall be established before thee. Lord, we bring our sons and daughters before Your throne tonight. Anchor their hearts in Your truth so they are not shaken. When their path grows difficult, guide their steps and preserve their faith. Establish our home in Your righteousness from this generation to the next. Give us peaceful hearts that leave their tomorrows in Your hands. Amen. Calm every quiet worry for our children tonight.

@@ -32,9 +32,9 @@ thumbnail_poster: ["CHILDREN CRYING", "HOSANNA", "PERFECTED PRAISE", "MATTHEW 21
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_cefb1a4ef6ba9eba.mp4"
 thumbnail_backdrop_id: "url:f473257a11ae3133ed3e65a0136530bfa15531a4b43009c4c235bba3036d691b"
-thumbnail_retry_after: "2026-12-23T10:59:42Z"
+thumbnail_retry_after: "2026-12-30T17:14:43Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Children shouting truth in the temple. Chief priests asked if Jesus heard them. And when the chief priests and scribes saw the wonderful things that he did, and the children crying in the temple, and saying, Hosanna to the son of David; they were sore displeased, And said unto him, Hearest thou what these say? And Jesus saith unto them, Yea; have ye never read, Out of the mouth of babes and sucklings thou hast perfected praise? Lord, let the simple faith of children fill every room we share today.

@@ -32,6 +32,7 @@ thumbnail_poster: ["LAY DOWN", "YOUR LABOR", "HE GIVES REST", "1 CHRONICLES 23:2
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_f8d78f25413c36db.mp4"
 thumbnail_backdrop_id: "url:29911421ee39fc8ab92178e8b01dbd8d2fe61374015aa445ff8ef03a70563ebd"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 This quiet room holds your unfinished labor. You carried today's weight as though tomorrow depended entirely on your strength. Hear the quiet promise of God: For David said, The LORD God of Israel hath given rest unto his people, that they may dwell in Jerusalem for ever: Lord, quiet my racing thoughts and still my hands. You have already granted rest to your people; teach my heart to dwell in it tonight. I surrender the burdens I cannot carry and the answers I do not have. Keep watch over my home and let me sleep securely in your presence. Amen. Sleep peacefully, trusting God with this quiet room and your unfinished labor.

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN GUIDING", "YOUR FAMILY", "FEELS HEAVY", "TONIGHT"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_967682d65c5c8dc3.mp4"
 thumbnail_backdrop_id: "url:fb48d5600b526d79ac3a0152b0424c4226f7cf3711ccbc67173ec51feb5ab8bc"
+thumbnail_retry_after: "2026-12-30T17:14:42Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Guiding your children feels heavy tonight. God's word reminds us, As ye know how we exhorted and comforted and charged every one of you, as a father doth his children, Lord, grant us quiet wisdom to shepherd the hearts entrusted to our care. When our strength wavers and patience runs thin, fill our speech with Your tender comfort. Help us encourage them in truth, lead them by example, and ground their steps in Your grace. Cover our household tonight with Your gentle presence, keeping every weary mind in safe repose. Anchor this home in Your unwavering love. Amen. When guiding your children feels heavy.

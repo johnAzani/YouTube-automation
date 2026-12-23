@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["BE THE FIRST", "TO BEGIN PRAISE", "NEHEMIAH 11:17", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_0d5711666f53011f.mp4"
 thumbnail_backdrop_id: "url:77b78ca703726a23946bc1fe2af336be7dcb29b5fbd75a85c058538d24faef8e"
+thumbnail_retry_after: "2026-12-30T17:14:52Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Someone must be the first to give thanks. Even when silence covers the room, your heart can initiate praise in this quiet moment. And Mattaniah the son of Micha, the son of Zabdi, the son of Asaph, was the principal to begin the thanksgiving in prayer: Lord, appoint my spirit to lead our home in simple gratitude today, regardless of circumstances. Teach me to offer praise first, opening doors of worship for others to step into comfortably. May my quiet voice raise thanksgiving before any complaint or worry takes root inside me. Thank You for putting a song of gladness in my mouth right now. Amen. Someone must be the first to give thanks.
