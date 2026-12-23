@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:04:42Z",
+  "generated_at": "2026-12-23T00:06:05Z",
   "monitor_generated_at": "2026-12-22T21:35:35.828677+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2006,
+    "published_total": 2007,
     "published_longform": 705,
-    "published_shorts": 1301,
-    "public_total": 2004,
+    "published_shorts": 1302,
+    "public_total": 2005,
     "queued_longform": 100,
-    "queued_shorts": 80,
+    "queued_shorts": 79,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 198,
+        "published_total": 199,
         "published_longform": 67,
-        "published_shorts": 131,
+        "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 198,
+        "public_total": 199,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONEXODUS16V15",
-        "title": "Pray This Exodus 16:15 Prayer for Open Doors & Provision | Morning Provision Unseen #Shorts",
+        "id": "SHORT-PROVISIONEXODUS16V32",
+        "title": "Pray This Exodus 16:32 Prayer for Open Doors & Provision | Will It Be Enough Today #Shorts",
         "format": "short",
-        "youtube_video_id": "WWJvTHCBnVI",
-        "watch_url": "https://www.youtube.com/shorts/WWJvTHCBnVI",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T20:41:34Z"
+        "youtube_video_id": "UjnzgBV-Dz4",
+        "watch_url": "https://www.youtube.com/shorts/UjnzgBV-Dz4",
+        "published_on": "2026-12-23",
+        "published_at": "2026-12-23T00:04:41Z"
       },
       "next_queued_longform": {
         "id": "1142",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONEXODUS16V32",
+      "slug": "short-provisionexodus16v32-stewardship-prayer",
+      "file": "short-provisionexodus16v32-stewardship-prayer.md",
+      "title": "Pray This Exodus 16:32 Prayer for Open Doors & Provision | Will It Be Enough Today #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T00:04:41Z",
+      "youtube_video_id": "UjnzgBV-Dz4",
+      "watch_url": "https://www.youtube.com/shorts/UjnzgBV-Dz4",
+      "youtu_be_url": "https://youtu.be/UjnzgBV-Dz4",
+      "shorts_url": "https://www.youtube.com/shorts/UjnzgBV-Dz4",
+      "studio_url": "https://studio.youtube.com/video/UjnzgBV-Dz4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UjnzgBV-Dz4/hqdefault.jpg",
+      "thumb_text": "GOD PROVIDES \u00b7 IN THE WILDERNESS",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 656
+    },
     {
       "id": "SHORT-HEALINGPHILIPPIANS2V26",
       "slug": "short-healingphilippians2v26-restoration-prayer",
@@ -50756,17 +50780,6 @@
         "file": "0000-short-provision2corinthians8v9.yml",
         "companion_longform_id": "",
         "scripture": "2 Corinthians 8:9",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionexodus16v32",
-        "file": "0000-short-provisionexodus16v32.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 16:32",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
