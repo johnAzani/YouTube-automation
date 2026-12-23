@@ -1,0 +1,291 @@
+{
+  "key": "short-healingluke10v34",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "BOUND UP",
+    "HIS WOUNDS"
+  ],
+  "poster": [
+    "THE OIL",
+    "THE WINE",
+    "THE CARE",
+    "THE INN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "warm golden sanctuary light peaceful room",
+    "calm river water flowing gently in sunlight",
+    "soft morning light on olive branches",
+    "peaceful empty wooden bench in gentle light",
+    "tranquil living waters flowing quietly",
+    "soft candlelight in quiet sanctuary",
+    "gentle morning light over quiet hills"
+  ],
+  "scenes": [
+    {
+      "a": "That bandage cannot hide the ache.",
+      "img": "short-healingluke10v34-scene-01.jpg",
+      "kicker": "THE WOUND",
+      "sub": "THAT BANDAGE CANNOT HIDE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You sit with a weariness that lingers after everyone else has gone home.",
+      "img": "short-healingluke10v34-scene-02.jpg",
+      "kicker": "THE QUIET",
+      "sub": "AFTER EVERYONE HAS GONE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the word given for your restoration today.",
+      "img": "short-healingluke10v34-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "GIVEN FOR RESTORATION",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And went to him, and bound up his wounds, pouring in oil and wine, and set him on his own beast, and brought him to an inn, and took care of him.",
+      "img": "short-healingluke10v34-scene-04.jpg",
+      "kicker": "LUKE 10:34",
+      "sub": "BOUND UP HIS WOUNDS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Lord, when our strength fails on the road, you draw near with patience.",
+      "img": "short-healingluke10v34-scene-05.jpg",
+      "kicker": "STRENGTH",
+      "sub": "WHEN OUR STRENGTH FAILS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Pour your healing oil over every hurt we carry in secret.",
+      "img": "short-healingluke10v34-scene-06.jpg",
+      "kicker": "HEALING OIL",
+      "sub": "OVER EVERY SECRET HURT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That bandage cannot hide the ache.",
+      "img": "short-healingluke10v34-scene-07.jpg",
+      "kicker": "AMEN",
+      "sub": "THAT BANDAGE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That bandage cannot hide the ache."
+    ],
+    [
+      3,
+      9,
+      "You sit with a weariness that lingers after everyone else has gone home."
+    ],
+    [
+      9,
+      15,
+      "Listen to the word given for your restoration today."
+    ],
+    [
+      15,
+      27,
+      "And went to him, and bound up his wounds, pouring in oil and wine, and set him on his own beast, and brought him to an inn, and took care of him."
+    ],
+    [
+      27,
+      36,
+      "Lord, when our strength fails on the road, you draw near with patience."
+    ],
+    [
+      36,
+      45,
+      "Pour your healing oil over every hurt we carry in secret."
+    ],
+    [
+      45,
+      50,
+      "Amen. That bandage cannot hide the ache."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT BANDAGE",
+        "CANNOT HIDE"
+      ],
+      "ACHE",
+      "LUKE 10 : 34"
+    ],
+    [
+      3,
+      9,
+      [
+        "YOU SIT WITH",
+        "A WEARINESS THAT LINGERS"
+      ],
+      "LINGERS",
+      "LUKE 10 : 34"
+    ],
+    [
+      9,
+      15,
+      [
+        "LISTEN TO",
+        "THE WORD"
+      ],
+      "RESTORATION",
+      "LUKE 10 : 34"
+    ],
+    [
+      15,
+      27,
+      [
+        "BOUND UP HIS WOUNDS",
+        "POURING IN OIL"
+      ],
+      "WOUNDS",
+      "LUKE 10 : 34"
+    ],
+    [
+      27,
+      36,
+      [
+        "STRENGTH FAILS",
+        "ON THE ROAD"
+      ],
+      "PATIENCE",
+      "LUKE 10 : 34"
+    ],
+    [
+      36,
+      45,
+      [
+        "YOUR HEALING OIL",
+        "OVER EVERY HURT"
+      ],
+      "SECRET",
+      "LUKE 10 : 34"
+    ],
+    [
+      45,
+      50,
+      [
+        "AMEN",
+        "THAT BANDAGE"
+      ],
+      "ACHE",
+      "LUKE 10 : 34"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That bandage cannot hide the ache.",
+      "kind": "phrase",
+      "words": [
+        "BANDAGE",
+        "ACHE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You sit with a weariness that lingers after everyone else has gone home.",
+      "kind": "phrase",
+      "words": [
+        "WEARINESS",
+        "LINGERS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to the word given for your restoration today.",
+      "kind": "phrase",
+      "words": [
+        "WORD",
+        "RESTORATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And went to him, and bound up his wounds, pouring in oil and wine, and set him on his own beast, and brought him to an inn, and took care of him.",
+      "kind": "phrase",
+      "words": [
+        "BOUND",
+        "WOUNDS",
+        "OIL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when our strength fails on the road, you draw near with patience.",
+      "kind": "phrase",
+      "words": [
+        "STRENGTH",
+        "PATIENCE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Pour your healing oil over every hurt we carry in secret.",
+      "kind": "phrase",
+      "words": [
+        "HEALING",
+        "OIL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That bandage cannot hide the ache.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "ACHE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 10:34",
+  "scripture_translation": "kjv"
+}

@@ -1,0 +1,239 @@
+{
+  "key": "short-healingmark6v55",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "THE WEIGHT YOU CARRY",
+    "HEALING IN THE STILLNESS"
+  ],
+  "poster": [
+    "THE BURDEN REMAINS",
+    "PRAYER FOR RESTORATION",
+    "FINDING GOD'S PEACE",
+    "MARK 6:55"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "calm turquoise lake reflection",
+    "soft golden morning light sanctuary",
+    "glowing white dove silhouette peace",
+    "gentle flowing mountain stream rocks",
+    "soft dappled forest floor light",
+    "still waters at sunset"
+  ],
+  "scenes": [
+    {
+      "a": "The weight you carry is still here.",
+      "img": "short-healingmark6v55-scene-01.jpg",
+      "kicker": "THE HEAVY BURDEN",
+      "sub": "THE WEIGHT YOU CARRY IS STILL HERE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You feel the edges of it pressing against your thoughts during these quiet hours.",
+      "img": "short-healingmark6v55-scene-02.jpg",
+      "kicker": "THE QUIET HOURS",
+      "sub": "YOU FEEL THE EDGES OF IT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "In the gospel, it is written: And ran through that whole region round about, and began to carry about in beds those that were sick, where they heard he was.",
+      "img": "short-healingmark6v55-scene-03.jpg",
+      "kicker": "THE ANCIENT WORD",
+      "sub": "MARK 6:55",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, these weary hearts are brought before you now, seeking the same touch of restoration.",
+      "img": "short-healingmark6v55-scene-04.jpg",
+      "kicker": "A DIRECT PETITION",
+      "sub": "SEEKING THE SAME TOUCH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We lay down the exhaustion of our bodies and the restless concern of our minds.",
+      "img": "short-healingmark6v55-scene-05.jpg",
+      "kicker": "LAYING IT DOWN",
+      "sub": "LAY DOWN THE EXHAUSTION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Grant us your peace that sustains us through the day, amen, for the weight you carry.",
+      "img": "short-healingmark6v55-scene-06.jpg",
+      "kicker": "SUSTAINED BY PEACE",
+      "sub": "GRANT US YOUR PEACE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The weight you carry is still here."
+    ],
+    [
+      3,
+      10,
+      "You feel the edges of it pressing against your thoughts during these quiet hours."
+    ],
+    [
+      10,
+      24,
+      "In the gospel, it is written: And ran through that whole region round about, and began to carry about in beds those that were sick, where they heard he was."
+    ],
+    [
+      24,
+      35,
+      "Lord, these weary hearts are brought before you now, seeking the same touch of restoration."
+    ],
+    [
+      35,
+      45,
+      "We lay down the exhaustion of our bodies and the restless concern of our minds."
+    ],
+    [
+      45,
+      55,
+      "Grant us your peace that sustains us through the day, amen, for the weight you carry."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE WEIGHT",
+        "YOU CARRY",
+        "IS STILL HERE"
+      ],
+      [
+        "WEIGHT",
+        "STILL HERE"
+      ],
+      "MARK 6:55"
+    ],
+    [
+      3,
+      10,
+      [
+        "EDGES OF IT",
+        "PRESSING AGAINST",
+        "QUIET HOURS"
+      ],
+      [
+        "PRESSING",
+        "QUIET"
+      ],
+      "MARK 6:55"
+    ],
+    [
+      10,
+      24,
+      [
+        "AND RAN THROUGH",
+        "THAT WHOLE REGION",
+        "CARRY ABOUT IN BEDS",
+        "THOSE THAT WERE SICK"
+      ],
+      [
+        "CARRY",
+        "SICK"
+      ],
+      "MARK 6:55"
+    ],
+    [
+      24,
+      35,
+      [
+        "WEARY HEARTS",
+        "BEFORE YOU",
+        "SEEKING RESTORATION"
+      ],
+      [
+        "WEARY",
+        "RESTORATION"
+      ],
+      "MARK 6:55"
+    ],
+    [
+      35,
+      45,
+      [
+        "LAY DOWN",
+        "THE EXHAUSTION",
+        "RESTLESS CONCERN"
+      ],
+      [
+        "EXHAUSTION",
+        "RESTLESS"
+      ],
+      "MARK 6:55"
+    ],
+    [
+      45,
+      55,
+      [
+        "GRANT US PEACE",
+        "SUSTAINS US",
+        "AMEN",
+        "WEIGHT YOU CARRY"
+      ],
+      [
+        "PEACE",
+        "AMEN"
+      ],
+      "MARK 6:55"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The weight you carry is still here.",
+      "kind": "phrase",
+      "words": [
+        "WEIGHT",
+        "STILL HERE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, these weary hearts are brought before you now, seeking the same touch of restoration.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "RESTORATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Mark 6:55",
+  "scripture_translation": "kjv"
+}
