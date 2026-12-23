@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:00:27Z",
+  "generated_at": "2026-12-23T21:15:14Z",
   "monitor_generated_at": "2026-12-23T19:11:09.679477+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2049,
-    "published_longform": 714,
-    "published_shorts": 1335,
-    "public_total": 2047,
-    "queued_longform": 95,
-    "queued_shorts": 72,
+    "published_total": 2051,
+    "published_longform": 715,
+    "published_shorts": 1336,
+    "public_total": 2049,
+    "queued_longform": 94,
+    "queued_shorts": 71,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -562,28 +562,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 187,
-        "published_longform": 63,
-        "published_shorts": 124,
-        "thumbnail_pending": 187,
-        "public_total": 187,
-        "queued_longform": 7,
+        "published_total": 189,
+        "published_longform": 64,
+        "published_shorts": 125,
+        "thumbnail_pending": 189,
+        "public_total": 189,
+        "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GARDENNEHEMIAH11V17",
-        "title": "Pray This Nehemiah 11:17 Prayer of Thanksgiving | Someone Must Begin Thanksgiving #Shorts",
-        "format": "short",
-        "youtube_video_id": "Cht1ygHFDfI",
-        "watch_url": "https://www.youtube.com/shorts/Cht1ygHFDfI",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T15:24:22Z"
-      },
-      "next_queued_longform": {
         "id": "0763",
         "title": "Calling Upon His Name in Every Season: Psalm 105:1-5",
-        "words": 1476,
+        "format": "longform",
+        "youtube_video_id": "XygFVZzwHOI",
+        "watch_url": "https://youtu.be/XygFVZzwHOI",
+        "published_on": "2026-12-23",
+        "published_at": "2026-12-23T21:14:00Z"
+      },
+      "next_queued_longform": {
+        "id": "0764",
+        "title": "When Praise Is Hard: Revelation 5:9-10 | The Praise Garden",
+        "words": 1475,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0763",
+      "slug": "calling-upon-his-name-psalm-105-1-5",
+      "file": "0763-calling-upon-his-name-psalm-105-1-5.md",
+      "title": "Calling Upon His Name in Every Season: Psalm 105:1-5",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T21:14:00Z",
+      "youtube_video_id": "XygFVZzwHOI",
+      "watch_url": "https://youtu.be/XygFVZzwHOI",
+      "youtu_be_url": "https://youtu.be/XygFVZzwHOI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/XygFVZzwHOI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XygFVZzwHOI/hqdefault.jpg",
+      "thumb_text": "SING UNTO HIM, SING",
+      "thumbnail_pending": true,
+      "duration_label": "9m 42s",
+      "words": 1476
+    },
     {
       "id": "1108",
       "slug": "rest-for-a-restless-mind-leviticus-26-6-the-secret-place",
@@ -805,6 +829,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 634
+    },
+    {
+      "id": "SHORT-GARDENNEHEMIAH12V46",
+      "slug": "short-gardennehemiah12v46-thanksgiving-prayer",
+      "file": "short-gardennehemiah12v46-thanksgiving-prayer.md",
+      "title": "Pray This Nehemiah 12:46 Prayer of Thanksgiving | Waiting To Be Released #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:24:34Z",
+      "youtube_video_id": "RGBkFX4o_0I",
+      "watch_url": "https://www.youtube.com/shorts/RGBkFX4o_0I",
+      "youtu_be_url": "https://youtu.be/RGBkFX4o_0I",
+      "shorts_url": "https://www.youtube.com/shorts/RGBkFX4o_0I",
+      "studio_url": "https://studio.youtube.com/video/RGBkFX4o_0I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/RGBkFX4o_0I/hqdefault.jpg",
+      "thumb_text": "THE ANCIENT SONG \u00b7 STILL ECHOES NOW",
+      "thumbnail_pending": true,
+      "duration_label": "42s",
+      "words": 653
     },
     {
       "id": "SHORT-MIDDAYPHILIPPIANS2V4",
@@ -50009,19 +50057,6 @@
         "words": 1317
       },
       {
-        "id": "0763",
-        "slug": "calling-upon-his-name-psalm-105-1-5",
-        "file": "0763-calling-upon-his-name-psalm-105-1-5.md",
-        "title": "Calling Upon His Name in Every Season: Psalm 105:1-5",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1476
-      },
-      {
         "id": "0764",
         "slug": "when-praise-is-hard-to-find-revelation-5-9-10",
         "file": "0764-when-praise-is-hard-to-find-revelation-5-9-10.md",
@@ -51184,17 +51219,6 @@
         "file": "0000-short-gardenluke2v20.yml",
         "companion_longform_id": "",
         "scripture": "Luke 2:20",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardennehemiah12v46",
-        "file": "0000-short-gardennehemiah12v46.yml",
-        "companion_longform_id": "",
-        "scripture": "Nehemiah 12:46",
         "channel": "prayer9",
         "channel_name": "The Praise Garden",
         "status": "approved",

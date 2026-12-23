@@ -2,7 +2,7 @@
 id: '0763'
 title: 'Calling Upon His Name in Every Season: Psalm 105:1-5'
 slug: calling-upon-his-name-psalm-105-1-5
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -76,6 +76,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-23"
+published_at: "2026-12-23T21:14:00Z"
+youtube_video_id: "XygFVZzwHOI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:66b3c2f39007bc657c4cac892171c7a406a94f139f34f540bcb5088b7b01a68c", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:8d33b3aa3f06e07e823f655f8af947e0db0132173a3583fb1511e390aa5c19b2", "sha256:93d8a1eeb9a577737c68f4209e632701348a0fc8ec19549003e6545106aa9b60", "sha256:f308642b796a4b4fe5e9c36d2935d938e089b4873aa85c1850d6d9038b1ff8ba", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588", "url:b3c51626367c75d6e1739a62fc0629b36daec36f0e67ef45217b49b397ed23b0", "url:c34b5cfc59ee953a4f00fe654b34ec276cb619dd695a2494488ea681ee48a535", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:d9b23dd41deb8c7164a8a3222b4b68a9f29ff02c1f350efb3febe9bf5afa397c"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 582.15
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
