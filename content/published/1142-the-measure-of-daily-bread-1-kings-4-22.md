@@ -2,7 +2,7 @@
 id: '1142'
 title: "Sustained Through the Workday: 1 Kings 4:22 | The Provision Table"
 slug: the-measure-of-daily-bread-1-kings-4-22
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-23"
+published_at: "2026-12-23T11:29:55Z"
+youtube_video_id: "SVeG7ISH0ng"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:7addb3d6cc6a27be7fc6f912c5b8ccb18e955b82c411f0e3d8eb5097b62d8ab1", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:c6878942da460cd334233d3e16ba56db08cf6053376b87e9345ef5ebb7b00650", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "url:2f417c56856c5a7d0f3a6617469e138bd51fd0c0fcbcf0ea32d332dd88c1b95e", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:708372ab4e2a83b8ff2d4de0a62def59db30141b48b0cc1747f4b9765a8ce2e1", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 536.03
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_15b0313098157de2.jpg"
+thumbnail_backdrop_id: "url:708372ab4e2a83b8ff2d4de0a62def59db30141b48b0cc1747f4b9765a8ce2e1"
 ---
 
 ## Scene 1 — Approaching the Prepared Table at Daybreak
