@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:10:43Z",
+  "generated_at": "2026-12-23T15:11:13Z",
   "monitor_generated_at": "2026-12-23T13:50:27.693720+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2027,
+    "published_total": 2028,
     "published_longform": 709,
-    "published_shorts": 1318,
-    "public_total": 2025,
+    "published_shorts": 1319,
+    "public_total": 2026,
     "queued_longform": 100,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 232,
+        "published_total": 233,
         "published_longform": 83,
-        "published_shorts": 149,
+        "published_shorts": 150,
         "thumbnail_pending": 0,
-        "public_total": 231,
+        "public_total": 232,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MORNINGJOHN21V12",
-        "title": "Say This John 21:12 Prayer for Fresh Start at Sunrise | Heavy At Sunrise #Shorts",
+        "id": "SHORT-MORNINGJOHN21V4",
+        "title": "Say This John 21:4 Prayer for Fresh Start at Sunrise | When You Have Nothing To Show #Shorts",
         "format": "short",
-        "youtube_video_id": "XiJFsvzFH7w",
-        "watch_url": "https://www.youtube.com/shorts/XiJFsvzFH7w",
+        "youtube_video_id": "eVElJk-PHv0",
+        "watch_url": "https://www.youtube.com/shorts/eVElJk-PHv0",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T10:32:29Z"
+        "published_at": "2026-12-23T15:09:42Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGJOHN21V4",
+      "slug": "short-morningjohn21v4-sunrise-prayer",
+      "file": "short-morningjohn21v4-sunrise-prayer.md",
+      "title": "Say This John 21:4 Prayer for Fresh Start at Sunrise | When You Have Nothing To Show #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T15:09:42Z",
+      "youtube_video_id": "eVElJk-PHv0",
+      "watch_url": "https://www.youtube.com/shorts/eVElJk-PHv0",
+      "youtu_be_url": "https://youtu.be/eVElJk-PHv0",
+      "shorts_url": "https://www.youtube.com/shorts/eVElJk-PHv0",
+      "studio_url": "https://studio.youtube.com/video/eVElJk-PHv0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/eVElJk-PHv0/hqdefault.jpg",
+      "thumb_text": "EMPTY NETS \u00b7 MORNING LIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 655
+    },
     {
       "id": "SHORT-1CHRONICLES23V25",
       "slug": "short-1chronicles23v25-pre-sleep-prayer",
@@ -51249,17 +51273,6 @@
         "file": "0000-short-morningjohn1v14.yml",
         "companion_longform_id": "",
         "scripture": "John 1:14",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningjohn21v4",
-        "file": "0000-short-morningjohn21v4.yml",
-        "companion_longform_id": "",
-        "scripture": "John 21:4",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
