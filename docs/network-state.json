@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:30:00Z",
+  "generated_at": "2026-12-23T20:37:19Z",
   "monitor_generated_at": "2026-12-23T19:11:09.679477+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2042,
+    "published_total": 2043,
     "published_longform": 711,
-    "published_shorts": 1331,
-    "public_total": 2040,
+    "published_shorts": 1332,
+    "public_total": 2041,
     "queued_longform": 98,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 188,
+        "published_total": 189,
         "published_longform": 64,
-        "published_shorts": 124,
-        "thumbnail_pending": 0,
-        "public_total": 188,
+        "published_shorts": 125,
+        "thumbnail_pending": 1,
+        "public_total": 189,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDDEUTERONOMY34V9",
-        "title": "Pray This Deuteronomy 34:9 Prayer for God's Guidance | Trusting The Path #Shorts",
+        "id": "SHORT-GUIDEDEZRA7V10",
+        "title": "Pray This Ezra 7:10 Prayer for God's Guidance | Before Your Next Decision #Shorts",
         "format": "short",
-        "youtube_video_id": "yiplXXYk2ek",
-        "watch_url": "https://www.youtube.com/shorts/yiplXXYk2ek",
+        "youtube_video_id": "kmOS908QibI",
+        "watch_url": "https://www.youtube.com/shorts/kmOS908QibI",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T15:28:07Z"
+        "published_at": "2026-12-23T20:36:08Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedezra7v10",
-        "scripture": "Ezra 7:10",
+        "short": "short-guidedhebrews5v14",
+        "scripture": "Hebrews 5:14",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDEZRA7V10",
+      "slug": "short-guidedezra7v10-guidance-prayer",
+      "file": "short-guidedezra7v10-guidance-prayer.md",
+      "title": "Pray This Ezra 7:10 Prayer for God's Guidance | Before Your Next Decision #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:36:08Z",
+      "youtube_video_id": "kmOS908QibI",
+      "watch_url": "https://www.youtube.com/shorts/kmOS908QibI",
+      "youtu_be_url": "https://youtu.be/kmOS908QibI",
+      "shorts_url": "https://www.youtube.com/shorts/kmOS908QibI",
+      "studio_url": "https://studio.youtube.com/video/kmOS908QibI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kmOS908QibI/hqdefault.jpg",
+      "thumb_text": "BEFORE YOU LEAD OR \u00b7 ACT",
+      "thumbnail_pending": true,
+      "duration_label": "45s",
+      "words": 626
+    },
     {
       "id": "SHORT-SHIELDGENESIS31V5",
       "slug": "short-shieldgenesis31v5-protection-prayer",
@@ -51126,17 +51150,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedezra7v10",
-        "file": "0000-short-guidedezra7v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezra 7:10",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedhebrews5v14",
