@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:39:47Z",
+  "generated_at": "2026-12-23T16:06:16Z",
   "monitor_generated_at": "2026-12-23T13:50:27.693720+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2035,
-    "published_longform": 710,
-    "published_shorts": 1325,
-    "public_total": 2033,
-    "queued_longform": 99,
-    "queued_shorts": 80,
+    "published_total": 2037,
+    "published_longform": 711,
+    "published_shorts": 1326,
+    "public_total": 2035,
+    "queued_longform": 98,
+    "queued_shorts": 79,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -300,33 +300,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 195,
-        "published_longform": 71,
-        "published_shorts": 124,
-        "thumbnail_pending": 195,
-        "public_total": 195,
-        "queued_longform": 8,
+        "published_total": 197,
+        "published_longform": 72,
+        "published_shorts": 125,
+        "thumbnail_pending": 197,
+        "public_total": 197,
+        "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-FAMILYLUKE2V48",
-        "title": "Pray This Luke 2:48 Family Prayer Over Your Home | When Quiet Worry Enters #Shorts",
-        "format": "short",
-        "youtube_video_id": "l05TBn1NOO4",
-        "watch_url": "https://www.youtube.com/shorts/l05TBn1NOO4",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T10:31:43Z"
-      },
-      "next_queued_longform": {
         "id": "1165",
         "title": "Calling Upon God As Father: Jeremiah 3:19 | The Family Altar",
-        "words": 1556,
+        "format": "longform",
+        "youtube_video_id": "_NJJM9nG2ao",
+        "watch_url": "https://youtu.be/_NJJM9nG2ao",
+        "published_on": "2026-12-23",
+        "published_at": "2026-12-23T16:04:58Z"
+      },
+      "next_queued_longform": {
+        "id": "1166",
+        "title": "Bringing Joy to Your Parents: Proverbs 23:25 | The Family Altar",
+        "words": 1070,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family1thessalonians2v11",
-        "scripture": "1 Thessalonians 2:11",
+        "short": "short-familyluke2v6",
+        "scripture": "Luke 2:6-7",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1165",
+      "slug": "calling-upon-god-as-father-jeremiah-3-19",
+      "file": "1165-calling-upon-god-as-father-jeremiah-3-19.md",
+      "title": "Calling Upon God As Father: Jeremiah 3:19 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T16:04:58Z",
+      "youtube_video_id": "_NJJM9nG2ao",
+      "watch_url": "https://youtu.be/_NJJM9nG2ao",
+      "youtu_be_url": "https://youtu.be/_NJJM9nG2ao",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_NJJM9nG2ao/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_NJJM9nG2ao/hqdefault.jpg",
+      "thumb_text": "CALL ME MY FATHER",
+      "thumbnail_pending": true,
+      "duration_label": "11m 01s",
+      "words": 1556
+    },
+    {
       "id": "2039",
       "slug": "when-your-own-will-is-not-enough-philippians-2-13",
       "file": "2039-when-your-own-will-is-not-enough-philippians-2-13.md",
@@ -901,6 +925,30 @@
       "thumbnail_pending": false,
       "duration_label": "43s",
       "words": 633
+    },
+    {
+      "id": "SHORT-FAMILY1THESSALONIANS2V11",
+      "slug": "short-family1thessalonians2v11-household-prayer",
+      "file": "short-family1thessalonians2v11-household-prayer.md",
+      "title": "Pray This 1 Thessalonians 2:11 Family Prayer Over Your Home | Rest Over Every Room #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T15:09:02Z",
+      "youtube_video_id": "3ql4WDRLwsQ",
+      "watch_url": "https://www.youtube.com/shorts/3ql4WDRLwsQ",
+      "youtu_be_url": "https://youtu.be/3ql4WDRLwsQ",
+      "shorts_url": "https://www.youtube.com/shorts/3ql4WDRLwsQ",
+      "studio_url": "https://studio.youtube.com/video/3ql4WDRLwsQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3ql4WDRLwsQ/hqdefault.jpg",
+      "thumb_text": "WHEN GUIDING \u00b7 YOUR FAMILY",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 671
     },
     {
       "id": "SHORT-MIDNIGHTGENESIS1V16",
@@ -50336,19 +50384,6 @@
         "words": 1092
       },
       {
-        "id": "1165",
-        "slug": "calling-upon-god-as-father-jeremiah-3-19",
-        "file": "1165-calling-upon-god-as-father-jeremiah-3-19.md",
-        "title": "Calling Upon God As Father: Jeremiah 3:19 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1556
-      },
-      {
         "id": "1166",
         "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-25",
         "file": "1166-the-joy-of-parenting-in-gods-wisdom-proverbs-23-25.md",
@@ -50818,17 +50853,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-family1thessalonians2v11",
-        "file": "0000-short-family1thessalonians2v11.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Thessalonians 2:11",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyluke2v6",
         "file": "0000-short-familyluke2v6.yml",
