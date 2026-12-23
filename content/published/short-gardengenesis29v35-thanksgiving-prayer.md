@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GOD IN THE WAITING", "THE POWER OF PRAISE", "A PRAYER OF GENESIS", "FINDING HIS GRACE"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_d5e307e18d1b130b.mp4"
 thumbnail_backdrop_id: "url:feb184d7cd9801c8a76fce64c67713e8c6bd90708fcb3c595eebdfe7e30008e7"
+thumbnail_retry_after: "2026-12-30T01:10:42Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That heavy expectation is weighing you down. It feels like a long road without a destination. Hear the word of the Lord today. And she conceived again, and bare a son: and she said, Now will I praise the LORD: therefore she called his name Judah; and left bearing. Lord, help me to praise You in the middle of my own unfinished stories. When the outcome is unclear, anchor my heart in Your constant love. Let praise be the first thing I offer, even when my hands feel empty. Amen. That heavy expectation is weighing you down.

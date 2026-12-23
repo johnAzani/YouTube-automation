@@ -32,6 +32,7 @@ thumbnail_poster: ["GOD KEEPS HIS", "WORD", "REST FOR YOUR SOUL", "THE SECRET PL
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_3ba0a0fef06574b1.mp4"
 thumbnail_backdrop_id: "url:db1d0bee6efafab50d2be46b5b91f3b95d3115a3cd14db7770831ec8207418f1"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The unfinished tasks remain waiting on your desk. Those lingering burdens seem to grow in the dark. Hear the promise of 1 Kings 8:56. Blessed be the LORD, that hath given rest unto his people Israel, according to all that he promised: there hath not failed one word of all his good promise, which he promised by the hand of Moses his servant. Lord, remind me that your word is steady when my life feels unsteady. Help me lay down these tasks knowing you are already working. I trust your timing and your care. Amen. The unfinished tasks remain.

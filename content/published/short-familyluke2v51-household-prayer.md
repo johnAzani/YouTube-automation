@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["COVER YOUR HOME", "IN PRAYER WITH", "LUKE 2:51", "THE FAMILY ALTAR"]
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_c81ce3874ed88f9c.mp4"
 thumbnail_backdrop_id: "url:8ea461bf087e6fe8b585eceae5b5c25f08e6f0d6307022b836c735fc40657918"
+thumbnail_retry_after: "2026-12-30T01:10:35Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The kitchen is quiet now. You sit with the long day behind you and wonder if the unseen labor of raising your family truly matters. Scripture reminds us of ordinary obedience in a quiet home. And he went down with them, and came to Nazareth, and was subject unto them: but his mother kept all these sayings in her heart. Lord, give us grace to honor the quiet places you have placed us. Help us treasure what matters most as we keep walking in your truth. Amen. The kitchen is quiet now.
