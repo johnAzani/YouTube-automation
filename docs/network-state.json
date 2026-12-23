@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:50:50Z",
+  "generated_at": "2026-12-23T20:51:23Z",
   "monitor_generated_at": "2026-12-23T19:11:09.679477+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2045,
-    "published_longform": 712,
-    "published_shorts": 1333,
-    "public_total": 2043,
-    "queued_longform": 97,
-    "queued_shorts": 74,
+    "published_total": 2047,
+    "published_longform": 713,
+    "published_shorts": 1334,
+    "public_total": 2045,
+    "queued_longform": 96,
+    "queued_shorts": 73,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -368,28 +368,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 197,
-        "published_longform": 73,
-        "published_shorts": 124,
+        "published_total": 199,
+        "published_longform": 74,
+        "published_shorts": 125,
         "thumbnail_pending": 0,
-        "public_total": 197,
-        "queued_longform": 6,
+        "public_total": 199,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 10
       },
       "latest_video": {
-        "id": "SHORT-HEALINGACTS9V39",
-        "title": "Pray This Acts 9:39 Healing Prayer for Peace & Strength | That Weighed Heart #Shorts",
-        "format": "short",
-        "youtube_video_id": "DLp9e5sjGqw",
-        "watch_url": "https://www.youtube.com/shorts/DLp9e5sjGqw",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T15:15:16Z"
-      },
-      "next_queued_longform": {
         "id": "2087",
         "title": "Carrying Grief Through the Night: Psalm 31:9 | The Healing Balm",
-        "words": 1388,
+        "format": "longform",
+        "youtube_video_id": "N7B97Dv7Y_Y",
+        "watch_url": "https://youtu.be/N7B97Dv7Y_Y",
+        "published_on": "2026-12-23",
+        "published_at": "2026-12-23T20:49:57Z"
+      },
+      "next_queued_longform": {
+        "id": "2088",
+        "title": "Finding Comfort When No One Understands: Psalm 69:20",
+        "words": 1412,
         "status": "approved"
       },
       "next_queued_short": {
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "2087",
+      "slug": "when-grief-drains-the-body-psalm-31-9",
+      "file": "2087-when-grief-drains-the-body-psalm-31-9.md",
+      "title": "Carrying Grief Through the Night: Psalm 31:9 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:49:57Z",
+      "youtube_video_id": "N7B97Dv7Y_Y",
+      "watch_url": "https://youtu.be/N7B97Dv7Y_Y",
+      "youtu_be_url": "https://youtu.be/N7B97Dv7Y_Y",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/N7B97Dv7Y_Y/edit",
+      "thumb_url": "https://i.ytimg.com/vi/N7B97Dv7Y_Y/hqdefault.jpg",
+      "thumb_text": "GRIEF DRAINS THE BODY",
+      "thumbnail_pending": false,
+      "duration_label": "9m 51s",
+      "words": 1388
+    },
+    {
       "id": "1017",
       "slug": "when-you-wake-up-heavy-jonah-1-6",
       "file": "1017-when-you-wake-up-heavy-jonah-1-6.md",
@@ -805,6 +829,30 @@
       "thumbnail_pending": false,
       "duration_label": "50s",
       "words": 646
+    },
+    {
+      "id": "SHORT-HEALINGJOB16V5",
+      "slug": "short-healingjob16v5-restoration-prayer",
+      "file": "short-healingjob16v5-restoration-prayer.md",
+      "title": "Pray This Job 16:5 Healing Prayer for Peace & Strength | God Brings Gentle Comfort #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:12:43Z",
+      "youtube_video_id": "YeHNDxTTnkI",
+      "watch_url": "https://www.youtube.com/shorts/YeHNDxTTnkI",
+      "youtu_be_url": "https://youtu.be/YeHNDxTTnkI",
+      "shorts_url": "https://www.youtube.com/shorts/YeHNDxTTnkI",
+      "studio_url": "https://studio.youtube.com/video/YeHNDxTTnkI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YeHNDxTTnkI/hqdefault.jpg",
+      "thumb_text": "HEAVY SORROW \u00b7 LEAVES YOU SILENT",
+      "thumbnail_pending": false,
+      "duration_label": "61s",
+      "words": 649
     },
     {
       "id": "SHORT-FAMILYPHILEMON1V7",
@@ -50953,19 +51001,6 @@
         "words": 1740
       },
       {
-        "id": "2087",
-        "slug": "when-grief-drains-the-body-psalm-31-9",
-        "file": "2087-when-grief-drains-the-body-psalm-31-9.md",
-        "title": "Carrying Grief Through the Night: Psalm 31:9 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1388
-      },
-      {
         "id": "2088",
         "slug": "finding-comfort-when-no-one-understands-psalm-69-20-the-healing-balm",
         "file": "2088-finding-comfort-when-no-one-understands-psalm-69-20-the-healing-balm.md",
@@ -51268,17 +51303,6 @@
         "file": "0000-short-healinghebrews4v15.yml",
         "companion_longform_id": "",
         "scripture": "Hebrews 4:15-16",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingjob16v5",
-        "file": "0000-short-healingjob16v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 16:5",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
