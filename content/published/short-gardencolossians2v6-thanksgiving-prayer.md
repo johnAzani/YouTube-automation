@@ -32,9 +32,9 @@ thumbnail_poster: ["STILL HERE", "ROOTED IN HIM", "WALKING IN FAITH", "ABOUNDING
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_b86505500b42e784.mp4"
 thumbnail_backdrop_id: "url:ca9a929a69123a62954a3112c9584f7bea58e119a04163cae1d31caa6633a460"
-thumbnail_retry_after: "2026-12-23T02:24:33Z"
+thumbnail_retry_after: "2026-12-30T03:19:25Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 The unsettled thoughts keep returning again. As ye have therefore received Christ Jesus the Lord, so walk ye in him: Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving. Lord, help me to sink my roots deep into your goodness when the winds shift. Even if this day feels uncertain, I choose to see your grace everywhere I look. Keep my heart abounding with thanksgiving as I walk through the uncertainty today. Amen. The unsettled thoughts keep returning again.

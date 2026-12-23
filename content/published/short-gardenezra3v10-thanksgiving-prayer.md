@@ -32,9 +32,9 @@ thumbnail_poster: ["UNFINISHED", "BEGINNINGS", "PRAISING GOD BEFORE", "COMPLETIO
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_c0319a4c342fbfd6.mp4"
 thumbnail_backdrop_id: "url:fef026e682f2330fd1a625e7762ebf6808c911833123fc867f8dc183f5c6be85"
-thumbnail_retry_after: "2026-12-23T02:24:34Z"
+thumbnail_retry_after: "2026-12-30T03:19:26Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You are looking at an unfinished beginning today. When only the foundation is laid, we give thanks. Hear the word of the Lord from Ezra: And they sang together by course in praising and giving thanks unto the LORD; because he is good, for his mercy endureth for ever toward Israel. And all the people shouted with a great shout, when they praised the LORD, because the foundation of the house of the LORD was laid. Lord, we praise You for small beginnings and unseen progress. Teach us to sing of Your goodness while the work is still starting. Thank You for Your everlasting mercy over every foundation. Amen. You are looking at an unfinished beginning today.
