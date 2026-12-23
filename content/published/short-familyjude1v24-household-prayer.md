@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["HE IS ABLE", "TO KEEP YOU", "FROM FALLING", "JUDE 1:24-25"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-23T08:09:18Z"
+thumbnail_retry_after: "2026-12-30T10:30:01Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 4
+thumbnail_attempts: 5
 ---
 
 Your quiet fear of stumbling today is real. When you carry the weight of your household and worry you will slip, remember what is written in Jude. Now unto him that is able to keep you from falling, and to present you faultless before the presence of his glory with exceeding joy, To the only wise God our Savior, be glory and majesty, dominion and power, both now and ever. Amen. Lord, guard our home when our strength falters. Hold our children and keep our steps steady in your truth. We rest our family in your keeping power. Amen, for your quiet fear of stumbling.
