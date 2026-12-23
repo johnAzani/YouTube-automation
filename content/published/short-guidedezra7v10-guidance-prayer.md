@@ -26,12 +26,13 @@ short_visual_fingerprints: ["sha256:23d5bc0403a8f00a5e95f0180914c87d2192081a557d
 narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
-thumbnail_pending: true
-thumbnail_error: "unverified: thumbnails=default,high,medium"
-thumbnail_poster: ["BEFORE YOU LEAD OR", "ACT", "PREPARE YOUR HEART", "FIRST", "EZRA 7:10 WISDOM PRAYER", "THE GUIDED PATH"]
+thumbnail_pending: false
+thumbnail_poster: ["BEFORE YOU LEAD OR", "ACT", "PREPARE YOUR HEART", "FIRST"]
 thumbnail_kicker: "HE SHALL DIRECT THY PATHS"
-thumbnail_plate: "video:pixabay_94d1c5ffbb2d3352.mp4"
-thumbnail_backdrop_id: "url:c982e9a65f8ccce618db22791d297cf2e8b69b671e70b295e19a5975aa375e49"
+thumbnail_plate: "short-prayer-scene-05.jpg"
+thumbnail_backdrop_id: "plate:short-prayer-scene-05.jpg"
+thumbnail_revision: "shorts-poster-v1"
+thumbnail_attempts: 0
 ---
 
 Your next decision requires a prepared heart. Before you speak or act, ground your spirit in the truth of God's Word. Ezra 7:10 says, For Ezra had prepared his heart to seek the law of the LORD, and to do it, and to teach in Israel statutes and judgments. Lord, quiet my restless ambition so I may seek Your wisdom first. Help me not only understand Your commandments, but walk in them faithfully every day. Give me clarity before I lead, and discernment before I speak into another life. In Jesus' name, Amen. Prepare my heart for this next decision.

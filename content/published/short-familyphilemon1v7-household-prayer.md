@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN CARES WEIGH", "DOWN", "THE ONES YOU LOVE", "FIND PEACE TOGETHER", "IN CHRIST TODAY"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_72e34f36863fb424.mp4"
 thumbnail_backdrop_id: "url:2541cc4782f2de4215ac158cc09eb9e9d37ba4fa7f56a42a9f573c3802eb3818"
+thumbnail_retry_after: "2026-12-30T21:16:57Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Someone in your home feels weary today. In the quiet corners of family life, Scripture speaks with warmth: For we have great joy and consolation in thy love, because the bowels of the saints are refreshed by thee, brother. Lord, bless the quiet kindness offered every day under this roof. When patience runs thin and familiar burdens press down, let our love bring genuine relief to weary hearts. Make our kitchen table and living rooms places of enduring peace, encouragement, and holy rest. Give us strength to restore one another through gentle listening and faithful, unselfish care. Amen. Let Christ refresh whoever in your home feels weary today.

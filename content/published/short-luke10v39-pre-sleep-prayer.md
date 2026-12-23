@@ -32,6 +32,7 @@ thumbnail_poster: ["LUKE 10:39 PRAYER", "LUKE 10:39", "CAN THE DISHES WAIT?", "A
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_29b2532e2a25ed56.mp4"
 thumbnail_backdrop_id: "url:a901ebe6a54900b1f4f83cf4f441cc697394c45e9cf83999ac28c0c27243290d"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Can the dishes wait? The Secret Place reads: And she had a sister called Mary, which also sat at Jesus’ feet, and heard his word. Jesus, Mary found a place at Your feet in a house full of things to do. Even now my hands are still busy straightening the room and checking the doors. Underneath the noise I notice how much I have missed the sound of Your words. Give me the freedom to leave one small thing unfinished tonight and sit still. As the house grows quiet, teach me to listen with my whole heart. Amen.
