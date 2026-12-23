@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:52:34Z",
+  "generated_at": "2026-12-23T15:08:25Z",
   "monitor_generated_at": "2026-12-23T13:50:27.693720+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2025,
+    "published_total": 2026,
     "published_longform": 709,
-    "published_shorts": 1316,
-    "public_total": 2023,
+    "published_shorts": 1317,
+    "public_total": 2024,
     "queued_longform": 100,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 203,
+        "published_total": 204,
         "published_longform": 70,
-        "published_shorts": 133,
-        "thumbnail_pending": 202,
-        "public_total": 203,
+        "published_shorts": 134,
+        "thumbnail_pending": 203,
+        "public_total": 204,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT1KINGS8V59",
-        "title": "Pray This 1 Kings 8:59 Midnight Prayer | Held Before God Tonight #Shorts",
+        "id": "SHORT-MIDNIGHTGENESIS1V16",
+        "title": "Pray This Genesis 1:16 Midnight Prayer | A Light For The Night #Shorts",
         "format": "short",
-        "youtube_video_id": "ztjXqUtOhVU",
-        "watch_url": "https://www.youtube.com/shorts/ztjXqUtOhVU",
+        "youtube_video_id": "fB7k4PB_oPc",
+        "watch_url": "https://www.youtube.com/shorts/fB7k4PB_oPc",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T10:32:35Z"
+        "published_at": "2026-12-23T15:07:02Z"
       },
       "next_queued_longform": {
         "id": "1135",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTGENESIS1V16",
+      "slug": "short-midnightgenesis1v16-midnight-prayer",
+      "file": "short-midnightgenesis1v16-midnight-prayer.md",
+      "title": "Pray This Genesis 1:16 Midnight Prayer | A Light For The Night #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T15:07:02Z",
+      "youtube_video_id": "fB7k4PB_oPc",
+      "watch_url": "https://www.youtube.com/shorts/fB7k4PB_oPc",
+      "youtu_be_url": "https://youtu.be/fB7k4PB_oPc",
+      "shorts_url": "https://www.youtube.com/shorts/fB7k4PB_oPc",
+      "studio_url": "https://studio.youtube.com/video/fB7k4PB_oPc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fB7k4PB_oPc/hqdefault.jpg",
+      "thumb_text": "GENESIS 1:16 PRAYER \u00b7 GENESIS 1:16",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 643
+    },
     {
       "id": "1142",
       "slug": "the-measure-of-daily-bread-1-kings-4-22",
@@ -51102,17 +51126,6 @@
         "file": "0000-short-midnight1john3v8.yml",
         "companion_longform_id": "",
         "scripture": "1 John 3:8",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightgenesis1v16",
-        "file": "0000-short-midnightgenesis1v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 1:16",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
