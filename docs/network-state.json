@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:51:12Z",
+  "generated_at": "2026-12-23T23:51:50Z",
   "monitor_generated_at": "2026-12-23T21:17:17.876246+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2053,
+    "published_total": 2054,
     "published_longform": 715,
-    "published_shorts": 1338,
-    "public_total": 2051,
+    "published_shorts": 1339,
+    "public_total": 2052,
     "queued_longform": 94,
-    "queued_shorts": 69,
+    "queued_shorts": 68,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 211,
+        "published_total": 212,
         "published_longform": 80,
-        "published_shorts": 131,
+        "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 211,
+        "public_total": 212,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPHILIPPIANS2V4",
-        "title": "Say This Philippians 2:4 Prayer for Strength at Noon | Pause And Pray #Shorts",
+        "id": "SHORT-MIDDAYTITUS2V11",
+        "title": "Say This Titus 2:11 Prayer for Strength at Noon | This Christmas Midday In Your Room #Shorts",
         "format": "short",
-        "youtube_video_id": "SG8bG-AnwH0",
-        "watch_url": "https://www.youtube.com/shorts/SG8bG-AnwH0",
+        "youtube_video_id": "QU_nrS-gzC8",
+        "watch_url": "https://www.youtube.com/shorts/QU_nrS-gzC8",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T20:16:31Z"
+        "published_at": "2026-12-23T23:50:15Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYTITUS2V11",
+      "slug": "short-middaytitus2v11-midday-prayer",
+      "file": "short-middaytitus2v11-midday-prayer.md",
+      "title": "Say This Titus 2:11 Prayer for Strength at Noon | This Christmas Midday In Your Room #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T23:50:15Z",
+      "youtube_video_id": "QU_nrS-gzC8",
+      "watch_url": "https://www.youtube.com/shorts/QU_nrS-gzC8",
+      "youtu_be_url": "https://youtu.be/QU_nrS-gzC8",
+      "shorts_url": "https://www.youtube.com/shorts/QU_nrS-gzC8",
+      "studio_url": "https://studio.youtube.com/video/QU_nrS-gzC8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/QU_nrS-gzC8/hqdefault.jpg",
+      "thumb_text": "THIS CHRISTMAS \u00b7 MIDDAY",
+      "thumbnail_pending": false,
+      "duration_label": "47s",
+      "words": 643
+    },
     {
       "id": "SHORT-MORNINGISAIAH9V6",
       "slug": "short-morningisaiah9v6-sunrise-prayer",
@@ -51542,17 +51566,6 @@
         "file": "0000-short-middayproverbs27v23.yml",
         "companion_longform_id": "",
         "scripture": "Proverbs 27:23",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middaytitus2v11",
-        "file": "0000-short-middaytitus2v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Titus 2:11",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
