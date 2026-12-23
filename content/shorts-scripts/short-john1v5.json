@@ -1,0 +1,319 @@
+{
+  "key": "short-john1v5",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "LIGHT IN",
+    "THE DARK"
+  ],
+  "poster": [
+    "THE LIGHT",
+    "IN THE DARK",
+    "CHRISTMAS NIGHT",
+    "PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "glowing candle in dark room",
+    "snow falling outside window night",
+    "soft bokeh city lights",
+    "starry night sky over winter trees",
+    "flickering hearth fire",
+    "dimly lit room at midnight",
+    "peaceful snowy woods night"
+  ],
+  "scenes": [
+    {
+      "a": "Your phone screen glows in this dark room.",
+      "img": "short-john1v5-scene-01.jpg",
+      "kicker": "THE DARK ROOM",
+      "sub": "YOUR PHONE SCREEN GLOWS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "On this Christmas night, let that light be a reminder.",
+      "img": "short-john1v5-scene-02.jpg",
+      "kicker": "CHRISTMAS NIGHT",
+      "sub": "A QUIET REMINDER",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The promise remains as it is written: And the light shineth in darkness; and the darkness comprehended it not.",
+      "img": "short-john1v5-scene-03.jpg",
+      "kicker": "THE PROMISE",
+      "sub": "JOHN 1:5",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when the shadows of worry feel heavy tonight, help me rest in your presence.",
+      "img": "short-john1v5-scene-04.jpg",
+      "kicker": "HEAVY SHADOWS",
+      "sub": "FINDING REST",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Even when the world feels loud or uncertain, your peace stays constant and near to me.",
+      "img": "short-john1v5-scene-05.jpg",
+      "kicker": "CONSTANT PEACE",
+      "sub": "STAYING NEAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant me the grace to trust that your light overcomes all that troubles my heart now.",
+      "img": "short-john1v5-scene-06.jpg",
+      "kicker": "OVERCOMING LIGHT",
+      "sub": "HEART AT PEACE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your phone screen glows in this dark room.",
+      "img": "short-john1v5-scene-07.jpg",
+      "kicker": "RESTING NOW",
+      "sub": "A PEACEFUL SLEEP",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your phone screen glows in this dark room."
+    ],
+    [
+      3,
+      8,
+      "On this Christmas night, let that light be a reminder."
+    ],
+    [
+      8,
+      18,
+      "The promise remains as it is written: And the light shineth in darkness; and the darkness comprehended it not."
+    ],
+    [
+      18,
+      25,
+      "Lord, when the shadows of worry feel heavy tonight, help me rest in your presence."
+    ],
+    [
+      25,
+      32,
+      "Even when the world feels loud or uncertain, your peace stays constant and near to me."
+    ],
+    [
+      32,
+      40,
+      "Grant me the grace to trust that your light overcomes all that troubles my heart now."
+    ],
+    [
+      40,
+      45,
+      "Amen. Your phone screen glows in this dark room."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR PHONE SCREEN",
+        "GLOWS IN THIS",
+        "DARK ROOM"
+      ],
+      [
+        "GLOWS",
+        "DARK"
+      ],
+      "JOHN 1:5"
+    ],
+    [
+      3,
+      8,
+      [
+        "ON THIS",
+        "CHRISTMAS NIGHT",
+        "BE A REMINDER"
+      ],
+      [
+        "CHRISTMAS",
+        "REMINDER"
+      ],
+      "JOHN 1:5"
+    ],
+    [
+      8,
+      18,
+      [
+        "AND THE LIGHT",
+        "SHINETH IN DARKNESS",
+        "AND THE DARKNESS",
+        "COMPREHENDED IT NOT"
+      ],
+      [
+        "LIGHT",
+        "DARKNESS"
+      ],
+      "JOHN 1:5"
+    ],
+    [
+      18,
+      25,
+      [
+        "SHADOWS OF WORRY",
+        "FEEL HEAVY",
+        "HELP ME REST"
+      ],
+      [
+        "HEAVY",
+        "REST"
+      ],
+      "JOHN 1:5"
+    ],
+    [
+      25,
+      32,
+      [
+        "WORLD FEELS LOUD",
+        "PEACE STAYS",
+        "CONSTANT AND NEAR"
+      ],
+      [
+        "PEACE",
+        "CONSTANT"
+      ],
+      "JOHN 1:5"
+    ],
+    [
+      32,
+      40,
+      [
+        "LIGHT OVERCOMES",
+        "ALL THAT",
+        "TROUBLES MY HEART"
+      ],
+      [
+        "OVERCOMES",
+        "HEART"
+      ],
+      "JOHN 1:5"
+    ],
+    [
+      40,
+      45,
+      [
+        "AMEN",
+        "YOUR PHONE SCREEN",
+        "GLOWS AGAIN"
+      ],
+      [
+        "AMEN",
+        "GLOWS"
+      ],
+      "JOHN 1:5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your phone screen glows in this dark room.",
+      "kind": "phrase",
+      "words": [
+        "GLOWS",
+        "DARK ROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "On this Christmas night, let that light be a reminder.",
+      "kind": "phrase",
+      "words": [
+        "CHRISTMAS",
+        "LIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The promise remains as it is written: And the light shineth in darkness; and the darkness comprehended it not.",
+      "kind": "phrase",
+      "words": [
+        "LIGHT",
+        "DARKNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when the shadows of worry feel heavy tonight, help me rest in your presence.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Even when the world feels loud or uncertain, your peace stays constant and near to me.",
+      "kind": "phrase",
+      "words": [
+        "PEACE",
+        "CONSTANT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant me the grace to trust that your light overcomes all that troubles my heart now.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "OVERCOMES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your phone screen glows in this dark room.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "GLOWS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "John 1:5",
+  "scripture_translation": "kjv"
+}
