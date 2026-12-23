@@ -2,7 +2,7 @@
 id: '1134'
 title: "Strength to Stand Against Fear: Joshua 10:25 | The Midnight Watch"
 slug: courage-to-stand-in-the-midnight-hour-joshua-10-25
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-23"
+published_at: "2026-12-23T00:41:06Z"
+youtube_video_id: "ByxWJYiCEbo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4a70aab1953ba5d87dd7f4ed7c8d89fccff6d342c2337064727e2b526dddb73e", "sha256:648c90b9cfaac3ebe5ac7992b0e6717eeca80760cf8f847f5147394dd21cf0c1", "sha256:79ac00e8c5e368fa0bd23f1aeda783b24aeb2eed212d504552f313bf6afe83c1", "sha256:b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934", "sha256:bef995ad8b3307043275fcc4814cbff1de78356f5dc36aa2f29c1c82bf907d40", "sha256:ee740bf95c936cb6e53bd5c49e04346d9aa8dd170833e607ba6ea87cbd5c10bb", "url:1fca63012e88fac11d25081b91d6495f81d410251f50ae6332e794b8c87fc036", "url:78415ecc0955ac1411ddc8b9c6eb25a57db2c770b45f59e4d7f15d20b76e8181", "url:83f4cac6f79bdfa571732cb0a6bba996efb9db0330349f0854601dbf18b1ad23", "url:dab64144bc46408fe1aa4da0eb25d2046e8ee4b31af5aeb6c74910f43c40caf6", "url:e4c2bec84bcb12783aa64508041a1cc7cdc0df7e7393dd2d3eb8094145dfe6df", "url:f93e6aa05fe5d15d3ca70291db47f128466e974f8bdbda9246931c86933d8d6a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 402.44
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour

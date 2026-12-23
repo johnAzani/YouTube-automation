@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:14:19Z",
+  "generated_at": "2026-12-23T00:42:32Z",
   "monitor_generated_at": "2026-12-22T21:35:35.828677+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2009,
-    "published_longform": 705,
-    "published_shorts": 1304,
-    "public_total": 2007,
-    "queued_longform": 100,
-    "queued_shorts": 77,
+    "published_total": 2011,
+    "published_longform": 706,
+    "published_shorts": 1305,
+    "public_total": 2009,
+    "queued_longform": 99,
+    "queued_shorts": 76,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
-        "published_longform": 69,
-        "published_shorts": 131,
-        "thumbnail_pending": 199,
-        "public_total": 200,
-        "queued_longform": 9,
+        "published_total": 202,
+        "published_longform": 70,
+        "published_shorts": 132,
+        "thumbnail_pending": 201,
+        "public_total": 202,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT1KINGS8V29",
-        "title": "Pray This 1 Kings 8:29 Midnight Prayer | God Sees Your Midnight Vigil #Shorts",
-        "format": "short",
-        "youtube_video_id": "sEhJKz-zTXM",
-        "watch_url": "https://www.youtube.com/shorts/sEhJKz-zTXM",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T20:36:37Z"
-      },
-      "next_queued_longform": {
         "id": "1134",
         "title": "Strength to Stand Against Fear: Joshua 10:25 | The Midnight Watch",
-        "words": 1034,
+        "format": "longform",
+        "youtube_video_id": "ByxWJYiCEbo",
+        "watch_url": "https://youtu.be/ByxWJYiCEbo",
+        "published_on": "2026-12-23",
+        "published_at": "2026-12-23T00:41:06Z"
+      },
+      "next_queued_longform": {
+        "id": "1135",
+        "title": "Strength to Rebuild When the Foundation Is Shaken: Haggai 2:4",
+        "words": 1494,
         "status": "approved"
       },
       "next_queued_short": {
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1134",
+      "slug": "courage-to-stand-in-the-midnight-hour-joshua-10-25",
+      "file": "1134-courage-to-stand-in-the-midnight-hour-joshua-10-25.md",
+      "title": "Strength to Stand Against Fear: Joshua 10:25 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T00:41:06Z",
+      "youtube_video_id": "ByxWJYiCEbo",
+      "watch_url": "https://youtu.be/ByxWJYiCEbo",
+      "youtu_be_url": "https://youtu.be/ByxWJYiCEbo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ByxWJYiCEbo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ByxWJYiCEbo/hqdefault.jpg",
+      "thumb_text": "FEAR NOT BE STRONG",
+      "thumbnail_pending": true,
+      "duration_label": "6m 42s",
+      "words": 1034
+    },
+    {
       "id": "SHORT-GUIDEDCOLOSSIANS1V28",
       "slug": "short-guidedcolossians1v28-guidance-prayer",
       "file": "short-guidedcolossians1v28-guidance-prayer.md",
@@ -829,6 +853,30 @@
       "thumbnail_pending": false,
       "duration_label": "48s",
       "words": 643
+    },
+    {
+      "id": "SHORT-MIDNIGHTEXODUS40V38",
+      "slug": "short-midnightexodus40v38-midnight-prayer",
+      "file": "short-midnightexodus40v38-midnight-prayer.md",
+      "title": "Pray This Exodus 40:38 Midnight Prayer | When The Way Is Unseen #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-22",
+      "published_at": "2026-12-22T23:55:41Z",
+      "youtube_video_id": "Wg5Zh5ddE10",
+      "watch_url": "https://www.youtube.com/shorts/Wg5Zh5ddE10",
+      "youtu_be_url": "https://youtu.be/Wg5Zh5ddE10",
+      "shorts_url": "https://www.youtube.com/shorts/Wg5Zh5ddE10",
+      "studio_url": "https://studio.youtube.com/video/Wg5Zh5ddE10/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Wg5Zh5ddE10/hqdefault.jpg",
+      "thumb_text": "WHEN THE WAY \u00b7 SEEMS LOST",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 648
     },
     {
       "id": "SHORT-1KINGS8V56",
@@ -49621,19 +49669,6 @@
         "words": 1487
       },
       {
-        "id": "1134",
-        "slug": "courage-to-stand-in-the-midnight-hour-joshua-10-25",
-        "file": "1134-courage-to-stand-in-the-midnight-hour-joshua-10-25.md",
-        "title": "Strength to Stand Against Fear: Joshua 10:25 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1034
-      },
-      {
         "id": "1135",
         "slug": "strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch",
         "file": "1135-strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch.md",
@@ -50586,17 +50621,6 @@
         "file": "0000-short-midnight1john3v8.yml",
         "companion_longform_id": "",
         "scripture": "1 John 3:8",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightexodus40v38",
-        "file": "0000-short-midnightexodus40v38.yml",
-        "companion_longform_id": "",
-        "scripture": "Exodus 40:38",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
