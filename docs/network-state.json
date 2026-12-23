@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:18:57Z",
+  "generated_at": "2026-12-23T23:50:35Z",
   "monitor_generated_at": "2026-12-23T21:17:17.876246+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2051,
+    "published_total": 2052,
     "published_longform": 715,
-    "published_shorts": 1336,
-    "public_total": 2049,
+    "published_shorts": 1337,
+    "public_total": 2050,
     "queued_longform": 94,
-    "queued_shorts": 71,
+    "queued_shorts": 70,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 198,
+        "published_total": 199,
         "published_longform": 72,
-        "published_shorts": 126,
-        "thumbnail_pending": 198,
-        "public_total": 198,
+        "published_shorts": 127,
+        "thumbnail_pending": 199,
+        "public_total": 199,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-FAMILYPHILEMON1V7",
-        "title": "Pray This Philemon 1:7 Family Prayer Over Your Home | Peace For Your Household #Shorts",
+        "id": "SHORT-FAMILYLUKE2V6",
+        "title": "Pray This Luke 2:6-7 Family Prayer Over Your Home | Our Family Faith #Shorts",
         "format": "short",
-        "youtube_video_id": "bWk-EH88j1M",
-        "watch_url": "https://www.youtube.com/shorts/bWk-EH88j1M",
+        "youtube_video_id": "ZD0bYy4rV7A",
+        "watch_url": "https://www.youtube.com/shorts/ZD0bYy4rV7A",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T20:05:35Z"
+        "published_at": "2026-12-23T23:49:09Z"
       },
       "next_queued_longform": {
         "id": "1166",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyluke2v6",
-        "scripture": "Luke 2:6-7",
+        "short": "short-familymatthew2v11",
+        "scripture": "Matthew 2:11",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYLUKE2V6",
+      "slug": "short-familyluke2v6-household-prayer",
+      "file": "short-familyluke2v6-household-prayer.md",
+      "title": "Pray This Luke 2:6-7 Family Prayer Over Your Home | Our Family Faith #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T23:49:09Z",
+      "youtube_video_id": "ZD0bYy4rV7A",
+      "watch_url": "https://www.youtube.com/shorts/ZD0bYy4rV7A",
+      "youtu_be_url": "https://youtu.be/ZD0bYy4rV7A",
+      "shorts_url": "https://www.youtube.com/shorts/ZD0bYy4rV7A",
+      "studio_url": "https://studio.youtube.com/video/ZD0bYy4rV7A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZD0bYy4rV7A/hqdefault.jpg",
+      "thumb_text": "A SILENT STABLE \u00b7 THE BIRTH OF LIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "40s",
+      "words": 657
+    },
     {
       "id": "0763",
       "slug": "calling-upon-his-name-psalm-105-1-5",
@@ -51137,17 +51161,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyluke2v6",
-        "file": "0000-short-familyluke2v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 2:6-7",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familymatthew2v11",
         "file": "0000-short-familymatthew2v11.yml",
