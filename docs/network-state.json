@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:45:10Z",
+  "generated_at": "2026-12-23T10:45:29Z",
   "monitor_generated_at": "2026-12-23T10:30:39.286928+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2020,
+    "published_total": 2021,
     "published_longform": 707,
-    "published_shorts": 1313,
-    "public_total": 2018,
+    "published_shorts": 1314,
+    "public_total": 2019,
     "queued_longform": 100,
-    "queued_shorts": 82,
+    "queued_shorts": 81,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 185,
+        "published_total": 186,
         "published_longform": 63,
-        "published_shorts": 122,
-        "thumbnail_pending": 185,
-        "public_total": 185,
+        "published_shorts": 123,
+        "thumbnail_pending": 186,
+        "public_total": 186,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDENGENESIS29V35",
-        "title": "Pray This Genesis 29:35 Prayer of Thanksgiving | Finding His Grace #Shorts",
+        "id": "SHORT-GARDENJAMES5V13",
+        "title": "Pray This James 5:13 Prayer of Thanksgiving | When Trouble Or Joy Arrives #Shorts",
         "format": "short",
-        "youtube_video_id": "W30i6nsAko4",
-        "watch_url": "https://www.youtube.com/shorts/W30i6nsAko4",
+        "youtube_video_id": "XyIm_z_UqHY",
+        "watch_url": "https://www.youtube.com/shorts/XyIm_z_UqHY",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T00:08:53Z"
+        "published_at": "2026-12-23T10:43:48Z"
       },
       "next_queued_longform": {
         "id": "0763",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenjames5v13",
-        "scripture": "James 5:13",
+        "short": "short-gardenluke2v13",
+        "scripture": "Luke 2:13-14",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENJAMES5V13",
+      "slug": "short-gardenjames5v13-thanksgiving-prayer",
+      "file": "short-gardenjames5v13-thanksgiving-prayer.md",
+      "title": "Pray This James 5:13 Prayer of Thanksgiving | When Trouble Or Joy Arrives #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T10:43:48Z",
+      "youtube_video_id": "XyIm_z_UqHY",
+      "watch_url": "https://www.youtube.com/shorts/XyIm_z_UqHY",
+      "youtu_be_url": "https://youtu.be/XyIm_z_UqHY",
+      "shorts_url": "https://www.youtube.com/shorts/XyIm_z_UqHY",
+      "studio_url": "https://studio.youtube.com/video/XyIm_z_UqHY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XyIm_z_UqHY/hqdefault.jpg",
+      "thumb_text": "WHEN HEAVINESS \u00b7 SETTLES",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 651
+    },
     {
       "id": "SHORT-SHIELDGENESIS31V24",
       "slug": "short-shieldgenesis31v24-protection-prayer",
@@ -50547,17 +50571,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenjames5v13",
-        "file": "0000-short-gardenjames5v13.yml",
-        "companion_longform_id": "",
-        "scripture": "James 5:13",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenluke2v13",
