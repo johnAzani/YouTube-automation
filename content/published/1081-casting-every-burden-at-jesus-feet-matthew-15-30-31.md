@@ -1,6 +1,6 @@
 ---
 id: '1081'
-title: "Laying Down Your Heavy Burden: Matthew 15:30-31 | The Healing Balm"
+title: "Rest for a Weary Body: Matthew 15:30-31 | The Healing Balm"
 slug: casting-every-burden-at-jesus-feet-matthew-15-30-31
 status: published
 channel: prayer6
@@ -74,12 +74,12 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "Casting Every Burden at Jesus' Feet: Matthew 15:30-31"
+title_before: "Laying Down Your Heavy Burden: Matthew 15:30-31 | The Healing Balm"
 queue_title_fixed_at: "2026-12-10"
 published_on: "2026-12-16"
 published_at: "2026-12-16T09:02:03Z"
 youtube_video_id: "4Gwa67VpRQg"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:5641f67f099b327cc996385b555b7b9c93cb1bd7276d605fa0b35eac6b47d0cc", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:ad006d1ddb0a5b1443aebd075a4c7c45ce440ae8e68cc2efc05c7811b6a837e4", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:b7bb3e623b4a10a4203738fdc948a9cae41991405503a63571b14596f0d953d8", "url:e94c7f0298cff8bbedab3292525af4e9dbb73f7dbe510bd22edd3d7b43862056"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -89,6 +89,8 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_6e5455835432963e.mp4"
 thumbnail_backdrop_id: "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e"
+retitled_at: "2026-12-23"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
