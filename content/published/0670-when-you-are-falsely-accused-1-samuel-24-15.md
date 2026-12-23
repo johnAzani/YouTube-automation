@@ -2,7 +2,7 @@
 id: '0670'
 title: "Resting in God When Slandered: 1 Samuel 24:15 | The Covenant Shield"
 slug: when-you-are-falsely-accused-1-samuel-24-15
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Are Falsely Accused: 1 Samuel 24:15 | The Covenant Shield"
 queue_title_fixed_at: "2026-12-19"
+published_on: "2026-12-23"
+published_at: "2026-12-23T01:07:47Z"
+youtube_video_id: "Cp2AuM5kUVU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3640da6c7db50afb2cf88b5f19ac4125d747d56d7b2d85c19b2db5a75bbf048f", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8", "sha256:accfb7d7182af9599de154fbc545fbc34a622ff1bc2929fcc7ed902775da291a", "sha256:b58bd5edb97eba46c8a0382ba7bf5fa1d116d6c25db810f6ef038eaa49002a9a", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "url:0c36d431ee2b7ca071cd86cc758f8a70331d534928aa6c63f97b96b0d82259b3", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70", "url:7b6b98d350c9362da3366836bb141728d44dd185f5d8c80a2321f7f8dc750b24", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a", "url:f14b2221ae10645143555095596ecbfee24d4da5210214276d3ca04f0b452928"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 543.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_57b3389d0c5214fd.mp4"
+thumbnail_backdrop_id: "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Judgment
