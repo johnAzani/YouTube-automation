@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:52:16Z",
+  "generated_at": "2026-12-23T23:59:24Z",
   "monitor_generated_at": "2026-12-23T21:17:17.876246+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2055,
+    "published_total": 2056,
     "published_longform": 715,
-    "published_shorts": 1340,
-    "public_total": 2053,
+    "published_shorts": 1341,
+    "public_total": 2054,
     "queued_longform": 94,
-    "queued_shorts": 67,
+    "queued_shorts": 66,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 203,
+        "published_total": 204,
         "published_longform": 68,
-        "published_shorts": 135,
+        "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 203,
+        "public_total": 204,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONLUKE3V11",
-        "title": "Pray This Luke 3:11 Prayer for Open Doors & Provision | His Daily Provision #Shorts",
+        "id": "SHORT-PROVISION2CORINTHIANS8V9",
+        "title": "Pray This 2 Corinthians 8:9 Prayer for Open Doors & Provision | That Ye Might Be Rich #Shorts",
         "format": "short",
-        "youtube_video_id": "DsxPlckM6XQ",
-        "watch_url": "https://www.youtube.com/shorts/DsxPlckM6XQ",
+        "youtube_video_id": "XXzLH4Dc6TU",
+        "watch_url": "https://www.youtube.com/shorts/XXzLH4Dc6TU",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T20:14:42Z"
+        "published_at": "2026-12-23T23:57:56Z"
       },
       "next_queued_longform": {
         "id": "1143",
@@ -461,8 +461,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provision2corinthians8v9",
-        "scripture": "2 Corinthians 8:9",
+        "short": "short-provisionephesians1v3",
+        "scripture": "Ephesians 1:3",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISION2CORINTHIANS8V9",
+      "slug": "short-provision2corinthians8v9-stewardship-prayer",
+      "file": "short-provision2corinthians8v9-stewardship-prayer.md",
+      "title": "Pray This 2 Corinthians 8:9 Prayer for Open Doors & Provision | That Ye Might Be Rich #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T23:57:56Z",
+      "youtube_video_id": "XXzLH4Dc6TU",
+      "watch_url": "https://www.youtube.com/shorts/XXzLH4Dc6TU",
+      "youtu_be_url": "https://youtu.be/XXzLH4Dc6TU",
+      "shorts_url": "https://www.youtube.com/shorts/XXzLH4Dc6TU",
+      "studio_url": "https://studio.youtube.com/video/XXzLH4Dc6TU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XXzLH4Dc6TU/hqdefault.jpg",
+      "thumb_text": "CHRISTMAS PROVISION \u00b7 GOD'S GRACE IN OUR",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 658
+    },
     {
       "id": "SHORT-LUKE2V10",
       "slug": "short-luke2v10-pre-sleep-prayer",
@@ -51760,17 +51784,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-provision2corinthians8v9",
-        "file": "0000-short-provision2corinthians8v9.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 8:9",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionephesians1v3",
