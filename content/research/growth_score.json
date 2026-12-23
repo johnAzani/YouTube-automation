@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T08:59:21.119457+00:00",
+  "generated_at": "2026-12-23T11:48:37.511258+00:00",
   "as_of": "2026-12-23",
   "window": {
-    "first_day": "2026-11-24",
-    "last_day": "2026-12-19",
+    "first_day": "2026-11-25",
+    "last_day": "2026-12-20",
     "days": 26
   },
   "channels_read": [
@@ -13,40 +13,36 @@
   "channels_not_read": [],
   "network": {
     "hours_by_source": {
-      "suggested": 8.42,
-      "shorts_feed": 24.82,
-      "yt_search": 1.43,
+      "suggested": 7.2,
+      "shorts_feed": 28.1,
+      "yt_search": 1.47,
       "home_subs": 0.98,
-      "other_pages": 1.0,
+      "other_pages": 1.05,
       "playlist": 0.18,
       "ext_url": 0.42,
       "direct_unknown": 0.15,
-      "channel_page": 0.17,
+      "channel_page": 0.18,
       "sound_pages": 0.0
     },
     "share_by_source": {
-      "suggested": 0.2241,
-      "shorts_feed": 0.6606,
-      "yt_search": 0.0381,
-      "home_subs": 0.0261,
-      "other_pages": 0.0266,
-      "playlist": 0.0048,
-      "ext_url": 0.0112,
-      "direct_unknown": 0.004,
+      "suggested": 0.1812,
+      "shorts_feed": 0.7073,
+      "yt_search": 0.037,
+      "home_subs": 0.0247,
+      "other_pages": 0.0264,
+      "playlist": 0.0045,
+      "ext_url": 0.0106,
+      "direct_unknown": 0.0038,
       "channel_page": 0.0045,
       "sound_pages": 0.0
     },
-    "counted_hours": 10.03,
-    "counted_share": 0.267,
+    "counted_hours": 8.85,
+    "counted_share": 0.2228,
     "pace": {
       "days": 26,
-      "hours_a_day": 1.44,
-      "hours_a_day_last_7": 0.83,
+      "hours_a_day": 1.52,
+      "hours_a_day_last_7": 1.38,
       "by_day": [
-        {
-          "day": "2026-11-24",
-          "hours": 2.1
-        },
         {
           "day": "2026-11-25",
           "hours": 0.6
@@ -146,17 +142,21 @@
         {
           "day": "2026-12-19",
           "hours": 2.48
+        },
+        {
+          "day": "2026-12-20",
+          "hours": 4.32
         }
       ]
     },
     "need": {
       "threshold_hours": 4000,
-      "counted_hours_365d": 89.62,
-      "remaining_hours": 3910.38,
+      "counted_hours_365d": 90.02,
+      "remaining_hours": 3909.98,
       "days_until_the_threshold_doubles": 39,
-      "hours_a_day_needed": 100.27,
-      "hours_a_day_now": 1.44,
-      "times_the_pace_must_rise": 69.6,
+      "hours_a_day_needed": 100.26,
+      "hours_a_day_now": 1.52,
+      "times_the_pace_must_rise": 66.0,
       "note": "counted hours are long-form and live only; Shorts-feed hours do not count. Only channels with the Analytics grant are in this figure."
     },
     "held_percent_median": 15.8
@@ -164,13 +164,13 @@
   "targets": [
     {
       "channel": "secret-place",
-      "hours": 37.35,
-      "views": 8035,
+      "hours": 39.57,
+      "views": 9196,
       "days": 26,
-      "hours_a_day": 1.44,
-      "views_a_day": 309.0,
-      "long_form_view_share": 0.0354,
-      "long_form_views_a_day": 10.94,
+      "hours_a_day": 1.52,
+      "views_a_day": 353.7,
+      "long_form_view_share": 0.0304,
+      "long_form_views_a_day": 10.75,
       "held_percent": 15.8,
       "videos_read": 14,
       "share_of_network_hours": 1.0,
@@ -268,28 +268,28 @@
       "channels": [
         {
           "channel": "secret-place",
-          "hours_read": 37.35,
+          "hours_read": 39.57,
           "days_read": 26,
-          "bump_share": 0.2692,
+          "bump_share": 0.3077,
           "verdict": "hold",
           "bumps": [
             {
               "day": "2026-12-02",
               "hours": 1.98,
-              "usual": 0.35,
-              "rise": 1.62
+              "usual": 0.28,
+              "rise": 1.7
             },
             {
               "day": "2026-12-03",
               "hours": 3.33,
-              "usual": 0.43,
-              "rise": 2.9
+              "usual": 0.35,
+              "rise": 2.98
             },
             {
               "day": "2026-12-04",
               "hours": 2.73,
-              "usual": 0.52,
-              "rise": 2.21
+              "usual": 0.43,
+              "rise": 2.3
             },
             {
               "day": "2026-12-05",
@@ -314,6 +314,12 @@
               "hours": 2.48,
               "usual": 0.76,
               "rise": 1.72
+            },
+            {
+              "day": "2026-12-20",
+              "hours": 4.32,
+              "usual": 0.76,
+              "rise": 3.56
             }
           ]
         }
@@ -327,7 +333,7 @@
         {
           "channel": "secret-place",
           "end_screen_hours": 0.0,
-          "suggested_hours": 8.42,
+          "suggested_hours": 7.2,
           "views": 0,
           "end_screen_share_of_tail": 0.0
         }
@@ -338,7 +344,7 @@
       "note": "a Related video needs advanced access and an edit in Studio; scripts/growth_ab.py reads the hours before and after one is added"
     }
   },
-  "watchers_needed_a_day": 68.4,
+  "watchers_needed_a_day": 72.2,
   "cost_lock": "$0.00 \u2014 reads committed Analytics files; no API call, no new secret.",
   "privacy": "Hours, views, minutes and shares only. No revenue, no viewer, no other channel's title."
 }

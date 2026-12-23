@@ -5,36 +5,36 @@
   "days_until_the_threshold_doubles": 39,
   "hours_a_day_needed": 102.56,
   "measured": {
-    "impressions_a_day": 457.7,
+    "impressions_a_day": 460.8,
     "click_rate_percent": 1.31,
     "watch_seconds_a_view": 527.0,
-    "views_a_day": 309.0,
+    "views_a_day": 353.7,
     "reach_sufficient": true,
     "watch_sufficient": true
   },
   "levers": [
     {
       "lever": "as it stands",
-      "hours_a_day": 0.878,
+      "hours_a_day": 0.884,
       "note": "the measured impressions, click rate and watch time"
     },
     {
       "lever": "click rate to 4%",
-      "hours_a_day": 2.68,
+      "hours_a_day": 2.698,
       "note": "the bottom of the 4-8% band prayer and sleep channels report"
     },
     {
       "lever": "watch time to 3 minutes and a 4% click rate",
-      "hours_a_day": 2.68,
+      "hours_a_day": 2.698,
       "note": "both format levers at their documented levels, impressions unchanged"
     }
   ],
   "verdict": {
     "reachable_on_impressions_alone": false,
-    "times_the_pace_must_rise": 116.8,
+    "times_the_pace_must_rise": 116.0,
     "impressions_a_day_needed": 17515,
-    "impressions_multiple_needed": 38.3,
-    "sentence": "The threshold asks 102.56 hours a day; the channels produce 0.878. With both format levers at their documented levels it would be 2.68. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 17,515 impressions a day where it serves 457. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
+    "impressions_multiple_needed": 38.0,
+    "sentence": "The threshold asks 102.56 hours a day; the channels produce 0.884. With both format levers at their documented levels it would be 2.698. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 17,515 impressions a day where it serves 460. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
   },
   "not_claimed": [
     "any particular view count on any particular video",
