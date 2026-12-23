@@ -2,7 +2,7 @@
 id: '2039'
 title: 'When Your Own Will Is Not Enough: Philippians 2:13 | The Midday Watch'
 slug: when-your-own-will-is-not-enough-philippians-2-13
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-23"
+published_at: "2026-12-23T15:38:31Z"
+youtube_video_id: "-bd9B5uHSRg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:024a79bf4181d1294dca62fd742ff9050a4820fb00525f167a09d566e75c8ab6", "sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:184ec2d28b2621e8270f585d7fa549e67eb1fa6d348ae3d8182f772e20a02ae7", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:ccad712cde3f342af1685e23a8d576ac48bad6b673d126fa77f26cca13cfbc01", "url:8160292dfa8c60e76cab8113cc88dd9a8047eaa82cf19e65a3dfa49797bb84a4", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:96ae0a88a453dc85543b117220e574c57a005e559dbebd28445724751b429204", "url:9ea9f88c5ff784264892302f0d166893b1af4d7a50b73dd1035124a2378aca52", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 351.5
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_187dcb686dfcf826.mp4"
+thumbnail_backdrop_id: "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"
 ---
 
 ## Scene 1 — The Noonday Pause and the Mid-Shift Burden
