@@ -1,0 +1,313 @@
+{
+  "key": "short-healingacts9v39",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "RESTORATION",
+    "AFTER LOSS"
+  ],
+  "poster": [
+    "UPPER",
+    "CHAMBER",
+    "QUIET",
+    "TEARS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters",
+    "warm golden sanctuary light",
+    "peaceful empty upper room with soft morning light",
+    "gentle ripples on calm water surface",
+    "warm candlelight in quiet sanctuary",
+    "white dove in soft morning light",
+    "still mountain reflection at dawn"
+  ],
+  "scenes": [
+    {
+      "a": "That quiet upper room holds heavy memories tonight.",
+      "img": "short-healingacts9v39-scene-01.jpg",
+      "kicker": "QUIET ROOM",
+      "sub": "THAT WEIGHED HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When the grief feels too near to name aloud, we come.",
+      "img": "short-healingacts9v39-scene-02.jpg",
+      "kicker": "HIDDEN TEARS",
+      "sub": "BRING EVERY SORROW",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Then Peter arose and went with them. When he was come, they brought him into the upper chamber: and all the widows stood by him weeping, and showing the coats and garments which Dorcas made, while she was with them.",
+      "img": "short-healingacts9v39-scene-03.jpg",
+      "kicker": "ACTS 9:39",
+      "sub": "THE SCRIPTURE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, enter into our quiet rooms where sorrow still speaks softly.",
+      "img": "short-healingacts9v39-scene-04.jpg",
+      "kicker": "YOUR PRESENCE",
+      "sub": "HEAL OUR GRIEF",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Meet every tear with your quiet comfort and steady grace.",
+      "img": "short-healingacts9v39-scene-05.jpg",
+      "kicker": "STEADY GRACE",
+      "sub": "RESTORE OUR PEACE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Hold us close in this fragile hour until hope returns.",
+      "img": "short-healingacts9v39-scene-06.jpg",
+      "kicker": "FRAGILE HOUR",
+      "sub": "HOLD US CLOSE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. That quiet upper room remains known to you.",
+      "img": "short-healingacts9v39-scene-07.jpg",
+      "kicker": "AMEN",
+      "sub": "KNOWN TO GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That quiet upper room holds heavy memories tonight."
+    ],
+    [
+      3,
+      7,
+      "When the grief feels too near to name aloud, we come."
+    ],
+    [
+      7,
+      24,
+      "Then Peter arose and went with them. When he was come, they brought him into the upper chamber: and all the widows stood by him weeping, and showing the coats and garments which Dorcas made, while she was with them."
+    ],
+    [
+      24,
+      30,
+      "Lord, enter into our quiet rooms where sorrow still speaks softly."
+    ],
+    [
+      30,
+      37,
+      "Meet every tear with your quiet comfort and steady grace."
+    ],
+    [
+      37,
+      43,
+      "Hold us close in this fragile hour until hope returns."
+    ],
+    [
+      43,
+      48,
+      "Amen. That quiet upper room remains known to you."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT QUIET UPPER",
+        "ROOM HOLDS",
+        "HEAVY MEMORIES"
+      ],
+      [
+        "UPPER ROOM"
+      ],
+      "ACTS 9 : 39"
+    ],
+    [
+      3,
+      7,
+      [
+        "WHEN THE GRIEF",
+        "FEELS TOO NEAR",
+        "WE COME"
+      ],
+      [
+        "NEAR"
+      ],
+      "ACTS 9 : 39"
+    ],
+    [
+      7,
+      24,
+      [
+        "THEN PETER AROSE",
+        "AND WENT WITH THEM",
+        "INTO THE UPPER CHAMBER",
+        "WEEPING AND SHOWING",
+        "THE GARMENTS"
+      ],
+      [
+        "UPPER CHAMBER"
+      ],
+      "ACTS 9 : 39"
+    ],
+    [
+      24,
+      30,
+      [
+        "LORD ENTER INTO",
+        "OUR QUIET ROOMS",
+        "WHERE SORROW SPEAKS"
+      ],
+      [
+        "QUIET ROOMS"
+      ],
+      "ACTS 9 : 39"
+    ],
+    [
+      30,
+      37,
+      [
+        "MEET EVERY TEAR",
+        "WITH YOUR COMFORT",
+        "AND STEADY GRACE"
+      ],
+      [
+        "STEADY GRACE"
+      ],
+      "ACTS 9 : 39"
+    ],
+    [
+      37,
+      43,
+      [
+        "HOLD US CLOSE",
+        "IN THIS FRAGILE HOUR",
+        "UNTIL HOPE RETURNS"
+      ],
+      [
+        "HOPE RETURNS"
+      ],
+      "ACTS 9 : 39"
+    ],
+    [
+      43,
+      48,
+      [
+        "AMEN THAT QUIET",
+        "UPPER ROOM REMAINS",
+        "KNOWN TO YOU"
+      ],
+      [
+        "KNOWN TO YOU"
+      ],
+      "ACTS 9 : 39"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That quiet upper room holds heavy memories tonight.",
+      "kind": "phrase",
+      "words": [
+        "THAT QUIET",
+        "UPPER ROOM"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "When the grief feels too near to name aloud, we come.",
+      "kind": "phrase",
+      "words": [
+        "TOO NEAR",
+        "TO NAME"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Then Peter arose and went with them. When he was come, they brought him into the upper chamber: and all the widows stood by him weeping, and showing the coats and garments which Dorcas made, while she was with them.",
+      "kind": "phrase",
+      "words": [
+        "UPPER CHAMBER",
+        "WEEPING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, enter into our quiet rooms where sorrow still speaks softly.",
+      "kind": "phrase",
+      "words": [
+        "QUIET ROOMS",
+        "SORROW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Meet every tear with your quiet comfort and steady grace.",
+      "kind": "phrase",
+      "words": [
+        "EVERY TEAR",
+        "STEADY GRACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hold us close in this fragile hour until hope returns.",
+      "kind": "phrase",
+      "words": [
+        "FRAGILE HOUR",
+        "HOPE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That quiet upper room remains known to you.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "KNOWN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 9:39",
+  "scripture_translation": "kjv"
+}

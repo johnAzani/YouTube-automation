@@ -1,0 +1,336 @@
+{
+  "key": "short-healingluke10v35",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "WHEN CARE COMES",
+    "GOD PROVIDES"
+  ],
+  "poster": [
+    "CARE FOR",
+    "THE WEARY",
+    "GRACE FOR",
+    "THE ROAD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "warm golden sanctuary light peaceful quiet room",
+    "gentle turquoise living waters calm reflection",
+    "tranquil turquoise living waters soft light",
+    "white dove peace imagery abstract serene light",
+    "peaceful morning light on empty wooden bench",
+    "quiet sanctuary window morning sun rays",
+    "calm mountain lake night soft glowing stars",
+    "serene morning light peaceful open road"
+  ],
+  "scenes": [
+    {
+      "a": "That unreturned call sits heavy in your chest.",
+      "img": "short-healingluke10v35-scene-01.jpg",
+      "kicker": "HEAVY CHEST",
+      "sub": "THE UNANSWERED CALL",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You wonder who covers the cost of tomorrow.",
+      "img": "short-healingluke10v35-scene-02.jpg",
+      "kicker": "TOMORROW",
+      "sub": "WHO COVERS THE COST",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the scripture written in Luke 10:35.",
+      "img": "short-healingluke10v35-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "LUKE 10:35",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And on the morrow when he departed, he took out two pence, and gave them to the host, and said unto him, Take care of him; and whatsoever thou spendest more, when I come again, I will repay thee.",
+      "img": "short-healingluke10v35-scene-04.jpg",
+      "kicker": "PROVISION",
+      "sub": "EVERY NEED COVERED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when the resources run thin and the road stretches long, you provide beyond what we can see.",
+      "img": "short-healingluke10v35-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "YOU PROVIDE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Grant us grace to trust the provision you send through the hands of others.",
+      "img": "short-healingluke10v35-scene-06.jpg",
+      "kicker": "GRACE",
+      "sub": "TRUST THE PROVISION",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Steady our beating hearts in this quiet room.",
+      "img": "short-healingluke10v35-scene-07.jpg",
+      "kicker": "PEACE",
+      "sub": "STEADY OUR HEARTS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. That unreturned call sits heavy in your chest.",
+      "img": "short-healingluke10v35-scene-08.jpg",
+      "kicker": "REST",
+      "sub": "HEAVY CHEST",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That unreturned call sits heavy in your chest."
+    ],
+    [
+      3,
+      7,
+      "You wonder who covers the cost of tomorrow."
+    ],
+    [
+      7,
+      11,
+      "Listen to the scripture written in Luke 10:35."
+    ],
+    [
+      11,
+      25,
+      "And on the morrow when he departed, he took out two pence, and gave them to the host, and said unto him, Take care of him; and whatsoever thou spendest more, when I come again, I will repay thee."
+    ],
+    [
+      25,
+      34,
+      "Lord, when the resources run thin and the road stretches long, you provide beyond what we can see."
+    ],
+    [
+      34,
+      43,
+      "Grant us grace to trust the provision you send through the hands of others."
+    ],
+    [
+      43,
+      50,
+      "Steady our beating hearts in this quiet room."
+    ],
+    [
+      50,
+      54,
+      "Amen. That unreturned call sits heavy in your chest."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT UNRETURNED CALL",
+        "SITS HEAVY IN",
+        "YOUR CHEST"
+      ],
+      "HEAVY",
+      "LUKE 10 : 35"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU WONDER WHO",
+        "COVERS THE COST",
+        "OF TOMORROW"
+      ],
+      "TOMORROW",
+      "LUKE 10 : 35"
+    ],
+    [
+      7,
+      11,
+      [
+        "LISTEN TO THE",
+        "SCRIPTURE WRITTEN IN",
+        "LUKE 10 : 35"
+      ],
+      "SCRIPTURE",
+      "LUKE 10 : 35"
+    ],
+    [
+      11,
+      25,
+      [
+        "AND ON THE MORROW",
+        "HE TOOK OUT TWO PENCE",
+        "AND GAVE THEM",
+        "TO THE HOST"
+      ],
+      "PENCE",
+      "LUKE 10 : 35"
+    ],
+    [
+      25,
+      34,
+      [
+        "LORD WHEN THE RESOURCES",
+        "RUN THIN AND LONG",
+        "YOU PROVIDE"
+      ],
+      "PROVIDE",
+      "LUKE 10 : 35"
+    ],
+    [
+      34,
+      43,
+      [
+        "GRANT US GRACE",
+        "TO TRUST THE PROVISION",
+        "SENT TO US"
+      ],
+      "GRACE",
+      "LUKE 10 : 35"
+    ],
+    [
+      43,
+      50,
+      [
+        "STEADY OUR BEATING",
+        "HEARTS IN THIS",
+        "QUIET ROOM"
+      ],
+      "STEADY",
+      "LUKE 10 : 35"
+    ],
+    [
+      50,
+      54,
+      [
+        "AMEN. THAT UNRETURNED",
+        "CALL SITS HEAVY IN",
+        "YOUR CHEST"
+      ],
+      "AMEN",
+      "LUKE 10 : 35"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That unreturned call sits heavy in your chest.",
+      "kind": "phrase",
+      "words": [
+        "UNRETURNED",
+        "CALL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You wonder who covers the cost of tomorrow.",
+      "kind": "phrase",
+      "words": [
+        "COVERS",
+        "COST"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Listen to the scripture written in Luke 10:35.",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "WRITTEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And on the morrow when he departed, he took out two pence, and gave them to the host, and said unto him, Take care of him; and whatsoever thou spendest more, when I come again, I will repay thee.",
+      "kind": "phrase",
+      "words": [
+        "TAKE CARE",
+        "OF HIM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when the resources run thin and the road stretches long, you provide beyond what we can see.",
+      "kind": "phrase",
+      "words": [
+        "RESOURCES",
+        "RUN THIN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us grace to trust the provision you send through the hands of others.",
+      "kind": "phrase",
+      "words": [
+        "TRUST",
+        "PROVISION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Steady our beating hearts in this quiet room.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "HEARTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That unreturned call sits heavy in your chest.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 10:35",
+  "scripture_translation": "kjv"
+}
