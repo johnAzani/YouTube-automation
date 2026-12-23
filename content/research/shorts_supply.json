@@ -6,17 +6,13 @@
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 3,
-   "ready": 7,
-   "sources": 5,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 1,
    "standalone_examples": [
-    "1 Kings 5:4",
-    "1 Peter 5:14",
-    "2 Chronicles 15:15",
-    "1 Kings 8:56",
     "1 Chronicles 23:25"
    ],
-   "standalone_passages": 5,
+   "standalone_passages": 1,
    "verdict": "enough"
   },
   {
@@ -25,36 +21,31 @@
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 3,
-   "ready": 7,
-   "sources": 4,
-   "standalone_examples": [
-    "Exodus 16:23",
-    "Ezekiel 46:13",
-    "2 Chronicles 31:3",
-    "Leviticus 24:3"
-   ],
-   "standalone_passages": 4,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 0,
+   "standalone_examples": [],
+   "standalone_passages": 0,
    "verdict": "enough"
   },
   {
-   "binding": "minimum met but less than one day ready",
+   "binding": "sources available; authoring still required",
    "channel": "prayer3",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 3,
-   "needed_for_target": 8,
-   "ready": 2,
-   "sources": 12,
+   "needed_for_day": 4,
+   "needed_for_target": 9,
+   "ready": 1,
+   "sources": 10,
    "standalone_examples": [
-    "2 Timothy 2:6",
-    "Acts 18:3",
     "John 13:14",
     "Proverbs 27:23",
-    "2 Corinthians 8:22"
+    "2 Corinthians 8:22",
+    "Philippians 2:4",
+    "1 Timothy 4:10"
    ],
-   "standalone_passages": 12,
-   "verdict": "enough"
+   "standalone_passages": 10,
+   "verdict": "can author"
   },
   {
    "binding": "one day covered; below the two-day target",
@@ -62,68 +53,63 @@
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 1,
-   "ready": 9,
-   "sources": 3,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 1,
    "standalone_examples": [
-    "1 Kings 3:5",
-    "1 Kings 8:29",
     "1 Kings 8:59"
    ],
-   "standalone_passages": 3,
+   "standalone_passages": 1,
+   "verdict": "enough"
+  },
+  {
+   "binding": "minimum met but less than one day ready",
+   "channel": "prayer5",
+   "companion_longforms": 0,
+   "full_days": 0,
+   "needed_for_day": 1,
+   "needed_for_target": 6,
+   "ready": 4,
+   "sources": 4,
+   "standalone_examples": [
+    "1 Thessalonians 2:11",
+    "Proverbs 17:17",
+    "Luke 2:48",
+    "Ruth 4:16"
+   ],
+   "standalone_passages": 4,
    "verdict": "enough"
   },
   {
    "binding": "one day covered; below the two-day target",
-   "channel": "prayer5",
+   "channel": "prayer6",
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
    "needed_for_target": 5,
    "ready": 5,
-   "sources": 6,
+   "sources": 7,
    "standalone_examples": [
-    "1 Thessalonians 2:11",
-    "Luke 2:51",
-    "Luke 1:58",
-    "Luke 2:48",
-    "Ruth 4:16"
+    "Job 16:5",
+    "Mark 6:55",
+    "Luke 10:34",
+    "Acts 9:39",
+    "Luke 7:2"
    ],
-   "standalone_passages": 6,
+   "standalone_passages": 7,
    "verdict": "enough"
   },
   {
-   "binding": "minimum met but less than one day ready",
-   "channel": "prayer6",
-   "companion_longforms": 0,
-   "full_days": 0,
-   "needed_for_day": 2,
-   "needed_for_target": 7,
-   "ready": 3,
-   "sources": 12,
-   "standalone_examples": [
-    "John 11:3",
-    "Proverbs 13:12",
-    "Philippians 2:26",
-    "1 Thessalonians 3:7",
-    "Proverbs 12:25"
-   ],
-   "standalone_passages": 12,
-   "verdict": "enough"
-  },
-  {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer7",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
-   "sources": 1,
-   "standalone_examples": [
-    "1 Corinthians 10:16"
-   ],
-   "standalone_passages": 1,
+   "needed_for_target": 3,
+   "ready": 7,
+   "sources": 0,
+   "standalone_examples": [],
+   "standalone_passages": 0,
    "verdict": "enough"
   },
   {
@@ -132,17 +118,14 @@
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 3,
-   "ready": 7,
-   "sources": 6,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 2,
    "standalone_examples": [
-    "1 Samuel 19:2",
-    "Jeremiah 38:13",
-    "2 Kings 17:39",
-    "1 Samuel 12:10",
-    "Isaiah 4:5"
+    "Isaiah 4:5",
+    "2 Chronicles 14:11"
    ],
-   "standalone_passages": 6,
+   "standalone_passages": 2,
    "verdict": "enough"
   },
   {
@@ -153,49 +136,45 @@
    "needed_for_day": 0,
    "needed_for_target": 2,
    "ready": 8,
-   "sources": 4,
+   "sources": 1,
    "standalone_examples": [
-    "Daniel 2:23",
-    "Genesis 29:35",
-    "James 5:13",
     "Isaiah 49:13"
    ],
-   "standalone_passages": 4,
+   "standalone_passages": 1,
    "verdict": "enough"
   },
   {
-   "binding": "two-day target met",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer10",
    "companion_longforms": 0,
-   "full_days": 2,
+   "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 0,
-   "ready": 10,
-   "sources": 2,
-   "standalone_examples": [
-    "Deuteronomy 34:9",
-    "1 Kings 4:29"
-   ],
-   "standalone_passages": 2,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 0,
+   "standalone_examples": [],
+   "standalone_passages": 0,
    "verdict": "enough"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "daily_slots": 5,
  "dry": [],
- "generated_at": "2026-12-22T12:03:30.885865+00:00",
- "needed_for_target": 32,
+ "generated_at": "2026-12-23T08:59:23.744745+00:00",
+ "needed_for_target": 35,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "ready_target": 10,
  "schema": 1,
- "sentence": "Every channel holds at least 2 ready Shorts. Less than one full day ready: prayer3, prayer6. Additional Shorts needed for the two-day target: 32.",
- "total_sources": 55,
+ "sentence": "prayer3 is below the floor of 2 ready Shorts; but it has passages to author from; replenishment is not guaranteed. Less than one full day ready: prayer3, prayer5. Additional Shorts needed for the two-day target: 35.",
+ "total_sources": 26,
  "under_day": [
   "prayer3",
-  "prayer6"
+  "prayer5"
  ],
- "under_floor": []
+ "under_floor": [
+  "prayer3"
+ ]
 }
