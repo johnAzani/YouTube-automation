@@ -1,6 +1,6 @@
 ---
 id: 0849
-title: "Choosing the Right Path Ahead: Psalm 85:13 | The Guided Path"
+title: "When You Are Unsure Which Way to Turn: Psalm 85:13 | The Guided Path"
 slug: when-you-need-direction-for-the-next-decision-psalm-85-13
 status: published
 channel: prayer10
@@ -75,12 +75,12 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "When You Need Direction for the Next Decision: Psalm 85:13"
+title_before: "Choosing the Right Path Ahead: Psalm 85:13 | The Guided Path"
 queue_title_fixed_at: "2026-12-02"
 published_on: "2026-12-16"
 published_at: "2026-12-16T08:06:23Z"
 youtube_video_id: "iuX-fcDse08"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:33a59a8fa468fc264322dd76ee24bc47a306efce942cee16300af2ad0c600136", "sha256:852f4b056c22d99705da98a64cbce0f3a5cca1dd0e410fcd0d864da3098797eb", "sha256:ae2641bc74e16f5a7482a5e422dbb9cf51d2d92ecfc9e4bab06746790d8d80bf", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:e343626becb1cf59580f1f8c978e0f73f329e42791f6d7dc4a5797a74b5c427a", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:241d1aac4e46a4bdb769260022e48c77bd1d54b9b580bdf78b3cfa368d904c63", "url:434af9a8c989b71be4061043a9411aaca2569e64bfd230e969a7dd006b207e1d", "url:541d9835c2031605419dff78258c19d9d59367a815af65ab183923c93f14617b", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:d998a70f7d5cf00ac7f1867320a3fcbe9b0dc86c47f23986b12e399545f80cdc", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -90,6 +90,8 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_af160f398d6b1a3a.mp4"
 thumbnail_backdrop_id: "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"
+retitled_at: "2026-12-23"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
