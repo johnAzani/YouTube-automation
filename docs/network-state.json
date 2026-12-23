@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:06:05Z",
+  "generated_at": "2026-12-23T00:10:26Z",
   "monitor_generated_at": "2026-12-22T21:35:35.828677+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2007,
+    "published_total": 2008,
     "published_longform": 705,
-    "published_shorts": 1302,
-    "public_total": 2005,
+    "published_shorts": 1303,
+    "public_total": 2006,
     "queued_longform": 100,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 184,
+        "published_total": 185,
         "published_longform": 63,
-        "published_shorts": 121,
-        "thumbnail_pending": 184,
-        "public_total": 184,
+        "published_shorts": 122,
+        "thumbnail_pending": 185,
+        "public_total": 185,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GARDENDANIEL2V23",
-        "title": "Pray This Daniel 2:23 Prayer of Thanksgiving | It Stays Right There #Shorts",
+        "id": "SHORT-GARDENGENESIS29V35",
+        "title": "Pray This Genesis 29:35 Prayer of Thanksgiving | Finding His Grace #Shorts",
         "format": "short",
-        "youtube_video_id": "6H-fl_1yHZY",
-        "watch_url": "https://www.youtube.com/shorts/6H-fl_1yHZY",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T20:47:13Z"
+        "youtube_video_id": "W30i6nsAko4",
+        "watch_url": "https://www.youtube.com/shorts/W30i6nsAko4",
+        "published_on": "2026-12-23",
+        "published_at": "2026-12-23T00:08:53Z"
       },
       "next_queued_longform": {
         "id": "0763",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardengenesis29v35",
-        "scripture": "Genesis 29:35",
+        "short": "short-gardenjames5v13",
+        "scripture": "James 5:13",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENGENESIS29V35",
+      "slug": "short-gardengenesis29v35-thanksgiving-prayer",
+      "file": "short-gardengenesis29v35-thanksgiving-prayer.md",
+      "title": "Pray This Genesis 29:35 Prayer of Thanksgiving | Finding His Grace #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T00:08:53Z",
+      "youtube_video_id": "W30i6nsAko4",
+      "watch_url": "https://www.youtube.com/shorts/W30i6nsAko4",
+      "youtu_be_url": "https://youtu.be/W30i6nsAko4",
+      "shorts_url": "https://www.youtube.com/shorts/W30i6nsAko4",
+      "studio_url": "https://studio.youtube.com/video/W30i6nsAko4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/W30i6nsAko4/hqdefault.jpg",
+      "thumb_text": "GOD IN THE WAITING \u00b7 THE POWER OF PRAISE",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 648
+    },
     {
       "id": "SHORT-PROVISIONEXODUS16V32",
       "slug": "short-provisionexodus16v32-stewardship-prayer",
@@ -50224,17 +50248,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardengenesis29v35",
-        "file": "0000-short-gardengenesis29v35.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 29:35",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenjames5v13",
