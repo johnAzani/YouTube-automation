@@ -1,0 +1,243 @@
+{
+  "key": "short-midday2corinthians8v22",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "MIDDAY PRAYER",
+    "2 CORINTHIANS 8:22"
+  ],
+  "poster": [
+    "MIDDAY",
+    "QUIET",
+    "STRENGTH",
+    "PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "bright midday sun casting long shadows through a quiet study window",
+    "dust motes dancing in a beam of sunlight over an empty wooden desk",
+    "open field under a vast still blue sky at midday",
+    "calm afternoon light on a rustic wooden table near an open window",
+    "serene meadow under high warm midday sun",
+    "quiet corner of an empty room with soft afternoon light"
+  ],
+  "scenes": [
+    {
+      "a": "That paperwork sitting on your desk feels daunting.",
+      "img": "short-midday2corinthians8v22-scene-01.jpg",
+      "kicker": "THE PILE",
+      "sub": "THE TASKS WAITING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You look at the sheer volume of work left before evening.",
+      "img": "short-midday2corinthians8v22-scene-02.jpg",
+      "kicker": "THE HOURS",
+      "sub": "RACE AGAINST TIME",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture gives us a standard for faithfulness in daily labor.",
+      "img": "short-midday2corinthians8v22-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "SCRIPTURE SPEAKS",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And we have sent with them our brother, whom we have oftentimes proved diligent in many things, but now much more diligent, upon the great confidence which I have in you.",
+      "img": "short-midday2corinthians8v22-scene-04.jpg",
+      "kicker": "DILIGENCE",
+      "sub": "2 CORINTHIANS 8:22",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, grant us steadfast diligence in the tasks placed before our hands today.",
+      "img": "short-midday2corinthians8v22-scene-05.jpg",
+      "kicker": "PRAYER",
+      "sub": "ASKING FOR STRENGTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Help us honor you with steady hands until the work is done and evening comes.",
+      "img": "short-midday2corinthians8v22-scene-06.jpg",
+      "kicker": "REST",
+      "sub": "THAT PAPERWORK WAITING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That paperwork sitting on your desk feels daunting."
+    ],
+    [
+      3,
+      7,
+      "You look at the sheer volume of work left before evening."
+    ],
+    [
+      7,
+      12,
+      "Scripture gives us a standard for faithfulness in daily labor."
+    ],
+    [
+      12,
+      22,
+      "And we have sent with them our brother, whom we have oftentimes proved diligent in many things, but now much more diligent, upon the great confidence which I have in you."
+    ],
+    [
+      22,
+      28,
+      "Lord, grant us steadfast diligence in the tasks placed before our hands today."
+    ],
+    [
+      28,
+      35,
+      "Help us honor you with steady hands until the work is done and evening comes. That paperwork waiting."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT PAPERWORK",
+        "SITTING ON YOUR DESK",
+        "FEELS DAUNTING."
+      ],
+      [
+        "PAPERWORK"
+      ],
+      "2 CORINTHIANS 8 : 22"
+    ],
+    [
+      3,
+      7,
+      [
+        "THE SHEER VOLUME",
+        "OF WORK LEFT",
+        "BEFORE EVENING."
+      ],
+      [
+        "VOLUME"
+      ],
+      "2 CORINTHIANS 8 : 22"
+    ],
+    [
+      7,
+      12,
+      [
+        "STANDARD",
+        "FOR FAITHFULNESS",
+        "IN DAILY LABOR."
+      ],
+      [
+        "FAITHFULNESS"
+      ],
+      "2 CORINTHIANS 8 : 22"
+    ],
+    [
+      12,
+      22,
+      [
+        "OFTENTIMES PROVED",
+        "DILIGENT IN MANY THINGS",
+        "MUCH MORE DILIGENT"
+      ],
+      [
+        "DILIGENT"
+      ],
+      "2 CORINTHIANS 8 : 22"
+    ],
+    [
+      22,
+      28,
+      [
+        "STEADFAST DILIGENCE",
+        "IN THE TASKS",
+        "PLACED BEFORE US"
+      ],
+      [
+        "STEADFAST"
+      ],
+      "2 CORINTHIANS 8 : 22"
+    ],
+    [
+      28,
+      35,
+      [
+        "STEADY HANDS",
+        "UNTIL THE WORK",
+        "IS DONE."
+      ],
+      [
+        "STEADY"
+      ],
+      "2 CORINTHIANS 8 : 22"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That paperwork sitting on your desk feels daunting.",
+      "kind": "phrase",
+      "words": [
+        "PAPERWORK",
+        "DAUNTING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And we have sent with them our brother, whom we have oftentimes proved diligent in many things, but now much more diligent, upon the great confidence which I have in you.",
+      "kind": "phrase",
+      "words": [
+        "OFTENTIMES",
+        "DILIGENT",
+        "CONFIDENCE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, grant us steadfast diligence in the tasks placed before our hands today.",
+      "kind": "phrase",
+      "words": [
+        "STEADFAST",
+        "DILIGENCE",
+        "HANDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Corinthians 8:22",
+  "scripture_translation": "kjv"
+}
