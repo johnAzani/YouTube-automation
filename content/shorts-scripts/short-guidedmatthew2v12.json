@@ -1,0 +1,199 @@
+{
+  "key": "short-guidedmatthew2v12",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "ANOTHER WAY",
+    "CHRISTMAS GUIDANCE"
+  ],
+  "poster": [
+    "A DREAM GUIDED THEM",
+    "TRUSTING GOD'S HIDDEN PATH",
+    "MATTHEW 2:12",
+    "THE GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty mountain pass at dawn",
+    "snowy pine forest blue hour",
+    "quiet winding path through fog",
+    "starry night sky over winter valley",
+    "distant silhouette of ancient hills",
+    "soft morning light on frozen stream",
+    "winding trail through deep forest"
+  ],
+  "scenes": [
+    {
+      "a": "The path forward feels",
+      "img": "short-guidedmatthew2v12-scene-01.jpg",
+      "kicker": "THE FORWARD PATH",
+      "sub": "FEELING UNCERTAIN THIS CHRISTMAS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "And being warned of God in a dream that they should not return to Herod, they departed into their own country another way.",
+      "img": "short-guidedmatthew2v12-scene-02.jpg",
+      "kicker": "GOD'S WARNING",
+      "sub": "THE WISDOM OF THE DREAM",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, on this Christmas",
+      "img": "short-guidedmatthew2v12-scene-03.jpg",
+      "kicker": "THE NEW DIRECTION",
+      "sub": "PRAYING FOR WISDOM TODAY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "show me the turn",
+      "img": "short-guidedmatthew2v12-scene-04.jpg",
+      "kicker": "SEEKING HIS WILL",
+      "sub": "A QUIET HEART'S REQUEST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "even if the way",
+      "img": "short-guidedmatthew2v12-scene-05.jpg",
+      "kicker": "STEP BY STEP",
+      "sub": "TRUSTING THE UNSEEN",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "is not the one",
+      "img": "short-guidedmatthew2v12-scene-06.jpg",
+      "kicker": "HIS HOLY TIMING",
+      "sub": "WALKING BY FAITH ALONE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I expected to take.",
+      "img": "short-guidedmatthew2v12-scene-07.jpg",
+      "kicker": "ANOTHER WAY",
+      "sub": "THE PATH FORWARD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The path forward feels suddenly hidden."
+    ],
+    [
+      3,
+      15,
+      "And being warned of God in a dream that they should not return to Herod, they departed into their own country another way."
+    ],
+    [
+      15,
+      30,
+      "Lord, on this Christmas, show me the turn I must make, even if the way is not the one I expected to take. Open my eyes to the detour you have set before me. May I trust your quiet guidance when the old road is closed, resting in the peace that you are leading me home to your light. Amen. The path forward feels."
+    ],
+    [
+      30,
+      35,
+      "The path forward feels."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE PATH",
+        "FORWARD FEELS",
+        "SUDDENLY HIDDEN"
+      ],
+      [
+        "FORWARD",
+        "HIDDEN"
+      ],
+      "MATTHEW 2:12"
+    ],
+    [
+      3,
+      15,
+      [
+        "WARNED OF GOD",
+        "DEPARTED ANOTHER WAY"
+      ],
+      [
+        "WARNED",
+        "ANOTHER WAY"
+      ],
+      "MATTHEW 2:12"
+    ],
+    [
+      15,
+      30,
+      [
+        "SHOW ME",
+        "THE TURN",
+        "I MUST MAKE"
+      ],
+      [
+        "SHOW ME",
+        "TURN"
+      ],
+      "MATTHEW 2:12"
+    ],
+    [
+      30,
+      35,
+      [
+        "THE PATH",
+        "FORWARD FEELS"
+      ],
+      [
+        "PATH",
+        "FORWARD"
+      ],
+      "MATTHEW 2:12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The path forward feels",
+      "kind": "phrase",
+      "words": [
+        "PATH",
+        "FORWARD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Matthew 2:12",
+  "scripture_translation": "kjv"
+}
