@@ -32,6 +32,7 @@ thumbnail_poster: ["REST FOR THE", "WEARY HEART", "2 CHRONICLES 15:15", "THE SEC
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_d29efcef9b84c120.mp4"
 thumbnail_backdrop_id: "url:7a04b27fbb1eaaf6dd1c6cd1519518cabf3803e5b693987a340792e9eec3ac5f"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your weary heart is searching for quiet tonight. You have carried unanswered questions through the hours, longing to lay them down. In Second Chronicles fifteen, verse fifteen, God's word says: And all Judah rejoiced at the oath: for they had sworn with all their heart, and sought him with their whole desire; and he was found of them: and the LORD gave them rest round about. Lord, we bring our whole heart to You now. We seek Your presence above every anxious thought. Found by Your grace, let Your presence surround this room and quiet our minds. Grant us peaceful sleep tonight. Amen. Your weary heart is searching for quiet.

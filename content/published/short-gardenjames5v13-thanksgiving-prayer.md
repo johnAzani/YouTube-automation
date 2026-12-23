@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN HEAVINESS", "SETTLES", "OR JOY FILLS YOUR", "HEART", "PRAY AND SING PSALMS", "JAMES 5:13 PRAYER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_c62b6a46c7391d7f.mp4"
 thumbnail_backdrop_id: "url:1c8ead5ac0d8f54032d3bcc247bcdaaf9d7c81be804d82dc2cd5a03ada77b249"
+thumbnail_retry_after: "2026-12-30T13:50:14Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 A sudden heaviness settled on your spirit today. In every season, God welcomes your honest voice. Scripture says, Is any among you afflicted? let him pray. Is any merry? let him sing psalms. Heavenly Father, we thank You that no emotion lies outside Your care. When trouble presses in, teach us to turn our burden into prayer rather than carrying it alone. When gladness brightens our path, let our first response be praise and gratitude to You. Keep our hearts anchored in Your peaceful presence through quiet sorrow and joyful song alike. Amen. A sudden heaviness settled on your spirit today.

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN WORRY ENTERS", "THE EMPTY DOORWAY", "LUKE 2:48", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_588b7c0a74d82a7a.mp4"
 thumbnail_backdrop_id: "url:3a4ec92968cb729327b8378e715e928bbbd571d50fdb4965c66729224abe2267"
+thumbnail_retry_after: "2026-12-30T13:50:01Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 A child's empty doorway brings quiet worry. Luke writes, 'And when they saw him, they were amazed: and his mother said unto him, Son, why hast thou thus dealt with us? behold, thy father and I have sought thee sorrowing.' Lord, when a child walks beyond our sight or understanding, quiet the sudden panic rising in our chest. You know the ache of parents who search with troubled hearts through long and uncertain hours. Enfold our home in your sheltering grace, guide wandering steps safely, and steady our fearful minds with your peace. Amen. Rest your household tonight, beside every empty doorway.
