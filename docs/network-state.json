@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:06:52Z",
+  "generated_at": "2026-12-23T20:16:15Z",
   "monitor_generated_at": "2026-12-23T19:11:09.679477+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2039,
+    "published_total": 2040,
     "published_longform": 711,
-    "published_shorts": 1328,
-    "public_total": 2037,
+    "published_shorts": 1329,
+    "public_total": 2038,
     "queued_longform": 98,
-    "queued_shorts": 77,
+    "queued_shorts": 76,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -436,23 +436,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 202,
+        "published_total": 203,
         "published_longform": 68,
-        "published_shorts": 134,
+        "published_shorts": 135,
         "thumbnail_pending": 0,
-        "public_total": 202,
+        "public_total": 203,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONLEVITICUS19V10",
-        "title": "Pray This Leviticus 19:10 Prayer for Open Doors & Provision | Counting Every Grain In #Shorts",
+        "id": "SHORT-PROVISIONLUKE3V11",
+        "title": "Pray This Luke 3:11 Prayer for Open Doors & Provision | His Daily Provision #Shorts",
         "format": "short",
-        "youtube_video_id": "mzZtliIZvTM",
-        "watch_url": "https://www.youtube.com/shorts/mzZtliIZvTM",
+        "youtube_video_id": "DsxPlckM6XQ",
+        "watch_url": "https://www.youtube.com/shorts/DsxPlckM6XQ",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T15:18:35Z"
+        "published_at": "2026-12-23T20:14:42Z"
       },
       "next_queued_longform": {
         "id": "1143",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONLUKE3V11",
+      "slug": "short-provisionluke3v11-stewardship-prayer",
+      "file": "short-provisionluke3v11-stewardship-prayer.md",
+      "title": "Pray This Luke 3:11 Prayer for Open Doors & Provision | His Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:14:42Z",
+      "youtube_video_id": "DsxPlckM6XQ",
+      "watch_url": "https://www.youtube.com/shorts/DsxPlckM6XQ",
+      "youtu_be_url": "https://youtu.be/DsxPlckM6XQ",
+      "shorts_url": "https://www.youtube.com/shorts/DsxPlckM6XQ",
+      "studio_url": "https://studio.youtube.com/video/DsxPlckM6XQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/DsxPlckM6XQ/hqdefault.jpg",
+      "thumb_text": "THAT SPARE COAT \u00b7 IN YOUR CLOSET",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 646
+    },
     {
       "id": "SHORT-FAMILYPHILEMON1V7",
       "slug": "short-familyphilemon1v7-household-prayer",
@@ -51533,17 +51557,6 @@
         "file": "0000-short-provisionephesians1v3.yml",
         "companion_longform_id": "",
         "scripture": "Ephesians 1:3",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionluke3v11",
-        "file": "0000-short-provisionluke3v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 3:11",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
