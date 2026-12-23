@@ -2,18 +2,18 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
+      "late_minutes": 472,
+      "name": "Weekly metrics snapshot",
+      "ran_at": "2026-12-19T02:33:01+00:00",
+      "slot": "2026-12-18T18:41:00+00:00",
+      "workflow": "metrics.yml"
+    },
+    {
       "late_minutes": 346,
       "name": "Gemini Brain Autonomous Queue Replenishment",
       "ran_at": "2026-12-22T09:00:36+00:00",
       "slot": "2026-12-22T03:14:00+00:00",
       "workflow": "gemini_brain.yml"
-    },
-    {
-      "late_minutes": 346,
-      "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-19T00:27:55+00:00",
-      "slot": "2026-12-18T18:41:00+00:00",
-      "workflow": "metrics.yml"
     },
     {
       "late_minutes": 323,
@@ -63,17 +63,10 @@
       "ran_at": "2026-12-21T06:21:54+00:00",
       "slot": "2026-12-21T03:23:00+00:00",
       "workflow": "keepalive.yml"
-    },
-    {
-      "late_minutes": 130,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-22T23:57:21+00:00",
-      "slot": "2026-12-22T21:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-22T23:58:39.649351+00:00",
-  "last_run_at": "2026-12-22T23:57:21+00:00",
+  "generated_at": "2026-12-23T01:10:36.502663+00:00",
+  "last_run_at": "2026-12-23T01:09:36+00:00",
   "on_time": [
     {
       "late_minutes": 80,
@@ -97,10 +90,10 @@
       "workflow": "growth-autopilot.yml"
     },
     {
-      "late_minutes": 11,
+      "late_minutes": 46,
       "name": "Automation monitor",
-      "ran_at": "2026-12-22T21:34:22+00:00",
-      "slot": "2026-12-22T21:23:00+00:00",
+      "ran_at": "2026-12-23T01:09:36+00:00",
+      "slot": "2026-12-23T00:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
@@ -109,6 +102,13 @@
       "ran_at": "2026-12-22T23:47:49+00:00",
       "slot": "2026-12-22T23:14:00+00:00",
       "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 22,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-23T01:09:36+00:00",
+      "slot": "2026-12-23T00:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     }
   ],
   "silence_minutes": 1,
