@@ -1,0 +1,250 @@
+{
+  "key": "short-middayjohn13v14",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "SERVING IN THE",
+    "MIDDLE HOUR"
+  ],
+  "poster": [
+    "THE HUMBLE PATH",
+    "MIDDAY GRACE",
+    "CALM AT NOON",
+    "JOHN THIRTEEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "bright sunlight on hardwood floor",
+    "empty wooden chair in sunlight",
+    "sunlight streaming through window blinds",
+    "top down view of empty desk",
+    "calm garden path at high noon",
+    "warm light on a stone wall",
+    "soft shadows in a quiet room"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy task is resting in your hands.",
+      "img": "short-middayjohn13v14-scene-01.jpg",
+      "kicker": "THE HEAVY TASK",
+      "sub": "RESTING IN YOUR HANDS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels like a burden that demands too much of your limited energy today.",
+      "img": "short-middayjohn13v14-scene-02.jpg",
+      "kicker": "LIMITED ENERGY",
+      "sub": "DEMANDING TOO MUCH",
+      "cam": "pan_right",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "In the middle of the busyness, listen to this word from John 13:14.",
+      "img": "short-middayjohn13v14-scene-03.jpg",
+      "kicker": "A WORD FOR YOU",
+      "sub": "HEAR THIS TRUTH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "If I then, your Lord and Master, have washed your feet; ye also ought to wash one another’s feet.",
+      "img": "short-middayjohn13v14-scene-04.jpg",
+      "kicker": "THE SERVANT WAY",
+      "sub": "JOHN THIRTEEN FOURTEEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Lord, show me how to serve without counting the cost to my own pride.",
+      "img": "short-middayjohn13v14-scene-05.jpg",
+      "kicker": "HUMBLE SERVICE",
+      "sub": "RELEASE YOUR PRIDE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let this task become a small act of love for someone else this afternoon.",
+      "img": "short-middayjohn13v14-scene-06.jpg",
+      "kicker": "ACT OF LOVE",
+      "sub": "AFTERNOON GRACE",
+      "cam": "pan_left",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, that heavy task is resting in your hands.",
+      "img": "short-middayjohn13v14-scene-07.jpg",
+      "kicker": "STILL RESTING",
+      "sub": "FINDING STRENGTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy task is resting in your hands."
+    ],
+    [
+      3,
+      8,
+      "It feels like a burden that demands too much of your limited energy today."
+    ],
+    [
+      8,
+      13,
+      "In the middle of the busyness, listen to this word from John 13:14."
+    ],
+    [
+      13,
+      23,
+      "If I then, your Lord and Master, have washed your feet; ye also ought to wash one another’s feet."
+    ],
+    [
+      23,
+      29,
+      "Lord, show me how to serve without counting the cost to my own pride."
+    ],
+    [
+      29,
+      34,
+      "Let this task become a small act of love for someone else this afternoon."
+    ],
+    [
+      34,
+      38,
+      "Amen, that heavy task is resting in your hands."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY TASK",
+        "IS RESTING IN",
+        "YOUR HANDS"
+      ],
+      [
+        "HEAVY TASK"
+      ],
+      "JOHN 13:14"
+    ],
+    [
+      3,
+      8,
+      [
+        "A BURDEN THAT",
+        "DEMANDS TOO MUCH",
+        "OF YOUR ENERGY"
+      ],
+      [
+        "DEMANDS"
+      ],
+      "JOHN 13:14"
+    ],
+    [
+      8,
+      13,
+      [
+        "LISTEN TO",
+        "THIS WORD",
+        "FROM JOHN"
+      ],
+      [
+        "LISTEN"
+      ],
+      "JOHN 13:14"
+    ],
+    [
+      13,
+      23,
+      [
+        "IF I THEN",
+        "WASHED YOUR FEET",
+        "YE ALSO OUGHT"
+      ],
+      [
+        "WASHED"
+      ],
+      "JOHN 13:14"
+    ],
+    [
+      23,
+      29,
+      [
+        "SHOW ME HOW",
+        "TO SERVE",
+        "WITHOUT MY PRIDE"
+      ],
+      [
+        "SERVE"
+      ],
+      "JOHN 13:14"
+    ],
+    [
+      29,
+      34,
+      [
+        "AN ACT OF LOVE",
+        "THIS AFTERNOON"
+      ],
+      [
+        "LOVE"
+      ],
+      "JOHN 13:14"
+    ],
+    [
+      34,
+      38,
+      [
+        "AMEN",
+        "STILL RESTING",
+        "IN YOUR HANDS"
+      ],
+      [
+        "AMEN"
+      ],
+      "JOHN 13:14"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy task is resting in your hands.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "TASK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "John 13:14",
+  "scripture_translation": "kjv"
+}
