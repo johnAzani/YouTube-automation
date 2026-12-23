@@ -2,7 +2,7 @@
 id: '1017'
 title: "When You Wake Up With a Heavy Heart: Jonah 1:6 | The Morning Altar"
 slug: when-you-wake-up-heavy-jonah-1-6
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-23"
+published_at: "2026-12-23T20:49:32Z"
+youtube_video_id: "VMxQZheQ4k0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:085eb0e9e8bdac0ba6f53ccbbd6cd26df45f859da832534b537e6dac7ce7ca74", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:d1c7b3d0987bb47465f97f1829dc8a642c5a56ec2c4006bf5de43b6083d43725", "url:12697ba35d8023441c3ffdd946075bf03f4afbd037b74a1dae6a85f6674bccc3", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:518d3aeb4a106238a9d858ac68adbf13ec8fb414752fbdf976c15b6c6f2ff7d4", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 483.01
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_af160f398d6b1a3a.mp4"
+thumbnail_backdrop_id: "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"
 ---
 
 ## Scene 1 — The First Light and the Call to Arise

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:37:19Z",
+  "generated_at": "2026-12-23T20:50:50Z",
   "monitor_generated_at": "2026-12-23T19:11:09.679477+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2043,
-    "published_longform": 711,
-    "published_shorts": 1332,
-    "public_total": 2041,
-    "queued_longform": 98,
-    "queued_shorts": 75,
+    "published_total": 2045,
+    "published_longform": 712,
+    "published_shorts": 1333,
+    "public_total": 2043,
+    "queued_longform": 97,
+    "queued_shorts": 74,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 233,
-        "published_longform": 83,
-        "published_shorts": 150,
+        "published_total": 235,
+        "published_longform": 84,
+        "published_shorts": 151,
         "thumbnail_pending": 0,
-        "public_total": 232,
-        "queued_longform": 18,
+        "public_total": 234,
+        "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MORNINGJOHN21V4",
-        "title": "Say This John 21:4 Prayer for Fresh Start at Sunrise | When You Have Nothing To Show #Shorts",
-        "format": "short",
-        "youtube_video_id": "eVElJk-PHv0",
-        "watch_url": "https://www.youtube.com/shorts/eVElJk-PHv0",
+        "id": "1017",
+        "title": "When You Wake Up With a Heavy Heart: Jonah 1:6 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "VMxQZheQ4k0",
+        "watch_url": "https://youtu.be/VMxQZheQ4k0",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T15:09:42Z"
+        "published_at": "2026-12-23T20:49:32Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1017",
+      "slug": "when-you-wake-up-heavy-jonah-1-6",
+      "file": "1017-when-you-wake-up-heavy-jonah-1-6.md",
+      "title": "When You Wake Up With a Heavy Heart: Jonah 1:6 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:49:32Z",
+      "youtube_video_id": "VMxQZheQ4k0",
+      "watch_url": "https://youtu.be/VMxQZheQ4k0",
+      "youtu_be_url": "https://youtu.be/VMxQZheQ4k0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/VMxQZheQ4k0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VMxQZheQ4k0/hqdefault.jpg",
+      "thumb_text": "ARISE, CALL UPON",
+      "thumbnail_pending": false,
+      "duration_label": "8m 03s",
+      "words": 1247
+    },
+    {
       "id": "SHORT-GUIDEDEZRA7V10",
       "slug": "short-guidedezra7v10-guidance-prayer",
       "file": "short-guidedezra7v10-guidance-prayer.md",
@@ -805,6 +829,30 @@
       "thumbnail_pending": true,
       "duration_label": "57s",
       "words": 677
+    },
+    {
+      "id": "SHORT-MORNINGJOSHUA3V1",
+      "slug": "short-morningjoshua3v1-sunrise-prayer",
+      "file": "short-morningjoshua3v1-sunrise-prayer.md",
+      "title": "Say This Joshua 3:1 Prayer for Fresh Start at Sunrise | The Water Ahead #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:05:17Z",
+      "youtube_video_id": "tV7FRvejcpY",
+      "watch_url": "https://www.youtube.com/shorts/tV7FRvejcpY",
+      "youtu_be_url": "https://youtu.be/tV7FRvejcpY",
+      "shorts_url": "https://www.youtube.com/shorts/tV7FRvejcpY",
+      "studio_url": "https://studio.youtube.com/video/tV7FRvejcpY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tV7FRvejcpY/hqdefault.jpg",
+      "thumb_text": "EARLY \u00b7 MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 675
     },
     {
       "id": "SHORT-MIDNIGHTGENESIS46V2",
@@ -50125,19 +50173,6 @@
         "words": 793
       },
       {
-        "id": "1017",
-        "slug": "when-you-wake-up-heavy-jonah-1-6",
-        "file": "1017-when-you-wake-up-heavy-jonah-1-6.md",
-        "title": "When You Wake Up With a Heavy Heart: Jonah 1:6 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1247
-      },
-      {
         "id": "1018",
         "slug": "strength-to-wait-upon-him-psalm-59-9-10",
         "file": "1018-strength-to-wait-upon-him-psalm-59-9-10.md",
@@ -51530,17 +51565,6 @@
         "file": "0000-short-morningjohn1v14.yml",
         "companion_longform_id": "",
         "scripture": "John 1:14",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningjoshua3v1",
-        "file": "0000-short-morningjoshua3v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Joshua 3:1",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
