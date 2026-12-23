@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:32:36Z",
+  "generated_at": "2026-12-23T10:33:19Z",
   "monitor_generated_at": "2026-12-23T10:30:39.286928+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2013,
+    "published_total": 2014,
     "published_longform": 707,
-    "published_shorts": 1306,
-    "public_total": 2011,
+    "published_shorts": 1307,
+    "public_total": 2012,
     "queued_longform": 99,
-    "queued_shorts": 90,
+    "queued_shorts": 89,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 194,
+        "published_total": 195,
         "published_longform": 71,
-        "published_shorts": 123,
-        "thumbnail_pending": 194,
-        "public_total": 194,
+        "published_shorts": 124,
+        "thumbnail_pending": 195,
+        "public_total": 195,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-FAMILYLUKE2V51",
-        "title": "Pray This Luke 2:51 Family Prayer Over Your Home | The Quiet Evening Hours #Shorts",
+        "id": "SHORT-FAMILYLUKE2V48",
+        "title": "Pray This Luke 2:48 Family Prayer Over Your Home | When Quiet Worry Enters #Shorts",
         "format": "short",
-        "youtube_video_id": "DVxRBsDkEfE",
-        "watch_url": "https://www.youtube.com/shorts/DVxRBsDkEfE",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T23:54:57Z"
+        "youtube_video_id": "l05TBn1NOO4",
+        "watch_url": "https://www.youtube.com/shorts/l05TBn1NOO4",
+        "published_on": "2026-12-23",
+        "published_at": "2026-12-23T10:31:43Z"
       },
       "next_queued_longform": {
         "id": "1165",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyluke2v48",
-        "scripture": "Luke 2:48",
+        "short": "short-familyluke2v6",
+        "scripture": "Luke 2:6-7",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYLUKE2V48",
+      "slug": "short-familyluke2v48-household-prayer",
+      "file": "short-familyluke2v48-household-prayer.md",
+      "title": "Pray This Luke 2:48 Family Prayer Over Your Home | When Quiet Worry Enters #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T10:31:43Z",
+      "youtube_video_id": "l05TBn1NOO4",
+      "watch_url": "https://www.youtube.com/shorts/l05TBn1NOO4",
+      "youtu_be_url": "https://youtu.be/l05TBn1NOO4",
+      "shorts_url": "https://www.youtube.com/shorts/l05TBn1NOO4",
+      "studio_url": "https://studio.youtube.com/video/l05TBn1NOO4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/l05TBn1NOO4/hqdefault.jpg",
+      "thumb_text": "WHEN WORRY ENTERS \u00b7 THE EMPTY DOORWAY",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 666
+    },
     {
       "id": "0670",
       "slug": "when-you-are-falsely-accused-1-samuel-24-15",
@@ -50300,17 +50324,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-familyluke2v48",
-        "file": "0000-short-familyluke2v48.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 2:48",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-familyluke2v6",
