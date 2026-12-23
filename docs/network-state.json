@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:06:23Z",
+  "generated_at": "2026-12-23T20:06:52Z",
   "monitor_generated_at": "2026-12-23T19:11:09.679477+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2038,
+    "published_total": 2039,
     "published_longform": 711,
-    "published_shorts": 1327,
-    "public_total": 2036,
+    "published_shorts": 1328,
+    "public_total": 2037,
     "queued_longform": 98,
-    "queued_shorts": 78,
+    "queued_shorts": 77,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 197,
+        "published_total": 198,
         "published_longform": 72,
-        "published_shorts": 125,
-        "thumbnail_pending": 197,
-        "public_total": 197,
+        "published_shorts": 126,
+        "thumbnail_pending": 198,
+        "public_total": 198,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "1165",
-        "title": "Calling Upon God As Father: Jeremiah 3:19 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "_NJJM9nG2ao",
-        "watch_url": "https://youtu.be/_NJJM9nG2ao",
+        "id": "SHORT-FAMILYPHILEMON1V7",
+        "title": "Pray This Philemon 1:7 Family Prayer Over Your Home | Peace For Your Household #Shorts",
+        "format": "short",
+        "youtube_video_id": "bWk-EH88j1M",
+        "watch_url": "https://www.youtube.com/shorts/bWk-EH88j1M",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T16:04:58Z"
+        "published_at": "2026-12-23T20:05:35Z"
       },
       "next_queued_longform": {
         "id": "1166",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYPHILEMON1V7",
+      "slug": "short-familyphilemon1v7-household-prayer",
+      "file": "short-familyphilemon1v7-household-prayer.md",
+      "title": "Pray This Philemon 1:7 Family Prayer Over Your Home | Peace For Your Household #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T20:05:35Z",
+      "youtube_video_id": "bWk-EH88j1M",
+      "watch_url": "https://www.youtube.com/shorts/bWk-EH88j1M",
+      "youtu_be_url": "https://youtu.be/bWk-EH88j1M",
+      "shorts_url": "https://www.youtube.com/shorts/bWk-EH88j1M",
+      "studio_url": "https://studio.youtube.com/video/bWk-EH88j1M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bWk-EH88j1M/hqdefault.jpg",
+      "thumb_text": "WHEN CARES WEIGH \u00b7 DOWN",
+      "thumbnail_pending": true,
+      "duration_label": "57s",
+      "words": 677
+    },
     {
       "id": "SHORT-MIDNIGHTGENESIS46V2",
       "slug": "short-midnightgenesis46v2-midnight-prayer",
@@ -50893,17 +50917,6 @@
         "file": "0000-short-familymatthew2v11.yml",
         "companion_longform_id": "",
         "scripture": "Matthew 2:11",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyphilemon1v7",
-        "file": "0000-short-familyphilemon1v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Philemon 1:7",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
