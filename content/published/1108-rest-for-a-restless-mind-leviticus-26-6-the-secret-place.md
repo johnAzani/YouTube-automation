@@ -2,7 +2,7 @@
 id: '1108'
 title: "Deep Sleep From God: Leviticus 26:6 | The Secret Place"
 slug: rest-for-a-restless-mind-leviticus-26-6-the-secret-place
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-23"
+published_at: "2026-12-23T20:59:08Z"
+youtube_video_id: "inyTSgMHvSE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:56825fd4d8096d5212d74a18462e60651dfd58a8ae70bc0e05b286285f41c675", "sha256:60dbd770377b64b4ead9663a4250a1400826ce888549aded43792c86e9031546", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:ca1da250be6706f22179dbbafe0e77432c07f3fdc9f7eb4f99d2d7bb404803a6", "sha256:ea9f0a6ffcc3fac96ccbd2827bab8540a20c584033f0bba91e6dda484b4e71cf", "url:22f5784d130cd138931fa89747290b2056fbcb6d569394fa51d68c1cb05e0633", "url:6f0e93ef493927c1333d6f43a4ccdc8946ba15d5b5d79450efe100d4573723d2", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:ad197f1c8fd1af4d84396707dd38c321d94c4094992f7b458054310d571a0f1f", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:cb34471ef7ef14bf8bff5248cb7f55954f53bbcf1a3374587636d88355989217"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 532.67
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_6e5455835432963e.mp4"
+thumbnail_backdrop_id: "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Day
