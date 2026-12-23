@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:45:29Z",
+  "generated_at": "2026-12-23T11:26:56Z",
   "monitor_generated_at": "2026-12-23T10:30:39.286928+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2021,
-    "published_longform": 707,
-    "published_shorts": 1314,
-    "public_total": 2019,
-    "queued_longform": 100,
-    "queued_shorts": 81,
+    "published_total": 2023,
+    "published_longform": 708,
+    "published_shorts": 1315,
+    "public_total": 2021,
+    "queued_longform": 99,
+    "queued_shorts": 80,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 185,
-        "published_longform": 63,
-        "published_shorts": 122,
+        "published_total": 187,
+        "published_longform": 64,
+        "published_shorts": 123,
         "thumbnail_pending": 0,
-        "public_total": 185,
-        "queued_longform": 11,
+        "public_total": 187,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDCOLOSSIANS1V28",
-        "title": "Pray This Colossians 1:28 Prayer for God's Guidance | A Lingering Decision In Mind #Shorts",
-        "format": "short",
-        "youtube_video_id": "NHgYCYTXWro",
-        "watch_url": "https://www.youtube.com/shorts/NHgYCYTXWro",
+        "id": "0864",
+        "title": "When You Need to Recognize His Voice: John 10:3-5 | The Guided Path",
+        "format": "longform",
+        "youtube_video_id": "vl025y3-5C0",
+        "watch_url": "https://youtu.be/vl025y3-5C0",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T00:13:01Z"
+        "published_at": "2026-12-23T11:25:53Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guideddaniel1v17",
-        "scripture": "Daniel 1:17",
+        "short": "short-guideddeuteronomy34v9",
+        "scripture": "Deuteronomy 34:9",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "0864",
+      "slug": "when-you-need-to-recognize-his-voice-john-10-3-5",
+      "file": "0864-when-you-need-to-recognize-his-voice-john-10-3-5.md",
+      "title": "When You Need to Recognize His Voice: John 10:3-5 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T11:25:53Z",
+      "youtube_video_id": "vl025y3-5C0",
+      "watch_url": "https://youtu.be/vl025y3-5C0",
+      "youtu_be_url": "https://youtu.be/vl025y3-5C0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vl025y3-5C0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vl025y3-5C0/hqdefault.jpg",
+      "thumb_text": "THEY KNOW HIS VOICE",
+      "thumbnail_pending": false,
+      "duration_label": "9m 59s",
+      "words": 1556
+    },
+    {
+      "id": "SHORT-GUIDEDDANIEL1V17",
+      "slug": "short-guideddaniel1v17-guidance-prayer",
+      "file": "short-guideddaniel1v17-guidance-prayer.md",
+      "title": "Pray This Daniel 1:17 Prayer for God's Guidance | Skill And Wisdom #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T10:48:32Z",
+      "youtube_video_id": "5NACBo4cPMI",
+      "watch_url": "https://www.youtube.com/shorts/5NACBo4cPMI",
+      "youtu_be_url": "https://youtu.be/5NACBo4cPMI",
+      "shorts_url": "https://www.youtube.com/shorts/5NACBo4cPMI",
+      "studio_url": "https://studio.youtube.com/video/5NACBo4cPMI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5NACBo4cPMI/hqdefault.jpg",
+      "thumb_text": "WHEN THE WORK \u00b7 EXCEEDS YOUR",
+      "thumbnail_pending": false,
+      "duration_label": "57s",
+      "words": 633
+    },
     {
       "id": "SHORT-GARDENJAMES5V13",
       "slug": "short-gardenjames5v13-thanksgiving-prayer",
@@ -49441,19 +49489,6 @@
         "words": 792
       },
       {
-        "id": "0864",
-        "slug": "when-you-need-to-recognize-his-voice-john-10-3-5",
-        "file": "0864-when-you-need-to-recognize-his-voice-john-10-3-5.md",
-        "title": "When You Need to Recognize His Voice: John 10:3-5 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1556
-      },
-      {
         "id": "0865",
         "slug": "order-my-steps-in-thy-word-psalm-119-133",
         "file": "0865-order-my-steps-in-thy-word-psalm-119-133.md",
@@ -50659,17 +50694,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guideddaniel1v17",
-        "file": "0000-short-guideddaniel1v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Daniel 1:17",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guideddeuteronomy34v9",
