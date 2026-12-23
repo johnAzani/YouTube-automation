@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:59:54Z",
+  "generated_at": "2026-12-23T00:04:42Z",
   "monitor_generated_at": "2026-12-22T21:35:35.828677+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2005,
+    "published_total": 2006,
     "published_longform": 705,
-    "published_shorts": 1300,
-    "public_total": 2003,
+    "published_shorts": 1301,
+    "public_total": 2004,
     "queued_longform": 100,
-    "queued_shorts": 81,
+    "queued_shorts": 80,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -368,23 +368,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 194,
+        "published_total": 195,
         "published_longform": 73,
-        "published_shorts": 121,
+        "published_shorts": 122,
         "thumbnail_pending": 0,
-        "public_total": 194,
+        "public_total": 195,
         "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "2086",
-        "title": "When You Need Kindness in Affliction: Job 6:14 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "kkqnzD1Yc5c",
-        "watch_url": "https://youtu.be/kkqnzD1Yc5c",
-        "published_on": "2026-12-22",
-        "published_at": "2026-12-22T21:30:43Z"
+        "id": "SHORT-HEALINGPHILIPPIANS2V26",
+        "title": "Pray This Philippians 2:26 Healing Prayer for Peace & Strength | When Someone You Love #Shorts",
+        "format": "short",
+        "youtube_video_id": "VHc3mZ-BJJ4",
+        "watch_url": "https://www.youtube.com/shorts/VHc3mZ-BJJ4",
+        "published_on": "2026-12-23",
+        "published_at": "2026-12-23T00:03:29Z"
       },
       "next_queued_longform": {
         "id": "2087",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPHILIPPIANS2V26",
+      "slug": "short-healingphilippians2v26-restoration-prayer",
+      "file": "short-healingphilippians2v26-restoration-prayer.md",
+      "title": "Pray This Philippians 2:26 Healing Prayer for Peace & Strength | When Someone You Love #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T00:03:29Z",
+      "youtube_video_id": "VHc3mZ-BJJ4",
+      "watch_url": "https://www.youtube.com/shorts/VHc3mZ-BJJ4",
+      "youtu_be_url": "https://youtu.be/VHc3mZ-BJJ4",
+      "shorts_url": "https://www.youtube.com/shorts/VHc3mZ-BJJ4",
+      "studio_url": "https://studio.youtube.com/video/VHc3mZ-BJJ4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VHc3mZ-BJJ4/hqdefault.jpg",
+      "thumb_text": "WHEN HEAVINESS \u00b7 FILLS YOUR HEART",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 656
+    },
     {
       "id": "SHORT-MIDDAYROMANS16V12",
       "slug": "short-middayromans16v12-midday-prayer",
@@ -50402,17 +50426,6 @@
         "file": "0000-short-healingjohn3v16.yml",
         "companion_longform_id": "",
         "scripture": "John 3:16-17",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingphilippians2v26",
-        "file": "0000-short-healingphilippians2v26.yml",
-        "companion_longform_id": "",
-        "scripture": "Philippians 2:26",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
