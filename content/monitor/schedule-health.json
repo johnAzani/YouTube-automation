@@ -63,17 +63,10 @@
       "ran_at": "2026-12-21T06:21:54+00:00",
       "slot": "2026-12-21T03:23:00+00:00",
       "workflow": "keepalive.yml"
-    },
-    {
-      "late_minutes": 137,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-24T17:31:07+00:00",
-      "slot": "2026-12-24T15:14:00+00:00",
-      "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2026-12-24T19:01:30.417095+00:00",
-  "last_run_at": "2026-12-24T19:00:34+00:00",
+  "generated_at": "2026-12-24T19:15:22.997730+00:00",
+  "last_run_at": "2026-12-24T19:14:20+00:00",
   "on_time": [
     {
       "late_minutes": 61,
@@ -97,13 +90,6 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 43,
-      "name": "Produce video",
-      "ran_at": "2026-12-24T14:57:04+00:00",
-      "slot": "2026-12-24T14:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
       "late_minutes": 13,
       "name": "Scheduler supervisor",
       "ran_at": "2026-12-24T19:00:34+00:00",
@@ -111,6 +97,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
