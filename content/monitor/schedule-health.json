@@ -65,8 +65,8 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-24T14:09:37.303803+00:00",
-  "last_run_at": "2026-12-24T14:08:35+00:00",
+  "generated_at": "2026-12-24T14:17:46.492949+00:00",
+  "last_run_at": "2026-12-24T14:16:52+00:00",
   "on_time": [
     {
       "late_minutes": 61,
@@ -97,13 +97,6 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 89,
-      "name": "Produce video",
-      "ran_at": "2026-12-24T11:43:48+00:00",
-      "slot": "2026-12-24T10:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
       "late_minutes": 81,
       "name": "Scheduler supervisor",
       "ran_at": "2026-12-24T14:08:35+00:00",
@@ -111,6 +104,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
