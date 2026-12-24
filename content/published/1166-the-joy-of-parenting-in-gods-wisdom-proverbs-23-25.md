@@ -2,7 +2,7 @@
 id: '1166'
 title: "Bringing Joy to Your Parents: Proverbs 23:25 | The Family Altar"
 slug: the-joy-of-parenting-in-gods-wisdom-proverbs-23-25
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-24"
+published_at: "2026-12-24T15:34:53Z"
+youtube_video_id: "sxHu-uFyTw8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0eaa1034208f567cc25e30d68778239967cf3d82dd8546375c52bbdacb081943", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:9a4f5f7a14b31e57ef2a595abd1d80a02968b16a04daddad27604f2a7240173e", "sha256:d7950c4ecdd984fafab05e04fe886c04ce06746431a88f9fd928ffb52b0238df", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:d2a1fa9086405b462525fe8db3d521f90e110c00132df8e70bfa007c3b9656dd", "url:f170d583d1a69de74b151e330c1b38f12c58f86c87a8cb4aa656210c078eaa49"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 416.29
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

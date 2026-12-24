@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:12:14Z",
+  "generated_at": "2026-12-24T15:36:07Z",
   "monitor_generated_at": "2026-12-24T14:10:16.713392+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2086,
-    "published_longform": 720,
+    "published_total": 2087,
+    "published_longform": 721,
     "published_shorts": 1366,
-    "public_total": 2084,
-    "queued_longform": 91,
+    "public_total": 2085,
+    "queued_longform": 90,
     "queued_shorts": 48,
     "automations_ok": 12,
     "automations_total": 15,
@@ -305,28 +305,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 201,
-        "published_longform": 72,
+        "published_total": 202,
+        "published_longform": 73,
         "published_shorts": 129,
-        "thumbnail_pending": 201,
-        "public_total": 201,
-        "queued_longform": 7,
+        "thumbnail_pending": 202,
+        "public_total": 202,
+        "queued_longform": 6,
         "queued_other": 0,
         "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-FAMILYROMANS16V13",
-        "title": "Pray This Romans 16:13 Family Prayer Over Your Home | Honoring The Household Of God #Shorts",
-        "format": "short",
-        "youtube_video_id": "kHMsW5Q2O38",
-        "watch_url": "https://www.youtube.com/shorts/kHMsW5Q2O38",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T13:58:08Z"
-      },
-      "next_queued_longform": {
         "id": "1166",
         "title": "Bringing Joy to Your Parents: Proverbs 23:25 | The Family Altar",
-        "words": 1070,
+        "format": "longform",
+        "youtube_video_id": "sxHu-uFyTw8",
+        "watch_url": "https://youtu.be/sxHu-uFyTw8",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T15:34:53Z"
+      },
+      "next_queued_longform": {
+        "id": "1167",
+        "title": "The Blessing of a Firm Foundation: Ruth 4:12 | The Family Altar",
+        "words": 1017,
         "status": "approved"
       },
       "next_queued_short": {
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1166",
+      "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-25",
+      "file": "1166-the-joy-of-parenting-in-gods-wisdom-proverbs-23-25.md",
+      "title": "Bringing Joy to Your Parents: Proverbs 23:25 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T15:34:53Z",
+      "youtube_video_id": "sxHu-uFyTw8",
+      "watch_url": "https://youtu.be/sxHu-uFyTw8",
+      "youtu_be_url": "https://youtu.be/sxHu-uFyTw8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/sxHu-uFyTw8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sxHu-uFyTw8/hqdefault.jpg",
+      "thumb_text": "THY FATHER SHALL BE",
+      "thumbnail_pending": true,
+      "duration_label": "6m 56s",
+      "words": 1070
+    },
     {
       "id": "SHORT-GUIDEDJOHN7V24",
       "slug": "short-guidedjohn7v24-guidance-prayer",
@@ -51472,19 +51496,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1092
-      },
-      {
-        "id": "1166",
-        "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-25",
-        "file": "1166-the-joy-of-parenting-in-gods-wisdom-proverbs-23-25.md",
-        "title": "Bringing Joy to Your Parents: Proverbs 23:25 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1070
       },
       {
         "id": "1167",
