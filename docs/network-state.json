@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:00:28Z",
+  "generated_at": "2026-12-24T20:02:20Z",
   "monitor_generated_at": "2026-12-24T18:58:49.456620+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 722,
     "published_shorts": 1371,
     "public_total": 2091,
-    "queued_longform": 89,
+    "queued_longform": 90,
     "queued_shorts": 43,
     "automations_ok": 11,
     "automations_total": 15,
@@ -106,7 +106,7 @@
         "published_shorts": 155,
         "thumbnail_pending": 0,
         "public_total": 238,
-        "queued_longform": 17,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 3
       },
@@ -51874,6 +51874,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1079
+      },
+      {
+        "id": "2019",
+        "slug": "ready-for-the-morning-exodus-34-2",
+        "file": "2019-ready-for-the-morning-exodus-34-2.md",
+        "title": "Ready for the Morning: Exodus 34:2 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1035
       },
       {
         "id": "2038",
