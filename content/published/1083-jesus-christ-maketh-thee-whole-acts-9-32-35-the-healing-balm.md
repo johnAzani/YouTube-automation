@@ -1,6 +1,6 @@
 ---
 id: '1083'
-title: 'Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm'
+title: "Strength for a Long Recovery: Acts 9:32-35 | The Healing Balm"
 slug: jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm
 status: published
 channel: prayer6
@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-16"
 published_at: "2026-12-16T21:16:49Z"
 youtube_video_id: "GKHZnKfnGLU"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:3e0f75ef22e65e0d8b76591abde861dca54b9958b3c9e3baec71cbe2b1aa1dac", "sha256:442f627fda8fbe30dfb49712533fe2f2a5c34d63fcbcb627215ac5aa40a479bc", "sha256:9d7a9855d8c73c072bc5a0a459d9d20898f8f7cd4c786ccc9b809fc14f15fb7a", "sha256:edd415d06a809c48eb4dc15d148e97a7aed9048c07b7d22484bab5f1a7360189", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:08eefd47aa538b40a593f1de267b404ff14a56219e5b9b6ff582399c62920351", "url:7341be9b88245839f3f66fca23b45a7e10a8cdcbef76f2a2b2a700eda65d6c33", "url:b1717896992595e04ee4379020f53298d02ff879d77dd54e2e8fc632c1d2eb6d", "url:c33f43a27e88995a41c6ed5f7149f9b65959050b5a91de5ed429e214590c252b", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -88,6 +88,9 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_2126687eb76571be.mp4"
 thumbnail_backdrop_id: "url:c33f43a27e88995a41c6ed5f7149f9b65959050b5a91de5ed429e214590c252b"
+title_before: "Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm"
+retitled_at: "2026-12-24"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
