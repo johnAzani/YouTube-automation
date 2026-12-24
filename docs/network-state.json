@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:59:43Z",
+  "generated_at": "2026-12-24T10:00:03Z",
   "monitor_generated_at": "2026-12-24T03:14:33.720229+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2069,
+    "published_total": 2070,
     "published_longform": 717,
-    "published_shorts": 1352,
-    "public_total": 2067,
+    "published_shorts": 1353,
+    "public_total": 2068,
     "queued_longform": 93,
-    "queued_shorts": 61,
+    "queued_shorts": 59,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -373,23 +373,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
+        "published_total": 201,
         "published_longform": 74,
-        "published_shorts": 126,
+        "published_shorts": 127,
         "thumbnail_pending": 0,
-        "public_total": 200,
+        "public_total": 201,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 11
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-HEALINGJOHN3V16",
-        "title": "Pray This John 3:16-17 Healing Prayer for Peace & Strength | God With Us Today #Shorts",
+        "id": "SHORT-HEALINGACTS16V40",
+        "title": "Pray This Acts 16:40 Healing Prayer for Peace & Strength | You Walk Out Feeling Weary #Shorts",
         "format": "short",
-        "youtube_video_id": "dpu5QzZkn98",
-        "watch_url": "https://www.youtube.com/shorts/dpu5QzZkn98",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T23:58:37Z"
+        "youtube_video_id": "PEkZ6pGwFWw",
+        "watch_url": "https://www.youtube.com/shorts/PEkZ6pGwFWw",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T09:58:15Z"
       },
       "next_queued_longform": {
         "id": "2088",
@@ -398,8 +398,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingacts16v40",
-        "scripture": "Acts 16:40",
+        "short": "short-healinghebrews4v15",
+        "scripture": "Hebrews 4:15-16",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGACTS16V40",
+      "slug": "short-healingacts16v40-restoration-prayer",
+      "file": "short-healingacts16v40-restoration-prayer.md",
+      "title": "Pray This Acts 16:40 Healing Prayer for Peace & Strength | You Walk Out Feeling Weary #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T09:58:15Z",
+      "youtube_video_id": "PEkZ6pGwFWw",
+      "watch_url": "https://www.youtube.com/shorts/PEkZ6pGwFWw",
+      "youtu_be_url": "https://youtu.be/PEkZ6pGwFWw",
+      "shorts_url": "https://www.youtube.com/shorts/PEkZ6pGwFWw",
+      "studio_url": "https://studio.youtube.com/video/PEkZ6pGwFWw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PEkZ6pGwFWw/hqdefault.jpg",
+      "thumb_text": "WALK OUT \u00b7 OF HARD PLACES",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 653
+    },
     {
       "id": "SHORT-PROVISIONMATTHEW14V17",
       "slug": "short-provisionmatthew14v17-stewardship-prayer",
@@ -51760,17 +51784,6 @@
         "target_window_utc": "18:44"
       },
       {
-        "short": "short-healingacts16v40",
-        "file": "0000-short-healingacts16v40.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 16:40",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
         "short": "short-healinghebrews4v15",
         "file": "0000-short-healinghebrews4v15.yml",
         "companion_longform_id": "",
@@ -52215,17 +52228,6 @@
         "file": "2087-short-healingpsalm31v9.yml",
         "companion_longform_id": "2087",
         "scripture": "Psalm 31:9",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingluke10v34",
-        "file": "2093-short-healingluke10v34.yml",
-        "companion_longform_id": "2093",
-        "scripture": "Luke 10:34",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
