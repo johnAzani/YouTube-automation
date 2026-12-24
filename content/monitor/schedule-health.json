@@ -65,8 +65,8 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-24T00:40:28.492034+00:00",
-  "last_run_at": "2026-12-24T00:39:15+00:00",
+  "generated_at": "2026-12-24T00:48:26.918350+00:00",
+  "last_run_at": "2026-12-24T00:47:30+00:00",
   "on_time": [
     {
       "late_minutes": 61,
@@ -104,13 +104,13 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 117,
+      "late_minutes": 0,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-23T23:44:12+00:00",
-      "slot": "2026-12-23T21:47:00+00:00",
+      "ran_at": "2026-12-24T00:47:30+00:00",
+      "slot": "2026-12-24T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
