@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:00:50Z",
+  "generated_at": "2026-12-24T14:01:04Z",
   "monitor_generated_at": "2026-12-24T10:44:07.320082+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2079,
+    "published_total": 2080,
     "published_longform": 720,
-    "published_shorts": 1359,
-    "public_total": 2077,
+    "published_shorts": 1360,
+    "public_total": 2078,
     "queued_longform": 91,
-    "queued_shorts": 55,
+    "queued_shorts": 54,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 227,
+        "published_total": 228,
         "published_longform": 77,
-        "published_shorts": 150,
+        "published_shorts": 151,
         "thumbnail_pending": 1,
-        "public_total": 226,
+        "public_total": 227,
         "queued_longform": 12,
         "queued_other": 5,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-LUKE5V16",
-        "title": "Say This Luke 5:16 Prayer Before You Sleep | That Phone Stays Face Down #Shorts",
+        "id": "SHORT-LUKE8V24",
+        "title": "Say This Luke 8:24 Prayer Before You Sleep | The Thing You Carried #Shorts",
         "format": "short",
-        "youtube_video_id": "SQ1B2ZlMn6E",
-        "watch_url": "https://www.youtube.com/shorts/SQ1B2ZlMn6E",
+        "youtube_video_id": "Sewdpvh5cHk",
+        "watch_url": "https://www.youtube.com/shorts/Sewdpvh5cHk",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T09:51:23Z"
+        "published_at": "2026-12-24T13:59:16Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -738,6 +738,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 661
+    },
+    {
+      "id": "SHORT-LUKE8V24",
+      "slug": "short-luke8v24-pre-sleep-prayer",
+      "file": "short-luke8v24-pre-sleep-prayer.md",
+      "title": "Say This Luke 8:24 Prayer Before You Sleep | The Thing You Carried #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T13:59:16Z",
+      "youtube_video_id": "Sewdpvh5cHk",
+      "watch_url": "https://www.youtube.com/shorts/Sewdpvh5cHk",
+      "youtu_be_url": "https://youtu.be/Sewdpvh5cHk",
+      "shorts_url": "https://www.youtube.com/shorts/Sewdpvh5cHk",
+      "studio_url": "https://studio.youtube.com/video/Sewdpvh5cHk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Sewdpvh5cHk/hqdefault.jpg",
+      "thumb_text": "THE THING \u00b7 YOU CARRIED",
+      "thumbnail_pending": false,
+      "duration_label": "41s",
+      "words": 630
     },
     {
       "id": "SHORT-FAMILYROMANS16V13",
@@ -52011,17 +52035,6 @@
         "file": "0000-short-john1v5.yml",
         "companion_longform_id": "",
         "scripture": "John 1:5",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-luke8v24",
-        "file": "0000-short-luke8v24.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 8:24",
         "channel": "secret-place",
         "channel_name": "The Secret Place",
         "status": "approved",
