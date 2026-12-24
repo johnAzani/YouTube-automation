@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:59:33Z",
+  "generated_at": "2026-12-24T00:00:03Z",
   "monitor_generated_at": "2026-12-23T21:17:17.876246+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2057,
+    "published_total": 2058,
     "published_longform": 715,
-    "published_shorts": 1342,
-    "public_total": 2055,
+    "published_shorts": 1343,
+    "public_total": 2056,
     "queued_longform": 94,
-    "queued_shorts": 65,
+    "queued_shorts": 64,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -368,23 +368,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 199,
+        "published_total": 200,
         "published_longform": 74,
-        "published_shorts": 125,
+        "published_shorts": 126,
         "thumbnail_pending": 0,
-        "public_total": 199,
+        "public_total": 200,
         "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "2087",
-        "title": "Carrying Grief Through the Night: Psalm 31:9 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "N7B97Dv7Y_Y",
-        "watch_url": "https://youtu.be/N7B97Dv7Y_Y",
+        "id": "SHORT-HEALINGJOHN3V16",
+        "title": "Pray This John 3:16-17 Healing Prayer for Peace & Strength | God With Us Today #Shorts",
+        "format": "short",
+        "youtube_video_id": "dpu5QzZkn98",
+        "watch_url": "https://www.youtube.com/shorts/dpu5QzZkn98",
         "published_on": "2026-12-23",
-        "published_at": "2026-12-23T20:49:57Z"
+        "published_at": "2026-12-23T23:58:37Z"
       },
       "next_queued_longform": {
         "id": "2088",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGJOHN3V16",
+      "slug": "short-healingjohn3v16-restoration-prayer",
+      "file": "short-healingjohn3v16-restoration-prayer.md",
+      "title": "Pray This John 3:16-17 Healing Prayer for Peace & Strength | God With Us Today #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T23:58:37Z",
+      "youtube_video_id": "dpu5QzZkn98",
+      "watch_url": "https://www.youtube.com/shorts/dpu5QzZkn98",
+      "youtu_be_url": "https://youtu.be/dpu5QzZkn98",
+      "shorts_url": "https://www.youtube.com/shorts/dpu5QzZkn98",
+      "studio_url": "https://studio.youtube.com/video/dpu5QzZkn98/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dpu5QzZkn98/hqdefault.jpg",
+      "thumb_text": "CHRISTMAS \u00b7 RESTORATION PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 658
+    },
     {
       "id": "SHORT-GARDENLUKE2V13",
       "slug": "short-gardenluke2v13-thanksgiving-prayer",
@@ -51484,17 +51508,6 @@
         "file": "0000-short-healinghebrews4v15.yml",
         "companion_longform_id": "",
         "scripture": "Hebrews 4:15-16",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingjohn3v16",
-        "file": "0000-short-healingjohn3v16.yml",
-        "companion_longform_id": "",
-        "scripture": "John 3:16-17",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
