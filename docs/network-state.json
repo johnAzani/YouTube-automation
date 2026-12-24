@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:08:56Z",
+  "generated_at": "2026-12-24T20:11:13Z",
   "monitor_generated_at": "2026-12-24T18:58:49.456620+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2095,
+    "published_total": 2096,
     "published_longform": 722,
-    "published_shorts": 1373,
-    "public_total": 2093,
-    "queued_longform": 90,
-    "queued_shorts": 41,
+    "published_shorts": 1374,
+    "public_total": 2094,
+    "queued_longform": 91,
+    "queued_shorts": 40,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -441,23 +441,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 207,
+        "published_total": 208,
         "published_longform": 69,
-        "published_shorts": 138,
+        "published_shorts": 139,
         "thumbnail_pending": 0,
-        "public_total": 207,
-        "queued_longform": 6,
+        "public_total": 208,
+        "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONPHILIPPIANS4V16",
-        "title": "Pray This Philippians 4:16 Prayer for Open Doors & Provision | When You Gave In Secret #Shorts",
+        "id": "SHORT-PROVISIONRUTH2V14",
+        "title": "Pray This Ruth 2:14 Prayer for Open Doors & Provision | A Seat For Ruth #Shorts",
         "format": "short",
-        "youtube_video_id": "4SQXGdALbYM",
-        "watch_url": "https://www.youtube.com/shorts/4SQXGdALbYM",
+        "youtube_video_id": "AcdO-2iVHeQ",
+        "watch_url": "https://www.youtube.com/shorts/AcdO-2iVHeQ",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T15:08:53Z"
+        "published_at": "2026-12-24T20:10:00Z"
       },
       "next_queued_longform": {
         "id": "1187",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONRUTH2V14",
+      "slug": "short-provisionruth2v14-stewardship-prayer",
+      "file": "short-provisionruth2v14-stewardship-prayer.md",
+      "title": "Pray This Ruth 2:14 Prayer for Open Doors & Provision | A Seat For Ruth #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T20:10:00Z",
+      "youtube_video_id": "AcdO-2iVHeQ",
+      "watch_url": "https://www.youtube.com/shorts/AcdO-2iVHeQ",
+      "youtu_be_url": "https://youtu.be/AcdO-2iVHeQ",
+      "shorts_url": "https://www.youtube.com/shorts/AcdO-2iVHeQ",
+      "studio_url": "https://studio.youtube.com/video/AcdO-2iVHeQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/AcdO-2iVHeQ/hqdefault.jpg",
+      "thumb_text": "RUTH 2:14 PRAYER \u00b7 RUTH 2:14",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 678
+    },
     {
       "id": "SHORT-MIDDAY2CORINTHIANS5V9",
       "slug": "short-midday2corinthians5v9-midday-prayer",
@@ -52143,6 +52167,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1584
+      },
+      {
+        "id": "2101",
+        "slug": "when-you-wonder-if-there-is-enough-exodus-16-18",
+        "file": "2101-when-you-wonder-if-there-is-enough-exodus-16-18.md",
+        "title": "When You Wonder If There Is Enough: Exodus 16:18 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1308
       }
     ],
     "shorts": [
@@ -52459,17 +52496,6 @@
         "file": "0000-short-provisionephesians1v3.yml",
         "companion_longform_id": "",
         "scripture": "Ephesians 1:3",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionruth2v14",
-        "file": "0000-short-provisionruth2v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Ruth 2:14",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
