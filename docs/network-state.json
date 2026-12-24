@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:45:54Z",
+  "generated_at": "2026-12-24T11:07:31Z",
   "monitor_generated_at": "2026-12-24T10:44:07.320082+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2072,
-    "published_longform": 717,
-    "published_shorts": 1355,
-    "public_total": 2070,
-    "queued_longform": 93,
-    "queued_shorts": 57,
+    "published_total": 2074,
+    "published_longform": 718,
+    "published_shorts": 1356,
+    "public_total": 2072,
+    "queued_longform": 92,
+    "queued_shorts": 56,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -567,33 +567,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 190,
-        "published_longform": 64,
-        "published_shorts": 126,
-        "thumbnail_pending": 190,
-        "public_total": 190,
-        "queued_longform": 6,
+        "published_total": 192,
+        "published_longform": 65,
+        "published_shorts": 127,
+        "thumbnail_pending": 192,
+        "public_total": 192,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GARDENLUKE2V13",
-        "title": "Pray This Luke 2:13-14 Prayer of Thanksgiving | Peace In The Quiet Room #Shorts",
-        "format": "short",
-        "youtube_video_id": "czZngug6FdI",
-        "watch_url": "https://www.youtube.com/shorts/czZngug6FdI",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T23:58:19Z"
-      },
-      "next_queued_longform": {
         "id": "0764",
         "title": "When Praise Is Hard: Revelation 5:9-10 | The Praise Garden",
-        "words": 1475,
+        "format": "longform",
+        "youtube_video_id": "dYTm1wETV2E",
+        "watch_url": "https://youtu.be/dYTm1wETV2E",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T11:05:38Z"
+      },
+      "next_queued_longform": {
+        "id": "0765",
+        "title": "Gladness in the Assembly: 2 Chronicles 29:30 | The Praise Garden",
+        "words": 1108,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenisaiah49v13",
-        "scripture": "Isaiah 49:13",
+        "short": "short-gardenluke2v20",
+        "scripture": "Luke 2:20",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -691,6 +691,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "0764",
+      "slug": "when-praise-is-hard-to-find-revelation-5-9-10",
+      "file": "0764-when-praise-is-hard-to-find-revelation-5-9-10.md",
+      "title": "When Praise Is Hard: Revelation 5:9-10 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T11:05:38Z",
+      "youtube_video_id": "dYTm1wETV2E",
+      "watch_url": "https://youtu.be/dYTm1wETV2E",
+      "youtu_be_url": "https://youtu.be/dYTm1wETV2E",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/dYTm1wETV2E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dYTm1wETV2E/hqdefault.jpg",
+      "thumb_text": "THOU ART WORTHY",
+      "thumbnail_pending": true,
+      "duration_label": "9m 20s",
+      "words": 1475
+    },
+    {
+      "id": "SHORT-GARDENISAIAH49V13",
+      "slug": "short-gardenisaiah49v13-thanksgiving-prayer",
+      "file": "short-gardenisaiah49v13-thanksgiving-prayer.md",
+      "title": "Pray This Isaiah 49:13 Prayer of Thanksgiving | When News Weighs Upon Your Heart #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T10:01:55Z",
+      "youtube_video_id": "56kY5ZEOf8c",
+      "watch_url": "https://www.youtube.com/shorts/56kY5ZEOf8c",
+      "youtu_be_url": "https://youtu.be/56kY5ZEOf8c",
+      "shorts_url": "https://www.youtube.com/shorts/56kY5ZEOf8c",
+      "studio_url": "https://studio.youtube.com/video/56kY5ZEOf8c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/56kY5ZEOf8c/hqdefault.jpg",
+      "thumb_text": "THE LORD HATH \u00b7 COMFORTED HIS",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 651
+    },
     {
       "id": "SHORT-SHIELDGENESIS7V16",
       "slug": "short-shieldgenesis7v16-protection-prayer",
@@ -50553,19 +50601,6 @@
         "words": 1317
       },
       {
-        "id": "0764",
-        "slug": "when-praise-is-hard-to-find-revelation-5-9-10",
-        "file": "0764-when-praise-is-hard-to-find-revelation-5-9-10.md",
-        "title": "When Praise Is Hard: Revelation 5:9-10 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1475
-      },
-      {
         "id": "0765",
         "slug": "gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden",
         "file": "0765-gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden.md",
@@ -51687,17 +51722,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenisaiah49v13",
-        "file": "0000-short-gardenisaiah49v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 49:13",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenluke2v20",

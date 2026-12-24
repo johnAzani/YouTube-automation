@@ -2,7 +2,7 @@
 id: '0764'
 title: "When Praise Is Hard: Revelation 5:9-10 | The Praise Garden"
 slug: when-praise-is-hard-to-find-revelation-5-9-10
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -76,6 +76,17 @@ originality:
   source_notes: true
 title_before: "When Praise Is Hard to Find: Revelation 5:9-10 | The Praise Garden"
 queue_title_fixed_at: "2026-12-13"
+published_on: "2026-12-24"
+published_at: "2026-12-24T11:05:38Z"
+youtube_video_id: "dYTm1wETV2E"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:51b9ea34ca4a206ae882d16eb0ecd1eba78cefa78e086efbbd84c4faad5cc242", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:7d6d9c88aea44ebffecbd23a6f26c2959f847aa8fbd8483e3aa7502ca1091306", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:9a4f5f7a14b31e57ef2a595abd1d80a02968b16a04daddad27604f2a7240173e", "url:1d9f0a9b8a5c5fd0136238767d6ab2da427872cf5f93c201745931065ed5583b", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:5c142aafff27ab55bdf981c4494cfed5a26100aeeb306041500894fe5f11da77", "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 560.35
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
