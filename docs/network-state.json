@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:02:33Z",
+  "generated_at": "2026-12-24T13:59:27Z",
   "monitor_generated_at": "2026-12-24T10:44:07.320082+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2076,
+    "published_total": 2077,
     "published_longform": 720,
-    "published_shorts": 1356,
-    "public_total": 2074,
+    "published_shorts": 1357,
+    "public_total": 2075,
     "queued_longform": 91,
-    "queued_shorts": 58,
+    "queued_shorts": 57,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
+        "published_total": 201,
         "published_longform": 72,
-        "published_shorts": 128,
-        "thumbnail_pending": 200,
-        "public_total": 200,
+        "published_shorts": 129,
+        "thumbnail_pending": 201,
+        "public_total": 201,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-FAMILYPROVERBS17V17",
-        "title": "Pray This Proverbs 17:17 Family Prayer Over Your Home | When Family Trials Arrive #Shorts",
+        "id": "SHORT-FAMILYROMANS16V13",
+        "title": "Pray This Romans 16:13 Family Prayer Over Your Home | Honoring The Household Of God #Shorts",
         "format": "short",
-        "youtube_video_id": "bd12IV6UcjA",
-        "watch_url": "https://www.youtube.com/shorts/bd12IV6UcjA",
+        "youtube_video_id": "kHMsW5Q2O38",
+        "watch_url": "https://www.youtube.com/shorts/kHMsW5Q2O38",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T09:51:10Z"
+        "published_at": "2026-12-24T13:58:08Z"
       },
       "next_queued_longform": {
         "id": "1166",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYROMANS16V13",
+      "slug": "short-familyromans16v13-household-prayer",
+      "file": "short-familyromans16v13-household-prayer.md",
+      "title": "Pray This Romans 16:13 Family Prayer Over Your Home | Honoring The Household Of God #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T13:58:08Z",
+      "youtube_video_id": "kHMsW5Q2O38",
+      "watch_url": "https://www.youtube.com/shorts/kHMsW5Q2O38",
+      "youtu_be_url": "https://youtu.be/kHMsW5Q2O38",
+      "shorts_url": "https://www.youtube.com/shorts/kHMsW5Q2O38",
+      "studio_url": "https://studio.youtube.com/video/kHMsW5Q2O38/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kHMsW5Q2O38/hqdefault.jpg",
+      "thumb_text": "FOR THE QUIET \u00b7 MOTHERING HEART",
+      "thumbnail_pending": true,
+      "duration_label": "53s",
+      "words": 668
+    },
     {
       "id": "1143",
       "slug": "the-joy-that-strengthens-your-hands-ezra-622-the-provision-table",
@@ -51708,17 +51732,6 @@
         "file": "0000-short-familymatthew2v11.yml",
         "companion_longform_id": "",
         "scripture": "Matthew 2:11",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyromans16v13",
-        "file": "0000-short-familyromans16v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Romans 16:13",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
