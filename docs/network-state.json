@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:01:34Z",
+  "generated_at": "2026-12-24T14:06:54Z",
   "monitor_generated_at": "2026-12-24T10:44:07.320082+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2081,
+    "published_total": 2082,
     "published_longform": 720,
-    "published_shorts": 1361,
-    "public_total": 2079,
+    "published_shorts": 1362,
+    "public_total": 2080,
     "queued_longform": 91,
-    "queued_shorts": 53,
+    "queued_shorts": 52,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -373,23 +373,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 201,
+        "published_total": 202,
         "published_longform": 74,
-        "published_shorts": 127,
+        "published_shorts": 128,
         "thumbnail_pending": 0,
-        "public_total": 201,
+        "public_total": 202,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-HEALINGACTS16V40",
-        "title": "Pray This Acts 16:40 Healing Prayer for Peace & Strength | You Walk Out Feeling Weary #Shorts",
+        "id": "SHORT-HEALINGLUKE10V35",
+        "title": "Pray This Luke 10:35 Healing Prayer for Peace & Strength | The Road #Shorts",
         "format": "short",
-        "youtube_video_id": "PEkZ6pGwFWw",
-        "watch_url": "https://www.youtube.com/shorts/PEkZ6pGwFWw",
+        "youtube_video_id": "iL6IshIwgiA",
+        "watch_url": "https://www.youtube.com/shorts/iL6IshIwgiA",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T09:58:15Z"
+        "published_at": "2026-12-24T14:05:33Z"
       },
       "next_queued_longform": {
         "id": "2088",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGLUKE10V35",
+      "slug": "short-healingluke10v35-restoration-prayer",
+      "file": "short-healingluke10v35-restoration-prayer.md",
+      "title": "Pray This Luke 10:35 Healing Prayer for Peace & Strength | The Road #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T14:05:33Z",
+      "youtube_video_id": "iL6IshIwgiA",
+      "watch_url": "https://www.youtube.com/shorts/iL6IshIwgiA",
+      "youtu_be_url": "https://youtu.be/iL6IshIwgiA",
+      "shorts_url": "https://www.youtube.com/shorts/iL6IshIwgiA",
+      "studio_url": "https://studio.youtube.com/video/iL6IshIwgiA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iL6IshIwgiA/hqdefault.jpg",
+      "thumb_text": "CARE FOR \u00b7 THE WEARY",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 660
+    },
     {
       "id": "SHORT-MIDDAY1TIMOTHY4V10",
       "slug": "short-midday1timothy4v10-midday-prayer",
@@ -51993,17 +52017,6 @@
         "file": "0000-short-healinghebrews4v15.yml",
         "companion_longform_id": "",
         "scripture": "Hebrews 4:15-16",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingluke10v35",
-        "file": "0000-short-healingluke10v35.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 10:35",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
