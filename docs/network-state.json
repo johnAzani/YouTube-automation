@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:07:42Z",
+  "generated_at": "2026-12-24T21:08:39Z",
   "monitor_generated_at": "2026-12-24T21:00:11.670344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2101,
+    "published_total": 2102,
     "published_longform": 724,
-    "published_shorts": 1377,
-    "public_total": 2099,
+    "published_shorts": 1378,
+    "public_total": 2100,
     "queued_longform": 90,
-    "queued_shorts": 37,
+    "queued_shorts": 36,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 210,
+        "published_total": 211,
         "published_longform": 71,
-        "published_shorts": 139,
-        "thumbnail_pending": 209,
-        "public_total": 210,
+        "published_shorts": 140,
+        "thumbnail_pending": 210,
+        "public_total": 211,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJOHN3V2",
-        "title": "Still Awake With Questions? | Pray This John 3:2 Midnight Prayer #Shorts",
+        "id": "SHORT-MIDNIGHTJUDGES6V27",
+        "title": "Pray This Judges 6:27 Midnight Prayer | Hidden Work Of Faith #Shorts",
         "format": "short",
-        "youtube_video_id": "1ZOCQesK1_8",
-        "watch_url": "https://www.youtube.com/shorts/1ZOCQesK1_8",
+        "youtube_video_id": "aKBlkJsNEEo",
+        "watch_url": "https://www.youtube.com/shorts/aKBlkJsNEEo",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T17:22:08Z"
+        "published_at": "2026-12-24T21:07:17Z"
       },
       "next_queued_longform": {
         "id": "1136",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJUDGES6V27",
+      "slug": "short-midnightjudges6v27-midnight-prayer",
+      "file": "short-midnightjudges6v27-midnight-prayer.md",
+      "title": "Pray This Judges 6:27 Midnight Prayer | Hidden Work Of Faith #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T21:07:17Z",
+      "youtube_video_id": "aKBlkJsNEEo",
+      "watch_url": "https://www.youtube.com/shorts/aKBlkJsNEEo",
+      "youtu_be_url": "https://youtu.be/aKBlkJsNEEo",
+      "shorts_url": "https://www.youtube.com/shorts/aKBlkJsNEEo",
+      "studio_url": "https://studio.youtube.com/video/aKBlkJsNEEo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aKBlkJsNEEo/hqdefault.jpg",
+      "thumb_text": "THE MIDNIGHT WATCH \u00b7 BEYOND THE FEAR",
+      "thumbnail_pending": true,
+      "duration_label": "55s",
+      "words": 650
+    },
     {
       "id": "SHORT-MORNINGMARK16V2",
       "slug": "short-morningmark16v2-sunrise-prayer",
@@ -52493,17 +52517,6 @@
         "file": "0000-short-midnightisaiah9v7.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 9:7",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightjudges6v27",
-        "file": "0000-short-midnightjudges6v27.yml",
-        "companion_longform_id": "",
-        "scripture": "Judges 6:27",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
