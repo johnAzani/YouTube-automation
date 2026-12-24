@@ -32,9 +32,9 @@ thumbnail_poster: ["PRAYER FOR", "PARENTS AND", "CHILDREN IN GOD'S GRACE", "THE 
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_1a4ff85346a7219f.mp4"
 thumbnail_backdrop_id: "url:7ea1df81ab3f8d477b6a0f8afba9a6df9e561905d9d5207678b6a88cc72afb59"
-thumbnail_retry_after: "2026-12-24T02:58:42Z"
+thumbnail_retry_after: "2026-12-31T14:09:50Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your heart yearns to bring your family peace. In quiet moments, you wonder if the seeds of faith you plant today will bear sweet fruit tomorrow. Hear the tender promise of Proverbs chapter twenty-three, verse twenty-five: Thy father and thy mother shall be glad, and she that bare thee shall rejoice. Lord, bless every home listening now. Fill our children with wisdom, and crown our parents with deep, holy gladness. Guard our loved ones under your wings, and bring everlasting warmth to our daily walk. Strengthen us to honor those who raised us in grace. Amen. Your heart yearns to bring your family peace.

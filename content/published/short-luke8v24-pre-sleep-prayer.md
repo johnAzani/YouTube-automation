@@ -32,6 +32,7 @@ thumbnail_poster: ["THE THING", "YOU CARRIED", "IS STILL", "HERE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_98be5fdc77727d94.mp4"
 thumbnail_backdrop_id: "url:c6227d7dc6e760b0a2eac9a6d4d5e52586e75344ccbf647507c558add2e520b5"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The thing you carried is still here. It hides in the corners of your thoughts while the house stays quiet. The disciples knew this weight too: And they came to him, and awoke him, saying, Master, master, we perish. Then he arose, and rebuked the wind and the raging of the water: and they ceased, and there was a calm. Lord, meet me in this exhaustion and bring that same stillness to my spirit now. Amen, the thing you carried is still here, but now it is in your hands.

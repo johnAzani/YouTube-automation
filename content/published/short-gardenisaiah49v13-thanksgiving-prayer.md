@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE LORD HATH", "COMFORTED HIS", "PEOPLE", "PRAISE IN SILENCE", "ISAIAH 49:13"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_b3a32b05cdea907a.mp4"
 thumbnail_backdrop_id: "url:7f694855981a2d6341936410feb8641d9b77c40a83ee5b0b4996af82dcadbbfa"
+thumbnail_retry_after: "2026-12-31T14:10:02Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Heavy news left a silence inside you. Yet even in quiet places, God works. Sing, O heavens; and be joyful, O earth; and break forth into singing, O mountains: for the LORD hath comforted his people, and will have mercy upon his afflicted. Father, we thank you that your comfort reaches into broken hours. When our hearts cannot find a song, you speak tenderly to the weary. You see the hidden grief we carry. Remind us today that your mercy never fails. Fill this quiet space with peace, and turn our sorrow into praise. Amen, when heavy news leaves a silence inside.

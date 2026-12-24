@@ -32,9 +32,9 @@ thumbnail_poster: ["PROVERBS 27:27", "ENOUGH FOR YOUR", "HOME", "A HOUSEHOLD PRA
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_6822914103264a0a.mp4"
 thumbnail_backdrop_id: "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741"
-thumbnail_retry_after: "2026-12-24T10:09:38Z"
+thumbnail_retry_after: "2026-12-31T14:09:51Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your quiet worry about provision is heavy. You look across your kitchen table tonight and wonder if what you have will be enough for tomorrow. Hear God's word in Proverbs 27:27: And thou shalt have goats’ milk enough for thy food, for the food of thy household, and for the maintenance for thy maidens. Lord, cover this home in faith. Give us steady grace to trust Your faithful supply for everyone under this roof. Provide for our family, protect our daily labor, and meet every need with Your peace. When morning comes, quiet every anxious thought. Amen. Your quiet worry about provision is heavy.

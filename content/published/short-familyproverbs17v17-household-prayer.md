@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A BROTHER IS BORN", "FOR ADVERSITY", "PROVERBS 17:17", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_5249b1039847e4be.mp4"
 thumbnail_backdrop_id: "url:02032955565293ba47ca0db12969347221b2c0240e7bcc05c68f34a9f3763eb6"
+thumbnail_retry_after: "2026-12-31T14:09:49Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You wonder who will stand with your family. When unexpected trials shake your peaceful rooms, quiet worry can settle over your heart. God's word reminds us in Proverbs 17:17, A friend loveth at all times, and a brother is born for adversity. Lord, anchor our home in faithful love whenever sudden trouble presses against our doors. Give us patience with each other and deepen the bonds of brotherhood within these walls. Help us show steadfast loyalty to friends who walk through heavy shadows right now. May our household reflect your unfailing grace when adversity tests our strength. Amen. Peace remains when you wonder who will stand with your family.
