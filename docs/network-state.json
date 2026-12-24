@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:57:45Z",
+  "generated_at": "2026-12-24T20:58:27Z",
   "monitor_generated_at": "2026-12-24T18:58:49.456620+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2099,
-    "published_longform": 723,
+    "published_total": 2100,
+    "published_longform": 724,
     "published_shorts": 1376,
-    "public_total": 2097,
-    "queued_longform": 90,
+    "public_total": 2098,
+    "queued_longform": 89,
     "queued_shorts": 38,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 229,
-        "published_longform": 77,
+        "published_total": 230,
+        "published_longform": 78,
         "published_shorts": 152,
         "thumbnail_pending": 1,
-        "public_total": 228,
-        "queued_longform": 12,
+        "public_total": 229,
+        "queued_longform": 11,
         "queued_other": 5,
         "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MARK6V32",
-        "title": "Say This Mark 6:32 Prayer Before You Sleep | Bedtime Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "0HWEh_okRQc",
-        "watch_url": "https://www.youtube.com/shorts/0HWEh_okRQc",
+        "id": "1109",
+        "title": "The Shepherd Who Makes You Lie Down: Ezekiel 34:15 | The Secret Place",
+        "format": "longform",
+        "youtube_video_id": "stm6V_hdiP0",
+        "watch_url": "https://youtu.be/stm6V_hdiP0",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T17:28:00Z"
+        "published_at": "2026-12-24T20:57:01Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1109",
+      "slug": "the-shepherd-who-makes-you-lie-down-ezekiel-34-15",
+      "file": "1109-the-shepherd-who-makes-you-lie-down-ezekiel-34-15.md",
+      "title": "The Shepherd Who Makes You Lie Down: Ezekiel 34:15 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T20:57:01Z",
+      "youtube_video_id": "stm6V_hdiP0",
+      "watch_url": "https://youtu.be/stm6V_hdiP0",
+      "youtu_be_url": "https://youtu.be/stm6V_hdiP0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/stm6V_hdiP0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/stm6V_hdiP0/hqdefault.jpg",
+      "thumb_text": "HE MAKES THEM REST",
+      "thumbnail_pending": false,
+      "duration_label": "8m 41s",
+      "words": 1287
+    },
     {
       "id": "2088",
       "slug": "finding-comfort-when-no-one-understands-psalm-69-20-the-healing-balm",
@@ -51459,19 +51483,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 967
-      },
-      {
-        "id": "1109",
-        "slug": "the-shepherd-who-makes-you-lie-down-ezekiel-34-15",
-        "file": "1109-the-shepherd-who-makes-you-lie-down-ezekiel-34-15.md",
-        "title": "The Shepherd Who Makes You Lie Down: Ezekiel 34:15 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1287
       },
       {
         "id": "1110",

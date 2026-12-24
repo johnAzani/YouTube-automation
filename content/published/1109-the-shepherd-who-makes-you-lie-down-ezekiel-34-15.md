@@ -2,7 +2,7 @@
 id: '1109'
 title: 'The Shepherd Who Makes You Lie Down: Ezekiel 34:15 | The Secret Place'
 slug: the-shepherd-who-makes-you-lie-down-ezekiel-34-15
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-24"
+published_at: "2026-12-24T20:57:01Z"
+youtube_video_id: "stm6V_hdiP0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3640da6c7db50afb2cf88b5f19ac4125d747d56d7b2d85c19b2db5a75bbf048f", "sha256:71cacaca163be55bc31c1fa1014cd5c5ad121317143464e62c4bb5e6444c32c9", "sha256:b07f4c11acbf8aa17979ae05d5bff296790c512f952540f44b891ac9212489c1", "sha256:b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:bf7e197d50934d463f4d9316f6373a14118e71c0b41200c28e778d656aab27ad", "url:4aad3cdc024a9968027ff6bf0e299034ea1cb961a93f1eaa9e5f9ba581f55742", "url:4f3fce874876a15527dd631a8f3923dbdd77112bf88bc899af545744c3709379", "url:9fea7d7d1f2eb41a9dfe19e7cda33057208689a043dc00caef508c9a8a7a236d", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:e4c2bec84bcb12783aa64508041a1cc7cdc0df7e7393dd2d3eb8094145dfe6df", "url:f14b2221ae10645143555095596ecbfee24d4da5210214276d3ca04f0b452928"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 521.18
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_3588fbc8ed9c9e53.mp4"
+thumbnail_backdrop_id: "url:9fea7d7d1f2eb41a9dfe19e7cda33057208689a043dc00caef508c9a8a7a236d"
 ---
 
 ## Scene 1 — The Evening Surrender
