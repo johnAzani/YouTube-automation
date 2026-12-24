@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GLORY TO GOD", "IN THE HIGHEST", "PEACE ON EARTH", "LUKE 2:13-14"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_4bb05930b2fac7d0.mp4"
 thumbnail_backdrop_id: "url:cec6498762f2c3ff149c7d0b4a037aebb33afa308ef549dfdd2703c8b0b86919"
+thumbnail_retry_after: "2026-12-31T00:41:26Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Christmas night has come to your quiet room. You carry a quiet weariness into this hour, yet heaven stills the noise with unexpected praise. And suddenly there was with the angel a multitude of the heavenly host praising God, and saying, Glory to God in the highest, and on earth peace, good will toward men. Lord, thank You for sending Jesus to walk among us. Where our spirits feel heavy, let the joy of Your angels break through. We rest in Your favor, trusting Your promise of peace for every soul tonight. Amen. Christmas night has come to your quiet room.

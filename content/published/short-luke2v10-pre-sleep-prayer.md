@@ -32,6 +32,7 @@ thumbnail_poster: ["FEAR NOT", "GREAT JOY FOR ALL", "A SAVIOR IS BORN", "LUKE 2:
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_72514da43d44a625.mp4"
 thumbnail_backdrop_id: "url:bf002a4366bf3f0536f8997c55971374dde97cbc52143b5f915b791f1b5320b4"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Christmas night has arrived in your quiet room. The noise of the day fades away, and your weary heart can rest. Listen to the holy promise given long ago: And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Savior, which is Christ the Lord. Lord Jesus, tonight we lay down every heavy burden before You. Fill this home with Your peaceful presence, and quiet every fear with Your joy. Amen. Rest peacefully, for Christmas night has arrived in your quiet room.

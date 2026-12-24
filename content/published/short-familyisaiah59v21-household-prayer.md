@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["A PROMISE", "FOR YOUR", "CHILDREN AND THEIR CHILDREN", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-23T22:24:31Z"
+thumbnail_retry_after: "2026-12-31T00:41:07Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 5
+thumbnail_attempts: 6
 ---
 
 If the silence in your home feels heavy with worry for your children’s future, stay. As for me, this is my covenant with them, saith the LORD; My spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed’s seed, saith the LORD, from henceforth and for ever. Lord, anchor our household in this truth, ensuring our legacy remains anchored in Your grace.
