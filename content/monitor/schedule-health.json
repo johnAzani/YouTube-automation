@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 2861,
+      "late_minutes": 3160,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-20T18:22:57+00:00",
+      "ran_at": "2026-12-20T23:21:35+00:00",
       "slot": "2026-12-18T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -65,9 +65,16 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-24T20:50:13.089581+00:00",
-  "last_run_at": "2026-12-24T20:49:00+00:00",
+  "generated_at": "2026-12-24T20:59:39.894429+00:00",
+  "last_run_at": "2026-12-24T20:58:43+00:00",
   "on_time": [
+    {
+      "late_minutes": 44,
+      "name": "automation-health",
+      "ran_at": "2026-12-24T20:58:43+00:00",
+      "slot": "2026-12-24T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
     {
       "late_minutes": 86,
       "name": "Autonomous Comment Replies",
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
