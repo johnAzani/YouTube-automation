@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:21:39Z",
+  "generated_at": "2026-12-24T17:23:31Z",
   "monitor_generated_at": "2026-12-24T14:10:16.713392+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2090,
+    "published_total": 2091,
     "published_longform": 722,
-    "published_shorts": 1368,
-    "public_total": 2088,
+    "published_shorts": 1369,
+    "public_total": 2089,
     "queued_longform": 89,
-    "queued_shorts": 46,
+    "queued_shorts": 45,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 209,
+        "published_total": 210,
         "published_longform": 71,
-        "published_shorts": 138,
-        "thumbnail_pending": 208,
-        "public_total": 209,
+        "published_shorts": 139,
+        "thumbnail_pending": 209,
+        "public_total": 210,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJOHN19V39",
-        "title": "Pray This John 19:39 Midnight Prayer | Stand In Prayer #Shorts",
+        "id": "SHORT-MIDNIGHTJOHN3V2",
+        "title": "Still Awake With Questions? | Pray This John 3:2 Midnight Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "RGyaasGHqNo",
-        "watch_url": "https://www.youtube.com/shorts/RGyaasGHqNo",
+        "youtube_video_id": "1ZOCQesK1_8",
+        "watch_url": "https://www.youtube.com/shorts/1ZOCQesK1_8",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T13:59:30Z"
+        "published_at": "2026-12-24T17:22:08Z"
       },
       "next_queued_longform": {
         "id": "1136",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJOHN3V2",
+      "slug": "short-midnightjohn3v2-midnight-prayer",
+      "file": "short-midnightjohn3v2-midnight-prayer.md",
+      "title": "Still Awake With Questions? | Pray This John 3:2 Midnight Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T17:22:08Z",
+      "youtube_video_id": "1ZOCQesK1_8",
+      "watch_url": "https://www.youtube.com/shorts/1ZOCQesK1_8",
+      "youtu_be_url": "https://youtu.be/1ZOCQesK1_8",
+      "shorts_url": "https://www.youtube.com/shorts/1ZOCQesK1_8",
+      "studio_url": "https://studio.youtube.com/video/1ZOCQesK1_8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1ZOCQesK1_8/hqdefault.jpg",
+      "thumb_text": "JOHN 3:2 PRAYER \u00b7 JOHN 3:2",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 648
+    },
     {
       "id": "SHORT-HEALINGLUKE7V2",
       "slug": "short-healingluke7v2-restoration-prayer",
@@ -52271,17 +52295,6 @@
         "file": "0000-short-midnightisaiah9v7.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 9:7",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightjohn3v2",
-        "file": "0000-short-midnightjohn3v2.yml",
-        "companion_longform_id": "",
-        "scripture": "John 3:2",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
