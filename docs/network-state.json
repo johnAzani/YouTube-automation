@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:09:35Z",
+  "generated_at": "2026-12-24T23:35:41Z",
   "monitor_generated_at": "2026-12-24T21:00:11.670344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2103,
+    "published_total": 2104,
     "published_longform": 724,
-    "published_shorts": 1379,
-    "public_total": 2101,
+    "published_shorts": 1380,
+    "public_total": 2102,
     "queued_longform": 90,
-    "queued_shorts": 35,
+    "queued_shorts": 34,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 230,
+        "published_total": 231,
         "published_longform": 78,
-        "published_shorts": 152,
+        "published_shorts": 153,
         "thumbnail_pending": 1,
-        "public_total": 229,
+        "public_total": 230,
         "queued_longform": 11,
         "queued_other": 5,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "1109",
-        "title": "The Shepherd Who Makes You Lie Down: Ezekiel 34:15 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "stm6V_hdiP0",
-        "watch_url": "https://youtu.be/stm6V_hdiP0",
+        "id": "SHORT-JOHN1V5",
+        "title": "Say This John 1:5 Prayer Before You Sleep | Your Phone Screen Glows #Shorts",
+        "format": "short",
+        "youtube_video_id": "FHDVKgMmjy0",
+        "watch_url": "https://www.youtube.com/shorts/FHDVKgMmjy0",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T20:57:01Z"
+        "published_at": "2026-12-24T23:34:08Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-john1v5",
-        "scripture": "John 1:5",
+        "short": "short-numbers10v36",
+        "scripture": "Numbers 10:36",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-JOHN1V5",
+      "slug": "short-john1v5-pre-sleep-prayer",
+      "file": "short-john1v5-pre-sleep-prayer.md",
+      "title": "Say This John 1:5 Prayer Before You Sleep | Your Phone Screen Glows #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T23:34:08Z",
+      "youtube_video_id": "FHDVKgMmjy0",
+      "watch_url": "https://www.youtube.com/shorts/FHDVKgMmjy0",
+      "youtu_be_url": "https://youtu.be/FHDVKgMmjy0",
+      "shorts_url": "https://www.youtube.com/shorts/FHDVKgMmjy0",
+      "studio_url": "https://studio.youtube.com/video/FHDVKgMmjy0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FHDVKgMmjy0/hqdefault.jpg",
+      "thumb_text": "THE LIGHT \u00b7 IN THE DARK",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 627
+    },
     {
       "id": "SHORT-SHIELDJEREMIAH38V13",
       "slug": "short-shieldjeremiah38v13-protection-prayer",
@@ -52491,17 +52515,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-john1v5",
-        "file": "0000-short-john1v5.yml",
-        "companion_longform_id": "",
-        "scripture": "John 1:5",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-middayjohn1v16",
