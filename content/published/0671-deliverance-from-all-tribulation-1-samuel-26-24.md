@@ -2,7 +2,7 @@
 id: '0671'
 title: 'Deliverance From All Tribulation: 1 Samuel 26:24 | The Covenant Shield'
 slug: deliverance-from-all-tribulation-1-samuel-26-24
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-24"
+published_at: "2026-12-24T00:35:59Z"
+youtube_video_id: "m3xvpUIOUQs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:bd8f034826ca007c3a8078b45b26e960d7909bf4140b06d621f4816fa96b001b", "sha256:be5934abf6271b683ac84f91eae93a050e2a4381e3a5309a89d9471eb77b3cc9", "sha256:fee3ed038a8948130ba1c3dd58572dc41c42403512263eace8de70d6f99fae61", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:28dff43660cb45e27d632c9cdb1b1da734a7864d76cb94c160bf641fd7f9833b", "url:5053f7c61755f6302ff8a4d56838af9afccf0ef469775a0a5f9aab968db78a2b", "url:82fa28247c6bd48ace2118ab61d151229e0f519f11e4870a1e0e014cd496a056", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 625.14
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d2dae930e097b7bd.mp4"
+thumbnail_backdrop_id: "url:82fa28247c6bd48ace2118ab61d151229e0f519f11e4870a1e0e014cd496a056"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD

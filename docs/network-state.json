@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:05:45Z",
+  "generated_at": "2026-12-24T00:37:13Z",
   "monitor_generated_at": "2026-12-23T21:17:17.876246+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2059,
-    "published_longform": 715,
-    "published_shorts": 1344,
-    "public_total": 2057,
-    "queued_longform": 94,
-    "queued_shorts": 63,
+    "published_total": 2061,
+    "published_longform": 716,
+    "published_shorts": 1345,
+    "public_total": 2059,
+    "queued_longform": 93,
+    "queued_shorts": 62,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 197,
-        "published_longform": 62,
-        "published_shorts": 135,
+        "published_total": 199,
+        "published_longform": 63,
+        "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 197,
-        "queued_longform": 10,
+        "public_total": 199,
+        "queued_longform": 9,
         "queued_other": 8,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-SHIELDGENESIS31V5",
-        "title": "Pray This Genesis 31:5 Prayer for Divine Protection | When Approval Fades #Shorts",
-        "format": "short",
-        "youtube_video_id": "aLBmOC2nV1s",
-        "watch_url": "https://www.youtube.com/shorts/aLBmOC2nV1s",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T20:28:42Z"
+        "id": "0671",
+        "title": "Deliverance From All Tribulation: 1 Samuel 26:24 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "m3xvpUIOUQs",
+        "watch_url": "https://youtu.be/m3xvpUIOUQs",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T00:35:59Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "0671",
+      "slug": "deliverance-from-all-tribulation-1-samuel-26-24",
+      "file": "0671-deliverance-from-all-tribulation-1-samuel-26-24.md",
+      "title": "Deliverance From All Tribulation: 1 Samuel 26:24 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T00:35:59Z",
+      "youtube_video_id": "m3xvpUIOUQs",
+      "watch_url": "https://youtu.be/m3xvpUIOUQs",
+      "youtu_be_url": "https://youtu.be/m3xvpUIOUQs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/m3xvpUIOUQs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/m3xvpUIOUQs/hqdefault.jpg",
+      "thumb_text": "LET HIM DELIVER ME",
+      "thumbnail_pending": false,
+      "duration_label": "10m 25s",
+      "words": 1563
+    },
+    {
       "id": "SHORT-GUIDEDMATTHEW2V9",
       "slug": "short-guidedmatthew2v9-guidance-prayer",
       "file": "short-guidedmatthew2v9-guidance-prayer.md",
@@ -781,6 +805,30 @@
       "thumbnail_pending": false,
       "duration_label": "46s",
       "words": 658
+    },
+    {
+      "id": "SHORT-SHIELDMATTHEW1V23",
+      "slug": "short-shieldmatthew1v23-protection-prayer",
+      "file": "short-shieldmatthew1v23-protection-prayer.md",
+      "title": "Pray This Matthew 1:23 Prayer for Divine Protection | When Solitude Feels Heavy #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T23:57:45Z",
+      "youtube_video_id": "kj2sJsH47TA",
+      "watch_url": "https://www.youtube.com/shorts/kj2sJsH47TA",
+      "youtu_be_url": "https://youtu.be/kj2sJsH47TA",
+      "shorts_url": "https://www.youtube.com/shorts/kj2sJsH47TA",
+      "studio_url": "https://studio.youtube.com/video/kj2sJsH47TA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kj2sJsH47TA/hqdefault.jpg",
+      "thumb_text": "THE COVENANT SHIELD \u00b7 EMMANUEL IS HERE",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 628
     },
     {
       "id": "SHORT-LUKE2V10",
@@ -50145,19 +50193,6 @@
         "words": 777
       },
       {
-        "id": "0671",
-        "slug": "deliverance-from-all-tribulation-1-samuel-26-24",
-        "file": "0671-deliverance-from-all-tribulation-1-samuel-26-24.md",
-        "title": "Deliverance From All Tribulation: 1 Samuel 26:24 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1563
-      },
-      {
         "id": "0672",
         "slug": "when-you-need-gods-deliverance-1-chronicles-16-35",
         "file": "0672-when-you-need-gods-deliverance-1-chronicles-16-35.md",
@@ -51950,17 +51985,6 @@
         "file": "0000-short-shieldjoshua2v6.yml",
         "companion_longform_id": "",
         "scripture": "Joshua 2:6",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldmatthew1v23",
-        "file": "0000-short-shieldmatthew1v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 1:23",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
