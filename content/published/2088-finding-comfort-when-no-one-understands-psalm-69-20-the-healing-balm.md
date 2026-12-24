@@ -2,7 +2,7 @@
 id: '2088'
 title: 'Finding Comfort When No One Understands: Psalm 69:20'
 slug: finding-comfort-when-no-one-understands-psalm-69-20-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-24"
+published_at: "2026-12-24T20:56:31Z"
+youtube_video_id: "Nqnn6mwcTvU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "sha256:c3b84b51581fc1217ea890359ca190f0a52051df343e5f58168562330add350f", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 569.11
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d074cecb1ebcea04.mp4"
+thumbnail_backdrop_id: "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
