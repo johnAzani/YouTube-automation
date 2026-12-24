@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:16:30Z",
+  "generated_at": "2026-12-24T09:50:50Z",
   "monitor_generated_at": "2026-12-24T03:14:33.720229+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2063,
+    "published_total": 2064,
     "published_longform": 717,
-    "published_shorts": 1346,
-    "public_total": 2061,
-    "queued_longform": 92,
-    "queued_shorts": 61,
+    "published_shorts": 1347,
+    "public_total": 2062,
+    "queued_longform": 93,
+    "queued_shorts": 66,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -65,13 +65,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 0,
-        "total_longform_videos": 27,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 18,
+            "videos": 19,
             "top_scripture": ""
           },
           {
@@ -80,7 +80,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "stillness_refuge",
+            "theme": "trust_surrender",
             "videos": 1,
             "top_scripture": ""
           }
@@ -133,9 +133,9 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 2,
-        "total_longform_videos": 29,
+        "total_longform_videos": 28,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
@@ -176,7 +176,7 @@
         "public_total": 212,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 4
       },
       "latest_video": {
         "id": "SHORT-MIDDAYTITUS2V11",
@@ -201,13 +201,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 1,
-        "total_longform_videos": 29,
+        "total_longform_videos": 28,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 14,
+            "videos": 13,
             "top_scripture": "Job 4"
           },
           {
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 207,
+        "published_total": 208,
         "published_longform": 71,
-        "published_shorts": 136,
-        "thumbnail_pending": 206,
-        "public_total": 207,
+        "published_shorts": 137,
+        "thumbnail_pending": 207,
+        "public_total": 208,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "1135",
-        "title": "Strength to Rebuild When the Foundation Is Shaken: Haggai 2:4",
-        "format": "longform",
-        "youtube_video_id": "YqoyY7fuM4I",
-        "watch_url": "https://youtu.be/YqoyY7fuM4I",
+        "id": "SHORT-MIDNIGHTJEREMIAH33V20",
+        "title": "Pray This Jeremiah 33:20 Midnight Prayer | The Question Keeping You Awake #Shorts",
+        "format": "short",
+        "youtube_video_id": "dQwkvYNnSOw",
+        "watch_url": "https://www.youtube.com/shorts/dQwkvYNnSOw",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T00:37:50Z"
+        "published_at": "2026-12-24T09:49:32Z"
       },
       "next_queued_longform": {
         "id": "1136",
@@ -269,18 +269,23 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 0,
         "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 21,
+            "videos": 20,
             "top_scripture": ""
           },
           {
             "theme": "light_courage",
             "videos": 2,
+            "top_scripture": ""
+          },
+          {
+            "theme": "stillness_refuge",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -307,7 +312,7 @@
         "public_total": 199,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 6
       },
       "latest_video": {
         "id": "SHORT-FAMILYLUKE2V6",
@@ -332,7 +337,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 0,
         "total_longform_videos": 27,
         "top_themes": [
@@ -373,9 +378,9 @@
         "published_shorts": 126,
         "thumbnail_pending": 0,
         "public_total": 200,
-        "queued_longform": 5,
+        "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 11
       },
       "latest_video": {
         "id": "SHORT-HEALINGJOHN3V16",
@@ -393,20 +398,20 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healinghebrews4v15",
-        "scripture": "Hebrews 4:15-16",
+        "short": "short-healingacts16v40",
+        "scripture": "Acts 16:40",
         "target_window_utc": "15:44",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 0,
-        "total_longform_videos": 28,
+        "total_longform_videos": 26,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 26,
+            "videos": 24,
             "top_scripture": ""
           },
           {
@@ -468,7 +473,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 2,
         "total_longform_videos": 23,
         "top_themes": [
@@ -501,7 +506,7 @@
         "public_total": 199,
         "queued_longform": 9,
         "queued_other": 8,
-        "queued_shorts": 7
+        "queued_shorts": 8
       },
       "latest_video": {
         "id": "0671",
@@ -526,18 +531,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 0,
         "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 14,
+            "videos": 15,
             "top_scripture": ""
           },
           {
             "theme": "light_courage",
-            "videos": 2,
+            "videos": 1,
             "top_scripture": ""
           },
           {
@@ -569,7 +574,7 @@
         "public_total": 190,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 7
       },
       "latest_video": {
         "id": "SHORT-GARDENLUKE2V13",
@@ -587,20 +592,20 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenluke2v20",
-        "scripture": "Luke 2:20",
+        "short": "short-gardenisaiah49v13",
+        "scripture": "Isaiah 49:13",
         "target_window_utc": "09:44",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 0,
         "total_longform_videos": 26,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 24,
+            "videos": 23,
             "top_scripture": ""
           },
           {
@@ -662,18 +667,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "measured_longform_videos": 0,
         "total_longform_videos": 28,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 20,
+            "videos": 21,
             "top_scripture": ""
           },
           {
             "theme": "peace_rest",
-            "videos": 5,
+            "videos": 4,
             "top_scripture": ""
           },
           {
@@ -686,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJEREMIAH33V20",
+      "slug": "short-midnightjeremiah33v20-midnight-prayer",
+      "file": "short-midnightjeremiah33v20-midnight-prayer.md",
+      "title": "Pray This Jeremiah 33:20 Midnight Prayer | The Question Keeping You Awake #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T09:49:32Z",
+      "youtube_video_id": "dQwkvYNnSOw",
+      "watch_url": "https://www.youtube.com/shorts/dQwkvYNnSOw",
+      "youtu_be_url": "https://youtu.be/dQwkvYNnSOw",
+      "shorts_url": "https://www.youtube.com/shorts/dQwkvYNnSOw",
+      "studio_url": "https://studio.youtube.com/video/dQwkvYNnSOw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dQwkvYNnSOw/hqdefault.jpg",
+      "thumb_text": "GOD STAYS FAITHFUL \u00b7 THROUGH THE DARKEST",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 642
+    },
     {
       "id": "1135",
       "slug": "strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch",
@@ -8058,7 +8087,7 @@
       "id": "0993",
       "slug": "rest-for-a-weary-heart-luke-2-29",
       "file": "0993-rest-for-a-weary-heart-luke-2-29.md",
-      "title": "Rest for a Weary Spirit: Luke 2:29 | The Secret Place",
+      "title": "Depart in Peace When the Day Is Done: Luke 2:29 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -8106,7 +8135,7 @@
       "id": "0853",
       "slug": "examining-your-steps-in-quiet-reflection-psalm-119-59",
       "file": "0853-examining-your-steps-in-quiet-reflection-psalm-119-59.md",
-      "title": "Examining Your Steps in Quiet Reflection: Psalm 119:59",
+      "title": "When Your Heart Examines Its Path: Psalm 119:59 | The Guided Path",
       "channel": "prayer10",
       "channel_name": "The Guided Path",
       "channel_handle": "@TheGuidedPathPrayer",
@@ -8226,7 +8255,7 @@
       "id": "1048",
       "slug": "calling-out-in-the-night-season-psalm-22-2",
       "file": "1048-calling-out-in-the-night-season-psalm-22-2.md",
-      "title": "Calling Out in the Night Season: Psalm 22:2 | The Midnight Watch",
+      "title": "When Prayer Brings No Answer: Psalm 22:2 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -8274,7 +8303,7 @@
       "id": "1083",
       "slug": "jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm",
       "file": "1083-jesus-christ-maketh-thee-whole-acts-9-32-35-the-healing-balm.md",
-      "title": "Jesus Christ Maketh Thee Whole: Acts 9:32-35 | The Healing Balm",
+      "title": "Strength for a Long Recovery: Acts 9:32-35 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -8298,7 +8327,7 @@
       "id": "0992",
       "slug": "rest-for-a-weary-mind-after-a-long-day-ecclesiastes-5-12",
       "file": "0992-rest-for-a-weary-mind-after-a-long-day-ecclesiastes-5-12.md",
-      "title": "Rest for a Weary Mind After a Long Day: Ecclesiastes 5:12",
+      "title": "When Your Mind Will Not Stop: Ecclesiastes 5:12 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -8538,7 +8567,7 @@
       "id": "1066",
       "slug": "blessing-of-generations-in-your-home-zechariah-8-4-5",
       "file": "1066-blessing-of-generations-in-your-home-zechariah-8-4-5.md",
-      "title": "The Blessing of Generations in Your Home: Zechariah 8:4-5",
+      "title": "Praying for Peace in Your Home: Zechariah 8:4-5 | The Family Altar",
       "channel": "prayer5",
       "channel_name": "The Family Altar",
       "channel_handle": "@TheFamilyAltarDaily",
@@ -8562,7 +8591,7 @@
       "id": "1098",
       "slug": "the-seed-shall-be-prosperous-zechariah-8-12",
       "file": "1098-the-seed-shall-be-prosperous-zechariah-8-12.md",
-      "title": "The Seed Shall Be Prosperous: Zechariah 8:12 | The Provision Table",
+      "title": "When Your Hard Work Bears Fruit: Zechariah 8:12 | The Provision Table",
       "channel": "prayer7",
       "channel_name": "The Provision Table",
       "channel_handle": "@TheProvisionTableDaily",
@@ -8898,7 +8927,7 @@
       "id": "1045",
       "slug": "when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch",
       "file": "1045-when-fear-of-tomorrow-meets-midnight-jeremiah-42-11-the-midnight-watch.md",
-      "title": "When Fear of Tomorrow Meets Midnight: Jeremiah 42:11",
+      "title": "When Tomorrow Feels Uncertain: Jeremiah 42:11 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -9162,7 +9191,7 @@
       "id": "0986",
       "slug": "exalted-in-his-strength-psalm-21-13-the-morning-altar",
       "file": "0986-exalted-in-his-strength-psalm-21-13-the-morning-altar.md",
-      "title": "Exalted in His Strength: Psalm 21:13 | The Morning Altar",
+      "title": "Start Your Day With God: Psalm 21:13 | The Morning Altar",
       "channel": "prayer2",
       "channel_name": "The Morning Altar",
       "channel_handle": "@TheMorningAltarDaily",
@@ -51396,6 +51425,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1119
+      },
+      {
+        "id": "2093",
+        "slug": "tender-mercy-along-the-road-luke-10-34",
+        "file": "2093-tender-mercy-along-the-road-luke-10-34.md",
+        "title": "Tender Mercy Along the Road: Luke 10:34 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1584
       }
     ],
     "shorts": [
@@ -51453,6 +51495,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-familyruth4v16",
+        "file": "0000-short-familyruth4v16.yml",
+        "companion_longform_id": "",
+        "scripture": "Ruth 4:16",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-gardenisaiah49v13",
+        "file": "0000-short-gardenisaiah49v13.yml",
+        "companion_longform_id": "",
+        "scripture": "Isaiah 49:13",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenluke2v20",
@@ -51587,6 +51651,17 @@
         "target_window_utc": "18:44"
       },
       {
+        "short": "short-healingacts16v40",
+        "file": "0000-short-healingacts16v40.yml",
+        "companion_longform_id": "",
+        "scripture": "Acts 16:40",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
         "short": "short-healinghebrews4v15",
         "file": "0000-short-healinghebrews4v15.yml",
         "companion_longform_id": "",
@@ -51708,6 +51783,17 @@
         "target_window_utc": "12:14"
       },
       {
+        "short": "short-middayproverbs23v4",
+        "file": "0000-short-middayproverbs23v4.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 23:4",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
         "short": "short-middayproverbs27v23",
         "file": "0000-short-middayproverbs27v23.yml",
         "companion_longform_id": "",
@@ -51734,17 +51820,6 @@
         "file": "0000-short-midnightisaiah9v7.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 9:7",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightjeremiah33v20",
-        "file": "0000-short-midnightjeremiah33v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 33:20",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
@@ -51983,6 +52058,17 @@
         "target_window_utc": "08:44"
       },
       {
+        "short": "short-shieldisaiah4v5",
+        "file": "0000-short-shieldisaiah4v5.yml",
+        "companion_longform_id": "",
+        "scripture": "Isaiah 4:5",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
         "short": "short-shieldjeremiah38v13",
         "file": "0000-short-shieldjeremiah38v13.yml",
         "companion_longform_id": "",
@@ -52064,6 +52150,17 @@
         "file": "2087-short-healingpsalm31v9.yml",
         "companion_longform_id": "2087",
         "scripture": "Psalm 31:9",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingluke10v34",
+        "file": "2093-short-healingluke10v34.yml",
+        "companion_longform_id": "2093",
+        "scripture": "Luke 10:34",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
