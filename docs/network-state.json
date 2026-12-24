@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:12:03Z",
+  "generated_at": "2026-12-24T15:10:16Z",
   "monitor_generated_at": "2026-12-24T14:10:16.713392+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2083,
+    "published_total": 2084,
     "published_longform": 720,
-    "published_shorts": 1363,
-    "public_total": 2081,
+    "published_shorts": 1364,
+    "public_total": 2082,
     "queued_longform": 91,
-    "queued_shorts": 51,
+    "queued_shorts": 50,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -176,7 +176,7 @@
         "public_total": 214,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 4
       },
       "latest_video": {
         "id": "SHORT-MIDDAY1TIMOTHY4V10",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayjohn1v16",
-        "scripture": "John 1:16",
+        "short": "short-midday2corinthians5v9",
+        "scripture": "2 Corinthians 5:9",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -567,23 +567,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 192,
+        "published_total": 193,
         "published_longform": 65,
-        "published_shorts": 127,
-        "thumbnail_pending": 192,
-        "public_total": 192,
+        "published_shorts": 128,
+        "thumbnail_pending": 193,
+        "public_total": 193,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "0764",
-        "title": "When Praise Is Hard: Revelation 5:9-10 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "dYTm1wETV2E",
-        "watch_url": "https://youtu.be/dYTm1wETV2E",
+        "id": "SHORT-GARDENPSALM22V25",
+        "title": "Pray This Psalm 22:25 Prayer of Thanksgiving | The Unfinished Note #Shorts",
+        "format": "short",
+        "youtube_video_id": "rtvhTLjp9hU",
+        "watch_url": "https://www.youtube.com/shorts/rtvhTLjp9hU",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T11:05:38Z"
+        "published_at": "2026-12-24T15:08:59Z"
       },
       "next_queued_longform": {
         "id": "0765",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM22V25",
+      "slug": "short-gardenpsalm22v25-thanksgiving-prayer",
+      "file": "short-gardenpsalm22v25-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 22:25 Prayer of Thanksgiving | The Unfinished Note #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T15:08:59Z",
+      "youtube_video_id": "rtvhTLjp9hU",
+      "watch_url": "https://www.youtube.com/shorts/rtvhTLjp9hU",
+      "youtu_be_url": "https://youtu.be/rtvhTLjp9hU",
+      "shorts_url": "https://www.youtube.com/shorts/rtvhTLjp9hU",
+      "studio_url": "https://studio.youtube.com/video/rtvhTLjp9hU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rtvhTLjp9hU/hqdefault.jpg",
+      "thumb_text": "THE GREAT ASSEMBLY \u00b7 PAYING YOUR VOWS",
+      "thumbnail_pending": true,
+      "duration_label": "41s",
+      "words": 641
+    },
     {
       "id": "SHORT-SHIELDHEBREWS11V23",
       "slug": "short-shieldhebrews11v23-protection-prayer",
@@ -51927,17 +51951,6 @@
         "target_window_utc": "09:44"
       },
       {
-        "short": "short-gardenpsalm22v25",
-        "file": "0000-short-gardenpsalm22v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 22:25",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
         "short": "short-gardenpsalm35v18",
         "file": "0000-short-gardenpsalm35v18.yml",
         "companion_longform_id": "",
@@ -52112,6 +52125,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-midday2corinthians5v9",
+        "file": "0000-short-midday2corinthians5v9.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Corinthians 5:9",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayjohn1v16",
@@ -52387,17 +52411,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-gardenexodus15v21",
-        "file": "0770-short-gardenexodus15v21.yml",
-        "companion_longform_id": "0770",
-        "scripture": "Exodus 15:21",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-healingjob2v13",
