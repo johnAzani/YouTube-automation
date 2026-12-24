@@ -65,6 +65,13 @@
       "workflow": "keepalive.yml"
     },
     {
+      "late_minutes": 137,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-24T17:31:07+00:00",
+      "slot": "2026-12-24T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
       "late_minutes": 127,
       "name": "Automation monitor",
       "ran_at": "2026-12-24T17:30:00+00:00",
@@ -72,8 +79,8 @@
       "workflow": "monitor.yml"
     }
   ],
-  "generated_at": "2026-12-24T17:30:58.766085+00:00",
-  "last_run_at": "2026-12-24T17:30:00+00:00",
+  "generated_at": "2026-12-24T17:34:14.006741+00:00",
+  "last_run_at": "2026-12-24T17:33:13+00:00",
   "on_time": [
     {
       "late_minutes": 61,
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
