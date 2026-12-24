@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:42:52Z",
+  "generated_at": "2026-12-24T23:46:09Z",
   "monitor_generated_at": "2026-12-24T21:00:11.670344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2107,
+    "published_total": 2108,
     "published_longform": 724,
-    "published_shorts": 1383,
-    "public_total": 2105,
-    "queued_longform": 90,
+    "published_shorts": 1384,
+    "public_total": 2106,
+    "queued_longform": 91,
     "queued_shorts": 31,
     "automations_ok": 11,
     "automations_total": 15,
@@ -441,23 +441,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 208,
+        "published_total": 209,
         "published_longform": 69,
-        "published_shorts": 139,
+        "published_shorts": 140,
         "thumbnail_pending": 0,
-        "public_total": 208,
-        "queued_longform": 7,
+        "public_total": 209,
+        "queued_longform": 8,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONRUTH2V14",
-        "title": "Pray This Ruth 2:14 Prayer for Open Doors & Provision | A Seat For Ruth #Shorts",
+        "id": "SHORT-PROVISIONEPHESIANS1V3",
+        "title": "Pray This Ephesians 1:3 Prayer for Open Doors & Provision | Daily Provision #Shorts",
         "format": "short",
-        "youtube_video_id": "AcdO-2iVHeQ",
-        "watch_url": "https://www.youtube.com/shorts/AcdO-2iVHeQ",
+        "youtube_video_id": "6HmFc6f4osM",
+        "watch_url": "https://www.youtube.com/shorts/6HmFc6f4osM",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T20:10:00Z"
+        "published_at": "2026-12-24T23:44:41Z"
       },
       "next_queued_longform": {
         "id": "1187",
@@ -466,8 +466,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionephesians1v3",
-        "scripture": "Ephesians 1:3",
+        "short": "short-provisionruth2v18",
+        "scripture": "Ruth 2:18",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONEPHESIANS1V3",
+      "slug": "short-provisionephesians1v3-stewardship-prayer",
+      "file": "short-provisionephesians1v3-stewardship-prayer.md",
+      "title": "Pray This Ephesians 1:3 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T23:44:41Z",
+      "youtube_video_id": "6HmFc6f4osM",
+      "watch_url": "https://www.youtube.com/shorts/6HmFc6f4osM",
+      "youtu_be_url": "https://youtu.be/6HmFc6f4osM",
+      "shorts_url": "https://www.youtube.com/shorts/6HmFc6f4osM",
+      "studio_url": "https://studio.youtube.com/video/6HmFc6f4osM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6HmFc6f4osM/hqdefault.jpg",
+      "thumb_text": "WHEN HANDS FEEL \u00b7 EMPTY",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 670
+    },
     {
       "id": "SHORT-HEALINGHEBREWS4V15",
       "slug": "short-healinghebrews4v15-restoration-prayer",
@@ -52431,6 +52455,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1308
+      },
+      {
+        "id": "2102",
+        "slug": "when-you-share-from-what-god-gives-leviticus-19-10",
+        "file": "2102-when-you-share-from-what-god-gives-leviticus-19-10.md",
+        "title": "When You Share From What God Gives: Leviticus 19:10",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1436
       }
     ],
     "shorts": [
@@ -52655,17 +52692,6 @@
         "target_window_utc": "14:14"
       },
       {
-        "short": "short-provisionephesians1v3",
-        "file": "0000-short-provisionephesians1v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Ephesians 1:3",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
         "short": "short-provisionruth2v18",
         "file": "0000-short-provisionruth2v18.yml",
         "companion_longform_id": "",
@@ -52774,6 +52800,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-provisionleviticus19v10",
+        "file": "2102-short-provisionleviticus19v10.yml",
+        "companion_longform_id": "2102",
+        "scripture": "Leviticus 19:10",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
       }
     ]
   },
