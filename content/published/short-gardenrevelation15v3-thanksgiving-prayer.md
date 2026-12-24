@@ -32,9 +32,9 @@ thumbnail_poster: ["YOUR MIND IS WEARY", "FROM CONSTANT NOISE", "REVELATION 15:3
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_478cb6f03174cdce.mp4"
 thumbnail_backdrop_id: "url:d2cc61cadc69a6890698e70305aa22e227b1436a7815b0258fb8e1e3df0e4b7b"
-thumbnail_retry_after: "2026-12-24T13:08:29Z"
+thumbnail_retry_after: "2026-12-31T17:31:21Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your mind is weary from constant noise. Turn your eyes toward the majesty of heaven, where saints and angels sing. Scripture declares, Great and marvelous are thy works, Lord God Almighty; just and true are thy ways, thou King of saints. Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy. Father, we praise You today because Your wisdom far exceeds our temporary confusion. We bring our quiet gratitude into Your holy presence and rest in Your perfect truth. Teach us to worship You above every daily storm. Amen. When your mind is weary from constant noise.

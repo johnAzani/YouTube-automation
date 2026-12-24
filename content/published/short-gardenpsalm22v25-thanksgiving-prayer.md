@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE GREAT ASSEMBLY", "PAYING YOUR VOWS", "HEAR MY PRAYER", "PSALM 22:25"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_e6520a9d4a28f460.mp4"
 thumbnail_backdrop_id: "url:423a880e191afbbdf682c76ac4f7d1aa0e0b24de03252182b8d30bc077b63e1c"
+thumbnail_retry_after: "2026-12-31T17:31:18Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That unfinished song in your heart today. It can feel lonely when gratitude struggles to find its voice in a crowded room. Father, when our words fail us, Your grace meets us right where we stand. My praise shall be of thee in the great congregation: I will pay my vows before them that fear him. We thank You that we never have to offer our thanks in secret or alone. Help us to remember Your faithfulness when the days grow long and quiet. Amen, Lord, let our praise remain honest in Your sight.

@@ -32,6 +32,7 @@ thumbnail_poster: ["FINDING A QUIET PLACE", "WITH GOD TONIGHT", "MARK 6:32", "BE
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_9e780b5c1f901b8a.mp4"
 thumbnail_backdrop_id: "url:24232bb228c932eb06e9de7642afe345744ed15acb9b79449efc874d51f60b65"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The demands of everyone left you exhausted tonight. Even Jesus knew when the crowds were too heavy and the spirit needed rest. Scripture records, And they departed into a desert place by ship privately. Lord, we slip away with You into the quiet dark of this solitary hour. Steer this weary heart far from the noise, the endless expectations, and the lingering work of the day. In this quiet refuge, silence every anxious thought and let your deep peace fill this room. Protect this sleep, restore what was poured out, and anchor my soul in your gentle love. Amen. The demands of everyone left you exhausted tonight.
