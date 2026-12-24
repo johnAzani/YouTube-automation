@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:53:04Z",
+  "generated_at": "2026-12-24T09:54:24Z",
   "monitor_generated_at": "2026-12-24T03:14:33.720229+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2067,
+    "published_total": 2068,
     "published_longform": 717,
-    "published_shorts": 1350,
-    "public_total": 2065,
+    "published_shorts": 1351,
+    "public_total": 2066,
     "queued_longform": 93,
-    "queued_shorts": 63,
+    "queued_shorts": 62,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 236,
+        "published_total": 237,
         "published_longform": 84,
-        "published_shorts": 152,
+        "published_shorts": 153,
         "thumbnail_pending": 0,
-        "public_total": 235,
+        "public_total": 236,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-MORNINGISAIAH9V6",
-        "title": "Say This Isaiah 9:6 Prayer for Fresh Start at Sunrise | The Room Is Still #Shorts",
+        "id": "SHORT-MORNINGJOSHUA6V12",
+        "title": "Say This Joshua 6:12 Prayer for Fresh Start at Sunrise | Stepping Forward Before Dawn #Shorts",
         "format": "short",
-        "youtube_video_id": "zmfkWNvTraU",
-        "watch_url": "https://www.youtube.com/shorts/zmfkWNvTraU",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T23:49:27Z"
+        "youtube_video_id": "pKo83J4_648",
+        "watch_url": "https://www.youtube.com/shorts/pKo83J4_648",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T09:49:35Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -762,6 +762,30 @@
       "thumbnail_pending": true,
       "duration_label": "53s",
       "words": 674
+    },
+    {
+      "id": "SHORT-MORNINGJOSHUA6V12",
+      "slug": "short-morningjoshua6v12-sunrise-prayer",
+      "file": "short-morningjoshua6v12-sunrise-prayer.md",
+      "title": "Say This Joshua 6:12 Prayer for Fresh Start at Sunrise | Stepping Forward Before Dawn #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T09:49:35Z",
+      "youtube_video_id": "pKo83J4_648",
+      "watch_url": "https://www.youtube.com/shorts/pKo83J4_648",
+      "youtu_be_url": "https://youtu.be/pKo83J4_648",
+      "shorts_url": "https://www.youtube.com/shorts/pKo83J4_648",
+      "studio_url": "https://studio.youtube.com/video/pKo83J4_648/edit",
+      "thumb_url": "https://i.ytimg.com/vi/pKo83J4_648/hqdefault.jpg",
+      "thumb_text": "WHEN OBSTACLES \u00b7 STAND IN YOUR WAY",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 655
     },
     {
       "id": "SHORT-MIDNIGHTJEREMIAH33V20",
@@ -51925,17 +51949,6 @@
         "file": "0000-short-morningjohn1v14.yml",
         "companion_longform_id": "",
         "scripture": "John 1:14",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningjoshua6v12",
-        "file": "0000-short-morningjoshua6v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Joshua 6:12",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
