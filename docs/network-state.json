@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:08:39Z",
+  "generated_at": "2026-12-24T21:09:35Z",
   "monitor_generated_at": "2026-12-24T21:00:11.670344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2102,
+    "published_total": 2103,
     "published_longform": 724,
-    "published_shorts": 1378,
-    "public_total": 2100,
+    "published_shorts": 1379,
+    "public_total": 2101,
     "queued_longform": 90,
-    "queued_shorts": 36,
+    "queued_shorts": 35,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -499,23 +499,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 202,
+        "published_total": 203,
         "published_longform": 63,
-        "published_shorts": 139,
+        "published_shorts": 140,
         "thumbnail_pending": 0,
-        "public_total": 202,
+        "public_total": 203,
         "queued_longform": 9,
         "queued_other": 8,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-SHIELDISAIAH4V5",
-        "title": "Pray This Isaiah 4:5 Prayer for Divine Protection | Fire By Night #Shorts",
+        "id": "SHORT-SHIELDJEREMIAH38V13",
+        "title": "Pray This Jeremiah 38:13 Prayer for Divine Protection | When You Feel Trapped Inside #Shorts",
         "format": "short",
-        "youtube_video_id": "T5MYWmQriI8",
-        "watch_url": "https://www.youtube.com/shorts/T5MYWmQriI8",
+        "youtube_video_id": "IH0q2gf1xNQ",
+        "watch_url": "https://www.youtube.com/shorts/IH0q2gf1xNQ",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T17:20:05Z"
+        "published_at": "2026-12-24T21:08:00Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -524,8 +524,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldjeremiah38v13",
-        "scripture": "Jeremiah 38:13",
+        "short": "short-shieldjohn17v12",
+        "scripture": "John 17:12",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDJEREMIAH38V13",
+      "slug": "short-shieldjeremiah38v13-protection-prayer",
+      "file": "short-shieldjeremiah38v13-protection-prayer.md",
+      "title": "Pray This Jeremiah 38:13 Prayer for Divine Protection | When You Feel Trapped Inside #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T21:08:00Z",
+      "youtube_video_id": "IH0q2gf1xNQ",
+      "watch_url": "https://www.youtube.com/shorts/IH0q2gf1xNQ",
+      "youtu_be_url": "https://youtu.be/IH0q2gf1xNQ",
+      "shorts_url": "https://www.youtube.com/shorts/IH0q2gf1xNQ",
+      "studio_url": "https://studio.youtube.com/video/IH0q2gf1xNQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/IH0q2gf1xNQ/hqdefault.jpg",
+      "thumb_text": "RESCUE IN THE LOWEST \u00b7 PLACE",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 632
+    },
     {
       "id": "SHORT-MIDNIGHTJUDGES6V27",
       "slug": "short-midnightjudges6v27-midnight-prayer",
@@ -52621,17 +52645,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldjeremiah38v13",
-        "file": "0000-short-shieldjeremiah38v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 38:13",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldjohn17v12",
