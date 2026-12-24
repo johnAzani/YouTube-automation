@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:59:27Z",
+  "generated_at": "2026-12-24T14:00:39Z",
   "monitor_generated_at": "2026-12-24T10:44:07.320082+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2077,
+    "published_total": 2078,
     "published_longform": 720,
-    "published_shorts": 1357,
-    "public_total": 2075,
+    "published_shorts": 1358,
+    "public_total": 2076,
     "queued_longform": 91,
-    "queued_shorts": 57,
+    "queued_shorts": 56,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 237,
+        "published_total": 238,
         "published_longform": 84,
-        "published_shorts": 153,
+        "published_shorts": 154,
         "thumbnail_pending": 0,
-        "public_total": 236,
+        "public_total": 237,
         "queued_longform": 17,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MORNINGJOSHUA6V12",
-        "title": "Say This Joshua 6:12 Prayer for Fresh Start at Sunrise | Stepping Forward Before Dawn #Shorts",
+        "id": "SHORT-MORNINGLEVITICUS24V3",
+        "title": "Say This Leviticus 24:3 Prayer for Fresh Start at Sunrise | Before The Dawn Came #Shorts",
         "format": "short",
-        "youtube_video_id": "pKo83J4_648",
-        "watch_url": "https://www.youtube.com/shorts/pKo83J4_648",
+        "youtube_video_id": "MxS9mWQUHpY",
+        "watch_url": "https://www.youtube.com/shorts/MxS9mWQUHpY",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T09:49:35Z"
+        "published_at": "2026-12-24T13:59:16Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGLEVITICUS24V3",
+      "slug": "short-morningleviticus24v3-sunrise-prayer",
+      "file": "short-morningleviticus24v3-sunrise-prayer.md",
+      "title": "Say This Leviticus 24:3 Prayer for Fresh Start at Sunrise | Before The Dawn Came #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T13:59:16Z",
+      "youtube_video_id": "MxS9mWQUHpY",
+      "watch_url": "https://www.youtube.com/shorts/MxS9mWQUHpY",
+      "youtu_be_url": "https://youtu.be/MxS9mWQUHpY",
+      "shorts_url": "https://www.youtube.com/shorts/MxS9mWQUHpY",
+      "studio_url": "https://studio.youtube.com/video/MxS9mWQUHpY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MxS9mWQUHpY/hqdefault.jpg",
+      "thumb_text": "TENDING THE FLAME \u00b7 THROUGH THE NIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 661
+    },
     {
       "id": "SHORT-FAMILYROMANS16V13",
       "slug": "short-familyromans16v13-household-prayer",
@@ -52106,17 +52130,6 @@
         "file": "0000-short-morningjohn1v14.yml",
         "companion_longform_id": "",
         "scripture": "John 1:14",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningleviticus24v3",
-        "file": "0000-short-morningleviticus24v3.yml",
-        "companion_longform_id": "",
-        "scripture": "Leviticus 24:3",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
