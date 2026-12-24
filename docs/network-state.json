@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:01:57Z",
+  "generated_at": "2026-12-24T10:03:03Z",
   "monitor_generated_at": "2026-12-24T03:14:33.720229+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2071,
+    "published_total": 2072,
     "published_longform": 717,
-    "published_shorts": 1354,
-    "public_total": 2069,
+    "published_shorts": 1355,
+    "public_total": 2070,
     "queued_longform": 93,
-    "queued_shorts": 58,
+    "queued_shorts": 57,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -499,23 +499,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 199,
+        "published_total": 200,
         "published_longform": 63,
-        "published_shorts": 136,
+        "published_shorts": 137,
         "thumbnail_pending": 0,
-        "public_total": 199,
+        "public_total": 200,
         "queued_longform": 9,
         "queued_other": 8,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "0671",
-        "title": "Deliverance From All Tribulation: 1 Samuel 26:24 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "m3xvpUIOUQs",
-        "watch_url": "https://youtu.be/m3xvpUIOUQs",
+        "id": "SHORT-SHIELDGENESIS7V16",
+        "title": "Who Closed The Door? | Pray This Genesis 7:16 Prayer for Divine Protection #Shorts",
+        "format": "short",
+        "youtube_video_id": "yCdRYO9k1SE",
+        "watch_url": "https://www.youtube.com/shorts/yCdRYO9k1SE",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T00:35:59Z"
+        "published_at": "2026-12-24T10:01:20Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -524,8 +524,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldgenesis7v16",
-        "scripture": "Genesis 7:16",
+        "short": "short-shieldhebrews11v23",
+        "scripture": "Hebrews 11:23",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDGENESIS7V16",
+      "slug": "short-shieldgenesis7v16-protection-prayer",
+      "file": "short-shieldgenesis7v16-protection-prayer.md",
+      "title": "Who Closed The Door? | Pray This Genesis 7:16 Prayer for Divine Protection #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T10:01:20Z",
+      "youtube_video_id": "yCdRYO9k1SE",
+      "watch_url": "https://www.youtube.com/shorts/yCdRYO9k1SE",
+      "youtu_be_url": "https://youtu.be/yCdRYO9k1SE",
+      "shorts_url": "https://www.youtube.com/shorts/yCdRYO9k1SE",
+      "studio_url": "https://studio.youtube.com/video/yCdRYO9k1SE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yCdRYO9k1SE/hqdefault.jpg",
+      "thumb_text": "GENESIS 7:16 PRAYER \u00b7 GENESIS 7:16",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 635
+    },
     {
       "id": "SHORT-GUIDEDHEBREWS5V14",
       "slug": "short-guidedhebrews5v14-guidance-prayer",
@@ -52125,17 +52149,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldgenesis7v16",
-        "file": "0000-short-shieldgenesis7v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 7:16",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldhebrews11v23",
