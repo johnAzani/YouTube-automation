@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:10:16Z",
+  "generated_at": "2026-12-24T15:10:34Z",
   "monitor_generated_at": "2026-12-24T14:10:16.713392+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2084,
+    "published_total": 2085,
     "published_longform": 720,
-    "published_shorts": 1364,
-    "public_total": 2082,
+    "published_shorts": 1365,
+    "public_total": 2083,
     "queued_longform": 91,
-    "queued_shorts": 50,
+    "queued_shorts": 49,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -441,23 +441,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 206,
+        "published_total": 207,
         "published_longform": 69,
-        "published_shorts": 137,
+        "published_shorts": 138,
         "thumbnail_pending": 0,
-        "public_total": 206,
+        "public_total": 207,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "1143",
-        "title": "The Joy That Strengthens Your Hands: Ezra 6:22 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "uXkH4yLuBmk",
-        "watch_url": "https://youtu.be/uXkH4yLuBmk",
+        "id": "SHORT-PROVISIONPHILIPPIANS4V16",
+        "title": "Pray This Philippians 4:16 Prayer for Open Doors & Provision | When You Gave In Secret #Shorts",
+        "format": "short",
+        "youtube_video_id": "4SQXGdALbYM",
+        "watch_url": "https://www.youtube.com/shorts/4SQXGdALbYM",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T13:01:08Z"
+        "published_at": "2026-12-24T15:08:53Z"
       },
       "next_queued_longform": {
         "id": "1187",
@@ -714,6 +714,30 @@
       "thumbnail_pending": true,
       "duration_label": "41s",
       "words": 641
+    },
+    {
+      "id": "SHORT-PROVISIONPHILIPPIANS4V16",
+      "slug": "short-provisionphilippians4v16-stewardship-prayer",
+      "file": "short-provisionphilippians4v16-stewardship-prayer.md",
+      "title": "Pray This Philippians 4:16 Prayer for Open Doors & Provision | When You Gave In Secret #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T15:08:53Z",
+      "youtube_video_id": "4SQXGdALbYM",
+      "watch_url": "https://www.youtube.com/shorts/4SQXGdALbYM",
+      "youtu_be_url": "https://youtu.be/4SQXGdALbYM",
+      "shorts_url": "https://www.youtube.com/shorts/4SQXGdALbYM",
+      "studio_url": "https://studio.youtube.com/video/4SQXGdALbYM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4SQXGdALbYM/hqdefault.jpg",
+      "thumb_text": "GOD \u00b7 SEES",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 656
     },
     {
       "id": "SHORT-SHIELDHEBREWS11V23",
@@ -52285,17 +52309,6 @@
         "file": "0000-short-provisionephesians1v3.yml",
         "companion_longform_id": "",
         "scripture": "Ephesians 1:3",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionphilippians4v16",
-        "file": "0000-short-provisionphilippians4v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Philippians 4:16",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
