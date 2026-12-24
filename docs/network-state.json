@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:36:07Z",
+  "generated_at": "2026-12-24T15:57:38Z",
   "monitor_generated_at": "2026-12-24T14:10:16.713392+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2087,
-    "published_longform": 721,
+    "published_total": 2088,
+    "published_longform": 722,
     "published_shorts": 1366,
-    "public_total": 2085,
-    "queued_longform": 90,
+    "public_total": 2086,
+    "queued_longform": 89,
     "queued_shorts": 48,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 214,
-        "published_longform": 80,
+        "published_total": 215,
+        "published_longform": 81,
         "published_shorts": 134,
         "thumbnail_pending": 0,
-        "public_total": 214,
-        "queued_longform": 12,
+        "public_total": 215,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY1TIMOTHY4V10",
-        "title": "Say This 1 Timothy 4:10 Prayer for Strength at Noon | Trust In God #Shorts",
-        "format": "short",
-        "youtube_video_id": "AgKphX39Cr4",
-        "watch_url": "https://www.youtube.com/shorts/AgKphX39Cr4",
+        "id": "2040",
+        "title": "When You Compare Your Work to Others: Galatians 6:4 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "iHGtKNh_88Q",
+        "watch_url": "https://youtu.be/iHGtKNh_88Q",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T14:00:14Z"
+        "published_at": "2026-12-24T15:56:08Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2040",
+      "slug": "when-you-compare-your-work-to-others-galatians-6-4-the-midday-watch",
+      "file": "2040-when-you-compare-your-work-to-others-galatians-6-4-the-midday-watch.md",
+      "title": "When You Compare Your Work to Others: Galatians 6:4 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T15:56:08Z",
+      "youtube_video_id": "iHGtKNh_88Q",
+      "watch_url": "https://youtu.be/iHGtKNh_88Q",
+      "youtu_be_url": "https://youtu.be/iHGtKNh_88Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iHGtKNh_88Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iHGtKNh_88Q/hqdefault.jpg",
+      "thumb_text": "PROVE YOUR OWN WORK",
+      "thumbnail_pending": false,
+      "duration_label": "8m 37s",
+      "words": 1328
+    },
     {
       "id": "1166",
       "slug": "the-joy-of-parenting-in-gods-wisdom-proverbs-23-25",
@@ -51743,19 +51767,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 701
-      },
-      {
-        "id": "2040",
-        "slug": "when-you-compare-your-work-to-others-galatians-6-4-the-midday-watch",
-        "file": "2040-when-you-compare-your-work-to-others-galatians-6-4-the-midday-watch.md",
-        "title": "When You Compare Your Work to Others: Galatians 6:4 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1328
       },
       {
         "id": "2041",
