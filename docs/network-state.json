@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:57:49Z",
+  "generated_at": "2026-12-24T13:02:33Z",
   "monitor_generated_at": "2026-12-24T10:44:07.320082+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2075,
-    "published_longform": 719,
+    "published_total": 2076,
+    "published_longform": 720,
     "published_shorts": 1356,
-    "public_total": 2073,
-    "queued_longform": 92,
+    "public_total": 2074,
+    "queued_longform": 91,
     "queued_shorts": 58,
     "automations_ok": 12,
     "automations_total": 15,
@@ -441,28 +441,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
-        "published_longform": 68,
+        "published_total": 206,
+        "published_longform": 69,
         "published_shorts": 137,
         "thumbnail_pending": 0,
-        "public_total": 205,
-        "queued_longform": 7,
+        "public_total": 206,
+        "queued_longform": 6,
         "queued_other": 0,
         "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONMATTHEW14V17",
-        "title": "How Can We Feed Them? | Pray This Matthew 14:17 Prayer for Open Doors & Provision #Shorts",
-        "format": "short",
-        "youtube_video_id": "tjFlS_CcNO4",
-        "watch_url": "https://www.youtube.com/shorts/tjFlS_CcNO4",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T09:58:14Z"
-      },
-      "next_queued_longform": {
         "id": "1143",
         "title": "The Joy That Strengthens Your Hands: Ezra 6:22 | The Provision Table",
-        "words": 1099,
+        "format": "longform",
+        "youtube_video_id": "uXkH4yLuBmk",
+        "watch_url": "https://youtu.be/uXkH4yLuBmk",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T13:01:08Z"
+      },
+      "next_queued_longform": {
+        "id": "1187",
+        "title": "When You Desire to Share and Serve: Isaiah 58:7 | The Provision Table",
+        "words": 1526,
         "status": "approved"
       },
       "next_queued_short": {
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1143",
+      "slug": "the-joy-that-strengthens-your-hands-ezra-622-the-provision-table",
+      "file": "1143-the-joy-that-strengthens-your-hands-ezra-622-the-provision-table.md",
+      "title": "The Joy That Strengthens Your Hands: Ezra 6:22 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T13:01:08Z",
+      "youtube_video_id": "uXkH4yLuBmk",
+      "watch_url": "https://youtu.be/uXkH4yLuBmk",
+      "youtu_be_url": "https://youtu.be/uXkH4yLuBmk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/uXkH4yLuBmk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uXkH4yLuBmk/hqdefault.jpg",
+      "thumb_text": "MADE THEM JOYFUL",
+      "thumbnail_pending": false,
+      "duration_label": "7m 37s",
+      "words": 1099
+    },
     {
       "id": "0865",
       "slug": "order-my-steps-in-thy-word-psalm-119-133",
@@ -51169,19 +51193,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1532
-      },
-      {
-        "id": "1143",
-        "slug": "the-joy-that-strengthens-your-hands-ezra-622-the-provision-table",
-        "file": "1143-the-joy-that-strengthens-your-hands-ezra-622-the-provision-table.md",
-        "title": "The Joy That Strengthens Your Hands: Ezra 6:22 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1099
       },
       {
         "id": "1152",

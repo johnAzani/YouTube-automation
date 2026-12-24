@@ -2,7 +2,7 @@
 id: '1143'
 title: 'The Joy That Strengthens Your Hands: Ezra 6:22 | The Provision Table'
 slug: the-joy-that-strengthens-your-hands-ezra-622-the-provision-table
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-24"
+published_at: "2026-12-24T13:01:08Z"
+youtube_video_id: "uXkH4yLuBmk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4a70aab1953ba5d87dd7f4ed7c8d89fccff6d342c2337064727e2b526dddb73e", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:9173f485d5de01b0ea7a607e5c8ac6463b160b12a3d9e0faa34b80a84fd1cff5", "sha256:b58bd5edb97eba46c8a0382ba7bf5fa1d116d6c25db810f6ef038eaa49002a9a", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:ccad712cde3f342af1685e23a8d576ac48bad6b673d126fa77f26cca13cfbc01", "url:555eedc9b7d7d2e3ce65b9e8aec63ecacb5b5c8656aa5b256df9aebc0c349c73", "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:9ea9f88c5ff784264892302f0d166893b1af4d7a50b73dd1035124a2378aca52", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:f93e6aa05fe5d15d3ca70291db47f128466e974f8bdbda9246931c86933d8d6a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 457.25
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_57b3389d0c5214fd.mp4"
+thumbnail_backdrop_id: "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70"
 ---
 
 ## Scene 1 — The Approach to the Prepared Table
