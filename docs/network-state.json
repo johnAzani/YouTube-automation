@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:02:20Z",
+  "generated_at": "2026-12-24T20:06:44Z",
   "monitor_generated_at": "2026-12-24T18:58:49.456620+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2093,
+    "published_total": 2094,
     "published_longform": 722,
-    "published_shorts": 1371,
-    "public_total": 2091,
+    "published_shorts": 1372,
+    "public_total": 2092,
     "queued_longform": 90,
-    "queued_shorts": 43,
+    "queued_shorts": 42,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 202,
+        "published_total": 203,
         "published_longform": 73,
-        "published_shorts": 129,
-        "thumbnail_pending": 202,
-        "public_total": 202,
+        "published_shorts": 130,
+        "thumbnail_pending": 203,
+        "public_total": 203,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "1166",
-        "title": "Bringing Joy to Your Parents: Proverbs 23:25 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "sxHu-uFyTw8",
-        "watch_url": "https://youtu.be/sxHu-uFyTw8",
+        "id": "SHORT-FAMILYRUTH1V16",
+        "title": "Pray This Ruth 1:16 Family Prayer Over Your Home | Faithfulness In Hard Seasons #Shorts",
+        "format": "short",
+        "youtube_video_id": "NpIkMuOMzTQ",
+        "watch_url": "https://www.youtube.com/shorts/NpIkMuOMzTQ",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T15:34:53Z"
+        "published_at": "2026-12-24T20:05:28Z"
       },
       "next_queued_longform": {
         "id": "1167",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYRUTH1V16",
+      "slug": "short-familyruth1v16-household-prayer",
+      "file": "short-familyruth1v16-household-prayer.md",
+      "title": "Pray This Ruth 1:16 Family Prayer Over Your Home | Faithfulness In Hard Seasons #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T20:05:28Z",
+      "youtube_video_id": "NpIkMuOMzTQ",
+      "watch_url": "https://www.youtube.com/shorts/NpIkMuOMzTQ",
+      "youtu_be_url": "https://youtu.be/NpIkMuOMzTQ",
+      "shorts_url": "https://www.youtube.com/shorts/NpIkMuOMzTQ",
+      "studio_url": "https://studio.youtube.com/video/NpIkMuOMzTQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/NpIkMuOMzTQ/hqdefault.jpg",
+      "thumb_text": "STANDING FIRM \u00b7 WHEN CHANGE",
+      "thumbnail_pending": true,
+      "duration_label": "45s",
+      "words": 668
+    },
     {
       "id": "SHORT-MARK6V32",
       "slug": "short-mark6v32-pre-sleep-prayer",
@@ -52103,17 +52127,6 @@
         "file": "0000-short-familymatthew2v11.yml",
         "companion_longform_id": "",
         "scripture": "Matthew 2:11",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyruth1v16",
-        "file": "0000-short-familyruth1v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Ruth 1:16",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
