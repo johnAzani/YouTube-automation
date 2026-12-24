@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "1 CORINTHIANS 11:23", "PRAYER IN DARKNESS", "STAND STEADY AT MIDNIGHT"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_a81c0197965a91eb.mp4"
 thumbnail_backdrop_id: "url:44bbddfbc3d3e8df13d029dc0a48594ba376707816f1831536219d5c32af4d08"
+thumbnail_retry_after: "2026-12-31T10:43:03Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 A broken promise still aches in the dark. When quiet betrayal leaves your heart heavy, midnight feels cold and long. Scripture tells us, For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread: Lord Jesus, on the very night you were handed over, you still gave thanks and broke bread. When deep wounds linger and trust is shattered, guard our hearts from bitterness. Hold us steady in this dark hour, anchor our souls in your faithful love, and heal our hidden grief. Amen. A broken promise still aches in the dark.

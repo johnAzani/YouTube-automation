@@ -32,6 +32,7 @@ thumbnail_poster: ["WITHDRAWN", "INTO", "THE WILDERNESS", "THE SECRET PLACE"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_2a6a6283892613ef.mp4"
 thumbnail_backdrop_id: "url:af483af20cd9638b8d9ad7863f35b537a504406ee22cc6697e64e62e31b7559e"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 That phone stays face down on the nightstand. You are done explaining yourself for today. The noise of the room fades into the dark walls. Even Jesus stepped away from the crowds that pressed in on every side. The Gospel tells us plainly what he chose to do. And he withdrew himself into the wilderness, and prayed. Father, teach my restless heart how to slip away into your quiet shelter. When the demands of tomorrow crowd my thoughts, quiet them all. Grant me the grace to leave the noise behind in the shadows. Amen. That phone stays face down.

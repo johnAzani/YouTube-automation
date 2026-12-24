@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT WATCH", "STAND FAST IN FAITH", "1 CORINTHIANS 16:13", "MIDNIGHT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-19T18:35:09Z"
+thumbnail_retry_after: "2026-12-31T10:43:04Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your strength feels spent in this quiet room. The darkness whispers that staying faithful has cost you too much tonight. Yet God’s Word commands us: Watch ye, stand fast in the faith, quit you like men, be strong. Father, when weariness urges us to yield in the night, anchor our feet in truth. Teach us to stay awake in prayer and hold our ground against every rising fear. Give courageous faith to the weary soul who feels too frail to endure. Grant us steady hearts until the dawn breaks. Amen. Stand fast when your strength feels spent in this quiet room.
