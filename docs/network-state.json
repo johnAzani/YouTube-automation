@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:52:35Z",
+  "generated_at": "2026-12-24T09:52:51Z",
   "monitor_generated_at": "2026-12-24T03:14:33.720229+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2065,
+    "published_total": 2066,
     "published_longform": 717,
-    "published_shorts": 1348,
-    "public_total": 2063,
+    "published_shorts": 1349,
+    "public_total": 2064,
     "queued_longform": 93,
-    "queued_shorts": 65,
+    "queued_shorts": 64,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 226,
+        "published_total": 227,
         "published_longform": 77,
-        "published_shorts": 149,
+        "published_shorts": 150,
         "thumbnail_pending": 1,
-        "public_total": 225,
+        "public_total": 226,
         "queued_longform": 12,
         "queued_other": 5,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-LUKE2V10",
-        "title": "Say This Luke 2:10-11 Prayer Before You Sleep | Calm For Your Quiet Room #Shorts",
+        "id": "SHORT-LUKE5V16",
+        "title": "Say This Luke 5:16 Prayer Before You Sleep | That Phone Stays Face Down #Shorts",
         "format": "short",
-        "youtube_video_id": "NWKIuCJGOs0",
-        "watch_url": "https://www.youtube.com/shorts/NWKIuCJGOs0",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T23:50:30Z"
+        "youtube_video_id": "SQ1B2ZlMn6E",
+        "watch_url": "https://www.youtube.com/shorts/SQ1B2ZlMn6E",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T09:51:23Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-LUKE5V16",
+      "slug": "short-luke5v16-pre-sleep-prayer",
+      "file": "short-luke5v16-pre-sleep-prayer.md",
+      "title": "Say This Luke 5:16 Prayer Before You Sleep | That Phone Stays Face Down #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T09:51:23Z",
+      "youtube_video_id": "SQ1B2ZlMn6E",
+      "watch_url": "https://www.youtube.com/shorts/SQ1B2ZlMn6E",
+      "youtu_be_url": "https://youtu.be/SQ1B2ZlMn6E",
+      "shorts_url": "https://www.youtube.com/shorts/SQ1B2ZlMn6E",
+      "studio_url": "https://studio.youtube.com/video/SQ1B2ZlMn6E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SQ1B2ZlMn6E/hqdefault.jpg",
+      "thumb_text": "WITHDRAWN \u00b7 INTO",
+      "thumbnail_pending": false,
+      "duration_label": "45s",
+      "words": 641
+    },
     {
       "id": "SHORT-FAMILYPROVERBS17V17",
       "slug": "short-familyproverbs17v17-household-prayer",
@@ -51745,17 +51769,6 @@
         "file": "0000-short-john1v5.yml",
         "companion_longform_id": "",
         "scripture": "John 1:5",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-luke5v16",
-        "file": "0000-short-luke5v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 5:16",
         "channel": "secret-place",
         "channel_name": "The Secret Place",
         "status": "approved",
