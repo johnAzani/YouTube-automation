@@ -1,6 +1,6 @@
 ---
 id: '1066'
-title: 'The Blessing of Generations in Your Home: Zechariah 8:4-5'
+title: "Praying for Peace in Your Home: Zechariah 8:4-5 | The Family Altar"
 slug: blessing-of-generations-in-your-home-zechariah-8-4-5
 status: published
 channel: prayer5
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-16"
 published_at: "2026-12-16T16:14:11Z"
 youtube_video_id: "7NkU6yQey2I"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:852f4b056c22d99705da98a64cbce0f3a5cca1dd0e410fcd0d864da3098797eb", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:ba037b56d6f5a8a75025f0436574c873894208689fd59763792f057b5e2d384d", "sha256:f3f0c0befa8f4e38d90a4d7ae74d3346ddc0901992c85b7d999f2c225c3fed10", "url:281344f4467d3e93234c5197cf4996c37054f9ca7dc15f0d968462d2c231b287", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:541d9835c2031605419dff78258c19d9d59367a815af65ab183923c93f14617b", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:eac933e77bfd31cb6c8fe0423585008fb4609b4261dd5759d3cb74a07c767ba8", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -86,6 +86,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2026-12-30T19:10:53Z"
 thumbnail_retry_reason: "permission"
+title_before: "The Blessing of Generations in Your Home: Zechariah 8:4-5"
+retitled_at: "2026-12-24"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
