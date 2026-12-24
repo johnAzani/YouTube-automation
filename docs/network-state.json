@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:37:13Z",
+  "generated_at": "2026-12-24T00:38:56Z",
   "monitor_generated_at": "2026-12-23T21:17:17.876246+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2061,
-    "published_longform": 716,
-    "published_shorts": 1345,
-    "public_total": 2059,
-    "queued_longform": 93,
-    "queued_shorts": 62,
+    "published_total": 2063,
+    "published_longform": 717,
+    "published_shorts": 1346,
+    "public_total": 2061,
+    "queued_longform": 92,
+    "queued_shorts": 61,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,33 +237,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
-        "published_longform": 70,
-        "published_shorts": 135,
-        "thumbnail_pending": 204,
-        "public_total": 205,
-        "queued_longform": 8,
+        "published_total": 207,
+        "published_longform": 71,
+        "published_shorts": 136,
+        "thumbnail_pending": 206,
+        "public_total": 207,
+        "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 7
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTGENESIS46V2",
-        "title": "Pray This Genesis 46:2 Midnight Prayer | Before A Big Change #Shorts",
-        "format": "short",
-        "youtube_video_id": "zN8p53455Sc",
-        "watch_url": "https://www.youtube.com/shorts/zN8p53455Sc",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T20:05:04Z"
-      },
-      "next_queued_longform": {
         "id": "1135",
         "title": "Strength to Rebuild When the Foundation Is Shaken: Haggai 2:4",
-        "words": 1494,
+        "format": "longform",
+        "youtube_video_id": "YqoyY7fuM4I",
+        "watch_url": "https://youtu.be/YqoyY7fuM4I",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T00:37:50Z"
+      },
+      "next_queued_longform": {
+        "id": "1136",
+        "title": "Waiting in the Dark When God Is Silent: Isaiah 8:17",
+        "words": 980,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnight1john3v8",
-        "scripture": "1 John 3:8",
+        "short": "short-midnightisaiah9v7",
+        "scripture": "Isaiah 9:7",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "1135",
+      "slug": "strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch",
+      "file": "1135-strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch.md",
+      "title": "Strength to Rebuild When the Foundation Is Shaken: Haggai 2:4",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T00:37:50Z",
+      "youtube_video_id": "YqoyY7fuM4I",
+      "watch_url": "https://youtu.be/YqoyY7fuM4I",
+      "youtu_be_url": "https://youtu.be/YqoyY7fuM4I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/YqoyY7fuM4I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YqoyY7fuM4I/hqdefault.jpg",
+      "thumb_text": "BE STRONG AND WORK",
+      "thumbnail_pending": true,
+      "duration_label": "9m 44s",
+      "words": 1494
+    },
+    {
       "id": "0671",
       "slug": "deliverance-from-all-tribulation-1-samuel-26-24",
       "file": "0671-deliverance-from-all-tribulation-1-samuel-26-24.md",
@@ -877,6 +901,30 @@
       "thumbnail_pending": false,
       "duration_label": "47s",
       "words": 643
+    },
+    {
+      "id": "SHORT-MIDNIGHT1JOHN3V8",
+      "slug": "short-midnight1john3v8-midnight-prayer",
+      "file": "short-midnight1john3v8-midnight-prayer.md",
+      "title": "Pray This 1 John 3:8 Midnight Prayer | Stand In Victory #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-23",
+      "published_at": "2026-12-23T23:49:44Z",
+      "youtube_video_id": "fX6eExvTxH0",
+      "watch_url": "https://www.youtube.com/shorts/fX6eExvTxH0",
+      "youtu_be_url": "https://youtu.be/fX6eExvTxH0",
+      "shorts_url": "https://www.youtube.com/shorts/fX6eExvTxH0",
+      "studio_url": "https://studio.youtube.com/video/fX6eExvTxH0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fX6eExvTxH0/hqdefault.jpg",
+      "thumb_text": "MIDNIGHT PRAYER \u00b7 1 JOHN 3:8",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 645
     },
     {
       "id": "SHORT-MORNINGISAIAH9V6",
@@ -50791,19 +50839,6 @@
         "words": 1487
       },
       {
-        "id": "1135",
-        "slug": "strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch",
-        "file": "1135-strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch.md",
-        "title": "Strength to Rebuild When the Foundation Is Shaken: Haggai 2:4",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1494
-      },
-      {
         "id": "1136",
         "slug": "waiting-in-the-dark-when-god-is-silent-isaiah-8-17",
         "file": "1136-waiting-in-the-dark-when-god-is-silent-isaiah-8-17.md",
@@ -51693,17 +51728,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnight1john3v8",
-        "file": "0000-short-midnight1john3v8.yml",
-        "companion_longform_id": "",
-        "scripture": "1 John 3:8",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightisaiah9v7",

@@ -2,7 +2,7 @@
 id: '1135'
 title: 'Strength to Rebuild When the Foundation Is Shaken: Haggai 2:4'
 slug: strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-24"
+published_at: "2026-12-24T00:37:50Z"
+youtube_video_id: "YqoyY7fuM4I"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:91244a5f0fe711362cddf62a04b5525716105f287fe5fd15dd1794277eab3d71", "sha256:b04e58ba467a0d29c7fb514a1598317b95f068dc0e0f09317beefb62cdd8f61e", "sha256:ca675f79e9298e6f62f267d623d407e90a8a976d4f4434ab769873eeabfcd892", "sha256:dc6412bc60fb72f290084366b9cc41d526a83407e55620740fd9474c8f42db14", "sha256:deb9fc5b541a7c11690c0212123da82a4a1bb988fcb5491c20120a1e0d1cc1df", "sha256:ea9f0a6ffcc3fac96ccbd2827bab8540a20c584033f0bba91e6dda484b4e71cf", "url:22f5784d130cd138931fa89747290b2056fbcb6d569394fa51d68c1cb05e0633", "url:49a7a5d0a7b2b2c39ac1d3192d508e0e7443024fc6e68ce2b6ab3d873978258a", "url:96560ada6fa591bb9153b0b4e9a0135d10c5bb5aabc2e1b037d2cf74cb5415aa", "url:bfb5ce86ad98e489541f201649db22687092f5146728ab613b97187df15da871", "url:e352808ffc90d448cb875cb18bcd6694d3bc24b2224eb24ac9967a353854e07c", "url:e44f2dc19915e90de4485455fd7bef748050ce878fd6ca194e4bbe4943f559b0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 583.69
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Weary Builder
