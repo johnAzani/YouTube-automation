@@ -1,0 +1,280 @@
+{
+  "key": "short-familyruth4v16",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "A NURTURING HOME",
+    "FAITH FOR GENERATIONS"
+  ],
+  "poster": [
+    "RUTH 4:16",
+    "NAOMI CARES FOR THE CHILD",
+    "GOD RESTORES THE FAMILY",
+    "PRAYER FOR YOUR HOUSEHOLD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm cozy room with soft lamp light and wooden table",
+    "peaceful cottage garden at dusk warm sunset light",
+    "open bible on wooden table soft candlelight olive branch",
+    "rocking chair by sunlit window vintage home peaceful",
+    "quiet countryside house morning sun gentle mist",
+    "cozy living room evening warm fireplace soft glow"
+  ],
+  "scenes": [
+    {
+      "a": "Holding a tired child brings quiet joy today.",
+      "img": "short-familyruth4v16-scene-01.jpg",
+      "kicker": "QUIET JOY",
+      "sub": "HOLDING A CHILD IN YOUR HOME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "In times of renewal, God restores the empty places of a home.",
+      "img": "short-familyruth4v16-scene-02.jpg",
+      "kicker": "EMPTY PLACES RESTORED",
+      "sub": "GOD RENEWS YOUR HOUSEHOLD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture says, And Naomi took the child, and laid it in her bosom, and became nurse unto it.",
+      "img": "short-familyruth4v16-scene-03.jpg",
+      "kicker": "RUTH 4:16",
+      "sub": "HE CARRIES THE NEXT GENERATION",
+      "cam": "pull_out",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, bless every pair of arms holding a child, every grandmother caring for a home, and every quiet act of love.",
+      "img": "short-familyruth4v16-scene-04.jpg",
+      "kicker": "BLESS EVERY HOME",
+      "sub": "STRENGTH FOR QUIET ACTS OF LOVE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Give strength to those who nurture life behind closed doors, wrapping the next generation in tender faith.",
+      "img": "short-familyruth4v16-scene-05.jpg",
+      "kicker": "TENDER FAITH",
+      "sub": "NURTURING LIFE BEHIND CLOSED DOORS",
+      "cam": "push_in",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "May your peace rest softly on every family line and fill this household with steady hope. Amen. Holding a tired child brings quiet joy today.",
+      "img": "short-familyruth4v16-scene-06.jpg",
+      "kicker": "STEADY HOPE",
+      "sub": "PEACE UPON YOUR FAMILY LINE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Holding a tired child brings quiet joy today."
+    ],
+    [
+      3,
+      7,
+      "In times of renewal, God restores the empty places of a home."
+    ],
+    [
+      7,
+      14,
+      "Scripture says, And Naomi took the child, and laid it in her bosom, and became nurse unto it."
+    ],
+    [
+      14,
+      21,
+      "Lord, bless every pair of arms holding a child, every grandmother caring for a home, and every quiet act of love."
+    ],
+    [
+      21,
+      28,
+      "Give strength to those who nurture life behind closed doors, wrapping the next generation in tender faith."
+    ],
+    [
+      28,
+      35,
+      "May your peace rest softly on every family line and fill this household with steady hope. Amen. Holding a tired child brings quiet joy today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "HOLDING A TIRED CHILD",
+        "BRINGS QUIET JOY TODAY"
+      ],
+      [
+        "QUIET",
+        "JOY"
+      ],
+      "RUTH 4 : 16"
+    ],
+    [
+      3,
+      7,
+      [
+        "IN TIMES OF RENEWAL",
+        "GOD RESTORES THE EMPTY PLACES",
+        "OF A HOME"
+      ],
+      [
+        "RESTORES",
+        "HOME"
+      ],
+      "RUTH 4 : 16"
+    ],
+    [
+      7,
+      14,
+      [
+        "AND NAOMI TOOK THE CHILD",
+        "AND LAID IT IN HER BOSOM",
+        "AND BECAME NURSE UNTO IT"
+      ],
+      [
+        "NAOMI",
+        "CHILD",
+        "NURSE"
+      ],
+      "RUTH 4 : 16"
+    ],
+    [
+      14,
+      21,
+      [
+        "LORD BLESS EVERY PAIR OF ARMS",
+        "HOLDING A CHILD EVERY GRANDMOTHER",
+        "CARING FOR A HOME AND EVERY QUIET ACT"
+      ],
+      [
+        "BLESS",
+        "GRANDMOTHER",
+        "LOVE"
+      ],
+      "RUTH 4 : 16"
+    ],
+    [
+      21,
+      28,
+      [
+        "GIVE STRENGTH TO THOSE WHO NURTURE LIFE",
+        "BEHIND CLOSED DOORS WRAPPING THE NEXT",
+        "GENERATION IN TENDER FAITH"
+      ],
+      [
+        "NURTURE",
+        "FAITH"
+      ],
+      "RUTH 4 : 16"
+    ],
+    [
+      28,
+      35,
+      [
+        "MAY YOUR PEACE REST SOFTLY",
+        "ON EVERY FAMILY LINE AND FILL THIS",
+        "HOUSEHOLD WITH STEADY HOPE",
+        "AMEN HOLDING A TIRED CHILD"
+      ],
+      [
+        "PEACE",
+        "HOPE",
+        "AMEN"
+      ],
+      "RUTH 4 : 16"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Holding a tired child",
+      "kind": "phrase",
+      "words": [
+        "TIRED",
+        "CHILD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "restores the empty places",
+      "kind": "phrase",
+      "words": [
+        "RESTORES",
+        "PLACES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "became nurse unto it",
+      "kind": "phrase",
+      "words": [
+        "NURSE",
+        "UNTO"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "caring for a home",
+      "kind": "phrase",
+      "words": [
+        "CARING",
+        "HOME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "nurture life behind closed doors",
+      "kind": "phrase",
+      "words": [
+        "NURTURE",
+        "LIFE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "fill this household with steady hope",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "HOPE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ruth 4:16",
+  "scripture_translation": "kjv"
+}
