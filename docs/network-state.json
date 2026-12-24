@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:00:03Z",
+  "generated_at": "2026-12-24T00:05:45Z",
   "monitor_generated_at": "2026-12-23T21:17:17.876246+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2058,
+    "published_total": 2059,
     "published_longform": 715,
-    "published_shorts": 1343,
-    "public_total": 2056,
+    "published_shorts": 1344,
+    "public_total": 2057,
     "queued_longform": 94,
-    "queued_shorts": 64,
+    "queued_shorts": 63,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 189,
+        "published_total": 190,
         "published_longform": 64,
-        "published_shorts": 125,
+        "published_shorts": 126,
         "thumbnail_pending": 0,
-        "public_total": 189,
+        "public_total": 190,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDEZRA7V10",
-        "title": "Pray This Ezra 7:10 Prayer for God's Guidance | Before Your Next Decision #Shorts",
+        "id": "SHORT-GUIDEDMATTHEW2V9",
+        "title": "Pray This Matthew 2:9-10 Prayer for God's Guidance | Finding Certainty #Shorts",
         "format": "short",
-        "youtube_video_id": "kmOS908QibI",
-        "watch_url": "https://www.youtube.com/shorts/kmOS908QibI",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T20:36:08Z"
+        "youtube_video_id": "4RGjV2EkcfY",
+        "watch_url": "https://www.youtube.com/shorts/4RGjV2EkcfY",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T00:04:28Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDMATTHEW2V9",
+      "slug": "short-guidedmatthew2v9-guidance-prayer",
+      "file": "short-guidedmatthew2v9-guidance-prayer.md",
+      "title": "Pray This Matthew 2:9-10 Prayer for God's Guidance | Finding Certainty #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T00:04:28Z",
+      "youtube_video_id": "4RGjV2EkcfY",
+      "watch_url": "https://www.youtube.com/shorts/4RGjV2EkcfY",
+      "youtu_be_url": "https://youtu.be/4RGjV2EkcfY",
+      "shorts_url": "https://www.youtube.com/shorts/4RGjV2EkcfY",
+      "studio_url": "https://studio.youtube.com/video/4RGjV2EkcfY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4RGjV2EkcfY/hqdefault.jpg",
+      "thumb_text": "THE STAR ABOVE \u00b7 LEADS THE WAY",
+      "thumbnail_pending": false,
+      "duration_label": "41s",
+      "words": 620
+    },
     {
       "id": "SHORT-HEALINGJOHN3V16",
       "slug": "short-healingjohn3v16-restoration-prayer",
@@ -51464,17 +51488,6 @@
         "file": "0000-short-guidedmatthew2v12.yml",
         "companion_longform_id": "",
         "scripture": "Matthew 2:12",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedmatthew2v9",
-        "file": "0000-short-guidedmatthew2v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 2:9-10",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
