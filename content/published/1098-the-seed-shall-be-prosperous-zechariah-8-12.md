@@ -1,6 +1,6 @@
 ---
 id: '1098'
-title: 'The Seed Shall Be Prosperous: Zechariah 8:12 | The Provision Table'
+title: "When Your Hard Work Bears Fruit: Zechariah 8:12 | The Provision Table"
 slug: the-seed-shall-be-prosperous-zechariah-8-12
 status: published
 channel: prayer7
@@ -77,7 +77,7 @@ originality:
 published_on: "2026-12-16"
 published_at: "2026-12-16T11:58:38Z"
 youtube_video_id: "uEtFh7mkjn8"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:400ef0753250d7c464018a958b38d59e9394f558e7046d1488ceda0bc4e8ad84", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:aaf6c6167555dbea78fc74bde1fa35e7ec1ed5b81360e0ef28175332a26f1704", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:a52050511921f2fad700b1dcbe4efc761f3139d86b8b9017f91a9744aef0497d", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:e2ce6266ef95c894bc3a1d22961e5aa82cc405907e91e6fb9c4ea64c1ed82a81", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -87,6 +87,9 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_6822914103264a0a.mp4"
 thumbnail_backdrop_id: "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741"
+title_before: "The Seed Shall Be Prosperous: Zechariah 8:12 | The Provision Table"
+retitled_at: "2026-12-24"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Seed and the Soil
