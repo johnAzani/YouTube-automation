@@ -2,7 +2,7 @@
 id: 0865
 title: 'Order My Steps in Thy Word: Psalm 119:133 | The Guided Path'
 slug: order-my-steps-in-thy-word-psalm-119-133
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-24"
+published_at: "2026-12-24T12:56:36Z"
+youtube_video_id: "nNM89w-JCHQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:7bf2773dc689289d04f4969bddc60dda4b43ea0970c3f79594149fabb49aa4dd", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:3196008f18fb5b88bf7a11bd90facace0284dae88d6b8f4ab57fcbcebed802bf", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 448.44
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4a0bc4525241b1a1.mp4"
+thumbnail_backdrop_id: "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
