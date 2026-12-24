@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:46:09Z",
+  "generated_at": "2026-12-24T23:51:01Z",
   "monitor_generated_at": "2026-12-24T21:00:11.670344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2108,
+    "published_total": 2109,
     "published_longform": 724,
-    "published_shorts": 1384,
-    "public_total": 2106,
+    "published_shorts": 1385,
+    "public_total": 2107,
     "queued_longform": 91,
-    "queued_shorts": 31,
+    "queued_shorts": 30,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -567,23 +567,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 194,
+        "published_total": 195,
         "published_longform": 65,
-        "published_shorts": 129,
-        "thumbnail_pending": 194,
-        "public_total": 194,
+        "published_shorts": 130,
+        "thumbnail_pending": 195,
+        "public_total": 195,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM35V18",
-        "title": "Pray This Psalm 35:18 Prayer of Thanksgiving | When Loneliness Binds Your Heart #Shorts",
+        "id": "SHORT-GARDENLUKE2V20",
+        "title": "Pray This Luke 2:20 Prayer of Thanksgiving | God With Us #Shorts",
         "format": "short",
-        "youtube_video_id": "guaGSrW5TiY",
-        "watch_url": "https://www.youtube.com/shorts/guaGSrW5TiY",
+        "youtube_video_id": "6Yjgs7OsT4o",
+        "watch_url": "https://www.youtube.com/shorts/6Yjgs7OsT4o",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T20:14:50Z"
+        "published_at": "2026-12-24T23:49:41Z"
       },
       "next_queued_longform": {
         "id": "0765",
@@ -592,8 +592,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenluke2v20",
-        "scripture": "Luke 2:20",
+        "short": "short-gardenpsalm50v14",
+        "scripture": "Psalm 50:14",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENLUKE2V20",
+      "slug": "short-gardenluke2v20-thanksgiving-prayer",
+      "file": "short-gardenluke2v20-thanksgiving-prayer.md",
+      "title": "Pray This Luke 2:20 Prayer of Thanksgiving | God With Us #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T23:49:41Z",
+      "youtube_video_id": "6Yjgs7OsT4o",
+      "watch_url": "https://www.youtube.com/shorts/6Yjgs7OsT4o",
+      "youtu_be_url": "https://youtu.be/6Yjgs7OsT4o",
+      "shorts_url": "https://www.youtube.com/shorts/6Yjgs7OsT4o",
+      "studio_url": "https://studio.youtube.com/video/6Yjgs7OsT4o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6Yjgs7OsT4o/hqdefault.jpg",
+      "thumb_text": "LUKE 2:20 \u00b7 CHRISTMAS NIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 653
+    },
     {
       "id": "SHORT-PROVISIONEPHESIANS1V3",
       "slug": "short-provisionephesians1v3-stewardship-prayer",
@@ -52492,17 +52516,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenluke2v20",
-        "file": "0000-short-gardenluke2v20.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 2:20",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm50v14",
