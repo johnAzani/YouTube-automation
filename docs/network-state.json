@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:54:24Z",
+  "generated_at": "2026-12-24T09:59:43Z",
   "monitor_generated_at": "2026-12-24T03:14:33.720229+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2068,
+    "published_total": 2069,
     "published_longform": 717,
-    "published_shorts": 1351,
-    "public_total": 2066,
+    "published_shorts": 1352,
+    "public_total": 2067,
     "queued_longform": 93,
-    "queued_shorts": 62,
+    "queued_shorts": 61,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -441,23 +441,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 204,
+        "published_total": 205,
         "published_longform": 68,
-        "published_shorts": 136,
+        "published_shorts": 137,
         "thumbnail_pending": 0,
-        "public_total": 204,
+        "public_total": 205,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-PROVISION2CORINTHIANS8V9",
-        "title": "Pray This 2 Corinthians 8:9 Prayer for Open Doors & Provision | That Ye Might Be Rich #Shorts",
+        "id": "SHORT-PROVISIONMATTHEW14V17",
+        "title": "How Can We Feed Them? | Pray This Matthew 14:17 Prayer for Open Doors & Provision #Shorts",
         "format": "short",
-        "youtube_video_id": "XXzLH4Dc6TU",
-        "watch_url": "https://www.youtube.com/shorts/XXzLH4Dc6TU",
-        "published_on": "2026-12-23",
-        "published_at": "2026-12-23T23:57:56Z"
+        "youtube_video_id": "tjFlS_CcNO4",
+        "watch_url": "https://www.youtube.com/shorts/tjFlS_CcNO4",
+        "published_on": "2026-12-24",
+        "published_at": "2026-12-24T09:58:14Z"
       },
       "next_queued_longform": {
         "id": "1143",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONMATTHEW14V17",
+      "slug": "short-provisionmatthew14v17-stewardship-prayer",
+      "file": "short-provisionmatthew14v17-stewardship-prayer.md",
+      "title": "How Can We Feed Them? | Pray This Matthew 14:17 Prayer for Open Doors & Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T09:58:14Z",
+      "youtube_video_id": "tjFlS_CcNO4",
+      "watch_url": "https://www.youtube.com/shorts/tjFlS_CcNO4",
+      "youtu_be_url": "https://youtu.be/tjFlS_CcNO4",
+      "shorts_url": "https://www.youtube.com/shorts/tjFlS_CcNO4",
+      "studio_url": "https://studio.youtube.com/video/tjFlS_CcNO4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tjFlS_CcNO4/hqdefault.jpg",
+      "thumb_text": "MATTHEW 14:17 \u00b7 PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "39s",
+      "words": 645
+    },
     {
       "id": "SHORT-MIDDAYPROVERBS23V4",
       "slug": "short-middayproverbs23v4-midday-prayer",
@@ -52015,17 +52039,6 @@
         "file": "0000-short-provisionephesians1v3.yml",
         "companion_longform_id": "",
         "scripture": "Ephesians 1:3",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionmatthew14v17",
-        "file": "0000-short-provisionmatthew14v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 14:17",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
