@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:06:54Z",
+  "generated_at": "2026-12-24T14:08:21Z",
   "monitor_generated_at": "2026-12-24T10:44:07.320082+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2082,
+    "published_total": 2083,
     "published_longform": 720,
-    "published_shorts": 1362,
-    "public_total": 2080,
+    "published_shorts": 1363,
+    "public_total": 2081,
     "queued_longform": 91,
-    "queued_shorts": 52,
+    "queued_shorts": 51,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -499,23 +499,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
+        "published_total": 201,
         "published_longform": 63,
-        "published_shorts": 137,
+        "published_shorts": 138,
         "thumbnail_pending": 0,
-        "public_total": 200,
+        "public_total": 201,
         "queued_longform": 9,
         "queued_other": 8,
-        "queued_shorts": 7
+        "queued_shorts": 6
       },
       "latest_video": {
-        "id": "SHORT-SHIELDGENESIS7V16",
-        "title": "Who Closed The Door? | Pray This Genesis 7:16 Prayer for Divine Protection #Shorts",
+        "id": "SHORT-SHIELDHEBREWS11V23",
+        "title": "Pray This Hebrews 11:23 Prayer for Divine Protection | Hiding What Is Precious Today #Shorts",
         "format": "short",
-        "youtube_video_id": "yCdRYO9k1SE",
-        "watch_url": "https://www.youtube.com/shorts/yCdRYO9k1SE",
+        "youtube_video_id": "0ijDd_m8zVk",
+        "watch_url": "https://www.youtube.com/shorts/0ijDd_m8zVk",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T10:01:20Z"
+        "published_at": "2026-12-24T14:07:04Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -524,8 +524,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldhebrews11v23",
-        "scripture": "Hebrews 11:23",
+        "short": "short-shieldisaiah4v5",
+        "scripture": "Isaiah 4:5",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDHEBREWS11V23",
+      "slug": "short-shieldhebrews11v23-protection-prayer",
+      "file": "short-shieldhebrews11v23-protection-prayer.md",
+      "title": "Pray This Hebrews 11:23 Prayer for Divine Protection | Hiding What Is Precious Today #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T14:07:04Z",
+      "youtube_video_id": "0ijDd_m8zVk",
+      "watch_url": "https://www.youtube.com/shorts/0ijDd_m8zVk",
+      "youtu_be_url": "https://youtu.be/0ijDd_m8zVk",
+      "shorts_url": "https://www.youtube.com/shorts/0ijDd_m8zVk",
+      "studio_url": "https://studio.youtube.com/video/0ijDd_m8zVk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0ijDd_m8zVk/hqdefault.jpg",
+      "thumb_text": "WHEN THREATS LOOM \u00b7 OVER THOSE YOU LOVE",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 631
+    },
     {
       "id": "SHORT-HEALINGLUKE10V35",
       "slug": "short-healingluke10v35-restoration-prayer",
@@ -52297,17 +52321,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldhebrews11v23",
-        "file": "0000-short-shieldhebrews11v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Hebrews 11:23",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldisaiah4v5",
