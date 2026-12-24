@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 1643,
+      "late_minutes": 1871,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-19T22:04:24+00:00",
+      "ran_at": "2026-12-20T01:52:15+00:00",
       "slot": "2026-12-18T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -65,8 +65,8 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-23T23:45:08.987460+00:00",
-  "last_run_at": "2026-12-23T23:44:12+00:00",
+  "generated_at": "2026-12-24T00:40:28.492034+00:00",
+  "last_run_at": "2026-12-24T00:39:15+00:00",
   "on_time": [
     {
       "late_minutes": 61,
@@ -90,6 +90,13 @@
       "workflow": "community.yml"
     },
     {
+      "late_minutes": 16,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-24T00:39:15+00:00",
+      "slot": "2026-12-24T00:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 28,
       "name": "Produce video",
       "ran_at": "2026-12-23T23:42:42+00:00",
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
