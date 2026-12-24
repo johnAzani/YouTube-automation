@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:00:39Z",
+  "generated_at": "2026-12-24T14:00:50Z",
   "monitor_generated_at": "2026-12-24T10:44:07.320082+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2078,
+    "published_total": 2079,
     "published_longform": 720,
-    "published_shorts": 1358,
-    "public_total": 2076,
+    "published_shorts": 1359,
+    "public_total": 2077,
     "queued_longform": 91,
-    "queued_shorts": 56,
+    "queued_shorts": 55,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 208,
+        "published_total": 209,
         "published_longform": 71,
-        "published_shorts": 137,
-        "thumbnail_pending": 207,
-        "public_total": 208,
+        "published_shorts": 138,
+        "thumbnail_pending": 208,
+        "public_total": 209,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJEREMIAH33V20",
-        "title": "Pray This Jeremiah 33:20 Midnight Prayer | The Question Keeping You Awake #Shorts",
+        "id": "SHORT-MIDNIGHTJOHN19V39",
+        "title": "Pray This John 19:39 Midnight Prayer | Stand In Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "dQwkvYNnSOw",
-        "watch_url": "https://www.youtube.com/shorts/dQwkvYNnSOw",
+        "youtube_video_id": "RGyaasGHqNo",
+        "watch_url": "https://www.youtube.com/shorts/RGyaasGHqNo",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T09:49:32Z"
+        "published_at": "2026-12-24T13:59:30Z"
       },
       "next_queued_longform": {
         "id": "1136",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJOHN19V39",
+      "slug": "short-midnightjohn19v39-midnight-prayer",
+      "file": "short-midnightjohn19v39-midnight-prayer.md",
+      "title": "Pray This John 19:39 Midnight Prayer | Stand In Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T13:59:30Z",
+      "youtube_video_id": "RGyaasGHqNo",
+      "watch_url": "https://www.youtube.com/shorts/RGyaasGHqNo",
+      "youtu_be_url": "https://youtu.be/RGyaasGHqNo",
+      "shorts_url": "https://www.youtube.com/shorts/RGyaasGHqNo",
+      "studio_url": "https://studio.youtube.com/video/RGyaasGHqNo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/RGyaasGHqNo/hqdefault.jpg",
+      "thumb_text": "MIDNIGHT WATCH \u00b7 JOHN 19:39",
+      "thumbnail_pending": true,
+      "duration_label": "43s",
+      "words": 630
+    },
     {
       "id": "SHORT-MORNINGLEVITICUS24V3",
       "slug": "short-morningleviticus24v3-sunrise-prayer",
@@ -52064,17 +52088,6 @@
         "file": "0000-short-midnightisaiah9v7.yml",
         "companion_longform_id": "",
         "scripture": "Isaiah 9:7",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightjohn19v39",
-        "file": "0000-short-midnightjohn19v39.yml",
-        "companion_longform_id": "",
-        "scripture": "John 19:39",
         "channel": "prayer4",
         "channel_name": "The Midnight Watch",
         "status": "approved",
