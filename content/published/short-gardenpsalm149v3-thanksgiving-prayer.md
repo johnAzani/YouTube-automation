@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN HANDS ARE", "WEARY", "LET HEARTS REJOICE", "PSALM 149:3
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_1b785ddf3ef986c6.mp4"
 thumbnail_backdrop_id: "url:4a761a6d8028b7d07a1c73056ded16de2052b8c32dbe56a990ccf5e84070661e"
-thumbnail_retry_after: "2026-12-24T01:50:57Z"
+thumbnail_retry_after: "2026-12-31T03:14:16Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your weary hands still hold today's tension. Yet the Lord invites you to lay down your worries and rejoice in Him. Hear the word of the Lord from Psalm 149:3. Let them praise his name in the dance: let them sing praises unto him with the timbrel and harp. Father, we bring our quiet thanks into Your presence today. We thank You for the deep joy that stays steady beyond our circumstances. Turn our simple, quiet moments into genuine praise for Your goodness. Lift every heavy thought and fill this room with Your gentle peace. We exalt Your holy name with honest, joyful hearts. Amen. Your weary hands still hold today's tension.

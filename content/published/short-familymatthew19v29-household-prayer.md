@@ -32,9 +32,9 @@ thumbnail_poster: ["MATTHEW 19:29", "WHEN SACRIFICE", "FEELS HEAVY IN YOUR HOUSE
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_4aeec634d45b24a8.mp4"
 thumbnail_backdrop_id: "url:a02ac5b4704c1ff95f797031a8653d767864bde1981a6efd4b9610a8b9a0eccd"
-thumbnail_retry_after: "2026-12-24T01:50:33Z"
+thumbnail_retry_after: "2026-12-31T03:14:04Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You left comforts behind to build this home. Jesus saw every quiet sacrifice you made along the way. His word promises: And every one that hath forsaken houses, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my name’s sake, shall receive an hundredfold, and shall inherit everlasting life. Lord, when giving up our own ease feels heavy, remind us of Your faithful promise today. Strengthen this household to choose Your righteousness above all worldly gain. Anchor our hearts in eternal grace and cover every room with Your peace. Amen. You left comforts behind to build this home.

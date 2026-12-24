@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["SING UNTO GOD", "SING PRAISES", "EXTOL HIS NAME", "REJOICE BEFORE HIM"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-24T01:51:03Z"
+thumbnail_retry_after: "2026-12-31T03:14:18Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 3
+thumbnail_attempts: 4
 ---
 
 The confusion in your mind is still here. It feels as though you cannot find a place to set that heavy burden down. Sing unto God, sing praises to his name: extol him that rideth upon the heavens by his name JAH, and rejoice before him. Lord, help me fix my gaze upon your glory instead of my own limited strength today. Though the path forward remains hidden, let my lips offer a sacrifice of genuine thanksgiving. Let every lingering doubt fade as I rejoice before you, even amidst this unresolved confusion.

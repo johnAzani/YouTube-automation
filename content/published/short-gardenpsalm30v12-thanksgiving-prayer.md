@@ -32,9 +32,9 @@ thumbnail_poster: ["NEVER BE SILENT", "GIVE THANKS UNTO HIM", "A PRAYER FOR PEAC
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_6ee50fba596774f2.mp4"
 thumbnail_backdrop_id: "url:966ffa33d2282313b62a6832c3429103e80fd64920349a0df2280fe8bd675e19"
-thumbnail_retry_after: "2026-12-24T01:50:58Z"
+thumbnail_retry_after: "2026-12-31T03:14:16Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 The quiet weight in your chest remains heavy. To the end that my glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever. Father, when sorrow threatens to quiet our praise, awaken our hearts to your steadfast love. Turn our mourning into honest gratitude, so that every breath we carry gives glory to your name. We lay down this burden before you, trusting your grace endures through every shadow. Keep our lips from silence and anchor our hope in your endless goodness. Amen. The quiet weight in your chest remains heavy.
