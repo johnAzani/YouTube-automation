@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:57:38Z",
+  "generated_at": "2026-12-24T17:21:25Z",
   "monitor_generated_at": "2026-12-24T14:10:16.713392+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2088,
+    "published_total": 2089,
     "published_longform": 722,
-    "published_shorts": 1366,
-    "public_total": 2086,
+    "published_shorts": 1367,
+    "public_total": 2087,
     "queued_longform": 89,
-    "queued_shorts": 48,
+    "queued_shorts": 47,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -499,23 +499,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 201,
+        "published_total": 202,
         "published_longform": 63,
-        "published_shorts": 138,
+        "published_shorts": 139,
         "thumbnail_pending": 0,
-        "public_total": 201,
+        "public_total": 202,
         "queued_longform": 9,
         "queued_other": 8,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-SHIELDHEBREWS11V23",
-        "title": "Pray This Hebrews 11:23 Prayer for Divine Protection | Hiding What Is Precious Today #Shorts",
+        "id": "SHORT-SHIELDISAIAH4V5",
+        "title": "Pray This Isaiah 4:5 Prayer for Divine Protection | Fire By Night #Shorts",
         "format": "short",
-        "youtube_video_id": "0ijDd_m8zVk",
-        "watch_url": "https://www.youtube.com/shorts/0ijDd_m8zVk",
+        "youtube_video_id": "T5MYWmQriI8",
+        "watch_url": "https://www.youtube.com/shorts/T5MYWmQriI8",
         "published_on": "2026-12-24",
-        "published_at": "2026-12-24T14:07:04Z"
+        "published_at": "2026-12-24T17:20:05Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -524,8 +524,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldisaiah4v5",
-        "scripture": "Isaiah 4:5",
+        "short": "short-shieldjeremiah38v13",
+        "scripture": "Jeremiah 38:13",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDISAIAH4V5",
+      "slug": "short-shieldisaiah4v5-protection-prayer",
+      "file": "short-shieldisaiah4v5-protection-prayer.md",
+      "title": "Pray This Isaiah 4:5 Prayer for Divine Protection | Fire By Night #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-24",
+      "published_at": "2026-12-24T17:20:05Z",
+      "youtube_video_id": "T5MYWmQriI8",
+      "watch_url": "https://www.youtube.com/shorts/T5MYWmQriI8",
+      "youtu_be_url": "https://youtu.be/T5MYWmQriI8",
+      "shorts_url": "https://www.youtube.com/shorts/T5MYWmQriI8",
+      "studio_url": "https://studio.youtube.com/video/T5MYWmQriI8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/T5MYWmQriI8/hqdefault.jpg",
+      "thumb_text": "ISAIAH 4:5 \u00b7 DIVINE COVERING",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 628
+    },
     {
       "id": "2040",
       "slug": "when-you-compare-your-work-to-others-galatians-6-4-the-midday-watch",
@@ -52393,17 +52417,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldisaiah4v5",
-        "file": "0000-short-shieldisaiah4v5.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 4:5",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldjeremiah38v13",
