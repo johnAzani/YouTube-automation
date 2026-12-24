@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["FOR THE QUIET", "MOTHERING HEART", "COVER YOUR HOME", "IN DAILY PRAYER"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_7ebe5d0b5bbaa42f.mp4"
 thumbnail_backdrop_id: "url:c50b0bd76659655efd8084f89768e3a2f523ba461baeb9de066dc0b843ccbdf1"
+thumbnail_retry_after: "2026-12-31T20:59:53Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You quietly mothered someone who needed care today. Scripture honors those who offer refuge to God's family: Salute Rufus chosen in the Lord, and his mother and mine. Lord, we thank you for the gentle hands that build peace inside our home each day. Where patience feels thin and invisible effort goes unnoticed, let your Spirit bring deep comfort and quiet reassurance tonight. Bless every mother, spiritual or born, who opens her heart to shelter others in your holy name. May your peace rest upon this family and guard our doors. Amen. Be at peace, for you quietly mothered someone who needed care today.

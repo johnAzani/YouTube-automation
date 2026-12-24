@@ -88,6 +88,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_3588fbc8ed9c9e53.mp4"
 thumbnail_backdrop_id: "url:9fea7d7d1f2eb41a9dfe19e7cda33057208689a043dc00caef508c9a8a7a236d"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Evening Surrender

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["STANDING FIRM", "WHEN CHANGE", "FEELS SUDDEN", "AND UNCERTAIN"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d701c4b119989ee2.mp4"
 thumbnail_backdrop_id: "url:f8a191f4a8d686b9807898e0ee62434f37140fb48bf414afb72ec4d9fee85645"
+thumbnail_retry_after: "2026-12-31T20:59:53Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That loyalty inside your chest is still here. It aches because you are standing by your people. Listen to these ancient words for your commitment. And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God: Lord, give me that same quiet resolve today. Help me love my family with this steady, humble devotion that lasts through every shift in the wind. Amen. That loyalty inside your chest is still here.
