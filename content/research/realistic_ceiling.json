@@ -5,36 +5,36 @@
   "days_until_the_threshold_doubles": 38,
   "hours_a_day_needed": 105.26,
   "measured": {
-    "impressions_a_day": 460.8,
-    "click_rate_percent": 1.31,
+    "impressions_a_day": 437.0,
+    "click_rate_percent": 0.0,
     "watch_seconds_a_view": 527.0,
-    "views_a_day": 353.7,
+    "views_a_day": 372.3,
     "reach_sufficient": true,
     "watch_sufficient": true
   },
   "levers": [
     {
       "lever": "as it stands",
-      "hours_a_day": 0.884,
+      "hours_a_day": null,
       "note": "the measured impressions, click rate and watch time"
     },
     {
       "lever": "click rate to 4%",
-      "hours_a_day": 2.698,
+      "hours_a_day": 2.559,
       "note": "the bottom of the 4-8% band prayer and sleep channels report"
     },
     {
       "lever": "watch time to 3 minutes and a 4% click rate",
-      "hours_a_day": 2.698,
+      "hours_a_day": 2.559,
       "note": "both format levers at their documented levels, impressions unchanged"
     }
   ],
   "verdict": {
     "reachable_on_impressions_alone": false,
-    "times_the_pace_must_rise": 119.1,
+    "times_the_pace_must_rise": null,
     "impressions_a_day_needed": 17976,
-    "impressions_multiple_needed": 39.0,
-    "sentence": "The threshold asks 105.26 hours a day; the channels produce 0.884. With both format levers at their documented levels it would be 2.698. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 17,976 impressions a day where it serves 460. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata."
+    "impressions_multiple_needed": 41.1,
+    "sentence": "Too few impressions or views are committed to model a rate yet. The next analytics run writes them."
   },
   "not_claimed": [
     "any particular view count on any particular video",
