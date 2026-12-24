@@ -1,6 +1,6 @@
 ---
 id: 0993
-title: "Rest for a Weary Spirit: Luke 2:29 | The Secret Place"
+title: "Depart in Peace When the Day Is Done: Luke 2:29 | The Secret Place"
 slug: rest-for-a-weary-heart-luke-2-29
 status: published
 channel: secret-place
@@ -75,12 +75,12 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "When Your Soul Is Tired: Luke 2:29 | The Secret Place"
+title_before: "Rest for a Weary Spirit: Luke 2:29 | The Secret Place"
 queue_title_fixed_at: "2026-12-13"
 published_on: "2026-12-17"
 published_at: "2026-12-17T09:22:05Z"
 youtube_video_id: "5mbc_FUikmo"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:036b6b509fe737a72ba531ed8ae27ef445673a25803d0caf619359b7050968b3", "sha256:71cacaca163be55bc31c1fa1014cd5c5ad121317143464e62c4bb5e6444c32c9", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:a97793900c7f2ea279caa93e82ccb51b5ba103c43c1e599320cbdde454908d40", "sha256:ca675f79e9298e6f62f267d623d407e90a8a976d4f4434ab769873eeabfcd892", "sha256:f50b79c2e56397f2e6844db03287e2268dbf54b418f324e6f03f8db2f7bb9ef5", "url:2240315a220872c53f01847859fe51ff7c40b45d90ebfaa0915a9a97287c89ae", "url:2358c55f1a5f29b58ddf8ad1663a94fa5446e17d4bba65aa9342ed9512bff038", "url:49a7a5d0a7b2b2c39ac1d3192d508e0e7443024fc6e68ce2b6ab3d873978258a", "url:4aad3cdc024a9968027ff6bf0e299034ea1cb961a93f1eaa9e5f9ba581f55742", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:c982e9a65f8ccce618db22791d297cf2e8b69b671e70b295e19a5975aa375e49"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -91,6 +91,8 @@ thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_94d1c5ffbb2d3352.mp4"
 thumbnail_backdrop_id: "url:c982e9a65f8ccce618db22791d297cf2e8b69b671e70b295e19a5975aa375e49"
 live_handle: "@SecretPlaceSanctuary"
+retitled_at: "2026-12-24"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Midnight Quiet and the Weary Spirit
