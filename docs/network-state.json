@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:55:23Z",
+  "generated_at": "2026-12-25T13:55:48Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2129,
+    "published_total": 2130,
     "published_longform": 730,
-    "published_shorts": 1399,
-    "public_total": 2127,
+    "published_shorts": 1400,
+    "public_total": 2128,
     "queued_longform": 103,
-    "queued_shorts": 21,
+    "queued_shorts": 20,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 218,
+        "published_total": 219,
         "published_longform": 81,
-        "published_shorts": 137,
+        "published_shorts": 138,
         "thumbnail_pending": 0,
-        "public_total": 218,
+        "public_total": 219,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYJOHN6V27",
-        "title": "Say This John 6:27 Prayer for Strength at Noon | His True Rest #Shorts",
+        "id": "SHORT-MIDDAYGALATIANS6V2",
+        "title": "Say This Galatians 6:2 Prayer for Strength at Noon | Not Meant To Carry Alone #Shorts",
         "format": "short",
-        "youtube_video_id": "W-Il9fDlKN4",
-        "watch_url": "https://www.youtube.com/shorts/W-Il9fDlKN4",
+        "youtube_video_id": "nqvVz7c_R4Y",
+        "watch_url": "https://www.youtube.com/shorts/nqvVz7c_R4Y",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T10:11:10Z"
+        "published_at": "2026-12-25T13:54:13Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middaygalatians6v2",
-        "scripture": "Galatians 6:2",
+        "short": "short-middayproverbs27v23",
+        "scripture": "Proverbs 27:23",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYGALATIANS6V2",
+      "slug": "short-middaygalatians6v2-midday-prayer",
+      "file": "short-middaygalatians6v2-midday-prayer.md",
+      "title": "Say This Galatians 6:2 Prayer for Strength at Noon | Not Meant To Carry Alone #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T13:54:13Z",
+      "youtube_video_id": "nqvVz7c_R4Y",
+      "watch_url": "https://www.youtube.com/shorts/nqvVz7c_R4Y",
+      "youtu_be_url": "https://youtu.be/nqvVz7c_R4Y",
+      "shorts_url": "https://www.youtube.com/shorts/nqvVz7c_R4Y",
+      "studio_url": "https://studio.youtube.com/video/nqvVz7c_R4Y/edit",
+      "thumb_url": "https://i.ytimg.com/vi/nqvVz7c_R4Y/hqdefault.jpg",
+      "thumb_text": "WHEN THE WEIGHT \u00b7 BECOMES TOO MUCH",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 651
+    },
     {
       "id": "SHORT-MIDNIGHTJUDGES7V9",
       "slug": "short-midnightjudges7v9-midnight-prayer",
@@ -53180,17 +53204,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middaygalatians6v2",
-        "file": "0000-short-middaygalatians6v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Galatians 6:2",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayproverbs27v23",
