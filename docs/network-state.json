@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:56:18Z",
+  "generated_at": "2026-12-25T13:59:35Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2131,
+    "published_total": 2132,
     "published_longform": 730,
-    "published_shorts": 1401,
-    "public_total": 2129,
+    "published_shorts": 1402,
+    "public_total": 2130,
     "queued_longform": 105,
-    "queued_shorts": 19,
+    "queued_shorts": 18,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
+        "published_total": 206,
         "published_longform": 64,
-        "published_shorts": 141,
+        "published_shorts": 142,
         "thumbnail_pending": 0,
-        "public_total": 205,
+        "public_total": 206,
         "queued_longform": 8,
         "queued_other": 8,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-SHIELDMATTHEW2V13",
-        "title": "Pray This Matthew 2:13-14 Prayer for Divine Protection | The Silent Flight #Shorts",
+        "id": "SHORT-SHIELDJOHN17V12",
+        "title": "Pray This John 17:12 Prayer for Divine Protection | Safe In His Hand #Shorts",
         "format": "short",
-        "youtube_video_id": "V7Ar16Botdw",
-        "watch_url": "https://www.youtube.com/shorts/V7Ar16Botdw",
+        "youtube_video_id": "xwjcH9EQ2Rc",
+        "watch_url": "https://www.youtube.com/shorts/xwjcH9EQ2Rc",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T10:02:34Z"
+        "published_at": "2026-12-25T13:58:09Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldjohn17v12",
-        "scripture": "John 17:12",
+        "short": "short-shieldjoshua2v6",
+        "scripture": "Joshua 2:6",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDJOHN17V12",
+      "slug": "short-shieldjohn17v12-protection-prayer",
+      "file": "short-shieldjohn17v12-protection-prayer.md",
+      "title": "Pray This John 17:12 Prayer for Divine Protection | Safe In His Hand #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T13:58:09Z",
+      "youtube_video_id": "xwjcH9EQ2Rc",
+      "watch_url": "https://www.youtube.com/shorts/xwjcH9EQ2Rc",
+      "youtu_be_url": "https://youtu.be/xwjcH9EQ2Rc",
+      "shorts_url": "https://www.youtube.com/shorts/xwjcH9EQ2Rc",
+      "studio_url": "https://studio.youtube.com/video/xwjcH9EQ2Rc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xwjcH9EQ2Rc/hqdefault.jpg",
+      "thumb_text": "THE COVENANT SHIELD \u00b7 DIVINE PROTECTION",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 633
+    },
     {
       "id": "SHORT-FAMILYRUTH4V16",
       "slug": "short-familyruth4v16-household-prayer",
@@ -53304,17 +53328,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldjohn17v12",
-        "file": "0000-short-shieldjohn17v12.yml",
-        "companion_longform_id": "",
-        "scripture": "John 17:12",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldjoshua2v6",
