@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:22:14Z",
+  "generated_at": "2026-12-25T17:22:45Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2139,
+    "published_total": 2140,
     "published_longform": 733,
-    "published_shorts": 1406,
-    "public_total": 2137,
-    "queued_longform": 114,
-    "queued_shorts": 11,
+    "published_shorts": 1407,
+    "public_total": 2138,
+    "queued_longform": 115,
+    "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 206,
+        "published_total": 207,
         "published_longform": 64,
-        "published_shorts": 142,
+        "published_shorts": 143,
         "thumbnail_pending": 0,
-        "public_total": 206,
-        "queued_longform": 9,
+        "public_total": 207,
+        "queued_longform": 10,
         "queued_other": 8,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-SHIELDJOHN17V12",
-        "title": "Pray This John 17:12 Prayer for Divine Protection | Safe In His Hand #Shorts",
+        "id": "SHORT-SHIELDJOSHUA2V6",
+        "title": "Pray This Joshua 2:6 Prayer for Divine Protection | Exposed To Malicious Eyes #Shorts",
         "format": "short",
-        "youtube_video_id": "xwjcH9EQ2Rc",
-        "watch_url": "https://www.youtube.com/shorts/xwjcH9EQ2Rc",
+        "youtube_video_id": "GQunAEIKsNo",
+        "watch_url": "https://www.youtube.com/shorts/GQunAEIKsNo",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T13:58:09Z"
+        "published_at": "2026-12-25T17:20:59Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldjoshua2v6",
-        "scripture": "Joshua 2:6",
+        "short": "short-shieldpsalm64v1",
+        "scripture": "Psalm 64:1-2",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDJOSHUA2V6",
+      "slug": "short-shieldjoshua2v6-protection-prayer",
+      "file": "short-shieldjoshua2v6-protection-prayer.md",
+      "title": "Pray This Joshua 2:6 Prayer for Divine Protection | Exposed To Malicious Eyes #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T17:20:59Z",
+      "youtube_video_id": "GQunAEIKsNo",
+      "watch_url": "https://www.youtube.com/shorts/GQunAEIKsNo",
+      "youtu_be_url": "https://youtu.be/GQunAEIKsNo",
+      "shorts_url": "https://www.youtube.com/shorts/GQunAEIKsNo",
+      "studio_url": "https://studio.youtube.com/video/GQunAEIKsNo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GQunAEIKsNo/hqdefault.jpg",
+      "thumb_text": "GOD HIDES YOU \u00b7 UNDER HIS COVERING",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 627
+    },
     {
       "id": "SHORT-HEALINGPROVERBS13V12",
       "slug": "short-healingproverbs13v12-restoration-prayer",
@@ -52141,6 +52165,19 @@
         "words": 1052
       },
       {
+        "id": "0680",
+        "slug": "when-hostility-surrounds-you-genesis-31-5-the-covenant-shield",
+        "file": "0680-when-hostility-surrounds-you-genesis-31-5-the-covenant-shield.md",
+        "title": "When Hostility Surrounds You: Genesis 31:5 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1340
+      },
+      {
         "id": "0766",
         "slug": "giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden",
         "file": "0766-giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden.md",
@@ -53559,17 +53596,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldjoshua2v6",
-        "file": "0000-short-shieldjoshua2v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Joshua 2:6",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldpsalm64v1",
