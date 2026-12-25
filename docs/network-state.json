@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:07:22Z",
+  "generated_at": "2026-12-25T10:12:17Z",
   "monitor_generated_at": "2026-12-25T03:03:28.239327+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2119,
+    "published_total": 2120,
     "published_longform": 727,
-    "published_shorts": 1392,
-    "public_total": 2117,
+    "published_shorts": 1393,
+    "public_total": 2118,
     "queued_longform": 93,
-    "queued_shorts": 24,
+    "queued_shorts": 22,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -630,23 +630,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 195,
+        "published_total": 196,
         "published_longform": 65,
-        "published_shorts": 130,
+        "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 195,
+        "public_total": 196,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDMATTHEW2V12",
-        "title": "Pray This Matthew 2:12 Prayer for God's Guidance | Feeling Uncertain This Christmas #Shorts",
+        "id": "SHORT-GUIDEDPROVERBS18V13",
+        "title": "Pray This Proverbs 18:13 Prayer for God's Guidance | Before You Respond In Haste #Shorts",
         "format": "short",
-        "youtube_video_id": "L90TmIdd4Uc",
-        "watch_url": "https://www.youtube.com/shorts/L90TmIdd4Uc",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T23:53:23Z"
+        "youtube_video_id": "-DxiDNMmvlM",
+        "watch_url": "https://www.youtube.com/shorts/-DxiDNMmvlM",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T10:10:53Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -655,8 +655,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs18v13",
-        "scripture": "Proverbs 18:13",
+        "short": "short-guidedromans14v19",
+        "scripture": "Romans 14:19",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPROVERBS18V13",
+      "slug": "short-guidedproverbs18v13-guidance-prayer",
+      "file": "short-guidedproverbs18v13-guidance-prayer.md",
+      "title": "Pray This Proverbs 18:13 Prayer for God's Guidance | Before You Respond In Haste #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T10:10:53Z",
+      "youtube_video_id": "-DxiDNMmvlM",
+      "watch_url": "https://www.youtube.com/shorts/-DxiDNMmvlM",
+      "youtu_be_url": "https://youtu.be/-DxiDNMmvlM",
+      "shorts_url": "https://www.youtube.com/shorts/-DxiDNMmvlM",
+      "studio_url": "https://studio.youtube.com/video/-DxiDNMmvlM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-DxiDNMmvlM/hqdefault.jpg",
+      "thumb_text": "BEFORE YOU \u00b7 REPLY IN HASTE",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 637
+    },
     {
       "id": "SHORT-HEALINGMARK6V55",
       "slug": "short-healingmark6v55-restoration-prayer",
@@ -52801,17 +52825,6 @@
         "target_window_utc": "09:44"
       },
       {
-        "short": "short-guidedproverbs18v13",
-        "file": "0000-short-guidedproverbs18v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 18:13",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
         "short": "short-guidedromans14v19",
         "file": "0000-short-guidedromans14v19.yml",
         "companion_longform_id": "",
@@ -52964,17 +52977,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-guidedexodus18v24",
-        "file": "0874-short-guidedexodus18v24.yml",
-        "companion_longform_id": "0874",
-        "scripture": "Exodus 18:24",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-morningjoshua6v12",
