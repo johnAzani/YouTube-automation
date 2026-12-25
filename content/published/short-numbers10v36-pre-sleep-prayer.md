@@ -32,6 +32,7 @@ thumbnail_poster: ["RETURN LORD", "UNTO THOUSANDS", "NIGHTTIME PRAYER", "NUMBERS
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_8323e21b89167265.mp4"
 thumbnail_backdrop_id: "url:fd9de32609ad6421ee3e49f8c9e665c35646ca211ec14d5e2ccd77981549c489"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The burden of this day still rests here. When the ark of God stopped traveling through the wilderness at evening, Moses spoke these words: And when it rested, he said, Return, O LORD, unto the many thousands of Israel. Father, just as your presence settled over the camp in the dark, come and rest over this quiet home. Return to this room tonight, Lord. We lay down our unfinished tasks and quiet our anxious thoughts before you. Cover us with your peace, watch over every heart under this roof, and keep us safe until morning. Amen. The burden of this day still rests here.
