@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T08:47:47.945432+00:00",
-  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T08:57:29.131063+00:00",
+  "as_of": "2026-12-25",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 25,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 226,
+    "receipt_video_ids": 231,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 25,
     "longform_missing_view_count": 0,
@@ -61,135 +61,138 @@
     "measured_shorts": 21,
     "total_shorts": 25,
     "sufficient_data": true,
-    "avg_views": 163.2,
-    "median_views": 148,
-    "total_views": 3428,
+    "avg_views": 134.5,
+    "median_views": 70,
+    "total_views": 2825,
     "minimum_age_days": 2,
     "by_book": {
+      "1 chronicles": {
+        "shorts": 1,
+        "avg_views": 20.0,
+        "ratio": 0.716
+      },
       "1 corinthians": {
         "shorts": 1,
         "avg_views": 14.0,
-        "ratio": 0.695
+        "ratio": 0.701
       },
       "1 kings": {
         "shorts": 2,
-        "avg_views": 54.5,
-        "ratio": 0.667
+        "avg_views": 54.0,
+        "ratio": 0.701
       },
       "1 peter": {
         "shorts": 1,
         "avg_views": 39.0,
-        "ratio": 0.746
+        "ratio": 0.763
       },
       "1 samuel": {
         "shorts": 1,
         "avg_views": 21.0,
-        "ratio": 0.71
+        "ratio": 0.719
+      },
+      "2 chronicles": {
+        "shorts": 1,
+        "avg_views": 34.0,
+        "ratio": 0.751
       },
       "2 thessalonians": {
         "shorts": 1,
         "avg_views": 70.0,
-        "ratio": 0.81
+        "ratio": 0.84
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 65.0,
-        "ratio": 0.799,
+        "ratio": 0.828,
         "avg_apv": 191.1,
-        "loop_ratio": 1.03
+        "loop_ratio": 1.218
       },
       "ephesians": {
         "shorts": 1,
         "avg_views": 196.0,
-        "ratio": 1.067
+        "ratio": 1.152,
+        "avg_apv": 92.1,
+        "loop_ratio": 0.932
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 183.0,
-        "ratio": 1.04,
-        "avg_apv": 242.6,
-        "loop_ratio": 1.127
+        "ratio": 1.12,
+        "avg_apv": 79.9,
+        "loop_ratio": 0.897
       },
       "ezekiel": {
         "shorts": 1,
         "avg_views": 86.0,
-        "ratio": 0.842
+        "ratio": 0.88
       },
       "genesis": {
         "shorts": 1,
         "avg_views": 183.0,
-        "ratio": 1.04
+        "ratio": 1.12
       },
       "hebrews": {
         "shorts": 2,
-        "avg_views": 438.0,
-        "ratio": 1.842,
-        "avg_apv": 67.5,
-        "loop_ratio": 0.795
+        "avg_views": 438.5,
+        "ratio": 2.13,
+        "avg_apv": 55.1,
+        "loop_ratio": 0.739
       },
       "isaiah": {
-        "shorts": 4,
-        "avg_views": 172.0,
-        "ratio": 1.036,
-        "avg_apv": 159.7,
-        "loop_ratio": 0.955
-      },
-      "jeremiah": {
         "shorts": 1,
-        "avg_views": 148.0,
-        "ratio": 0.969,
-        "avg_apv": 377.1,
-        "loop_ratio": 1.383
+        "avg_views": 129.0,
+        "ratio": 0.986,
+        "avg_apv": 243.1,
+        "loop_ratio": 1.368
       },
       "job": {
         "shorts": 1,
         "avg_views": 368.0,
-        "ratio": 1.418,
-        "avg_apv": 146.3,
-        "loop_ratio": 0.944
+        "ratio": 1.579,
+        "avg_apv": 143.8,
+        "loop_ratio": 1.082
       },
       "john": {
         "shorts": 2,
         "avg_views": 191.0,
-        "ratio": 1.085,
-        "avg_apv": 60.3,
-        "loop_ratio": 0.781
+        "ratio": 1.21,
+        "avg_apv": 63.8,
+        "loop_ratio": 0.851
+      },
+      "luke": {
+        "shorts": 2,
+        "avg_views": 25.0,
+        "ratio": 0.593
       }
     },
     "by_theme": {
       "anxiety_peace": {
         "shorts": 1,
         "avg_views": 39.0,
-        "ratio": 0.746
-      },
-      "daily_guidance_wisdom": {
-        "shorts": 1,
-        "avg_views": 215.0,
-        "ratio": 1.106,
-        "avg_apv": 76.2,
-        "loop_ratio": 0.811
+        "ratio": 0.763
       },
       "midday_strength_endurance": {
         "shorts": 2,
-        "avg_views": 438.0,
-        "ratio": 1.842,
-        "avg_apv": 67.5,
-        "loop_ratio": 0.795
+        "avg_views": 438.5,
+        "ratio": 2.13,
+        "avg_apv": 55.1,
+        "loop_ratio": 0.739
       },
       "peace_rest": {
-        "shorts": 17,
-        "avg_views": 135.2,
-        "ratio": 0.846,
-        "avg_apv": 210.1,
-        "loop_ratio": 1.148
+        "shorts": 18,
+        "avg_views": 106.1,
+        "ratio": 0.81,
+        "avg_apv": 135.6,
+        "loop_ratio": 1.131
       }
     },
     "measured_with_apv": 8,
-    "avg_apv": 175.5,
-    "looped_shorts": 5,
+    "avg_apv": 115.5,
+    "looped_shorts": 3,
     "guidance": [
-      "Shorts: Hebrews runs 1.8x this channel's average Short (163 views over 21 Shorts); its passages are written first.",
-      "Shorts: 5 of 8 with Analytics retention were watched past the end (average % viewed 100 or more, channel average 176%); looping books share the ranking with view counts."
+      "Shorts: Hebrews runs 2.1x this channel's average Short (134 views over 21 Shorts); its passages are written first.",
+      "Shorts: 3 of 8 with Analytics retention were watched past the end (average % viewed 100 or more, channel average 116%); looping books share the ranking with view counts."
     ]
   },
   "guidance": [
@@ -204,13 +207,13 @@
       "opened": "2026-12-08",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-20",
+      "counted_through": "2026-12-21",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 27,
+      "without_videos": 28,
       "without_views": 113,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 27 without it drew 113, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 28 without it drew 113, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
