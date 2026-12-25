@@ -2,7 +2,7 @@
 id: '2089'
 title: "Tears Shed in the Quiet Night: Isaiah 38:3 | The Healing Balm"
 slug: when-you-weep-before-the-lord-isaiah-38-3
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T20:30:18Z"
+youtube_video_id: "ZVDuzg7G3tc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:9875c1dcc3b51ac93c33f2d6e17a96ed2121fbf498abd642e00183511a9c030c", "sha256:bba48c8788fc49a7cffb8a110b22341a19186bbc06148b5031f2bf193c87c1ec", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:6c7e6fb2a6f7f9dc0183fa0e9ee30213bd41e18e6244de2d4c70c73952340547", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:ddd88416d46edcd72eb7ea922b1d23ef65991b82e57717c99a37f66cf26c61bc", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 372.59
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_b1a859b39c2dfda8.jpg"
+thumbnail_backdrop_id: "url:6c7e6fb2a6f7f9dc0183fa0e9ee30213bd41e18e6244de2d4c70c73952340547"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

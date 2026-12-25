@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:59:49Z",
+  "generated_at": "2026-12-25T20:31:32Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2143,
-    "published_longform": 733,
+    "published_total": 2144,
+    "published_longform": 734,
     "published_shorts": 1410,
-    "public_total": 2141,
-    "queued_longform": 123,
+    "public_total": 2142,
+    "queued_longform": 122,
     "queued_shorts": 7,
     "automations_ok": 11,
     "automations_total": 15,
@@ -353,28 +353,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 208,
-        "published_longform": 75,
+        "published_total": 209,
+        "published_longform": 76,
         "published_shorts": 133,
         "thumbnail_pending": 0,
-        "public_total": 208,
-        "queued_longform": 6,
+        "public_total": 209,
+        "queued_longform": 5,
         "queued_other": 0,
         "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPROVERBS13V12",
-        "title": "Pray This Proverbs 13:12 Healing Prayer for Peace & Strength | A Tree Of Life #Shorts",
-        "format": "short",
-        "youtube_video_id": "r5FKOLq4x_k",
-        "watch_url": "https://www.youtube.com/shorts/r5FKOLq4x_k",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T17:20:57Z"
-      },
-      "next_queued_longform": {
         "id": "2089",
         "title": "Tears Shed in the Quiet Night: Isaiah 38:3 | The Healing Balm",
-        "words": 915,
+        "format": "longform",
+        "youtube_video_id": "ZVDuzg7G3tc",
+        "watch_url": "https://youtu.be/ZVDuzg7G3tc",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T20:30:18Z"
+      },
+      "next_queued_longform": {
+        "id": "2090",
+        "title": "Comfort for the Hospital Room: Matthew 25:36 | The Healing Balm",
+        "words": 852,
         "status": "approved"
       },
       "next_queued_short": {
@@ -661,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2089",
+      "slug": "when-you-weep-before-the-lord-isaiah-38-3",
+      "file": "2089-when-you-weep-before-the-lord-isaiah-38-3.md",
+      "title": "Tears Shed in the Quiet Night: Isaiah 38:3 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T20:30:18Z",
+      "youtube_video_id": "ZVDuzg7G3tc",
+      "watch_url": "https://youtu.be/ZVDuzg7G3tc",
+      "youtu_be_url": "https://youtu.be/ZVDuzg7G3tc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ZVDuzg7G3tc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZVDuzg7G3tc/hqdefault.jpg",
+      "thumb_text": "HEZEKIAH WEEPS IN PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "6m 13s",
+      "words": 915
+    },
     {
       "id": "SHORT-MIDDAYPROVERBS27V23",
       "slug": "short-middayproverbs27v23-midday-prayer",
@@ -53473,19 +53497,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1313
-      },
-      {
-        "id": "2089",
-        "slug": "when-you-weep-before-the-lord-isaiah-38-3",
-        "file": "2089-when-you-weep-before-the-lord-isaiah-38-3.md",
-        "title": "Tears Shed in the Quiet Night: Isaiah 38:3 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 915
       },
       {
         "id": "2090",
