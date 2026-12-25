@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:29:47Z",
+  "generated_at": "2026-12-25T23:33:27Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 738,
     "published_shorts": 1412,
     "public_total": 2148,
-    "queued_longform": 140,
+    "queued_longform": 142,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -426,7 +426,7 @@
         "published_shorts": 141,
         "thumbnail_pending": 0,
         "public_total": 212,
-        "queued_longform": 17,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -54073,6 +54073,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1290
+      },
+      {
+        "id": "2114",
+        "slug": "when-good-intentions-meet-empty-hands-james-2-16",
+        "file": "2114-when-good-intentions-meet-empty-hands-james-2-16.md",
+        "title": "Action for the Weary Worker: James 2:16 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1418
+      },
+      {
+        "id": "2115",
+        "slug": "the-hand-that-shares-gods-bounty-1-john-3-17",
+        "file": "2115-the-hand-that-shares-gods-bounty-1-john-3-17.md",
+        "title": "The Hand That Shares God's Bounty: 1 John 3:17 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1176
       }
     ],
     "shorts": [
