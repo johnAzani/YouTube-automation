@@ -2,7 +2,7 @@
 id: '0672'
 title: "When You Feel Surrounded: 1 Chronicles 16:35 | The Covenant Shield"
 slug: when-you-need-gods-deliverance-1-chronicles-16-35
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need God's Deliverance: 1 Chronicles 16:35"
 queue_title_fixed_at: "2026-12-17"
+published_on: "2026-12-25"
+published_at: "2026-12-25T00:12:22Z"
+youtube_video_id: "_uJaYywUdx0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:26f2a6159d77d93fa856a69246c2eb88032608899f1e2902644134a269bd2d68", "sha256:3641025c4f161c8f011cc5062a03fed7ddb605c91de5f9f6d5ee376bd63fcaa1", "sha256:eaba7d35d4357a6d1dc56414b2de5c5b8ba712e48c28b74362227338bcdf7900", "sha256:f4909b23bf58ac0ac0e286fd7fabf1bb53bdd736edbbef01801eb741d7ed8785", "url:00fe349a597f2e99d797c7c2d82730db5ad7bfdb827e86624ce31ddf6dfeac3e", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:dbed129fc21ec93804f3e51b15255145c10a2fc846bcd14ba43655cb8a0e2d86", "url:df2f0899a9e09dc5dd67b5a876d59f5ec98d88d00a8926caf63160d636f244f2", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2", "url:f6476f186d6b31a9136859463a9174e94cf8e45493c024d5f5f14bb0d29dc188"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 521.92
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_65f28e0cd25801d3.mp4"
+thumbnail_backdrop_id: "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:04:50Z",
+  "generated_at": "2026-12-25T00:13:32Z",
   "monitor_generated_at": "2026-12-24T21:00:11.670344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2111,
-    "published_longform": 725,
+    "published_total": 2112,
+    "published_longform": 726,
     "published_shorts": 1386,
-    "public_total": 2109,
-    "queued_longform": 90,
+    "public_total": 2110,
+    "queued_longform": 89,
     "queued_shorts": 29,
     "automations_ok": 11,
     "automations_total": 15,
@@ -499,23 +499,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 203,
-        "published_longform": 63,
+        "published_total": 204,
+        "published_longform": 64,
         "published_shorts": 140,
         "thumbnail_pending": 0,
-        "public_total": 203,
-        "queued_longform": 9,
+        "public_total": 204,
+        "queued_longform": 8,
         "queued_other": 8,
         "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-SHIELDJEREMIAH38V13",
-        "title": "Pray This Jeremiah 38:13 Prayer for Divine Protection | When You Feel Trapped Inside #Shorts",
-        "format": "short",
-        "youtube_video_id": "IH0q2gf1xNQ",
-        "watch_url": "https://www.youtube.com/shorts/IH0q2gf1xNQ",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T21:08:00Z"
+        "id": "0672",
+        "title": "When You Feel Surrounded: 1 Chronicles 16:35 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "_uJaYywUdx0",
+        "watch_url": "https://youtu.be/_uJaYywUdx0",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T00:12:22Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0672",
+      "slug": "when-you-need-gods-deliverance-1-chronicles-16-35",
+      "file": "0672-when-you-need-gods-deliverance-1-chronicles-16-35.md",
+      "title": "When You Feel Surrounded: 1 Chronicles 16:35 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T00:12:22Z",
+      "youtube_video_id": "_uJaYywUdx0",
+      "watch_url": "https://youtu.be/_uJaYywUdx0",
+      "youtu_be_url": "https://youtu.be/_uJaYywUdx0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_uJaYywUdx0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_uJaYywUdx0/hqdefault.jpg",
+      "thumb_text": "SAVE US AND GATHER",
+      "thumbnail_pending": false,
+      "duration_label": "8m 42s",
+      "words": 1354
+    },
     {
       "id": "1136",
       "slug": "waiting-in-the-dark-when-god-is-silent-isaiah-8-17",
@@ -51396,19 +51420,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0672",
-        "slug": "when-you-need-gods-deliverance-1-chronicles-16-35",
-        "file": "0672-when-you-need-gods-deliverance-1-chronicles-16-35.md",
-        "title": "When You Feel Surrounded: 1 Chronicles 16:35 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1354
       },
       {
         "id": "0673",
