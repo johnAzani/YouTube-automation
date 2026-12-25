@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 4473,
+      "late_minutes": 4524,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-21T21:14:31+00:00",
+      "ran_at": "2026-12-21T22:05:04+00:00",
       "slot": "2026-12-18T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -65,22 +65,15 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 146,
+      "late_minutes": 120,
       "name": "Automation monitor",
-      "ran_at": "2026-12-25T14:49:47+00:00",
-      "slot": "2026-12-25T12:23:00+00:00",
+      "ran_at": "2026-12-25T17:23:42+00:00",
+      "slot": "2026-12-25T15:23:00+00:00",
       "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 122,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-25T14:49:47+00:00",
-      "slot": "2026-12-25T12:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-25T14:53:59.567812+00:00",
-  "last_run_at": "2026-12-25T14:53:07+00:00",
+  "generated_at": "2026-12-25T17:24:49.711637+00:00",
+  "last_run_at": "2026-12-25T17:23:42+00:00",
   "on_time": [
     {
       "late_minutes": 44,
@@ -88,13 +81,6 @@
       "ran_at": "2026-12-24T20:58:43+00:00",
       "slot": "2026-12-24T20:14:00+00:00",
       "workflow": "automation-health.yml"
-    },
-    {
-      "late_minutes": 116,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-25T09:10:49+00:00",
-      "slot": "2026-12-25T07:14:00+00:00",
-      "workflow": "comments.yml"
     },
     {
       "late_minutes": 99,
@@ -109,8 +95,15 @@
       "ran_at": "2026-12-25T14:50:53+00:00",
       "slot": "2026-12-25T14:14:00+00:00",
       "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 96,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-25T17:23:41+00:00",
+      "slot": "2026-12-25T15:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
