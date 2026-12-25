@@ -32,6 +32,7 @@ thumbnail_poster: ["THE LIGHT", "IN THE DARK", "CHRISTMAS NIGHT", "PRAYER"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_7b45569df3a69e5c.mp4"
 thumbnail_backdrop_id: "url:0fc94878bb6e28a584dc50b9cfae3f019fc93dc7a06b7d83c5af79434d4b5946"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your phone screen glows in this dark room. On this Christmas night, let that light be a reminder. The promise remains as it is written: And the light shineth in darkness; and the darkness comprehended it not. Lord, when the shadows of worry feel heavy tonight, help me rest in your presence. Even when the world feels loud or uncertain, your peace stays constant and near to me. Grant me the grace to trust that your light overcomes all that troubles my heart now. Amen. Your phone screen glows in this dark room.
