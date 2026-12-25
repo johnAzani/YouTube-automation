@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["ROMANS 15:9", "GLORIFY GOD", "FOR HIS MERCY", "YOU ARE WELCOMED"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_019724f71dabae7f.mp4"
 thumbnail_backdrop_id: "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f"
+thumbnail_retry_after: "2027-01-01T20:53:47Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You wonder if grace reached you. Hear Romans fifteen verse nine: And that the Gentiles might glorify God for his mercy; as it is written, For this cause I will confess to thee among the Gentiles, and sing unto thy name. Father, thank You that Your gentle mercy reaches past every boundary I build. Even when I feel unworthy or quieted by doubt, You welcome my song. I glorify You today for kindness I could never earn, offering honest thanksgiving for Your faithful presence. Teach me to sing unto Your holy name with joy wherever I walk. Amen, finding peace in Your mercy whenever you wonder if grace reached you.

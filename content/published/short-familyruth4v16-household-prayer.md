@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["RUTH 4:16", "NAOMI CARES FOR THE", "CHILD", "GOD RESTORES THE FAMILY", "PRAYER FOR YOUR HOUSEHOLD"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_5e391372dc4a406e.mp4"
 thumbnail_backdrop_id: "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588"
+thumbnail_retry_after: "2027-01-01T20:53:35Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Holding a tired child brings quiet joy today. In times of renewal, God restores the empty places of a home. Scripture says, And Naomi took the child, and laid it in her bosom, and became nurse unto it. Lord, bless every pair of arms holding a child, every grandmother caring for a home, and every quiet act of love. Give strength to those who nurture life behind closed doors, wrapping the next generation in tender faith. May your peace rest softly on every family line and fill this household with steady hope. Amen. Holding a tired child brings quiet joy today.

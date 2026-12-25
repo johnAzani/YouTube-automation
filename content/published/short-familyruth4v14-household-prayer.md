@@ -32,9 +32,9 @@ thumbnail_poster: ["GOD REMEMBERS", "YOUR HOUSEHOLD", "RUTH 4:14-15", "THE FAMIL
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d50793cbc9bdb76a.mp4"
 thumbnail_backdrop_id: "url:3bfe9b9646f7390b80cc00693f452af80726e7bd69244238a894f756143a1c42"
-thumbnail_retry_after: "2026-12-25T17:36:35Z"
+thumbnail_retry_after: "2027-01-01T20:53:34Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Carrying the silent weight of your family's future? God meets us in quiet seasons with unexpected provision and lasting peace. Scripture says, "And the women said unto Naomi, Blessed be the LORD, which hath not left thee this day without a kinsman, that his name may be famous in Israel." "And he shall be unto thee a restorer of thy life, and a nourisher of thine old age: for thy daughter in law, which loveth thee, which is better to thee than seven sons, hath born him." Lord, restorer of life, sustain our home today and nourish our family across every generation. Amen. Carrying the silent weight of your family's future.

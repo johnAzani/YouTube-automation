@@ -32,9 +32,9 @@ thumbnail_poster: ["ZECHARIAH 8", "A PRAYER FOR THE", "HOME", "STREETS OF PEACE"
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_bd193289d8b75eb3.mp4"
 thumbnail_backdrop_id: "url:eb0391f31b5dd8b64a6d0519b3b82ac8b0d24652ecf360acd27ac56f1c65d142"
-thumbnail_retry_after: "2026-12-25T17:36:36Z"
+thumbnail_retry_after: "2027-01-01T20:53:35Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Empty sidewalks outside your window tonight. You listen for the sound of life returning to this neighborhood. Thus saith the LORD of hosts; There shall yet old men and old women dwell in the streets of Jerusalem, and every man with his staff in his hand for very age. And the streets of the city shall be full of boys and girls playing in the streets thereof. Father, let this household see your steadfast preservation in our own day. Grant us quiet confidence in your unchanging word. Amen. Empty sidewalks outside your window tonight.

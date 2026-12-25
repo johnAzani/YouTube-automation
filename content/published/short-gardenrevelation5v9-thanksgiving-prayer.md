@@ -32,9 +32,9 @@ thumbnail_poster: ["THE UNFINISHED TASK", "THE COST OF GRACE", "CALLED TO REIGN"
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_71329e0e7d27ac67.mp4"
 thumbnail_backdrop_id: "url:6d1c1603101813f38527758546e847734b72fd0f8d9d681b6fe98e16ab38135e"
-thumbnail_retry_after: "2026-12-25T13:02:45Z"
+thumbnail_retry_after: "2027-01-01T20:53:47Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 The unfinished task remains on your mind. And they sung a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation; And hast made us unto our God kings and priests: and we shall reign on the earth. Lord, remind me that my identity is not found in what I complete today. You redeemed me to be Yours, and that grace is enough for this hour. Grant me peace as I set aside the unfinished task.
