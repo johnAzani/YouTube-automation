@@ -2,7 +2,7 @@
 id: '1138'
 title: 'Hope for Your Heaviest Midnight Hours: Psalm 6:6 | The Midnight Watch'
 slug: hope-for-your-heaviest-midnight-hours
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T23:58:11Z"
+youtube_video_id: "6oXK9kOzA9g"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:12e11f43451b395b017904f124d4a75cf7074af72c77a4add8804909ebbb508b", "sha256:2ab07f71e095876feecdfe0a9f312593376f9933f9d8a5dfce719ecc66a458ef", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:a1c91c80cb82de1091710086c7b8553e76bf40fd6a5c644b9c380f94a6d0eabf", "sha256:d41daa67817c9e81dd85e1daed8f14c59053be3c72837ada43355bf3578ea9fd", "sha256:d50a1734f440397ce8eba22a81a02c4a40aa72c135b0e926fd2793237e3953f6", "url:16abf2148aba933507c4a01aff96f8856787237f0e332d818d383f21f920d67e", "url:18050cea18f204ce787d451d4f094a59e259e4f665c67d367a97b6df92d77c8f", "url:52b514388d831c1e99fb26389c610f5fe70082421ada3fae3db320deca02e480", "url:5dcb0c2116eecd3dfb9938927454f22052eabd67f3c956adbaa44ed6c14ea391", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:c6227d7dc6e760b0a2eac9a6d4d5e52586e75344ccbf647507c558add2e520b5"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 356.44
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Weight of the Silent Hour

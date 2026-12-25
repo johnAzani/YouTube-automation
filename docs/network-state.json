@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:58:11Z",
+  "generated_at": "2026-12-25T23:59:24Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2153,
-    "published_longform": 739,
+    "published_total": 2154,
+    "published_longform": 740,
     "published_shorts": 1414,
-    "public_total": 2151,
-    "queued_longform": 144,
+    "public_total": 2152,
+    "queued_longform": 145,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -227,28 +227,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 216,
-        "published_longform": 73,
+        "published_total": 217,
+        "published_longform": 74,
         "published_shorts": 143,
-        "thumbnail_pending": 215,
-        "public_total": 216,
-        "queued_longform": 15,
+        "thumbnail_pending": 216,
+        "public_total": 217,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1137",
-        "title": "The Watchmen Shall Cry Arise: Jeremiah 31:6 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "M8VM-IbsETc",
-        "watch_url": "https://youtu.be/M8VM-IbsETc",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T21:51:20Z"
-      },
-      "next_queued_longform": {
         "id": "1138",
         "title": "Hope for Your Heaviest Midnight Hours: Psalm 6:6 | The Midnight Watch",
-        "words": 905,
+        "format": "longform",
+        "youtube_video_id": "6oXK9kOzA9g",
+        "watch_url": "https://youtu.be/6oXK9kOzA9g",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T23:58:11Z"
+      },
+      "next_queued_longform": {
+        "id": "1139",
+        "title": "Restless Vigil for What Matters Most: Psalm 132:4 | The Midnight Watch",
+        "words": 1532,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1138",
+      "slug": "hope-for-your-heaviest-midnight-hours",
+      "file": "1138-hope-for-your-heaviest-midnight-hours.md",
+      "title": "Hope for Your Heaviest Midnight Hours: Psalm 6:6 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T23:58:11Z",
+      "youtube_video_id": "6oXK9kOzA9g",
+      "watch_url": "https://youtu.be/6oXK9kOzA9g",
+      "youtu_be_url": "https://youtu.be/6oXK9kOzA9g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6oXK9kOzA9g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6oXK9kOzA9g/hqdefault.jpg",
+      "thumb_text": "I WATER MY COUCH",
+      "thumbnail_pending": true,
+      "duration_label": "5m 56s",
+      "words": 905
+    },
     {
       "id": "1168",
       "slug": "guiding-your-children-in-truth-and-faith-1-kings-2-4",
@@ -53055,19 +53079,6 @@
         "words": 1487
       },
       {
-        "id": "1138",
-        "slug": "hope-for-your-heaviest-midnight-hours",
-        "file": "1138-hope-for-your-heaviest-midnight-hours.md",
-        "title": "Hope for Your Heaviest Midnight Hours: Psalm 6:6 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 905
-      },
-      {
         "id": "1139",
         "slug": "restless-vigil-for-what-matters-most-psalm-132-4-the-midnight-watch",
         "file": "1139-restless-vigil-for-what-matters-most-psalm-132-4-the-midnight-watch.md",
@@ -53781,6 +53792,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1704
+      },
+      {
+        "id": "2061",
+        "slug": "wind-through-the-long-night-exodus-14-21-the-midnight-watch",
+        "file": "2061-wind-through-the-long-night-exodus-14-21-the-midnight-watch.md",
+        "title": "Wind Through the Long Night: Exodus 14:21 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1164
+      },
+      {
+        "id": "2062",
+        "slug": "unfailing-presence-in-the-dark-exodus-40-38",
+        "file": "2062-unfailing-presence-in-the-dark-exodus-40-38.md",
+        "title": "Unfailing Presence in the Dark: Exodus 40:38 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1647
       },
       {
         "id": "2067",
