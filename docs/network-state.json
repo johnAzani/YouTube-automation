@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:36:08Z",
+  "generated_at": "2026-12-25T11:42:22Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1396,
     "public_total": 2123,
     "queued_longform": 101,
-    "queued_shorts": 28,
+    "queued_shorts": 26,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -642,7 +642,7 @@
         "public_total": 196,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
         "id": "SHORT-GUIDEDPROVERBS18V13",
@@ -53217,28 +53217,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guided1samuel23v4",
-        "file": "0875-short-guided1samuel23v4.yml",
-        "companion_longform_id": "0875",
-        "scripture": "1 Samuel 23:4",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guided2chronicles1v10",
-        "file": "0876-short-guided2chronicles1v10.yml",
-        "companion_longform_id": "0876",
-        "scripture": "2 Chronicles 1:10",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-morningjoshua6v12",
