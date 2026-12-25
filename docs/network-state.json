@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:53:06Z",
+  "generated_at": "2026-12-25T13:54:50Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2127,
+    "published_total": 2128,
     "published_longform": 730,
-    "published_shorts": 1397,
-    "public_total": 2125,
+    "published_shorts": 1398,
+    "public_total": 2126,
     "queued_longform": 102,
-    "queued_shorts": 23,
+    "queued_shorts": 22,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -373,23 +373,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 206,
+        "published_total": 207,
         "published_longform": 75,
-        "published_shorts": 131,
+        "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 206,
+        "public_total": 207,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 5
+        "queued_shorts": 4
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMARK6V55",
-        "title": "Pray This Mark 6:55 Healing Prayer for Peace & Strength | You Feel The Edges Of It #Shorts",
+        "id": "SHORT-HEALINGPROVERBS12V25",
+        "title": "Pray This Proverbs 12:25 Healing Prayer for Peace & Strength | Receive Healing Peace #Shorts",
         "format": "short",
-        "youtube_video_id": "hVF5Xj1F4cg",
-        "watch_url": "https://www.youtube.com/shorts/hVF5Xj1F4cg",
+        "youtube_video_id": "IjGJGcEZMo0",
+        "watch_url": "https://www.youtube.com/shorts/IjGJGcEZMo0",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T10:05:41Z"
+        "published_at": "2026-12-25T13:53:35Z"
       },
       "next_queued_longform": {
         "id": "2089",
@@ -398,8 +398,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingproverbs12v25",
-        "scripture": "Proverbs 12:25",
+        "short": "short-healingproverbs13v12",
+        "scripture": "Proverbs 13:12",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPROVERBS12V25",
+      "slug": "short-healingproverbs12v25-restoration-prayer",
+      "file": "short-healingproverbs12v25-restoration-prayer.md",
+      "title": "Pray This Proverbs 12:25 Healing Prayer for Peace & Strength | Receive Healing Peace #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T13:53:35Z",
+      "youtube_video_id": "IjGJGcEZMo0",
+      "watch_url": "https://www.youtube.com/shorts/IjGJGcEZMo0",
+      "youtu_be_url": "https://youtu.be/IjGJGcEZMo0",
+      "shorts_url": "https://www.youtube.com/shorts/IjGJGcEZMo0",
+      "studio_url": "https://studio.youtube.com/video/IjGJGcEZMo0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/IjGJGcEZMo0/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR HEART \u00b7 STOOPS WITH ANXIETY",
+      "thumbnail_pending": false,
+      "duration_label": "57s",
+      "words": 655
+    },
     {
       "id": "SHORT-ROMANS15V33",
       "slug": "short-romans15v33-pre-sleep-prayer",
@@ -53108,17 +53132,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingproverbs12v25",
-        "file": "0000-short-healingproverbs12v25.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 12:25",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingproverbs13v12",
