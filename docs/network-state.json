@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:07:53Z",
+  "generated_at": "2026-12-25T15:26:13Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2136,
-    "published_longform": 731,
+    "published_total": 2137,
+    "published_longform": 732,
     "published_shorts": 1405,
-    "public_total": 2134,
-    "queued_longform": 113,
+    "public_total": 2135,
+    "queued_longform": 114,
     "queued_shorts": 12,
     "automations_ok": 11,
     "automations_total": 15,
@@ -300,28 +300,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 206,
-        "published_longform": 73,
+        "published_total": 207,
+        "published_longform": 74,
         "published_shorts": 133,
-        "thumbnail_pending": 206,
-        "public_total": 206,
-        "queued_longform": 11,
+        "thumbnail_pending": 207,
+        "public_total": 207,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-FAMILYRUTH4V16",
-        "title": "Pray This Ruth 4:16 Family Prayer Over Your Home | Prayer For Your Household #Shorts",
-        "format": "short",
-        "youtube_video_id": "sFKftB95Qeg",
-        "watch_url": "https://www.youtube.com/shorts/sFKftB95Qeg",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T13:54:20Z"
-      },
-      "next_queued_longform": {
         "id": "1167",
         "title": "The Blessing of a Firm Foundation: Ruth 4:12 | The Family Altar",
-        "words": 1017,
+        "format": "longform",
+        "youtube_video_id": "T9d0S6eUk2Q",
+        "watch_url": "https://youtu.be/T9d0S6eUk2Q",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T15:24:45Z"
+      },
+      "next_queued_longform": {
+        "id": "1168",
+        "title": "Guiding Your Children in Truth and Faith: 1 Kings 2:4",
+        "words": 1202,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1167",
+      "slug": "the-blessing-of-a-firm-foundation-ruth-4-12",
+      "file": "1167-the-blessing-of-a-firm-foundation-ruth-4-12.md",
+      "title": "The Blessing of a Firm Foundation: Ruth 4:12 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T15:24:45Z",
+      "youtube_video_id": "T9d0S6eUk2Q",
+      "watch_url": "https://youtu.be/T9d0S6eUk2Q",
+      "youtu_be_url": "https://youtu.be/T9d0S6eUk2Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/T9d0S6eUk2Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/T9d0S6eUk2Q/hqdefault.jpg",
+      "thumb_text": "LET THY HOUSE",
+      "thumbnail_pending": true,
+      "duration_label": "5m 44s",
+      "words": 1017
+    },
     {
       "id": "SHORT-GARDENPSALM66V16",
       "slug": "short-gardenpsalm66v16-thanksgiving-prayer",
@@ -52654,19 +52678,6 @@
         "words": 1092
       },
       {
-        "id": "1167",
-        "slug": "the-blessing-of-a-firm-foundation-ruth-4-12",
-        "file": "1167-the-blessing-of-a-firm-foundation-ruth-4-12.md",
-        "title": "The Blessing of a Firm Foundation: Ruth 4:12 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1017
-      },
-      {
         "id": "1168",
         "slug": "guiding-your-children-in-truth-and-faith-1-kings-2-4",
         "file": "1168-guiding-your-children-in-truth-and-faith-1-kings-2-4.md",
@@ -53224,6 +53235,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 2104
+      },
+      {
+        "id": "2072",
+        "slug": "the-faithful-work-of-raising-children-1-samuel-2-19",
+        "file": "2072-the-faithful-work-of-raising-children-1-samuel-2-19.md",
+        "title": "The Faithful Work of Raising Children: 1 Samuel 2:19",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1104
+      },
+      {
+        "id": "2073",
+        "slug": "when-a-brother-is-born-for-adversity-proverbs-1717",
+        "file": "2073-when-a-brother-is-born-for-adversity-proverbs-1717.md",
+        "title": "When A Brother Is Born For Adversity: Proverbs 17:17",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1313
       },
       {
         "id": "2089",

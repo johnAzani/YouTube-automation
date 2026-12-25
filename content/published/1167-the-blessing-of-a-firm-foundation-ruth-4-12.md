@@ -2,7 +2,7 @@
 id: '1167'
 title: 'The Blessing of a Firm Foundation: Ruth 4:12 | The Family Altar'
 slug: the-blessing-of-a-firm-foundation-ruth-4-12
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T15:24:45Z"
+youtube_video_id: "T9d0S6eUk2Q"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:51b9ea34ca4a206ae882d16eb0ecd1eba78cefa78e086efbbd84c4faad5cc242", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:67de26dd223c6a87f1414bb6c569022cddd285b377021179e3a4cf9143ea122f", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "url:1d9f0a9b8a5c5fd0136238767d6ab2da427872cf5f93c201745931065ed5583b", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:9a3baa7d79fddbccb6013522b00682f168e4c2aac5e7de0c034ac406683af254", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 344.45
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Gathering of the House
