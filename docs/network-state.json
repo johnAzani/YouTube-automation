@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:26:56Z",
+  "generated_at": "2026-12-25T17:29:06Z",
   "monitor_generated_at": "2026-12-25T17:25:22.113070+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 733,
     "published_shorts": 1409,
     "public_total": 2140,
-    "queued_longform": 119,
+    "queued_longform": 121,
     "queued_shorts": 8,
     "automations_ok": 11,
     "automations_total": 15,
@@ -426,7 +426,7 @@
         "published_shorts": 141,
         "thumbnail_pending": 0,
         "public_total": 211,
-        "queued_longform": 14,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53618,6 +53618,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
+      },
+      {
+        "id": "2110",
+        "slug": "distribution-according-to-need-acts-435-the-provision-table",
+        "file": "2110-distribution-according-to-need-acts-435-the-provision-table.md",
+        "title": "Distribution According to Need: Acts 4:35 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1081
+      },
+      {
+        "id": "2111",
+        "slug": "relief-within-our-means-acts-11-29",
+        "file": "2111-relief-within-our-means-acts-11-29.md",
+        "title": "Relief Within Our Means: Acts 11:29 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1127
       }
     ],
     "shorts": [
