@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:53:02Z",
+  "generated_at": "2026-12-25T14:54:51Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 731,
     "published_shorts": 1403,
     "public_total": 2132,
-    "queued_longform": 106,
+    "queued_longform": 108,
     "queued_shorts": 17,
     "automations_ok": 11,
     "automations_total": 15,
@@ -38,7 +38,7 @@
         "published_shorts": 155,
         "thumbnail_pending": 1,
         "public_total": 232,
-        "queued_longform": 13,
+        "queued_longform": 15,
         "queued_other": 5,
         "queued_shorts": 1
       },
@@ -52843,6 +52843,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1387
+      },
+      {
+        "id": "2003",
+        "slug": "when-the-storm-does-not-let-up-luke-8-24",
+        "file": "2003-when-the-storm-does-not-let-up-luke-8-24.md",
+        "title": "When the Storm Does Not Let Up: Luke 8:24 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1981
+      },
+      {
+        "id": "2004",
+        "slug": "peace-through-faith-romans-5-1",
+        "file": "2004-peace-through-faith-romans-5-1.md",
+        "title": "Peace Through Faith: Romans 5:1 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1012
       },
       {
         "id": "2019",
