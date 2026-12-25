@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:56:32Z",
+  "generated_at": "2026-12-25T17:17:05Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 733,
     "published_shorts": 1405,
     "public_total": 2136,
-    "queued_longform": 113,
+    "queued_longform": 114,
     "queued_shorts": 12,
     "automations_ok": 11,
     "automations_total": 15,
@@ -436,7 +436,7 @@
         "published_shorts": 141,
         "thumbnail_pending": 0,
         "public_total": 211,
-        "queued_longform": 13,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53454,6 +53454,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 787
+      },
+      {
+        "id": "2109",
+        "slug": "generosity-in-honest-labour-luke-311",
+        "file": "2109-generosity-in-honest-labour-luke-311.md",
+        "title": "Generosity in Honest Labour: Luke 3:11 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 792
       }
     ],
     "shorts": [
