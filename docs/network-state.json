@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:54:51Z",
+  "generated_at": "2026-12-25T14:55:04Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 731,
     "published_shorts": 1403,
     "public_total": 2132,
-    "queued_longform": 108,
+    "queued_longform": 110,
     "queued_shorts": 17,
     "automations_ok": 11,
     "automations_total": 15,
@@ -242,7 +242,7 @@
         "published_shorts": 142,
         "thumbnail_pending": 213,
         "public_total": 214,
-        "queued_longform": 8,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -53077,6 +53077,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1232
+      },
+      {
+        "id": "2053",
+        "slug": "when-you-need-to-know-gods-next-step",
+        "file": "2053-when-you-need-to-know-gods-next-step.md",
+        "title": "Seeking Clarity for Your Next Move: 1 Samuel 3:10 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1230
+      },
+      {
+        "id": "2054",
+        "slug": "when-god-asks-what-you-need-1-kings-3-5-the-midnight-watch",
+        "file": "2054-when-god-asks-what-you-need-1-kings-3-5-the-midnight-watch.md",
+        "title": "When God Asks What You Need: 1 Kings 3:5 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1155
       },
       {
         "id": "2067",
