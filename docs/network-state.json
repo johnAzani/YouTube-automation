@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:22:45Z",
+  "generated_at": "2026-12-25T17:23:05Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2140,
+    "published_total": 2141,
     "published_longform": 733,
-    "published_shorts": 1407,
-    "public_total": 2138,
-    "queued_longform": 115,
-    "queued_shorts": 10,
+    "published_shorts": 1408,
+    "public_total": 2139,
+    "queued_longform": 117,
+    "queued_shorts": 9,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -232,23 +232,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 214,
+        "published_total": 215,
         "published_longform": 72,
-        "published_shorts": 142,
-        "thumbnail_pending": 213,
-        "public_total": 214,
-        "queued_longform": 10,
+        "published_shorts": 143,
+        "thumbnail_pending": 214,
+        "public_total": 215,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJUDGES7V9",
-        "title": "Dreading Tomorrow\u2019s Task? | Pray This Judges 7:9 Midnight Prayer #Shorts",
+        "id": "SHORT-MIDNIGHTLUKE2V37",
+        "title": "Who Prays At Night? | Pray This Luke 2:37 Midnight Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "cqVCJIgYFXU",
-        "watch_url": "https://www.youtube.com/shorts/cqVCJIgYFXU",
+        "youtube_video_id": "UUaO_nV4FgI",
+        "watch_url": "https://www.youtube.com/shorts/UUaO_nV4FgI",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T13:53:59Z"
+        "published_at": "2026-12-25T17:21:40Z"
       },
       "next_queued_longform": {
         "id": "1137",
@@ -256,12 +256,7 @@
         "words": 1235,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-midnightluke2v37",
-        "scripture": "Luke 2:37",
-        "target_window_utc": "23:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-25",
@@ -671,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTLUKE2V37",
+      "slug": "short-midnightluke2v37-midnight-prayer",
+      "file": "short-midnightluke2v37-midnight-prayer.md",
+      "title": "Who Prays At Night? | Pray This Luke 2:37 Midnight Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T17:21:40Z",
+      "youtube_video_id": "UUaO_nV4FgI",
+      "watch_url": "https://www.youtube.com/shorts/UUaO_nV4FgI",
+      "youtu_be_url": "https://youtu.be/UUaO_nV4FgI",
+      "shorts_url": "https://www.youtube.com/shorts/UUaO_nV4FgI",
+      "studio_url": "https://studio.youtube.com/video/UUaO_nV4FgI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UUaO_nV4FgI/hqdefault.jpg",
+      "thumb_text": "LUKE 2:37 PRAYER \u00b7 LUKE 2:37",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 637
+    },
     {
       "id": "SHORT-SHIELDJOSHUA2V6",
       "slug": "short-shieldjoshua2v6-protection-prayer",
@@ -53244,6 +53263,32 @@
         "words": 1155
       },
       {
+        "id": "2055",
+        "slug": "eyes-open-toward-the-temple-1-kings-8-29-midnight-watch",
+        "file": "2055-eyes-open-toward-the-temple-1-kings-8-29-midnight-watch.md",
+        "title": "When Prayers Reach Heaven: 1 Kings 8:29 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1309
+      },
+      {
+        "id": "2056",
+        "slug": "when-grief-weighs-heavy-all-night-1-samuel-15-11",
+        "file": "2056-when-grief-weighs-heavy-all-night-1-samuel-15-11.md",
+        "title": "When Grief Weighs Heavy All Night: 1 Samuel 15:11 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1325
+      },
+      {
         "id": "2067",
         "slug": "family-relationships-healing-genesis-33-4",
         "file": "2067-family-relationships-healing-genesis-33-4.md",
@@ -53574,17 +53619,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightluke2v37",
-        "file": "0000-short-midnightluke2v37.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 2:37",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-romans5v1",
