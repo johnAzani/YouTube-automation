@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:31:32Z",
+  "generated_at": "2026-12-25T20:32:18Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 734,
     "published_shorts": 1410,
     "public_total": 2142,
-    "queued_longform": 122,
+    "queued_longform": 124,
     "queued_shorts": 7,
     "automations_ok": 11,
     "automations_total": 15,
@@ -295,7 +295,7 @@
         "published_shorts": 133,
         "thumbnail_pending": 207,
         "public_total": 207,
-        "queued_longform": 12,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53497,6 +53497,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1313
+      },
+      {
+        "id": "2074",
+        "slug": "treasuring-family-memories-luke-2-51",
+        "file": "2074-treasuring-family-memories-luke-2-51.md",
+        "title": "Treasuring Family Memories: Luke 2:51 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 983
+      },
+      {
+        "id": "2075",
+        "slug": "honoring-the-mothers-who-nurture-beyond-blood-romans-16-13",
+        "file": "2075-honoring-the-mothers-who-nurture-beyond-blood-romans-16-13.md",
+        "title": "Honoring the Mothers Who Nurture Beyond Blood: Romans 16:13",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1879
       },
       {
         "id": "2090",
