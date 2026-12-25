@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:52:08Z",
+  "generated_at": "2026-12-25T10:54:48Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2123,
-    "published_longform": 728,
-    "published_shorts": 1395,
-    "public_total": 2121,
-    "queued_longform": 92,
-    "queued_shorts": 21,
+    "published_total": 2125,
+    "published_longform": 729,
+    "published_shorts": 1396,
+    "public_total": 2123,
+    "queued_longform": 91,
+    "queued_shorts": 20,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -562,33 +562,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 195,
-        "published_longform": 65,
-        "published_shorts": 130,
-        "thumbnail_pending": 195,
-        "public_total": 195,
-        "queued_longform": 6,
+        "published_total": 197,
+        "published_longform": 66,
+        "published_shorts": 131,
+        "thumbnail_pending": 197,
+        "public_total": 197,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-GARDENLUKE2V20",
-        "title": "Pray This Luke 2:20 Prayer of Thanksgiving | God With Us #Shorts",
-        "format": "short",
-        "youtube_video_id": "6Yjgs7OsT4o",
-        "watch_url": "https://www.youtube.com/shorts/6Yjgs7OsT4o",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T23:49:41Z"
-      },
-      "next_queued_longform": {
         "id": "0765",
         "title": "Gladness in the Assembly: 2 Chronicles 29:30 | The Praise Garden",
-        "words": 1108,
+        "format": "longform",
+        "youtube_video_id": "sf3R3iAxKxE",
+        "watch_url": "https://youtu.be/sf3R3iAxKxE",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T10:53:28Z"
+      },
+      "next_queued_longform": {
+        "id": "0766",
+        "title": "Giving Thanks for One Another: 1 Thessalonians 1:2 | The Praise Garden",
+        "words": 2203,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm50v14",
-        "scripture": "Psalm 50:14",
+        "short": "short-gardenpsalm66v16",
+        "scripture": "Psalm 66:16",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -687,6 +687,30 @@
   ],
   "videos": [
     {
+      "id": "0765",
+      "slug": "gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden",
+      "file": "0765-gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden.md",
+      "title": "Gladness in the Assembly: 2 Chronicles 29:30 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T10:53:28Z",
+      "youtube_video_id": "sf3R3iAxKxE",
+      "watch_url": "https://youtu.be/sf3R3iAxKxE",
+      "youtu_be_url": "https://youtu.be/sf3R3iAxKxE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/sf3R3iAxKxE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sf3R3iAxKxE/hqdefault.jpg",
+      "thumb_text": "PRAISE WITH GLADNESS",
+      "thumbnail_pending": true,
+      "duration_label": "7m 31s",
+      "words": 1108
+    },
+    {
       "id": "1019",
       "slug": "staying-awake-in-the-early-hours-mark-13-35",
       "file": "1019-staying-awake-in-the-early-hours-mark-13-35.md",
@@ -732,6 +756,30 @@
       "thumb_text": "TIRED OF \u00b7 STRIVING AT NOON",
       "thumbnail_pending": false,
       "duration_label": "53s",
+      "words": 649
+    },
+    {
+      "id": "SHORT-GARDENPSALM50V14",
+      "slug": "short-gardenpsalm50v14-thanksgiving-prayer",
+      "file": "short-gardenpsalm50v14-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 50:14 Prayer of Thanksgiving | When Striving Clouds Your Evening #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T10:11:07Z",
+      "youtube_video_id": "5h6XubiNtL8",
+      "watch_url": "https://www.youtube.com/shorts/5h6XubiNtL8",
+      "youtu_be_url": "https://youtu.be/5h6XubiNtL8",
+      "shorts_url": "https://www.youtube.com/shorts/5h6XubiNtL8",
+      "studio_url": "https://studio.youtube.com/video/5h6XubiNtL8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5h6XubiNtL8/hqdefault.jpg",
+      "thumb_text": "UNFINISHED PROMISES \u00b7 OFFER UNTO GOD",
+      "thumbnail_pending": true,
+      "duration_label": "58s",
       "words": 649
     },
     {
@@ -51759,19 +51807,6 @@
         "words": 1317
       },
       {
-        "id": "0765",
-        "slug": "gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden",
-        "file": "0765-gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden.md",
-        "title": "Gladness in the Assembly: 2 Chronicles 29:30 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1108
-      },
-      {
         "id": "0766",
         "slug": "giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden",
         "file": "0766-giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden.md",
@@ -52849,17 +52884,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenpsalm50v14",
-        "file": "0000-short-gardenpsalm50v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 50:14",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenpsalm66v16",
