@@ -2,18 +2,11 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 3335,
+      "late_minutes": 4191,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-21T02:16:32+00:00",
+      "ran_at": "2026-12-21T16:32:14+00:00",
       "slot": "2026-12-18T18:41:00+00:00",
       "workflow": "metrics.yml"
-    },
-    {
-      "late_minutes": 392,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-24T08:46:11+00:00",
-      "slot": "2026-12-24T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
     },
     {
       "late_minutes": 346,
@@ -65,8 +58,8 @@
       "workflow": "keepalive.yml"
     }
   ],
-  "generated_at": "2026-12-25T00:53:25.225758+00:00",
-  "last_run_at": "2026-12-25T00:52:25+00:00",
+  "generated_at": "2026-12-25T03:03:27.776894+00:00",
+  "last_run_at": "2026-12-25T03:02:06+00:00",
   "on_time": [
     {
       "late_minutes": 44,
