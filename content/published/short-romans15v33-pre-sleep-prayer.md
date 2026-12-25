@@ -32,6 +32,7 @@ thumbnail_poster: ["A BEDTIME PRAYER", "FOR ANXIETY AND REST", "ROMANS 15:33", "
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_a81c0197965a91eb.mp4"
 thumbnail_backdrop_id: "url:44bbddfbc3d3e8df13d029dc0a48594ba376707816f1831536219d5c32af4d08"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The dark carries thoughts you cannot quiet. Before you turn over tonight, set down what isn't yours to finish. The quiet hours were never meant for carrying tomorrow's trouble. Hear these words written for your weary heart: Now the God of peace be with you all. Amen. Father, cover this quiet room with Your steady presence. Where anxiety lingers, let Your stillness calm every restless thought. Teach us to rest deeply in Your care tonight. Soften the burdens we held all day, and grant true rest to our minds. We leave every tomorrow safely in Your hands. Amen. The dark carries thoughts you cannot quiet.

@@ -32,9 +32,9 @@ thumbnail_poster: ["SING PRAISE UNTO GOD", "A QUIET PRAYER OF", "THANKSGIVING", 
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_13e00af734b7b28f.mp4"
 thumbnail_backdrop_id: "url:63888d1b19178c70d8f35dd37e1fc7d7f665e3e1be3785ed849ccf3617bfe4a9"
-thumbnail_retry_after: "2026-12-25T12:53:59Z"
+thumbnail_retry_after: "2027-01-01T14:51:18Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 Your quiet room feels heavy with unsaid thoughts. Even here, in the quiet of this lingering evening, God hears the music of a humble heart. The Scripture reminds us in Psalm 147 verse 7: Sing unto the LORD with thanksgiving; sing praise upon the harp unto our God: Father, we bring You our quiet gratitude, knowing Your loving mercy surrounds every hidden struggle today. Tune our spirit to praise You even when our hands carry heavy burdens and weary doubts. We thank You for Your faithful grace, lifting our song up to Your throne tonight. Amen. When your quiet room feels heavy with unsaid thoughts.
