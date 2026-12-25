@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:35:30Z",
+  "generated_at": "2026-12-25T11:35:49Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1396,
     "public_total": 2123,
     "queued_longform": 101,
-    "queued_shorts": 31,
+    "queued_shorts": 30,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -40,7 +40,7 @@
         "public_total": 231,
         "queued_longform": 12,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "SHORT-NUMBERS10V36",
@@ -53239,17 +53239,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-isaiah14v7",
-        "file": "2001-short-isaiah14v7.yml",
-        "companion_longform_id": "2001",
-        "scripture": "Isaiah 14:7",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-morningjoshua6v12",
