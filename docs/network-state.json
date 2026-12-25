@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:01:12Z",
+  "generated_at": "2026-12-25T15:07:53Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2135,
+    "published_total": 2136,
     "published_longform": 731,
-    "published_shorts": 1404,
-    "public_total": 2133,
+    "published_shorts": 1405,
+    "public_total": 2134,
     "queued_longform": 113,
-    "queued_shorts": 14,
+    "queued_shorts": 12,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 197,
+        "published_total": 198,
         "published_longform": 66,
-        "published_shorts": 131,
-        "thumbnail_pending": 197,
-        "public_total": 197,
+        "published_shorts": 132,
+        "thumbnail_pending": 198,
+        "public_total": 198,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0765",
-        "title": "Gladness in the Assembly: 2 Chronicles 29:30 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "sf3R3iAxKxE",
-        "watch_url": "https://youtu.be/sf3R3iAxKxE",
+        "id": "SHORT-GARDENPSALM66V16",
+        "title": "Pray This Psalm 66:16 Prayer of Thanksgiving | God's Kindness In Your Life #Shorts",
+        "format": "short",
+        "youtube_video_id": "2QPRjqDBEf0",
+        "watch_url": "https://www.youtube.com/shorts/2QPRjqDBEf0",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T10:53:28Z"
+        "published_at": "2026-12-25T15:06:14Z"
       },
       "next_queued_longform": {
         "id": "0766",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenpsalm66v16",
-        "scripture": "Psalm 66:16",
+        "short": "short-gardenromans15v9",
+        "scripture": "Romans 15:9",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENPSALM66V16",
+      "slug": "short-gardenpsalm66v16-thanksgiving-prayer",
+      "file": "short-gardenpsalm66v16-thanksgiving-prayer.md",
+      "title": "Pray This Psalm 66:16 Prayer of Thanksgiving | God's Kindness In Your Life #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T15:06:14Z",
+      "youtube_video_id": "2QPRjqDBEf0",
+      "watch_url": "https://www.youtube.com/shorts/2QPRjqDBEf0",
+      "youtu_be_url": "https://youtu.be/2QPRjqDBEf0",
+      "shorts_url": "https://www.youtube.com/shorts/2QPRjqDBEf0",
+      "studio_url": "https://studio.youtube.com/video/2QPRjqDBEf0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2QPRjqDBEf0/hqdefault.jpg",
+      "thumb_text": "WHAT GOD HAS DONE \u00b7 A PRAYER OF THANKS",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 646
+    },
     {
       "id": "SHORT-MORNINGRUTH2V7",
       "slug": "short-morningruth2v7-sunrise-prayer",
@@ -53386,17 +53410,6 @@
     ],
     "shorts": [
       {
-        "short": "short-gardenpsalm66v16",
-        "file": "0000-short-gardenpsalm66v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 66:16",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
         "short": "short-gardenromans15v9",
         "file": "0000-short-gardenromans15v9.yml",
         "companion_longform_id": "",
@@ -53494,17 +53507,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-garden2chronicles5v13",
-        "file": "0771-short-garden2chronicles5v13.yml",
-        "companion_longform_id": "0771",
-        "scripture": "2 Chronicles 5:13",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-healingjob2v13",
