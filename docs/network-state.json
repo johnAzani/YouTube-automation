@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:35:39Z",
+  "generated_at": "2026-12-25T23:39:16Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 738,
     "published_shorts": 1413,
     "public_total": 2149,
-    "queued_longform": 142,
+    "queued_longform": 144,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -542,7 +542,7 @@
         "published_shorts": 133,
         "thumbnail_pending": 199,
         "public_total": 199,
-        "queued_longform": 8,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -52550,6 +52550,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1260
+      },
+      {
+        "id": "0774",
+        "slug": "telling-what-god-has-done-psalm-66-16",
+        "file": "0774-telling-what-god-has-done-psalm-66-16.md",
+        "title": "Telling What God Has Done: Psalm 66:16 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1828
+      },
+      {
+        "id": "0775",
+        "slug": "mercy-reaching-far-beyond-the-border-romans-15-9-the-praise-garden",
+        "file": "0775-mercy-reaching-far-beyond-the-border-romans-15-9-the-praise-garden.md",
+        "title": "Mercy Reaching Far Beyond the Border: Romans 15:9 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1544
       },
       {
         "id": "0850",
