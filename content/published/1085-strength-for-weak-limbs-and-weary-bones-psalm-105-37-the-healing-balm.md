@@ -1,6 +1,6 @@
 ---
 id: '1085'
-title: "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm"
+title: "Sustaining Grace For Weary Bones: Psalm 105:37 | The Healing Balm"
 slug: strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm
 status: published
 channel: prayer6
@@ -74,12 +74,12 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "Strength for Weak Limbs and Weary Bones: Psalm 105:37"
+title_before: "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm"
 queue_title_fixed_at: "2026-12-10"
 published_on: "2026-12-17"
 published_at: "2026-12-17T17:18:12Z"
 youtube_video_id: "VgV14jwRaFE"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:7addb3d6cc6a27be7fc6f912c5b8ccb18e955b82c411f0e3d8eb5097b62d8ab1", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:b9adbe7692be48556c3168e7ba81a36dc2472122f1ad8faa07ebbccd068f6b27", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:2f417c56856c5a7d0f3a6617469e138bd51fd0c0fcbcf0ea32d332dd88c1b95e", "url:53a9fb80875aba1ace1d73b38d51b27d802b3b5f9b40f83b69394a352326de48", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -89,6 +89,8 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_c87e4aa3b7bec9f1.mp4"
 thumbnail_backdrop_id: "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5"
+retitled_at: "2026-12-25"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
