@@ -2,7 +2,7 @@
 id: '1168'
 title: 'Guiding Your Children in Truth and Faith: 1 Kings 2:4'
 slug: guiding-your-children-in-truth-and-faith-1-kings-2-4
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T23:57:02Z"
+youtube_video_id: "aeN-MSMAeXo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:b83e7701d9fecd0f385e65ac944cc49f2202b9edc831ad6179d057fac90a4c1a", "sha256:c3b84b51581fc1217ea890359ca190f0a52051df343e5f58168562330add350f", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:eaba7d35d4357a6d1dc56414b2de5c5b8ba712e48c28b74362227338bcdf7900", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c", "url:c410ab3d35fd7fba7cc73bb8f26f7e40b24b32c389eb37a018d13b55265eb0a6", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9", "url:dbed129fc21ec93804f3e51b15255145c10a2fc846bcd14ba43655cb8a0e2d86"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 460.69
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

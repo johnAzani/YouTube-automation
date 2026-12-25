@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:43:27Z",
+  "generated_at": "2026-12-25T23:58:11Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2152,
-    "published_longform": 738,
+    "published_total": 2153,
+    "published_longform": 739,
     "published_shorts": 1414,
-    "public_total": 2150,
+    "public_total": 2151,
     "queued_longform": 144,
     "queued_shorts": 4,
     "automations_ok": 11,
@@ -290,28 +290,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 207,
-        "published_longform": 74,
+        "published_total": 208,
+        "published_longform": 75,
         "published_shorts": 133,
-        "thumbnail_pending": 207,
-        "public_total": 207,
+        "thumbnail_pending": 208,
+        "public_total": 208,
         "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1167",
-        "title": "The Blessing of a Firm Foundation: Ruth 4:12 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "T9d0S6eUk2Q",
-        "watch_url": "https://youtu.be/T9d0S6eUk2Q",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T15:24:45Z"
-      },
-      "next_queued_longform": {
         "id": "1168",
         "title": "Guiding Your Children in Truth and Faith: 1 Kings 2:4",
-        "words": 1202,
+        "format": "longform",
+        "youtube_video_id": "aeN-MSMAeXo",
+        "watch_url": "https://youtu.be/aeN-MSMAeXo",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T23:57:02Z"
+      },
+      "next_queued_longform": {
+        "id": "1169",
+        "title": "Securing a Future for Your Household: Numbers 27:8 | The Family Altar",
+        "words": 1242,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1168",
+      "slug": "guiding-your-children-in-truth-and-faith-1-kings-2-4",
+      "file": "1168-guiding-your-children-in-truth-and-faith-1-kings-2-4.md",
+      "title": "Guiding Your Children in Truth and Faith: 1 Kings 2:4",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T23:57:02Z",
+      "youtube_video_id": "aeN-MSMAeXo",
+      "watch_url": "https://youtu.be/aeN-MSMAeXo",
+      "youtu_be_url": "https://youtu.be/aeN-MSMAeXo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/aeN-MSMAeXo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aeN-MSMAeXo/hqdefault.jpg",
+      "thumb_text": "SHALL KEEP MY COVENANT",
+      "thumbnail_pending": true,
+      "duration_label": "7m 41s",
+      "words": 1202
+    },
     {
       "id": "SHORT-MIDDAYPHILIPPIANS2V14",
       "slug": "short-middayphilippians2v14-midday-prayer",
@@ -53096,19 +53120,6 @@
         "words": 1092
       },
       {
-        "id": "1168",
-        "slug": "guiding-your-children-in-truth-and-faith-1-kings-2-4",
-        "file": "1168-guiding-your-children-in-truth-and-faith-1-kings-2-4.md",
-        "title": "Guiding Your Children in Truth and Faith: 1 Kings 2:4",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1202
-      },
-      {
         "id": "1169",
         "slug": "securing-a-future-for-your-household-numbers-27-8",
         "file": "1169-securing-a-future-for-your-household-numbers-27-8.md",
@@ -53913,6 +53924,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1211
+      },
+      {
+        "id": "2078",
+        "slug": "comfort-for-frightened-brothers-genesis-50-21",
+        "file": "2078-comfort-for-frightened-brothers-genesis-50-21.md",
+        "title": "Comfort for Frightened Brothers: Genesis 50:21 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 843
       },
       {
         "id": "2090",
