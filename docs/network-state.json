@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:57:36Z",
+  "generated_at": "2026-12-25T20:58:27Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 737,
     "published_shorts": 1412,
     "public_total": 2147,
-    "queued_longform": 133,
+    "queued_longform": 135,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -295,7 +295,7 @@
         "published_shorts": 133,
         "thumbnail_pending": 207,
         "public_total": 207,
-        "queued_longform": 14,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53724,6 +53724,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1879
+      },
+      {
+        "id": "2076",
+        "slug": "refreshing-hearts-at-home-philemon-1-7",
+        "file": "2076-refreshing-hearts-at-home-philemon-1-7.md",
+        "title": "Refreshing Hearts at Home: Philemon 1:7 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1434
+      },
+      {
+        "id": "2077",
+        "slug": "when-family-relationships-need-reconciliation-genesis-45-14",
+        "file": "2077-when-family-relationships-need-reconciliation-genesis-45-14.md",
+        "title": "When Family Relationships Need Reconciliation: Genesis 45:14",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1211
       },
       {
         "id": "2090",
