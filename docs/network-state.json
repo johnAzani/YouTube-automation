@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:55:48Z",
+  "generated_at": "2026-12-25T13:56:18Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2130,
+    "published_total": 2131,
     "published_longform": 730,
-    "published_shorts": 1400,
-    "public_total": 2128,
-    "queued_longform": 103,
-    "queued_shorts": 20,
+    "published_shorts": 1401,
+    "public_total": 2129,
+    "queued_longform": 105,
+    "queued_shorts": 19,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
+        "published_total": 206,
         "published_longform": 73,
-        "published_shorts": 132,
-        "thumbnail_pending": 205,
-        "public_total": 205,
-        "queued_longform": 9,
+        "published_shorts": 133,
+        "thumbnail_pending": 206,
+        "public_total": 206,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-FAMILYRUTH2V11",
-        "title": "Pray This Ruth 2:11 Family Prayer Over Your Home | Your Faithful Care Matters Today #Shorts",
+        "id": "SHORT-FAMILYRUTH4V16",
+        "title": "Pray This Ruth 4:16 Family Prayer Over Your Home | Prayer For Your Household #Shorts",
         "format": "short",
-        "youtube_video_id": "rY6t3ubbnXc",
-        "watch_url": "https://www.youtube.com/shorts/rY6t3ubbnXc",
+        "youtube_video_id": "sFKftB95Qeg",
+        "watch_url": "https://www.youtube.com/shorts/sFKftB95Qeg",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T09:53:30Z"
+        "published_at": "2026-12-25T13:54:20Z"
       },
       "next_queued_longform": {
         "id": "1167",
@@ -329,12 +329,7 @@
         "words": 1017,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familyruth4v16",
-        "scripture": "Ruth 4:16",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-25",
@@ -686,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYRUTH4V16",
+      "slug": "short-familyruth4v16-household-prayer",
+      "file": "short-familyruth4v16-household-prayer.md",
+      "title": "Pray This Ruth 4:16 Family Prayer Over Your Home | Prayer For Your Household #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T13:54:20Z",
+      "youtube_video_id": "sFKftB95Qeg",
+      "watch_url": "https://www.youtube.com/shorts/sFKftB95Qeg",
+      "youtu_be_url": "https://youtu.be/sFKftB95Qeg",
+      "shorts_url": "https://www.youtube.com/shorts/sFKftB95Qeg",
+      "studio_url": "https://studio.youtube.com/video/sFKftB95Qeg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sFKftB95Qeg/hqdefault.jpg",
+      "thumb_text": "RUTH 4:16 \u00b7 NAOMI CARES FOR THE",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 668
+    },
     {
       "id": "SHORT-MIDDAYGALATIANS6V2",
       "slug": "short-middaygalatians6v2-midday-prayer",
@@ -52993,6 +53012,32 @@
         "words": 1441
       },
       {
+        "id": "2070",
+        "slug": "honouring-family-who-stayed-behind-ruth-2-11",
+        "file": "2070-honouring-family-who-stayed-behind-ruth-2-11.md",
+        "title": "Honouring Family Who Stayed Behind: Ruth 2:11 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1654
+      },
+      {
+        "id": "2071",
+        "slug": "finding-joy-after-bitter-seasons-ruth-4-16",
+        "file": "2071-finding-joy-after-bitter-seasons-ruth-4-16.md",
+        "title": "Finding Joy After Bitter Seasons: Ruth 4:16 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 2104
+      },
+      {
         "id": "2089",
         "slug": "when-you-weep-before-the-lord-isaiah-38-3",
         "file": "2089-when-you-weep-before-the-lord-isaiah-38-3.md",
@@ -53150,17 +53195,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyruth4v16",
-        "file": "0000-short-familyruth4v16.yml",
-        "companion_longform_id": "",
-        "scripture": "Ruth 4:16",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-gardenpsalm66v16",
         "file": "0000-short-gardenpsalm66v16.yml",
