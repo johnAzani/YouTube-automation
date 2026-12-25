@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:33:27Z",
+  "generated_at": "2026-12-25T23:35:39Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2150,
+    "published_total": 2151,
     "published_longform": 738,
-    "published_shorts": 1412,
-    "public_total": 2148,
+    "published_shorts": 1413,
+    "public_total": 2149,
     "queued_longform": 142,
-    "queued_shorts": 5,
+    "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -353,23 +353,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 209,
+        "published_total": 210,
         "published_longform": 76,
-        "published_shorts": 133,
+        "published_shorts": 134,
         "thumbnail_pending": 0,
-        "public_total": 209,
+        "public_total": 210,
         "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "2089",
-        "title": "Tears Shed in the Quiet Night: Isaiah 38:3 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "ZVDuzg7G3tc",
-        "watch_url": "https://youtu.be/ZVDuzg7G3tc",
+        "id": "SHORT-HEALINGJOB2V13",
+        "title": "Pray This Job 2:13 Healing Prayer for Peace & Strength | Present With You #Shorts",
+        "format": "short",
+        "youtube_video_id": "L_Op_osWRj8",
+        "watch_url": "https://www.youtube.com/shorts/L_Op_osWRj8",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T20:30:18Z"
+        "published_at": "2026-12-25T23:34:27Z"
       },
       "next_queued_longform": {
         "id": "2090",
@@ -378,8 +378,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingjob2v13",
-        "scripture": "Job 2:13",
+        "short": "short-healingjob6v14",
+        "scripture": "Job 6:14",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGJOB2V13",
+      "slug": "short-healingjob2v13-restoration-prayer",
+      "file": "short-healingjob2v13-restoration-prayer.md",
+      "title": "Pray This Job 2:13 Healing Prayer for Peace & Strength | Present With You #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T23:34:27Z",
+      "youtube_video_id": "L_Op_osWRj8",
+      "watch_url": "https://www.youtube.com/shorts/L_Op_osWRj8",
+      "youtu_be_url": "https://youtu.be/L_Op_osWRj8",
+      "shorts_url": "https://www.youtube.com/shorts/L_Op_osWRj8",
+      "studio_url": "https://studio.youtube.com/video/L_Op_osWRj8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/L_Op_osWRj8/hqdefault.jpg",
+      "thumb_text": "WHEN SILENCE IS \u00b7 YOUR ONLY PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 645
+    },
     {
       "id": "1137",
       "slug": "the-watchmen-shall-cry-arise-jeremiah-31-6",
@@ -54123,17 +54147,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-healingjob2v13",
-        "file": "2085-short-healingjob2v13.yml",
-        "companion_longform_id": "2085",
-        "scripture": "Job 2:13",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingjob6v14",
