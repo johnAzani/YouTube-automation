@@ -2,7 +2,7 @@
 id: '1019'
 title: 'Staying Awake in the Early Hours: Mark 13:35 | The Morning Altar'
 slug: staying-awake-in-the-early-hours-mark-13-35
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T10:39:00Z"
+youtube_video_id: "oVlSTPD5Ors"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:4780e626856895757536ceeb4c3035f5477be062b5aeda50265f125e5e57b2a1", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:b0fdf2ffcb5404e3a053ccdcc52fd3d73974df99a2cf2a7d71e4c90e348ffb07", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "sha256:f308642b796a4b4fe5e9c36d2935d938e089b4873aa85c1850d6d9038b1ff8ba", "url:357a3aff6c178fe53008e13559f7535030716e2de06f70da7fb7b4fea4d4a8c1", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8", "url:d9b23dd41deb8c7164a8a3222b4b68a9f29ff02c1f350efb3febe9bf5afa397c"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 379.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d93e7be98c299b6b.mp4"
+thumbnail_backdrop_id: "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8"
 ---
 
 ## Scene 1 — The First Light and the Call to Watch
