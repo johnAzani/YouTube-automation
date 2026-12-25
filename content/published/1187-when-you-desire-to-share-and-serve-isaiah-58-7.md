@@ -2,7 +2,7 @@
 id: '1187'
 title: 'When You Desire to Share and Serve: Isaiah 58:7 | The Provision Table'
 slug: when-you-desire-to-share-and-serve-isaiah-58-7
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T12:31:09Z"
+youtube_video_id: "SF1sQ4XpBy4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:b62195c71c51bbc3fcaf01b56f539b9a8f9762fbb19fee40e2e32a6c2967202a", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:e15802dfc0bbab25099adaafacc7f78d012d425eea3731b23bf5e504efe88f8c"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 584.03
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_c2509c80a4caa6c0.mp4"
+thumbnail_backdrop_id: "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

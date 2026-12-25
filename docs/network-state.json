@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:42:22Z",
+  "generated_at": "2026-12-25T12:32:22Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2125,
-    "published_longform": 729,
+    "published_total": 2126,
+    "published_longform": 730,
     "published_shorts": 1396,
-    "public_total": 2123,
+    "public_total": 2124,
     "queued_longform": 101,
-    "queued_shorts": 26,
+    "queued_shorts": 24,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -441,36 +441,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 210,
-        "published_longform": 69,
+        "published_total": 211,
+        "published_longform": 70,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 210,
+        "public_total": 211,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONRUTH2V18",
-        "title": "Pray This Ruth 2:18 Prayer for Open Doors & Provision | The Portion Gathered Today #Shorts",
-        "format": "short",
-        "youtube_video_id": "RwvHsbGh4ZA",
-        "watch_url": "https://www.youtube.com/shorts/RwvHsbGh4ZA",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T10:02:15Z"
-      },
-      "next_queued_longform": {
         "id": "1187",
         "title": "When You Desire to Share and Serve: Isaiah 58:7 | The Provision Table",
-        "words": 1526,
+        "format": "longform",
+        "youtube_video_id": "SF1sQ4XpBy4",
+        "watch_url": "https://youtu.be/SF1sQ4XpBy4",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T12:31:09Z"
+      },
+      "next_queued_longform": {
+        "id": "1188",
+        "title": "The Bread That Gives Life to the World: John 6:33",
+        "words": 1347,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-provisionruth2v14",
-        "scripture": "Ruth 2:14",
-        "target_window_utc": "10:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-25",
@@ -691,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1187",
+      "slug": "when-you-desire-to-share-and-serve-isaiah-58-7",
+      "file": "1187-when-you-desire-to-share-and-serve-isaiah-58-7.md",
+      "title": "When You Desire to Share and Serve: Isaiah 58:7 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T12:31:09Z",
+      "youtube_video_id": "SF1sQ4XpBy4",
+      "watch_url": "https://youtu.be/SF1sQ4XpBy4",
+      "youtu_be_url": "https://youtu.be/SF1sQ4XpBy4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/SF1sQ4XpBy4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SF1sQ4XpBy4/hqdefault.jpg",
+      "thumb_text": "BREAD FOR THE HUNGRY",
+      "thumbnail_pending": false,
+      "duration_label": "9m 44s",
+      "words": 1526
+    },
     {
       "id": "0765",
       "slug": "gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden",
@@ -52540,19 +52559,6 @@
         "words": 1114
       },
       {
-        "id": "1187",
-        "slug": "when-you-desire-to-share-and-serve-isaiah-58-7",
-        "file": "1187-when-you-desire-to-share-and-serve-isaiah-58-7.md",
-        "title": "When You Desire to Share and Serve: Isaiah 58:7 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1526
-      },
-      {
         "id": "1188",
         "slug": "the-bread-that-gives-life-to-the-world-john-633-the-provision-table",
         "file": "1188-the-bread-that-gives-life-to-the-world-john-633-the-provision-table.md",
@@ -53006,6 +53012,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1116
+      },
+      {
+        "id": "2106",
+        "slug": "when-resources-are-low-1-kings-17-11",
+        "file": "2106-when-resources-are-low-1-kings-17-11.md",
+        "title": "When Resources Are Low: 1 Kings 17:11 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1313
       }
     ],
     "shorts": [
@@ -53272,28 +53291,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-provisionruth2v14",
-        "file": "2104-short-provisionruth2v14.yml",
-        "companion_longform_id": "2104",
-        "scripture": "Ruth 2:14",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionruth2v18",
-        "file": "2105-short-provisionruth2v18.yml",
-        "companion_longform_id": "2105",
-        "scripture": "Ruth 2:18",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       }
     ]
   },
