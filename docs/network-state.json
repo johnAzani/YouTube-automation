@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:54:48Z",
+  "generated_at": "2026-12-25T00:04:50Z",
   "monitor_generated_at": "2026-12-24T21:00:11.670344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2110,
-    "published_longform": 724,
+    "published_total": 2111,
+    "published_longform": 725,
     "published_shorts": 1386,
-    "public_total": 2108,
-    "queued_longform": 91,
+    "public_total": 2109,
+    "queued_longform": 90,
     "queued_shorts": 29,
     "automations_ok": 11,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 211,
-        "published_longform": 71,
+        "published_total": 212,
+        "published_longform": 72,
         "published_shorts": 140,
-        "thumbnail_pending": 210,
-        "public_total": 211,
-        "queued_longform": 7,
+        "thumbnail_pending": 211,
+        "public_total": 212,
+        "queued_longform": 6,
         "queued_other": 0,
         "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTJUDGES6V27",
-        "title": "Pray This Judges 6:27 Midnight Prayer | Hidden Work Of Faith #Shorts",
-        "format": "short",
-        "youtube_video_id": "aKBlkJsNEEo",
-        "watch_url": "https://www.youtube.com/shorts/aKBlkJsNEEo",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T21:07:17Z"
-      },
-      "next_queued_longform": {
         "id": "1136",
         "title": "Waiting in the Dark When God Is Silent: Isaiah 8:17",
-        "words": 980,
+        "format": "longform",
+        "youtube_video_id": "Q-VArIxV7Ds",
+        "watch_url": "https://youtu.be/Q-VArIxV7Ds",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T00:03:36Z"
+      },
+      "next_queued_longform": {
+        "id": "1137",
+        "title": "The Watchmen Shall Cry Arise: Jeremiah 31:6 | The Midnight Watch",
+        "words": 1235,
         "status": "approved"
       },
       "next_queued_short": {
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1136",
+      "slug": "waiting-in-the-dark-when-god-is-silent-isaiah-8-17",
+      "file": "1136-waiting-in-the-dark-when-god-is-silent-isaiah-8-17.md",
+      "title": "Waiting in the Dark When God Is Silent: Isaiah 8:17",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T00:03:36Z",
+      "youtube_video_id": "Q-VArIxV7Ds",
+      "watch_url": "https://youtu.be/Q-VArIxV7Ds",
+      "youtu_be_url": "https://youtu.be/Q-VArIxV7Ds",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Q-VArIxV7Ds/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Q-VArIxV7Ds/hqdefault.jpg",
+      "thumb_text": "WAITING IN THE DARK",
+      "thumbnail_pending": true,
+      "duration_label": "6m 07s",
+      "words": 980
+    },
     {
       "id": "SHORT-GUIDEDMATTHEW2V12",
       "slug": "short-guidedmatthew2v12-guidance-prayer",
@@ -51944,19 +51968,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1136",
-        "slug": "waiting-in-the-dark-when-god-is-silent-isaiah-8-17",
-        "file": "1136-waiting-in-the-dark-when-god-is-silent-isaiah-8-17.md",
-        "title": "Waiting in the Dark When God Is Silent: Isaiah 8:17",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 980
       },
       {
         "id": "1137",
