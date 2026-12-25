@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:42:07Z",
+  "generated_at": "2026-12-25T20:43:01Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 734,
     "published_shorts": 1412,
     "public_total": 2144,
-    "queued_longform": 128,
+    "queued_longform": 129,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -605,8 +605,8 @@
         "published_shorts": 132,
         "thumbnail_pending": 0,
         "public_total": 198,
-        "queued_longform": 13,
-        "queued_other": 0,
+        "queued_longform": 14,
+        "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
@@ -52599,6 +52599,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1821
+      },
+      {
+        "id": "0879",
+        "slug": "when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7",
+        "file": "0879-when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7.md",
+        "title": "When to Keep Silent and When to Speak: Ecclesiastes 3:7",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1400
       },
       {
         "id": "0958",
