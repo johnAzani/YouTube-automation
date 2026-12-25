@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:05:13Z",
+  "generated_at": "2026-12-25T09:54:10Z",
   "monitor_generated_at": "2026-12-25T03:03:28.239327+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2113,
+    "published_total": 2114,
     "published_longform": 727,
-    "published_shorts": 1386,
-    "public_total": 2111,
-    "queued_longform": 89,
-    "queued_shorts": 30,
+    "published_shorts": 1387,
+    "public_total": 2112,
+    "queued_longform": 93,
+    "queued_shorts": 33,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 231,
+        "published_total": 232,
         "published_longform": 78,
-        "published_shorts": 153,
+        "published_shorts": 154,
         "thumbnail_pending": 1,
-        "public_total": 230,
+        "public_total": 231,
         "queued_longform": 11,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-JOHN1V5",
-        "title": "Say This John 1:5 Prayer Before You Sleep | Your Phone Screen Glows #Shorts",
+        "id": "SHORT-NUMBERS10V36",
+        "title": "Say This Numbers 10:36 Prayer Before You Sleep | Unload The Weight Of Today #Shorts",
         "format": "short",
-        "youtube_video_id": "FHDVKgMmjy0",
-        "watch_url": "https://www.youtube.com/shorts/FHDVKgMmjy0",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T23:34:08Z"
+        "youtube_video_id": "-zfeimxSkFs",
+        "watch_url": "https://www.youtube.com/shorts/-zfeimxSkFs",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T09:52:53Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,14 +58,14 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-numbers10v36",
-        "scripture": "Numbers 10:36",
+        "short": "short-romans15v33",
+        "scripture": "Romans 15:33",
         "target_window_utc": "14:14",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "measured_longform_videos": 0,
         "total_longform_videos": 25,
         "top_themes": [
@@ -133,9 +133,9 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
-        "measured_longform_videos": 2,
-        "total_longform_videos": 28,
+        "as_of": "2026-12-25",
+        "measured_longform_videos": 1,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
@@ -144,12 +144,12 @@
           },
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 2,
+            "videos": 1,
             "top_scripture": ""
           },
           {
             "theme": "midday_strength_endurance",
-            "videos": 3,
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -201,18 +201,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "measured_longform_videos": 1,
-        "total_longform_videos": 28,
+        "total_longform_videos": 24,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 13,
+            "videos": 11,
             "top_scripture": "Job 4"
           },
           {
             "theme": "stillness_refuge",
-            "videos": 8,
+            "videos": 6,
             "top_scripture": ""
           },
           {
@@ -269,7 +269,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "measured_longform_videos": 0,
         "total_longform_videos": 23,
         "top_themes": [
@@ -280,7 +280,7 @@
           },
           {
             "theme": "light_courage",
-            "videos": 2,
+            "videos": 1,
             "top_scripture": ""
           },
           {
@@ -310,9 +310,9 @@
         "published_shorts": 131,
         "thumbnail_pending": 204,
         "public_total": 204,
-        "queued_longform": 6,
+        "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-FAMILYMATTHEW2V11",
@@ -337,13 +337,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "measured_longform_videos": 0,
-        "total_longform_videos": 27,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 25,
+            "videos": 23,
             "top_scripture": ""
           },
           {
@@ -378,9 +378,9 @@
         "published_shorts": 130,
         "thumbnail_pending": 0,
         "public_total": 205,
-        "queued_longform": 5,
+        "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 7
       },
       "latest_video": {
         "id": "SHORT-HEALINGHEBREWS4V15",
@@ -405,13 +405,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "measured_longform_videos": 0,
-        "total_longform_videos": 26,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 24,
+            "videos": 22,
             "top_scripture": ""
           },
           {
@@ -421,7 +421,7 @@
           },
           {
             "theme": "general_prayer",
-            "videos": 1,
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -446,9 +446,9 @@
         "published_shorts": 140,
         "thumbnail_pending": 0,
         "public_total": 209,
-        "queued_longform": 8,
+        "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-PROVISIONEPHESIANS1V3",
@@ -473,7 +473,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "measured_longform_videos": 2,
         "total_longform_videos": 23,
         "top_themes": [
@@ -531,13 +531,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "measured_longform_videos": 0,
         "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 15,
+            "videos": 16,
             "top_scripture": ""
           },
           {
@@ -599,7 +599,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-25",
         "measured_longform_videos": 0,
         "total_longform_videos": 26,
         "top_themes": [
@@ -640,9 +640,9 @@
         "published_shorts": 130,
         "thumbnail_pending": 0,
         "public_total": 195,
-        "queued_longform": 9,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-GUIDEDMATTHEW2V12",
@@ -667,18 +667,18 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-24",
-        "measured_longform_videos": 0,
-        "total_longform_videos": 28,
+        "as_of": "2026-12-25",
+        "measured_longform_videos": 1,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 21,
-            "top_scripture": ""
+            "videos": 20,
+            "top_scripture": "Psalm 25"
           },
           {
             "theme": "peace_rest",
-            "videos": 4,
+            "videos": 2,
             "top_scripture": ""
           },
           {
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-NUMBERS10V36",
+      "slug": "short-numbers10v36-pre-sleep-prayer",
+      "file": "short-numbers10v36-pre-sleep-prayer.md",
+      "title": "Say This Numbers 10:36 Prayer Before You Sleep | Unload The Weight Of Today #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T09:52:53Z",
+      "youtube_video_id": "-zfeimxSkFs",
+      "watch_url": "https://www.youtube.com/shorts/-zfeimxSkFs",
+      "youtu_be_url": "https://youtu.be/-zfeimxSkFs",
+      "shorts_url": "https://www.youtube.com/shorts/-zfeimxSkFs",
+      "studio_url": "https://studio.youtube.com/video/-zfeimxSkFs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-zfeimxSkFs/hqdefault.jpg",
+      "thumb_text": "RETURN LORD \u00b7 UNTO THOUSANDS",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 641
+    },
     {
       "id": "1018",
       "slug": "strength-to-wait-upon-him-psalm-59-9-10",
@@ -8231,7 +8255,7 @@
       "id": "0999",
       "slug": "where-god-dwells-in-the-quiet-psalm-132-14",
       "file": "0999-where-god-dwells-in-the-quiet-psalm-132-14.md",
-      "title": "Where God Dwells in the Quiet: Psalm 132:14 | The Secret Place",
+      "title": "Finding a Place to Rest Your Soul: Psalm 132:14 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -8783,7 +8807,7 @@
       "id": "1130",
       "slug": "clothed-in-his-strength-and-robe-isaiah-22-21",
       "file": "1130-clothed-in-his-strength-and-robe-isaiah-22-21.md",
-      "title": "Clothed in His Strength and Robe: Isaiah 22:21 | The Midday Watch",
+      "title": "Midday Strength for the Working Day: Isaiah 22:21 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -8831,7 +8855,7 @@
       "id": "0995",
       "slug": "peace-above-the-roar-of-the-waters-psalm-93-3-4",
       "file": "0995-peace-above-the-roar-of-the-waters-psalm-93-3-4.md",
-      "title": "Peace Above the Roar of the Waters: Psalm 93:3-4 | The Secret Place",
+      "title": "When the Noise of Life Overwhelms You: Psalm 93:3-4 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -9023,7 +9047,7 @@
       "id": "1085",
       "slug": "strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm",
       "file": "1085-strength-for-weak-limbs-and-weary-bones-psalm-105-37-the-healing-balm.md",
-      "title": "When Your Body Feels Exhausted: Psalm 105:37 | The Healing Balm",
+      "title": "Sustaining Grace For Weary Bones: Psalm 105:37 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -9239,7 +9263,7 @@
       "id": "1084",
       "slug": "cleansing-in-the-humble-waters-2-kings-5-10-14",
       "file": "1084-cleansing-in-the-humble-waters-2-kings-5-10-14.md",
-      "title": "Cleansing in the Humble Waters: 2 Kings 5:10-14 | The Healing Balm",
+      "title": "When Surrender Feels Hard: 2 Kings 5:10-14 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -9527,7 +9551,7 @@
       "id": "1099",
       "slug": "the-river-of-god-for-your-labour-psalm-65-9-10",
       "file": "1099-the-river-of-god-for-your-labour-psalm-65-9-10.md",
-      "title": "The River of God for Your Labour: Psalm 65:9-10 | The Provision Table",
+      "title": "Watered Land and Steady Work: Psalm 65:9-10 | The Provision Table",
       "channel": "prayer7",
       "channel_name": "The Provision Table",
       "channel_handle": "@TheProvisionTableDaily",
@@ -9575,7 +9599,7 @@
       "id": "0660",
       "slug": "peace-when-the-storm-rises-around-you-matthew-8-23-27-the-covenant-shield",
       "file": "0660-peace-when-the-storm-rises-around-you-matthew-8-23-27-the-covenant-shield.md",
-      "title": "Peace When the Storm Rises Around You: Matthew 8:23-27",
+      "title": "When Chaos Surrounds You: Matthew 8:23-27 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -51719,6 +51743,19 @@
         "words": 1442
       },
       {
+        "id": "0874",
+        "slug": "when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path",
+        "file": "0874-when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path.md",
+        "title": "When You Need to Listen to Wise Counsel: Exodus 18:24",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1238
+      },
+      {
         "id": "0958",
         "slug": "when-words-slip-and-sting-psalm-141-3",
         "file": "0958-when-words-slip-and-sting-psalm-141-3.md",
@@ -52473,6 +52510,19 @@
         "words": 1740
       },
       {
+        "id": "2067",
+        "slug": "family-relationships-healing-genesis-33-4",
+        "file": "2067-family-relationships-healing-genesis-33-4.md",
+        "title": "When Family Relationships Need Healing: Genesis 33:4",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1838
+      },
+      {
         "id": "2089",
         "slug": "when-you-weep-before-the-lord-isaiah-38-3",
         "file": "2089-when-you-weep-before-the-lord-isaiah-38-3.md",
@@ -52538,6 +52588,19 @@
         "words": 1584
       },
       {
+        "id": "2094",
+        "slug": "when-grief-weighs-heavy-on-your-soul-john-11-33",
+        "file": "2094-when-grief-weighs-heavy-on-your-soul-john-11-33.md",
+        "title": "When Grief Weighs Heavy on Your Soul: John 11:33 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1166
+      },
+      {
         "id": "2101",
         "slug": "when-you-wonder-if-there-is-enough-exodus-16-18",
         "file": "2101-when-you-wonder-if-there-is-enough-exodus-16-18.md",
@@ -52562,6 +52625,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1436
+      },
+      {
+        "id": "2103",
+        "slug": "the-forgotten-sheaf-and-gods-bounty-deuteronomy-24-19",
+        "file": "2103-the-forgotten-sheaf-and-gods-bounty-deuteronomy-24-19.md",
+        "title": "The Forgotten Sheaf and God's Bounty: Deuteronomy 24:19",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1233
       }
     ],
     "shorts": [
@@ -52753,17 +52829,6 @@
         "target_window_utc": "06:14"
       },
       {
-        "short": "short-numbers10v36",
-        "file": "0000-short-numbers10v36.yml",
-        "companion_longform_id": "",
-        "scripture": "Numbers 10:36",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
         "short": "short-provisionruth2v18",
         "file": "0000-short-provisionruth2v18.yml",
         "companion_longform_id": "",
@@ -52841,6 +52906,17 @@
         "target_window_utc": "08:44"
       },
       {
+        "short": "short-guidedexodus18v24",
+        "file": "0874-short-guidedexodus18v24.yml",
+        "companion_longform_id": "0874",
+        "scripture": "Exodus 18:24",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
         "short": "short-morningjoshua6v12",
         "file": "2021-short-morningjoshua6v12.yml",
         "companion_longform_id": "2021",
@@ -52850,6 +52926,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-familygenesis33v4",
+        "file": "2067-short-familygenesis33v4.yml",
+        "companion_longform_id": "2067",
+        "scripture": "Genesis 33:4",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
       },
       {
         "short": "short-healingjob2v13",
@@ -52885,10 +52972,32 @@
         "target_window_utc": "15:44"
       },
       {
+        "short": "short-healingjohn11v33",
+        "file": "2094-short-healingjohn11v33.yml",
+        "companion_longform_id": "2094",
+        "scripture": "John 11:33",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
         "short": "short-provisionleviticus19v10",
         "file": "2102-short-provisionleviticus19v10.yml",
         "companion_longform_id": "2102",
         "scripture": "Leviticus 19:10",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-provisiondeuteronomy24v19",
+        "file": "2103-short-provisiondeuteronomy24v19.yml",
+        "companion_longform_id": "2103",
+        "scripture": "Deuteronomy 24:19",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
