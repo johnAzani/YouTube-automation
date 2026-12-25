@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:54:23Z",
+  "generated_at": "2026-12-25T19:54:29Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 733,
     "published_shorts": 1409,
     "public_total": 2140,
-    "queued_longform": 121,
+    "queued_longform": 123,
     "queued_shorts": 8,
     "automations_ok": 11,
     "automations_total": 15,
@@ -232,7 +232,7 @@
         "published_shorts": 143,
         "thumbnail_pending": 214,
         "public_total": 215,
-        "queued_longform": 12,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53332,6 +53332,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1325
+      },
+      {
+        "id": "2057",
+        "slug": "longing-to-see-a-loved-one-again-1-thessalonians-3-10",
+        "file": "2057-longing-to-see-a-loved-one-again-1-thessalonians-3-10.md",
+        "title": "Longing to See a Loved One Again: 1 Thessalonians 3:10",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1346
+      },
+      {
+        "id": "2058",
+        "slug": "strength-for-the-long-night-of-waiting",
+        "file": "2058-strength-for-the-long-night-of-waiting.md",
+        "title": "Strength for the Long Night of Waiting: 1 Timothy 5:5",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1793
       },
       {
         "id": "2067",
