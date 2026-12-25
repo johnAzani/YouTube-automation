@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:00:26Z",
+  "generated_at": "2026-12-25T15:01:12Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2134,
+    "published_total": 2135,
     "published_longform": 731,
-    "published_shorts": 1403,
-    "public_total": 2132,
+    "published_shorts": 1404,
+    "public_total": 2133,
     "queued_longform": 113,
-    "queued_shorts": 17,
+    "queued_shorts": 14,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 243,
+        "published_total": 244,
         "published_longform": 86,
-        "published_shorts": 157,
+        "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 242,
+        "public_total": 243,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1019",
-        "title": "Staying Awake in the Early Hours: Mark 13:35 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "oVlSTPD5Ors",
-        "watch_url": "https://youtu.be/oVlSTPD5Ors",
+        "id": "SHORT-MORNINGRUTH2V7",
+        "title": "Say This Ruth 2:7 Prayer for Fresh Start at Sunrise | Working Since The First Light #Shorts",
+        "format": "short",
+        "youtube_video_id": "yRet2UpSq84",
+        "watch_url": "https://www.youtube.com/shorts/yRet2UpSq84",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T10:39:00Z"
+        "published_at": "2026-12-25T14:59:26Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -125,12 +125,7 @@
         "words": 780,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-morningruth2v7",
-        "scripture": "Ruth 2:7",
-        "target_window_utc": "06:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-25",
@@ -676,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGRUTH2V7",
+      "slug": "short-morningruth2v7-sunrise-prayer",
+      "file": "short-morningruth2v7-sunrise-prayer.md",
+      "title": "Say This Ruth 2:7 Prayer for Fresh Start at Sunrise | Working Since The First Light #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T14:59:26Z",
+      "youtube_video_id": "yRet2UpSq84",
+      "watch_url": "https://www.youtube.com/shorts/yRet2UpSq84",
+      "youtu_be_url": "https://youtu.be/yRet2UpSq84",
+      "shorts_url": "https://www.youtube.com/shorts/yRet2UpSq84",
+      "studio_url": "https://studio.youtube.com/video/yRet2UpSq84/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yRet2UpSq84/hqdefault.jpg",
+      "thumb_text": "FAITHFUL IN THE FIELD \u00b7 A SUNRISE PRAYER FOR",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 662
+    },
     {
       "id": "0866",
       "slug": "when-you-need-gods-favor-and-wisdom-proverbs-3-4",
@@ -53444,17 +53463,6 @@
         "target_window_utc": "23:14"
       },
       {
-        "short": "short-morningruth2v7",
-        "file": "0000-short-morningruth2v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Ruth 2:7",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
         "short": "short-romans5v1",
         "file": "0000-short-romans5v1.yml",
         "companion_longform_id": "",
@@ -53497,28 +53505,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-morningjoshua6v12",
-        "file": "2021-short-morningjoshua6v12.yml",
-        "companion_longform_id": "2021",
-        "scripture": "Joshua 6:12",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningmark16v2",
-        "file": "2022-short-morningmark16v2.yml",
-        "companion_longform_id": "2022",
-        "scripture": "Mark 16:2",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-healingjob2v13",
