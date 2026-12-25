@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:17:05Z",
+  "generated_at": "2026-12-25T17:22:14Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2138,
+    "published_total": 2139,
     "published_longform": 733,
-    "published_shorts": 1405,
-    "public_total": 2136,
+    "published_shorts": 1406,
+    "public_total": 2137,
     "queued_longform": 114,
-    "queued_shorts": 12,
+    "queued_shorts": 11,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -363,23 +363,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 207,
+        "published_total": 208,
         "published_longform": 75,
-        "published_shorts": 132,
+        "published_shorts": 133,
         "thumbnail_pending": 0,
-        "public_total": 207,
+        "public_total": 208,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPROVERBS12V25",
-        "title": "Pray This Proverbs 12:25 Healing Prayer for Peace & Strength | Receive Healing Peace #Shorts",
+        "id": "SHORT-HEALINGPROVERBS13V12",
+        "title": "Pray This Proverbs 13:12 Healing Prayer for Peace & Strength | A Tree Of Life #Shorts",
         "format": "short",
-        "youtube_video_id": "IjGJGcEZMo0",
-        "watch_url": "https://www.youtube.com/shorts/IjGJGcEZMo0",
+        "youtube_video_id": "r5FKOLq4x_k",
+        "watch_url": "https://www.youtube.com/shorts/r5FKOLq4x_k",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T13:53:35Z"
+        "published_at": "2026-12-25T17:20:57Z"
       },
       "next_queued_longform": {
         "id": "2089",
@@ -388,8 +388,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingproverbs13v12",
-        "scripture": "Proverbs 13:12",
+        "short": "short-healingjob2v13",
+        "scripture": "Job 2:13",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPROVERBS13V12",
+      "slug": "short-healingproverbs13v12-restoration-prayer",
+      "file": "short-healingproverbs13v12-restoration-prayer.md",
+      "title": "Pray This Proverbs 13:12 Healing Prayer for Peace & Strength | A Tree Of Life #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T17:20:57Z",
+      "youtube_video_id": "r5FKOLq4x_k",
+      "watch_url": "https://www.youtube.com/shorts/r5FKOLq4x_k",
+      "youtu_be_url": "https://youtu.be/r5FKOLq4x_k",
+      "shorts_url": "https://www.youtube.com/shorts/r5FKOLq4x_k",
+      "studio_url": "https://studio.youtube.com/video/r5FKOLq4x_k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/r5FKOLq4x_k/hqdefault.jpg",
+      "thumb_text": "HEALING FOR THE \u00b7 WEARY",
+      "thumbnail_pending": false,
+      "duration_label": "58s",
+      "words": 659
+    },
     {
       "id": "2041",
       "slug": "quiet-labour-of-the-afternoon-hours-1-thessalonians-4-11",
@@ -53480,17 +53504,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-healingproverbs13v12",
-        "file": "0000-short-healingproverbs13v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 13:12",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-middayproverbs27v23",
