@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["RUTH 2:11", "GOD SEES YOUR", "QUIET SACRIFICE", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_f64288a521117b38.mp4"
 thumbnail_backdrop_id: "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131"
+thumbnail_retry_after: "2027-01-01T18:52:06Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your quiet labor for your family matters. God sees every hidden effort you bring into your home each day. Scripture records in Ruth chapter two, verse eleven, It hath fully been showed me, all that thou hast done unto thy mother in law since the death of thine husband: and how thou hast left thy father and thy mother, and the land of thy nativity, and art come unto a people which thou knewest not heretofore. Father, strengthen the weary spirit carrying silent duties today, and let your grace cover every room. Remind us that no faithful act is forgotten. Amen. Your quiet labor for your family matters.

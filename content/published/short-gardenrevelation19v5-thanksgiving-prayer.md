@@ -32,9 +32,9 @@ thumbnail_poster: ["REVELATION 19:6", "FOR THE LORD", "GOD OMNIPOTENT", "REIGNET
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_4aeec634d45b24a8.mp4"
 thumbnail_backdrop_id: "url:a02ac5b4704c1ff95f797031a8653d767864bde1981a6efd4b9610a8b9a0eccd"
-thumbnail_retry_after: "2026-12-25T13:02:44Z"
+thumbnail_retry_after: "2027-01-01T18:52:18Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 2
+thumbnail_attempts: 3
 ---
 
 You feel small in a noisy world. Hear what heaven proclaims in Revelation nineteen, verse six: And I heard as it were the voice of a great multitude, and as the voice of many waters, and as the voice of mighty thunderings, saying, Alleluia: for the Lord God omnipotent reigneth. Heavenly Father, when the clamor of life makes our heart feel insignificant, remind us that Your sovereign power covers all things. We praise You today, knowing small and great alike belong to Your kingdom. Strengthen our faith, and fill us with gladness in Your presence. Amen. You feel small in a noisy world.

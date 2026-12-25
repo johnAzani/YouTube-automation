@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHAT GOD HAS DONE", "A PRAYER OF THANKS", "DECLARING HIS GRACE", "PSALM 66:16"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_1386a32a36114498.mp4"
 thumbnail_backdrop_id: "url:5f58a536a4105c4bea521054f8660cfe5a279701939a32436c71e40e9546abf6"
+thumbnail_retry_after: "2027-01-01T18:52:16Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You carry a quiet story of God's kindness. When He answers a prayer in secret, the heart longs to speak His praise. Scripture says, Come and hear, all ye that fear God, and I will declare what he hath done for my soul. Heavenly Father, we thank You for every quiet mercy and every unseen rescue. You have held us through silent struggles and granted peace beyond our understanding. Help us remember Your faithful work and share Your light with a grateful heart. We praise You today for Your constant goodness and unfailing love. Amen. You carry a quiet story of God's kindness.
