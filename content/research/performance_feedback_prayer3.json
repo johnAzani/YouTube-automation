@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T08:50:47.942198+00:00",
-  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T08:59:43.834055+00:00",
+  "as_of": "2026-12-25",
   "sufficient_data": false,
   "measured_longform_videos": 1,
-  "total_longform_videos": 28,
+  "total_longform_videos": 24,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 212,
+    "receipt_video_ids": 217,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 27,
+    "longform_below_view_threshold": 23,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 2,
     "minimum_views": 25,
@@ -20,7 +20,7 @@
   "themes": [
     {
       "theme": "midday_strength_endurance",
-      "videos": 13,
+      "videos": 11,
       "measured_videos": 1,
       "avg_score": 1.0,
       "avg_engagement": 0.0323,
@@ -28,7 +28,7 @@
     },
     {
       "theme": "stillness_refuge",
-      "videos": 8,
+      "videos": 6,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -68,89 +68,104 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 18,
-    "total_shorts": 22,
+    "measured_shorts": 22,
+    "total_shorts": 26,
     "sufficient_data": true,
-    "avg_views": 22.1,
+    "avg_views": 20.6,
     "median_views": 15,
-    "total_views": 397,
+    "total_views": 453,
     "minimum_age_days": 2,
     "by_book": {
       "1 corinthians": {
         "shorts": 4,
         "avg_views": 31.5,
-        "ratio": 1.285
+        "ratio": 1.353
       },
       "1 thessalonians": {
         "shorts": 2,
         "avg_views": 43.5,
-        "ratio": 1.486
+        "ratio": 1.556
+      },
+      "2 corinthians": {
+        "shorts": 1,
+        "avg_views": 4.0,
+        "ratio": 0.731
       },
       "2 thessalonians": {
         "shorts": 1,
         "avg_views": 30.0,
-        "ratio": 1.12
+        "ratio": 1.152
       },
       "2 timothy": {
         "shorts": 1,
         "avg_views": 9.0,
-        "ratio": 0.803
+        "ratio": 0.812
       },
       "3 john": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 0.939
+        "ratio": 0.958
       },
       "acts": {
         "shorts": 2,
         "avg_views": 21.5,
-        "ratio": 0.987
+        "ratio": 1.022
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 14.0,
-        "ratio": 0.878
+        "ratio": 0.893
       },
       "galatians": {
         "shorts": 1,
         "avg_views": 20.0,
-        "ratio": 0.969
+        "ratio": 0.99
       },
       "hebrews": {
         "shorts": 1,
         "avg_views": 10.0,
-        "ratio": 0.818
+        "ratio": 0.829
+      },
+      "john": {
+        "shorts": 1,
+        "avg_views": 40.0,
+        "ratio": 1.314
       },
       "nehemiah": {
         "shorts": 1,
-        "avg_views": 6.0,
-        "ratio": 0.757
+        "avg_views": 7.0,
+        "ratio": 0.78
       },
       "philippians": {
-        "shorts": 2,
-        "avg_views": 12.5,
-        "ratio": 0.783
+        "shorts": 3,
+        "avg_views": 10.3,
+        "ratio": 0.701
       },
       "romans": {
         "shorts": 1,
         "avg_views": 9.0,
-        "ratio": 0.803
+        "ratio": 0.812
+      },
+      "titus": {
+        "shorts": 1,
+        "avg_views": 5.0,
+        "ratio": 0.748
       }
     },
     "by_theme": {
       "midday_strength_endurance": {
         "shorts": 1,
         "avg_views": 20.0,
-        "ratio": 0.969
+        "ratio": 0.99
       },
       "stillness_refuge": {
-        "shorts": 17,
-        "avg_views": 22.2,
-        "ratio": 1.005
+        "shorts": 21,
+        "avg_views": 20.6,
+        "ratio": 1.001
       }
     },
     "guidance": [
-      "Shorts: 1 Thessalonians runs 1.5x this channel's average Short (22 views over 18 Shorts); its passages are written first."
+      "Shorts: 1 Thessalonians runs 1.6x this channel's average Short (21 views over 22 Shorts); its passages are written first."
     ]
   },
   "guidance": [
@@ -165,13 +180,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-20",
+      "counted_through": "2026-12-21",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 59,
+      "without_videos": 60,
       "without_views": 257,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 59 without it drew 257, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 60 without it drew 257, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "start your day",
@@ -179,13 +194,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-20",
+      "counted_through": "2026-12-21",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 59,
+      "without_videos": 60,
       "without_views": 257,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 59 without it drew 257, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 60 without it drew 257, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "blessed morning",
@@ -193,13 +208,13 @@
       "opened": "2026-11-24",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-20",
+      "counted_through": "2026-12-21",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 52,
+      "without_videos": 53,
       "without_views": 216,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 52 without it drew 216, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 53 without it drew 216, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
