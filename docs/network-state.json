@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:39:31Z",
+  "generated_at": "2026-12-25T20:42:07Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2145,
+    "published_total": 2146,
     "published_longform": 734,
-    "published_shorts": 1411,
-    "public_total": 2143,
-    "queued_longform": 126,
-    "queued_shorts": 6,
+    "published_shorts": 1412,
+    "public_total": 2144,
+    "queued_longform": 128,
+    "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -474,23 +474,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 207,
+        "published_total": 208,
         "published_longform": 64,
-        "published_shorts": 143,
+        "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 207,
-        "queued_longform": 10,
+        "public_total": 208,
+        "queued_longform": 12,
         "queued_other": 8,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-SHIELDJOSHUA2V6",
-        "title": "Pray This Joshua 2:6 Prayer for Divine Protection | Exposed To Malicious Eyes #Shorts",
+        "id": "SHORT-SHIELDPSALM64V1",
+        "title": "Pray This Psalm 64:1-2 Prayer for Divine Protection | When Fear Speaks #Shorts",
         "format": "short",
-        "youtube_video_id": "GQunAEIKsNo",
-        "watch_url": "https://www.youtube.com/shorts/GQunAEIKsNo",
+        "youtube_video_id": "jBCNEcxZ93Q",
+        "watch_url": "https://www.youtube.com/shorts/jBCNEcxZ93Q",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T17:20:59Z"
+        "published_at": "2026-12-25T20:40:26Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -498,12 +498,7 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shieldpsalm64v1",
-        "scripture": "Psalm 64:1-2",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-25",
@@ -656,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDPSALM64V1",
+      "slug": "short-shieldpsalm64v1-protection-prayer",
+      "file": "short-shieldpsalm64v1-protection-prayer.md",
+      "title": "Pray This Psalm 64:1-2 Prayer for Divine Protection | When Fear Speaks #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T20:40:26Z",
+      "youtube_video_id": "jBCNEcxZ93Q",
+      "watch_url": "https://www.youtube.com/shorts/jBCNEcxZ93Q",
+      "youtu_be_url": "https://youtu.be/jBCNEcxZ93Q",
+      "shorts_url": "https://www.youtube.com/shorts/jBCNEcxZ93Q",
+      "studio_url": "https://studio.youtube.com/video/jBCNEcxZ93Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jBCNEcxZ93Q/hqdefault.jpg",
+      "thumb_text": "PSALM 64:1-2 PRAYER \u00b7 PSALM 64:1-2",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 634
+    },
     {
       "id": "SHORT-GARDENROMANS15V9",
       "slug": "short-gardenromans15v9-thanksgiving-prayer",
@@ -52283,6 +52302,32 @@
         "words": 1340
       },
       {
+        "id": "0681",
+        "slug": "protection-when-the-way-behind-and-ahead-feels-narrow-exodus-14-19",
+        "file": "0681-protection-when-the-way-behind-and-ahead-feels-narrow-exodus-14-19.md",
+        "title": "Protection When the Way Behind and Ahead Feels Narrow: Exodus 14:19",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1628
+      },
+      {
+        "id": "0682",
+        "slug": "covered-in-the-cleft-exodus-33-22",
+        "file": "0682-covered-in-the-cleft-exodus-33-22.md",
+        "title": "Covered in the Cleft When Trouble Passes By: Exodus 33:22",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1080
+      },
+      {
         "id": "0766",
         "slug": "giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden",
         "file": "0766-giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden.md",
@@ -53800,17 +53845,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-shieldpsalm64v1",
-        "file": "0000-short-shieldpsalm64v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 64:1-2",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-healingjob2v13",
