@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:54:50Z",
+  "generated_at": "2026-12-25T13:55:23Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2128,
+    "published_total": 2129,
     "published_longform": 730,
-    "published_shorts": 1398,
-    "public_total": 2126,
-    "queued_longform": 102,
-    "queued_shorts": 22,
+    "published_shorts": 1399,
+    "public_total": 2127,
+    "queued_longform": 103,
+    "queued_shorts": 21,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 213,
+        "published_total": 214,
         "published_longform": 72,
-        "published_shorts": 141,
-        "thumbnail_pending": 212,
-        "public_total": 213,
-        "queued_longform": 7,
+        "published_shorts": 142,
+        "thumbnail_pending": 213,
+        "public_total": 214,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTISAIAH9V7",
-        "title": "Pray This Isaiah 9:7 Midnight Prayer | That Question Lingers #Shorts",
+        "id": "SHORT-MIDNIGHTJUDGES7V9",
+        "title": "Dreading Tomorrow\u2019s Task? | Pray This Judges 7:9 Midnight Prayer #Shorts",
         "format": "short",
-        "youtube_video_id": "WwPsKK3gZMc",
-        "watch_url": "https://www.youtube.com/shorts/WwPsKK3gZMc",
+        "youtube_video_id": "cqVCJIgYFXU",
+        "watch_url": "https://www.youtube.com/shorts/cqVCJIgYFXU",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T09:53:57Z"
+        "published_at": "2026-12-25T13:53:59Z"
       },
       "next_queued_longform": {
         "id": "1137",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightjudges7v9",
-        "scripture": "Judges 7:9",
+        "short": "short-midnightluke2v37",
+        "scripture": "Luke 2:37",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJUDGES7V9",
+      "slug": "short-midnightjudges7v9-midnight-prayer",
+      "file": "short-midnightjudges7v9-midnight-prayer.md",
+      "title": "Dreading Tomorrow\u2019s Task? | Pray This Judges 7:9 Midnight Prayer #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T13:53:59Z",
+      "youtube_video_id": "cqVCJIgYFXU",
+      "watch_url": "https://www.youtube.com/shorts/cqVCJIgYFXU",
+      "youtu_be_url": "https://youtu.be/cqVCJIgYFXU",
+      "shorts_url": "https://www.youtube.com/shorts/cqVCJIgYFXU",
+      "studio_url": "https://studio.youtube.com/video/cqVCJIgYFXU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/cqVCJIgYFXU/hqdefault.jpg",
+      "thumb_text": "JUDGES 7:9 PRAYER \u00b7 JUDGES 7:9",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 634
+    },
     {
       "id": "SHORT-HEALINGPROVERBS12V25",
       "slug": "short-healingproverbs12v25-restoration-prayer",
@@ -52893,6 +52917,19 @@
         "words": 1269
       },
       {
+        "id": "2052",
+        "slug": "when-god-calls-your-name-in-the-dark-1-samuel-3-4",
+        "file": "2052-when-god-calls-your-name-in-the-dark-1-samuel-3-4.md",
+        "title": "Hearing Your Name in the Dark: 1 Samuel 3:4 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1232
+      },
+      {
         "id": "2067",
         "slug": "family-relationships-healing-genesis-33-4",
         "file": "2067-family-relationships-healing-genesis-33-4.md",
@@ -53187,17 +53224,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightjudges7v9",
-        "file": "0000-short-midnightjudges7v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Judges 7:9",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightluke2v37",
