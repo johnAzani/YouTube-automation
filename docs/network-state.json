@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:32:18Z",
+  "generated_at": "2026-12-25T20:39:31Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2144,
+    "published_total": 2145,
     "published_longform": 734,
-    "published_shorts": 1410,
-    "public_total": 2142,
-    "queued_longform": 124,
-    "queued_shorts": 7,
+    "published_shorts": 1411,
+    "public_total": 2143,
+    "queued_longform": 126,
+    "queued_shorts": 6,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -542,23 +542,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 198,
+        "published_total": 199,
         "published_longform": 66,
-        "published_shorts": 132,
-        "thumbnail_pending": 198,
-        "public_total": 198,
-        "queued_longform": 6,
+        "published_shorts": 133,
+        "thumbnail_pending": 199,
+        "public_total": 199,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM66V16",
-        "title": "Pray This Psalm 66:16 Prayer of Thanksgiving | God's Kindness In Your Life #Shorts",
+        "id": "SHORT-GARDENROMANS15V9",
+        "title": "Pray This Romans 15:9 Prayer of Thanksgiving | You Are Welcomed #Shorts",
         "format": "short",
-        "youtube_video_id": "2QPRjqDBEf0",
-        "watch_url": "https://www.youtube.com/shorts/2QPRjqDBEf0",
+        "youtube_video_id": "vmOL9roBhKc",
+        "watch_url": "https://www.youtube.com/shorts/vmOL9roBhKc",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T15:06:14Z"
+        "published_at": "2026-12-25T20:38:10Z"
       },
       "next_queued_longform": {
         "id": "0766",
@@ -566,12 +566,7 @@
         "words": 2203,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-gardenromans15v9",
-        "scripture": "Romans 15:9",
-        "target_window_utc": "09:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-25",
@@ -661,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENROMANS15V9",
+      "slug": "short-gardenromans15v9-thanksgiving-prayer",
+      "file": "short-gardenromans15v9-thanksgiving-prayer.md",
+      "title": "Pray This Romans 15:9 Prayer of Thanksgiving | You Are Welcomed #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T20:38:10Z",
+      "youtube_video_id": "vmOL9roBhKc",
+      "watch_url": "https://www.youtube.com/shorts/vmOL9roBhKc",
+      "youtu_be_url": "https://youtu.be/vmOL9roBhKc",
+      "shorts_url": "https://www.youtube.com/shorts/vmOL9roBhKc",
+      "studio_url": "https://studio.youtube.com/video/vmOL9roBhKc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vmOL9roBhKc/hqdefault.jpg",
+      "thumb_text": "ROMANS 15:9 \u00b7 GLORIFY GOD",
+      "thumbnail_pending": true,
+      "duration_label": "49s",
+      "words": 652
+    },
     {
       "id": "2089",
       "slug": "when-you-weep-before-the-lord-isaiah-38-3",
@@ -52342,6 +52361,32 @@
         "words": 1297
       },
       {
+        "id": "0772",
+        "slug": "finding-strength-in-the-assembly-psalm-22-25",
+        "file": "0772-finding-strength-in-the-assembly-psalm-22-25.md",
+        "title": "Finding Strength in the Assembly: Psalm 22:25 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1583
+      },
+      {
+        "id": "0773",
+        "slug": "thanks-among-many-people-psalm-35-18-the-praise-garden",
+        "file": "0773-thanks-among-many-people-psalm-35-18-the-praise-garden.md",
+        "title": "Thanks Among Many People: Psalm 35:18 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1260
+      },
+      {
         "id": "0850",
         "slug": "when-you-need-strength-for-the-road-ahead-psalm-18-32",
         "file": "0850-when-you-need-strength-for-the-road-ahead-psalm-18-32.md",
@@ -53734,17 +53779,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-gardenromans15v9",
-        "file": "0000-short-gardenromans15v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Romans 15:9",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
       {
         "short": "short-middayromans16v6",
         "file": "0000-short-middayromans16v6.yml",
