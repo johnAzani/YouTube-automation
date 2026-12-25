@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:59:35Z",
+  "generated_at": "2026-12-25T14:49:29Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2132,
-    "published_longform": 730,
-    "published_shorts": 1402,
-    "public_total": 2130,
-    "queued_longform": 105,
-    "queued_shorts": 18,
+    "published_total": 2134,
+    "published_longform": 731,
+    "published_shorts": 1403,
+    "public_total": 2132,
+    "queued_longform": 106,
+    "queued_shorts": 17,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -625,23 +625,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 196,
-        "published_longform": 65,
-        "published_shorts": 131,
+        "published_total": 198,
+        "published_longform": 66,
+        "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 196,
-        "queued_longform": 12,
+        "public_total": 198,
+        "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPROVERBS18V13",
-        "title": "Pray This Proverbs 18:13 Prayer for God's Guidance | Before You Respond In Haste #Shorts",
-        "format": "short",
-        "youtube_video_id": "-DxiDNMmvlM",
-        "watch_url": "https://www.youtube.com/shorts/-DxiDNMmvlM",
+        "id": "0866",
+        "title": "Finding Grace in Sight of All: Proverbs 3:4 | The Guided Path",
+        "format": "longform",
+        "youtube_video_id": "yvWT8KzPWf4",
+        "watch_url": "https://youtu.be/yvWT8KzPWf4",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T10:10:53Z"
+        "published_at": "2026-12-25T14:48:19Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -649,12 +649,7 @@
         "words": 792,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedromans14v19",
-        "scripture": "Romans 14:19",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-25",
@@ -681,6 +676,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "0866",
+      "slug": "when-you-need-gods-favor-and-wisdom-proverbs-3-4",
+      "file": "0866-when-you-need-gods-favor-and-wisdom-proverbs-3-4.md",
+      "title": "Finding Grace in Sight of All: Proverbs 3:4 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T14:48:19Z",
+      "youtube_video_id": "yvWT8KzPWf4",
+      "watch_url": "https://youtu.be/yvWT8KzPWf4",
+      "youtu_be_url": "https://youtu.be/yvWT8KzPWf4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yvWT8KzPWf4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yvWT8KzPWf4/hqdefault.jpg",
+      "thumb_text": "FIND FAVOUR",
+      "thumbnail_pending": false,
+      "duration_label": "8m 43s",
+      "words": 1328
+    },
+    {
+      "id": "SHORT-GUIDEDROMANS14V19",
+      "slug": "short-guidedromans14v19-guidance-prayer",
+      "file": "short-guidedromans14v19-guidance-prayer.md",
+      "title": "Pray This Romans 14:19 Prayer for God's Guidance | When Friction Remains #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T14:02:26Z",
+      "youtube_video_id": "6E_oiHf7bdA",
+      "watch_url": "https://www.youtube.com/shorts/6E_oiHf7bdA",
+      "youtu_be_url": "https://youtu.be/6E_oiHf7bdA",
+      "shorts_url": "https://www.youtube.com/shorts/6E_oiHf7bdA",
+      "studio_url": "https://studio.youtube.com/video/6E_oiHf7bdA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6E_oiHf7bdA/hqdefault.jpg",
+      "thumb_text": "WHEN FRICTION ARISES \u00b7 SEEK GOD'S WISDOM",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 636
+    },
     {
       "id": "SHORT-SHIELDJOHN17V12",
       "slug": "short-shieldjohn17v12-protection-prayer",
@@ -52061,19 +52104,6 @@
         "words": 792
       },
       {
-        "id": "0866",
-        "slug": "when-you-need-gods-favor-and-wisdom-proverbs-3-4",
-        "file": "0866-when-you-need-gods-favor-and-wisdom-proverbs-3-4.md",
-        "title": "Finding Grace in Sight of All: Proverbs 3:4 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1328
-      },
-      {
         "id": "0867",
         "slug": "when-you-need-a-teachable-heart-psalm-25-9-the-guided-path",
         "file": "0867-when-you-need-a-teachable-heart-psalm-25-9-the-guided-path.md",
@@ -52202,6 +52232,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1071
+      },
+      {
+        "id": "0877",
+        "slug": "preparing-the-heart-to-learn-ezra-7-10",
+        "file": "0877-preparing-the-heart-to-learn-ezra-7-10.md",
+        "title": "Preparing the Heart to Learn: Ezra 7:10 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 961
+      },
+      {
+        "id": "0878",
+        "slug": "restraint-of-speech-before-the-answer-proverbs-18-13",
+        "file": "0878-restraint-of-speech-before-the-answer-proverbs-18-13.md",
+        "title": "Restraint of Speech Before the Answer: Proverbs 18:13",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1821
       },
       {
         "id": "0958",
@@ -53240,17 +53296,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedromans14v19",
-        "file": "0000-short-guidedromans14v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Romans 14:19",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-healingproverbs13v12",

@@ -2,7 +2,7 @@
 id: 0866
 title: "Finding Grace in Sight of All: Proverbs 3:4 | The Guided Path"
 slug: when-you-need-gods-favor-and-wisdom-proverbs-3-4
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need God's Favor and Wisdom: Proverbs 3:4 | The Guided Path"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-25"
+published_at: "2026-12-25T14:48:19Z"
+youtube_video_id: "yvWT8KzPWf4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26f2a6159d77d93fa856a69246c2eb88032608899f1e2902644134a269bd2d68", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:accfb7d7182af9599de154fbc545fbc34a622ff1bc2929fcc7ed902775da291a", "sha256:b58bd5edb97eba46c8a0382ba7bf5fa1d116d6c25db810f6ef038eaa49002a9a", "sha256:d33bf09e084d1c510bbbd3aa6db4735147df95f04f6e26c16d2279db5970c955", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "url:00fe349a597f2e99d797c7c2d82730db5ad7bfdb827e86624ce31ddf6dfeac3e", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70", "url:7b6b98d350c9362da3366836bb141728d44dd185f5d8c80a2321f7f8dc750b24", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:deace6ee7079acb1ce3907c4ae560ed7ca47c8b85edda8e3b588170cb1e86621"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 522.58
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_57b3389d0c5214fd.mp4"
+thumbnail_backdrop_id: "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
