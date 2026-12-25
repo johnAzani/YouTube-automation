@@ -1,0 +1,309 @@
+{
+  "key": "short-middayjohn6v27",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "TIRED OF STRIVING",
+    "RECEIVE HIS PEACE"
+  ],
+  "poster": [
+    "TIRED OF",
+    "STRIVING AT NOON",
+    "RECEIVE",
+    "HIS TRUE REST"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "sunlit empty wooden desk noon light window shadow",
+    "open notebook on wooden table midday sunlight",
+    "golden sunlight falling on simple loaf of bread table",
+    "warm sunlight streaming through office window quiet midday",
+    "peaceful indoor sunlit chair beside window midday calm",
+    "calm sunbeam on open Bible on wooden table midday"
+  ],
+  "scenes": [
+    {
+      "a": "You have worked all morning without rest.",
+      "img": "short-middayjohn6v27-scene-01.jpg",
+      "kicker": "WORKING WITHOUT REST",
+      "sub": "THE MIDDAY STRIFE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Yet what you chase today",
+      "img": "short-middayjohn6v27-scene-02.jpg",
+      "kicker": "UNSATISFIED TOIL",
+      "sub": "WHAT TRULY ENDURES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Labor not for the meat",
+      "img": "short-middayjohn6v27-scene-03.jpg",
+      "kicker": "BREAD THAT ENDURES",
+      "sub": "JOHN 6:27",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, we spend our strength",
+      "img": "short-middayjohn6v27-scene-04.jpg",
+      "kicker": "MIDDAY SURRENDER",
+      "sub": "SEEKING HIS PROMISE",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Forgive our frantic striving,",
+      "img": "short-middayjohn6v27-scene-05.jpg",
+      "kicker": "QUIET CONFIDENCE",
+      "sub": "RESTING IN HIS GIFT",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.45
+      ]
+    },
+    {
+      "a": "Give us quiet hearts",
+      "img": "short-middayjohn6v27-scene-06.jpg",
+      "kicker": "PEACE AT NOON",
+      "sub": "STRENGTH RENEWED",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You have worked all morning without rest."
+    ],
+    [
+      3,
+      8,
+      "Yet what you chase today cannot satisfy your deep hunger. Hear the word of the Lord:"
+    ],
+    [
+      8,
+      22,
+      "Labor not for the meat which perisheth, but for that meat which endureth unto everlasting life, which the Son of man shall give unto you: for him hath God the Father sealed."
+    ],
+    [
+      22,
+      28,
+      "Lord, we spend our strength on things that spoil before evening."
+    ],
+    [
+      28,
+      36,
+      "Forgive our frantic striving, and feed our souls with the bread that outlasts this shifting world."
+    ],
+    [
+      36,
+      42,
+      "Give us quiet hearts at this desk, trusting Your gift above our toil."
+    ],
+    [
+      42,
+      48,
+      "Amen. Breathe now, even if you have worked all morning without rest."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU HAVE WORKED",
+        "ALL MORNING",
+        "WITHOUT REST"
+      ],
+      [
+        "WORKED",
+        "REST"
+      ],
+      "JOHN 6 : 27"
+    ],
+    [
+      3,
+      8,
+      [
+        "WHAT YOU CHASE TODAY",
+        "CANNOT SATISFY YOUR HUNGER",
+        "HEAR THE WORD"
+      ],
+      [
+        "CANNOT",
+        "SATISFY"
+      ],
+      "JOHN 6 : 27"
+    ],
+    [
+      8,
+      22,
+      [
+        "LABOR NOT FOR MEAT",
+        "WHICH PERISHETH",
+        "BUT FOR THAT MEAT",
+        "WHICH ENDURETH UNTO LIFE",
+        "THE SON OF MAN SHALL GIVE"
+      ],
+      [
+        "LABOR NOT",
+        "ENDURETH",
+        "EVERLASTING LIFE"
+      ],
+      "JOHN 6 : 27"
+    ],
+    [
+      22,
+      28,
+      [
+        "WE SPEND OUR STRENGTH",
+        "ON THINGS THAT SPOIL",
+        "BEFORE EVENING"
+      ],
+      [
+        "SPEND",
+        "STRENGTH"
+      ],
+      "JOHN 6 : 27"
+    ],
+    [
+      28,
+      36,
+      [
+        "FORGIVE OUR FRANTIC STRIVING",
+        "FEED OUR SOULS WITH BREAD",
+        "THAT OUTLASTS THIS WORLD"
+      ],
+      [
+        "FORGIVE",
+        "BREAD"
+      ],
+      "JOHN 6 : 27"
+    ],
+    [
+      36,
+      42,
+      [
+        "GIVE US QUIET HEARTS",
+        "AT THIS DESK",
+        "TRUSTING YOUR GIFT"
+      ],
+      [
+        "QUIET HEARTS",
+        "GIFT"
+      ],
+      "JOHN 6 : 27"
+    ],
+    [
+      42,
+      48,
+      [
+        "AMEN BREATHE NOW",
+        "EVEN IF YOU WORKED",
+        "WITHOUT REST"
+      ],
+      [
+        "BREATHE",
+        "REST"
+      ],
+      "JOHN 6 : 27"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You have worked all morning without rest.",
+      "kind": "phrase",
+      "words": [
+        "WITHOUT",
+        "REST"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "satisfy your deep hunger.",
+      "kind": "phrase",
+      "words": [
+        "DEEP",
+        "HUNGER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Labor not for the meat which perisheth,",
+      "kind": "phrase",
+      "words": [
+        "LABOR",
+        "NOT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "meat which endureth unto everlasting life,",
+      "kind": "phrase",
+      "words": [
+        "EVERLASTING",
+        "LIFE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Forgive our frantic striving,",
+      "kind": "phrase",
+      "words": [
+        "FRANTIC",
+        "STRIVING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "trusting Your gift above our toil.",
+      "kind": "phrase",
+      "words": [
+        "YOUR",
+        "GIFT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Breathe now,",
+      "kind": "phrase",
+      "words": [
+        "BREATHE",
+        "NOW"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "John 6:27",
+  "scripture_translation": "kjv"
+}
