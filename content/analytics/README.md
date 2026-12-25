@@ -22,7 +22,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 **Counted: 8.6 hours (20.7% of all watch hours read).**
 
-The threshold asks 103 hours a day for the 38 days left before it doubles; the channels run at 1.6 a day.
+The threshold asks 106 hours a day for the 37 days left before it doubles; the channels run at 1.6 a day.
 
 **Release length: 8 minutes.** the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that
 
@@ -36,7 +36,7 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 270 | 5,438 | 0% |
+| hook | 277 | 5,438 | 0% |
 | quiet | 58 | 1,068 | 0% |
 | poster | 27 | 700 | 0% |
 
@@ -195,7 +195,7 @@ Of 11,142 plays across the 50 most-viewed videos, **3,581 were engaged views** â
 Only matched public Shorts in the top lists. Age, topic and selection can skew these results. A dash means unavailable, not zero.
 Too few examples to compare: wait for at least 10 Shorts per opening.
 
-Thumbnails, 2026-10-15 to 2026-12-23 (64 days of YouTube's daily reach files): shown 28,568 times; the click rate could not be settled from the file.
+Thumbnails, 2026-10-15 to 2026-12-23 (62 days of YouTube's daily reach files): shown 28,484 times; the click rate could not be settled from the file.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
