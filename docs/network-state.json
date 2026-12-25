@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:54:29Z",
+  "generated_at": "2026-12-25T19:59:49Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2142,
+    "published_total": 2143,
     "published_longform": 733,
-    "published_shorts": 1409,
-    "public_total": 2140,
+    "published_shorts": 1410,
+    "public_total": 2141,
     "queued_longform": 123,
-    "queued_shorts": 8,
+    "queued_shorts": 7,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 220,
+        "published_total": 221,
         "published_longform": 82,
-        "published_shorts": 138,
+        "published_shorts": 139,
         "thumbnail_pending": 0,
-        "public_total": 220,
+        "public_total": 221,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "2041",
-        "title": "The Quiet Labour of the Afternoon Hours: 1 Thessalonians 4:11",
-        "format": "longform",
-        "youtube_video_id": "9pJZyczs280",
-        "watch_url": "https://youtu.be/9pJZyczs280",
+        "id": "SHORT-MIDDAYPROVERBS27V23",
+        "title": "Say This Proverbs 27:23 Prayer for Strength at Noon | Your Attention Pulls Away #Shorts",
+        "format": "short",
+        "youtube_video_id": "SL_Y0srb3VU",
+        "watch_url": "https://www.youtube.com/shorts/SL_Y0srb3VU",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T15:55:08Z"
+        "published_at": "2026-12-25T19:58:30Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -184,8 +184,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayproverbs27v23",
-        "scripture": "Proverbs 27:23",
+        "short": "short-middayromans16v6",
+        "scripture": "Romans 16:6",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -661,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPROVERBS27V23",
+      "slug": "short-middayproverbs27v23-midday-prayer",
+      "file": "short-middayproverbs27v23-midday-prayer.md",
+      "title": "Say This Proverbs 27:23 Prayer for Strength at Noon | Your Attention Pulls Away #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T19:58:30Z",
+      "youtube_video_id": "SL_Y0srb3VU",
+      "watch_url": "https://www.youtube.com/shorts/SL_Y0srb3VU",
+      "youtu_be_url": "https://youtu.be/SL_Y0srb3VU",
+      "shorts_url": "https://www.youtube.com/shorts/SL_Y0srb3VU",
+      "studio_url": "https://studio.youtube.com/video/SL_Y0srb3VU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SL_Y0srb3VU/hqdefault.jpg",
+      "thumb_text": "TEND WHAT \u00b7 IS IN",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 648
+    },
     {
       "id": "SHORT-MIDNIGHTLUKE2V37",
       "slug": "short-midnightluke2v37-midnight-prayer",
@@ -53683,17 +53707,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-middayproverbs27v23",
-        "file": "0000-short-middayproverbs27v23.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 27:23",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayromans16v6",
