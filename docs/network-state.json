@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:13:32Z",
+  "generated_at": "2026-12-25T00:52:01Z",
   "monitor_generated_at": "2026-12-24T21:00:11.670344+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2112,
-    "published_longform": 726,
+    "published_total": 2113,
+    "published_longform": 727,
     "published_shorts": 1386,
-    "public_total": 2110,
+    "public_total": 2111,
     "queued_longform": 89,
-    "queued_shorts": 29,
+    "queued_shorts": 30,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 240,
-        "published_longform": 84,
+        "published_total": 241,
+        "published_longform": 85,
         "published_shorts": 156,
         "thumbnail_pending": 0,
-        "public_total": 239,
+        "public_total": 240,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MORNINGMARK16V2",
-        "title": "Say This Mark 16:2 Prayer for Fresh Start at Sunrise | Stepping Into Heavy Morning #Shorts",
-        "format": "short",
-        "youtube_video_id": "-I7xcn1T7uI",
-        "watch_url": "https://www.youtube.com/shorts/-I7xcn1T7uI",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T21:06:15Z"
+        "id": "1018",
+        "title": "Strength to Wait Upon Him: Psalm 59:9-10 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "BTh1ewgHVMk",
+        "watch_url": "https://youtu.be/BTh1ewgHVMk",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T00:50:31Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1018",
+      "slug": "strength-to-wait-upon-him-psalm-59-9-10",
+      "file": "1018-strength-to-wait-upon-him-psalm-59-9-10.md",
+      "title": "Strength to Wait Upon Him: Psalm 59:9-10 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T00:50:31Z",
+      "youtube_video_id": "BTh1ewgHVMk",
+      "watch_url": "https://youtu.be/BTh1ewgHVMk",
+      "youtu_be_url": "https://youtu.be/BTh1ewgHVMk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/BTh1ewgHVMk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/BTh1ewgHVMk/hqdefault.jpg",
+      "thumb_text": "GOD IS MY DEFENCE",
+      "thumbnail_pending": false,
+      "duration_label": "12m 01s",
+      "words": 1801
+    },
     {
       "id": "0672",
       "slug": "when-you-need-gods-deliverance-1-chronicles-16-35",
@@ -51734,19 +51758,6 @@
         "words": 793
       },
       {
-        "id": "1018",
-        "slug": "strength-to-wait-upon-him-psalm-59-9-10",
-        "file": "1018-strength-to-wait-upon-him-psalm-59-9-10.md",
-        "title": "Strength to Wait Upon Him: Psalm 59:9-10 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1801
-      },
-      {
         "id": "1019",
         "slug": "staying-awake-in-the-early-hours-mark-13-35",
         "file": "1019-staying-awake-in-the-early-hours-mark-13-35.md",
@@ -52319,6 +52330,19 @@
         "words": 993
       },
       {
+        "id": "2021",
+        "slug": "carrying-the-ark-at-dawn-joshua-6-12",
+        "file": "2021-carrying-the-ark-at-dawn-joshua-6-12.md",
+        "title": "Carrying the Ark at Dawn: Joshua 6:12 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 908
+      },
+      {
         "id": "2038",
         "slug": "labouring-alongside-the-maker-1-corinthians-3-9",
         "file": "2038-labouring-alongside-the-maker-1-corinthians-3-9.md",
@@ -52815,6 +52839,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-morningjoshua6v12",
+        "file": "2021-short-morningjoshua6v12.yml",
+        "companion_longform_id": "2021",
+        "scripture": "Joshua 6:12",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
       },
       {
         "short": "short-healingjob2v13",

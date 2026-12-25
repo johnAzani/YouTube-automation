@@ -2,7 +2,7 @@
 id: '1018'
 title: 'Strength to Wait Upon Him: Psalm 59:9-10 | The Morning Altar'
 slug: strength-to-wait-upon-him-psalm-59-9-10
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T00:50:31Z"
+youtube_video_id: "BTh1ewgHVMk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:33ee723e82cb131a987f0119c8314f325e2cdfd03f284fa133f599de6d4810d7", "sha256:3a027ec0843ff22a842f2ebf61e96b39d6dc42a8d7054db14f357d8544398357", "sha256:3fef9b6d83b17340195b94d1f8f9900bd41ded67bc6bc7d0bea614fdd67e5086", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:9c15e195840edc978ae73873a0fbed2914e814085a2d64afcb80519db872b180", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "url:618c4da6c56ea061fccd57a1bdf7bc4edc1963cab7dc9f402dfce4a1f04e5a15", "url:7fc74c2c7155f6fc51ee5a330acb2f3c7ea2a90bf144bc5da3221fc28d63b1c7", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:a63f53d2282cf6125d966b9a7f1c7c9e2071ee43baea5187bb1e9ffea80d523d", "url:b789ec6b90d7170b08881561805de9d70bf84d11c626c586fbe6426eb2d5b1f2", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 720.78
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7628781fae9c7ad0.mp4"
+thumbnail_backdrop_id: "url:a63f53d2282cf6125d966b9a7f1c7c9e2071ee43baea5187bb1e9ffea80d523d"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer
