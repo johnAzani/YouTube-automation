@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:50:03Z",
+  "generated_at": "2026-12-25T20:52:10Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2148,
-    "published_longform": 736,
+    "published_total": 2149,
+    "published_longform": 737,
     "published_shorts": 1412,
-    "public_total": 2146,
-    "queued_longform": 131,
+    "public_total": 2147,
+    "queued_longform": 132,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 244,
-        "published_longform": 86,
+        "published_total": 245,
+        "published_longform": 87,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 243,
-        "queued_longform": 19,
+        "public_total": 244,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MORNINGRUTH2V7",
-        "title": "Say This Ruth 2:7 Prayer for Fresh Start at Sunrise | Working Since The First Light #Shorts",
-        "format": "short",
-        "youtube_video_id": "yRet2UpSq84",
-        "watch_url": "https://www.youtube.com/shorts/yRet2UpSq84",
+        "id": "1114",
+        "title": "When Your Soul Needs Worship: Job 38:7 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "dWLNpp6Q1To",
+        "watch_url": "https://youtu.be/dWLNpp6Q1To",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T14:59:26Z"
+        "published_at": "2026-12-25T20:50:40Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1114",
+      "slug": "when-your-soul-needs-worship-job-38-7",
+      "file": "1114-when-your-soul-needs-worship-job-38-7.md",
+      "title": "When Your Soul Needs Worship: Job 38:7 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T20:50:40Z",
+      "youtube_video_id": "dWLNpp6Q1To",
+      "watch_url": "https://youtu.be/dWLNpp6Q1To",
+      "youtu_be_url": "https://youtu.be/dWLNpp6Q1To",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/dWLNpp6Q1To/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dWLNpp6Q1To/hqdefault.jpg",
+      "thumb_text": "THE MORNING STARS SANG",
+      "thumbnail_pending": false,
+      "duration_label": "10m 53s",
+      "words": 1661
+    },
     {
       "id": "1188",
       "slug": "the-bread-that-gives-life-to-the-world-john-633-the-provision-table",
@@ -52740,19 +52764,6 @@
         "words": 1392
       },
       {
-        "id": "1114",
-        "slug": "when-your-soul-needs-worship-job-38-7",
-        "file": "1114-when-your-soul-needs-worship-job-38-7.md",
-        "title": "When Your Soul Needs Worship: Job 38:7 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1661
-      },
-      {
         "id": "1115",
         "slug": "the-first-thing-we-did-acts-5-21",
         "file": "1115-the-first-thing-we-did-acts-5-21.md",
@@ -53336,6 +53347,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1514
+      },
+      {
+        "id": "2023",
+        "slug": "spices-at-first-light-luke-24-1",
+        "file": "2023-spices-at-first-light-luke-24-1.md",
+        "title": "Spices at First Light: Luke 24:1 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1377
+      },
+      {
+        "id": "2024",
+        "slug": "when-you-stand-on-the-shore-waiting",
+        "file": "2024-when-you-stand-on-the-shore-waiting.md",
+        "title": "When You Stand on the Shore Waiting: John 21:4 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1012
       },
       {
         "id": "2038",
