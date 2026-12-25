@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:54:48Z",
+  "generated_at": "2026-12-25T09:55:12Z",
   "monitor_generated_at": "2026-12-25T03:03:28.239327+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2115,
+    "published_total": 2116,
     "published_longform": 727,
-    "published_shorts": 1388,
-    "public_total": 2113,
+    "published_shorts": 1389,
+    "public_total": 2114,
     "queued_longform": 93,
-    "queued_shorts": 31,
+    "queued_shorts": 30,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 212,
+        "published_total": 213,
         "published_longform": 72,
-        "published_shorts": 140,
-        "thumbnail_pending": 211,
-        "public_total": 212,
+        "published_shorts": 141,
+        "thumbnail_pending": 212,
+        "public_total": 213,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "1136",
-        "title": "Waiting in the Dark When God Is Silent: Isaiah 8:17",
-        "format": "longform",
-        "youtube_video_id": "Q-VArIxV7Ds",
-        "watch_url": "https://youtu.be/Q-VArIxV7Ds",
+        "id": "SHORT-MIDNIGHTISAIAH9V7",
+        "title": "Pray This Isaiah 9:7 Midnight Prayer | That Question Lingers #Shorts",
+        "format": "short",
+        "youtube_video_id": "WwPsKK3gZMc",
+        "watch_url": "https://www.youtube.com/shorts/WwPsKK3gZMc",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T00:03:36Z"
+        "published_at": "2026-12-25T09:53:57Z"
       },
       "next_queued_longform": {
         "id": "1137",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightisaiah9v7",
-        "scripture": "Isaiah 9:7",
+        "short": "short-midnightjudges7v9",
+        "scripture": "Judges 7:9",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTISAIAH9V7",
+      "slug": "short-midnightisaiah9v7-midnight-prayer",
+      "file": "short-midnightisaiah9v7-midnight-prayer.md",
+      "title": "Pray This Isaiah 9:7 Midnight Prayer | That Question Lingers #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T09:53:57Z",
+      "youtube_video_id": "WwPsKK3gZMc",
+      "watch_url": "https://www.youtube.com/shorts/WwPsKK3gZMc",
+      "youtu_be_url": "https://youtu.be/WwPsKK3gZMc",
+      "shorts_url": "https://www.youtube.com/shorts/WwPsKK3gZMc",
+      "studio_url": "https://studio.youtube.com/video/WwPsKK3gZMc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/WwPsKK3gZMc/hqdefault.jpg",
+      "thumb_text": "CHRISTMAS EVE \u00b7 THE DAWN",
+      "thumbnail_pending": true,
+      "duration_label": "52s",
+      "words": 641
+    },
     {
       "id": "SHORT-FAMILYRUTH2V11",
       "slug": "short-familyruth2v11-household-prayer",
@@ -52785,17 +52809,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightisaiah9v7",
-        "file": "0000-short-midnightisaiah9v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 9:7",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightjudges7v9",
