@@ -2,7 +2,7 @@
 id: '1137'
 title: 'The Watchmen Shall Cry Arise: Jeremiah 31:6 | The Midnight Watch'
 slug: the-watchmen-shall-cry-arise-jeremiah-31-6
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -76,6 +76,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T21:51:20Z"
+youtube_video_id: "M8VM-IbsETc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:38aee152edb4b3406031424103bb9966ee6e11d7158e0a125efbf3c7fc1b3854", "sha256:551698b20902ce97e972328d2b5b7e3e18f763a6856dd0f5903152c44fd95039", "sha256:67c9f5744f05ad796e5e7efe2698014c8a86186a43c7a8389cf9ef6a092c8b95", "sha256:703bd912e79064ba852c42c387f2051f17245d6c21ac641be3b49401bb3c3a30", "sha256:9efed90b8e8d39a9df28b979fddd4b423ba80cf5b55a3dc8ca1f1bd6dd0f6ff8", "sha256:d80aacaba1c5ac3bace7299ca1494bbdae2ae0f251594b4c8b56d60cf9a7e2e0", "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07", "url:84d49205a458583a45f7cf859aba27b329f6a65c5a05a2ad2d544ff8b6158354", "url:d344a507da8bd591c7c7e03d22f20bb05a30d9c461fd923c1cf08255a92027e3", "url:e2d44e708067bd9f5ae8623c51b78745c8ecaecbf031c8b17235284498a2f94b", "url:e5b0d57fe123c391a47b3b46c9b47f28370a65ac1a76eefdd253a71689bb7c9d", "url:fbc1ee691c41dafc59af2741c628bcc9ec7cab27fcd8da575ed6f4b96ad7b86b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 477.7
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Awakening of the Watch

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:58:27Z",
+  "generated_at": "2026-12-25T21:52:55Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2149,
-    "published_longform": 737,
+    "published_total": 2150,
+    "published_longform": 738,
     "published_shorts": 1412,
-    "public_total": 2147,
-    "queued_longform": 135,
+    "public_total": 2148,
+    "queued_longform": 136,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -227,28 +227,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 215,
-        "published_longform": 72,
+        "published_total": 216,
+        "published_longform": 73,
         "published_shorts": 143,
-        "thumbnail_pending": 214,
-        "public_total": 215,
-        "queued_longform": 14,
+        "thumbnail_pending": 215,
+        "public_total": 216,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTLUKE2V37",
-        "title": "Who Prays At Night? | Pray This Luke 2:37 Midnight Prayer #Shorts",
-        "format": "short",
-        "youtube_video_id": "UUaO_nV4FgI",
-        "watch_url": "https://www.youtube.com/shorts/UUaO_nV4FgI",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T17:21:40Z"
-      },
-      "next_queued_longform": {
         "id": "1137",
         "title": "The Watchmen Shall Cry Arise: Jeremiah 31:6 | The Midnight Watch",
-        "words": 1235,
+        "format": "longform",
+        "youtube_video_id": "M8VM-IbsETc",
+        "watch_url": "https://youtu.be/M8VM-IbsETc",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T21:51:20Z"
+      },
+      "next_queued_longform": {
+        "id": "1138",
+        "title": "Hope for Your Heaviest Midnight Hours: Psalm 6:6 | The Midnight Watch",
+        "words": 905,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1137",
+      "slug": "the-watchmen-shall-cry-arise-jeremiah-31-6",
+      "file": "1137-the-watchmen-shall-cry-arise-jeremiah-31-6.md",
+      "title": "The Watchmen Shall Cry Arise: Jeremiah 31:6 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T21:51:20Z",
+      "youtube_video_id": "M8VM-IbsETc",
+      "watch_url": "https://youtu.be/M8VM-IbsETc",
+      "youtu_be_url": "https://youtu.be/M8VM-IbsETc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/M8VM-IbsETc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/M8VM-IbsETc/hqdefault.jpg",
+      "thumb_text": "ARISE YE AND GO",
+      "thumbnail_pending": true,
+      "duration_label": "7m 58s",
+      "words": 1235
+    },
     {
       "id": "1114",
       "slug": "when-your-soul-needs-worship-job-38-7",
@@ -52933,19 +52957,6 @@
         "words": 1487
       },
       {
-        "id": "1137",
-        "slug": "the-watchmen-shall-cry-arise-jeremiah-31-6",
-        "file": "1137-the-watchmen-shall-cry-arise-jeremiah-31-6.md",
-        "title": "The Watchmen Shall Cry Arise: Jeremiah 31:6 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1235
-      },
-      {
         "id": "1138",
         "slug": "hope-for-your-heaviest-midnight-hours",
         "file": "1138-hope-for-your-heaviest-midnight-hours.md",
@@ -53607,6 +53618,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1793
+      },
+      {
+        "id": "2059",
+        "slug": "praying-for-a-friend-in-the-dark-2-timothy-1-3-the-midnight-watch",
+        "file": "2059-praying-for-a-friend-in-the-dark-2-timothy-1-3-the-midnight-watch.md",
+        "title": "Praying for a Friend in the Dark: 2 Timothy 1:3 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1179
+      },
+      {
+        "id": "2060",
+        "slug": "a-night-to-remember-exodus-12-42-the-midnight-watch",
+        "file": "2060-a-night-to-remember-exodus-12-42-the-midnight-watch.md",
+        "title": "A Night to Remember: Exodus 12:42 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1704
       },
       {
         "id": "2067",
