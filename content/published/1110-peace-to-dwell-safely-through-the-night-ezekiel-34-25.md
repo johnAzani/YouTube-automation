@@ -2,7 +2,7 @@
 id: '1110'
 title: 'Peace to Dwell Safely Through the Night: Ezekiel 34:25'
 slug: peace-to-dwell-safely-through-the-night-ezekiel-34-25
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T20:45:54Z"
+youtube_video_id: "SRw6bPjI_uM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:036b6b509fe737a72ba531ed8ae27ef445673a25803d0caf619359b7050968b3", "sha256:54ee4a95a0b45dc62e26a390471aef3e606bbf165a82e4af06bfddbefd0df903", "sha256:7644327a5c356c015e9a084323b002bb779b6a084c418a7ef97cf6268b2461fb", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:b29591ec8d7ad8041501c2a3e2b0ed8fb4e9c85c9b6b311897bb1e34b7ad4a81", "sha256:da0099e83d8fe4b9542567bed5fa850a8858211e8a0a6361565221ff34e9cca7", "url:2358c55f1a5f29b58ddf8ad1663a94fa5446e17d4bba65aa9342ed9512bff038", "url:2b4b2179883cd26f7f6600fb64962db60bfa70b04c7c77638d2a27109a717e63", "url:7287b508559616d354bb1a5717129b51a8128071f68bfc304859f26736ea381a", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:d06eb04939cdd679e2f96cbb4b8634fdc4e6c50557960903853a2658afe578f1", "url:e39be1369385057c2e72e7fe4dfcd533296391b819b2f0faec8c0e13be570583"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 595.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d18e3322f3a8b11f.mp4"
+thumbnail_backdrop_id: "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Surrender

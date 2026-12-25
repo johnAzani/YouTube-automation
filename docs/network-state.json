@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:43:01Z",
+  "generated_at": "2026-12-25T20:47:09Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2146,
-    "published_longform": 734,
+    "published_total": 2147,
+    "published_longform": 735,
     "published_shorts": 1412,
-    "public_total": 2144,
-    "queued_longform": 129,
+    "public_total": 2145,
+    "queued_longform": 130,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 234,
-        "published_longform": 78,
+        "published_total": 235,
+        "published_longform": 79,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 233,
-        "queued_longform": 17,
+        "public_total": 234,
+        "queued_longform": 18,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-ROMANS5V1",
-        "title": "Say This Romans 5:1 Prayer Before You Sleep | The Mistakes Of Today Weigh On You #Shorts",
-        "format": "short",
-        "youtube_video_id": "u-gxPiM95-Q",
-        "watch_url": "https://www.youtube.com/shorts/u-gxPiM95-Q",
+        "id": "1110",
+        "title": "Peace to Dwell Safely Through the Night: Ezekiel 34:25",
+        "format": "longform",
+        "youtube_video_id": "SRw6bPjI_uM",
+        "watch_url": "https://youtu.be/SRw6bPjI_uM",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T17:21:00Z"
+        "published_at": "2026-12-25T20:45:54Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1110",
+      "slug": "peace-to-dwell-safely-through-the-night-ezekiel-34-25",
+      "file": "1110-peace-to-dwell-safely-through-the-night-ezekiel-34-25.md",
+      "title": "Peace to Dwell Safely Through the Night: Ezekiel 34:25",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T20:45:54Z",
+      "youtube_video_id": "SRw6bPjI_uM",
+      "watch_url": "https://youtu.be/SRw6bPjI_uM",
+      "youtu_be_url": "https://youtu.be/SRw6bPjI_uM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/SRw6bPjI_uM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/SRw6bPjI_uM/hqdefault.jpg",
+      "thumb_text": "DWELL SAFELY",
+      "thumbnail_pending": false,
+      "duration_label": "9m 55s",
+      "words": 1452
+    },
     {
       "id": "SHORT-SHIELDPSALM64V1",
       "slug": "short-shieldpsalm64v1-protection-prayer",
@@ -52653,19 +52677,6 @@
         "words": 793
       },
       {
-        "id": "1110",
-        "slug": "peace-to-dwell-safely-through-the-night-ezekiel-34-25",
-        "file": "1110-peace-to-dwell-safely-through-the-night-ezekiel-34-25.md",
-        "title": "Peace to Dwell Safely Through the Night: Ezekiel 34:25",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1452
-      },
-      {
         "id": "1111",
         "slug": "rest-for-your-weary-heart-psalm-16-9",
         "file": "1111-rest-for-your-weary-heart-psalm-16-9.md",
@@ -53236,6 +53247,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1958
+      },
+      {
+        "id": "2007",
+        "slug": "finding-rest-for-your-weary-soul",
+        "file": "2007-finding-rest-for-your-weary-soul.md",
+        "title": "Stopping the Busy Cycle of Your Mind: Exodus 20:11 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1196
+      },
+      {
+        "id": "2008",
+        "slug": "the-gift-of-ending-the-days-labor-genesis-2-2",
+        "file": "2008-the-gift-of-ending-the-days-labor-genesis-2-2.md",
+        "title": "The Gift of Ending the Day's Labor: Genesis 2:2 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1306
       },
       {
         "id": "2019",
