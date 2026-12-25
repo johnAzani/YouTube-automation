@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:03:35Z",
+  "generated_at": "2026-12-25T10:03:49Z",
   "monitor_generated_at": "2026-12-25T03:03:28.239327+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2117,
+    "published_total": 2118,
     "published_longform": 727,
-    "published_shorts": 1390,
-    "public_total": 2115,
+    "published_shorts": 1391,
+    "public_total": 2116,
     "queued_longform": 93,
-    "queued_shorts": 27,
+    "queued_shorts": 26,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 204,
+        "published_total": 205,
         "published_longform": 64,
-        "published_shorts": 140,
+        "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 204,
+        "public_total": 205,
         "queued_longform": 8,
         "queued_other": 8,
-        "queued_shorts": 4
+        "queued_shorts": 3
       },
       "latest_video": {
-        "id": "0672",
-        "title": "When You Feel Surrounded: 1 Chronicles 16:35 | The Covenant Shield",
-        "format": "longform",
-        "youtube_video_id": "_uJaYywUdx0",
-        "watch_url": "https://youtu.be/_uJaYywUdx0",
+        "id": "SHORT-SHIELDMATTHEW2V13",
+        "title": "Pray This Matthew 2:13-14 Prayer for Divine Protection | The Silent Flight #Shorts",
+        "format": "short",
+        "youtube_video_id": "V7Ar16Botdw",
+        "watch_url": "https://www.youtube.com/shorts/V7Ar16Botdw",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T00:12:22Z"
+        "published_at": "2026-12-25T10:02:34Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDMATTHEW2V13",
+      "slug": "short-shieldmatthew2v13-protection-prayer",
+      "file": "short-shieldmatthew2v13-protection-prayer.md",
+      "title": "Pray This Matthew 2:13-14 Prayer for Divine Protection | The Silent Flight #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T10:02:34Z",
+      "youtube_video_id": "V7Ar16Botdw",
+      "watch_url": "https://www.youtube.com/shorts/V7Ar16Botdw",
+      "youtu_be_url": "https://youtu.be/V7Ar16Botdw",
+      "shorts_url": "https://www.youtube.com/shorts/V7Ar16Botdw",
+      "studio_url": "https://studio.youtube.com/video/V7Ar16Botdw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/V7Ar16Botdw/hqdefault.jpg",
+      "thumb_text": "MIDNIGHT \u00b7 FLIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 641
+    },
     {
       "id": "SHORT-PROVISIONRUTH2V18",
       "slug": "short-provisionruth2v18-stewardship-prayer",
@@ -52911,17 +52935,6 @@
         "file": "0000-short-shieldjoshua2v6.yml",
         "companion_longform_id": "",
         "scripture": "Joshua 2:6",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldmatthew2v13",
-        "file": "0000-short-shieldmatthew2v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Matthew 2:13-14",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
