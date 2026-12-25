@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:47:09Z",
+  "generated_at": "2026-12-25T20:50:03Z",
   "monitor_generated_at": "2026-12-25T18:52:35.049323+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2147,
-    "published_longform": 735,
+    "published_total": 2148,
+    "published_longform": 736,
     "published_shorts": 1412,
-    "public_total": 2145,
-    "queued_longform": 130,
+    "public_total": 2146,
+    "queued_longform": 131,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -421,28 +421,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 211,
-        "published_longform": 70,
+        "published_total": 212,
+        "published_longform": 71,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 211,
-        "queued_longform": 16,
+        "public_total": 212,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1187",
-        "title": "When You Desire to Share and Serve: Isaiah 58:7 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "SF1sQ4XpBy4",
-        "watch_url": "https://youtu.be/SF1sQ4XpBy4",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T12:31:09Z"
-      },
-      "next_queued_longform": {
         "id": "1188",
         "title": "The Bread That Gives Life to the World: John 6:33",
-        "words": 1347,
+        "format": "longform",
+        "youtube_video_id": "ytn2UixgNko",
+        "watch_url": "https://youtu.be/ytn2UixgNko",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T20:48:48Z"
+      },
+      "next_queued_longform": {
+        "id": "1189",
+        "title": "Bread and Clothing on the Journey: Genesis 28:20 | The Provision Table",
+        "words": 2123,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1188",
+      "slug": "the-bread-that-gives-life-to-the-world-john-633-the-provision-table",
+      "file": "1188-the-bread-that-gives-life-to-the-world-john-633-the-provision-table.md",
+      "title": "The Bread That Gives Life to the World: John 6:33",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T20:48:48Z",
+      "youtube_video_id": "ytn2UixgNko",
+      "watch_url": "https://youtu.be/ytn2UixgNko",
+      "youtu_be_url": "https://youtu.be/ytn2UixgNko",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ytn2UixgNko/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ytn2UixgNko/hqdefault.jpg",
+      "thumb_text": "THE BREAD OF GOD",
+      "thumbnail_pending": false,
+      "duration_label": "9m 07s",
+      "words": 1347
+    },
     {
       "id": "1110",
       "slug": "peace-to-dwell-safely-through-the-night-ezekiel-34-25",
@@ -53106,19 +53130,6 @@
         "words": 1114
       },
       {
-        "id": "1188",
-        "slug": "the-bread-that-gives-life-to-the-world-john-633-the-provision-table",
-        "file": "1188-the-bread-that-gives-life-to-the-world-john-633-the-provision-table.md",
-        "title": "The Bread That Gives Life to the World: John 6:33",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1347
-      },
-      {
         "id": "1189",
         "slug": "bread-and-clothing-on-the-journey-genesis-28-20",
         "file": "1189-bread-and-clothing-on-the-journey-genesis-28-20.md",
@@ -53871,6 +53882,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1127
+      },
+      {
+        "id": "2112",
+        "slug": "when-resources-are-low-2-corinthians-8-14",
+        "file": "2112-when-resources-are-low-2-corinthians-8-14.md",
+        "title": "When Resources Are Low: 2 Corinthians 8:14 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1421
+      },
+      {
+        "id": "2113",
+        "slug": "strength-for-a-long-afternoon-philippians-416",
+        "file": "2113-strength-for-a-long-afternoon-philippians-416.md",
+        "title": "Strength for a Long Afternoon: Philippians 4:16 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1290
       }
     ],
     "shorts": [

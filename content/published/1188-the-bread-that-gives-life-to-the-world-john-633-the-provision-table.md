@@ -2,7 +2,7 @@
 id: '1188'
 title: 'The Bread That Gives Life to the World: John 6:33'
 slug: the-bread-that-gives-life-to-the-world-john-633-the-provision-table
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T20:48:48Z"
+youtube_video_id: "ytn2UixgNko"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:19da0a04c0fb45dd85b8a48b078e5b314eec3a0760b234461c79d9c9f4dbf385", "sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:5fd409323ba4f7532170ace90ba8c8c8873bee14f4134a21c6256582f373d614", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "url:0454221b3513e4d14d015186920e4732bd29d077892f9d161f9c9dd0a033edbd", "url:5f642de9a646e4eaf1c5a00c42b4fa6aa8fff64bb038011d48d656f9c899ddbb", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 547.38
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_5a578c1078a351c7.jpg"
+thumbnail_backdrop_id: "url:5f642de9a646e4eaf1c5a00c42b4fa6aa8fff64bb038011d48d656f9c899ddbb"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
