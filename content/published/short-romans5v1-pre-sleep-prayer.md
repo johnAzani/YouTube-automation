@@ -32,6 +32,7 @@ thumbnail_poster: ["ROMANS 5:1", "BEDTIME PRAYER", "FIND REST IN FAITH", "THE SE
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_d6582a18d9d0fadf.mp4"
 thumbnail_backdrop_id: "url:9d0c9b1f09b95f294d2dd24093bb2be42e57060540252e9a616398c526c764c3"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The mistakes of today still weigh on you. You retrace every moment, wondering if you did enough. Scripture speaks into this heavy room: Therefore being justified by faith, we have peace with God through our Lord Jesus Christ: Lord, we quiet our restless heart before you tonight. We lay down the burden of striving and trying to earn your favor. Thank you that your grace has already declared us whole. Cover this quiet bedroom with your stillness and unshakable rest. Replace our anxious replay of today with your perfect, given peace. In Jesus' name, Amen. Rest now, knowing the mistakes of today weigh no more.

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["UNFINISHED PROMISES", "OFFER UNTO GOD", "THANKSGIVING", "PSALM 50:14"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_ea5af8761a6f7c2b.mp4"
 thumbnail_backdrop_id: "url:16d446f67e8a42092ec96d8799d070257670115c96878390ec335fda5094cb9e"
+thumbnail_retry_after: "2027-01-01T17:25:10Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Unfinished promises pull at your mind tonight. You rush to settle debts and finish what you started, yet the soul feels hurried. Hear what Scripture asks first in Psalm 50, verse 14: Offer unto God thanksgiving; and pay thy vows unto the most High: Lord, before we strive to fix everything, we bring our genuine gratitude. We thank You for sustained breath, daily mercy, and shelter through every trial. Teach us to honor the promises we made to You with glad and faithful hearts. Quiet our striving now, and receive our honest praise in this evening hour. Amen. Lay down unfinished promises tonight.
