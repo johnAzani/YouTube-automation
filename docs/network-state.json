@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:32:22Z",
+  "generated_at": "2026-12-25T13:53:06Z",
   "monitor_generated_at": "2026-12-25T10:50:32.971215+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2126,
+    "published_total": 2127,
     "published_longform": 730,
-    "published_shorts": 1396,
-    "public_total": 2124,
-    "queued_longform": 101,
-    "queued_shorts": 24,
+    "published_shorts": 1397,
+    "public_total": 2125,
+    "queued_longform": 102,
+    "queued_shorts": 23,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 232,
+        "published_total": 233,
         "published_longform": 78,
-        "published_shorts": 154,
+        "published_shorts": 155,
         "thumbnail_pending": 1,
-        "public_total": 231,
-        "queued_longform": 12,
+        "public_total": 232,
+        "queued_longform": 13,
         "queued_other": 5,
-        "queued_shorts": 2
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-NUMBERS10V36",
-        "title": "Say This Numbers 10:36 Prayer Before You Sleep | Unload The Weight Of Today #Shorts",
+        "id": "SHORT-ROMANS15V33",
+        "title": "Say This Romans 15:33 Prayer Before You Sleep | Rest For The Weary Mind #Shorts",
         "format": "short",
-        "youtube_video_id": "-zfeimxSkFs",
-        "watch_url": "https://www.youtube.com/shorts/-zfeimxSkFs",
+        "youtube_video_id": "H4smgUiDJO0",
+        "watch_url": "https://www.youtube.com/shorts/H4smgUiDJO0",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T09:52:53Z"
+        "published_at": "2026-12-25T13:51:48Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-romans15v33",
-        "scripture": "Romans 15:33",
+        "short": "short-romans5v1",
+        "scripture": "Romans 5:1",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-ROMANS15V33",
+      "slug": "short-romans15v33-pre-sleep-prayer",
+      "file": "short-romans15v33-pre-sleep-prayer.md",
+      "title": "Say This Romans 15:33 Prayer Before You Sleep | Rest For The Weary Mind #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T13:51:48Z",
+      "youtube_video_id": "H4smgUiDJO0",
+      "watch_url": "https://www.youtube.com/shorts/H4smgUiDJO0",
+      "youtu_be_url": "https://youtu.be/H4smgUiDJO0",
+      "shorts_url": "https://www.youtube.com/shorts/H4smgUiDJO0",
+      "studio_url": "https://studio.youtube.com/video/H4smgUiDJO0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/H4smgUiDJO0/hqdefault.jpg",
+      "thumb_text": "A BEDTIME PRAYER \u00b7 FOR ANXIETY AND REST",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 642
+    },
     {
       "id": "1187",
       "slug": "when-you-desire-to-share-and-serve-isaiah-58-7",
@@ -52637,6 +52661,19 @@
         "words": 1474
       },
       {
+        "id": "2002",
+        "slug": "peace-to-lie-down-without-fear-job-11-19",
+        "file": "2002-peace-to-lie-down-without-fear-job-11-19.md",
+        "title": "Peace to Lie Down Without Fear: Job 11:19 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1387
+      },
+      {
         "id": "2019",
         "slug": "ready-for-the-morning-exodus-34-2",
         "file": "2019-ready-for-the-morning-exodus-34-2.md",
@@ -53170,17 +53207,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-romans15v33",
-        "file": "0000-short-romans15v33.yml",
-        "companion_longform_id": "",
-        "scripture": "Romans 15:33",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-romans5v1",
