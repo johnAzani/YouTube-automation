@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:26:13Z",
+  "generated_at": "2026-12-25T15:56:32Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2137,
-    "published_longform": 732,
+    "published_total": 2138,
+    "published_longform": 733,
     "published_shorts": 1405,
-    "public_total": 2135,
-    "queued_longform": 114,
+    "public_total": 2136,
+    "queued_longform": 113,
     "queued_shorts": 12,
     "automations_ok": 11,
     "automations_total": 15,
@@ -164,23 +164,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 219,
-        "published_longform": 81,
+        "published_total": 220,
+        "published_longform": 82,
         "published_shorts": 138,
         "thumbnail_pending": 0,
-        "public_total": 219,
-        "queued_longform": 11,
+        "public_total": 220,
+        "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 3
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYGALATIANS6V2",
-        "title": "Say This Galatians 6:2 Prayer for Strength at Noon | Not Meant To Carry Alone #Shorts",
-        "format": "short",
-        "youtube_video_id": "nqvVz7c_R4Y",
-        "watch_url": "https://www.youtube.com/shorts/nqvVz7c_R4Y",
+        "id": "2041",
+        "title": "The Quiet Labour of the Afternoon Hours: 1 Thessalonians 4:11",
+        "format": "longform",
+        "youtube_video_id": "9pJZyczs280",
+        "watch_url": "https://youtu.be/9pJZyczs280",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T13:54:13Z"
+        "published_at": "2026-12-25T15:55:08Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -671,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2041",
+      "slug": "quiet-labour-of-the-afternoon-hours-1-thessalonians-4-11",
+      "file": "2041-quiet-labour-of-the-afternoon-hours-1-thessalonians-4-11.md",
+      "title": "The Quiet Labour of the Afternoon Hours: 1 Thessalonians 4:11",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T15:55:08Z",
+      "youtube_video_id": "9pJZyczs280",
+      "watch_url": "https://youtu.be/9pJZyczs280",
+      "youtu_be_url": "https://youtu.be/9pJZyczs280",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/9pJZyczs280/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9pJZyczs280/hqdefault.jpg",
+      "thumb_text": "QUIET WORK",
+      "thumbnail_pending": false,
+      "duration_label": "10m 28s",
+      "words": 1570
+    },
     {
       "id": "1167",
       "slug": "the-blessing-of-a-firm-foundation-ruth-4-12",
@@ -53001,19 +53025,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 701
-      },
-      {
-        "id": "2041",
-        "slug": "quiet-labour-of-the-afternoon-hours-1-thessalonians-4-11",
-        "file": "2041-quiet-labour-of-the-afternoon-hours-1-thessalonians-4-11.md",
-        "title": "The Quiet Labour of the Afternoon Hours: 1 Thessalonians 4:11",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1570
       },
       {
         "id": "2042",

@@ -2,7 +2,7 @@
 id: '2041'
 title: 'The Quiet Labour of the Afternoon Hours: 1 Thessalonians 4:11'
 slug: quiet-labour-of-the-afternoon-hours-1-thessalonians-4-11
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-25"
+published_at: "2026-12-25T15:55:08Z"
+youtube_video_id: "9pJZyczs280"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:442f627fda8fbe30dfb49712533fe2f2a5c34d63fcbcb627215ac5aa40a479bc", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:9876ab5453e30bd70bbba7dc49726533a4bb8d01e856475ce5bf9a95a67ca9fd", "sha256:b4aa4e7c3b3509f644bb1da3f59856c65d17c5f4ff8dcec624ad22aa3d4aaf2c", "sha256:d764c27828f7b8370887ddb45e676a0a7a3cdbf16c352fdf33509e35b0499381", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "url:1238031194f0d61ba5b5775f3c9f5c45ecd49d6e1e126a26f84eabb6ca01bc61", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:5e9974e9d0da0cd5fa803cfda3417c69b38221afee14450193d40bee37d037b0", "url:99fb1deac92d22711262834944bfaade697e4aa94753190221d594b87ca90f08", "url:b1717896992595e04ee4379020f53298d02ff879d77dd54e2e8fc632c1d2eb6d"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 627.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_b114030ea4b8e213.mp4"
+thumbnail_backdrop_id: "url:99fb1deac92d22711262834944bfaade697e4aa94753190221d594b87ca90f08"
 ---
 
 ## Scene 1 — The Noonday Pause and the Burden of the Shift
