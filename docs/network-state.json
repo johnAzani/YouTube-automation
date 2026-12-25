@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:29:30Z",
+  "generated_at": "2026-12-25T23:29:47Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 738,
     "published_shorts": 1412,
     "public_total": 2148,
-    "queued_longform": 138,
+    "queued_longform": 140,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,7 +101,7 @@
         "published_shorts": 158,
         "thumbnail_pending": 0,
         "public_total": 244,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53423,6 +53423,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1012
+      },
+      {
+        "id": "2025",
+        "slug": "when-you-need-provision-on-the-shore-john-21-12",
+        "file": "2025-when-you-need-provision-on-the-shore-john-21-12.md",
+        "title": "Provision Waiting on the Shore: John 21:12 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1166
+      },
+      {
+        "id": "2026",
+        "slug": "ready-for-the-day-ahead-1-chronicles-9-27",
+        "file": "2026-ready-for-the-day-ahead-1-chronicles-9-27.md",
+        "title": "Ready for the Day Ahead: 1 Chronicles 9:27 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1116
       },
       {
         "id": "2038",
