@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:23:05Z",
+  "generated_at": "2026-12-25T17:23:25Z",
   "monitor_generated_at": "2026-12-25T14:51:29.654371+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2141,
+    "published_total": 2142,
     "published_longform": 733,
-    "published_shorts": 1408,
-    "public_total": 2139,
-    "queued_longform": 117,
-    "queued_shorts": 9,
+    "published_shorts": 1409,
+    "public_total": 2140,
+    "queued_longform": 119,
+    "queued_shorts": 8,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 233,
+        "published_total": 234,
         "published_longform": 78,
-        "published_shorts": 155,
+        "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 232,
-        "queued_longform": 15,
+        "public_total": 233,
+        "queued_longform": 17,
         "queued_other": 5,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-ROMANS15V33",
-        "title": "Say This Romans 15:33 Prayer Before You Sleep | Rest For The Weary Mind #Shorts",
+        "id": "SHORT-ROMANS5V1",
+        "title": "Say This Romans 5:1 Prayer Before You Sleep | The Mistakes Of Today Weigh On You #Shorts",
         "format": "short",
-        "youtube_video_id": "H4smgUiDJO0",
-        "watch_url": "https://www.youtube.com/shorts/H4smgUiDJO0",
+        "youtube_video_id": "u-gxPiM95-Q",
+        "watch_url": "https://www.youtube.com/shorts/u-gxPiM95-Q",
         "published_on": "2026-12-25",
-        "published_at": "2026-12-25T13:51:48Z"
+        "published_at": "2026-12-25T17:21:00Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -57,12 +57,7 @@
         "words": 841,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-romans5v1",
-        "scripture": "Romans 5:1",
-        "target_window_utc": "14:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-25",
@@ -689,6 +684,30 @@
       "thumbnail_pending": true,
       "duration_label": "47s",
       "words": 637
+    },
+    {
+      "id": "SHORT-ROMANS5V1",
+      "slug": "short-romans5v1-pre-sleep-prayer",
+      "file": "short-romans5v1-pre-sleep-prayer.md",
+      "title": "Say This Romans 5:1 Prayer Before You Sleep | The Mistakes Of Today Weigh On You #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T17:21:00Z",
+      "youtube_video_id": "u-gxPiM95-Q",
+      "watch_url": "https://www.youtube.com/shorts/u-gxPiM95-Q",
+      "youtu_be_url": "https://youtu.be/u-gxPiM95-Q",
+      "shorts_url": "https://www.youtube.com/shorts/u-gxPiM95-Q",
+      "studio_url": "https://studio.youtube.com/video/u-gxPiM95-Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/u-gxPiM95-Q/hqdefault.jpg",
+      "thumb_text": "ROMANS 5:1 \u00b7 BEDTIME PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 643
     },
     {
       "id": "SHORT-SHIELDJOSHUA2V6",
@@ -53042,6 +53061,32 @@
         "words": 1012
       },
       {
+        "id": "2005",
+        "slug": "peace-through-the-cross-colossians-1-20",
+        "file": "2005-peace-through-the-cross-colossians-1-20.md",
+        "title": "Peace Through the Cross: Colossians 1:20 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1036
+      },
+      {
+        "id": "2006",
+        "slug": "ceasing-from-our-works-hebrews-4-10",
+        "file": "2006-ceasing-from-our-works-hebrews-4-10.md",
+        "title": "Ceasing From Our Works: Hebrews 4:10 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1958
+      },
+      {
         "id": "2019",
         "slug": "ready-for-the-morning-exodus-34-2",
         "file": "2019-ready-for-the-morning-exodus-34-2.md",
@@ -53619,17 +53664,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-romans5v1",
-        "file": "0000-short-romans5v1.yml",
-        "companion_longform_id": "",
-        "scripture": "Romans 5:1",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-shieldpsalm64v1",
