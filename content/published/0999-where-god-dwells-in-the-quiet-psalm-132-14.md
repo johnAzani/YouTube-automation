@@ -1,6 +1,6 @@
 ---
 id: 0999
-title: 'Where God Dwells in the Quiet: Psalm 132:14 | The Secret Place'
+title: "Finding a Place to Rest Your Soul: Psalm 132:14 | The Secret Place"
 slug: where-god-dwells-in-the-quiet-psalm-132-14
 status: published
 channel: secret-place
@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-18"
 published_at: "2026-12-18T23:29:27Z"
 youtube_video_id: "HsZYt_u8Hls"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:1bca5fbe74a2f6950b759e0d7b3c4121862644b7c68b2a92d053c635987397b1", "sha256:64617451499716e25abe84e49f2b4987f868b0ccb51177ef7e57bc021319450a", "sha256:6a2f5abdd8f55eb6f7305927241b493a680ed1e2bba2be6fb712f49e985ee4e7", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "sha256:f6eab8c02c9365fff015ff7789709ddd3946619df10ee56a24efe4f3bdd9515e", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:3868af342ddaf59fa3aceb890a5ba9674132fc1fed598dee47c17853c03b75ef", "url:41b98c9d657a3cbc320e3e7e0154284e23753e889bc045e32e1bf6f177f1de36", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:7e05ae64df2f642f27b46e8ff34915d72051eb1e441fe6d4680afeff29e07686", "url:fdf589222a1837ce5dfdc748b2a8037c3fa3c77aaaff4517c123d08ac3057624"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -89,6 +89,9 @@ thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_89402d1cfd2173d4.mp4"
 thumbnail_backdrop_id: "url:7e05ae64df2f642f27b46e8ff34915d72051eb1e441fe6d4680afeff29e07686"
 live_handle: "@SecretPlaceSanctuary"
+title_before: "Where God Dwells in the Quiet: Psalm 132:14 | The Secret Place"
+retitled_at: "2026-12-25"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Quiet Room at Day's End
