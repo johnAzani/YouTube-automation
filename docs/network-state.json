@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:52:55Z",
+  "generated_at": "2026-12-25T23:29:30Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 738,
     "published_shorts": 1412,
     "public_total": 2148,
-    "queued_longform": 136,
+    "queued_longform": 138,
     "queued_shorts": 5,
     "automations_ok": 11,
     "automations_total": 15,
@@ -38,7 +38,7 @@
         "published_shorts": 156,
         "thumbnail_pending": 1,
         "public_total": 234,
-        "queued_longform": 18,
+        "queued_longform": 20,
         "queued_other": 5,
         "queued_shorts": 0
       },
@@ -53319,6 +53319,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1306
+      },
+      {
+        "id": "2009",
+        "slug": "finding-peace-at-the-end-of-the-day-2-thessalonians-3-12",
+        "file": "2009-finding-peace-at-the-end-of-the-day-2-thessalonians-3-12.md",
+        "title": "Finding Peace at the End of the Day: 2 Thessalonians 3:12",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1281
+      },
+      {
+        "id": "2010",
+        "slug": "finding-rest-when-the-journey-stops-numbers-10-36",
+        "file": "2010-finding-rest-when-the-journey-stops-numbers-10-36.md",
+        "title": "Finding Rest When the Journey Stops: Numbers 10:36 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1561
       },
       {
         "id": "2019",
