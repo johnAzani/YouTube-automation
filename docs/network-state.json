@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:03:49Z",
+  "generated_at": "2026-12-25T10:07:22Z",
   "monitor_generated_at": "2026-12-25T03:03:28.239327+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2118,
+    "published_total": 2119,
     "published_longform": 727,
-    "published_shorts": 1391,
-    "public_total": 2116,
+    "published_shorts": 1392,
+    "public_total": 2117,
     "queued_longform": 93,
-    "queued_shorts": 26,
+    "queued_shorts": 24,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -373,23 +373,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
+        "published_total": 206,
         "published_longform": 75,
-        "published_shorts": 130,
+        "published_shorts": 131,
         "thumbnail_pending": 0,
-        "public_total": 205,
+        "public_total": 206,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 7
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "SHORT-HEALINGHEBREWS4V15",
-        "title": "Pray This Hebrews 4:15-16 Healing Prayer for Peace & Strength | Christ Our High Priest #Shorts",
+        "id": "SHORT-HEALINGMARK6V55",
+        "title": "Pray This Mark 6:55 Healing Prayer for Peace & Strength | You Feel The Edges Of It #Shorts",
         "format": "short",
-        "youtube_video_id": "b-Z27w2-Tto",
-        "watch_url": "https://www.youtube.com/shorts/b-Z27w2-Tto",
-        "published_on": "2026-12-24",
-        "published_at": "2026-12-24T23:41:38Z"
+        "youtube_video_id": "hVF5Xj1F4cg",
+        "watch_url": "https://www.youtube.com/shorts/hVF5Xj1F4cg",
+        "published_on": "2026-12-25",
+        "published_at": "2026-12-25T10:05:41Z"
       },
       "next_queued_longform": {
         "id": "2089",
@@ -398,8 +398,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingmark6v55",
-        "scripture": "Mark 6:55",
+        "short": "short-healingproverbs12v25",
+        "scripture": "Proverbs 12:25",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGMARK6V55",
+      "slug": "short-healingmark6v55-restoration-prayer",
+      "file": "short-healingmark6v55-restoration-prayer.md",
+      "title": "Pray This Mark 6:55 Healing Prayer for Peace & Strength | You Feel The Edges Of It #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-25",
+      "published_at": "2026-12-25T10:05:41Z",
+      "youtube_video_id": "hVF5Xj1F4cg",
+      "watch_url": "https://www.youtube.com/shorts/hVF5Xj1F4cg",
+      "youtu_be_url": "https://youtu.be/hVF5Xj1F4cg",
+      "shorts_url": "https://www.youtube.com/shorts/hVF5Xj1F4cg",
+      "studio_url": "https://studio.youtube.com/video/hVF5Xj1F4cg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hVF5Xj1F4cg/hqdefault.jpg",
+      "thumb_text": "THE BURDEN REMAINS \u00b7 PRAYER FOR",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 646
+    },
     {
       "id": "SHORT-SHIELDMATTHEW2V13",
       "slug": "short-shieldmatthew2v13-protection-prayer",
@@ -52799,17 +52823,6 @@
         "target_window_utc": "18:44"
       },
       {
-        "short": "short-healingmark6v55",
-        "file": "0000-short-healingmark6v55.yml",
-        "companion_longform_id": "",
-        "scripture": "Mark 6:55",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
         "short": "short-healingproverbs12v25",
         "file": "0000-short-healingproverbs12v25.yml",
         "companion_longform_id": "",
@@ -53001,17 +53014,6 @@
         "file": "2087-short-healingpsalm31v9.yml",
         "companion_longform_id": "2087",
         "scripture": "Psalm 31:9",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingjohn11v33",
-        "file": "2094-short-healingjohn11v33.yml",
-        "companion_longform_id": "2094",
-        "scripture": "John 11:33",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
