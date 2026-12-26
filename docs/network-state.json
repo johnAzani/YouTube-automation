@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:30:05Z",
+  "generated_at": "2026-12-26T00:30:18Z",
   "monitor_generated_at": "2026-12-26T00:25:58.211250+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 742,
     "published_shorts": 1414,
     "public_total": 2154,
-    "queued_longform": 151,
+    "queued_longform": 153,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -38,7 +38,7 @@
         "published_shorts": 156,
         "thumbnail_pending": 1,
         "public_total": 234,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 5,
         "queued_shorts": 0
       },
@@ -53515,6 +53515,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1561
+      },
+      {
+        "id": "2011",
+        "slug": "stepping-away-into-quiet-mark-6-32",
+        "file": "2011-stepping-away-into-quiet-mark-6-32.md",
+        "title": "Stepping Away Into Quiet: Mark 6:32 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1799
+      },
+      {
+        "id": "2012",
+        "slug": "when-the-need-for-quiet-becomes-urgent-luke-5-16",
+        "file": "2012-when-the-need-for-quiet-becomes-urgent-luke-5-16.md",
+        "title": "When the Need for Quiet Becomes Urgent: Luke 5:16 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 918
       },
       {
         "id": "2019",
