@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:03:19Z",
+  "generated_at": "2026-12-26T17:28:12Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2171,
-    "published_longform": 753,
-    "published_shorts": 1418,
-    "public_total": 2169,
-    "queued_longform": 225,
-    "queued_shorts": 3,
+    "published_total": 2173,
+    "published_longform": 754,
+    "published_shorts": 1419,
+    "public_total": 2171,
+    "queued_longform": 224,
+    "queued_shorts": 1,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 224,
-        "published_longform": 82,
-        "published_shorts": 142,
+        "published_total": 226,
+        "published_longform": 83,
+        "published_shorts": 143,
         "thumbnail_pending": 0,
-        "public_total": 224,
-        "queued_longform": 11,
+        "public_total": 226,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MIDDAY1CORINTHIANS16V14",
-        "title": "Say This 1 Corinthians 16:14 Prayer for Strength at Noon | A Midday Petition For Peace #Shorts",
-        "format": "short",
-        "youtube_video_id": "5IU13ghPKJU",
-        "watch_url": "https://www.youtube.com/shorts/5IU13ghPKJU",
+        "id": "2042",
+        "title": "When You Grow Weary of Doing Good: 2 Thessalonians 3:13",
+        "format": "longform",
+        "youtube_video_id": "Kcpf9C065fU",
+        "watch_url": "https://youtu.be/Kcpf9C065fU",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T13:08:11Z"
+        "published_at": "2026-12-26T17:26:47Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -184,8 +184,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayromans16v6",
-        "scripture": "Romans 16:6",
+        "short": "short-middaytitus3v14",
+        "scripture": "Titus 3:14",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -642,6 +642,30 @@
   ],
   "videos": [
     {
+      "id": "2042",
+      "slug": "when-you-grow-weary-of-doing-good-2-thessalonians-3-13",
+      "file": "2042-when-you-grow-weary-of-doing-good-2-thessalonians-3-13.md",
+      "title": "When You Grow Weary of Doing Good: 2 Thessalonians 3:13",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T17:26:47Z",
+      "youtube_video_id": "Kcpf9C065fU",
+      "watch_url": "https://youtu.be/Kcpf9C065fU",
+      "youtu_be_url": "https://youtu.be/Kcpf9C065fU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Kcpf9C065fU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Kcpf9C065fU/hqdefault.jpg",
+      "thumb_text": "KEEP DOING GOOD",
+      "thumbnail_pending": false,
+      "duration_label": "11m 03s",
+      "words": 1748
+    },
+    {
       "id": "2090",
       "slug": "comfort-for-the-hospital-room",
       "file": "2090-comfort-for-the-hospital-room.md",
@@ -688,6 +712,30 @@
       "thumbnail_pending": true,
       "duration_label": "6m 41s",
       "words": 1060
+    },
+    {
+      "id": "SHORT-MIDDAYROMANS16V6",
+      "slug": "short-middayromans16v6-midday-prayer",
+      "file": "short-middayromans16v6-midday-prayer.md",
+      "title": "Say This Romans 16:6 Prayer for Strength at Noon | Pause And Pray At Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T16:26:15Z",
+      "youtube_video_id": "d82UOYjAb_4",
+      "watch_url": "https://www.youtube.com/shorts/d82UOYjAb_4",
+      "youtu_be_url": "https://youtu.be/d82UOYjAb_4",
+      "shorts_url": "https://www.youtube.com/shorts/d82UOYjAb_4",
+      "studio_url": "https://studio.youtube.com/video/d82UOYjAb_4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/d82UOYjAb_4/hqdefault.jpg",
+      "thumb_text": "YOUR QUIET WORK IS \u00b7 SEEN",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 647
     },
     {
       "id": "SHORT-HEALINGPSALM31V9",
@@ -54335,19 +54383,6 @@
         "words": 701
       },
       {
-        "id": "2042",
-        "slug": "when-you-grow-weary-of-doing-good-2-thessalonians-3-13",
-        "file": "2042-when-you-grow-weary-of-doing-good-2-thessalonians-3-13.md",
-        "title": "When You Grow Weary of Doing Good: 2 Thessalonians 3:13",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1748
-      },
-      {
         "id": "2043",
         "slug": "staying-faithful-when-the-afternoon-is-long-hebrews-6-11",
         "file": "2043-staying-faithful-when-the-afternoon-is-long-hebrews-6-11.md",
@@ -55676,32 +55711,10 @@
     ],
     "shorts": [
       {
-        "short": "short-middayromans16v6",
-        "file": "0000-short-middayromans16v6.yml",
-        "companion_longform_id": "",
-        "scripture": "Romans 16:6",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
         "short": "short-middaytitus3v14",
         "file": "0000-short-middaytitus3v14.yml",
         "companion_longform_id": "",
         "scripture": "Titus 3:14",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midday2timothy2v6",
-        "file": "2050-short-midday2timothy2v6.yml",
-        "companion_longform_id": "2050",
-        "scripture": "2 Timothy 2:6",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",

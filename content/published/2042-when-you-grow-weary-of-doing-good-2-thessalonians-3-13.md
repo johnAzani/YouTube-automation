@@ -2,7 +2,7 @@
 id: '2042'
 title: 'When You Grow Weary of Doing Good: 2 Thessalonians 3:13'
 slug: when-you-grow-weary-of-doing-good-2-thessalonians-3-13
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T17:26:47Z"
+youtube_video_id: "Kcpf9C065fU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:120096dd341c7f6fc2316b67d39a60c3bb5a0f4af2063bbd9a47d5693eade312", "sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:83f2c2ed4c7521a73260b400cf1218a99592fcb90daaf12c781ab148c6ee4eba", "sha256:89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "url:0c36d431ee2b7ca071cd86cc758f8a70331d534928aa6c63f97b96b0d82259b3", "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:915c55bf3b434a92997f6c81f989032319c56ead5f3cf74d8cb921763f71c671", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 662.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_59e5c2b010c186e9.mp4"
+thumbnail_backdrop_id: "url:0c36d431ee2b7ca071cd86cc758f8a70331d534928aa6c63f97b96b0d82259b3"
 ---
 
 ## Scene 1 — The Noonday Pause and the Weight of Labour
