@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:42:13Z",
+  "generated_at": "2026-12-26T13:42:23Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1418,
     "public_total": 2167,
     "queued_longform": 224,
-    "queued_shorts": 21,
+    "queued_shorts": 19,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -233,8 +233,8 @@
         "thumbnail_pending": 217,
         "public_total": 218,
         "queued_longform": 25,
-        "queued_other": 0,
-        "queued_shorts": 2
+        "queued_other": 1,
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "1139",
@@ -251,12 +251,7 @@
         "words": 1362,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-midnight2chronicles7v12",
-        "scripture": "2 Chronicles 7:12",
-        "target_window_utc": "23:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -55835,28 +55830,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-midnight2chronicles7v12",
-        "file": "2324-short-midnight2chronicles7v12.yml",
-        "companion_longform_id": "2324",
-        "scripture": "2 Chronicles 7:12",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-midnightacts26v7",
-        "file": "2325-short-midnightacts26v7.yml",
-        "companion_longform_id": "2325",
-        "scripture": "Acts 26:7",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-provisionexodus18v12",
