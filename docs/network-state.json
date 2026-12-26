@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:29:35Z",
+  "generated_at": "2026-12-26T16:56:19Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2169,
-    "published_longform": 751,
+    "published_total": 2170,
+    "published_longform": 752,
     "published_shorts": 1418,
-    "public_total": 2167,
-    "queued_longform": 226,
-    "queued_shorts": 8,
+    "public_total": 2168,
+    "queued_longform": 225,
+    "queued_shorts": 5,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -290,36 +290,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 209,
-        "published_longform": 76,
+        "published_total": 210,
+        "published_longform": 77,
         "published_shorts": 133,
-        "thumbnail_pending": 209,
-        "public_total": 209,
-        "queued_longform": 21,
+        "thumbnail_pending": 210,
+        "public_total": 210,
+        "queued_longform": 20,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1169",
-        "title": "Securing a Future for Your Household: Numbers 27:8 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "w8XwR0M72ZM",
-        "watch_url": "https://youtu.be/w8XwR0M72ZM",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T10:15:36Z"
-      },
-      "next_queued_longform": {
         "id": "1170",
         "title": "When Children Need Godly Counsel: Proverbs 1:8 | The Family Altar",
-        "words": 1060,
+        "format": "longform",
+        "youtube_video_id": "mo6dHQTIU6c",
+        "watch_url": "https://youtu.be/mo6dHQTIU6c",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T16:55:01Z"
+      },
+      "next_queued_longform": {
+        "id": "1171",
+        "title": "Joy in Your Marriage Under the Sun: Ecclesiastes 9:9",
+        "words": 1164,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familyjohn11v28",
-        "scripture": "John 11:28",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -651,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1170",
+      "slug": "when-children-need-godly-counsel-proverbs-1-8",
+      "file": "1170-when-children-need-godly-counsel-proverbs-1-8.md",
+      "title": "When Children Need Godly Counsel: Proverbs 1:8 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T16:55:01Z",
+      "youtube_video_id": "mo6dHQTIU6c",
+      "watch_url": "https://youtu.be/mo6dHQTIU6c",
+      "youtu_be_url": "https://youtu.be/mo6dHQTIU6c",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/mo6dHQTIU6c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mo6dHQTIU6c/hqdefault.jpg",
+      "thumb_text": "FORSAKE NOT THE LAW",
+      "thumbnail_pending": true,
+      "duration_label": "6m 41s",
+      "words": 1060
+    },
     {
       "id": "SHORT-HEALINGPSALM31V9",
       "slug": "short-healingpsalm31v9-restoration-prayer",
@@ -53686,19 +53705,6 @@
         "words": 1092
       },
       {
-        "id": "1170",
-        "slug": "when-children-need-godly-counsel-proverbs-1-8",
-        "file": "1170-when-children-need-godly-counsel-proverbs-1-8.md",
-        "title": "When Children Need Godly Counsel: Proverbs 1:8 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1060
-      },
-      {
         "id": "1171",
         "slug": "joy-in-your-marriage-under-the-sun",
         "file": "1171-joy-in-your-marriage-under-the-sun.md",
@@ -55682,39 +55688,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-familyjohn11v28",
-        "file": "2082-short-familyjohn11v28.yml",
-        "companion_longform_id": "2082",
-        "scripture": "John 11:28",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyacts12v12",
-        "file": "2083-short-familyacts12v12.yml",
-        "companion_longform_id": "2083",
-        "scripture": "Acts 12:12",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-family2timothy1v16",
-        "file": "2084-short-family2timothy1v16.yml",
-        "companion_longform_id": "2084",
-        "scripture": "2 Timothy 1:16",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-healingjohn11v19",

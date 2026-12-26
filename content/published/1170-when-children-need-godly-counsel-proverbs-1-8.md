@@ -2,7 +2,7 @@
 id: '1170'
 title: 'When Children Need Godly Counsel: Proverbs 1:8 | The Family Altar'
 slug: when-children-need-godly-counsel-proverbs-1-8
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T16:55:01Z"
+youtube_video_id: "mo6dHQTIU6c"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:23d5bc0403a8f00a5e95f0180914c87d2192081a557db966b4ac78507e22e6b8", "sha256:515ae5396f4a2276f742a0d59dbc173ca315f3b190a932357db266f63141de4b", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:7bf2773dc689289d04f4969bddc60dda4b43ea0970c3f79594149fabb49aa4dd", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "url:18922d4e58f8528b0d0b68ef4855eb373513483413b1dd9568b69cc4e0ba5a38", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:3196008f18fb5b88bf7a11bd90facace0284dae88d6b8f4ab57fcbcebed802bf", "url:d9165ccf3aa9f91263ca23c784db16c77006f8d4c7bda9ed12d5c42d111b9787", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 400.9
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Gathering of Hearts
