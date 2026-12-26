@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:05:45Z",
+  "generated_at": "2026-12-26T13:06:02Z",
   "monitor_generated_at": "2026-12-26T10:22:23.417256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 751,
     "published_shorts": 1416,
     "public_total": 2165,
-    "queued_longform": 209,
+    "queued_longform": 211,
     "queued_shorts": 18,
     "automations_ok": 12,
     "automations_total": 15,
@@ -232,7 +232,7 @@
         "published_shorts": 143,
         "thumbnail_pending": 217,
         "public_total": 218,
-        "queued_longform": 21,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -55281,6 +55281,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1590
+      },
+      {
+        "id": "2322",
+        "slug": "prayers-that-linger-overnight-1-kings-8-59-the-midnight-watch",
+        "file": "2322-prayers-that-linger-overnight-1-kings-8-59-the-midnight-watch.md",
+        "title": "Prayers That Linger Overnight: 1 Kings 8:59 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1338
+      },
+      {
+        "id": "2323",
+        "slug": "strength-for-the-night-shift-1-thessalonians-2-9",
+        "file": "2323-strength-for-the-night-shift-1-thessalonians-2-9.md",
+        "title": "Strength for the Night Shift: 1 Thessalonians 2:9 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1324
       },
       {
         "id": "2340",
