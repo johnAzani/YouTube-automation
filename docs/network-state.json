@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:06:21Z",
+  "generated_at": "2026-12-26T03:06:40Z",
   "monitor_generated_at": "2026-12-26T03:02:50.318894+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 743,
     "published_shorts": 1414,
     "public_total": 2155,
-    "queued_longform": 163,
+    "queued_longform": 165,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,7 +101,7 @@
         "published_shorts": 158,
         "thumbnail_pending": 0,
         "public_total": 244,
-        "queued_longform": 26,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53786,6 +53786,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1493
+      },
+      {
+        "id": "2031",
+        "slug": "the-second-morning-genesis-1-8",
+        "file": "2031-the-second-morning-genesis-1-8.md",
+        "title": "The Second Morning: Genesis 1:8 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1346
+      },
+      {
+        "id": "2032",
+        "slug": "stepping-out-to-labor-ruth-2-7",
+        "file": "2032-stepping-out-to-labor-ruth-2-7.md",
+        "title": "Stepping Out to Labor: Ruth 2:7 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1338
       },
       {
         "id": "2038",
