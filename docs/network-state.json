@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:33:57Z",
+  "generated_at": "2026-12-26T17:36:36Z",
   "monitor_generated_at": "2026-12-26T17:30:18.999038+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 754,
     "published_shorts": 1419,
     "public_total": 2171,
-    "queued_longform": 226,
+    "queued_longform": 228,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -532,7 +532,7 @@
         "published_shorts": 133,
         "thumbnail_pending": 201,
         "public_total": 201,
-        "queued_longform": 16,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53276,6 +53276,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1216
+      },
+      {
+        "id": "0784",
+        "slug": "offering-thanks-when-gratitude-is-hard-psalm-50-14",
+        "file": "0784-offering-thanks-when-gratitude-is-hard-psalm-50-14.md",
+        "title": "Offering Thanks When Gratitude Is Hard: Psalm 50:14",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1300
+      },
+      {
+        "id": "0785",
+        "slug": "grace-for-daily-bread-1-timothy-4-3-the-praise-garden",
+        "file": "0785-grace-for-daily-bread-1-timothy-4-3-the-praise-garden.md",
+        "title": "Giving Thanks for Simple Daily Food: 1 Timothy 4:3 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1413
       },
       {
         "id": "0850",
