@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:26:09Z",
+  "generated_at": "2026-12-26T16:28:39Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1418,
     "public_total": 2167,
     "queued_longform": 226,
-    "queued_shorts": 14,
+    "queued_shorts": 11,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -544,7 +544,7 @@
         "public_total": 201,
         "queued_longform": 16,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "0767",
@@ -561,12 +561,7 @@
         "words": 1210,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-gardenluke24v53",
-        "scripture": "Luke 24:53",
-        "target_window_utc": "09:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -55681,39 +55676,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-gardenluke24v53",
-        "file": "0781-short-gardenluke24v53.yml",
-        "companion_longform_id": "0781",
-        "scripture": "Luke 24:53",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardennehemiah11v17",
-        "file": "0782-short-gardennehemiah11v17.yml",
-        "companion_longform_id": "0782",
-        "scripture": "Nehemiah 11:17",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardennehemiah12v46",
-        "file": "0783-short-gardennehemiah12v46.yml",
-        "companion_longform_id": "0783",
-        "scripture": "Nehemiah 12:46",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-guidedacts17v11",
