@@ -65,16 +65,9 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-26T20:12:00.104268+00:00",
-  "last_run_at": "2026-12-26T20:11:11+00:00",
+  "generated_at": "2026-12-26T20:16:13.641501+00:00",
+  "last_run_at": "2026-12-26T20:15:12+00:00",
   "on_time": [
-    {
-      "late_minutes": 38,
-      "name": "automation-health",
-      "ran_at": "2026-12-25T20:52:29+00:00",
-      "slot": "2026-12-25T20:14:00+00:00",
-      "workflow": "automation-health.yml"
-    },
     {
       "late_minutes": 11,
       "name": "Autonomous Comment Replies",
@@ -111,6 +104,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
