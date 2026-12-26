@@ -1,6 +1,6 @@
 ---
 id: '1131'
-title: 'Arise, O Lord, Into Thy Resting Place: 2 Chronicles 6:41'
+title: "Peace in the Middle of the Day: 2 Chronicles 6:41 | The Midday Watch"
 slug: arise-o-lord-into-thy-resting-place-2-chronicles-6-41
 status: published
 channel: prayer3
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-18"
 published_at: "2026-12-18T12:07:33Z"
 youtube_video_id: "OZh7bMxJfQg"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:554597878a8f699cbd16b65f7aca4634ca266afc7459d5c93780b106f0bcd734", "sha256:7fd7d303a576a8b37ebb28dc1a7a822a085d1b80653b00bea6c1ad8845da09e8", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:c3b84b51581fc1217ea890359ca190f0a52051df343e5f58168562330add350f", "url:0ca3292ac55479665cc593718a1e3b351f07a3fcaaaa831feb9c93cef8e788e4", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:28fda1c9121a2d849768dd742e3afcaf8d7c002856ea1480d2e7f29ecbf0036a", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -86,6 +86,9 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_576b3f40c663106b.mp4"
 thumbnail_backdrop_id: "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5"
+title_before: "Arise, O Lord, Into Thy Resting Place: 2 Chronicles 6:41"
+retitled_at: "2026-12-26"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause and the Call for God's Presence
