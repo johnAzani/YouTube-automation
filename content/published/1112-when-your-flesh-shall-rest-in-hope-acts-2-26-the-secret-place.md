@@ -2,7 +2,7 @@
 id: '1112'
 title: 'When Your Flesh Shall Rest in Hope: Acts 2:26 | The Secret Place'
 slug: when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T18:32:30Z"
+youtube_video_id: "GQbfSw-mdcA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2a52ea80c96721e46809568c1af11bcbe7de44477bce6f9e06e943a075afefaf", "sha256:3d1a7380ad71f7af672aa5ab3b4b8f95bf37c0c69c4d05cd132ac51496b361cc", "sha256:93327d61e4974fd0c98f8b62a658159ae7a36d0eacd6352fa475c9b6993d486c", "sha256:a1c91c80cb82de1091710086c7b8553e76bf40fd6a5c644b9c380f94a6d0eabf", "sha256:bb37ad001ab4b18c9d13a9ca7969de89e0a7d9f81e6a00267321d8b35e86e25e", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:028f933e7782d5251399a5ed4e6d00759b7dad143828181f2a1cbb6d8c0a945c", "url:3905c1c2b7acfa65a90b0663274258438ee0b6aede3790c5f40c9d765c9a315f", "url:62143617752699e390f55a0b0272380690c75b5de223adb5c369d52a46e0c077", "url:c6227d7dc6e760b0a2eac9a6d4d5e52586e75344ccbf647507c558add2e520b5", "url:f4942a067a77dc6449377032b1fee4829fb233141ac86befc1ec506804d9d9e4", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 668.73
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_2870d073296510a7.mp4"
+thumbnail_backdrop_id: "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"
 ---
 
 ## Scene 1 — The Midnight Threshold and the Need for Rest

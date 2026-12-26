@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:19:37Z",
+  "generated_at": "2026-12-26T18:34:07Z",
   "monitor_generated_at": "2026-12-26T17:46:11.048795+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2175,
-    "published_longform": 756,
+    "published_total": 2176,
+    "published_longform": 757,
     "published_shorts": 1419,
-    "public_total": 2173,
-    "queued_longform": 228,
+    "public_total": 2174,
+    "queued_longform": 227,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 236,
-        "published_longform": 80,
+        "published_total": 237,
+        "published_longform": 81,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 235,
-        "queued_longform": 34,
+        "public_total": 236,
+        "queued_longform": 33,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1111",
-        "title": "Rest for Your Weary Heart: Psalm 16:9 | The Secret Place",
+        "id": "1112",
+        "title": "When Your Flesh Shall Rest in Hope: Acts 2:26 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "VUOiCiIyWyY",
-        "watch_url": "https://youtu.be/VUOiCiIyWyY",
+        "youtube_video_id": "GQbfSw-mdcA",
+        "watch_url": "https://youtu.be/GQbfSw-mdcA",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T10:02:53Z"
+        "published_at": "2026-12-26T18:32:30Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1112",
+      "slug": "when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place",
+      "file": "1112-when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place.md",
+      "title": "When Your Flesh Shall Rest in Hope: Acts 2:26 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T18:32:30Z",
+      "youtube_video_id": "GQbfSw-mdcA",
+      "watch_url": "https://youtu.be/GQbfSw-mdcA",
+      "youtu_be_url": "https://youtu.be/GQbfSw-mdcA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GQbfSw-mdcA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GQbfSw-mdcA/hqdefault.jpg",
+      "thumb_text": "MY HEART REJOICETH",
+      "thumbnail_pending": false,
+      "duration_label": "11m 09s",
+      "words": 1652
+    },
     {
       "id": "1116",
       "slug": "when-distress-meets-the-throne-2-samuel-22-7",
@@ -53688,19 +53712,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 793
-      },
-      {
-        "id": "1112",
-        "slug": "when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place",
-        "file": "1112-when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place.md",
-        "title": "When Your Flesh Shall Rest in Hope: Acts 2:26 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1652
       },
       {
         "id": "1113",
