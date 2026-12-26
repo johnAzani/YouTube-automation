@@ -2,7 +2,7 @@
 id: '0766'
 title: 'Giving Thanks for One Another: 1 Thessalonians 1:2 | The Praise Garden'
 slug: giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T02:02:44Z"
+youtube_video_id: "1Pj20WFLhk0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0eaa1034208f567cc25e30d68778239967cf3d82dd8546375c52bbdacb081943", "sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:50ad761eeed25b29d8a4cef8502870dbeb67d7c43874a9a7bac8f6b1b77daf1f", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "sha256:d6c41863783fbf206fb063d2511162457ee51c80d3382d05dfa57c4a8645125f", "url:23968d837f9f1f70ced41039e0e5ce03e3157e1b97fbbf0b1448919daf979547", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:d2a1fa9086405b462525fe8db3d521f90e110c00132df8e70bfa007c3b9656dd", "url:ebda4737766751ff2d9cbb613c9f6d4f4747be2a0047bb3a3bdd5c9d4cb4dad7", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 881.93
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

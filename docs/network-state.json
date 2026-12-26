@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:25:57Z",
+  "generated_at": "2026-12-26T02:04:16Z",
   "monitor_generated_at": "2026-12-26T01:24:19.848601+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2156,
-    "published_longform": 742,
+    "published_total": 2157,
+    "published_longform": 743,
     "published_shorts": 1414,
-    "public_total": 2154,
-    "queued_longform": 153,
+    "public_total": 2155,
+    "queued_longform": 154,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -537,28 +537,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 199,
-        "published_longform": 66,
+        "published_total": 200,
+        "published_longform": 67,
         "published_shorts": 133,
-        "thumbnail_pending": 199,
-        "public_total": 199,
-        "queued_longform": 10,
+        "thumbnail_pending": 200,
+        "public_total": 200,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GARDENROMANS15V9",
-        "title": "Pray This Romans 15:9 Prayer of Thanksgiving | You Are Welcomed #Shorts",
-        "format": "short",
-        "youtube_video_id": "vmOL9roBhKc",
-        "watch_url": "https://www.youtube.com/shorts/vmOL9roBhKc",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T20:38:10Z"
-      },
-      "next_queued_longform": {
         "id": "0766",
         "title": "Giving Thanks for One Another: 1 Thessalonians 1:2 | The Praise Garden",
-        "words": 2203,
+        "format": "longform",
+        "youtube_video_id": "1Pj20WFLhk0",
+        "watch_url": "https://youtu.be/1Pj20WFLhk0",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T02:02:44Z"
+      },
+      "next_queued_longform": {
+        "id": "0767",
+        "title": "Let the Nations Be Glad: Psalm 67:4 | The Praise Garden",
+        "words": 1190,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0766",
+      "slug": "giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden",
+      "file": "0766-giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden.md",
+      "title": "Giving Thanks for One Another: 1 Thessalonians 1:2 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T02:02:44Z",
+      "youtube_video_id": "1Pj20WFLhk0",
+      "watch_url": "https://youtu.be/1Pj20WFLhk0",
+      "youtu_be_url": "https://youtu.be/1Pj20WFLhk0",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/1Pj20WFLhk0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/1Pj20WFLhk0/hqdefault.jpg",
+      "thumb_text": "THANKS FOR ONE ANOTHER",
+      "thumbnail_pending": true,
+      "duration_label": "14m 42s",
+      "words": 2203
+    },
     {
       "id": "0673",
       "slug": "when-opposition-surrounds-you-2-chronicles-32-11",
@@ -52581,19 +52605,6 @@
         "words": 1218
       },
       {
-        "id": "0766",
-        "slug": "giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden",
-        "file": "0766-giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden.md",
-        "title": "Giving Thanks for One Another: 1 Thessalonians 1:2 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2203
-      },
-      {
         "id": "0767",
         "slug": "let-the-nations-be-glad-psalm-67-4-the-praise-garden",
         "file": "0767-let-the-nations-be-glad-psalm-67-4-the-praise-garden.md",
@@ -52709,6 +52720,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1544
+      },
+      {
+        "id": "0776",
+        "slug": "thanks-remembered-in-prayer-ephesians-1-16",
+        "file": "0776-thanks-remembered-in-prayer-ephesians-1-16.md",
+        "title": "Thanks Remembered in Prayer: Ephesians 1:16 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1355
+      },
+      {
+        "id": "0777",
+        "slug": "thanks-for-an-inheritance-colossians-1-12-the-praise-garden",
+        "file": "0777-thanks-for-an-inheritance-colossians-1-12-the-praise-garden.md",
+        "title": "Thanks for an Inheritance: Colossians 1:12 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1428
       },
       {
         "id": "0850",
