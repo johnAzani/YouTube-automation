@@ -65,8 +65,8 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-26T19:35:41.034139+00:00",
-  "last_run_at": "2026-12-26T19:34:39+00:00",
+  "generated_at": "2026-12-26T20:09:16.094771+00:00",
+  "last_run_at": "2026-12-26T20:07:49+00:00",
   "on_time": [
     {
       "late_minutes": 38,
@@ -88,6 +88,13 @@
       "ran_at": "2026-12-23T20:53:51+00:00",
       "slot": "2026-12-23T19:14:00+00:00",
       "workflow": "community.yml"
+    },
+    {
+      "late_minutes": 104,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-26T20:07:49+00:00",
+      "slot": "2026-12-26T18:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 47,
