@@ -1,25 +1,25 @@
 {
  "compositions": {
   "kicker + sub": 0,
-  "kicker + sub + kinetic": 1415,
+  "kicker + sub + kinetic": 1416,
   "kicker only": 0,
   "nothing": 0
  },
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "findings": [
-  "434 of 1415 Shorts (31%) put a scripture reference on the first frame, which the authoring prompt forbids: a reference is not a reason for a stranger to stay.",
-  "Every first frame is the same composition \u2014 1415 of 1415 are a scene plate with three stacked lines of type. Nothing about the frame has ever varied, so nothing about it has ever been tested.",
+  "434 of 1416 Shorts (31%) put a scripture reference on the first frame, which the authoring prompt forbids: a reference is not a reason for a stranger to stay.",
+  "Every first frame is the same composition \u2014 1416 of 1416 are a scene plate with three stacked lines of type. Nothing about the frame has ever varied, so nothing about it has ever been tested.",
   "A stranger must read a median of 14 words on that frame before hearing a word. The decision they are making takes about one second."
  ],
  "first_frames_with_a_reference": 434,
  "first_frames_with_a_vague_kicker": 0,
- "generated_at": "2026-12-25T11:46:58.749995+00:00",
+ "generated_at": "2026-12-26T08:50:22.849395+00:00",
  "max_words_on_frame_one": 31,
  "median_first_caption_seconds": 3.0,
- "median_words_on_frame_one": 14,
+ "median_words_on_frame_one": 14.0,
  "not_claimed": [
   "that one first-frame composition earns more stays than another. Twelve Shorts could be matched to their spec on 25 November 2026; that cannot separate two compositions, and the module says so rather than picking one."
  ],
  "schema": 1,
- "specs": 1415
+ "specs": 1416
 }
