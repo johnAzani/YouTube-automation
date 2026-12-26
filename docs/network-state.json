@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:13:27Z",
+  "generated_at": "2026-12-26T20:23:54Z",
   "monitor_generated_at": "2026-12-26T20:09:11.316704+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2180,
+    "published_total": 2181,
     "published_longform": 761,
-    "published_shorts": 1419,
-    "public_total": 2178,
-    "queued_longform": 231,
-    "queued_shorts": 1,
+    "published_shorts": 1420,
+    "public_total": 2179,
+    "queued_longform": 233,
+    "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 226,
+        "published_total": 227,
         "published_longform": 83,
-        "published_shorts": 143,
+        "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 226,
-        "queued_longform": 10,
+        "public_total": 227,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2042",
-        "title": "When You Grow Weary of Doing Good: 2 Thessalonians 3:13",
-        "format": "longform",
-        "youtube_video_id": "Kcpf9C065fU",
-        "watch_url": "https://youtu.be/Kcpf9C065fU",
+        "id": "SHORT-MIDDAYTITUS3V14",
+        "title": "Say This Titus 3:14 Prayer for Strength at Noon | When Efforts Feel Empty At Noon #Shorts",
+        "format": "short",
+        "youtube_video_id": "jG7KW614Efc",
+        "watch_url": "https://www.youtube.com/shorts/jG7KW614Efc",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T17:26:47Z"
+        "published_at": "2026-12-26T20:22:35Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -183,12 +183,7 @@
         "words": 833,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-middaytitus3v14",
-        "scripture": "Titus 3:14",
-        "target_window_utc": "12:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -641,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYTITUS3V14",
+      "slug": "short-middaytitus3v14-midday-prayer",
+      "file": "short-middaytitus3v14-midday-prayer.md",
+      "title": "Say This Titus 3:14 Prayer for Strength at Noon | When Efforts Feel Empty At Noon #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T20:22:35Z",
+      "youtube_video_id": "jG7KW614Efc",
+      "watch_url": "https://www.youtube.com/shorts/jG7KW614Efc",
+      "youtu_be_url": "https://youtu.be/jG7KW614Efc",
+      "shorts_url": "https://www.youtube.com/shorts/jG7KW614Efc",
+      "studio_url": "https://studio.youtube.com/video/jG7KW614Efc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/jG7KW614Efc/hqdefault.jpg",
+      "thumb_text": "PAUSE AT NOON \u00b7 TITUS 3:14",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 645
+    },
     {
       "id": "0675",
       "slug": "courage-when-man-stands-against-you-psalm-118-6-the-covenant-shield",
@@ -55500,6 +55519,32 @@
         "words": 1247
       },
       {
+        "id": "2201",
+        "slug": "the-dignity-of-the-daily-workbench-acts-183",
+        "file": "2201-the-dignity-of-the-daily-workbench-acts-183.md",
+        "title": "The Dignity of the Daily Workbench: Acts 18:3 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1006
+      },
+      {
+        "id": "2202",
+        "slug": "blessing-under-criticism-1-corinthians-4-12",
+        "file": "2202-blessing-under-criticism-1-corinthians-4-12.md",
+        "title": "Blessing Under Criticism: 1 Corinthians 4:12 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1516
+      },
+      {
         "id": "2213",
         "slug": "when-you-need-a-friend-beside-you-2-corinthians-7-6",
         "file": "2213-when-you-need-a-friend-beside-you-2-corinthians-7-6.md",
@@ -55968,19 +56013,7 @@
         "words": 1525
       }
     ],
-    "shorts": [
-      {
-        "short": "short-middaytitus3v14",
-        "file": "0000-short-middaytitus3v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Titus 3:14",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      }
-    ]
+    "shorts": []
   },
   "automations": [
     {
