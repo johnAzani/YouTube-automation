@@ -2,7 +2,7 @@
 id: '0675'
 title: 'Courage When Man Stands Against You: Psalm 118:6 | The Covenant Shield'
 slug: courage-when-man-stands-against-you-psalm-118-6-the-covenant-shield
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T20:06:01Z"
+youtube_video_id: "N0u16gmhvwY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2d021bd1da5c4ca2205180ad5b7be3d13049fa87c0f35c461c8b979ff522d10d", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:c875f738eae65f6320ade38e58ea8820ecc6e8e6a8c488f0869a603cc0ffd47a", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 681.34
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_af160f398d6b1a3a.mp4"
+thumbnail_backdrop_id: "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Presence
