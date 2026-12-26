@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:22:31Z",
+  "generated_at": "2026-12-26T16:25:12Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1418,
     "public_total": 2167,
     "queued_longform": 226,
-    "queued_shorts": 19,
+    "queued_shorts": 17,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -428,7 +428,7 @@
         "public_total": 213,
         "queued_longform": 28,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "1189",
@@ -445,12 +445,7 @@
         "words": 978,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-provisionexodus18v12",
-        "scripture": "Exodus 18:12",
-        "target_window_utc": "10:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -55856,28 +55851,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-provisionexodus18v12",
-        "file": "2347-short-provisionexodus18v12.yml",
-        "companion_longform_id": "2347",
-        "scripture": "Exodus 18:12",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provision1corinthians10v16",
-        "file": "2348-short-provision1corinthians10v16.yml",
-        "companion_longform_id": "2348",
-        "scripture": "1 Corinthians 10:16",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       }
     ]
   },
