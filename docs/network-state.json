@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:05:57Z",
+  "generated_at": "2026-12-26T03:06:21Z",
   "monitor_generated_at": "2026-12-26T03:02:50.318894+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 743,
     "published_shorts": 1414,
     "public_total": 2155,
-    "queued_longform": 161,
+    "queued_longform": 163,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -38,7 +38,7 @@
         "published_shorts": 156,
         "thumbnail_pending": 1,
         "public_total": 234,
-        "queued_longform": 24,
+        "queued_longform": 26,
         "queued_other": 5,
         "queued_shorts": 0
       },
@@ -53604,6 +53604,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
+      },
+      {
+        "id": "2015",
+        "slug": "peace-before-you-step-into-tomorrow-john-20-21",
+        "file": "2015-peace-before-you-step-into-tomorrow-john-20-21.md",
+        "title": "Peace Before You Step Into Tomorrow: John 20:21 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1422
+      },
+      {
+        "id": "2016",
+        "slug": "finding-rest-in-his-presence-romans-15-33",
+        "file": "2016-finding-rest-in-his-presence-romans-15-33.md",
+        "title": "Finding Rest in His Presence: Romans 15:33 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1343
       },
       {
         "id": "2019",
