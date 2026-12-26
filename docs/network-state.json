@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:08:24Z",
+  "generated_at": "2026-12-26T22:13:33Z",
   "monitor_generated_at": "2026-12-26T22:06:59.649137+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 763,
     "published_shorts": 1420,
     "public_total": 2181,
-    "queued_longform": 233,
+    "queued_longform": 235,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -290,7 +290,7 @@
         "published_shorts": 133,
         "thumbnail_pending": 210,
         "public_total": 210,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -55942,6 +55942,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1103
+      },
+      {
+        "id": "2332",
+        "slug": "when-your-home-becomes-a-refuge-2-samuel-6-11",
+        "file": "2332-when-your-home-becomes-a-refuge-2-samuel-6-11.md",
+        "title": "When Your House Holds Peace: 2 Samuel 6:11 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1766
+      },
+      {
+        "id": "2333",
+        "slug": "peace-over-a-troubled-home-deuteronomy-16-11",
+        "file": "2333-peace-over-a-troubled-home-deuteronomy-16-11.md",
+        "title": "Joy Around Your Household Table: Deuteronomy 16:11 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 895
       },
       {
         "id": "2340",
