@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:42:23Z",
+  "generated_at": "2026-12-26T16:22:31Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 751,
     "published_shorts": 1418,
     "public_total": 2167,
-    "queued_longform": 224,
+    "queued_longform": 226,
     "queued_shorts": 19,
     "automations_ok": 13,
     "automations_total": 15,
@@ -232,7 +232,7 @@
         "published_shorts": 143,
         "thumbnail_pending": 217,
         "public_total": 218,
-        "queued_longform": 25,
+        "queued_longform": 27,
         "queued_other": 1,
         "queued_shorts": 0
       },
@@ -55524,6 +55524,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1783
+      },
+      {
+        "id": "2327",
+        "slug": "afraid-yet-willing-at-midnight-judges-6-27",
+        "file": "2327-afraid-yet-willing-at-midnight-judges-6-27.md",
+        "title": "Afraid Yet Willing at Midnight: Judges 6:27 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1652
+      },
+      {
+        "id": "2328",
+        "slug": "finding-courage-when-your-faith-is-quiet-john-19-39-the-midnight-watch",
+        "file": "2328-finding-courage-when-your-faith-is-quiet-john-19-39-the-midnight-watch.md",
+        "title": "Finding Courage When Your Faith Is Quiet: John 19:39",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1090
       },
       {
         "id": "2340",
