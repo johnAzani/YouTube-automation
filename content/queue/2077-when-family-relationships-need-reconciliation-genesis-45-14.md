@@ -1,6 +1,6 @@
 ---
 id: '2077'
-title: 'When Family Relationships Need Reconciliation: Genesis 45:14'
+title: "When Family Hearts Are Far Apart: Genesis 45:14 | The Family Altar"
 slug: when-family-relationships-need-reconciliation-genesis-45-14
 status: approved
 channel: prayer5
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Family Relationships Need Reconciliation: Genesis 45:14"
+queue_title_fixed_at: "2026-12-26"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

@@ -1,6 +1,6 @@
 ---
 id: '2067'
-title: 'When Family Relationships Need Healing: Genesis 33:4'
+title: "When Brothers Meet Again: Genesis 33:4 | The Family Altar"
 slug: family-relationships-healing-genesis-33-4
 status: approved
 channel: prayer5
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Family Relationships Need Healing: Genesis 33:4"
+queue_title_fixed_at: "2026-12-26"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
