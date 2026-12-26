@@ -2,7 +2,7 @@
 id: '1190'
 title: 'Receiving Your Daily Bread With Gratitude: 1 Timothy 4:4'
 slug: receiving-your-daily-bread-with-gratitude
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T19:16:44Z"
+youtube_video_id: "FjllFPE_cQI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:017c1d090cd4c83dc9e0b1c47331725190baf8d6e94d40e38f5fcaeed2d303db", "sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:554597878a8f699cbd16b65f7aca4634ca266afc7459d5c93780b106f0bcd734", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:bb37ad001ab4b18c9d13a9ca7969de89e0a7d9f81e6a00267321d8b35e86e25e", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:28fda1c9121a2d849768dd742e3afcaf8d7c002856ea1480d2e7f29ecbf0036a", "url:3905c1c2b7acfa65a90b0663274258438ee0b6aede3790c5f40c9d765c9a315f", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:f25f686b0451748dfa247450675b41f02af1f71765020e2d90956f58ff1052c9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 370.07
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_576b3f40c663106b.mp4"
+thumbnail_backdrop_id: "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5"
 ---
 
 ## Scene 1 — The Prepared Table of Daily Provision

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:34:07Z",
+  "generated_at": "2026-12-26T19:17:51Z",
   "monitor_generated_at": "2026-12-26T17:46:11.048795+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2176,
-    "published_longform": 757,
+    "published_total": 2177,
+    "published_longform": 758,
     "published_shorts": 1419,
-    "public_total": 2174,
-    "queued_longform": 227,
+    "public_total": 2175,
+    "queued_longform": 226,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -411,28 +411,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 213,
-        "published_longform": 72,
+        "published_total": 214,
+        "published_longform": 73,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 213,
-        "queued_longform": 28,
+        "public_total": 214,
+        "queued_longform": 27,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1189",
-        "title": "Bread and Clothing on the Journey: Genesis 28:20 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "pkF6lD1dXfs",
-        "watch_url": "https://youtu.be/pkF6lD1dXfs",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T10:59:45Z"
-      },
-      "next_queued_longform": {
         "id": "1190",
         "title": "Receiving Your Daily Bread With Gratitude: 1 Timothy 4:4",
-        "words": 978,
+        "format": "longform",
+        "youtube_video_id": "FjllFPE_cQI",
+        "watch_url": "https://youtu.be/FjllFPE_cQI",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T19:16:44Z"
+      },
+      "next_queued_longform": {
+        "id": "1191",
+        "title": "Supplying the Need Through Faithful Service: 2 Corinthians 9:12",
+        "words": 1347,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1190",
+      "slug": "receiving-your-daily-bread-with-gratitude",
+      "file": "1190-receiving-your-daily-bread-with-gratitude.md",
+      "title": "Receiving Your Daily Bread With Gratitude: 1 Timothy 4:4",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T19:16:44Z",
+      "youtube_video_id": "FjllFPE_cQI",
+      "watch_url": "https://youtu.be/FjllFPE_cQI",
+      "youtu_be_url": "https://youtu.be/FjllFPE_cQI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/FjllFPE_cQI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FjllFPE_cQI/hqdefault.jpg",
+      "thumb_text": "RECEIVE WITH THANKS",
+      "thumbnail_pending": false,
+      "duration_label": "6m 10s",
+      "words": 978
+    },
     {
       "id": "1112",
       "slug": "when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place",
@@ -53985,19 +54009,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1114
-      },
-      {
-        "id": "1190",
-        "slug": "receiving-your-daily-bread-with-gratitude",
-        "file": "1190-receiving-your-daily-bread-with-gratitude.md",
-        "title": "Receiving Your Daily Bread With Gratitude: 1 Timothy 4:4",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 978
       },
       {
         "id": "1191",
