@@ -2,7 +2,7 @@
 id: '1111'
 title: 'Rest for Your Weary Heart: Psalm 16:9 | The Secret Place'
 slug: rest-for-your-weary-heart-psalm-16-9
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T10:02:53Z"
+youtube_video_id: "VUOiCiIyWyY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:10a0a31dd5c900a3a592a2efd4d325a83976cdb1281cbb04b16b6a47deaebedf", "sha256:11735524e0729567ec47e43cd2db30d3d892920762489fa26e5cdffde6ec5d40", "sha256:18cc1c72069ccdb2da44e329c02620239165ca12d925e784ab3a22d062678814", "sha256:1a4f0b992ac6d9ccd7dea838ecee20a8223cdca33261b02f87501bc81c6e686b", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:9cade87dbd814f245cd333808d02d095917a146a88b590af89ce060cbc7db388", "url:0b9e804112f6be43e85c88446108073166dd2bcdc22a7a28f6383fb981f1bfbd", "url:29b824e277019f8218e9c792584d2416f675e259a7b7554aab171015c3956d18", "url:39a3c460102506cfad2217e3930693aad227675883ee351c89851e3fff05b2ad", "url:8c3781576e648afca67ac9944ba6be225fb5be6e08b21313f4744516031ea504", "url:bee4e62e27ee623fc047252d1d5215780972d21957fc065cd68d17a886c2d1dc", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 505.93
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_5402756d1480adae.jpg"
+thumbnail_backdrop_id: "url:bee4e62e27ee623fc047252d1d5215780972d21957fc065cd68d17a886c2d1dc"
 ---
 
 ## Scene 1 — The Sacred Hook & Evening Surrender

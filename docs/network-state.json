@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:03:52Z",
+  "generated_at": "2026-12-26T10:04:10Z",
   "monitor_generated_at": "2026-12-26T03:02:50.318894+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2159,
-    "published_longform": 743,
+    "published_total": 2160,
+    "published_longform": 744,
     "published_shorts": 1416,
-    "public_total": 2157,
+    "public_total": 2158,
     "queued_longform": 182,
-    "queued_shorts": 19,
+    "queued_shorts": 17,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 235,
-        "published_longform": 79,
+        "published_total": 236,
+        "published_longform": 80,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 234,
+        "public_total": 235,
         "queued_longform": 28,
         "queued_other": 5,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1110",
-        "title": "Peace to Dwell Safely Through the Night: Ezekiel 34:25",
+        "id": "1111",
+        "title": "Rest for Your Weary Heart: Psalm 16:9 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "SRw6bPjI_uM",
-        "watch_url": "https://youtu.be/SRw6bPjI_uM",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T20:45:54Z"
+        "youtube_video_id": "VUOiCiIyWyY",
+        "watch_url": "https://youtu.be/VUOiCiIyWyY",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T10:02:53Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -57,12 +57,7 @@
         "words": 841,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-ephesians2v14",
-        "scripture": "Ephesians 2:14",
-        "target_window_utc": "14:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -686,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1111",
+      "slug": "rest-for-your-weary-heart-psalm-16-9",
+      "file": "1111-rest-for-your-weary-heart-psalm-16-9.md",
+      "title": "Rest for Your Weary Heart: Psalm 16:9 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T10:02:53Z",
+      "youtube_video_id": "VUOiCiIyWyY",
+      "watch_url": "https://youtu.be/VUOiCiIyWyY",
+      "youtu_be_url": "https://youtu.be/VUOiCiIyWyY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/VUOiCiIyWyY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VUOiCiIyWyY/hqdefault.jpg",
+      "thumb_text": "REST IN HOPE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 26s",
+      "words": 1292
+    },
     {
       "id": "SHORT-HEALINGJOB6V14",
       "slug": "short-healingjob6v14-restoration-prayer",
@@ -53156,19 +53175,6 @@
         "words": 793
       },
       {
-        "id": "1111",
-        "slug": "rest-for-your-weary-heart-psalm-16-9",
-        "file": "1111-rest-for-your-weary-heart-psalm-16-9.md",
-        "title": "Rest for Your Weary Heart: Psalm 16:9 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1292
-      },
-      {
         "id": "1112",
         "slug": "when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place",
         "file": "1112-when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place.md",
@@ -54794,6 +54800,19 @@
         "words": 1247
       },
       {
+        "id": "2300",
+        "slug": "when-you-need-to-leave-your-burden-behind-1-samuel-1-17-the-secret-place",
+        "file": "2300-when-you-need-to-leave-your-burden-behind-1-samuel-1-17-the-secret-place.md",
+        "title": "When You Need to Leave Your Burden Behind: 1 Samuel 1:17",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1476
+      },
+      {
         "id": "2340",
         "slug": "finding-calm-in-the-storm-acts-27-35",
         "file": "2340-finding-calm-in-the-storm-acts-27-35.md",
@@ -54960,28 +54979,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-ephesians2v14",
-        "file": "2017-short-ephesians2v14.yml",
-        "companion_longform_id": "2017",
-        "scripture": "Ephesians 2:14",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-hebrews4v9",
-        "file": "2018-short-hebrews4v9.yml",
-        "companion_longform_id": "2018",
-        "scripture": "Hebrews 4:9",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-morningezra3v3",
