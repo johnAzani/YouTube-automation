@@ -32,9 +32,9 @@ thumbnail_poster: ["TIRED HANDS", "IN A BUSY HOME", "A SABBATH PRAYER", "FOR HOU
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_f64288a521117b38.mp4"
 thumbnail_backdrop_id: "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131"
-thumbnail_retry_after: "2026-12-26T20:22:52Z"
+thumbnail_retry_after: "2027-01-02T22:06:34Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your weary hands cannot put the work down. Even your home was made for holy rest: But the seventh day is the sabbath of the LORD thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, nor thy manservant, nor thy maidservant, nor thine ox, nor thine ass, nor any of thy cattle, nor thy stranger that is within thy gates; that thy manservant and thy maidservant may rest as well as thou. Lord, grant Sabbath stillness to our tired household tonight. Teach us to lay down every chore, trusting your quiet care. Amen. Rest now from the labor your hands carry.
