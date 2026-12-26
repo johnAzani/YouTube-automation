@@ -1,0 +1,332 @@
+{
+  "key": "short-middayromans12v11",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "FERVENT AT NOON",
+    "PRAYER FOR MIDDAY ZEAL"
+  ],
+  "poster": [
+    "MIDDAY FATIGUE",
+    "RENEW YOUR ZEAL",
+    "ROMANS 12:11",
+    "PAUSE AND PRAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "sunlight streaming through quiet office window warm noon shadow",
+    "sunlit empty wooden desk with notebook open high midday light",
+    "warm sunlight illuminating quiet wooden room midday dust motes",
+    "sunlight through window onto open bible on wooden table midday",
+    "bright high noon sun over quiet open countryside path",
+    "warm light beam across quiet room midday peace",
+    "sunlit wooden workspace clean calm afternoon sunlight",
+    "bright midday light on peaceful window sill with calm view",
+    "sunlight on quiet path high sun noon warmth"
+  ],
+  "scenes": [
+    {
+      "a": "Midday fatigue is heavy on your work.",
+      "img": "short-middayromans12v11-scene-01.jpg",
+      "kicker": "MIDDAY FATIGUE",
+      "sub": "WHEN YOUR FOCUS FADES AT WORK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Your attention drifts while unfinished tasks pile high on your desk.",
+      "img": "short-middayromans12v11-scene-02.jpg",
+      "kicker": "UNFINISHED TASKS",
+      "sub": "RENEW YOUR ZEAL AT NOON",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You wonder how to keep serving faithfully when your energy is spent.",
+      "img": "short-middayromans12v11-scene-03.jpg",
+      "kicker": "SPENT ENERGY",
+      "sub": "LOOKING FOR HOLY DILIGENCE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the holy word of God: Not slothful in business; fervent in spirit; serving the Lord;",
+      "img": "short-middayromans12v11-scene-04.jpg",
+      "kicker": "ROMANS 12:11",
+      "sub": "FERVENT IN SPIRIT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, ignite our flickering hearts in this middle hour of the day.",
+      "img": "short-middayromans12v11-scene-05.jpg",
+      "kicker": "FLICKERING HEARTS",
+      "sub": "PRAYING FOR MIDDAY STRENGTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Replace our sluggish routine with a fresh zeal that comes from your Holy Spirit.",
+      "img": "short-middayromans12v11-scene-06.jpg",
+      "kicker": "FRESH ZEAL",
+      "sub": "SERVE WITH SPIRITUAL FIRE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "May every practical task we touch become an offering of genuine praise to you.",
+      "img": "short-middayromans12v11-scene-07.jpg",
+      "kicker": "WORK AS WORSHIP",
+      "sub": "OFFERING DAILY LABORS TO GOD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant us steady focus and joy to complete what lies before us today.",
+      "img": "short-middayromans12v11-scene-08.jpg",
+      "kicker": "STEADY FOCUS",
+      "sub": "FINISH WELL THIS AFTERNOON",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. Lift the midday fatigue heavy on your work.",
+      "img": "short-middayromans12v11-scene-09.jpg",
+      "kicker": "PAUSE AND PRAY",
+      "sub": "MIDDAY WATCH AT NOON",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Midday fatigue is heavy on your work."
+    ],
+    [
+      3,
+      7,
+      "Your attention drifts while unfinished tasks pile high on your desk."
+    ],
+    [
+      7,
+      11,
+      "You wonder how to keep serving faithfully when your energy is spent."
+    ],
+    [
+      11,
+      16,
+      "Hear the holy word of God: Not slothful in business; fervent in spirit; serving the Lord;"
+    ],
+    [
+      16,
+      21,
+      "Lord, ignite our flickering hearts in this middle hour of the day."
+    ],
+    [
+      21,
+      25,
+      "Replace our sluggish routine with a fresh zeal that comes from your Holy Spirit."
+    ],
+    [
+      25,
+      29,
+      "May every practical task we touch become an offering of genuine praise to you."
+    ],
+    [
+      29,
+      33,
+      "Grant us steady focus and joy to complete what lies before us today."
+    ],
+    [
+      33,
+      36,
+      "Amen. Lift the midday fatigue heavy on your work."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "MIDDAY FATIGUE",
+        "IS HEAVY ON YOUR WORK"
+      ],
+      [
+        "MIDDAY",
+        "FATIGUE"
+      ],
+      "ROMANS 12:11"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOUR ATTENTION DRIFTS",
+        "UNFINISHED TASKS PILE HIGH"
+      ],
+      [
+        "ATTENTION",
+        "DRIFTS"
+      ],
+      "ROMANS 12:11"
+    ],
+    [
+      7,
+      11,
+      [
+        "KEEP SERVING FAITHFULLY",
+        "WHEN ENERGY IS SPENT"
+      ],
+      [
+        "SERVING",
+        "FAITHFULLY"
+      ],
+      "ROMANS 12:11"
+    ],
+    [
+      11,
+      16,
+      [
+        "NOT SLOTHFUL IN BUSINESS",
+        "FERVENT IN SPIRIT",
+        "SERVING THE LORD"
+      ],
+      [
+        "FERVENT",
+        "SPIRIT"
+      ],
+      "ROMANS 12:11"
+    ],
+    [
+      16,
+      21,
+      [
+        "IGNITE OUR FLICKERING HEARTS",
+        "IN THIS MIDDLE HOUR"
+      ],
+      [
+        "IGNITE",
+        "HEARTS"
+      ],
+      "ROMANS 12:11"
+    ],
+    [
+      21,
+      25,
+      [
+        "REPLACE SLUGGISH ROUTINE",
+        "WITH A FRESH ZEAL"
+      ],
+      [
+        "FRESH",
+        "ZEAL"
+      ],
+      "ROMANS 12:11"
+    ],
+    [
+      25,
+      29,
+      [
+        "EVERY PRACTICAL TASK",
+        "BECOME AN OFFERING OF PRAISE"
+      ],
+      [
+        "PRACTICAL",
+        "OFFERING"
+      ],
+      "ROMANS 12:11"
+    ],
+    [
+      29,
+      33,
+      [
+        "GRANT US STEADY FOCUS",
+        "TO COMPLETE OUR WORK"
+      ],
+      [
+        "STEADY",
+        "FOCUS"
+      ],
+      "ROMANS 12:11"
+    ],
+    [
+      33,
+      36,
+      [
+        "LIFT THE MIDDAY FATIGUE",
+        "HEAVY ON YOUR WORK"
+      ],
+      [
+        "MIDDAY",
+        "FATIGUE"
+      ],
+      "ROMANS 12:11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Midday fatigue is heavy on your work.",
+      "kind": "phrase",
+      "words": [
+        "MIDDAY",
+        "FATIGUE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Not slothful in business; fervent in spirit; serving the Lord;",
+      "kind": "phrase",
+      "words": [
+        "FERVENT",
+        "SPIRIT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Lift the midday fatigue heavy on your work.",
+      "kind": "phrase",
+      "words": [
+        "LIFT",
+        "FATIGUE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Romans 12:11",
+  "scripture_translation": "kjv"
+}

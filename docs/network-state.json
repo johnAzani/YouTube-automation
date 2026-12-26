@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:06:40Z",
+  "generated_at": "2026-12-26T09:55:00Z",
   "monitor_generated_at": "2026-12-26T03:02:50.318894+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2157,
+    "published_total": 2158,
     "published_longform": 743,
-    "published_shorts": 1414,
-    "public_total": 2155,
-    "queued_longform": 165,
-    "queued_shorts": 4,
+    "published_shorts": 1415,
+    "public_total": 2156,
+    "queued_longform": 182,
+    "queued_shorts": 21,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -38,9 +38,9 @@
         "published_shorts": 156,
         "thumbnail_pending": 1,
         "public_total": 234,
-        "queued_longform": 26,
+        "queued_longform": 28,
         "queued_other": 5,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1110",
@@ -57,21 +57,26 @@
         "words": 841,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-ephesians2v14",
+        "scripture": "Ephesians 2:14",
+        "target_window_utc": "14:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 0,
-        "total_longform_videos": 25,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 19,
+            "videos": 18,
             "top_scripture": ""
           },
           {
             "theme": "midday_strength_endurance",
-            "videos": 3,
+            "videos": 2,
             "top_scripture": ""
           },
           {
@@ -101,9 +106,9 @@
         "published_shorts": 158,
         "thumbnail_pending": 0,
         "public_total": 244,
-        "queued_longform": 28,
+        "queued_longform": 30,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1114",
@@ -120,12 +125,17 @@
         "words": 780,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-morningezra3v3",
+        "scripture": "Ezra 3:3",
+        "target_window_utc": "06:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 1,
-        "total_longform_videos": 25,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
@@ -139,7 +149,7 @@
           },
           {
             "theme": "midday_strength_endurance",
-            "videos": 2,
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -159,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 222,
+        "published_total": 223,
         "published_longform": 82,
-        "published_shorts": 140,
+        "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 222,
+        "public_total": 223,
         "queued_longform": 10,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPHILIPPIANS2V14",
-        "title": "Say This Philippians 2:14 Prayer for Strength at Noon | The Weight In Your Mind #Shorts",
+        "id": "SHORT-MIDDAYROMANS12V11",
+        "title": "Say This Romans 12:11 Prayer for Strength at Noon | Pause And Pray #Shorts",
         "format": "short",
-        "youtube_video_id": "07XtlRQWvas",
-        "watch_url": "https://www.youtube.com/shorts/07XtlRQWvas",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T23:41:52Z"
+        "youtube_video_id": "Pf2X2OoAoa0",
+        "watch_url": "https://www.youtube.com/shorts/Pf2X2OoAoa0",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T09:53:42Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -191,23 +201,23 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 1,
-        "total_longform_videos": 24,
+        "total_longform_videos": 20,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 11,
+            "videos": 10,
             "top_scripture": "Job 4"
-          },
-          {
-            "theme": "stillness_refuge",
-            "videos": 6,
-            "top_scripture": ""
           },
           {
             "theme": "daily_guidance_wisdom",
             "videos": 1,
+            "top_scripture": ""
+          },
+          {
+            "theme": "stillness_refuge",
+            "videos": 4,
             "top_scripture": ""
           }
         ]
@@ -232,9 +242,9 @@
         "published_shorts": 143,
         "thumbnail_pending": 216,
         "public_total": 217,
-        "queued_longform": 16,
+        "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1138",
@@ -251,10 +261,15 @@
         "words": 1532,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-midnightgenesis1v16",
+        "scripture": "Genesis 1:16",
+        "target_window_utc": "23:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 0,
         "total_longform_videos": 23,
         "top_themes": [
@@ -295,9 +310,9 @@
         "published_shorts": 133,
         "thumbnail_pending": 208,
         "public_total": 208,
-        "queued_longform": 16,
+        "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1168",
@@ -314,16 +329,21 @@
         "words": 1242,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-familyexodus2v4",
+        "scripture": "Exodus 2:4",
+        "target_window_utc": "17:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 0,
-        "total_longform_videos": 25,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 23,
+            "videos": 21,
             "top_scripture": ""
           },
           {
@@ -358,9 +378,9 @@
         "published_shorts": 134,
         "thumbnail_pending": 0,
         "public_total": 210,
-        "queued_longform": 5,
+        "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-HEALINGJOB2V13",
@@ -385,18 +405,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 0,
-        "total_longform_videos": 25,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 22,
-            "top_scripture": ""
-          },
-          {
-            "theme": "stillness_refuge",
-            "videos": 1,
+            "videos": 19,
             "top_scripture": ""
           },
           {
@@ -426,9 +441,9 @@
         "published_shorts": 141,
         "thumbnail_pending": 0,
         "public_total": 212,
-        "queued_longform": 24,
+        "queued_longform": 26,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1188",
@@ -445,11 +460,16 @@
         "words": 2123,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-provisionecclesiastes9v7",
+        "scripture": "Ecclesiastes 9:7",
+        "target_window_utc": "10:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
-        "measured_longform_videos": 2,
+        "as_of": "2026-12-26",
+        "measured_longform_videos": 1,
         "total_longform_videos": 23,
         "top_themes": [
           {
@@ -479,9 +499,9 @@
         "published_shorts": 144,
         "thumbnail_pending": 0,
         "public_total": 209,
-        "queued_longform": 13,
+        "queued_longform": 15,
         "queued_other": 8,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0673",
@@ -498,12 +518,17 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-shieldezra8v31",
+        "scripture": "Ezra 8:31",
+        "target_window_utc": "08:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 0,
-        "total_longform_videos": 20,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "protection",
@@ -542,9 +567,9 @@
         "published_shorts": 133,
         "thumbnail_pending": 200,
         "public_total": 200,
-        "queued_longform": 11,
+        "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0766",
@@ -561,16 +586,21 @@
         "words": 1190,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-garden2corinthians4v15",
+        "scripture": "2 Corinthians 4:15",
+        "target_window_utc": "09:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 0,
-        "total_longform_videos": 26,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 23,
+            "videos": 20,
             "top_scripture": ""
           },
           {
@@ -605,9 +635,9 @@
         "published_shorts": 132,
         "thumbnail_pending": 0,
         "public_total": 199,
-        "queued_longform": 16,
+        "queued_longform": 18,
         "queued_other": 1,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0867",
@@ -624,16 +654,21 @@
         "words": 792,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-guidedromans14v19",
+        "scripture": "Romans 14:19",
+        "target_window_utc": "18:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "measured_longform_videos": 1,
-        "total_longform_videos": 25,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 20,
+            "videos": 18,
             "top_scripture": "Psalm 25"
           },
           {
@@ -651,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYROMANS12V11",
+      "slug": "short-middayromans12v11-midday-prayer",
+      "file": "short-middayromans12v11-midday-prayer.md",
+      "title": "Say This Romans 12:11 Prayer for Strength at Noon | Pause And Pray #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T09:53:42Z",
+      "youtube_video_id": "Pf2X2OoAoa0",
+      "watch_url": "https://www.youtube.com/shorts/Pf2X2OoAoa0",
+      "youtu_be_url": "https://youtu.be/Pf2X2OoAoa0",
+      "shorts_url": "https://www.youtube.com/shorts/Pf2X2OoAoa0",
+      "studio_url": "https://studio.youtube.com/video/Pf2X2OoAoa0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Pf2X2OoAoa0/hqdefault.jpg",
+      "thumb_text": "MIDDAY FATIGUE \u00b7 RENEW YOUR ZEAL",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 649
+    },
     {
       "id": "0766",
       "slug": "giving-thanks-for-one-another-1-thessalonians-1-2-the-praise-garden",
@@ -8479,7 +8538,7 @@
       "id": "1050",
       "slug": "children-of-the-day-1-thessalonians-5-5-8",
       "file": "1050-children-of-the-day-1-thessalonians-5-5-8.md",
-      "title": "Children of the Day: 1 Thessalonians 5:5-8 | The Midnight Watch",
+      "title": "Awake in the Night Hour: 1 Thessalonians 5:5-8 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -9487,7 +9546,7 @@
       "id": "1131",
       "slug": "arise-o-lord-into-thy-resting-place-2-chronicles-6-41",
       "file": "1131-arise-o-lord-into-thy-resting-place-2-chronicles-6-41.md",
-      "title": "Arise, O Lord, Into Thy Resting Place: 2 Chronicles 6:41",
+      "title": "Peace in the Middle of the Day: 2 Chronicles 6:41 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -9751,7 +9810,7 @@
       "id": "1087",
       "slug": "when-weakness-presses-sore-psalm-38-1-10-the-healing-balm",
       "file": "1087-when-weakness-presses-sore-psalm-38-1-10-the-healing-balm.md",
-      "title": "When Weakness Presses Sore: Psalm 38:1-10 | The Healing Balm",
+      "title": "When Your Bones Ache With Weariness: Psalm 38:1-10 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -9871,7 +9930,7 @@
       "id": "1086",
       "slug": "touched-and-made-perfectly-whole-matthew-14-34-36",
       "file": "1086-touched-and-made-perfectly-whole-matthew-14-34-36.md",
-      "title": "Touched and Made Perfectly Whole: Matthew 14:34-36 | The Healing Balm",
+      "title": "Restoration for a Weary Body: Matthew 14:34-36 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -10015,7 +10074,7 @@
       "id": "1008",
       "slug": "the-day-is-thine-psalm-74-16",
       "file": "1008-the-day-is-thine-psalm-74-16.md",
-      "title": "The Day Is Thine: Psalm 74:16 | The Morning Altar",
+      "title": "Trusting God to Rule Your Day: Psalm 74:16 | The Morning Altar",
       "channel": "prayer2",
       "channel_name": "The Morning Altar",
       "channel_handle": "@TheMorningAltarDaily",
@@ -10135,7 +10194,7 @@
       "id": "0662",
       "slug": "the-lord-stood-by-you-in-the-dark-acts-23-11-the-covenant-shield",
       "file": "0662-the-lord-stood-by-you-in-the-dark-acts-23-11-the-covenant-shield.md",
-      "title": "The Lord Stood By You in the Dark: Acts 23:11 | The Covenant Shield",
+      "title": "Courage When You Face Hostility: Acts 23:11 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -52605,6 +52664,32 @@
         "words": 1218
       },
       {
+        "id": "0685",
+        "slug": "walking-out-into-danger-ezra-8-31",
+        "file": "0685-walking-out-into-danger-ezra-8-31.md",
+        "title": "Walking Out Into Danger: Ezra 8:31 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1817
+      },
+      {
+        "id": "0686",
+        "slug": "kept-in-your-name-john-17-12",
+        "file": "0686-kept-in-your-name-john-17-12.md",
+        "title": "Kept in Your Name: John 17:12 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1728
+      },
+      {
         "id": "0767",
         "slug": "let-the-nations-be-glad-psalm-67-4-the-praise-garden",
         "file": "0767-let-the-nations-be-glad-psalm-67-4-the-praise-garden.md",
@@ -52746,6 +52831,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1428
+      },
+      {
+        "id": "0778",
+        "slug": "grace-multiplying-thanksgiving-2-corinthians-4-15",
+        "file": "0778-grace-multiplying-thanksgiving-2-corinthians-4-15.md",
+        "title": "Grace Multiplying Thanksgiving: 2 Corinthians 4:15 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1246
+      },
+      {
+        "id": "0779",
+        "slug": "finding-joy-in-shared-praise-acts-2-47",
+        "file": "0779-finding-joy-in-shared-praise-acts-2-47.md",
+        "title": "Finding Joy in Shared Praise: Acts 2:47 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1412
       },
       {
         "id": "0850",
@@ -52954,6 +53065,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1492
+      },
+      {
+        "id": "0884",
+        "slug": "prayer-for-peace-and-edification-romans-14-19",
+        "file": "0884-prayer-for-peace-and-edification-romans-14-19.md",
+        "title": "Prayer for Peace and Edification: Romans 14:19 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1333
+      },
+      {
+        "id": "0885",
+        "slug": "listening-while-worshipping-acts-13-2",
+        "file": "0885-listening-while-worshipping-acts-13-2.md",
+        "title": "Listening While Worshipping: Acts 13:2 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1076
       },
       {
         "id": "0958",
@@ -53632,6 +53769,32 @@
         "words": 1343
       },
       {
+        "id": "2017",
+        "slug": "peace-across-dividing-walls-ephesians-2-14",
+        "file": "2017-peace-across-dividing-walls-ephesians-2-14.md",
+        "title": "Peace Across Dividing Walls: Ephesians 2:14 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1312
+      },
+      {
+        "id": "2018",
+        "slug": "finding-rest-when-your-spirit-is-tired-hebrews-4-9",
+        "file": "2018-finding-rest-when-your-spirit-is-tired-hebrews-4-9.md",
+        "title": "Finding Rest When Your Spirit Is Tired: Hebrews 4:9 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1435
+      },
+      {
         "id": "2019",
         "slug": "ready-for-the-morning-exodus-34-2",
         "file": "2019-ready-for-the-morning-exodus-34-2.md",
@@ -53812,6 +53975,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1338
+      },
+      {
+        "id": "2033",
+        "slug": "morning-worship-amid-fear-ezra-3-3",
+        "file": "2033-morning-worship-amid-fear-ezra-3-3.md",
+        "title": "Morning Worship Amid Fear: Ezra 3:3 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1413
+      },
+      {
+        "id": "2034",
+        "slug": "when-you-need-god-to-speak-ezekiel-12-8",
+        "file": "2034-when-you-need-god-to-speak-ezekiel-12-8.md",
+        "title": "Waiting for God to Speak Today: Ezekiel 12:8 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1392
       },
       {
         "id": "2038",
@@ -54087,10 +54276,36 @@
         "words": 1647
       },
       {
+        "id": "2063",
+        "slug": "finding-strength-in-the-night-genesis-116",
+        "file": "2063-finding-strength-in-the-night-genesis-116.md",
+        "title": "Finding Strength in the Night: Genesis 1:16 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1149
+      },
+      {
+        "id": "2064",
+        "slug": "questions-after-dark-john-3-2-the-midnight-watch",
+        "file": "2064-questions-after-dark-john-3-2-the-midnight-watch.md",
+        "title": "Questions After Dark: John 3:2 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1022
+      },
+      {
         "id": "2067",
         "slug": "family-relationships-healing-genesis-33-4",
         "file": "2067-family-relationships-healing-genesis-33-4.md",
-        "title": "When Family Relationships Need Healing: Genesis 33:4",
+        "title": "When Brothers Meet Again: Genesis 33:4 | The Family Altar",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -54220,7 +54435,7 @@
         "id": "2077",
         "slug": "when-family-relationships-need-reconciliation-genesis-45-14",
         "file": "2077-when-family-relationships-need-reconciliation-genesis-45-14.md",
-        "title": "When Family Relationships Need Reconciliation: Genesis 45:14",
+        "title": "When Family Hearts Are Far Apart: Genesis 45:14 | The Family Altar",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -54241,6 +54456,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 843
+      },
+      {
+        "id": "2079",
+        "slug": "guarding-your-children-in-uncertain-times-exodus-2-4",
+        "file": "2079-guarding-your-children-in-uncertain-times-exodus-2-4.md",
+        "title": "Guarding Your Children in Uncertain Times: Exodus 2:4",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1080
+      },
+      {
+        "id": "2080",
+        "slug": "rejoicing-with-your-neighbors-luke-1-58-the-family-altar",
+        "file": "2080-rejoicing-with-your-neighbors-luke-1-58-the-family-altar.md",
+        "title": "Rejoicing With Your Neighbors: Luke 1:58 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1302
       },
       {
         "id": "2090",
@@ -54308,6 +54549,19 @@
         "words": 1166
       },
       {
+        "id": "2095",
+        "slug": "grace-remembered-in-quiet-works-acts-9-39-the-healing-balm",
+        "file": "2095-grace-remembered-in-quiet-works-acts-9-39-the-healing-balm.md",
+        "title": "Grace Remembered in Quiet Works: Acts 9:39 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1147
+      },
+      {
         "id": "2101",
         "slug": "when-you-wonder-if-there-is-enough-exodus-16-18",
         "file": "2101-when-you-wonder-if-there-is-enough-exodus-16-18.md",
@@ -54324,7 +54578,7 @@
         "id": "2102",
         "slug": "when-you-share-from-what-god-gives-leviticus-19-10",
         "file": "2102-when-you-share-from-what-god-gives-leviticus-19-10.md",
-        "title": "When You Share From What God Gives: Leviticus 19:10",
+        "title": "A Heart Open to the Needy: Leviticus 19:10 | The Provision Table",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -54376,7 +54630,7 @@
         "id": "2106",
         "slug": "when-resources-are-low-1-kings-17-11",
         "file": "2106-when-resources-are-low-1-kings-17-11.md",
-        "title": "When Resources Are Low: 1 Kings 17:11 | The Provision Table",
+        "title": "When Your Supplies Are Bare: 1 Kings 17:11 | The Provision Table",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -54467,7 +54721,7 @@
         "id": "2113",
         "slug": "strength-for-a-long-afternoon-philippians-416",
         "file": "2113-strength-for-a-long-afternoon-philippians-416.md",
-        "title": "Strength for a Long Afternoon: Philippians 4:16 | The Provision Table",
+        "title": "Help When the Work Is Heavy: Philippians 4:16 | The Provision Table",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -54532,7 +54786,7 @@
         "id": "2341",
         "slug": "when-resources-are-low-1-kings-18-4",
         "file": "2341-when-resources-are-low-1-kings-18-4.md",
-        "title": "When Provisions Run Dry: 1 Kings 18:4 | The Provision Table",
+        "title": "When Bread and Water Are Scarce: 1 Kings 18:4 | The Provision Table",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -54558,7 +54812,7 @@
         "id": "2343",
         "slug": "when-provisions-run-low-deuteronomy-8-3",
         "file": "2343-when-provisions-run-low-deuteronomy-8-3.md",
-        "title": "When Provisions Run Low: Deuteronomy 8:3 | The Provision Table",
+        "title": "When the Pantry Is Empty: Deuteronomy 8:3 | The Provision Table",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
@@ -54566,6 +54820,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 742
+      },
+      {
+        "id": "2344",
+        "slug": "joy-at-the-daily-table-ecclesiastes-9-7",
+        "file": "2344-joy-at-the-daily-table-ecclesiastes-9-7.md",
+        "title": "Joy at the Daily Table: Ecclesiastes 9:7 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1312
+      },
+      {
+        "id": "2345",
+        "slug": "when-provision-looks-nothing-like-you-expected-exodus-16-15-the-provision-table",
+        "file": "2345-when-provision-looks-nothing-like-you-expected-exodus-16-15-the-provision-table.md",
+        "title": "When Provision Looks Nothing Like You Expected: Exodus 16:15",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1544
       }
     ],
     "shorts": [
@@ -54592,6 +54872,160 @@
         "target_window_utc": "12:14"
       },
       {
+        "short": "short-shieldezra8v31",
+        "file": "0685-short-shieldezra8v31.yml",
+        "companion_longform_id": "0685",
+        "scripture": "Ezra 8:31",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shieldjohn17v12",
+        "file": "0686-short-shieldjohn17v12.yml",
+        "companion_longform_id": "0686",
+        "scripture": "John 17:12",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-garden2corinthians4v15",
+        "file": "0778-short-garden2corinthians4v15.yml",
+        "companion_longform_id": "0778",
+        "scripture": "2 Corinthians 4:15",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardenacts2v47",
+        "file": "0779-short-gardenacts2v47.yml",
+        "companion_longform_id": "0779",
+        "scripture": "Acts 2:47",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-guidedromans14v19",
+        "file": "0884-short-guidedromans14v19.yml",
+        "companion_longform_id": "0884",
+        "scripture": "Romans 14:19",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidedacts13v2",
+        "file": "0885-short-guidedacts13v2.yml",
+        "companion_longform_id": "0885",
+        "scripture": "Acts 13:2",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-ephesians2v14",
+        "file": "2017-short-ephesians2v14.yml",
+        "companion_longform_id": "2017",
+        "scripture": "Ephesians 2:14",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-hebrews4v9",
+        "file": "2018-short-hebrews4v9.yml",
+        "companion_longform_id": "2018",
+        "scripture": "Hebrews 4:9",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
+        "short": "short-morningezra3v3",
+        "file": "2033-short-morningezra3v3.yml",
+        "companion_longform_id": "2033",
+        "scripture": "Ezra 3:3",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningezekiel12v8",
+        "file": "2034-short-morningezekiel12v8.yml",
+        "companion_longform_id": "2034",
+        "scripture": "Ezekiel 12:8",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-midnightgenesis1v16",
+        "file": "2063-short-midnightgenesis1v16.yml",
+        "companion_longform_id": "2063",
+        "scripture": "Genesis 1:16",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-midnightjohn3v2",
+        "file": "2064-short-midnightjohn3v2.yml",
+        "companion_longform_id": "2064",
+        "scripture": "John 3:2",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-familyexodus2v4",
+        "file": "2079-short-familyexodus2v4.yml",
+        "companion_longform_id": "2079",
+        "scripture": "Exodus 2:4",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-familyluke1v58",
+        "file": "2080-short-familyluke1v58.yml",
+        "companion_longform_id": "2080",
+        "scripture": "Luke 1:58",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
         "short": "short-healingjob6v14",
         "file": "2086-short-healingjob6v14.yml",
         "companion_longform_id": "2086",
@@ -54612,6 +55046,39 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingacts9v39",
+        "file": "2095-short-healingacts9v39.yml",
+        "companion_longform_id": "2095",
+        "scripture": "Acts 9:39",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-provisionecclesiastes9v7",
+        "file": "2344-short-provisionecclesiastes9v7.yml",
+        "companion_longform_id": "2344",
+        "scripture": "Ecclesiastes 9:7",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-provisionexodus16v15",
+        "file": "2345-short-provisionexodus16v15.yml",
+        "companion_longform_id": "2345",
+        "scripture": "Exodus 16:15",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
       }
     ]
   },
