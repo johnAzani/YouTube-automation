@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:01:04Z",
+  "generated_at": "2026-12-26T12:04:51Z",
   "monitor_generated_at": "2026-12-26T10:22:23.417256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1416,
     "public_total": 2165,
     "queued_longform": 207,
-    "queued_shorts": 20,
+    "queued_shorts": 18,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -365,7 +365,7 @@
         "public_total": 211,
         "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
         "id": "SHORT-HEALINGJOB6V14",
@@ -55545,28 +55545,6 @@
         "file": "2087-short-healingpsalm31v9.yml",
         "companion_longform_id": "2087",
         "scripture": "Psalm 31:9",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingromans12v15",
-        "file": "2096-short-healingromans12v15.yml",
-        "companion_longform_id": "2096",
-        "scripture": "Romans 12:15",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healing2corinthians1v7",
-        "file": "2097-short-healing2corinthians1v7.yml",
-        "companion_longform_id": "2097",
-        "scripture": "2 Corinthians 1:7",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
