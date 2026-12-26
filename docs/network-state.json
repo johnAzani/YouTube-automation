@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:25:12Z",
+  "generated_at": "2026-12-26T16:26:09Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1418,
     "public_total": 2167,
     "queued_longform": 226,
-    "queued_shorts": 17,
+    "queued_shorts": 14,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -481,7 +481,7 @@
         "public_total": 210,
         "queued_longform": 18,
         "queued_other": 8,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "0674",
@@ -498,12 +498,7 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shieldexodus2v3",
-        "scripture": "Exodus 2:3",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -55686,39 +55681,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-shieldexodus2v3",
-        "file": "0688-short-shieldexodus2v3.yml",
-        "companion_longform_id": "0688",
-        "scripture": "Exodus 2:3",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldjoshua2v6",
-        "file": "0689-short-shieldjoshua2v6.yml",
-        "companion_longform_id": "0689",
-        "scripture": "Joshua 2:6",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shield1samuel19v12",
-        "file": "0690-short-shield1samuel19v12.yml",
-        "companion_longform_id": "0690",
-        "scripture": "1 Samuel 19:12",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-gardenluke24v53",
