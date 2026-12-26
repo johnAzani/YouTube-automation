@@ -5,10 +5,10 @@
   "days_until_the_threshold_doubles": 36,
   "hours_a_day_needed": 111.11,
   "measured": {
-    "impressions_a_day": 459.4,
+    "impressions_a_day": 453.2,
     "click_rate_percent": 0.0,
     "watch_seconds_a_view": 527.0,
-    "views_a_day": 380.7,
+    "views_a_day": 383.3,
     "reach_sufficient": true,
     "watch_sufficient": true
   },
@@ -20,12 +20,12 @@
     },
     {
       "lever": "click rate to 4%",
-      "hours_a_day": 2.69,
+      "hours_a_day": 2.654,
       "note": "the bottom of the 4-8% band prayer and sleep channels report"
     },
     {
       "lever": "watch time to 3 minutes and a 4% click rate",
-      "hours_a_day": 2.69,
+      "hours_a_day": 2.654,
       "note": "both format levers at their documented levels, impressions unchanged"
     }
   ],
@@ -33,7 +33,7 @@
     "reachable_on_impressions_alone": false,
     "times_the_pace_must_rise": null,
     "impressions_a_day_needed": 18975,
-    "impressions_multiple_needed": 41.3,
+    "impressions_multiple_needed": 41.9,
     "sentence": "Too few impressions or views are committed to model a rate yet. The next analytics run writes them."
   },
   "not_claimed": [

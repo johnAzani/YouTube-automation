@@ -8,23 +8,23 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-26T08:50:22.849395+00:00",
+   "stamp": "2026-12-26T11:16:02.679349+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-26T08:50:20.610484+00:00",
+   "stamp": "2026-12-26T11:15:59.753810+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 21.1,
+   "age_hours": 2.4,
    "stale": false,
-   "stamp": "2026-12-25T11:46:59.110001+00:00",
+   "stamp": "2026-12-26T08:50:23.278281+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 0.2,
+   "age_hours": 2.7,
    "stale": false,
    "stamp": "2026-12-26T08:36:41.695206+00:00",
    "why": ""
@@ -32,17 +32,17 @@
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-26T08:50:22.654320+00:00",
+   "stamp": "2026-12-26T11:16:02.419160+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 8.8,
+   "age_hours": 11.3,
    "stale": false,
    "stamp": "2026-12-26",
    "why": ""
   }
  },
- "generated_at": "2026-12-26T08:50:23.278281+00:00",
+ "generated_at": "2026-12-26T11:16:03.242844+00:00",
  "loops": [
   {
    "channels_reordered": 0,
@@ -92,7 +92,7 @@
   },
   {
    "compositions": 1,
-   "evidence": "one composition across 1416 Shorts, but 434 of them (31%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
+   "evidence": "one composition across 1417 Shorts, but 434 of them (31%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
    "loop": "first_frame_composition",
    "owner": "pipeline/first_frame.py + pipeline/first_frame_repair.py",
    "state": "measuring",
