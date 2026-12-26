@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:00:34Z",
+  "generated_at": "2026-12-26T03:00:59Z",
   "monitor_generated_at": "2026-12-26T01:24:19.848601+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 743,
     "published_shorts": 1414,
     "public_total": 2155,
-    "queued_longform": 158,
+    "queued_longform": 160,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,7 +101,7 @@
         "published_shorts": 158,
         "thumbnail_pending": 0,
         "public_total": 244,
-        "queued_longform": 24,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53734,6 +53734,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1529
+      },
+      {
+        "id": "2029",
+        "slug": "when-you-face-a-hard-day-exodus-8-20-the-morning-altar",
+        "file": "2029-when-you-face-a-hard-day-exodus-8-20-the-morning-altar.md",
+        "title": "When You Face a Hard Day: Exodus 8:20 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1261
+      },
+      {
+        "id": "2030",
+        "slug": "when-you-need-daily-provision-exodus-16-12",
+        "file": "2030-when-you-need-daily-provision-exodus-16-12.md",
+        "title": "Trusting God for Your Daily Bread: Exodus 16:12 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1493
       },
       {
         "id": "2038",
