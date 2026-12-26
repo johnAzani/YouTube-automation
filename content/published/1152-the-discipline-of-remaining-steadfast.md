@@ -2,7 +2,7 @@
 id: '1152'
 title: 'The Discipline of Remaining Steadfast: 1 Corinthians 16:13'
 slug: the-discipline-of-remaining-steadfast
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T18:15:10Z"
+youtube_video_id: "5qLJ3W2Vlfc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1aa3ee0e20405371272fc8803f9cf4759a79a90015a4b2cd92dcf86cf26a28c0", "sha256:3d1a7380ad71f7af672aa5ab3b4b8f95bf37c0c69c4d05cd132ac51496b361cc", "sha256:493f9e8ff95bc391010b25797deba0810b19fc2e4768af517d8400f142365baa", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:93327d61e4974fd0c98f8b62a658159ae7a36d0eacd6352fa475c9b6993d486c", "sha256:ede39df7cc0c23fe6992637bbfda6a5db30fb9fa2d3af4a0543051cfb0ca3015", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:609858af354e4a97da955930bf9a40b5dcc3befbc2ddb796fa7aa4350d393fbd", "url:62143617752699e390f55a0b0272380690c75b5de223adb5c369d52a46e0c077", "url:8a2cb2eacb1988700ae321b0ebed76e38d57491831c8d72d21ab120636748194", "url:ecb38919ac4ddc8a81b9db8a6c64fd718f4f93a96d6cc5b191b9fdd01764dd09", "url:f4942a067a77dc6449377032b1fee4829fb233141ac86befc1ec506804d9d9e4"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 533.03
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Vigil

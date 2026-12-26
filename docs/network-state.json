@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:47:53Z",
+  "generated_at": "2026-12-26T18:16:27Z",
   "monitor_generated_at": "2026-12-26T17:46:11.048795+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2173,
-    "published_longform": 754,
+    "published_total": 2174,
+    "published_longform": 755,
     "published_shorts": 1419,
-    "public_total": 2171,
-    "queued_longform": 230,
+    "public_total": 2172,
+    "queued_longform": 229,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -227,28 +227,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 218,
-        "published_longform": 75,
+        "published_total": 219,
+        "published_longform": 76,
         "published_shorts": 143,
-        "thumbnail_pending": 217,
-        "public_total": 218,
-        "queued_longform": 27,
+        "thumbnail_pending": 218,
+        "public_total": 219,
+        "queued_longform": 26,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1139",
-        "title": "Restless Vigil for What Matters Most: Psalm 132:4 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "sTBaFBhcORE",
-        "watch_url": "https://youtu.be/sTBaFBhcORE",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T10:07:48Z"
-      },
-      "next_queued_longform": {
         "id": "1152",
         "title": "The Discipline of Remaining Steadfast: 1 Corinthians 16:13",
-        "words": 1362,
+        "format": "longform",
+        "youtube_video_id": "5qLJ3W2Vlfc",
+        "watch_url": "https://youtu.be/5qLJ3W2Vlfc",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T18:15:10Z"
+      },
+      "next_queued_longform": {
+        "id": "1153",
+        "title": "When the World Feels Stronger Than Your Faith: 1 John 5:4",
+        "words": 1786,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1152",
+      "slug": "the-discipline-of-remaining-steadfast",
+      "file": "1152-the-discipline-of-remaining-steadfast.md",
+      "title": "The Discipline of Remaining Steadfast: 1 Corinthians 16:13",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T18:15:10Z",
+      "youtube_video_id": "5qLJ3W2Vlfc",
+      "watch_url": "https://youtu.be/5qLJ3W2Vlfc",
+      "youtu_be_url": "https://youtu.be/5qLJ3W2Vlfc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5qLJ3W2Vlfc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5qLJ3W2Vlfc/hqdefault.jpg",
+      "thumb_text": "STAND FAST",
+      "thumbnail_pending": true,
+      "duration_label": "8m 53s",
+      "words": 1362
+    },
     {
       "id": "2042",
       "slug": "when-you-grow-weary-of-doing-good-2-thessalonians-3-13",
@@ -53809,19 +53833,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1152",
-        "slug": "the-discipline-of-remaining-steadfast",
-        "file": "1152-the-discipline-of-remaining-steadfast.md",
-        "title": "The Discipline of Remaining Steadfast: 1 Corinthians 16:13",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1362
       },
       {
         "id": "1153",
