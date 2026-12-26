@@ -2,7 +2,7 @@
 id: '1169'
 title: 'Securing a Future for Your Household: Numbers 27:8 | The Family Altar'
 slug: securing-a-future-for-your-household-numbers-27-8
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T10:15:36Z"
+youtube_video_id: "w8XwR0M72ZM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:3a71d6e5d7afed77e6f0e0951b3b82a28be57baa9f4d109519c54234f38c6d26", "sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:d764c27828f7b8370887ddb45e676a0a7a3cdbf16c352fdf33509e35b0499381", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:99fb1deac92d22711262834944bfaade697e4aa94753190221d594b87ca90f08", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 538.1
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

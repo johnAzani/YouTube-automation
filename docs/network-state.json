@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:14:25Z",
+  "generated_at": "2026-12-26T10:16:52Z",
   "monitor_generated_at": "2026-12-26T03:02:50.318894+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2162,
-    "published_longform": 746,
+    "published_total": 2163,
+    "published_longform": 747,
     "published_shorts": 1416,
-    "public_total": 2160,
+    "public_total": 2161,
     "queued_longform": 182,
-    "queued_shorts": 13,
+    "queued_shorts": 11,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -290,36 +290,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 208,
-        "published_longform": 75,
+        "published_total": 209,
+        "published_longform": 76,
         "published_shorts": 133,
-        "thumbnail_pending": 208,
-        "public_total": 208,
+        "thumbnail_pending": 209,
+        "public_total": 209,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1168",
-        "title": "Guiding Your Children in Truth and Faith: 1 Kings 2:4",
-        "format": "longform",
-        "youtube_video_id": "aeN-MSMAeXo",
-        "watch_url": "https://youtu.be/aeN-MSMAeXo",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T23:57:02Z"
-      },
-      "next_queued_longform": {
         "id": "1169",
         "title": "Securing a Future for Your Household: Numbers 27:8 | The Family Altar",
-        "words": 1242,
+        "format": "longform",
+        "youtube_video_id": "w8XwR0M72ZM",
+        "watch_url": "https://youtu.be/w8XwR0M72ZM",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T10:15:36Z"
+      },
+      "next_queued_longform": {
+        "id": "1170",
+        "title": "When Children Need Godly Counsel: Proverbs 1:8 | The Family Altar",
+        "words": 1060,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familyexodus2v4",
-        "scripture": "Exodus 2:4",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -671,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1169",
+      "slug": "securing-a-future-for-your-household-numbers-27-8",
+      "file": "1169-securing-a-future-for-your-household-numbers-27-8.md",
+      "title": "Securing a Future for Your Household: Numbers 27:8 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T10:15:36Z",
+      "youtube_video_id": "w8XwR0M72ZM",
+      "watch_url": "https://youtu.be/w8XwR0M72ZM",
+      "youtu_be_url": "https://youtu.be/w8XwR0M72ZM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/w8XwR0M72ZM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/w8XwR0M72ZM/hqdefault.jpg",
+      "thumb_text": "PASS UNTO HIS DAUGHTER",
+      "thumbnail_pending": true,
+      "duration_label": "8m 58s",
+      "words": 1242
+    },
     {
       "id": "1115",
       "slug": "the-first-thing-we-did-acts-5-21",
@@ -53421,19 +53440,6 @@
         "words": 1092
       },
       {
-        "id": "1169",
-        "slug": "securing-a-future-for-your-household-numbers-27-8",
-        "file": "1169-securing-a-future-for-your-household-numbers-27-8.md",
-        "title": "Securing a Future for Your Household: Numbers 27:8 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1242
-      },
-      {
         "id": "1170",
         "slug": "when-children-need-godly-counsel-proverbs-1-8",
         "file": "1170-when-children-need-godly-counsel-proverbs-1-8.md",
@@ -54552,6 +54558,19 @@
         "words": 1302
       },
       {
+        "id": "2081",
+        "slug": "when-your-child-is-lost-luke-2-48",
+        "file": "2081-when-your-child-is-lost-luke-2-48.md",
+        "title": "When Your Child Is Lost: Luke 2:48 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1674
+      },
+      {
         "id": "2090",
         "slug": "comfort-for-the-hospital-room",
         "file": "2090-comfort-for-the-hospital-room.md",
@@ -55017,28 +55036,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-familyexodus2v4",
-        "file": "2079-short-familyexodus2v4.yml",
-        "companion_longform_id": "2079",
-        "scripture": "Exodus 2:4",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-familyluke1v58",
-        "file": "2080-short-familyluke1v58.yml",
-        "companion_longform_id": "2080",
-        "scripture": "Luke 1:58",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
       },
       {
         "short": "short-healingpsalm31v9",
