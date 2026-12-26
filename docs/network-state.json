@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:55:00Z",
+  "generated_at": "2026-12-26T10:03:52Z",
   "monitor_generated_at": "2026-12-26T03:02:50.318894+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2158,
+    "published_total": 2159,
     "published_longform": 743,
-    "published_shorts": 1415,
-    "public_total": 2156,
+    "published_shorts": 1416,
+    "public_total": 2157,
     "queued_longform": 182,
-    "queued_shorts": 21,
+    "queued_shorts": 19,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -373,23 +373,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 210,
+        "published_total": 211,
         "published_longform": 76,
-        "published_shorts": 134,
+        "published_shorts": 135,
         "thumbnail_pending": 0,
-        "public_total": 210,
+        "public_total": 211,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-HEALINGJOB2V13",
-        "title": "Pray This Job 2:13 Healing Prayer for Peace & Strength | Present With You #Shorts",
+        "id": "SHORT-HEALINGJOB6V14",
+        "title": "Pray This Job 6:14 Healing Prayer for Peace & Strength | Peace Surrounding Your Home #Shorts",
         "format": "short",
-        "youtube_video_id": "L_Op_osWRj8",
-        "watch_url": "https://www.youtube.com/shorts/L_Op_osWRj8",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T23:34:27Z"
+        "youtube_video_id": "UuXxN2yb3s0",
+        "watch_url": "https://www.youtube.com/shorts/UuXxN2yb3s0",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T10:02:37Z"
       },
       "next_queued_longform": {
         "id": "2090",
@@ -398,8 +398,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingjob6v14",
-        "scripture": "Job 6:14",
+        "short": "short-healingpsalm31v9",
+        "scripture": "Psalm 31:9",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGJOB6V14",
+      "slug": "short-healingjob6v14-restoration-prayer",
+      "file": "short-healingjob6v14-restoration-prayer.md",
+      "title": "Pray This Job 6:14 Healing Prayer for Peace & Strength | Peace Surrounding Your Home #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T10:02:37Z",
+      "youtube_video_id": "UuXxN2yb3s0",
+      "watch_url": "https://www.youtube.com/shorts/UuXxN2yb3s0",
+      "youtu_be_url": "https://youtu.be/UuXxN2yb3s0",
+      "shorts_url": "https://www.youtube.com/shorts/UuXxN2yb3s0",
+      "studio_url": "https://studio.youtube.com/video/UuXxN2yb3s0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UuXxN2yb3s0/hqdefault.jpg",
+      "thumb_text": "HEALING FOR \u00b7 THE ABANDONED",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 650
+    },
     {
       "id": "SHORT-MIDDAYROMANS12V11",
       "slug": "short-middayromans12v11-midday-prayer",
@@ -55026,32 +55050,10 @@
         "target_window_utc": "17:14"
       },
       {
-        "short": "short-healingjob6v14",
-        "file": "2086-short-healingjob6v14.yml",
-        "companion_longform_id": "2086",
-        "scripture": "Job 6:14",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
         "short": "short-healingpsalm31v9",
         "file": "2087-short-healingpsalm31v9.yml",
         "companion_longform_id": "2087",
         "scripture": "Psalm 31:9",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingacts9v39",
-        "file": "2095-short-healingacts9v39.yml",
-        "companion_longform_id": "2095",
-        "scripture": "Acts 9:39",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
