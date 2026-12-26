@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:46:27Z",
+  "generated_at": "2026-12-26T19:51:27Z",
   "monitor_generated_at": "2026-12-26T17:46:11.048795+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2178,
-    "published_longform": 759,
+    "published_total": 2179,
+    "published_longform": 760,
     "published_shorts": 1419,
-    "public_total": 2176,
-    "queued_longform": 227,
+    "public_total": 2177,
+    "queued_longform": 228,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -527,28 +527,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 201,
-        "published_longform": 68,
+        "published_total": 202,
+        "published_longform": 69,
         "published_shorts": 133,
-        "thumbnail_pending": 201,
-        "public_total": 201,
-        "queued_longform": 18,
+        "thumbnail_pending": 202,
+        "public_total": 202,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0767",
-        "title": "Let the Nations Be Glad: Psalm 67:4 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "Y193k6ENhpA",
-        "watch_url": "https://youtu.be/Y193k6ENhpA",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T10:49:42Z"
-      },
-      "next_queued_longform": {
         "id": "0768",
         "title": "Counting Blessings When Memory Fails: Isaiah 63:7 | The Praise Garden",
-        "words": 1210,
+        "format": "longform",
+        "youtube_video_id": "0yBhqHg-KeI",
+        "watch_url": "https://youtu.be/0yBhqHg-KeI",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T19:49:48Z"
+      },
+      "next_queued_longform": {
+        "id": "0769",
+        "title": "Sacrificing With the Voice of Thanksgiving: Jonah 2:9",
+        "words": 1585,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0768",
+      "slug": "counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden",
+      "file": "0768-counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden.md",
+      "title": "Counting Blessings When Memory Fails: Isaiah 63:7 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T19:49:48Z",
+      "youtube_video_id": "0yBhqHg-KeI",
+      "watch_url": "https://youtu.be/0yBhqHg-KeI",
+      "youtu_be_url": "https://youtu.be/0yBhqHg-KeI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/0yBhqHg-KeI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0yBhqHg-KeI/hqdefault.jpg",
+      "thumb_text": "REMEMBER HIS MERCIES",
+      "thumbnail_pending": true,
+      "duration_label": "8m 11s",
+      "words": 1210
+    },
     {
       "id": "0869",
       "slug": "when-wisdom-shows-in-quiet-deeds-james-3-13",
@@ -53190,19 +53214,6 @@
         "words": 1121
       },
       {
-        "id": "0768",
-        "slug": "counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden",
-        "file": "0768-counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden.md",
-        "title": "Counting Blessings When Memory Fails: Isaiah 63:7 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1210
-      },
-      {
         "id": "0769",
         "slug": "sacrificing-with-the-voice-of-thanksgiving-jonah-2-9-the-praise-garden",
         "file": "0769-sacrificing-with-the-voice-of-thanksgiving-jonah-2-9-the-praise-garden.md",
@@ -53422,6 +53433,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1413
+      },
+      {
+        "id": "0786",
+        "slug": "finding-praise-in-ordinary-places-1-chronicles-16-33",
+        "file": "0786-finding-praise-in-ordinary-places-1-chronicles-16-33.md",
+        "title": "Finding Praise in Ordinary Places: 1 Chronicles 16:33",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 988
+      },
+      {
+        "id": "0787",
+        "slug": "when-you-want-your-mind-engaged-in-worship-1-corinthians-14-15",
+        "file": "0787-when-you-want-your-mind-engaged-in-worship-1-corinthians-14-15.md",
+        "title": "When You Want Your Mind Engaged in Worship: 1 Corinthians 14:15",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1343
       },
       {
         "id": "0850",

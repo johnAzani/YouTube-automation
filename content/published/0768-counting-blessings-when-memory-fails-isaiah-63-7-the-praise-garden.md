@@ -2,7 +2,7 @@
 id: 0768
 title: 'Counting Blessings When Memory Fails: Isaiah 63:7 | The Praise Garden'
 slug: counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T19:49:48Z"
+youtube_video_id: "0yBhqHg-KeI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:41d6a7f1d95dbc40486dac5ba5d605edb2b7b4243f888990382a3123ee5fc8b5", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:d764c27828f7b8370887ddb45e676a0a7a3cdbf16c352fdf33509e35b0499381", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:6e5d0813c62cd09d04d5e830a20798e4a4557977a71b9827913b07a690aeccd4", "url:99fb1deac92d22711262834944bfaade697e4aa94753190221d594b87ca90f08"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 490.52
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
