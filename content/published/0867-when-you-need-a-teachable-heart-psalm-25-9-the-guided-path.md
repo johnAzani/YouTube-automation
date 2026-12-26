@@ -2,7 +2,7 @@
 id: 0867
 title: "Prayer for Peace When Seeking Direction: Psalm 25:9 | The Guided Path"
 slug: when-you-need-a-teachable-heart-psalm-25-9-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need a Teachable Heart: Psalm 25:9 | The Guided Path"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-26"
+published_at: "2026-12-26T00:19:24Z"
+youtube_video_id: "ZiVdrGzT3lE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:4d69bed5a44a8a92de8323b89258f5a905286e95a5b48cae5e950d18e6d0c08e", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:ccad712cde3f342af1685e23a8d576ac48bad6b673d126fa77f26cca13cfbc01", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:1fe9419fe1c2f53b5cc8d4ec2c9a3c206e8baae2e4ab3bfca124918a1d44fccf", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:9ea9f88c5ff784264892302f0d166893b1af4d7a50b73dd1035124a2378aca52"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 417.13
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_576b3f40c663106b.mp4"
+thumbnail_backdrop_id: "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

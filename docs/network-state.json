@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:59:24Z",
+  "generated_at": "2026-12-26T00:20:40Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2154,
-    "published_longform": 740,
+    "published_total": 2155,
+    "published_longform": 741,
     "published_shorts": 1414,
-    "public_total": 2152,
-    "queued_longform": 145,
+    "public_total": 2153,
+    "queued_longform": 146,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -600,23 +600,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 198,
-        "published_longform": 66,
+        "published_total": 199,
+        "published_longform": 67,
         "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 198,
-        "queued_longform": 15,
+        "public_total": 199,
+        "queued_longform": 16,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0866",
-        "title": "Finding Grace in Sight of All: Proverbs 3:4 | The Guided Path",
+        "id": "0867",
+        "title": "Prayer for Peace When Seeking Direction: Psalm 25:9 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "yvWT8KzPWf4",
-        "watch_url": "https://youtu.be/yvWT8KzPWf4",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T14:48:19Z"
+        "youtube_video_id": "ZiVdrGzT3lE",
+        "watch_url": "https://youtu.be/ZiVdrGzT3lE",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T00:19:24Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0867",
+      "slug": "when-you-need-a-teachable-heart-psalm-25-9-the-guided-path",
+      "file": "0867-when-you-need-a-teachable-heart-psalm-25-9-the-guided-path.md",
+      "title": "Prayer for Peace When Seeking Direction: Psalm 25:9 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T00:19:24Z",
+      "youtube_video_id": "ZiVdrGzT3lE",
+      "watch_url": "https://youtu.be/ZiVdrGzT3lE",
+      "youtu_be_url": "https://youtu.be/ZiVdrGzT3lE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ZiVdrGzT3lE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZiVdrGzT3lE/hqdefault.jpg",
+      "thumb_text": "HE WILL",
+      "thumbnail_pending": false,
+      "duration_label": "6m 57s",
+      "words": 1046
+    },
     {
       "id": "1138",
       "slug": "hope-for-your-heaviest-midnight-hours",
@@ -52663,19 +52687,6 @@
         "words": 792
       },
       {
-        "id": "0867",
-        "slug": "when-you-need-a-teachable-heart-psalm-25-9-the-guided-path",
-        "file": "0867-when-you-need-a-teachable-heart-psalm-25-9-the-guided-path.md",
-        "title": "Prayer for Peace When Seeking Direction: Psalm 25:9 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1046
-      },
-      {
         "id": "0868",
         "slug": "finding-wisdom-for-daily-work-exodus-35-31-the-guided path",
         "file": "0868-finding-wisdom-for-daily-work-exodus-35-31-the-guided path.md",
@@ -52843,6 +52854,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 803
+      },
+      {
+        "id": "0882",
+        "slug": "deciding-together-in-faith-acts-15-28",
+        "file": "0882-deciding-together-in-faith-acts-15-28.md",
+        "title": "Deciding Together in Faith: Acts 15:28 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1451
+      },
+      {
+        "id": "0883",
+        "slug": "recognising-a-new-direction-acts-16-10",
+        "file": "0883-recognising-a-new-direction-acts-16-10.md",
+        "title": "Recognising a New Direction: Acts 16:10 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1492
       },
       {
         "id": "0958",
