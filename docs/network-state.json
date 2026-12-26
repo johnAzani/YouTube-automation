@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:00:20Z",
+  "generated_at": "2026-12-26T12:00:37Z",
   "monitor_generated_at": "2026-12-26T10:22:23.417256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1416,
     "public_total": 2165,
     "queued_longform": 207,
-    "queued_shorts": 26,
+    "queued_shorts": 23,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -40,7 +40,7 @@
         "public_total": 235,
         "queued_longform": 31,
         "queued_other": 5,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "1111",
@@ -57,12 +57,7 @@
         "words": 841,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-1kings5v4",
-        "scripture": "1 Kings 5:4",
-        "target_window_utc": "14:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -55593,39 +55588,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-1kings5v4",
-        "file": "2301-short-1kings5v4.yml",
-        "companion_longform_id": "2301",
-        "scripture": "1 Kings 5:4",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-1corinthians14v33",
-        "file": "2302-short-1corinthians14v33.yml",
-        "companion_longform_id": "2302",
-        "scripture": "1 Corinthians 14:33",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-1peter5v14",
-        "file": "2303-short-1peter5v14.yml",
-        "companion_longform_id": "2303",
-        "scripture": "1 Peter 5:14",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-midnight1chronicles17v3",
