@@ -2,7 +2,7 @@
 id: '2091'
 title: 'Taking Her by the Hand: Mark 1:31 | The Healing Balm'
 slug: taking-her-by-the-hand-mark-1-31-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T21:29:40Z"
+youtube_video_id: "YsfrJ1Ef82k"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 660.96
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f58982b4ae47197b.mp4"
+thumbnail_backdrop_id: "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

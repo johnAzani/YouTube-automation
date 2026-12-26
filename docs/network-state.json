@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:03:14Z",
+  "generated_at": "2026-12-26T21:31:17Z",
   "monitor_generated_at": "2026-12-26T20:09:11.316704+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2182,
-    "published_longform": 762,
+    "published_total": 2183,
+    "published_longform": 763,
     "published_shorts": 1420,
-    "public_total": 2180,
-    "queued_longform": 232,
+    "public_total": 2181,
+    "queued_longform": 233,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -348,28 +348,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 213,
-        "published_longform": 77,
+        "published_total": 214,
+        "published_longform": 78,
         "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 213,
-        "queued_longform": 12,
+        "public_total": 214,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2090",
-        "title": "Comfort for the Hospital Room: Matthew 25:36 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "49EPTLTIwDc",
-        "watch_url": "https://youtu.be/49EPTLTIwDc",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T17:01:39Z"
-      },
-      "next_queued_longform": {
         "id": "2091",
         "title": "Taking Her by the Hand: Mark 1:31 | The Healing Balm",
-        "words": 1565,
+        "format": "longform",
+        "youtube_video_id": "YsfrJ1Ef82k",
+        "watch_url": "https://youtu.be/YsfrJ1Ef82k",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T21:29:40Z"
+      },
+      "next_queued_longform": {
+        "id": "2092",
+        "title": "Telling the Whole Truth: Mark 5:33 | The Healing Balm",
+        "words": 1119,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2091",
+      "slug": "taking-her-by-the-hand-mark-1-31-the-healing-balm",
+      "file": "2091-taking-her-by-the-hand-mark-1-31-the-healing-balm.md",
+      "title": "Taking Her by the Hand: Mark 1:31 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T21:29:40Z",
+      "youtube_video_id": "YsfrJ1Ef82k",
+      "watch_url": "https://youtu.be/YsfrJ1Ef82k",
+      "youtu_be_url": "https://youtu.be/YsfrJ1Ef82k",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/YsfrJ1Ef82k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YsfrJ1Ef82k/hqdefault.jpg",
+      "thumb_text": "TAKING HER",
+      "thumbnail_pending": false,
+      "duration_label": "11m 01s",
+      "words": 1565
+    },
     {
       "id": "1113",
       "slug": "when-you-need-to-rest-securely-deuteronomy-24-13",
@@ -55192,19 +55216,6 @@
         "words": 1081
       },
       {
-        "id": "2091",
-        "slug": "taking-her-by-the-hand-mark-1-31-the-healing-balm",
-        "file": "2091-taking-her-by-the-hand-mark-1-31-the-healing-balm.md",
-        "title": "Taking Her by the Hand: Mark 1:31 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1565
-      },
-      {
         "id": "2092",
         "slug": "telling-the-whole-truth-mark-5-33-the-healing-balm",
         "file": "2092-telling-the-whole-truth-mark-5-33-the-healing-balm.md",
@@ -55580,6 +55591,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1260
+      },
+      {
+        "id": "2215",
+        "slug": "room-for-grief-matthew-5-4",
+        "file": "2215-room-for-grief-matthew-5-4.md",
+        "title": "Room for Grief: Matthew 5:4 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1575
+      },
+      {
+        "id": "2216",
+        "slug": "finding-a-way-through-when-friends-carry-you-mark-2-4",
+        "file": "2216-finding-a-way-through-when-friends-carry-you-mark-2-4.md",
+        "title": "Finding a Way Through When Friends Carry You: Mark 2:4",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1404
       },
       {
         "id": "2300",
