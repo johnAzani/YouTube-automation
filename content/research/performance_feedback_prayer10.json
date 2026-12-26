@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T09:08:34.389861+00:00",
-  "as_of": "2026-12-25",
+  "generated_at": "2026-12-26T08:47:46.279001+00:00",
+  "as_of": "2026-12-26",
   "sufficient_data": false,
   "measured_longform_videos": 1,
-  "total_longform_videos": 25,
+  "total_longform_videos": 23,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 195,
+    "receipt_video_ids": 199,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 24,
+    "longform_below_view_threshold": 22,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 2,
+    "longform_too_young_or_undated": 3,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -20,7 +20,7 @@
   "themes": [
     {
       "theme": "daily_guidance_wisdom",
-      "videos": 20,
+      "videos": 18,
       "measured_videos": 1,
       "avg_score": 1.0,
       "avg_engagement": 0.1481,
@@ -44,15 +44,7 @@
     },
     {
       "theme": "anxiety_peace",
-      "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "light_courage",
-      "videos": 1,
+      "videos": 2,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -60,104 +52,124 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 20,
-    "total_shorts": 25,
+    "measured_shorts": 25,
+    "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 49.5,
+    "avg_views": 45.3,
     "median_views": 28,
-    "total_views": 989,
+    "total_views": 1132,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 1,
         "avg_views": 77.0,
-        "ratio": 1.186
+        "ratio": 1.234
       },
       "1 corinthians": {
         "shorts": 2,
         "avg_views": 149.0,
-        "ratio": 2.007
+        "ratio": 2.145
       },
       "1 john": {
         "shorts": 1,
         "avg_views": 127.0,
-        "ratio": 1.523
+        "ratio": 1.602
       },
       "1 kings": {
         "shorts": 2,
-        "avg_views": 78.5,
-        "ratio": 1.294
+        "avg_views": 78.0,
+        "ratio": 1.361
       },
       "1 samuel": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 0.68
+        "ratio": 0.681
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.7
+        "ratio": 0.703
       },
       "2 corinthians": {
         "shorts": 1,
         "avg_views": 32.0,
-        "ratio": 0.882
+        "ratio": 0.902
       },
       "acts": {
         "shorts": 5,
         "avg_views": 1.0,
-        "ratio": 0.3
+        "ratio": 0.301
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 28.0,
-        "ratio": 0.855
+        "ratio": 0.873
       },
       "daniel": {
         "shorts": 1,
         "avg_views": 22.0,
-        "ratio": 0.815
+        "ratio": 0.829
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 25.0,
-        "ratio": 0.835
+        "ratio": 0.851
       },
       "ecclesiastes": {
         "shorts": 1,
         "avg_views": 112.0,
-        "ratio": 1.422
+        "ratio": 1.491
       },
       "exodus": {
         "shorts": 1,
         "avg_views": 38.0,
-        "ratio": 0.923
+        "ratio": 0.946
       },
       "ezra": {
         "shorts": 1,
         "avg_views": 61.0,
-        "ratio": 1.078
+        "ratio": 1.116
+      },
+      "hebrews": {
+        "shorts": 1,
+        "avg_views": 21.0,
+        "ratio": 0.821
+      },
+      "john": {
+        "shorts": 1,
+        "avg_views": 28.0,
+        "ratio": 0.873
+      },
+      "luke": {
+        "shorts": 1,
+        "avg_views": 24.0,
+        "ratio": 0.843
+      },
+      "matthew": {
+        "shorts": 2,
+        "avg_views": 35.5,
+        "ratio": 0.892
       }
     },
     "by_theme": {
       "daily_guidance_wisdom": {
-        "shorts": 18,
-        "avg_views": 53.4,
-        "ratio": 1.072
+        "shorts": 23,
+        "avg_views": 48.0,
+        "ratio": 1.055
       },
       "stillness_refuge": {
         "shorts": 1,
         "avg_views": 3.0,
-        "ratio": 0.687
+        "ratio": 0.689
       },
       "trust_surrender": {
         "shorts": 1,
         "avg_views": 25.0,
-        "ratio": 0.835
+        "ratio": 0.851
       }
     },
     "guidance": [
-      "Shorts: 1 Corinthians runs 2.0x this channel's average Short (50 views over 20 Shorts); its passages are written first."
+      "Shorts: 1 Corinthians runs 2.1x this channel's average Short (45 views over 25 Shorts); its passages are written first."
     ]
   },
   "guidance": [
@@ -172,13 +184,13 @@
       "opened": "2026-11-24",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-21",
+      "counted_through": "2026-12-22",
       "with_videos": 2,
       "with_views": 10,
-      "without_videos": 46,
-      "without_views": 352,
+      "without_videos": 47,
+      "without_views": 356,
       "ratio": null,
-      "note": "2 long prayer(s) titled with it drew 10 views and 46 without it drew 352, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "2 long prayer(s) titled with it drew 10 views and 47 without it drew 356, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "train your spirit",
@@ -186,13 +198,13 @@
       "opened": "2026-12-08",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-21",
+      "counted_through": "2026-12-22",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 29,
-      "without_views": 238,
+      "without_videos": 30,
+      "without_views": 242,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 29 without it drew 238, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 30 without it drew 242, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
