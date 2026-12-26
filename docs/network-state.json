@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:16:27Z",
+  "generated_at": "2026-12-26T18:19:37Z",
   "monitor_generated_at": "2026-12-26T17:46:11.048795+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2174,
-    "published_longform": 755,
+    "published_total": 2175,
+    "published_longform": 756,
     "published_shorts": 1419,
-    "public_total": 2172,
-    "queued_longform": 229,
+    "public_total": 2173,
+    "queued_longform": 228,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 246,
-        "published_longform": 88,
+        "published_total": 247,
+        "published_longform": 89,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 245,
-        "queued_longform": 38,
+        "public_total": 246,
+        "queued_longform": 37,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1115",
-        "title": "The First Thing We Did: Acts 5:21 | The Morning Altar",
+        "id": "1116",
+        "title": "When Distress Meets the Throne: 2 Samuel 22:7 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "GFWUPta8kYs",
-        "watch_url": "https://youtu.be/GFWUPta8kYs",
+        "youtube_video_id": "yRa708ixcl4",
+        "watch_url": "https://youtu.be/yRa708ixcl4",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T10:13:15Z"
+        "published_at": "2026-12-26T18:18:15Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1116",
+      "slug": "when-distress-meets-the-throne-2-samuel-22-7",
+      "file": "1116-when-distress-meets-the-throne-2-samuel-22-7.md",
+      "title": "When Distress Meets the Throne: 2 Samuel 22:7 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T18:18:15Z",
+      "youtube_video_id": "yRa708ixcl4",
+      "watch_url": "https://youtu.be/yRa708ixcl4",
+      "youtu_be_url": "https://youtu.be/yRa708ixcl4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yRa708ixcl4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yRa708ixcl4/hqdefault.jpg",
+      "thumb_text": "HE HEARD ME",
+      "thumbnail_pending": false,
+      "duration_label": "7m 23s",
+      "words": 1141
+    },
     {
       "id": "1152",
       "slug": "the-discipline-of-remaining-steadfast",
@@ -53690,19 +53714,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1392
-      },
-      {
-        "id": "1116",
-        "slug": "when-distress-meets-the-throne-2-samuel-22-7",
-        "file": "1116-when-distress-meets-the-throne-2-samuel-22-7.md",
-        "title": "When Distress Meets the Throne: 2 Samuel 22:7 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1141
       },
       {
         "id": "1117",

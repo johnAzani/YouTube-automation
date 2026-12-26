@@ -2,7 +2,7 @@
 id: '1116'
 title: 'When Distress Meets the Throne: 2 Samuel 22:7 | The Morning Altar'
 slug: when-distress-meets-the-throne-2-samuel-22-7
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T18:18:15Z"
+youtube_video_id: "yRa708ixcl4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1603ce8fa1a405ed3ae8bc0d0b5067bfa5b5e17a533edd9a234314eb9b9c854e", "sha256:41d6a7f1d95dbc40486dac5ba5d605edb2b7b4243f888990382a3123ee5fc8b5", "sha256:58289f1b8c4582bb245459384442e99b27b3a0335a2ff2d3d8e1e095020e4aba", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:87d839c97911e2f764f177adbed6095805a68383fb983557260e040f8a13ff0e", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "url:69490757b5ecc8a1fe9b82bc785ec4bc50705f1f24ae4ec5b184031178b80032", "url:6e5d0813c62cd09d04d5e830a20798e4a4557977a71b9827913b07a690aeccd4", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522", "url:f9389e6888c63822736b0ed03573019258ad7dcec8caa3d579061b48726a7f2f", "url:fa65916ac3c2cd2bdefaa248c6cac9acc6d303a239e870be416ee73d515337d8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 443.22
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_76b473c7b03a2c4a.mp4"
+thumbnail_backdrop_id: "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65"
 ---
 
 ## Scene 1 — The Morning Voice in Distress
