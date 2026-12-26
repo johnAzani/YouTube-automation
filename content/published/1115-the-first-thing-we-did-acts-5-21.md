@@ -2,7 +2,7 @@
 id: '1115'
 title: 'The First Thing We Did: Acts 5:21 | The Morning Altar'
 slug: the-first-thing-we-did-acts-5-21
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T10:13:15Z"
+youtube_video_id: "GFWUPta8kYs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:37a84f25066b8d93fc1174bfd3fcd93d8f3b2dcc57d243f1e5c4f0fadd5c5e71", "sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:742d9529f80cad7d3bbf6f0cf83cf86825afb199f5333e16e054a597cba651aa", "sha256:7e7d0b05201ec2c0fa346639457d7c9c79e263ff1c72ce31944870907cc3f703", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f", "url:73b8b9b6d5611c5f8247e5128b956c9cd47f86d8c43bb3dad06f2d1f73630bd0", "url:7945635316b157869decdcb8ab5f9752be8f70161ce4c45411a9d385bfab7b3c", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 710.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_019724f71dabae7f.mp4"
+thumbnail_backdrop_id: "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f"
 ---
 
 ## Scene 1 — The First Light and the Early Threshold

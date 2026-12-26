@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:08:53Z",
+  "generated_at": "2026-12-26T10:14:25Z",
   "monitor_generated_at": "2026-12-26T03:02:50.318894+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2161,
-    "published_longform": 745,
+    "published_total": 2162,
+    "published_longform": 746,
     "published_shorts": 1416,
-    "public_total": 2159,
+    "public_total": 2160,
     "queued_longform": 182,
-    "queued_shorts": 15,
+    "queued_shorts": 13,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 245,
-        "published_longform": 87,
+        "published_total": 246,
+        "published_longform": 88,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 244,
+        "public_total": 245,
         "queued_longform": 30,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1114",
-        "title": "When Your Soul Needs Worship: Job 38:7 | The Morning Altar",
+        "id": "1115",
+        "title": "The First Thing We Did: Acts 5:21 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "dWLNpp6Q1To",
-        "watch_url": "https://youtu.be/dWLNpp6Q1To",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T20:50:40Z"
+        "youtube_video_id": "GFWUPta8kYs",
+        "watch_url": "https://youtu.be/GFWUPta8kYs",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T10:13:15Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -120,12 +120,7 @@
         "words": 780,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-morningezra3v3",
-        "scripture": "Ezra 3:3",
-        "target_window_utc": "06:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -676,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1115",
+      "slug": "the-first-thing-we-did-acts-5-21",
+      "file": "1115-the-first-thing-we-did-acts-5-21.md",
+      "title": "The First Thing We Did: Acts 5:21 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T10:13:15Z",
+      "youtube_video_id": "GFWUPta8kYs",
+      "watch_url": "https://youtu.be/GFWUPta8kYs",
+      "youtu_be_url": "https://youtu.be/GFWUPta8kYs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GFWUPta8kYs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GFWUPta8kYs/hqdefault.jpg",
+      "thumb_text": "EARLY IN THE MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "11m 51s",
+      "words": 1877
+    },
     {
       "id": "1139",
       "slug": "restless-vigil-for-what-matters-most-psalm-132-4-the-midnight-watch",
@@ -53220,19 +53239,6 @@
         "words": 1392
       },
       {
-        "id": "1115",
-        "slug": "the-first-thing-we-did-acts-5-21",
-        "file": "1115-the-first-thing-we-did-acts-5-21.md",
-        "title": "The First Thing We Did: Acts 5:21 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1877
-      },
-      {
         "id": "1116",
         "slug": "when-distress-meets-the-throne-2-samuel-22-7",
         "file": "1116-when-distress-meets-the-throne-2-samuel-22-7.md",
@@ -54037,6 +54043,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1392
+      },
+      {
+        "id": "2035",
+        "slug": "when-you-need-justice-today-jeremiah-21-12",
+        "file": "2035-when-you-need-justice-today-jeremiah-21-12.md",
+        "title": "Seeking Justice in Your Workplace: Jeremiah 21:12 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1135
       },
       {
         "id": "2038",
@@ -54998,28 +55017,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-morningezra3v3",
-        "file": "2033-short-morningezra3v3.yml",
-        "companion_longform_id": "2033",
-        "scripture": "Ezra 3:3",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-morningezekiel12v8",
-        "file": "2034-short-morningezekiel12v8.yml",
-        "companion_longform_id": "2034",
-        "scripture": "Ezekiel 12:8",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-familyexodus2v4",
