@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:50:04Z",
+  "generated_at": "2026-12-26T10:50:52Z",
   "monitor_generated_at": "2026-12-26T10:22:23.417256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2164,
-    "published_longform": 748,
+    "published_total": 2165,
+    "published_longform": 749,
     "published_shorts": 1416,
-    "public_total": 2162,
+    "public_total": 2163,
     "queued_longform": 182,
-    "queued_shorts": 9,
+    "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -537,36 +537,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
-        "published_longform": 67,
+        "published_total": 201,
+        "published_longform": 68,
         "published_shorts": 133,
-        "thumbnail_pending": 200,
-        "public_total": 200,
+        "thumbnail_pending": 201,
+        "public_total": 201,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0766",
-        "title": "Giving Thanks for One Another: 1 Thessalonians 1:2 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "1Pj20WFLhk0",
-        "watch_url": "https://youtu.be/1Pj20WFLhk0",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T02:02:44Z"
-      },
-      "next_queued_longform": {
         "id": "0767",
         "title": "Let the Nations Be Glad: Psalm 67:4 | The Praise Garden",
-        "words": 1190,
+        "format": "longform",
+        "youtube_video_id": "Y193k6ENhpA",
+        "watch_url": "https://youtu.be/Y193k6ENhpA",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T10:49:42Z"
+      },
+      "next_queued_longform": {
+        "id": "0768",
+        "title": "Counting Blessings When Memory Fails: Isaiah 63:7 | The Praise Garden",
+        "words": 1210,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-garden2corinthians4v15",
-        "scripture": "2 Corinthians 4:15",
-        "target_window_utc": "09:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -661,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0767",
+      "slug": "let-the-nations-be-glad-psalm-67-4-the-praise-garden",
+      "file": "0767-let-the-nations-be-glad-psalm-67-4-the-praise-garden.md",
+      "title": "Let the Nations Be Glad: Psalm 67:4 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T10:49:42Z",
+      "youtube_video_id": "Y193k6ENhpA",
+      "watch_url": "https://youtu.be/Y193k6ENhpA",
+      "youtu_be_url": "https://youtu.be/Y193k6ENhpA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Y193k6ENhpA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Y193k6ENhpA/hqdefault.jpg",
+      "thumb_text": "LET THE NATIONS SING",
+      "thumbnail_pending": true,
+      "duration_label": "8m 11s",
+      "words": 1190
+    },
     {
       "id": "0674",
       "slug": "preserved-wherever-you-go-1-chronicles-18-6",
@@ -52809,19 +52828,6 @@
         "words": 1547
       },
       {
-        "id": "0767",
-        "slug": "let-the-nations-be-glad-psalm-67-4-the-praise-garden",
-        "file": "0767-let-the-nations-be-glad-psalm-67-4-the-praise-garden.md",
-        "title": "Let the Nations Be Glad: Psalm 67:4 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1190
-      },
-      {
         "id": "0768",
         "slug": "counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden",
         "file": "0768-counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden.md",
@@ -52976,6 +52982,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1412
+      },
+      {
+        "id": "0780",
+        "slug": "walking-and-praising-god-acts-3-9-the-praise-garden",
+        "file": "0780-walking-and-praising-god-acts-3-9-the-praise-garden.md",
+        "title": "Walking and Praising God: Acts 3:9 | The Praise Garden",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1434
       },
       {
         "id": "0850",
@@ -54989,28 +55008,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-garden2corinthians4v15",
-        "file": "0778-short-garden2corinthians4v15.yml",
-        "companion_longform_id": "0778",
-        "scripture": "2 Corinthians 4:15",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenacts2v47",
-        "file": "0779-short-gardenacts2v47.yml",
-        "companion_longform_id": "0779",
-        "scripture": "Acts 2:47",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-guidedromans14v19",
