@@ -2,7 +2,7 @@
 id: 0869
 title: 'When Wisdom Shows in Quiet Deeds: James 3:13 | The Guided Path'
 slug: when-wisdom-shows-in-quiet-deeds-james-3-13
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T19:45:01Z"
+youtube_video_id: "oU5kXNRzN3Q"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1603ce8fa1a405ed3ae8bc0d0b5067bfa5b5e17a533edd9a234314eb9b9c854e", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:3641025c4f161c8f011cc5062a03fed7ddb605c91de5f9f6d5ee376bd63fcaa1", "sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a", "url:f6476f186d6b31a9136859463a9174e94cf8e45493c024d5f5f14bb0d29dc188", "url:f9389e6888c63822736b0ed03573019258ad7dcec8caa3d579061b48726a7f2f", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 569.08
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_2a5a99fae9b9c366.mp4"
+thumbnail_backdrop_id: "url:f6476f186d6b31a9136859463a9174e94cf8e45493c024d5f5f14bb0d29dc188"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:17:51Z",
+  "generated_at": "2026-12-26T19:46:27Z",
   "monitor_generated_at": "2026-12-26T17:46:11.048795+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2177,
-    "published_longform": 758,
+    "published_total": 2178,
+    "published_longform": 759,
     "published_shorts": 1419,
-    "public_total": 2175,
-    "queued_longform": 226,
+    "public_total": 2176,
+    "queued_longform": 227,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -590,23 +590,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 200,
-        "published_longform": 68,
+        "published_total": 201,
+        "published_longform": 69,
         "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 200,
-        "queued_longform": 23,
+        "public_total": 201,
+        "queued_longform": 24,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0868",
-        "title": "Prayer for Peace During Difficult Work: Exodus 35:31 | The Guided Path",
+        "id": "0869",
+        "title": "When Wisdom Shows in Quiet Deeds: James 3:13 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "0WuWIPzMHwc",
-        "watch_url": "https://youtu.be/0WuWIPzMHwc",
+        "youtube_video_id": "oU5kXNRzN3Q",
+        "watch_url": "https://youtu.be/oU5kXNRzN3Q",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T10:54:36Z"
+        "published_at": "2026-12-26T19:45:01Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0869",
+      "slug": "when-wisdom-shows-in-quiet-deeds-james-3-13",
+      "file": "0869-when-wisdom-shows-in-quiet-deeds-james-3-13.md",
+      "title": "When Wisdom Shows in Quiet Deeds: James 3:13 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T19:45:01Z",
+      "youtube_video_id": "oU5kXNRzN3Q",
+      "watch_url": "https://youtu.be/oU5kXNRzN3Q",
+      "youtu_be_url": "https://youtu.be/oU5kXNRzN3Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/oU5kXNRzN3Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/oU5kXNRzN3Q/hqdefault.jpg",
+      "thumb_text": "WISDOM IN OUR DEEDS",
+      "thumbnail_pending": false,
+      "duration_label": "9m 29s",
+      "words": 1410
+    },
     {
       "id": "1190",
       "slug": "receiving-your-daily-bread-with-gratitude",
@@ -53413,19 +53437,6 @@
         "words": 792
       },
       {
-        "id": "0869",
-        "slug": "when-wisdom-shows-in-quiet-deeds-james-3-13",
-        "file": "0869-when-wisdom-shows-in-quiet-deeds-james-3-13.md",
-        "title": "When Wisdom Shows in Quiet Deeds: James 3:13 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1410
-      },
-      {
         "id": "0870",
         "slug": "when-you-should-stay-silent-proverbs-11-12",
         "file": "0870-when-you-should-stay-silent-proverbs-11-12.md",
@@ -53697,6 +53708,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1206
+      },
+      {
+        "id": "0892",
+        "slug": "guidance-for-passing-the-torch-1-chronicles-22-12",
+        "file": "0892-guidance-for-passing-the-torch-1-chronicles-22-12.md",
+        "title": "Guidance for Passing the Torch: 1 Chronicles 22:12 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 974
+      },
+      {
+        "id": "0893",
+        "slug": "teaching-with-wisdom-colossians-1-28-the-guided-path",
+        "file": "0893-teaching-with-wisdom-colossians-1-28-the-guided-path.md",
+        "title": "Teaching With Wisdom: Colossians 1:28 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1257
       },
       {
         "id": "0958",
