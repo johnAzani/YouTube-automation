@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:32:10Z",
+  "generated_at": "2026-12-26T17:33:57Z",
   "monitor_generated_at": "2026-12-26T17:30:18.999038+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 754,
     "published_shorts": 1419,
     "public_total": 2171,
-    "queued_longform": 224,
+    "queued_longform": 226,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -469,7 +469,7 @@
         "published_shorts": 144,
         "thumbnail_pending": 0,
         "public_total": 210,
-        "queued_longform": 18,
+        "queued_longform": 20,
         "queued_other": 8,
         "queued_shorts": 0
       },
@@ -53042,6 +53042,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1428
+      },
+      {
+        "id": "0691",
+        "slug": "shelter-within-the-sanctuary-2-kings-11-3",
+        "file": "0691-shelter-within-the-sanctuary-2-kings-11-3.md",
+        "title": "Shelter Within the Sanctuary: 2 Kings 11:3 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1171
+      },
+      {
+        "id": "0692",
+        "slug": "finding-escape-through-a-hidden-door-acts-9-25-the Covenant Shield",
+        "file": "0692-finding-escape-through-a-hidden-door-acts-9-25-the Covenant Shield.md",
+        "title": "Finding Escape Through a Hidden Door: Acts 9:25 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1121
       },
       {
         "id": "0768",
