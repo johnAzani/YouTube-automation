@@ -2,7 +2,7 @@
 id: 0868
 title: "Prayer for Peace During Difficult Work: Exodus 35:31 | The Guided Path"
 slug: finding-wisdom-for-daily-work-exodus-35-31-the-guided path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T10:54:36Z"
+youtube_video_id: "0WuWIPzMHwc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:024a79bf4181d1294dca62fd742ff9050a4820fb00525f167a09d566e75c8ab6", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:c73ac9bf1948f09d86fa22a11eb9dc68675842ea200bbff2facc20b6ff812bc3", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "sha256:e93fad13d879c97f405a7ac406c42b14d80fb2bd2e34e33fa1cc27aa504998cc", "url:27cc54a9e7af946669fc6d82434aeed79848a0ad19cf9e0d88d20911be5f1ba1", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:8160292dfa8c60e76cab8113cc88dd9a8047eaa82cf19e65a3dfa49797bb84a4", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:e9511ffc01dc229bd6c250f5a6fb5f426c2130860c8d18a4161b8c960fbdb6f7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 420.68
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_42dd9e62bc509743.jpg"
+thumbnail_backdrop_id: "url:e9511ffc01dc229bd6c250f5a6fb5f426c2130860c8d18a4161b8c960fbdb6f7"
 ---
 
 ## Scene 1 — The Weight of the Daily Labor

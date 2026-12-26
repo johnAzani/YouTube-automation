@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:50:52Z",
+  "generated_at": "2026-12-26T10:55:51Z",
   "monitor_generated_at": "2026-12-26T10:22:23.417256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2165,
-    "published_longform": 749,
+    "published_total": 2166,
+    "published_longform": 750,
     "published_shorts": 1416,
-    "public_total": 2163,
+    "public_total": 2164,
     "queued_longform": 182,
-    "queued_shorts": 7,
+    "queued_shorts": 5,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -600,23 +600,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 199,
-        "published_longform": 67,
+        "published_total": 200,
+        "published_longform": 68,
         "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 199,
+        "public_total": 200,
         "queued_longform": 18,
         "queued_other": 1,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0867",
-        "title": "Prayer for Peace When Seeking Direction: Psalm 25:9 | The Guided Path",
+        "id": "0868",
+        "title": "Prayer for Peace During Difficult Work: Exodus 35:31 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "ZiVdrGzT3lE",
-        "watch_url": "https://youtu.be/ZiVdrGzT3lE",
+        "youtube_video_id": "0WuWIPzMHwc",
+        "watch_url": "https://youtu.be/0WuWIPzMHwc",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T00:19:24Z"
+        "published_at": "2026-12-26T10:54:36Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -624,12 +624,7 @@
         "words": 792,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedromans14v19",
-        "scripture": "Romans 14:19",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -656,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0868",
+      "slug": "finding-wisdom-for-daily-work-exodus-35-31-the-guided path",
+      "file": "0868-finding-wisdom-for-daily-work-exodus-35-31-the-guided path.md",
+      "title": "Prayer for Peace During Difficult Work: Exodus 35:31 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T10:54:36Z",
+      "youtube_video_id": "0WuWIPzMHwc",
+      "watch_url": "https://youtu.be/0WuWIPzMHwc",
+      "youtu_be_url": "https://youtu.be/0WuWIPzMHwc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/0WuWIPzMHwc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0WuWIPzMHwc/hqdefault.jpg",
+      "thumb_text": "WISDOM FOR THE WORK",
+      "thumbnail_pending": false,
+      "duration_label": "7m 01s",
+      "words": 1081
+    },
     {
       "id": "0767",
       "slug": "let-the-nations-be-glad-psalm-67-4-the-praise-garden",
@@ -53010,19 +53029,6 @@
         "words": 792
       },
       {
-        "id": "0868",
-        "slug": "finding-wisdom-for-daily-work-exodus-35-31-the-guided path",
-        "file": "0868-finding-wisdom-for-daily-work-exodus-35-31-the-guided path.md",
-        "title": "Prayer for Peace During Difficult Work: Exodus 35:31 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1081
-      },
-      {
         "id": "0869",
         "slug": "when-wisdom-shows-in-quiet-deeds-james-3-13",
         "file": "0869-when-wisdom-shows-in-quiet-deeds-james-3-13.md",
@@ -53229,6 +53235,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1076
+      },
+      {
+        "id": "0886",
+        "slug": "when-you-need-to-gather-and-consider-acts-15-6",
+        "file": "0886-when-you-need-to-gather-and-consider-acts-15-6.md",
+        "title": "When You Need to Gather and Consider: Acts 15:6 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1015
       },
       {
         "id": "0958",
@@ -55008,28 +55027,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-guidedromans14v19",
-        "file": "0884-short-guidedromans14v19.yml",
-        "companion_longform_id": "0884",
-        "scripture": "Romans 14:19",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedacts13v2",
-        "file": "0885-short-guidedacts13v2.yml",
-        "companion_longform_id": "0885",
-        "scripture": "Acts 13:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-healingpsalm31v9",
