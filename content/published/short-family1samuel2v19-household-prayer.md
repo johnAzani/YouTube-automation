@@ -32,9 +32,9 @@ thumbnail_poster: ["COVER YOUR HOME", "IN DAILY PRAYER", "1 SAMUEL 2:19", "THE F
 thumbnail_kicker: ""
 thumbnail_plate: "photo:pixabay_03a27cd804bb9d10.jpg"
 thumbnail_backdrop_id: "url:abc0be3e4da10a6ccced2538949e4c1b9762c8475a3a0d7a34bbd000d1876cae"
-thumbnail_retry_after: "2026-12-26T17:13:25Z"
+thumbnail_retry_after: "2027-01-02T17:29:52Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You wonder if your quiet care still matters. Scripture remembers: 'Moreover his mother made him a little coat, and brought it to him from year to year, when she came up with her husband to offer the yearly sacrifice.' Lord, bless every unseen act of love within this home. As we stitch truth, patience, and daily prayer into small moments, cover our children in your lasting grace. When they outgrow our arms, hold them close in yours. Keep our hearts faithful in every passing season, trusting that no quiet gift is lost to you. Amen. You wonder if your quiet care still matters.
