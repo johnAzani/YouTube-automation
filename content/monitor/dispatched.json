@@ -4502,16 +4502,19 @@
     "result": "dispatched prayer4, prayer5, prayer10"
   },
   "produce.yml@2026-12-25T23:14:00+00:00": {
-    "at": "2026-12-26T00:25:36.126940+00:00",
+    "at": "2026-12-26T03:02:11.991359+00:00",
     "attempted_channels": [
       "secret-place",
       "prayer2",
       "prayer7",
-      "prayer9"
+      "prayer9",
+      "secret-place",
+      "prayer2",
+      "prayer7"
     ],
-    "attempts": 1,
+    "attempts": 2,
     "code_id": "ba69f4172df5990f",
-    "result": "dispatched secret-place, prayer2, prayer7, prayer9"
+    "result": "dispatched secret-place, prayer2, prayer7"
   },
   "reporting-jobs.yml@2026-11-15T05:47:00+00:00": {
     "at": "2026-11-15T09:26:59.051436+00:00",
