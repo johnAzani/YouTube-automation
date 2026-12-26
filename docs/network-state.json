@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:04:16Z",
+  "generated_at": "2026-12-26T03:00:06Z",
   "monitor_generated_at": "2026-12-26T01:24:19.848601+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 743,
     "published_shorts": 1414,
     "public_total": 2155,
-    "queued_longform": 154,
+    "queued_longform": 156,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -38,7 +38,7 @@
         "published_shorts": 156,
         "thumbnail_pending": 1,
         "public_total": 234,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 5,
         "queued_shorts": 0
       },
@@ -53578,6 +53578,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 918
+      },
+      {
+        "id": "2013",
+        "slug": "finding-stillness-in-his-presence-luke-10-39",
+        "file": "2013-finding-stillness-in-his-presence-luke-10-39.md",
+        "title": "Finding Stillness in His Presence: Luke 10:39 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1787
+      },
+      {
+        "id": "2014",
+        "slug": "finding-stillness-in-his-presence-john-13-23",
+        "file": "2014-finding-stillness-in-his-presence-john-13-23.md",
+        "title": "Resting Near the Heart of God: John 13:23 | The Secret Place",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1487
       },
       {
         "id": "2019",
