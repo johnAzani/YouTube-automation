@@ -58,6 +58,13 @@
       "workflow": "keepalive.yml"
     },
     {
+      "late_minutes": 156,
+      "name": "automation-health",
+      "ran_at": "2026-12-26T22:50:01+00:00",
+      "slot": "2026-12-26T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
+    {
       "late_minutes": 123,
       "name": "Weekly metrics snapshot",
       "ran_at": "2026-12-25T20:44:22+00:00",
@@ -65,8 +72,8 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-26T22:09:27.893081+00:00",
-  "last_run_at": "2026-12-26T22:08:30+00:00",
+  "generated_at": "2026-12-26T22:51:14.038139+00:00",
+  "last_run_at": "2026-12-26T22:50:01+00:00",
   "on_time": [
     {
       "late_minutes": 11,
@@ -104,6 +111,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
