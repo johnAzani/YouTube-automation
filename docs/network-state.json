@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:13:33Z",
+  "generated_at": "2026-12-26T22:49:50Z",
   "monitor_generated_at": "2026-12-26T22:06:59.649137+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 763,
     "published_shorts": 1420,
     "public_total": 2181,
-    "queued_longform": 235,
+    "queued_longform": 237,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -290,7 +290,7 @@
         "published_shorts": 133,
         "thumbnail_pending": 210,
         "public_total": 210,
-        "queued_longform": 24,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -55968,6 +55968,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 895
+      },
+      {
+        "id": "2334",
+        "slug": "when-family-life-is-displaced-2-kings-8-2-the-family-altar",
+        "file": "2334-when-family-life-is-displaced-2-kings-8-2-the-family-altar.md",
+        "title": "When Family Life Is Displaced: 2 Kings 8:2 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1888
+      },
+      {
+        "id": "2335",
+        "slug": "shelter-for-a-weary-household-genesis-24-23",
+        "file": "2335-shelter-for-a-weary-household-genesis-24-23.md",
+        "title": "Shelter for a Weary Household: Genesis 24:23 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1257
       },
       {
         "id": "2340",
