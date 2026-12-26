@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:28:39Z",
+  "generated_at": "2026-12-26T16:29:35Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1418,
     "public_total": 2167,
     "queued_longform": 226,
-    "queued_shorts": 11,
+    "queued_shorts": 8,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -607,7 +607,7 @@
         "public_total": 200,
         "queued_longform": 21,
         "queued_other": 1,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "0868",
@@ -624,12 +624,7 @@
         "words": 792,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedacts17v11",
-        "scripture": "Acts 17:11",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -55676,39 +55671,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-guidedacts17v11",
-        "file": "0887-short-guidedacts17v11.yml",
-        "companion_longform_id": "0887",
-        "scripture": "Acts 17:11",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guided1corinthians10v24",
-        "file": "0888-short-guided1corinthians10v24.yml",
-        "companion_longform_id": "0888",
-        "scripture": "1 Corinthians 10:24",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-guidedhebrews5v14",
-        "file": "0889-short-guidedhebrews5v14.yml",
-        "companion_longform_id": "0889",
-        "scripture": "Hebrews 5:14",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-midday2timothy2v6",
