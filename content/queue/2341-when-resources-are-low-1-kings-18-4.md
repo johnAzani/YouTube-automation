@@ -1,6 +1,6 @@
 ---
 id: '2341'
-title: "When Provisions Run Dry: 1 Kings 18:4 | The Provision Table"
+title: "When Bread and Water Are Scarce: 1 Kings 18:4 | The Provision Table"
 slug: when-resources-are-low-1-kings-18-4
 status: approved
 channel: prayer7
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Provisions Run Dry: 1 Kings 18:4 | The Provision Table"
+queue_title_fixed_at: "2026-12-26"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

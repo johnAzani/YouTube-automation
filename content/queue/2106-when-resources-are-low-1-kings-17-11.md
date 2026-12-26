@@ -1,6 +1,6 @@
 ---
 id: '2106'
-title: 'When Resources Are Low: 1 Kings 17:11 | The Provision Table'
+title: "When Your Supplies Are Bare: 1 Kings 17:11 | The Provision Table"
 slug: when-resources-are-low-1-kings-17-11
 status: approved
 channel: prayer7
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Resources Are Low: 1 Kings 17:11 | The Provision Table"
+queue_title_fixed_at: "2026-12-26"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

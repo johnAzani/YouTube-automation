@@ -1,6 +1,6 @@
 ---
 id: '2113'
-title: 'Strength for a Long Afternoon: Philippians 4:16 | The Provision Table'
+title: "Help When the Work Is Heavy: Philippians 4:16 | The Provision Table"
 slug: strength-for-a-long-afternoon-philippians-416
 status: approved
 channel: prayer7
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Strength for a Long Afternoon: Philippians 4:16 | The Provision Table"
+queue_title_fixed_at: "2026-12-26"
 ---
 
 ## Scene 1 — The Table Prepared in the Wilderness

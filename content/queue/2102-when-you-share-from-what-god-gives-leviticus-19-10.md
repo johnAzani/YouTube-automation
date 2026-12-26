@@ -1,6 +1,6 @@
 ---
 id: '2102'
-title: 'When You Share From What God Gives: Leviticus 19:10'
+title: "A Heart Open to the Needy: Leviticus 19:10 | The Provision Table"
 slug: when-you-share-from-what-god-gives-leviticus-19-10
 status: approved
 channel: prayer7
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Share From What God Gives: Leviticus 19:10"
+queue_title_fixed_at: "2026-12-26"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
