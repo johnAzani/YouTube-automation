@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:09:18Z",
+  "generated_at": "2026-12-26T13:12:48Z",
   "monitor_generated_at": "2026-12-26T10:22:23.417256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2168,
+    "published_total": 2169,
     "published_longform": 751,
-    "published_shorts": 1417,
-    "public_total": 2166,
-    "queued_longform": 213,
-    "queued_shorts": 17,
+    "published_shorts": 1418,
+    "public_total": 2167,
+    "queued_longform": 215,
+    "queued_shorts": 16,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -358,23 +358,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 211,
+        "published_total": 212,
         "published_longform": 76,
-        "published_shorts": 135,
+        "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 211,
-        "queued_longform": 8,
+        "public_total": 212,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-HEALINGJOB6V14",
-        "title": "Pray This Job 6:14 Healing Prayer for Peace & Strength | Peace Surrounding Your Home #Shorts",
+        "id": "SHORT-HEALINGPSALM31V9",
+        "title": "Pray This Psalm 31:9 Healing Prayer for Peace & Strength | Rest In God's Balm #Shorts",
         "format": "short",
-        "youtube_video_id": "UuXxN2yb3s0",
-        "watch_url": "https://www.youtube.com/shorts/UuXxN2yb3s0",
+        "youtube_video_id": "JGO9P4oF8A8",
+        "watch_url": "https://www.youtube.com/shorts/JGO9P4oF8A8",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T10:02:37Z"
+        "published_at": "2026-12-26T13:11:00Z"
       },
       "next_queued_longform": {
         "id": "2090",
@@ -382,12 +382,7 @@
         "words": 852,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-healingpsalm31v9",
-        "scripture": "Psalm 31:9",
-        "target_window_utc": "15:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -671,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGPSALM31V9",
+      "slug": "short-healingpsalm31v9-restoration-prayer",
+      "file": "short-healingpsalm31v9-restoration-prayer.md",
+      "title": "Pray This Psalm 31:9 Healing Prayer for Peace & Strength | Rest In God's Balm #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T13:11:00Z",
+      "youtube_video_id": "JGO9P4oF8A8",
+      "watch_url": "https://www.youtube.com/shorts/JGO9P4oF8A8",
+      "youtu_be_url": "https://youtu.be/JGO9P4oF8A8",
+      "shorts_url": "https://www.youtube.com/shorts/JGO9P4oF8A8",
+      "studio_url": "https://studio.youtube.com/video/JGO9P4oF8A8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JGO9P4oF8A8/hqdefault.jpg",
+      "thumb_text": "HEALING PRAYER \u00b7 FOR TIRED BODIES",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 653
+    },
     {
       "id": "SHORT-MIDDAY1CORINTHIANS16V14",
       "slug": "short-midday1corinthians16v14-midday-prayer",
@@ -54956,6 +54975,32 @@
         "words": 894
       },
       {
+        "id": "2098",
+        "slug": "when-you-have-to-leave-a-friend-behind-2-timothy-4-20",
+        "file": "2098-when-you-have-to-leave-a-friend-behind-2-timothy-4-20.md",
+        "title": "Leaving a Friend Sick Behind: 2 Timothy 4:20 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1555
+      },
+      {
+        "id": "2099",
+        "slug": "when-you-cannot-carry-the-weight-alone-mark-2-3",
+        "file": "2099-when-you-cannot-carry-the-weight-alone-mark-2-3.md",
+        "title": "When You Cannot Carry the Weight Alone: Mark 2:3 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1266
+      },
+      {
         "id": "2101",
         "slug": "when-you-wonder-if-there-is-enough-exodus-16-18",
         "file": "2101-when-you-wonder-if-there-is-enough-exodus-16-18.md",
@@ -55630,17 +55675,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-healingpsalm31v9",
-        "file": "2087-short-healingpsalm31v9.yml",
-        "companion_longform_id": "2087",
-        "scripture": "Psalm 31:9",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-provisionexodus18v12",
