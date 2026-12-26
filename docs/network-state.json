@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:23:54Z",
+  "generated_at": "2026-12-26T21:03:14Z",
   "monitor_generated_at": "2026-12-26T20:09:11.316704+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2181,
-    "published_longform": 761,
+    "published_total": 2182,
+    "published_longform": 762,
     "published_shorts": 1420,
-    "public_total": 2179,
-    "queued_longform": 233,
+    "public_total": 2180,
+    "queued_longform": 232,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 237,
-        "published_longform": 81,
+        "published_total": 238,
+        "published_longform": 82,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 236,
-        "queued_longform": 33,
+        "public_total": 237,
+        "queued_longform": 32,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1112",
-        "title": "When Your Flesh Shall Rest in Hope: Acts 2:26 | The Secret Place",
+        "id": "1113",
+        "title": "When Your Heart Seeks Rest: Deuteronomy 24:13 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "GQbfSw-mdcA",
-        "watch_url": "https://youtu.be/GQbfSw-mdcA",
+        "youtube_video_id": "-dfRaBJdFUU",
+        "watch_url": "https://youtu.be/-dfRaBJdFUU",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T18:32:30Z"
+        "published_at": "2026-12-26T21:01:58Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1113",
+      "slug": "when-you-need-to-rest-securely-deuteronomy-24-13",
+      "file": "1113-when-you-need-to-rest-securely-deuteronomy-24-13.md",
+      "title": "When Your Heart Seeks Rest: Deuteronomy 24:13 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T21:01:58Z",
+      "youtube_video_id": "-dfRaBJdFUU",
+      "watch_url": "https://youtu.be/-dfRaBJdFUU",
+      "youtu_be_url": "https://youtu.be/-dfRaBJdFUU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/-dfRaBJdFUU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-dfRaBJdFUU/hqdefault.jpg",
+      "thumb_text": "SLEEP IN YOUR OWN",
+      "thumbnail_pending": false,
+      "duration_label": "9m 26s",
+      "words": 1392
+    },
     {
       "id": "SHORT-MIDDAYTITUS3V14",
       "slug": "short-middaytitus3v14-midday-prayer",
@@ -53866,19 +53890,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 793
-      },
-      {
-        "id": "1113",
-        "slug": "when-you-need-to-rest-securely-deuteronomy-24-13",
-        "file": "1113-when-you-need-to-rest-securely-deuteronomy-24-13.md",
-        "title": "When Your Heart Seeks Rest: Deuteronomy 24:13 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1392
       },
       {
         "id": "1117",
