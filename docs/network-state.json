@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:04:32Z",
+  "generated_at": "2026-12-26T03:05:57Z",
   "monitor_generated_at": "2026-12-26T03:02:50.318894+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 743,
     "published_shorts": 1414,
     "public_total": 2155,
-    "queued_longform": 160,
+    "queued_longform": 161,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -426,7 +426,7 @@
         "published_shorts": 141,
         "thumbnail_pending": 0,
         "public_total": 212,
-        "queued_longform": 23,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -54501,6 +54501,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1373
+      },
+      {
+        "id": "2343",
+        "slug": "when-provisions-run-low-deuteronomy-8-3",
+        "file": "2343-when-provisions-run-low-deuteronomy-8-3.md",
+        "title": "When Provisions Run Low: Deuteronomy 8:3 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 742
       }
     ],
     "shorts": [
