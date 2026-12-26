@@ -2,7 +2,7 @@
 id: '2090'
 title: 'Comfort for the Hospital Room: Matthew 25:36 | The Healing Balm'
 slug: comfort-for-the-hospital-room
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T17:01:39Z"
+youtube_video_id: "49EPTLTIwDc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:c0c9a21d8cdc9062be082a03b8fbdd32c9a2f5b1f080dd28584936aa076f11c1", "sha256:dd1d33f96f186e6c4e809c89536e6d191da2909da5459954a5599ebd120aab79", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0", "url:646530cc1ec167ef187127cebec69d55330a0eba60f724420e2ad16aa685ec94", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 335.75
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_179e35829824308b.mp4"
+thumbnail_backdrop_id: "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0"
 ---
 
 ## Scene 1 — The Presence in the Quiet Room

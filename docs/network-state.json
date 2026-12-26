@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:56:19Z",
+  "generated_at": "2026-12-26T17:03:19Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2170,
-    "published_longform": 752,
+    "published_total": 2171,
+    "published_longform": 753,
     "published_shorts": 1418,
-    "public_total": 2168,
+    "public_total": 2169,
     "queued_longform": 225,
-    "queued_shorts": 5,
+    "queued_shorts": 3,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -353,36 +353,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 212,
-        "published_longform": 76,
+        "published_total": 213,
+        "published_longform": 77,
         "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 212,
+        "public_total": 213,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-HEALINGPSALM31V9",
-        "title": "Pray This Psalm 31:9 Healing Prayer for Peace & Strength | Rest In God's Balm #Shorts",
-        "format": "short",
-        "youtube_video_id": "JGO9P4oF8A8",
-        "watch_url": "https://www.youtube.com/shorts/JGO9P4oF8A8",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T13:11:00Z"
-      },
-      "next_queued_longform": {
         "id": "2090",
         "title": "Comfort for the Hospital Room: Matthew 25:36 | The Healing Balm",
-        "words": 852,
+        "format": "longform",
+        "youtube_video_id": "49EPTLTIwDc",
+        "watch_url": "https://youtu.be/49EPTLTIwDc",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T17:01:39Z"
+      },
+      "next_queued_longform": {
+        "id": "2091",
+        "title": "Taking Her by the Hand: Mark 1:31 | The Healing Balm",
+        "words": 1565,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-healingjohn11v19",
-        "scripture": "John 11:19",
-        "target_window_utc": "15:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -646,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2090",
+      "slug": "comfort-for-the-hospital-room",
+      "file": "2090-comfort-for-the-hospital-room.md",
+      "title": "Comfort for the Hospital Room: Matthew 25:36 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T17:01:39Z",
+      "youtube_video_id": "49EPTLTIwDc",
+      "watch_url": "https://youtu.be/49EPTLTIwDc",
+      "youtu_be_url": "https://youtu.be/49EPTLTIwDc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/49EPTLTIwDc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/49EPTLTIwDc/hqdefault.jpg",
+      "thumb_text": "A VISIT IN SICKNESS",
+      "thumbnail_pending": false,
+      "duration_label": "5m 36s",
+      "words": 852
+    },
     {
       "id": "1170",
       "slug": "when-children-need-godly-counsel-proverbs-1-8",
@@ -54875,19 +54894,6 @@
         "words": 1081
       },
       {
-        "id": "2090",
-        "slug": "comfort-for-the-hospital-room",
-        "file": "2090-comfort-for-the-hospital-room.md",
-        "title": "Comfort for the Hospital Room: Matthew 25:36 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 852
-      },
-      {
         "id": "2091",
         "slug": "taking-her-by-the-hand-mark-1-31-the-healing-balm",
         "file": "2091-taking-her-by-the-hand-mark-1-31-the-healing-balm.md",
@@ -55237,6 +55243,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1046
+      },
+      {
+        "id": "2214",
+        "slug": "when-someone-you-love-is-sick-john-11-3-the-healing-balm",
+        "file": "2214-when-someone-you-love-is-sick-john-11-3-the-healing-balm.md",
+        "title": "When Someone You Love Is Sick: John 11:3 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1260
       },
       {
         "id": "2300",
@@ -55688,28 +55707,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-healingjohn11v19",
-        "file": "2100-short-healingjohn11v19.yml",
-        "companion_longform_id": "2100",
-        "scripture": "John 11:19",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healing2corinthians7v6",
-        "file": "2213-short-healing2corinthians7v6.yml",
-        "companion_longform_id": "2213",
-        "scripture": "2 Corinthians 7:6",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       }
     ]
   },
