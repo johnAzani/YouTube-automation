@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:11:04Z",
+  "generated_at": "2026-12-26T20:13:27Z",
   "monitor_generated_at": "2026-12-26T20:09:11.316704+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 761,
     "published_shorts": 1419,
     "public_total": 2178,
-    "queued_longform": 229,
+    "queued_longform": 231,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -295,7 +295,7 @@
         "published_shorts": 133,
         "thumbnail_pending": 210,
         "public_total": 210,
-        "queued_longform": 20,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -55823,6 +55823,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1090
+      },
+      {
+        "id": "2330",
+        "slug": "no-stranger-at-gods-table-ephesians-2-19",
+        "file": "2330-no-stranger-at-gods-table-ephesians-2-19.md",
+        "title": "No Stranger at God's Table: Ephesians 2:19 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1237
+      },
+      {
+        "id": "2331",
+        "slug": "rest-for-the-whole-household-deuteronomy-5-14",
+        "file": "2331-rest-for-the-whole-household-deuteronomy-5-14.md",
+        "title": "Rest for the Whole Household: Deuteronomy 5:14 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1103
       },
       {
         "id": "2340",
