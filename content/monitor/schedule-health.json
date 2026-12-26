@@ -58,6 +58,20 @@
       "workflow": "keepalive.yml"
     },
     {
+      "late_minutes": 125,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-26T17:28:41+00:00",
+      "slot": "2026-12-26T15:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 124,
+      "name": "Produce video",
+      "ran_at": "2026-12-26T16:18:07+00:00",
+      "slot": "2026-12-26T14:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 123,
       "name": "Weekly metrics snapshot",
       "ran_at": "2026-12-25T20:44:22+00:00",
@@ -65,8 +79,8 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-26T14:15:29.140243+00:00",
-  "last_run_at": "2026-12-26T14:14:29+00:00",
+  "generated_at": "2026-12-26T17:29:32.758427+00:00",
+  "last_run_at": "2026-12-26T17:28:41+00:00",
   "on_time": [
     {
       "late_minutes": 38,
@@ -76,13 +90,6 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 95,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-26T08:49:37+00:00",
-      "slot": "2026-12-26T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 99,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-23T20:53:51+00:00",
@@ -90,20 +97,13 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 50,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-26T13:13:06+00:00",
-      "slot": "2026-12-26T12:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 26,
+      "late_minutes": 101,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-26T13:13:06+00:00",
-      "slot": "2026-12-26T12:47:00+00:00",
+      "ran_at": "2026-12-26T17:28:41+00:00",
+      "slot": "2026-12-26T15:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
