@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:00:06Z",
+  "generated_at": "2026-12-26T03:00:34Z",
   "monitor_generated_at": "2026-12-26T01:24:19.848601+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 743,
     "published_shorts": 1414,
     "public_total": 2155,
-    "queued_longform": 156,
+    "queued_longform": 158,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -426,7 +426,7 @@
         "published_shorts": 141,
         "thumbnail_pending": 0,
         "public_total": 212,
-        "queued_longform": 21,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -54449,6 +54449,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 982
+      },
+      {
+        "id": "2341",
+        "slug": "when-resources-are-low-1-kings-18-4",
+        "file": "2341-when-resources-are-low-1-kings-18-4.md",
+        "title": "When Provisions Run Dry: 1 Kings 18:4 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 891
+      },
+      {
+        "id": "2342",
+        "slug": "finding-fellowship-and-daily-bread-acts-2-42",
+        "file": "2342-finding-fellowship-and-daily-bread-acts-2-42.md",
+        "title": "Finding Fellowship and Daily Bread: Acts 2:42 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1373
       }
     ],
     "shorts": [
