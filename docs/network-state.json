@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:36:36Z",
+  "generated_at": "2026-12-26T17:37:34Z",
   "monitor_generated_at": "2026-12-26T17:30:18.999038+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 754,
     "published_shorts": 1419,
     "public_total": 2171,
-    "queued_longform": 228,
+    "queued_longform": 230,
     "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
@@ -595,7 +595,7 @@
         "published_shorts": 132,
         "thumbnail_pending": 0,
         "public_total": 200,
-        "queued_longform": 21,
+        "queued_longform": 23,
         "queued_other": 1,
         "queued_shorts": 0
       },
@@ -53575,6 +53575,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1033
+      },
+      {
+        "id": "0890",
+        "slug": "wisdom-in-a-verdict-1-kings-3-28-the-guided-path",
+        "file": "0890-wisdom-in-a-verdict-1-kings-3-28-the-guided-path.md",
+        "title": "When You Need Wisdom to Decide Fairly: 1 Kings 3:28 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1472
+      },
+      {
+        "id": "0891",
+        "slug": "where-faith-rests-1-corinthians-2-5-the-guided-path",
+        "file": "0891-where-faith-rests-1-corinthians-2-5-the-guided-path.md",
+        "title": "Where Faith Rests: 1 Corinthians 2:5 | The Guided Path",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1206
       },
       {
         "id": "0958",
