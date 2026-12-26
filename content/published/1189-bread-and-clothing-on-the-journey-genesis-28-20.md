@@ -2,7 +2,7 @@
 id: '1189'
 title: 'Bread and Clothing on the Journey: Genesis 28:20 | The Provision Table'
 slug: bread-and-clothing-on-the-journey-genesis-28-20
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T10:59:45Z"
+youtube_video_id: "pkF6lD1dXfs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0468c5acb0b6ddf91bb1c63f57d4be4f3c0a91732414f9d3d3168f98b2f8b7c6", "sha256:120096dd341c7f6fc2316b67d39a60c3bb5a0f4af2063bbd9a47d5693eade312", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:2cb46704715dc384482f07ade1b6f2ab8f0cc0bedc75b426355b2d96dc671db4", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:7bf2773dc689289d04f4969bddc60dda4b43ea0970c3f79594149fabb49aa4dd", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:3196008f18fb5b88bf7a11bd90facace0284dae88d6b8f4ab57fcbcebed802bf", "url:44896ada6a499b5cbe4bf7e0a2c3c4b951caed5c36f253d6e806d838cdffebed", "url:49fb8c0c2523c9b3212caab791de1233c3cd7d3b0b57839dcbac3c9cbf51cbf6", "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 852.02
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_da2aeadfc2458300.mp4"
+thumbnail_backdrop_id: "url:44896ada6a499b5cbe4bf7e0a2c3c4b951caed5c36f253d6e806d838cdffebed"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

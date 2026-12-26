@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:55:51Z",
+  "generated_at": "2026-12-26T11:00:50Z",
   "monitor_generated_at": "2026-12-26T10:22:23.417256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2166,
-    "published_longform": 750,
+    "published_total": 2167,
+    "published_longform": 751,
     "published_shorts": 1416,
-    "public_total": 2164,
+    "public_total": 2165,
     "queued_longform": 182,
-    "queued_shorts": 5,
+    "queued_shorts": 3,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -416,36 +416,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 212,
-        "published_longform": 71,
+        "published_total": 213,
+        "published_longform": 72,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 212,
+        "public_total": 213,
         "queued_longform": 26,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1188",
-        "title": "The Bread That Gives Life to the World: John 6:33",
-        "format": "longform",
-        "youtube_video_id": "ytn2UixgNko",
-        "watch_url": "https://youtu.be/ytn2UixgNko",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T20:48:48Z"
-      },
-      "next_queued_longform": {
         "id": "1189",
         "title": "Bread and Clothing on the Journey: Genesis 28:20 | The Provision Table",
-        "words": 2123,
+        "format": "longform",
+        "youtube_video_id": "pkF6lD1dXfs",
+        "watch_url": "https://youtu.be/pkF6lD1dXfs",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T10:59:45Z"
+      },
+      "next_queued_longform": {
+        "id": "1190",
+        "title": "Receiving Your Daily Bread With Gratitude: 1 Timothy 4:4",
+        "words": 978,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-provisionecclesiastes9v7",
-        "scripture": "Ecclesiastes 9:7",
-        "target_window_utc": "10:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -651,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1189",
+      "slug": "bread-and-clothing-on-the-journey-genesis-28-20",
+      "file": "1189-bread-and-clothing-on-the-journey-genesis-28-20.md",
+      "title": "Bread and Clothing on the Journey: Genesis 28:20 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T10:59:45Z",
+      "youtube_video_id": "pkF6lD1dXfs",
+      "watch_url": "https://youtu.be/pkF6lD1dXfs",
+      "youtu_be_url": "https://youtu.be/pkF6lD1dXfs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/pkF6lD1dXfs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/pkF6lD1dXfs/hqdefault.jpg",
+      "thumb_text": "BREAD FOR THE JOURNEY",
+      "thumbnail_pending": false,
+      "duration_label": "14m 12s",
+      "words": 2123
+    },
     {
       "id": "0868",
       "slug": "finding-wisdom-for-daily-work-exodus-35-31-the-guided path",
@@ -53614,19 +53633,6 @@
         "words": 1114
       },
       {
-        "id": "1189",
-        "slug": "bread-and-clothing-on-the-journey-genesis-28-20",
-        "file": "1189-bread-and-clothing-on-the-journey-genesis-28-20.md",
-        "title": "Bread and Clothing on the Journey: Genesis 28:20 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2123
-      },
-      {
         "id": "1190",
         "slug": "receiving-your-daily-bread-with-gratitude",
         "file": "1190-receiving-your-daily-bread-with-gratitude.md",
@@ -55003,6 +55009,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1544
+      },
+      {
+        "id": "2346",
+        "slug": "trusting-god-for-your-households-future-exodus-16-32",
+        "file": "2346-trusting-god-for-your-households-future-exodus-16-32.md",
+        "title": "Trusting God for Your Household's Future: Exodus 16:32",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1550
       }
     ],
     "shorts": [
@@ -55038,28 +55057,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-provisionecclesiastes9v7",
-        "file": "2344-short-provisionecclesiastes9v7.yml",
-        "companion_longform_id": "2344",
-        "scripture": "Ecclesiastes 9:7",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-provisionexodus16v15",
-        "file": "2345-short-provisionexodus16v15.yml",
-        "companion_longform_id": "2345",
-        "scripture": "Exodus 16:15",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       }
     ]
   },
