@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:20:40Z",
+  "generated_at": "2026-12-26T00:24:21Z",
   "monitor_generated_at": "2026-12-25T20:54:02.291251+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2155,
-    "published_longform": 741,
+    "published_total": 2156,
+    "published_longform": 742,
     "published_shorts": 1414,
-    "public_total": 2153,
-    "queued_longform": 146,
+    "public_total": 2154,
+    "queued_longform": 147,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -474,23 +474,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 208,
-        "published_longform": 64,
+        "published_total": 209,
+        "published_longform": 65,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 208,
-        "queued_longform": 12,
+        "public_total": 209,
+        "queued_longform": 13,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-SHIELDPSALM64V1",
-        "title": "Pray This Psalm 64:1-2 Prayer for Divine Protection | When Fear Speaks #Shorts",
-        "format": "short",
-        "youtube_video_id": "jBCNEcxZ93Q",
-        "watch_url": "https://www.youtube.com/shorts/jBCNEcxZ93Q",
-        "published_on": "2026-12-25",
-        "published_at": "2026-12-25T20:40:26Z"
+        "id": "0673",
+        "title": "When Enemies Mock Your Trust: 2 Chronicles 32:11 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "5SJE1TIQB9U",
+        "watch_url": "https://youtu.be/5SJE1TIQB9U",
+        "published_on": "2026-12-26",
+        "published_at": "2026-12-26T00:22:47Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -651,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0673",
+      "slug": "when-opposition-surrounds-you-2-chronicles-32-11",
+      "file": "0673-when-opposition-surrounds-you-2-chronicles-32-11.md",
+      "title": "When Enemies Mock Your Trust: 2 Chronicles 32:11 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T00:22:47Z",
+      "youtube_video_id": "5SJE1TIQB9U",
+      "watch_url": "https://youtu.be/5SJE1TIQB9U",
+      "youtu_be_url": "https://youtu.be/5SJE1TIQB9U",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/5SJE1TIQB9U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/5SJE1TIQB9U/hqdefault.jpg",
+      "thumb_text": "HE SHALL DELIVER US",
+      "thumbnail_pending": false,
+      "duration_label": "8m 24s",
+      "words": 1294
+    },
     {
       "id": "0867",
       "slug": "when-you-need-a-teachable-heart-psalm-25-9-the-guided-path",
@@ -52414,19 +52438,6 @@
         "words": 777
       },
       {
-        "id": "0673",
-        "slug": "when-opposition-surrounds-you-2-chronicles-32-11",
-        "file": "0673-when-opposition-surrounds-you-2-chronicles-32-11.md",
-        "title": "When Enemies Mock Your Trust: 2 Chronicles 32:11 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1294
-      },
-      {
         "id": "0674",
         "slug": "preserved-wherever-you-go-1-chronicles-18-6",
         "file": "0674-preserved-wherever-you-go-1-chronicles-18-6.md",
@@ -52542,6 +52553,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1080
+      },
+      {
+        "id": "0683",
+        "slug": "the-wings-beneath-every-step-deuteronomy-32-11",
+        "file": "0683-the-wings-beneath-every-step-deuteronomy-32-11.md",
+        "title": "The Wings Beneath Every Step: Deuteronomy 32:11 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 942
+      },
+      {
+        "id": "0684",
+        "slug": "refuge-in-the-wilderness-when-pursued",
+        "file": "0684-refuge-in-the-wilderness-when-pursued.md",
+        "title": "Refuge in the Wilderness When Pursued: 1 Samuel 23:14",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1218
       },
       {
         "id": "0766",
