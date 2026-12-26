@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:29:07Z",
+  "generated_at": "2026-12-26T00:30:05Z",
   "monitor_generated_at": "2026-12-26T00:25:58.211250+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 742,
     "published_shorts": 1414,
     "public_total": 2154,
-    "queued_longform": 149,
+    "queued_longform": 151,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -426,7 +426,7 @@
         "published_shorts": 141,
         "thumbnail_pending": 0,
         "public_total": 212,
-        "queued_longform": 19,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -54334,6 +54334,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1176
+      },
+      {
+        "id": "2116",
+        "slug": "the-silent-work-of-generosity-acts-9-36",
+        "file": "2116-the-silent-work-of-generosity-acts-9-36.md",
+        "title": "The Silent Work of Generosity: Acts 9:36 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1247
+      },
+      {
+        "id": "2340",
+        "slug": "finding-calm-in-the-storm-acts-27-35",
+        "file": "2340-finding-calm-in-the-storm-acts-27-35.md",
+        "title": "Finding Calm in the Storm: Acts 27:35 | The Provision Table",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 982
       }
     ],
     "shorts": [
