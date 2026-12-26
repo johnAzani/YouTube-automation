@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:16:40Z",
+  "generated_at": "2026-12-26T13:42:00Z",
   "monitor_generated_at": "2026-12-26T13:15:01.596029+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,8 +12,8 @@
     "published_longform": 751,
     "published_shorts": 1418,
     "public_total": 2167,
-    "queued_longform": 216,
-    "queued_shorts": 17,
+    "queued_longform": 223,
+    "queued_shorts": 23,
     "automations_ok": 13,
     "automations_total": 15,
     "network_healthy": true
@@ -40,7 +40,7 @@
         "public_total": 235,
         "queued_longform": 34,
         "queued_other": 5,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "1111",
@@ -57,12 +57,7 @@
         "words": 841,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-1chronicles23v25",
-        "scripture": "1 Chronicles 23:25",
-        "target_window_utc": "14:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -106,9 +101,9 @@
         "published_shorts": 158,
         "thumbnail_pending": 0,
         "public_total": 245,
-        "queued_longform": 35,
+        "queued_longform": 37,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1115",
@@ -125,7 +120,12 @@
         "words": 780,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-morningexodus16v23",
+        "scripture": "Exodus 16:23",
+        "target_window_utc": "06:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -169,9 +169,9 @@
         "published_shorts": 142,
         "thumbnail_pending": 0,
         "public_total": 224,
-        "queued_longform": 10,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 3
       },
       "latest_video": {
         "id": "SHORT-MIDDAY1CORINTHIANS16V14",
@@ -237,9 +237,9 @@
         "published_shorts": 143,
         "thumbnail_pending": 217,
         "public_total": 218,
-        "queued_longform": 23,
+        "queued_longform": 25,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "1139",
@@ -256,7 +256,12 @@
         "words": 1362,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-midnight2chronicles7v12",
+        "scripture": "2 Chronicles 7:12",
+        "target_window_utc": "23:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -368,9 +373,9 @@
         "published_shorts": 136,
         "thumbnail_pending": 0,
         "public_total": 212,
-        "queued_longform": 10,
+        "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "SHORT-HEALINGPSALM31V9",
@@ -387,7 +392,12 @@
         "words": 852,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-healingjohn11v19",
+        "scripture": "John 11:19",
+        "target_window_utc": "15:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -54434,6 +54444,19 @@
         "words": 1740
       },
       {
+        "id": "2050",
+        "slug": "the-hardworking-farmer-2-timothy-2-6-the-midday-watch",
+        "file": "2050-the-hardworking-farmer-2-timothy-2-6-the-midday-watch.md",
+        "title": "The Hardworking Farmer: 2 Timothy 2:6 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1715
+      },
+      {
         "id": "2051",
         "slug": "when-god-calls-your-name-in-the-dark-genesis-46-2",
         "file": "2051-when-god-calls-your-name-in-the-dark-genesis-46-2.md",
@@ -55006,6 +55029,19 @@
         "words": 1266
       },
       {
+        "id": "2100",
+        "slug": "comfort-when-friends-gather-in-mourning-john-11-19",
+        "file": "2100-comfort-when-friends-gather-in-mourning-john-11-19.md",
+        "title": "Comfort When Friends Gather in Mourning: John 11:19 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1746
+      },
+      {
         "id": "2101",
         "slug": "when-you-wonder-if-there-is-enough-exodus-16-18",
         "file": "2101-when-you-wonder-if-there-is-enough-exodus-16-18.md",
@@ -55214,6 +55250,19 @@
         "words": 1247
       },
       {
+        "id": "2213",
+        "slug": "when-you-need-a-friend-beside-you-2-corinthians-7-6",
+        "file": "2213-when-you-need-a-friend-beside-you-2-corinthians-7-6.md",
+        "title": "When You Need a Friend Beside You: 2 Corinthians 7:6",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1046
+      },
+      {
         "id": "2300",
         "slug": "when-you-need-to-leave-your-burden-behind-1-samuel-1-17-the-secret-place",
         "file": "2300-when-you-need-to-leave-your-burden-behind-1-samuel-1-17-the-secret-place.md",
@@ -55370,6 +55419,32 @@
         "words": 1522
       },
       {
+        "id": "2315",
+        "slug": "rest-before-you-labour-exodus-16-23",
+        "file": "2315-rest-before-you-labour-exodus-16-23.md",
+        "title": "Rest Before You Labour: Exodus 16:23 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1616
+      },
+      {
+        "id": "2316",
+        "slug": "setting-aside-the-first-hours-2-chronicles-31-3",
+        "file": "2316-setting-aside-the-first-hours-2-chronicles-31-3.md",
+        "title": "Setting Aside the First Hours: 2 Chronicles 31:3 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1242
+      },
+      {
         "id": "2320",
         "slug": "receiving-gods-word-in-the-dark-1-chronicles-17-3-the-midnight-watch",
         "file": "2320-receiving-gods-word-in-the-dark-1-chronicles-17-3-the-midnight-watch.md",
@@ -55420,6 +55495,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1324
+      },
+      {
+        "id": "2324",
+        "slug": "when-the-celebration-ends-2-chronicles-7-12",
+        "file": "2324-when-the-celebration-ends-2-chronicles-7-12.md",
+        "title": "When the Celebration Ends: 2 Chronicles 7:12 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 985
+      },
+      {
+        "id": "2325",
+        "slug": "hope-through-the-long-watch-acts-26-7-the-midnight-watch",
+        "file": "2325-hope-through-the-long-watch-acts-26-7-the-midnight-watch.md",
+        "title": "Hope Through the Long Watch: Acts 26:7 | The Midnight Watch",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1783
       },
       {
         "id": "2340",
@@ -55662,6 +55763,17 @@
         "target_window_utc": "18:44"
       },
       {
+        "short": "short-midday2timothy2v6",
+        "file": "2050-short-midday2timothy2v6.yml",
+        "companion_longform_id": "2050",
+        "scripture": "2 Timothy 2:6",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
         "short": "short-familyjohn11v28",
         "file": "2082-short-familyjohn11v28.yml",
         "companion_longform_id": "2082",
@@ -55695,15 +55807,70 @@
         "target_window_utc": "17:14"
       },
       {
-        "short": "short-1chronicles23v25",
-        "file": "2306-short-1chronicles23v25.yml",
-        "companion_longform_id": "2306",
-        "scripture": "1 Chronicles 23:25",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
+        "short": "short-healingjohn11v19",
+        "file": "2100-short-healingjohn11v19.yml",
+        "companion_longform_id": "2100",
+        "scripture": "John 11:19",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
         "status": "approved",
         "publishable": true,
-        "target_window_utc": "14:14"
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healing2corinthians7v6",
+        "file": "2213-short-healing2corinthians7v6.yml",
+        "companion_longform_id": "2213",
+        "scripture": "2 Corinthians 7:6",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-morningexodus16v23",
+        "file": "2315-short-morningexodus16v23.yml",
+        "companion_longform_id": "2315",
+        "scripture": "Exodus 16:23",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morning2chronicles31v3",
+        "file": "2316-short-morning2chronicles31v3.yml",
+        "companion_longform_id": "2316",
+        "scripture": "2 Chronicles 31:3",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-midnight2chronicles7v12",
+        "file": "2324-short-midnight2chronicles7v12.yml",
+        "companion_longform_id": "2324",
+        "scripture": "2 Chronicles 7:12",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-midnightacts26v7",
+        "file": "2325-short-midnightacts26v7.yml",
+        "companion_longform_id": "2325",
+        "scripture": "Acts 26:7",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
       },
       {
         "short": "short-provisionexodus18v12",
