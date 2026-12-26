@@ -2,7 +2,7 @@
 id: '1139'
 title: 'Restless Vigil for What Matters Most: Psalm 132:4 | The Midnight Watch'
 slug: restless-vigil-for-what-matters-most-psalm-132-4-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -71,6 +71,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T10:07:48Z"
+youtube_video_id: "sTBaFBhcORE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:341afc1301543864baa8419cec118b9da10eee56028b2dd20f80a12e09387f88", "sha256:363af2d0ef5df33627d78d498ec99e3e9f86a7a6204666cde41067d645e75606", "sha256:77b25d75f0d1eef964239e6a2ed85827b37f67dd38459796857dd8a0b596eefc", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:805aeacfc816d7b6e85d2a69dc9add9f8114488cd400fbc2cae7a2d6f177a9a6", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:2f9605f61951eaef4a60b06f40c308313bde4f42c615e64063489c230df572b8", "url:4b2d87cd1b16241d952962d595393c59eb3ab8dd76a1f44540001e1a3473b909", "url:4bc9523f0957a3d9defcb0044539a02867d8fb928b1651a600f74658530f12fc", "url:61c81705f8459703f578d620e739594b236eb118ab74d5947dfc3cf3cdeb8e40"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 602.35
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Twelfth Hour
