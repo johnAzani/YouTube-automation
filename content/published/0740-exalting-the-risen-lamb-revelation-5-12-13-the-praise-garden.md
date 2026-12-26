@@ -85,7 +85,7 @@ narration_voice: "Charon"
 duration_seconds: 585.65
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-26T05:33:30Z"
+thumbnail_retry_after: "2027-01-02T13:14:42Z"
 thumbnail_retry_reason: "permission"
 title_before: "Exalting the Risen Lamb: Revelation 5:12-13 | The Praise Garden"
 retitled_at: "2026-12-21"

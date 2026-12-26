@@ -32,9 +32,9 @@ thumbnail_poster: ["ACTS 12:12 PRAYER", "ACTS 12:12", "OPEN YOUR HOME", "WHO NEE
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_9407ca90c533855e.mp4"
 thumbnail_backdrop_id: "url:4a2f75ac42ab2a0b1b79f3af4df50b5790037bc34848013da7bea410ec1eb37b"
-thumbnail_retry_after: "2026-12-26T11:16:04Z"
+thumbnail_retry_after: "2027-01-02T13:14:30Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Whose door could open tonight? And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying. While Peter was imprisoned, people came together in Mary's house to pray for him. Father, I picture the space those visitors made for one another in that crowded room. Our home can feel too busy or too untidy to welcome anyone inside. Show us who might need a chair, a cup of water and a few minutes of company. Let the people who walk through our door know their burdens are welcome here too. Amen.
