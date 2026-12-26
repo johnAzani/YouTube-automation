@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:27:37Z",
+  "generated_at": "2026-12-26T00:29:07Z",
   "monitor_generated_at": "2026-12-26T00:25:58.211250+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 742,
     "published_shorts": 1414,
     "public_total": 2154,
-    "queued_longform": 147,
+    "queued_longform": 149,
     "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,7 +101,7 @@
         "published_shorts": 158,
         "thumbnail_pending": 0,
         "public_total": 244,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -53619,6 +53619,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1116
+      },
+      {
+        "id": "2027",
+        "slug": "when-you-wake-with-dread-1-samuel-3-15",
+        "file": "2027-when-you-wake-with-dread-1-samuel-3-15.md",
+        "title": "When You Wake With Dread: 1 Samuel 3:15 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1231
+      },
+      {
+        "id": "2028",
+        "slug": "teaching-from-dawn-to-evening-acts-28-23",
+        "file": "2028-teaching-from-dawn-to-evening-acts-28-23.md",
+        "title": "Teaching From Dawn to Evening: Acts 28:23 | The Morning Altar",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1529
       },
       {
         "id": "2038",
