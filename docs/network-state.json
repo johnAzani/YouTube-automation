@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:24:29Z",
+  "generated_at": "2026-12-26T10:50:04Z",
   "monitor_generated_at": "2026-12-26T10:22:23.417256+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2163,
-    "published_longform": 747,
+    "published_total": 2164,
+    "published_longform": 748,
     "published_shorts": 1416,
-    "public_total": 2161,
+    "public_total": 2162,
     "queued_longform": 182,
-    "queued_shorts": 11,
+    "queued_shorts": 9,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -474,23 +474,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 209,
-        "published_longform": 65,
+        "published_total": 210,
+        "published_longform": 66,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 209,
+        "public_total": 210,
         "queued_longform": 15,
         "queued_other": 8,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0673",
-        "title": "When Enemies Mock Your Trust: 2 Chronicles 32:11 | The Covenant Shield",
+        "id": "0674",
+        "title": "Preserved Wherever You Go: 1 Chronicles 18:6 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "5SJE1TIQB9U",
-        "watch_url": "https://youtu.be/5SJE1TIQB9U",
+        "youtube_video_id": "APmPDKhNFE4",
+        "watch_url": "https://youtu.be/APmPDKhNFE4",
         "published_on": "2026-12-26",
-        "published_at": "2026-12-26T00:22:47Z"
+        "published_at": "2026-12-26T10:48:48Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -498,12 +498,7 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shieldezra8v31",
-        "scripture": "Ezra 8:31",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-26",
@@ -666,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0674",
+      "slug": "preserved-wherever-you-go-1-chronicles-18-6",
+      "file": "0674-preserved-wherever-you-go-1-chronicles-18-6.md",
+      "title": "Preserved Wherever You Go: 1 Chronicles 18:6 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-26",
+      "published_at": "2026-12-26T10:48:48Z",
+      "youtube_video_id": "APmPDKhNFE4",
+      "watch_url": "https://youtu.be/APmPDKhNFE4",
+      "youtu_be_url": "https://youtu.be/APmPDKhNFE4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/APmPDKhNFE4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/APmPDKhNFE4/hqdefault.jpg",
+      "thumb_text": "PRESERVED WHEREVER HE WENT",
+      "thumbnail_pending": false,
+      "duration_label": "7m 18s",
+      "words": 1096
+    },
     {
       "id": "1169",
       "slug": "securing-a-future-for-your-household-numbers-27-8",
@@ -52621,19 +52640,6 @@
         "words": 777
       },
       {
-        "id": "0674",
-        "slug": "preserved-wherever-you-go-1-chronicles-18-6",
-        "file": "0674-preserved-wherever-you-go-1-chronicles-18-6.md",
-        "title": "Preserved Wherever You Go: 1 Chronicles 18:6 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1096
-      },
-      {
         "id": "0675",
         "slug": "courage-when-man-stands-against-you-psalm-118-6-the-covenant-shield",
         "file": "0675-courage-when-man-stands-against-you-psalm-118-6-the-covenant-shield.md",
@@ -52788,6 +52794,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1728
+      },
+      {
+        "id": "0687",
+        "slug": "trust-after-danger-2-corinthians-1-10",
+        "file": "0687-trust-after-danger-2-corinthians-1-10.md",
+        "title": "Trust After Danger: 2 Corinthians 1:10 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1547
       },
       {
         "id": "0767",
@@ -54970,28 +54989,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-shieldezra8v31",
-        "file": "0685-short-shieldezra8v31.yml",
-        "companion_longform_id": "0685",
-        "scripture": "Ezra 8:31",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldjohn17v12",
-        "file": "0686-short-shieldjohn17v12.yml",
-        "companion_longform_id": "0686",
-        "scripture": "John 17:12",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-garden2corinthians4v15",

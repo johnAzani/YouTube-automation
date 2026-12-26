@@ -2,7 +2,7 @@
 id: '0674'
 title: 'Preserved Wherever You Go: 1 Chronicles 18:6 | The Covenant Shield'
 slug: preserved-wherever-you-go-1-chronicles-18-6
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-26"
+published_at: "2026-12-26T10:48:48Z"
+youtube_video_id: "APmPDKhNFE4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:554597878a8f699cbd16b65f7aca4634ca266afc7459d5c93780b106f0bcd734", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:c5af78b9c88a5c8f4378549bfe84b8d2ce57681ae81441b3df745a0490c05653", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:28fda1c9121a2d849768dd742e3afcaf8d7c002856ea1480d2e7f29ecbf0036a", "url:845272050787ef34e831c1fec0e21b80bbe12b6eb058a82ff60a65c7e1466133", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 438.33
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_ff3e5cd7c4bc6013.jpg"
+thumbnail_backdrop_id: "url:845272050787ef34e831c1fec0e21b80bbe12b6eb058a82ff60a65c7e1466133"
 ---
 
 ## Scene 1 — The Strong Tower of the Keeper of Israel
