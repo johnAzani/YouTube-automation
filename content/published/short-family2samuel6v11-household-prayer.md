@@ -32,9 +32,9 @@ thumbnail_poster: ["2 SAMUEL 6:11 PRAYER", "2 SAMUEL 6:11", "MAKING ROOM AT HOME
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_9fc763b7c4f23d21.mp4"
 thumbnail_backdrop_id: "url:bf12d38f479b7d0d80a0a213f426b0fe9fa96dc4e3f9592e99b73ccdb0861189"
-thumbnail_retry_after: "2026-12-27T01:53:15Z"
+thumbnail_retry_after: "2027-01-03T04:34:57Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Making room at home The Family Altar reads: And the ark of the LORD continued in the house of Obededom the Gittite three months: and the LORD blessed Obededom, and all his household. Father, the ark remained in one household for three months. I wonder about those ordinary days. Here at our table we know each other so well that we sometimes forget our manners. Teach us to welcome one another with the care we give a guest at the door. When a story takes a long time to tell, help us put down our forks and listen. May reverence for You shape the way we speak to one another at home. Amen.
