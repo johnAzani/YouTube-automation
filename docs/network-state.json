@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:03:55Z",
+  "generated_at": "2026-12-27T18:02:22Z",
   "monitor_generated_at": "2026-12-27T14:32:50.482439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2203,
-    "published_longform": 783,
+    "published_total": 2204,
+    "published_longform": 784,
     "published_shorts": 1420,
-    "public_total": 2201,
-    "queued_longform": 256,
+    "public_total": 2202,
+    "queued_longform": 257,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 229,
-        "published_longform": 85,
+        "published_total": 230,
+        "published_longform": 86,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 229,
-        "queued_longform": 18,
+        "public_total": 230,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2044",
-        "title": "When Urgent Needs Arise at Work: Titus 3:14 | The Midday Watch",
+        "id": "2045",
+        "title": "When You Grow Weary Supporting Others: Acts 20:34 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "MxUqismxiJQ",
-        "watch_url": "https://youtu.be/MxUqismxiJQ",
+        "youtube_video_id": "ViQXN1JUiO8",
+        "watch_url": "https://youtu.be/ViQXN1JUiO8",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T13:18:03Z"
+        "published_at": "2026-12-27T18:01:03Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2045",
+      "slug": "when-you-grow-weary-supporting-others-acts-20-34",
+      "file": "2045-when-you-grow-weary-supporting-others-acts-20-34.md",
+      "title": "When You Grow Weary Supporting Others: Acts 20:34 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T18:01:03Z",
+      "youtube_video_id": "ViQXN1JUiO8",
+      "watch_url": "https://youtu.be/ViQXN1JUiO8",
+      "youtu_be_url": "https://youtu.be/ViQXN1JUiO8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ViQXN1JUiO8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ViQXN1JUiO8/hqdefault.jpg",
+      "thumb_text": "HELPING HANDS",
+      "thumbnail_pending": false,
+      "duration_label": "9m 17s",
+      "words": 1367
+    },
     {
       "id": "1174",
       "slug": "a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place",
@@ -55168,19 +55192,6 @@
         "words": 701
       },
       {
-        "id": "2045",
-        "slug": "when-you-grow-weary-supporting-others-acts-20-34",
-        "file": "2045-when-you-grow-weary-supporting-others-acts-20-34.md",
-        "title": "When You Grow Weary Supporting Others: Acts 20:34 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1367
-      },
-      {
         "id": "2046",
         "slug": "the-midday-resolve-nehemiah-46",
         "file": "2046-the-midday-resolve-nehemiah-46.md",
@@ -56115,6 +56126,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1303
+      },
+      {
+        "id": "2211",
+        "slug": "whose-approval-matters-most-2-corinthians-5-9-the-midday-watch",
+        "file": "2211-whose-approval-matters-most-2-corinthians-5-9-the-midday-watch.md",
+        "title": "Whose Approval Matters Most: 2 Corinthians 5:9 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1332
+      },
+      {
+        "id": "2212",
+        "slug": "the-hunger-that-doesnt-fade-john-6-27",
+        "file": "2212-the-hunger-that-doesnt-fade-john-6-27.md",
+        "title": "The Hunger That Doesn't Fade: John 6:27 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1299
       },
       {
         "id": "2213",

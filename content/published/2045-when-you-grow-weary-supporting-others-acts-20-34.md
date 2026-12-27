@@ -2,7 +2,7 @@
 id: '2045'
 title: 'When You Grow Weary Supporting Others: Acts 20:34 | The Midday Watch'
 slug: when-you-grow-weary-supporting-others-acts-20-34
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T18:01:03Z"
+youtube_video_id: "ViQXN1JUiO8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3de5bcafdc715ff9fd33645db29a10df560fa9a669b8b37c1fd8430393305e58", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:62449292f30f1c9c098d16b8d5a1dd4927011b17868e703871b1977e3b441694", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 557.24
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_c87e4aa3b7bec9f1.mp4"
+thumbnail_backdrop_id: "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5"
 ---
 
 ## Scene 1 — The Noonday Pause and the Burden of Labour
