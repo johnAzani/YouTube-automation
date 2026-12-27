@@ -1,6 +1,6 @@
 ---
 id: '2073'
-title: 'When A Brother Is Born For Adversity: Proverbs 17:17'
+title: "Steadfast Love in Hard Times: Proverbs 17:17 | The Family Altar"
 slug: when-a-brother-is-born-for-adversity-proverbs-1717
 status: approved
 channel: prayer5
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When A Brother Is Born For Adversity: Proverbs 17:17"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

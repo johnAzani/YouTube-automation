@@ -1,6 +1,6 @@
 ---
 id: '2068'
-title: 'When Hearts Are Heavy Before You Speak: Genesis 45:15'
+title: "Tears That Fall Upon Your Pillow: Genesis 45:15 | The Family Altar"
 slug: when-hearts-are-heavy-before-you-speak
 status: approved
 channel: prayer5
@@ -73,6 +73,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Hearts Are Heavy Before You Speak: Genesis 45:15"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Weight of Unspoken Words
