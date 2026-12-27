@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:42:50Z",
+  "generated_at": "2026-12-27T10:25:25Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2193,
-    "published_longform": 773,
+    "published_total": 2194,
+    "published_longform": 774,
     "published_shorts": 1420,
-    "public_total": 2191,
-    "queued_longform": 255,
+    "public_total": 2192,
+    "queued_longform": 254,
     "queued_shorts": 3,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 248,
-        "published_longform": 90,
+        "published_total": 249,
+        "published_longform": 91,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 247,
-        "queued_longform": 36,
+        "public_total": 248,
+        "queued_longform": 35,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1117",
-        "title": "Morning Provision in the Wilderness: Genesis 21:14 | The Morning Altar",
+        "id": "1118",
+        "title": "The Blessing of Fruitfulness at Sunrise: Genesis 28:3",
         "format": "longform",
-        "youtube_video_id": "ZR56uA8Kwr4",
-        "watch_url": "https://youtu.be/ZR56uA8Kwr4",
+        "youtube_video_id": "sO69Ml9B-dA",
+        "watch_url": "https://youtu.be/sO69Ml9B-dA",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T03:14:49Z"
+        "published_at": "2026-12-27T10:23:55Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1118",
+      "slug": "genesis-28-3-blessing-of-fruitfulness-morning-altar",
+      "file": "1118-genesis-28-3-blessing-of-fruitfulness-morning-altar.md",
+      "title": "The Blessing of Fruitfulness at Sunrise: Genesis 28:3",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T10:23:55Z",
+      "youtube_video_id": "sO69Ml9B-dA",
+      "watch_url": "https://youtu.be/sO69Ml9B-dA",
+      "youtu_be_url": "https://youtu.be/sO69Ml9B-dA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/sO69Ml9B-dA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sO69Ml9B-dA/hqdefault.jpg",
+      "thumb_text": "GOD ALMIGHTY BLESS THEE",
+      "thumbnail_pending": false,
+      "duration_label": "7m 07s",
+      "words": 1068
+    },
     {
       "id": "2092",
       "slug": "telling-the-whole-truth-mark-5-33-the-healing-balm",
@@ -54320,19 +54344,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 793
-      },
-      {
-        "id": "1118",
-        "slug": "genesis-28-3-blessing-of-fruitfulness-morning-altar",
-        "file": "1118-genesis-28-3-blessing-of-fruitfulness-morning-altar.md",
-        "title": "The Blessing of Fruitfulness at Sunrise: Genesis 28:3",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1068
       },
       {
         "id": "1119",

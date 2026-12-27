@@ -2,7 +2,7 @@
 id: '1118'
 title: 'The Blessing of Fruitfulness at Sunrise: Genesis 28:3'
 slug: genesis-28-3-blessing-of-fruitfulness-morning-altar
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T10:23:55Z"
+youtube_video_id: "sO69Ml9B-dA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:00133e553117d455070fb26c7ffb581592ac935b5ae308542c2b4e9e01ebf9da", "sha256:32d8def68ad0a650929ecc80f3a1b612c301a248e82c3a1742ab1cb4ae168bd2", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:c01c6f635b3280257111c6136beb30e567ff684d3c99c2d3941cc1778c40dc7e", "sha256:c398ed063aba43d237b2f2aa32f1604a01e0fa92aa9f21d69c517df44c086585", "sha256:d33bf09e084d1c510bbbd3aa6db4735147df95f04f6e26c16d2279db5970c955", "url:213bffc55c533652ce3e05b1784177132f93b692e46b0731ef5e9c3f86180885", "url:a73ab34f3cab4eb06b871a1d97932ca3d22e5142820cd1b28c7702aa8e359b42", "url:deace6ee7079acb1ce3907c4ae560ed7ca47c8b85edda8e3b588170cb1e86621", "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e", "url:fd4a2adf33aa539622fc6f41580ca28d56cb339bab4d58a3463bb88482548745"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 426.91
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_ffd9b528eb5119da.mp4"
+thumbnail_backdrop_id: "url:deace6ee7079acb1ce3907c4ae560ed7ca47c8b85edda8e3b588170cb1e86621"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer
