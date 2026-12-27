@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:20:39Z",
+  "generated_at": "2026-12-27T03:36:45Z",
   "monitor_generated_at": "2026-12-26T22:51:23.462416+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2187,
-    "published_longform": 767,
+    "published_total": 2188,
+    "published_longform": 768,
     "published_shorts": 1420,
-    "public_total": 2185,
-    "queued_longform": 236,
+    "public_total": 2186,
+    "queued_longform": 237,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 227,
-        "published_longform": 83,
+        "published_total": 228,
+        "published_longform": 84,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 227,
-        "queued_longform": 12,
+        "public_total": 228,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYTITUS3V14",
-        "title": "Say This Titus 3:14 Prayer for Strength at Noon | When Efforts Feel Empty At Noon #Shorts",
-        "format": "short",
-        "youtube_video_id": "jG7KW614Efc",
-        "watch_url": "https://www.youtube.com/shorts/jG7KW614Efc",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T20:22:35Z"
+        "id": "2043",
+        "title": "Staying Faithful When the Afternoon Is Long: Hebrews 6:11",
+        "format": "longform",
+        "youtube_video_id": "fYqzS8oUel8",
+        "watch_url": "https://youtu.be/fYqzS8oUel8",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T03:35:27Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2043",
+      "slug": "staying-faithful-when-the-afternoon-is-long-hebrews-6-11",
+      "file": "2043-staying-faithful-when-the-afternoon-is-long-hebrews-6-11.md",
+      "title": "Staying Faithful When the Afternoon Is Long: Hebrews 6:11",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T03:35:27Z",
+      "youtube_video_id": "fYqzS8oUel8",
+      "watch_url": "https://youtu.be/fYqzS8oUel8",
+      "youtu_be_url": "https://youtu.be/fYqzS8oUel8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/fYqzS8oUel8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fYqzS8oUel8/hqdefault.jpg",
+      "thumb_text": "DILIGENCE TO THE END",
+      "thumbnail_pending": false,
+      "duration_label": "11m 10s",
+      "words": 1791
+    },
     {
       "id": "1153",
       "slug": "when-the-world-feels-stronger-than-your-faith-1-john-5-4",
@@ -54714,19 +54738,6 @@
         "words": 701
       },
       {
-        "id": "2043",
-        "slug": "staying-faithful-when-the-afternoon-is-long-hebrews-6-11",
-        "file": "2043-staying-faithful-when-the-afternoon-is-long-hebrews-6-11.md",
-        "title": "Staying Faithful When the Afternoon Is Long: Hebrews 6:11",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1791
-      },
-      {
         "id": "2044",
         "slug": "when-urgent-needs-arise-at-work-titus-3-14",
         "file": "2044-when-urgent-needs-arise-at-work-titus-3-14.md",
@@ -55609,6 +55620,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1516
+      },
+      {
+        "id": "2203",
+        "slug": "the-lowliness-of-the-basin-john-13-14",
+        "file": "2203-the-lowliness-of-the-basin-john-13-14.md",
+        "title": "The Lowliness of the Basin: John 13:14 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1873
+      },
+      {
+        "id": "2204",
+        "slug": "when-you-need-help-from-others-1-corinthians-12-21",
+        "file": "2204-when-you-need-help-from-others-1-corinthians-12-21.md",
+        "title": "When You Need Help From Others: 1 Corinthians 12:21 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1416
       },
       {
         "id": "2213",

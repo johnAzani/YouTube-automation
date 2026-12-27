@@ -2,7 +2,7 @@
 id: '2043'
 title: 'Staying Faithful When the Afternoon Is Long: Hebrews 6:11'
 slug: staying-faithful-when-the-afternoon-is-long-hebrews-6-11
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T03:35:27Z"
+youtube_video_id: "fYqzS8oUel8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:ee56144b523c4b9ee0e0560ba0fa8b4ca6aba0294a1928e096d1d5c2f548c481", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:c59e06753732006a1d404c16e8128216a5b37400beb1866842b7aad9216b671a", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 669.59
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_ad9fa625021ab521.mp4"
+thumbnail_backdrop_id: "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"
 ---
 
 ## Scene 1 — The Noonday Pause
