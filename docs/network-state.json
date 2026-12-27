@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:39:07Z",
+  "generated_at": "2026-12-27T03:15:57Z",
   "monitor_generated_at": "2026-12-26T22:51:23.462416+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2183,
-    "published_longform": 763,
+    "published_total": 2184,
+    "published_longform": 764,
     "published_shorts": 1420,
-    "public_total": 2181,
-    "queued_longform": 239,
+    "public_total": 2182,
+    "queued_longform": 238,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 247,
-        "published_longform": 89,
+        "published_total": 248,
+        "published_longform": 90,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 246,
-        "queued_longform": 37,
+        "public_total": 247,
+        "queued_longform": 36,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1116",
-        "title": "When Distress Meets the Throne: 2 Samuel 22:7 | The Morning Altar",
+        "id": "1117",
+        "title": "Morning Provision in the Wilderness: Genesis 21:14 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "yRa708ixcl4",
-        "watch_url": "https://youtu.be/yRa708ixcl4",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T18:18:15Z"
+        "youtube_video_id": "ZR56uA8Kwr4",
+        "watch_url": "https://youtu.be/ZR56uA8Kwr4",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T03:14:49Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1117",
+      "slug": "morning-provision-in-the-wilderness-genesis-21-14",
+      "file": "1117-morning-provision-in-the-wilderness-genesis-21-14.md",
+      "title": "Morning Provision in the Wilderness: Genesis 21:14 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T03:14:49Z",
+      "youtube_video_id": "ZR56uA8Kwr4",
+      "watch_url": "https://youtu.be/ZR56uA8Kwr4",
+      "youtu_be_url": "https://youtu.be/ZR56uA8Kwr4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ZR56uA8Kwr4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZR56uA8Kwr4/hqdefault.jpg",
+      "thumb_text": "PROVIDED BEFORE DAWN",
+      "thumbnail_pending": false,
+      "duration_label": "10m 49s",
+      "words": 1687
+    },
     {
       "id": "2091",
       "slug": "taking-her-by-the-hand-mark-1-31-the-healing-balm",
@@ -53914,19 +53938,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 793
-      },
-      {
-        "id": "1117",
-        "slug": "morning-provision-in-the-wilderness-genesis-21-14",
-        "file": "1117-morning-provision-in-the-wilderness-genesis-21-14.md",
-        "title": "Morning Provision in the Wilderness: Genesis 21:14 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1687
       },
       {
         "id": "1118",

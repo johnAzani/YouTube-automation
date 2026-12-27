@@ -2,7 +2,7 @@
 id: '1117'
 title: 'Morning Provision in the Wilderness: Genesis 21:14 | The Morning Altar'
 slug: morning-provision-in-the-wilderness-genesis-21-14
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T03:14:49Z"
+youtube_video_id: "ZR56uA8Kwr4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1bd4081e475d0506f0953e1dce05a8ec8fd5fcd2ce0375a95e5b8ec098de0e49", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:c149ead39984438de46039bd5bef086a12766d4a010eb1fee2921ab2964ac95d", "sha256:d5ca4ac92e26ea5da5abaad30770235d82e8c333564de2e82515e21f67c6c3ee", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "url:2cd8a48e5fb93345bece0312de0918ee66981d5855b93742f99f2cafdd7fd644", "url:43fa290b312db015bb01c1d75b6690ed42cb307a46e4b8c67a38f5e8e4bad93d", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a", "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 649.17
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_d3a56f3ba928dfdd.jpg"
+thumbnail_backdrop_id: "url:2cd8a48e5fb93345bece0312de0918ee66981d5855b93742f99f2cafdd7fd644"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer
