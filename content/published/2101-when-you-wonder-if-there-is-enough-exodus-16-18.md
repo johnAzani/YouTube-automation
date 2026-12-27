@@ -2,7 +2,7 @@
 id: '2101'
 title: 'When You Wonder If There Is Enough: Exodus 16:18 | The Provision Table'
 slug: when-you-wonder-if-there-is-enough-exodus-16-18
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T20:29:04Z"
+youtube_video_id: "m483CQw3hEE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:4f63f98d91add5fb554c880b8a9c077bca451895db28b1fd6812b2532f40ac6d", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:9735fcbd8aa26396c8a52be4af54d421a0242546615dd7e33832e7377537586b", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:92e2cfba1d565a5e17d0ba98abcbfccc64b70f63eaa6c64269dfff0f4795ac0b", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:d3851f4bc1227ffba8b2d6d25b81506c23fe2f3adc790ea354502d136b4491a8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 522.65
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_9ca1b8f1c6614771.mp4"
+thumbnail_backdrop_id: "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e"
 ---
 
 ## Scene 1 — The Measure of Daily Bread

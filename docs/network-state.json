@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:19:32Z",
+  "generated_at": "2026-12-27T20:30:39Z",
   "monitor_generated_at": "2026-12-27T19:54:52.874847+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2210,
-    "published_longform": 790,
+    "published_total": 2211,
+    "published_longform": 791,
     "published_shorts": 1420,
-    "public_total": 2208,
-    "queued_longform": 253,
+    "public_total": 2209,
+    "queued_longform": 252,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 216,
-        "published_longform": 75,
+        "published_total": 217,
+        "published_longform": 76,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 216,
-        "queued_longform": 25,
+        "public_total": 217,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1192",
-        "title": "The Earth Is Full of Thy Riches: Psalm 104:24 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "Sh6gTb_MD40",
-        "watch_url": "https://youtu.be/Sh6gTb_MD40",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T12:22:22Z"
-      },
-      "next_queued_longform": {
         "id": "2101",
         "title": "When You Wonder If There Is Enough: Exodus 16:18 | The Provision Table",
-        "words": 1308,
+        "format": "longform",
+        "youtube_video_id": "m483CQw3hEE",
+        "watch_url": "https://youtu.be/m483CQw3hEE",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T20:29:04Z"
+      },
+      "next_queued_longform": {
+        "id": "2102",
+        "title": "A Heart Open to the Needy: Leviticus 19:10 | The Provision Table",
+        "words": 1436,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2101",
+      "slug": "when-you-wonder-if-there-is-enough-exodus-16-18",
+      "file": "2101-when-you-wonder-if-there-is-enough-exodus-16-18.md",
+      "title": "When You Wonder If There Is Enough: Exodus 16:18 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T20:29:04Z",
+      "youtube_video_id": "m483CQw3hEE",
+      "watch_url": "https://youtu.be/m483CQw3hEE",
+      "youtu_be_url": "https://youtu.be/m483CQw3hEE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/m483CQw3hEE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/m483CQw3hEE/hqdefault.jpg",
+      "thumb_text": "EVERY HOUSEHOLD HAS ENOUGH",
+      "thumbnail_pending": false,
+      "duration_label": "8m 43s",
+      "words": 1308
+    },
     {
       "id": "1175",
       "slug": "the-god-of-peace-1-thessalonians-5-23",
@@ -55854,19 +55878,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1746
-      },
-      {
-        "id": "2101",
-        "slug": "when-you-wonder-if-there-is-enough-exodus-16-18",
-        "file": "2101-when-you-wonder-if-there-is-enough-exodus-16-18.md",
-        "title": "When You Wonder If There Is Enough: Exodus 16:18 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1308
       },
       {
         "id": "2102",
