@@ -27,17 +27,17 @@
    "verdict": "dry"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer3",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
-   "verdict": "dry"
+   "verdict": "enough"
   },
   {
    "binding": "no passage and no companion: this channel cannot make another Short",
@@ -66,17 +66,17 @@
    "verdict": "dry"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer6",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
-   "verdict": "dry"
+   "verdict": "enough"
   },
   {
    "binding": "no passage and no companion: this channel cannot make another Short",
@@ -92,17 +92,17 @@
    "verdict": "dry"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer8",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
-   "verdict": "dry"
+   "verdict": "enough"
   },
   {
    "binding": "no passage and no companion: this channel cannot make another Short",
@@ -136,24 +136,21 @@
  "dry": [
   "secret-place",
   "prayer2",
-  "prayer3",
   "prayer4",
   "prayer5",
-  "prayer6",
   "prayer7",
-  "prayer8",
   "prayer9",
   "prayer10"
  ],
- "generated_at": "2026-12-27T06:08:51.911413+00:00",
- "needed_for_target": 100,
+ "generated_at": "2026-12-27T11:26:45.310465+00:00",
+ "needed_for_target": 94,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "ready_target": 10,
  "schema": 1,
- "sentence": "secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 are below the floor of 2 ready Shorts; and secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion. Less than one full day ready: secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10. Additional Shorts needed for the two-day target: 100.",
+ "sentence": "secret-place, prayer2, prayer4, prayer5, prayer7, prayer9, prayer10 are below the floor of 2 ready Shorts; and secret-place, prayer2, prayer4, prayer5, prayer7, prayer9, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion. Less than one full day ready: secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10. Additional Shorts needed for the two-day target: 94.",
  "total_sources": 0,
  "under_day": [
   "secret-place",
@@ -170,12 +167,9 @@
  "under_floor": [
   "secret-place",
   "prayer2",
-  "prayer3",
   "prayer4",
   "prayer5",
-  "prayer6",
   "prayer7",
-  "prayer8",
   "prayer9",
   "prayer10"
  ]

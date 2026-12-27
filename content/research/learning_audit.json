@@ -8,41 +8,41 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-27T06:08:52.109955+00:00",
+   "stamp": "2026-12-27T11:26:45.460077+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-27T06:08:49.819540+00:00",
+   "stamp": "2026-12-27T11:26:43.720111+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 18.9,
+   "age_hours": 5.3,
    "stale": false,
-   "stamp": "2026-12-26T11:16:03.242844+00:00",
+   "stamp": "2026-12-27T06:08:52.537967+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 1.5,
+   "age_hours": 2.7,
    "stale": false,
-   "stamp": "2026-12-27T04:35:59.688030+00:00",
+   "stamp": "2026-12-27T08:45:24.275095+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-27T06:08:51.911413+00:00",
+   "stamp": "2026-12-27T11:26:45.310465+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 30.1,
+   "age_hours": 11.4,
    "stale": false,
-   "stamp": "2026-12-26",
+   "stamp": "2026-12-27",
    "why": ""
   }
  },
- "generated_at": "2026-12-27T06:08:52.537967+00:00",
+ "generated_at": "2026-12-27T11:26:45.795366+00:00",
  "loops": [
   {
    "channels_reordered": 0,
@@ -59,7 +59,7 @@
    "loop": "thumbnail_choice",
    "owner": "pipeline/thumbnail_campaign.py: live_concept",
    "state": "measuring",
-   "videos_assigned": 377,
+   "videos_assigned": 393,
    "what": "which of the three thumbnail concepts goes live"
   },
   {
