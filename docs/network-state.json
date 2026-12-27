@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:18:09Z",
+  "generated_at": "2026-12-27T14:31:00Z",
   "monitor_generated_at": "2026-12-27T13:42:03.085659+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2202,
-    "published_longform": 782,
+    "published_total": 2203,
+    "published_longform": 783,
     "published_shorts": 1420,
-    "public_total": 2200,
-    "queued_longform": 256,
+    "public_total": 2201,
+    "queued_longform": 255,
     "queued_shorts": 2,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 239,
-        "published_longform": 83,
+        "published_total": 240,
+        "published_longform": 84,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 238,
-        "queued_longform": 31,
+        "public_total": 239,
+        "queued_longform": 30,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1173",
-        "title": "Peace to Friends Far Away: 3 John 1:14 | The Secret Place",
+        "id": "1174",
+        "title": "A Shelter From Storm and Rain: Isaiah 4:6 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "CGOZb1xVcSE",
-        "watch_url": "https://youtu.be/CGOZb1xVcSE",
+        "youtube_video_id": "a3aPxa1K098",
+        "watch_url": "https://youtu.be/a3aPxa1K098",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T05:19:05Z"
+        "published_at": "2026-12-27T14:29:28Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1174",
+      "slug": "a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place",
+      "file": "1174-a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place.md",
+      "title": "A Shelter From Storm and Rain: Isaiah 4:6 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T14:29:28Z",
+      "youtube_video_id": "a3aPxa1K098",
+      "watch_url": "https://youtu.be/a3aPxa1K098",
+      "youtu_be_url": "https://youtu.be/a3aPxa1K098",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/a3aPxa1K098/edit",
+      "thumb_url": "https://i.ytimg.com/vi/a3aPxa1K098/hqdefault.jpg",
+      "thumb_text": "SHELTER FROM THE STORM",
+      "thumbnail_pending": false,
+      "duration_label": "9m 51s",
+      "words": 1504
+    },
     {
       "id": "2093",
       "slug": "tender-mercy-along-the-road-luke-10-34",
@@ -54627,19 +54651,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1174",
-        "slug": "a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place",
-        "file": "1174-a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place.md",
-        "title": "A Shelter From Storm and Rain: Isaiah 4:6 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1504
       },
       {
         "id": "1175",

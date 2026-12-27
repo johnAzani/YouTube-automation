@@ -2,7 +2,7 @@
 id: '1174'
 title: 'A Shelter From Storm and Rain: Isaiah 4:6 | The Secret Place'
 slug: a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T14:29:28Z"
+youtube_video_id: "a3aPxa1K098"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5c4e9f1a9511e3efe99e5817287d6e8cc56e14cb1bdc931bd0d0804b44d92c56", "sha256:6aed4694ffe6f4048d66706543f9785fd21f768b4f0ba996e77c779ba9119118", "sha256:6b6a7bacdac23590993b41fc6047e1b9f696b9fce8c1cb6893740d662b9aaee9", "sha256:b04e58ba467a0d29c7fb514a1598317b95f068dc0e0f09317beefb62cdd8f61e", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:f50b79c2e56397f2e6844db03287e2268dbf54b418f324e6f03f8db2f7bb9ef5", "url:0427778ea53ac649de09f396790497369268ee6f71b48fb4d4258fc166e2a75c", "url:2240315a220872c53f01847859fe51ff7c40b45d90ebfaa0915a9a97287c89ae", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:d845579a569081e09e576cb35aec2954abd8b976ea3d81c271d2381f6e4fb5ca", "url:e352808ffc90d448cb875cb18bcd6694d3bc24b2224eb24ac9967a353854e07c", "url:efc9b74d748d70a6e407ed3650851c01bb1f2160adf69da126488b001b9769da"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 591.28
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7ef39d6024e50195.mp4"
+thumbnail_backdrop_id: "url:2240315a220872c53f01847859fe51ff7c40b45d90ebfaa0915a9a97287c89ae"
 ---
 
 ## Scene 1 — The Quiet Room and the Rising Wind
