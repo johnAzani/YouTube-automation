@@ -2,7 +2,7 @@
 id: '1171'
 title: 'Joy in Your Marriage Under the Sun: Ecclesiastes 9:9'
 slug: joy-in-your-marriage-under-the-sun
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T03:17:57Z"
+youtube_video_id: "Aqrnac8d2MY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:32d8def68ad0a650929ecc80f3a1b612c301a248e82c3a1742ab1cb4ae168bd2", "sha256:6dd599b1613996824eb8c17ea597b9ffe861663d2e6e9a7fccf8f6365e9f06bf", "sha256:6f5c1b5b12b797253c0bf64df3c2d3922a383264bf8e98f82f07dc98557274ca", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:1934dd8a0de5f75f1404e55bdf357df5e87ebf27d3bb936523b470fa4031bc5e", "url:213bffc55c533652ce3e05b1784177132f93b692e46b0731ef5e9c3f86180885", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:d5b6a1e0831f13537581e8f7c704ec7146ea0118d777a83c8199ecb2013bef26"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 484.42
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

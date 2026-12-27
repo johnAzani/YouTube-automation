@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:16:51Z",
+  "generated_at": "2026-12-27T03:19:22Z",
   "monitor_generated_at": "2026-12-26T22:51:23.462416+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2185,
-    "published_longform": 765,
+    "published_total": 2186,
+    "published_longform": 766,
     "published_shorts": 1420,
-    "public_total": 2183,
+    "public_total": 2184,
     "queued_longform": 237,
     "queued_shorts": 0,
     "automations_ok": 11,
@@ -285,28 +285,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 210,
-        "published_longform": 77,
+        "published_total": 211,
+        "published_longform": 78,
         "published_shorts": 133,
-        "thumbnail_pending": 210,
-        "public_total": 210,
+        "thumbnail_pending": 211,
+        "public_total": 211,
         "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1170",
-        "title": "When Children Need Godly Counsel: Proverbs 1:8 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "mo6dHQTIU6c",
-        "watch_url": "https://youtu.be/mo6dHQTIU6c",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T16:55:01Z"
-      },
-      "next_queued_longform": {
         "id": "1171",
         "title": "Joy in Your Marriage Under the Sun: Ecclesiastes 9:9",
-        "words": 1164,
+        "format": "longform",
+        "youtube_video_id": "Aqrnac8d2MY",
+        "watch_url": "https://youtu.be/Aqrnac8d2MY",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T03:17:57Z"
+      },
+      "next_queued_longform": {
+        "id": "1172",
+        "title": "Honest Provision for Your Home: Proverbs 27:27 | The Family Altar",
+        "words": 1417,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1171",
+      "slug": "joy-in-your-marriage-under-the-sun",
+      "file": "1171-joy-in-your-marriage-under-the-sun.md",
+      "title": "Joy in Your Marriage Under the Sun: Ecclesiastes 9:9",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T03:17:57Z",
+      "youtube_video_id": "Aqrnac8d2MY",
+      "watch_url": "https://youtu.be/Aqrnac8d2MY",
+      "youtu_be_url": "https://youtu.be/Aqrnac8d2MY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Aqrnac8d2MY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Aqrnac8d2MY/hqdefault.jpg",
+      "thumb_text": "LIVE JOYFULLY",
+      "thumbnail_pending": true,
+      "duration_label": "8m 04s",
+      "words": 1164
+    },
     {
       "id": "1191",
       "slug": "supplying-the-need-through-faithful-service",
@@ -54107,19 +54131,6 @@
         "words": 1092
       },
       {
-        "id": "1171",
-        "slug": "joy-in-your-marriage-under-the-sun",
-        "file": "1171-joy-in-your-marriage-under-the-sun.md",
-        "title": "Joy in Your Marriage Under the Sun: Ecclesiastes 9:9",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1164
-      },
-      {
         "id": "1172",
         "slug": "honest-provision-for-your-home-proverbs-27-27",
         "file": "1172-honest-provision-for-your-home-proverbs-27-27.md",
@@ -56042,6 +56053,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1257
+      },
+      {
+        "id": "2336",
+        "slug": "encouragement-for-every-child-1-thessalonians-2-11",
+        "file": "2336-encouragement-for-every-child-1-thessalonians-2-11.md",
+        "title": "Encouragement for Every Child: 1 Thessalonians 2:11 | The Family Altar",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 787
       },
       {
         "id": "2340",
