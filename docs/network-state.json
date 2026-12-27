@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:26:45Z",
+  "generated_at": "2026-12-27T12:49:43Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2198,
-    "published_longform": 778,
+    "published_total": 2199,
+    "published_longform": 779,
     "published_shorts": 1420,
-    "public_total": 2196,
-    "queued_longform": 258,
+    "public_total": 2197,
+    "queued_longform": 257,
     "queued_shorts": 6,
     "automations_ok": 11,
     "automations_total": 15,
@@ -605,23 +605,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 202,
-        "published_longform": 70,
+        "published_total": 203,
+        "published_longform": 71,
         "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 202,
-        "queued_longform": 28,
+        "public_total": 203,
+        "queued_longform": 27,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0870",
-        "title": "Restraint for Your Words: Proverbs 11:12 | The Guided Path",
+        "id": "0871",
+        "title": "Seeking Clarity for a Confused Mind: Job 38:36 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "xgOpPfL2D9Y",
-        "watch_url": "https://youtu.be/xgOpPfL2D9Y",
+        "youtube_video_id": "iDUhzJdjGLU",
+        "watch_url": "https://youtu.be/iDUhzJdjGLU",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T04:12:28Z"
+        "published_at": "2026-12-27T12:48:29Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -656,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0871",
+      "slug": "when-you-cannot-find-the-answers-job-38-36",
+      "file": "0871-when-you-cannot-find-the-answers-job-38-36.md",
+      "title": "Seeking Clarity for a Confused Mind: Job 38:36 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T12:48:29Z",
+      "youtube_video_id": "iDUhzJdjGLU",
+      "watch_url": "https://youtu.be/iDUhzJdjGLU",
+      "youtu_be_url": "https://youtu.be/iDUhzJdjGLU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iDUhzJdjGLU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iDUhzJdjGLU/hqdefault.jpg",
+      "thumb_text": "GOD GIVES WISDOM",
+      "thumbnail_pending": false,
+      "duration_label": "6m 53s",
+      "words": 1096
+    },
     {
       "id": "1172",
       "slug": "honest-provision-for-your-home-proverbs-27-27",
@@ -54073,19 +54097,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0871",
-        "slug": "when-you-cannot-find-the-answers-job-38-36",
-        "file": "0871-when-you-cannot-find-the-answers-job-38-36.md",
-        "title": "Seeking Clarity for a Confused Mind: Job 38:36 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1096
       },
       {
         "id": "0872",

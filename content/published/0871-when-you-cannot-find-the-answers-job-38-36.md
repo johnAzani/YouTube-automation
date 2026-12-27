@@ -2,7 +2,7 @@
 id: 0871
 title: "Seeking Clarity for a Confused Mind: Job 38:36 | The Guided Path"
 slug: when-you-cannot-find-the-answers-job-38-36
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T12:48:29Z"
+youtube_video_id: "iDUhzJdjGLU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:28142829ed1493ec824b62a1444f1822499e7c3e62af497e7703dc592651f60c", "sha256:38e26816a3a278229ac03015d28e772d2f7f90a5662d775881db1ae2eb29838c", "sha256:4f63f98d91add5fb554c880b8a9c077bca451895db28b1fd6812b2532f40ac6d", "sha256:80debd4c3de95bd618211894320c5f04848ba1239c09bdddc1581caa8ccc9480", "sha256:9710015bc44150915a5f53f366a6448f61db4de545b79f720edbb870fd66dba4", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad", "url:8231d09cef013ac58a08a3cf0fae051e25a8f37c89176702f3db76f71721358c", "url:86ab3546f3bf89dd68d332e4939790ad97ae2ea9d98d431747283756570825c5", "url:92e2cfba1d565a5e17d0ba98abcbfccc64b70f63eaa6c64269dfff0f4795ac0b", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:fbcd9364fc2fa2d204f0a30c652272c1e5a80c051d09cd965cd5401a3bc38b0e"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 413.39
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_66773605768da7e8.jpg"
+thumbnail_backdrop_id: "url:8231d09cef013ac58a08a3cf0fae051e25a8f37c89176702f3db76f71721358c"
 ---
 
 ## Scene 1 — The Weight of Our Own Understanding
