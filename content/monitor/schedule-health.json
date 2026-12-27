@@ -30,13 +30,6 @@
       "workflow": "gemini_brain.yml"
     },
     {
-      "late_minutes": 156,
-      "name": "automation-health",
-      "ran_at": "2026-12-26T22:50:01+00:00",
-      "slot": "2026-12-26T20:14:00+00:00",
-      "workflow": "automation-health.yml"
-    },
-    {
       "late_minutes": 151,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-27T06:08:10+00:00",
@@ -58,9 +51,16 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-27T19:58:03.660861+00:00",
-  "last_run_at": "2026-12-27T19:57:27+00:00",
+  "generated_at": "2026-12-27T20:32:02.858507+00:00",
+  "last_run_at": "2026-12-27T20:31:01+00:00",
   "on_time": [
+    {
+      "late_minutes": 17,
+      "name": "automation-health",
+      "ran_at": "2026-12-27T20:31:01+00:00",
+      "slot": "2026-12-27T20:14:00+00:00",
+      "workflow": "automation-health.yml"
+    },
     {
       "late_minutes": 35,
       "name": "Autonomous Comment Replies",
@@ -97,6 +97,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
