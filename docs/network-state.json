@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:50:37Z",
+  "generated_at": "2026-12-27T13:19:36Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2200,
-    "published_longform": 780,
+    "published_total": 2201,
+    "published_longform": 781,
     "published_shorts": 1420,
-    "public_total": 2198,
+    "public_total": 2199,
     "queued_longform": 257,
-    "queued_shorts": 4,
+    "queued_shorts": 2,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 228,
-        "published_longform": 84,
+        "published_total": 229,
+        "published_longform": 85,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 228,
+        "public_total": 229,
         "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2043",
-        "title": "Staying Faithful When the Afternoon Is Long: Hebrews 6:11",
+        "id": "2044",
+        "title": "When Urgent Needs Arise at Work: Titus 3:14 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "fYqzS8oUel8",
-        "watch_url": "https://youtu.be/fYqzS8oUel8",
+        "youtube_video_id": "MxUqismxiJQ",
+        "watch_url": "https://youtu.be/MxUqismxiJQ",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T03:35:27Z"
+        "published_at": "2026-12-27T13:18:03Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -183,12 +183,7 @@
         "words": 833,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-midday1timothy4v10",
-        "scripture": "1 Timothy 4:10",
-        "target_window_utc": "12:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -651,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2044",
+      "slug": "when-urgent-needs-arise-at-work-titus-3-14",
+      "file": "2044-when-urgent-needs-arise-at-work-titus-3-14.md",
+      "title": "When Urgent Needs Arise at Work: Titus 3:14 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T13:18:03Z",
+      "youtube_video_id": "MxUqismxiJQ",
+      "watch_url": "https://youtu.be/MxUqismxiJQ",
+      "youtu_be_url": "https://youtu.be/MxUqismxiJQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/MxUqismxiJQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MxUqismxiJQ/hqdefault.jpg",
+      "thumb_text": "URGENT NEEDS MET",
+      "thumbnail_pending": false,
+      "duration_label": "13m 38s",
+      "words": 1882
+    },
     {
       "id": "0677",
       "slug": "finding-shelter-under-gods-wings-isaiah-31-5",
@@ -55119,19 +55138,6 @@
         "words": 701
       },
       {
-        "id": "2044",
-        "slug": "when-urgent-needs-arise-at-work-titus-3-14",
-        "file": "2044-when-urgent-needs-arise-at-work-titus-3-14.md",
-        "title": "When Urgent Needs Arise at Work: Titus 3:14 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1882
-      },
-      {
         "id": "2045",
         "slug": "when-you-grow-weary-supporting-others-acts-20-34",
         "file": "2045-when-you-grow-weary-supporting-others-acts-20-34.md",
@@ -56081,6 +56087,19 @@
         "words": 1742
       },
       {
+        "id": "2210",
+        "slug": "when-a-friend-needs-steadying-1-thessalonians-3-2",
+        "file": "2210-when-a-friend-needs-steadying-1-thessalonians-3-2.md",
+        "title": "When a Friend Needs Steadying: 1 Thessalonians 3:2 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1303
+      },
+      {
         "id": "2213",
         "slug": "when-you-need-a-friend-beside-you-2-corinthians-7-6",
         "file": "2213-when-you-need-a-friend-beside-you-2-corinthians-7-6.md",
@@ -56818,28 +56837,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-midday1timothy4v10",
-        "file": "2208-short-midday1timothy4v10.yml",
-        "companion_longform_id": "2208",
-        "scripture": "1 Timothy 4:10",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-middayproverbs23v4",
-        "file": "2209-short-middayproverbs23v4.yml",
-        "companion_longform_id": "2209",
-        "scripture": "Proverbs 23:4",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       }
     ]
   },

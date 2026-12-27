@@ -2,7 +2,7 @@
 id: '2044'
 title: 'When Urgent Needs Arise at Work: Titus 3:14 | The Midday Watch'
 slug: when-urgent-needs-arise-at-work-titus-3-14
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T13:18:03Z"
+youtube_video_id: "MxUqismxiJQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:4897a77cf116a17ccf22731f3cca477d336d0dce2d770e9266d22cccaa26ae72", "sha256:6dd599b1613996824eb8c17ea597b9ffe861663d2e6e9a7fccf8f6365e9f06bf", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:927b1a1a7a0dbb1568a8ae946ef39a1e5a349485f3191bb78fa9ade05cb45a51", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:5be606fb61363acfebf83e44e87c6ec82e9c90a1ec5dfad829bafa8e7a1161bc", "url:d5b6a1e0831f13537581e8f7c704ec7146ea0118d777a83c8199ecb2013bef26", "url:f4415f7c8fd79f7258a1dd44a1c8326f935322e51491100ef6b2bcce0b3f156b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 817.57
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_259c4207abeccadc.jpg"
+thumbnail_backdrop_id: "url:f4415f7c8fd79f7258a1dd44a1c8326f935322e51491100ef6b2bcce0b3f156b"
 ---
 
 ## Scene 1 — The Noonday Pause and the Unexpected Demand
