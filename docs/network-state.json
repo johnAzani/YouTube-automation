@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:15:57Z",
+  "generated_at": "2026-12-27T03:16:51Z",
   "monitor_generated_at": "2026-12-26T22:51:23.462416+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2184,
-    "published_longform": 764,
+    "published_total": 2185,
+    "published_longform": 765,
     "published_shorts": 1420,
-    "public_total": 2182,
-    "queued_longform": 238,
+    "public_total": 2183,
+    "queued_longform": 237,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -406,28 +406,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 214,
-        "published_longform": 73,
+        "published_total": 215,
+        "published_longform": 74,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 214,
-        "queued_longform": 27,
+        "public_total": 215,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1190",
-        "title": "Receiving Your Daily Bread With Gratitude: 1 Timothy 4:4",
-        "format": "longform",
-        "youtube_video_id": "FjllFPE_cQI",
-        "watch_url": "https://youtu.be/FjllFPE_cQI",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T19:16:44Z"
-      },
-      "next_queued_longform": {
         "id": "1191",
         "title": "Supplying the Need Through Faithful Service: 2 Corinthians 9:12",
-        "words": 1347,
+        "format": "longform",
+        "youtube_video_id": "gCY9o-qAs2g",
+        "watch_url": "https://youtu.be/gCY9o-qAs2g",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T03:15:37Z"
+      },
+      "next_queued_longform": {
+        "id": "1192",
+        "title": "The Earth Is Full of Thy Riches: Psalm 104:24 | The Provision Table",
+        "words": 1079,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1191",
+      "slug": "supplying-the-need-through-faithful-service",
+      "file": "1191-supplying-the-need-through-faithful-service.md",
+      "title": "Supplying the Need Through Faithful Service: 2 Corinthians 9:12",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T03:15:37Z",
+      "youtube_video_id": "gCY9o-qAs2g",
+      "watch_url": "https://youtu.be/gCY9o-qAs2g",
+      "youtu_be_url": "https://youtu.be/gCY9o-qAs2g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/gCY9o-qAs2g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/gCY9o-qAs2g/hqdefault.jpg",
+      "thumb_text": "SUPPLYING THE NEED",
+      "thumbnail_pending": false,
+      "duration_label": "8m 42s",
+      "words": 1347
+    },
     {
       "id": "1117",
       "slug": "morning-provision-in-the-wilderness-genesis-21-14",
@@ -54185,19 +54209,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1114
-      },
-      {
-        "id": "1191",
-        "slug": "supplying-the-need-through-faithful-service",
-        "file": "1191-supplying-the-need-through-faithful-service.md",
-        "title": "Supplying the Need Through Faithful Service: 2 Corinthians 9:12",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1347
       },
       {
         "id": "1192",
