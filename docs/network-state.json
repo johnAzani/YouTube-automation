@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:03:39Z",
+  "generated_at": "2026-12-27T17:03:55Z",
   "monitor_generated_at": "2026-12-27T14:32:50.482439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 783,
     "published_shorts": 1420,
     "public_total": 2201,
-    "queued_longform": 255,
+    "queued_longform": 256,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -469,7 +469,7 @@
         "published_shorts": 144,
         "thumbnail_pending": 0,
         "public_total": 213,
-        "queued_longform": 27,
+        "queued_longform": 28,
         "queued_other": 8,
         "queued_shorts": 0
       },
@@ -56830,6 +56830,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1273
+      },
+      {
+        "id": "2603",
+        "slug": "when-facing-a-force-greater-than-you-2-chronicles-14-11",
+        "file": "2603-when-facing-a-force-greater-than-you-2-chronicles-14-11.md",
+        "title": "When Facing a Force Greater Than You: 2 Chronicles 14:11",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1396
       }
     ],
     "shorts": []
