@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:34:51Z",
+  "generated_at": "2026-12-27T17:03:39Z",
   "monitor_generated_at": "2026-12-27T14:32:50.482439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1420,
     "public_total": 2201,
     "queued_longform": 255,
-    "queued_shorts": 2,
+    "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -534,7 +534,7 @@
         "public_total": 204,
         "queued_longform": 24,
         "queued_other": 0,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "0770",
@@ -551,12 +551,7 @@
         "words": 1297,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-gardenjames5v13",
-        "scripture": "James 5:13",
-        "target_window_utc": "09:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -56837,30 +56832,7 @@
         "words": 1273
       }
     ],
-    "shorts": [
-      {
-        "short": "short-gardenjames5v13",
-        "file": "0793-short-gardenjames5v13.yml",
-        "companion_longform_id": "0793",
-        "scripture": "James 5:13",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-garden2corinthians1v11",
-        "file": "0794-short-garden2corinthians1v11.yml",
-        "companion_longform_id": "0794",
-        "scripture": "2 Corinthians 1:11",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      }
-    ]
+    "shorts": []
   },
   "automations": [
     {
