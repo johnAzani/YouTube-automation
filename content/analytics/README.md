@@ -22,7 +22,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 **Counted: 8.7 hours (20.4% of all watch hours read).**
 
-The threshold asks 109 hours a day for the 36 days left before it doubles; the channels run at 1.6 a day.
+The threshold asks 112 hours a day for the 35 days left before it doubles; the channels run at 1.6 a day.
 
 **Release length: 8 minutes.** the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that
 
@@ -36,8 +36,8 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 292 | 5,779 | 0% |
-| quiet | 58 | 1,071 | 0% |
+| hook | 308 | 5,835 | 0% |
+| quiet | 58 | 1,073 | 0% |
 | poster | 27 | 700 | 0% |
 
 Leader: **hook** at 0% click rate.
@@ -102,10 +102,12 @@ What viewers typed into YouTube search to find this channel, last 90 days:
 | psalm 27 explained | 4 | 0.05 |
 | 5 30 time to pray | 3 | 0 |
 | isaiah 27 | 3 | 0 |
+| 1 timothy 2 | 2 | 0 |
 | 9pm prayer | 2 | 0 |
+| divine office night prayer for today | 2 | 0.02 |
 | ephesians 2 | 2 | 0 |
 
-15 other search(es) in YouTube's top 25 were not about prayer or scripture and are not listed.
+13 other search(es) in YouTube's top 25 were not about prayer or scripture and are not listed.
 
 Videos by watch time, 365 days (up to 50):
 
@@ -194,7 +196,7 @@ Of 11,135 plays across the 50 most-viewed videos, **3,584 were engaged views** â
 Only matched public Shorts in the top lists. Age, topic and selection can skew these results. A dash means unavailable, not zero.
 Too few examples to compare: wait for at least 10 Shorts per opening.
 
-Thumbnails, 2026-10-18 to 2026-12-25 (64 days of YouTube's daily reach files): shown 29,061 times; the click rate could not be settled from the file.
+Thumbnails, 2026-10-18 to 2026-12-25 (66 days of YouTube's daily reach files): shown 29,211 times; the click rate could not be settled from the file.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
