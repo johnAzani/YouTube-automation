@@ -2,7 +2,7 @@
 id: '2093'
 title: 'Tender Mercy Along the Road: Luke 10:34 | The Healing Balm'
 slug: tender-mercy-along-the-road-luke-10-34
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T14:17:00Z"
+youtube_video_id: "WCKzREKKT6o"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:23d5bc0403a8f00a5e95f0180914c87d2192081a557db966b4ac78507e22e6b8", "sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:7bf2773dc689289d04f4969bddc60dda4b43ea0970c3f79594149fabb49aa4dd", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "url:18922d4e58f8528b0d0b68ef4855eb373513483413b1dd9568b69cc4e0ba5a38", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:3196008f18fb5b88bf7a11bd90facace0284dae88d6b8f4ab57fcbcebed802bf", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 644.69
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7a57acfcad42de58.mp4"
+thumbnail_backdrop_id: "url:18922d4e58f8528b0d0b68ef4855eb373513483413b1dd9568b69cc4e0ba5a38"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

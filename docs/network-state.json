@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:44:10Z",
+  "generated_at": "2026-12-27T14:18:09Z",
   "monitor_generated_at": "2026-12-27T13:42:03.085659+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2201,
-    "published_longform": 781,
+    "published_total": 2202,
+    "published_longform": 782,
     "published_shorts": 1420,
-    "public_total": 2199,
-    "queued_longform": 257,
+    "public_total": 2200,
+    "queued_longform": 256,
     "queued_shorts": 2,
     "automations_ok": 11,
     "automations_total": 15,
@@ -348,28 +348,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 215,
-        "published_longform": 79,
+        "published_total": 216,
+        "published_longform": 80,
         "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 215,
-        "queued_longform": 21,
+        "public_total": 216,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2092",
-        "title": "Telling the Whole Truth: Mark 5:33 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "FSw9gw-YgwM",
-        "watch_url": "https://youtu.be/FSw9gw-YgwM",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T05:27:28Z"
-      },
-      "next_queued_longform": {
         "id": "2093",
         "title": "Tender Mercy Along the Road: Luke 10:34 | The Healing Balm",
-        "words": 1584,
+        "format": "longform",
+        "youtube_video_id": "WCKzREKKT6o",
+        "watch_url": "https://youtu.be/WCKzREKKT6o",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T14:17:00Z"
+      },
+      "next_queued_longform": {
+        "id": "2094",
+        "title": "When Grief Weighs Heavy on Your Soul: John 11:33 | The Healing Balm",
+        "words": 1166,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -646,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2093",
+      "slug": "tender-mercy-along-the-road-luke-10-34",
+      "file": "2093-tender-mercy-along-the-road-luke-10-34.md",
+      "title": "Tender Mercy Along the Road: Luke 10:34 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T14:17:00Z",
+      "youtube_video_id": "WCKzREKKT6o",
+      "watch_url": "https://youtu.be/WCKzREKKT6o",
+      "youtu_be_url": "https://youtu.be/WCKzREKKT6o",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/WCKzREKKT6o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/WCKzREKKT6o/hqdefault.jpg",
+      "thumb_text": "CARE BESIDE THE ROAD",
+      "thumbnail_pending": false,
+      "duration_label": "10m 45s",
+      "words": 1584
+    },
     {
       "id": "2044",
       "slug": "when-urgent-needs-arise-at-work-titus-3-14",
@@ -55656,19 +55680,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1081
-      },
-      {
-        "id": "2093",
-        "slug": "tender-mercy-along-the-road-luke-10-34",
-        "file": "2093-tender-mercy-along-the-road-luke-10-34.md",
-        "title": "Tender Mercy Along the Road: Luke 10:34 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1584
       },
       {
         "id": "2094",
