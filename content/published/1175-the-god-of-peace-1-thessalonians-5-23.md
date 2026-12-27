@@ -2,7 +2,7 @@
 id: '1175'
 title: 'The God of Peace to Sanctify You Wholly: 1 Thessalonians 5:23'
 slug: the-god-of-peace-1-thessalonians-5-23
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T20:18:15Z"
+youtube_video_id: "ND4zc_Dbrlc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:25042561ce656f2b8f7eea3fd2cfd7c1814895b7289ba2c067a49d6fb422dbd8", "sha256:306e3ffce8d81e8eb7ed5c588c43b37775cf73374c42aa3d6965239dd214e154", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:9ce5f2e9c30d3ffef6a668e3a0e78d6177e33af3916d2736d46bd23b3f9ff878", "sha256:a97793900c7f2ea279caa93e82ccb51b5ba103c43c1e599320cbdde454908d40", "sha256:deb9fc5b541a7c11690c0212123da82a4a1bb988fcb5491c20120a1e0d1cc1df", "url:01735ca2d7328b73c96c48d328c8c5c7e0129a3ed656819f1dd9cc31d476be82", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:5fcb40462f71d0ab2f1601b8a19b1649792fd38e37a6a84c190788e17d08cd12", "url:96560ada6fa591bb9153b0b4e9a0135d10c5bb5aabc2e1b037d2cf74cb5415aa", "url:b1813775e3470370700f39eab4ecaa8f620545966cbfcfbb894cdd1d4c43b0dd", "url:c982e9a65f8ccce618db22791d297cf2e8b69b671e70b295e19a5975aa375e49"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 672.54
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_94d1c5ffbb2d3352.mp4"
+thumbnail_backdrop_id: "url:c982e9a65f8ccce618db22791d297cf2e8b69b671e70b295e19a5975aa375e49"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Surrender

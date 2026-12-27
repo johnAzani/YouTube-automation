@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:17:59Z",
+  "generated_at": "2026-12-27T20:19:32Z",
   "monitor_generated_at": "2026-12-27T19:54:52.874847+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2209,
-    "published_longform": 789,
+    "published_total": 2210,
+    "published_longform": 790,
     "published_shorts": 1420,
-    "public_total": 2207,
-    "queued_longform": 254,
+    "public_total": 2208,
+    "queued_longform": 253,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 240,
-        "published_longform": 84,
+        "published_total": 241,
+        "published_longform": 85,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 239,
-        "queued_longform": 30,
+        "public_total": 240,
+        "queued_longform": 29,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1174",
-        "title": "A Shelter From Storm and Rain: Isaiah 4:6 | The Secret Place",
+        "id": "1175",
+        "title": "The God of Peace to Sanctify You Wholly: 1 Thessalonians 5:23",
         "format": "longform",
-        "youtube_video_id": "a3aPxa1K098",
-        "watch_url": "https://youtu.be/a3aPxa1K098",
+        "youtube_video_id": "ND4zc_Dbrlc",
+        "watch_url": "https://youtu.be/ND4zc_Dbrlc",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T14:29:28Z"
+        "published_at": "2026-12-27T20:18:15Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1175",
+      "slug": "the-god-of-peace-1-thessalonians-5-23",
+      "file": "1175-the-god-of-peace-1-thessalonians-5-23.md",
+      "title": "The God of Peace to Sanctify You Wholly: 1 Thessalonians 5:23",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T20:18:15Z",
+      "youtube_video_id": "ND4zc_Dbrlc",
+      "watch_url": "https://youtu.be/ND4zc_Dbrlc",
+      "youtu_be_url": "https://youtu.be/ND4zc_Dbrlc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ND4zc_Dbrlc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ND4zc_Dbrlc/hqdefault.jpg",
+      "thumb_text": "SANCTIFIED WHOLLY IN PEACE",
+      "thumbnail_pending": false,
+      "duration_label": "11m 13s",
+      "words": 1646
+    },
     {
       "id": "2051",
       "slug": "when-god-calls-your-name-in-the-dark-genesis-46-2",
@@ -54764,19 +54788,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1175",
-        "slug": "the-god-of-peace-1-thessalonians-5-23",
-        "file": "1175-the-god-of-peace-1-thessalonians-5-23.md",
-        "title": "The God of Peace to Sanctify You Wholly: 1 Thessalonians 5:23",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1646
       },
       {
         "id": "1176",
