@@ -88,7 +88,7 @@ narration_voice: "Charon"
 duration_seconds: 531.89
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-27T16:51:01Z"
+thumbnail_retry_after: "2027-01-03T18:04:14Z"
 thumbnail_retry_reason: "permission"
 title_before: "Honouring Those Who Went Before Us: Deuteronomy 5:16"
 retitled_at: "2026-12-27"

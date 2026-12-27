@@ -32,9 +32,9 @@ thumbnail_poster: ["GIVE THANKS", "FOR THOSE", "WHO REMAIN", "BY YOUR SIDE"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_5e391372dc4a406e.mp4"
 thumbnail_backdrop_id: "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588"
-thumbnail_retry_after: "2026-12-27T16:51:10Z"
+thumbnail_retry_after: "2027-01-03T18:04:25Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That unfinished worry is still here. Cease not to give thanks for you, making mention of you in my prayers; Lord I thank You for the people who have stayed beside me through every shifting season of my life. I bring to You my gratitude for their presence and for the love that keeps showing up when I am weary. Even if this day feels heavy or nothing seems to change, I choose to see the grace written in their kindness. Help me hold onto this hope and trust that Your work continues quietly within us. Amen. That unfinished worry.
