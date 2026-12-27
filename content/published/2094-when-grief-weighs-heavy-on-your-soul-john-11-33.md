@@ -2,7 +2,7 @@
 id: '2094'
 title: 'When Grief Weighs Heavy on Your Soul: John 11:33 | The Healing Balm'
 slug: when-grief-weighs-heavy-on-your-soul-john-11-33
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T20:06:22Z"
+youtube_video_id: "T9hQXOccXds"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:14658588743518f688ba75c54a9223449359693952c7d7c7b754db29b4502530", "sha256:4f63f98d91add5fb554c880b8a9c077bca451895db28b1fd6812b2532f40ac6d", "sha256:deb9fc5b541a7c11690c0212123da82a4a1bb988fcb5491c20120a1e0d1cc1df", "sha256:ef6667d6418f8a5cafb1973deb4d22a99c5c7d1b6ca64429207cfc6065a39ff8", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:8a30d6be56d8e64b4ae57abf7073a1b359dedccb93f34f81c9b18c0c993d2ee6", "url:92e2cfba1d565a5e17d0ba98abcbfccc64b70f63eaa6c64269dfff0f4795ac0b", "url:96560ada6fa591bb9153b0b4e9a0135d10c5bb5aabc2e1b037d2cf74cb5415aa", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:d3e4bf5cafce8b8a09e50ccc1ad05e9717cd46ef680836b038933fd71d9f0a25"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 478.46
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_cfe90f75a4862c92.mp4"
+thumbnail_backdrop_id: "url:92e2cfba1d565a5e17d0ba98abcbfccc64b70f63eaa6c64269dfff0f4795ac0b"
 ---
 
 ## Scene 1 — The Approach to the Savior
