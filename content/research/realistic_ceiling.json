@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "threshold_hours": 4000,
-  "days_until_the_threshold_doubles": 36,
-  "hours_a_day_needed": 111.11,
+  "days_until_the_threshold_doubles": 35,
+  "hours_a_day_needed": 114.29,
   "measured": {
     "impressions_a_day": 453.2,
     "click_rate_percent": 0.0,
@@ -32,8 +32,8 @@
   "verdict": {
     "reachable_on_impressions_alone": false,
     "times_the_pace_must_rise": null,
-    "impressions_a_day_needed": 18975,
-    "impressions_multiple_needed": 41.9,
+    "impressions_a_day_needed": 19518,
+    "impressions_multiple_needed": 43.1,
     "sentence": "Too few impressions or views are committed to model a rate yet. The next analytics run writes them."
   },
   "not_claimed": [
