@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:34:01Z",
+  "generated_at": "2026-12-27T12:19:07Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2195,
-    "published_longform": 775,
+    "published_total": 2196,
+    "published_longform": 776,
     "published_shorts": 1420,
-    "public_total": 2193,
-    "queued_longform": 261,
+    "public_total": 2194,
+    "queued_longform": 260,
     "queued_shorts": 6,
     "automations_ok": 11,
     "automations_total": 15,
@@ -227,28 +227,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 220,
-        "published_longform": 77,
+        "published_total": 221,
+        "published_longform": 78,
         "published_shorts": 143,
-        "thumbnail_pending": 219,
-        "public_total": 220,
-        "queued_longform": 25,
+        "thumbnail_pending": 220,
+        "public_total": 221,
+        "queued_longform": 24,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1153",
-        "title": "When the World Feels Stronger Than Your Faith: 1 John 5:4",
-        "format": "longform",
-        "youtube_video_id": "xknXOoqqKRU",
-        "watch_url": "https://youtu.be/xknXOoqqKRU",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T03:19:22Z"
-      },
-      "next_queued_longform": {
         "id": "1154",
         "title": "Courage to Obey When You Feel Unready: 1 Chronicles 28:10",
-        "words": 1092,
+        "format": "longform",
+        "youtube_video_id": "4XV854AXJEc",
+        "watch_url": "https://youtu.be/4XV854AXJEc",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T12:17:25Z"
+      },
+      "next_queued_longform": {
+        "id": "2051",
+        "title": "When God Calls Your Name in the Dark: Genesis 46:2",
+        "words": 1269,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -656,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1154",
+      "slug": "courage-to-obey-when-you-feel-unready-1-chronicles-28-10",
+      "file": "1154-courage-to-obey-when-you-feel-unready-1-chronicles-28-10.md",
+      "title": "Courage to Obey When You Feel Unready: 1 Chronicles 28:10",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T12:17:25Z",
+      "youtube_video_id": "4XV854AXJEc",
+      "watch_url": "https://youtu.be/4XV854AXJEc",
+      "youtu_be_url": "https://youtu.be/4XV854AXJEc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/4XV854AXJEc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/4XV854AXJEc/hqdefault.jpg",
+      "thumb_text": "TAKE HEED BE STRONG",
+      "thumbnail_pending": true,
+      "duration_label": "6m 57s",
+      "words": 1092
+    },
     {
       "id": "0770",
       "slug": "when-song-rises-after-deliverance-exodus-15-21",
@@ -54495,19 +54519,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1154",
-        "slug": "courage-to-obey-when-you-feel-unready-1-chronicles-28-10",
-        "file": "1154-courage-to-obey-when-you-feel-unready-1-chronicles-28-10.md",
-        "title": "Courage to Obey When You Feel Unready: 1 Chronicles 28:10",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1092
       },
       {
         "id": "1172",

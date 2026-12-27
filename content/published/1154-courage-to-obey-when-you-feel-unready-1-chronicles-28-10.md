@@ -2,7 +2,7 @@
 id: '1154'
 title: 'Courage to Obey When You Feel Unready: 1 Chronicles 28:10'
 slug: courage-to-obey-when-you-feel-unready-1-chronicles-28-10
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T12:17:25Z"
+youtube_video_id: "4XV854AXJEc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:995c71f06aade080faed40a01a98f8f2e2c232900d8f710f4d230ad87cd40fda", "sha256:b07f4c11acbf8aa17979ae05d5bff296790c512f952540f44b891ac9212489c1", "sha256:b21bdea33ce7cba82704850bf3cb184b67d2397ec151acf5c0836967705da8ac", "sha256:cfc6887ea622fde3d4aa8fdcebc92739751719ba4d5436130a83011ff8d14dee", "sha256:d7461f5cbad3267a52b260e02711af03139efe43ba66c704f635da17fdb90aa6", "url:2d606acaf8ae494068da59674867a82200103c9ef1dc18d18c6fd67bb48db7d2", "url:6296c9ae614f7102d23a9f4010ecbbd7338afa391f27c8f3e4aebf192cacdfff", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:6ecd50936fb79cede90b024cb24a1d0640126b4a621508d6ad0729083c91d114", "url:9fea7d7d1f2eb41a9dfe19e7cda33057208689a043dc00caef508c9a8a7a236d", "url:a9e1889118b4c056f245117c5d4692eb0ef9724f33d86e67fb9996c0c7da7bf7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 417.3
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Hour of Decision
