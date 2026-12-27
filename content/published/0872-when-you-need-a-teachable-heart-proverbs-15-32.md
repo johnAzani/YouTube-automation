@@ -2,7 +2,7 @@
 id: 0872
 title: "Accepting Hard Truths With Grace: Proverbs 15:32 | The Guided Path"
 slug: when-you-need-a-teachable-heart-proverbs-15-32
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When Correction Stings Your Pride: Proverbs 15:32 | The Guided Path"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-27"
+published_at: "2026-12-27T21:19:49Z"
+youtube_video_id: "spIR9iVUtRk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3022336e7fd346281d4144c28b53eae37c5b730e90bbd5d1988d4ee6a11890c3", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:88b7387b946d31fc6309427a805288e2d1cd704416a3bf7cc757a432fa8a2801", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "sha256:bd8f034826ca007c3a8078b45b26e960d7909bf4140b06d621f4816fa96b001b", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:4ec23238ea4e212bcf088ef370a5a4d77344991a2701d40655d759b3e1d08383", "url:77b78ca703726a23946bc1fe2af336be7dcb29b5fbd75a85c058538d24faef8e", "url:82fa28247c6bd48ace2118ab61d151229e0f519f11e4870a1e0e014cd496a056", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 541.56
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_92d6ed4cd4298801.mp4"
+thumbnail_backdrop_id: "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0"
 ---
 
 ## Scene 1 — The Weight of Correction
