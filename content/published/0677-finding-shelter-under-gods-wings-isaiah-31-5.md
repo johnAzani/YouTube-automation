@@ -2,7 +2,7 @@
 id: '0677'
 title: "Resting Safely Under God: Isaiah 31:5 | The Covenant Shield"
 slug: finding-shelter-under-gods-wings-isaiah-31-5
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   source_notes: true
 title_before: "Finding Shelter Under God's Wings: Isaiah 31:5 | The Covenant Shield"
 queue_title_fixed_at: "2026-12-16"
+published_on: "2026-12-27"
+published_at: "2026-12-27T12:49:10Z"
+youtube_video_id: "YIIuGLsYrvc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3381737813ca66c2d0776bb64a520db3b4d0f0a5439c4aeda713c28bd822f5aa", "sha256:3a71d6e5d7afed77e6f0e0951b3b82a28be57baa9f4d109519c54234f38c6d26", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e", "url:f04404d8dd817830e3a38ff7df2edb9e58aed45d0ff79bb8cb68d9a8e962e5bf"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 639.8
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1882a50bbfa333ec.mp4"
+thumbnail_backdrop_id: "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016"
 ---
 
 ## Scene 1 — The Strong Tower of Divine Defense

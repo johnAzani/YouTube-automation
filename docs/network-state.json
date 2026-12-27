@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:49:43Z",
+  "generated_at": "2026-12-27T12:50:37Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2199,
-    "published_longform": 779,
+    "published_total": 2200,
+    "published_longform": 780,
     "published_shorts": 1420,
-    "public_total": 2197,
+    "public_total": 2198,
     "queued_longform": 257,
-    "queued_shorts": 6,
+    "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -469,23 +469,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 212,
-        "published_longform": 68,
+        "published_total": 213,
+        "published_longform": 69,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 212,
+        "public_total": 213,
         "queued_longform": 27,
         "queued_other": 8,
-        "queued_shorts": 2
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0676",
-        "title": "Keeping Your Soul From Hidden Snares: Proverbs 22:5",
+        "id": "0677",
+        "title": "Resting Safely Under God: Isaiah 31:5 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "0CxRl3QXFzU",
-        "watch_url": "https://youtu.be/0CxRl3QXFzU",
+        "youtube_video_id": "YIIuGLsYrvc",
+        "watch_url": "https://youtu.be/YIIuGLsYrvc",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T04:24:43Z"
+        "published_at": "2026-12-27T12:49:10Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -493,12 +493,7 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shield2kings17v39",
-        "scripture": "2 Kings 17:39",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -656,6 +651,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0677",
+      "slug": "finding-shelter-under-gods-wings-isaiah-31-5",
+      "file": "0677-finding-shelter-under-gods-wings-isaiah-31-5.md",
+      "title": "Resting Safely Under God: Isaiah 31:5 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T12:49:10Z",
+      "youtube_video_id": "YIIuGLsYrvc",
+      "watch_url": "https://youtu.be/YIIuGLsYrvc",
+      "youtu_be_url": "https://youtu.be/YIIuGLsYrvc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/YIIuGLsYrvc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YIIuGLsYrvc/hqdefault.jpg",
+      "thumb_text": "AS BIRDS FLYING",
+      "thumbnail_pending": false,
+      "duration_label": "10m 40s",
+      "words": 1582
+    },
     {
       "id": "0871",
       "slug": "when-you-cannot-find-the-answers-job-38-36",
@@ -53475,19 +53494,6 @@
         "words": 777
       },
       {
-        "id": "0677",
-        "slug": "finding-shelter-under-gods-wings-isaiah-31-5",
-        "file": "0677-finding-shelter-under-gods-wings-isaiah-31-5.md",
-        "title": "Resting Safely Under God: Isaiah 31:5 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1582
-      },
-      {
         "id": "0678",
         "slug": "when-you-are-falsely-accused-psalm-7-1",
         "file": "0678-when-you-are-falsely-accused-psalm-7-1.md",
@@ -56775,6 +56781,19 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1080
+      },
+      {
+        "id": "2602",
+        "slug": "a-shield-over-your-home-and-gatherings-isaiah-4-5-the-covenant-shield",
+        "file": "2602-a-shield-over-your-home-and-gatherings-isaiah-4-5-the-covenant-shield.md",
+        "title": "A Shield Over Your Home and Gatherings: Isaiah 4:5",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1273
       }
     ],
     "shorts": [
@@ -56821,28 +56840,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-shield2kings17v39",
-        "file": "2600-short-shield2kings17v39.yml",
-        "companion_longform_id": "2600",
-        "scripture": "2 Kings 17:39",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shield1samuel12v10",
-        "file": "2601-short-shield1samuel12v10.yml",
-        "companion_longform_id": "2601",
-        "scripture": "1 Samuel 12:10",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       }
     ]
   },
