@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:23:45Z",
+  "generated_at": "2026-12-27T12:26:45Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2197,
-    "published_longform": 777,
+    "published_total": 2198,
+    "published_longform": 778,
     "published_shorts": 1420,
-    "public_total": 2195,
-    "queued_longform": 259,
+    "public_total": 2196,
+    "queued_longform": 258,
     "queued_shorts": 6,
     "automations_ok": 11,
     "automations_total": 15,
@@ -290,28 +290,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 211,
-        "published_longform": 78,
+        "published_total": 212,
+        "published_longform": 79,
         "published_shorts": 133,
-        "thumbnail_pending": 211,
-        "public_total": 211,
-        "queued_longform": 26,
+        "thumbnail_pending": 212,
+        "public_total": 212,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1171",
-        "title": "Joy in Your Marriage Under the Sun: Ecclesiastes 9:9",
-        "format": "longform",
-        "youtube_video_id": "Aqrnac8d2MY",
-        "watch_url": "https://youtu.be/Aqrnac8d2MY",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T03:17:57Z"
-      },
-      "next_queued_longform": {
         "id": "1172",
         "title": "Honest Provision for Your Home: Proverbs 27:27 | The Family Altar",
-        "words": 1417,
+        "format": "longform",
+        "youtube_video_id": "rnZHC_iLm88",
+        "watch_url": "https://youtu.be/rnZHC_iLm88",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T12:25:10Z"
+      },
+      "next_queued_longform": {
+        "id": "2067",
+        "title": "Restoring Broken Ties in the Family: Genesis 33:4 | The Family Altar",
+        "words": 1838,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -656,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1172",
+      "slug": "honest-provision-for-your-home-proverbs-27-27",
+      "file": "1172-honest-provision-for-your-home-proverbs-27-27.md",
+      "title": "Honest Provision for Your Home: Proverbs 27:27 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T12:25:10Z",
+      "youtube_video_id": "rnZHC_iLm88",
+      "watch_url": "https://youtu.be/rnZHC_iLm88",
+      "youtu_be_url": "https://youtu.be/rnZHC_iLm88",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/rnZHC_iLm88/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rnZHC_iLm88/hqdefault.jpg",
+      "thumb_text": "FOOD FOR THY HOUSEHOLD",
+      "thumbnail_pending": true,
+      "duration_label": "9m 11s",
+      "words": 1417
+    },
     {
       "id": "1192",
       "slug": "the-earth-is-full-of-thy-riches-psalm-104-24",
@@ -54543,19 +54567,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1172",
-        "slug": "honest-provision-for-your-home-proverbs-27-27",
-        "file": "1172-honest-provision-for-your-home-proverbs-27-27.md",
-        "title": "Honest Provision for Your Home: Proverbs 27:27 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1417
       },
       {
         "id": "1174",
