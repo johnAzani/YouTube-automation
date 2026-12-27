@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:07:51Z",
+  "generated_at": "2026-12-27T20:17:59Z",
   "monitor_generated_at": "2026-12-27T19:54:52.874847+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2208,
-    "published_longform": 788,
+    "published_total": 2209,
+    "published_longform": 789,
     "published_shorts": 1420,
-    "public_total": 2206,
-    "queued_longform": 255,
+    "public_total": 2207,
+    "queued_longform": 254,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 221,
-        "published_longform": 78,
+        "published_total": 222,
+        "published_longform": 79,
         "published_shorts": 143,
-        "thumbnail_pending": 220,
-        "public_total": 221,
-        "queued_longform": 24,
+        "thumbnail_pending": 221,
+        "public_total": 222,
+        "queued_longform": 23,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1154",
-        "title": "Courage to Obey When You Feel Unready: 1 Chronicles 28:10",
-        "format": "longform",
-        "youtube_video_id": "4XV854AXJEc",
-        "watch_url": "https://youtu.be/4XV854AXJEc",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T12:17:25Z"
-      },
-      "next_queued_longform": {
         "id": "2051",
         "title": "When God Calls Your Name in the Dark: Genesis 46:2",
-        "words": 1269,
+        "format": "longform",
+        "youtube_video_id": "dryao4xwfuw",
+        "watch_url": "https://youtu.be/dryao4xwfuw",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T20:16:26Z"
+      },
+      "next_queued_longform": {
+        "id": "2052",
+        "title": "Hearing Your Name in the Dark: 1 Samuel 3:4 | The Midnight Watch",
+        "words": 1232,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2051",
+      "slug": "when-god-calls-your-name-in-the-dark-genesis-46-2",
+      "file": "2051-when-god-calls-your-name-in-the-dark-genesis-46-2.md",
+      "title": "When God Calls Your Name in the Dark: Genesis 46:2",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T20:16:26Z",
+      "youtube_video_id": "dryao4xwfuw",
+      "watch_url": "https://youtu.be/dryao4xwfuw",
+      "youtu_be_url": "https://youtu.be/dryao4xwfuw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/dryao4xwfuw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dryao4xwfuw/hqdefault.jpg",
+      "thumb_text": "CALLED BY NAME",
+      "thumbnail_pending": true,
+      "duration_label": "8m 25s",
+      "words": 1269
+    },
     {
       "id": "2094",
       "slug": "when-grief-weighs-heavy-on-your-soul-john-11-33",
@@ -55325,19 +55349,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1715
-      },
-      {
-        "id": "2051",
-        "slug": "when-god-calls-your-name-in-the-dark-genesis-46-2",
-        "file": "2051-when-god-calls-your-name-in-the-dark-genesis-46-2.md",
-        "title": "When God Calls Your Name in the Dark: Genesis 46:2",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1269
       },
       {
         "id": "2052",

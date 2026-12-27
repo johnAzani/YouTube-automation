@@ -2,7 +2,7 @@
 id: '2051'
 title: 'When God Calls Your Name in the Dark: Genesis 46:2'
 slug: when-god-calls-your-name-in-the-dark-genesis-46-2
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T20:16:26Z"
+youtube_video_id: "dryao4xwfuw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:289ef890b9270388c1f83af804a84681c9e58b407dc5c3f310c000f1e3c5ea65", "sha256:4f00f2e72352d53188941e0a8ead900c8cf6d63771878f1ac0f61de2abfd11b7", "sha256:c23afd903a31f02895d518a7028f11284bd04bb115770debb16ccd241dca3de9", "sha256:eaba7d35d4357a6d1dc56414b2de5c5b8ba712e48c28b74362227338bcdf7900", "sha256:fec5f48607d6c05fff849aa8cac313c61879690058f59a9a6a2e4dc68d0f744e", "sha256:fee3ed038a8948130ba1c3dd58572dc41c42403512263eace8de70d6f99fae61", "url:3d93fd3c459faf72799af62cf29d6e7651c70744b8b18d8fe074f28d86c54f49", "url:5053f7c61755f6302ff8a4d56838af9afccf0ef469775a0a5f9aab968db78a2b", "url:76e198ee9755d70663cf176e191c072e4f1356bedd94d7f07a24e0bb58695428", "url:b9907267d98adbc6ff937b5264b110694cd194306d2b20ecf52c3b595ce29fc9", "url:d935e1bf557b1d0c7cbdc26cdb48af0f896cca299b0f020c4b7663e53f84b4a8", "url:dbed129fc21ec93804f3e51b15255145c10a2fc846bcd14ba43655cb8a0e2d86"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 504.66
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Silence of the Twelfth Hour
