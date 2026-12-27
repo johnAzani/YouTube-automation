@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:58:52Z",
+  "generated_at": "2026-12-27T11:34:01Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,8 +12,8 @@
     "published_longform": 775,
     "published_shorts": 1420,
     "public_total": 2193,
-    "queued_longform": 253,
-    "queued_shorts": 0,
+    "queued_longform": 261,
+    "queued_shorts": 6,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -164,9 +164,9 @@
         "published_shorts": 144,
         "thumbnail_pending": 0,
         "public_total": 228,
-        "queued_longform": 16,
+        "queued_longform": 18,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "2043",
@@ -183,7 +183,12 @@
         "words": 833,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-midday1timothy4v10",
+        "scripture": "1 Timothy 4:10",
+        "target_window_utc": "12:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -353,7 +358,7 @@
         "published_shorts": 136,
         "thumbnail_pending": 0,
         "public_total": 215,
-        "queued_longform": 19,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -469,9 +474,9 @@
         "published_shorts": 144,
         "thumbnail_pending": 0,
         "public_total": 212,
-        "queued_longform": 25,
+        "queued_longform": 27,
         "queued_other": 8,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0676",
@@ -488,7 +493,12 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-shield2kings17v39",
+        "scripture": "2 Kings 17:39",
+        "target_window_utc": "08:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -532,9 +542,9 @@
         "published_shorts": 133,
         "thumbnail_pending": 204,
         "public_total": 204,
-        "queued_longform": 22,
+        "queued_longform": 24,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 2
       },
       "latest_video": {
         "id": "0770",
@@ -551,7 +561,12 @@
         "words": 1297,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-gardenjames5v13",
+        "scripture": "James 5:13",
+        "target_window_utc": "09:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -53949,6 +53964,32 @@
         "words": 1054
       },
       {
+        "id": "0793",
+        "slug": "finding-gladness-when-your-heart-wants-to-sing-james-5-13",
+        "file": "0793-finding-gladness-when-your-heart-wants-to-sing-james-5-13.md",
+        "title": "Finding Gladness When Your Heart Wants to Sing: James 5:13",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1282
+      },
+      {
+        "id": "0794",
+        "slug": "the-power-of-many-voices-praying-together",
+        "file": "0794-the-power-of-many-voices-praying-together.md",
+        "title": "The Power of Many Voices Praying Together: 2 Corinthians 1:11",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1450
+      },
+      {
         "id": "0850",
         "slug": "when-you-need-strength-for-the-road-ahead-psalm-18-32",
         "file": "0850-when-you-need-strength-for-the-road-ahead-psalm-18-32.md",
@@ -55964,6 +56005,32 @@
         "words": 1173
       },
       {
+        "id": "2208",
+        "slug": "hope-amid-reproach-1-timothy-4-10",
+        "file": "2208-hope-amid-reproach-1-timothy-4-10.md",
+        "title": "Hope Amid Reproach: 1 Timothy 4:10 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1662
+      },
+      {
+        "id": "2209",
+        "slug": "when-you-are-tired-of-chasing-more",
+        "file": "2209-when-you-are-tired-of-chasing-more.md",
+        "title": "When You Are Tired of Chasing More: Proverbs 23:4 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1742
+      },
+      {
         "id": "2213",
         "slug": "when-you-need-a-friend-beside-you-2-corinthians-7-6",
         "file": "2213-when-you-need-a-friend-beside-you-2-corinthians-7-6.md",
@@ -56612,9 +56679,128 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1415
+      },
+      {
+        "id": "2353",
+        "slug": "when-loved-ones-carry-you-in-prayer-mark-6-55",
+        "file": "2353-when-loved-ones-carry-you-in-prayer-mark-6-55.md",
+        "title": "When Loved Ones Carry You in Prayer: Mark 6:55 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1214
+      },
+      {
+        "id": "2354",
+        "slug": "peace-after-confinement-and-hard-days-acts-16-40",
+        "file": "2354-peace-after-confinement-and-hard-days-acts-16-40.md",
+        "title": "Peace After Confinement and Hard Days: Acts 16:40 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 895
+      },
+      {
+        "id": "2600",
+        "slug": "where-trust-belongs-2-kings-17-39-the-covenant-shield",
+        "file": "2600-where-trust-belongs-2-kings-17-39-the-covenant-shield.md",
+        "title": "Where Trust Belongs: 2 Kings 17:39 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1635
+      },
+      {
+        "id": "2601",
+        "slug": "when-trust-was-placed-where-it-should-not-be-1-samuel-12-10-the-covenant-shield",
+        "file": "2601-when-trust-was-placed-where-it-should-not-be-1-samuel-12-10-the-covenant-shield.md",
+        "title": "When Trust Was Placed Where It Should Not Be: 1 Samuel 12:10",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1080
       }
     ],
-    "shorts": []
+    "shorts": [
+      {
+        "short": "short-gardenjames5v13",
+        "file": "0793-short-gardenjames5v13.yml",
+        "companion_longform_id": "0793",
+        "scripture": "James 5:13",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-garden2corinthians1v11",
+        "file": "0794-short-garden2corinthians1v11.yml",
+        "companion_longform_id": "0794",
+        "scripture": "2 Corinthians 1:11",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-midday1timothy4v10",
+        "file": "2208-short-midday1timothy4v10.yml",
+        "companion_longform_id": "2208",
+        "scripture": "1 Timothy 4:10",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
+        "short": "short-middayproverbs23v4",
+        "file": "2209-short-middayproverbs23v4.yml",
+        "companion_longform_id": "2209",
+        "scripture": "Proverbs 23:4",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "12:14"
+      },
+      {
+        "short": "short-shield2kings17v39",
+        "file": "2600-short-shield2kings17v39.yml",
+        "companion_longform_id": "2600",
+        "scripture": "2 Kings 17:39",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
+        "short": "short-shield1samuel12v10",
+        "file": "2601-short-shield1samuel12v10.yml",
+        "companion_longform_id": "2601",
+        "scripture": "1 Samuel 12:10",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      }
+    ]
   },
   "automations": [
     {
