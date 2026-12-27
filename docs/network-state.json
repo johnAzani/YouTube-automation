@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:53:15Z",
+  "generated_at": "2026-12-27T02:39:07Z",
   "monitor_generated_at": "2026-12-26T22:51:23.462416+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 763,
     "published_shorts": 1420,
     "public_total": 2181,
-    "queued_longform": 237,
+    "queued_longform": 239,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -353,7 +353,7 @@
         "published_shorts": 136,
         "thumbnail_pending": 0,
         "public_total": 214,
-        "queued_longform": 13,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -55617,6 +55617,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1404
+      },
+      {
+        "id": "2217",
+        "slug": "strength-for-the-long-wait-proverbs-13-12",
+        "file": "2217-strength-for-the-long-wait-proverbs-13-12.md",
+        "title": "Strength for the Long Wait: Proverbs 13:12 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1313
+      },
+      {
+        "id": "2218",
+        "slug": "peace-over-a-troubled-heart-philippians-226-the-healing-balm",
+        "file": "2218-peace-over-a-troubled-heart-philippians-226-the-healing-balm.md",
+        "title": "Rest for a Heart That Worries: Philippians 2:26 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1712
       },
       {
         "id": "2300",
