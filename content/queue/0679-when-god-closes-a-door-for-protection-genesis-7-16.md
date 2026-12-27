@@ -1,6 +1,6 @@
 ---
 id: 0679
-title: 'When God Closes a Door for Your Protection: Genesis 7:16'
+title: "Safe in His Hands When Shut In: Genesis 7:16 | The Covenant Shield"
 slug: when-god-closes-a-door-for-protection-genesis-7-16
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When God Closes a Door for Your Protection: Genesis 7:16"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
