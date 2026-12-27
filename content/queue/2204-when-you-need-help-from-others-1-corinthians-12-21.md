@@ -1,6 +1,6 @@
 ---
 id: '2204'
-title: 'When You Need Help From Others: 1 Corinthians 12:21 | The Midday Watch'
+title: "Carrying The Burden Alone: 1 Corinthians 12:21 | The Midday Watch"
 slug: when-you-need-help-from-others-1-corinthians-12-21
 status: approved
 channel: prayer3
@@ -75,6 +75,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Help From Others: 1 Corinthians 12:21 | The Midday Watch"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Noonday Pause and the Weight of Independence
