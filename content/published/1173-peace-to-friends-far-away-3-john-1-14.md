@@ -2,7 +2,7 @@
 id: '1173'
 title: 'Peace to Friends Far Away: 3 John 1:14 | The Secret Place'
 slug: peace-to-friends-far-away-3-john-1-14
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T05:19:05Z"
+youtube_video_id: "CGOZb1xVcSE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2677e1265c82fff9f5a189a18bc07d3b31571f56ed48fbe0c1265c7fcd796e1b", "sha256:363af2d0ef5df33627d78d498ec99e3e9f86a7a6204666cde41067d645e75606", "sha256:9f5c46c0c5cfe4c98099eb38692e0518e67996d44d9ed937f6d1f2d94eaa9174", "sha256:d0f84db5b386d1ed6bc29070b1b795a50db6fd605c8200961a49aa8a9c568ad3", "sha256:eaba7d35d4357a6d1dc56414b2de5c5b8ba712e48c28b74362227338bcdf7900", "sha256:ede39df7cc0c23fe6992637bbfda6a5db30fb9fa2d3af4a0543051cfb0ca3015", "url:2197c6224d26329a8d95086505691f5af667bdb1a2e9ec958c5edac692bc41b6", "url:2f9605f61951eaef4a60b06f40c308313bde4f42c615e64063489c230df572b8", "url:b5fa2a9b772ccb652584880b1e03f21523af608770c983d7b6730ed5d424fa5f", "url:d73d1b58d9d411529e12c90e72f41cd98ec8ebc0ca5edf4a143e8a7c2e18b3d1", "url:dbed129fc21ec93804f3e51b15255145c10a2fc846bcd14ba43655cb8a0e2d86", "url:ecb38919ac4ddc8a81b9db8a6c64fd718f4f93a96d6cc5b191b9fdd01764dd09"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 513.19
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_4f5d54caa67a4a60.jpg"
+thumbnail_backdrop_id: "url:b5fa2a9b772ccb652584880b1e03f21523af608770c983d7b6730ed5d424fa5f"
 ---
 
 ## Scene 1 — The Quiet Room and the Distance Between Us

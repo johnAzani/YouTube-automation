@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:37:18Z",
+  "generated_at": "2026-12-27T05:20:10Z",
   "monitor_generated_at": "2026-12-27T04:35:19.514435+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2191,
-    "published_longform": 771,
+    "published_total": 2192,
+    "published_longform": 772,
     "published_shorts": 1420,
-    "public_total": 2189,
-    "queued_longform": 240,
+    "public_total": 2190,
+    "queued_longform": 239,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 238,
-        "published_longform": 82,
+        "published_total": 239,
+        "published_longform": 83,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 237,
-        "queued_longform": 32,
+        "public_total": 238,
+        "queued_longform": 31,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1113",
-        "title": "When Your Heart Seeks Rest: Deuteronomy 24:13 | The Secret Place",
+        "id": "1173",
+        "title": "Peace to Friends Far Away: 3 John 1:14 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "-dfRaBJdFUU",
-        "watch_url": "https://youtu.be/-dfRaBJdFUU",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T21:01:58Z"
+        "youtube_video_id": "CGOZb1xVcSE",
+        "watch_url": "https://youtu.be/CGOZb1xVcSE",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T05:19:05Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -123,13 +123,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-27",
         "measured_longform_videos": 1,
         "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 21,
+            "videos": 20,
             "top_scripture": "Psalm 69"
           },
           {
@@ -138,7 +138,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "midday_strength_endurance",
+            "theme": "trust_surrender",
             "videos": 1,
             "top_scripture": ""
           }
@@ -186,23 +186,23 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
-        "measured_longform_videos": 1,
-        "total_longform_videos": 20,
+        "as_of": "2026-12-27",
+        "measured_longform_videos": 0,
+        "total_longform_videos": 16,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 10,
-            "top_scripture": "Job 4"
-          },
-          {
-            "theme": "daily_guidance_wisdom",
-            "videos": 1,
+            "videos": 8,
             "top_scripture": ""
           },
           {
             "theme": "stillness_refuge",
-            "videos": 4,
+            "videos": 3,
+            "top_scripture": ""
+          },
+          {
+            "theme": "peace_rest",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -249,13 +249,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-27",
         "measured_longform_videos": 0,
         "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 20,
+            "videos": 18,
             "top_scripture": ""
           },
           {
@@ -264,8 +264,8 @@
             "top_scripture": ""
           },
           {
-            "theme": "stillness_refuge",
-            "videos": 1,
+            "theme": "general_prayer",
+            "videos": 3,
             "top_scripture": ""
           }
         ]
@@ -312,13 +312,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-27",
         "measured_longform_videos": 0,
         "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 21,
+            "videos": 20,
             "top_scripture": ""
           },
           {
@@ -328,7 +328,7 @@
           },
           {
             "theme": "general_prayer",
-            "videos": 1,
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -375,13 +375,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-27",
         "measured_longform_videos": 0,
-        "total_longform_videos": 21,
+        "total_longform_videos": 19,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 19,
+            "videos": 17,
             "top_scripture": ""
           },
           {
@@ -433,14 +433,19 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
-        "measured_longform_videos": 1,
+        "as_of": "2026-12-27",
+        "measured_longform_videos": 0,
         "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 23,
-            "top_scripture": "Proverbs 21"
+            "videos": 22,
+            "top_scripture": ""
+          },
+          {
+            "theme": "general_prayer",
+            "videos": 1,
+            "top_scripture": ""
           }
         ]
       }
@@ -486,13 +491,13 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-27",
         "measured_longform_videos": 0,
-        "total_longform_videos": 19,
+        "total_longform_videos": 21,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 16,
+            "videos": 18,
             "top_scripture": ""
           },
           {
@@ -501,7 +506,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "stillness_refuge",
+            "theme": "daily_guidance_wisdom",
             "videos": 1,
             "top_scripture": ""
           }
@@ -549,22 +554,22 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
-        "measured_longform_videos": 0,
+        "as_of": "2026-12-27",
+        "measured_longform_videos": 1,
         "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 20,
-            "top_scripture": ""
+            "videos": 21,
+            "top_scripture": "Isaiah 61"
           },
           {
-            "theme": "peace_rest",
+            "theme": "daily_guidance_wisdom",
             "videos": 1,
             "top_scripture": ""
           },
           {
-            "theme": "daily_guidance_wisdom",
+            "theme": "general_prayer",
             "videos": 1,
             "top_scripture": ""
           }
@@ -612,7 +617,7 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-27",
         "measured_longform_videos": 1,
         "total_longform_videos": 23,
         "top_themes": [
@@ -622,13 +627,13 @@
             "top_scripture": "Psalm 25"
           },
           {
-            "theme": "peace_rest",
-            "videos": 2,
+            "theme": "trust_surrender",
+            "videos": 1,
             "top_scripture": ""
           },
           {
-            "theme": "trust_surrender",
-            "videos": 1,
+            "theme": "anxiety_peace",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -636,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1173",
+      "slug": "peace-to-friends-far-away-3-john-1-14",
+      "file": "1173-peace-to-friends-far-away-3-john-1-14.md",
+      "title": "Peace to Friends Far Away: 3 John 1:14 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T05:19:05Z",
+      "youtube_video_id": "CGOZb1xVcSE",
+      "watch_url": "https://youtu.be/CGOZb1xVcSE",
+      "youtu_be_url": "https://youtu.be/CGOZb1xVcSE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/CGOZb1xVcSE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/CGOZb1xVcSE/hqdefault.jpg",
+      "thumb_text": "PEACE TO OUR FRIENDS",
+      "thumbnail_pending": false,
+      "duration_label": "8m 33s",
+      "words": 1328
+    },
     {
       "id": "0769",
       "slug": "sacrificing-with-the-voice-of-thanksgiving-jonah-2-9-the-praise-garden",
@@ -7816,7 +7845,7 @@
       "id": "1162",
       "slug": "honouring-those-who-went-before-us-deuteronomy-5-16",
       "file": "1162-honouring-those-who-went-before-us-deuteronomy-5-16.md",
-      "title": "Honouring Those Who Went Before Us: Deuteronomy 5:16",
+      "title": "Honouring Parents and Elders: Deuteronomy 5:16 | The Family Altar",
       "channel": "prayer5",
       "channel_name": "The Family Altar",
       "channel_handle": "@TheFamilyAltarDaily",
@@ -7840,7 +7869,7 @@
       "id": "1182",
       "slug": "rain-upon-a-weary-inheritance-psalm-68-9-the-midday-watch",
       "file": "1182-rain-upon-a-weary-inheritance-psalm-68-9-the-midday-watch.md",
-      "title": "Rain Upon a Weary Inheritance: Psalm 68:9 | The Midday Watch",
+      "title": "Strength for a Tired Spirit: Psalm 68:9 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -8656,7 +8685,7 @@
       "id": "1051",
       "slug": "when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch",
       "file": "1051-when-faith-demands-endurance-1-timothy-6-12-the-midnight-watch.md",
-      "title": "When Faith Demands Endurance: 1 Timothy 6:12 | The Midnight Watch",
+      "title": "When the Fight Gets Heavy: 1 Timothy 6:12 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -10072,7 +10101,7 @@
       "id": "1184",
       "slug": "mercy-in-a-season-of-sickness-philippians-2-27",
       "file": "1184-mercy-in-a-season-of-sickness-philippians-2-27.md",
-      "title": "Mercy in a Season of Sickness: Philippians 2:27 | The Healing Balm",
+      "title": "Mercy for a Body Grown Weak: Philippians 2:27 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -10336,7 +10365,7 @@
       "id": "1183",
       "slug": "at-the-sunset-hour-luke-4-40-the-healing-balm",
       "file": "1183-at-the-sunset-hour-luke-4-40-the-healing-balm.md",
-      "title": "At the Sunset Hour: Luke 4:40 | The Healing Balm",
+      "title": "At Sunset When Weariness Settles Deep: Luke 4:40 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -10432,7 +10461,7 @@
       "id": "0664",
       "slug": "kept-from-the-hour-of-trial-revelation-310",
       "file": "0664-kept-from-the-hour-of-trial-revelation-310.md",
-      "title": "Kept From the Hour of Trial: Revelation 3:10 | The Covenant Shield",
+      "title": "Kept Safe Through Every Trial: Revelation 3:10 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -10456,7 +10485,7 @@
       "id": "1010",
       "slug": "when-adversaries-surround-your-path-psalm-17-7-the-morning-altar",
       "file": "1010-when-adversaries-surround-your-path-psalm-17-7-the-morning-altar.md",
-      "title": "When Adversaries Surround Your Path: Psalm 17:7 | The Morning Altar",
+      "title": "When Opponents Stand Against You: Psalm 17:7 | The Morning Altar",
       "channel": "prayer2",
       "channel_name": "The Morning Altar",
       "channel_handle": "@TheMorningAltarDaily",
@@ -53292,7 +53321,7 @@
         "id": "0679",
         "slug": "when-god-closes-a-door-for-protection-genesis-7-16",
         "file": "0679-when-god-closes-a-door-for-protection-genesis-7-16.md",
-        "title": "When God Closes a Door for Your Protection: Genesis 7:16",
+        "title": "Safe in His Hands When Shut In: Genesis 7:16 | The Covenant Shield",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
@@ -54290,19 +54319,6 @@
         "words": 1417
       },
       {
-        "id": "1173",
-        "slug": "peace-to-friends-far-away-3-john-1-14",
-        "file": "1173-peace-to-friends-far-away-3-john-1-14.md",
-        "title": "Peace to Friends Far Away: 3 John 1:14 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1328
-      },
-      {
         "id": "1174",
         "slug": "a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place",
         "file": "1174-a-shelter-from-storm-and-rain-isaiah-4-6-the-secret-place.md",
@@ -55151,7 +55167,7 @@
         "id": "2067",
         "slug": "family-relationships-healing-genesis-33-4",
         "file": "2067-family-relationships-healing-genesis-33-4.md",
-        "title": "When Brothers Meet Again: Genesis 33:4 | The Family Altar",
+        "title": "Restoring Broken Ties in the Family: Genesis 33:4 | The Family Altar",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -55164,7 +55180,7 @@
         "id": "2068",
         "slug": "when-hearts-are-heavy-before-you-speak",
         "file": "2068-when-hearts-are-heavy-before-you-speak.md",
-        "title": "When Hearts Are Heavy Before You Speak: Genesis 45:15",
+        "title": "Tears That Fall Upon Your Pillow: Genesis 45:15 | The Family Altar",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -55229,7 +55245,7 @@
         "id": "2073",
         "slug": "when-a-brother-is-born-for-adversity-proverbs-1717",
         "file": "2073-when-a-brother-is-born-for-adversity-proverbs-1717.md",
-        "title": "When A Brother Is Born For Adversity: Proverbs 17:17",
+        "title": "Steadfast Love in Hard Times: Proverbs 17:17 | The Family Altar",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -55749,7 +55765,7 @@
         "id": "2204",
         "slug": "when-you-need-help-from-others-1-corinthians-12-21",
         "file": "2204-when-you-need-help-from-others-1-corinthians-12-21.md",
-        "title": "When You Need Help From Others: 1 Corinthians 12:21 | The Midday Watch",
+        "title": "Carrying The Burden Alone: 1 Corinthians 12:21 | The Midday Watch",
         "channel": "prayer3",
         "channel_name": "The Midday Watch",
         "status": "approved",
@@ -55931,7 +55947,7 @@
         "id": "2310",
         "slug": "morning-worship-before-your-day-begins-1-chronicles-16-40",
         "file": "2310-morning-worship-before-your-day-begins-1-chronicles-16-40.md",
-        "title": "Morning Worship Before Your Day Begins: 1 Chronicles 16:40",
+        "title": "Quiet Worship Before the Day: 1 Chronicles 16:40 | The Morning Altar",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
