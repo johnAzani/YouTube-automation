@@ -2,7 +2,7 @@
 id: '2092'
 title: 'Telling the Whole Truth: Mark 5:33 | The Healing Balm'
 slug: telling-the-whole-truth-mark-5-33-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T05:27:28Z"
+youtube_video_id: "FSw9gw-YgwM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2cb46704715dc384482f07ade1b6f2ab8f0cc0bedc75b426355b2d96dc671db4", "sha256:32d8def68ad0a650929ecc80f3a1b612c301a248e82c3a1742ab1cb4ae168bd2", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:80b767ae497480e12dd4e2a811066fc15549375b1a604abef9752c649b742cc8", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:213bffc55c533652ce3e05b1784177132f93b692e46b0731ef5e9c3f86180885", "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918", "url:44896ada6a499b5cbe4bf7e0a2c3c4b951caed5c36f253d6e806d838cdffebed", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 430.74
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_576b3f40c663106b.mp4"
+thumbnail_backdrop_id: "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

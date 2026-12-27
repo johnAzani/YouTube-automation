@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:20:10Z",
+  "generated_at": "2026-12-27T05:29:06Z",
   "monitor_generated_at": "2026-12-27T04:35:19.514435+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2192,
-    "published_longform": 772,
+    "published_total": 2193,
+    "published_longform": 773,
     "published_shorts": 1420,
-    "public_total": 2190,
-    "queued_longform": 239,
+    "public_total": 2191,
+    "queued_longform": 240,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -348,28 +348,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 214,
-        "published_longform": 78,
+        "published_total": 215,
+        "published_longform": 79,
         "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 214,
-        "queued_longform": 15,
+        "public_total": 215,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2091",
-        "title": "Taking Her by the Hand: Mark 1:31 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "YsfrJ1Ef82k",
-        "watch_url": "https://youtu.be/YsfrJ1Ef82k",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T21:29:40Z"
-      },
-      "next_queued_longform": {
         "id": "2092",
         "title": "Telling the Whole Truth: Mark 5:33 | The Healing Balm",
-        "words": 1119,
+        "format": "longform",
+        "youtube_video_id": "FSw9gw-YgwM",
+        "watch_url": "https://youtu.be/FSw9gw-YgwM",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T05:27:28Z"
+      },
+      "next_queued_longform": {
+        "id": "2093",
+        "title": "Tender Mercy Along the Road: Luke 10:34 | The Healing Balm",
+        "words": 1584,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2092",
+      "slug": "telling-the-whole-truth-mark-5-33-the-healing-balm",
+      "file": "2092-telling-the-whole-truth-mark-5-33-the-healing-balm.md",
+      "title": "Telling the Whole Truth: Mark 5:33 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T05:27:28Z",
+      "youtube_video_id": "FSw9gw-YgwM",
+      "watch_url": "https://youtu.be/FSw9gw-YgwM",
+      "youtu_be_url": "https://youtu.be/FSw9gw-YgwM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/FSw9gw-YgwM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/FSw9gw-YgwM/hqdefault.jpg",
+      "thumb_text": "THE WHOLE TRUTH",
+      "thumbnail_pending": false,
+      "duration_label": "7m 11s",
+      "words": 1119
+    },
     {
       "id": "1173",
       "slug": "peace-to-friends-far-away-3-john-1-14",
@@ -55398,19 +55422,6 @@
         "words": 1081
       },
       {
-        "id": "2092",
-        "slug": "telling-the-whole-truth-mark-5-33-the-healing-balm",
-        "file": "2092-telling-the-whole-truth-mark-5-33-the-healing-balm.md",
-        "title": "Telling the Whole Truth: Mark 5:33 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1119
-      },
-      {
         "id": "2093",
         "slug": "tender-mercy-along-the-road-luke-10-34",
         "file": "2093-tender-mercy-along-the-road-luke-10-34.md",
@@ -55851,6 +55862,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1712
+      },
+      {
+        "id": "2219",
+        "slug": "when-someone-you-love-is-sick-luke-7-2-the-healing-balm",
+        "file": "2219-when-someone-you-love-is-sick-luke-7-2-the-healing-balm.md",
+        "title": "Prayer for Someone Who Is Sick: Luke 7:2 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1840
+      },
+      {
+        "id": "2220",
+        "slug": "comfort-when-faith-travels-both-ways-1-thessalonians-3-7",
+        "file": "2220-comfort-when-faith-travels-both-ways-1-thessalonians-3-7.md",
+        "title": "Comfort When Faith Travels Both Ways: 1 Thessalonians 3:7",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1228
       },
       {
         "id": "2300",
