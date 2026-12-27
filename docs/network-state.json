@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:25:25Z",
+  "generated_at": "2026-12-27T10:58:52Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2194,
-    "published_longform": 774,
+    "published_total": 2195,
+    "published_longform": 775,
     "published_shorts": 1420,
-    "public_total": 2192,
-    "queued_longform": 254,
-    "queued_shorts": 3,
+    "public_total": 2193,
+    "queued_longform": 253,
+    "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -527,36 +527,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 203,
-        "published_longform": 70,
+        "published_total": 204,
+        "published_longform": 71,
         "published_shorts": 133,
-        "thumbnail_pending": 203,
-        "public_total": 203,
-        "queued_longform": 23,
+        "thumbnail_pending": 204,
+        "public_total": 204,
+        "queued_longform": 22,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0769",
-        "title": "Sacrificing With the Voice of Thanksgiving: Jonah 2:9",
-        "format": "longform",
-        "youtube_video_id": "050lmDXBSlA",
-        "watch_url": "https://youtu.be/050lmDXBSlA",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T04:31:53Z"
-      },
-      "next_queued_longform": {
         "id": "0770",
         "title": "When Song Rises After Deliverance: Exodus 15:21 | The Praise Garden",
-        "words": 2092,
+        "format": "longform",
+        "youtube_video_id": "H4BE9Y16GSA",
+        "watch_url": "https://youtu.be/H4BE9Y16GSA",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T10:57:32Z"
+      },
+      "next_queued_longform": {
+        "id": "0771",
+        "title": "Finding Harmony When Voices Differ: 2 Chronicles 5:13",
+        "words": 1297,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-gardendaniel2v23",
-        "scripture": "Daniel 2:23",
-        "target_window_utc": "09:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -646,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0770",
+      "slug": "when-song-rises-after-deliverance-exodus-15-21",
+      "file": "0770-when-song-rises-after-deliverance-exodus-15-21.md",
+      "title": "When Song Rises After Deliverance: Exodus 15:21 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T10:57:32Z",
+      "youtube_video_id": "H4BE9Y16GSA",
+      "watch_url": "https://youtu.be/H4BE9Y16GSA",
+      "youtu_be_url": "https://youtu.be/H4BE9Y16GSA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/H4BE9Y16GSA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/H4BE9Y16GSA/hqdefault.jpg",
+      "thumb_text": "SING TO THE LORD",
+      "thumbnail_pending": true,
+      "duration_label": "13m 35s",
+      "words": 2092
+    },
     {
       "id": "1118",
       "slug": "genesis-28-3-blessing-of-fruitfulness-morning-altar",
@@ -53644,19 +53663,6 @@
         "words": 1574
       },
       {
-        "id": "0770",
-        "slug": "when-song-rises-after-deliverance-exodus-15-21",
-        "file": "0770-when-song-rises-after-deliverance-exodus-15-21.md",
-        "title": "When Song Rises After Deliverance: Exodus 15:21 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2092
-      },
-      {
         "id": "0771",
         "slug": "finding-harmony-when-voices-differ-2-chronicles-5-13",
         "file": "0771-finding-harmony-when-voices-differ-2-chronicles-5-13.md",
@@ -56608,41 +56614,7 @@
         "words": 1415
       }
     ],
-    "shorts": [
-      {
-        "short": "short-gardendaniel2v23",
-        "file": "0790-short-gardendaniel2v23.yml",
-        "companion_longform_id": "0790",
-        "scripture": "Daniel 2:23",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardengenesis29v35",
-        "file": "0791-short-gardengenesis29v35.yml",
-        "companion_longform_id": "0791",
-        "scripture": "Genesis 29:35",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-gardenisaiah49v13",
-        "file": "0792-short-gardenisaiah49v13.yml",
-        "companion_longform_id": "0792",
-        "scripture": "Isaiah 49:13",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
-      }
-    ]
+    "shorts": []
   },
   "automations": [
     {

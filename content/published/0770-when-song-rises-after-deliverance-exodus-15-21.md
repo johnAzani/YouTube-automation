@@ -2,7 +2,7 @@
 id: '0770'
 title: 'When Song Rises After Deliverance: Exodus 15:21 | The Praise Garden'
 slug: when-song-rises-after-deliverance-exodus-15-21
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T10:57:32Z"
+youtube_video_id: "H4BE9Y16GSA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:ad4b4aa007abcc2d8813301794dcb57cb603f9d4f7abeac62600286ef361220b", "sha256:e93fad13d879c97f405a7ac406c42b14d80fb2bd2e34e33fa1cc27aa504998cc", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:27cc54a9e7af946669fc6d82434aeed79848a0ad19cf9e0d88d20911be5f1ba1", "url:4c35d214912efe00c85cb75fab8afc6b709fbbdf62d2385b0dc264e9b52c0f37", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 815.38
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
