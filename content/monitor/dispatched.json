@@ -1496,6 +1496,12 @@
     "code_id": "5ff83e3a8d4c2d60",
     "result": "dispatched"
   },
+  "growth-autopilot.yml@2026-12-27T02:14:00+00:00": {
+    "at": "2026-12-27T04:34:42.127396+00:00",
+    "attempts": 1,
+    "code_id": "5ff83e3a8d4c2d60",
+    "result": "dispatched"
+  },
   "growth-score.yml@2026-11-24T04:37:00+00:00": {
     "at": "2026-11-24T08:38:16.596501+00:00",
     "attempts": 1,
@@ -4611,6 +4617,16 @@
     "attempts": 7,
     "code_id": "ba69f4172df5990f",
     "result": "nothing dispatched: prayer2, prayer4, prayer5 already tried 2x for this slot"
+  },
+  "produce.yml@2026-12-26T23:14:00+00:00": {
+    "at": "2026-12-27T04:34:42.127396+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer6"
+    ],
+    "attempts": 1,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched secret-place, prayer6"
   },
   "reporting-jobs.yml@2026-11-15T05:47:00+00:00": {
     "at": "2026-11-15T09:26:59.051436+00:00",
