@@ -1,6 +1,6 @@
 ---
 id: '2310'
-title: 'Morning Worship Before Your Day Begins: 1 Chronicles 16:40'
+title: "Quiet Worship Before the Day: 1 Chronicles 16:40 | The Morning Altar"
 slug: morning-worship-before-your-day-begins-1-chronicles-16-40
 status: approved
 channel: prayer2
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "Morning Worship Before Your Day Begins: 1 Chronicles 16:40"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer
