@@ -2,13 +2,6 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 197,
-      "name": "Produce video",
-      "ran_at": "2026-12-27T02:31:06+00:00",
-      "slot": "2026-12-26T23:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
       "late_minutes": 178,
       "name": "Keepalive",
       "ran_at": "2026-12-21T06:21:54+00:00",
@@ -16,11 +9,25 @@
       "workflow": "keepalive.yml"
     },
     {
+      "late_minutes": 174,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-12-27T06:08:09+00:00",
+      "slot": "2026-12-27T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
       "late_minutes": 156,
       "name": "automation-health",
       "ran_at": "2026-12-26T22:50:01+00:00",
       "slot": "2026-12-26T20:14:00+00:00",
       "workflow": "automation-health.yml"
+    },
+    {
+      "late_minutes": 151,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2026-12-27T06:08:10+00:00",
+      "slot": "2026-12-27T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
     },
     {
       "late_minutes": 140,
@@ -37,8 +44,8 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-27T06:08:05.023430+00:00",
-  "last_run_at": "2026-12-27T06:07:16+00:00",
+  "generated_at": "2026-12-27T06:34:38.431547+00:00",
+  "last_run_at": "2026-12-27T06:33:24+00:00",
   "on_time": [
     {
       "late_minutes": 11,
@@ -55,11 +62,11 @@
       "workflow": "community.yml"
     },
     {
-      "late_minutes": 70,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-27T04:33:47+00:00",
-      "slot": "2026-12-27T03:23:00+00:00",
-      "workflow": "monitor.yml"
+      "late_minutes": 91,
+      "name": "Growth score (where the watch hours come from)",
+      "ran_at": "2026-12-27T06:08:11+00:00",
+      "slot": "2026-12-27T04:37:00+00:00",
+      "workflow": "growth-score.yml"
     },
     {
       "late_minutes": 46,
@@ -69,6 +76,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
