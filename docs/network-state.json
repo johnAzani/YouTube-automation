@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:36:29Z",
+  "generated_at": "2026-12-27T09:39:17Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1420,
     "public_total": 2191,
     "queued_longform": 255,
-    "queued_shorts": 12,
+    "queued_shorts": 9,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -355,7 +355,7 @@
         "public_total": 215,
         "queued_longform": 19,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "2092",
@@ -372,12 +372,7 @@
         "words": 1584,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-healingproverbs12v25",
-        "scripture": "Proverbs 12:25",
-        "target_window_utc": "15:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -56711,39 +56706,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingproverbs12v25",
-        "file": "2221-short-healingproverbs12v25.yml",
-        "companion_longform_id": "2221",
-        "scripture": "Proverbs 12:25",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingjob16v5",
-        "file": "2222-short-healingjob16v5.yml",
-        "companion_longform_id": "2222",
-        "scripture": "Job 16:5",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-healingluke10v35",
-        "file": "2352-short-healingluke10v35.yml",
-        "companion_longform_id": "2352",
-        "scripture": "Luke 10:35",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       }
     ]
   },
