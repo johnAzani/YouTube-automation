@@ -2,13 +2,6 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 252,
-      "name": "Growth score (where the watch hours come from)",
-      "ran_at": "2026-12-26T08:49:18+00:00",
-      "slot": "2026-12-26T04:37:00+00:00",
-      "workflow": "growth-score.yml"
-    },
-    {
       "late_minutes": 237,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-26T08:49:20+00:00",
@@ -51,6 +44,13 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 140,
+      "name": "Growth autopilot",
+      "ran_at": "2026-12-27T04:34:54+00:00",
+      "slot": "2026-12-27T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
+    },
+    {
       "late_minutes": 123,
       "name": "Weekly metrics snapshot",
       "ran_at": "2026-12-25T20:44:22+00:00",
@@ -58,8 +58,8 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-27T04:34:42.127396+00:00",
-  "last_run_at": "2026-12-27T04:33:47+00:00",
+  "generated_at": "2026-12-27T04:38:24.717213+00:00",
+  "last_run_at": "2026-12-27T04:37:25+00:00",
   "on_time": [
     {
       "late_minutes": 11,
