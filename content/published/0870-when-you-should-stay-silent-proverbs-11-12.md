@@ -2,7 +2,7 @@
 id: 0870
 title: "Restraint for Your Words: Proverbs 11:12 | The Guided Path"
 slug: when-you-should-stay-silent-proverbs-11-12
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T04:12:28Z"
+youtube_video_id: "xgOpPfL2D9Y"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:a98a18070daedd60aaca0e794ab31cbaba6796493a0a65493df14c3ef5d6b20a", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:d2b152f33a622de5e04bc174269838fed5fb466b01aa1ae3ead0017ee5d25128", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:0b5e93cc48efff122a3b1a9fca7a86c912d7575803afdd23c2e1c78172db4ed8", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:e6e5c7ff0bba457d84f02d55db07ed19263107d6eef84e0ba23f27dfe647f2ad"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 463.69
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_487b8f7d6d728e2d.mp4"
+thumbnail_backdrop_id: "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
