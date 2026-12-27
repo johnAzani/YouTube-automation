@@ -2,7 +2,7 @@
 id: '1153'
 title: 'When the World Feels Stronger Than Your Faith: 1 John 5:4'
 slug: when-the-world-feels-stronger-than-your-faith-1-john-5-4
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T03:19:22Z"
+youtube_video_id: "xknXOoqqKRU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:40dfdb3345c47204f962914f78c1e9809234e9d30a8b109d55af0b819e33d436", "sha256:643476585dc70081d3f832603bd2dbf15c5acca026acf32187d0f9d50cd32a93", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:84999b3cbd4f38610343b32c6e26451598f4b469e4fb34c986ad1b11ee966069", "sha256:a8220d973dd755b93f07be9aa67e62c3efd86bea4ca8d5e3e799022326c22628", "sha256:df3c832502418cb1b30f97f23e7167fbd5dd9b09067be64dc8d2c340c1ecb3a7", "url:06ace45143b5f405d618f5d1a2540a6fc680bdf33593ae5fbbb874cfbf6d4211", "url:7d086f7c0d6fac0b10102cc292e9ece21f4c27b58b772b9855b108d1dbf20364", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:ae81e402ad3214f18e5896cca257215e9a8f78bd0e2b3c1e497c5145b6c51afe", "url:af0cbf0cbc4788a39678c8e44c3e6e1cc4ed290a52cddd329f467932b1775d7b", "url:fd9de32609ad6421ee3e49f8c9e665c35646ca211ec14d5e2ccd77981549c489"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 701.06
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour

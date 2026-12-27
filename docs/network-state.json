@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:19:22Z",
+  "generated_at": "2026-12-27T03:20:39Z",
   "monitor_generated_at": "2026-12-26T22:51:23.462416+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2186,
-    "published_longform": 766,
+    "published_total": 2187,
+    "published_longform": 767,
     "published_shorts": 1420,
-    "public_total": 2184,
-    "queued_longform": 237,
+    "public_total": 2185,
+    "queued_longform": 236,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 219,
-        "published_longform": 76,
+        "published_total": 220,
+        "published_longform": 77,
         "published_shorts": 143,
-        "thumbnail_pending": 218,
-        "public_total": 219,
-        "queued_longform": 26,
+        "thumbnail_pending": 219,
+        "public_total": 220,
+        "queued_longform": 25,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1152",
-        "title": "The Discipline of Remaining Steadfast: 1 Corinthians 16:13",
-        "format": "longform",
-        "youtube_video_id": "5qLJ3W2Vlfc",
-        "watch_url": "https://youtu.be/5qLJ3W2Vlfc",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T18:15:10Z"
-      },
-      "next_queued_longform": {
         "id": "1153",
         "title": "When the World Feels Stronger Than Your Faith: 1 John 5:4",
-        "words": 1786,
+        "format": "longform",
+        "youtube_video_id": "xknXOoqqKRU",
+        "watch_url": "https://youtu.be/xknXOoqqKRU",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T03:19:22Z"
+      },
+      "next_queued_longform": {
+        "id": "1154",
+        "title": "Courage to Obey When You Feel Unready: 1 Chronicles 28:10",
+        "words": 1092,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1153",
+      "slug": "when-the-world-feels-stronger-than-your-faith-1-john-5-4",
+      "file": "1153-when-the-world-feels-stronger-than-your-faith-1-john-5-4.md",
+      "title": "When the World Feels Stronger Than Your Faith: 1 John 5:4",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T03:19:22Z",
+      "youtube_video_id": "xknXOoqqKRU",
+      "watch_url": "https://youtu.be/xknXOoqqKRU",
+      "youtu_be_url": "https://youtu.be/xknXOoqqKRU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/xknXOoqqKRU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xknXOoqqKRU/hqdefault.jpg",
+      "thumb_text": "FAITH IS THE VICTORY",
+      "thumbnail_pending": true,
+      "duration_label": "11m 41s",
+      "words": 1786
+    },
     {
       "id": "1171",
       "slug": "joy-in-your-marriage-under-the-sun",
@@ -54103,19 +54127,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1153",
-        "slug": "when-the-world-feels-stronger-than-your-faith-1-john-5-4",
-        "file": "1153-when-the-world-feels-stronger-than-your-faith-1-john-5-4.md",
-        "title": "When the World Feels Stronger Than Your Faith: 1 John 5:4",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1786
       },
       {
         "id": "1154",
