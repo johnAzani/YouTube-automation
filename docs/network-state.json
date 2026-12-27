@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:04:19Z",
+  "generated_at": "2026-12-27T23:07:26Z",
   "monitor_generated_at": "2026-12-27T23:02:16.483407+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1420,
     "public_total": 2211,
     "queued_longform": 250,
-    "queued_shorts": 0,
+    "queued_shorts": 1,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -534,7 +534,7 @@
         "public_total": 205,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 1
       },
       "latest_video": {
         "id": "0771",
@@ -551,7 +551,12 @@
         "words": 1583,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-garden1samuel7v12",
+        "scripture": "1 Samuel 7:12",
+        "target_window_utc": "09:44",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -57007,7 +57012,19 @@
         "words": 1396
       }
     ],
-    "shorts": []
+    "shorts": [
+      {
+        "short": "short-garden1samuel7v12",
+        "file": "0000-short-garden1samuel7v12.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 7:12",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      }
+    ]
   },
   "automations": [
     {
