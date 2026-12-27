@@ -1,6 +1,6 @@
 ---
 id: 0690
-title: 'When Escape Seems Unlikely: 1 Samuel 19:12 | The Covenant Shield'
+title: "Blocked by Opposition: 1 Samuel 19:12 | The Covenant Shield"
 slug: when-escape-seems-unlikely-1-samuel-19-12-the-covenant-shield
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Escape Seems Unlikely: 1 Samuel 19:12 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Narrow Wall and the Closed House

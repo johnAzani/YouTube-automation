@@ -1,6 +1,6 @@
 ---
 id: 0689
-title: 'When You Need Shelter in a Hidden Place: Joshua 2:6'
+title: "Safe Under His Wing: Joshua 2:6 | The Covenant Shield"
 slug: when-you-need-shelter-in-a-hidden-place-joshua-2-6-the-covenant-shield
 status: approved
 channel: prayer8
@@ -76,6 +76,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need Shelter in a Hidden Place: Joshua 2:6"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Strong Tower of Unseen Providence

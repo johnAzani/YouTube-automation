@@ -1,6 +1,6 @@
 ---
 id: 0695
-title: "When Opposition Rises Against You: 2 Kings 19:32 | The Covenant Shield"
+title: "Protected Under the Shadow of God: 2 Kings 19:32 | The Covenant Shield"
 slug: when-hostility-surrounds-your-gate-2-kings-1932
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Opposition Rises Against You: 2 Kings 19:32 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Perimeter of the Almighty

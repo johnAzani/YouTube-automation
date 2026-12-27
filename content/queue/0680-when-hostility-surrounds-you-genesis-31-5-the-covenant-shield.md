@@ -1,6 +1,6 @@
 ---
 id: 0680
-title: 'When Hostility Surrounds You: Genesis 31:5 | The Covenant Shield'
+title: "Protected From Hostile Faces: Genesis 31:5 | The Covenant Shield"
 slug: when-hostility-surrounds-you-genesis-31-5-the-covenant-shield
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Hostility Surrounds You: Genesis 31:5 | The Covenant Shield"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Changing Countenance Around You
