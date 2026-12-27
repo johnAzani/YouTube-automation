@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:02:22Z",
+  "generated_at": "2026-12-27T18:02:51Z",
   "monitor_generated_at": "2026-12-27T14:32:50.482439+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2204,
-    "published_longform": 784,
+    "published_total": 2205,
+    "published_longform": 785,
     "published_shorts": 1420,
-    "public_total": 2202,
-    "queued_longform": 257,
+    "public_total": 2203,
+    "queued_longform": 256,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -285,28 +285,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 212,
-        "published_longform": 79,
+        "published_total": 213,
+        "published_longform": 80,
         "published_shorts": 133,
-        "thumbnail_pending": 212,
-        "public_total": 212,
-        "queued_longform": 25,
+        "thumbnail_pending": 213,
+        "public_total": 213,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1172",
-        "title": "Honest Provision for Your Home: Proverbs 27:27 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "rnZHC_iLm88",
-        "watch_url": "https://youtu.be/rnZHC_iLm88",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T12:25:10Z"
-      },
-      "next_queued_longform": {
         "id": "2067",
         "title": "Restoring Broken Ties in the Family: Genesis 33:4 | The Family Altar",
-        "words": 1838,
+        "format": "longform",
+        "youtube_video_id": "l0GDKAD2ti4",
+        "watch_url": "https://youtu.be/l0GDKAD2ti4",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T18:01:42Z"
+      },
+      "next_queued_longform": {
+        "id": "2068",
+        "title": "Tears That Fall Upon Your Pillow: Genesis 45:15 | The Family Altar",
+        "words": 1236,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2067",
+      "slug": "family-relationships-healing-genesis-33-4",
+      "file": "2067-family-relationships-healing-genesis-33-4.md",
+      "title": "Restoring Broken Ties in the Family: Genesis 33:4 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T18:01:42Z",
+      "youtube_video_id": "l0GDKAD2ti4",
+      "watch_url": "https://youtu.be/l0GDKAD2ti4",
+      "youtu_be_url": "https://youtu.be/l0GDKAD2ti4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/l0GDKAD2ti4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/l0GDKAD2ti4/hqdefault.jpg",
+      "thumb_text": "HEALING BROKEN BONDS",
+      "thumbnail_pending": true,
+      "duration_label": "12m 29s",
+      "words": 1838
+    },
     {
       "id": "2045",
       "slug": "when-you-grow-weary-supporting-others-acts-20-34",
@@ -55463,19 +55487,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1715
-      },
-      {
-        "id": "2067",
-        "slug": "family-relationships-healing-genesis-33-4",
-        "file": "2067-family-relationships-healing-genesis-33-4.md",
-        "title": "Restoring Broken Ties in the Family: Genesis 33:4 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1838
       },
       {
         "id": "2068",

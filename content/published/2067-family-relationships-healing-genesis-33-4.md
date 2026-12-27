@@ -2,7 +2,7 @@
 id: '2067'
 title: "Restoring Broken Ties in the Family: Genesis 33:4 | The Family Altar"
 slug: family-relationships-healing-genesis-33-4
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -77,6 +77,17 @@ originality:
   source_notes: true
 title_before: "When Brothers Meet Again: Genesis 33:4 | The Family Altar"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-27"
+published_at: "2026-12-27T18:01:42Z"
+youtube_video_id: "l0GDKAD2ti4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 749.37
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
