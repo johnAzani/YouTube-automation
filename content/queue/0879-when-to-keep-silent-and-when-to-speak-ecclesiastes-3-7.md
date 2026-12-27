@@ -1,6 +1,6 @@
 ---
 id: 0879
-title: 'When to Keep Silent and When to Speak: Ecclesiastes 3:7'
+title: "Knowing When to Speak: Ecclesiastes 3:7 | The Guided Path"
 slug: when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When to Keep Silent and When to Speak: Ecclesiastes 3:7"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Weight of an Unspoken Word

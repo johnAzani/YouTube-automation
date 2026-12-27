@@ -1,6 +1,6 @@
 ---
 id: 0874
-title: 'When You Need to Listen to Wise Counsel: Exodus 18:24'
+title: "Seeking God Before a Hard Choice: Exodus 18:24 | The Guided Path"
 slug: when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path
 status: approved
 channel: prayer10
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need to Listen to Wise Counsel: Exodus 18:24"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — Laying the Burden Before the Lord

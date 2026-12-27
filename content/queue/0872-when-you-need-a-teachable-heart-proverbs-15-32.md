@@ -1,6 +1,6 @@
 ---
 id: 0872
-title: "When Correction Stings Your Pride: Proverbs 15:32 | The Guided Path"
+title: "Accepting Hard Truths With Grace: Proverbs 15:32 | The Guided Path"
 slug: when-you-need-a-teachable-heart-proverbs-15-32
 status: approved
 channel: prayer10
@@ -74,8 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-title_before: "When You Need a Teachable Heart: Proverbs 15:32 | The Guided Path"
-queue_title_fixed_at: "2026-12-12"
+title_before: "When Correction Stings Your Pride: Proverbs 15:32 | The Guided Path"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — The Weight of Correction

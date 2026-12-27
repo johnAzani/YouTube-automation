@@ -1,6 +1,6 @@
 ---
 id: 0875
-title: 'When You Need to Ask Again Before Acting: 1 Samuel 23:4'
+title: "Seeking Guidance Before Taking Action: 1 Samuel 23:4 | The Guided Path"
 slug: when-you-need-to-ask-again-before-acting
 status: approved
 channel: prayer10
@@ -72,6 +72,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need to Ask Again Before Acting: 1 Samuel 23:4"
+queue_title_fixed_at: "2026-12-27"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
