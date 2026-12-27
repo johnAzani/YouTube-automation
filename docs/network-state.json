@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:14:02Z",
+  "generated_at": "2026-12-27T04:26:06Z",
   "monitor_generated_at": "2026-12-26T22:51:23.462416+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2189,
-    "published_longform": 769,
+    "published_total": 2190,
+    "published_longform": 770,
     "published_shorts": 1420,
-    "public_total": 2187,
-    "queued_longform": 238,
+    "public_total": 2188,
+    "queued_longform": 239,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -459,23 +459,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 211,
-        "published_longform": 67,
+        "published_total": 212,
+        "published_longform": 68,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 211,
-        "queued_longform": 21,
+        "public_total": 212,
+        "queued_longform": 22,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0675",
-        "title": "Courage When Man Stands Against You: Psalm 118:6 | The Covenant Shield",
+        "id": "0676",
+        "title": "Keeping Your Soul From Hidden Snares: Proverbs 22:5",
         "format": "longform",
-        "youtube_video_id": "N0u16gmhvwY",
-        "watch_url": "https://youtu.be/N0u16gmhvwY",
-        "published_on": "2026-12-26",
-        "published_at": "2026-12-26T20:06:01Z"
+        "youtube_video_id": "0CxRl3QXFzU",
+        "watch_url": "https://youtu.be/0CxRl3QXFzU",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T04:24:43Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -636,6 +636,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0676",
+      "slug": "keeping-your-soul-from-hidden-snares-proverbs-22-5-the-covenant-shield",
+      "file": "0676-keeping-your-soul-from-hidden-snares-proverbs-22-5-the-covenant-shield.md",
+      "title": "Keeping Your Soul From Hidden Snares: Proverbs 22:5",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T04:24:43Z",
+      "youtube_video_id": "0CxRl3QXFzU",
+      "watch_url": "https://youtu.be/0CxRl3QXFzU",
+      "youtu_be_url": "https://youtu.be/0CxRl3QXFzU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/0CxRl3QXFzU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/0CxRl3QXFzU/hqdefault.jpg",
+      "thumb_text": "FAR FROM THE THORNS",
+      "thumbnail_pending": false,
+      "duration_label": "11m 35s",
+      "words": 1764
+    },
     {
       "id": "0870",
       "slug": "when-you-should-stay-silent-proverbs-11-12",
@@ -53215,19 +53239,6 @@
         "words": 777
       },
       {
-        "id": "0676",
-        "slug": "keeping-your-soul-from-hidden-snares-proverbs-22-5-the-covenant-shield",
-        "file": "0676-keeping-your-soul-from-hidden-snares-proverbs-22-5-the-covenant-shield.md",
-        "title": "Keeping Your Soul From Hidden Snares: Proverbs 22:5",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1764
-      },
-      {
         "id": "0677",
         "slug": "finding-shelter-under-gods-wings-isaiah-31-5",
         "file": "0677-finding-shelter-under-gods-wings-isaiah-31-5.md",
@@ -53460,6 +53471,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1315
+      },
+      {
+        "id": "0695",
+        "slug": "when-hostility-surrounds-your-gate-2-kings-1932",
+        "file": "0695-when-hostility-surrounds-your-gate-2-kings-1932.md",
+        "title": "When Opposition Rises Against You: 2 Kings 19:32 | The Covenant Shield",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1243
+      },
+      {
+        "id": "0696",
+        "slug": "when-you-need-to-know-where-the-danger-lies-1-samuel-23-11-the-covenant-shield",
+        "file": "0696-when-you-need-to-know-where-the-danger-lies-1-samuel-23-11-the-covenant-shield.md",
+        "title": "When You Need to Know Where the Danger Lies: 1 Samuel 23:11",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 965
       },
       {
         "id": "0769",

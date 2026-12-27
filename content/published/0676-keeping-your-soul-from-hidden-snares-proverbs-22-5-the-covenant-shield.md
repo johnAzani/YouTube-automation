@@ -2,7 +2,7 @@
 id: '0676'
 title: 'Keeping Your Soul From Hidden Snares: Proverbs 22:5'
 slug: keeping-your-soul-from-hidden-snares-proverbs-22-5-the-covenant-shield
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T04:24:43Z"
+youtube_video_id: "0CxRl3QXFzU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:515ae5396f4a2276f742a0d59dbc173ca315f3b190a932357db266f63141de4b", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:66b3c2f39007bc657c4cac892171c7a406a94f139f34f540bcb5088b7b01a68c", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:c0c9a21d8cdc9062be082a03b8fbdd32c9a2f5b1f080dd28584936aa076f11c1", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:646530cc1ec167ef187127cebec69d55330a0eba60f724420e2ad16aa685ec94", "url:b3c51626367c75d6e1739a62fc0629b36daec36f0e67ef45217b49b397ed23b0", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522", "url:d9165ccf3aa9f91263ca23c784db16c77006f8d4c7bda9ed12d5c42d111b9787"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 695.2
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_15d1c48255f51823.mp4"
+thumbnail_backdrop_id: "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522"
 ---
 
 ## Scene 1 — The Strong Tower of the Keeper
