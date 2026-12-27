@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:52:45Z",
+  "generated_at": "2026-12-27T19:16:33Z",
   "monitor_generated_at": "2026-12-27T18:04:37.303919+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2206,
-    "published_longform": 786,
+    "published_total": 2207,
+    "published_longform": 787,
     "published_shorts": 1420,
-    "public_total": 2204,
-    "queued_longform": 255,
+    "public_total": 2205,
+    "queued_longform": 254,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 249,
-        "published_longform": 91,
+        "published_total": 250,
+        "published_longform": 92,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 248,
-        "queued_longform": 35,
+        "public_total": 249,
+        "queued_longform": 34,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "1118",
-        "title": "The Blessing of Fruitfulness at Sunrise: Genesis 28:3",
+        "id": "1120",
+        "title": "An Altar Before Dawn: Exodus 24:4 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "sO69Ml9B-dA",
-        "watch_url": "https://youtu.be/sO69Ml9B-dA",
+        "youtube_video_id": "hJoxPdX9VXM",
+        "watch_url": "https://youtu.be/hJoxPdX9VXM",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T10:23:55Z"
+        "published_at": "2026-12-27T19:15:01Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1120",
+      "slug": "an-altar-before-dawn-exodus-24-4",
+      "file": "1120-an-altar-before-dawn-exodus-24-4.md",
+      "title": "An Altar Before Dawn: Exodus 24:4 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T19:15:01Z",
+      "youtube_video_id": "hJoxPdX9VXM",
+      "watch_url": "https://youtu.be/hJoxPdX9VXM",
+      "youtu_be_url": "https://youtu.be/hJoxPdX9VXM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hJoxPdX9VXM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hJoxPdX9VXM/hqdefault.jpg",
+      "thumb_text": "AN ALTAR BEFORE DAWN",
+      "thumbnail_pending": false,
+      "duration_label": "9m 53s",
+      "words": 1543
+    },
     {
       "id": "0771",
       "slug": "finding-harmony-when-voices-differ-2-chronicles-5-13",
@@ -54614,19 +54638,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "1120",
-        "slug": "an-altar-before-dawn-exodus-24-4",
-        "file": "1120-an-altar-before-dawn-exodus-24-4.md",
-        "title": "An Altar Before Dawn: Exodus 24:4 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1543
       },
       {
         "id": "1121",

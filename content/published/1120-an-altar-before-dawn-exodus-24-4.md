@@ -2,7 +2,7 @@
 id: '1120'
 title: 'An Altar Before Dawn: Exodus 24:4 | The Morning Altar'
 slug: an-altar-before-dawn-exodus-24-4
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T19:15:01Z"
+youtube_video_id: "hJoxPdX9VXM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:05e5b304fb97108fd9963ba81abdbe2733845523ab9605ea461ddcd10769ed74", "sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:8121ca650376246bc75ec72792036d58ffab528a5df0e5b4dd32143acf79f47c", "sha256:f2c1439e2484860b2587789c235a6c1e095df815388f098cf65a133d3ad0f53b", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:b025cc518b657a69ccf0104012e11b35030aea3e38d3d93c16901800f39ee4f1", "url:de4094e5409168bcf1e9837cc16b2d5932b560177a8ecece54c730e97a33a086", "url:e6aa8aafd9ea5e27837fc6d7e0db90801b70c104a3d42a94e0c41f1ce20e7f5a", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 593.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f58982b4ae47197b.mp4"
+thumbnail_backdrop_id: "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47"
 ---
 
 ## Scene 1 — The First Light and the Early Rising
