@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:39:17Z",
+  "generated_at": "2026-12-27T09:40:04Z",
   "monitor_generated_at": "2026-12-27T06:04:43.333275+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1420,
     "public_total": 2191,
     "queued_longform": 255,
-    "queued_shorts": 9,
+    "queued_shorts": 6,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -471,7 +471,7 @@
         "public_total": 212,
         "queued_longform": 25,
         "queued_other": 8,
-        "queued_shorts": 3
+        "queued_shorts": 0
       },
       "latest_video": {
         "id": "0676",
@@ -488,12 +488,7 @@
         "words": 1090,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-shieldgenesis31v24",
-        "scripture": "Genesis 31:24",
-        "target_window_utc": "08:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -56608,39 +56603,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-shieldgenesis31v24",
-        "file": "0697-short-shieldgenesis31v24.yml",
-        "companion_longform_id": "0697",
-        "scripture": "Genesis 31:24",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shield1samuel19v2",
-        "file": "0698-short-shield1samuel19v2.yml",
-        "companion_longform_id": "0698",
-        "scripture": "1 Samuel 19:2",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-shieldjeremiah38v13",
-        "file": "0699-short-shieldjeremiah38v13.yml",
-        "companion_longform_id": "0699",
-        "scripture": "Jeremiah 38:13",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
-      },
       {
         "short": "short-gardendaniel2v23",
         "file": "0790-short-gardendaniel2v23.yml",
