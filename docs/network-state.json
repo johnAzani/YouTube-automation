@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:06:41Z",
+  "generated_at": "2026-12-27T18:52:45Z",
   "monitor_generated_at": "2026-12-27T18:04:37.303919+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2205,
-    "published_longform": 785,
+    "published_total": 2206,
+    "published_longform": 786,
     "published_shorts": 1420,
-    "public_total": 2203,
-    "queued_longform": 256,
+    "public_total": 2204,
+    "queued_longform": 255,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -527,28 +527,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 204,
-        "published_longform": 71,
+        "published_total": 205,
+        "published_longform": 72,
         "published_shorts": 133,
-        "thumbnail_pending": 204,
-        "public_total": 204,
-        "queued_longform": 24,
+        "thumbnail_pending": 205,
+        "public_total": 205,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0770",
-        "title": "When Song Rises After Deliverance: Exodus 15:21 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "H4BE9Y16GSA",
-        "watch_url": "https://youtu.be/H4BE9Y16GSA",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T10:57:32Z"
-      },
-      "next_queued_longform": {
         "id": "0771",
         "title": "Finding Harmony When Voices Differ: 2 Chronicles 5:13",
-        "words": 1297,
+        "format": "longform",
+        "youtube_video_id": "xRlHNM7ZiEw",
+        "watch_url": "https://youtu.be/xRlHNM7ZiEw",
+        "published_on": "2026-12-27",
+        "published_at": "2026-12-27T18:51:27Z"
+      },
+      "next_queued_longform": {
+        "id": "0772",
+        "title": "Finding Strength in the Assembly: Psalm 22:25 | The Praise Garden",
+        "words": 1583,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0771",
+      "slug": "finding-harmony-when-voices-differ-2-chronicles-5-13",
+      "file": "0771-finding-harmony-when-voices-differ-2-chronicles-5-13.md",
+      "title": "Finding Harmony When Voices Differ: 2 Chronicles 5:13",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T18:51:27Z",
+      "youtube_video_id": "xRlHNM7ZiEw",
+      "watch_url": "https://youtu.be/xRlHNM7ZiEw",
+      "youtu_be_url": "https://youtu.be/xRlHNM7ZiEw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/xRlHNM7ZiEw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xRlHNM7ZiEw/hqdefault.jpg",
+      "thumb_text": "ONE SOUND OF THANKS",
+      "thumbnail_pending": true,
+      "duration_label": "8m 05s",
+      "words": 1297
+    },
     {
       "id": "2067",
       "slug": "family-relationships-healing-genesis-33-4",
@@ -53888,19 +53912,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1574
-      },
-      {
-        "id": "0771",
-        "slug": "finding-harmony-when-voices-differ-2-chronicles-5-13",
-        "file": "0771-finding-harmony-when-voices-differ-2-chronicles-5-13.md",
-        "title": "Finding Harmony When Voices Differ: 2 Chronicles 5:13",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1297
       },
       {
         "id": "0772",

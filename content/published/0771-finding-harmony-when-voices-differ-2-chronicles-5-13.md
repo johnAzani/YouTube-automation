@@ -2,7 +2,7 @@
 id: '0771'
 title: 'Finding Harmony When Voices Differ: 2 Chronicles 5:13'
 slug: finding-harmony-when-voices-differ-2-chronicles-5-13
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-27"
+published_at: "2026-12-27T18:51:27Z"
+youtube_video_id: "xRlHNM7ZiEw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:00133e553117d455070fb26c7ffb581592ac935b5ae308542c2b4e9e01ebf9da", "sha256:1642212ae8f0903b758d2a224e19f218d6f480b955e786a120bff449ccc5bfde", "sha256:2cb46704715dc384482f07ade1b6f2ab8f0cc0bedc75b426355b2d96dc671db4", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:88b7387b946d31fc6309427a805288e2d1cd704416a3bf7cc757a432fa8a2801", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "url:44896ada6a499b5cbe4bf7e0a2c3c4b951caed5c36f253d6e806d838cdffebed", "url:4a63bb27be10dc54e890b203f38d462e1c87c0ea1345d1d6ce6923996dfeb5b8", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:77b78ca703726a23946bc1fe2af336be7dcb29b5fbd75a85c058538d24faef8e", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7", "url:fd4a2adf33aa539622fc6f41580ca28d56cb339bab4d58a3463bb88482548745"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 485.44
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
