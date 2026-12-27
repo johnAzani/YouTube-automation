@@ -85,6 +85,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "photo:pixabay_4f5d54caa67a4a60.jpg"
 thumbnail_backdrop_id: "url:b5fa2a9b772ccb652584880b1e03f21523af608770c983d7b6730ed5d424fa5f"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Distance Between Us

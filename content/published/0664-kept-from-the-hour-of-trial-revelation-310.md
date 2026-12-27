@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-18"
 published_at: "2026-12-18T09:34:27Z"
 youtube_video_id: "FaI-bae_spg"
-metadata_revision: "retitle-pending"
+metadata_revision: "selar-seo-v1"
 longform_visual_fingerprints: ["sha256:1fb8eda3e84bb19006974b13629a805c82371c8596e5bce86ac1f601693dbc2a", "sha256:3274a847d3f2b5939726e064ebddf6d308c3d54d58b0b7bfe7b35bd275f779df", "sha256:53037a60f331a1296a8914b6d5dc3ca2e6f2a61cb0d05e65dc02a2a3e503d303", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:7bf2773dc689289d04f4969bddc60dda4b43ea0970c3f79594149fabb49aa4dd", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "url:1ec2d70f4a96d91c8dcef2deb2a2eabed3d7162d179063f93e3f70b9ba626e82", "url:3196008f18fb5b88bf7a11bd90facace0284dae88d6b8f4ab57fcbcebed802bf", "url:63c216d5979ab1b50268a90972ca076c91effa49a8e768fd4a30a9e5e6e7cad3", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7", "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"

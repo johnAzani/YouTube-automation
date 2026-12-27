@@ -84,7 +84,7 @@ narration_voice: "Charon"
 duration_seconds: 425.17
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-27T05:21:00Z"
+thumbnail_retry_after: "2027-01-03T06:04:13Z"
 thumbnail_retry_reason: "permission"
 title_before: "Finding Joy When Hearts Are Heavy: Psalm 135:3 | The Praise Garden"
 retitled_at: "2026-12-21"
