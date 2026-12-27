@@ -2,7 +2,7 @@
 id: 0678
 title: "Finding Safety From False Accusations: Psalm 7:1 | The Covenant Shield"
 slug: when-you-are-falsely-accused-psalm-7-1
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -79,6 +79,19 @@ originality:
   source_notes: true
 title_before: "When Your Name Is Slandered: Psalm 7:1 | The Covenant Shield"
 queue_title_fixed_at: "2026-12-19"
+published_on: "2026-12-27"
+published_at: "2026-12-27T21:24:57Z"
+youtube_video_id: "MKlU8bMPihA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:1bd4081e475d0506f0953e1dce05a8ec8fd5fcd2ce0375a95e5b8ec098de0e49", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:930c96920e1348eb52f2a894f15bc1eae54bbe59295ed83334d2a1a23d19c08f", "sha256:9876ab5453e30bd70bbba7dc49726533a4bb8d01e856475ce5bf9a95a67ca9fd", "url:5e9974e9d0da0cd5fa803cfda3417c69b38221afee14450193d40bee37d037b0", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:7d62a637c8782930fc7f36cca3fb21f1d2297a5e235575bfef779fab6b4cc2b6", "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 534.36
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f4b46c4033cf18f9.mp4"
+thumbnail_backdrop_id: "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD

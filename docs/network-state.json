@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:21:05Z",
+  "generated_at": "2026-12-27T21:26:16Z",
   "monitor_generated_at": "2026-12-27T20:32:15.105579+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2212,
-    "published_longform": 792,
+    "published_total": 2213,
+    "published_longform": 793,
     "published_shorts": 1420,
-    "public_total": 2210,
-    "queued_longform": 251,
+    "public_total": 2211,
+    "queued_longform": 250,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -464,23 +464,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 213,
-        "published_longform": 69,
+        "published_total": 214,
+        "published_longform": 70,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 213,
-        "queued_longform": 28,
+        "public_total": 214,
+        "queued_longform": 27,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0677",
-        "title": "Resting Safely Under God: Isaiah 31:5 | The Covenant Shield",
+        "id": "0678",
+        "title": "Finding Safety From False Accusations: Psalm 7:1 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "YIIuGLsYrvc",
-        "watch_url": "https://youtu.be/YIIuGLsYrvc",
+        "youtube_video_id": "MKlU8bMPihA",
+        "watch_url": "https://youtu.be/MKlU8bMPihA",
         "published_on": "2026-12-27",
-        "published_at": "2026-12-27T12:49:10Z"
+        "published_at": "2026-12-27T21:24:57Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -641,6 +641,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0678",
+      "slug": "when-you-are-falsely-accused-psalm-7-1",
+      "file": "0678-when-you-are-falsely-accused-psalm-7-1.md",
+      "title": "Finding Safety From False Accusations: Psalm 7:1 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-27",
+      "published_at": "2026-12-27T21:24:57Z",
+      "youtube_video_id": "MKlU8bMPihA",
+      "watch_url": "https://youtu.be/MKlU8bMPihA",
+      "youtu_be_url": "https://youtu.be/MKlU8bMPihA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/MKlU8bMPihA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/MKlU8bMPihA/hqdefault.jpg",
+      "thumb_text": "IN THEE I TRUST",
+      "thumbnail_pending": false,
+      "duration_label": "8m 54s",
+      "words": 1317
+    },
     {
       "id": "0872",
       "slug": "when-you-need-a-teachable-heart-proverbs-15-32",
@@ -53770,19 +53794,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0678",
-        "slug": "when-you-are-falsely-accused-psalm-7-1",
-        "file": "0678-when-you-are-falsely-accused-psalm-7-1.md",
-        "title": "Finding Safety From False Accusations: Psalm 7:1 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1317
       },
       {
         "id": "0679",
