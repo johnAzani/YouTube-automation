@@ -30,27 +30,6 @@
       "workflow": "gemini_brain.yml"
     },
     {
-      "late_minutes": 170,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-27T18:04:20+00:00",
-      "slot": "2026-12-27T15:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
-      "late_minutes": 162,
-      "name": "Produce video",
-      "ran_at": "2026-12-27T16:56:27+00:00",
-      "slot": "2026-12-27T14:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 160,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-27T18:03:07+00:00",
-      "slot": "2026-12-27T15:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
       "late_minutes": 156,
       "name": "automation-health",
       "ran_at": "2026-12-26T22:50:01+00:00",
@@ -72,13 +51,6 @@
       "workflow": "growth-autopilot.yml"
     },
     {
-      "late_minutes": 136,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-27T18:03:07+00:00",
-      "slot": "2026-12-27T15:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
-    },
-    {
       "late_minutes": 123,
       "name": "Weekly metrics snapshot",
       "ran_at": "2026-12-25T20:44:22+00:00",
@@ -86,15 +58,15 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-27T18:07:50.194006+00:00",
-  "last_run_at": "2026-12-27T18:06:48+00:00",
+  "generated_at": "2026-12-27T19:58:03.660861+00:00",
+  "last_run_at": "2026-12-27T19:57:27+00:00",
   "on_time": [
     {
-      "late_minutes": 99,
-      "name": "Autonomous Community Tab Automation",
-      "ran_at": "2026-12-23T20:53:51+00:00",
-      "slot": "2026-12-23T19:14:00+00:00",
-      "workflow": "community.yml"
+      "late_minutes": 35,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-27T19:49:37+00:00",
+      "slot": "2026-12-27T19:14:00+00:00",
+      "workflow": "comments.yml"
     },
     {
       "late_minutes": 91,
@@ -104,6 +76,20 @@
       "workflow": "growth-score.yml"
     },
     {
+      "late_minutes": 89,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-27T19:52:47+00:00",
+      "slot": "2026-12-27T18:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 70,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-27T19:57:03+00:00",
+      "slot": "2026-12-27T18:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
+    },
+    {
       "late_minutes": 102,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-27T06:34:45+00:00",
@@ -111,6 +97,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
