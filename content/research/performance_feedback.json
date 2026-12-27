@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T04:35:59.688030+00:00",
+  "generated_at": "2026-12-27T08:45:24.275095+00:00",
   "as_of": "2026-12-27",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 23,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 238,
+    "receipt_video_ids": 239,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 23,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 4,
+    "longform_too_young_or_undated": 5,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -98,7 +98,7 @@
         "avg_views": 65.0,
         "ratio": 0.867,
         "avg_apv": 191.1,
-        "loop_ratio": 1.427
+        "loop_ratio": 1.428
       },
       "ephesians": {
         "shorts": 1,
@@ -123,8 +123,8 @@
         "shorts": 2,
         "avg_views": 438.5,
         "ratio": 2.531,
-        "avg_apv": 55.1,
-        "loop_ratio": 0.829
+        "avg_apv": 54.9,
+        "loop_ratio": 0.828
       },
       "isaiah": {
         "shorts": 1,
@@ -178,15 +178,15 @@
         "shorts": 2,
         "avg_views": 438.5,
         "ratio": 2.531,
-        "avg_apv": 55.1,
-        "loop_ratio": 0.829
+        "avg_apv": 54.9,
+        "loop_ratio": 0.828
       },
       "peace_rest": {
         "shorts": 24,
         "avg_views": 83.3,
         "ratio": 0.789,
         "avg_apv": 93.3,
-        "loop_ratio": 1.085
+        "loop_ratio": 1.086
       }
     },
     "measured_with_apv": 8,
