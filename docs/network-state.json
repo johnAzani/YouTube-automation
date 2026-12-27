@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:16:33Z",
+  "generated_at": "2026-12-27T19:24:09Z",
   "monitor_generated_at": "2026-12-27T18:04:37.303919+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 787,
     "published_shorts": 1420,
     "public_total": 2205,
-    "queued_longform": 254,
+    "queued_longform": 256,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -164,7 +164,7 @@
         "published_shorts": 144,
         "thumbnail_pending": 0,
         "public_total": 230,
-        "queued_longform": 19,
+        "queued_longform": 21,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -56822,6 +56822,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1525
+      },
+      {
+        "id": "2350",
+        "slug": "when-the-midday-weight-is-too-much-to-carry-alone-galatians-6-2",
+        "file": "2350-when-the-midday-weight-is-too-much-to-carry-alone-galatians-6-2.md",
+        "title": "When the Midday Weight Is Too Much to Carry Alone: Galatians 6:2",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1148
+      },
+      {
+        "id": "2351",
+        "slug": "when-unseen-labor-goes-unnoticed-romans-16-6",
+        "file": "2351-when-unseen-labor-goes-unnoticed-romans-16-6.md",
+        "title": "When Unseen Labor Goes Unnoticed: Romans 16:6 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1575
       },
       {
         "id": "2352",
