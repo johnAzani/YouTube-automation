@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:15:34Z",
+  "generated_at": "2026-12-28T13:30:36Z",
   "monitor_generated_at": "2026-12-28T11:56:25.219430+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2229,
-    "published_longform": 809,
+    "published_total": 2230,
+    "published_longform": 810,
     "published_shorts": 1420,
-    "public_total": 2227,
-    "queued_longform": 234,
+    "public_total": 2228,
+    "queued_longform": 233,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 242,
-        "published_longform": 86,
+        "published_total": 243,
+        "published_longform": 87,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 241,
-        "queued_longform": 28,
+        "public_total": 242,
+        "queued_longform": 27,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1176",
-        "title": "When Trouble Presses Close: Psalm 9:9 | The Secret Place",
+        "id": "1177",
+        "title": "Sweet Meditation Before Sleep: Psalm 104:34 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "wPkrs0_en2c",
-        "watch_url": "https://youtu.be/wPkrs0_en2c",
+        "youtube_video_id": "Fyb9dZ84qMU",
+        "watch_url": "https://youtu.be/Fyb9dZ84qMU",
         "published_on": "2026-12-28",
-        "published_at": "2026-12-28T05:07:58Z"
+        "published_at": "2026-12-28T13:29:09Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1177",
+      "slug": "sweet-meditation-before-sleep-psalm-104-34",
+      "file": "1177-sweet-meditation-before-sleep-psalm-104-34.md",
+      "title": "Sweet Meditation Before Sleep: Psalm 104:34 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T13:29:09Z",
+      "youtube_video_id": "Fyb9dZ84qMU",
+      "watch_url": "https://youtu.be/Fyb9dZ84qMU",
+      "youtu_be_url": "https://youtu.be/Fyb9dZ84qMU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Fyb9dZ84qMU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Fyb9dZ84qMU/hqdefault.jpg",
+      "thumb_text": "MY HEART IS GLAD",
+      "thumbnail_pending": false,
+      "duration_label": "7m 10s",
+      "words": 1102
+    },
     {
       "id": "0873",
       "slug": "finding-direction-when-you-need-to-learn-his-ways-isaiah-23",
@@ -55190,19 +55214,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1177",
-        "slug": "sweet-meditation-before-sleep-psalm-104-34",
-        "file": "1177-sweet-meditation-before-sleep-psalm-104-34.md",
-        "title": "Sweet Meditation Before Sleep: Psalm 104:34 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1102
       },
       {
         "id": "1178",

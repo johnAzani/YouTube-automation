@@ -2,7 +2,7 @@
 id: '1177'
 title: 'Sweet Meditation Before Sleep: Psalm 104:34 | The Secret Place'
 slug: sweet-meditation-before-sleep-psalm-104-34
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T13:29:09Z"
+youtube_video_id: "Fyb9dZ84qMU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0c3f780e8f203567e16162a9c828aa51aa2fe5bf51158a1af3f5326dfdfeda3a", "sha256:2342a326409f9c6b478634c8e021bb2df0815a62f5ee0ab2fb95285de9531f18", "sha256:2ab07f71e095876feecdfe0a9f312593376f9933f9d8a5dfce719ecc66a458ef", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:bf7e197d50934d463f4d9316f6373a14118e71c0b41200c28e778d656aab27ad", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:4f3fce874876a15527dd631a8f3923dbdd77112bf88bc899af545744c3709379", "url:52b514388d831c1e99fb26389c610f5fe70082421ada3fae3db320deca02e480", "url:c52a690906df98f81bbbb5afe9368cf687af137fadeea3b06183ae1ffe0043a5", "url:e4389760c27aaf8150d0d247b6f70484287d4cf78adcf4b6217c358326a02454"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 430.08
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_c8264ef4d79113d2.jpg"
+thumbnail_backdrop_id: "url:c52a690906df98f81bbbb5afe9368cf687af137fadeea3b06183ae1ffe0043a5"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Threshold
