@@ -2,7 +2,7 @@
 id: '2070'
 title: 'Honouring Family Who Stayed Behind: Ruth 2:11 | The Family Altar'
 slug: honouring-family-who-stayed-behind-ruth-2-11
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T17:50:03Z"
+youtube_video_id: "WNy5Q6aYNIg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:3641025c4f161c8f011cc5062a03fed7ddb605c91de5f9f6d5ee376bd63fcaa1", "sha256:5a30412d6c2c1ba020e0102b7bba4f19174021e53c749ca27cc7d97f61e84b41", "sha256:66b3c2f39007bc657c4cac892171c7a406a94f139f34f540bcb5088b7b01a68c", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:451202abc9796f4002af6022ab19f2d89054d26ff0a5f6a44fa9fe3afb0cb1e4", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:b3c51626367c75d6e1739a62fc0629b36daec36f0e67ef45217b49b397ed23b0", "url:f6476f186d6b31a9136859463a9174e94cf8e45493c024d5f5f14bb0d29dc188"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 656.73
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
