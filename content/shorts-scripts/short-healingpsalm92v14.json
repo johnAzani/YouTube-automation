@@ -1,0 +1,279 @@
+{
+  "key": "short-healingpsalm92v14",
+  "channel": "prayer6",
+  "psalm": 92,
+  "title": [
+    "NEW YEAR PRAYER",
+    "PSALM 92:14 RESTORATION"
+  ],
+  "poster": [
+    "AS THIS YEAR TURNS",
+    "GOD RENEWS YOUR STRENGTH",
+    "FLOURISH IN EVERY SEASON",
+    "PSALM 92:14 PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil calm turquoise living water nature landscape",
+    "warm golden sanctuary rays glowing over peaceful water landscape",
+    "white dove in flight glowing golden light spiritual peace",
+    "tranquil turquoise mountain lake illuminated by warm sunset glow",
+    "warm light glowing gently through quiet sanctuary forest meadow",
+    "peaceful turquoise waters reflection twilight atmosphere"
+  ],
+  "scenes": [
+    {
+      "a": "As this year turns, your story continues.",
+      "img": "short-healingpsalm92v14-scene-01.jpg",
+      "kicker": "NEW YEAR TURNING",
+      "sub": "YOUR STORY CONTINUES IN GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You stand at the threshold of a new year, carrying both gratitude for what survived and quiet uncertainty ahead.",
+      "img": "short-healingpsalm92v14-scene-02.jpg",
+      "kicker": "NEW THRESHOLD",
+      "sub": "GRATITUDE AND HOPE AHEAD",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture promises in Psalm 92:14: They shall still bring forth fruit in old age; they shall be fat and flourishing;",
+      "img": "short-healingpsalm92v14-scene-03.jpg",
+      "kicker": "GOD'S PROMISE",
+      "sub": "STILL BRINGING FORTH FRUIT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, refresh this weary heart tonight. For every season past, we give thanks, and for every day ahead, we trust Your unfailing grace.",
+      "img": "short-healingpsalm92v14-scene-04.jpg",
+      "kicker": "PRAYER OF THANKS",
+      "sub": "TRUSTING GOD FOR DAYS AHEAD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Renew our strength where time has worn us down. Let life, peace, and spiritual abundance overflow in every room of our lives.",
+      "img": "short-healingpsalm92v14-scene-05.jpg",
+      "kicker": "RENEWAL & PEACE",
+      "sub": "ABUNDANCE IN EVERY SEASON",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Rest easy tonight, knowing that as this year turns, your story continues.",
+      "img": "short-healingpsalm92v14-scene-06.jpg",
+      "kicker": "REST IN GOD",
+      "sub": "YOUR STORY CONTINUES",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "As this year turns, your story continues."
+    ],
+    [
+      3,
+      10,
+      "You stand at the threshold of a new year, carrying both gratitude for what survived and quiet uncertainty ahead."
+    ],
+    [
+      10,
+      18,
+      "Scripture promises in Psalm 92:14: They shall still bring forth fruit in old age; they shall be fat and flourishing;"
+    ],
+    [
+      18,
+      27,
+      "Lord, refresh this weary heart tonight. For every season past, we give thanks, and for every day ahead, we trust Your unfailing grace."
+    ],
+    [
+      27,
+      37,
+      "Renew our strength where time has worn us down. Let life, peace, and spiritual abundance overflow in every room of our lives."
+    ],
+    [
+      37,
+      46,
+      "Amen. Rest easy tonight, knowing that as this year turns, your story continues."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "AS THIS YEAR TURNS,",
+        "YOUR STORY CONTINUES."
+      ],
+      [
+        "YEAR",
+        "CONTINUES"
+      ],
+      "PSALM 92 : 14"
+    ],
+    [
+      3,
+      10,
+      [
+        "YOU STAND AT THE THRESHOLD",
+        "OF A NEW YEAR,",
+        "CARRYING GRATITUDE AND TRUST."
+      ],
+      [
+        "THRESHOLD",
+        "NEW",
+        "YEAR"
+      ],
+      "PSALM 92 : 14"
+    ],
+    [
+      10,
+      18,
+      [
+        "THEY SHALL STILL BRING FORTH",
+        "FRUIT IN OLD AGE;",
+        "FAT AND FLOURISHING."
+      ],
+      [
+        "FRUIT",
+        "FLOURISHING"
+      ],
+      "PSALM 92 : 14"
+    ],
+    [
+      18,
+      27,
+      [
+        "LORD, REFRESH THIS WEARY HEART.",
+        "FOR EVERY SEASON PAST,",
+        "WE GIVE THANKS."
+      ],
+      [
+        "REFRESH",
+        "THANKS"
+      ],
+      "PSALM 92 : 14"
+    ],
+    [
+      27,
+      37,
+      [
+        "RENEW OUR STRENGTH TODAY.",
+        "LET LIFE, PEACE, AND ABUNDANCE",
+        "OVERFLOW IN EVERY ROOM."
+      ],
+      [
+        "RENEW",
+        "PEACE",
+        "ABUNDANCE"
+      ],
+      "PSALM 92 : 14"
+    ],
+    [
+      37,
+      46,
+      [
+        "AMEN. REST EASY TONIGHT,",
+        "AS THIS YEAR TURNS,",
+        "YOUR STORY CONTINUES."
+      ],
+      [
+        "AMEN",
+        "REST",
+        "STORY"
+      ],
+      "PSALM 92 : 14"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "As this year turns, your story continues.",
+      "kind": "phrase",
+      "words": [
+        "STORY",
+        "CONTINUES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You stand at the threshold of a new year, carrying both gratitude for what survived and quiet uncertainty ahead.",
+      "kind": "phrase",
+      "words": [
+        "THRESHOLD",
+        "GRATITUDE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture promises in Psalm 92:14: They shall still bring forth fruit in old age; they shall be fat and flourishing;",
+      "kind": "phrase",
+      "words": [
+        "FRUIT",
+        "FLOURISHING"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, refresh this weary heart tonight. For every season past, we give thanks, and for every day ahead, we trust Your unfailing grace.",
+      "kind": "phrase",
+      "words": [
+        "REFRESH",
+        "GRACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Renew our strength where time has worn us down. Let life, peace, and spiritual abundance overflow in every room of our lives.",
+      "kind": "phrase",
+      "words": [
+        "RENEW",
+        "ABUNDANCE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Rest easy tonight, knowing that as this year turns, your story continues.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "CONTINUES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 92:14",
+  "scripture_translation": "kjv"
+}
