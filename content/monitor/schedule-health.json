@@ -44,17 +44,17 @@
       "workflow": "channel-analytics.yml"
     },
     {
-      "late_minutes": 163,
+      "late_minutes": 146,
       "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-28T09:57:15+00:00",
-      "slot": "2026-12-28T07:14:00+00:00",
+      "ran_at": "2026-12-28T17:40:13+00:00",
+      "slot": "2026-12-28T15:14:00+00:00",
       "workflow": "comments.yml"
     },
     {
-      "late_minutes": 134,
+      "late_minutes": 144,
       "name": "Produce video",
-      "ran_at": "2026-12-28T12:28:02+00:00",
-      "slot": "2026-12-28T10:14:00+00:00",
+      "ran_at": "2026-12-28T16:38:08+00:00",
+      "slot": "2026-12-28T14:14:00+00:00",
       "workflow": "produce.yml"
     },
     {
@@ -63,10 +63,17 @@
       "ran_at": "2026-12-25T20:44:22+00:00",
       "slot": "2026-12-25T18:41:00+00:00",
       "workflow": "metrics.yml"
+    },
+    {
+      "late_minutes": 120,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-28T17:47:58+00:00",
+      "slot": "2026-12-28T15:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-28T12:59:32.324900+00:00",
-  "last_run_at": "2026-12-28T12:58:35+00:00",
+  "generated_at": "2026-12-28T17:49:16.024181+00:00",
+  "last_run_at": "2026-12-28T17:47:58+00:00",
   "on_time": [
     {
       "late_minutes": 17,
@@ -90,13 +97,6 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 11,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-28T12:58:35+00:00",
-      "slot": "2026-12-28T12:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
-    },
-    {
       "late_minutes": 92,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-28T06:24:25+00:00",
@@ -104,6 +104,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
