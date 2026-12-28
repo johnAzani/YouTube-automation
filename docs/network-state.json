@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:38:05Z",
+  "generated_at": "2026-12-28T14:19:17Z",
   "monitor_generated_at": "2026-12-28T11:56:25.219430+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2231,
-    "published_longform": 811,
+    "published_total": 2232,
+    "published_longform": 812,
     "published_shorts": 1420,
-    "public_total": 2229,
-    "queued_longform": 232,
+    "public_total": 2230,
+    "queued_longform": 231,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 251,
-        "published_longform": 93,
+        "published_total": 252,
+        "published_longform": 94,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 250,
-        "queued_longform": 33,
+        "public_total": 251,
+        "queued_longform": 32,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1121",
-        "title": "Morning Worship As The Dew Falls: Deuteronomy 32:2 | The Morning Altar",
+        "id": "1122",
+        "title": "When You Need Help Early: Psalm 141:1 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "giWbhtFIu-g",
-        "watch_url": "https://youtu.be/giWbhtFIu-g",
+        "youtube_video_id": "UVFihWqQszQ",
+        "watch_url": "https://youtu.be/UVFihWqQszQ",
         "published_on": "2026-12-28",
-        "published_at": "2026-12-28T03:41:46Z"
+        "published_at": "2026-12-28T14:17:42Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1122",
+      "slug": "when-distress-meets-the-throne-psalm-141-1",
+      "file": "1122-when-distress-meets-the-throne-psalm-141-1.md",
+      "title": "When You Need Help Early: Psalm 141:1 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T14:17:42Z",
+      "youtube_video_id": "UVFihWqQszQ",
+      "watch_url": "https://youtu.be/UVFihWqQszQ",
+      "youtu_be_url": "https://youtu.be/UVFihWqQszQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/UVFihWqQszQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UVFihWqQszQ/hqdefault.jpg",
+      "thumb_text": "MAKE HASTE UNTO ME",
+      "thumbnail_pending": false,
+      "duration_label": "12m 00s",
+      "words": 1808
+    },
     {
       "id": "2096",
       "slug": "when-you-carry-a-weight-no-one-sees-romans-12-15",
@@ -55173,19 +55197,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "1122",
-        "slug": "when-distress-meets-the-throne-psalm-141-1",
-        "file": "1122-when-distress-meets-the-throne-psalm-141-1.md",
-        "title": "When You Need Help Early: Psalm 141:1 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1808
       },
       {
         "id": "1123",

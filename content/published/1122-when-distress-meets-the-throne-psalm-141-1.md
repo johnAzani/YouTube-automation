@@ -2,7 +2,7 @@
 id: '1122'
 title: "When You Need Help Early: Psalm 141:1 | The Morning Altar"
 slug: when-distress-meets-the-throne-psalm-141-1
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T14:17:42Z"
+youtube_video_id: "UVFihWqQszQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:6170d0164991b63d615d303a37c4a1fc11bac880b20f72e85731894b3c4a89a1", "sha256:68f516e728a41d4ceec161ea1daa8724cbc410c057858ec7ee1622ac33c759fa", "sha256:c95149c5094095aa004d2feb644aefe759632737fef4d68d321b4790d1108d20", "sha256:d6c41863783fbf206fb063d2511162457ee51c80d3382d05dfa57c4a8645125f", "url:1ad648e7d0d654bc6768a1f2e92bccbc9b282946391db8daeecf552fbba81ddb", "url:23968d837f9f1f70ced41039e0e5ce03e3157e1b97fbbf0b1448919daf979547", "url:552f845f4ac90feeead2ee6a6a1d2377944f81cd223b37f5d7f7b00436909f14", "url:881187605dc5669a6a1061af53a2bd443dc09d252f48d368b24250f6766b6289", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 719.86
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7cbbb55a4af11c31.mp4"
+thumbnail_backdrop_id: "url:552f845f4ac90feeead2ee6a6a1d2377944f81cd223b37f5d7f7b00436909f14"
 ---
 
 ## Scene 1 — The Early Cry and the First Light
