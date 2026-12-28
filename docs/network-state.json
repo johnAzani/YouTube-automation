@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:25:00Z",
+  "generated_at": "2026-12-28T21:27:40Z",
   "monitor_generated_at": "2026-12-28T17:53:50.073274+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2236,
-    "published_longform": 816,
+    "published_total": 2237,
+    "published_longform": 817,
     "published_shorts": 1420,
-    "public_total": 2234,
-    "queued_longform": 227,
+    "public_total": 2235,
+    "queued_longform": 226,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 243,
-        "published_longform": 87,
+        "published_total": 244,
+        "published_longform": 88,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 242,
-        "queued_longform": 27,
+        "public_total": 243,
+        "queued_longform": 26,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1177",
-        "title": "Sweet Meditation Before Sleep: Psalm 104:34 | The Secret Place",
+        "id": "1178",
+        "title": "Resting in the Presence of the Lord: Psalm 73:28 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "Fyb9dZ84qMU",
-        "watch_url": "https://youtu.be/Fyb9dZ84qMU",
+        "youtube_video_id": "JE92Pe4ZkaU",
+        "watch_url": "https://youtu.be/JE92Pe4ZkaU",
         "published_on": "2026-12-28",
-        "published_at": "2026-12-28T13:29:09Z"
+        "published_at": "2026-12-28T21:26:22Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1178",
+      "slug": "when-you-feel-distant-from-god-psalm-73-28",
+      "file": "1178-when-you-feel-distant-from-god-psalm-73-28.md",
+      "title": "Resting in the Presence of the Lord: Psalm 73:28 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T21:26:22Z",
+      "youtube_video_id": "JE92Pe4ZkaU",
+      "watch_url": "https://youtu.be/JE92Pe4ZkaU",
+      "youtu_be_url": "https://youtu.be/JE92Pe4ZkaU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/JE92Pe4ZkaU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JE92Pe4ZkaU/hqdefault.jpg",
+      "thumb_text": "DRAW NEAR TO GOD",
+      "thumbnail_pending": false,
+      "duration_label": "6m 38s",
+      "words": 1114
+    },
     {
       "id": "2104",
       "slug": "grace-at-the-harvest-table-ruth-2-14",
@@ -55345,19 +55369,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1178",
-        "slug": "when-you-feel-distant-from-god-psalm-73-28",
-        "file": "1178-when-you-feel-distant-from-god-psalm-73-28.md",
-        "title": "Resting in the Presence of the Lord: Psalm 73:28 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1114
       },
       {
         "id": "2001",

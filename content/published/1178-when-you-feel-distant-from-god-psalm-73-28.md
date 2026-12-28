@@ -2,7 +2,7 @@
 id: '1178'
 title: "Resting in the Presence of the Lord: Psalm 73:28 | The Secret Place"
 slug: when-you-feel-distant-from-god-psalm-73-28
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T21:26:22Z"
+youtube_video_id: "JE92Pe4ZkaU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:71cacaca163be55bc31c1fa1014cd5c5ad121317143464e62c4bb5e6444c32c9", "sha256:77b25d75f0d1eef964239e6a2ed85827b37f67dd38459796857dd8a0b596eefc", "sha256:b4dd18b861aa0b201e7613891716fd1977e6fb3aec71ace4121be2cc2bd3e4f2", "sha256:c398ed063aba43d237b2f2aa32f1604a01e0fa92aa9f21d69c517df44c086585", "sha256:da0099e83d8fe4b9542567bed5fa850a8858211e8a0a6361565221ff34e9cca7", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:366406029b3b6d53b5cfc4f7c8a1e891b80e4c3723e07356fa9caeb0b2d45287", "url:4aad3cdc024a9968027ff6bf0e299034ea1cb961a93f1eaa9e5f9ba581f55742", "url:4b2d87cd1b16241d952962d595393c59eb3ab8dd76a1f44540001e1a3473b909", "url:d06eb04939cdd679e2f96cbb4b8634fdc4e6c50557960903853a2658afe578f1", "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 398.2
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_ddaa6fda7b70c7e5.mp4"
+thumbnail_backdrop_id: "url:4b2d87cd1b16241d952962d595393c59eb3ab8dd76a1f44540001e1a3473b909"
 ---
 
 ## Scene 1 — The Quiet Approach
