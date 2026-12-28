@@ -2,7 +2,7 @@
 id: 0679
 title: "Safe in His Hands When Shut In: Genesis 7:16 | The Covenant Shield"
 slug: when-god-closes-a-door-for-protection-genesis-7-16
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When God Closes a Door for Your Protection: Genesis 7:16"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-28"
+published_at: "2026-12-28T02:27:21Z"
+youtube_video_id: "KFnzLD_cI2w"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:53037a60f331a1296a8914b6d5dc3ca2e6f2a61cb0d05e65dc02a2a3e503d303", "sha256:5a57f7279bc266099f6d71f66bac58cee091f46ba85213ef1a1588c931518a46", "sha256:ae2641bc74e16f5a7482a5e422dbb9cf51d2d92ecfc9e4bab06746790d8d80bf", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "url:1386027551da64c95234a63e2202a1846cf996edef41fecfbf9b4beb7cc2ee5c", "url:434af9a8c989b71be4061043a9411aaca2569e64bfd230e969a7dd006b207e1d", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 423.61
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1cd03bafb5bd1704.mp4"
+thumbnail_backdrop_id: "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
