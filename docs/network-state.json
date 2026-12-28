@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:43:04Z",
+  "generated_at": "2026-12-28T03:47:33Z",
   "monitor_generated_at": "2026-12-28T01:24:32.347747+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2218,
-    "published_longform": 798,
+    "published_total": 2219,
+    "published_longform": 799,
     "published_shorts": 1420,
-    "public_total": 2216,
-    "queued_longform": 245,
+    "public_total": 2217,
+    "queued_longform": 244,
     "queued_shorts": 9,
     "automations_ok": 11,
     "automations_total": 15,
@@ -562,28 +562,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
-        "published_longform": 72,
+        "published_total": 206,
+        "published_longform": 73,
         "published_shorts": 133,
-        "thumbnail_pending": 205,
-        "public_total": 205,
-        "queued_longform": 23,
+        "thumbnail_pending": 206,
+        "public_total": 206,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0771",
-        "title": "Finding Harmony When Voices Differ: 2 Chronicles 5:13",
-        "format": "longform",
-        "youtube_video_id": "xRlHNM7ZiEw",
-        "watch_url": "https://youtu.be/xRlHNM7ZiEw",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T18:51:27Z"
-      },
-      "next_queued_longform": {
         "id": "0772",
         "title": "Finding Strength in the Assembly: Psalm 22:25 | The Praise Garden",
-        "words": 1583,
+        "format": "longform",
+        "youtube_video_id": "rEoH9QRk1As",
+        "watch_url": "https://youtu.be/rEoH9QRk1As",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T03:46:04Z"
+      },
+      "next_queued_longform": {
+        "id": "0773",
+        "title": "Thanks Among Many People: Psalm 35:18 | The Praise Garden",
+        "words": 1260,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0772",
+      "slug": "finding-strength-in-the-assembly-psalm-22-25",
+      "file": "0772-finding-strength-in-the-assembly-psalm-22-25.md",
+      "title": "Finding Strength in the Assembly: Psalm 22:25 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T03:46:04Z",
+      "youtube_video_id": "rEoH9QRk1As",
+      "watch_url": "https://youtu.be/rEoH9QRk1As",
+      "youtu_be_url": "https://youtu.be/rEoH9QRk1As",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/rEoH9QRk1As/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rEoH9QRk1As/hqdefault.jpg",
+      "thumb_text": "PRAISE TOGETHER",
+      "thumbnail_pending": true,
+      "duration_label": "10m 07s",
+      "words": 1583
+    },
     {
       "id": "1121",
       "slug": "morning-worship-as-the-dew-falls-deuteronomy-32-2",
@@ -54219,19 +54243,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1574
-      },
-      {
-        "id": "0772",
-        "slug": "finding-strength-in-the-assembly-psalm-22-25",
-        "file": "0772-finding-strength-in-the-assembly-psalm-22-25.md",
-        "title": "Finding Strength in the Assembly: Psalm 22:25 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1583
       },
       {
         "id": "0773",

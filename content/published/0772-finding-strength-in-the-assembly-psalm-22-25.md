@@ -2,7 +2,7 @@
 id: '0772'
 title: 'Finding Strength in the Assembly: Psalm 22:25 | The Praise Garden'
 slug: finding-strength-in-the-assembly-psalm-22-25
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T03:46:04Z"
+youtube_video_id: "rEoH9QRk1As"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:33ee723e82cb131a987f0119c8314f325e2cdfd03f284fa133f599de6d4810d7", "sha256:50cbf88b48729cedddef80230105a833a0d840d77701310208d49b0ae63234db", "sha256:9735fcbd8aa26396c8a52be4af54d421a0242546615dd7e33832e7377537586b", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:7fc74c2c7155f6fc51ee5a330acb2f3c7ea2a90bf144bc5da3221fc28d63b1c7", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:c59e2a1b418d2acf56744c7d4475b501d47d2a7fb5ab9a4264e913315f0cfc71", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:d3851f4bc1227ffba8b2d6d25b81506c23fe2f3adc790ea354502d136b4491a8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 606.82
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
