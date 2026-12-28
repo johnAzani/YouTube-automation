@@ -2,7 +2,7 @@
 id: '2103'
 title: 'The Forgotten Sheaf and God''s Bounty: Deuteronomy 24:19'
 slug: the-forgotten-sheaf-and-gods-bounty-deuteronomy-24-19
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T11:20:12Z"
+youtube_video_id: "2l8kU9rt4Vs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:53037a60f331a1296a8914b6d5dc3ca2e6f2a61cb0d05e65dc02a2a3e503d303", "sha256:6f5c1b5b12b797253c0bf64df3c2d3922a383264bf8e98f82f07dc98557274ca", "sha256:87bd2047aa83d25d226519d3b35069a6e767a25af2b9f00090f3ec330dc4a57e", "sha256:9875c1dcc3b51ac93c33f2d6e17a96ed2121fbf498abd642e00183511a9c030c", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:ccad712cde3f342af1685e23a8d576ac48bad6b673d126fa77f26cca13cfbc01", "url:1934dd8a0de5f75f1404e55bdf357df5e87ebf27d3bb936523b470fa4031bc5e", "url:8365e0db27e02d5ce54c01d5a3a5396407c3404b3d89533c2d97765510dbb279", "url:9ea9f88c5ff784264892302f0d166893b1af4d7a50b73dd1035124a2378aca52", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:ddd88416d46edcd72eb7ea922b1d23ef65991b82e57717c99a37f66cf26c61bc", "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 514.29
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1cd03bafb5bd1704.mp4"
+thumbnail_backdrop_id: "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

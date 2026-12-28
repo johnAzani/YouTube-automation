@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:15:14Z",
+  "generated_at": "2026-12-28T11:21:29Z",
   "monitor_generated_at": "2026-12-28T06:26:50.252937+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2223,
-    "published_longform": 803,
+    "published_total": 2224,
+    "published_longform": 804,
     "published_shorts": 1420,
-    "public_total": 2221,
-    "queued_longform": 240,
+    "public_total": 2222,
+    "queued_longform": 239,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -436,28 +436,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 218,
-        "published_longform": 77,
+        "published_total": 219,
+        "published_longform": 78,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 218,
-        "queued_longform": 23,
+        "public_total": 219,
+        "queued_longform": 22,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2102",
-        "title": "A Heart Open to the Needy: Leviticus 19:10 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "6WVqYnG_rV8",
-        "watch_url": "https://youtu.be/6WVqYnG_rV8",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T04:38:44Z"
-      },
-      "next_queued_longform": {
         "id": "2103",
         "title": "The Forgotten Sheaf and God's Bounty: Deuteronomy 24:19",
-        "words": 1233,
+        "format": "longform",
+        "youtube_video_id": "2l8kU9rt4Vs",
+        "watch_url": "https://youtu.be/2l8kU9rt4Vs",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T11:20:12Z"
+      },
+      "next_queued_longform": {
+        "id": "2104",
+        "title": "Grace at the Harvest Table: Ruth 2:14 | The Provision Table",
+        "words": 1281,
         "status": "approved"
       },
       "next_queued_short": {
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2103",
+      "slug": "the-forgotten-sheaf-and-gods-bounty-deuteronomy-24-19",
+      "file": "2103-the-forgotten-sheaf-and-gods-bounty-deuteronomy-24-19.md",
+      "title": "The Forgotten Sheaf and God's Bounty: Deuteronomy 24:19",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T11:20:12Z",
+      "youtube_video_id": "2l8kU9rt4Vs",
+      "watch_url": "https://youtu.be/2l8kU9rt4Vs",
+      "youtu_be_url": "https://youtu.be/2l8kU9rt4Vs",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/2l8kU9rt4Vs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/2l8kU9rt4Vs/hqdefault.jpg",
+      "thumb_text": "THE FORGOTTEN SHEAF",
+      "thumbnail_pending": false,
+      "duration_label": "8m 34s",
+      "words": 1233
+    },
     {
       "id": "2053",
       "slug": "when-you-need-to-know-gods-next-step",
@@ -56073,19 +56097,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1746
-      },
-      {
-        "id": "2103",
-        "slug": "the-forgotten-sheaf-and-gods-bounty-deuteronomy-24-19",
-        "file": "2103-the-forgotten-sheaf-and-gods-bounty-deuteronomy-24-19.md",
-        "title": "The Forgotten Sheaf and God's Bounty: Deuteronomy 24:19",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1233
       },
       {
         "id": "2104",
