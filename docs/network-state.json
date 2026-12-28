@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:33:04Z",
+  "generated_at": "2026-12-28T01:33:45Z",
   "monitor_generated_at": "2026-12-28T01:24:32.347747+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1420,
     "public_total": 2211,
     "queued_longform": 250,
-    "queued_shorts": 3,
+    "queued_shorts": 4,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -108,7 +108,7 @@
         "public_total": 249,
         "queued_longform": 34,
         "queued_other": 0,
-        "queued_shorts": 0
+        "queued_shorts": 1
       },
       "latest_video": {
         "id": "1120",
@@ -125,7 +125,12 @@
         "words": 780,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-morningrevelation21v5",
+        "scripture": "Revelation 21:5",
+        "target_window_utc": "06:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -57044,6 +57049,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
+      },
+      {
+        "short": "short-morningrevelation21v5",
+        "file": "0000-short-morningrevelation21v5.yml",
+        "companion_longform_id": "",
+        "scripture": "Revelation 21:5",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
       },
       {
         "short": "short-psalm31v15",
