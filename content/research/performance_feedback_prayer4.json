@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T08:48:33.622398+00:00",
-  "as_of": "2026-12-27",
+  "generated_at": "2026-12-28T03:54:05.795145+00:00",
+  "as_of": "2026-12-28",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 23,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 220,
+    "receipt_video_ids": 223,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 23,
     "longform_missing_view_count": 0,
@@ -18,7 +18,15 @@
   "themes": [
     {
       "theme": "midnight_vigil",
-      "videos": 18,
+      "videos": 17,
+      "measured_videos": 0,
+      "avg_score": 0.0,
+      "avg_engagement": 0.0,
+      "top_scripture": ""
+    },
+    {
+      "theme": "general_prayer",
+      "videos": 4,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -27,14 +35,6 @@
     {
       "theme": "light_courage",
       "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "general_prayer",
-      "videos": 3,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -53,101 +53,101 @@
     "measured_shorts": 27,
     "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 140.6,
-    "median_views": 90,
-    "total_views": 3797,
+    "avg_views": 141.4,
+    "median_views": 91,
+    "total_views": 3819,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 1,
         "avg_views": 86.0,
-        "ratio": 0.871
+        "ratio": 0.869
       },
       "1 corinthians": {
         "shorts": 1,
         "avg_views": 224.0,
-        "ratio": 1.198
+        "ratio": 1.195
       },
       "1 john": {
         "shorts": 1,
         "avg_views": 142.0,
-        "ratio": 1.003
+        "ratio": 1.001
       },
       "1 kings": {
         "shorts": 3,
         "avg_views": 345.3,
-        "ratio": 1.873
+        "ratio": 1.865
       },
       "1 samuel": {
         "shorts": 3,
-        "avg_views": 96.7,
-        "ratio": 0.812
+        "avg_views": 97.0,
+        "ratio": 0.811
       },
       "1 thessalonians": {
         "shorts": 2,
         "avg_views": 76.5,
-        "ratio": 0.772
+        "ratio": 0.77
       },
       "1 timothy": {
         "shorts": 1,
         "avg_views": 44.0,
-        "ratio": 0.771
+        "ratio": 0.77
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 54.0,
-        "ratio": 0.795
+        "ratio": 0.794
       },
       "2 timothy": {
         "shorts": 1,
         "avg_views": 349.0,
-        "ratio": 1.494
+        "ratio": 1.489
       },
       "acts": {
         "shorts": 1,
         "avg_views": 246.0,
-        "ratio": 1.25
+        "ratio": 1.246
       },
       "exodus": {
         "shorts": 3,
-        "avg_views": 63.3,
+        "avg_views": 63.7,
         "ratio": 0.67
       },
       "genesis": {
         "shorts": 2,
         "avg_views": 195.5,
-        "ratio": 1.195
+        "ratio": 1.191
       },
       "isaiah": {
         "shorts": 1,
-        "avg_views": 49.0,
-        "ratio": 0.783
+        "avg_views": 48.0,
+        "ratio": 0.78
       },
       "jeremiah": {
         "shorts": 1,
         "avg_views": 230.0,
-        "ratio": 1.212
+        "ratio": 1.209
       },
       "john": {
         "shorts": 2,
         "avg_views": 83.0,
-        "ratio": 0.795
+        "ratio": 0.793
       },
       "judges": {
         "shorts": 2,
-        "avg_views": 54.5,
-        "ratio": 0.694
+        "avg_views": 56.0,
+        "ratio": 0.698
       },
       "luke": {
         "shorts": 1,
-        "avg_views": 38.0,
-        "ratio": 0.757
+        "avg_views": 56.0,
+        "ratio": 0.799
       }
     },
     "by_theme": {
       "midnight_vigil": {
         "shorts": 27,
-        "avg_views": 140.6,
+        "avg_views": 141.4,
         "ratio": 1.0
       }
     },
@@ -167,13 +167,13 @@
       "opened": "2026-12-15",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-23",
+      "counted_through": "2026-12-24",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 13,
-      "without_views": 21,
+      "without_videos": 14,
+      "without_views": 23,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 13 without it drew 21, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 14 without it drew 23, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
