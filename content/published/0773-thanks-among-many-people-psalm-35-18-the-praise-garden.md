@@ -2,7 +2,7 @@
 id: '0773'
 title: 'Thanks Among Many People: Psalm 35:18 | The Praise Garden'
 slug: thanks-among-many-people-psalm-35-18-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T11:56:59Z"
+youtube_video_id: "74ew2PsrMWo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:69d23af6ae26b795c5bc36bb8843976c77a0667e275f6df7c1415c0dca41f221", "sha256:839472fe11bf82514db364e009157ddf3ab53d542360524bce02f656b47fd8b7", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:c149ead39984438de46039bd5bef086a12766d4a010eb1fee2921ab2964ac95d", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:227690403907b87a10ac213e0645b8304372f9d7830eb9448027bb1f331f9215", "url:43fa290b312db015bb01c1d75b6690ed42cb307a46e4b8c67a38f5e8e4bad93d", "url:a0e8bc1022a167621d3872a960b0204dc3841bc0401ba28804e25f2904edc448", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 487.44
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
