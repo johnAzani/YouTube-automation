@@ -2,7 +2,7 @@
 id: 0680
 title: "Protected From Hostile Faces: Genesis 31:5 | The Covenant Shield"
 slug: when-hostility-surrounds-you-genesis-31-5-the-covenant-shield
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When Hostility Surrounds You: Genesis 31:5 | The Covenant Shield"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-28"
+published_at: "2026-12-28T11:47:47Z"
+youtube_video_id: "28kwEuhZrd4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17ea8987d5335857ae5646069f34eaf138986ec409b32bfba34ad393020b5cd4", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:9735fcbd8aa26396c8a52be4af54d421a0242546615dd7e33832e7377537586b", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "sha256:fa17634d979cb94ac6eafacb265c2469fa7669e6107fcd2b34b703160cf6ba46", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6", "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7", "url:d3851f4bc1227ffba8b2d6d25b81506c23fe2f3adc790ea354502d136b4491a8", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 556.97
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_cd449331776faef2.mp4"
+thumbnail_backdrop_id: "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6"
 ---
 
 ## Scene 1 — The Changing Countenance Around You
