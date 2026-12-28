@@ -2,7 +2,7 @@
 id: '2054'
 title: 'When God Asks What You Need: 1 Kings 3:5 | The Midnight Watch'
 slug: when-god-asks-what-you-need-1-kings-3-5-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T21:28:34Z"
+youtube_video_id: "6VbgGHEl7cc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:11735524e0729567ec47e43cd2db30d3d892920762489fa26e5cdffde6ec5d40", "sha256:1a4f0b992ac6d9ccd7dea838ecee20a8223cdca33261b02f87501bc81c6e686b", "sha256:337a28519b1c0b56cfcf489138eb61e59b571635eb162fabce5cbfea948cd3e5", "sha256:38aee152edb4b3406031424103bb9966ee6e11d7158e0a125efbf3c7fc1b3854", "sha256:5b68d05a169f0de535c2bd30014a866aedfd2a2cd5b4bf1f41229b41f951b5ae", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "url:1a8194e2d1f6e3bd487ed42f209b514de9b2c7158523f3df5fc8b3a2f12bf7f1", "url:29b824e277019f8218e9c792584d2416f675e259a7b7554aab171015c3956d18", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:84d49205a458583a45f7cf859aba27b329f6a65c5a05a2ad2d544ff8b6158354", "url:bee4e62e27ee623fc047252d1d5215780972d21957fc065cd68d17a886c2d1dc", "url:e4bb423fa890d22c814b941c1a9ed08b44738b3be6f68073cfdf18225c83bd84"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 460.71
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Hour and the Deep Sleep
