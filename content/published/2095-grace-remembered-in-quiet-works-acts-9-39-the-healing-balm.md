@@ -2,7 +2,7 @@
 id: '2095'
 title: 'Grace Remembered in Quiet Works: Acts 9:39 | The Healing Balm'
 slug: grace-remembered-in-quiet-works-acts-9-39-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T04:30:59Z"
+youtube_video_id: "rRdgGKxufRg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3a71d6e5d7afed77e6f0e0951b3b82a28be57baa9f4d109519c54234f38c6d26", "sha256:7addb3d6cc6a27be7fc6f912c5b8ccb18e955b82c411f0e3d8eb5097b62d8ab1", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:ede7494783427edb6129b265b79d2dce8ac32243264b7ea6c6e7654d9bd4a965", "url:2f417c56856c5a7d0f3a6617469e138bd51fd0c0fcbcf0ea32d332dd88c1b95e", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:9e84af48e7e23066b3af4599352ba396747e20ccdfa7e4759a67e20d4f7d577e", "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 477.21
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1b64c788cf5f808d.mp4"
+thumbnail_backdrop_id: "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e"
 ---
 
 ## Scene 1 — The Upper Chamber and the Widows' Tears
