@@ -2,7 +2,7 @@
 id: 0681
 title: 'Protection When the Way Behind and Ahead Feels Narrow: Exodus 14:19'
 slug: protection-when-the-way-behind-and-ahead-feels-narrow-exodus-14-19
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T22:03:35Z"
+youtube_video_id: "ZNLdyj7961Y"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:9a4f5f7a14b31e57ef2a595abd1d80a02968b16a04daddad27604f2a7240173e", "sha256:a90bdbc54862f5fe74056fc9ea08b2cb026cb9af1a3603058f48fff8f218d889", "sha256:eaba7d35d4357a6d1dc56414b2de5c5b8ba712e48c28b74362227338bcdf7900", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:224042efc950590b7ccc84ef499e633f60593492becb49b0052f26231c7b4ac9", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4", "url:dbed129fc21ec93804f3e51b15255145c10a2fc846bcd14ba43655cb8a0e2d86", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 636.92
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_c296da6073980b33.jpg"
+thumbnail_backdrop_id: "url:224042efc950590b7ccc84ef499e633f60593492becb49b0052f26231c7b4ac9"
 ---
 
 ## Scene 1 — The Strong Tower Behind and Before

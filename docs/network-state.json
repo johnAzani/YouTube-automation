@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:29:44Z",
+  "generated_at": "2026-12-28T22:05:06Z",
   "monitor_generated_at": "2026-12-28T17:53:50.073274+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2238,
-    "published_longform": 818,
+    "published_total": 2239,
+    "published_longform": 819,
     "published_shorts": 1420,
-    "public_total": 2236,
-    "queued_longform": 225,
+    "public_total": 2237,
+    "queued_longform": 224,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -499,23 +499,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 216,
-        "published_longform": 72,
+        "published_total": 217,
+        "published_longform": 73,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 216,
-        "queued_longform": 25,
+        "public_total": 217,
+        "queued_longform": 24,
         "queued_other": 8,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0680",
-        "title": "Protected From Hostile Faces: Genesis 31:5 | The Covenant Shield",
+        "id": "0681",
+        "title": "Protection When the Way Behind and Ahead Feels Narrow: Exodus 14:19",
         "format": "longform",
-        "youtube_video_id": "28kwEuhZrd4",
-        "watch_url": "https://youtu.be/28kwEuhZrd4",
+        "youtube_video_id": "ZNLdyj7961Y",
+        "watch_url": "https://youtu.be/ZNLdyj7961Y",
         "published_on": "2026-12-28",
-        "published_at": "2026-12-28T11:47:47Z"
+        "published_at": "2026-12-28T22:03:35Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0681",
+      "slug": "protection-when-the-way-behind-and-ahead-feels-narrow-exodus-14-19",
+      "file": "0681-protection-when-the-way-behind-and-ahead-feels-narrow-exodus-14-19.md",
+      "title": "Protection When the Way Behind and Ahead Feels Narrow: Exodus 14:19",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T22:03:35Z",
+      "youtube_video_id": "ZNLdyj7961Y",
+      "watch_url": "https://youtu.be/ZNLdyj7961Y",
+      "youtu_be_url": "https://youtu.be/ZNLdyj7961Y",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ZNLdyj7961Y/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ZNLdyj7961Y/hqdefault.jpg",
+      "thumb_text": "THE ANGEL MOVED BEHIND",
+      "thumbnail_pending": false,
+      "duration_label": "10m 37s",
+      "words": 1628
+    },
     {
       "id": "2054",
       "slug": "when-god-asks-what-you-need-1-kings-3-5-the-midnight-watch",
@@ -54444,19 +54468,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0681",
-        "slug": "protection-when-the-way-behind-and-ahead-feels-narrow-exodus-14-19",
-        "file": "0681-protection-when-the-way-behind-and-ahead-feels-narrow-exodus-14-19.md",
-        "title": "Protection When the Way Behind and Ahead Feels Narrow: Exodus 14:19",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1628
       },
       {
         "id": "0682",
