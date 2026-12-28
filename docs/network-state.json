@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:39:52Z",
+  "generated_at": "2026-12-28T05:09:39Z",
   "monitor_generated_at": "2026-12-28T03:49:45.264308+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2221,
-    "published_longform": 801,
+    "published_total": 2222,
+    "published_longform": 802,
     "published_shorts": 1420,
-    "public_total": 2219,
-    "queued_longform": 242,
+    "public_total": 2220,
+    "queued_longform": 241,
     "queued_shorts": 9,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 241,
-        "published_longform": 85,
+        "published_total": 242,
+        "published_longform": 86,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 240,
-        "queued_longform": 29,
+        "public_total": 241,
+        "queued_longform": 28,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1175",
-        "title": "The God of Peace to Sanctify You Wholly: 1 Thessalonians 5:23",
+        "id": "1176",
+        "title": "When Trouble Presses Close: Psalm 9:9 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "ND4zc_Dbrlc",
-        "watch_url": "https://youtu.be/ND4zc_Dbrlc",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T20:18:15Z"
+        "youtube_video_id": "wPkrs0_en2c",
+        "watch_url": "https://youtu.be/wPkrs0_en2c",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T05:07:58Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1176",
+      "slug": "when-you-need-a-place-to-hide-psalm-9-9",
+      "file": "1176-when-you-need-a-place-to-hide-psalm-9-9.md",
+      "title": "When Trouble Presses Close: Psalm 9:9 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T05:07:58Z",
+      "youtube_video_id": "wPkrs0_en2c",
+      "watch_url": "https://youtu.be/wPkrs0_en2c",
+      "youtu_be_url": "https://youtu.be/wPkrs0_en2c",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/wPkrs0_en2c/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wPkrs0_en2c/hqdefault.jpg",
+      "thumb_text": "REFUGE IN TROUBLE",
+      "thumbnail_pending": false,
+      "duration_label": "11m 20s",
+      "words": 1650
+    },
     {
       "id": "2102",
       "slug": "when-you-share-from-what-god-gives-leviticus-19-10",
@@ -55032,19 +55056,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "1176",
-        "slug": "when-you-need-a-place-to-hide-psalm-9-9",
-        "file": "1176-when-you-need-a-place-to-hide-psalm-9-9.md",
-        "title": "When Trouble Presses Close: Psalm 9:9 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1650
       },
       {
         "id": "1177",

@@ -2,7 +2,7 @@
 id: '1176'
 title: "When Trouble Presses Close: Psalm 9:9 | The Secret Place"
 slug: when-you-need-a-place-to-hide-psalm-9-9
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T05:07:58Z"
+youtube_video_id: "wPkrs0_en2c"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:97f46f777af2a57152651d6420e912c4b0de588067ddc09e7d06380f835f0657", "sha256:c14ce172c96d2391d99c5c9c23b8bac35672ec02f971feddade83889ef61fa6e", "sha256:d50a1734f440397ce8eba22a81a02c4a40aa72c135b0e926fd2793237e3953f6", "sha256:dee73754bde30adc4f1e949f95cb12e8d34109a564a586bf8876659c3ac5ac11", "sha256:e5dca9bf709568285d34a7f1133008a0ec6e6a8b3c9703ab59b4f36da6381f1b", "sha256:e92097d3a05f048648e157c8d38b7e330b762e3cb23dca732da1965525188f29", "url:18050cea18f204ce787d451d4f094a59e259e4f665c67d367a97b6df92d77c8f", "url:7a04b27fbb1eaaf6dd1c6cd1519518cabf3803e5b693987a340792e9eec3ac5f", "url:935767f6cb32cf640916c4ac6281a0d78b074792554c9ab3248af30c6d27d5c1", "url:a1d777d6831dfd144ef04f9a5999464c7e702dadedc848af0f93f8014b613767", "url:afb76b649d813f985db0d92b6f4f2b4b620ca07ec79538e80a7e80d8eb341b4f", "url:b3ed20d450dcdf629e7aa920c5de85fe906db137623be7fcd8201736bd9f6c06"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 679.54
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d29efcef9b84c120.mp4"
+thumbnail_backdrop_id: "url:7a04b27fbb1eaaf6dd1c6cd1519518cabf3803e5b693987a340792e9eec3ac5f"
 ---
 
 ## Scene 1 — The Quiet Room and the Closing Door
