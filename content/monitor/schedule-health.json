@@ -2,6 +2,20 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
+      "late_minutes": 289,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2026-12-28T09:56:58+00:00",
+      "slot": "2026-12-28T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
+    },
+    {
+      "late_minutes": 249,
+      "name": "YouTube reporting jobs (thumbnail impressions)",
+      "ran_at": "2026-12-28T09:56:59+00:00",
+      "slot": "2026-12-28T05:47:00+00:00",
+      "workflow": "reporting-jobs.yml"
+    },
+    {
       "late_minutes": 218,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-27T22:52:28+00:00",
@@ -30,6 +44,20 @@
       "workflow": "channel-analytics.yml"
     },
     {
+      "late_minutes": 163,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-28T09:57:15+00:00",
+      "slot": "2026-12-28T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
+      "late_minutes": 151,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-28T11:54:37+00:00",
+      "slot": "2026-12-28T09:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 123,
       "name": "Weekly metrics snapshot",
       "ran_at": "2026-12-25T20:44:22+00:00",
@@ -37,8 +65,8 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-28T09:56:33.026541+00:00",
-  "last_run_at": "2026-12-28T09:55:36+00:00",
+  "generated_at": "2026-12-28T11:55:25.040408+00:00",
+  "last_run_at": "2026-12-28T11:54:37+00:00",
   "on_time": [
     {
       "late_minutes": 17,
