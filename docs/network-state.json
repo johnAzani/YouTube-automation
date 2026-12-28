@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:30:36Z",
+  "generated_at": "2026-12-28T13:38:05Z",
   "monitor_generated_at": "2026-12-28T11:56:25.219430+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2230,
-    "published_longform": 810,
+    "published_total": 2231,
+    "published_longform": 811,
     "published_shorts": 1420,
-    "public_total": 2228,
-    "queued_longform": 233,
+    "public_total": 2229,
+    "queued_longform": 232,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -373,28 +373,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 218,
-        "published_longform": 82,
+        "published_total": 219,
+        "published_longform": 83,
         "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 218,
-        "queued_longform": 18,
+        "public_total": 219,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2095",
-        "title": "Grace Remembered in Quiet Works: Acts 9:39 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "rRdgGKxufRg",
-        "watch_url": "https://youtu.be/rRdgGKxufRg",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T04:30:59Z"
-      },
-      "next_queued_longform": {
         "id": "2096",
         "title": "Carrying Quiet Sorrow While You Sleep: Romans 12:15 | The Healing Balm",
-        "words": 935,
+        "format": "longform",
+        "youtube_video_id": "IYsB9jp8oas",
+        "watch_url": "https://youtu.be/IYsB9jp8oas",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T13:36:35Z"
+      },
+      "next_queued_longform": {
+        "id": "2097",
+        "title": "Comfort When Suffering Is Shared: 2 Corinthians 1:7 | The Healing Balm",
+        "words": 894,
         "status": "approved"
       },
       "next_queued_short": {
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2096",
+      "slug": "when-you-carry-a-weight-no-one-sees-romans-12-15",
+      "file": "2096-when-you-carry-a-weight-no-one-sees-romans-12-15.md",
+      "title": "Carrying Quiet Sorrow While You Sleep: Romans 12:15 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T13:36:35Z",
+      "youtube_video_id": "IYsB9jp8oas",
+      "watch_url": "https://youtu.be/IYsB9jp8oas",
+      "youtu_be_url": "https://youtu.be/IYsB9jp8oas",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/IYsB9jp8oas/edit",
+      "thumb_url": "https://i.ytimg.com/vi/IYsB9jp8oas/hqdefault.jpg",
+      "thumb_text": "NOT ALONE",
+      "thumbnail_pending": false,
+      "duration_label": "6m 28s",
+      "words": 935
+    },
     {
       "id": "1177",
       "slug": "sweet-meditation-before-sleep-psalm-104-34",
@@ -56098,19 +56122,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1081
-      },
-      {
-        "id": "2096",
-        "slug": "when-you-carry-a-weight-no-one-sees-romans-12-15",
-        "file": "2096-when-you-carry-a-weight-no-one-sees-romans-12-15.md",
-        "title": "Carrying Quiet Sorrow While You Sleep: Romans 12:15 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 935
       },
       {
         "id": "2097",
