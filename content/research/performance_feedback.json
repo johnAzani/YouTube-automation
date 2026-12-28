@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T08:45:24.275095+00:00",
-  "as_of": "2026-12-27",
+  "generated_at": "2026-12-28T03:50:32.786193+00:00",
+  "as_of": "2026-12-28",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 23,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 239,
+    "receipt_video_ids": 241,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 23,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 5,
+    "longform_too_young_or_undated": 6,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -34,15 +34,7 @@
     },
     {
       "theme": "midday_strength_endurance",
-      "videos": 1,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "daily_guidance_wisdom",
-      "videos": 1,
+      "videos": 2,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -53,9 +45,9 @@
     "measured_shorts": 27,
     "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 108.0,
+    "avg_views": 107.9,
     "median_views": 56,
-    "total_views": 2915,
+    "total_views": 2914,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
@@ -154,8 +146,8 @@
       },
       "mark": {
         "shorts": 1,
-        "avg_views": 65.0,
-        "ratio": 0.867
+        "avg_views": 64.0,
+        "ratio": 0.864
       },
       "numbers": {
         "shorts": 1,
@@ -183,7 +175,7 @@
       },
       "peace_rest": {
         "shorts": 24,
-        "avg_views": 83.3,
+        "avg_views": 83.2,
         "ratio": 0.789,
         "avg_apv": 93.3,
         "loop_ratio": 1.086
@@ -209,13 +201,13 @@
       "opened": "2026-12-08",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-23",
+      "counted_through": "2026-12-24",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 30,
-      "without_views": 122,
+      "without_videos": 31,
+      "without_views": 126,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 30 without it drew 122, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 31 without it drew 126, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
