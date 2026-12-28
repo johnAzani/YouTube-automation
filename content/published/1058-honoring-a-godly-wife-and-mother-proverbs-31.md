@@ -84,7 +84,7 @@ narration_voice: "Charon"
 duration_seconds: 497.15
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-28T10:55:12Z"
+thumbnail_retry_after: "2027-01-04T11:55:47Z"
 thumbnail_retry_reason: "permission"
 title_before: "Honoring a Godly Wife and Mother: Proverbs 31:10-12 | The Family Altar"
 retitled_at: "2026-12-21"

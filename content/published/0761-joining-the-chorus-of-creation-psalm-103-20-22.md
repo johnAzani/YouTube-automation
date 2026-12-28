@@ -87,7 +87,7 @@ narration_voice: "Charon"
 duration_seconds: 528.32
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-28T10:55:39Z"
+thumbnail_retry_after: "2027-01-04T11:56:10Z"
 thumbnail_retry_reason: "permission"
 title_before: "Joining the Chorus of Creation: Psalm 103:20-22 | The Praise Garden"
 retitled_at: "2026-12-28"

@@ -32,9 +32,9 @@ thumbnail_poster: ["RECEIVED WITH", "THANKSGIVING", "1 TIMOTHY 4:3", "THE PRAISE
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_65e2dee149b68f6e.mp4"
 thumbnail_backdrop_id: "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad"
-thumbnail_retry_after: "2026-12-28T10:55:40Z"
+thumbnail_retry_after: "2027-01-04T11:56:10Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 A quiet guilt hangs over your daily table. You hesitate to enjoy simple provisions, wondering if holiness requires denying every humble earthly comfort. Paul wrote in First Timothy four, verse three: Forbidding to marry, and commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth. Heavenly Father, deliver us from heavy rules that turn Your good gifts into sources of unspoken fear. We receive our simple blessings with grateful hearts, trusting Your truth and praising Your constant goodness. Amen. Let peace replace the quiet guilt over your table.
