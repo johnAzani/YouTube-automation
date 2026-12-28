@@ -2,7 +2,7 @@
 id: '2048'
 title: 'Honour for Unseen Labour: Romans 16:12 | The Midday Watch'
 slug: honour-for-unseen-labour-romans-16-12-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T17:15:35Z"
+youtube_video_id: "Sw7OyIl_Zxw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:23d5bc0403a8f00a5e95f0180914c87d2192081a557db966b4ac78507e22e6b8", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:6f5c1b5b12b797253c0bf64df3c2d3922a383264bf8e98f82f07dc98557274ca", "sha256:80b767ae497480e12dd4e2a811066fc15549375b1a604abef9752c649b742cc8", "sha256:9735fcbd8aa26396c8a52be4af54d421a0242546615dd7e33832e7377537586b", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "url:18922d4e58f8528b0d0b68ef4855eb373513483413b1dd9568b69cc4e0ba5a38", "url:1934dd8a0de5f75f1404e55bdf357df5e87ebf27d3bb936523b470fa4031bc5e", "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:d3851f4bc1227ffba8b2d6d25b81506c23fe2f3adc790ea354502d136b4491a8", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 345.21
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_5188bef61332bef2.mp4"
+thumbnail_backdrop_id: "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918"
 ---
 
 ## Scene 1 — The Noonday Pause and the Unseen Desk

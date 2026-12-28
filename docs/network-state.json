@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:19:17Z",
+  "generated_at": "2026-12-28T17:16:55Z",
   "monitor_generated_at": "2026-12-28T11:56:25.219430+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2232,
-    "published_longform": 812,
+    "published_total": 2233,
+    "published_longform": 813,
     "published_shorts": 1420,
-    "public_total": 2230,
-    "queued_longform": 231,
+    "public_total": 2231,
+    "queued_longform": 230,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 232,
-        "published_longform": 88,
+        "published_total": 233,
+        "published_longform": 89,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 232,
-        "queued_longform": 19,
+        "public_total": 233,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2047",
-        "title": "The Work of a Faithful Companion: Philippians 2:25 | The Midday Watch",
+        "id": "2048",
+        "title": "Honour for Unseen Labour: Romans 16:12 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "_lmeDfP2c2s",
-        "watch_url": "https://youtu.be/_lmeDfP2c2s",
+        "youtube_video_id": "Sw7OyIl_Zxw",
+        "watch_url": "https://youtu.be/Sw7OyIl_Zxw",
         "published_on": "2026-12-28",
-        "published_at": "2026-12-28T12:12:51Z"
+        "published_at": "2026-12-28T17:15:35Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2048",
+      "slug": "honour-for-unseen-labour-romans-16-12-the-midday-watch",
+      "file": "2048-honour-for-unseen-labour-romans-16-12-the-midday-watch.md",
+      "title": "Honour for Unseen Labour: Romans 16:12 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T17:15:35Z",
+      "youtube_video_id": "Sw7OyIl_Zxw",
+      "watch_url": "https://youtu.be/Sw7OyIl_Zxw",
+      "youtu_be_url": "https://youtu.be/Sw7OyIl_Zxw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Sw7OyIl_Zxw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Sw7OyIl_Zxw/hqdefault.jpg",
+      "thumb_text": "SEEN BY GOD",
+      "thumbnail_pending": false,
+      "duration_label": "5m 45s",
+      "words": 877
+    },
     {
       "id": "1122",
       "slug": "when-distress-meets-the-throne-psalm-141-1",
@@ -55730,19 +55754,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 701
-      },
-      {
-        "id": "2048",
-        "slug": "honour-for-unseen-labour-romans-16-12-the-midday-watch",
-        "file": "2048-honour-for-unseen-labour-romans-16-12-the-midday-watch.md",
-        "title": "Honour for Unseen Labour: Romans 16:12 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 877
       },
       {
         "id": "2049",
