@@ -2,7 +2,7 @@
 id: '2052'
 title: "Hearing Your Name in the Dark: 1 Samuel 3:4 | The Midnight Watch"
 slug: when-god-calls-your-name-in-the-dark-1-samuel-3-4
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T02:15:19Z"
+youtube_video_id: "1axeBkBzk58"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2a52ea80c96721e46809568c1af11bcbe7de44477bce6f9e06e943a075afefaf", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:43f613c410329042699b5776d733a3f3be42efcb2333fd69f5319879cdfcd17b", "sha256:515ae5396f4a2276f742a0d59dbc173ca315f3b190a932357db266f63141de4b", "sha256:a096daf241af4b1ec19e645b74144d80fac7fbad7ac6f456d3de18297fbba2d2", "sha256:e5d4158a8bb6a64f605b9596e055a2300d81c26b90bacc362cff120297bf3210", "url:028f933e7782d5251399a5ed4e6d00759b7dad143828181f2a1cbb6d8c0a945c", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:4e32f81372ba5633d433b2018f0ed629d8377fdc929ab486c495e48fbc5d807d", "url:d9165ccf3aa9f91263ca23c784db16c77006f8d4c7bda9ed12d5c42d111b9787", "url:e31f5b72237b2c467c0f05f70d66acabc53459792b3a84b912184e2c6d0248de", "url:e91741f53d5d334dd6fd32d78a8a6c95adf3e44f744a5be421f1ee77e7399e4f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 479.92
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet House at Midnight
