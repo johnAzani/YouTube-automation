@@ -32,9 +32,9 @@ thumbnail_poster: ["THE HEART", "THAT LONGS", "FOR CLARITY", "IN PRAYER"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_c46891a30d721897.mp4"
 thumbnail_backdrop_id: "url:4ae42c1e82ffb3de8a7eecfcfbb5d99f529e5cf84764bb948773633dbc46faef"
-thumbnail_retry_after: "2026-12-28T21:11:12Z"
+thumbnail_retry_after: "2027-01-04T22:30:04Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The words cluttering your mind are still here. You feel the weight of things left unsaid. 1 Corinthians 14:15 says, "What is it then? I will pray with the spirit, and I will pray with the understanding also: I will sing with the spirit, and I will sing with the understanding also." Lord, help me connect my heart to my words today. Let my spirit find rest in your presence while my mind finds peace in your truth. Thank you for listening when my words falter. Amen; the words cluttering your mind.

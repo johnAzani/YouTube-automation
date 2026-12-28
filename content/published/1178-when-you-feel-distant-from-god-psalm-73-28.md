@@ -85,6 +85,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_ddaa6fda7b70c7e5.mp4"
 thumbnail_backdrop_id: "url:4b2d87cd1b16241d952962d595393c59eb3ab8dd76a1f44540001e1a3473b909"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Approach
