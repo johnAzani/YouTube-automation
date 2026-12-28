@@ -2,7 +2,7 @@
 id: '1123'
 title: 'An Early Cry for Help: Psalm 143:1 | The Morning Altar'
 slug: an-early-cry-for-help-psalm-143-1
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T23:31:25Z"
+youtube_video_id: "GknNO1z8xNw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:8f4ad21de3e42328cca84c30d5c21af85b99eca90cc23e6f2016a067d62d3099", "sha256:a98a18070daedd60aaca0e794ab31cbaba6796493a0a65493df14c3ef5d6b20a", "url:0b5e93cc48efff122a3b1a9fca7a86c912d7575803afdd23c2e1c78172db4ed8", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:a33911af1c9526520e0c4792949bb6b591b625818b873fec3902be2c3d3373a7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 510.04
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_487b8f7d6d728e2d.mp4"
+thumbnail_backdrop_id: "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer

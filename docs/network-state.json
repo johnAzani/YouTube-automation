@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:48:05Z",
+  "generated_at": "2026-12-28T23:33:09Z",
   "monitor_generated_at": "2026-12-28T22:46:00.845804+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2241,
-    "published_longform": 821,
+    "published_total": 2242,
+    "published_longform": 822,
     "published_shorts": 1420,
-    "public_total": 2239,
-    "queued_longform": 222,
+    "public_total": 2240,
+    "queued_longform": 221,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 252,
-        "published_longform": 94,
+        "published_total": 253,
+        "published_longform": 95,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 251,
-        "queued_longform": 32,
+        "public_total": 252,
+        "queued_longform": 31,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1122",
-        "title": "When You Need Help Early: Psalm 141:1 | The Morning Altar",
+        "id": "1123",
+        "title": "An Early Cry for Help: Psalm 143:1 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "UVFihWqQszQ",
-        "watch_url": "https://youtu.be/UVFihWqQszQ",
+        "youtube_video_id": "GknNO1z8xNw",
+        "watch_url": "https://youtu.be/GknNO1z8xNw",
         "published_on": "2026-12-28",
-        "published_at": "2026-12-28T14:17:42Z"
+        "published_at": "2026-12-28T23:31:25Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1123",
+      "slug": "an-early-cry-for-help-psalm-143-1",
+      "file": "1123-an-early-cry-for-help-psalm-143-1.md",
+      "title": "An Early Cry for Help: Psalm 143:1 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T23:31:25Z",
+      "youtube_video_id": "GknNO1z8xNw",
+      "watch_url": "https://youtu.be/GknNO1z8xNw",
+      "youtu_be_url": "https://youtu.be/GknNO1z8xNw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GknNO1z8xNw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GknNO1z8xNw/hqdefault.jpg",
+      "thumb_text": "GIVE EAR",
+      "thumbnail_pending": false,
+      "duration_label": "8m 30s",
+      "words": 1309
+    },
     {
       "id": "0774",
       "slug": "telling-what-god-has-done-psalm-66-16",
@@ -55374,19 +55398,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "1123",
-        "slug": "an-early-cry-for-help-psalm-143-1",
-        "file": "1123-an-early-cry-for-help-psalm-143-1.md",
-        "title": "An Early Cry for Help: Psalm 143:1 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1309
       },
       {
         "id": "1124",
