@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:28:45Z",
+  "generated_at": "2026-12-28T03:43:04Z",
   "monitor_generated_at": "2026-12-28T01:24:32.347747+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2217,
-    "published_longform": 797,
+    "published_total": 2218,
+    "published_longform": 798,
     "published_shorts": 1420,
-    "public_total": 2215,
-    "queued_longform": 246,
+    "public_total": 2216,
+    "queued_longform": 245,
     "queued_shorts": 9,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 250,
-        "published_longform": 92,
+        "published_total": 251,
+        "published_longform": 93,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 249,
-        "queued_longform": 34,
+        "public_total": 250,
+        "queued_longform": 33,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1120",
-        "title": "An Altar Before Dawn: Exodus 24:4 | The Morning Altar",
+        "id": "1121",
+        "title": "Morning Worship As The Dew Falls: Deuteronomy 32:2 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "hJoxPdX9VXM",
-        "watch_url": "https://youtu.be/hJoxPdX9VXM",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T19:15:01Z"
+        "youtube_video_id": "giWbhtFIu-g",
+        "watch_url": "https://youtu.be/giWbhtFIu-g",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T03:41:46Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1121",
+      "slug": "morning-worship-as-the-dew-falls-deuteronomy-32-2",
+      "file": "1121-morning-worship-as-the-dew-falls-deuteronomy-32-2.md",
+      "title": "Morning Worship As The Dew Falls: Deuteronomy 32:2 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T03:41:46Z",
+      "youtube_video_id": "giWbhtFIu-g",
+      "watch_url": "https://youtu.be/giWbhtFIu-g",
+      "youtu_be_url": "https://youtu.be/giWbhtFIu-g",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/giWbhtFIu-g/edit",
+      "thumb_url": "https://i.ytimg.com/vi/giWbhtFIu-g/hqdefault.jpg",
+      "thumb_text": "AS THE DEW",
+      "thumbnail_pending": false,
+      "duration_label": "9m 16s",
+      "words": 1462
+    },
     {
       "id": "0679",
       "slug": "when-god-closes-a-door-for-protection-genesis-7-16",
@@ -54884,19 +54908,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "1121",
-        "slug": "morning-worship-as-the-dew-falls-deuteronomy-32-2",
-        "file": "1121-morning-worship-as-the-dew-falls-deuteronomy-32-2.md",
-        "title": "Morning Worship As The Dew Falls: Deuteronomy 32:2 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1462
       },
       {
         "id": "1122",

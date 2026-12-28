@@ -2,7 +2,7 @@
 id: '1121'
 title: 'Morning Worship As The Dew Falls: Deuteronomy 32:2 | The Morning Altar'
 slug: morning-worship-as-the-dew-falls-deuteronomy-32-2
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T03:41:46Z"
+youtube_video_id: "giWbhtFIu-g"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1642212ae8f0903b758d2a224e19f218d6f480b955e786a120bff449ccc5bfde", "sha256:20cfee7960052028dd620c08c77aa77478c40560a58d43dc429551c16cb6bc3e", "sha256:8d33b3aa3f06e07e823f655f8af947e0db0132173a3583fb1511e390aa5c19b2", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:d7950c4ecdd984fafab05e04fe886c04ce06746431a88f9fd928ffb52b0238df", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:30cb0917a1b13ce800b9505291156dbf87db694d36cbe2c96aa1575d110d02f2", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:4a63bb27be10dc54e890b203f38d462e1c87c0ea1345d1d6ce6923996dfeb5b8", "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588", "url:f170d583d1a69de74b151e330c1b38f12c58f86c87a8cb4aa656210c078eaa49"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 556.19
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_5e391372dc4a406e.mp4"
+thumbnail_backdrop_id: "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588"
 ---
 
 ## Scene 1 — The First Light and the Thirsty Soul
