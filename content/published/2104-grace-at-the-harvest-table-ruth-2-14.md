@@ -2,7 +2,7 @@
 id: '2104'
 title: 'Grace at the Harvest Table: Ruth 2:14 | The Provision Table'
 slug: grace-at-the-harvest-table-ruth-2-14
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T21:23:45Z"
+youtube_video_id: "xU8t9hxqJQI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17ea8987d5335857ae5646069f34eaf138986ec409b32bfba34ad393020b5cd4", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:6c9f052c00caaad0be3b148fdd4d85178747eb794f484d74b183a9836bd8e605", "sha256:dd1d33f96f186e6c4e809c89536e6d191da2909da5459954a5599ebd120aab79", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:008b83cd1a002f61bae9ed481379d95fce8aae76ce51357a02f98f5786539a58", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6", "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 525.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_179e35829824308b.mp4"
+thumbnail_backdrop_id: "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0"
 ---
 
 ## Scene 1 — The Table Prepared in the Field
