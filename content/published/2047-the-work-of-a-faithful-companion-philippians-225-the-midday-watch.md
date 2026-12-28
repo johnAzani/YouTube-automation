@@ -2,7 +2,7 @@
 id: '2047'
 title: 'The Work of a Faithful Companion: Philippians 2:25 | The Midday Watch'
 slug: the-work-of-a-faithful-companion-philippians-225-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T12:12:51Z"
+youtube_video_id: "_lmeDfP2c2s"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:38e26816a3a278229ac03015d28e772d2f7f90a5662d775881db1ae2eb29838c", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:c6878942da460cd334233d3e16ba56db08cf6053376b87e9345ef5ebb7b00650", "sha256:fa5514f377f4512b30c5ab3004bcfd979e9142785d036ed4027fa4315d750acb", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:708372ab4e2a83b8ff2d4de0a62def59db30141b48b0cc1747f4b9765a8ce2e1", "url:86ab3546f3bf89dd68d332e4939790ad97ae2ea9d98d431747283756570825c5", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:a103f31f1baf9631b655a61941e5aff481f860c8953fa8cdbcf8da990b4ac271", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 722.24
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4a0bc4525241b1a1.mp4"
+thumbnail_backdrop_id: "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560"
 ---
 
 ## Scene 1 — The Pause at Midday
