@@ -2,7 +2,7 @@
 id: '2068'
 title: "Tears That Fall Upon Your Pillow: Genesis 45:15 | The Family Altar"
 slug: when-hearts-are-heavy-before-you-speak
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   source_notes: true
 title_before: "When Hearts Are Heavy Before You Speak: Genesis 45:15"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-28"
+published_at: "2026-12-28T02:22:36Z"
+youtube_video_id: "kf2WGSemZyA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:045effb09955a02b7b281d9bb58e0cea61116e5550f21ea2ae6aedeb0d5e4c70", "sha256:18cc1c72069ccdb2da44e329c02620239165ca12d925e784ab3a22d062678814", "sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "url:0b9e804112f6be43e85c88446108073166dd2bcdc22a7a28f6383fb981f1bfbd", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:3c8f7fcee14f5005e3e4e8155f7fd6c383fccedb0c9a4e3349c845749022b06d", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 429.77
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Weight of Unspoken Words

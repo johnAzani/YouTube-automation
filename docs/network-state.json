@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:16:47Z",
+  "generated_at": "2026-12-28T02:24:01Z",
   "monitor_generated_at": "2026-12-28T01:24:32.347747+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2215,
-    "published_longform": 795,
+    "published_total": 2216,
+    "published_longform": 796,
     "published_shorts": 1420,
-    "public_total": 2213,
-    "queued_longform": 248,
+    "public_total": 2214,
+    "queued_longform": 247,
     "queued_shorts": 8,
     "automations_ok": 11,
     "automations_total": 15,
@@ -305,28 +305,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 213,
-        "published_longform": 80,
+        "published_total": 214,
+        "published_longform": 81,
         "published_shorts": 133,
-        "thumbnail_pending": 213,
-        "public_total": 213,
-        "queued_longform": 24,
+        "thumbnail_pending": 214,
+        "public_total": 214,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2067",
-        "title": "Restoring Broken Ties in the Family: Genesis 33:4 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "l0GDKAD2ti4",
-        "watch_url": "https://youtu.be/l0GDKAD2ti4",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T18:01:42Z"
-      },
-      "next_queued_longform": {
         "id": "2068",
         "title": "Tears That Fall Upon Your Pillow: Genesis 45:15 | The Family Altar",
-        "words": 1236,
+        "format": "longform",
+        "youtube_video_id": "kf2WGSemZyA",
+        "watch_url": "https://youtu.be/kf2WGSemZyA",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T02:22:36Z"
+      },
+      "next_queued_longform": {
+        "id": "2069",
+        "title": "Staying Beside Naomi: Ruth 1:16 | The Family Altar",
+        "words": 1441,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2068",
+      "slug": "when-hearts-are-heavy-before-you-speak",
+      "file": "2068-when-hearts-are-heavy-before-you-speak.md",
+      "title": "Tears That Fall Upon Your Pillow: Genesis 45:15 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T02:22:36Z",
+      "youtube_video_id": "kf2WGSemZyA",
+      "watch_url": "https://youtu.be/kf2WGSemZyA",
+      "youtu_be_url": "https://youtu.be/kf2WGSemZyA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/kf2WGSemZyA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/kf2WGSemZyA/hqdefault.jpg",
+      "thumb_text": "TEARS BEFORE",
+      "thumbnail_pending": true,
+      "duration_label": "7m 10s",
+      "words": 1236
+    },
     {
       "id": "2046",
       "slug": "the-midday-resolve-nehemiah-46",
@@ -55663,19 +55687,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1715
-      },
-      {
-        "id": "2068",
-        "slug": "when-hearts-are-heavy-before-you-speak",
-        "file": "2068-when-hearts-are-heavy-before-you-speak.md",
-        "title": "Tears That Fall Upon Your Pillow: Genesis 45:15 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1236
       },
       {
         "id": "2069",
