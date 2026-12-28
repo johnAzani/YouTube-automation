@@ -32,9 +32,9 @@ thumbnail_poster: ["GENESIS 45:15", "A PRAYER FOR", "FAMILY RECONCILIATION", "TH
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_a7ec3b31be889695.mp4"
 thumbnail_backdrop_id: "url:65524091a11a7971ad2f5626e648ca2c726fdfa8ba5790f7e05cbe7193106032"
-thumbnail_retry_after: "2026-12-28T02:17:25Z"
+thumbnail_retry_after: "2027-01-04T03:49:07Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Old family wounds still ache at your table. Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him. Lord, Joseph chose to embrace the very brothers who hurt him. When quiet distance or old bitterness settles in our home, soften our hearts. Grant us courage to speak in grace and mend what was broken. Where silence built walls between loved ones, break them down with mercy. Fill our living rooms with honest words, true forgiveness, and steady peace. Guard our household in your tender love. Amen. Forgive those who hurt you at home.
