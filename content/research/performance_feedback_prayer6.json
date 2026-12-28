@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T03:56:29.361336+00:00",
+  "generated_at": "2026-12-28T09:50:37.403630+00:00",
   "as_of": "2026-12-28",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 19,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 217,
+    "receipt_video_ids": 218,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 19,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 5,
+    "longform_too_young_or_undated": 6,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -39,7 +39,7 @@
     "sufficient_data": true,
     "avg_views": 1.9,
     "median_views": 1,
-    "total_views": 58,
+    "total_views": 60,
     "minimum_age_days": 2,
     "by_book": {
       "1 thessalonians": {
@@ -50,17 +50,17 @@
       "2 corinthians": {
         "shorts": 2,
         "avg_views": 1.0,
-        "ratio": 0.767
+        "ratio": 0.758
       },
       "2 timothy": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 1.023
+        "ratio": 1.011
       },
       "acts": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 1.168
+        "ratio": 1.146
       },
       "hebrews": {
         "shorts": 1,
@@ -70,52 +70,52 @@
       "isaiah": {
         "shorts": 1,
         "avg_views": 4.0,
-        "ratio": 1.379
+        "ratio": 1.356
       },
       "job": {
         "shorts": 3,
         "avg_views": 1.0,
-        "ratio": 0.721
+        "ratio": 0.71
       },
       "john": {
         "shorts": 4,
         "avg_views": 2.8,
-        "ratio": 1.313
+        "ratio": 1.281
       },
       "luke": {
         "shorts": 3,
         "avg_views": 2.7,
-        "ratio": 1.255
+        "ratio": 1.227
       },
       "mark": {
         "shorts": 5,
-        "avg_views": 1.8,
-        "ratio": 0.973
+        "avg_views": 2.0,
+        "ratio": 1.024
       },
       "matthew": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 1.168
+        "ratio": 1.146
       },
       "philippians": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 1.914
+        "ratio": 1.872
       },
       "proverbs": {
         "shorts": 2,
-        "avg_views": 0.0,
-        "ratio": 0.5
+        "avg_views": 0.5,
+        "ratio": 0.629
       },
       "psalm": {
         "shorts": 2,
         "avg_views": 0.5,
-        "ratio": 0.634
+        "ratio": 0.629
       },
       "romans": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.845
+        "ratio": 0.839
       }
     },
     "by_theme": {
