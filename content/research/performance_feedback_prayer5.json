@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:55:25.729192+00:00",
+  "generated_at": "2026-12-28T09:49:38.285680+00:00",
   "as_of": "2026-12-28",
   "sufficient_data": false,
   "measured_longform_videos": 0,
@@ -45,15 +45,15 @@
     "measured_shorts": 27,
     "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 98.8,
+    "avg_views": 99.2,
     "median_views": 28,
-    "total_views": 2667,
+    "total_views": 2678,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
         "shorts": 1,
         "avg_views": 148.0,
-        "ratio": 1.166
+        "ratio": 1.164
       },
       "1 thessalonians": {
         "shorts": 1,
@@ -63,12 +63,12 @@
       "2 kings": {
         "shorts": 1,
         "avg_views": 128.0,
-        "ratio": 1.099
+        "ratio": 1.097
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 198.0,
-        "ratio": 1.335
+        "ratio": 1.332
       },
       "2 timothy": {
         "shorts": 1,
@@ -78,12 +78,12 @@
       "acts": {
         "shorts": 1,
         "avg_views": 170.0,
-        "ratio": 1.24
+        "ratio": 1.238
       },
       "deuteronomy": {
         "shorts": 2,
         "avg_views": 112.5,
-        "ratio": 1.069
+        "ratio": 1.067
       },
       "ephesians": {
         "shorts": 1,
@@ -93,12 +93,12 @@
       "exodus": {
         "shorts": 1,
         "avg_views": 130.0,
-        "ratio": 1.105
+        "ratio": 1.104
       },
       "genesis": {
         "shorts": 5,
         "avg_views": 95.4,
-        "ratio": 0.976
+        "ratio": 0.973
       },
       "john": {
         "shorts": 1,
@@ -108,7 +108,7 @@
       "luke": {
         "shorts": 4,
         "avg_views": 256.2,
-        "ratio": 2.063
+        "ratio": 2.056
       },
       "matthew": {
         "shorts": 1,
@@ -123,7 +123,7 @@
       "proverbs": {
         "shorts": 1,
         "avg_views": 5.0,
-        "ratio": 0.684
+        "ratio": 0.683
       },
       "romans": {
         "shorts": 1,
@@ -132,14 +132,14 @@
       },
       "ruth": {
         "shorts": 3,
-        "avg_views": 7.0,
-        "ratio": 0.443
+        "avg_views": 10.7,
+        "ratio": 0.465
       }
     },
     "by_theme": {
       "family_household": {
         "shorts": 27,
-        "avg_views": 98.8,
+        "avg_views": 99.2,
         "ratio": 1.0
       }
     },
