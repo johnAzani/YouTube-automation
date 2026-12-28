@@ -32,9 +32,9 @@ thumbnail_poster: ["EXODUS 15:21 PRAYER", "EXODUS 15:21", "MIRIAM SINGS", "WHO S
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_5e0a5974658755ec.mp4"
 thumbnail_backdrop_id: "url:5efad5fde184107a620f3dba66b18fb9c9640e8dc3636adb1cd8d2879f128b55"
-thumbnail_retry_after: "2026-12-27T23:23:18Z"
+thumbnail_retry_after: "2027-01-04T01:24:17Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Miriam answered with a song. And Miriam answered them, Sing ye to the LORD, for he hath triumphed gloriously; the horse and his rider hath he thrown into the sea. On the far shore, Miriam gave a whole community words for the relief of being free. Lord, I remember a day when I finally stepped out of a season of fear. There was someone beside me then who knew exactly why I was smiling. Thank you for the people who recognise our relief and help us find a song again. Let my joy today make room for those who are still waiting for freedom. Amen.
