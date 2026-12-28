@@ -44,6 +44,13 @@
       "workflow": "channel-analytics.yml"
     },
     {
+      "late_minutes": 148,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-28T17:51:58+00:00",
+      "slot": "2026-12-28T15:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 146,
       "name": "Autonomous Comment Replies",
       "ran_at": "2026-12-28T17:40:13+00:00",
@@ -72,8 +79,8 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "generated_at": "2026-12-28T17:49:16.024181+00:00",
-  "last_run_at": "2026-12-28T17:47:58+00:00",
+  "generated_at": "2026-12-28T17:53:13.638683+00:00",
+  "last_run_at": "2026-12-28T17:51:58+00:00",
   "on_time": [
     {
       "late_minutes": 17,
