@@ -2,7 +2,7 @@
 id: '2102'
 title: "A Heart Open to the Needy: Leviticus 19:10 | The Provision Table"
 slug: when-you-share-from-what-god-gives-leviticus-19-10
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   source_notes: true
 title_before: "When You Share From What God Gives: Leviticus 19:10"
 queue_title_fixed_at: "2026-12-26"
+published_on: "2026-12-28"
+published_at: "2026-12-28T04:38:44Z"
+youtube_video_id: "6WVqYnG_rV8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:3640da6c7db50afb2cf88b5f19ac4125d747d56d7b2d85c19b2db5a75bbf048f", "sha256:3a71d6e5d7afed77e6f0e0951b3b82a28be57baa9f4d109519c54234f38c6d26", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1", "url:f14b2221ae10645143555095596ecbfee24d4da5210214276d3ca04f0b452928"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 570.75
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1b64c788cf5f808d.mp4"
+thumbnail_backdrop_id: "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table

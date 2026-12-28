@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:32:16Z",
+  "generated_at": "2026-12-28T04:39:52Z",
   "monitor_generated_at": "2026-12-28T03:49:45.264308+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2220,
-    "published_longform": 800,
+    "published_total": 2221,
+    "published_longform": 801,
     "published_shorts": 1420,
-    "public_total": 2218,
-    "queued_longform": 243,
+    "public_total": 2219,
+    "queued_longform": 242,
     "queued_shorts": 9,
     "automations_ok": 11,
     "automations_total": 15,
@@ -431,28 +431,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 217,
-        "published_longform": 76,
+        "published_total": 218,
+        "published_longform": 77,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 217,
-        "queued_longform": 24,
+        "public_total": 218,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2101",
-        "title": "When You Wonder If There Is Enough: Exodus 16:18 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "m483CQw3hEE",
-        "watch_url": "https://youtu.be/m483CQw3hEE",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T20:29:04Z"
-      },
-      "next_queued_longform": {
         "id": "2102",
         "title": "A Heart Open to the Needy: Leviticus 19:10 | The Provision Table",
-        "words": 1436,
+        "format": "longform",
+        "youtube_video_id": "6WVqYnG_rV8",
+        "watch_url": "https://youtu.be/6WVqYnG_rV8",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T04:38:44Z"
+      },
+      "next_queued_longform": {
+        "id": "2103",
+        "title": "The Forgotten Sheaf and God's Bounty: Deuteronomy 24:19",
+        "words": 1233,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2102",
+      "slug": "when-you-share-from-what-god-gives-leviticus-19-10",
+      "file": "2102-when-you-share-from-what-god-gives-leviticus-19-10.md",
+      "title": "A Heart Open to the Needy: Leviticus 19:10 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T04:38:44Z",
+      "youtube_video_id": "6WVqYnG_rV8",
+      "watch_url": "https://youtu.be/6WVqYnG_rV8",
+      "youtu_be_url": "https://youtu.be/6WVqYnG_rV8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6WVqYnG_rV8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6WVqYnG_rV8/hqdefault.jpg",
+      "thumb_text": "LEAVING GRAPES FOR STRANGERS",
+      "thumbnail_pending": false,
+      "duration_label": "9m 31s",
+      "words": 1436
+    },
     {
       "id": "2095",
       "slug": "grace-remembered-in-quiet-works-acts-9-39-the-healing-balm",
@@ -56022,19 +56046,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1746
-      },
-      {
-        "id": "2102",
-        "slug": "when-you-share-from-what-god-gives-leviticus-19-10",
-        "file": "2102-when-you-share-from-what-god-gives-leviticus-19-10.md",
-        "title": "A Heart Open to the Needy: Leviticus 19:10 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1436
       },
       {
         "id": "2103",
