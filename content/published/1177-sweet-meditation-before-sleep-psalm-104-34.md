@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "photo:pixabay_c8264ef4d79113d2.jpg"
 thumbnail_backdrop_id: "url:c52a690906df98f81bbbb5afe9368cf687af137fadeea3b06183ae1ffe0043a5"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Threshold

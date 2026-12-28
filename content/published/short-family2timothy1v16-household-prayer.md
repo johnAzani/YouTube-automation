@@ -32,9 +32,9 @@ thumbnail_poster: ["PRAYER FOR", "THE ONES WHO", "COMFORT OTHERS", "2 TIMOTHY 1:
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d50793cbc9bdb76a.mp4"
 thumbnail_backdrop_id: "url:3bfe9b9646f7390b80cc00693f452af80726e7bd69244238a894f756143a1c42"
-thumbnail_retry_after: "2026-12-28T16:33:25Z"
+thumbnail_retry_after: "2027-01-04T17:53:14Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You quietly refreshed a weary soul today. When you stand by those who suffer, God takes notice of your household. Second Timothy one sixteen reminds us: The Lord give mercy unto the house of Onesiphorus; for he oft refreshed me, and was not ashamed of my chain: Lord, pour Your rich mercy over this home. When we pour out our strength to comfort another, renew our own weary spirits. Give our family grace to remain faithful companions, never turning away from someone in trouble. Let Your quiet peace guard our doors and rest upon our children tonight. Amen, as you quietly refreshed a weary soul.

@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN THE ROOM", "GROWS STILL", "HEAR CREATION PRAISE", "THE 
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_b5d2ad1ea773e0e3.mp4"
 thumbnail_backdrop_id: "url:833f64031ebaf76bdce242cfcb393a00a35aa8c5fd2da3122a5baf32f51b1bf9"
-thumbnail_retry_after: "2026-12-28T16:33:34Z"
+thumbnail_retry_after: "2027-01-04T17:53:33Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 A heavy stillness settles over your room. Yet even here, creation remembers who governs this hour. Scripture reminds us, Then shall the trees of the wood sing out at the presence of the LORD, because he cometh to judge the earth. Lord, teach my weary heart to join the praise of the forest. When worries crowd my mind, I thank You that Your justice and mercy hold every fragile branch. You are setting all things right, and in Your holy presence, I can rest without fear. Thank You for Your righteous care always. Amen. Even as heavy stillness settles over your room.
