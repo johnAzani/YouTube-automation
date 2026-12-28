@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:16:36Z",
+  "generated_at": "2026-12-28T02:16:47Z",
   "monitor_generated_at": "2026-12-28T01:24:32.347747+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2214,
-    "published_longform": 794,
+    "published_total": 2215,
+    "published_longform": 795,
     "published_shorts": 1420,
-    "public_total": 2212,
-    "queued_longform": 249,
+    "public_total": 2213,
+    "queued_longform": 248,
     "queued_shorts": 8,
     "automations_ok": 11,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 230,
-        "published_longform": 86,
+        "published_total": 231,
+        "published_longform": 87,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 230,
-        "queued_longform": 21,
+        "public_total": 231,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2045",
-        "title": "When You Grow Weary Supporting Others: Acts 20:34 | The Midday Watch",
+        "id": "2046",
+        "title": "The Midday Resolve: Nehemiah 4:6 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "ViQXN1JUiO8",
-        "watch_url": "https://youtu.be/ViQXN1JUiO8",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T18:01:03Z"
+        "youtube_video_id": "9CrLsA2K77w",
+        "watch_url": "https://youtu.be/9CrLsA2K77w",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T02:15:30Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2046",
+      "slug": "the-midday-resolve-nehemiah-46",
+      "file": "2046-the-midday-resolve-nehemiah-46.md",
+      "title": "The Midday Resolve: Nehemiah 4:6 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T02:15:30Z",
+      "youtube_video_id": "9CrLsA2K77w",
+      "watch_url": "https://youtu.be/9CrLsA2K77w",
+      "youtu_be_url": "https://youtu.be/9CrLsA2K77w",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/9CrLsA2K77w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9CrLsA2K77w/hqdefault.jpg",
+      "thumb_text": "A MIND TO WORK",
+      "thumbnail_pending": false,
+      "duration_label": "7m 33s",
+      "words": 1176
+    },
     {
       "id": "2052",
       "slug": "when-god-calls-your-name-in-the-dark-1-samuel-3-4",
@@ -55405,19 +55429,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 701
-      },
-      {
-        "id": "2046",
-        "slug": "the-midday-resolve-nehemiah-46",
-        "file": "2046-the-midday-resolve-nehemiah-46.md",
-        "title": "The Midday Resolve: Nehemiah 4:6 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1176
       },
       {
         "id": "2047",

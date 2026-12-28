@@ -2,7 +2,7 @@
 id: '2046'
 title: 'The Midday Resolve: Nehemiah 4:6 | The Midday Watch'
 slug: the-midday-resolve-nehemiah-46
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T02:15:30Z"
+youtube_video_id: "9CrLsA2K77w"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:64f17bbc8ea4f5e3a1718b804ea30b486415848aef00ddc0c8f03a26c1aca22e", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:b58bd5edb97eba46c8a0382ba7bf5fa1d116d6c25db810f6ef038eaa49002a9a", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "sha256:e7916f3546503d202c1284737177d157ffd9773cd05473aa7c0773dc759bbcae", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:28088c38c41ce4e5c182857d2a58f95b7186ff2e0352428e84e8cea51aece0f5", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:6beeba5a3a0789c3885b1b532637fe66a73d170f74f6598a2f644a53b6fbe0c3", "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 452.82
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d074cecb1ebcea04.mp4"
+thumbnail_backdrop_id: "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d"
 ---
 
 ## Scene 1 — The Noonday Pause
