@@ -58,8 +58,8 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-27T23:01:06.622660+00:00",
-  "last_run_at": "2026-12-27T23:00:47+00:00",
+  "generated_at": "2026-12-28T01:27:41.033595+00:00",
+  "last_run_at": "2026-12-28T01:26:41+00:00",
   "on_time": [
     {
       "late_minutes": 17,
@@ -83,24 +83,17 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 97,
+      "late_minutes": 59,
       "name": "Automation monitor",
-      "ran_at": "2026-12-27T23:00:47+00:00",
-      "slot": "2026-12-27T21:23:00+00:00",
+      "ran_at": "2026-12-28T01:22:27+00:00",
+      "slot": "2026-12-28T00:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 78,
-      "name": "Produce video",
-      "ran_at": "2026-12-27T20:32:24+00:00",
-      "slot": "2026-12-27T19:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 66,
+      "late_minutes": 39,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-27T22:53:26+00:00",
-      "slot": "2026-12-27T21:47:00+00:00",
+      "ran_at": "2026-12-28T01:26:41+00:00",
+      "slot": "2026-12-28T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
@@ -111,6 +104,6 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
