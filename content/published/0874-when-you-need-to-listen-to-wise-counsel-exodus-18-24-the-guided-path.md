@@ -2,7 +2,7 @@
 id: 0874
 title: "Seeking God Before a Hard Choice: Exodus 18:24 | The Guided Path"
 slug: when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When You Need to Listen to Wise Counsel: Exodus 18:24"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-28"
+published_at: "2026-12-28T22:23:07Z"
+youtube_video_id: "vyXAgbAm3bc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:33ee723e82cb131a987f0119c8314f325e2cdfd03f284fa133f599de6d4810d7", "sha256:51b9ea34ca4a206ae882d16eb0ecd1eba78cefa78e086efbbd84c4faad5cc242", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:80b767ae497480e12dd4e2a811066fc15549375b1a604abef9752c649b742cc8", "sha256:c3b84b51581fc1217ea890359ca190f0a52051df343e5f58168562330add350f", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:1d9f0a9b8a5c5fd0136238767d6ab2da427872cf5f93c201745931065ed5583b", "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:7fc74c2c7155f6fc51ee5a330acb2f3c7ea2a90bf144bc5da3221fc28d63b1c7", "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 496.24
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f58982b4ae47197b.mp4"
+thumbnail_backdrop_id: "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47"
 ---
 
 ## Scene 1 — Laying the Burden Before the Lord

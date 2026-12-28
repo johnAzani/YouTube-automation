@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:05:06Z",
+  "generated_at": "2026-12-28T22:24:39Z",
   "monitor_generated_at": "2026-12-28T17:53:50.073274+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2239,
-    "published_longform": 819,
+    "published_total": 2240,
+    "published_longform": 820,
     "published_shorts": 1420,
-    "public_total": 2237,
-    "queued_longform": 224,
+    "public_total": 2238,
+    "queued_longform": 223,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -635,23 +635,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 205,
-        "published_longform": 73,
+        "published_total": 206,
+        "published_longform": 74,
         "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 205,
-        "queued_longform": 25,
+        "public_total": 206,
+        "queued_longform": 24,
         "queued_other": 1,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0873",
-        "title": "Finding Direction When You Need to Learn His Ways: Isaiah 2:3",
+        "id": "0874",
+        "title": "Seeking God Before a Hard Choice: Exodus 18:24 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "UdXjxuJ9Xyg",
-        "watch_url": "https://youtu.be/UdXjxuJ9Xyg",
+        "youtube_video_id": "vyXAgbAm3bc",
+        "watch_url": "https://youtu.be/vyXAgbAm3bc",
         "published_on": "2026-12-28",
-        "published_at": "2026-12-28T12:14:15Z"
+        "published_at": "2026-12-28T22:23:07Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0874",
+      "slug": "when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path",
+      "file": "0874-when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path.md",
+      "title": "Seeking God Before a Hard Choice: Exodus 18:24 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T22:23:07Z",
+      "youtube_video_id": "vyXAgbAm3bc",
+      "watch_url": "https://youtu.be/vyXAgbAm3bc",
+      "youtu_be_url": "https://youtu.be/vyXAgbAm3bc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vyXAgbAm3bc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vyXAgbAm3bc/hqdefault.jpg",
+      "thumb_text": "HEED WISE COUNSEL",
+      "thumbnail_pending": false,
+      "duration_label": "8m 16s",
+      "words": 1238
+    },
     {
       "id": "0681",
       "slug": "protection-when-the-way-behind-and-ahead-feels-narrow-exodus-14-19",
@@ -54988,19 +55012,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0874",
-        "slug": "when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path",
-        "file": "0874-when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path.md",
-        "title": "Seeking God Before a Hard Choice: Exodus 18:24 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1238
       },
       {
         "id": "0875",
