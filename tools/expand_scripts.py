@@ -363,14 +363,13 @@ def budget_for(job: Job, target: int = TARGET_WORDS) -> tuple[int, int]:
 def gemini_provider(job: Job, target: int) -> str:
     """Live provider: same client and model candidates the authoring brain uses."""
     from pipeline.channel_capabilities import brand_for
-    from pipeline.channels import gemini_api_key
     from pipeline.gemini_brain import is_model_retired, report_retired_model, text_model_candidates
     from pipeline.gemini_client import authoring_fits, make_client
     from pipeline.gemini_tts import get_gemini_api_key  # local import: offline tests
 
     declared_channel = str(job.meta.get("channel") or "").strip()
     brand = brand_for(declared_channel or None)
-    key = (gemini_api_key(brand.channel_id) if declared_channel else "") or get_gemini_api_key()
+    key = get_gemini_api_key(brand.channel_id if declared_channel else None)
     if not key:
         raise ExpandError("GEMINI_API_KEY is not set; refusing to write")
     client = make_client(key, attempts=1) if "BRAIN_WRITE_DEADLINE" in os.environ else make_client(key)
