@@ -1,6 +1,6 @@
 ---
 id: '2096'
-title: 'When You Carry a Weight No One Sees: Romans 12:15 | The Healing Balm'
+title: "Carrying Quiet Sorrow While You Sleep: Romans 12:15 | The Healing Balm"
 slug: when-you-carry-a-weight-no-one-sees-romans-12-15
 status: approved
 channel: prayer6
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Carry a Weight No One Sees: Romans 12:15 | The Healing Balm"
+queue_title_fixed_at: "2026-12-28"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
