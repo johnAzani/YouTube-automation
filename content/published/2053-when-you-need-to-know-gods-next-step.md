@@ -2,7 +2,7 @@
 id: '2053'
 title: "Seeking Clarity for Your Next Move: 1 Samuel 3:10 | The Midnight Watch"
 slug: when-you-need-to-know-gods-next-step
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T11:13:56Z"
+youtube_video_id: "C6DFa85vzXo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2aead2cecee0cb1deee0315efb7957ab250f1f542349d4e6df494ca120c24a42", "sha256:5c40609a83f25f93204cf6d8b9e65866e29d5722b35be5b059b5f72e08f44cb8", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:bf94992fb108f3990dceb0b42e749902b6e3cba883be5334baa98749fb1985da", "sha256:d0f84db5b386d1ed6bc29070b1b795a50db6fd605c8200961a49aa8a9c568ad3", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:244bc0f59e0244800b39e787d3338852b055f4ea275a35c3a3db83cad806a16f", "url:6ea3ee41a490e8b99b88c6723239b0f85da0a9b26067f154d3a9299b23ee7a61", "url:885756eadc7a73cf4a0d5af489bba3e5d7cfe20012d31559af1c4974c46bf3f2", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:d73d1b58d9d411529e12c90e72f41cd98ec8ebc0ca5edf4a143e8a7c2e18b3d1", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 451.96
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Call
