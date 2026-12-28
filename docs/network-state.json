@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:26:34Z",
+  "generated_at": "2026-12-28T01:33:04Z",
   "monitor_generated_at": "2026-12-28T01:24:32.347747+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -13,7 +13,7 @@
     "published_shorts": 1420,
     "public_total": 2211,
     "queued_longform": 250,
-    "queued_shorts": 2,
+    "queued_shorts": 3,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": false
@@ -40,7 +40,7 @@
         "public_total": 240,
         "queued_longform": 29,
         "queued_other": 5,
-        "queued_shorts": 0
+        "queued_shorts": 1
       },
       "latest_video": {
         "id": "1175",
@@ -57,7 +57,12 @@
         "words": 841,
         "status": "approved"
       },
-      "next_queued_short": null,
+      "next_queued_short": {
+        "short": "short-psalm31v15",
+        "scripture": "Psalm 31:15",
+        "target_window_utc": "14:14",
+        "status": "approved"
+      },
       "feedback": {
         "available": true,
         "as_of": "2026-12-27",
@@ -57039,6 +57044,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
+      },
+      {
+        "short": "short-psalm31v15",
+        "file": "0000-short-psalm31v15.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 31:15",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
       }
     ]
   },
