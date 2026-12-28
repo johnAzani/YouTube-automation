@@ -2,7 +2,7 @@
 id: 0873
 title: 'Finding Direction When You Need to Learn His Ways: Isaiah 2:3'
 slug: finding-direction-when-you-need-to-learn-his-ways-isaiah-23
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-28"
+published_at: "2026-12-28T12:14:15Z"
+youtube_video_id: "UdXjxuJ9Xyg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:8d33b3aa3f06e07e823f655f8af947e0db0132173a3583fb1511e390aa5c19b2", "sha256:b9adbe7692be48556c3168e7ba81a36dc2472122f1ad8faa07ebbccd068f6b27", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:d5ca4ac92e26ea5da5abaad30770235d82e8c333564de2e82515e21f67c6c3ee", "sha256:dd1d33f96f186e6c4e809c89536e6d191da2909da5459954a5599ebd120aab79", "url:2cd8a48e5fb93345bece0312de0918ee66981d5855b93742f99f2cafdd7fd644", "url:53a9fb80875aba1ace1d73b38d51b27d802b3b5f9b40f83b69394a352326de48", "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 554.34
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_179e35829824308b.mp4"
+thumbnail_backdrop_id: "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0"
 ---
 
 ## Scene 1 — The Desiring Heart

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:14:30Z",
+  "generated_at": "2026-12-28T12:15:34Z",
   "monitor_generated_at": "2026-12-28T11:56:25.219430+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2228,
-    "published_longform": 808,
+    "published_total": 2229,
+    "published_longform": 809,
     "published_shorts": 1420,
-    "public_total": 2226,
-    "queued_longform": 235,
+    "public_total": 2227,
+    "queued_longform": 234,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -635,23 +635,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 204,
-        "published_longform": 72,
+        "published_total": 205,
+        "published_longform": 73,
         "published_shorts": 132,
         "thumbnail_pending": 0,
-        "public_total": 204,
-        "queued_longform": 26,
+        "public_total": 205,
+        "queued_longform": 25,
         "queued_other": 1,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0872",
-        "title": "Accepting Hard Truths With Grace: Proverbs 15:32 | The Guided Path",
+        "id": "0873",
+        "title": "Finding Direction When You Need to Learn His Ways: Isaiah 2:3",
         "format": "longform",
-        "youtube_video_id": "spIR9iVUtRk",
-        "watch_url": "https://youtu.be/spIR9iVUtRk",
-        "published_on": "2026-12-27",
-        "published_at": "2026-12-27T21:19:49Z"
+        "youtube_video_id": "UdXjxuJ9Xyg",
+        "watch_url": "https://youtu.be/UdXjxuJ9Xyg",
+        "published_on": "2026-12-28",
+        "published_at": "2026-12-28T12:14:15Z"
       },
       "next_queued_longform": {
         "id": "0850",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0873",
+      "slug": "finding-direction-when-you-need-to-learn-his-ways-isaiah-23",
+      "file": "0873-finding-direction-when-you-need-to-learn-his-ways-isaiah-23.md",
+      "title": "Finding Direction When You Need to Learn His Ways: Isaiah 2:3",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-28",
+      "published_at": "2026-12-28T12:14:15Z",
+      "youtube_video_id": "UdXjxuJ9Xyg",
+      "watch_url": "https://youtu.be/UdXjxuJ9Xyg",
+      "youtu_be_url": "https://youtu.be/UdXjxuJ9Xyg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/UdXjxuJ9Xyg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UdXjxuJ9Xyg/hqdefault.jpg",
+      "thumb_text": "LEARN HIS WAYS",
+      "thumbnail_pending": false,
+      "duration_label": "9m 14s",
+      "words": 1442
+    },
     {
       "id": "2047",
       "slug": "the-work-of-a-faithful-companion-philippians-225-the-midday-watch",
@@ -54737,19 +54761,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "0873",
-        "slug": "finding-direction-when-you-need-to-learn-his-ways-isaiah-23",
-        "file": "0873-finding-direction-when-you-need-to-learn-his-ways-isaiah-23.md",
-        "title": "Finding Direction When You Need to Learn His Ways: Isaiah 2:3",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1442
       },
       {
         "id": "0874",
