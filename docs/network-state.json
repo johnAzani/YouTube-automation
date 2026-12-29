@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:13:32Z",
+  "generated_at": "2026-12-29T18:23:31Z",
   "monitor_generated_at": "2026-12-29T17:27:09.935726+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2264,
-    "published_longform": 844,
+    "published_total": 2265,
+    "published_longform": 845,
     "published_shorts": 1420,
-    "public_total": 2262,
-    "queued_longform": 199,
+    "public_total": 2263,
+    "queued_longform": 198,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 227,
-        "published_longform": 84,
+        "published_total": 228,
+        "published_longform": 85,
         "published_shorts": 143,
-        "thumbnail_pending": 226,
-        "public_total": 227,
-        "queued_longform": 18,
+        "thumbnail_pending": 227,
+        "public_total": 228,
+        "queued_longform": 17,
         "queued_other": 1,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2056",
-        "title": "When Grief Weighs Heavy All Night: 1 Samuel 15:11 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "c0mzy2i7_5k",
-        "watch_url": "https://youtu.be/c0mzy2i7_5k",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T08:56:55Z"
-      },
-      "next_queued_longform": {
         "id": "2057",
         "title": "Longing to See a Loved One Again: 1 Thessalonians 3:10",
-        "words": 1346,
+        "format": "longform",
+        "youtube_video_id": "sQyN-3GyAOk",
+        "watch_url": "https://youtu.be/sQyN-3GyAOk",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T18:22:10Z"
+      },
+      "next_queued_longform": {
+        "id": "2058",
+        "title": "Strength for the Long Night of Waiting: 1 Timothy 5:5",
+        "words": 1793,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2057",
+      "slug": "longing-to-see-a-loved-one-again-1-thessalonians-3-10",
+      "file": "2057-longing-to-see-a-loved-one-again-1-thessalonians-3-10.md",
+      "title": "Longing to See a Loved One Again: 1 Thessalonians 3:10",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T18:22:10Z",
+      "youtube_video_id": "sQyN-3GyAOk",
+      "watch_url": "https://youtu.be/sQyN-3GyAOk",
+      "youtu_be_url": "https://youtu.be/sQyN-3GyAOk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/sQyN-3GyAOk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/sQyN-3GyAOk/hqdefault.jpg",
+      "thumb_text": "PRAYING NIGHT AND DAY",
+      "thumbnail_pending": true,
+      "duration_label": "8m 45s",
+      "words": 1346
+    },
     {
       "id": "0081",
       "slug": "strength-for-the-hours-ahead-deuteronomy-33-25",
@@ -56285,19 +56309,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 838
-      },
-      {
-        "id": "2057",
-        "slug": "longing-to-see-a-loved-one-again-1-thessalonians-3-10",
-        "file": "2057-longing-to-see-a-loved-one-again-1-thessalonians-3-10.md",
-        "title": "Longing to See a Loved One Again: 1 Thessalonians 3:10",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1346
       },
       {
         "id": "2058",

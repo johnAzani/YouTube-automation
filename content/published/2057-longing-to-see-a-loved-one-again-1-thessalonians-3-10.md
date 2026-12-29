@@ -2,7 +2,7 @@
 id: '2057'
 title: 'Longing to See a Loved One Again: 1 Thessalonians 3:10'
 slug: longing-to-see-a-loved-one-again-1-thessalonians-3-10
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T18:22:10Z"
+youtube_video_id: "sQyN-3GyAOk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:648c90b9cfaac3ebe5ac7992b0e6717eeca80760cf8f847f5147394dd21cf0c1", "sha256:75b0e28a69c60deeae73737767175c50cb5c9b006084cfb8d25c27e322f6dd31", "sha256:a97793900c7f2ea279caa93e82ccb51b5ba103c43c1e599320cbdde454908d40", "sha256:c398ed063aba43d237b2f2aa32f1604a01e0fa92aa9f21d69c517df44c086585", "sha256:e5dca9bf709568285d34a7f1133008a0ec6e6a8b3c9703ab59b4f36da6381f1b", "sha256:e871d4cef82d12d3d330bc3c6e7ceebc6a5b8f98fdb45b19fab498c835268c12", "url:2a2f7c9b3f3ece1118530ca318ab1c33248977365b8de27b3f986229f1761ef5", "url:9969de936062f306850d8187dff1efb4730fba64e4d2f2e4515e1da741a3b91f", "url:b3ed20d450dcdf629e7aa920c5de85fe906db137623be7fcd8201736bd9f6c06", "url:c982e9a65f8ccce618db22791d297cf2e8b69b671e70b295e19a5975aa375e49", "url:dab64144bc46408fe1aa4da0eb25d2046e8ee4b31af5aeb6c74910f43c40caf6", "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 525.07
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Hours of Separation
