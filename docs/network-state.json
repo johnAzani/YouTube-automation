@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:06:41Z",
+  "generated_at": "2026-12-29T14:10:36Z",
   "monitor_generated_at": "2026-12-29T12:06:27.305231+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2257,
-    "published_longform": 837,
+    "published_total": 2258,
+    "published_longform": 838,
     "published_shorts": 1420,
-    "public_total": 2255,
-    "queued_longform": 206,
+    "public_total": 2256,
+    "queued_longform": 205,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -368,28 +368,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 221,
-        "published_longform": 85,
+        "published_total": 222,
+        "published_longform": 86,
         "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 221,
-        "queued_longform": 15,
+        "public_total": 222,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2098",
-        "title": "Leaving a Friend Sick Behind: 2 Timothy 4:20 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "pfAloTxQlvk",
-        "watch_url": "https://youtu.be/pfAloTxQlvk",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T05:58:09Z"
-      },
-      "next_queued_longform": {
         "id": "2099",
         "title": "When You Cannot Carry the Weight Alone: Mark 2:3 | The Healing Balm",
-        "words": 1266,
+        "format": "longform",
+        "youtube_video_id": "hueZm_4ZxLY",
+        "watch_url": "https://youtu.be/hueZm_4ZxLY",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T14:09:06Z"
+      },
+      "next_queued_longform": {
+        "id": "2100",
+        "title": "Comfort When Friends Gather in Mourning: John 11:19 | The Healing Balm",
+        "words": 1746,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2099",
+      "slug": "when-you-cannot-carry-the-weight-alone-mark-2-3",
+      "file": "2099-when-you-cannot-carry-the-weight-alone-mark-2-3.md",
+      "title": "When You Cannot Carry the Weight Alone: Mark 2:3 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T14:09:06Z",
+      "youtube_video_id": "hueZm_4ZxLY",
+      "watch_url": "https://youtu.be/hueZm_4ZxLY",
+      "youtu_be_url": "https://youtu.be/hueZm_4ZxLY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hueZm_4ZxLY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hueZm_4ZxLY/hqdefault.jpg",
+      "thumb_text": "FOUR FRIENDS CARRY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 35s",
+      "words": 1266
+    },
     {
       "id": "0876",
       "slug": "leadership-wisdom-for-every-heavy-decision-2-chronicles-1-10",
@@ -56468,19 +56492,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1081
-      },
-      {
-        "id": "2099",
-        "slug": "when-you-cannot-carry-the-weight-alone-mark-2-3",
-        "file": "2099-when-you-cannot-carry-the-weight-alone-mark-2-3.md",
-        "title": "When You Cannot Carry the Weight Alone: Mark 2:3 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1266
       },
       {
         "id": "2100",

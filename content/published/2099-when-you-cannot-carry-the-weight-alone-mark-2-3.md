@@ -2,7 +2,7 @@
 id: '2099'
 title: 'When You Cannot Carry the Weight Alone: Mark 2:3 | The Healing Balm'
 slug: when-you-cannot-carry-the-weight-alone-mark-2-3
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T14:09:06Z"
+youtube_video_id: "hueZm_4ZxLY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:515ae5396f4a2276f742a0d59dbc173ca315f3b190a932357db266f63141de4b", "sha256:53037a60f331a1296a8914b6d5dc3ca2e6f2a61cb0d05e65dc02a2a3e503d303", "sha256:69d23af6ae26b795c5bc36bb8843976c77a0667e275f6df7c1415c0dca41f221", "sha256:b0fdf2ffcb5404e3a053ccdcc52fd3d73974df99a2cf2a7d71e4c90e348ffb07", "sha256:bd8f034826ca007c3a8078b45b26e960d7909bf4140b06d621f4816fa96b001b", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "url:227690403907b87a10ac213e0645b8304372f9d7830eb9448027bb1f331f9215", "url:82fa28247c6bd48ace2118ab61d151229e0f519f11e4870a1e0e014cd496a056", "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296", "url:d9165ccf3aa9f91263ca23c784db16c77006f8d4c7bda9ed12d5c42d111b9787", "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 515.09
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d93e7be98c299b6b.mp4"
+thumbnail_backdrop_id: "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8"
 ---
 
 ## Scene 1 — Approaching the Great Physician
