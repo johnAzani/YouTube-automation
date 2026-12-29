@@ -2,6 +2,13 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
+      "late_minutes": 269,
+      "name": "Weekly metrics snapshot",
+      "ran_at": "2026-12-25T23:10:47+00:00",
+      "slot": "2026-12-25T18:41:00+00:00",
+      "workflow": "metrics.yml"
+    },
+    {
       "late_minutes": 227,
       "name": "Growth autopilot",
       "ran_at": "2026-12-29T06:01:41+00:00",
@@ -56,17 +63,10 @@
       "ran_at": "2026-12-28T22:28:18+00:00",
       "slot": "2026-12-28T20:14:00+00:00",
       "workflow": "automation-health.yml"
-    },
-    {
-      "late_minutes": 131,
-      "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-25T20:52:29+00:00",
-      "slot": "2026-12-25T18:41:00+00:00",
-      "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-29T15:49:36.107417+00:00",
-  "last_run_at": "2026-12-29T15:48:38+00:00",
+  "generated_at": "2026-12-29T18:29:36.976592+00:00",
+  "last_run_at": "2026-12-29T18:28:39+00:00",
   "on_time": [
     {
       "late_minutes": 29,
@@ -83,10 +83,10 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 21,
+      "late_minutes": 5,
       "name": "Automation monitor",
-      "ran_at": "2026-12-29T15:44:58+00:00",
-      "slot": "2026-12-29T15:23:00+00:00",
+      "ran_at": "2026-12-29T18:28:39+00:00",
+      "slot": "2026-12-29T18:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
