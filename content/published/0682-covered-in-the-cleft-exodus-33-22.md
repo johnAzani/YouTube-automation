@@ -2,7 +2,7 @@
 id: 0682
 title: 'Covered in the Cleft When Trouble Passes By: Exodus 33:22'
 slug: covered-in-the-cleft-exodus-33-22
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T00:23:54Z"
+youtube_video_id: "yNcKl5gk-HM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:23d5bc0403a8f00a5e95f0180914c87d2192081a557db966b4ac78507e22e6b8", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "sha256:c3b84b51581fc1217ea890359ca190f0a52051df343e5f58168562330add350f", "sha256:f4909b23bf58ac0ac0e286fd7fabf1bb53bdd736edbbef01801eb741d7ed8785", "url:18922d4e58f8528b0d0b68ef4855eb373513483413b1dd9568b69cc4e0ba5a38", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296", "url:df2f0899a9e09dc5dd67b5a876d59f5ec98d88d00a8926caf63160d636f244f2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 436.92
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_578c5de5a0f5e093.mp4"
+thumbnail_backdrop_id: "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c"
 ---
 
 ## Scene 1 — The Strong Tower of God's Presence

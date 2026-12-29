@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:33:09Z",
+  "generated_at": "2026-12-29T00:25:11Z",
   "monitor_generated_at": "2026-12-28T22:46:00.845804+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2242,
-    "published_longform": 822,
+    "published_total": 2243,
+    "published_longform": 823,
     "published_shorts": 1420,
-    "public_total": 2240,
-    "queued_longform": 221,
+    "public_total": 2241,
+    "queued_longform": 220,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -499,23 +499,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 217,
-        "published_longform": 73,
+        "published_total": 218,
+        "published_longform": 74,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 217,
-        "queued_longform": 24,
+        "public_total": 218,
+        "queued_longform": 23,
         "queued_other": 8,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0681",
-        "title": "Protection When the Way Behind and Ahead Feels Narrow: Exodus 14:19",
+        "id": "0682",
+        "title": "Covered in the Cleft When Trouble Passes By: Exodus 33:22",
         "format": "longform",
-        "youtube_video_id": "ZNLdyj7961Y",
-        "watch_url": "https://youtu.be/ZNLdyj7961Y",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T22:03:35Z"
+        "youtube_video_id": "yNcKl5gk-HM",
+        "watch_url": "https://youtu.be/yNcKl5gk-HM",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T00:23:54Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0682",
+      "slug": "covered-in-the-cleft-exodus-33-22",
+      "file": "0682-covered-in-the-cleft-exodus-33-22.md",
+      "title": "Covered in the Cleft When Trouble Passes By: Exodus 33:22",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T00:23:54Z",
+      "youtube_video_id": "yNcKl5gk-HM",
+      "watch_url": "https://youtu.be/yNcKl5gk-HM",
+      "youtu_be_url": "https://youtu.be/yNcKl5gk-HM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yNcKl5gk-HM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yNcKl5gk-HM/hqdefault.jpg",
+      "thumb_text": "COVERED IN THE CLEFT",
+      "thumbnail_pending": false,
+      "duration_label": "7m 17s",
+      "words": 1080
+    },
     {
       "id": "1123",
       "slug": "an-early-cry-for-help-psalm-143-1",
@@ -54540,19 +54564,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 777
-      },
-      {
-        "id": "0682",
-        "slug": "covered-in-the-cleft-exodus-33-22",
-        "file": "0682-covered-in-the-cleft-exodus-33-22.md",
-        "title": "Covered in the Cleft When Trouble Passes By: Exodus 33:22",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1080
       },
       {
         "id": "0683",
