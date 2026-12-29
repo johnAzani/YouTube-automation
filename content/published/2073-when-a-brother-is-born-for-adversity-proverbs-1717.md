@@ -2,7 +2,7 @@
 id: '2073'
 title: "Steadfast Love in Hard Times: Proverbs 17:17 | The Family Altar"
 slug: when-a-brother-is-born-for-adversity-proverbs-1717
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   source_notes: true
 title_before: "When A Brother Is Born For Adversity: Proverbs 17:17"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-29"
+published_at: "2026-12-29T23:44:15Z"
+youtube_video_id: "9d96LRdnd04"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:017c1d090cd4c83dc9e0b1c47331725190baf8d6e94d40e38f5fcaeed2d303db", "sha256:4a70aab1953ba5d87dd7f4ed7c8d89fccff6d342c2337064727e2b526dddb73e", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:930c96920e1348eb52f2a894f15bc1eae54bbe59295ed83334d2a1a23d19c08f", "sha256:c5af78b9c88a5c8f4378549bfe84b8d2ce57681ae81441b3df745a0490c05653", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:7d62a637c8782930fc7f36cca3fb21f1d2297a5e235575bfef779fab6b4cc2b6", "url:845272050787ef34e831c1fec0e21b80bbe12b6eb058a82ff60a65c7e1466133", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:f25f686b0451748dfa247450675b41f02af1f71765020e2d90956f58ff1052c9", "url:f93e6aa05fe5d15d3ca70291db47f128466e974f8bdbda9246931c86933d8d6a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 500.58
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

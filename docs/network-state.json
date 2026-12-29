@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:46:34Z",
+  "generated_at": "2026-12-29T23:45:45Z",
   "monitor_generated_at": "2026-12-29T22:44:18.298016+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2269,
-    "published_longform": 849,
+    "published_total": 2270,
+    "published_longform": 850,
     "published_shorts": 1420,
-    "public_total": 2267,
-    "queued_longform": 194,
+    "public_total": 2268,
+    "queued_longform": 193,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -305,28 +305,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 218,
-        "published_longform": 85,
+        "published_total": 219,
+        "published_longform": 86,
         "published_shorts": 133,
-        "thumbnail_pending": 218,
-        "public_total": 218,
-        "queued_longform": 19,
+        "thumbnail_pending": 219,
+        "public_total": 219,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2072",
-        "title": "The Faithful Work of Raising Children: 1 Samuel 2:19",
-        "format": "longform",
-        "youtube_video_id": "IvrUxINi7_0",
-        "watch_url": "https://youtu.be/IvrUxINi7_0",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T15:42:20Z"
-      },
-      "next_queued_longform": {
         "id": "2073",
         "title": "Steadfast Love in Hard Times: Proverbs 17:17 | The Family Altar",
-        "words": 1313,
+        "format": "longform",
+        "youtube_video_id": "9d96LRdnd04",
+        "watch_url": "https://youtu.be/9d96LRdnd04",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T23:44:15Z"
+      },
+      "next_queued_longform": {
+        "id": "2074",
+        "title": "Treasuring Family Memories: Luke 2:51 | The Family Altar",
+        "words": 983,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2073",
+      "slug": "when-a-brother-is-born-for-adversity-proverbs-1717",
+      "file": "2073-when-a-brother-is-born-for-adversity-proverbs-1717.md",
+      "title": "Steadfast Love in Hard Times: Proverbs 17:17 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T23:44:15Z",
+      "youtube_video_id": "9d96LRdnd04",
+      "watch_url": "https://youtu.be/9d96LRdnd04",
+      "youtu_be_url": "https://youtu.be/9d96LRdnd04",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/9d96LRdnd04/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9d96LRdnd04/hqdefault.jpg",
+      "thumb_text": "A BROTHER IN ADVERSITY",
+      "thumbnail_pending": true,
+      "duration_label": "8m 21s",
+      "words": 1313
+    },
     {
       "id": "2003",
       "slug": "when-the-storm-does-not-let-up-luke-8-24",
@@ -56496,19 +56520,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1715
-      },
-      {
-        "id": "2073",
-        "slug": "when-a-brother-is-born-for-adversity-proverbs-1717",
-        "file": "2073-when-a-brother-is-born-for-adversity-proverbs-1717.md",
-        "title": "Steadfast Love in Hard Times: Proverbs 17:17 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1313
       },
       {
         "id": "2074",
