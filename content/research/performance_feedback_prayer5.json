@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:07:51.532313+00:00",
+  "generated_at": "2026-12-29T10:05:49.059861+00:00",
   "as_of": "2026-12-29",
   "sufficient_data": false,
   "measured_longform_videos": 0,
@@ -37,9 +37,9 @@
     "measured_shorts": 27,
     "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 99.3,
+    "avg_views": 99.4,
     "median_views": 28,
-    "total_views": 2681,
+    "total_views": 2683,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
@@ -79,8 +79,8 @@
       },
       "ephesians": {
         "shorts": 1,
-        "avg_views": 7.0,
-        "ratio": 0.69
+        "avg_views": 9.0,
+        "ratio": 0.697
       },
       "exodus": {
         "shorts": 1,
@@ -90,7 +90,7 @@
       "genesis": {
         "shorts": 5,
         "avg_views": 95.8,
-        "ratio": 0.975
+        "ratio": 0.974
       },
       "john": {
         "shorts": 1,
@@ -100,7 +100,7 @@
       "luke": {
         "shorts": 4,
         "avg_views": 256.5,
-        "ratio": 2.055
+        "ratio": 2.054
       },
       "matthew": {
         "shorts": 1,
@@ -131,7 +131,7 @@
     "by_theme": {
       "family_household": {
         "shorts": 27,
-        "avg_views": 99.3,
+        "avg_views": 99.4,
         "ratio": 1.0
       }
     },
