@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:31:31Z",
+  "generated_at": "2026-12-29T05:46:45Z",
   "monitor_generated_at": "2026-12-29T02:30:04.416611+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2246,
-    "published_longform": 826,
+    "published_total": 2247,
+    "published_longform": 827,
     "published_shorts": 1420,
-    "public_total": 2244,
-    "queued_longform": 217,
+    "public_total": 2245,
+    "queued_longform": 216,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 244,
-        "published_longform": 88,
+        "published_total": 245,
+        "published_longform": 89,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 243,
-        "queued_longform": 26,
+        "public_total": 244,
+        "queued_longform": 25,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1178",
-        "title": "Resting in the Presence of the Lord: Psalm 73:28 | The Secret Place",
+        "id": "2001",
+        "title": "When the Earth Rests: Isaiah 14:7 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "JE92Pe4ZkaU",
-        "watch_url": "https://youtu.be/JE92Pe4ZkaU",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T21:26:22Z"
+        "youtube_video_id": "LEsDHdIlnLg",
+        "watch_url": "https://youtu.be/LEsDHdIlnLg",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T05:45:06Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2001",
+      "slug": "when-the-earth-rests-isaiah-14-7",
+      "file": "2001-when-the-earth-rests-isaiah-14-7.md",
+      "title": "When the Earth Rests: Isaiah 14:7 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T05:45:06Z",
+      "youtube_video_id": "LEsDHdIlnLg",
+      "watch_url": "https://youtu.be/LEsDHdIlnLg",
+      "youtu_be_url": "https://youtu.be/LEsDHdIlnLg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/LEsDHdIlnLg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LEsDHdIlnLg/hqdefault.jpg",
+      "thumb_text": "THE EARTH RESTS",
+      "thumbnail_pending": false,
+      "duration_label": "9m 52s",
+      "words": 1474
+    },
     {
       "id": "2105",
       "slug": "sharing-the-fruit-of-honest-labour-ruth-218",
@@ -55520,19 +55544,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "2001",
-        "slug": "when-the-earth-rests-isaiah-14-7",
-        "file": "2001-when-the-earth-rests-isaiah-14-7.md",
-        "title": "When the Earth Rests: Isaiah 14:7 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1474
       },
       {
         "id": "2002",

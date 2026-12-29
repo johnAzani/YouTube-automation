@@ -2,7 +2,7 @@
 id: '2001'
 title: 'When the Earth Rests: Isaiah 14:7 | The Secret Place'
 slug: when-the-earth-rests-isaiah-14-7
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T05:45:06Z"
+youtube_video_id: "LEsDHdIlnLg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:120096dd341c7f6fc2316b67d39a60c3bb5a0f4af2063bbd9a47d5693eade312", "sha256:4f00f2e72352d53188941e0a8ead900c8cf6d63771878f1ac0f61de2abfd11b7", "sha256:6364d704b2c5f148f6ae32752a59d214fe5a387f30f4646db1c484367d1defe8", "sha256:848e1654578cd11599e5335e62a3d23b5aca171b0415103af11e38e675b8c7ad", "sha256:c171e7da4ac7c52a0b27dbdd616464f09e5918b62e26e8ec033f18c64fe0d508", "sha256:c3ab9cbda061812749a71b56c5c1bfca1b59fcfaee51ede7159310329a03aef7", "url:2020690ff2fea6ff21bed8cbeed74b168682f16d931cdd5dd2d4ff6a14fc97e6", "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483", "url:7c8998390a3c66c90f01402ae914a3c685b07d9933ff89f13be13559269f292b", "url:895c2ad63137961d6bacb0d69306f5841bc92692e511b16dcd37c729b19f95d6", "url:8b2bf6bdfbf94c28874dacec8350b26a35726b4f2e466817a4f14c877a49d3ee", "url:d935e1bf557b1d0c7cbdc26cdb48af0f896cca299b0f020c4b7663e53f84b4a8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 591.63
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_73961340b06e3567.mp4"
+thumbnail_backdrop_id: "url:7c8998390a3c66c90f01402ae914a3c685b07d9933ff89f13be13559269f292b"
 ---
 
 ## Scene 1 — The Quiet Hour of the Room
