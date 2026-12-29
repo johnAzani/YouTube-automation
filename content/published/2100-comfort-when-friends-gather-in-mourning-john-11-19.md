@@ -2,7 +2,7 @@
 id: '2100'
 title: 'Comfort When Friends Gather in Mourning: John 11:19 | The Healing Balm'
 slug: comfort-when-friends-gather-in-mourning-john-11-19
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T22:36:49Z"
+youtube_video_id: "6RPsPH4V1gc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:3640da6c7db50afb2cf88b5f19ac4125d747d56d7b2d85c19b2db5a75bbf048f", "sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:f14b2221ae10645143555095596ecbfee24d4da5210214276d3ca04f0b452928", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 702.89
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_edb864a1bdaf6af6.mp4"
+thumbnail_backdrop_id: "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:05:47Z",
+  "generated_at": "2026-12-29T22:38:23Z",
   "monitor_generated_at": "2026-12-29T18:30:19.949952+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2267,
-    "published_longform": 847,
+    "published_total": 2268,
+    "published_longform": 848,
     "published_shorts": 1420,
-    "public_total": 2265,
-    "queued_longform": 196,
+    "public_total": 2266,
+    "queued_longform": 195,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -368,28 +368,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 222,
-        "published_longform": 86,
+        "published_total": 223,
+        "published_longform": 87,
         "published_shorts": 136,
         "thumbnail_pending": 0,
-        "public_total": 222,
-        "queued_longform": 14,
+        "public_total": 223,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2099",
-        "title": "When You Cannot Carry the Weight Alone: Mark 2:3 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "hueZm_4ZxLY",
-        "watch_url": "https://youtu.be/hueZm_4ZxLY",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T14:09:06Z"
-      },
-      "next_queued_longform": {
         "id": "2100",
         "title": "Comfort When Friends Gather in Mourning: John 11:19 | The Healing Balm",
-        "words": 1746,
+        "format": "longform",
+        "youtube_video_id": "6RPsPH4V1gc",
+        "watch_url": "https://youtu.be/6RPsPH4V1gc",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T22:36:49Z"
+      },
+      "next_queued_longform": {
+        "id": "2213",
+        "title": "When You Need a Friend Beside You: 2 Corinthians 7:6",
+        "words": 1046,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2100",
+      "slug": "comfort-when-friends-gather-in-mourning-john-11-19",
+      "file": "2100-comfort-when-friends-gather-in-mourning-john-11-19.md",
+      "title": "Comfort When Friends Gather in Mourning: John 11:19 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T22:36:49Z",
+      "youtube_video_id": "6RPsPH4V1gc",
+      "watch_url": "https://youtu.be/6RPsPH4V1gc",
+      "youtu_be_url": "https://youtu.be/6RPsPH4V1gc",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/6RPsPH4V1gc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6RPsPH4V1gc/hqdefault.jpg",
+      "thumb_text": "VISITORS IN MOURNING",
+      "thumbnail_pending": false,
+      "duration_label": "11m 43s",
+      "words": 1746
+    },
     {
       "id": "2107",
       "slug": "offering-firstfruits-in-honest-labour-2-kings-4-42",
@@ -56617,19 +56641,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1081
-      },
-      {
-        "id": "2100",
-        "slug": "comfort-when-friends-gather-in-mourning-john-11-19",
-        "file": "2100-comfort-when-friends-gather-in-mourning-john-11-19.md",
-        "title": "Comfort When Friends Gather in Mourning: John 11:19 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1746
       },
       {
         "id": "2108",
