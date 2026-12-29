@@ -2,7 +2,7 @@
 id: '2071'
 title: 'Finding Joy After Bitter Seasons: Ruth 4:16 | The Family Altar'
 slug: finding-joy-after-bitter-seasons-ruth-4-16
-status: quota_paused
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -77,8 +77,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-quota_reset_utc: '2026-12-29T08:00:00+00:00'
-pause_reason: gemini_api_daily_quota_exhausted
+published_on: "2026-12-29"
+published_at: "2026-12-29T12:15:56Z"
+youtube_video_id: "ziNNNUtT0QQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:2c91caefce0d8310e24dcb8d212306b49b66ed6dfb5b3c978ce451ac981f0e68", "sha256:3640da6c7db50afb2cf88b5f19ac4125d747d56d7b2d85c19b2db5a75bbf048f", "sha256:b0fdf2ffcb5404e3a053ccdcc52fd3d73974df99a2cf2a7d71e4c90e348ffb07", "sha256:bba48c8788fc49a7cffb8a110b22341a19186bbc06148b5031f2bf193c87c1ec", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "url:03bc6a6d83aab0e4b0cd415637fcfa2817930f9cb22062af14595125ee258e08", "url:6c7e6fb2a6f7f9dc0183fa0e9ee30213bd41e18e6244de2d4c70c73952340547", "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2", "url:f14b2221ae10645143555095596ecbfee24d4da5210214276d3ca04f0b452928"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 822.5
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Weight of Memory and the Quiet Room

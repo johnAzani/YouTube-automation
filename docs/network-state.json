@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:08:06Z",
+  "generated_at": "2026-12-29T12:18:10Z",
   "monitor_generated_at": "2026-12-29T12:06:27.305231+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2255,
-    "published_longform": 835,
+    "published_total": 2256,
+    "published_longform": 836,
     "published_shorts": 1420,
-    "public_total": 2253,
-    "queued_longform": 208,
+    "public_total": 2254,
+    "queued_longform": 207,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -305,29 +305,29 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 216,
-        "published_longform": 83,
+        "published_total": 217,
+        "published_longform": 84,
         "published_shorts": 133,
-        "thumbnail_pending": 216,
-        "public_total": 216,
-        "queued_longform": 21,
+        "thumbnail_pending": 217,
+        "public_total": 217,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2070",
-        "title": "Honouring Family Who Stayed Behind: Ruth 2:11 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "WNy5Q6aYNIg",
-        "watch_url": "https://youtu.be/WNy5Q6aYNIg",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T17:50:03Z"
-      },
-      "next_queued_longform": {
         "id": "2071",
         "title": "Finding Joy After Bitter Seasons: Ruth 4:16 | The Family Altar",
-        "words": 2104,
-        "status": "quota_paused"
+        "format": "longform",
+        "youtube_video_id": "ziNNNUtT0QQ",
+        "watch_url": "https://youtu.be/ziNNNUtT0QQ",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T12:15:56Z"
+      },
+      "next_queued_longform": {
+        "id": "2072",
+        "title": "The Faithful Work of Raising Children: 1 Samuel 2:19",
+        "words": 1104,
+        "status": "approved"
       },
       "next_queued_short": {
         "short": "short-familypsalm115v14",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2071",
+      "slug": "finding-joy-after-bitter-seasons-ruth-4-16",
+      "file": "2071-finding-joy-after-bitter-seasons-ruth-4-16.md",
+      "title": "Finding Joy After Bitter Seasons: Ruth 4:16 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T12:15:56Z",
+      "youtube_video_id": "ziNNNUtT0QQ",
+      "watch_url": "https://youtu.be/ziNNNUtT0QQ",
+      "youtu_be_url": "https://youtu.be/ziNNNUtT0QQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ziNNNUtT0QQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ziNNNUtT0QQ/hqdefault.jpg",
+      "thumb_text": "JOY AFTER BITTERNESS",
+      "thumbnail_pending": true,
+      "duration_label": "13m 42s",
+      "words": 2104
+    },
     {
       "id": "2050",
       "slug": "the-hardworking-farmer-2-timothy-2-6-the-midday-watch",
@@ -56264,19 +56288,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1715
-      },
-      {
-        "id": "2071",
-        "slug": "finding-joy-after-bitter-seasons-ruth-4-16",
-        "file": "2071-finding-joy-after-bitter-seasons-ruth-4-16.md",
-        "title": "Finding Joy After Bitter Seasons: Ruth 4:16 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "quota_paused",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 2104
       },
       {
         "id": "2072",
