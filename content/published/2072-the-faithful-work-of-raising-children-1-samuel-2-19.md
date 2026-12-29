@@ -2,7 +2,7 @@
 id: '2072'
 title: 'The Faithful Work of Raising Children: 1 Samuel 2:19'
 slug: the-faithful-work-of-raising-children-1-samuel-2-19
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T15:42:20Z"
+youtube_video_id: "IvrUxINi7_0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:024a79bf4181d1294dca62fd742ff9050a4820fb00525f167a09d566e75c8ab6", "sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:9875c1dcc3b51ac93c33f2d6e17a96ed2121fbf498abd642e00183511a9c030c", "sha256:9a4f5f7a14b31e57ef2a595abd1d80a02968b16a04daddad27604f2a7240173e", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4", "url:8160292dfa8c60e76cab8113cc88dd9a8047eaa82cf19e65a3dfa49797bb84a4", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:ddd88416d46edcd72eb7ea922b1d23ef65991b82e57717c99a37f66cf26c61bc", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 446.74
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Little Garment Woven in Quiet
