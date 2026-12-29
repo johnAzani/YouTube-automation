@@ -2,7 +2,7 @@
 id: '2049'
 title: 'Faithfulness Toward Strangers: 3 John 1:5 | The Midday Watch'
 slug: faithfulness-toward-strangers-3-john-1-5-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T01:38:25Z"
+youtube_video_id: "dOFRn1xwXx8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:4f63f98d91add5fb554c880b8a9c077bca451895db28b1fd6812b2532f40ac6d", "sha256:5a30412d6c2c1ba020e0102b7bba4f19174021e53c749ca27cc7d97f61e84b41", "sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:fbf694cf9557d7cc9aadcbf21d80936d5385752fb5c214f1c3e7fd7f21574a8f", "url:04e97ef8d72d2e85b94537a267342a78cb2af66a49899e708cedba95ef787bae", "url:451202abc9796f4002af6022ab19f2d89054d26ff0a5f6a44fa9fe3afb0cb1e4", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:92e2cfba1d565a5e17d0ba98abcbfccc64b70f63eaa6c64269dfff0f4795ac0b", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 713.23
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_090f73eae0cff443.mp4"
+thumbnail_backdrop_id: "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"
 ---
 
 ## Scene 1 — The Noonday Pause and the Unseen Hospitality

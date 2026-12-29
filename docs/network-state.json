@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:31:30Z",
+  "generated_at": "2026-12-29T01:39:46Z",
   "monitor_generated_at": "2026-12-29T00:30:01.306350+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2244,
-    "published_longform": 824,
+    "published_total": 2245,
+    "published_longform": 825,
     "published_shorts": 1420,
-    "public_total": 2242,
-    "queued_longform": 219,
+    "public_total": 2243,
+    "queued_longform": 218,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 233,
-        "published_longform": 89,
+        "published_total": 234,
+        "published_longform": 90,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 233,
-        "queued_longform": 18,
+        "public_total": 234,
+        "queued_longform": 17,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2048",
-        "title": "Honour for Unseen Labour: Romans 16:12 | The Midday Watch",
+        "id": "2049",
+        "title": "Faithfulness Toward Strangers: 3 John 1:5 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "Sw7OyIl_Zxw",
-        "watch_url": "https://youtu.be/Sw7OyIl_Zxw",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T17:15:35Z"
+        "youtube_video_id": "dOFRn1xwXx8",
+        "watch_url": "https://youtu.be/dOFRn1xwXx8",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T01:38:25Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2049",
+      "slug": "faithfulness-toward-strangers-3-john-1-5-the-midday-watch",
+      "file": "2049-faithfulness-toward-strangers-3-john-1-5-the-midday-watch.md",
+      "title": "Faithfulness Toward Strangers: 3 John 1:5 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T01:38:25Z",
+      "youtube_video_id": "dOFRn1xwXx8",
+      "watch_url": "https://youtu.be/dOFRn1xwXx8",
+      "youtu_be_url": "https://youtu.be/dOFRn1xwXx8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/dOFRn1xwXx8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/dOFRn1xwXx8/hqdefault.jpg",
+      "thumb_text": "WELCOME STRANGERS",
+      "thumbnail_pending": false,
+      "duration_label": "11m 53s",
+      "words": 1740
+    },
     {
       "id": "2055",
       "slug": "eyes-open-toward-the-temple-1-kings-8-29-midnight-watch",
@@ -55940,19 +55964,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 701
-      },
-      {
-        "id": "2049",
-        "slug": "faithfulness-toward-strangers-3-john-1-5-the-midday-watch",
-        "file": "2049-faithfulness-toward-strangers-3-john-1-5-the-midday-watch.md",
-        "title": "Faithfulness Toward Strangers: 3 John 1:5 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1740
       },
       {
         "id": "2050",
