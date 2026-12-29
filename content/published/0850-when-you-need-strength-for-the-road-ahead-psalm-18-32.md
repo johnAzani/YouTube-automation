@@ -2,7 +2,7 @@
 id: 0850
 title: "Finding Strength for the Road Ahead: Psalm 18:32 | The Guided Path"
 slug: when-you-need-strength-for-the-road-ahead-psalm-18-32
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -78,6 +78,19 @@ originality:
   source_notes: true
 title_before: "When You Need Strength for the Road Ahead: Psalm 18:32"
 queue_title_fixed_at: "2026-12-12"
+published_on: "2026-12-29"
+published_at: "2026-12-29T21:47:52Z"
+youtube_video_id: "-bx6czNZ2qk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:66b3c2f39007bc657c4cac892171c7a406a94f139f34f540bcb5088b7b01a68c", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:b0fdf2ffcb5404e3a053ccdcc52fd3d73974df99a2cf2a7d71e4c90e348ffb07", "sha256:bd448b0ccc49f5a18d3e92ab064eddacdbd1ef001a2a143456faeb26a2ea31f1", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:b3c51626367c75d6e1739a62fc0629b36daec36f0e67ef45217b49b397ed23b0", "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 355.37
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d93e7be98c299b6b.mp4"
+thumbnail_backdrop_id: "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
