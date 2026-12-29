@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:49:05Z",
+  "generated_at": "2026-12-29T22:05:47Z",
   "monitor_generated_at": "2026-12-29T18:30:19.949952+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2266,
-    "published_longform": 846,
+    "published_total": 2267,
+    "published_longform": 847,
     "published_shorts": 1420,
-    "public_total": 2264,
-    "queued_longform": 197,
+    "public_total": 2265,
+    "queued_longform": 196,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -431,28 +431,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 222,
-        "published_longform": 81,
+        "published_total": 223,
+        "published_longform": 82,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 222,
-        "queued_longform": 19,
+        "public_total": 223,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2106",
-        "title": "When Your Supplies Are Bare: 1 Kings 17:11 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "z31owlsV97o",
-        "watch_url": "https://youtu.be/z31owlsV97o",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T11:35:37Z"
-      },
-      "next_queued_longform": {
         "id": "2107",
         "title": "Offering Firstfruits in Honest Labour: 2 Kings 4:42",
-        "words": 1310,
+        "format": "longform",
+        "youtube_video_id": "yqpJB6Kt0As",
+        "watch_url": "https://youtu.be/yqpJB6Kt0As",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T22:04:26Z"
+      },
+      "next_queued_longform": {
+        "id": "2108",
+        "title": "When Your Best Effort Falls Short: Matthew 14:17 | The Provision Table",
+        "words": 787,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2107",
+      "slug": "offering-firstfruits-in-honest-labour-2-kings-4-42",
+      "file": "2107-offering-firstfruits-in-honest-labour-2-kings-4-42.md",
+      "title": "Offering Firstfruits in Honest Labour: 2 Kings 4:42",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T22:04:26Z",
+      "youtube_video_id": "yqpJB6Kt0As",
+      "watch_url": "https://youtu.be/yqpJB6Kt0As",
+      "youtu_be_url": "https://youtu.be/yqpJB6Kt0As",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yqpJB6Kt0As/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yqpJB6Kt0As/hqdefault.jpg",
+      "thumb_text": "OFFERED FREELY",
+      "thumbnail_pending": false,
+      "duration_label": "8m 59s",
+      "words": 1310
+    },
     {
       "id": "0850",
       "slug": "when-you-need-strength-for-the-road-ahead-psalm-18-32",
@@ -56606,19 +56630,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1746
-      },
-      {
-        "id": "2107",
-        "slug": "offering-firstfruits-in-honest-labour-2-kings-4-42",
-        "file": "2107-offering-firstfruits-in-honest-labour-2-kings-4-42.md",
-        "title": "Offering Firstfruits in Honest Labour: 2 Kings 4:42",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1310
       },
       {
         "id": "2108",
