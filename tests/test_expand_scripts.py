@@ -7,6 +7,8 @@ test below pins one of those refusals.
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
 
 from tools import expand_scripts as ex
 
@@ -223,6 +225,29 @@ class TestScriptureLabels(unittest.TestCase):
             job.body = BODY
             problems = ex.validate(job, good_provider(job, 700))
             self.assertTrue(any("re-author it before expanding" in p for p in problems))
+
+
+class TestGeminiProvider(unittest.TestCase):
+    def test_channel_key_comes_from_gemini_key_resolver(self):
+        """Expansion must use the shared per-channel key resolver, not a stale API."""
+        with tempfile.TemporaryDirectory() as tmp:
+            job = make_job(Path(tmp))
+            job.meta["channel"] = "prayer2"
+            response = SimpleNamespace(text="Expanded devotional text.")
+            client = SimpleNamespace(models=SimpleNamespace(
+                generate_content=lambda **kwargs: response,
+            ))
+            with (
+                patch("pipeline.gemini_tts.get_gemini_api_key", return_value="channel-key") as get_key,
+                patch("pipeline.gemini_client.make_client", return_value=client),
+                patch("pipeline.gemini_client.authoring_fits", return_value=True),
+                patch("pipeline.gemini_brain.text_model_candidates", return_value=["test-model"]),
+                patch("pipeline.gemini_brain.is_model_retired", return_value=False),
+                patch("pipeline.gemini_brain.report_retired_model"),
+            ):
+                result = ex.gemini_provider(job, 700)
+            self.assertEqual(result, "Expanded devotional text.")
+            get_key.assert_called_once_with("prayer2")
 
 
 class TestWriteSafety(unittest.TestCase):
