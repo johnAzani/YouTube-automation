@@ -81,22 +81,27 @@ originality:
 ## Scene 1 — The Noonday Pause
 
 The clock moves past noon, and the weight of the day settles into the muscles of your arms and the focus of your mind. There are hours still waiting to be filled with tasks, decisions, and quiet persistence. This is the moment to step back from the rush of the shift and stand still before God. Prayer is not reserved only for the quiet start of the morning or the closing hours of the night. The middle of the day is an appointed meeting place, a place where strength is renewed right in the middle of the labour. The Apostle Paul writes these words to steady the worker's heart in 1 Corinthians chapter 3, verse 9: For we are labourers together with God: ye are God’s husbandry, ye are God’s building. 
+Lord, right here at the turning of the day, quiet our racing thoughts and anchor our restless spirits in Your unfailing presence. We surrender the unfinished duties and the looming deadlines into Your capable hands, trusting that Your grace is sufficient for every remaining hour of our shift.
 
 ## Scene 2 — The Labour of the Hands
 
 The work before you right now may feel ordinary, hidden, or small. It might be a desk piled with papers, a room that needs tending, a project requiring patient attention, or a series of decisions that test your endurance. Yet the scripture reminds us that we do not work alone or in isolation. To be a labourer together with God means that every honest task, every act of integrity, and every faithful effort in the middle of the day shares in something larger than ourselves. Lord, when the hours grow long and the work feels repetitive, remind us that You are present in the details. Keep us from growing weary in well-doing. Help us to see our daily tasks not as burdens to be endured, but as a field where Your grace is at work through our hands.
+Father, infuse our ordinary actions with extraordinary purpose, transforming our mundane duties into acts of worship that honor Your holy name.
 
 ## Scene 3 — God's Husbandry and Building
 
 The Apostle Paul uses two vivid pictures for our lives: husbandry, which is the growing field tended by the Creator, and building, which is the structure raised by His design. In the middle of the day, our minds can become scattered by the pressure to produce and succeed according to the world's shifting standards. But God's work in us is patient. He is cultivating the soil of our hearts and shaping our character through the ordinary routines of life. Father, teach us to yield to Your shaping. Where we feel dry or unproductive, send Your refreshing presence like rain upon a thirsty field. Build within us patience where there is frustration, clarity where there is confusion, and quiet confidence where there is doubt.
+Master Builder, construct within our souls an unshakeable resilience that withstands the tests of pressure and the unexpected demands of this afternoon.
 
 ## Scene 4 — Strength for the Afternoon Hours
 
 The afternoon carries its own specific weariness. The initial energy of the morning has faded, and the evening rest is still several hours away. This is the time when impatience creeps into our speech and shortcuts tempt our integrity. We ask for the grace to stand firm through these middle hours. As Isaiah reminds us that those who wait upon the Lord shall renew their strength, we pause right now to lean our weight upon You, Lord. Give us the endurance we do not possess in ourselves. When our focus wavers, steady our thoughts. When difficult conversations arise, grant us wisdom and grace. Let Your peace guard our minds against the rushing anxiety of the day.
+Sustain our weary bodies and sharpen our fading attention, breathing fresh vitality into our spirits so we finish our race today with honor.
 
 ## Scene 5 — Integrity in the Unseen Moments
 
 Much of our daily labour happens where no one else is watching — in the quiet choices we make when pressure mounts and shortcuts are within reach. True character is revealed at noon, when the morning's resolve meets the afternoon's fatigue. Lord, search our hearts and cleanse our motives. Help us to work with an undivided heart, knowing that our ultimate service is offered to You. Let our integrity reflect the reality that we are labourers together with You. Purify our ambitions, remove any bitterness or resentment from our minds, and fill our work with the quiet dignity of a spirit at rest in Your care.
+Keep our footsteps aligned with Your truth when the shadows lengthen and the temptation to compromise whispers in the silence of our workspace.
 
 ## Scene 6 — The Sending Back Into the Day
 
