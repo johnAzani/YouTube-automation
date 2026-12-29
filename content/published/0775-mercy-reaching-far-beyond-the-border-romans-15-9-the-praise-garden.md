@@ -2,7 +2,7 @@
 id: '0775'
 title: 'Mercy Reaching Far Beyond the Border: Romans 15:9 | The Praise Garden'
 slug: mercy-reaching-far-beyond-the-border-romans-15-9-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T09:11:52Z"
+youtube_video_id: "iJlrC8SBrOU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:28142829ed1493ec824b62a1444f1822499e7c3e62af497e7703dc592651f60c", "sha256:66b3c2f39007bc657c4cac892171c7a406a94f139f34f540bcb5088b7b01a68c", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:c01c6f635b3280257111c6136beb30e567ff684d3c99c2d3941cc1778c40dc7e", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:8231d09cef013ac58a08a3cf0fae051e25a8f37c89176702f3db76f71721358c", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:a73ab34f3cab4eb06b871a1d97932ca3d22e5142820cd1b28c7702aa8e359b42", "url:b3c51626367c75d6e1739a62fc0629b36daec36f0e67ef45217b49b397ed23b0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 605.75
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

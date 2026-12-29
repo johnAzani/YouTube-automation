@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:58:28Z",
+  "generated_at": "2026-12-29T09:13:32Z",
   "monitor_generated_at": "2026-12-29T07:27:02.308904+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2252,
-    "published_longform": 832,
+    "published_total": 2253,
+    "published_longform": 833,
     "published_shorts": 1420,
-    "public_total": 2250,
-    "queued_longform": 211,
+    "public_total": 2251,
+    "queued_longform": 210,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -562,28 +562,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 208,
-        "published_longform": 75,
+        "published_total": 209,
+        "published_longform": 76,
         "published_shorts": 133,
-        "thumbnail_pending": 208,
-        "public_total": 208,
-        "queued_longform": 20,
+        "thumbnail_pending": 209,
+        "public_total": 209,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0774",
-        "title": "Telling What God Has Done: Psalm 66:16 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "PXZOGKhgbKM",
-        "watch_url": "https://youtu.be/PXZOGKhgbKM",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T22:26:48Z"
-      },
-      "next_queued_longform": {
         "id": "0775",
         "title": "Mercy Reaching Far Beyond the Border: Romans 15:9 | The Praise Garden",
-        "words": 1544,
+        "format": "longform",
+        "youtube_video_id": "iJlrC8SBrOU",
+        "watch_url": "https://youtu.be/iJlrC8SBrOU",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T09:11:52Z"
+      },
+      "next_queued_longform": {
+        "id": "0776",
+        "title": "Thanks Remembered in Prayer: Ephesians 1:16 | The Praise Garden",
+        "words": 1355,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0775",
+      "slug": "mercy-reaching-far-beyond-the-border-romans-15-9-the-praise-garden",
+      "file": "0775-mercy-reaching-far-beyond-the-border-romans-15-9-the-praise-garden.md",
+      "title": "Mercy Reaching Far Beyond the Border: Romans 15:9 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T09:11:52Z",
+      "youtube_video_id": "iJlrC8SBrOU",
+      "watch_url": "https://youtu.be/iJlrC8SBrOU",
+      "youtu_be_url": "https://youtu.be/iJlrC8SBrOU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iJlrC8SBrOU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iJlrC8SBrOU/hqdefault.jpg",
+      "thumb_text": "MERCY AMONG THE NATIONS",
+      "thumbnail_pending": true,
+      "duration_label": "10m 06s",
+      "words": 1544
+    },
     {
       "id": "2056",
       "slug": "when-grief-weighs-heavy-all-night-1-samuel-15-11",
@@ -54983,19 +55007,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1574
-      },
-      {
-        "id": "0775",
-        "slug": "mercy-reaching-far-beyond-the-border-romans-15-9-the-praise-garden",
-        "file": "0775-mercy-reaching-far-beyond-the-border-romans-15-9-the-praise-garden.md",
-        "title": "Mercy Reaching Far Beyond the Border: Romans 15:9 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1544
       },
       {
         "id": "0776",
