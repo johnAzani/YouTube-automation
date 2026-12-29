@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T09:45:01.939882+00:00",
-  "as_of": "2026-12-28",
+  "generated_at": "2026-12-29T06:03:01.807305+00:00",
+  "as_of": "2026-12-29",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 23,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 242,
+    "receipt_video_ids": 245,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 23,
     "longform_missing_view_count": 0,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "peace_rest",
-      "videos": 21,
+      "videos": 20,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,7 +34,7 @@
     },
     {
       "theme": "midday_strength_endurance",
-      "videos": 1,
+      "videos": 2,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -45,9 +45,9 @@
     "measured_shorts": 27,
     "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 108.0,
+    "avg_views": 108.1,
     "median_views": 56,
-    "total_views": 2917,
+    "total_views": 2918,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
@@ -113,8 +113,8 @@
       },
       "hebrews": {
         "shorts": 2,
-        "avg_views": 439.0,
-        "ratio": 2.532,
+        "avg_views": 439.5,
+        "ratio": 2.533,
         "avg_apv": 54.9,
         "loop_ratio": 0.828
       },
@@ -142,7 +142,7 @@
       "luke": {
         "shorts": 4,
         "avg_views": 33.2,
-        "ratio": 0.539
+        "ratio": 0.538
       },
       "mark": {
         "shorts": 1,
@@ -168,8 +168,8 @@
       },
       "midday_strength_endurance": {
         "shorts": 2,
-        "avg_views": 439.0,
-        "ratio": 2.532,
+        "avg_views": 439.5,
+        "ratio": 2.533,
         "avg_apv": 54.9,
         "loop_ratio": 0.828
       },
@@ -201,20 +201,20 @@
       "opened": "2026-12-08",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-24",
+      "counted_through": "2026-12-25",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 31,
-      "without_views": 126,
+      "without_videos": 32,
+      "without_views": 128,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 31 without it drew 126, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 32 without it drew 128, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
-    "read_on": "2026-12-22",
+    "read_on": "2026-12-29",
     "phrases": [
       "s presence"
     ],
-    "typical_minutes": 83
+    "typical_minutes": 65
   }
 }
