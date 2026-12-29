@@ -2,7 +2,7 @@
 id: '2056'
 title: 'When Grief Weighs Heavy All Night: 1 Samuel 15:11 | The Midnight Watch'
 slug: when-grief-weighs-heavy-all-night-1-samuel-15-11
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T08:56:55Z"
+youtube_video_id: "c0mzy2i7_5k"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:56825fd4d8096d5212d74a18462e60651dfd58a8ae70bc0e05b286285f41c675", "sha256:5c4e9f1a9511e3efe99e5817287d6e8cc56e14cb1bdc931bd0d0804b44d92c56", "sha256:5f9f6391855e0ec44502403cbb4777be70b2980516a6f6306c03b86ec59d76d3", "sha256:635fd62a347f8dc7887cf06b86ebcbde03fb1c610d74b97e85886611530525af", "sha256:bb37ad001ab4b18c9d13a9ca7969de89e0a7d9f81e6a00267321d8b35e86e25e", "sha256:d41daa67817c9e81dd85e1daed8f14c59053be3c72837ada43355bf3578ea9fd", "url:063cbaa7e94ddc3f296b79015c4524f65e8ec88b3eb8d026114f2124efa69c65", "url:16abf2148aba933507c4a01aff96f8856787237f0e332d818d383f21f920d67e", "url:3905c1c2b7acfa65a90b0663274258438ee0b6aede3790c5f40c9d765c9a315f", "url:ad197f1c8fd1af4d84396707dd38c321d94c4094992f7b458054310d571a0f1f", "url:d845579a569081e09e576cb35aec2954abd8b976ea3d81c271d2381f6e4fb5ca", "url:eef1f44461cc5f1ac8fa1c2eceea566041f4f4524113cd5ad934c39eeac7e191"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 521.69
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
