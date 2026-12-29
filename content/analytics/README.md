@@ -9,7 +9,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 | Door | Hours, shared window |
 | :--- | ---: |
-| suggested | 7.1 |
+| suggested | 6.9 |
 | Shorts feed â€” does not count | 31.9 |
 | yt search | 1.5 |
 | home subs | 0.97 |
@@ -17,13 +17,13 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 | playlist | 0.18 |
 | notifications | 0 |
 | ext url | 0.42 |
-| direct unknown | 0.13 |
+| direct unknown | 0.15 |
 | channel page | 0.18 |
 | sound pages | 0 |
 
-**Counted: 8.8 hours (20.3% of all watch hours read).**
+**Counted: 8.6 hours (19.9% of all watch hours read).**
 
-The threshold asks 115 hours a day for the 34 days left before it doubles; the channels run at 1.7 a day.
+The threshold asks 118 hours a day for the 33 days left before it doubles; the channels run at 1.6 a day.
 
 **Release length: 8 minutes.** the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that
 
@@ -37,9 +37,9 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 334 | 6,042 | 0% |
+| hook | 347 | 6,376 | 0% |
 | quiet | 58 | 1,075 | 0% |
-| poster | 27 | 700 | 0% |
+| poster | 27 | 701 | 0% |
 
 Leader: **hook** at 0% click rate.
 
@@ -197,7 +197,7 @@ Of 11,135 plays across the 50 most-viewed videos, **3,584 were engaged views** â
 Only matched public Shorts in the top lists. Age, topic and selection can skew these results. A dash means unavailable, not zero.
 Too few examples to compare: wait for at least 10 Shorts per opening.
 
-Thumbnails, 2026-10-19 to 2026-12-27 (63 days of YouTube's daily reach files): shown 29,655 times; the click rate could not be settled from the file.
+Thumbnails, 2026-10-20 to 2026-12-27 (65 days of YouTube's daily reach files): shown 29,787 times; the click rate could not be settled from the file.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -236,23 +236,26 @@ A phrase comes from the words viewers typed into YouTube search, or from wording
 
 | Channel | Phrase | Where it came from | Now | Long prayers with / without | Views with / without | Since |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- |
-| The Secret Place | s presence | titles of the most-watched videos of this kind | being tried | 0 / 31 | 0 / 126 | 2026-12-08 |
-| The Morning Altar | day with god | titles of the most-watched videos of this kind | kept | 6 / 53 | 91 / 365 | 2026-11-17 |
-| The Morning Altar | morning worship | titles of the most-watched videos of this kind | being tried | 4 / 55 | 69 / 387 | 2026-11-17 |
-| The Morning Altar | worship songs | titles of the most-watched videos of this kind | being tried | 0 / 40 | 0 / 326 | 2026-12-01 |
-| The Midday Watch | morning prayer | titles of the most-watched videos of this kind | being tried | 0 / 63 | 0 / 258 | 2026-11-17 |
-| The Midday Watch | start your day | titles of the most-watched videos of this kind | being tried | 0 / 63 | 0 / 258 | 2026-11-17 |
-| The Midday Watch | blessed morning | titles of the most-watched videos of this kind | being tried | 0 / 56 | 0 / 217 | 2026-11-24 |
-| The Midnight Watch | apostle joshua | titles of the most-watched videos of this kind | being tried | 0 / 14 | 0 / 23 | 2026-12-15 |
-| The Healing Balm | while you sleep | titles of the most-watched videos of this kind | being tried | 0 / 18 | 0 / 20 | 2026-12-15 |
-| The Provision Table | financial breakthrough | titles of the most-watched videos of this kind | being tried | 0 / 57 | 0 / 367 | 2026-11-17 |
-| The Provision Table | carry this scripture | titles of the most-watched videos of this kind | being tried | 0 / 57 | 0 / 367 | 2026-11-17 |
-| The Provision Table | breakthrough comes | titles of the most-watched videos of this kind | being tried | 0 / 57 | 0 / 367 | 2026-11-17 |
-| The Covenant Shield | holy spirit | titles of the most-watched videos of this kind | being tried | 0 / 46 | 0 / 183 | 2026-11-24 |
-| The Covenant Shield | s protection | titles of the most-watched videos of this kind | being tried | 0 / 25 | 0 / 105 | 2026-12-08 |
-| The Praise Garden | thanksgiving worship | titles of the most-watched videos of this kind | kept | 8 / 50 | 43 / 284 | 2026-11-17 |
-| The Praise Garden | day with jesus | titles of the most-watched videos of this kind | being tried | 0 / 40 | 0 / 222 | 2026-12-01 |
-| The Praise Garden | music for prayer | titles of the most-watched videos of this kind | being tried | 0 / 40 | 0 / 222 | 2026-12-01 |
-| The Praise Garden | bible study | titles of the most-watched videos of this kind | being tried | 0 / 36 | 0 / 186 | 2026-12-04 |
-| The Guided Path | prayer for peace | titles of the most-watched videos of this kind | being tried | 2 / 49 | 10 / 365 | 2026-11-24 |
-| The Guided Path | train your spirit | titles of the most-watched videos of this kind | being tried | 0 / 32 | 0 / 251 | 2026-12-08 |
+| The Secret Place | s presence | titles of the most-watched videos of this kind | being tried | 0 / 32 | 0 / 128 | 2026-12-08 |
+| The Morning Altar | day with god | titles of the most-watched videos of this kind | kept | 6 / 56 | 91 / 405 | 2026-11-17 |
+| The Morning Altar | morning worship | titles of the most-watched videos of this kind | kept | 5 / 57 | 71 / 425 | 2026-11-17 |
+| The Morning Altar | worship songs | titles of the most-watched videos of this kind | being tried | 0 / 43 | 0 / 366 | 2026-12-01 |
+| The Midday Watch | morning prayer | titles of the most-watched videos of this kind | being tried | 0 / 64 | 0 / 261 | 2026-11-17 |
+| The Midday Watch | start your day | titles of the most-watched videos of this kind | being tried | 0 / 64 | 0 / 261 | 2026-11-17 |
+| The Midday Watch | blessed morning | titles of the most-watched videos of this kind | being tried | 0 / 57 | 0 / 220 | 2026-11-24 |
+| The Midnight Watch | apostle joshua | titles of the most-watched videos of this kind | being tried | 0 / 17 | 0 / 27 | 2026-12-15 |
+| The Family Altar | holy family | titles of the most-watched videos of this kind | being tried | 0 / 0 | 0 / 0 | 2026-12-29 |
+| The Healing Balm | while you sleep | titles of the most-watched videos of this kind | being tried | 0 / 19 | 0 / 21 | 2026-12-15 |
+| The Healing Balm | fall asleep | titles of the most-watched videos of this kind | being tried | 0 / 0 | 0 / 0 | 2026-12-29 |
+| The Provision Table | financial breakthrough | titles of the most-watched videos of this kind | being tried | 0 / 59 | 0 / 370 | 2026-11-17 |
+| The Provision Table | carry this scripture | titles of the most-watched videos of this kind | being tried | 0 / 59 | 0 / 370 | 2026-11-17 |
+| The Provision Table | breakthrough comes | titles of the most-watched videos of this kind | being tried | 0 / 59 | 0 / 370 | 2026-11-17 |
+| The Covenant Shield | holy spirit | titles of the most-watched videos of this kind | being tried | 0 / 47 | 0 / 186 | 2026-11-24 |
+| The Covenant Shield | s protection | titles of the most-watched videos of this kind | being tried | 0 / 26 | 0 / 108 | 2026-12-08 |
+| The Covenant Shield | before you start | titles of the most-watched videos of this kind | being tried | 0 / 0 | 0 / 0 | 2026-12-29 |
+| The Praise Garden | thanksgiving worship | titles of the most-watched videos of this kind | kept | 8 / 51 | 43 / 284 | 2026-11-17 |
+| The Praise Garden | day with jesus | titles of the most-watched videos of this kind | being tried | 0 / 41 | 0 / 222 | 2026-12-01 |
+| The Praise Garden | music for prayer | titles of the most-watched videos of this kind | being tried | 0 / 41 | 0 / 222 | 2026-12-01 |
+| The Praise Garden | bible study | titles of the most-watched videos of this kind | being tried | 0 / 37 | 0 / 186 | 2026-12-04 |
+| The Guided Path | prayer for peace | titles of the most-watched videos of this kind | being tried | 2 / 50 | 10 / 366 | 2026-11-24 |
+| The Guided Path | train your spirit | titles of the most-watched videos of this kind | being tried | 0 / 33 | 0 / 252 | 2026-12-08 |
