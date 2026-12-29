@@ -2,7 +2,7 @@
 id: '2002'
 title: 'Peace to Lie Down Without Fear: Job 11:19 | The Secret Place'
 slug: peace-to-lie-down-without-fear-job-11-19
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T14:16:42Z"
+youtube_video_id: "xVkGVk9CNZY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0330ae69be3655b05c3e977882af7ff4b6867e42f57eeeb498cecd135c0b0404", "sha256:5aee8c23b81daeea6214fc0195ea65965c9ac8e69b737bc663d52fedccfd1954", "sha256:b29591ec8d7ad8041501c2a3e2b0ed8fb4e9c85c9b6b311897bb1e34b7ad4a81", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:f6eab8c02c9365fff015ff7789709ddd3946619df10ee56a24efe4f3bdd9515e", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:7e05ae64df2f642f27b46e8ff34915d72051eb1e441fe6d4680afeff29e07686", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:cbb93ab85d6a50f6a209e94282b19cf4342f70337e8d4fd2909188aac8a2cfe7", "url:e39be1369385057c2e72e7fe4dfcd533296391b819b2f0faec8c0e13be570583", "url:f98ca5f9ac9e324fb81e602413685ff0ba3bae40bab2ca217714b68c4d4cf859"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 556.16
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f905729c223a7fa5.mp4"
+thumbnail_backdrop_id: "url:cbb93ab85d6a50f6a209e94282b19cf4342f70337e8d4fd2909188aac8a2cfe7"
 ---
 
 ## Scene 1 — The Quiet Room and the Weight of the Day

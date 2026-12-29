@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:10:36Z",
+  "generated_at": "2026-12-29T14:18:16Z",
   "monitor_generated_at": "2026-12-29T12:06:27.305231+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2258,
-    "published_longform": 838,
+    "published_total": 2259,
+    "published_longform": 839,
     "published_shorts": 1420,
-    "public_total": 2256,
-    "queued_longform": 205,
+    "public_total": 2257,
+    "queued_longform": 204,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 245,
-        "published_longform": 89,
+        "published_total": 246,
+        "published_longform": 90,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 244,
-        "queued_longform": 25,
+        "public_total": 245,
+        "queued_longform": 24,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2001",
-        "title": "When the Earth Rests: Isaiah 14:7 | The Secret Place",
+        "id": "2002",
+        "title": "Peace to Lie Down Without Fear: Job 11:19 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "LEsDHdIlnLg",
-        "watch_url": "https://youtu.be/LEsDHdIlnLg",
+        "youtube_video_id": "xVkGVk9CNZY",
+        "watch_url": "https://youtu.be/xVkGVk9CNZY",
         "published_on": "2026-12-29",
-        "published_at": "2026-12-29T05:45:06Z"
+        "published_at": "2026-12-29T14:16:42Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2002",
+      "slug": "peace-to-lie-down-without-fear-job-11-19",
+      "file": "2002-peace-to-lie-down-without-fear-job-11-19.md",
+      "title": "Peace to Lie Down Without Fear: Job 11:19 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T14:16:42Z",
+      "youtube_video_id": "xVkGVk9CNZY",
+      "watch_url": "https://youtu.be/xVkGVk9CNZY",
+      "youtu_be_url": "https://youtu.be/xVkGVk9CNZY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/xVkGVk9CNZY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xVkGVk9CNZY/hqdefault.jpg",
+      "thumb_text": "LYING DOWN WITHOUT FEAR",
+      "thumbnail_pending": false,
+      "duration_label": "9m 16s",
+      "words": 1387
+    },
     {
       "id": "2099",
       "slug": "when-you-cannot-carry-the-weight-alone-mark-2-3",
@@ -55738,19 +55762,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "2002",
-        "slug": "peace-to-lie-down-without-fear-job-11-19",
-        "file": "2002-peace-to-lie-down-without-fear-job-11-19.md",
-        "title": "Peace to Lie Down Without Fear: Job 11:19 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1387
       },
       {
         "id": "2003",
