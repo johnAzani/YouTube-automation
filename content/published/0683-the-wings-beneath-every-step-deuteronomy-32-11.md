@@ -2,7 +2,7 @@
 id: 0683
 title: 'The Wings Beneath Every Step: Deuteronomy 32:11 | The Covenant Shield'
 slug: the-wings-beneath-every-step-deuteronomy-32-11
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T08:42:40Z"
+youtube_video_id: "u7cAbEWbT-E"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:017c1d090cd4c83dc9e0b1c47331725190baf8d6e94d40e38f5fcaeed2d303db", "sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:2c91caefce0d8310e24dcb8d212306b49b66ed6dfb5b3c978ce451ac981f0e68", "sha256:7bf2773dc689289d04f4969bddc60dda4b43ea0970c3f79594149fabb49aa4dd", "sha256:fee3ed038a8948130ba1c3dd58572dc41c42403512263eace8de70d6f99fae61", "url:03bc6a6d83aab0e4b0cd415637fcfa2817930f9cb22062af14595125ee258e08", "url:3196008f18fb5b88bf7a11bd90facace0284dae88d6b8f4ab57fcbcebed802bf", "url:5053f7c61755f6302ff8a4d56838af9afccf0ef469775a0a5f9aab968db78a2b", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:f25f686b0451748dfa247450675b41f02af1f71765020e2d90956f58ff1052c9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 403.52
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_40a209e2fdc988d5.mp4"
+thumbnail_backdrop_id: "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
