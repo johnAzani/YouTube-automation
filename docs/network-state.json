@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:13:32Z",
+  "generated_at": "2026-12-29T11:36:55Z",
   "monitor_generated_at": "2026-12-29T07:27:02.308904+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2253,
-    "published_longform": 833,
+    "published_total": 2254,
+    "published_longform": 834,
     "published_shorts": 1420,
-    "public_total": 2251,
-    "queued_longform": 210,
+    "public_total": 2252,
+    "queued_longform": 209,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -139,12 +139,12 @@
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 20,
+            "videos": 19,
             "top_scripture": "Psalm 69"
           },
           {
             "theme": "daily_guidance_wisdom",
-            "videos": 1,
+            "videos": 2,
             "top_scripture": ""
           },
           {
@@ -431,28 +431,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 221,
-        "published_longform": 80,
+        "published_total": 222,
+        "published_longform": 81,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 221,
-        "queued_longform": 20,
+        "public_total": 222,
+        "queued_longform": 19,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2105",
-        "title": "Sharing the Fruit of Honest Labour: Ruth 2:18 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "32Z_zWMrbbE",
-        "watch_url": "https://youtu.be/32Z_zWMrbbE",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T05:29:58Z"
-      },
-      "next_queued_longform": {
         "id": "2106",
         "title": "When Your Supplies Are Bare: 1 Kings 17:11 | The Provision Table",
-        "words": 1313,
+        "format": "longform",
+        "youtube_video_id": "z31owlsV97o",
+        "watch_url": "https://youtu.be/z31owlsV97o",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T11:35:37Z"
+      },
+      "next_queued_longform": {
+        "id": "2107",
+        "title": "Offering Firstfruits in Honest Labour: 2 Kings 4:42",
+        "words": 1310,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2106",
+      "slug": "when-resources-are-low-1-kings-17-11",
+      "file": "2106-when-resources-are-low-1-kings-17-11.md",
+      "title": "When Your Supplies Are Bare: 1 Kings 17:11 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T11:35:37Z",
+      "youtube_video_id": "z31owlsV97o",
+      "watch_url": "https://youtu.be/z31owlsV97o",
+      "youtu_be_url": "https://youtu.be/z31owlsV97o",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/z31owlsV97o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/z31owlsV97o/hqdefault.jpg",
+      "thumb_text": "ASKING FOR A LITTLE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 58s",
+      "words": 1313
+    },
     {
       "id": "0775",
       "slug": "mercy-reaching-far-beyond-the-border-romans-15-9-the-praise-garden",
@@ -8226,7 +8250,7 @@
       "id": "2036",
       "slug": "strength-for-the-struggle-colossians-1-29-the-midday-watch",
       "file": "2036-strength-for-the-struggle-colossians-1-29-the-midday-watch.md",
-      "title": "Strength for the Struggle: Colossians 1:29 | The Midday Watch",
+      "title": "When Your Strength Is Spent: Colossians 1:29 | The Midday Watch",
       "channel": "prayer3",
       "channel_name": "The Midday Watch",
       "channel_handle": "@TheMiddayWatch",
@@ -56437,19 +56461,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1746
-      },
-      {
-        "id": "2106",
-        "slug": "when-resources-are-low-1-kings-17-11",
-        "file": "2106-when-resources-are-low-1-kings-17-11.md",
-        "title": "When Your Supplies Are Bare: 1 Kings 17:11 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1313
       },
       {
         "id": "2107",

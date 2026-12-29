@@ -2,7 +2,7 @@
 id: '2106'
 title: "When Your Supplies Are Bare: 1 Kings 17:11 | The Provision Table"
 slug: when-resources-are-low-1-kings-17-11
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When Resources Are Low: 1 Kings 17:11 | The Provision Table"
 queue_title_fixed_at: "2026-12-26"
+published_on: "2026-12-29"
+published_at: "2026-12-29T11:35:37Z"
+youtube_video_id: "z31owlsV97o"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:14658588743518f688ba75c54a9223449359693952c7d7c7b754db29b4502530", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:bba48c8788fc49a7cffb8a110b22341a19186bbc06148b5031f2bf193c87c1ec", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:6c7e6fb2a6f7f9dc0183fa0e9ee30213bd41e18e6244de2d4c70c73952340547", "url:8a30d6be56d8e64b4ae57abf7073a1b359dedccb93f34f81c9b18c0c993d2ee6"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 538.17
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_9af158d0cac43cb1.mp4"
+thumbnail_backdrop_id: "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
