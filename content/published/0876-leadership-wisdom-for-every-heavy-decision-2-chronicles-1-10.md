@@ -2,7 +2,7 @@
 id: 0876
 title: 'Leadership Wisdom for Every Heavy Decision: 2 Chronicles 1:10'
 slug: leadership-wisdom-for-every-heavy-decision-2-chronicles-1-10
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T14:05:06Z"
+youtube_video_id: "IRVQ7_bg1DU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0468c5acb0b6ddf91bb1c63f57d4be4f3c0a91732414f9d3d3168f98b2f8b7c6", "sha256:3a71d6e5d7afed77e6f0e0951b3b82a28be57baa9f4d109519c54234f38c6d26", "sha256:58289f1b8c4582bb245459384442e99b27b3a0335a2ff2d3d8e1e095020e4aba", "sha256:5b4d9c31239306315e3e97d0009687927b76669112c3454b1a8df238895d69f3", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:ede7494783427edb6129b265b79d2dce8ac32243264b7ea6c6e7654d9bd4a965", "url:3abba0c3938f4e0e6a4ecb506f7a33b39452334f1b45ce56d19548e600a2118f", "url:49fb8c0c2523c9b3212caab791de1233c3cd7d3b0b57839dcbac3c9cbf51cbf6", "url:69490757b5ecc8a1fe9b82bc785ec4bc50705f1f24ae4ec5b184031178b80032", "url:9e84af48e7e23066b3af4599352ba396747e20ccdfa7e4759a67e20d4f7d577e", "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 416.56
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_f2e79c96ff4b1cdd.jpg"
+thumbnail_backdrop_id: "url:3abba0c3938f4e0e6a4ecb506f7a33b39452334f1b45ce56d19548e600a2118f"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
