@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T09:50:37.403630+00:00",
-  "as_of": "2026-12-28",
+  "generated_at": "2026-12-29T06:09:12.201051+00:00",
+  "as_of": "2026-12-29",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 19,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 218,
+    "receipt_video_ids": 221,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 19,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 6,
+    "longform_too_young_or_undated": 7,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -37,9 +37,9 @@
     "measured_shorts": 31,
     "total_shorts": 31,
     "sufficient_data": true,
-    "avg_views": 1.9,
+    "avg_views": 2.0,
     "median_views": 1,
-    "total_views": 60,
+    "total_views": 61,
     "minimum_age_days": 2,
     "by_book": {
       "1 thessalonians": {
@@ -50,17 +50,17 @@
       "2 corinthians": {
         "shorts": 2,
         "avg_views": 1.0,
-        "ratio": 0.758
+        "ratio": 0.754
       },
       "2 timothy": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 1.011
+        "ratio": 1.005
       },
       "acts": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 1.146
+        "ratio": 1.135
       },
       "hebrews": {
         "shorts": 1,
@@ -70,58 +70,58 @@
       "isaiah": {
         "shorts": 1,
         "avg_views": 4.0,
-        "ratio": 1.356
+        "ratio": 1.344
       },
       "job": {
         "shorts": 3,
         "avg_views": 1.0,
-        "ratio": 0.71
+        "ratio": 0.705
       },
       "john": {
         "shorts": 4,
         "avg_views": 2.8,
-        "ratio": 1.281
+        "ratio": 1.265
       },
       "luke": {
         "shorts": 3,
         "avg_views": 2.7,
-        "ratio": 1.227
+        "ratio": 1.213
       },
       "mark": {
         "shorts": 5,
         "avg_views": 2.0,
-        "ratio": 1.024
+        "ratio": 1.012
       },
       "matthew": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 1.146
+        "ratio": 1.135
       },
       "philippians": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 1.872
+        "ratio": 1.852
       },
       "proverbs": {
         "shorts": 2,
         "avg_views": 0.5,
-        "ratio": 0.629
+        "ratio": 0.627
       },
       "psalm": {
         "shorts": 2,
-        "avg_views": 0.5,
-        "ratio": 0.629
+        "avg_views": 1.0,
+        "ratio": 0.754
       },
       "romans": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.839
+        "ratio": 0.836
       }
     },
     "by_theme": {
       "healing_recovery": {
         "shorts": 31,
-        "avg_views": 1.9,
+        "avg_views": 2.0,
         "ratio": 1.0
       }
     },
@@ -130,7 +130,8 @@
     ]
   },
   "guidance": [
-    "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real."
+    "Only 0 long-form video(s) have at least 25 views and are at least 3 days old; need 3. Keeping roadmap order until the signal is real.",
+    "Lesson 'fall asleep' (titles of the most-watched videos of this kind): now being tried in new long-prayer titles."
   ],
   "cost_lock": "$0.00 \u2014 public Data API statistics only; no new quota or secret.",
   "privacy": "Aggregate theme scores only; raw per-video snapshot stays an Actions artifact.",
@@ -141,22 +142,36 @@
       "opened": "2026-12-15",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-24",
+      "counted_through": "2026-12-25",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 18,
-      "without_views": 20,
+      "without_videos": 19,
+      "without_views": 21,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 18 without it drew 20, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 19 without it drew 21, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+    },
+    {
+      "phrase": "fall asleep",
+      "source": "titles of the most-watched videos of this kind",
+      "opened": "2026-12-29",
+      "status": "testing",
+      "decided": "",
+      "counted_through": "2026-12-28",
+      "with_videos": 0,
+      "with_views": 0,
+      "without_videos": 0,
+      "without_views": 0,
+      "ratio": null,
+      "note": "0 long prayer(s) titled with it drew 0 views and 0 without it drew 0, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
-    "read_on": "2026-12-22",
+    "read_on": "2026-12-29",
     "phrases": [
       "holy spirit",
       "while you sleep",
-      "morning prayer"
+      "fall asleep"
     ],
-    "typical_minutes": 76
+    "typical_minutes": 88
   }
 }
