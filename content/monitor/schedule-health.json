@@ -30,13 +30,6 @@
       "workflow": "gemini_brain.yml"
     },
     {
-      "late_minutes": 165,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-29T09:59:24+00:00",
-      "slot": "2026-12-29T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 158,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-29T07:30:10+00:00",
@@ -65,22 +58,43 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 123,
+      "late_minutes": 131,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-25T20:44:22+00:00",
+      "ran_at": "2026-12-25T20:52:29+00:00",
       "slot": "2026-12-25T18:41:00+00:00",
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-29T12:54:43.533653+00:00",
-  "last_run_at": "2026-12-29T12:53:39+00:00",
+  "generated_at": "2026-12-29T15:46:12.093728+00:00",
+  "last_run_at": "2026-12-29T15:44:58+00:00",
   "on_time": [
+    {
+      "late_minutes": 29,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-29T15:43:38+00:00",
+      "slot": "2026-12-29T15:14:00+00:00",
+      "workflow": "comments.yml"
+    },
     {
       "late_minutes": 92,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-12-29T06:09:36+00:00",
       "slot": "2026-12-29T04:37:00+00:00",
       "workflow": "growth-score.yml"
+    },
+    {
+      "late_minutes": 21,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-29T15:44:58+00:00",
+      "slot": "2026-12-29T15:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 45,
+      "name": "Produce video",
+      "ran_at": "2026-12-29T14:59:36+00:00",
+      "slot": "2026-12-29T14:14:00+00:00",
+      "workflow": "produce.yml"
     },
     {
       "late_minutes": 103,
