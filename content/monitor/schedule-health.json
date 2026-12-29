@@ -65,16 +65,9 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-29T00:28:40.187307+00:00",
-  "last_run_at": "2026-12-29T00:27:21+00:00",
+  "generated_at": "2026-12-29T02:29:20.189248+00:00",
+  "last_run_at": "2026-12-29T02:28:18+00:00",
   "on_time": [
-    {
-      "late_minutes": 95,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-28T03:49:12+00:00",
-      "slot": "2026-12-28T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
     {
       "late_minutes": 104,
       "name": "Growth score (where the watch hours come from)",
@@ -97,10 +90,10 @@
       "workflow": "produce.yml"
     },
     {
-      "late_minutes": 41,
+      "late_minutes": 101,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-28T22:28:18+00:00",
-      "slot": "2026-12-28T21:47:00+00:00",
+      "ran_at": "2026-12-29T02:28:18+00:00",
+      "slot": "2026-12-29T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
