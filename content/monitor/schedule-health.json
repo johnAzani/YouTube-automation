@@ -2,20 +2,6 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 289,
-      "name": "Thumbnail campaign (which concept earns the click)",
-      "ran_at": "2026-12-28T09:56:58+00:00",
-      "slot": "2026-12-28T05:07:00+00:00",
-      "workflow": "thumbnail-campaign.yml"
-    },
-    {
-      "late_minutes": 249,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-28T09:56:59+00:00",
-      "slot": "2026-12-28T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
-    },
-    {
       "late_minutes": 218,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-27T22:52:28+00:00",
@@ -30,13 +16,6 @@
       "workflow": "comments.yml"
     },
     {
-      "late_minutes": 187,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-28T06:21:00+00:00",
-      "slot": "2026-12-28T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
       "late_minutes": 178,
       "name": "Keepalive",
       "ran_at": "2026-12-28T06:21:02+00:00",
@@ -44,11 +23,11 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 164,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-28T06:21:04+00:00",
-      "slot": "2026-12-28T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
+      "late_minutes": 157,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-29T06:00:16+00:00",
+      "slot": "2026-12-29T03:23:00+00:00",
+      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 134,
@@ -58,6 +37,13 @@
       "workflow": "automation-health.yml"
     },
     {
+      "late_minutes": 133,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-29T06:00:16+00:00",
+      "slot": "2026-12-29T03:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
+    },
+    {
       "late_minutes": 123,
       "name": "Weekly metrics snapshot",
       "ran_at": "2026-12-25T20:44:22+00:00",
@@ -65,43 +51,15 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-29T02:29:20.189248+00:00",
-  "last_run_at": "2026-12-29T02:28:18+00:00",
+  "generated_at": "2026-12-29T06:01:35.434336+00:00",
+  "last_run_at": "2026-12-29T06:00:16+00:00",
   "on_time": [
-    {
-      "late_minutes": 104,
-      "name": "Growth score (where the watch hours come from)",
-      "ran_at": "2026-12-28T06:21:05+00:00",
-      "slot": "2026-12-28T04:37:00+00:00",
-      "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 4,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-29T00:27:21+00:00",
-      "slot": "2026-12-29T00:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
     {
       "late_minutes": 35,
       "name": "Produce video",
       "ran_at": "2026-12-28T23:49:31+00:00",
       "slot": "2026-12-28T23:14:00+00:00",
       "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 101,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-29T02:28:18+00:00",
-      "slot": "2026-12-29T00:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
-    },
-    {
-      "late_minutes": 92,
-      "name": "Tests on main (daily)",
-      "ran_at": "2026-12-28T06:24:25+00:00",
-      "slot": "2026-12-28T04:52:00+00:00",
-      "workflow": "tests-on-main.yml"
     }
   ],
   "silence_minutes": 1,
