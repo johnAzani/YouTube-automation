@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:38:23Z",
+  "generated_at": "2026-12-29T22:42:30Z",
   "monitor_generated_at": "2026-12-29T18:30:19.949952+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2268,
-    "published_longform": 848,
+    "published_total": 2269,
+    "published_longform": 849,
     "published_shorts": 1420,
-    "public_total": 2266,
-    "queued_longform": 195,
+    "public_total": 2267,
+    "queued_longform": 194,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 246,
-        "published_longform": 90,
+        "published_total": 247,
+        "published_longform": 91,
         "published_shorts": 156,
         "thumbnail_pending": 1,
-        "public_total": 245,
-        "queued_longform": 24,
+        "public_total": 246,
+        "queued_longform": 23,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2002",
-        "title": "Peace to Lie Down Without Fear: Job 11:19 | The Secret Place",
+        "id": "2003",
+        "title": "When the Storm Does Not Let Up: Luke 8:24 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "xVkGVk9CNZY",
-        "watch_url": "https://youtu.be/xVkGVk9CNZY",
+        "youtube_video_id": "GE2cpzOncCA",
+        "watch_url": "https://youtu.be/GE2cpzOncCA",
         "published_on": "2026-12-29",
-        "published_at": "2026-12-29T14:16:42Z"
+        "published_at": "2026-12-29T22:40:54Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2003",
+      "slug": "when-the-storm-does-not-let-up-luke-8-24",
+      "file": "2003-when-the-storm-does-not-let-up-luke-8-24.md",
+      "title": "When the Storm Does Not Let Up: Luke 8:24 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T22:40:54Z",
+      "youtube_video_id": "GE2cpzOncCA",
+      "watch_url": "https://youtu.be/GE2cpzOncCA",
+      "youtu_be_url": "https://youtu.be/GE2cpzOncCA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/GE2cpzOncCA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GE2cpzOncCA/hqdefault.jpg",
+      "thumb_text": "THE WIND FELL STILL",
+      "thumbnail_pending": false,
+      "duration_label": "12m 44s",
+      "words": 1981
+    },
     {
       "id": "2100",
       "slug": "comfort-when-friends-gather-in-mourning-john-11-19",
@@ -55926,19 +55950,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "2003",
-        "slug": "when-the-storm-does-not-let-up-luke-8-24",
-        "file": "2003-when-the-storm-does-not-let-up-luke-8-24.md",
-        "title": "When the Storm Does Not Let Up: Luke 8:24 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1981
       },
       {
         "id": "2004",

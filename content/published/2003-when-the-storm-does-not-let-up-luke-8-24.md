@@ -2,7 +2,7 @@
 id: '2003'
 title: 'When the Storm Does Not Let Up: Luke 8:24 | The Secret Place'
 slug: when-the-storm-does-not-let-up-luke-8-24
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T22:40:54Z"
+youtube_video_id: "GE2cpzOncCA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:5bc202088bac657d4d91b0af53e2c8a86bf5529d446f1c1c9689bbbbd9368c8b", "sha256:703bd912e79064ba852c42c387f2051f17245d6c21ac641be3b49401bb3c3a30", "sha256:acb7ad2bc81dc7cae18a16082d57dc92b8eb0d4cd5626dbeb29a49b644e97cd4", "sha256:b21bdea33ce7cba82704850bf3cb184b67d2397ec151acf5c0836967705da8ac", "sha256:f0e91d760e55efeef94a898faf16dd02b3861fd279d43c8e5e690395515525f0", "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07", "url:1eaa0e03540a9827ce17e98e0b9490a780a3dd270f0eac213ed449787a61d934", "url:a9e1889118b4c056f245117c5d4692eb0ef9724f33d86e67fb9996c0c7da7bf7", "url:befe5158d6183c196cf077c845c5c90597f813a0d2d89932c5e7a4778bb23657", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:ca675304acee34ed43835d287893fb1131a6db6e41159b566da78771aea0f307"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 764.27
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_5d37cde438a7138e.mp4"
+thumbnail_backdrop_id: "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07"
 ---
 
 ## Scene 1 — The Evening Waters and the Rising Wind
