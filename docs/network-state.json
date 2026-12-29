@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:28:51Z",
+  "generated_at": "2026-12-29T18:09:10Z",
   "monitor_generated_at": "2026-12-29T17:27:09.935726+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2262,
-    "published_longform": 842,
+    "published_total": 2263,
+    "published_longform": 843,
     "published_shorts": 1420,
-    "public_total": 2260,
-    "queued_longform": 201,
+    "public_total": 2261,
+    "queued_longform": 200,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -562,28 +562,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 209,
-        "published_longform": 76,
+        "published_total": 210,
+        "published_longform": 77,
         "published_shorts": 133,
-        "thumbnail_pending": 209,
-        "public_total": 209,
-        "queued_longform": 19,
+        "thumbnail_pending": 210,
+        "public_total": 210,
+        "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0775",
-        "title": "Mercy Reaching Far Beyond the Border: Romans 15:9 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "iJlrC8SBrOU",
-        "watch_url": "https://youtu.be/iJlrC8SBrOU",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T09:11:52Z"
-      },
-      "next_queued_longform": {
         "id": "0776",
         "title": "Thanks Remembered in Prayer: Ephesians 1:16 | The Praise Garden",
-        "words": 1355,
+        "format": "longform",
+        "youtube_video_id": "7X0u6YeVC_I",
+        "watch_url": "https://youtu.be/7X0u6YeVC_I",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T18:07:56Z"
+      },
+      "next_queued_longform": {
+        "id": "0777",
+        "title": "Thanks for an Inheritance: Colossians 1:12 | The Praise Garden",
+        "words": 1428,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0776",
+      "slug": "thanks-remembered-in-prayer-ephesians-1-16",
+      "file": "0776-thanks-remembered-in-prayer-ephesians-1-16.md",
+      "title": "Thanks Remembered in Prayer: Ephesians 1:16 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T18:07:56Z",
+      "youtube_video_id": "7X0u6YeVC_I",
+      "watch_url": "https://youtu.be/7X0u6YeVC_I",
+      "youtu_be_url": "https://youtu.be/7X0u6YeVC_I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/7X0u6YeVC_I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/7X0u6YeVC_I/hqdefault.jpg",
+      "thumb_text": "THANKS FOR YOU",
+      "thumbnail_pending": true,
+      "duration_label": "9m 07s",
+      "words": 1355
+    },
     {
       "id": "0645",
       "slug": "when-fear-whispers-your-name-isaiah-43-1",
@@ -55210,19 +55234,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1574
-      },
-      {
-        "id": "0776",
-        "slug": "thanks-remembered-in-prayer-ephesians-1-16",
-        "file": "0776-thanks-remembered-in-prayer-ephesians-1-16.md",
-        "title": "Thanks Remembered in Prayer: Ephesians 1:16 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1355
       },
       {
         "id": "0777",

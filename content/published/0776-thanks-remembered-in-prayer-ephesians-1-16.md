@@ -2,7 +2,7 @@
 id: '0776'
 title: 'Thanks Remembered in Prayer: Ephesians 1:16 | The Praise Garden'
 slug: thanks-remembered-in-prayer-ephesians-1-16
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T18:07:56Z"
+youtube_video_id: "7X0u6YeVC_I"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:8d33b3aa3f06e07e823f655f8af947e0db0132173a3583fb1511e390aa5c19b2", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 546.93
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
