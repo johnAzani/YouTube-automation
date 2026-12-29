@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_73961340b06e3567.mp4"
 thumbnail_backdrop_id: "url:7c8998390a3c66c90f01402ae914a3c685b07d9933ff89f13be13559269f292b"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Hour of the Room
