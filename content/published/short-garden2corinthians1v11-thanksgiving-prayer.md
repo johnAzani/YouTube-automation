@@ -32,9 +32,9 @@ thumbnail_poster: ["PRAYER FOR", "THE HELP OF", "MANY VOICES", "IN THANKSGIVING"
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_693ff3113da635de.mp4"
 thumbnail_backdrop_id: "url:7f4937f8f76777d6078aa6e2f60b0c83afc1268789e970391e4f2a43daa322ef"
-thumbnail_retry_after: "2026-12-29T02:04:56Z"
+thumbnail_retry_after: "2027-01-05T02:29:51Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The confusion behind you hasn't left. Sometimes it feels like an anchor dragging against your progress. In this space, we acknowledge that God sees the complexity of the weight you carry. 2 Corinthians 1:11 says: Ye also helping together by prayer for us, that for the gift bestowed upon us by the means of many persons thanks may be given by many on our behalf. Lord, thank You for the community of faith that stands beside us in our trial. Help us remain thankful for every person who intercedes, even when our own hearts feel clouded, still carrying the confusion behind us.

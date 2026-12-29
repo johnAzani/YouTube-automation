@@ -32,9 +32,9 @@ thumbnail_poster: ["GENESIS 24:23", "IS THERE ROOM FOR", "PEACE", "IN YOUR HOUSE
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_c169ebdabeb05dd1.mp4"
 thumbnail_backdrop_id: "url:f4dfa6caa3471a528c7bf1a77e89ce5492c826fd68e517895dbefb23ead36a05"
-thumbnail_retry_after: "2026-12-29T02:04:46Z"
+thumbnail_retry_after: "2027-01-05T02:29:44Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your heart feels too crowded to offer shelter. When life demands more than you have to give, hear this ancient question from Genesis 24 verse 23: And said, Whose daughter art thou? tell me, I pray thee: is there room in thy father’s house for us to lodge in? Lord, when weariness makes our household doors feel heavy, make space within our walls. Sweep away resentment, quiet the impatience, and soften our spirits so peace can abide here. Give our family willing hands and generous hearts to welcome Your blessings today. May this house always offer safe harbor to those inside it. Amen. Your heart feels too crowded to offer shelter.
