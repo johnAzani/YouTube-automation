@@ -9,8 +9,8 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 | Door | Hours, shared window |
 | :--- | ---: |
-| suggested | 7.2 |
-| Shorts feed — does not count | 31.8 |
+| suggested | 7.1 |
+| Shorts feed — does not count | 31.9 |
 | yt search | 1.5 |
 | home subs | 0.97 |
 | other pages | 1 |
@@ -21,7 +21,7 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 | channel page | 0.18 |
 | sound pages | 0 |
 
-**Counted: 8.9 hours (20.6% of all watch hours read).**
+**Counted: 8.8 hours (20.3% of all watch hours read).**
 
 The threshold asks 115 hours a day for the 34 days left before it doubles; the channels run at 1.7 a day.
 
@@ -37,7 +37,7 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 328 | 6,042 | 0% |
+| hook | 334 | 6,042 | 0% |
 | quiet | 58 | 1,075 | 0% |
 | poster | 27 | 700 | 0% |
 
@@ -56,8 +56,8 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | Lever | Hours a day |
 | :--- | ---: |
 | as it stands | 0 |
-| click rate to 4% | 2.6 |
-| watch time to 3 minutes and a 4% click rate | 2.6 |
+| click rate to 4% | 2.8 |
+| watch time to 3 minutes and a 4% click rate | 2.8 |
 
 Too few impressions or views are committed to model a rate yet. The next analytics run writes them.
 
@@ -65,7 +65,7 @@ Too few impressions or views are committed to model a rate yet. The next analyti
 
 | Channel | Subscribers (need 1,000) | Watch hours, 365 days (need 4,000) | Shorts views, 90 days (need 10,000,000) | Long-form hours a day, last 28 days (need 11) | Read |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| The Secret Place | 1,320 | 90.5 | 15,646 | 0.37 | 2026-12-28 |
+| The Secret Place | 1,320 | 90.8 | 15,647 | 0.36 | 2026-12-29 |
 
 Ads need the subscribers and either the watch hours or the Shorts views. Watch hours counted here are long-form and live only: time watched in the Shorts feed does not count. A year of the daily figure in the last column is what the 365-day total becomes. YouTube Studio's Earn page holds the official count.
 
@@ -73,21 +73,21 @@ Not granted Analytics access yet: The Morning Altar, The Midday Watch, The Midni
 
 ## The Secret Place
 
-Last 28 days (2026-11-30 to 2026-12-28): 10,111 views, 43.4 watch hours (10.3 long-form and live, 33.1 Shorts). Over 365 days: 90.5 hours long-form and live, 110 hours Shorts.
+Last 28 days (2026-12-01 to 2026-12-29): 10,106 views, 43.2 watch hours (10.1 long-form and live, 33.1 Shorts). Over 365 days: 90.8 hours long-form and live, 110 hours Shorts.
 
 Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 9,483 | 31.9 |
-| YouTube search | 362 | 1.5 |
-| Suggested videos | 125 | 7.1 |
+| Shorts feed | 9,484 | 31.9 |
+| YouTube search | 360 | 1.5 |
+| Suggested videos | 126 | 6.9 |
 | Other YouTube pages | 67 | 1 |
 | Home and subscriptions | 35 | 0.97 |
 | Other sites and apps | 23 | 0.42 |
-| Direct or unknown | 4 | 0.13 |
+| Direct or unknown | 5 | 0.15 |
 | Channel page | 3 | 0.18 |
-| Playlists | 2 | 0.18 |
+| Playlists | 1 | 0.18 |
 | Notifications | 1 | 0 |
 | Shorts sound pages | 1 | 0 |
 
@@ -197,7 +197,7 @@ Of 11,135 plays across the 50 most-viewed videos, **3,584 were engaged views** �
 Only matched public Shorts in the top lists. Age, topic and selection can skew these results. A dash means unavailable, not zero.
 Too few examples to compare: wait for at least 10 Shorts per opening.
 
-Thumbnails, 2026-10-18 to 2026-12-26 (62 days of YouTube's daily reach files): shown 29,200 times; the click rate could not be settled from the file.
+Thumbnails, 2026-10-19 to 2026-12-27 (63 days of YouTube's daily reach files): shown 29,655 times; the click rate could not be settled from the file.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -215,12 +215,12 @@ Videos by times shown (up to 25):
 | [Bedtime Prayer to Let Go of Worry: 1 Peter 5:7 / The Secret Place](https://youtu.be/mzA1qTbk1Kc) | 748 | not known | not known |
 | [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 596 | not known | not known |
 | [Resting in the Presence of God: Psalm 134:1-3 / The Secret Place](https://youtu.be/3b3lIx6_5rE) | 363 | not known | not known |
-| [Counting Your Blessings Before You Sleep: Psalm 103:1-5](https://youtu.be/KD-wvpqKaD4) | 335 | not known | not known |
+| [Counting Your Blessings Before You Sleep: Psalm 103:1-5](https://youtu.be/KD-wvpqKaD4) | 336 | not known | not known |
 | [Light in the Dark When You Are Alone: Exodus 13:21 / The Secret Place](https://youtu.be/vgtedtN7U-c) | 328 | not known | not known |
 | [The Promise That Never Breaks: Hebrews 13:5-6 / The Secret Place](https://youtu.be/iZCi2rjW-xI) | 293 | not known | not known |
 | [Release What You Cannot Carry: Psalm 62:8 / The Secret Place](https://youtu.be/_RTlOit5oEQ) | 276 | not known | not known |
+| [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 265 | not known | not known |
 | [Secure in the Dark: Job 11:18 / The Secret Place](https://youtu.be/SDvB3FJQjGY) | 262 | not known | not known |
-| [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 260 | not known | not known |
 | [The Presence of God in the Quiet Hour: 2 Corinthians 13:11](https://youtu.be/n5ZCy0kkRbI) | 252 | not known | not known |
 | [When Your Soul Is Exhausted: Psalm 23 / The Secret Place](https://youtu.be/LFFs7Nwy_p0) | 238 | not known | not known |
 | [Heart Overwhelmed at Bedtime: Psalm 61:2-4 / The Secret Place](https://youtu.be/srqA20HQhko) | 223 | not known | not known |
