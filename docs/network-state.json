@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:31:46Z",
+  "generated_at": "2026-12-29T05:31:31Z",
   "monitor_generated_at": "2026-12-29T02:30:04.416611+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2245,
-    "published_longform": 825,
+    "published_total": 2246,
+    "published_longform": 826,
     "published_shorts": 1420,
-    "public_total": 2243,
-    "queued_longform": 218,
+    "public_total": 2244,
+    "queued_longform": 217,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -436,28 +436,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 220,
-        "published_longform": 79,
+        "published_total": 221,
+        "published_longform": 80,
         "published_shorts": 141,
         "thumbnail_pending": 0,
-        "public_total": 220,
-        "queued_longform": 21,
+        "public_total": 221,
+        "queued_longform": 20,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2104",
-        "title": "Grace at the Harvest Table: Ruth 2:14 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "xU8t9hxqJQI",
-        "watch_url": "https://youtu.be/xU8t9hxqJQI",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T21:23:45Z"
-      },
-      "next_queued_longform": {
         "id": "2105",
         "title": "Sharing the Fruit of Honest Labour: Ruth 2:18 | The Provision Table",
-        "words": 1116,
+        "format": "longform",
+        "youtube_video_id": "32Z_zWMrbbE",
+        "watch_url": "https://youtu.be/32Z_zWMrbbE",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T05:29:58Z"
+      },
+      "next_queued_longform": {
+        "id": "2106",
+        "title": "When Your Supplies Are Bare: 1 Kings 17:11 | The Provision Table",
+        "words": 1313,
         "status": "approved"
       },
       "next_queued_short": {
@@ -691,6 +691,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2105",
+      "slug": "sharing-the-fruit-of-honest-labour-ruth-218",
+      "file": "2105-sharing-the-fruit-of-honest-labour-ruth-218.md",
+      "title": "Sharing the Fruit of Honest Labour: Ruth 2:18 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T05:29:58Z",
+      "youtube_video_id": "32Z_zWMrbbE",
+      "watch_url": "https://youtu.be/32Z_zWMrbbE",
+      "youtu_be_url": "https://youtu.be/32Z_zWMrbbE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/32Z_zWMrbbE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/32Z_zWMrbbE/hqdefault.jpg",
+      "thumb_text": "BRINGING LEFTOVERS HOME",
+      "thumbnail_pending": false,
+      "duration_label": "7m 52s",
+      "words": 1116
+    },
     {
       "id": "2049",
       "slug": "faithfulness-toward-strangers-3-john-1-5-the-midday-watch",
@@ -56341,19 +56365,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1746
-      },
-      {
-        "id": "2105",
-        "slug": "sharing-the-fruit-of-honest-labour-ruth-218",
-        "file": "2105-sharing-the-fruit-of-honest-labour-ruth-218.md",
-        "title": "Sharing the Fruit of Honest Labour: Ruth 2:18 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1116
       },
       {
         "id": "2106",

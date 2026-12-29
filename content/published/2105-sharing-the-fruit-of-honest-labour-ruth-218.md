@@ -2,7 +2,7 @@
 id: '2105'
 title: 'Sharing the Fruit of Honest Labour: Ruth 2:18 | The Provision Table'
 slug: sharing-the-fruit-of-honest-labour-ruth-218
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T05:29:58Z"
+youtube_video_id: "32Z_zWMrbbE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:1cd4111616592c712e6faa6bdfeb1d09fd8641a4867b2d286226354999a9a63b", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:5a57f7279bc266099f6d71f66bac58cee091f46ba85213ef1a1588c931518a46", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:fa17634d979cb94ac6eafacb265c2469fa7669e6107fcd2b34b703160cf6ba46", "url:1386027551da64c95234a63e2202a1846cf996edef41fecfbf9b4beb7cc2ee5c", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:94fb62823856753ee83cef847dd7354f246a8e99a9d08004b48b067cb7802737", "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 472.17
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_40a209e2fdc988d5.mp4"
+thumbnail_backdrop_id: "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00"
 ---
 
 ## Scene 1 — The Walk Home From the Fields
