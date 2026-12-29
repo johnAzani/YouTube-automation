@@ -85,7 +85,7 @@ narration_voice: "Charon"
 duration_seconds: 398.98
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-29T10:31:52Z"
+thumbnail_retry_after: "2027-01-05T11:41:23Z"
 thumbnail_retry_reason: "permission"
 title_before: "Rejoice in the Lord, Ye Righteous: Psalm 97:12 | The Praise Garden"
 retitled_at: "2026-12-22"
