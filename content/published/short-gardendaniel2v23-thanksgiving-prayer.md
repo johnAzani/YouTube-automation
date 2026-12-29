@@ -32,9 +32,9 @@ thumbnail_poster: ["HIS LIGHT IS REVEALED", "GRACE IN THE", "UNCERTAIN", "PRAYER
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_0ee184afe2bfe391.mp4"
 thumbnail_backdrop_id: "url:9c9bb569adfca443f1bb4413f40396b200896ce95ba547c9af3f8d1bd9716fd9"
-thumbnail_retry_after: "2026-12-29T21:35:27Z"
+thumbnail_retry_after: "2027-01-05T22:44:05Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That persistent doubt stays right there. It hides in the corners of your mind. I thank thee, and praise thee, O thou God of my fathers, who hast given me wisdom and might, and hast made known unto me now what we desired of thee: for thou hast now made known unto us the king’s matter. Lord, we bring that uncertainty to You. Grant us the wisdom to see Your hand moving even when the path is hidden. We rest in Your sovereignty, trusting that You hold every detail of this life. Amen, that persistent doubt stays right there.
