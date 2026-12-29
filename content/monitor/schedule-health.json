@@ -30,11 +30,25 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 158,
+      "name": "Tests on main (daily)",
+      "ran_at": "2026-12-29T07:30:10+00:00",
+      "slot": "2026-12-29T04:52:00+00:00",
+      "workflow": "tests-on-main.yml"
+    },
+    {
       "late_minutes": 144,
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "ran_at": "2026-12-29T06:01:45+00:00",
       "slot": "2026-12-29T03:37:00+00:00",
       "workflow": "channel-analytics.yml"
+    },
+    {
+      "late_minutes": 143,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2026-12-29T07:30:12+00:00",
+      "slot": "2026-12-29T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
     },
     {
       "late_minutes": 134,
@@ -51,8 +65,8 @@
       "workflow": "metrics.yml"
     }
   ],
-  "generated_at": "2026-12-29T07:29:51.942823+00:00",
-  "last_run_at": "2026-12-29T07:28:52+00:00",
+  "generated_at": "2026-12-29T07:41:06.344201+00:00",
+  "last_run_at": "2026-12-29T07:39:49+00:00",
   "on_time": [
     {
       "late_minutes": 92,
@@ -69,6 +83,20 @@
       "workflow": "monitor.yml"
     },
     {
+      "late_minutes": 76,
+      "name": "Produce video",
+      "ran_at": "2026-12-29T07:30:25+00:00",
+      "slot": "2026-12-29T06:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 103,
+      "name": "YouTube reporting jobs (thumbnail impressions)",
+      "ran_at": "2026-12-29T07:30:14+00:00",
+      "slot": "2026-12-29T05:47:00+00:00",
+      "workflow": "reporting-jobs.yml"
+    },
+    {
       "late_minutes": 41,
       "name": "Scheduler supervisor",
       "ran_at": "2026-12-29T07:28:52+00:00",
@@ -76,6 +104,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
