@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:54:11Z",
+  "generated_at": "2026-12-29T08:57:47Z",
   "monitor_generated_at": "2026-12-29T07:27:02.308904+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2250,
-    "published_longform": 830,
+    "published_total": 2251,
+    "published_longform": 831,
     "published_shorts": 1420,
-    "public_total": 2248,
-    "queued_longform": 213,
+    "public_total": 2249,
+    "queued_longform": 212,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 253,
-        "published_longform": 95,
+        "published_total": 254,
+        "published_longform": 96,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 252,
-        "queued_longform": 31,
+        "public_total": 253,
+        "queued_longform": 30,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1123",
-        "title": "An Early Cry for Help: Psalm 143:1 | The Morning Altar",
+        "id": "1124",
+        "title": "Morning Worship and Rest: Psalm 25:1 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "GknNO1z8xNw",
-        "watch_url": "https://youtu.be/GknNO1z8xNw",
-        "published_on": "2026-12-28",
-        "published_at": "2026-12-28T23:31:25Z"
+        "youtube_video_id": "XLd14NeIZ7A",
+        "watch_url": "https://youtu.be/XLd14NeIZ7A",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T08:56:28Z"
       },
       "next_queued_longform": {
         "id": "0081",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1124",
+      "slug": "morning-worship-and-rest-psalm-25-1",
+      "file": "1124-morning-worship-and-rest-psalm-25-1.md",
+      "title": "Morning Worship and Rest: Psalm 25:1 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T08:56:28Z",
+      "youtube_video_id": "XLd14NeIZ7A",
+      "watch_url": "https://youtu.be/XLd14NeIZ7A",
+      "youtu_be_url": "https://youtu.be/XLd14NeIZ7A",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/XLd14NeIZ7A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XLd14NeIZ7A/hqdefault.jpg",
+      "thumb_text": "I LIFT UP",
+      "thumbnail_pending": false,
+      "duration_label": "11m 13s",
+      "words": 1793
+    },
     {
       "id": "0875",
       "slug": "when-you-need-to-ask-again-before-acting",
@@ -55546,19 +55570,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "1124",
-        "slug": "morning-worship-and-rest-psalm-25-1",
-        "file": "1124-morning-worship-and-rest-psalm-25-1.md",
-        "title": "Morning Worship and Rest: Psalm 25:1 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1793
       },
       {
         "id": "1125",

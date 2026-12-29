@@ -2,7 +2,7 @@
 id: '1124'
 title: 'Morning Worship and Rest: Psalm 25:1 | The Morning Altar'
 slug: morning-worship-and-rest-psalm-25-1
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T08:56:28Z"
+youtube_video_id: "XLd14NeIZ7A"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:3236c3ab32178b00d693b5fb4ee99e0ee71d082f528f101b3e833950283f6920", "sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:49d46fcb90d97aac45ee1a97331c68156a766018aad84ed31c541c2a99622063", "sha256:4a93675a02dd0b5d7af92bce1db474eefc124987b0219b8445ff7648cabbbc0a", "sha256:80debd4c3de95bd618211894320c5f04848ba1239c09bdddc1581caa8ccc9480", "url:0d191b7542ec72e57b39f846285082f91d0caa94054b39f5c8ecce7f73c786ad", "url:2abf880a8744f62e31f0aa59380c68e5bafad16b5686f145f906379a32b0feee", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:9383b5ad7575b97a6780922d6763420085ed4eced5cf5a7d878a8dc040155977", "url:a9b1faf880f9403edac30919779854bc0c8e36566a49f31603b29cd745c76e8a", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 672.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_64b3c48baa81d7cc.jpg"
+thumbnail_backdrop_id: "url:a9b1faf880f9403edac30919779854bc0c8e36566a49f31603b29cd745c76e8a"
 ---
 
 ## Scene 1 — The First Light and the Uplifted Heart
