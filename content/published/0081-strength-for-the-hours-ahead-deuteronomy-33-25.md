@@ -2,7 +2,7 @@
 id: 0081
 title: 'Strength for the Hours Ahead: Deuteronomy 33:25 | The Morning Altar'
 slug: strength-for-the-hours-ahead-deuteronomy-33-25
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -71,6 +71,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T18:11:58Z"
+youtube_video_id: "Zw72hZ3wGfA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:61851748445965bb823f72c68335ff96a1c2fcb29e72fafe88fb77cc38c6af6e", "sha256:712ddf49bc643af1a8df8765ff4cd9250105371ea16c4f540df0733df55bad08", "sha256:88b7387b946d31fc6309427a805288e2d1cd704416a3bf7cc757a432fa8a2801", "sha256:ad4b4aa007abcc2d8813301794dcb57cb603f9d4f7abeac62600286ef361220b", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:4c35d214912efe00c85cb75fab8afc6b709fbbdf62d2385b0dc264e9b52c0f37", "url:77b78ca703726a23946bc1fe2af336be7dcb29b5fbd75a85c058538d24faef8e", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:a8f97ceb6e87e9a53d07b90a8fff628909c8d55a7254ffbfd503a1fec7c15ccb", "url:ed86e890e11d6fa20ffe3bcb83f5829c72589ed328a13dcb7cd0576878301919"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 336.2
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_2ac40030b702aba8.jpg"
+thumbnail_backdrop_id: "url:ed86e890e11d6fa20ffe3bcb83f5829c72589ed328a13dcb7cd0576878301919"
 ---
 
 ## Scene 1 — The Sunrise Hook and Directing the Prayer

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:09:10Z",
+  "generated_at": "2026-12-29T18:13:32Z",
   "monitor_generated_at": "2026-12-29T17:27:09.935726+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2263,
-    "published_longform": 843,
+    "published_total": 2264,
+    "published_longform": 844,
     "published_shorts": 1420,
-    "public_total": 2261,
-    "queued_longform": 200,
+    "public_total": 2262,
+    "queued_longform": 199,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,28 +101,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 254,
-        "published_longform": 96,
+        "published_total": 255,
+        "published_longform": 97,
         "published_shorts": 158,
         "thumbnail_pending": 0,
-        "public_total": 253,
-        "queued_longform": 30,
+        "public_total": 254,
+        "queued_longform": 29,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1124",
-        "title": "Morning Worship and Rest: Psalm 25:1 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "XLd14NeIZ7A",
-        "watch_url": "https://youtu.be/XLd14NeIZ7A",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T08:56:28Z"
-      },
-      "next_queued_longform": {
         "id": "0081",
         "title": "Strength for the Hours Ahead: Deuteronomy 33:25 | The Morning Altar",
-        "words": 878,
+        "format": "longform",
+        "youtube_video_id": "Zw72hZ3wGfA",
+        "watch_url": "https://youtu.be/Zw72hZ3wGfA",
+        "published_on": "2026-12-29",
+        "published_at": "2026-12-29T18:11:58Z"
+      },
+      "next_queued_longform": {
+        "id": "1012",
+        "title": "The Promise of the Dawn: Revelation 2:28 | The Morning Altar",
+        "words": 793,
         "status": "approved"
       },
       "next_queued_short": {
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0081",
+      "slug": "strength-for-the-hours-ahead-deuteronomy-33-25",
+      "file": "0081-strength-for-the-hours-ahead-deuteronomy-33-25.md",
+      "title": "Strength for the Hours Ahead: Deuteronomy 33:25 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T18:11:58Z",
+      "youtube_video_id": "Zw72hZ3wGfA",
+      "watch_url": "https://youtu.be/Zw72hZ3wGfA",
+      "youtu_be_url": "https://youtu.be/Zw72hZ3wGfA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Zw72hZ3wGfA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Zw72hZ3wGfA/hqdefault.jpg",
+      "thumb_text": "STRENGTH FOR THIS DAY",
+      "thumbnail_pending": false,
+      "duration_label": "5m 36s",
+      "words": 878
+    },
     {
       "id": "0776",
       "slug": "thanks-remembered-in-prayer-ephesians-1-16",
@@ -55001,19 +55025,6 @@
   ],
   "queues": {
     "longform": [
-      {
-        "id": "0081",
-        "slug": "strength-for-the-hours-ahead-deuteronomy-33-25",
-        "file": "0081-strength-for-the-hours-ahead-deuteronomy-33-25.md",
-        "title": "Strength for the Hours Ahead: Deuteronomy 33:25 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 878
-      },
       {
         "id": "0634",
         "slug": "courage-when-the-way-ahead-is-hard-deuteronomy-31-6-the-covenant-shield",
