@@ -32,9 +32,9 @@ thumbnail_poster: ["PEACE OVER", "YOUR HOME", "GENESIS 50:21", "THE FAMILY ALTAR
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_ff86e0180e3bd7b0.mp4"
 thumbnail_backdrop_id: "url:f2feaad4b1a423f80f501ec467b13d67f116f68198e5cf312028f475795056b7"
-thumbnail_retry_after: "2026-12-29T16:41:23Z"
+thumbnail_retry_after: "2027-01-05T17:26:40Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Worry for your children weighs heavy tonight. Scripture speaks peace into that quiet household ache: Now therefore fear ye not: I will nourish you, and your little ones. And he comforted them, and spake kindly unto them. Lord, when we wonder if our strength and provision are enough for those we love, quiet our restless thoughts. You know every hidden care behind these doors, from empty cupboards to unspoken fears for tomorrow. Nourish our home with Your faithful presence, protect our little ones, and teach us to rest in Your tender mercies. Cover this family with peace tonight. Amen, whenever worry for your children weighs heavy.

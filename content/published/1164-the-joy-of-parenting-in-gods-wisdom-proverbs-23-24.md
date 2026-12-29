@@ -87,7 +87,7 @@ narration_voice: "Charon"
 duration_seconds: 338.57
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-29T16:41:21Z"
+thumbnail_retry_after: "2027-01-05T17:26:38Z"
 thumbnail_retry_reason: "permission"
 retitled_at: "2026-12-29"
 retitle_reason: "unwatched after 7 days or more"
