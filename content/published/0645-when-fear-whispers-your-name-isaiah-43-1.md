@@ -2,7 +2,7 @@
 id: '0645'
 title: "Peace When Sudden Fear Whispers: Isaiah 43:1 | The Covenant Shield"
 slug: when-fear-whispers-your-name-isaiah-43-1
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   source_notes: true
 title_before: "When Fear Whispers Your Name: Isaiah 43:1 | The Covenant Shield"
 queue_title_fixed_at: "2026-12-19"
+published_on: "2026-12-29"
+published_at: "2026-12-29T16:37:14Z"
+youtube_video_id: "hOF3hD70_Lo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1322b3f5b32a20e7e97fc9607ff37fb01e858547e0cead6e386a8fa0e05493c2", "sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:19da0a04c0fb45dd85b8a48b078e5b314eec3a0760b234461c79d9c9f4dbf385", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:19d8fe4a11cc2d563771b958f008cda159964529c72337224e29f9fd908b2301", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:5f642de9a646e4eaf1c5a00c42b4fa6aa8fff64bb038011d48d656f9c899ddbb", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 414.37
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d18e3322f3a8b11f.mp4"
+thumbnail_backdrop_id: "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f"
 ---
 
 ## Scene 1 — The Strong Tower of the Maker

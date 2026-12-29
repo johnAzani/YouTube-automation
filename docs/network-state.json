@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:53:22Z",
+  "generated_at": "2026-12-29T16:38:57Z",
   "monitor_generated_at": "2026-12-29T15:46:46.927470+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2261,
-    "published_longform": 841,
+    "published_total": 2262,
+    "published_longform": 842,
     "published_shorts": 1420,
-    "public_total": 2259,
-    "queued_longform": 202,
+    "public_total": 2260,
+    "queued_longform": 201,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 219,
-        "published_longform": 75,
+        "published_total": 220,
+        "published_longform": 76,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 219,
-        "queued_longform": 22,
+        "public_total": 220,
+        "queued_longform": 21,
         "queued_other": 8,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0683",
-        "title": "The Wings Beneath Every Step: Deuteronomy 32:11 | The Covenant Shield",
+        "id": "0645",
+        "title": "Peace When Sudden Fear Whispers: Isaiah 43:1 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "u7cAbEWbT-E",
-        "watch_url": "https://youtu.be/u7cAbEWbT-E",
+        "youtube_video_id": "hOF3hD70_Lo",
+        "watch_url": "https://youtu.be/hOF3hD70_Lo",
         "published_on": "2026-12-29",
-        "published_at": "2026-12-29T08:42:40Z"
+        "published_at": "2026-12-29T16:37:14Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0645",
+      "slug": "when-fear-whispers-your-name-isaiah-43-1",
+      "file": "0645-when-fear-whispers-your-name-isaiah-43-1.md",
+      "title": "Peace When Sudden Fear Whispers: Isaiah 43:1 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T16:37:14Z",
+      "youtube_video_id": "hOF3hD70_Lo",
+      "watch_url": "https://youtu.be/hOF3hD70_Lo",
+      "youtu_be_url": "https://youtu.be/hOF3hD70_Lo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hOF3hD70_Lo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hOF3hD70_Lo/hqdefault.jpg",
+      "thumb_text": "THOU ART MINE",
+      "thumbnail_pending": false,
+      "duration_label": "6m 54s",
+      "words": 996
+    },
     {
       "id": "2201",
       "slug": "the-dignity-of-the-daily-workbench-acts-183",
@@ -54978,19 +55002,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1090
-      },
-      {
-        "id": "0645",
-        "slug": "when-fear-whispers-your-name-isaiah-43-1",
-        "file": "0645-when-fear-whispers-your-name-isaiah-43-1.md",
-        "title": "Peace When Sudden Fear Whispers: Isaiah 43:1 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 996
       },
       {
         "id": "0684",
