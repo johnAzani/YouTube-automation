@@ -2,7 +2,7 @@
 id: '2050'
 title: 'The Hardworking Farmer: 2 Timothy 2:6 | The Midday Watch'
 slug: the-hardworking-farmer-2-timothy-2-6-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T11:38:18Z"
+youtube_video_id: "_fMKMC5ukOo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:21cd2ca82ff39f82ea09e24af194cc247d7c19884bedc2df0b3856a7ef2bb168", "sha256:3641025c4f161c8f011cc5062a03fed7ddb605c91de5f9f6d5ee376bd63fcaa1", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:426cbfefed2ed0e33dbd51d225d3f4287d020b095625f27df471680f0179fda6", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a", "url:f6476f186d6b31a9136859463a9174e94cf8e45493c024d5f5f14bb0d29dc188"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 653.83
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_2a5a99fae9b9c366.mp4"
+thumbnail_backdrop_id: "url:f6476f186d6b31a9136859463a9174e94cf8e45493c024d5f5f14bb0d29dc188"
 ---
 
 ## Scene 1 — The Noonday Pause and the Heavy Tool

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:36:55Z",
+  "generated_at": "2026-12-29T11:39:37Z",
   "monitor_generated_at": "2026-12-29T07:27:02.308904+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2254,
-    "published_longform": 834,
+    "published_total": 2255,
+    "published_longform": 835,
     "published_shorts": 1420,
-    "public_total": 2252,
-    "queued_longform": 209,
+    "public_total": 2253,
+    "queued_longform": 208,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 234,
-        "published_longform": 90,
+        "published_total": 235,
+        "published_longform": 91,
         "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 234,
-        "queued_longform": 17,
+        "public_total": 235,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2049",
-        "title": "Faithfulness Toward Strangers: 3 John 1:5 | The Midday Watch",
+        "id": "2050",
+        "title": "The Hardworking Farmer: 2 Timothy 2:6 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "dOFRn1xwXx8",
-        "watch_url": "https://youtu.be/dOFRn1xwXx8",
+        "youtube_video_id": "_fMKMC5ukOo",
+        "watch_url": "https://youtu.be/_fMKMC5ukOo",
         "published_on": "2026-12-29",
-        "published_at": "2026-12-29T01:38:25Z"
+        "published_at": "2026-12-29T11:38:18Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2050",
+      "slug": "the-hardworking-farmer-2-timothy-2-6-the-midday-watch",
+      "file": "2050-the-hardworking-farmer-2-timothy-2-6-the-midday-watch.md",
+      "title": "The Hardworking Farmer: 2 Timothy 2:6 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-29",
+      "published_at": "2026-12-29T11:38:18Z",
+      "youtube_video_id": "_fMKMC5ukOo",
+      "watch_url": "https://youtu.be/_fMKMC5ukOo",
+      "youtu_be_url": "https://youtu.be/_fMKMC5ukOo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_fMKMC5ukOo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_fMKMC5ukOo/hqdefault.jpg",
+      "thumb_text": "LABOUR AT NOON",
+      "thumbnail_pending": false,
+      "duration_label": "10m 54s",
+      "words": 1715
+    },
     {
       "id": "2106",
       "slug": "when-resources-are-low-1-kings-17-11",
@@ -56110,19 +56134,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 701
-      },
-      {
-        "id": "2050",
-        "slug": "the-hardworking-farmer-2-timothy-2-6-the-midday-watch",
-        "file": "2050-the-hardworking-farmer-2-timothy-2-6-the-midday-watch.md",
-        "title": "The Hardworking Farmer: 2 Timothy 2:6 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1715
       },
       {
         "id": "2057",
