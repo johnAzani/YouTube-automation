@@ -2,7 +2,7 @@
 id: 0875
 title: "Seeking Guidance Before Taking Action: 1 Samuel 23:4 | The Guided Path"
 slug: when-you-need-to-ask-again-before-acting
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   source_notes: true
 title_before: "When You Need to Ask Again Before Acting: 1 Samuel 23:4"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-29"
+published_at: "2026-12-29T08:52:52Z"
+youtube_video_id: "Zs0rtbacAOs"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1642212ae8f0903b758d2a224e19f218d6f480b955e786a120bff449ccc5bfde", "sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:87bd2047aa83d25d226519d3b35069a6e767a25af2b9f00090f3ec330dc4a57e", "sha256:bba48c8788fc49a7cffb8a110b22341a19186bbc06148b5031f2bf193c87c1ec", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:4a63bb27be10dc54e890b203f38d462e1c87c0ea1345d1d6ce6923996dfeb5b8", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:6c7e6fb2a6f7f9dc0183fa0e9ee30213bd41e18e6244de2d4c70c73952340547", "url:8365e0db27e02d5ce54c01d5a3a5396407c3404b3d89533c2d97765510dbb279", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 417.46
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_eb9ae591de31d15a.mp4"
+thumbnail_backdrop_id: "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
