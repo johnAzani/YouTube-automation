@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T06:12:52.967518+00:00",
+  "generated_at": "2026-12-29T09:56:51.849125+00:00",
   "as_of": "2026-12-29",
   "sufficient_data": false,
   "measured_longform_videos": 1,
   "total_longform_videos": 23,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 208,
+    "receipt_video_ids": 209,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 22,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 6,
+    "longform_too_young_or_undated": 7,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -47,9 +47,9 @@
     "measured_shorts": 27,
     "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 130.6,
+    "avg_views": 130.7,
     "median_views": 85,
-    "total_views": 3527,
+    "total_views": 3529,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
@@ -60,7 +60,7 @@
       "1 corinthians": {
         "shorts": 1,
         "avg_views": 192.0,
-        "ratio": 1.157
+        "ratio": 1.156
       },
       "1 thessalonians": {
         "shorts": 1,
@@ -75,7 +75,7 @@
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 163.0,
-        "ratio": 1.083
+        "ratio": 1.082
       },
       "2 corinthians": {
         "shorts": 3,
@@ -85,12 +85,12 @@
       "acts": {
         "shorts": 2,
         "avg_views": 360.0,
-        "ratio": 1.878
+        "ratio": 1.877
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 410.0,
-        "ratio": 1.713
+        "ratio": 1.712
       },
       "daniel": {
         "shorts": 1,
@@ -100,7 +100,7 @@
       "ephesians": {
         "shorts": 1,
         "avg_views": 423.0,
-        "ratio": 1.746
+        "ratio": 1.745
       },
       "exodus": {
         "shorts": 1,
@@ -124,8 +124,8 @@
       },
       "luke": {
         "shorts": 3,
-        "avg_views": 126.3,
-        "ratio": 0.98
+        "avg_views": 127.0,
+        "ratio": 0.983
       },
       "nehemiah": {
         "shorts": 2,
@@ -146,7 +146,7 @@
     "by_theme": {
       "thanksgiving_praise": {
         "shorts": 27,
-        "avg_views": 130.6,
+        "avg_views": 130.7,
         "ratio": 1.0
       }
     },
