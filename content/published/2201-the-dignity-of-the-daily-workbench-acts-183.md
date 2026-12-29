@@ -2,7 +2,7 @@
 id: '2201'
 title: 'The Dignity of the Daily Workbench: Acts 18:3 | The Midday Watch'
 slug: the-dignity-of-the-daily-workbench-acts-183
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T15:42:57Z"
+youtube_video_id: "ygVeAazsI2M"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2c91caefce0d8310e24dcb8d212306b49b66ed6dfb5b3c978ce451ac981f0e68", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:a90bdbc54862f5fe74056fc9ea08b2cb026cb9af1a3603058f48fff8f218d889", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:d7950c4ecdd984fafab05e04fe886c04ce06746431a88f9fd928ffb52b0238df", "sha256:f56ca0a3c117a3b06698f73f471e03958bacb40029fcc76077a97f9721470727", "url:03bc6a6d83aab0e4b0cd415637fcfa2817930f9cb22062af14595125ee258e08", "url:224042efc950590b7ccc84ef499e633f60593492becb49b0052f26231c7b4ac9", "url:2ae57b7727c5eea0be85d93550635612ad457c1b39aee4e1baf4bb5daefbd5c2", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:f170d583d1a69de74b151e330c1b38f12c58f86c87a8cb4aa656210c078eaa49"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 382.95
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_c296da6073980b33.jpg"
+thumbnail_backdrop_id: "url:224042efc950590b7ccc84ef499e633f60593492becb49b0052f26231c7b4ac9"
 ---
 
 ## Scene 1 — The Pause at Midday
