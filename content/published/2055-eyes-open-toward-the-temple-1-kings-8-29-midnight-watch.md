@@ -2,7 +2,7 @@
 id: '2055'
 title: "When Prayers Reach Heaven: 1 Kings 8:29 | The Midnight Watch"
 slug: eyes-open-toward-the-temple-1-kings-8-29-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-29"
+published_at: "2026-12-29T00:25:37Z"
+youtube_video_id: "9H-s8UPCrSo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:14b205e47b9dcca6706078501a2db2525fdcaf045665cfc6b2c9a71fb1942ecb", "sha256:71cacaca163be55bc31c1fa1014cd5c5ad121317143464e62c4bb5e6444c32c9", "sha256:aa82d37bab486321c1d7d08fd966aafab7e25b2b300b71ec1dd43f3e91d81dcc", "sha256:cc67656129e80bf8570119af63fab1e28b3b24ae1dd1c79fa2f5ee51437bea5d", "sha256:deb9fc5b541a7c11690c0212123da82a4a1bb988fcb5491c20120a1e0d1cc1df", "sha256:f6eab8c02c9365fff015ff7789709ddd3946619df10ee56a24efe4f3bdd9515e", "url:1be3d55d88d121c503fa3287675ad7caaecd796db0e2cca0fb2c324d6d3fedf7", "url:4aad3cdc024a9968027ff6bf0e299034ea1cb961a93f1eaa9e5f9ba581f55742", "url:7e05ae64df2f642f27b46e8ff34915d72051eb1e441fe6d4680afeff29e07686", "url:96560ada6fa591bb9153b0b4e9a0135d10c5bb5aabc2e1b037d2cf74cb5415aa", "url:e7f5d40b5dbe5c297939e60fc2fe5af896440899678fca865cd0f6388324873a", "url:f46cd248361cb021dcacc7a2049e5675639697e0b3494833dd7798359a948475"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 502.21
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Quiet Room
