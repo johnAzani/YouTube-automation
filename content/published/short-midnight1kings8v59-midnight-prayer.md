@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN AN UNFINISHED", "BATTLE WEIGHS HEAVY", "GOD DEFENDS YOUR CAUSE", "1 KINGS 8:59"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_e1cf1df4a008f088.jpg"
 thumbnail_backdrop_id: "url:fcca0d66832c3e70585c8da5b88e0566722a8734c34a79144adf6a156e727b05"
+thumbnail_retry_after: "2027-01-06T15:10:04Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 An unfinished battle weighs on your heart tonight. You wonder how justice or rest will reach your quiet room. Hear the promise of 1 Kings 8:59: And let these my words, wherewith I have made supplication before the LORD, be nigh unto the LORD our God day and night, that he maintain the cause of his servant, and the cause of his people Israel at all times, as the matter shall require: Lord, let our silent prayers stay near your heart through this dark hour. Maintain our cause according to each moment's need, and defend us in the shadows. Amen. We look to you when an unfinished battle weighs on your heart tonight.
