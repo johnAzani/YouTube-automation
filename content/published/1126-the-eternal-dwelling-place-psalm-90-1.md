@@ -2,7 +2,7 @@
 id: '1126'
 title: 'The Eternal Dwelling Place: Psalm 90:1 | The Morning Altar'
 slug: the-eternal-dwelling-place-psalm-90-1
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T18:21:14Z"
+youtube_video_id: "NZleXdrhNbw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1bd4081e475d0506f0953e1dce05a8ec8fd5fcd2ce0375a95e5b8ec098de0e49", "sha256:33c480e8d0507ccc9e6be3f68c1a8b26c977c2b5e250bd008f567b4bab1d4e09", "sha256:742d9529f80cad7d3bbf6f0cf83cf86825afb199f5333e16e054a597cba651aa", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "url:7945635316b157869decdcb8ab5f9752be8f70161ce4c45411a9d385bfab7b3c", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84", "url:d7590b2fef5d906ccaca29127ae58ebd60b1be0f0d513750a09023024ca21e97", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 583.31
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_59564395285fdb5f.mp4"
+thumbnail_backdrop_id: "url:7945635316b157869decdcb8ab5f9752be8f70161ce4c45411a9d385bfab7b3c"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer
