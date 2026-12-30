@@ -2,7 +2,7 @@
 id: 0686
 title: 'Kept in Your Name: John 17:12 | The Covenant Shield'
 slug: kept-in-your-name-john-17-12
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T18:34:41Z"
+youtube_video_id: "edFhTwK9ztg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:554597878a8f699cbd16b65f7aca4634ca266afc7459d5c93780b106f0bcd734", "sha256:703bd912e79064ba852c42c387f2051f17245d6c21ac641be3b49401bb3c3a30", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:dd1d33f96f186e6c4e809c89536e6d191da2909da5459954a5599ebd120aab79", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07", "url:28fda1c9121a2d849768dd742e3afcaf8d7c002856ea1480d2e7f29ecbf0036a", "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 682.42
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_090f73eae0cff443.mp4"
+thumbnail_backdrop_id: "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"
 ---
 
 ## Scene 1 — The Strong Tower of the Father's Name
