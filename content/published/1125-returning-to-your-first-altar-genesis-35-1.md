@@ -2,7 +2,7 @@
 id: '1125'
 title: 'Returning to Your First Altar: Genesis 35:1 | The Morning Altar'
 slug: returning-to-your-first-altar-genesis-35-1
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T08:20:53Z"
+youtube_video_id: "aEd5YEx6AxA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:41d6a7f1d95dbc40486dac5ba5d605edb2b7b4243f888990382a3123ee5fc8b5", "sha256:5b57a58029ac0504fcccfbabb9fe3cd2de6a60a55cbb36653971d231a49b890c", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:c5d9922b7c6d6bf59604832795fb0ed2c0ca2804d3a7dba5f2ce94847e74198c", "sha256:c73ac9bf1948f09d86fa22a11eb9dc68675842ea200bbff2facc20b6ff812bc3", "url:212d75462fcf3c1216966e17805f76ad855eb6a28b470a9b92c37ced3cae460f", "url:6e5d0813c62cd09d04d5e830a20798e4a4557977a71b9827913b07a690aeccd4", "url:9d11b960928f03fecbeba829157b7b581c84440b556f1e8626261e46e7fbcea4", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522", "url:e9511ffc01dc229bd6c250f5a6fb5f426c2130860c8d18a4161b8c960fbdb6f7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 464.92
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_42dd9e62bc509743.jpg"
+thumbnail_backdrop_id: "url:e9511ffc01dc229bd6c250f5a6fb5f426c2130860c8d18a4161b8c960fbdb6f7"
 ---
 
 ## Scene 1 — The Morning Call to Bethel

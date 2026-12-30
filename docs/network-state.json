@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:15:47Z",
+  "generated_at": "2026-12-30T08:22:37Z",
   "monitor_generated_at": "2026-12-30T06:53:42.569137+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2285,
-    "published_longform": 855,
+    "published_total": 2286,
+    "published_longform": 856,
     "published_shorts": 1430,
-    "public_total": 2283,
-    "queued_longform": 188,
+    "public_total": 2284,
+    "queued_longform": 187,
     "queued_shorts": 10,
     "automations_ok": 9,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 256,
-        "published_longform": 97,
+        "published_total": 257,
+        "published_longform": 98,
         "published_shorts": 159,
         "thumbnail_pending": 0,
-        "public_total": 255,
-        "queued_longform": 29,
+        "public_total": 256,
+        "queued_longform": 28,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-MORNINGREVELATION21V5",
-        "title": "Say This Revelation 21:5 Prayer for Fresh Start at Sunrise | The Past You Carry #Shorts",
-        "format": "short",
-        "youtube_video_id": "J0kydsYwZZo",
-        "watch_url": "https://www.youtube.com/shorts/J0kydsYwZZo",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T23:59:35Z"
+        "id": "1125",
+        "title": "Returning to Your First Altar: Genesis 35:1 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "aEd5YEx6AxA",
+        "watch_url": "https://youtu.be/aEd5YEx6AxA",
+        "published_on": "2026-12-30",
+        "published_at": "2026-12-30T08:20:53Z"
       },
       "next_queued_longform": {
         "id": "1012",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "1125",
+      "slug": "returning-to-your-first-altar-genesis-35-1",
+      "file": "1125-returning-to-your-first-altar-genesis-35-1.md",
+      "title": "Returning to Your First Altar: Genesis 35:1 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T08:20:53Z",
+      "youtube_video_id": "aEd5YEx6AxA",
+      "watch_url": "https://youtu.be/aEd5YEx6AxA",
+      "youtu_be_url": "https://youtu.be/aEd5YEx6AxA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/aEd5YEx6AxA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/aEd5YEx6AxA/hqdefault.jpg",
+      "thumb_text": "ARISE AND GO UP",
+      "thumbnail_pending": false,
+      "duration_label": "7m 45s",
+      "words": 1258
+    },
     {
       "id": "2202",
       "slug": "blessing-under-criticism-1-corinthians-4-12",
@@ -56290,19 +56314,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "1125",
-        "slug": "returning-to-your-first-altar-genesis-35-1",
-        "file": "1125-returning-to-your-first-altar-genesis-35-1.md",
-        "title": "Returning to Your First Altar: Genesis 35:1 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1258
       },
       {
         "id": "1126",
