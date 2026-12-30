@@ -2,7 +2,7 @@
 id: '2214'
 title: 'When Someone You Love Is Sick: John 11:3 | The Healing Balm'
 slug: when-someone-you-love-is-sick-john-11-3-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T15:57:40Z"
+youtube_video_id: "IsmT6EAKTrQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:6c717a9af6bd2d1081dcff24df66e6e1b679860dacc183e727160fed62b58143", "sha256:703bd912e79064ba852c42c387f2051f17245d6c21ac641be3b49401bb3c3a30", "sha256:7e7d0b05201ec2c0fa346639457d7c9c79e263ff1c72ce31944870907cc3f703", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:056701c600984e0f2057c2a38f044f69c7936a009c30f339edf99a98455bae07", "url:73b8b9b6d5611c5f8247e5128b956c9cd47f86d8c43bb3dad06f2d1f73630bd0", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 536.15
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_f2b8c036ecf0c46e.jpg"
+thumbnail_backdrop_id: "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
