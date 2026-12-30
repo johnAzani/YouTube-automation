@@ -2,7 +2,7 @@
 id: '2203'
 title: 'The Lowliness of the Basin: John 13:14 | The Midday Watch'
 slug: the-lowliness-of-the-basin-john-13-14
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T16:45:26Z"
+youtube_video_id: "NM-t9rao4JI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:cd0a51c74d4ae4a3664b8bb7282df4ca7058f7f8dc79ff75fb4549b42151072e", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:93fcab8854bc444022546a786a9532c7cba442369e87f0eebff6d94fd29117c9", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 771.16
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_27381dfc0ff309d3.mp4"
+thumbnail_backdrop_id: "url:93fcab8854bc444022546a786a9532c7cba442369e87f0eebff6d94fd29117c9"
 ---
 
 ## Scene 1 — The Noonday Pause and the Servant Lord
