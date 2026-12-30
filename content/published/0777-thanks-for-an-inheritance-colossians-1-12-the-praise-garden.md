@@ -2,7 +2,7 @@
 id: '0777'
 title: 'Thanks for an Inheritance: Colossians 1:12 | The Praise Garden'
 slug: thanks-for-an-inheritance-colossians-1-12-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T09:05:42Z"
+youtube_video_id: "2r2PMls0c1E"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:5d9ad2cfbca48e7117bc93f8ba1f6ae79b4ab41fea6419094f3a392dcc3e65d7", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:af9b4c3cfa547a17d2bb9b8c3b0109d9e73d7bbd0e50dc0512a89ac99a4ff193", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:fa17634d979cb94ac6eafacb265c2469fa7669e6107fcd2b34b703160cf6ba46", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:85817b7ed6aeed844c00d5330b9f8624e308d88a2f07714d81f672241275c5d0", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7", "url:c90e8b2e01fde008370aeb6ec1686ad1a2e0ae47c070c4c9daa9040f0c39559e", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 561.25
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
