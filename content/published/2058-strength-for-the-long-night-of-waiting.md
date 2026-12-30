@@ -2,7 +2,7 @@
 id: '2058'
 title: 'Strength for the Long Night of Waiting: 1 Timothy 5:5'
 slug: strength-for-the-long-night-of-waiting
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T00:44:01Z"
+youtube_video_id: "gk7zJ5C3oiA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17ea8987d5335857ae5646069f34eaf138986ec409b32bfba34ad393020b5cd4", "sha256:643476585dc70081d3f832603bd2dbf15c5acca026acf32187d0f9d50cd32a93", "sha256:805aeacfc816d7b6e85d2a69dc9add9f8114488cd400fbc2cae7a2d6f177a9a6", "sha256:9efed90b8e8d39a9df28b979fddd4b423ba80cf5b55a3dc8ca1f1bd6dd0f6ff8", "sha256:a3f8827162bb3bbdd9825bad945bf57c37555012503640a624423a5ce107489b", "sha256:d76c2ade2f8c4ffbe7151ef48ee7310922049de119e0de06d334382494e69b25", "url:50703c786fba2224bd795f9b207ccf3471283d11588e2ac6f0be1615d445afd4", "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6", "url:61c81705f8459703f578d620e739594b236eb118ab74d5947dfc3cf3cdeb8e40", "url:ca59d59d8236db32021645e3813607d22028ba0d14c0c5acbad1946a163cd2ac", "url:fbc1ee691c41dafc59af2741c628bcc9ec7cab27fcd8da575ed6f4b96ad7b86b", "url:fd9de32609ad6421ee3e49f8c9e665c35646ca211ec14d5e2ccd77981549c489"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 702.15
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet House at Midnight
