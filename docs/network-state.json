@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:30:06Z",
+  "generated_at": "2026-12-30T09:04:21Z",
   "monitor_generated_at": "2026-12-30T06:53:42.569137+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2287,
-    "published_longform": 857,
+    "published_total": 2288,
+    "published_longform": 858,
     "published_shorts": 1430,
-    "public_total": 2285,
-    "queued_longform": 186,
+    "public_total": 2286,
+    "queued_longform": 185,
     "queued_shorts": 10,
     "automations_ok": 9,
     "automations_total": 15,
@@ -625,28 +625,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 210,
-        "published_longform": 77,
+        "published_total": 211,
+        "published_longform": 78,
         "published_shorts": 133,
         "thumbnail_pending": 0,
-        "public_total": 210,
-        "queued_longform": 21,
+        "public_total": 211,
+        "queued_longform": 20,
         "queued_other": 1,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPSALM139V9",
-        "title": "Pray This Psalm 139:9-10 Prayer for God's Guidance | Quiet Questions For The Unknown #Shorts",
-        "format": "short",
-        "youtube_video_id": "TATb76udmaI",
-        "watch_url": "https://www.youtube.com/shorts/TATb76udmaI",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T00:31:00Z"
-      },
-      "next_queued_longform": {
         "id": "0877",
         "title": "Preparing the Heart to Learn: Ezra 7:10 | The Guided Path",
-        "words": 961,
+        "format": "longform",
+        "youtube_video_id": "iF3qyKpk0WM",
+        "watch_url": "https://youtu.be/iF3qyKpk0WM",
+        "published_on": "2026-12-30",
+        "published_at": "2026-12-30T09:02:45Z"
+      },
+      "next_queued_longform": {
+        "id": "0878",
+        "title": "Restraint of Speech Before the Answer: Proverbs 18:13",
+        "words": 1821,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0877",
+      "slug": "preparing-the-heart-to-learn-ezra-7-10",
+      "file": "0877-preparing-the-heart-to-learn-ezra-7-10.md",
+      "title": "Preparing the Heart to Learn: Ezra 7:10 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T09:02:45Z",
+      "youtube_video_id": "iF3qyKpk0WM",
+      "watch_url": "https://youtu.be/iF3qyKpk0WM",
+      "youtu_be_url": "https://youtu.be/iF3qyKpk0WM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/iF3qyKpk0WM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iF3qyKpk0WM/hqdefault.jpg",
+      "thumb_text": "PREPARE YOUR HEART",
+      "thumbnail_pending": false,
+      "duration_label": "6m 16s",
+      "words": 961
+    },
     {
       "id": "2110",
       "slug": "distribution-according-to-need-acts-435-the-provision-table",
@@ -56013,19 +56037,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1450
-      },
-      {
-        "id": "0877",
-        "slug": "preparing-the-heart-to-learn-ezra-7-10",
-        "file": "0877-preparing-the-heart-to-learn-ezra-7-10.md",
-        "title": "Preparing the Heart to Learn: Ezra 7:10 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 961
       },
       {
         "id": "0878",

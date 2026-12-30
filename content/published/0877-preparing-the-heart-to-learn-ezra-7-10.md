@@ -2,7 +2,7 @@
 id: 0877
 title: 'Preparing the Heart to Learn: Ezra 7:10 | The Guided Path'
 slug: preparing-the-heart-to-learn-ezra-7-10
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T09:02:45Z"
+youtube_video_id: "iF3qyKpk0WM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:9173f485d5de01b0ea7a607e5c8ac6463b160b12a3d9e0faa34b80a84fd1cff5", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:555eedc9b7d7d2e3ce65b9e8aec63ecacb5b5c8656aa5b256df9aebc0c349c73", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 375.78
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_9af158d0cac43cb1.mp4"
+thumbnail_backdrop_id: "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929"
 ---
 
 ## Scene 1 — The Weight of an Unprepared Mind
