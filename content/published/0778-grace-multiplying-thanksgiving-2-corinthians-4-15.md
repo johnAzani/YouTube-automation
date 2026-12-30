@@ -2,7 +2,7 @@
 id: 0778
 title: 'Grace Multiplying Thanksgiving: 2 Corinthians 4:15 | The Praise Garden'
 slug: grace-multiplying-thanksgiving-2-corinthians-4-15
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -75,6 +75,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T18:00:37Z"
+youtube_video_id: "Z-nc1keq4Js"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1818e3f9001b0361e19b1ca7322330a845211c28af641e38cce49cf3a9a36d3b", "sha256:3022336e7fd346281d4144c28b53eae37c5b730e90bbd5d1988d4ee6a11890c3", "sha256:554597878a8f699cbd16b65f7aca4634ca266afc7459d5c93780b106f0bcd734", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:74500ab02ebf94c53921ac9af843fbefb43bb3eff3a35fb27bf7899e56008275", "sha256:d764c27828f7b8370887ddb45e676a0a7a3cdbf16c352fdf33509e35b0499381", "url:28fda1c9121a2d849768dd742e3afcaf8d7c002856ea1480d2e7f29ecbf0036a", "url:4ec23238ea4e212bcf088ef370a5a4d77344991a2701d40655d759b3e1d08383", "url:51049f227f5dfb064efd794ed15e37ea2b416b2bcecfe1ee81d25b25d95481b1", "url:99fb1deac92d22711262834944bfaade697e4aa94753190221d594b87ca90f08", "url:b4847ce72e312e7982da48de85c56170c707f4eaaaab5c69b4c581ca3c40f63a", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 484.41
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
