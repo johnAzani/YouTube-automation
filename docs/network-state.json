@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:36:34Z",
+  "generated_at": "2026-12-30T21:22:34Z",
   "monitor_generated_at": "2026-12-30T19:51:11.142324+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2303,
-    "published_longform": 873,
+    "published_total": 2304,
+    "published_longform": 874,
     "published_shorts": 1430,
-    "public_total": 2301,
-    "queued_longform": 170,
+    "public_total": 2302,
+    "queued_longform": 169,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 250,
-        "published_longform": 93,
+        "published_total": 251,
+        "published_longform": 94,
         "published_shorts": 157,
         "thumbnail_pending": 1,
-        "public_total": 249,
-        "queued_longform": 21,
+        "public_total": 250,
+        "queued_longform": 20,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2005",
-        "title": "Peace Through the Cross: Colossians 1:20 | The Secret Place",
+        "id": "2006",
+        "title": "Ceasing From Our Works: Hebrews 4:10 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "OPBWqOCeS2E",
-        "watch_url": "https://youtu.be/OPBWqOCeS2E",
+        "youtube_video_id": "UJyNRTc7QjY",
+        "watch_url": "https://youtu.be/UJyNRTc7QjY",
         "published_on": "2026-12-30",
-        "published_at": "2026-12-30T15:47:10Z"
+        "published_at": "2026-12-30T21:20:54Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2006",
+      "slug": "ceasing-from-our-works-hebrews-4-10",
+      "file": "2006-ceasing-from-our-works-hebrews-4-10.md",
+      "title": "Ceasing From Our Works: Hebrews 4:10 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T21:20:54Z",
+      "youtube_video_id": "UJyNRTc7QjY",
+      "watch_url": "https://youtu.be/UJyNRTc7QjY",
+      "youtu_be_url": "https://youtu.be/UJyNRTc7QjY",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/UJyNRTc7QjY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UJyNRTc7QjY/hqdefault.jpg",
+      "thumb_text": "REST FROM OUR WORKS",
+      "thumbnail_pending": false,
+      "duration_label": "12m 52s",
+      "words": 1958
+    },
     {
       "id": "2215",
       "slug": "room-for-grief-matthew-5-4",
@@ -56644,19 +56668,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "2006",
-        "slug": "ceasing-from-our-works-hebrews-4-10",
-        "file": "2006-ceasing-from-our-works-hebrews-4-10.md",
-        "title": "Ceasing From Our Works: Hebrews 4:10 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1958
       },
       {
         "id": "2007",

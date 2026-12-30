@@ -2,7 +2,7 @@
 id: '2006'
 title: 'Ceasing From Our Works: Hebrews 4:10 | The Secret Place'
 slug: ceasing-from-our-works-hebrews-4-10
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T21:20:54Z"
+youtube_video_id: "UJyNRTc7QjY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:54ee4a95a0b45dc62e26a390471aef3e606bbf165a82e4af06bfddbefd0df903", "sha256:60dbd770377b64b4ead9663a4250a1400826ce888549aded43792c86e9031546", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:9ce5f2e9c30d3ffef6a668e3a0e78d6177e33af3916d2736d46bd23b3f9ff878", "sha256:bc03fd94fd2838ea20b355d4f272062cbb3f6ea182150ad72197564bb1302d69", "sha256:fdcac0b1f48701415b1a05d223fbcaad60edd1fb9f0d29196a98826b9225faec", "url:2b4b2179883cd26f7f6600fb64962db60bfa70b04c7c77638d2a27109a717e63", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:5fcb40462f71d0ab2f1601b8a19b1649792fd38e37a6a84c190788e17d08cd12", "url:ba164035d2ff0e6aa754a176d04ac75cdad7f2d65a42b58575aff15db0ae6e21", "url:cb34471ef7ef14bf8bff5248cb7f55954f53bbcf1a3374587636d88355989217", "url:ef6d8101c28289518aadc6a9aa47e519a133098efcebe655eeaed5a7f6c6f859"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 771.57
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_bc6e7b069650283e.mp4"
+thumbnail_backdrop_id: "url:cb34471ef7ef14bf8bff5248cb7f55954f53bbcf1a3374587636d88355989217"
 ---
 
 ## Scene 1 — The Weight of the Day
