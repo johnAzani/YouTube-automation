@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:02:47Z",
+  "generated_at": "2026-12-30T00:11:14Z",
   "monitor_generated_at": "2026-12-29T23:47:58.564369+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2273,
+    "published_total": 2274,
     "published_longform": 850,
-    "published_shorts": 1423,
-    "public_total": 2271,
+    "published_shorts": 1424,
+    "public_total": 2272,
     "queued_longform": 193,
     "queued_shorts": 10,
     "automations_ok": 10,
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 223,
+        "published_total": 224,
         "published_longform": 82,
-        "published_shorts": 141,
+        "published_shorts": 142,
         "thumbnail_pending": 0,
-        "public_total": 223,
+        "public_total": 224,
         "queued_longform": 18,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2107",
-        "title": "Offering Firstfruits in Honest Labour: 2 Kings 4:42",
-        "format": "longform",
-        "youtube_video_id": "yqpJB6Kt0As",
-        "watch_url": "https://youtu.be/yqpJB6Kt0As",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T22:04:26Z"
+        "id": "SHORT-PROVISIONJOEL2V23",
+        "title": "Pray This Joel 2:23-24 Prayer for Open Doors & Provision | Heavy Transition #Shorts",
+        "format": "short",
+        "youtube_video_id": "8AMI3Bs-06U",
+        "watch_url": "https://www.youtube.com/shorts/8AMI3Bs-06U",
+        "published_on": "2026-12-30",
+        "published_at": "2026-12-30T00:09:22Z"
       },
       "next_queued_longform": {
         "id": "2108",
@@ -456,8 +456,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionjoel2v23",
-        "scripture": "Joel 2:23-24",
+        "short": "short-provisionjob8v7",
+        "scripture": "Job 8:7",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -686,6 +686,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONJOEL2V23",
+      "slug": "short-provisionjoel2v23-stewardship-prayer",
+      "file": "short-provisionjoel2v23-stewardship-prayer.md",
+      "title": "Pray This Joel 2:23-24 Prayer for Open Doors & Provision | Heavy Transition #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T00:09:22Z",
+      "youtube_video_id": "8AMI3Bs-06U",
+      "watch_url": "https://www.youtube.com/shorts/8AMI3Bs-06U",
+      "youtu_be_url": "https://youtu.be/8AMI3Bs-06U",
+      "shorts_url": "https://www.youtube.com/shorts/8AMI3Bs-06U",
+      "studio_url": "https://studio.youtube.com/video/8AMI3Bs-06U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/8AMI3Bs-06U/hqdefault.jpg",
+      "thumb_text": "HARVEST COMING \u00b7 TRUSTING THE",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 609
+    },
     {
       "id": "SHORT-MIDDAYPHILIPPIANS3V13",
       "slug": "short-middayphilippians3v13-midday-prayer",
@@ -57841,10 +57865,10 @@
         "target_window_utc": "06:14"
       },
       {
-        "short": "short-provisionjoel2v23",
-        "file": "0000-short-provisionjoel2v23.yml",
+        "short": "short-provisionjob8v7",
+        "file": "0000-short-provisionjob8v7.yml",
         "companion_longform_id": "",
-        "scripture": "Joel 2:23-24",
+        "scripture": "Job 8:7",
         "channel": "prayer7",
         "channel_name": "The Provision Table",
         "status": "approved",
