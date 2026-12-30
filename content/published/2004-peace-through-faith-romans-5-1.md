@@ -2,7 +2,7 @@
 id: '2004'
 title: 'Peace Through Faith: Romans 5:1 | The Secret Place'
 slug: peace-through-faith-romans-5-1
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T08:11:26Z"
+youtube_video_id: "PSyuwPTytsk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:12e11f43451b395b017904f124d4a75cf7074af72c77a4add8804909ebbb508b", "sha256:20e76a39c28b46ebdc89ddec04115fd032a6d7aa979e0d75a0dcb9538b497ead", "sha256:635fd62a347f8dc7887cf06b86ebcbde03fb1c610d74b97e85886611530525af", "sha256:9efed90b8e8d39a9df28b979fddd4b423ba80cf5b55a3dc8ca1f1bd6dd0f6ff8", "sha256:fee3ed038a8948130ba1c3dd58572dc41c42403512263eace8de70d6f99fae61", "url:5053f7c61755f6302ff8a4d56838af9afccf0ef469775a0a5f9aab968db78a2b", "url:5dcb0c2116eecd3dfb9938927454f22052eabd67f3c956adbaa44ed6c14ea391", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:6e9ec3913f8430a3a8d419aff552d128a54d3d38abbd1e3e5758706d725ed372", "url:eef1f44461cc5f1ac8fa1c2eceea566041f4f4524113cd5ad934c39eeac7e191", "url:fbc1ee691c41dafc59af2741c628bcc9ec7cab27fcd8da575ed6f4b96ad7b86b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 388.56
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_6822914103264a0a.mp4"
+thumbnail_backdrop_id: "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741"
 ---
 
 ## Scene 1 — The Quiet Room and the Settling Mind

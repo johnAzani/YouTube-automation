@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:10:54Z",
+  "generated_at": "2026-12-30T08:12:59Z",
   "monitor_generated_at": "2026-12-30T06:53:42.569137+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2283,
-    "published_longform": 853,
+    "published_total": 2284,
+    "published_longform": 854,
     "published_shorts": 1430,
-    "public_total": 2281,
-    "queued_longform": 190,
+    "public_total": 2282,
+    "queued_longform": 189,
     "queued_shorts": 10,
     "automations_ok": 9,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 248,
-        "published_longform": 91,
+        "published_total": 249,
+        "published_longform": 92,
         "published_shorts": 157,
         "thumbnail_pending": 1,
-        "public_total": 247,
-        "queued_longform": 23,
+        "public_total": 248,
+        "queued_longform": 22,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "SHORT-PSALM31V15",
-        "title": "Say This Psalm 31:15 Prayer Before You Sleep | Another Year Turns Tonight #Shorts",
-        "format": "short",
-        "youtube_video_id": "_b6VhARVmM4",
-        "watch_url": "https://www.youtube.com/shorts/_b6VhARVmM4",
+        "id": "2004",
+        "title": "Peace Through Faith: Romans 5:1 | The Secret Place",
+        "format": "longform",
+        "youtube_video_id": "PSyuwPTytsk",
+        "watch_url": "https://youtu.be/PSyuwPTytsk",
         "published_on": "2026-12-30",
-        "published_at": "2026-12-30T00:00:37Z"
+        "published_at": "2026-12-30T08:11:26Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2004",
+      "slug": "peace-through-faith-romans-5-1",
+      "file": "2004-peace-through-faith-romans-5-1.md",
+      "title": "Peace Through Faith: Romans 5:1 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T08:11:26Z",
+      "youtube_video_id": "PSyuwPTytsk",
+      "watch_url": "https://youtu.be/PSyuwPTytsk",
+      "youtu_be_url": "https://youtu.be/PSyuwPTytsk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/PSyuwPTytsk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/PSyuwPTytsk/hqdefault.jpg",
+      "thumb_text": "JUSTIFIED BY FAITH",
+      "thumbnail_pending": false,
+      "duration_label": "6m 29s",
+      "words": 1012
+    },
     {
       "id": "2213",
       "slug": "when-you-need-a-friend-beside-you-2-corinthians-7-6",
@@ -56268,19 +56292,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "2004",
-        "slug": "peace-through-faith-romans-5-1",
-        "file": "2004-peace-through-faith-romans-5-1.md",
-        "title": "Peace Through Faith: Romans 5:1 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1012
       },
       {
         "id": "2005",
