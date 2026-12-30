@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:22:34Z",
+  "generated_at": "2026-12-30T22:02:59Z",
   "monitor_generated_at": "2026-12-30T19:51:11.142324+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2304,
-    "published_longform": 874,
+    "published_total": 2305,
+    "published_longform": 875,
     "published_shorts": 1430,
-    "public_total": 2302,
-    "queued_longform": 169,
+    "public_total": 2303,
+    "queued_longform": 168,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 226,
-        "published_longform": 84,
+        "published_total": 227,
+        "published_longform": 85,
         "published_shorts": 142,
         "thumbnail_pending": 0,
-        "public_total": 226,
-        "queued_longform": 16,
+        "public_total": 227,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2111",
-        "title": "Relief Within Our Means: Acts 11:29 | The Provision Table",
+        "id": "2112",
+        "title": "When Resources Are Low: 2 Corinthians 8:14 | The Provision Table",
         "format": "longform",
-        "youtube_video_id": "JwzbX-fMt5I",
-        "watch_url": "https://youtu.be/JwzbX-fMt5I",
+        "youtube_video_id": "CoBaiGrjF5I",
+        "watch_url": "https://youtu.be/CoBaiGrjF5I",
         "published_on": "2026-12-30",
-        "published_at": "2026-12-30T13:01:44Z"
+        "published_at": "2026-12-30T22:01:42Z"
       },
       "next_queued_longform": {
         "id": "2108",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2112",
+      "slug": "when-resources-are-low-2-corinthians-8-14",
+      "file": "2112-when-resources-are-low-2-corinthians-8-14.md",
+      "title": "When Resources Are Low: 2 Corinthians 8:14 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T22:01:42Z",
+      "youtube_video_id": "CoBaiGrjF5I",
+      "watch_url": "https://youtu.be/CoBaiGrjF5I",
+      "youtu_be_url": "https://youtu.be/CoBaiGrjF5I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/CoBaiGrjF5I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/CoBaiGrjF5I/hqdefault.jpg",
+      "thumb_text": "MEET A NEED",
+      "thumbnail_pending": false,
+      "duration_label": "9m 30s",
+      "words": 1421
+    },
     {
       "id": "2006",
       "slug": "ceasing-from-our-works-hebrews-4-10",
@@ -57279,19 +57303,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "2112",
-        "slug": "when-resources-are-low-2-corinthians-8-14",
-        "file": "2112-when-resources-are-low-2-corinthians-8-14.md",
-        "title": "When Resources Are Low: 2 Corinthians 8:14 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1421
       },
       {
         "id": "2113",

@@ -2,7 +2,7 @@
 id: '2112'
 title: 'When Resources Are Low: 2 Corinthians 8:14 | The Provision Table'
 slug: when-resources-are-low-2-corinthians-8-14
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T22:01:42Z"
+youtube_video_id: "CoBaiGrjF5I"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:554597878a8f699cbd16b65f7aca4634ca266afc7459d5c93780b106f0bcd734", "sha256:69d23af6ae26b795c5bc36bb8843976c77a0667e275f6df7c1415c0dca41f221", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:f93c69dcd8f6a63b2db6513c2f898a5a31530eaa94bee8813e90bc7abfe03557", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:227690403907b87a10ac213e0645b8304372f9d7830eb9448027bb1f331f9215", "url:28fda1c9121a2d849768dd742e3afcaf8d7c002856ea1480d2e7f29ecbf0036a", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:8eb968193e672bd9b394aebab0d820fc6cfb68b019b6a318b027643f13303ec8", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 570.46
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4cd91747468bacc6.mp4"
+thumbnail_backdrop_id: "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4"
 ---
 
 ## Scene 1 — The Prepared Table in the Wilderness
