@@ -37,18 +37,18 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 148,
-      "name": "automation-health",
-      "ran_at": "2026-12-29T22:42:52+00:00",
-      "slot": "2026-12-29T20:14:00+00:00",
-      "workflow": "automation-health.yml"
-    },
-    {
       "late_minutes": 140,
       "name": "Growth score (where the watch hours come from)",
       "ran_at": "2026-12-30T06:57:22+00:00",
       "slot": "2026-12-30T04:37:00+00:00",
       "workflow": "growth-score.yml"
+    },
+    {
+      "late_minutes": 132,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2026-12-30T21:26:03+00:00",
+      "slot": "2026-12-30T19:14:00+00:00",
+      "workflow": "comments.yml"
     },
     {
       "late_minutes": 125,
@@ -58,16 +58,9 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-30T19:54:40.298037+00:00",
-  "last_run_at": "2026-12-30T19:53:25+00:00",
+  "generated_at": "2026-12-30T21:38:29.195010+00:00",
+  "last_run_at": "2026-12-30T21:35:32+00:00",
   "on_time": [
-    {
-      "late_minutes": 86,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-30T19:49:03+00:00",
-      "slot": "2026-12-30T18:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
     {
       "late_minutes": 36,
       "name": "Produce video",
@@ -97,6 +90,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 2,
   "warn_minutes": 120
 }
