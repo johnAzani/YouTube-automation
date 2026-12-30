@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "WHEN YOUR LABOR", "FEELS UNSEEN", "PRAYER FOR WEARY HANDS", "1 THESSALONIANS 2:9"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_fe7717f2486c027a.mp4"
 thumbnail_backdrop_id: "url:2a2f7c9b3f3ece1118530ca318ab1c33248977365b8de27b3f986229f1761ef5"
+thumbnail_retry_after: "2027-01-06T19:50:21Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your quiet labor tonight feels unnoticed by everyone. You poured your strength into unseen work, wondering if your effort truly matters in the dark. God knows every hour you spent carrying the load. First Thessalonians chapter two verse nine reminds us: For ye remember, brethren, our labor and travail: for labouring night and day, because we would not be chargeable unto any of you, we preached unto you the gospel of God. Lord, grant deep rest to weary hands at this midnight hour. Sustain everyone who served in silence, and fill our hearts with joy as we give our all to you. Amen. Your quiet labor tonight.
