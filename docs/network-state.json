@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:02:30Z",
+  "generated_at": "2026-12-30T00:02:47Z",
   "monitor_generated_at": "2026-12-29T23:47:58.564369+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2272,
+    "published_total": 2273,
     "published_longform": 850,
-    "published_shorts": 1422,
-    "public_total": 2270,
+    "published_shorts": 1423,
+    "public_total": 2271,
     "queued_longform": 193,
     "queued_shorts": 10,
     "automations_ok": 10,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 247,
+        "published_total": 248,
         "published_longform": 91,
-        "published_shorts": 156,
+        "published_shorts": 157,
         "thumbnail_pending": 1,
-        "public_total": 246,
+        "public_total": 247,
         "queued_longform": 23,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2003",
-        "title": "When the Storm Does Not Let Up: Luke 8:24 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "GE2cpzOncCA",
-        "watch_url": "https://youtu.be/GE2cpzOncCA",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T22:40:54Z"
+        "id": "SHORT-PSALM31V15",
+        "title": "Say This Psalm 31:15 Prayer Before You Sleep | Another Year Turns Tonight #Shorts",
+        "format": "short",
+        "youtube_video_id": "_b6VhARVmM4",
+        "watch_url": "https://www.youtube.com/shorts/_b6VhARVmM4",
+        "published_on": "2026-12-30",
+        "published_at": "2026-12-30T00:00:37Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-psalm31v15",
-        "scripture": "Psalm 31:15",
+        "short": "short-hebrews13v8",
+        "scripture": "Hebrews 13:8",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -709,6 +709,30 @@
       "thumbnail_pending": false,
       "duration_label": "46s",
       "words": 611
+    },
+    {
+      "id": "SHORT-PSALM31V15",
+      "slug": "short-psalm31v15-pre-sleep-prayer",
+      "file": "short-psalm31v15-pre-sleep-prayer.md",
+      "title": "Say This Psalm 31:15 Prayer Before You Sleep | Another Year Turns Tonight #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T00:00:37Z",
+      "youtube_video_id": "_b6VhARVmM4",
+      "watch_url": "https://www.youtube.com/shorts/_b6VhARVmM4",
+      "youtu_be_url": "https://youtu.be/_b6VhARVmM4",
+      "shorts_url": "https://www.youtube.com/shorts/_b6VhARVmM4",
+      "studio_url": "https://studio.youtube.com/video/_b6VhARVmM4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_b6VhARVmM4/hqdefault.jpg",
+      "thumb_text": "NEW YEAR PRAYER \u00b7 PSALM 31:15",
+      "thumbnail_pending": false,
+      "duration_label": "50s",
+      "words": 606
     },
     {
       "id": "SHORT-MORNINGREVELATION21V5",
@@ -57773,6 +57797,17 @@
         "target_window_utc": "15:44"
       },
       {
+        "short": "short-hebrews13v8",
+        "file": "0000-short-hebrews13v8.yml",
+        "companion_longform_id": "",
+        "scripture": "Hebrews 13:8",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
         "short": "short-middayjoshua1v9",
         "file": "0000-short-middayjoshua1v9.yml",
         "companion_longform_id": "",
@@ -57815,17 +57850,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "10:44"
-      },
-      {
-        "short": "short-psalm31v15",
-        "file": "0000-short-psalm31v15.yml",
-        "companion_longform_id": "",
-        "scripture": "Psalm 31:15",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-shielddeuteronomy11v12",
