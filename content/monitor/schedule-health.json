@@ -44,13 +44,6 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 144,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-29T06:01:45+00:00",
-      "slot": "2026-12-29T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
-    },
-    {
       "late_minutes": 143,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-29T07:30:12+00:00",
@@ -58,8 +51,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-30T03:30:35.668509+00:00",
-  "last_run_at": "2026-12-30T03:29:36+00:00",
+  "generated_at": "2026-12-30T03:39:00.494581+00:00",
+  "last_run_at": "2026-12-30T03:37:55+00:00",
   "on_time": [
     {
       "late_minutes": 92,
@@ -97,6 +90,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
