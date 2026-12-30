@@ -2,7 +2,7 @@
 id: '2075'
 title: 'Honoring the Mothers Who Nurture Beyond Blood: Romans 16:13'
 slug: honoring-the-mothers-who-nurture-beyond-blood-romans-16-13
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T15:07:20Z"
+youtube_video_id: "IE-xnPQZV24"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:4f63f98d91add5fb554c880b8a9c077bca451895db28b1fd6812b2532f40ac6d", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:b9adbe7692be48556c3168e7ba81a36dc2472122f1ad8faa07ebbccd068f6b27", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:53a9fb80875aba1ace1d73b38d51b27d802b3b5f9b40f83b69394a352326de48", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:92e2cfba1d565a5e17d0ba98abcbfccc64b70f63eaa6c64269dfff0f4795ac0b", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 736.63
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Shelter of a Spiritual Home
