@@ -2,7 +2,7 @@
 id: '2059'
 title: 'Praying for a Friend in the Dark: 2 Timothy 1:3 | The Midnight Watch'
 slug: praying-for-a-friend-in-the-dark-2-timothy-1-3-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T10:52:49Z"
+youtube_video_id: "QB9u9utwMzA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0881f1541b93bb598099385e90955bd6549e68f82bd60063dd81c2a60153294c", "sha256:250df516e55acdf9e5b6273e6bb568ffea87bba6cd50b0a0e995e22db73d2122", "sha256:3ef768dc997760c5079f5e9fb5d667bd351bfe505f9600e5e858dae659783841", "sha256:6a7c63e026529cd339cfe9cc5d3b08190e621f4445ffacc1336aac87b36a0e5a", "sha256:6b6a7bacdac23590993b41fc6047e1b9f696b9fce8c1cb6893740d662b9aaee9", "sha256:ca1da250be6706f22179dbbafe0e77432c07f3fdc9f7eb4f99d2d7bb404803a6", "url:0427778ea53ac649de09f396790497369268ee6f71b48fb4d4258fc166e2a75c", "url:166c277f5f4fd36707f8d2eee38f67c7742a082720c4772585a4b3dba5aa156a", "url:20e73a284b0bb941fdd4b2b220ae13f498e4e49c474c9eb4106adea0561a7350", "url:56e27aa817f3a8c5f877eb194c2da2ebd0a30894f785e4a58826e975d88b6d34", "url:6ad7ada0e8deb304d329c0fdfcf2ca136901cd8509cabf09f0b7ea99083a5741", "url:6f0e93ef493927c1333d6f43a4ccdc8946ba15d5b5d79450efe100d4573723d2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 462.58
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Room and the Name on the Heart
