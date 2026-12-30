@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:02:59Z",
+  "generated_at": "2026-12-30T22:36:18Z",
   "monitor_generated_at": "2026-12-30T19:51:11.142324+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2305,
-    "published_longform": 875,
+    "published_total": 2306,
+    "published_longform": 876,
     "published_shorts": 1430,
-    "public_total": 2303,
-    "queued_longform": 168,
+    "public_total": 2304,
+    "queued_longform": 167,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -625,28 +625,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 212,
-        "published_longform": 79,
+        "published_total": 213,
+        "published_longform": 80,
         "published_shorts": 133,
         "thumbnail_pending": 0,
-        "public_total": 212,
-        "queued_longform": 19,
+        "public_total": 213,
+        "queued_longform": 18,
         "queued_other": 1,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0878",
-        "title": "Restraint of Speech Before the Answer: Proverbs 18:13",
-        "format": "longform",
-        "youtube_video_id": "-DqFahqGmqE",
-        "watch_url": "https://youtu.be/-DqFahqGmqE",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T13:20:32Z"
-      },
-      "next_queued_longform": {
         "id": "0879",
         "title": "Knowing When to Speak: Ecclesiastes 3:7 | The Guided Path",
-        "words": 1400,
+        "format": "longform",
+        "youtube_video_id": "899i7o3uTsE",
+        "watch_url": "https://youtu.be/899i7o3uTsE",
+        "published_on": "2026-12-30",
+        "published_at": "2026-12-30T22:34:44Z"
+      },
+      "next_queued_longform": {
+        "id": "0881",
+        "title": "Looking Beyond Appearances: John 7:24 | The Guided Path",
+        "words": 803,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0879",
+      "slug": "when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7",
+      "file": "0879-when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7.md",
+      "title": "Knowing When to Speak: Ecclesiastes 3:7 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T22:34:44Z",
+      "youtube_video_id": "899i7o3uTsE",
+      "watch_url": "https://youtu.be/899i7o3uTsE",
+      "youtu_be_url": "https://youtu.be/899i7o3uTsE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/899i7o3uTsE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/899i7o3uTsE/hqdefault.jpg",
+      "thumb_text": "SILENCE OR SPEECH",
+      "thumbnail_pending": false,
+      "duration_label": "9m 49s",
+      "words": 1400
+    },
     {
       "id": "2112",
       "slug": "when-resources-are-low-2-corinthians-8-14",
@@ -56393,19 +56417,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1450
-      },
-      {
-        "id": "0879",
-        "slug": "when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7",
-        "file": "0879-when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7.md",
-        "title": "Knowing When to Speak: Ecclesiastes 3:7 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1400
       },
       {
         "id": "0881",

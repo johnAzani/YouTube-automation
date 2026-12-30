@@ -2,7 +2,7 @@
 id: 0879
 title: "Knowing When to Speak: Ecclesiastes 3:7 | The Guided Path"
 slug: when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When to Keep Silent and When to Speak: Ecclesiastes 3:7"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-30"
+published_at: "2026-12-30T22:34:44Z"
+youtube_video_id: "899i7o3uTsE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:19da0a04c0fb45dd85b8a48b078e5b314eec3a0760b234461c79d9c9f4dbf385", "sha256:33c480e8d0507ccc9e6be3f68c1a8b26c977c2b5e250bd008f567b4bab1d4e09", "sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:37a84f25066b8d93fc1174bfd3fcd93d8f3b2dcc57d243f1e5c4f0fadd5c5e71", "sha256:6f5c1b5b12b797253c0bf64df3c2d3922a383264bf8e98f82f07dc98557274ca", "sha256:d7950c4ecdd984fafab05e04fe886c04ce06746431a88f9fd928ffb52b0238df", "url:1934dd8a0de5f75f1404e55bdf357df5e87ebf27d3bb936523b470fa4031bc5e", "url:4788e4a1083d0461fbcd24850946cec486cc5339f2b218bcef88a9c32c07c25f", "url:5f642de9a646e4eaf1c5a00c42b4fa6aa8fff64bb038011d48d656f9c899ddbb", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:d7590b2fef5d906ccaca29127ae58ebd60b1be0f0d513750a09023024ca21e97", "url:f170d583d1a69de74b151e330c1b38f12c58f86c87a8cb4aa656210c078eaa49"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 589.22
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_1d7ce24cdf4fe8e0.jpg"
+thumbnail_backdrop_id: "url:d7590b2fef5d906ccaca29127ae58ebd60b1be0f0d513750a09023024ca21e97"
 ---
 
 ## Scene 1 — The Weight of an Unspoken Word
