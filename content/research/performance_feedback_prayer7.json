@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T10:08:15.897431+00:00",
-  "as_of": "2026-12-29",
+  "generated_at": "2026-12-30T07:06:22.320795+00:00",
+  "as_of": "2026-12-30",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 23,
+  "total_longform_videos": 22,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 221,
+    "receipt_video_ids": 224,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 23,
+    "longform_below_view_threshold": 22,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 7,
+    "longform_too_young_or_undated": 6,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "provision_work",
-      "videos": 21,
+      "videos": 19,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -26,7 +26,7 @@
     },
     {
       "theme": "general_prayer",
-      "videos": 2,
+      "videos": 3,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -35,7 +35,7 @@
   ],
   "shorts": {
     "measured_shorts": 27,
-    "total_shorts": 27,
+    "total_shorts": 28,
     "sufficient_data": true,
     "avg_views": 17.9,
     "median_views": 13,
@@ -146,13 +146,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-25",
+      "counted_through": "2026-12-26",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 59,
-      "without_views": 370,
+      "without_videos": 61,
+      "without_views": 374,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 59 without it drew 370, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 61 without it drew 374, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "carry this scripture",
@@ -160,13 +160,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-25",
+      "counted_through": "2026-12-26",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 59,
-      "without_views": 370,
+      "without_videos": 61,
+      "without_views": 374,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 59 without it drew 370, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 61 without it drew 374, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "breakthrough comes",
@@ -174,13 +174,13 @@
       "opened": "2026-11-17",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-25",
+      "counted_through": "2026-12-26",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 59,
-      "without_views": 370,
+      "without_videos": 61,
+      "without_views": 374,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 59 without it drew 370, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 61 without it drew 374, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
