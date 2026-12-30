@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN NIGHT FALLS", "GOD SEES YOUR ROOM", "1 KINGS 8:29", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_1f8b80602c1a76a4.jpg"
 thumbnail_backdrop_id: "url:6d30dd68d4b3217df03deb8233539c652e05ec58af67d458581f30d1259bbb9d"
+thumbnail_retry_after: "2027-01-06T06:53:20Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You wonder if anyone sees your quiet room. In 1 Kings 8:29, Solomon prayed: That thine eyes may be open toward this house night and day, even toward the place of which thou hast said, My name shall be there: that thou mayest hearken unto the prayer which thy servant shall make toward this place. Lord, turn Your eyes toward this sanctuary of quiet shadows. Where we sit alone in the midnight hour, hear our unspoken cries and guard this place with Your presence. Be near us when the darkness presses close. Amen. You wonder if anyone sees your quiet room.
