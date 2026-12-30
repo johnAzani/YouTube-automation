@@ -57,9 +57,9 @@
    "channel": "prayer5",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 4,
-   "needed_for_target": 9,
-   "ready": 1,
+   "needed_for_day": 5,
+   "needed_for_target": 10,
+   "ready": 0,
    "sources": 0,
    "standalone_examples": [],
    "standalone_passages": 0,
@@ -145,15 +145,15 @@
   "prayer9",
   "prayer10"
  ],
- "generated_at": "2026-12-30T06:58:06.132473+00:00",
- "needed_for_target": 99,
+ "generated_at": "2026-12-30T12:14:46.246482+00:00",
+ "needed_for_target": 100,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "ready_target": 10,
  "schema": 1,
- "sentence": "secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 are below the floor of 2 ready Shorts; and secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion. Less than one full day ready: secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10. Additional Shorts needed for the two-day target: 99.",
+ "sentence": "secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 are below the floor of 2 ready Shorts; and secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion. Less than one full day ready: secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10. Additional Shorts needed for the two-day target: 100.",
  "total_sources": 0,
  "under_day": [
   "secret-place",
