@@ -2,7 +2,7 @@
 id: 0684
 title: 'Refuge in the Wilderness When Pursued: 1 Samuel 23:14'
 slug: refuge-in-the-wilderness-when-pursued
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T01:11:25Z"
+youtube_video_id: "JaxoF_Y0Rns"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:39f94a56d4772236e0a4d38f87f4eb7ced56b1f733ae359f8dfa222ee5ad5238", "sha256:539085823d94f728dee2c966f0b60d6e8c38bc2e59e5c3b42bf5661c79a2dc17", "sha256:5b020948bee1ba836e6e9ea0af3bf9d3ab00952df56119503d949278b4f81868", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:c96491d49875994e78e21806995324640eecb01445d370e8bfc7a76e9bc725bc", "url:eea51543c0f63fd07b5ff89ec2fcc32260badb28a0d73a8ea6b8452c2dfb6646"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 514.41
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_c2509c80a4caa6c0.mp4"
+thumbnail_backdrop_id: "url:63a7fc1a42d0764c7a3c092f446db40b05e7255c3d0ddf5f23583bd3888be24c"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:45:09Z",
+  "generated_at": "2026-12-30T01:13:06Z",
   "monitor_generated_at": "2026-12-29T23:47:58.564369+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2279,
-    "published_longform": 851,
-    "published_shorts": 1428,
-    "public_total": 2277,
-    "queued_longform": 192,
+    "published_total": 2281,
+    "published_longform": 852,
+    "published_shorts": 1429,
+    "public_total": 2279,
+    "queued_longform": 191,
     "queued_shorts": 9,
     "automations_ok": 10,
     "automations_total": 15,
@@ -489,23 +489,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 220,
-        "published_longform": 76,
-        "published_shorts": 144,
+        "published_total": 222,
+        "published_longform": 77,
+        "published_shorts": 145,
         "thumbnail_pending": 0,
-        "public_total": 220,
-        "queued_longform": 21,
+        "public_total": 222,
+        "queued_longform": 20,
         "queued_other": 8,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0645",
-        "title": "Peace When Sudden Fear Whispers: Isaiah 43:1 | The Covenant Shield",
+        "id": "0684",
+        "title": "Refuge in the Wilderness When Pursued: 1 Samuel 23:14",
         "format": "longform",
-        "youtube_video_id": "hOF3hD70_Lo",
-        "watch_url": "https://youtu.be/hOF3hD70_Lo",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T16:37:14Z"
+        "youtube_video_id": "JaxoF_Y0Rns",
+        "watch_url": "https://youtu.be/JaxoF_Y0Rns",
+        "published_on": "2026-12-30",
+        "published_at": "2026-12-30T01:11:25Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -514,8 +514,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shielddeuteronomy11v12",
-        "scripture": "Deuteronomy 11:12",
+        "short": "short-shieldexodus23v20",
+        "scripture": "Exodus 23:20",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "0684",
+      "slug": "refuge-in-the-wilderness-when-pursued",
+      "file": "0684-refuge-in-the-wilderness-when-pursued.md",
+      "title": "Refuge in the Wilderness When Pursued: 1 Samuel 23:14",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T01:11:25Z",
+      "youtube_video_id": "JaxoF_Y0Rns",
+      "watch_url": "https://youtu.be/JaxoF_Y0Rns",
+      "youtu_be_url": "https://youtu.be/JaxoF_Y0Rns",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/JaxoF_Y0Rns/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JaxoF_Y0Rns/hqdefault.jpg",
+      "thumb_text": "A WILD REFUGE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 34s",
+      "words": 1218
+    },
+    {
       "id": "2058",
       "slug": "strength-for-the-long-night-of-waiting",
       "file": "2058-strength-for-the-long-night-of-waiting.md",
@@ -752,6 +776,30 @@
       "thumbnail_pending": true,
       "duration_label": "52s",
       "words": 632
+    },
+    {
+      "id": "SHORT-SHIELDDEUTERONOMY11V12",
+      "slug": "short-shielddeuteronomy11v12-protection-prayer",
+      "file": "short-shielddeuteronomy11v12-protection-prayer.md",
+      "title": "Pray This Deuteronomy 11:12 Prayer for Divine Protection | Your Eyes Remain Upon Us #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T00:13:19Z",
+      "youtube_video_id": "RGFCpFvEBxc",
+      "watch_url": "https://www.youtube.com/shorts/RGFCpFvEBxc",
+      "youtu_be_url": "https://youtu.be/RGFCpFvEBxc",
+      "shorts_url": "https://www.youtube.com/shorts/RGFCpFvEBxc",
+      "studio_url": "https://studio.youtube.com/video/RGFCpFvEBxc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/RGFCpFvEBxc/hqdefault.jpg",
+      "thumb_text": "THE LORD WATCHES \u00b7 FROM BEGINNING",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 602
     },
     {
       "id": "SHORT-HEALINGPSALM92V14",
@@ -55394,19 +55442,6 @@
         "words": 1090
       },
       {
-        "id": "0684",
-        "slug": "refuge-in-the-wilderness-when-pursued",
-        "file": "0684-refuge-in-the-wilderness-when-pursued.md",
-        "title": "Refuge in the Wilderness When Pursued: 1 Samuel 23:14",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1218
-      },
-      {
         "id": "0685",
         "slug": "walking-out-into-danger-ezra-8-31",
         "file": "0685-walking-out-into-danger-ezra-8-31.md",
@@ -57967,10 +58002,10 @@
         "target_window_utc": "10:44"
       },
       {
-        "short": "short-shielddeuteronomy11v12",
-        "file": "0000-short-shielddeuteronomy11v12.yml",
+        "short": "short-shieldexodus23v20",
+        "file": "0000-short-shieldexodus23v20.yml",
         "companion_longform_id": "",
-        "scripture": "Deuteronomy 11:12",
+        "scripture": "Exodus 23:20",
         "channel": "prayer8",
         "channel_name": "The Covenant Shield",
         "status": "approved",
