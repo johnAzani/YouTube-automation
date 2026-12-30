@@ -2,7 +2,7 @@
 id: '2213'
 title: 'When You Need a Friend Beside You: 2 Corinthians 7:6'
 slug: when-you-need-a-friend-beside-you-2-corinthians-7-6
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T08:09:36Z"
+youtube_video_id: "7FUt5VKhzJU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:6c9768bafb79bb9811b7eed42eae5f1a64e7b73c619ba0c744c40d3fbd0136f4", "sha256:792bd3b7a739fb9afbd5fcb94eb6b3347b0d43e98d885d8c133677a9c2629342", "sha256:c95149c5094095aa004d2feb644aefe759632737fef4d68d321b4790d1108d20", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016", "url:16e00c189a5fe6fb6c3e2b82fbb096ae1bfbca5de3354900b8f43333cf3422b3", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:881187605dc5669a6a1061af53a2bd443dc09d252f48d368b24250f6766b6289", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 415.07
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_1882a50bbfa333ec.mp4"
+thumbnail_backdrop_id: "url:0b8b44bf6d82c8eca266939b4321c276d46ee61ddc7f1772c0e941228a7ad016"
 ---
 
 ## Scene 1 — The Long Hours of Waiting
