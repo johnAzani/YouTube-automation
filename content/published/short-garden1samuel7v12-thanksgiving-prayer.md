@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["EBENEZER", "THANKING GOD FOR", "THE PAST YEAR", "TRUSTING HIM FOR THE NEW YEAR", "1 SAMUEL 7:12"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_dc707b3867c85dbe.mp4"
 thumbnail_backdrop_id: "url:43fa290b312db015bb01c1d75b6690ed42cb307a46e4b8c67a38f5e8e4bad93d"
+thumbnail_retry_after: "2027-01-06T01:14:59Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You stand where the old year ends. Then Samuel took a stone, and set it between Mizpeh and Shen, and called the name of it Ebenezer, saying, Hitherto hath the LORD helped us. Lord, as we look back over every quiet battle and hidden mercy of this passing year, we set down our Ebenezer stone right here. You brought us through what felt impossible, and You kept our steps when the path was dark. We enter this new year not with fear, but with deep thanksgiving for Your constant grace. Take every worry from our hands, and cover the days ahead with Your peace. Amen. You stand where the old year ends.

@@ -32,6 +32,7 @@ thumbnail_poster: ["NEW YEAR PRAYER", "PSALM 31:15", "TRUST FOR THE NEW YEAR", "
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_40a209e2fdc988d5.mp4"
 thumbnail_backdrop_id: "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Another year turns while you lie awake. You carry memories from the year behind and unknown cares about the year ahead. In this quiet midnight hour, hear the promise of Psalm 31 verse 15: My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me. Lord, tonight I place every past regret and every future morning into your faithful hands. Protect me from the hidden battles I cannot fight, and clear my mind of every lingering worry. Give me quiet sleep, knowing you hold all my seasons. Amen. Another year turns while you lie awake.
