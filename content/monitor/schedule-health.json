@@ -2,18 +2,11 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 500,
+      "late_minutes": 1112,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-26T03:01:14+00:00",
+      "ran_at": "2026-12-26T13:13:06+00:00",
       "slot": "2026-12-25T18:41:00+00:00",
       "workflow": "metrics.yml"
-    },
-    {
-      "late_minutes": 227,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-29T06:01:41+00:00",
-      "slot": "2026-12-29T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
     },
     {
       "late_minutes": 218,
@@ -28,13 +21,6 @@
       "ran_at": "2026-12-28T06:21:02+00:00",
       "slot": "2026-12-28T03:23:00+00:00",
       "workflow": "keepalive.yml"
-    },
-    {
-      "late_minutes": 167,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-29T06:01:43+00:00",
-      "slot": "2026-12-29T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
     },
     {
       "late_minutes": 158,
@@ -72,8 +58,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-30T01:15:00.334261+00:00",
-  "last_run_at": "2026-12-30T01:13:58+00:00",
+  "generated_at": "2026-12-30T03:30:35.668509+00:00",
+  "last_run_at": "2026-12-30T03:29:36+00:00",
   "on_time": [
     {
       "late_minutes": 92,
@@ -83,10 +69,10 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 50,
+      "late_minutes": 6,
       "name": "Automation monitor",
-      "ran_at": "2026-12-30T01:13:58+00:00",
-      "slot": "2026-12-30T00:23:00+00:00",
+      "ran_at": "2026-12-30T03:29:36+00:00",
+      "slot": "2026-12-30T03:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
@@ -111,6 +97,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
