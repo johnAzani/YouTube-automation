@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T07:05:16.998942+00:00",
+  "generated_at": "2026-12-30T09:22:05.520395+00:00",
   "as_of": "2026-12-30",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 18,
+  "total_longform_videos": 19,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 224,
+    "receipt_video_ids": 225,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 18,
+    "longform_below_view_threshold": 19,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 6,
+    "longform_too_young_or_undated": 7,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -26,7 +26,7 @@
     },
     {
       "theme": "general_prayer",
-      "videos": 1,
+      "videos": 2,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,12 +34,12 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 31,
-    "total_shorts": 32,
+    "measured_shorts": 30,
+    "total_shorts": 31,
     "sufficient_data": true,
-    "avg_views": 2.0,
+    "avg_views": 1.8,
     "median_views": 1,
-    "total_views": 61,
+    "total_views": 54,
     "minimum_age_days": 2,
     "by_book": {
       "1 thessalonians": {
@@ -50,17 +50,17 @@
       "2 corinthians": {
         "shorts": 2,
         "avg_views": 1.0,
-        "ratio": 0.754
+        "ratio": 0.778
       },
       "2 timothy": {
         "shorts": 1,
         "avg_views": 2.0,
-        "ratio": 1.005
+        "ratio": 1.037
       },
       "acts": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 1.135
+        "ratio": 1.194
       },
       "hebrews": {
         "shorts": 1,
@@ -70,63 +70,63 @@
       "isaiah": {
         "shorts": 1,
         "avg_views": 4.0,
-        "ratio": 1.344
+        "ratio": 1.407
       },
       "job": {
         "shorts": 3,
         "avg_views": 1.0,
-        "ratio": 0.705
+        "ratio": 0.733
       },
       "john": {
-        "shorts": 4,
-        "avg_views": 2.8,
-        "ratio": 1.265
+        "shorts": 3,
+        "avg_views": 1.3,
+        "ratio": 0.844
       },
       "luke": {
         "shorts": 3,
         "avg_views": 2.7,
-        "ratio": 1.213
+        "ratio": 1.289
       },
       "mark": {
         "shorts": 5,
         "avg_views": 2.0,
-        "ratio": 1.012
+        "ratio": 1.079
       },
       "matthew": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 1.135
+        "ratio": 1.194
       },
       "philippians": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 1.852
+        "ratio": 1.963
       },
       "proverbs": {
         "shorts": 2,
         "avg_views": 0.5,
-        "ratio": 0.627
+        "ratio": 0.639
       },
       "psalm": {
         "shorts": 2,
         "avg_views": 1.0,
-        "ratio": 0.754
+        "ratio": 0.778
       },
       "romans": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.836
+        "ratio": 0.852
       }
     },
     "by_theme": {
       "healing_recovery": {
-        "shorts": 31,
-        "avg_views": 2.0,
+        "shorts": 30,
+        "avg_views": 1.8,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: John runs 1.3x this channel's average Short (2 views over 31 Shorts); its passages are written first."
+      "Shorts: Luke runs 1.3x this channel's average Short (2 views over 30 Shorts); its passages are written first."
     ]
   },
   "guidance": [
