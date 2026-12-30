@@ -2,7 +2,7 @@
 id: 0878
 title: 'Restraint of Speech Before the Answer: Proverbs 18:13'
 slug: restraint-of-speech-before-the-answer-proverbs-18-13
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T13:20:32Z"
+youtube_video_id: "-DqFahqGmqE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:3381737813ca66c2d0776bb64a520db3b4d0f0a5439c4aeda713c28bd822f5aa", "sha256:50ad761eeed25b29d8a4cef8502870dbeb67d7c43874a9a7bac8f6b1b77daf1f", "sha256:accfb7d7182af9599de154fbc545fbc34a622ff1bc2929fcc7ed902775da291a", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:d2b152f33a622de5e04bc174269838fed5fb466b01aa1ae3ead0017ee5d25128", "url:7b6b98d350c9362da3366836bb141728d44dd185f5d8c80a2321f7f8dc750b24", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:e6e5c7ff0bba457d84f02d55db07ed19263107d6eef84e0ba23f27dfe647f2ad", "url:ebda4737766751ff2d9cbb613c9f6d4f4747be2a0047bb3a3bdd5c9d4cb4dad7", "url:f04404d8dd817830e3a38ff7df2edb9e58aed45d0ff79bb8cb68d9a8e962e5bf"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 697.19
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_7d5d5b30018a0f18.jpg"
+thumbnail_backdrop_id: "url:f04404d8dd817830e3a38ff7df2edb9e58aed45d0ff79bb8cb68d9a8e962e5bf"
 ---
 
 ## Scene 1 — The Weight of a Quick Reply
