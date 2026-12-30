@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:16:21Z",
+  "generated_at": "2026-12-30T00:32:28Z",
   "monitor_generated_at": "2026-12-29T23:47:58.564369+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2276,
+    "published_total": 2277,
     "published_longform": 850,
-    "published_shorts": 1426,
-    "public_total": 2274,
+    "published_shorts": 1427,
+    "public_total": 2275,
     "queued_longform": 193,
     "queued_shorts": 9,
     "automations_ok": 10,
@@ -625,23 +625,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 209,
+        "published_total": 210,
         "published_longform": 77,
-        "published_shorts": 132,
+        "published_shorts": 133,
         "thumbnail_pending": 0,
-        "public_total": 209,
+        "public_total": 210,
         "queued_longform": 21,
         "queued_other": 1,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0850",
-        "title": "Finding Strength for the Road Ahead: Psalm 18:32 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "-bx6czNZ2qk",
-        "watch_url": "https://youtu.be/-bx6czNZ2qk",
-        "published_on": "2026-12-29",
-        "published_at": "2026-12-29T21:47:52Z"
+        "id": "SHORT-GUIDEDPSALM139V9",
+        "title": "Pray This Psalm 139:9-10 Prayer for God's Guidance | Quiet Questions For The Unknown #Shorts",
+        "format": "short",
+        "youtube_video_id": "TATb76udmaI",
+        "watch_url": "https://www.youtube.com/shorts/TATb76udmaI",
+        "published_on": "2026-12-30",
+        "published_at": "2026-12-30T00:31:00Z"
       },
       "next_queued_longform": {
         "id": "0877",
@@ -650,8 +650,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedpsalm139v9",
-        "scripture": "Psalm 139:9-10",
+        "short": "short-guidedjob23v10",
+        "scripture": "Job 23:10",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDPSALM139V9",
+      "slug": "short-guidedpsalm139v9-guidance-prayer",
+      "file": "short-guidedpsalm139v9-guidance-prayer.md",
+      "title": "Pray This Psalm 139:9-10 Prayer for God's Guidance | Quiet Questions For The Unknown #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T00:31:00Z",
+      "youtube_video_id": "TATb76udmaI",
+      "watch_url": "https://www.youtube.com/shorts/TATb76udmaI",
+      "youtu_be_url": "https://youtu.be/TATb76udmaI",
+      "shorts_url": "https://www.youtube.com/shorts/TATb76udmaI",
+      "studio_url": "https://studio.youtube.com/video/TATb76udmaI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TATb76udmaI/hqdefault.jpg",
+      "thumb_text": "AS THIS YEAR ENDS \u00b7 GOD GOES BEFORE YOU",
+      "thumbnail_pending": false,
+      "duration_label": "51s",
+      "words": 621
+    },
     {
       "id": "SHORT-GARDEN1SAMUEL7V12",
       "slug": "short-garden1samuel7v12-thanksgiving-prayer",
@@ -57842,10 +57866,10 @@
         "target_window_utc": "09:44"
       },
       {
-        "short": "short-guidedpsalm139v9",
-        "file": "0000-short-guidedpsalm139v9.yml",
+        "short": "short-guidedjob23v10",
+        "file": "0000-short-guidedjob23v10.yml",
         "companion_longform_id": "",
-        "scripture": "Psalm 139:9-10",
+        "scripture": "Job 23:10",
         "channel": "prayer10",
         "channel_name": "The Guided Path",
         "status": "approved",
