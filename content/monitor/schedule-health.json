@@ -72,13 +72,6 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 134,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-30T09:28:12+00:00",
-      "slot": "2026-12-30T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 125,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-30T06:57:24+00:00",
@@ -86,8 +79,8 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-30T15:09:59.335258+00:00",
-  "last_run_at": "2026-12-30T15:09:00+00:00",
+  "generated_at": "2026-12-30T15:19:21.848413+00:00",
+  "last_run_at": "2026-12-30T15:18:14+00:00",
   "on_time": [
     {
       "late_minutes": 4,
@@ -111,6 +104,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
