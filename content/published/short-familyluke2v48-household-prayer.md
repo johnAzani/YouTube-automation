@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN WORRY ENTERS", "THE EMPTY DOORWAY", "LUKE 2:48", "THE F
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_588b7c0a74d82a7a.mp4"
 thumbnail_backdrop_id: "url:3a4ec92968cb729327b8378e715e928bbbd571d50fdb4965c66729224abe2267"
-thumbnail_retry_after: "2026-12-30T13:50:01Z"
+thumbnail_retry_after: "2027-01-06T17:10:39Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 A child's empty doorway brings quiet worry. Luke writes, 'And when they saw him, they were amazed: and his mother said unto him, Son, why hast thou thus dealt with us? behold, thy father and I have sought thee sorrowing.' Lord, when a child walks beyond our sight or understanding, quiet the sudden panic rising in our chest. You know the ache of parents who search with troubled hearts through long and uncertain hours. Enfold our home in your sheltering grace, guide wandering steps safely, and steady our fearful minds with your peace. Amen. Rest your household tonight, beside every empty doorway.

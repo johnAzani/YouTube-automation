@@ -83,6 +83,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_dff8328c2ff2f73e.mp4"
 thumbnail_backdrop_id: "url:2197c6224d26329a8d95086505691f5af667bdb1a2e9ec958c5edac692bc41b6"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Weight of Day

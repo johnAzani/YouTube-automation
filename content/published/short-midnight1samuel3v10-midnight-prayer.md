@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["SPEAK LORD", "FOR THY SERVANT", "HEARETH TONIGHT", "1 SAMUEL 3:10"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_e1cf1df4a008f088.jpg"
 thumbnail_backdrop_id: "url:fcca0d66832c3e70585c8da5b88e0566722a8734c34a79144adf6a156e727b05"
+thumbnail_retry_after: "2027-01-06T17:10:35Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That persistent whisper in your quiet room calls. You wonder if God still speaks into the stillness when midnight settles over your heart. In First Samuel three verse ten we read: And the LORD came, and stood, and called as at other times, Samuel, Samuel. Then Samuel answered, Speak; for thy servant heareth. Lord, tune our heavy hearts to recognize Your presence in this hour. Quiet every lingering anxiety that competes with Your still, small voice. Teach us to pause, respond with faith, and rest secure in Your word. We open our hands and yield our restless mind to You tonight. Amen. That persistent whisper in your quiet room calls.
