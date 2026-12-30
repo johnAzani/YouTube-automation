@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:51:03Z",
+  "generated_at": "2026-12-30T13:03:09Z",
   "monitor_generated_at": "2026-12-30T06:53:42.569137+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2292,
-    "published_longform": 862,
+    "published_total": 2293,
+    "published_longform": 863,
     "published_shorts": 1430,
-    "public_total": 2290,
-    "queued_longform": 181,
+    "public_total": 2291,
+    "queued_longform": 180,
     "queued_shorts": 10,
     "automations_ok": 9,
     "automations_total": 15,
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 225,
-        "published_longform": 83,
+        "published_total": 226,
+        "published_longform": 84,
         "published_shorts": 142,
         "thumbnail_pending": 0,
-        "public_total": 225,
-        "queued_longform": 17,
+        "public_total": 226,
+        "queued_longform": 16,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2110",
-        "title": "Distribution According to Need: Acts 4:35 | The Provision Table",
+        "id": "2111",
+        "title": "Relief Within Our Means: Acts 11:29 | The Provision Table",
         "format": "longform",
-        "youtube_video_id": "O2c8dRyOv2M",
-        "watch_url": "https://youtu.be/O2c8dRyOv2M",
+        "youtube_video_id": "JwzbX-fMt5I",
+        "watch_url": "https://youtu.be/JwzbX-fMt5I",
         "published_on": "2026-12-30",
-        "published_at": "2026-12-30T08:28:33Z"
+        "published_at": "2026-12-30T13:01:44Z"
       },
       "next_queued_longform": {
         "id": "2108",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2111",
+      "slug": "relief-within-our-means-acts-11-29",
+      "file": "2111-relief-within-our-means-acts-11-29.md",
+      "title": "Relief Within Our Means: Acts 11:29 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T13:01:44Z",
+      "youtube_video_id": "JwzbX-fMt5I",
+      "watch_url": "https://youtu.be/JwzbX-fMt5I",
+      "youtu_be_url": "https://youtu.be/JwzbX-fMt5I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/JwzbX-fMt5I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JwzbX-fMt5I/hqdefault.jpg",
+      "thumb_text": "RELIEF WITHIN OUR MEANS",
+      "thumbnail_pending": false,
+      "duration_label": "7m 51s",
+      "words": 1127
+    },
     {
       "id": "2074",
       "slug": "treasuring-family-memories-luke-2-51",
@@ -57095,19 +57119,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "2111",
-        "slug": "relief-within-our-means-acts-11-29",
-        "file": "2111-relief-within-our-means-acts-11-29.md",
-        "title": "Relief Within Our Means: Acts 11:29 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1127
       },
       {
         "id": "2112",

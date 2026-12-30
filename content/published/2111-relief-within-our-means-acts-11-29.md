@@ -2,7 +2,7 @@
 id: '2111'
 title: 'Relief Within Our Means: Acts 11:29 | The Provision Table'
 slug: relief-within-our-means-acts-11-29
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T13:01:44Z"
+youtube_video_id: "JwzbX-fMt5I"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:1bd4081e475d0506f0953e1dce05a8ec8fd5fcd2ce0375a95e5b8ec098de0e49", "sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:e5dca9bf709568285d34a7f1133008a0ec6e6a8b3c9703ab59b4f36da6381f1b", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:b3ed20d450dcdf629e7aa920c5de85fe906db137623be7fcd8201736bd9f6c06", "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 470.51
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_6074a4dabb432c32.mp4"
+thumbnail_backdrop_id: "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84"
 ---
 
 ## Scene 1 — The Table Prepared in the Wilderness
