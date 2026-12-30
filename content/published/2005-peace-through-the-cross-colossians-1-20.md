@@ -2,7 +2,7 @@
 id: '2005'
 title: 'Peace Through the Cross: Colossians 1:20 | The Secret Place'
 slug: peace-through-the-cross-colossians-1-20
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -70,6 +70,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T15:47:10Z"
+youtube_video_id: "OPBWqOCeS2E"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2677e1265c82fff9f5a189a18bc07d3b31571f56ed48fbe0c1265c7fcd796e1b", "sha256:2a52ea80c96721e46809568c1af11bcbe7de44477bce6f9e06e943a075afefaf", "sha256:5c4e9f1a9511e3efe99e5817287d6e8cc56e14cb1bdc931bd0d0804b44d92c56", "sha256:6fd9d21bb3a016c4d827eb7da3e42ade47c3773e1096e33556a5de0c62acbab3", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:bc51a89e674af20cb496cd9ef1dc2bb9b895a310c96fab75c2ca6e517cb9db97", "url:028f933e7782d5251399a5ed4e6d00759b7dad143828181f2a1cbb6d8c0a945c", "url:1a0fea837a13a8fac73385a33d0b294abacc4e31b9f8ebcac748774a9b00a814", "url:2197c6224d26329a8d95086505691f5af667bdb1a2e9ec958c5edac692bc41b6", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:96977f3cbae07509e9a45b085c78d912b3ad363f738d7485635ef5631a0631c6", "url:d845579a569081e09e576cb35aec2954abd8b976ea3d81c271d2381f6e4fb5ca"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 417.59
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_dff8328c2ff2f73e.mp4"
+thumbnail_backdrop_id: "url:2197c6224d26329a8d95086505691f5af667bdb1a2e9ec958c5edac692bc41b6"
 ---
 
 ## Scene 1 — The Quiet Room and the Weight of Day

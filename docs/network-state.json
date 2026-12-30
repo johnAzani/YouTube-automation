@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:12:33Z",
+  "generated_at": "2026-12-30T15:48:28Z",
   "monitor_generated_at": "2026-12-30T15:10:48.121222+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2295,
-    "published_longform": 865,
+    "published_total": 2296,
+    "published_longform": 866,
     "published_shorts": 1430,
-    "public_total": 2293,
-    "queued_longform": 178,
+    "public_total": 2294,
+    "queued_longform": 177,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 249,
-        "published_longform": 92,
+        "published_total": 250,
+        "published_longform": 93,
         "published_shorts": 157,
         "thumbnail_pending": 1,
-        "public_total": 248,
-        "queued_longform": 22,
+        "public_total": 249,
+        "queued_longform": 21,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2004",
-        "title": "Peace Through Faith: Romans 5:1 | The Secret Place",
+        "id": "2005",
+        "title": "Peace Through the Cross: Colossians 1:20 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "PSyuwPTytsk",
-        "watch_url": "https://youtu.be/PSyuwPTytsk",
+        "youtube_video_id": "OPBWqOCeS2E",
+        "watch_url": "https://youtu.be/OPBWqOCeS2E",
         "published_on": "2026-12-30",
-        "published_at": "2026-12-30T08:11:26Z"
+        "published_at": "2026-12-30T15:47:10Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2005",
+      "slug": "peace-through-the-cross-colossians-1-20",
+      "file": "2005-peace-through-the-cross-colossians-1-20.md",
+      "title": "Peace Through the Cross: Colossians 1:20 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T15:47:10Z",
+      "youtube_video_id": "OPBWqOCeS2E",
+      "watch_url": "https://youtu.be/OPBWqOCeS2E",
+      "youtu_be_url": "https://youtu.be/OPBWqOCeS2E",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/OPBWqOCeS2E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/OPBWqOCeS2E/hqdefault.jpg",
+      "thumb_text": "PEACE THROUGH THE CROSS",
+      "thumbnail_pending": false,
+      "duration_label": "6m 58s",
+      "words": 1036
+    },
     {
       "id": "2075",
       "slug": "honoring-the-mothers-who-nurture-beyond-blood-romans-16-13",
@@ -56491,19 +56515,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1487
-      },
-      {
-        "id": "2005",
-        "slug": "peace-through-the-cross-colossians-1-20",
-        "file": "2005-peace-through-the-cross-colossians-1-20.md",
-        "title": "Peace Through the Cross: Colossians 1:20 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1036
       },
       {
         "id": "2006",
