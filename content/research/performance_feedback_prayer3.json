@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T07:01:11.716352+00:00",
+  "generated_at": "2026-12-30T09:18:38.094064+00:00",
   "as_of": "2026-12-30",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 17,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 237,
+    "receipt_video_ids": 238,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 17,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 6,
+    "longform_too_young_or_undated": 7,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,15 +18,7 @@
   "themes": [
     {
       "theme": "midday_strength_endurance",
-      "videos": 12,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "stillness_refuge",
-      "videos": 3,
+      "videos": 13,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -39,26 +31,34 @@
       "avg_score": 0.0,
       "avg_engagement": 0.0,
       "top_scripture": ""
+    },
+    {
+      "theme": "stillness_refuge",
+      "videos": 2,
+      "measured_videos": 0,
+      "avg_score": 0.0,
+      "avg_engagement": 0.0,
+      "top_scripture": ""
     }
   ],
   "shorts": {
     "measured_shorts": 32,
     "total_shorts": 33,
     "sufficient_data": true,
-    "avg_views": 19.5,
+    "avg_views": 19.6,
     "median_views": 10,
-    "total_views": 624,
+    "total_views": 627,
     "minimum_age_days": 2,
     "by_book": {
       "1 corinthians": {
         "shorts": 3,
         "avg_views": 19.3,
-        "ratio": 0.995
+        "ratio": 0.992
       },
       "1 thessalonians": {
         "shorts": 2,
-        "avg_views": 45.5,
-        "ratio": 1.667
+        "avg_views": 47.0,
+        "ratio": 1.699
       },
       "1 timothy": {
         "shorts": 1,
@@ -68,47 +68,47 @@
       "2 corinthians": {
         "shorts": 2,
         "avg_views": 13.5,
-        "ratio": 0.846
+        "ratio": 0.844
       },
       "2 thessalonians": {
         "shorts": 1,
         "avg_views": 30.0,
-        "ratio": 1.179
+        "ratio": 1.177
       },
       "2 timothy": {
         "shorts": 1,
         "avg_views": 9.0,
-        "ratio": 0.821
+        "ratio": 0.82
       },
       "3 john": {
         "shorts": 1,
         "avg_views": 18.0,
-        "ratio": 0.974
+        "ratio": 0.973
       },
       "acts": {
         "shorts": 2,
         "avg_views": 21.5,
-        "ratio": 1.051
+        "ratio": 1.049
       },
       "colossians": {
         "shorts": 1,
         "avg_views": 15.0,
-        "ratio": 0.923
+        "ratio": 0.922
       },
       "galatians": {
         "shorts": 2,
         "avg_views": 11.0,
-        "ratio": 0.782
+        "ratio": 0.781
       },
       "hebrews": {
         "shorts": 1,
         "avg_views": 10.0,
-        "ratio": 0.838
+        "ratio": 0.837
       },
       "john": {
         "shorts": 3,
         "avg_views": 21.7,
-        "ratio": 1.067
+        "ratio": 1.063
       },
       "nehemiah": {
         "shorts": 1,
@@ -118,17 +118,17 @@
       "philippians": {
         "shorts": 4,
         "avg_views": 48.5,
-        "ratio": 1.991
+        "ratio": 1.984
       },
       "proverbs": {
         "shorts": 2,
         "avg_views": 5.5,
-        "ratio": 0.641
+        "ratio": 0.64
       },
       "romans": {
         "shorts": 3,
         "avg_views": 4.0,
-        "ratio": 0.523
+        "ratio": 0.522
       },
       "titus": {
         "shorts": 2,
@@ -145,7 +145,7 @@
       "midday_strength_endurance": {
         "shorts": 2,
         "avg_views": 11.0,
-        "ratio": 0.782
+        "ratio": 0.781
       },
       "peace_rest": {
         "shorts": 2,
@@ -154,7 +154,7 @@
       },
       "stillness_refuge": {
         "shorts": 27,
-        "avg_views": 22.0,
+        "avg_views": 22.1,
         "ratio": 1.121
       }
     },
