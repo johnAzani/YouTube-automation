@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 1112,
+      "late_minutes": 1367,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-26T13:13:06+00:00",
+      "ran_at": "2026-12-26T17:28:41+00:00",
       "slot": "2026-12-25T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -44,11 +44,25 @@
       "workflow": "keepalive.yml"
     },
     {
+      "late_minutes": 166,
+      "name": "Automation monitor",
+      "ran_at": "2026-12-30T15:09:00+00:00",
+      "slot": "2026-12-30T12:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 148,
       "name": "automation-health",
       "ran_at": "2026-12-29T22:42:52+00:00",
       "slot": "2026-12-29T20:14:00+00:00",
       "workflow": "automation-health.yml"
+    },
+    {
+      "late_minutes": 142,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-30T15:09:00+00:00",
+      "slot": "2026-12-30T12:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
     },
     {
       "late_minutes": 140,
@@ -72,22 +86,22 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-30T11:30:21.338275+00:00",
-  "last_run_at": "2026-12-30T11:29:25+00:00",
+  "generated_at": "2026-12-30T15:09:59.335258+00:00",
+  "last_run_at": "2026-12-30T15:09:00+00:00",
   "on_time": [
+    {
+      "late_minutes": 4,
+      "name": "Produce video",
+      "ran_at": "2026-12-30T14:18:15+00:00",
+      "slot": "2026-12-30T14:14:00+00:00",
+      "workflow": "produce.yml"
+    },
     {
       "late_minutes": 90,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-30T07:17:53+00:00",
       "slot": "2026-12-30T05:47:00+00:00",
       "workflow": "reporting-jobs.yml"
-    },
-    {
-      "late_minutes": 102,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-30T11:29:25+00:00",
-      "slot": "2026-12-30T09:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
     },
     {
       "late_minutes": 110,
