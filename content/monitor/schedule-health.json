@@ -72,8 +72,8 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "generated_at": "2026-12-29T23:56:55.092008+00:00",
-  "last_run_at": "2026-12-29T23:55:27+00:00",
+  "generated_at": "2026-12-30T00:46:26.603545+00:00",
+  "last_run_at": "2026-12-30T00:45:29+00:00",
   "on_time": [
     {
       "late_minutes": 92,
@@ -81,13 +81,6 @@
       "ran_at": "2026-12-29T06:09:36+00:00",
       "slot": "2026-12-29T04:37:00+00:00",
       "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 79,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-29T22:42:52+00:00",
-      "slot": "2026-12-29T21:23:00+00:00",
-      "workflow": "monitor.yml"
     },
     {
       "late_minutes": 37,
@@ -111,6 +104,6 @@
       "workflow": "scheduler-supervisor.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
