@@ -85,7 +85,7 @@ narration_voice: "Charon"
 duration_seconds: 470.51
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-13T02:32:25Z"
+thumbnail_retry_after: "2027-01-06T22:37:48Z"
 thumbnail_retry_reason: "permission"
 title_before: "When Giants Defy Your Peace: 1 Samuel 17:45-47 | The Midnight Watch"
 retitled_at: "2026-12-14"

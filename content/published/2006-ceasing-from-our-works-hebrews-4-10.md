@@ -87,6 +87,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_bc6e7b069650283e.mp4"
 thumbnail_backdrop_id: "url:cb34471ef7ef14bf8bff5248cb7f55954f53bbcf1a3374587636d88355989217"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Weight of the Day

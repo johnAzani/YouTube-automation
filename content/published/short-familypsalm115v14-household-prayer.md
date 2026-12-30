@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A PRAYER", "FOR THE", "NEW YEAR", "PSALM 115:14"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_ff86e0180e3bd7b0.mp4"
 thumbnail_backdrop_id: "url:f2feaad4b1a423f80f501ec467b13d67f116f68198e5cf312028f475795056b7"
+thumbnail_retry_after: "2027-01-06T22:37:58Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Another year turns at your doorstep tonight. You look back across twelve months of answered prayers and quiet struggles, wondering what tomorrow holds for your home. Scripture gives this ancient promise in Psalm 115:14: The LORD shall increase you more and more, you and your children. Lord, thank You for carrying our family through every hidden trial of the year behind us. As this new season begins, expand our faith, deepen our love, and guard the steps of our sons and daughters. Let Your steady favor rest upon our household in every coming day. Amen. Another year turns at your doorstep.
