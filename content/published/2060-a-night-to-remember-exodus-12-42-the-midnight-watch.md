@@ -2,7 +2,7 @@
 id: '2060'
 title: 'A Night to Remember: Exodus 12:42 | The Midnight Watch'
 slug: a-night-to-remember-exodus-12-42-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-30"
+published_at: "2026-12-30T19:47:19Z"
+youtube_video_id: "ZT492lheHVY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2ed91b031fcdba938fb8d6578a2066f31ac38ccb75b03c1d87b6b0b62d13c69c", "sha256:6ad8db6b27ccc014de809c4aba9d06027df6b1f6cd5c84530335b74542ee7f57", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:c23afd903a31f02895d518a7028f11284bd04bb115770debb16ccd241dca3de9", "sha256:d80aacaba1c5ac3bace7299ca1494bbdae2ae0f251594b4c8b56d60cf9a7e2e0", "sha256:ea9f0a6ffcc3fac96ccbd2827bab8540a20c584033f0bba91e6dda484b4e71cf", "url:09ce001f7a3ce404da2f04da4a381d6e7697b0cba0c3a920b7e427c6673b9fe3", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:22f5784d130cd138931fa89747290b2056fbcb6d569394fa51d68c1cb05e0633", "url:26d8734293a6b4abe35ec5d9261f432b9fbfc2fb4f86f0a7469a12d696b0d9b0", "url:b9907267d98adbc6ff937b5264b110694cd194306d2b20ecf52c3b595ce29fc9", "url:e2d44e708067bd9f5ae8623c51b78745c8ecaecbf031c8b17235284498a2f94b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 657.03
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Twelfth Hour and the Watchman's Post
