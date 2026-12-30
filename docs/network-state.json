@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:40:27Z",
+  "generated_at": "2026-12-30T23:47:35Z",
   "monitor_generated_at": "2026-12-30T22:38:27.950063+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2306,
-    "published_longform": 876,
+    "published_total": 2307,
+    "published_longform": 877,
     "published_shorts": 1430,
-    "public_total": 2304,
-    "queued_longform": 167,
+    "public_total": 2305,
+    "queued_longform": 166,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -305,28 +305,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 222,
-        "published_longform": 88,
+        "published_total": 223,
+        "published_longform": 89,
         "published_shorts": 134,
-        "thumbnail_pending": 222,
-        "public_total": 222,
-        "queued_longform": 16,
+        "thumbnail_pending": 223,
+        "public_total": 223,
+        "queued_longform": 15,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2075",
-        "title": "Honoring the Mothers Who Nurture Beyond Blood: Romans 16:13",
-        "format": "longform",
-        "youtube_video_id": "IE-xnPQZV24",
-        "watch_url": "https://youtu.be/IE-xnPQZV24",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T15:07:20Z"
-      },
-      "next_queued_longform": {
         "id": "2076",
         "title": "Refreshing Hearts at Home: Philemon 1:7 | The Family Altar",
-        "words": 1434,
+        "format": "longform",
+        "youtube_video_id": "yIn6Al00duQ",
+        "watch_url": "https://youtu.be/yIn6Al00duQ",
+        "published_on": "2026-12-30",
+        "published_at": "2026-12-30T23:46:04Z"
+      },
+      "next_queued_longform": {
+        "id": "2077",
+        "title": "When Family Hearts Are Far Apart: Genesis 45:14 | The Family Altar",
+        "words": 1211,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2076",
+      "slug": "refreshing-hearts-at-home-philemon-1-7",
+      "file": "2076-refreshing-hearts-at-home-philemon-1-7.md",
+      "title": "Refreshing Hearts at Home: Philemon 1:7 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-30",
+      "published_at": "2026-12-30T23:46:04Z",
+      "youtube_video_id": "yIn6Al00duQ",
+      "watch_url": "https://youtu.be/yIn6Al00duQ",
+      "youtu_be_url": "https://youtu.be/yIn6Al00duQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yIn6Al00duQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yIn6Al00duQ/hqdefault.jpg",
+      "thumb_text": "REFRESHING HEARTS AT HOME",
+      "thumbnail_pending": true,
+      "duration_label": "9m 50s",
+      "words": 1434
+    },
     {
       "id": "0879",
       "slug": "when-to-keep-silent-and-when-to-speak-ecclesiastes-3-7",
@@ -57171,19 +57195,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1715
-      },
-      {
-        "id": "2076",
-        "slug": "refreshing-hearts-at-home-philemon-1-7",
-        "file": "2076-refreshing-hearts-at-home-philemon-1-7.md",
-        "title": "Refreshing Hearts at Home: Philemon 1:7 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1434
       },
       {
         "id": "2077",
