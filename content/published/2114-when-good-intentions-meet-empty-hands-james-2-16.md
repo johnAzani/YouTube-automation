@@ -2,7 +2,7 @@
 id: '2114'
 title: "Action for the Weary Worker: James 2:16 | The Provision Table"
 slug: when-good-intentions-meet-empty-hands-james-2-16
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T12:16:02Z"
+youtube_video_id: "pT3yx1hoVBM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:23d5bc0403a8f00a5e95f0180914c87d2192081a557db966b4ac78507e22e6b8", "sha256:3640da6c7db50afb2cf88b5f19ac4125d747d56d7b2d85c19b2db5a75bbf048f", "sha256:5a30412d6c2c1ba020e0102b7bba4f19174021e53c749ca27cc7d97f61e84b41", "sha256:5b9036ec35207a7e7405217f3a2fbdce71f44d98ddb1559b23c89398fac4d6ce", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:dbc8b16bfefe2ad9c5dcd9c341c7d12d7dd85f32059650edd6da1d015eb49123", "url:18922d4e58f8528b0d0b68ef4855eb373513483413b1dd9568b69cc4e0ba5a38", "url:451202abc9796f4002af6022ab19f2d89054d26ff0a5f6a44fa9fe3afb0cb1e4", "url:83680e0274afbef8193dc9f6f0dfec94cff8c16907b20b8f0f0383e813b44a20", "url:c28eedda366c8c7ad61ec8b25eea7d516923a5301bd56d745afb4781fc702a18", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522", "url:f14b2221ae10645143555095596ecbfee24d4da5210214276d3ca04f0b452928"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 608.21
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_15d1c48255f51823.mp4"
+thumbnail_backdrop_id: "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522"
 ---
 
 ## Scene 1 — The Weight of Empty Words
