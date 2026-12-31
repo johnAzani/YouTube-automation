@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["CONTINUE IN PRAYER", "WATCH WITH", "THANKSGIVING", "MIDNIGHT PRAYER", "COLOSSIANS 4:2"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-19T00:36:15Z"
+thumbnail_retry_after: "2027-01-07T19:18:26Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 3
+thumbnail_attempts: 4
 ---
 
 That restless thought still keeps you awake. You have prayed through the evening, yet your heart remains fully alert. Scripture reminds us in Colossians 4:2: Continue in prayer, and watch in the same with thanksgiving; Lord, in this quiet midnight hour, we bring our watchful hearts to You. We choose to stay alert, not in lingering fear, but with grateful hearts. Keep our eyes fixed on Your holy presence when sleep feels far away tonight. Grant us grace to remain steadfast in this silent vigil. Fill this dark room with Your steady, enduring peace. Amen. That restless thought still keeps you awake.
