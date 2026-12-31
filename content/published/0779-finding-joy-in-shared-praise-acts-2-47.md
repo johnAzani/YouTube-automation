@@ -2,7 +2,7 @@
 id: 0779
 title: 'Finding Joy in Shared Praise: Acts 2:47 | The Praise Garden'
 slug: finding-joy-in-shared-praise-acts-2-47
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T02:06:11Z"
+youtube_video_id: "ig2t_aMBTVg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:53037a60f331a1296a8914b6d5dc3ca2e6f2a61cb0d05e65dc02a2a3e503d303", "sha256:572d3d8db331326d7ec9379dcb9472f8ec986d0d71cfa253adb08bd2b02a25f4", "sha256:6f37df55bdfeba9df45e4591291354de0572abf88a8ee7f936536d5c54866e50", "sha256:b83e7701d9fecd0f385e65ac944cc49f2202b9edc831ad6179d057fac90a4c1a", "sha256:d2b152f33a622de5e04bc174269838fed5fb466b01aa1ae3ead0017ee5d25128", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:577f98be20c99a51df32bf8608428d6e6f3c37cc831531de0c9e70bb6a85ae4b", "url:c410ab3d35fd7fba7cc73bb8f26f7e40b24b32c389eb37a018d13b55265eb0a6", "url:e6e5c7ff0bba457d84f02d55db07ed19263107d6eef84e0ba23f27dfe647f2ad", "url:f4bfe1031314e215ecebf703bbe3d6d8c64c3639780e5b6fab8c1a46844571c0", "url:fc38ef39747b0dee992fef110a4e47ccfd9ab12e3835573a1540fa324e967d54"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 555.38
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
