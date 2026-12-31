@@ -32,9 +32,9 @@ thumbnail_poster: ["A SILENT STABLE", "THE BIRTH OF LIGHT", "A MANGER FOR HIM", 
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "photo:pixabay_f9ba5e00348f259e.jpg"
 thumbnail_backdrop_id: "url:fe02a55f69e672229252909abf648b16a3b39db8aa76e2c144788b7ab3c9ef63"
-thumbnail_retry_after: "2026-12-31T01:35:48Z"
+thumbnail_retry_after: "2027-01-07T06:53:54Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The crowded heart finds no room tonight. This Christmas, you hold that quiet tension. And so it was, that, while they were there, the days were accomplished that she should be delivered. And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn. Lord, make space in our restless home. When the world feels full, let your presence be the place where we belong, Amen, the crowded heart finds no room tonight.
