@@ -2,7 +2,7 @@
 id: '2063'
 title: 'Finding Strength in the Night: Genesis 1:16 | The Midnight Watch'
 slug: finding-strength-in-the-night-genesis-116
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -70,6 +70,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T18:59:59Z"
+youtube_video_id: "XbMIJ25ChWU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:6a5cd1c6f2151e75a1a9478c667cb8cfa19ed562cb5afb0be744c74f7cf5366c", "sha256:77b25d75f0d1eef964239e6a2ed85827b37f67dd38459796857dd8a0b596eefc", "sha256:93eae7d9268aa3b37bcbde3f0c5996cdac2f612a9abed34b4a605564ee455641", "sha256:bc51a89e674af20cb496cd9ef1dc2bb9b895a310c96fab75c2ca6e517cb9db97", "sha256:df3c832502418cb1b30f97f23e7167fbd5dd9b09067be64dc8d2c340c1ecb3a7", "sha256:f47225cebbebcca889920407e8fe2f690c7e7d20d31775a88a669197ad9878d0", "url:1a0fea837a13a8fac73385a33d0b294abacc4e31b9f8ebcac748774a9b00a814", "url:26205e4c39e8059b07dd6bf13826374244780d892026759a32dd7086bf76477e", "url:4b2d87cd1b16241d952962d595393c59eb3ab8dd76a1f44540001e1a3473b909", "url:7d086f7c0d6fac0b10102cc292e9ece21f4c27b58b772b9855b108d1dbf20364", "url:b3eb72207c7adc4d69a17a551e8c59c6f1203d3d61fa340a3e552df7281e3e72", "url:f941591f686b5f928d315d0e221614747399ae0bf523149ec283d0a625d722d0"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 426.67
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet of the Twelfth Hour
