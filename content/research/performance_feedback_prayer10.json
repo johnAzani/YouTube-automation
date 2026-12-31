@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T09:26:34.958397+00:00",
-  "as_of": "2026-12-30",
+  "generated_at": "2026-12-31T04:49:49.469266+00:00",
+  "as_of": "2026-12-31",
   "sufficient_data": false,
   "measured_longform_videos": 1,
   "total_longform_videos": 22,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 211,
+    "receipt_video_ids": 213,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 21,
     "longform_missing_view_count": 0,
@@ -27,7 +27,7 @@
       "top_scripture": "Job 38"
     },
     {
-      "theme": "trust_surrender",
+      "theme": "midday_strength_endurance",
       "videos": 2,
       "measured_videos": 0,
       "avg_score": 0.0,
@@ -51,7 +51,7 @@
       "top_scripture": ""
     },
     {
-      "theme": "midday_strength_endurance",
+      "theme": "trust_surrender",
       "videos": 1,
       "measured_videos": 0,
       "avg_score": 0.0,
@@ -207,13 +207,13 @@
       "opened": "2026-11-24",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-26",
+      "counted_through": "2026-12-27",
       "with_videos": 4,
       "with_views": 34,
-      "without_videos": 51,
-      "without_views": 381,
+      "without_videos": 54,
+      "without_views": 417,
       "ratio": null,
-      "note": "4 long prayer(s) titled with it drew 34 views and 51 without it drew 381, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "4 long prayer(s) titled with it drew 34 views and 54 without it drew 417, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     },
     {
       "phrase": "train your spirit",
@@ -221,13 +221,13 @@
       "opened": "2026-12-08",
       "status": "testing",
       "decided": "",
-      "counted_through": "2026-12-26",
+      "counted_through": "2026-12-27",
       "with_videos": 0,
       "with_views": 0,
-      "without_videos": 36,
-      "without_views": 291,
+      "without_videos": 39,
+      "without_views": 327,
       "ratio": null,
-      "note": "0 long prayer(s) titled with it drew 0 views and 36 without it drew 291, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
+      "note": "0 long prayer(s) titled with it drew 0 views and 39 without it drew 327, each counted at 4 days old; a verdict needs 5 on each side and 100 views in all"
     }
   ],
   "niche": {
