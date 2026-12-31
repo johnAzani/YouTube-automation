@@ -2,7 +2,7 @@
 id: '2206'
 title: 'Trust Built Over Time: 2 Corinthians 8:22 | The Midday Watch'
 slug: trust-built-over-time-2-corinthians-8-22-the-midday-watch
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T15:33:31Z"
+youtube_video_id: "OP-gHpyswA0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:1bd4081e475d0506f0953e1dce05a8ec8fd5fcd2ce0375a95e5b8ec098de0e49", "sha256:3de5bcafdc715ff9fd33645db29a10df560fa9a669b8b37c1fd8430393305e58", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:8d1fa31585b379b2cc722f6c221d8497674da56266a24336e88bf82a19188514", "sha256:fb85a9fb0c0e5fcf4284a73643826ba700c7d52bd4dce6104172c496bf960baf", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:62449292f30f1c9c098d16b8d5a1dd4927011b17868e703871b1977e3b441694", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:8a797dbe4705cc68228d4b30ceb222cf0ad0c10bd129395b9339d8fc67e32ac4", "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84", "url:fcbe5bcf6c5046e43451a6c28975f34421a7f756470366d4512bbd211cd3bdec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 539.48
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_576b3f40c663106b.mp4"
+thumbnail_backdrop_id: "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5"
 ---
 
 ## Scene 1 — The Noonday Pause and Proven Character
