@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:57:53Z",
+  "generated_at": "2026-12-31T23:58:29Z",
   "monitor_generated_at": "2026-12-31T23:45:56.339363+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2338,
+    "published_total": 2339,
     "published_longform": 906,
-    "published_shorts": 1432,
-    "public_total": 2336,
+    "published_shorts": 1433,
+    "public_total": 2337,
     "queued_longform": 137,
-    "queued_shorts": 8,
+    "queued_shorts": 7,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 254,
+        "published_total": 255,
         "published_longform": 97,
-        "published_shorts": 157,
+        "published_shorts": 158,
         "thumbnail_pending": 1,
-        "public_total": 253,
+        "public_total": 254,
         "queued_longform": 17,
         "queued_other": 5,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2009",
-        "title": "Finding Peace at the End of the Day: 2 Thessalonians 3:12",
-        "format": "longform",
-        "youtube_video_id": "edqjh1VlDFA",
-        "watch_url": "https://youtu.be/edqjh1VlDFA",
+        "id": "SHORT-HEBREWS13V8",
+        "title": "Say This Hebrews 13:8 Prayer Before You Sleep | As You Lie Awake Tonight #Shorts",
+        "format": "short",
+        "youtube_video_id": "KayknN6dkiI",
+        "watch_url": "https://www.youtube.com/shorts/KayknN6dkiI",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T21:40:29Z"
+        "published_at": "2026-12-31T23:56:45Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -57,12 +57,7 @@
         "words": 841,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-hebrews13v8",
-        "scripture": "Hebrews 13:8",
-        "target_window_utc": "14:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-31",
@@ -671,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEBREWS13V8",
+      "slug": "short-hebrews13v8-pre-sleep-prayer",
+      "file": "short-hebrews13v8-pre-sleep-prayer.md",
+      "title": "Say This Hebrews 13:8 Prayer Before You Sleep | As You Lie Awake Tonight #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T23:56:45Z",
+      "youtube_video_id": "KayknN6dkiI",
+      "watch_url": "https://www.youtube.com/shorts/KayknN6dkiI",
+      "youtu_be_url": "https://youtu.be/KayknN6dkiI",
+      "shorts_url": "https://www.youtube.com/shorts/KayknN6dkiI",
+      "studio_url": "https://studio.youtube.com/video/KayknN6dkiI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/KayknN6dkiI/hqdefault.jpg",
+      "thumb_text": "CROSSOVER NIGHT \u00b7 PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "52s",
+      "words": 608
+    },
     {
       "id": "SHORT-FAMILYDEUTERONOMY7V9",
       "slug": "short-familydeuteronomy7v9-household-prayer",
@@ -58601,17 +58620,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-hebrews13v8",
-        "file": "0000-short-hebrews13v8.yml",
-        "companion_longform_id": "",
-        "scripture": "Hebrews 13:8",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-middayjoshua1v9",
