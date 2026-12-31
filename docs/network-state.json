@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:12:18Z",
+  "generated_at": "2026-12-31T16:15:15Z",
   "monitor_generated_at": "2026-12-31T15:37:40.952349+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2327,
-    "published_longform": 897,
+    "published_total": 2328,
+    "published_longform": 898,
     "published_shorts": 1430,
-    "public_total": 2325,
-    "queued_longform": 146,
+    "public_total": 2326,
+    "queued_longform": 145,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 252,
-        "published_longform": 95,
+        "published_total": 253,
+        "published_longform": 96,
         "published_shorts": 157,
         "thumbnail_pending": 1,
-        "public_total": 251,
-        "queued_longform": 19,
+        "public_total": 252,
+        "queued_longform": 18,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2007",
-        "title": "Stopping the Busy Cycle of Your Mind: Exodus 20:11 | The Secret Place",
+        "id": "2008",
+        "title": "The Gift of Ending the Day's Labor: Genesis 2:2 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "Hj6Mn1Ynfs8",
-        "watch_url": "https://youtu.be/Hj6Mn1Ynfs8",
+        "youtube_video_id": "9zwlD_hM8Ic",
+        "watch_url": "https://youtu.be/9zwlD_hM8Ic",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T07:55:58Z"
+        "published_at": "2026-12-31T16:14:06Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2008",
+      "slug": "the-gift-of-ending-the-days-labor-genesis-2-2",
+      "file": "2008-the-gift-of-ending-the-days-labor-genesis-2-2.md",
+      "title": "The Gift of Ending the Day's Labor: Genesis 2:2 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T16:14:06Z",
+      "youtube_video_id": "9zwlD_hM8Ic",
+      "watch_url": "https://youtu.be/9zwlD_hM8Ic",
+      "youtu_be_url": "https://youtu.be/9zwlD_hM8Ic",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/9zwlD_hM8Ic/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9zwlD_hM8Ic/hqdefault.jpg",
+      "thumb_text": "REST AFTER CREATING",
+      "thumbnail_pending": false,
+      "duration_label": "9m 06s",
+      "words": 1306
+    },
     {
       "id": "2021",
       "slug": "carrying-the-ark-at-dawn-joshua-6-12",
@@ -57142,19 +57166,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "2008",
-        "slug": "the-gift-of-ending-the-days-labor-genesis-2-2",
-        "file": "2008-the-gift-of-ending-the-days-labor-genesis-2-2.md",
-        "title": "The Gift of Ending the Day's Labor: Genesis 2:2 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1306
       },
       {
         "id": "2009",

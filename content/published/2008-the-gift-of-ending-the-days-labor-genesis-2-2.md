@@ -2,7 +2,7 @@
 id: '2008'
 title: 'The Gift of Ending the Day''s Labor: Genesis 2:2 | The Secret Place'
 slug: the-gift-of-ending-the-days-labor-genesis-2-2
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T16:14:06Z"
+youtube_video_id: "9zwlD_hM8Ic"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:036b6b509fe737a72ba531ed8ae27ef445673a25803d0caf619359b7050968b3", "sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:79ac00e8c5e368fa0bd23f1aeda783b24aeb2eed212d504552f313bf6afe83c1", "sha256:deb9fc5b541a7c11690c0212123da82a4a1bb988fcb5491c20120a1e0d1cc1df", "sha256:e5d4158a8bb6a64f605b9596e055a2300d81c26b90bacc362cff120297bf3210", "url:2358c55f1a5f29b58ddf8ad1663a94fa5446e17d4bba65aa9342ed9512bff038", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:83f4cac6f79bdfa571732cb0a6bba996efb9db0330349f0854601dbf18b1ad23", "url:96560ada6fa591bb9153b0b4e9a0135d10c5bb5aabc2e1b037d2cf74cb5415aa", "url:e31f5b72237b2c467c0f05f70d66acabc53459792b3a84b912184e2c6d0248de"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 546.25
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_0f94ff64e61baa40.mp4"
+thumbnail_backdrop_id: "url:83f4cac6f79bdfa571732cb0a6bba996efb9db0330349f0854601dbf18b1ad23"
 ---
 
 ## Scene 1 — The Weight of the Unfinished Work
