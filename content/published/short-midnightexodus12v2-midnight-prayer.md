@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["CROSSOVER PRAYER", "EXODUS 12:2", "THE FIRST MONTH", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_e0d79465e91f1922.mp4"
 thumbnail_backdrop_id: "url:d5e3f09dc8eb97b45dcc702c1b491ad8beb48efe07a1214df46024b36781ee44"
+thumbnail_retry_after: "2027-01-07T22:09:26Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The year turns while you watch in silence. As one calendar closes, the weight of everything you carried remains. Scripture speaks into this midnight threshold in Exodus chapter twelve, verse two: This month shall be unto you the beginning of months: it shall be the first month of the year to you. Lord, we stand at the boundary of what was and what is to come. We hand You the burdens of the months behind us. Mark this new beginning with Your peace, not our regret. Order our days and establish our steps in Your mercy. Amen. The year turns while you watch.

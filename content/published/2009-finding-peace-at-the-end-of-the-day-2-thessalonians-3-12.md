@@ -86,6 +86,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_4b5a84d4b42a9407.mp4"
 thumbnail_backdrop_id: "url:a1fa22118c922b030fe164dcb39132cefe5844f4d1be02545f5100e6c01bb6ee"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Table
