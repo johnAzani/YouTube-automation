@@ -2,7 +2,7 @@
 id: '2115'
 title: 'The Hand That Shares God''s Bounty: 1 John 3:17 | The Provision Table'
 slug: the-hand-that-shares-gods-bounty-1-john-3-17
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T21:43:56Z"
+youtube_video_id: "kU9mPK-w9zc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 464.54
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4eb20a695006d6c2.mp4"
+thumbnail_backdrop_id: "url:7ac1fa8baffcffe0de4662de42ba2bcc1576969b4f81bce807ddb841e985ac6d"
 ---
 
 ## Scene 1 — Approaching Jehovah-Jireh at the Prepared Table
