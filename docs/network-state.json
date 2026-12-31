@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:07:01Z",
+  "generated_at": "2026-12-31T01:12:09Z",
   "monitor_generated_at": "2026-12-30T23:48:54.571531+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2309,
-    "published_longform": 879,
+    "published_total": 2310,
+    "published_longform": 880,
     "published_shorts": 1430,
-    "public_total": 2307,
-    "queued_longform": 164,
+    "public_total": 2308,
+    "queued_longform": 163,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 239,
-        "published_longform": 94,
+        "published_total": 240,
+        "published_longform": 95,
         "published_shorts": 145,
         "thumbnail_pending": 0,
-        "public_total": 239,
-        "queued_longform": 13,
+        "public_total": 240,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2203",
-        "title": "The Lowliness of the Basin: John 13:14 | The Midday Watch",
+        "id": "2204",
+        "title": "Carrying The Burden Alone: 1 Corinthians 12:21 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "NM-t9rao4JI",
-        "watch_url": "https://youtu.be/NM-t9rao4JI",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T16:45:26Z"
+        "youtube_video_id": "XQBP-8j_acw",
+        "watch_url": "https://youtu.be/XQBP-8j_acw",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T01:10:23Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2204",
+      "slug": "when-you-need-help-from-others-1-corinthians-12-21",
+      "file": "2204-when-you-need-help-from-others-1-corinthians-12-21.md",
+      "title": "Carrying The Burden Alone: 1 Corinthians 12:21 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T01:10:23Z",
+      "youtube_video_id": "XQBP-8j_acw",
+      "watch_url": "https://youtu.be/XQBP-8j_acw",
+      "youtu_be_url": "https://youtu.be/XQBP-8j_acw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/XQBP-8j_acw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/XQBP-8j_acw/hqdefault.jpg",
+      "thumb_text": "I NEED YOUR HELP",
+      "thumbnail_pending": false,
+      "duration_label": "9m 00s",
+      "words": 1416
+    },
     {
       "id": "0687",
       "slug": "trust-after-danger-2-corinthians-1-10",
@@ -57399,19 +57423,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1247
-      },
-      {
-        "id": "2204",
-        "slug": "when-you-need-help-from-others-1-corinthians-12-21",
-        "file": "2204-when-you-need-help-from-others-1-corinthians-12-21.md",
-        "title": "Carrying The Burden Alone: 1 Corinthians 12:21 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1416
       },
       {
         "id": "2205",

@@ -2,7 +2,7 @@
 id: '2204'
 title: "Carrying The Burden Alone: 1 Corinthians 12:21 | The Midday Watch"
 slug: when-you-need-help-from-others-1-corinthians-12-21
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -77,6 +77,19 @@ originality:
   source_notes: true
 title_before: "When You Need Help From Others: 1 Corinthians 12:21 | The Midday Watch"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-31"
+published_at: "2026-12-31T01:10:23Z"
+youtube_video_id: "XQBP-8j_acw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:51b9ea34ca4a206ae882d16eb0ecd1eba78cefa78e086efbbd84c4faad5cc242", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:d2b152f33a622de5e04bc174269838fed5fb466b01aa1ae3ead0017ee5d25128", "url:1d9f0a9b8a5c5fd0136238767d6ab2da427872cf5f93c201745931065ed5583b", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9", "url:e6e5c7ff0bba457d84f02d55db07ed19263107d6eef84e0ba23f27dfe647f2ad", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 539.78
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_ec93e32c29d93c1e.mp4"
+thumbnail_backdrop_id: "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"
 ---
 
 ## Scene 1 — The Noonday Pause and the Weight of Independence
