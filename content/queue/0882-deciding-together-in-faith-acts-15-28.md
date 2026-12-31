@@ -2,7 +2,7 @@
 id: 0882
 title: 'Deciding Together in Faith: Acts 15:28 | The Guided Path'
 slug: deciding-together-in-faith-acts-15-28
-status: approved
+status: quota_paused
 channel: prayer10
 privacy: public
 format: longform
@@ -47,33 +47,37 @@ asset_query_verification:
   - query: sunlight breaking through clouds mountain pass
     verified: true
     usable: 3
-    evidence: 3x Public domain — USFS Rocky Mountain National Forest crepuscular ray
-      scans
+    evidence: "3x Public domain \u2014 USFS Rocky Mountain National Forest crepuscular\
+      \ ray scans"
   - query: peaceful sunrise over misty alpine valley
     verified: true
     usable: 4
-    evidence: 4x Public domain — USGS alpine valley dawn mist photography
+    evidence: "4x Public domain \u2014 USGS alpine valley dawn mist photography"
   - query: sunrise dawn light over quiet valley morning serene
     verified: true
     usable: 4
-    evidence: 4x Public domain — verified Wikimedia Commons / USGS / NPS / NASA imagery
+    evidence: "4x Public domain \u2014 verified Wikimedia Commons / USGS / NPS / NASA\
+      \ imagery"
   - query: forest sunlight mist
     verified: true
     usable: 3
-    evidence: 3x Public domain — USFS forest crepuscular ray and mist photography
+    evidence: "3x Public domain \u2014 USFS forest crepuscular ray and mist photography"
   - query: peaceful mountain river calm water forest
     verified: true
     usable: 4
-    evidence: 4x Public domain — NPS mountain stream and river scans
+    evidence: "4x Public domain \u2014 NPS mountain stream and river scans"
   - query: golden light rays through clouds over mountain peak
     verified: true
     usable: 4
-    evidence: 4x Public domain — verified Wikimedia Commons / USGS / NPS / NASA imagery
+    evidence: "4x Public domain \u2014 verified Wikimedia Commons / USGS / NPS / NASA\
+      \ imagery"
 originality:
   original_thesis: true
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+quota_reset_utc: '2026-12-31T08:00:00+00:00'
+pause_reason: gemini_api_daily_quota_exhausted
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
