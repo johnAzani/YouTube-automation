@@ -72,16 +72,9 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-31T00:02:12.810350+00:00",
-  "last_run_at": "2026-12-31T00:01:23+00:00",
+  "generated_at": "2026-12-31T00:30:38.964491+00:00",
+  "last_run_at": "2026-12-31T00:29:32+00:00",
   "on_time": [
-    {
-      "late_minutes": 73,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-30T22:36:39+00:00",
-      "slot": "2026-12-30T21:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
     {
       "late_minutes": 38,
       "name": "Produce video",
@@ -111,6 +104,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
