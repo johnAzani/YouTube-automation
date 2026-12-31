@@ -2,7 +2,7 @@
 id: '2061'
 title: 'Wind Through the Long Night: Exodus 14:21 | The Midnight Watch'
 slug: wind-through-the-long-night-exodus-14-21-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -69,6 +69,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T00:21:31Z"
+youtube_video_id: "OnhL56r6SHY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0330ae69be3655b05c3e977882af7ff4b6867e42f57eeeb498cecd135c0b0404", "sha256:2fe4052b921b4738ea6d0f7792d104e8ff6a5e92ec71c240ffa6783950a9bec2", "sha256:61d64ae4103f41c4fd561375aefa0f8e5dc5223fc6d88a6e1398467fbf464d74", "sha256:67c9f5744f05ad796e5e7efe2698014c8a86186a43c7a8389cf9ef6a092c8b95", "sha256:eaba7d35d4357a6d1dc56414b2de5c5b8ba712e48c28b74362227338bcdf7900", "sha256:f678837e9439e2c8e9bdfcd3476fa00df7814f76fe33918e65a727c3162747bc", "url:4e449579ec5bc6a64afdd13ffed04cb17a8fdf2c3784c11ccfec12fbeb08b2b6", "url:53509e8240b3f79b5077008cd3729be6be1e85d7c793c426c604aab00324c1c5", "url:67a93768c2d563331c8a57849efe50b827f1fe64853fd25590b509ccaa8f518e", "url:cbb93ab85d6a50f6a209e94282b19cf4342f70337e8d4fd2909188aac8a2cfe7", "url:d344a507da8bd591c7c7e03d22f20bb05a30d9c461fd923c1cf08255a92027e3", "url:dbed129fc21ec93804f3e51b15255145c10a2fc846bcd14ba43655cb8a0e2d86"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 434.4
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
