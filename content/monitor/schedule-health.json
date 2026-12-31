@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 2842,
+      "late_minutes": 2990,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-27T18:03:07+00:00",
+      "ran_at": "2026-12-27T20:31:00+00:00",
       "slot": "2026-12-25T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -51,13 +51,6 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 134,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-31T17:28:20+00:00",
-      "slot": "2026-12-31T15:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 125,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-31T06:57:32+00:00",
@@ -65,8 +58,8 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-31T17:30:55.224060+00:00",
-  "last_run_at": "2026-12-31T17:29:59+00:00",
+  "generated_at": "2026-12-31T19:18:07.824062+00:00",
+  "last_run_at": "2026-12-31T19:17:07+00:00",
   "on_time": [
     {
       "late_minutes": 90,
@@ -76,18 +69,11 @@
       "workflow": "gemini_brain.yml"
     },
     {
-      "late_minutes": 12,
+      "late_minutes": 54,
       "name": "Automation monitor",
-      "ran_at": "2026-12-31T15:35:34+00:00",
-      "slot": "2026-12-31T15:23:00+00:00",
+      "ran_at": "2026-12-31T19:17:07+00:00",
+      "slot": "2026-12-31T18:23:00+00:00",
       "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 17,
-      "name": "Produce video",
-      "ran_at": "2026-12-31T14:31:10+00:00",
-      "slot": "2026-12-31T14:14:00+00:00",
-      "workflow": "produce.yml"
     },
     {
       "late_minutes": 95,
@@ -97,10 +83,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 100,
+      "late_minutes": 30,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-31T17:27:01+00:00",
-      "slot": "2026-12-31T15:47:00+00:00",
+      "ran_at": "2026-12-31T19:17:07+00:00",
+      "slot": "2026-12-31T18:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
@@ -111,6 +97,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
