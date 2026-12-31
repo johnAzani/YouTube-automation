@@ -2,7 +2,7 @@
 id: 0780
 title: 'Walking and Praising God: Acts 3:9 | The Praise Garden'
 slug: walking-and-praising-god-acts-3-9-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T08:27:51Z"
+youtube_video_id: "hzlaE8KnHKg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:93d8a1eeb9a577737c68f4209e632701348a0fc8ec19549003e6545106aa9b60", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:d6c41863783fbf206fb063d2511162457ee51c80d3382d05dfa57c4a8645125f", "url:23968d837f9f1f70ced41039e0e5ce03e3157e1b97fbbf0b1448919daf979547", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:c34b5cfc59ee953a4f00fe654b34ec276cb619dd695a2494488ea681ee48a535", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 587.36
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:10:14Z",
+  "generated_at": "2026-12-31T08:29:13Z",
   "monitor_generated_at": "2026-12-31T06:54:18.554986+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2317,
-    "published_longform": 887,
+    "published_total": 2318,
+    "published_longform": 888,
     "published_shorts": 1430,
-    "public_total": 2315,
-    "queued_longform": 156,
+    "public_total": 2316,
+    "queued_longform": 155,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -562,28 +562,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 214,
-        "published_longform": 80,
+        "published_total": 215,
+        "published_longform": 81,
         "published_shorts": 134,
-        "thumbnail_pending": 214,
-        "public_total": 214,
-        "queued_longform": 15,
+        "thumbnail_pending": 215,
+        "public_total": 215,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0779",
-        "title": "Finding Joy in Shared Praise: Acts 2:47 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "ig2t_aMBTVg",
-        "watch_url": "https://youtu.be/ig2t_aMBTVg",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T02:06:11Z"
-      },
-      "next_queued_longform": {
         "id": "0780",
         "title": "Walking and Praising God: Acts 3:9 | The Praise Garden",
-        "words": 1434,
+        "format": "longform",
+        "youtube_video_id": "hzlaE8KnHKg",
+        "watch_url": "https://youtu.be/hzlaE8KnHKg",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T08:27:51Z"
+      },
+      "next_queued_longform": {
+        "id": "0781",
+        "title": "Worship After the Ascension: Luke 24:53 | The Praise Garden",
+        "words": 1126,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0780",
+      "slug": "walking-and-praising-god-acts-3-9-the-praise-garden",
+      "file": "0780-walking-and-praising-god-acts-3-9-the-praise-garden.md",
+      "title": "Walking and Praising God: Acts 3:9 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T08:27:51Z",
+      "youtube_video_id": "hzlaE8KnHKg",
+      "watch_url": "https://youtu.be/hzlaE8KnHKg",
+      "youtu_be_url": "https://youtu.be/hzlaE8KnHKg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hzlaE8KnHKg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hzlaE8KnHKg/hqdefault.jpg",
+      "thumb_text": "WALKING AND PRAISING GOD",
+      "thumbnail_pending": true,
+      "duration_label": "9m 47s",
+      "words": 1434
+    },
     {
       "id": "2113",
       "slug": "strength-for-a-long-afternoon-philippians-416",
@@ -56460,19 +56484,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1574
-      },
-      {
-        "id": "0780",
-        "slug": "walking-and-praising-god-acts-3-9-the-praise-garden",
-        "file": "0780-walking-and-praising-god-acts-3-9-the-praise-garden.md",
-        "title": "Walking and Praising God: Acts 3:9 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1434
       },
       {
         "id": "0781",
