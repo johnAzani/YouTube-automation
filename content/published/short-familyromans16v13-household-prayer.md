@@ -32,9 +32,9 @@ thumbnail_poster: ["FOR THE QUIET", "MOTHERING HEART", "COVER YOUR HOME", "IN DA
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_7ebe5d0b5bbaa42f.mp4"
 thumbnail_backdrop_id: "url:c50b0bd76659655efd8084f89768e3a2f523ba461baeb9de066dc0b843ccbdf1"
-thumbnail_retry_after: "2026-12-31T20:59:53Z"
+thumbnail_retry_after: "2027-01-07T23:45:33Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You quietly mothered someone who needed care today. Scripture honors those who offer refuge to God's family: Salute Rufus chosen in the Lord, and his mother and mine. Lord, we thank you for the gentle hands that build peace inside our home each day. Where patience feels thin and invisible effort goes unnoticed, let your Spirit bring deep comfort and quiet reassurance tonight. Bless every mother, spiritual or born, who opens her heart to shelter others in your holy name. May your peace rest upon this family and guard our doors. Amen. Be at peace, for you quietly mothered someone who needed care today.
