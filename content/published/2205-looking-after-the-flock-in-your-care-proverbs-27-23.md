@@ -2,7 +2,7 @@
 id: '2205'
 title: 'Looking After the Flock in Your Care: Proverbs 27:23'
 slug: looking-after-the-flock-in-your-care-proverbs-27-23
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T10:19:17Z"
+youtube_video_id: "m70QBdua0N0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf", "sha256:442f627fda8fbe30dfb49712533fe2f2a5c34d63fcbcb627215ac5aa40a479bc", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:6c717a9af6bd2d1081dcff24df66e6e1b679860dacc183e727160fed62b58143", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:c3b84b51581fc1217ea890359ca190f0a52051df343e5f58168562330add350f", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:aca84234f0f1d434c0e22e593470cb9dd363dca314e5b3c3a6aa1c28bc537045", "url:b1717896992595e04ee4379020f53298d02ff879d77dd54e2e8fc632c1d2eb6d", "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c", "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 473.58
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7b7dfe665ab918b8.mp4"
+thumbnail_backdrop_id: "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8"
 ---
 
 ## Scene 1 — The Noonday Pause and the Call to Care
