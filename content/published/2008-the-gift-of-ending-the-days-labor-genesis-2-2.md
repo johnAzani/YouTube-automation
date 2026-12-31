@@ -86,6 +86,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_0f94ff64e61baa40.mp4"
 thumbnail_backdrop_id: "url:83f4cac6f79bdfa571732cb0a6bba996efb9db0330349f0854601dbf18b1ad23"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Weight of the Unfinished Work

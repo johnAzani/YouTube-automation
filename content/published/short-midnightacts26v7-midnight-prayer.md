@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["MIDNIGHT VIGIL", "INSTANTLY SERVING", "THE HOPE THAT SUSTAINS", "ACTS 26:7"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_1c0bfce5b21626e1.mp4"
 thumbnail_backdrop_id: "url:0aeab1f838f12e6c7cd4aef6a7aee98e1f94bcdf0dcbaf583a828bbd1aa19a84"
+thumbnail_retry_after: "2027-01-07T17:23:49Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your silent endurance has not been forgotten. You serve through the night, waiting for a promise that seems delayed. In Acts 26 verse 7 it is written, Unto which promise our twelve tribes, instantly serving God day and night, hope to come. For which hope’s sake, king Agrippa, I am accused of the Jews. Lord, strengthen the heart that stands vigil in dark hours. Keep our hope steady when we face opposition for following You. We surrender this long watch into Your sovereign hands. Let Your unshakeable promise sustain us until dawn. Amen. Your silent endurance has not been forgotten.
