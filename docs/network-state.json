@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:56:05Z",
+  "generated_at": "2026-12-31T07:50:03Z",
   "monitor_generated_at": "2026-12-31T06:54:18.554986+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2313,
-    "published_longform": 883,
+    "published_total": 2314,
+    "published_longform": 884,
     "published_shorts": 1430,
-    "public_total": 2311,
-    "queued_longform": 160,
+    "public_total": 2312,
+    "queued_longform": 159,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 259,
-        "published_longform": 100,
+        "published_total": 260,
+        "published_longform": 101,
         "published_shorts": 159,
         "thumbnail_pending": 0,
-        "public_total": 258,
-        "queued_longform": 26,
+        "public_total": 259,
+        "queued_longform": 25,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2019",
-        "title": "Ready for the Morning: Exodus 34:2 | The Morning Altar",
+        "id": "2020",
+        "title": "When You Stand Before the River: Joshua 3:1 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "eWdbbOmSveM",
-        "watch_url": "https://youtu.be/eWdbbOmSveM",
+        "youtube_video_id": "9S-u7OBKels",
+        "watch_url": "https://youtu.be/9S-u7OBKels",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T02:57:01Z"
+        "published_at": "2026-12-31T07:48:44Z"
       },
       "next_queued_longform": {
         "id": "1012",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2020",
+      "slug": "when-you-stand-before-the-river-joshua-3-1",
+      "file": "2020-when-you-stand-before-the-river-joshua-3-1.md",
+      "title": "When You Stand Before the River: Joshua 3:1 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T07:48:44Z",
+      "youtube_video_id": "9S-u7OBKels",
+      "watch_url": "https://youtu.be/9S-u7OBKels",
+      "youtu_be_url": "https://youtu.be/9S-u7OBKels",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/9S-u7OBKels/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9S-u7OBKels/hqdefault.jpg",
+      "thumb_text": "RISE BEFORE THE CROSSING",
+      "thumbnail_pending": false,
+      "duration_label": "6m 05s",
+      "words": 993
+    },
     {
       "id": "2216",
       "slug": "finding-a-way-through-when-friends-carry-you-mark-2-4",
@@ -57001,19 +57025,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1435
-      },
-      {
-        "id": "2020",
-        "slug": "when-you-stand-before-the-river-joshua-3-1",
-        "file": "2020-when-you-stand-before-the-river-joshua-3-1.md",
-        "title": "When You Stand Before the River: Joshua 3:1 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 993
       },
       {
         "id": "2021",

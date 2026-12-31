@@ -2,7 +2,7 @@
 id: '2020'
 title: 'When You Stand Before the River: Joshua 3:1 | The Morning Altar'
 slug: when-you-stand-before-the-river-joshua-3-1
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T07:48:44Z"
+youtube_video_id: "9S-u7OBKels"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1603ce8fa1a405ed3ae8bc0d0b5067bfa5b5e17a533edd9a234314eb9b9c854e", "sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:23375210568857def990e3195a62ad7d2191ee0b18d79f7513b3d3d1ab8d4516", "sha256:e294540823958cb8ff6bce72f1fc0cdafcbeee3c6e41ae8f436d9e16275b8151", "sha256:f308642b796a4b4fe5e9c36d2935d938e089b4873aa85c1850d6d9038b1ff8ba", "sha256:f90fadc0ab4a75167be6d57b5724e9e32856c4a4add42a6b2bd0ff7c92617690", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:86fe713aa2de221e61f68b0609318ab2162d38cacad27ff1910d1e9b12d951c3", "url:d9b23dd41deb8c7164a8a3222b4b68a9f29ff02c1f350efb3febe9bf5afa397c", "url:f11f2d6538d3806ff5cf3cf6fe8bd25e5bb0ec210ddd451a14bbd4d46d51367a", "url:f9389e6888c63822736b0ed03573019258ad7dcec8caa3d579061b48726a7f2f", "url:fb0f23db65c0c1f767dc3e627a1ea55d6a6545070d363a16e86281284200eaca"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 365.25
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_fd0cea2470d65e6e.mp4"
+thumbnail_backdrop_id: "url:d9b23dd41deb8c7164a8a3222b4b68a9f29ff02c1f350efb3febe9bf5afa397c"
 ---
 
 ## Scene 1 — The Early Rising
