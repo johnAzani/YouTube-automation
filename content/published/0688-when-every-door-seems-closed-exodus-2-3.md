@@ -2,7 +2,7 @@
 id: 0688
 title: 'When Every Door Seems Closed: Exodus 2:3 | The Covenant Shield'
 slug: when-every-door-seems-closed-exodus-2-3
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T10:11:10Z"
+youtube_video_id: "Tayx495J5Sc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22", "sha256:1bd4081e475d0506f0953e1dce05a8ec8fd5fcd2ce0375a95e5b8ec098de0e49", "sha256:3640da6c7db50afb2cf88b5f19ac4125d747d56d7b2d85c19b2db5a75bbf048f", "sha256:6f5c1b5b12b797253c0bf64df3c2d3922a383264bf8e98f82f07dc98557274ca", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "url:1934dd8a0de5f75f1404e55bdf357df5e87ebf27d3bb936523b470fa4031bc5e", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:28bdde1f427272c4c1f1a04247416469365be0d29e3b5fe9fcdecb89a847974c", "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:f14b2221ae10645143555095596ecbfee24d4da5210214276d3ca04f0b452928"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 577.22
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_6074a4dabb432c32.mp4"
+thumbnail_backdrop_id: "url:b6ee95593565a39d9fe93f744d5bd63ced05c007dc8f0c33e7aa0c283b1f0a84"
 ---
 
 ## Scene 1 — The Limit of Human Strength
