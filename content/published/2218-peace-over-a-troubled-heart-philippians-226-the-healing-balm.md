@@ -2,7 +2,7 @@
 id: '2218'
 title: "Rest for a Heart That Worries: Philippians 2:26 | The Healing Balm"
 slug: peace-over-a-troubled-heart-philippians-226-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T22:06:23Z"
+youtube_video_id: "ATFFVw5sw-s"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:7bf2773dc689289d04f4969bddc60dda4b43ea0970c3f79594149fabb49aa4dd", "sha256:937982294ab896500cf0f88b4d18d22d801552a5cf402acbfc8f4408d1179181", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:fa17634d979cb94ac6eafacb265c2469fa7669e6107fcd2b34b703160cf6ba46", "url:3196008f18fb5b88bf7a11bd90facace0284dae88d6b8f4ab57fcbcebed802bf", "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f", "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 718.17
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d18e3322f3a8b11f.mp4"
+thumbnail_backdrop_id: "url:848faca9367edb7b2e0c205ed51b3a916448e0eb3b1d19fb00e304abd561267f"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

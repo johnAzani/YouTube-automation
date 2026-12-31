@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:45:16Z",
+  "generated_at": "2026-12-31T22:07:49Z",
   "monitor_generated_at": "2026-12-31T19:19:02.677877+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2334,
-    "published_longform": 904,
+    "published_total": 2335,
+    "published_longform": 905,
     "published_shorts": 1430,
-    "public_total": 2332,
-    "queued_longform": 139,
+    "public_total": 2333,
+    "queued_longform": 138,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -368,28 +368,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 229,
-        "published_longform": 92,
+        "published_total": 230,
+        "published_longform": 93,
         "published_shorts": 137,
         "thumbnail_pending": 0,
-        "public_total": 229,
-        "queued_longform": 8,
+        "public_total": 230,
+        "queued_longform": 7,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2217",
-        "title": "Strength for the Long Wait: Proverbs 13:12 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "cXjBFuda8XU",
-        "watch_url": "https://youtu.be/cXjBFuda8XU",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T15:09:15Z"
-      },
-      "next_queued_longform": {
         "id": "2218",
         "title": "Rest for a Heart That Worries: Philippians 2:26 | The Healing Balm",
-        "words": 1712,
+        "format": "longform",
+        "youtube_video_id": "ATFFVw5sw-s",
+        "watch_url": "https://youtu.be/ATFFVw5sw-s",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T22:06:23Z"
+      },
+      "next_queued_longform": {
+        "id": "2219",
+        "title": "Prayer for Someone Who Is Sick: Luke 7:2 | The Healing Balm",
+        "words": 1840,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2218",
+      "slug": "peace-over-a-troubled-heart-philippians-226-the-healing-balm",
+      "file": "2218-peace-over-a-troubled-heart-philippians-226-the-healing-balm.md",
+      "title": "Rest for a Heart That Worries: Philippians 2:26 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T22:06:23Z",
+      "youtube_video_id": "ATFFVw5sw-s",
+      "watch_url": "https://youtu.be/ATFFVw5sw-s",
+      "youtu_be_url": "https://youtu.be/ATFFVw5sw-s",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ATFFVw5sw-s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ATFFVw5sw-s/hqdefault.jpg",
+      "thumb_text": "FAR FROM HOME",
+      "thumbnail_pending": false,
+      "duration_label": "11m 58s",
+      "words": 1712
+    },
     {
       "id": "2115",
       "slug": "the-hand-that-shares-gods-bounty-1-john-3-17",
@@ -57817,19 +57841,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1299
-      },
-      {
-        "id": "2218",
-        "slug": "peace-over-a-troubled-heart-philippians-226-the-healing-balm",
-        "file": "2218-peace-over-a-troubled-heart-philippians-226-the-healing-balm.md",
-        "title": "Rest for a Heart That Worries: Philippians 2:26 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1712
       },
       {
         "id": "2219",
