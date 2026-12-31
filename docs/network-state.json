@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:56:23Z",
+  "generated_at": "2026-12-31T23:57:53Z",
   "monitor_generated_at": "2026-12-31T23:45:56.339363+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2337,
+    "published_total": 2338,
     "published_longform": 906,
-    "published_shorts": 1431,
-    "public_total": 2335,
+    "published_shorts": 1432,
+    "public_total": 2336,
     "queued_longform": 137,
-    "queued_shorts": 9,
+    "queued_shorts": 8,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 226,
+        "published_total": 227,
         "published_longform": 92,
-        "published_shorts": 134,
-        "thumbnail_pending": 226,
-        "public_total": 226,
+        "published_shorts": 135,
+        "thumbnail_pending": 227,
+        "public_total": 227,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2080",
-        "title": "Rejoicing With Your Neighbors: Luke 1:58 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "oJxcH0KV5_E",
-        "watch_url": "https://youtu.be/oJxcH0KV5_E",
+        "id": "SHORT-FAMILYDEUTERONOMY7V9",
+        "title": "Pray This Deuteronomy 7:9 Family Prayer Over Your Home | Quiet Mercies In Every Season #Shorts",
+        "format": "short",
+        "youtube_video_id": "iurtynsaDyA",
+        "watch_url": "https://www.youtube.com/shorts/iurtynsaDyA",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T23:09:51Z"
+        "published_at": "2026-12-31T23:56:26Z"
       },
       "next_queued_longform": {
         "id": "2078",
@@ -324,12 +324,7 @@
         "words": 843,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-familydeuteronomy7v9",
-        "scripture": "Deuteronomy 7:9",
-        "target_window_utc": "17:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-31",
@@ -676,6 +671,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILYDEUTERONOMY7V9",
+      "slug": "short-familydeuteronomy7v9-household-prayer",
+      "file": "short-familydeuteronomy7v9-household-prayer.md",
+      "title": "Pray This Deuteronomy 7:9 Family Prayer Over Your Home | Quiet Mercies In Every Season #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T23:56:26Z",
+      "youtube_video_id": "iurtynsaDyA",
+      "watch_url": "https://www.youtube.com/shorts/iurtynsaDyA",
+      "youtu_be_url": "https://youtu.be/iurtynsaDyA",
+      "shorts_url": "https://www.youtube.com/shorts/iurtynsaDyA",
+      "studio_url": "https://studio.youtube.com/video/iurtynsaDyA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/iurtynsaDyA/hqdefault.jpg",
+      "thumb_text": "CROSSOVER NIGHT \u00b7 A PRAYER FOR",
+      "thumbnail_pending": true,
+      "duration_label": "53s",
+      "words": 627
+    },
     {
       "id": "SHORT-MORNINGISAIAH42V9",
       "slug": "short-morningisaiah42v9-sunrise-prayer",
@@ -58550,17 +58569,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familydeuteronomy7v9",
-        "file": "0000-short-familydeuteronomy7v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 7:9",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-gardenpsalm126v3",
         "file": "0000-short-gardenpsalm126v3.yml",
