@@ -2,7 +2,7 @@
 id: '2080'
 title: 'Rejoicing With Your Neighbors: Luke 1:58 | The Family Altar'
 slug: rejoicing-with-your-neighbors-luke-1-58-the-family-altar
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T23:09:51Z"
+youtube_video_id: "oJxcH0KV5_E"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:192e635f37d9a35ee01ec0433a3bdcc3279980ef92bdfcad4ce92323cfdbc734", "sha256:2f5688071a0db6df2a1eff2981354d1ab1c675ee82848d80fe3899650062baa1", "sha256:51b9ea34ca4a206ae882d16eb0ecd1eba78cefa78e086efbbd84c4faad5cc242", "sha256:5a57f7279bc266099f6d71f66bac58cee091f46ba85213ef1a1588c931518a46", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:1386027551da64c95234a63e2202a1846cf996edef41fecfbf9b4beb7cc2ee5c", "url:1531fc669fcb07040631362964ab1cf373c4a67c8d37bb6e090732dde2f6121e", "url:1d9f0a9b8a5c5fd0136238767d6ab2da427872cf5f93c201745931065ed5583b", "url:43e1ea5c3a1ec5ea5e338fb660d933de7fd01a665d12a6354c20bafe3faf0569", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 522.03
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar

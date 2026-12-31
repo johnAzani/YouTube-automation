@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:11:57Z",
+  "generated_at": "2026-12-31T23:11:33Z",
   "monitor_generated_at": "2026-12-31T22:10:04.342888+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2335,
-    "published_longform": 905,
+    "published_total": 2336,
+    "published_longform": 906,
     "published_shorts": 1430,
-    "public_total": 2333,
-    "queued_longform": 138,
+    "public_total": 2334,
+    "queued_longform": 137,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 225,
-        "published_longform": 91,
+        "published_total": 226,
+        "published_longform": 92,
         "published_shorts": 134,
-        "thumbnail_pending": 225,
-        "public_total": 225,
-        "queued_longform": 13,
+        "thumbnail_pending": 226,
+        "public_total": 226,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2079",
-        "title": "Guarding Your Children in Uncertain Times: Exodus 2:4",
+        "id": "2080",
+        "title": "Rejoicing With Your Neighbors: Luke 1:58 | The Family Altar",
         "format": "longform",
-        "youtube_video_id": "va8F821NPLA",
-        "watch_url": "https://youtu.be/va8F821NPLA",
+        "youtube_video_id": "oJxcH0KV5_E",
+        "watch_url": "https://youtu.be/oJxcH0KV5_E",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T14:59:37Z"
+        "published_at": "2026-12-31T23:09:51Z"
       },
       "next_queued_longform": {
         "id": "2078",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2080",
+      "slug": "rejoicing-with-your-neighbors-luke-1-58-the-family-altar",
+      "file": "2080-rejoicing-with-your-neighbors-luke-1-58-the-family-altar.md",
+      "title": "Rejoicing With Your Neighbors: Luke 1:58 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T23:09:51Z",
+      "youtube_video_id": "oJxcH0KV5_E",
+      "watch_url": "https://youtu.be/oJxcH0KV5_E",
+      "youtu_be_url": "https://youtu.be/oJxcH0KV5_E",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/oJxcH0KV5_E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/oJxcH0KV5_E/hqdefault.jpg",
+      "thumb_text": "SHARE HER JOY",
+      "thumbnail_pending": true,
+      "duration_label": "8m 42s",
+      "words": 1302
+    },
     {
       "id": "2218",
       "slug": "peace-over-a-troubled-heart-philippians-226-the-healing-balm",
@@ -57659,19 +57683,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 843
-      },
-      {
-        "id": "2080",
-        "slug": "rejoicing-with-your-neighbors-luke-1-58-the-family-altar",
-        "file": "2080-rejoicing-with-your-neighbors-luke-1-58-the-family-altar.md",
-        "title": "Rejoicing With Your Neighbors: Luke 1:58 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1302
       },
       {
         "id": "2081",
