@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-31T04:39:42.660446+00:00",
+  "generated_at": "2026-12-31T09:21:54.587682+00:00",
   "as_of": "2026-12-31",
   "sufficient_data": false,
   "measured_longform_videos": 2,
   "total_longform_videos": 22,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 259,
+    "receipt_video_ids": 260,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 20,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 5,
+    "longform_too_young_or_undated": 6,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
