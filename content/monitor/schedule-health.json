@@ -9,13 +9,6 @@
       "workflow": "metrics.yml"
     },
     {
-      "late_minutes": 283,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-30T06:57:18+00:00",
-      "slot": "2026-12-30T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
-    },
-    {
       "late_minutes": 223,
       "name": "Gemini Brain Autonomous Queue Replenishment",
       "ran_at": "2026-12-30T06:57:19+00:00",
@@ -72,8 +65,8 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-31T02:09:15.576649+00:00",
-  "last_run_at": "2026-12-31T02:08:00+00:00",
+  "generated_at": "2026-12-31T02:17:52.001525+00:00",
+  "last_run_at": "2026-12-31T02:16:56+00:00",
   "on_time": [
     {
       "late_minutes": 105,
@@ -111,6 +104,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
