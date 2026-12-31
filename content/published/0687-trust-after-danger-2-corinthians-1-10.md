@@ -2,7 +2,7 @@
 id: 0687
 title: 'Trust After Danger: 2 Corinthians 1:10 | The Covenant Shield'
 slug: trust-after-danger-2-corinthians-1-10
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -71,6 +71,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T01:05:30Z"
+youtube_video_id: "wiWQ4io8fw0"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8", "sha256:caa3cd4fbdf4963c49c1a712201bfcf49b907c17aa6d0fcb251fae4d1621ad3e", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:d764c27828f7b8370887ddb45e676a0a7a3cdbf16c352fdf33509e35b0499381", "url:0c36d431ee2b7ca071cd86cc758f8a70331d534928aa6c63f97b96b0d82259b3", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:99fb1deac92d22711262834944bfaade697e4aa94753190221d594b87ca90f08", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9", "url:e312fb7badd3f8fe237ca49a868524f1c8763ea5324c1f4aa176c00bdc4ce9b7", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 590.08
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_ec93e32c29d93c1e.mp4"
+thumbnail_backdrop_id: "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"
 ---
 
 ## Scene 1 — The Shadow of What Has Passed
