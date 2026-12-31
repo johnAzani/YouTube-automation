@@ -2,7 +2,7 @@
 id: 0781
 title: 'Worship After the Ascension: Luke 24:53 | The Praise Garden'
 slug: worship-after-the-ascension-luke-24-53
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T16:32:32Z"
+youtube_video_id: "J5StdGjYAaA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:11b76d16b57fa7085f832953b4e042098a70119ab22896616774c3812cdffcdb", "sha256:2cb46704715dc384482f07ade1b6f2ab8f0cc0bedc75b426355b2d96dc671db4", "sha256:41d6a7f1d95dbc40486dac5ba5d605edb2b7b4243f888990382a3123ee5fc8b5", "sha256:e456ca991f8a80ea9f2975efd7a70f3dee8ea7644501f9e4e7f93d5299a50a6b", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:44896ada6a499b5cbe4bf7e0a2c3c4b951caed5c36f253d6e806d838cdffebed", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:6e5d0813c62cd09d04d5e830a20798e4a4557977a71b9827913b07a690aeccd4", "url:7570c51e6772e760740af6c15a0d04183afc41d6eaed89cb658ee7bb01953e6f", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:d7b405130b2755a7872ff8cb6365daf4323ad4c510fe1d1aa3e03edc923e82a2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 442.83
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
