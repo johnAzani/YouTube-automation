@@ -2,7 +2,7 @@
 id: '2021'
 title: 'Carrying the Ark at Dawn: Joshua 6:12 | The Morning Altar'
 slug: carrying-the-ark-at-dawn-joshua-6-12
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T16:10:58Z"
+youtube_video_id: "HjYq2UMLrsw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:00133e553117d455070fb26c7ffb581592ac935b5ae308542c2b4e9e01ebf9da", "sha256:11b76d16b57fa7085f832953b4e042098a70119ab22896616774c3812cdffcdb", "sha256:293bdd11cde904cf802e505316c31c71c65995c88b9d788d3f91ebc3fd1d05cb", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:c398ed063aba43d237b2f2aa32f1604a01e0fa92aa9f21d69c517df44c086585", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:7570c51e6772e760740af6c15a0d04183afc41d6eaed89cb658ee7bb01953e6f", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:dfdbf5ad86586f34172b42fca46c1474a39851c663e1b6c489cea55803c5d762", "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131", "url:fd4a2adf33aa539622fc6f41580ca28d56cb339bab4d58a3463bb88482548745"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 346.99
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f64288a521117b38.mp4"
+thumbnail_backdrop_id: "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131"
 ---
 
 ## Scene 1 — The Sunrise Hook & Directing the Prayer

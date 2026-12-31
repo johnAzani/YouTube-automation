@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:39:35Z",
+  "generated_at": "2026-12-31T16:12:18Z",
   "monitor_generated_at": "2026-12-31T15:37:40.952349+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2326,
-    "published_longform": 896,
+    "published_total": 2327,
+    "published_longform": 897,
     "published_shorts": 1430,
-    "public_total": 2324,
-    "queued_longform": 147,
+    "public_total": 2325,
+    "queued_longform": 146,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 260,
-        "published_longform": 101,
+        "published_total": 261,
+        "published_longform": 102,
         "published_shorts": 159,
         "thumbnail_pending": 0,
-        "public_total": 259,
-        "queued_longform": 25,
+        "public_total": 260,
+        "queued_longform": 24,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2020",
-        "title": "When You Stand Before the River: Joshua 3:1 | The Morning Altar",
+        "id": "2021",
+        "title": "Carrying the Ark at Dawn: Joshua 6:12 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "9S-u7OBKels",
-        "watch_url": "https://youtu.be/9S-u7OBKels",
+        "youtube_video_id": "HjYq2UMLrsw",
+        "watch_url": "https://youtu.be/HjYq2UMLrsw",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T07:48:44Z"
+        "published_at": "2026-12-31T16:10:58Z"
       },
       "next_queued_longform": {
         "id": "1012",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2021",
+      "slug": "carrying-the-ark-at-dawn-joshua-6-12",
+      "file": "2021-carrying-the-ark-at-dawn-joshua-6-12.md",
+      "title": "Carrying the Ark at Dawn: Joshua 6:12 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T16:10:58Z",
+      "youtube_video_id": "HjYq2UMLrsw",
+      "watch_url": "https://youtu.be/HjYq2UMLrsw",
+      "youtu_be_url": "https://youtu.be/HjYq2UMLrsw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/HjYq2UMLrsw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/HjYq2UMLrsw/hqdefault.jpg",
+      "thumb_text": "EARLY MORNING WORSHIP",
+      "thumbnail_pending": false,
+      "duration_label": "5m 47s",
+      "words": 908
+    },
     {
       "id": "2206",
       "slug": "trust-built-over-time-2-corinthians-8-22-the-midday-watch",
@@ -57261,19 +57285,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1435
-      },
-      {
-        "id": "2021",
-        "slug": "carrying-the-ark-at-dawn-joshua-6-12",
-        "file": "2021-carrying-the-ark-at-dawn-joshua-6-12.md",
-        "title": "Carrying the Ark at Dawn: Joshua 6:12 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 908
       },
       {
         "id": "2022",
