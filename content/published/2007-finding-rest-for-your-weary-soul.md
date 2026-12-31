@@ -2,7 +2,7 @@
 id: '2007'
 title: "Stopping the Busy Cycle of Your Mind: Exodus 20:11 | The Secret Place"
 slug: finding-rest-for-your-weary-soul
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T07:55:58Z"
+youtube_video_id: "Hj6Mn1Ynfs8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0d15e1a659d9a50ad47c4cc05c47b0d3f6a02700ae66d1e8e70b86aa9014b2a4", "sha256:84999b3cbd4f38610343b32c6e26451598f4b469e4fb34c986ad1b11ee966069", "sha256:858bef24e5390f7ff4a357d77318f4b0015692635b71ec2d4a6b60fd2ee5fa05", "sha256:9875c1dcc3b51ac93c33f2d6e17a96ed2121fbf498abd642e00183511a9c030c", "sha256:c14ce172c96d2391d99c5c9c23b8bac35672ec02f971feddade83889ef61fa6e", "sha256:f2a032e1247fff9ea1e1cac52921c2a3cf6d2bc24f82fcc847f2b548a6098fd4", "url:16d446f67e8a42092ec96d8799d070257670115c96878390ec335fda5094cb9e", "url:35a45f2763ca6e8003aa0949a3f5eb87dedce8da7f50cfa8974945df469da1e3", "url:8f793bcff3d43d5784ea977c4db3f9840fa156850bc86dc34cc7e8c6c80e787a", "url:935767f6cb32cf640916c4ac6281a0d78b074792554c9ab3248af30c6d27d5c1", "url:ae81e402ad3214f18e5896cca257215e9a8f78bd0e2b3c1e497c5145b6c51afe", "url:ddd88416d46edcd72eb7ea922b1d23ef65991b82e57717c99a37f66cf26c61bc"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 457.03
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_b8eadc881865a85c.jpg"
+thumbnail_backdrop_id: "url:935767f6cb32cf640916c4ac6281a0d78b074792554c9ab3248af30c6d27d5c1"
 ---
 
 ## Scene 1 — The Threshold of Stillness

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:54:59Z",
+  "generated_at": "2026-12-31T07:57:30Z",
   "monitor_generated_at": "2026-12-31T06:54:18.554986+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2314,
-    "published_longform": 884,
+    "published_total": 2315,
+    "published_longform": 885,
     "published_shorts": 1430,
-    "public_total": 2312,
-    "queued_longform": 159,
+    "public_total": 2313,
+    "queued_longform": 158,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 251,
-        "published_longform": 94,
+        "published_total": 252,
+        "published_longform": 95,
         "published_shorts": 157,
         "thumbnail_pending": 1,
-        "public_total": 250,
-        "queued_longform": 20,
+        "public_total": 251,
+        "queued_longform": 19,
         "queued_other": 5,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2006",
-        "title": "Ceasing From Our Works: Hebrews 4:10 | The Secret Place",
+        "id": "2007",
+        "title": "Stopping the Busy Cycle of Your Mind: Exodus 20:11 | The Secret Place",
         "format": "longform",
-        "youtube_video_id": "UJyNRTc7QjY",
-        "watch_url": "https://youtu.be/UJyNRTc7QjY",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T21:20:54Z"
+        "youtube_video_id": "Hj6Mn1Ynfs8",
+        "watch_url": "https://youtu.be/Hj6Mn1Ynfs8",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T07:55:58Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2007",
+      "slug": "finding-rest-for-your-weary-soul",
+      "file": "2007-finding-rest-for-your-weary-soul.md",
+      "title": "Stopping the Busy Cycle of Your Mind: Exodus 20:11 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T07:55:58Z",
+      "youtube_video_id": "Hj6Mn1Ynfs8",
+      "watch_url": "https://youtu.be/Hj6Mn1Ynfs8",
+      "youtu_be_url": "https://youtu.be/Hj6Mn1Ynfs8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/Hj6Mn1Ynfs8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Hj6Mn1Ynfs8/hqdefault.jpg",
+      "thumb_text": "GOD'S GIFT REST",
+      "thumbnail_pending": false,
+      "duration_label": "7m 37s",
+      "words": 1196
+    },
     {
       "id": "2020",
       "slug": "when-you-stand-before-the-river-joshua-3-1",
@@ -56869,19 +56893,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "2007",
-        "slug": "finding-rest-for-your-weary-soul",
-        "file": "2007-finding-rest-for-your-weary-soul.md",
-        "title": "Stopping the Busy Cycle of Your Mind: Exodus 20:11 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1196
       },
       {
         "id": "2008",
