@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:37:59Z",
+  "generated_at": "2026-12-31T10:42:24Z",
   "monitor_generated_at": "2026-12-31T06:54:18.554986+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2321,
-    "published_longform": 891,
+    "published_total": 2322,
+    "published_longform": 892,
     "published_shorts": 1430,
-    "public_total": 2319,
-    "queued_longform": 152,
+    "public_total": 2320,
+    "queued_longform": 151,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -625,23 +625,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 213,
-        "published_longform": 80,
+        "published_total": 214,
+        "published_longform": 81,
         "published_shorts": 133,
         "thumbnail_pending": 0,
-        "public_total": 213,
-        "queued_longform": 18,
+        "public_total": 214,
+        "queued_longform": 17,
         "queued_other": 1,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0879",
-        "title": "Knowing When to Speak: Ecclesiastes 3:7 | The Guided Path",
+        "id": "0882",
+        "title": "Deciding Together in Faith: Acts 15:28 | The Guided Path",
         "format": "longform",
-        "youtube_video_id": "899i7o3uTsE",
-        "watch_url": "https://youtu.be/899i7o3uTsE",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T22:34:44Z"
+        "youtube_video_id": "So1RknaaILA",
+        "watch_url": "https://youtu.be/So1RknaaILA",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T10:40:44Z"
       },
       "next_queued_longform": {
         "id": "0881",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0882",
+      "slug": "deciding-together-in-faith-acts-15-28",
+      "file": "0882-deciding-together-in-faith-acts-15-28.md",
+      "title": "Deciding Together in Faith: Acts 15:28 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T10:40:44Z",
+      "youtube_video_id": "So1RknaaILA",
+      "watch_url": "https://youtu.be/So1RknaaILA",
+      "youtu_be_url": "https://youtu.be/So1RknaaILA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/So1RknaaILA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/So1RknaaILA/hqdefault.jpg",
+      "thumb_text": "DECIDING TOGETHER IN FAITH",
+      "thumbnail_pending": false,
+      "duration_label": "9m 57s",
+      "words": 1451
+    },
     {
       "id": "2062",
       "slug": "unfailing-presence-in-the-dark-exodus-40-38",
@@ -56738,19 +56762,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 803
-      },
-      {
-        "id": "0882",
-        "slug": "deciding-together-in-faith-acts-15-28",
-        "file": "0882-deciding-together-in-faith-acts-15-28.md",
-        "title": "Deciding Together in Faith: Acts 15:28 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "quota_paused",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1451
       },
       {
         "id": "0883",

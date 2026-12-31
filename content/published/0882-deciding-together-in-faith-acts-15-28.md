@@ -2,7 +2,7 @@
 id: 0882
 title: 'Deciding Together in Faith: Acts 15:28 | The Guided Path'
 slug: deciding-together-in-faith-acts-15-28
-status: quota_paused
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -76,8 +76,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
-quota_reset_utc: '2026-12-31T08:00:00+00:00'
-pause_reason: gemini_api_daily_quota_exhausted
+published_on: "2026-12-31"
+published_at: "2026-12-31T10:40:44Z"
+youtube_video_id: "So1RknaaILA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:38e26816a3a278229ac03015d28e772d2f7f90a5662d775881db1ae2eb29838c", "sha256:7bf2773dc689289d04f4969bddc60dda4b43ea0970c3f79594149fabb49aa4dd", "sha256:a98a18070daedd60aaca0e794ab31cbaba6796493a0a65493df14c3ef5d6b20a", "sha256:b83e7701d9fecd0f385e65ac944cc49f2202b9edc831ad6179d057fac90a4c1a", "sha256:d33bf09e084d1c510bbbd3aa6db4735147df95f04f6e26c16d2279db5970c955", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:0b5e93cc48efff122a3b1a9fca7a86c912d7575803afdd23c2e1c78172db4ed8", "url:3196008f18fb5b88bf7a11bd90facace0284dae88d6b8f4ab57fcbcebed802bf", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:86ab3546f3bf89dd68d332e4939790ad97ae2ea9d98d431747283756570825c5", "url:c410ab3d35fd7fba7cc73bb8f26f7e40b24b32c389eb37a018d13b55265eb0a6", "url:deace6ee7079acb1ce3907c4ae560ed7ca47c8b85edda8e3b588170cb1e86621"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 596.62
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7ed184c696f8c51b.mp4"
+thumbnail_backdrop_id: "url:0b5e93cc48efff122a3b1a9fca7a86c912d7575803afdd23c2e1c78172db4ed8"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
