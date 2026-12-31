@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:17:34Z",
+  "generated_at": "2026-12-31T15:01:05Z",
   "monitor_generated_at": "2026-12-31T06:54:18.554986+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2323,
-    "published_longform": 893,
+    "published_total": 2324,
+    "published_longform": 894,
     "published_shorts": 1430,
-    "public_total": 2321,
-    "queued_longform": 150,
+    "public_total": 2322,
+    "queued_longform": 149,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 224,
-        "published_longform": 90,
+        "published_total": 225,
+        "published_longform": 91,
         "published_shorts": 134,
-        "thumbnail_pending": 224,
-        "public_total": 224,
-        "queued_longform": 14,
+        "thumbnail_pending": 225,
+        "public_total": 225,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2077",
-        "title": "When Family Hearts Are Far Apart: Genesis 45:14 | The Family Altar",
+        "id": "2079",
+        "title": "Guarding Your Children in Uncertain Times: Exodus 2:4",
         "format": "longform",
-        "youtube_video_id": "KwlnE5AWXzM",
-        "watch_url": "https://youtu.be/KwlnE5AWXzM",
+        "youtube_video_id": "va8F821NPLA",
+        "watch_url": "https://youtu.be/va8F821NPLA",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T07:58:05Z"
+        "published_at": "2026-12-31T14:59:37Z"
       },
       "next_queued_longform": {
         "id": "2078",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2079",
+      "slug": "guarding-your-children-in-uncertain-times-exodus-2-4",
+      "file": "2079-guarding-your-children-in-uncertain-times-exodus-2-4.md",
+      "title": "Guarding Your Children in Uncertain Times: Exodus 2:4",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T14:59:37Z",
+      "youtube_video_id": "va8F821NPLA",
+      "watch_url": "https://youtu.be/va8F821NPLA",
+      "youtu_be_url": "https://youtu.be/va8F821NPLA",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/va8F821NPLA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/va8F821NPLA/hqdefault.jpg",
+      "thumb_text": "A SISTER WATCHES NEARBY",
+      "thumbnail_pending": true,
+      "duration_label": "6m 56s",
+      "words": 1080
+    },
     {
       "id": "2114",
       "slug": "when-good-intentions-meet-empty-hands-james-2-16",
@@ -57462,19 +57486,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 843
-      },
-      {
-        "id": "2079",
-        "slug": "guarding-your-children-in-uncertain-times-exodus-2-4",
-        "file": "2079-guarding-your-children-in-uncertain-times-exodus-2-4.md",
-        "title": "Guarding Your Children in Uncertain Times: Exodus 2:4",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1080
       },
       {
         "id": "2080",

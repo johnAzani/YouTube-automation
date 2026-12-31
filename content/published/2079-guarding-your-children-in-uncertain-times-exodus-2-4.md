@@ -2,7 +2,7 @@
 id: '2079'
 title: 'Guarding Your Children in Uncertain Times: Exodus 2:4'
 slug: guarding-your-children-in-uncertain-times-exodus-2-4
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T14:59:37Z"
+youtube_video_id: "va8F821NPLA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:61b6e2b4f0a3d8ef8467a8abc961e86b114c59827df04f8ce71f80ae3e943834", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:ad2b995ae191a8ae739b227e3313ca67778a3292a29c1e717615f7ef1cff763c", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:35d5e66dbe1554b88a0484dff43316ed56de56575de7dd93e5651cd69a0f0798", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3", "url:ed882171be9995f2e1f4184f5f660442a82187ec2d98033be8c338e19c95d7b1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 416.47
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Watchful Heart of a Parent
