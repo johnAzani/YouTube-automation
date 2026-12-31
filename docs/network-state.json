@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:20:24Z",
+  "generated_at": "2026-12-31T10:37:59Z",
   "monitor_generated_at": "2026-12-31T06:54:18.554986+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2320,
-    "published_longform": 890,
+    "published_total": 2321,
+    "published_longform": 891,
     "published_shorts": 1430,
-    "public_total": 2318,
-    "queued_longform": 153,
+    "public_total": 2319,
+    "queued_longform": 152,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 233,
-        "published_longform": 89,
+        "published_total": 234,
+        "published_longform": 90,
         "published_shorts": 144,
-        "thumbnail_pending": 232,
-        "public_total": 233,
-        "queued_longform": 13,
+        "thumbnail_pending": 233,
+        "public_total": 234,
+        "queued_longform": 12,
         "queued_other": 1,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2061",
-        "title": "Wind Through the Long Night: Exodus 14:21 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "OnhL56r6SHY",
-        "watch_url": "https://youtu.be/OnhL56r6SHY",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T00:21:31Z"
-      },
-      "next_queued_longform": {
         "id": "2062",
         "title": "Unfailing Presence in the Dark: Exodus 40:38 | The Midnight Watch",
-        "words": 1647,
+        "format": "longform",
+        "youtube_video_id": "_rzQ2ZmI4O8",
+        "watch_url": "https://youtu.be/_rzQ2ZmI4O8",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T10:36:39Z"
+      },
+      "next_queued_longform": {
+        "id": "2063",
+        "title": "Finding Strength in the Night: Genesis 1:16 | The Midnight Watch",
+        "words": 1149,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2062",
+      "slug": "unfailing-presence-in-the-dark-exodus-40-38",
+      "file": "2062-unfailing-presence-in-the-dark-exodus-40-38.md",
+      "title": "Unfailing Presence in the Dark: Exodus 40:38 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T10:36:39Z",
+      "youtube_video_id": "_rzQ2ZmI4O8",
+      "watch_url": "https://youtu.be/_rzQ2ZmI4O8",
+      "youtu_be_url": "https://youtu.be/_rzQ2ZmI4O8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/_rzQ2ZmI4O8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/_rzQ2ZmI4O8/hqdefault.jpg",
+      "thumb_text": "FIRE AT NIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "10m 25s",
+      "words": 1647
+    },
     {
       "id": "2205",
       "slug": "looking-after-the-flock-in-your-care-proverbs-27-23",
@@ -57338,19 +57362,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 838
-      },
-      {
-        "id": "2062",
-        "slug": "unfailing-presence-in-the-dark-exodus-40-38",
-        "file": "2062-unfailing-presence-in-the-dark-exodus-40-38.md",
-        "title": "Unfailing Presence in the Dark: Exodus 40:38 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1647
       },
       {
         "id": "2063",

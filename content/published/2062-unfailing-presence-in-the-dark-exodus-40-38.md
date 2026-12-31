@@ -2,7 +2,7 @@
 id: '2062'
 title: 'Unfailing Presence in the Dark: Exodus 40:38 | The Midnight Watch'
 slug: unfailing-presence-in-the-dark-exodus-40-38
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T10:36:39Z"
+youtube_video_id: "_rzQ2ZmI4O8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:341afc1301543864baa8419cec118b9da10eee56028b2dd20f80a12e09387f88", "sha256:37ea8f7aec960e166fcddfded55a2bfdd7c693f1b25c949cebe1724fc1db4dc0", "sha256:848e1654578cd11599e5335e62a3d23b5aca171b0415103af11e38e675b8c7ad", "sha256:8f7dac776331efa3c783ce577ae11984e9e64b50bcad31faf89114a04e743042", "sha256:b21bdea33ce7cba82704850bf3cb184b67d2397ec151acf5c0836967705da8ac", "sha256:eaa75c9f1e78d5d3aba8c370b1043dfa569eec0a10b01a1993acbfe9209b937f", "url:190d56df5b00db4113e727312c16c24643dbda0372a892a771a165de505e19d1", "url:46673f7f7b81100a332ed050abb67d13608e32dbfec476767ccdeaf3a6c6accb", "url:4bc9523f0957a3d9defcb0044539a02867d8fb928b1651a600f74658530f12fc", "url:8919a904f8796fdb5bb9c39e308fd3359e0dff757c525e7a82680abdf8c0a43e", "url:8b2bf6bdfbf94c28874dacec8350b26a35726b4f2e466817a4f14c877a49d3ee", "url:a9e1889118b4c056f245117c5d4692eb0ef9724f33d86e67fb9996c0c7da7bf7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 624.77
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Pillar of Fire
