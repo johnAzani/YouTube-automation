@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:12:11Z",
+  "generated_at": "2026-12-31T02:58:40Z",
   "monitor_generated_at": "2026-12-31T02:10:12.385413+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2311,
-    "published_longform": 881,
+    "published_total": 2312,
+    "published_longform": 882,
     "published_shorts": 1430,
-    "public_total": 2309,
-    "queued_longform": 162,
+    "public_total": 2310,
+    "queued_longform": 161,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 258,
-        "published_longform": 99,
+        "published_total": 259,
+        "published_longform": 100,
         "published_shorts": 159,
         "thumbnail_pending": 0,
-        "public_total": 257,
-        "queued_longform": 27,
+        "public_total": 258,
+        "queued_longform": 26,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "1126",
-        "title": "The Eternal Dwelling Place: Psalm 90:1 | The Morning Altar",
+        "id": "2019",
+        "title": "Ready for the Morning: Exodus 34:2 | The Morning Altar",
         "format": "longform",
-        "youtube_video_id": "NZleXdrhNbw",
-        "watch_url": "https://youtu.be/NZleXdrhNbw",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T18:21:14Z"
+        "youtube_video_id": "eWdbbOmSveM",
+        "watch_url": "https://youtu.be/eWdbbOmSveM",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T02:57:01Z"
       },
       "next_queued_longform": {
         "id": "1012",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2019",
+      "slug": "ready-for-the-morning-exodus-34-2",
+      "file": "2019-ready-for-the-morning-exodus-34-2.md",
+      "title": "Ready for the Morning: Exodus 34:2 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T02:57:01Z",
+      "youtube_video_id": "eWdbbOmSveM",
+      "watch_url": "https://youtu.be/eWdbbOmSveM",
+      "youtu_be_url": "https://youtu.be/eWdbbOmSveM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/eWdbbOmSveM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/eWdbbOmSveM/hqdefault.jpg",
+      "thumb_text": "READY FOR THE MORNING",
+      "thumbnail_pending": false,
+      "duration_label": "6m 32s",
+      "words": 1035
+    },
     {
       "id": "0779",
       "slug": "finding-joy-in-shared-praise-acts-2-47",
@@ -56953,19 +56977,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1435
-      },
-      {
-        "id": "2019",
-        "slug": "ready-for-the-morning-exodus-34-2",
-        "file": "2019-ready-for-the-morning-exodus-34-2.md",
-        "title": "Ready for the Morning: Exodus 34:2 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1035
       },
       {
         "id": "2020",

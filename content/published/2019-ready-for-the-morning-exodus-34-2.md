@@ -2,7 +2,7 @@
 id: '2019'
 title: 'Ready for the Morning: Exodus 34:2 | The Morning Altar'
 slug: ready-for-the-morning-exodus-34-2
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T02:57:01Z"
+youtube_video_id: "eWdbbOmSveM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:12e11f43451b395b017904f124d4a75cf7074af72c77a4add8804909ebbb508b", "sha256:33ee723e82cb131a987f0119c8314f325e2cdfd03f284fa133f599de6d4810d7", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:7addb3d6cc6a27be7fc6f912c5b8ccb18e955b82c411f0e3d8eb5097b62d8ab1", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "url:2f417c56856c5a7d0f3a6617469e138bd51fd0c0fcbcf0ea32d332dd88c1b95e", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:5dcb0c2116eecd3dfb9938927454f22052eabd67f3c956adbaa44ed6c14ea391", "url:7fc74c2c7155f6fc51ee5a330acb2f3c7ea2a90bf144bc5da3221fc28d63b1c7", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 392.39
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_434ab2864fc4dba1.mp4"
+thumbnail_backdrop_id: "url:2f417c56856c5a7d0f3a6617469e138bd51fd0c0fcbcf0ea32d332dd88c1b95e"
 ---
 
 ## Scene 1 — The Sunrise Hook
