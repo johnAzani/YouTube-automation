@@ -2,7 +2,7 @@
 id: '2009'
 title: 'Finding Peace at the End of the Day: 2 Thessalonians 3:12'
 slug: finding-peace-at-the-end-of-the-day-2-thessalonians-3-12
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T21:40:29Z"
+youtube_video_id: "edqjh1VlDFA"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:11735524e0729567ec47e43cd2db30d3d892920762489fa26e5cdffde6ec5d40", "sha256:43f613c410329042699b5776d733a3f3be42efcb2333fd69f5319879cdfcd17b", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "sha256:d7a96a54999615fc0107c4fde5297d6c8f2a13303ca032ad424959ab071e2e13", "sha256:da0099e83d8fe4b9542567bed5fa850a8858211e8a0a6361565221ff34e9cca7", "sha256:ddecaeee51f7e8c66bdb5421f0b1225844fccb0a6a019cd4273a94b7ac387abc", "url:29b824e277019f8218e9c792584d2416f675e259a7b7554aab171015c3956d18", "url:4e32f81372ba5633d433b2018f0ed629d8377fdc929ab486c495e48fbc5d807d", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:77f476155425d2b4a7496b2e9d828e2422a0bb37e97e1beaa6d1c646ed0cb6d8", "url:a1fa22118c922b030fe164dcb39132cefe5844f4d1be02545f5100e6c01bb6ee", "url:d06eb04939cdd679e2f96cbb4b8634fdc4e6c50557960903853a2658afe578f1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 517.27
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_4b5a84d4b42a9407.mp4"
+thumbnail_backdrop_id: "url:a1fa22118c922b030fe164dcb39132cefe5844f4d1be02545f5100e6c01bb6ee"
 ---
 
 ## Scene 1 — The Quiet Room and the Evening Table
