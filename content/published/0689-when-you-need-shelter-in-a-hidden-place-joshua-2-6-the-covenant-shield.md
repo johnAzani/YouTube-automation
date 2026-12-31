@@ -2,7 +2,7 @@
 id: 0689
 title: "Safe Under His Wing: Joshua 2:6 | The Covenant Shield"
 slug: when-you-need-shelter-in-a-hidden-place-joshua-2-6-the-covenant-shield
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -78,6 +78,19 @@ originality:
   source_notes: true
 title_before: "When You Need Shelter in a Hidden Place: Joshua 2:6"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2026-12-31"
+published_at: "2026-12-31T18:16:54Z"
+youtube_video_id: "rHjG8d2DmuQ"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:80b767ae497480e12dd4e2a811066fc15549375b1a604abef9752c649b742cc8", "sha256:9a4f5f7a14b31e57ef2a595abd1d80a02968b16a04daddad27604f2a7240173e", "sha256:bd448b0ccc49f5a18d3e92ab064eddacdbd1ef001a2a143456faeb26a2ea31f1", "sha256:d7950c4ecdd984fafab05e04fe886c04ce06746431a88f9fd928ffb52b0238df", "sha256:fa17634d979cb94ac6eafacb265c2469fa7669e6107fcd2b34b703160cf6ba46", "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859", "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918", "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7", "url:f170d583d1a69de74b151e330c1b38f12c58f86c87a8cb4aa656210c078eaa49"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 732.49
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_de064487ec199192.jpg"
+thumbnail_backdrop_id: "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859"
 ---
 
 ## Scene 1 — The Strong Tower of Unseen Providence

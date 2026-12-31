@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:26:54Z",
+  "generated_at": "2026-12-31T18:18:08Z",
   "monitor_generated_at": "2026-12-31T17:24:45.843445+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2329,
-    "published_longform": 899,
+    "published_total": 2330,
+    "published_longform": 900,
     "published_shorts": 1430,
-    "public_total": 2327,
-    "queued_longform": 144,
+    "public_total": 2328,
+    "queued_longform": 143,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 226,
-        "published_longform": 81,
+        "published_total": 227,
+        "published_longform": 82,
         "published_shorts": 145,
         "thumbnail_pending": 0,
-        "public_total": 226,
-        "queued_longform": 16,
+        "public_total": 227,
+        "queued_longform": 15,
         "queued_other": 8,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "0688",
-        "title": "When Every Door Seems Closed: Exodus 2:3 | The Covenant Shield",
+        "id": "0689",
+        "title": "Safe Under His Wing: Joshua 2:6 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "Tayx495J5Sc",
-        "watch_url": "https://youtu.be/Tayx495J5Sc",
+        "youtube_video_id": "rHjG8d2DmuQ",
+        "watch_url": "https://youtu.be/rHjG8d2DmuQ",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T10:11:10Z"
+        "published_at": "2026-12-31T18:16:54Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0689",
+      "slug": "when-you-need-shelter-in-a-hidden-place-joshua-2-6-the-covenant-shield",
+      "file": "0689-when-you-need-shelter-in-a-hidden-place-joshua-2-6-the-covenant-shield.md",
+      "title": "Safe Under His Wing: Joshua 2:6 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T18:16:54Z",
+      "youtube_video_id": "rHjG8d2DmuQ",
+      "watch_url": "https://youtu.be/rHjG8d2DmuQ",
+      "youtu_be_url": "https://youtu.be/rHjG8d2DmuQ",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/rHjG8d2DmuQ/edit",
+      "thumb_url": "https://i.ytimg.com/vi/rHjG8d2DmuQ/hqdefault.jpg",
+      "thumb_text": "SHELTER BENEATH THE FLAX",
+      "thumbnail_pending": false,
+      "duration_label": "12m 12s",
+      "words": 1839
+    },
     {
       "id": "0781",
       "slug": "worship-after-the-ascension-luke-24-53",
@@ -56592,19 +56616,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1090
-      },
-      {
-        "id": "0689",
-        "slug": "when-you-need-shelter-in-a-hidden-place-joshua-2-6-the-covenant-shield",
-        "file": "0689-when-you-need-shelter-in-a-hidden-place-joshua-2-6-the-covenant-shield.md",
-        "title": "Safe Under His Wing: Joshua 2:6 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1839
       },
       {
         "id": "0690",
