@@ -2,7 +2,7 @@
 id: '2217'
 title: 'Strength for the Long Wait: Proverbs 13:12 | The Healing Balm'
 slug: strength-for-the-long-wait-proverbs-13-12
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -71,6 +71,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T15:09:15Z"
+youtube_video_id: "cXjBFuda8XU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:024a79bf4181d1294dca62fd742ff9050a4820fb00525f167a09d566e75c8ab6", "sha256:2cb46704715dc384482f07ade1b6f2ab8f0cc0bedc75b426355b2d96dc671db4", "sha256:3022336e7fd346281d4144c28b53eae37c5b730e90bbd5d1988d4ee6a11890c3", "sha256:32ce9502d5cded83c79ae59c02bda07ca7fd934c90711c3acaf3e33223406987", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:b954db0074a3fb1b9450e9e12eae9c9975c2fa9d254455b14a60b1d14b5655b3", "url:44896ada6a499b5cbe4bf7e0a2c3c4b951caed5c36f253d6e806d838cdffebed", "url:4ec23238ea4e212bcf088ef370a5a4d77344991a2701d40655d759b3e1d08383", "url:667032404937c3ee9d414da11bfc08b29b4b45601c15e0f0765482ee423c8d20", "url:8160292dfa8c60e76cab8113cc88dd9a8047eaa82cf19e65a3dfa49797bb84a4", "url:95856b95d97ca61c9c410fac8e6f62b85e0566e67c0bdfeae4d22f579efae0db", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 504.69
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f2d736865246da93.mp4"
+thumbnail_backdrop_id: "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith
