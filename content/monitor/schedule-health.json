@@ -23,6 +23,13 @@
       "workflow": "keepalive.yml"
     },
     {
+      "late_minutes": 155,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-31T15:22:46+00:00",
+      "slot": "2026-12-31T12:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
+    },
+    {
       "late_minutes": 144,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-30T21:38:38+00:00",
@@ -51,13 +58,6 @@
       "workflow": "growth-score.yml"
     },
     {
-      "late_minutes": 138,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-31T09:32:53+00:00",
-      "slot": "2026-12-31T07:14:00+00:00",
-      "workflow": "comments.yml"
-    },
-    {
       "late_minutes": 125,
       "name": "Tests on main (daily)",
       "ran_at": "2026-12-31T06:57:32+00:00",
@@ -65,8 +65,8 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-31T11:15:21.249037+00:00",
-  "last_run_at": "2026-12-31T11:14:22+00:00",
+  "generated_at": "2026-12-31T15:24:12.522572+00:00",
+  "last_run_at": "2026-12-31T15:22:46+00:00",
   "on_time": [
     {
       "late_minutes": 90,
@@ -76,18 +76,18 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 17,
+      "name": "Produce video",
+      "ran_at": "2026-12-31T14:31:10+00:00",
+      "slot": "2026-12-31T14:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 95,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2026-12-31T07:22:17+00:00",
       "slot": "2026-12-31T05:47:00+00:00",
       "workflow": "reporting-jobs.yml"
-    },
-    {
-      "late_minutes": 87,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-31T11:14:22+00:00",
-      "slot": "2026-12-31T09:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
     },
     {
       "late_minutes": 110,
@@ -97,6 +97,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
