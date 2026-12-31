@@ -58,8 +58,8 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-31T07:22:09.851107+00:00",
-  "last_run_at": "2026-12-31T07:21:01+00:00",
+  "generated_at": "2026-12-31T09:32:30.608212+00:00",
+  "last_run_at": "2026-12-31T09:31:28+00:00",
   "on_time": [
     {
       "late_minutes": 90,
@@ -69,18 +69,18 @@
       "workflow": "gemini_brain.yml"
     },
     {
-      "late_minutes": 29,
-      "name": "Automation monitor",
-      "ran_at": "2026-12-31T06:52:36+00:00",
-      "slot": "2026-12-31T06:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
       "late_minutes": 43,
       "name": "Produce video",
       "ran_at": "2026-12-31T06:57:47+00:00",
       "slot": "2026-12-31T06:14:00+00:00",
       "workflow": "produce.yml"
+    },
+    {
+      "late_minutes": 95,
+      "name": "YouTube reporting jobs (thumbnail impressions)",
+      "ran_at": "2026-12-31T07:22:17+00:00",
+      "slot": "2026-12-31T05:47:00+00:00",
+      "workflow": "reporting-jobs.yml"
     },
     {
       "late_minutes": 9,
