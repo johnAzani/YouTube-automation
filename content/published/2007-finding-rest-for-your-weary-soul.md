@@ -86,6 +86,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "photo:pixabay_b8eadc881865a85c.jpg"
 thumbnail_backdrop_id: "url:935767f6cb32cf640916c4ac6281a0d78b074792554c9ab3248af30c6d27d5c1"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Threshold of Stillness
