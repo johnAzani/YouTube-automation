@@ -9,6 +9,13 @@
       "workflow": "metrics.yml"
     },
     {
+      "late_minutes": 200,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2026-12-31T06:57:29+00:00",
+      "slot": "2026-12-31T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
+    },
+    {
       "late_minutes": 178,
       "name": "Keepalive",
       "ran_at": "2026-12-28T06:21:02+00:00",
@@ -37,15 +44,22 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 132,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-30T21:26:03+00:00",
-      "slot": "2026-12-30T19:14:00+00:00",
-      "workflow": "comments.yml"
+      "late_minutes": 140,
+      "name": "Growth score (where the watch hours come from)",
+      "ran_at": "2026-12-31T06:57:31+00:00",
+      "slot": "2026-12-31T04:37:00+00:00",
+      "workflow": "growth-score.yml"
+    },
+    {
+      "late_minutes": 125,
+      "name": "Tests on main (daily)",
+      "ran_at": "2026-12-31T06:57:32+00:00",
+      "slot": "2026-12-31T04:52:00+00:00",
+      "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-31T06:57:10.213821+00:00",
-  "last_run_at": "2026-12-31T06:56:12+00:00",
+  "generated_at": "2026-12-31T07:22:09.851107+00:00",
+  "last_run_at": "2026-12-31T07:21:01+00:00",
   "on_time": [
     {
       "late_minutes": 90,
@@ -62,13 +76,27 @@
       "workflow": "monitor.yml"
     },
     {
+      "late_minutes": 43,
+      "name": "Produce video",
+      "ran_at": "2026-12-31T06:57:47+00:00",
+      "slot": "2026-12-31T06:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 9,
       "name": "Scheduler supervisor",
       "ran_at": "2026-12-31T06:56:12+00:00",
       "slot": "2026-12-31T06:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
+    },
+    {
+      "late_minutes": 110,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2026-12-31T06:57:34+00:00",
+      "slot": "2026-12-31T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
