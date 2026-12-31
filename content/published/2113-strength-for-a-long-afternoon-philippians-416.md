@@ -2,7 +2,7 @@
 id: '2113'
 title: "Help When the Work Is Heavy: Philippians 4:16 | The Provision Table"
 slug: strength-for-a-long-afternoon-philippians-416
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "Strength for a Long Afternoon: Philippians 4:16 | The Provision Table"
 queue_title_fixed_at: "2026-12-26"
+published_on: "2026-12-31"
+published_at: "2026-12-31T08:08:36Z"
+youtube_video_id: "oHJxmLtHsvw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:19da0a04c0fb45dd85b8a48b078e5b314eec3a0760b234461c79d9c9f4dbf385", "sha256:66b3c2f39007bc657c4cac892171c7a406a94f139f34f540bcb5088b7b01a68c", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:80b767ae497480e12dd4e2a811066fc15549375b1a604abef9752c649b742cc8", "sha256:b0fdf2ffcb5404e3a053ccdcc52fd3d73974df99a2cf2a7d71e4c90e348ffb07", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "url:36e126d68e6983dd026cff295c49c5fb7afe35e9ae4ff4ba9a60c357432b1918", "url:5f642de9a646e4eaf1c5a00c42b4fa6aa8fff64bb038011d48d656f9c899ddbb", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec", "url:b3c51626367c75d6e1739a62fc0629b36daec36f0e67ef45217b49b397ed23b0", "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 515.77
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_d93e7be98c299b6b.mp4"
+thumbnail_backdrop_id: "url:b5fee9b5af5680daff90f359176af5f9c9e095259bed2e50d4bacb8b21e4a7d8"
 ---
 
 ## Scene 1 — The Table Prepared in the Wilderness
