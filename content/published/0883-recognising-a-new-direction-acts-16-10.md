@@ -2,7 +2,7 @@
 id: 0883
 title: 'Recognising a New Direction: Acts 16:10 | The Guided Path'
 slug: recognising-a-new-direction-acts-16-10
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2026-12-31"
+published_at: "2026-12-31T19:15:21Z"
+youtube_video_id: "Yjx6355swVI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:554597878a8f699cbd16b65f7aca4634ca266afc7459d5c93780b106f0bcd734", "sha256:7e7d0b05201ec2c0fa346639457d7c9c79e263ff1c72ce31944870907cc3f703", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:c0d893b574ee8908d1a2d09d2d9554225c37510f9a891235cd0f9251a01a3934", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:28fda1c9121a2d849768dd742e3afcaf8d7c002856ea1480d2e7f29ecbf0036a", "url:73b8b9b6d5611c5f8247e5128b956c9cd47f86d8c43bb3dad06f2d1f73630bd0", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 602.43
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_623e29bb74479bf8.mp4"
+thumbnail_backdrop_id: "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd"
 ---
 
 ## Scene 1 — Bringing the Shift to the Lord
