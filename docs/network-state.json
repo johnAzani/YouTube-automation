@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:47:35Z",
+  "generated_at": "2026-12-31T23:56:23Z",
   "monitor_generated_at": "2026-12-31T23:45:56.339363+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2336,
+    "published_total": 2337,
     "published_longform": 906,
-    "published_shorts": 1430,
-    "public_total": 2334,
+    "published_shorts": 1431,
+    "public_total": 2335,
     "queued_longform": 137,
-    "queued_shorts": 10,
+    "queued_shorts": 9,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 261,
+        "published_total": 262,
         "published_longform": 102,
-        "published_shorts": 159,
+        "published_shorts": 160,
         "thumbnail_pending": 0,
-        "public_total": 260,
+        "public_total": 261,
         "queued_longform": 24,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2021",
-        "title": "Carrying the Ark at Dawn: Joshua 6:12 | The Morning Altar",
-        "format": "longform",
-        "youtube_video_id": "HjYq2UMLrsw",
-        "watch_url": "https://youtu.be/HjYq2UMLrsw",
+        "id": "SHORT-MORNINGISAIAH42V9",
+        "title": "Say This Isaiah 42:9 Prayer for Fresh Start at Sunrise | Stepping Into A New Morning #Shorts",
+        "format": "short",
+        "youtube_video_id": "VZ38Nspqiq4",
+        "watch_url": "https://www.youtube.com/shorts/VZ38Nspqiq4",
         "published_on": "2026-12-31",
-        "published_at": "2026-12-31T16:10:58Z"
+        "published_at": "2026-12-31T23:54:59Z"
       },
       "next_queued_longform": {
         "id": "1012",
@@ -125,12 +125,7 @@
         "words": 793,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-morningisaiah42v9",
-        "scripture": "Isaiah 42:9",
-        "target_window_utc": "06:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-31",
@@ -681,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MORNINGISAIAH42V9",
+      "slug": "short-morningisaiah42v9-sunrise-prayer",
+      "file": "short-morningisaiah42v9-sunrise-prayer.md",
+      "title": "Say This Isaiah 42:9 Prayer for Fresh Start at Sunrise | Stepping Into A New Morning #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T23:54:59Z",
+      "youtube_video_id": "VZ38Nspqiq4",
+      "watch_url": "https://www.youtube.com/shorts/VZ38Nspqiq4",
+      "youtu_be_url": "https://youtu.be/VZ38Nspqiq4",
+      "shorts_url": "https://www.youtube.com/shorts/VZ38Nspqiq4",
+      "studio_url": "https://studio.youtube.com/video/VZ38Nspqiq4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/VZ38Nspqiq4/hqdefault.jpg",
+      "thumb_text": "ENTERING A NEW YEAR \u00b7 A SUNRISE PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "57s",
+      "words": 606
+    },
     {
       "id": "2080",
       "slug": "rejoicing-with-your-neighbors-luke-1-58-the-family-altar",
@@ -58607,17 +58626,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morningisaiah42v9",
-        "file": "0000-short-morningisaiah42v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 42:9",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-provisionjob8v7",
