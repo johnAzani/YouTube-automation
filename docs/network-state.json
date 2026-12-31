@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:57:30Z",
+  "generated_at": "2026-12-31T07:59:22Z",
   "monitor_generated_at": "2026-12-31T06:54:18.554986+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2315,
-    "published_longform": 885,
+    "published_total": 2316,
+    "published_longform": 886,
     "published_shorts": 1430,
-    "public_total": 2313,
-    "queued_longform": 158,
+    "public_total": 2314,
+    "queued_longform": 157,
     "queued_shorts": 10,
     "automations_ok": 11,
     "automations_total": 15,
@@ -305,28 +305,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 223,
-        "published_longform": 89,
+        "published_total": 224,
+        "published_longform": 90,
         "published_shorts": 134,
-        "thumbnail_pending": 223,
-        "public_total": 223,
-        "queued_longform": 15,
+        "thumbnail_pending": 224,
+        "public_total": 224,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2076",
-        "title": "Refreshing Hearts at Home: Philemon 1:7 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "yIn6Al00duQ",
-        "watch_url": "https://youtu.be/yIn6Al00duQ",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T23:46:04Z"
-      },
-      "next_queued_longform": {
         "id": "2077",
         "title": "When Family Hearts Are Far Apart: Genesis 45:14 | The Family Altar",
-        "words": 1211,
+        "format": "longform",
+        "youtube_video_id": "KwlnE5AWXzM",
+        "watch_url": "https://youtu.be/KwlnE5AWXzM",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T07:58:05Z"
+      },
+      "next_queued_longform": {
+        "id": "2078",
+        "title": "Comfort for Frightened Brothers: Genesis 50:21 | The Family Altar",
+        "words": 843,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2077",
+      "slug": "when-family-relationships-need-reconciliation-genesis-45-14",
+      "file": "2077-when-family-relationships-need-reconciliation-genesis-45-14.md",
+      "title": "When Family Hearts Are Far Apart: Genesis 45:14 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T07:58:05Z",
+      "youtube_video_id": "KwlnE5AWXzM",
+      "watch_url": "https://youtu.be/KwlnE5AWXzM",
+      "youtu_be_url": "https://youtu.be/KwlnE5AWXzM",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/KwlnE5AWXzM/edit",
+      "thumb_url": "https://i.ytimg.com/vi/KwlnE5AWXzM/hqdefault.jpg",
+      "thumb_text": "TEARS",
+      "thumbnail_pending": true,
+      "duration_label": "8m 36s",
+      "words": 1211
+    },
     {
       "id": "2007",
       "slug": "finding-rest-for-your-weary-soul",
@@ -57309,19 +57333,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1715
-      },
-      {
-        "id": "2077",
-        "slug": "when-family-relationships-need-reconciliation-genesis-45-14",
-        "file": "2077-when-family-relationships-need-reconciliation-genesis-45-14.md",
-        "title": "When Family Hearts Are Far Apart: Genesis 45:14 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1211
       },
       {
         "id": "2078",

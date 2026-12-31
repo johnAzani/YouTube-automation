@@ -2,7 +2,7 @@
 id: '2077'
 title: "When Family Hearts Are Far Apart: Genesis 45:14 | The Family Altar"
 slug: when-family-relationships-need-reconciliation-genesis-45-14
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -76,6 +76,17 @@ originality:
   source_notes: true
 title_before: "When Family Relationships Need Reconciliation: Genesis 45:14"
 queue_title_fixed_at: "2026-12-26"
+published_on: "2026-12-31"
+published_at: "2026-12-31T07:58:05Z"
+youtube_video_id: "KwlnE5AWXzM"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:38e26816a3a278229ac03015d28e772d2f7f90a5662d775881db1ae2eb29838c", "sha256:6c9768bafb79bb9811b7eed42eae5f1a64e7b73c619ba0c744c40d3fbd0136f4", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:92597dce8c6bc7c4045fa07aed0ddec945ba80f51060be1f89de0fc53654984e", "sha256:b62ac6a05847eae28d3ed7341bb94ea6b60ced1dce0104defa5821ae0de07376", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:16e00c189a5fe6fb6c3e2b82fbb096ae1bfbca5de3354900b8f43333cf3422b3", "url:23dd900fda8694b9f585e36fffff2a89eed6919525e513ac95dac55d9fa6b74d", "url:5490a399e88e997b2497fc94497dc315e9a7d0eefe5fa9ab2f10dfec56b7346c", "url:86ab3546f3bf89dd68d332e4939790ad97ae2ea9d98d431747283756570825c5", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 515.77
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Gathering Around the Family Altar
