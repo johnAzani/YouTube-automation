@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:58:40Z",
+  "generated_at": "2026-12-31T04:35:02Z",
   "monitor_generated_at": "2026-12-31T02:10:12.385413+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2312,
-    "published_longform": 882,
+    "published_total": 2313,
+    "published_longform": 883,
     "published_shorts": 1430,
-    "public_total": 2310,
-    "queued_longform": 161,
+    "public_total": 2311,
+    "queued_longform": 160,
     "queued_shorts": 10,
     "automations_ok": 12,
     "automations_total": 15,
@@ -368,28 +368,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 227,
-        "published_longform": 90,
+        "published_total": 228,
+        "published_longform": 91,
         "published_shorts": 137,
         "thumbnail_pending": 0,
-        "public_total": 227,
-        "queued_longform": 10,
+        "public_total": 228,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2215",
-        "title": "Room for Grief: Matthew 5:4 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "s5yujWBZjU4",
-        "watch_url": "https://youtu.be/s5yujWBZjU4",
-        "published_on": "2026-12-30",
-        "published_at": "2026-12-30T20:35:19Z"
-      },
-      "next_queued_longform": {
         "id": "2216",
         "title": "Finding a Way Through When Friends Carry You: Mark 2:4",
-        "words": 1404,
+        "format": "longform",
+        "youtube_video_id": "ntYCEGi450A",
+        "watch_url": "https://youtu.be/ntYCEGi450A",
+        "published_on": "2026-12-31",
+        "published_at": "2026-12-31T04:33:36Z"
+      },
+      "next_queued_longform": {
+        "id": "2217",
+        "title": "Strength for the Long Wait: Proverbs 13:12 | The Healing Balm",
+        "words": 1313,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2216",
+      "slug": "finding-a-way-through-when-friends-carry-you-mark-2-4",
+      "file": "2216-finding-a-way-through-when-friends-carry-you-mark-2-4.md",
+      "title": "Finding a Way Through When Friends Carry You: Mark 2:4",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T04:33:36Z",
+      "youtube_video_id": "ntYCEGi450A",
+      "watch_url": "https://youtu.be/ntYCEGi450A",
+      "youtu_be_url": "https://youtu.be/ntYCEGi450A",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/ntYCEGi450A/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ntYCEGi450A/hqdefault.jpg",
+      "thumb_text": "A WAY THROUGH",
+      "thumbnail_pending": false,
+      "duration_label": "9m 32s",
+      "words": 1404
+    },
     {
       "id": "2019",
       "slug": "ready-for-the-morning-exodus-34-2",
@@ -57549,19 +57573,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1299
-      },
-      {
-        "id": "2216",
-        "slug": "finding-a-way-through-when-friends-carry-you-mark-2-4",
-        "file": "2216-finding-a-way-through-when-friends-carry-you-mark-2-4.md",
-        "title": "Finding a Way Through When Friends Carry You: Mark 2:4",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1404
       },
       {
         "id": "2217",
