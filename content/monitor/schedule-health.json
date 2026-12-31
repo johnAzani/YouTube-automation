@@ -23,13 +23,6 @@
       "workflow": "keepalive.yml"
     },
     {
-      "late_minutes": 155,
-      "name": "Scheduler supervisor",
-      "ran_at": "2026-12-31T15:22:46+00:00",
-      "slot": "2026-12-31T12:47:00+00:00",
-      "workflow": "scheduler-supervisor.yml"
-    },
-    {
       "late_minutes": 144,
       "name": "Autonomous Community Tab Automation",
       "ran_at": "2026-12-30T21:38:38+00:00",
@@ -65,8 +58,8 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-31T15:36:42.364300+00:00",
-  "last_run_at": "2026-12-31T15:35:34+00:00",
+  "generated_at": "2026-12-31T17:27:59.874814+00:00",
+  "last_run_at": "2026-12-31T17:27:01+00:00",
   "on_time": [
     {
       "late_minutes": 90,
@@ -97,6 +90,13 @@
       "workflow": "reporting-jobs.yml"
     },
     {
+      "late_minutes": 100,
+      "name": "Scheduler supervisor",
+      "ran_at": "2026-12-31T17:27:01+00:00",
+      "slot": "2026-12-31T15:47:00+00:00",
+      "workflow": "scheduler-supervisor.yml"
+    },
+    {
       "late_minutes": 110,
       "name": "Thumbnail campaign (which concept earns the click)",
       "ran_at": "2026-12-31T06:57:34+00:00",
@@ -104,6 +104,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
