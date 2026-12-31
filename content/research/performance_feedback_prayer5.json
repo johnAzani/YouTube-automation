@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T09:20:45.855026+00:00",
-  "as_of": "2026-12-30",
+  "generated_at": "2026-12-31T04:44:08.362089+00:00",
+  "as_of": "2026-12-31",
   "sufficient_data": false,
   "measured_longform_videos": 0,
   "total_longform_videos": 22,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 220,
+    "receipt_video_ids": 223,
     "matched_video_ids": 50,
     "longform_below_view_threshold": 22,
     "longform_missing_view_count": 0,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "family_household",
-      "videos": 20,
+      "videos": 19,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -26,7 +26,7 @@
     },
     {
       "theme": "general_prayer",
-      "videos": 2,
+      "videos": 3,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -38,8 +38,8 @@
     "total_shorts": 28,
     "sufficient_data": true,
     "avg_views": 99.7,
-    "median_views": 28,
-    "total_views": 2692,
+    "median_views": 29,
+    "total_views": 2693,
     "minimum_age_days": 2,
     "by_book": {
       "1 samuel": {
@@ -55,12 +55,12 @@
       "2 kings": {
         "shorts": 1,
         "avg_views": 128.0,
-        "ratio": 1.095
+        "ratio": 1.094
       },
       "2 samuel": {
         "shorts": 1,
         "avg_views": 198.0,
-        "ratio": 1.329
+        "ratio": 1.328
       },
       "2 timothy": {
         "shorts": 1,
@@ -124,8 +124,8 @@
       },
       "ruth": {
         "shorts": 3,
-        "avg_views": 13.7,
-        "ratio": 0.482
+        "avg_views": 14.0,
+        "ratio": 0.484
       }
     },
     "by_theme": {
