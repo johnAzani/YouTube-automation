@@ -42,54 +42,33 @@
       "ran_at": "2026-12-30T21:26:03+00:00",
       "slot": "2026-12-30T19:14:00+00:00",
       "workflow": "comments.yml"
-    },
-    {
-      "late_minutes": 125,
-      "name": "Tests on main (daily)",
-      "ran_at": "2026-12-30T06:57:24+00:00",
-      "slot": "2026-12-30T04:52:00+00:00",
-      "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2026-12-31T04:39:48.869883+00:00",
-  "last_run_at": "2026-12-31T04:38:48+00:00",
+  "generated_at": "2026-12-31T06:57:10.213821+00:00",
+  "last_run_at": "2026-12-31T06:56:12+00:00",
   "on_time": [
     {
-      "late_minutes": 72,
+      "late_minutes": 90,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2026-12-31T04:44:18+00:00",
+      "slot": "2026-12-31T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 29,
       "name": "Automation monitor",
-      "ran_at": "2026-12-31T04:35:23+00:00",
-      "slot": "2026-12-31T03:23:00+00:00",
+      "ran_at": "2026-12-31T06:52:36+00:00",
+      "slot": "2026-12-31T06:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 38,
-      "name": "Produce video",
-      "ran_at": "2026-12-30T23:52:13+00:00",
-      "slot": "2026-12-30T23:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
-      "late_minutes": 90,
-      "name": "YouTube reporting jobs (thumbnail impressions)",
-      "ran_at": "2026-12-30T07:17:53+00:00",
-      "slot": "2026-12-30T05:47:00+00:00",
-      "workflow": "reporting-jobs.yml"
-    },
-    {
-      "late_minutes": 48,
+      "late_minutes": 9,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-31T04:35:23+00:00",
-      "slot": "2026-12-31T03:47:00+00:00",
+      "ran_at": "2026-12-31T06:56:12+00:00",
+      "slot": "2026-12-31T06:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
-    },
-    {
-      "late_minutes": 110,
-      "name": "Thumbnail campaign (which concept earns the click)",
-      "ran_at": "2026-12-30T06:57:25+00:00",
-      "slot": "2026-12-30T05:07:00+00:00",
-      "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
