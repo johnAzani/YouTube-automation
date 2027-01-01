@@ -2,18 +2,11 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 3426,
+      "late_minutes": 4270,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-28T03:47:49+00:00",
+      "ran_at": "2026-12-28T17:51:58+00:00",
       "slot": "2026-12-25T18:41:00+00:00",
       "workflow": "metrics.yml"
-    },
-    {
-      "late_minutes": 200,
-      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "ran_at": "2026-12-31T06:57:29+00:00",
-      "slot": "2026-12-31T03:37:00+00:00",
-      "workflow": "channel-analytics.yml"
     },
     {
       "late_minutes": 178,
@@ -28,13 +21,6 @@
       "ran_at": "2026-12-30T21:38:38+00:00",
       "slot": "2026-12-30T19:14:00+00:00",
       "workflow": "community.yml"
-    },
-    {
-      "late_minutes": 143,
-      "name": "Growth autopilot",
-      "ran_at": "2026-12-31T04:37:09+00:00",
-      "slot": "2026-12-31T02:14:00+00:00",
-      "workflow": "growth-autopilot.yml"
     },
     {
       "late_minutes": 140,
@@ -58,8 +44,8 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2027-01-01T01:16:57.902794+00:00",
-  "last_run_at": "2027-01-01T01:16:08+00:00",
+  "generated_at": "2027-01-01T03:46:58.375900+00:00",
+  "last_run_at": "2027-01-01T03:45:56+00:00",
   "on_time": [
     {
       "late_minutes": 114,
@@ -69,17 +55,10 @@
       "workflow": "automation-health.yml"
     },
     {
-      "late_minutes": 90,
-      "name": "Gemini Brain Autonomous Queue Replenishment",
-      "ran_at": "2026-12-31T04:44:18+00:00",
-      "slot": "2026-12-31T03:14:00+00:00",
-      "workflow": "gemini_brain.yml"
-    },
-    {
-      "late_minutes": 53,
+      "late_minutes": 22,
       "name": "Automation monitor",
-      "ran_at": "2027-01-01T01:16:08+00:00",
-      "slot": "2027-01-01T00:23:00+00:00",
+      "ran_at": "2027-01-01T03:45:56+00:00",
+      "slot": "2027-01-01T03:23:00+00:00",
       "workflow": "monitor.yml"
     },
     {
@@ -111,6 +90,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
