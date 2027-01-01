@@ -1,0 +1,235 @@
+{
+  "key": "short-morningnehemiah9v19",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "A PILLAR FOR",
+    "THE UNKNOWN ROAD"
+  ],
+  "poster": [
+    "GUIDANCE FOR",
+    "THE PATH AHEAD",
+    "MORNING PRAYER",
+    "NEHEMIAH 9:19"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "soft morning light through window",
+    "misty forest trail sunrise",
+    "golden light on mountain path",
+    "calm horizon breaking dawn",
+    "morning dew on wilderness grass",
+    "sun rays through dense trees"
+  ],
+  "scenes": [
+    {
+      "a": "The shadow of uncertainty hangs heavy.",
+      "img": "short-morningnehemiah9v19-scene-01.jpg",
+      "kicker": "SHADOW OF UNCERTAINTY",
+      "sub": "THE UNKNOWN ROAD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You are staring at a path you never asked to walk.",
+      "img": "short-morningnehemiah9v19-scene-02.jpg",
+      "kicker": "THE PATH AHEAD",
+      "sub": "WALKING BLIND",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Nehemiah 9:19 tells us:",
+      "img": "short-morningnehemiah9v19-scene-03.jpg",
+      "kicker": "THE SCRIPTURE",
+      "sub": "NEHEMIAH 9:19",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Yet thou in thy manifold mercies forsookest them not in the wilderness: the pillar of the cloud departed not from them by day, to lead them in the way; neither the pillar of fire by night, to show them light, and the way wherein they should go.",
+      "img": "short-morningnehemiah9v19-scene-04.jpg",
+      "kicker": "HIS PRESENCE",
+      "sub": "NEVER FORSAKEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when the way forward is hidden in cloud, be the pillar that holds my steps.",
+      "img": "short-morningnehemiah9v19-scene-05.jpg",
+      "kicker": "STILL THE GUIDE",
+      "sub": "PRAYER OF TRUST",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Lead me through this day and show me the light I cannot find alone. Amen. The shadow of uncertainty hangs heavy.",
+      "img": "short-morningnehemiah9v19-scene-06.jpg",
+      "kicker": "MORNING STRENGTH",
+      "sub": "LIGHT FOR THE PATH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The shadow of uncertainty hangs heavy."
+    ],
+    [
+      3,
+      8,
+      "You are staring at a path you never asked to walk."
+    ],
+    [
+      8,
+      11,
+      "Nehemiah 9:19 tells us:"
+    ],
+    [
+      11,
+      28,
+      "Yet thou in thy manifold mercies forsookest them not in the wilderness: the pillar of the cloud departed not from them by day, to lead them in the way; neither the pillar of fire by night, to show them light, and the way wherein they should go."
+    ],
+    [
+      28,
+      35,
+      "Lord, when the way forward is hidden in cloud, be the pillar that holds my steps."
+    ],
+    [
+      35,
+      42,
+      "Lead me through this day and show me the light I cannot find alone. Amen. The shadow of uncertainty hangs heavy."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE SHADOW",
+        "OF UNCERTAINTY",
+        "HANGS HEAVY"
+      ],
+      [
+        "SHADOW",
+        "UNCERTAINTY"
+      ],
+      "NEHEMIAH 9:19"
+    ],
+    [
+      3,
+      8,
+      [
+        "A PATH",
+        "YOU NEVER ASKED",
+        "TO WALK"
+      ],
+      [
+        "PATH",
+        "WALK"
+      ],
+      "NEHEMIAH 9:19"
+    ],
+    [
+      8,
+      11,
+      [
+        "NEHEMIAH NINE",
+        "NINETEEN"
+      ],
+      [
+        "NEHEMIAH"
+      ],
+      "NEHEMIAH 9:19"
+    ],
+    [
+      11,
+      28,
+      [
+        "MERCIES",
+        "NEVER FORSAKEN",
+        "THE PILLAR"
+      ],
+      [
+        "MERCIES",
+        "PILLAR"
+      ],
+      "NEHEMIAH 9:19"
+    ],
+    [
+      28,
+      35,
+      [
+        "LORD BE",
+        "THE PILLAR",
+        "THAT HOLDS"
+      ],
+      [
+        "LORD",
+        "PILLAR"
+      ],
+      "NEHEMIAH 9:19"
+    ],
+    [
+      35,
+      42,
+      [
+        "SHOW ME",
+        "THE LIGHT",
+        "AMEN"
+      ],
+      [
+        "SHOW",
+        "LIGHT"
+      ],
+      "NEHEMIAH 9:19"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The shadow of uncertainty hangs heavy.",
+      "kind": "phrase",
+      "words": [
+        "SHADOW",
+        "UNCERTAINTY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Yet thou in thy manifold mercies forsookest them not in the wilderness: the pillar of the cloud departed not from them by day, to lead them in the way; neither the pillar of fire by night, to show them light, and the way wherein they should go.",
+      "kind": "phrase",
+      "words": [
+        "MANIFOLD",
+        "MERCIES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Nehemiah 9:19",
+  "scripture_translation": "kjv"
+}
