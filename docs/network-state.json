@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:15:39Z",
+  "generated_at": "2027-01-01T00:15:59Z",
   "monitor_generated_at": "2026-12-31T23:45:56.339363+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2343,
+    "published_total": 2344,
     "published_longform": 906,
-    "published_shorts": 1437,
-    "public_total": 2341,
+    "published_shorts": 1438,
+    "public_total": 2342,
     "queued_longform": 137,
-    "queued_shorts": 3,
+    "queued_shorts": 2,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 242,
+        "published_total": 243,
         "published_longform": 97,
-        "published_shorts": 145,
+        "published_shorts": 146,
         "thumbnail_pending": 0,
-        "public_total": 242,
+        "public_total": 243,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2206",
-        "title": "Trust Built Over Time: 2 Corinthians 8:22 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "OP-gHpyswA0",
-        "watch_url": "https://youtu.be/OP-gHpyswA0",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T15:33:31Z"
+        "id": "SHORT-MIDDAYJOSHUA1V9",
+        "title": "Say This Joshua 1:9 Prayer for Strength at Noon | Crossing Over #Shorts",
+        "format": "short",
+        "youtube_video_id": "GJLYCZ5mnQA",
+        "watch_url": "https://www.youtube.com/shorts/GJLYCZ5mnQA",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T00:13:49Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -183,12 +183,7 @@
         "words": 833,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-middayjoshua1v9",
-        "scripture": "Joshua 1:9",
-        "target_window_utc": "12:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-31",
@@ -669,6 +664,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 598
+    },
+    {
+      "id": "SHORT-MIDDAYJOSHUA1V9",
+      "slug": "short-middayjoshua1v9-midday-prayer",
+      "file": "short-middayjoshua1v9-midday-prayer.md",
+      "title": "Say This Joshua 1:9 Prayer for Strength at Noon | Crossing Over #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T00:13:49Z",
+      "youtube_video_id": "GJLYCZ5mnQA",
+      "watch_url": "https://www.youtube.com/shorts/GJLYCZ5mnQA",
+      "youtu_be_url": "https://youtu.be/GJLYCZ5mnQA",
+      "shorts_url": "https://www.youtube.com/shorts/GJLYCZ5mnQA",
+      "studio_url": "https://studio.youtube.com/video/GJLYCZ5mnQA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/GJLYCZ5mnQA/hqdefault.jpg",
+      "thumb_text": "NEW YEAR \u00b7 MIDDAY PRAYER",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 586
     },
     {
       "id": "SHORT-GARDENPSALM126V3",
@@ -58664,17 +58683,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-middayjoshua1v9",
-        "file": "0000-short-middayjoshua1v9.yml",
-        "companion_longform_id": "",
-        "scripture": "Joshua 1:9",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
       {
         "short": "short-midnightdeuteronomy28v13",
         "file": "0000-short-midnightdeuteronomy28v13.yml",
