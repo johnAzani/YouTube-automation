@@ -1,0 +1,308 @@
+{
+  "key": "short-gardenjeremiah31v7",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "A SHOUT OF",
+    "GLADNESS"
+  ],
+  "poster": [
+    "GOD HEARS THE",
+    "REMNANT OF",
+    "HIS FAITHFUL",
+    "PEOPLE TODAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty morning forest clearing",
+    "golden sunlight over calm lake",
+    "soft light on wheat field",
+    "dew on wild mountain flowers",
+    "peaceful flowing river at dawn",
+    "sunlight filtering through leaves",
+    "calm meadow in golden hour"
+  ],
+  "scenes": [
+    {
+      "a": "That stubborn doubt keeps following you.",
+      "img": "short-gardenjeremiah31v7-scene-01.jpg",
+      "kicker": "STUBBORN DOUBT",
+      "sub": "IT KEEPS FOLLOWING YOU",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It hides in the quiet corners of your mind, whispering that you are left behind.",
+      "img": "short-gardenjeremiah31v7-scene-02.jpg",
+      "kicker": "QUIET CORNERS",
+      "sub": "WHISPERING YOU ARE LEFT BEHIND",
+      "cam": "pan_right",
+      "focus": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "a": "Yet the scriptures remind us of a different truth regarding the remnant of His people.",
+      "img": "short-gardenjeremiah31v7-scene-03.jpg",
+      "kicker": "A DIFFERENT TRUTH",
+      "sub": "THE REMNANT OF HIS PEOPLE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "For thus saith the LORD; Sing with gladness for Jacob, and shout among the chief of the nations: publish ye, praise ye, and say, O LORD, save thy people, the remnant of Israel.",
+      "img": "short-gardenjeremiah31v7-scene-04.jpg",
+      "kicker": "THE WORD OF GOD",
+      "sub": "JEREMIAH 31:7",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me to sing with that same gladness today, even when the path feels uncertain.",
+      "img": "short-gardenjeremiah31v7-scene-05.jpg",
+      "kicker": "A PRAYER FOR GLADNESS",
+      "sub": "WHEN THE PATH FEELS UNCERTAIN",
+      "cam": "pan_left",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "You are the one who gathers the scattered, so I thank You for Your faithful promise.",
+      "img": "short-gardenjeremiah31v7-scene-06.jpg",
+      "kicker": "FAITHFUL PROMISE",
+      "sub": "GATHERING THE SCATTERED",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You hold the remnant in Your hand, and that stubborn doubt must yield to Your grace.",
+      "img": "short-gardenjeremiah31v7-scene-07.jpg",
+      "kicker": "YIELD TO GRACE",
+      "sub": "HE HOLDS THE REMNANT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That stubborn doubt keeps following you."
+    ],
+    [
+      3,
+      7,
+      "It hides in the quiet corners."
+    ],
+    [
+      7,
+      12,
+      "Whispering that you are left behind."
+    ],
+    [
+      12,
+      17,
+      "Yet scripture reveals a different truth."
+    ],
+    [
+      17,
+      35,
+      "For thus saith the LORD; Sing with gladness for Jacob, and shout among the chief of the nations: publish ye, praise ye, and say, O LORD, save thy people, the remnant of Israel."
+    ],
+    [
+      35,
+      45,
+      "Lord, help me sing with gladness today."
+    ],
+    [
+      45,
+      55,
+      "You gather the scattered with faithful love."
+    ],
+    [
+      55,
+      65,
+      "You hold the remnant in Your hand."
+    ],
+    [
+      65,
+      75,
+      "That stubborn doubt must yield to grace."
+    ],
+    [
+      75,
+      85,
+      "Amen, that stubborn doubt is gone."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "STUBBORN",
+        "DOUBT",
+        "FOLLOWING YOU"
+      ],
+      [
+        "STUBBORN",
+        "DOUBT"
+      ],
+      "DOUBT : 1"
+    ],
+    [
+      3,
+      7,
+      [
+        "HIDES IN THE",
+        "QUIET CORNERS"
+      ],
+      [
+        "QUIET",
+        "CORNERS"
+      ],
+      "DOUBT : 2"
+    ],
+    [
+      7,
+      12,
+      [
+        "WHISPERING THAT",
+        "YOU ARE",
+        "LEFT BEHIND"
+      ],
+      [
+        "LEFT",
+        "BEHIND"
+      ],
+      "DOUBT : 3"
+    ],
+    [
+      12,
+      17,
+      [
+        "SCRIPTURE REVEALS A",
+        "DIFFERENT TRUTH"
+      ],
+      [
+        "DIFFERENT",
+        "TRUTH"
+      ],
+      "DOUBT : 4"
+    ],
+    [
+      17,
+      35,
+      [
+        "SING WITH GLADNESS",
+        "FOR JACOB",
+        "SAVE THY PEOPLE"
+      ],
+      [
+        "SING",
+        "GLADNESS"
+      ],
+      "JEREMIAH 31 : 7"
+    ],
+    [
+      35,
+      45,
+      [
+        "HELP ME SING",
+        "WITH GLADNESS"
+      ],
+      [
+        "SING",
+        "GLADNESS"
+      ],
+      "PRAYER : 1"
+    ],
+    [
+      45,
+      55,
+      [
+        "GATHER THE",
+        "SCATTERED"
+      ],
+      [
+        "GATHER",
+        "SCATTERED"
+      ],
+      "PRAYER : 2"
+    ],
+    [
+      55,
+      65,
+      [
+        "HOLD THE",
+        "REMNANT"
+      ],
+      [
+        "HOLD",
+        "REMNANT"
+      ],
+      "PRAYER : 3"
+    ],
+    [
+      65,
+      75,
+      [
+        "DOUBT YIELDS",
+        "TO GRACE"
+      ],
+      [
+        "YIELDS",
+        "GRACE"
+      ],
+      "PRAYER : 4"
+    ],
+    [
+      75,
+      85,
+      [
+        "AMEN",
+        "STUBBORN DOUBT"
+      ],
+      [
+        "AMEN",
+        "DOUBT"
+      ],
+      "PRAYER : 5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That stubborn doubt keeps following you.",
+      "kind": "phrase",
+      "words": [
+        "STUBBORN",
+        "DOUBT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Jeremiah 31:7",
+  "scripture_translation": "kjv"
+}

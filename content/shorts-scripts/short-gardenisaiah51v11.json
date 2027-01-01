@@ -1,0 +1,249 @@
+{
+  "key": "short-gardenisaiah51v11",
+  "channel": "prayer9",
+  "psalm": null,
+  "title": [
+    "EVERLASTING JOY",
+    "A PRAYER OF REST"
+  ],
+  "poster": [
+    "THE BURDEN",
+    "YOU CANNOT",
+    "PUT DOWN",
+    "IS SEEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "misty forest morning light",
+    "sunbeams through old oak trees",
+    "golden dew on meadow grass",
+    "soft light on rolling hills",
+    "peaceful river at sunrise",
+    "calm golden hour mountain view"
+  ],
+  "scenes": [
+    {
+      "a": "The burden you cannot put down is seen.",
+      "img": "short-gardenisaiah51v11-scene-01.jpg",
+      "kicker": "HEAVY BURDEN",
+      "sub": "YOUR TROUBLED HEART",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It feels heavy against your tired hands.",
+      "img": "short-gardenisaiah51v11-scene-02.jpg",
+      "kicker": "TIRED HANDS",
+      "sub": "HOLDING ON",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Therefore the redeemed of the LORD shall return, and come with singing unto Zion; and everlasting joy shall be upon their head: they shall obtain gladness and joy; and sorrow and mourning shall flee away.",
+      "img": "short-gardenisaiah51v11-scene-03.jpg",
+      "kicker": "GOD'S PROMISE",
+      "sub": "ISAIAH 51:11",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, thank You for the truth that mourning is not the final word.",
+      "img": "short-gardenisaiah51v11-scene-04.jpg",
+      "kicker": "A HUMBLE PRAYER",
+      "sub": "TRUSTING HIS WORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Even now, as this weight lingers, I choose to hope for the joy You promise.",
+      "img": "short-gardenisaiah51v11-scene-05.jpg",
+      "kicker": "STILL WAITING",
+      "sub": "GRACE SUSTAINS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. May this heavy burden finally find rest in Your grace today.",
+      "img": "short-gardenisaiah51v11-scene-06.jpg",
+      "kicker": "REST IN HIM",
+      "sub": "THE BURDEN IS SEEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The burden you cannot put down is seen."
+    ],
+    [
+      3,
+      7,
+      "It feels heavy against your tired hands."
+    ],
+    [
+      7,
+      23,
+      "Therefore the redeemed of the LORD shall return, and come with singing unto Zion; and everlasting joy shall be upon their head: they shall obtain gladness and joy; and sorrow and mourning shall flee away."
+    ],
+    [
+      23,
+      30,
+      "Father, thank You for the truth that mourning is not the final word."
+    ],
+    [
+      30,
+      38,
+      "Even now, as this weight lingers, I choose to hope for the joy You promise."
+    ],
+    [
+      38,
+      45,
+      "Amen. May this heavy burden finally find rest in Your grace today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE BURDEN",
+        "YOU CANNOT",
+        "PUT DOWN",
+        "IS SEEN"
+      ],
+      [
+        "BURDEN",
+        "SEEN"
+      ],
+      "ISAIAH 51:11"
+    ],
+    [
+      3,
+      7,
+      [
+        "HEAVY AGAINST",
+        "YOUR TIRED",
+        "HANDS"
+      ],
+      [
+        "HEAVY",
+        "HANDS"
+      ],
+      "ISAIAH 51:11"
+    ],
+    [
+      7,
+      23,
+      [
+        "THE REDEEMED",
+        "OF THE LORD",
+        "EVERLASTING JOY",
+        "SORROW SHALL FLEE"
+      ],
+      [
+        "EVERLASTING",
+        "JOY"
+      ],
+      "ISAIAH 51:11"
+    ],
+    [
+      23,
+      30,
+      [
+        "MOURNING IS NOT",
+        "THE FINAL",
+        "WORD"
+      ],
+      [
+        "FINAL",
+        "WORD"
+      ],
+      "ISAIAH 51:11"
+    ],
+    [
+      30,
+      38,
+      [
+        "I CHOOSE TO",
+        "HOPE FOR",
+        "THE JOY"
+      ],
+      [
+        "HOPE",
+        "JOY"
+      ],
+      "ISAIAH 51:11"
+    ],
+    [
+      38,
+      45,
+      [
+        "BURDEN FINDS",
+        "REST IN",
+        "HIS GRACE"
+      ],
+      [
+        "REST",
+        "GRACE"
+      ],
+      "ISAIAH 51:11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The burden you cannot put down is seen.",
+      "kind": "phrase",
+      "words": [
+        "BURDEN",
+        "SEEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Therefore the redeemed of the LORD shall return, and come with singing unto Zion; and everlasting joy shall be upon their head: they shall obtain gladness and joy; and sorrow and mourning shall flee away.",
+      "kind": "phrase",
+      "words": [
+        "EVERLASTING",
+        "JOY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. May this heavy burden finally find rest in Your grace today.",
+      "kind": "phrase",
+      "words": [
+        "BURDEN",
+        "REST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Isaiah 51:11",
+  "scripture_translation": "kjv"
+}
