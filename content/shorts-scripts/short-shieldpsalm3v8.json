@@ -1,0 +1,337 @@
+{
+  "key": "short-shieldpsalm3v8",
+  "channel": "prayer8",
+  "psalm": 3,
+  "title": [
+    "PSALM 3:8 PRAYER",
+    "SALVATION IS HIS"
+  ],
+  "poster": [
+    "PSALM 3:8 PRAYER",
+    "PSALM 3:8",
+    "SALVATION BELONGETH TO",
+    "A SHORT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "starry night sky over calm hills",
+    "moonlight on still water at night",
+    "quiet city lights blurred at night",
+    "night sky with soft clouds and stars",
+    "lamp light in a dark quiet room",
+    "silhouette of trees against a deep blue night",
+    "calm sea under moonlight at night"
+  ],
+  "scenes": [
+    {
+      "a": "Salvation belongeth unto the Lord alone",
+      "img": "short-shieldpsalm3v8-scene-01.jpg",
+      "kicker": "DIVINE PROTECTION",
+      "sub": "SALVATION BELONGETH UNTO THE LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "The Covenant Shield reads: Salvation belongeth unto the LORD: thy blessing is upon thy people.",
+      "img": "short-shieldpsalm3v8-scene-02.jpg",
+      "kicker": "PSALM 3:8",
+      "sub": "SALVATION BELONGETH UNTO THE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, David rested on this sentence while a crowd of enemies multiplied around him in trouble.",
+      "img": "short-shieldpsalm3v8-scene-03.jpg",
+      "kicker": "MULTIPLIED",
+      "sub": "LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Salvation belongeth unto You, not to our cleverness, our numbers, or our strength.",
+      "img": "short-shieldpsalm3v8-scene-04.jpg",
+      "kicker": "CLEVERNESS",
+      "sub": "SALVATION BELONGETH UNTO YOU",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let Your blessing rest upon Your people in every place wherever danger gathers tonight.",
+      "img": "short-shieldpsalm3v8-scene-05.jpg",
+      "kicker": "BLESSING",
+      "sub": "LET YOUR BLESSING REST UPON YOUR",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Quiet our hearts under one sure word when threats grow loud all around us tonight.",
+      "img": "short-shieldpsalm3v8-scene-06.jpg",
+      "kicker": "THREATS",
+      "sub": "QUIET OUR HEARTS UNDER ONE SURE",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Salvation is Yours alone, Lord, and Your blessing is upon Your people.",
+      "img": "short-shieldpsalm3v8-scene-07.jpg",
+      "kicker": "SALVATION",
+      "sub": "AMEN. SALVATION IS YOURS ALONE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Salvation belongeth unto the Lord alone"
+    ],
+    [
+      3,
+      9,
+      "The Covenant Shield reads: Salvation belongeth unto the LORD: thy blessing is upon thy people."
+    ],
+    [
+      9,
+      15,
+      "Lord, David rested on this sentence while a crowd of enemies multiplied around him in trouble."
+    ],
+    [
+      15,
+      20,
+      "Salvation belongeth unto You, not to our cleverness, our numbers, or our strength."
+    ],
+    [
+      20,
+      25,
+      "Let Your blessing rest upon Your people in every place wherever danger gathers tonight."
+    ],
+    [
+      25,
+      31,
+      "Quiet our hearts under one sure word when threats grow loud all around us tonight."
+    ],
+    [
+      31,
+      36,
+      "Amen. Salvation is Yours alone, Lord, and Your blessing is upon Your people."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "SALVATION BELONGETH",
+        "UNTO THE LORD ALONE"
+      ],
+      [
+        "SALVATION",
+        "BELONGETH",
+        "ALONE"
+      ],
+      "PSALM 3:8"
+    ],
+    [
+      3,
+      9,
+      [
+        "THE COVENANT SHIELD",
+        "READS SALVATION",
+        "BELONGETH UNTO THE",
+        "LORD THY BLESSING IS"
+      ],
+      [
+        "SALVATION",
+        "BELONGETH",
+        "COVENANT"
+      ],
+      "PSALM 3:8"
+    ],
+    [
+      9,
+      15,
+      [
+        "LORD DAVID RESTED ON",
+        "THIS SENTENCE WHILE A",
+        "CROWD OF ENEMIES",
+        "MULTIPLIED AROUND HIM"
+      ],
+      [
+        "MULTIPLIED",
+        "SENTENCE",
+        "ENEMIES"
+      ],
+      "PSALM 3:8"
+    ],
+    [
+      15,
+      20,
+      [
+        "SALVATION BELONGETH",
+        "UNTO YOU NOT TO OUR",
+        "CLEVERNESS OUR NUMBERS",
+        "OR OUR STRENGTH"
+      ],
+      [
+        "CLEVERNESS",
+        "BELONGETH",
+        "SALVATION"
+      ],
+      "PSALM 3:8"
+    ],
+    [
+      20,
+      25,
+      [
+        "LET YOUR BLESSING REST",
+        "UPON YOUR PEOPLE IN",
+        "EVERY PLACE WHEREVER",
+        "DANGER GATHERS TONIGHT"
+      ],
+      [
+        "WHEREVER",
+        "BLESSING",
+        "TONIGHT"
+      ],
+      "PSALM 3:8"
+    ],
+    [
+      25,
+      31,
+      [
+        "QUIET OUR HEARTS UNDER",
+        "ONE SURE WORD WHEN",
+        "THREATS GROW LOUD ALL",
+        "AROUND US TONIGHT"
+      ],
+      [
+        "TONIGHT",
+        "THREATS",
+        "AROUND"
+      ],
+      "PSALM 3:8"
+    ],
+    [
+      31,
+      36,
+      [
+        "AMEN SALVATION IS",
+        "YOURS ALONE LORD AND",
+        "YOUR BLESSING IS UPON",
+        "YOUR PEOPLE"
+      ],
+      [
+        "SALVATION",
+        "BLESSING",
+        "PEOPLE"
+      ],
+      "PSALM 3:8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Salvation belongeth unto the Lord alone",
+      "kind": "phrase",
+      "words": [
+        "SALVATION",
+        "BELONGETH",
+        "ALONE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The Covenant Shield reads: Salvation belongeth unto the LORD: thy blessing is upon thy people.",
+      "kind": "phrase",
+      "words": [
+        "SALVATION",
+        "BELONGETH",
+        "COVENANT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, David rested on this sentence while a crowd of enemies multiplied around him in trouble.",
+      "kind": "phrase",
+      "words": [
+        "MULTIPLIED",
+        "SENTENCE",
+        "ENEMIES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Salvation belongeth unto You, not to our cleverness, our numbers, or our strength.",
+      "kind": "phrase",
+      "words": [
+        "CLEVERNESS",
+        "BELONGETH",
+        "SALVATION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let Your blessing rest upon Your people in every place wherever danger gathers tonight.",
+      "kind": "phrase",
+      "words": [
+        "WHEREVER",
+        "BLESSING",
+        "TONIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Quiet our hearts under one sure word when threats grow loud all around us tonight.",
+      "kind": "phrase",
+      "words": [
+        "TONIGHT",
+        "THREATS",
+        "AROUND"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Salvation is Yours alone, Lord, and Your blessing is upon Your people.",
+      "kind": "phrase",
+      "words": [
+        "SALVATION",
+        "BLESSING",
+        "PEOPLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 3:8",
+  "authored_by": "editorial"
+}

@@ -1,0 +1,329 @@
+{
+  "key": "short-gardenpsalm75v1",
+  "channel": "prayer9",
+  "psalm": 75,
+  "title": [
+    "PSALM 75:1 PRAYER",
+    "WE GIVE THANKS"
+  ],
+  "poster": [
+    "PSALM 75:1 PRAYER",
+    "PSALM 75:1",
+    "UNTO THEE DO WE GIVE",
+    "A SHORT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "bright midday sun over open field calm",
+    "sunlit path through green trees midday",
+    "clear blue sky above quiet hillside",
+    "afternoon light on still water peaceful",
+    "warm sunlight across an open meadow",
+    "shade of a large tree at noon quiet",
+    "distant mountains under a bright sky"
+  ],
+  "scenes": [
+    {
+      "a": "Unto Thee do we give thanks",
+      "img": "short-gardenpsalm75v1-scene-01.jpg",
+      "kicker": "THANKSGIVING",
+      "sub": "UNTO THEE DO WE GIVE THANKS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "The Praise Garden reads: Unto thee, O God, do we give thanks, unto thee do we give thanks: for that thy name is near thy wondrous works declare.",
+      "img": "short-gardenpsalm75v1-scene-02.jpg",
+      "kicker": "PSALM 75:1",
+      "sub": "UNTO THEE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, unto Thee do we give thanks, again and again, because again and again You work.",
+      "img": "short-gardenpsalm75v1-scene-03.jpg",
+      "kicker": "BECAUSE",
+      "sub": "LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Your name is near to those who notice Your wondrous works among them.",
+      "img": "short-gardenpsalm75v1-scene-04.jpg",
+      "kicker": "WONDROUS",
+      "sub": "YOUR NAME IS NEAR TO THOSE WHO",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Declare Your wonders through ordinary mercies we might otherwise pass by.",
+      "img": "short-gardenpsalm75v1-scene-05.jpg",
+      "kicker": "OTHERWISE",
+      "sub": "DECLARE YOUR WONDERS THROUGH",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let this garden answer Your nearness with thanks that is awake, not automatic.",
+      "img": "short-gardenpsalm75v1-scene-06.jpg",
+      "kicker": "AUTOMATIC",
+      "sub": "LET THIS GARDEN ANSWER YOUR",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Unto Thee, O God, we give thanks for works declared around us.",
+      "img": "short-gardenpsalm75v1-scene-07.jpg",
+      "kicker": "DECLARED",
+      "sub": "AMEN. UNTO THEE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Unto Thee do we give thanks"
+    ],
+    [
+      3,
+      12,
+      "The Praise Garden reads: Unto thee, O God, do we give thanks, unto thee do we give thanks: for that thy name is near thy wondrous works declare."
+    ],
+    [
+      12,
+      18,
+      "Lord, unto Thee do we give thanks, again and again, because again and again You work."
+    ],
+    [
+      18,
+      23,
+      "Your name is near to those who notice Your wondrous works among them."
+    ],
+    [
+      23,
+      28,
+      "Declare Your wonders through ordinary mercies we might otherwise pass by."
+    ],
+    [
+      28,
+      33,
+      "Let this garden answer Your nearness with thanks that is awake, not automatic."
+    ],
+    [
+      33,
+      38,
+      "Amen. Unto Thee, O God, we give thanks for works declared around us."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "UNTO THEE DO WE GIVE",
+        "THANKS"
+      ],
+      [
+        "THANKS"
+      ],
+      "PSALM 75:1"
+    ],
+    [
+      3,
+      12,
+      [
+        "THE PRAISE GARDEN",
+        "READS UNTO THEE O GOD",
+        "DO WE GIVE THANKS UNTO",
+        "THEE DO WE GIVE THANKS"
+      ],
+      [
+        "PRAISE"
+      ],
+      "PSALM 75:1"
+    ],
+    [
+      12,
+      18,
+      [
+        "LORD UNTO THEE DO WE",
+        "GIVE THANKS AGAIN AND",
+        "AGAIN BECAUSE AGAIN",
+        "AND AGAIN YOU WORK"
+      ],
+      [
+        "BECAUSE",
+        "THANKS",
+        "AGAIN"
+      ],
+      "PSALM 75:1"
+    ],
+    [
+      18,
+      23,
+      [
+        "YOUR NAME IS NEAR TO",
+        "THOSE WHO NOTICE YOUR",
+        "WONDROUS WORKS AMONG",
+        "THEM"
+      ],
+      [
+        "WONDROUS",
+        "NOTICE",
+        "WORKS"
+      ],
+      "PSALM 75:1"
+    ],
+    [
+      23,
+      28,
+      [
+        "DECLARE YOUR WONDERS",
+        "THROUGH ORDINARY",
+        "MERCIES WE MIGHT",
+        "OTHERWISE PASS BY"
+      ],
+      [
+        "OTHERWISE",
+        "ORDINARY",
+        "THROUGH"
+      ],
+      "PSALM 75:1"
+    ],
+    [
+      28,
+      33,
+      [
+        "LET THIS GARDEN ANSWER",
+        "YOUR NEARNESS WITH",
+        "THANKS THAT IS AWAKE",
+        "NOT AUTOMATIC"
+      ],
+      [
+        "AUTOMATIC",
+        "NEARNESS",
+        "THANKS"
+      ],
+      "PSALM 75:1"
+    ],
+    [
+      33,
+      38,
+      [
+        "AMEN UNTO THEE O GOD",
+        "WE GIVE THANKS FOR",
+        "WORKS DECLARED AROUND",
+        "US"
+      ],
+      [
+        "DECLARED",
+        "AROUND",
+        "THANKS"
+      ],
+      "PSALM 75:1"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Unto Thee do we give thanks",
+      "kind": "phrase",
+      "words": [
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The Praise Garden reads: Unto thee, O God, do we give thanks, unto thee do we give thanks: for that thy name is near thy wondrous works declare.",
+      "kind": "phrase",
+      "words": [
+        "PRAISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, unto Thee do we give thanks, again and again, because again and again You work.",
+      "kind": "phrase",
+      "words": [
+        "BECAUSE",
+        "THANKS",
+        "AGAIN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your name is near to those who notice Your wondrous works among them.",
+      "kind": "phrase",
+      "words": [
+        "WONDROUS",
+        "NOTICE",
+        "WORKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Declare Your wonders through ordinary mercies we might otherwise pass by.",
+      "kind": "phrase",
+      "words": [
+        "OTHERWISE",
+        "ORDINARY",
+        "THROUGH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let this garden answer Your nearness with thanks that is awake, not automatic.",
+      "kind": "phrase",
+      "words": [
+        "AUTOMATIC",
+        "NEARNESS",
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Unto Thee, O God, we give thanks for works declared around us.",
+      "kind": "phrase",
+      "words": [
+        "DECLARED",
+        "AROUND",
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 75:1",
+  "authored_by": "editorial"
+}

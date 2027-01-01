@@ -1,0 +1,333 @@
+{
+  "key": "short-gardenpsalm136v2",
+  "channel": "prayer9",
+  "psalm": 136,
+  "title": [
+    "PSALM 136:2 PRAYER",
+    "GIVE THANKS TO GOD"
+  ],
+  "poster": [
+    "PSALM 136:2 PRAYER",
+    "PSALM 136:2",
+    "GIVE THANKS MERCY",
+    "A SHORT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "bright midday sun over open field calm",
+    "sunlit path through green trees midday",
+    "clear blue sky above quiet hillside",
+    "afternoon light on still water peaceful",
+    "warm sunlight across an open meadow",
+    "shade of a large tree at noon quiet",
+    "distant mountains under a bright sky"
+  ],
+  "scenes": [
+    {
+      "a": "Give thanks to the God of gods",
+      "img": "short-gardenpsalm136v2-scene-01.jpg",
+      "kicker": "THANKSGIVING",
+      "sub": "GIVE THANKS TO THE GOD OF GODS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "The Praise Garden reads: O give thanks unto the God of gods: for his mercy endureth for ever.",
+      "img": "short-gardenpsalm136v2-scene-02.jpg",
+      "kicker": "PSALM 136:2",
+      "sub": "O GIVE THANKS UNTO THE GOD OF",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, we give thanks unto You, God of gods, with gardens and voices together.",
+      "img": "short-gardenpsalm136v2-scene-03.jpg",
+      "kicker": "TOGETHER",
+      "sub": "LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Your mercy endures for ever, longer than grudges, droughts, and dark seasons.",
+      "img": "short-gardenpsalm136v2-scene-04.jpg",
+      "kicker": "DROUGHTS",
+      "sub": "YOUR MERCY ENDURES FOR EVER",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let thanks be more than a word we say when the harvest comes in.",
+      "img": "short-gardenpsalm136v2-scene-05.jpg",
+      "kicker": "HARVEST",
+      "sub": "LET THANKS BE MORE THAN A WORD WE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Keep our praise rooted in Your mercy, which outlasts every change around us.",
+      "img": "short-gardenpsalm136v2-scene-06.jpg",
+      "kicker": "OUTLASTS",
+      "sub": "KEEP OUR PRAISE ROOTED IN YOUR",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. We give thanks unto the God of gods, for His mercy endureth for ever.",
+      "img": "short-gardenpsalm136v2-scene-07.jpg",
+      "kicker": "ENDURETH",
+      "sub": "AMEN. WE GIVE THANKS UNTO THE GOD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Give thanks to the God of gods"
+    ],
+    [
+      3,
+      10,
+      "The Praise Garden reads: O give thanks unto the God of gods: for his mercy endureth for ever."
+    ],
+    [
+      10,
+      15,
+      "Lord, we give thanks unto You, God of gods, with gardens and voices together."
+    ],
+    [
+      15,
+      20,
+      "Your mercy endures for ever, longer than grudges, droughts, and dark seasons."
+    ],
+    [
+      20,
+      25,
+      "Let thanks be more than a word we say when the harvest comes in."
+    ],
+    [
+      25,
+      30,
+      "Keep our praise rooted in Your mercy, which outlasts every change around us."
+    ],
+    [
+      30,
+      36,
+      "Amen. We give thanks unto the God of gods, for His mercy endureth for ever."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "GIVE THANKS TO THE GOD",
+        "OF GODS"
+      ],
+      [
+        "THANKS"
+      ],
+      "PSALM 136:2"
+    ],
+    [
+      3,
+      10,
+      [
+        "THE PRAISE GARDEN",
+        "READS O GIVE THANKS",
+        "UNTO THE GOD OF GODS",
+        "FOR HIS MERCY ENDURETH"
+      ],
+      [
+        "ENDURETH",
+        "PRAISE",
+        "THANKS"
+      ],
+      "PSALM 136:2"
+    ],
+    [
+      10,
+      15,
+      [
+        "LORD WE GIVE THANKS",
+        "UNTO YOU GOD OF GODS",
+        "WITH GARDENS AND",
+        "VOICES TOGETHER"
+      ],
+      [
+        "TOGETHER",
+        "GARDENS",
+        "VOICES"
+      ],
+      "PSALM 136:2"
+    ],
+    [
+      15,
+      20,
+      [
+        "YOUR MERCY ENDURES FOR",
+        "EVER LONGER THAN",
+        "GRUDGES DROUGHTS AND",
+        "DARK SEASONS"
+      ],
+      [
+        "DROUGHTS",
+        "SEASONS",
+        "GRUDGES"
+      ],
+      "PSALM 136:2"
+    ],
+    [
+      20,
+      25,
+      [
+        "LET THANKS BE MORE",
+        "THAN A WORD WE SAY",
+        "WHEN THE HARVEST COMES",
+        "IN"
+      ],
+      [
+        "HARVEST",
+        "THANKS",
+        "COMES"
+      ],
+      "PSALM 136:2"
+    ],
+    [
+      25,
+      30,
+      [
+        "KEEP OUR PRAISE ROOTED",
+        "IN YOUR MERCY WHICH",
+        "OUTLASTS EVERY CHANGE",
+        "AROUND US"
+      ],
+      [
+        "OUTLASTS",
+        "PRAISE",
+        "AROUND"
+      ],
+      "PSALM 136:2"
+    ],
+    [
+      30,
+      36,
+      [
+        "AMEN WE GIVE THANKS",
+        "UNTO THE GOD OF GODS",
+        "FOR HIS MERCY ENDURETH",
+        "FOR EVER"
+      ],
+      [
+        "ENDURETH",
+        "THANKS",
+        "MERCY"
+      ],
+      "PSALM 136:2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Give thanks to the God of gods",
+      "kind": "phrase",
+      "words": [
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The Praise Garden reads: O give thanks unto the God of gods: for his mercy endureth for ever.",
+      "kind": "phrase",
+      "words": [
+        "ENDURETH",
+        "PRAISE",
+        "THANKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we give thanks unto You, God of gods, with gardens and voices together.",
+      "kind": "phrase",
+      "words": [
+        "TOGETHER",
+        "GARDENS",
+        "VOICES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your mercy endures for ever, longer than grudges, droughts, and dark seasons.",
+      "kind": "phrase",
+      "words": [
+        "DROUGHTS",
+        "SEASONS",
+        "GRUDGES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let thanks be more than a word we say when the harvest comes in.",
+      "kind": "phrase",
+      "words": [
+        "HARVEST",
+        "THANKS",
+        "COMES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Keep our praise rooted in Your mercy, which outlasts every change around us.",
+      "kind": "phrase",
+      "words": [
+        "OUTLASTS",
+        "PRAISE",
+        "AROUND"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. We give thanks unto the God of gods, for His mercy endureth for ever.",
+      "kind": "phrase",
+      "words": [
+        "ENDURETH",
+        "THANKS",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 136:2",
+  "authored_by": "editorial"
+}
