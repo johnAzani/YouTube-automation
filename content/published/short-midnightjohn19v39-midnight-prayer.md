@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["MIDNIGHT WATCH", "JOHN 19:39", "QUIET VIGIL", "STAND IN PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_d29efcef9b84c120.mp4"
 thumbnail_backdrop_id: "url:7a04b27fbb1eaaf6dd1c6cd1519518cabf3803e5b693987a340792e9eec3ac5f"
+thumbnail_retry_after: "2027-01-08T09:46:54Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That hidden cost weighs heavily tonight. You arrive with questions that have no easy answers. Scripture tells us of a quiet arrival in the shadows. And there came also Nicodemus, which at the first came to Jesus by night, and brought a mixture of myrrh and aloes, about an hundred pound weight. Lord, we bring our quiet offerings to you in this dark hour. Grant us the courage to stand when the room is cold. Hold every hidden sorrow in your steady hands until morning. Amen. That hidden cost weighs heavily tonight.

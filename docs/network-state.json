@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T09:26:50Z",
-  "monitor_generated_at": "2027-01-01T09:25:09.825800+00:00",
+  "generated_at": "2027-01-01T09:48:58Z",
+  "monitor_generated_at": "2027-01-01T09:47:19.264916+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
     "paid_tiers": 0,
@@ -62,11 +62,11 @@
         "available": true,
         "as_of": "2027-01-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 24,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 19,
+            "videos": 20,
             "top_scripture": ""
           },
           {
@@ -125,11 +125,11 @@
         "available": true,
         "as_of": "2027-01-01",
         "measured_longform_videos": 2,
-        "total_longform_videos": 22,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 17,
+            "videos": 18,
             "top_scripture": "Psalm 141"
           },
           {
@@ -192,17 +192,17 @@
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 16,
-            "top_scripture": ""
-          },
-          {
-            "theme": "stillness_refuge",
-            "videos": 2,
+            "videos": 17,
             "top_scripture": ""
           },
           {
             "theme": "anxiety_peace",
             "videos": 2,
+            "top_scripture": ""
+          },
+          {
+            "theme": "trust_surrender",
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -255,12 +255,12 @@
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 18,
+            "videos": 19,
             "top_scripture": ""
           },
           {
             "theme": "general_prayer",
-            "videos": 5,
+            "videos": 4,
             "top_scripture": ""
           },
           {
@@ -314,11 +314,11 @@
         "available": true,
         "as_of": "2027-01-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 24,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 21,
+            "videos": 22,
             "top_scripture": ""
           },
           {
@@ -372,11 +372,11 @@
         "available": true,
         "as_of": "2027-01-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 23,
+        "total_longform_videos": 24,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 20,
+            "videos": 21,
             "top_scripture": ""
           },
           {
@@ -5483,7 +5483,7 @@
       "id": "1138",
       "slug": "hope-for-your-heaviest-midnight-hours",
       "file": "1138-hope-for-your-heaviest-midnight-hours.md",
-      "title": "Hope for Your Heaviest Midnight Hours: Psalm 6:6 | The Midnight Watch",
+      "title": "When Tears Fill Your Night: Psalm 6:6 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -5603,7 +5603,7 @@
       "id": "1114",
       "slug": "when-your-soul-needs-worship-job-38-7",
       "file": "1114-when-your-soul-needs-worship-job-38-7.md",
-      "title": "When Your Soul Needs Worship: Job 38:7 | The Morning Altar",
+      "title": "Entering Morning Worship: Job 38:7 | The Morning Altar",
       "channel": "prayer2",
       "channel_name": "The Morning Altar",
       "channel_handle": "@TheMorningAltarDaily",
@@ -6203,7 +6203,7 @@
       "id": "1019",
       "slug": "staying-awake-in-the-early-hours-mark-13-35",
       "file": "1019-staying-awake-in-the-early-hours-mark-13-35.md",
-      "title": "Staying Awake in the Early Hours: Mark 13:35 | The Morning Altar",
+      "title": "Awakening Early to God: Mark 13:35 | The Morning Altar",
       "channel": "prayer2",
       "channel_name": "The Morning Altar",
       "channel_handle": "@TheMorningAltarDaily",
@@ -58838,7 +58838,7 @@
       "name": "automation-health",
       "verdict": "SELF-REPORT",
       "severity": "info",
-      "detail": "this is the check itself; its previous run ended failure 5.7h ago, which is its own verdict and not independent evidence",
+      "detail": "this is the check itself; its previous run ended failure 6.0h ago, which is its own verdict and not independent evidence",
       "last_conclusion": "failure",
       "last_run": "2027-01-01T03:45:56+00:00",
       "last_success": "2026-12-29T11:39:50+00:00",
@@ -58852,7 +58852,7 @@
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 2.6h ago",
+      "detail": "last success 3.0h ago",
       "last_conclusion": "success",
       "last_run": "2027-01-01T06:48:21+00:00",
       "last_success": "2027-01-01T06:48:21+00:00",
@@ -58866,7 +58866,7 @@
       "name": "Autonomous Comment Replies",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 0.5h ago",
+      "detail": "last success 0.9h ago",
       "last_conclusion": "success",
       "last_run": "2027-01-01T08:54:39+00:00",
       "last_success": "2027-01-01T08:54:39+00:00",
@@ -58880,7 +58880,7 @@
       "name": "Autonomous Community Tab Automation",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 33.0h ago",
+      "detail": "last success 33.3h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-31T00:28:16+00:00",
       "last_success": "2026-12-31T00:28:16+00:00",
@@ -58896,7 +58896,7 @@
       "severity": "warning",
       "detail": "4 of its last 5 runs failed",
       "last_conclusion": "",
-      "last_run": "2027-01-01T07:21:19+00:00",
+      "last_run": "2027-01-01T09:27:51+00:00",
       "last_success": "",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -58908,9 +58908,9 @@
       "name": "Growth autopilot",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 5.6h ago",
-      "last_conclusion": "success",
-      "last_run": "2027-01-01T03:47:06+00:00",
+      "detail": "last success 6.0h ago",
+      "last_conclusion": "",
+      "last_run": "2027-01-01T09:40:48+00:00",
       "last_success": "2027-01-01T03:47:06+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -58922,7 +58922,7 @@
       "name": "Growth score (where the watch hours come from)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 1.0h ago",
+      "detail": "last success 1.4h ago",
       "last_conclusion": "success",
       "last_run": "2027-01-01T08:23:31+00:00",
       "last_success": "2027-01-01T08:23:31+00:00",
@@ -58936,7 +58936,7 @@
       "name": "Keepalive",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 93.5h ago",
+      "detail": "last success 93.9h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-28T11:53:28+00:00",
       "last_success": "2026-12-28T11:53:28+00:00",
@@ -58950,7 +58950,7 @@
       "name": "Weekly metrics snapshot",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 5.7h ago",
+      "detail": "last success 6.0h ago",
       "last_conclusion": "success",
       "last_run": "2027-01-01T03:45:56+00:00",
       "last_success": "2027-01-01T03:45:56+00:00",
@@ -58966,7 +58966,7 @@
       "severity": "info",
       "detail": "its red runs are the verdicts below, not failures of it",
       "last_conclusion": "",
-      "last_run": "2027-01-01T09:23:43+00:00",
+      "last_run": "2027-01-01T09:45:58+00:00",
       "last_success": "",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -58978,7 +58978,7 @@
       "name": "Produce video",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 2.6h ago",
+      "detail": "last success 3.0h ago",
       "last_conclusion": "",
       "last_run": "2027-01-01T08:54:37+00:00",
       "last_success": "2027-01-01T06:48:36+00:00",
@@ -58992,7 +58992,7 @@
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 2.1h ago",
+      "detail": "last success 2.4h ago",
       "last_conclusion": "success",
       "last_run": "2027-01-01T07:21:22+00:00",
       "last_success": "2027-01-01T07:21:22+00:00",
@@ -59008,8 +59008,8 @@
       "severity": "ok",
       "detail": "last success 0.0h ago",
       "last_conclusion": "success",
-      "last_run": "2027-01-01T09:23:43+00:00",
-      "last_success": "2027-01-01T09:23:43+00:00",
+      "last_run": "2027-01-01T09:45:58+00:00",
+      "last_success": "2027-01-01T09:45:58+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -59020,7 +59020,7 @@
       "name": "Tests on main (daily)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 0.0h ago",
+      "detail": "last success 0.4h ago",
       "last_conclusion": "",
       "last_run": "2027-01-01T09:24:47+00:00",
       "last_success": "",
@@ -59034,7 +59034,7 @@
       "name": "Thumbnail campaign (which concept earns the click)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 2.6h ago",
+      "detail": "last success 3.0h ago",
       "last_conclusion": "success",
       "last_run": "2027-01-01T06:48:25+00:00",
       "last_success": "2027-01-01T06:48:25+00:00",

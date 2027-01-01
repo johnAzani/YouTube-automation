@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["JOHN 3:2 PRAYER", "JOHN 3:2", "STILL AWAKE WITH QUESTIONS?", "A SHORT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_c7c86bca293071a2.mp4"
 thumbnail_backdrop_id: "url:fd4a2adf33aa539622fc6f41580ca28d56cb339bab4d58a3463bb88482548745"
+thumbnail_retry_after: "2027-01-08T09:46:55Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Still awake with questions? The Midnight Watch reads: The same came to Jesus by night, and said unto him, Rabbi, we know that thou art a teacher come from God: for no man can do these miracles that thou doest, except God be with him. Lord Jesus, Nicodemus brought You what he knew and what he could not understand. Here in the dark I am still arranging my thoughts into respectable sentences. Give me the courage to speak plainly about the part that troubles me. When I open this story again, help me listen closely to Your answer. Tonight I bring You my unfinished question and my willing heart. Amen.
