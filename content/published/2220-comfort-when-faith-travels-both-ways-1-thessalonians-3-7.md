@@ -2,7 +2,7 @@
 id: '2220'
 title: 'Comfort When Faith Travels Both Ways: 1 Thessalonians 3:7'
 slug: comfort-when-faith-travels-both-ways-1-thessalonians-3-7
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T22:16:51Z"
+youtube_video_id: "phK6pRJ_diU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3a28f44919a8ec23ac5607b2cddad77d6c58a7c24a75df5182133aacd0e80061", "sha256:3a71d6e5d7afed77e6f0e0951b3b82a28be57baa9f4d109519c54234f38c6d26", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:9a4f5f7a14b31e57ef2a595abd1d80a02968b16a04daddad27604f2a7240173e", "sha256:bd448b0ccc49f5a18d3e92ab064eddacdbd1ef001a2a143456faeb26a2ea31f1", "url:06a3467403bfb907fe731f2b0cadfefe54d714ccf1bd025c92da9ab1048fd859", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:ada02da7c7baf288e2a774154a4754a569291dc744d08638a8c6ada0910db49e", "url:e93c520c42c60ac82948f670df573ad8782a3c9f920695362bb51d96ffaec1c3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 516.69
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_7d53ba38966d9805.mp4"
+thumbnail_backdrop_id: "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4"
 ---
 
 ## Scene 1 — The Weight of Shared Affliction

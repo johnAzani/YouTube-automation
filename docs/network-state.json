@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:48:31Z",
+  "generated_at": "2027-01-01T22:18:17Z",
   "monitor_generated_at": "2027-01-01T18:40:00.237369+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2378,
-    "published_longform": 920,
-    "published_shorts": 1458,
-    "public_total": 2376,
-    "queued_longform": 124,
-    "queued_shorts": 84,
+    "published_total": 2380,
+    "published_longform": 921,
+    "published_shorts": 1459,
+    "public_total": 2378,
+    "queued_longform": 123,
+    "queued_shorts": 83,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -368,33 +368,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 233,
-        "published_longform": 94,
-        "published_shorts": 139,
+        "published_total": 235,
+        "published_longform": 95,
+        "published_shorts": 140,
         "thumbnail_pending": 0,
-        "public_total": 233,
-        "queued_longform": 6,
+        "public_total": 235,
+        "queued_longform": 5,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-HEALINGMATTHEW10V8",
-        "title": "Pray This Matthew 10:8 Healing Prayer for Peace & Strength | Heal The Sick #Shorts",
-        "format": "short",
-        "youtube_video_id": "z97oqfl7QaY",
-        "watch_url": "https://www.youtube.com/shorts/z97oqfl7QaY",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T14:36:41Z"
-      },
-      "next_queued_longform": {
         "id": "2220",
         "title": "Comfort When Faith Travels Both Ways: 1 Thessalonians 3:7",
-        "words": 1228,
+        "format": "longform",
+        "youtube_video_id": "phK6pRJ_diU",
+        "watch_url": "https://youtu.be/phK6pRJ_diU",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T22:16:51Z"
+      },
+      "next_queued_longform": {
+        "id": "2221",
+        "title": "The Lift That Comes From One Kind Word: Proverbs 12:25",
+        "words": 1549,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingisaiah65v19",
-        "scripture": "Isaiah 65:19",
+        "short": "short-healingluke18v42",
+        "scripture": "Luke 18:42",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "2220",
+      "slug": "comfort-when-faith-travels-both-ways-1-thessalonians-3-7",
+      "file": "2220-comfort-when-faith-travels-both-ways-1-thessalonians-3-7.md",
+      "title": "Comfort When Faith Travels Both Ways: 1 Thessalonians 3:7",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T22:16:51Z",
+      "youtube_video_id": "phK6pRJ_diU",
+      "watch_url": "https://youtu.be/phK6pRJ_diU",
+      "youtu_be_url": "https://youtu.be/phK6pRJ_diU",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/phK6pRJ_diU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/phK6pRJ_diU/hqdefault.jpg",
+      "thumb_text": "SHARED COURAGE",
+      "thumbnail_pending": false,
+      "duration_label": "8m 37s",
+      "words": 1228
+    },
+    {
       "id": "SHORT-GUIDEDPROVERBS14V33",
       "slug": "short-guidedproverbs14v33-guidance-prayer",
       "file": "short-guidedproverbs14v33-guidance-prayer.md",
@@ -776,6 +800,30 @@
       "thumbnail_pending": false,
       "duration_label": "41s",
       "words": 600
+    },
+    {
+      "id": "SHORT-HEALINGISAIAH65V19",
+      "slug": "short-healingisaiah65v19-restoration-prayer",
+      "file": "short-healingisaiah65v19-restoration-prayer.md",
+      "title": "Pray This Isaiah 65:19 Healing Prayer for Peace & Strength | Into Restoring Peace #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T21:35:41Z",
+      "youtube_video_id": "bsMwYs7JaCc",
+      "watch_url": "https://www.youtube.com/shorts/bsMwYs7JaCc",
+      "youtu_be_url": "https://youtu.be/bsMwYs7JaCc",
+      "shorts_url": "https://www.youtube.com/shorts/bsMwYs7JaCc",
+      "studio_url": "https://studio.youtube.com/video/bsMwYs7JaCc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/bsMwYs7JaCc/hqdefault.jpg",
+      "thumb_text": "WHEN TEARS FALL \u00b7 IN YOUR QUIET ROOM",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 612
     },
     {
       "id": "SHORT-MIDDAYPROVERBS10V4",
@@ -58693,19 +58741,6 @@
         "words": 1299
       },
       {
-        "id": "2220",
-        "slug": "comfort-when-faith-travels-both-ways-1-thessalonians-3-7",
-        "file": "2220-comfort-when-faith-travels-both-ways-1-thessalonians-3-7.md",
-        "title": "Comfort When Faith Travels Both Ways: 1 Thessalonians 3:7",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1228
-      },
-      {
         "id": "2221",
         "slug": "the-lift-that-comes-from-one-kind-word-proverbs-12-25",
         "file": "2221-the-lift-that-comes-from-one-kind-word-proverbs-12-25.md",
@@ -59666,17 +59701,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingisaiah65v19",
-        "file": "0000-short-healingisaiah65v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 65:19",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingluke18v42",
