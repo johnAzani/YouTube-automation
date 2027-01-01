@@ -32,9 +32,9 @@ thumbnail_poster: ["THE REDEEMER", "SHALL COME", "ADVENT MIDNIGHT", "ISAIAH 59:2
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_b3f93a6eea1258a4.mp4"
 thumbnail_backdrop_id: "url:90131135af37360bd47ba172623691ddfe4b9220a1652cf4b596213d279416db"
-thumbnail_retry_after: "2026-12-18T08:34:16Z"
+thumbnail_retry_after: "2027-01-08T07:17:59Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Tonight in Advent, the dark feels long. You wait in quiet for light that has not yet reached your room. Hear what the prophet written for this midnight watch promises: And the Redeemer shall come to Zion, and unto them that turn from transgression in Jacob, saith the LORD. Lord Jesus, come to us who turn our hearts to You in this stillness. Break the cold silence of our waiting with Your holy presence. Deliver us from the deep shadows of our own wanderings tonight. Let Your promised salvation dawn upon this quiet house. Amen. Even when the dark feels long.

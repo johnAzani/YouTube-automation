@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["THE MIDNIGHT WATCH", "ISAIAH 8:17", "WAITING IN THE DARK", "MIDNIGHT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-13T16:32:29Z"
+thumbnail_retry_after: "2027-01-08T07:18:00Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The silence in this room feels endless tonight. When heaven seems quiet and answers feel far away, remember what the prophet declared: And I will wait upon the LORD, that hideth his face from the house of Jacob, and I will look for him. Lord, when You seem hidden behind the dark, keep my heart anchored in Your promises. Teach me to wait with patience, expecting Your light even when I cannot see the path. Give me steady eyes to look for You in this quiet hour. Amen, as the silence in this room feels endless tonight.
