@@ -2,7 +2,7 @@
 id: '2022'
 title: 'Walking at Sunrise: Mark 16:2 | The Morning Altar'
 slug: walking-at-sunrise-mark-16-2
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T08:15:05Z"
+youtube_video_id: "vE2pbjOXZEw"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0687b59c17ab269cbac156d286dc906f9bc296a5a2277ad2fc5ee1531805b862", "sha256:3274a847d3f2b5939726e064ebddf6d308c3d54d58b0b7bfe7b35bd275f779df", "sha256:6f37df55bdfeba9df45e4591291354de0572abf88a8ee7f936536d5c54866e50", "sha256:86f3c9815399d2465b1ee4d7076bc40950fb32eb6c62152770384682c77e26d7", "sha256:9cdec35a4fc267d0f0eeb84554dc64d37688aead8053f4dfcd94bbcd5bb8a779", "sha256:df40276ccf034b716949fb02a49f1f9d1292946b83354cd9b346bbad8104fd3d", "url:0d76bffc0aa879b183df90f5dcf4d665395d06955a219d1ed7ce1efa05db30ce", "url:1ec2d70f4a96d91c8dcef2deb2a2eabed3d7162d179063f93e3f70b9ba626e82", "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53", "url:577f98be20c99a51df32bf8608428d6e6f3c37cc831531de0c9e70bb6a85ae4b", "url:74553a3b93ce33f22d97f039fc69da77f92f05ba84b3701751891b5a0155dc65", "url:781576d1bad48a398e3fd534d4514cfd19da2d79d22566174929a56bf9d940ff"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 616.33
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_cc27013bcbe5ff36.mp4"
+thumbnail_backdrop_id: "url:3906bc7a62f75e7d1cc9011e50b475ac08e93c5090744268ed5d180101320e53"
 ---
 
 ## Scene 1 — The First Light of Morning

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:14:12Z",
+  "generated_at": "2027-01-01T08:16:57Z",
   "monitor_generated_at": "2027-01-01T07:18:24.874976+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2352,
-    "published_longform": 912,
+    "published_total": 2353,
+    "published_longform": 913,
     "published_shorts": 1440,
-    "public_total": 2350,
-    "queued_longform": 131,
+    "public_total": 2351,
+    "queued_longform": 130,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -96,23 +96,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 262,
-        "published_longform": 102,
+        "published_total": 263,
+        "published_longform": 103,
         "published_shorts": 160,
         "thumbnail_pending": 0,
-        "public_total": 261,
-        "queued_longform": 24,
+        "public_total": 262,
+        "queued_longform": 23,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MORNINGISAIAH42V9",
-        "title": "Say This Isaiah 42:9 Prayer for Fresh Start at Sunrise | Stepping Into A New Morning #Shorts",
-        "format": "short",
-        "youtube_video_id": "VZ38Nspqiq4",
-        "watch_url": "https://www.youtube.com/shorts/VZ38Nspqiq4",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T23:54:59Z"
+        "id": "2022",
+        "title": "Walking at Sunrise: Mark 16:2 | The Morning Altar",
+        "format": "longform",
+        "youtube_video_id": "vE2pbjOXZEw",
+        "watch_url": "https://youtu.be/vE2pbjOXZEw",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T08:15:05Z"
       },
       "next_queued_longform": {
         "id": "1012",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2022",
+      "slug": "walking-at-sunrise-mark-16-2",
+      "file": "2022-walking-at-sunrise-mark-16-2.md",
+      "title": "Walking at Sunrise: Mark 16:2 | The Morning Altar",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T08:15:05Z",
+      "youtube_video_id": "vE2pbjOXZEw",
+      "watch_url": "https://youtu.be/vE2pbjOXZEw",
+      "youtu_be_url": "https://youtu.be/vE2pbjOXZEw",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/vE2pbjOXZEw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/vE2pbjOXZEw/hqdefault.jpg",
+      "thumb_text": "WALKING AT SUNRISE",
+      "thumbnail_pending": false,
+      "duration_label": "10m 16s",
+      "words": 1514
+    },
     {
       "id": "2219",
       "slug": "when-someone-you-love-is-sick-luke-7-2-the-healing-balm",
@@ -57744,19 +57768,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1435
-      },
-      {
-        "id": "2022",
-        "slug": "walking-at-sunrise-mark-16-2",
-        "file": "2022-walking-at-sunrise-mark-16-2.md",
-        "title": "Walking at Sunrise: Mark 16:2 | The Morning Altar",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1514
       },
       {
         "id": "2023",
