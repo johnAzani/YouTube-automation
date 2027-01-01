@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:15:16Z",
+  "generated_at": "2027-01-01T10:18:28Z",
   "monitor_generated_at": "2027-01-01T10:13:31.496792+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2357,
-    "published_longform": 917,
+    "published_total": 2358,
+    "published_longform": 918,
     "published_shorts": 1440,
-    "public_total": 2355,
-    "queued_longform": 126,
+    "public_total": 2356,
+    "queued_longform": 125,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -459,23 +459,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 229,
-        "published_longform": 83,
+        "published_total": 230,
+        "published_longform": 84,
         "published_shorts": 146,
         "thumbnail_pending": 0,
-        "public_total": 229,
-        "queued_longform": 14,
+        "public_total": 230,
+        "queued_longform": 13,
         "queued_other": 8,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0690",
-        "title": "Blocked by Opposition: 1 Samuel 19:12 | The Covenant Shield",
+        "id": "0691",
+        "title": "Shelter Within the Sanctuary: 2 Kings 11:3 | The Covenant Shield",
         "format": "longform",
-        "youtube_video_id": "T8rN0zOTQ8Q",
-        "watch_url": "https://youtu.be/T8rN0zOTQ8Q",
+        "youtube_video_id": "evl9Kyg289w",
+        "watch_url": "https://youtu.be/evl9Kyg289w",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T01:13:47Z"
+        "published_at": "2027-01-01T10:16:55Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0691",
+      "slug": "shelter-within-the-sanctuary-2-kings-11-3",
+      "file": "0691-shelter-within-the-sanctuary-2-kings-11-3.md",
+      "title": "Shelter Within the Sanctuary: 2 Kings 11:3 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T10:16:55Z",
+      "youtube_video_id": "evl9Kyg289w",
+      "watch_url": "https://youtu.be/evl9Kyg289w",
+      "youtu_be_url": "https://youtu.be/evl9Kyg289w",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/evl9Kyg289w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/evl9Kyg289w/hqdefault.jpg",
+      "thumb_text": "HIDDEN FOR SIX YEARS",
+      "thumbnail_pending": false,
+      "duration_label": "7m 17s",
+      "words": 1171
+    },
     {
       "id": "2065",
       "slug": "courage-to-step-into-the-dark-judges-7-9-the-midnight-watch",
@@ -57214,19 +57238,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1090
-      },
-      {
-        "id": "0691",
-        "slug": "shelter-within-the-sanctuary-2-kings-11-3",
-        "file": "0691-shelter-within-the-sanctuary-2-kings-11-3.md",
-        "title": "Shelter Within the Sanctuary: 2 Kings 11:3 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1171
       },
       {
         "id": "0692",

@@ -2,7 +2,7 @@
 id: 0691
 title: 'Shelter Within the Sanctuary: 2 Kings 11:3 | The Covenant Shield'
 slug: shelter-within-the-sanctuary-2-kings-11-3
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T10:16:55Z"
+youtube_video_id: "evl9Kyg289w"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0ddd7c420ed1491894487290b06b8fbf22f959c0752d9105102bb636a40e6b6f", "sha256:120096dd341c7f6fc2316b67d39a60c3bb5a0f4af2063bbd9a47d5693eade312", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:72d41293d4df77f11d3324aec91b4befae5a74e5a9ddd3923a137e75fd1b66be", "sha256:9875c1dcc3b51ac93c33f2d6e17a96ed2121fbf498abd642e00183511a9c030c", "sha256:b9adbe7692be48556c3168e7ba81a36dc2472122f1ad8faa07ebbccd068f6b27", "url:0ffa2eba3ef79fdbd29ad0f63d573472455e6f62f1daa1844289005b7b765ec8", "url:53a9fb80875aba1ace1d73b38d51b27d802b3b5f9b40f83b69394a352326de48", "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483", "url:87dfedc8dc435e3bd173006c0bf6641834877f639a8a728e4f3c509f213c601b", "url:ddd88416d46edcd72eb7ea922b1d23ef65991b82e57717c99a37f66cf26c61bc", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 436.64
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_1f59ff0d86bf960c.jpg"
+thumbnail_backdrop_id: "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483"
 ---
 
 ## Scene 1 — The Sanctuary of His Presence
