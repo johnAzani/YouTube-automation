@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T03:49:35.054590+00:00",
+  "generated_at": "2027-01-01T09:43:32.075824+00:00",
   "as_of": "2027-01-01",
   "sufficient_data": false,
   "measured_longform_videos": 2,
-  "total_longform_videos": 22,
+  "total_longform_videos": 23,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 262,
+    "receipt_video_ids": 263,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 20,
+    "longform_below_view_threshold": 21,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 5,
+    "longform_too_young_or_undated": 6,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -20,7 +20,7 @@
   "themes": [
     {
       "theme": "morning_mercy_renewal",
-      "videos": 17,
+      "videos": 18,
       "measured_videos": 2,
       "avg_score": 0.6559,
       "avg_engagement": 0.1001,
@@ -52,103 +52,98 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 27,
-    "total_shorts": 28,
+    "measured_shorts": 26,
+    "total_shorts": 27,
     "sufficient_data": true,
-    "avg_views": 119.1,
+    "avg_views": 115.7,
     "median_views": 60,
-    "total_views": 3215,
+    "total_views": 3007,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
         "shorts": 1,
         "avg_views": 202.0,
-        "ratio": 1.232
-      },
-      "1 samuel": {
-        "shorts": 1,
-        "avg_views": 208.0,
         "ratio": 1.249
       },
       "2 chronicles": {
         "shorts": 1,
         "avg_views": 45.0,
-        "ratio": 0.793
+        "ratio": 0.796
       },
       "acts": {
         "shorts": 1,
         "avg_views": 139.0,
-        "ratio": 1.056
+        "ratio": 1.067
       },
       "amos": {
         "shorts": 1,
         "avg_views": 142.0,
-        "ratio": 1.064
+        "ratio": 1.076
       },
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 125.0,
-        "ratio": 1.017
+        "ratio": 1.027
       },
       "exodus": {
         "shorts": 5,
         "avg_views": 186.2,
-        "ratio": 1.403
+        "ratio": 1.436
       },
       "ezekiel": {
         "shorts": 2,
         "avg_views": 109.5,
-        "ratio": 0.96
+        "ratio": 0.973
       },
       "ezra": {
         "shorts": 1,
         "avg_views": 393.0,
-        "ratio": 1.767
+        "ratio": 1.799
       },
       "genesis": {
         "shorts": 1,
         "avg_views": 392.0,
-        "ratio": 1.764
+        "ratio": 1.796
       },
       "isaiah": {
         "shorts": 1,
         "avg_views": 60.0,
-        "ratio": 0.835
+        "ratio": 0.84
       },
       "jeremiah": {
         "shorts": 1,
         "avg_views": 163.0,
-        "ratio": 1.123
+        "ratio": 1.136
       },
       "john": {
         "shorts": 3,
         "avg_views": 15.0,
-        "ratio": 0.476
+        "ratio": 0.478
       },
       "joshua": {
         "shorts": 2,
         "avg_views": 11.5,
-        "ratio": 0.548
+        "ratio": 0.55
       },
       "leviticus": {
         "shorts": 1,
         "avg_views": 26.0,
-        "ratio": 0.739
+        "ratio": 0.742
       },
       "luke": {
         "shorts": 1,
         "avg_views": 51.0,
-        "ratio": 0.809
+        "ratio": 0.814
       },
       "mark": {
         "shorts": 1,
         "avg_views": 29.0,
-        "ratio": 0.748
+        "ratio": 0.75
       },
       "revelation": {
         "shorts": 1,
         "avg_views": 20.0,
-        "ratio": 0.723
+        "ratio": 0.724
       },
       "ruth": {
         "shorts": 1,
@@ -163,13 +158,13 @@
         "ratio": 0.672
       },
       "morning_mercy_renewal": {
-        "shorts": 26,
-        "avg_views": 123.6,
-        "ratio": 1.035
+        "shorts": 25,
+        "avg_views": 120.2,
+        "ratio": 1.036
       }
     },
     "guidance": [
-      "Shorts: Exodus runs 1.4x this channel's average Short (119 views over 27 Shorts); its passages are written first."
+      "Shorts: Exodus runs 1.4x this channel's average Short (116 views over 26 Shorts); its passages are written first."
     ]
   },
   "guidance": [
