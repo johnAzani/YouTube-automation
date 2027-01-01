@@ -2,9 +2,9 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
-      "late_minutes": 3139,
+      "late_minutes": 3426,
       "name": "Weekly metrics snapshot",
-      "ran_at": "2026-12-27T23:00:47+00:00",
+      "ran_at": "2026-12-28T03:47:49+00:00",
       "slot": "2026-12-25T18:41:00+00:00",
       "workflow": "metrics.yml"
     },
@@ -58,8 +58,8 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2027-01-01T00:43:06.728180+00:00",
-  "last_run_at": "2027-01-01T00:42:07+00:00",
+  "generated_at": "2027-01-01T01:16:57.902794+00:00",
+  "last_run_at": "2027-01-01T01:16:08+00:00",
   "on_time": [
     {
       "late_minutes": 114,
@@ -76,6 +76,13 @@
       "workflow": "gemini_brain.yml"
     },
     {
+      "late_minutes": 53,
+      "name": "Automation monitor",
+      "ran_at": "2027-01-01T01:16:08+00:00",
+      "slot": "2027-01-01T00:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
       "late_minutes": 35,
       "name": "Produce video",
       "ran_at": "2026-12-31T23:49:00+00:00",
@@ -90,10 +97,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 21,
+      "late_minutes": 29,
       "name": "Scheduler supervisor",
-      "ran_at": "2026-12-31T22:08:11+00:00",
-      "slot": "2026-12-31T21:47:00+00:00",
+      "ran_at": "2027-01-01T01:16:08+00:00",
+      "slot": "2027-01-01T00:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
