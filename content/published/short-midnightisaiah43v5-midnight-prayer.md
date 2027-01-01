@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN SOMEONE IS FAR", "GOD'S GATHERING", "HAND", "AT MIDNIGHT", "ISAIAH 43:5"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-13T16:32:29Z"
+thumbnail_retry_after: "2027-01-08T06:57:37Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your heart carries someone far away tonight. In this quiet watch, hear what the Lord declares: Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west; Father, meet this restless midnight with Your gathering hand. Where distance, silence, or stubborn pride has scattered our loved ones, speak peace into the shadow. Remind us that no corner of the earth lies beyond Your reach, and no soul is forgotten. Draw home what was lost, steady our trembling hearts, and hold us through the dark. Amen. Your heart carries someone far away.

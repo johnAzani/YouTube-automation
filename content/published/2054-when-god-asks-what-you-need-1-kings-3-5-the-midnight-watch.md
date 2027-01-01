@@ -85,7 +85,9 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 460.71
 thumbnail_pending: true
-thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
+thumbnail_retry_after: "2027-01-08T06:57:26Z"
+thumbnail_retry_reason: "permission"
 ---
 
 ## Scene 1 — The Quiet Hour and the Deep Sleep
