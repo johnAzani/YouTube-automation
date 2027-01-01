@@ -1,6 +1,6 @@
 ---
 id: '1136'
-title: 'Waiting in the Dark When God Is Silent: Isaiah 8:17'
+title: "When You Cannot Hear God Speaking: Isaiah 8:17 | The Midnight Watch"
 slug: waiting-in-the-dark-when-god-is-silent-isaiah-8-17
 status: published
 channel: prayer4
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-25"
 published_at: "2026-12-25T00:03:36Z"
 youtube_video_id: "Q-VArIxV7Ds"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:1c66001e7344bb22397c34b0c2dfc4ffe5cf0264ffb434bf4372d6f24e63f3e5", "sha256:6b54cd61ff1de5b31b28e34e80b9e3e32c7dbb4200580ae319fc58582e2e24f1", "sha256:71cacaca163be55bc31c1fa1014cd5c5ad121317143464e62c4bb5e6444c32c9", "sha256:885fbd34f5d75cc88f9bc9adc07612dd7adaba058094439e5107ca1ad19e2c3a", "sha256:a97793900c7f2ea279caa93e82ccb51b5ba103c43c1e599320cbdde454908d40", "sha256:b4dd18b861aa0b201e7613891716fd1977e6fb3aec71ace4121be2cc2bd3e4f2", "url:366406029b3b6d53b5cfc4f7c8a1e891b80e4c3723e07356fa9caeb0b2d45287", "url:4aad3cdc024a9968027ff6bf0e299034ea1cb961a93f1eaa9e5f9ba581f55742", "url:4d94f8bd1d6fdef004e8e1a3fc4fed7842a0dbf7f729a063133a084ba999f1c6", "url:79d032637306b7f99a99d4057b04a2a5a90380dd06ceccb681ba1e5651d93b00", "url:c982e9a65f8ccce618db22791d297cf2e8b69b671e70b295e19a5975aa375e49", "url:eb5bdb19e25c74a114d680c53d2cc6530030cb07b9ce7bbfcc5e676ea4e2646a"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -86,6 +86,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2027-01-08T01:17:13Z"
 thumbnail_retry_reason: "permission"
+title_before: "Waiting in the Dark When God Is Silent: Isaiah 8:17"
+retitled_at: "2027-01-01"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour
