@@ -38,13 +38,17 @@ jobs:
   # One process took 19 to 26 minutes for the 1,980 tests on 15 November 2026
   # (runs 43737911292, 43740479521, 43740476661) and a slow runner was cancelled
   # mid-suite at the old 20-minute limit. The suite is now split across the
-  # runner's processors; the limit stays at 35 minutes so that a slow runner,
-  # or a fall back to one process, still finishes.
+  # runner's processors; the limit was 35 minutes so that a slow runner,
+  # or a fall back to one process, still finishes. By the end of December 2026
+  # the catalogue scans had outgrown it: run 53099906931 needed 25m51s even
+  # with four tests failing fast, and run 53112651159 was cancelled at the
+  # 35-minute limit with the scans running to completion. The limit is now
+  # 60 minutes; the suite, not the clock, decides when it is slow.
   # ---------------------------------------------------------------------------
   checks:
     name: Unit tests + doctor
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
