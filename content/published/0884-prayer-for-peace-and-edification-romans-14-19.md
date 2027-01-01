@@ -2,7 +2,7 @@
 id: 0884
 title: 'Prayer for Peace and Edification: Romans 14:19 | The Guided Path'
 slug: prayer-for-peace-and-edification-romans-14-19
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T08:47:27Z"
+youtube_video_id: "yBvGjmpwiwk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:33ee723e82cb131a987f0119c8314f325e2cdfd03f284fa133f599de6d4810d7", "sha256:5627f99fc22f1010c931fc5b77b6dcd672933ad4b4958bcd735705bc3a8410fe", "sha256:5b994f19805a08f6c55ed1fca490282bfec85fb4d217ea83d65e3fade6dfc1f1", "sha256:6c717a9af6bd2d1081dcff24df66e6e1b679860dacc183e727160fed62b58143", "sha256:83f2c2ed4c7521a73260b400cf1218a99592fcb90daaf12c781ab148c6ee4eba", "sha256:c89b9b2aa4524ccd62f7b887acec7c9847a56dc2df3395875e4a957aa7aefd33", "url:19d317688876366fb3cdae63b292e1a7f542eec7db420d3de184216bf5ae40cd", "url:7fc74c2c7155f6fc51ee5a330acb2f3c7ea2a90bf144bc5da3221fc28d63b1c7", "url:880d2c0c5ab983f328918294120bd863c239c6e532069a9697d85f2725cb8c7c", "url:915c55bf3b434a92997f6c81f989032319c56ead5f3cf74d8cb921763f71c671", "url:d155609b5374b3c0ee938d26a98fab888091e3f53e32992475cf8d40d204a1d7", "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 530.37
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_552d14699355b7f5.mp4"
+thumbnail_backdrop_id: "url:f31676ffdb2f8583efb570d62c229cebb1f52d40ad5ef6a53657dbb6c521d31a"
 ---
 
 ## Scene 1 — Bringing the Friction to the Lord

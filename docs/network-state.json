@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:33:24Z",
+  "generated_at": "2027-01-01T08:48:53Z",
   "monitor_generated_at": "2027-01-01T07:18:24.874976+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2355,
-    "published_longform": 915,
+    "published_total": 2356,
+    "published_longform": 916,
     "published_shorts": 1440,
-    "public_total": 2353,
-    "queued_longform": 128,
+    "public_total": 2354,
+    "queued_longform": 127,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -580,23 +580,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 216,
-        "published_longform": 82,
+        "published_total": 217,
+        "published_longform": 83,
         "published_shorts": 134,
         "thumbnail_pending": 0,
-        "public_total": 216,
-        "queued_longform": 16,
+        "public_total": 217,
+        "queued_longform": 15,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDJOB23V10",
-        "title": "Pray This Job 23:10 Prayer for God's Guidance | Trust His Guidance #Shorts",
-        "format": "short",
-        "youtube_video_id": "os0IEGaU6Ls",
-        "watch_url": "https://www.youtube.com/shorts/os0IEGaU6Ls",
+        "id": "0884",
+        "title": "Prayer for Peace and Edification: Romans 14:19 | The Guided Path",
+        "format": "longform",
+        "youtube_video_id": "yBvGjmpwiwk",
+        "watch_url": "https://youtu.be/yBvGjmpwiwk",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T00:14:15Z"
+        "published_at": "2027-01-01T08:47:27Z"
       },
       "next_queued_longform": {
         "id": "0881",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0884",
+      "slug": "prayer-for-peace-and-edification-romans-14-19",
+      "file": "0884-prayer-for-peace-and-edification-romans-14-19.md",
+      "title": "Prayer for Peace and Edification: Romans 14:19 | The Guided Path",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T08:47:27Z",
+      "youtube_video_id": "yBvGjmpwiwk",
+      "watch_url": "https://youtu.be/yBvGjmpwiwk",
+      "youtu_be_url": "https://youtu.be/yBvGjmpwiwk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yBvGjmpwiwk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yBvGjmpwiwk/hqdefault.jpg",
+      "thumb_text": "CHOOSE PEACE. BUILD OTHERS.",
+      "thumbnail_pending": false,
+      "duration_label": "8m 50s",
+      "words": 1333
+    },
     {
       "id": "0782",
       "slug": "leading-thanksgiving-in-the-assembly-nehemiah-11-17",
@@ -57452,19 +57476,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 803
-      },
-      {
-        "id": "0884",
-        "slug": "prayer-for-peace-and-edification-romans-14-19",
-        "file": "0884-prayer-for-peace-and-edification-romans-14-19.md",
-        "title": "Prayer for Peace and Edification: Romans 14:19 | The Guided Path",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1333
       },
       {
         "id": "0885",
