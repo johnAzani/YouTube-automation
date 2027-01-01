@@ -44,8 +44,8 @@
       "workflow": "growth-score.yml"
     }
   ],
-  "generated_at": "2027-01-01T07:39:42.567193+00:00",
-  "last_run_at": "2027-01-01T07:38:28+00:00",
+  "generated_at": "2027-01-01T08:57:46.846732+00:00",
+  "last_run_at": "2027-01-01T08:56:55+00:00",
   "on_time": [
     {
       "late_minutes": 114,
@@ -53,6 +53,13 @@
       "ran_at": "2026-12-31T22:08:11+00:00",
       "slot": "2026-12-31T20:14:00+00:00",
       "workflow": "automation-health.yml"
+    },
+    {
+      "late_minutes": 100,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2027-01-01T08:54:39+00:00",
+      "slot": "2027-01-01T07:14:00+00:00",
+      "workflow": "comments.yml"
     },
     {
       "late_minutes": 93,
@@ -104,6 +111,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 0,
   "warn_minutes": 120
 }
