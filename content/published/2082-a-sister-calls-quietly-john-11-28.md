@@ -2,7 +2,7 @@
 id: '2082'
 title: 'A Sister Calls Quietly: John 11:28 | The Family Altar'
 slug: a-sister-calls-quietly-john-11-28
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T14:47:12Z"
+youtube_video_id: "zrO8L4sOt2Q"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:180a9b2d28f62035ab38d9a58cc65fce07d7fa09f8eaf67e0e269638081f2c1f", "sha256:1c63896835503b220b31b1458ae02f2d9858f74a92998152258f5f6db1709a3e", "sha256:889c7b4594b907294a70af341d5fb1c79170c271e8567cb974f7a578c17f39f7", "sha256:dd1d33f96f186e6c4e809c89536e6d191da2909da5459954a5599ebd120aab79", "sha256:f4909b23bf58ac0ac0e286fd7fabf1bb53bdd736edbbef01801eb741d7ed8785", "sha256:fac577413b742871c644c612fc0c025a75fa937bf776ebc50b8e8955d971ed84", "url:14775596c364115c2c5dc1261874e3c476927107444c8cc66ede637dfe30970e", "url:20ca7f8904788f203190b1ce7ff6bdff9636cb4b7817cf57872041a4bb56995f", "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0", "url:5e4a512a221a29f63df314739627646d5bebfc2a31afadd69e3b247d75a99e47", "url:df2f0899a9e09dc5dd67b5a876d59f5ec98d88d00a8926caf63160d636f244f2", "url:ec5c4740e086424308717e723190ce7c67b0a187391094276978a83ab4c86da2"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 410.64
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Summons Within the Walls

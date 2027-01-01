@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:39:58Z",
+  "generated_at": "2027-01-01T14:48:27Z",
   "monitor_generated_at": "2027-01-01T11:06:46.571158+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2365,
-    "published_longform": 918,
-    "published_shorts": 1447,
-    "public_total": 2363,
-    "queued_longform": 125,
-    "queued_shorts": 51,
+    "published_total": 2367,
+    "published_longform": 919,
+    "published_shorts": 1448,
+    "public_total": 2365,
+    "queued_longform": 124,
+    "queued_shorts": 50,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": true
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 228,
-        "published_longform": 93,
-        "published_shorts": 135,
-        "thumbnail_pending": 228,
-        "public_total": 228,
-        "queued_longform": 11,
+        "published_total": 230,
+        "published_longform": 94,
+        "published_shorts": 136,
+        "thumbnail_pending": 230,
+        "public_total": 230,
+        "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "2081",
-        "title": "When Your Child Is Lost: Luke 2:48 | The Family Altar",
+        "id": "2082",
+        "title": "A Sister Calls Quietly: John 11:28 | The Family Altar",
         "format": "longform",
-        "youtube_video_id": "JEEnxsOoev8",
-        "watch_url": "https://youtu.be/JEEnxsOoev8",
+        "youtube_video_id": "zrO8L4sOt2Q",
+        "watch_url": "https://youtu.be/zrO8L4sOt2Q",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T07:48:30Z"
+        "published_at": "2027-01-01T14:47:12Z"
       },
       "next_queued_longform": {
         "id": "2078",
@@ -330,8 +330,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family1corinthians7v14",
-        "scripture": "1 Corinthians 7:14",
+        "short": "short-family1peter3v7",
+        "scripture": "1 Peter 3:7",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "2082",
+      "slug": "a-sister-calls-quietly-john-11-28",
+      "file": "2082-a-sister-calls-quietly-john-11-28.md",
+      "title": "A Sister Calls Quietly: John 11:28 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T14:47:12Z",
+      "youtube_video_id": "zrO8L4sOt2Q",
+      "watch_url": "https://youtu.be/zrO8L4sOt2Q",
+      "youtu_be_url": "https://youtu.be/zrO8L4sOt2Q",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/zrO8L4sOt2Q/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zrO8L4sOt2Q/hqdefault.jpg",
+      "thumb_text": "THE MASTER CALLS",
+      "thumbnail_pending": true,
+      "duration_label": "6m 51s",
+      "words": 1050
+    },
+    {
       "id": "SHORT-GUIDEDJOB12V13",
       "slug": "short-guidedjob12v13-guidance-prayer",
       "file": "short-guidedjob12v13-guidance-prayer.md",
@@ -848,6 +872,30 @@
       "thumbnail_pending": false,
       "duration_label": "48s",
       "words": 609
+    },
+    {
+      "id": "SHORT-FAMILY1CORINTHIANS7V14",
+      "slug": "short-family1corinthians7v14-household-prayer",
+      "file": "short-family1corinthians7v14-household-prayer.md",
+      "title": "Pray This 1 Corinthians 7:14 Family Prayer Over Your Home | God Sees Your Dedication #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T14:20:44Z",
+      "youtube_video_id": "-F9rwoxZh2E",
+      "watch_url": "https://www.youtube.com/shorts/-F9rwoxZh2E",
+      "youtu_be_url": "https://youtu.be/-F9rwoxZh2E",
+      "shorts_url": "https://www.youtube.com/shorts/-F9rwoxZh2E",
+      "studio_url": "https://studio.youtube.com/video/-F9rwoxZh2E/edit",
+      "thumb_url": "https://i.ytimg.com/vi/-F9rwoxZh2E/hqdefault.jpg",
+      "thumb_text": "YOUR QUIET FAITH \u00b7 COVERS YOUR HOME",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 625
     },
     {
       "id": "0691",
@@ -58277,19 +58325,6 @@
         "words": 843
       },
       {
-        "id": "2082",
-        "slug": "a-sister-calls-quietly-john-11-28",
-        "file": "2082-a-sister-calls-quietly-john-11-28.md",
-        "title": "A Sister Calls Quietly: John 11:28 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1050
-      },
-      {
         "id": "2083",
         "slug": "gathering-your-family-in-prayer-acts-12-12",
         "file": "2083-gathering-your-family-in-prayer-acts-12-12.md",
@@ -59071,17 +59106,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-family1corinthians7v14",
-        "file": "0000-short-family1corinthians7v14.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Corinthians 7:14",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-family1peter3v7",
         "file": "0000-short-family1peter3v7.yml",
