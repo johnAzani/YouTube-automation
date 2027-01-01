@@ -94,7 +94,7 @@ Building anything of lasting value requires more than private resolution. Prover
 
 There is a quiet agony in the waiting room of a decision. When you have counted the cost and realized that the task before you requires more than you possess, the natural response is either to panic or to force a premature resolution. But the psalmists remind us that the steps of a good man are ordered by the Lord, and He delighteth in his way. Even if he fall, he shall not be utterly cast down, for the Lord upholdeth him with His hand. Your hesitation today is not a sign of failure; it may well be the protective grace of God keeping you from building a tower upon sand. He is teaching your spirit to lean entirely on His sustaining grace, knowing that what He calls you to do, He will also equip you to finish. Faithful God, when the waiting feels long and the choice before us feels heavy, grant us the gift of patience. Quiet our restless thoughts and still the urgency that demands immediate answers. Remind us that You are sovereign over our timing, and that a delay in our plans is often the very place where You strengthen our character. When we feel weak or uncertain of how to proceed, uphold us with Your righteous right hand.
 
-## Inspire Your Walk With Christ
+### Inspire Your Walk With Christ
 
 As you prepare to return to your daily responsibilities, remember that seeking God's guidance is an ongoing conversation, not a one-time event. Keep your heart open to His gentle corrections and His steady lead in every small decision.
 
