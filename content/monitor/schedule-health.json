@@ -42,17 +42,10 @@
       "ran_at": "2027-01-01T06:48:22+00:00",
       "slot": "2027-01-01T04:37:00+00:00",
       "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 130,
-      "name": "Autonomous Comment Replies",
-      "ran_at": "2026-12-31T21:24:33+00:00",
-      "slot": "2026-12-31T19:14:00+00:00",
-      "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2027-01-01T06:52:11.221211+00:00",
-  "last_run_at": "2027-01-01T06:51:08+00:00",
+  "generated_at": "2027-01-01T07:21:15.434700+00:00",
+  "last_run_at": "2027-01-01T07:20:12+00:00",
   "on_time": [
     {
       "late_minutes": 114,
