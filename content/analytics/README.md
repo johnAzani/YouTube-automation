@@ -9,11 +9,11 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 
 | Door | Hours, shared window |
 | :--- | ---: |
-| suggested | 6.8 |
-| Shorts feed — does not count | 29.9 |
-| yt search | 1.5 |
+| suggested | 6.9 |
+| Shorts feed — does not count | 27.1 |
+| yt search | 1.2 |
 | home subs | 0.85 |
-| other pages | 1 |
+| other pages | 0.98 |
 | playlist | 0.18 |
 | notifications | 0 |
 | ext url | 0.1 |
@@ -21,9 +21,9 @@ Written by `pipeline/growth_score.py`; the detail is in `content/research/growth
 | channel page | 0.1 |
 | sound pages | 0 |
 
-**Counted: 8.4 hours (20.8% of all watch hours read).**
+**Counted: 8.3 hours (22% of all watch hours read).**
 
-The threshold asks 126 hours a day for the 31 days left before it doubles; the channels run at 1.6 a day.
+The threshold asks 130 hours a day for the 30 days left before it doubles; the channels run at 1.4 a day.
 
 **Release length: 8 minutes.** the median view of a measured video is 8.8 minutes (across 13 videos); a release is not built longer than that
 
@@ -37,7 +37,7 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 392 | 6,929 | 0% |
+| hook | 402 | 6,929 | 0% |
 | quiet | 58 | 1,074 | 0% |
 | poster | 27 | 701 | 0% |
 
@@ -55,11 +55,11 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 
 | Lever | Hours a day |
 | :--- | ---: |
-| as it stands | 0 |
-| click rate to 4% | 2.9 |
-| watch time to 3 minutes and a 4% click rate | 2.9 |
+| as it stands | 1.4 |
+| click rate to 4% | 2.8 |
+| watch time to 3 minutes and a 4% click rate | 2.8 |
 
-Too few impressions or views are committed to model a rate yet. The next analytics run writes them.
+The threshold asks 133.33 hours a day; the channels produce 1.44. With both format levers at their documented levels it would be 2.845. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 22,770 impressions a day where it serves 485. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
@@ -197,7 +197,7 @@ Of 11,142 plays across the 50 most-viewed videos, **3,585 were engaged views** �
 Only matched public Shorts in the top lists. Age, topic and selection can skew these results. A dash means unavailable, not zero.
 Too few examples to compare: wait for at least 10 Shorts per opening.
 
-Thumbnails, 2026-10-22 to 2026-12-30 (63 days of YouTube's daily reach files): shown 30,610 times; the click rate could not be settled from the file.
+Thumbnails, 2026-10-23 to 2026-12-30 (67 days of YouTube's daily reach files): shown 30,930 times; the click rate could not be settled from the file.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
