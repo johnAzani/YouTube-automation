@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:31:22Z",
+  "generated_at": "2027-01-01T14:37:58Z",
   "monitor_generated_at": "2027-01-01T11:06:46.571158+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2362,
+    "published_total": 2363,
     "published_longform": 918,
-    "published_shorts": 1444,
-    "public_total": 2360,
+    "published_shorts": 1445,
+    "public_total": 2361,
     "queued_longform": 125,
     "queued_shorts": 53,
     "automations_ok": 11,
@@ -431,23 +431,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 232,
+        "published_total": 233,
         "published_longform": 89,
-        "published_shorts": 143,
+        "published_shorts": 144,
         "thumbnail_pending": 0,
-        "public_total": 232,
+        "public_total": 233,
         "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 2
       },
       "latest_video": {
-        "id": "2116",
-        "title": "The Silent Work of Generosity: Acts 9:36 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "fNTqZqJixNE",
-        "watch_url": "https://youtu.be/fNTqZqJixNE",
+        "id": "SHORT-PROVISIONECCLESIASTES11V2",
+        "title": "Pray This Ecclesiastes 11:2 Prayer for Open Doors & Provision | Scarcity Fear #Shorts",
+        "format": "short",
+        "youtube_video_id": "YKTB05D_VsY",
+        "watch_url": "https://www.youtube.com/shorts/YKTB05D_VsY",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T08:21:23Z"
+        "published_at": "2027-01-01T14:36:23Z"
       },
       "next_queued_longform": {
         "id": "2108",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONECCLESIASTES11V2",
+      "slug": "short-provisionecclesiastes11v2-stewardship-prayer",
+      "file": "short-provisionecclesiastes11v2-stewardship-prayer.md",
+      "title": "Pray This Ecclesiastes 11:2 Prayer for Open Doors & Provision | Scarcity Fear #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T14:36:23Z",
+      "youtube_video_id": "YKTB05D_VsY",
+      "watch_url": "https://www.youtube.com/shorts/YKTB05D_VsY",
+      "youtu_be_url": "https://youtu.be/YKTB05D_VsY",
+      "shorts_url": "https://www.youtube.com/shorts/YKTB05D_VsY",
+      "studio_url": "https://studio.youtube.com/video/YKTB05D_VsY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/YKTB05D_VsY/hqdefault.jpg",
+      "thumb_text": "GIVE A PORTION \u00b7 TO SEVEN AND EIGHT",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 606
+    },
     {
       "id": "SHORT-GARDEN1CHRONICLES29V20",
       "slug": "short-garden1chronicles29v20-thanksgiving-prayer",

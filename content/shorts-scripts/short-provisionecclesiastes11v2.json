@@ -1,0 +1,334 @@
+{
+  "key": "short-provisionecclesiastes11v2",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "WHEN FEAR SAYS HOARD",
+    "TRUST GOD'S PROVISION"
+  ],
+  "poster": [
+    "GIVE A PORTION",
+    "TO SEVEN AND EIGHT",
+    "FREEDOM FROM",
+    "SCARCITY FEAR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit empty wooden table early morning light",
+    "dark storm clouds passing over golden wheat valley",
+    "golden morning light breaking across mountain river",
+    "ancient stone table sunlit wheat field morning",
+    "peaceful misty valley sunrise golden glow",
+    "sunlit river flowing through green quiet meadows",
+    "warm golden sunset over calm mountain lake",
+    "sunlit mountain pass peaceful morning stillness"
+  ],
+  "scenes": [
+    {
+      "a": "You grip your savings in quiet fear.",
+      "img": "short-provisionecclesiastes11v2-scene-01.jpg",
+      "kicker": "QUIET FEAR",
+      "sub": "WHEN HOARDING FEELS SAFE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "tomorrow's sudden storm will sweep away",
+      "img": "short-provisionecclesiastes11v2-scene-02.jpg",
+      "kicker": "THE GATHERED BREAD",
+      "sub": "FEARING TOMORROWS STORM",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "release your grip instead of hiding in dread:",
+      "img": "short-provisionecclesiastes11v2-scene-03.jpg",
+      "kicker": "OPEN YOUR HANDS",
+      "sub": "RELEASING YOUR GRIP",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Give a portion to seven, and also to eight;",
+      "img": "short-provisionecclesiastes11v2-scene-04.jpg",
+      "kicker": "ECCLESIASTES 11:2",
+      "sub": "PORTIONS IN FAITH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, deliver my soul from this paralyzing fear",
+      "img": "short-provisionecclesiastes11v2-scene-05.jpg",
+      "kicker": "FREE FROM SCARCITY",
+      "sub": "DELIVER US FROM DREAD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Teach me to sow generously in faith,",
+      "img": "short-provisionecclesiastes11v2-scene-06.jpg",
+      "kicker": "SOWING IN FAITH",
+      "sub": "TRUSTING DAILY SUPPLY",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Multiply my daily bread, and keep my heart open",
+      "img": "short-provisionecclesiastes11v2-scene-07.jpg",
+      "kicker": "DAILY PROVISION",
+      "sub": "AN OPEN HEART TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. Release what you grip in quiet fear.",
+      "img": "short-provisionecclesiastes11v2-scene-08.jpg",
+      "kicker": "RELEASE AND REST",
+      "sub": "GOD SUPPLIES EVERY NEED",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You grip your savings in quiet fear."
+    ],
+    [
+      3,
+      9,
+      "You worry that tomorrow's sudden storm will sweep away what little you have gathered."
+    ],
+    [
+      9,
+      16,
+      "Yet God's wisdom calls you to release your grip instead of hiding in dread:"
+    ],
+    [
+      16,
+      26,
+      "Give a portion to seven, and also to eight; for thou knowest not what evil shall be upon the earth."
+    ],
+    [
+      26,
+      34,
+      "Lord, deliver my soul from this paralyzing fear of scarcity and tomorrow's unknowns."
+    ],
+    [
+      34,
+      43,
+      "Teach me to sow generously in faith, trusting Your daily supply instead of hoarding against perceived ruin."
+    ],
+    [
+      43,
+      50,
+      "Multiply my daily bread, and keep my heart open to those around me."
+    ],
+    [
+      50,
+      56,
+      "Amen. Release what you grip in quiet fear."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU GRIP YOUR SAVINGS",
+        "IN QUIET FEAR."
+      ],
+      [
+        "QUIET",
+        "FEAR"
+      ],
+      "ECCLESIASTES 11:2"
+    ],
+    [
+      3,
+      9,
+      [
+        "YOU WORRY TOMORROW'S STORM",
+        "WILL SWEEP AWAY WHAT LITTLE",
+        "YOU HAVE GATHERED."
+      ],
+      [
+        "STORM",
+        "GATHERED"
+      ],
+      "ECCLESIASTES 11:2"
+    ],
+    [
+      9,
+      16,
+      [
+        "YET GOD'S WISDOM CALLS YOU",
+        "TO RELEASE YOUR GRIP",
+        "INSTEAD OF HIDING IN DREAD:"
+      ],
+      [
+        "RELEASE",
+        "WISDOM"
+      ],
+      "ECCLESIASTES 11:2"
+    ],
+    [
+      16,
+      26,
+      [
+        "GIVE A PORTION TO SEVEN",
+        "AND ALSO TO EIGHT",
+        "FOR THOU KNOWEST NOT WHAT EVIL",
+        "SHALL BE UPON THE EARTH."
+      ],
+      [
+        "PORTION",
+        "SEVEN",
+        "EIGHT"
+      ],
+      "ECCLESIASTES 11:2"
+    ],
+    [
+      26,
+      34,
+      [
+        "LORD DELIVER MY SOUL",
+        "FROM THIS PARALYZING FEAR",
+        "OF SCARCITY AND UNKNOWNS."
+      ],
+      [
+        "DELIVER",
+        "SCARCITY"
+      ],
+      "ECCLESIASTES 11:2"
+    ],
+    [
+      34,
+      43,
+      [
+        "TEACH ME TO SOW GENEROUSLY",
+        "TRUSTING YOUR DAILY SUPPLY",
+        "INSTEAD OF HOARDING."
+      ],
+      [
+        "SOW",
+        "GENEROUSLY",
+        "SUPPLY"
+      ],
+      "ECCLESIASTES 11:2"
+    ],
+    [
+      43,
+      50,
+      [
+        "MULTIPLY MY DAILY BREAD",
+        "AND KEEP MY HEART OPEN",
+        "TO THOSE AROUND ME."
+      ],
+      [
+        "MULTIPLY",
+        "BREAD",
+        "HEART"
+      ],
+      "ECCLESIASTES 11:2"
+    ],
+    [
+      50,
+      56,
+      [
+        "AMEN.",
+        "RELEASE WHAT YOU GRIP",
+        "IN QUIET FEAR."
+      ],
+      [
+        "RELEASE",
+        "QUIET",
+        "FEAR"
+      ],
+      "ECCLESIASTES 11:2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "You grip your savings in quiet fear.",
+      "kind": "phrase",
+      "words": [
+        "SAVINGS",
+        "FEAR"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Give a portion to seven, and also to eight;",
+      "kind": "phrase",
+      "words": [
+        "PORTION",
+        "SEVEN",
+        "EIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Teach me to sow generously in faith,",
+      "kind": "phrase",
+      "words": [
+        "SOW",
+        "GENEROUSLY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Multiply my daily bread, and keep my heart open",
+      "kind": "phrase",
+      "words": [
+        "MULTIPLY",
+        "BREAD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Release what you grip in quiet fear.",
+      "kind": "phrase",
+      "words": [
+        "RELEASE",
+        "FEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Ecclesiastes 11:2",
+  "scripture_translation": "kjv"
+}
