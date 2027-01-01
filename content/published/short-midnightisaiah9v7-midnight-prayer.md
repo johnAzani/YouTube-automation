@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["CHRISTMAS EVE", "THE DAWN", "OF HIS PEACE", "ISAIAH 9:7"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_e2cb50c8db621567.mp4"
 thumbnail_backdrop_id: "url:e56c89e9b4c13634f072858f28bbee057365300924000556967a2522cd4699bd"
+thumbnail_retry_after: "2027-01-08T08:54:30Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That unanswered question about the future lingers. This Christmas night brings us to the quiet stillness where our weary hearts search for a solid foundation. We turn to the promise given for this holy season. Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this. Lord, anchor our restless minds in your unending rule tonight. Let your quiet peace guard every heart until morning arrives. Amen. That unanswered question.

@@ -86,6 +86,7 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_3d4737a0d8ba70a9.mp4"
 thumbnail_backdrop_id: "url:edf5188834546815c92ad87b9ff46d85f74d9b1b2870b0ff8ffec115ab7daf03"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 ## Scene 1 — The Evening Halt and the Quiet Room
