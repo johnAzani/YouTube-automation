@@ -1,0 +1,360 @@
+{
+  "key": "short-healingpsalm6v8",
+  "channel": "prayer6",
+  "psalm": 6,
+  "title": [
+    "WHEN TEARS FALL",
+    "GOD HEARS YOU"
+  ],
+  "poster": [
+    "THE LORD HEARS",
+    "YOUR SILENT TEARS",
+    "PSALM 6:8 PRAYER",
+    "THE HEALING BALM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters sunset calm reflection",
+    "warm golden sanctuary light soft rays peaceful room",
+    "white dove flying calm blue sky peaceful sunlight",
+    "calm turquoise lake still waters warm golden glow",
+    "warm golden candle glow soft peaceful sanctuary atmosphere",
+    "tranquil living waters stream soft golden morning light",
+    "gentle white dove soaring warm sunset sky peaceful",
+    "serene turquoise waters golden sunlight calm reflection"
+  ],
+  "scenes": [
+    {
+      "a": "Your silent tears have not been forgotten.",
+      "img": "short-healingpsalm6v8-scene-01.jpg",
+      "kicker": "SILENT TEARS",
+      "sub": "GOD HEARS YOUR CRY TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When pain makes you feel completely alone in the dark, hear what God's Word promises in Psalm 6:8:",
+      "img": "short-healingpsalm6v8-scene-02.jpg",
+      "kicker": "GOD PROMISES PEACE",
+      "sub": "HEAR THE WORD OF THE LORD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Depart from me, all ye workers of iniquity; for the LORD hath heard the voice of my weeping.",
+      "img": "short-healingpsalm6v8-scene-03.jpg",
+      "kicker": "PSALM 6:8",
+      "sub": "THE LORD HATH HEARD MY WEEPING",
+      "cam": "tilt_up",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, when sorrow presses hard against our hearts, remind us that You hear every quiet cry.",
+      "img": "short-healingpsalm6v8-scene-04.jpg",
+      "kicker": "HEAR OUR CRY",
+      "sub": "YOU REMEMBER EVERY SORROW",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Quiet the heavy thoughts that tell us we are abandoned in this valley.",
+      "img": "short-healingpsalm6v8-scene-05.jpg",
+      "kicker": "QUIET HEAVY THOUGHTS",
+      "sub": "YOU ARE NEVER ABANDONED",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Lift the weight of grief and bring Your rest into this room right now.",
+      "img": "short-healingpsalm6v8-scene-06.jpg",
+      "kicker": "LIFT THE WEIGHT",
+      "sub": "RECEIVE GOD'S HEALING REST",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We trust that You listen to every breath of pain.",
+      "img": "short-healingpsalm6v8-scene-07.jpg",
+      "kicker": "WE TRUST YOU",
+      "sub": "GOD LISTENS TO YOUR BREATH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your silent tears have not been forgotten.",
+      "img": "short-healingpsalm6v8-scene-08.jpg",
+      "kicker": "EVERLASTING PEACE",
+      "sub": "GOD HAS HEARD YOUR CRY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your silent tears have not been forgotten."
+    ],
+    [
+      3,
+      8,
+      "When pain makes you feel completely alone in the dark, hear what God's Word promises in Psalm 6:8:"
+    ],
+    [
+      8,
+      15,
+      "Depart from me, all ye workers of iniquity; for the LORD hath heard the voice of my weeping."
+    ],
+    [
+      15,
+      21,
+      "Lord, when sorrow presses hard against our hearts, remind us that You hear every quiet cry."
+    ],
+    [
+      21,
+      26,
+      "Quiet the heavy thoughts that tell us we are abandoned in this valley."
+    ],
+    [
+      26,
+      31,
+      "Lift the weight of grief and bring Your rest into this room right now."
+    ],
+    [
+      31,
+      35,
+      "We trust that You listen to every breath of pain."
+    ],
+    [
+      35,
+      40,
+      "Amen. Your silent tears have not been forgotten."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR SILENT TEARS",
+        "HAVE NOT BEEN",
+        "FORGOTTEN"
+      ],
+      [
+        "SILENT",
+        "FORGOTTEN"
+      ],
+      "PSALM 6:8"
+    ],
+    [
+      3,
+      8,
+      [
+        "WHEN PAIN MAKES YOU",
+        "FEEL ALONE IN DARK",
+        "GOD PROMISES IN PSALM"
+      ],
+      [
+        "ALONE",
+        "PROMISES"
+      ],
+      "PSALM 6:8"
+    ],
+    [
+      8,
+      15,
+      [
+        "DEPART FROM ME",
+        "ALL YE WORKERS",
+        "LORD HATH HEARD",
+        "VOICE OF MY WEEPING"
+      ],
+      [
+        "LORD",
+        "HEARD",
+        "WEEPING"
+      ],
+      "PSALM 6:8"
+    ],
+    [
+      15,
+      21,
+      [
+        "WHEN SORROW PRESSES",
+        "AGAINST OUR HEARTS",
+        "YOU HEAR EVERY CRY"
+      ],
+      [
+        "SORROW",
+        "HEAR"
+      ],
+      "PSALM 6:8"
+    ],
+    [
+      21,
+      26,
+      [
+        "QUIET THE HEAVY THOUGHTS",
+        "THAT TELL US WE ARE",
+        "ABANDONED IN THIS VALLEY"
+      ],
+      [
+        "QUIET",
+        "VALLEY"
+      ],
+      "PSALM 6:8"
+    ],
+    [
+      26,
+      31,
+      [
+        "LIFT WEIGHT OF GRIEF",
+        "AND BRING YOUR REST",
+        "INTO THIS ROOM RIGHT NOW"
+      ],
+      [
+        "REST",
+        "ROOM"
+      ],
+      "PSALM 6:8"
+    ],
+    [
+      31,
+      35,
+      [
+        "WE TRUST THAT YOU LISTEN",
+        "TO EVERY BREATH OF PAIN"
+      ],
+      [
+        "LISTEN",
+        "PAIN"
+      ],
+      "PSALM 6:8"
+    ],
+    [
+      35,
+      40,
+      [
+        "AMEN YOUR SILENT TEARS",
+        "HAVE NOT BEEN FORGOTTEN"
+      ],
+      [
+        "AMEN",
+        "FORGOTTEN"
+      ],
+      "PSALM 6:8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your silent tears have not been forgotten.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "FORGOTTEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "When pain makes you feel completely alone in the dark, hear what God's Word promises in Psalm 6:8:",
+      "kind": "phrase",
+      "words": [
+        "ALONE",
+        "PROMISES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Depart from me, all ye workers of iniquity; for the LORD hath heard the voice of my weeping.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "HEARD",
+        "WEEPING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when sorrow presses hard against our hearts, remind us that You hear every quiet cry.",
+      "kind": "phrase",
+      "words": [
+        "SORROW",
+        "HEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Quiet the heavy thoughts that tell us we are abandoned in this valley.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "VALLEY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lift the weight of grief and bring Your rest into this room right now.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "ROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We trust that You listen to every breath of pain.",
+      "kind": "phrase",
+      "words": [
+        "LISTEN",
+        "PAIN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your silent tears have not been forgotten.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "FORGOTTEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 6:8",
+  "scripture_translation": "kjv"
+}

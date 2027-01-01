@@ -1,0 +1,231 @@
+{
+  "key": "short-healingrevelation22v2",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "GOD'S HEALING PROMISE",
+    "FOR THE WEARY SOUL"
+  ],
+  "poster": [
+    "THE LEAVES FOR HEALING",
+    "RESTORE YOUR SPIRIT",
+    "PEACE IN THE RIVER",
+    "GOD IS WITH YOU"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "shimmering turquoise river flowing gently",
+    "glowing leaves of a tree in golden light",
+    "soft morning sunlight on calm water",
+    "white dove flying over tranquil stream",
+    "peaceful golden sanctuary light reflection",
+    "gentle flowing water over river stones"
+  ],
+  "scenes": [
+    {
+      "a": "The restless thought keeps you awake.",
+      "img": "short-healingrevelation22v2-scene-01.jpg",
+      "kicker": "RESTLESS THOUGHTS",
+      "sub": "THE THING YOU CANNOT ESCAPE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It circles your mind in the dark silence.",
+      "img": "short-healingrevelation22v2-scene-02.jpg",
+      "kicker": "THE SILENT ECHO",
+      "sub": "GIVING IT TO THE LORD",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "In the midst of the street of it, and on either side of the river, was there the tree of life, which bare twelve manner of fruits, and yielded her fruit every month: and the leaves of the tree were for the healing of the nations.",
+      "img": "short-healingrevelation22v2-scene-03.jpg",
+      "kicker": "THE PROMISE",
+      "sub": "HIS WORD IS THE MEDICINE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Father, let this promise touch the place where worry takes hold today.",
+      "img": "short-healingrevelation22v2-scene-04.jpg",
+      "kicker": "HEALING PRAYER",
+      "sub": "TOUCHING THE WEARY HEART",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "May your life be refreshed by the stream that flows from your throne.",
+      "img": "short-healingrevelation22v2-scene-05.jpg",
+      "kicker": "DIVINE RESTORATION",
+      "sub": "DRINKING FROM HIS PEACE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Ease the weight within this mind. Amen. The restless thought keeps you awake.",
+      "img": "short-healingrevelation22v2-scene-06.jpg",
+      "kicker": "HIS PRESENCE",
+      "sub": "STILLNESS IN HIS GRACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The restless thought keeps you awake."
+    ],
+    [
+      3,
+      8,
+      "It circles your mind in the dark silence."
+    ],
+    [
+      8,
+      25,
+      "In the midst of the street of it, and on either side of the river, was there the tree of life, which bare twelve manner of fruits, and yielded her fruit every month: and the leaves of the tree were for the healing of the nations."
+    ],
+    [
+      25,
+      35,
+      "Father, let this promise touch the place where worry takes hold today."
+    ],
+    [
+      35,
+      45,
+      "May your life be refreshed by the stream that flows from your throne."
+    ],
+    [
+      45,
+      52,
+      "Ease the weight within this mind. Amen. The restless thought keeps you awake."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE RESTLESS",
+        "THOUGHT KEEPS",
+        "YOU AWAKE"
+      ],
+      [
+        "RESTLESS"
+      ],
+      "REVELATION 22:2"
+    ],
+    [
+      3,
+      8,
+      [
+        "IT CIRCLES YOUR MIND",
+        "IN THE DARK",
+        "SILENCE"
+      ],
+      [
+        "SILENCE"
+      ],
+      "REVELATION 22:2"
+    ],
+    [
+      8,
+      25,
+      [
+        "TREE OF LIFE",
+        "LEAVES FOR",
+        "THE HEALING"
+      ],
+      [
+        "HEALING"
+      ],
+      "REVELATION 22:2"
+    ],
+    [
+      25,
+      35,
+      [
+        "FATHER TOUCH",
+        "THE WORRY",
+        "TODAY"
+      ],
+      [
+        "TOUCH"
+      ],
+      "REVELATION 22:2"
+    ],
+    [
+      35,
+      45,
+      [
+        "REFRESHED BY",
+        "THE STREAM",
+        "OF HIS PEACE"
+      ],
+      [
+        "REFRESHED"
+      ],
+      "REVELATION 22:2"
+    ],
+    [
+      45,
+      52,
+      [
+        "EASE THE",
+        "WEIGHT WITHIN",
+        "THIS MIND"
+      ],
+      [
+        "EASE"
+      ],
+      "REVELATION 22:2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The restless thought keeps you awake.",
+      "kind": "phrase",
+      "words": [
+        "RESTLESS",
+        "THOUGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In the midst of the street of it, and on either side of the river, was there the tree of life, which bare twelve manner of fruits, and yielded her fruit every month: and the leaves of the tree were for the healing of the nations.",
+      "kind": "phrase",
+      "words": [
+        "HEALING",
+        "OF THE NATIONS"
+      ],
+      "hi": 10,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Revelation 22:2",
+  "scripture_translation": "kjv"
+}

@@ -1,0 +1,269 @@
+{
+  "key": "short-healingpsalm43v5",
+  "channel": "prayer6",
+  "psalm": 43,
+  "title": [
+    "FINDING HOPE IN",
+    "THE QUIET DISQUIET"
+  ],
+  "poster": [
+    "A PRAYER FOR",
+    "THE SOUL THAT FEELS",
+    "CAST DOWN AND",
+    "HEAVY WITHIN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters at dawn",
+    "warm golden sanctuary light beams",
+    "white dove flying over peaceful horizon",
+    "soft morning mist on a silent lake",
+    "golden light filtering through ancient trees",
+    "gently flowing clear stream over stones",
+    "sunset light reflecting on still water"
+  ],
+  "scenes": [
+    {
+      "a": "The restless thoughts keep circling tonight.",
+      "img": "short-healingpsalm43v5-scene-01.jpg",
+      "kicker": "RESTLESS THOUGHTS",
+      "sub": "THE MIND THAT CANNOT REST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels as though you are holding onto something that refuses to let go.",
+      "img": "short-healingpsalm43v5-scene-02.jpg",
+      "kicker": "HEAVY BURDENS",
+      "sub": "HOLDING ONTOO TIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Listen to the word of the Lord in your spirit.",
+      "img": "short-healingpsalm43v5-scene-03.jpg",
+      "kicker": "HEARING THE TRUTH",
+      "sub": "A WORD FOR YOUR SOUL",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Why art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, who is the health of my countenance, and my God.",
+      "img": "short-healingpsalm43v5-scene-04.jpg",
+      "kicker": "PSALM 43:5",
+      "sub": "HOPE IN THE LIVING GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, bring this healing peace into the places where the worry remains so sharp.",
+      "img": "short-healingpsalm43v5-scene-05.jpg",
+      "kicker": "PRAYER FOR PEACE",
+      "sub": "HEALING THE INNER STRIFE",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "Replace this heavy disquiet with the quiet strength of your presence that never leaves.",
+      "img": "short-healingpsalm43v5-scene-06.jpg",
+      "kicker": "ABIDING STRENGTH",
+      "sub": "RESTING IN HIS GRACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We trust that you are the health of our countenance, even tonight. Amen. The restless thoughts keep circling.",
+      "img": "short-healingpsalm43v5-scene-07.jpg",
+      "kicker": "TRUSTING GOD",
+      "sub": "HE IS YOUR HEALTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The restless thoughts keep circling tonight."
+    ],
+    [
+      3,
+      7,
+      "It feels as though you are holding onto something that refuses to let go."
+    ],
+    [
+      7,
+      10,
+      "Listen to the word of the Lord in your spirit."
+    ],
+    [
+      10,
+      20,
+      "Why art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, who is the health of my countenance, and my God."
+    ],
+    [
+      20,
+      26,
+      "Father, bring this healing peace into the places where the worry remains so sharp."
+    ],
+    [
+      26,
+      31,
+      "Replace this heavy disquiet with the quiet strength of your presence that never leaves."
+    ],
+    [
+      31,
+      38,
+      "We trust that you are the health of our countenance, even tonight. Amen. The restless thoughts keep circling."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "RESTLESS THOUGHTS",
+        "KEEP CIRCLING",
+        "TONIGHT"
+      ],
+      [
+        "RESTLESS",
+        "CIRCLING"
+      ],
+      "PSALM 43:5"
+    ],
+    [
+      3,
+      7,
+      [
+        "HOLDING ONTO",
+        "SOMETHING THAT",
+        "REFUSES TO GO"
+      ],
+      [
+        "HOLDING",
+        "REFUSES"
+      ],
+      "PSALM 43:5"
+    ],
+    [
+      7,
+      10,
+      [
+        "LISTEN TO",
+        "THE WORD OF",
+        "THE LORD"
+      ],
+      [
+        "LISTEN",
+        "LORD"
+      ],
+      "PSALM 43:5"
+    ],
+    [
+      10,
+      20,
+      [
+        "WHY ART THOU CAST DOWN",
+        "HOPE IN GOD",
+        "THE HEALTH OF MY COUNTENANCE"
+      ],
+      [
+        "HOPE",
+        "HEALTH"
+      ],
+      "PSALM 43:5"
+    ],
+    [
+      20,
+      26,
+      [
+        "BRING HEALING PEACE",
+        "INTO THE PLACES",
+        "WHERE WORRY REMAINS"
+      ],
+      [
+        "HEALING",
+        "PEACE"
+      ],
+      "PSALM 43:5"
+    ],
+    [
+      26,
+      31,
+      [
+        "REPLACE HEAVY DISQUIET",
+        "WITH QUIET STRENGTH",
+        "THAT NEVER LEAVES"
+      ],
+      [
+        "STRENGTH",
+        "NEVER"
+      ],
+      "PSALM 43:5"
+    ],
+    [
+      31,
+      38,
+      [
+        "TRUST YOU ARE",
+        "THE HEALTH OF US",
+        "EVEN TONIGHT AMEN"
+      ],
+      [
+        "TRUST",
+        "HEALTH"
+      ],
+      "PSALM 43:5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The restless thoughts keep circling tonight.",
+      "kind": "phrase",
+      "words": [
+        "RESTLESS",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Why art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, who is the health of my countenance, and my God.",
+      "kind": "phrase",
+      "words": [
+        "HOPE",
+        "IN",
+        "GOD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 43:5",
+  "scripture_translation": "kjv"
+}

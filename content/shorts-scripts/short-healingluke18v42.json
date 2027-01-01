@@ -1,0 +1,363 @@
+{
+  "key": "short-healingluke18v42",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "RECEIVE THY SIGHT",
+    "PRAYER FOR HEALING VISION"
+  ],
+  "poster": [
+    "WHEN SHADOWS CLOUD YOUR VISION",
+    "THE SAVIOR CALLS YOU TO RECEIVE",
+    "RESTORES YOUR EYES AND SPIRIT",
+    "THE HEALING BALM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise mountain lake night soft light",
+    "warm golden sanctuary light rays soft haze",
+    "white dove peace glowing divine backlight calm",
+    "tranquil turquoise living waters glowing warm gold",
+    "warm golden light peaceful sanctuary altar candle",
+    "soft golden mist living waters quiet morning",
+    "tranquil glowing turquoise waters white dove overlay",
+    "calm tranquil lake soft moonlight warm golden horizon"
+  ],
+  "scenes": [
+    {
+      "a": "Dark shadows cloud your vision tonight.",
+      "img": "short-healingluke18v42-scene-01.jpg",
+      "kicker": "DARK SHADOWS",
+      "sub": "CLOUD YOUR VISION TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You carry a quiet prayer for light in the deep quiet.",
+      "img": "short-healingluke18v42-scene-02.jpg",
+      "kicker": "A QUIET PRAYER",
+      "sub": "LONGING FOR RESTORING LIGHT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Turn your weary spirit to the Savior who still restores.",
+      "img": "short-healingluke18v42-scene-03.jpg",
+      "kicker": "LOOK TO HIM",
+      "sub": "THE SAVIOR STILL RESTORES",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Hear the holy word from Luke 18:42: And Jesus said unto him, Receive thy sight: thy faith hath saved thee.",
+      "img": "short-healingluke18v42-scene-04.jpg",
+      "kicker": "LUKE 18:42",
+      "sub": "RECEIVE THY SIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord Jesus, we bring every clouded vision and longing heart to Your quiet grace.",
+      "img": "short-healingluke18v42-scene-05.jpg",
+      "kicker": "SURRENDER ALL",
+      "sub": "BRING EVERY CLOUDED VISION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Open our eyes to see Your steady presence guiding us through this heavy valley.",
+      "img": "short-healingluke18v42-scene-06.jpg",
+      "kicker": "OPEN OUR EYES",
+      "sub": "GUIDING THROUGH THE VALLEY",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Restore our sight, calm our restless fears, and fill our souls with divine peace.",
+      "img": "short-healingluke18v42-scene-07.jpg",
+      "kicker": "RESTORE OUR SIGHT",
+      "sub": "FILL US WITH DIVINE PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Touch every hurting heart with Your abiding love today. Amen. Dark shadows cloud your vision tonight.",
+      "img": "short-healingluke18v42-scene-08.jpg",
+      "kicker": "ABIDING LOVE",
+      "sub": "DARK SHADOWS CLOUD YOUR VISION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Dark shadows cloud your vision tonight."
+    ],
+    [
+      3,
+      7,
+      "You carry a quiet prayer for light in the deep quiet."
+    ],
+    [
+      7,
+      11,
+      "Turn your weary spirit to the Savior who still restores."
+    ],
+    [
+      11,
+      20,
+      "Hear the holy word from Luke 18:42: And Jesus said unto him, Receive thy sight: thy faith hath saved thee."
+    ],
+    [
+      20,
+      25,
+      "Lord Jesus, we bring every clouded vision and longing heart to Your quiet grace."
+    ],
+    [
+      25,
+      30,
+      "Open our eyes to see Your steady presence guiding us through this heavy valley."
+    ],
+    [
+      30,
+      35,
+      "Restore our sight, calm our restless fears, and fill our souls with divine peace."
+    ],
+    [
+      35,
+      44,
+      "Touch every hurting heart with Your abiding love today. Amen. Dark shadows cloud your vision tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "DARK SHADOWS CLOUD",
+        "YOUR VISION TONIGHT"
+      ],
+      [
+        "SHADOWS",
+        "VISION"
+      ],
+      "LUKE 18:42"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU CARRY A QUIET",
+        "PRAYER FOR LIGHT",
+        "IN THE DEEP QUIET"
+      ],
+      [
+        "PRAYER",
+        "LIGHT"
+      ],
+      "LUKE 18:42"
+    ],
+    [
+      7,
+      11,
+      [
+        "TURN YOUR WEARY SPIRIT",
+        "TO THE SAVIOR",
+        "WHO STILL RESTORES"
+      ],
+      [
+        "SAVIOR",
+        "RESTORES"
+      ],
+      "LUKE 18:42"
+    ],
+    [
+      11,
+      20,
+      [
+        "RECEIVE THY SIGHT",
+        "THY FAITH HATH",
+        "SAVED THEE"
+      ],
+      [
+        "RECEIVE",
+        "SIGHT",
+        "SAVED"
+      ],
+      "LUKE 18:42"
+    ],
+    [
+      20,
+      25,
+      [
+        "LORD JESUS WE BRING",
+        "EVERY CLOUDED VISION",
+        "TO YOUR GRACE"
+      ],
+      [
+        "CLOUDED",
+        "VISION",
+        "GRACE"
+      ],
+      "LUKE 18:42"
+    ],
+    [
+      25,
+      30,
+      [
+        "OPEN OUR EYES TO SEE",
+        "YOUR STEADY PRESENCE",
+        "IN THIS VALLEY"
+      ],
+      [
+        "EYES",
+        "PRESENCE",
+        "VALLEY"
+      ],
+      "LUKE 18:42"
+    ],
+    [
+      30,
+      35,
+      [
+        "RESTORE OUR SIGHT",
+        "CALM OUR RESTLESS FEARS",
+        "WITH DIVINE PEACE"
+      ],
+      [
+        "RESTORE",
+        "FEARS",
+        "PEACE"
+      ],
+      "LUKE 18:42"
+    ],
+    [
+      35,
+      44,
+      [
+        "TOUCH EVERY HURTING HEART",
+        "WITH YOUR ABIDING LOVE",
+        "AMEN"
+      ],
+      [
+        "HURTING",
+        "LOVE",
+        "AMEN"
+      ],
+      "LUKE 18:42"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Dark shadows cloud your vision tonight.",
+      "kind": "phrase",
+      "words": [
+        "DARK",
+        "SHADOWS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "You carry a quiet prayer for light in the deep quiet.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "PRAYER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Turn your weary spirit to the Savior who still restores.",
+      "kind": "phrase",
+      "words": [
+        "SAVIOR",
+        "RESTORES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the holy word from Luke 18:42: And Jesus said unto him, Receive thy sight: thy faith hath saved thee.",
+      "kind": "phrase",
+      "words": [
+        "RECEIVE",
+        "SIGHT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord Jesus, we bring every clouded vision and longing heart to Your quiet grace.",
+      "kind": "phrase",
+      "words": [
+        "CLOUDED",
+        "VISION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Open our eyes to see Your steady presence guiding us through this heavy valley.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "PRESENCE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Restore our sight, calm our restless fears, and fill our souls with divine peace.",
+      "kind": "phrase",
+      "words": [
+        "RESTORE",
+        "SIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Touch every hurting heart with Your abiding love today. Amen. Dark shadows cloud your vision tonight.",
+      "kind": "phrase",
+      "words": [
+        "ABIDING",
+        "LOVE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 18:42",
+  "scripture_translation": "kjv"
+}
