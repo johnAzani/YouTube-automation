@@ -1,0 +1,239 @@
+{
+  "key": "short-midnightacts20v7",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "MIDNIGHT BREAD",
+    "ACTS 20:7"
+  ],
+  "poster": [
+    "LAMP LIGHT",
+    "FIRST DAY",
+    "LONG SPEECH",
+    "MIDNIGHT HOUR"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "dimly lit stone room flickering lamp",
+    "ancient scroll on wooden table night",
+    "dusty window silhouette midnight",
+    "starry night sky through arched window",
+    "empty wooden chairs shadow",
+    "flickering candle light close up"
+  ],
+  "scenes": [
+    {
+      "a": "That stubborn question keeps you awake.",
+      "img": "short-midnightacts20v7-scene-01.jpg",
+      "kicker": "STUBBORN QUESTION",
+      "sub": "THE UNANSWERED THOUGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "You are pacing through the late hours while the house remains silent.",
+      "img": "short-midnightacts20v7-scene-02.jpg",
+      "kicker": "LATE HOURS",
+      "sub": "SEARCHING FOR MEANING",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.",
+      "img": "short-midnightacts20v7-scene-03.jpg",
+      "kicker": "ACTS 20:7",
+      "sub": "THE MIDNIGHT WORD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Lord, help me find strength in this long wait.",
+      "img": "short-midnightacts20v7-scene-04.jpg",
+      "kicker": "STRENGTH FOUND",
+      "sub": "PRAYER FOR ENDURANCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "When the world feels ready to leave, let me be found at your table.",
+      "img": "short-midnightacts20v7-scene-05.jpg",
+      "kicker": "AT THE TABLE",
+      "sub": "STAYING FAITHFUL",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give me peace in this stillness, and keep my heart watchful through the dark night, amen.",
+      "img": "short-midnightacts20v7-scene-06.jpg",
+      "kicker": "WATCHFUL HEART",
+      "sub": "STILL AWAKE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That stubborn question keeps you awake."
+    ],
+    [
+      3,
+      8,
+      "You are pacing through the late hours while the house remains silent."
+    ],
+    [
+      8,
+      18,
+      "And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight."
+    ],
+    [
+      18,
+      23,
+      "Lord, help me find strength in this long wait."
+    ],
+    [
+      23,
+      28,
+      "When the world feels ready to leave, let me be found at your table."
+    ],
+    [
+      28,
+      35,
+      "Give me peace in this stillness, and keep my heart watchful through the dark night, amen. That stubborn question."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT STUBBORN",
+        "QUESTION KEEPS",
+        "YOU AWAKE"
+      ],
+      [
+        "STUBBORN",
+        "AWAKE"
+      ],
+      "ACTS 20 : 7"
+    ],
+    [
+      3,
+      8,
+      [
+        "PACING THROUGH",
+        "LATE HOURS",
+        "HOUSE SILENT"
+      ],
+      [
+        "LATE",
+        "SILENT"
+      ],
+      "ACTS 20 : 7"
+    ],
+    [
+      8,
+      18,
+      [
+        "AND UPON THE",
+        "FIRST DAY",
+        "BREAK BREAD",
+        "UNTIL MIDNIGHT"
+      ],
+      [
+        "FIRST",
+        "MIDNIGHT"
+      ],
+      "ACTS 20 : 7"
+    ],
+    [
+      18,
+      23,
+      [
+        "LORD HELP",
+        "FIND STRENGTH",
+        "LONG WAIT"
+      ],
+      [
+        "STRENGTH",
+        "WAIT"
+      ],
+      "ACTS 20 : 7"
+    ],
+    [
+      23,
+      28,
+      [
+        "WORLD FEELS",
+        "READY TO LEAVE",
+        "AT YOUR TABLE"
+      ],
+      [
+        "READY",
+        "TABLE"
+      ],
+      "ACTS 20 : 7"
+    ],
+    [
+      28,
+      35,
+      [
+        "PEACE IN",
+        "STILLNESS",
+        "WATCHFUL",
+        "THROUGH NIGHT"
+      ],
+      [
+        "PEACE",
+        "WATCHFUL"
+      ],
+      "ACTS 20 : 7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That stubborn question keeps you awake.",
+      "kind": "phrase",
+      "words": [
+        "STUBBORN",
+        "QUESTION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.",
+      "kind": "phrase",
+      "words": [
+        "BREAK",
+        "BREAD"
+      ],
+      "hi": 8,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Acts 20:7",
+  "scripture_translation": "kjv"
+}
