@@ -1,0 +1,272 @@
+{
+  "key": "short-psalm12v5",
+  "channel": "secret-place",
+  "psalm": 12,
+  "title": [
+    "SAFETY IN THE DARK",
+    "A BEDTIME PRAYER"
+  ],
+  "poster": [
+    "PSALM 12:5",
+    "PRAYER FOR THE WEARY",
+    "FIND REST TONIGHT",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm misty forest night soft moonlight",
+    "gentle night sky stars lake reflection",
+    "cozy candle flame dark room quiet",
+    "calm dark ocean waves peaceful night",
+    "still mountain lake midnight moonlight",
+    "soft glowing lantern dark woods calm"
+  ],
+  "scenes": [
+    {
+      "a": "Your silent sighing has reached Him tonight.",
+      "img": "short-psalm12v5-scene-01.jpg",
+      "kicker": "SILENT SIGHING",
+      "sub": "YOUR HEAVY HEART CAN REST TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Scripture declares: For the oppression of the poor, for the sighing of the needy, now will I arise, saith the LORD; I will set him in safety from him that puffeth at him.",
+      "img": "short-psalm12v5-scene-02.jpg",
+      "kicker": "PSALM 12:5",
+      "sub": "GOD WILL ARISE IN SAFETY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when cruel words or heavy pressures weigh on us, we bring our quiet pain to You.",
+      "img": "short-psalm12v5-scene-03.jpg",
+      "kicker": "OUR QUIET PAIN",
+      "sub": "BRINGING EVERY BURDEN TO HIM",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "You see every hidden struggle, and You promise to answer the needy with Your strength.",
+      "img": "short-psalm12v5-scene-04.jpg",
+      "kicker": "HE SEES YOU",
+      "sub": "FAITHFUL STRENGTH IN THE DARK",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Arise over this home tonight, shielding this weary heart from every threat and fear.",
+      "img": "short-psalm12v5-scene-05.jpg",
+      "kicker": "DIVINE SHIELD",
+      "sub": "ARISING OVER YOUR HOME",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Surround this room with Your safety, still every anxious thought, and grant gentle sleep. Amen.",
+      "img": "short-psalm12v5-scene-06.jpg",
+      "kicker": "GENTLE SLEEP",
+      "sub": "RESTING IN HIS PERFECT SAFETY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your silent sighing has reached Him tonight."
+    ],
+    [
+      3,
+      13,
+      "Scripture declares: For the oppression of the poor, for the sighing of the needy, now will I arise, saith the LORD; I will set him in safety from him that puffeth at him."
+    ],
+    [
+      13,
+      19,
+      "Lord, when cruel words or heavy pressures weigh on us, we bring our quiet pain to You."
+    ],
+    [
+      19,
+      25,
+      "You see every hidden struggle, and You promise to answer the needy with Your strength."
+    ],
+    [
+      25,
+      31,
+      "Arise over this home tonight, shielding this weary heart from every threat and fear."
+    ],
+    [
+      31,
+      37,
+      "Surround this room with Your safety, still every anxious thought, and grant gentle sleep. Amen."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR SILENT SIGHING",
+        "HAS REACHED HIM TONIGHT"
+      ],
+      [
+        "REACHED",
+        "HIM"
+      ],
+      "PSALM 12 : 5"
+    ],
+    [
+      3,
+      13,
+      [
+        "NOW WILL I ARISE",
+        "SAITH THE LORD",
+        "I WILL SET HIM IN SAFETY"
+      ],
+      [
+        "ARISE",
+        "SAFETY"
+      ],
+      "PSALM 12 : 5"
+    ],
+    [
+      13,
+      19,
+      [
+        "WE BRING OUR QUIET PAIN",
+        "TO YOU LORD"
+      ],
+      [
+        "QUIET",
+        "PAIN"
+      ],
+      "PSALM 12 : 5"
+    ],
+    [
+      19,
+      25,
+      [
+        "YOU SEE EVERY",
+        "HIDDEN STRUGGLE"
+      ],
+      [
+        "HIDDEN",
+        "STRUGGLE"
+      ],
+      "PSALM 12 : 5"
+    ],
+    [
+      25,
+      31,
+      [
+        "SHIELDING THIS WEARY HEART",
+        "FROM EVERY FEAR"
+      ],
+      [
+        "WEARY",
+        "HEART"
+      ],
+      "PSALM 12 : 5"
+    ],
+    [
+      31,
+      37,
+      [
+        "SURROUND THIS ROOM",
+        "WITH YOUR SAFETY"
+      ],
+      [
+        "ROOM",
+        "SAFETY"
+      ],
+      "PSALM 12 : 5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your silent sighing has reached Him tonight.",
+      "kind": "phrase",
+      "words": [
+        "REACHED",
+        "HIM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture declares: For the oppression of the poor, for the sighing of the needy, now will I arise, saith the LORD; I will set him in safety from him that puffeth at him.",
+      "kind": "phrase",
+      "words": [
+        "ARISE",
+        "SAFETY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when cruel words or heavy pressures weigh on us, we bring our quiet pain to You.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "PAIN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You see every hidden struggle, and You promise to answer the needy with Your strength.",
+      "kind": "phrase",
+      "words": [
+        "HIDDEN",
+        "STRUGGLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Arise over this home tonight, shielding this weary heart from every threat and fear.",
+      "kind": "phrase",
+      "words": [
+        "WEARY",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Surround this room with Your safety, still every anxious thought, and grant gentle sleep. Amen.",
+      "kind": "phrase",
+      "words": [
+        "ROOM",
+        "SAFETY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 12:5",
+  "scripture_translation": "kjv"
+}

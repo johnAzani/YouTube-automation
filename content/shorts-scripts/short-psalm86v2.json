@@ -1,0 +1,361 @@
+{
+  "key": "short-psalm86v2",
+  "channel": "secret-place",
+  "psalm": 86,
+  "title": [
+    "PRESERVE MY SOUL",
+    "BEDTIME PRAYER"
+  ],
+  "poster": [
+    "WHEN WORRY KEEPS",
+    "YOU AWAKE AT NIGHT",
+    "PSALM 86:2 PRAYER",
+    "THE SECRET PLACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake night moon mist",
+    "soft candle glow cozy dark room",
+    "starry sky night pine trees calm",
+    "calm ocean waves night twilight",
+    "quiet forest night moonlight path",
+    "peaceful bedroom window soft night light",
+    "calm river night reflection moonlight",
+    "soft candle warm flame peaceful dark"
+  ],
+  "scenes": [
+    {
+      "a": "A quiet worry is still keeping you awake.",
+      "img": "short-psalm86v2-scene-01.jpg",
+      "kicker": "QUIET WORRY",
+      "sub": "LAY YOUR BURDEN DOWN TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Lay that burden down before the God who stays near.",
+      "img": "short-psalm86v2-scene-02.jpg",
+      "kicker": "STAY NEAR",
+      "sub": "GOD WATCHES OVER YOU",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Psalm 86 verse 2 promises: Preserve my soul; for I am holy: O thou my God, save thy servant that trusteth in thee.",
+      "img": "short-psalm86v2-scene-03.jpg",
+      "kicker": "PSALM 86:2",
+      "sub": "PRESERVE MY SOUL",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, I am Yours, and I yield my restless thoughts to You.",
+      "img": "short-psalm86v2-scene-04.jpg",
+      "kicker": "RESTLESS THOUGHTS",
+      "sub": "YIELD YOUR HEART TO HIM",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Preserve my soul from every fear lingering in this quiet room.",
+      "img": "short-psalm86v2-scene-05.jpg",
+      "kicker": "SILENT ROOM",
+      "sub": "SHIELDED FROM EVERY FEAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Save me from the burdens I was never meant to bear alone.",
+      "img": "short-psalm86v2-scene-06.jpg",
+      "kicker": "HEAVY BURDENS",
+      "sub": "YOU DO NOT BEAR THIS ALONE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Cover this home with Your gentle peace tonight as I sleep.",
+      "img": "short-psalm86v2-scene-07.jpg",
+      "kicker": "GENTLE PEACE",
+      "sub": "REST IN HIS COVERING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I place my life fully into Your hands. Amen. A quiet worry is safe in Your care.",
+      "img": "short-psalm86v2-scene-08.jpg",
+      "kicker": "SAFE IN HIS CARE",
+      "sub": "AMEN",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "A quiet worry is still keeping you awake."
+    ],
+    [
+      3,
+      6,
+      "Lay that burden down before the God who stays near."
+    ],
+    [
+      6,
+      11,
+      "Psalm 86 verse 2 promises: Preserve my soul; for I am holy: O thou my God, save thy servant that trusteth in thee."
+    ],
+    [
+      11,
+      15,
+      "Lord, I am Yours, and I yield my restless thoughts to You."
+    ],
+    [
+      15,
+      19,
+      "Preserve my soul from every fear lingering in this quiet room."
+    ],
+    [
+      19,
+      23,
+      "Save me from the burdens I was never meant to bear alone."
+    ],
+    [
+      23,
+      27,
+      "Cover this home with Your gentle peace tonight as I sleep."
+    ],
+    [
+      27,
+      32,
+      "I place my life fully into Your hands. Amen. A quiet worry is safe in Your care."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "A QUIET WORRY IS",
+        "STILL KEEPING YOU AWAKE."
+      ],
+      [
+        "QUIET",
+        "WORRY",
+        "AWAKE"
+      ],
+      "THE SECRET PLACE"
+    ],
+    [
+      3,
+      6,
+      [
+        "LAY THAT BURDEN DOWN",
+        "BEFORE GOD WHO STAYS NEAR."
+      ],
+      [
+        "BURDEN",
+        "GOD",
+        "NEAR"
+      ],
+      "PSALM 86 : 2"
+    ],
+    [
+      6,
+      11,
+      [
+        "PRESERVE MY SOUL FOR I AM HOLY",
+        "SAVE THY SERVANT THAT TRUSTETH IN THEE"
+      ],
+      [
+        "PRESERVE",
+        "SOUL",
+        "SAVE",
+        "TRUSTETH"
+      ],
+      "PSALM 86 : 2"
+    ],
+    [
+      11,
+      15,
+      [
+        "LORD I AM YOURS AND I YIELD",
+        "MY RESTLESS THOUGHTS TO YOU"
+      ],
+      [
+        "LORD",
+        "YIELD",
+        "RESTLESS"
+      ],
+      "PSALM 86 : 2"
+    ],
+    [
+      15,
+      19,
+      [
+        "PRESERVE MY SOUL FROM EVERY FEAR",
+        "LINGERING IN THIS QUIET ROOM"
+      ],
+      [
+        "PRESERVE",
+        "FEAR",
+        "ROOM"
+      ],
+      "PSALM 86 : 2"
+    ],
+    [
+      19,
+      23,
+      [
+        "SAVE ME FROM THE BURDENS",
+        "I WAS NEVER MEANT TO BEAR"
+      ],
+      [
+        "SAVE",
+        "BURDENS",
+        "BEAR"
+      ],
+      "PSALM 86 : 2"
+    ],
+    [
+      23,
+      27,
+      [
+        "COVER THIS HOME WITH YOUR",
+        "GENTLE PEACE TONIGHT AS I SLEEP"
+      ],
+      [
+        "COVER",
+        "GENTLE",
+        "PEACE"
+      ],
+      "PSALM 86 : 2"
+    ],
+    [
+      27,
+      32,
+      [
+        "I PLACE MY LIFE IN YOUR HANDS",
+        "A QUIET WORRY IS SAFE IN YOUR CARE"
+      ],
+      [
+        "LIFE",
+        "HANDS",
+        "SAFE",
+        "CARE"
+      ],
+      "PSALM 86 : 2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "A quiet worry is still keeping you awake.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "WORRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lay that burden down before the God who stays near.",
+      "kind": "phrase",
+      "words": [
+        "LAY",
+        "BURDEN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Psalm 86 verse 2 promises: Preserve my soul; for I am holy: O thou my God, save thy servant that trusteth in thee.",
+      "kind": "phrase",
+      "words": [
+        "PRESERVE",
+        "SOUL"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, I am Yours, and I yield my restless thoughts to You.",
+      "kind": "phrase",
+      "words": [
+        "YIELD",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Preserve my soul from every fear lingering in this quiet room.",
+      "kind": "phrase",
+      "words": [
+        "PRESERVE",
+        "FEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Save me from the burdens I was never meant to bear alone.",
+      "kind": "phrase",
+      "words": [
+        "SAVE",
+        "BURDENS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Cover this home with Your gentle peace tonight as I sleep.",
+      "kind": "phrase",
+      "words": [
+        "GENTLE",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I place my life fully into Your hands. Amen. A quiet worry is safe in Your care.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "WORRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 86:2",
+  "scripture_translation": "kjv"
+}
