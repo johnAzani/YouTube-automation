@@ -2,7 +2,7 @@
 id: '2208'
 title: 'Hope Amid Reproach: 1 Timothy 4:10 | The Midday Watch'
 slug: hope-amid-reproach-1-timothy-4-10
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T15:03:15Z"
+youtube_video_id: "qYnL39h0a6s"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:b0a94d801c9a26442ff702b4c662463f8f9fa85d0b673673fefc2335583d755a", "sha256:c4bb7229fe574e26616b90326324b238348870493a9b4a2e3c49854b85777918", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:9f23426e2657198dc002a0855971060248209db0be2ce5c7bbc88b6932dc3bb3", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8", "url:f04d15acefce96966e932e094fa819b746a3840bd88cf029a84942b625b660c7"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 680.38
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_b21d163e4acda3be.mp4"
+thumbnail_backdrop_id: "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b"
 ---
 
 ## Scene 1 — The Noonday Pause

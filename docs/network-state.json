@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:48:27Z",
+  "generated_at": "2027-01-01T15:04:22Z",
   "monitor_generated_at": "2027-01-01T11:06:46.571158+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2367,
-    "published_longform": 919,
-    "published_shorts": 1448,
-    "public_total": 2365,
-    "queued_longform": 124,
-    "queued_shorts": 50,
+    "published_total": 2369,
+    "published_longform": 920,
+    "published_shorts": 1449,
+    "public_total": 2367,
+    "queued_longform": 123,
+    "queued_shorts": 49,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 244,
-        "published_longform": 98,
-        "published_shorts": 146,
+        "published_total": 246,
+        "published_longform": 99,
+        "published_shorts": 147,
         "thumbnail_pending": 0,
-        "public_total": 244,
-        "queued_longform": 9,
+        "public_total": 246,
+        "queued_longform": 8,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "2207",
-        "title": "Beyond My Own Task List: Philippians 2:4 | The Midday Watch",
+        "id": "2208",
+        "title": "Hope Amid Reproach: 1 Timothy 4:10 | The Midday Watch",
         "format": "longform",
-        "youtube_video_id": "O3RMiO1ne6o",
-        "watch_url": "https://youtu.be/O3RMiO1ne6o",
+        "youtube_video_id": "qYnL39h0a6s",
+        "watch_url": "https://youtu.be/qYnL39h0a6s",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T07:44:24Z"
+        "published_at": "2027-01-01T15:03:15Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayhebrews12v12",
-        "scripture": "Hebrews 12:12",
+        "short": "short-middayproverbs10v4",
+        "scripture": "Proverbs 10:4",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -682,6 +682,30 @@
   ],
   "videos": [
     {
+      "id": "2208",
+      "slug": "hope-amid-reproach-1-timothy-4-10",
+      "file": "2208-hope-amid-reproach-1-timothy-4-10.md",
+      "title": "Hope Amid Reproach: 1 Timothy 4:10 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T15:03:15Z",
+      "youtube_video_id": "qYnL39h0a6s",
+      "watch_url": "https://youtu.be/qYnL39h0a6s",
+      "youtu_be_url": "https://youtu.be/qYnL39h0a6s",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qYnL39h0a6s/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qYnL39h0a6s/hqdefault.jpg",
+      "thumb_text": "WHY WE LABOUR",
+      "thumbnail_pending": false,
+      "duration_label": "11m 20s",
+      "words": 1662
+    },
+    {
       "id": "2082",
       "slug": "a-sister-calls-quietly-john-11-28",
       "file": "2082-a-sister-calls-quietly-john-11-28.md",
@@ -896,6 +920,30 @@
       "thumbnail_pending": true,
       "duration_label": "50s",
       "words": 625
+    },
+    {
+      "id": "SHORT-MIDDAYHEBREWS12V12",
+      "slug": "short-middayhebrews12v12-midday-prayer",
+      "file": "short-middayhebrews12v12-midday-prayer.md",
+      "title": "Say This Hebrews 12:12 Prayer for Strength at Noon | Wherefore Lift Up The Hands Which #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T14:20:37Z",
+      "youtube_video_id": "w345hgRgiVU",
+      "watch_url": "https://www.youtube.com/shorts/w345hgRgiVU",
+      "youtu_be_url": "https://youtu.be/w345hgRgiVU",
+      "shorts_url": "https://www.youtube.com/shorts/w345hgRgiVU",
+      "studio_url": "https://studio.youtube.com/video/w345hgRgiVU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/w345hgRgiVU/hqdefault.jpg",
+      "thumb_text": "HEBREWS 12:12 PRAYER \u00b7 HEBREWS 12:12",
+      "thumbnail_pending": false,
+      "duration_label": "41s",
+      "words": 587
     },
     {
       "id": "0691",
@@ -58377,19 +58425,6 @@
         "words": 792
       },
       {
-        "id": "2208",
-        "slug": "hope-amid-reproach-1-timothy-4-10",
-        "file": "2208-hope-amid-reproach-1-timothy-4-10.md",
-        "title": "Hope Amid Reproach: 1 Timothy 4:10 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1662
-      },
-      {
         "id": "2209",
         "slug": "when-you-are-tired-of-chasing-more",
         "file": "2209-when-you-are-tired-of-chasing-more.md",
@@ -59347,17 +59382,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-middayhebrews12v12",
-        "file": "0000-short-middayhebrews12v12.yml",
-        "companion_longform_id": "",
-        "scripture": "Hebrews 12:12",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayproverbs10v4",
