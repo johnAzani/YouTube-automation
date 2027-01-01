@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE QUIET ROOM", "KEEPS YOUR WORRY", "STAND IN PRAYER", "2 TIMOTHY 1:3"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_909d6a991a575dae.mp4"
 thumbnail_backdrop_id: "url:c1cac2df26d1fd04a9c3bf920a6a6eafea6ae7c2011ad4d56bc43e66697d3b85"
+thumbnail_retry_after: "2027-01-06T23:48:31Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The quiet room keeps your secret worry. You carry a faithful history into the dark tonight. Hear 2 Timothy 1:3: I thank God, whom I serve from my forefathers with pure conscience, that without ceasing I have remembrance of thee in my prayers night and day; Lord, when sleep delays, quiet our restless thoughts with your enduring peace. We bring our heritage, our unceasing requests, and our quiet fears to your altar. Guard our conscience clean and sustain every soul calling on you through the hours. Thank you for unceasing grace through every midnight watch. Amen. The quiet room keeps your secret worry.

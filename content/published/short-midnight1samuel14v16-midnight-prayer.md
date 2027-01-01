@@ -32,9 +32,9 @@ thumbnail_poster: ["MIDNIGHT", "WATCH", "MELT THE SIEGE", "1 SAMUEL 14:16"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_0db80f45f127dade.mp4"
 thumbnail_backdrop_id: "url:aee8694595d7163e37b6f204ae120bc7ea996c619ff25dafd5fc20ef94189c69"
-thumbnail_retry_after: "2026-12-17T09:47:11Z"
+thumbnail_retry_after: "2027-01-06T15:10:05Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Midnight finds you staring at overwhelming odds. You watch an impossible struggle gather in the dark, wondering how you will ever stand tomorrow. Scripture declares: And the watchmen of Saul in Gibeah of Benjamin looked; and, behold, the multitude melted away, and they went on beating down one another. Lord of hosts, where an army of anxieties encamps against this soul tonight, confound every threat raised against our peace. Melt the impossible opposition that looms before us, and turn the tide of battle while we rest in Your keeping. Guard our hearts through this quiet vigil, and deliver us from every fear. Amen. Rest your spirit, even against overwhelming odds.

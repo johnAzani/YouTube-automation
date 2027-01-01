@@ -1,6 +1,6 @@
 ---
 id: '1135'
-title: 'Strength to Rebuild When the Foundation Is Shaken: Haggai 2:4'
+title: "When Everything You Built Falls Apart: Haggai 2:4 | The Midnight Watch"
 slug: strength-to-rebuild-when-the-foundation-is-shaken-haggai-2-4-the-midnight-watch
 status: published
 channel: prayer4
@@ -84,7 +84,12 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 583.69
 thumbnail_pending: true
-thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
+title_before: "Strength to Rebuild When the Foundation Is Shaken: Haggai 2:4"
+retitled_at: "2026-12-31"
+retitle_reason: "unwatched after 7 days or more"
+thumbnail_retry_after: "2027-01-08T01:17:10Z"
+thumbnail_retry_reason: "permission"
 ---
 
 ## Scene 1 — The Midnight Watchtower and the Weary Builder

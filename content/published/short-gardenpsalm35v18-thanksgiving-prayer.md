@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN LONELINESS", "BINDS YOUR VOICE", "FIND COURAGE TO PRAIS
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_147e2a12532a8405.mp4"
 thumbnail_backdrop_id: "url:318d810e61289ead9cd03ea12b51cf05a850d7644a56e3335189c911806321de"
-thumbnail_retry_after: "2026-12-31T21:00:00Z"
+thumbnail_retry_after: "2027-01-07T22:09:45Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Loneliness kept your voice quiet today. Turn your heart toward the light of God's sanctuary, where His Word speaks: I will give thee thanks in the great congregation: I will praise thee among much people. Lord, when isolation tempts us to hold back our praise, give us courage to testify of Your goodness. We thank You for walking beside us through hidden battles when no one else saw our grief. You tenderly lift us from solitary shadows into genuine gratitude and sweet fellowship. Give us grace to speak openly of Your wondrous mercy, proclaiming Your steadfast love to all. Amen. Even when loneliness kept your voice quiet today.

@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOU FACE", "AN IMPOSSIBLE SEA", "GOD MAKES A WAY", "AT MIDNIGHT"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_7065caa8d77aed79.jpg"
 thumbnail_backdrop_id: "url:11c5be4d4075e494d4a05a17cbf63e057d1b37e0f457c2033af562c06e6e3ce3"
+thumbnail_retry_after: "2027-01-07T23:45:26Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 An impossible sea blocks your way tonight. You stand cornered between an advancing past and deep water ahead. Scripture records, And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided. Lord, when no human exit remains, move in this midnight watch and cleave our deepest trials in two. Blow back every towering obstacle with Your mighty breath. Make dry ground beneath our trembling feet so we step into deliverance without fear. Sustain us through this dark hour until daylight reveals Your breakthrough. Amen.

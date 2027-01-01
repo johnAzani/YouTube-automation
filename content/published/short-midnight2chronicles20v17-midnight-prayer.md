@@ -32,9 +32,9 @@ thumbnail_poster: ["THE MIDNIGHT WATCH", "2 CHRONICLES 20:17", "STAND STILL TONI
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_71329e0e7d27ac67.mp4"
 thumbnail_backdrop_id: "url:6d1c1603101813f38527758546e847734b72fd0f8d9d681b6fe98e16ab38135e"
-thumbnail_retry_after: "2026-12-15T18:26:49Z"
+thumbnail_retry_after: "2027-01-06T22:37:53Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The midnight silence feels like an endless battle. You lie awake, rehearsing how to survive tomorrow. Hear what God speaks into this quiet room: Ye shall not need to fight in this battle: set yourselves, stand ye still, and see the salvation of the LORD with you, O Judah and Jerusalem: fear not, nor be dismayed; to morrow go out against them: for the LORD will be with you. Lord, we lay down our exhausted weapons tonight. Teach us to stand still in your presence, trusting that the battle belongs to you. Replace our fear with quiet courage while the world sleeps. Amen. The midnight silence feels like an endless battle.

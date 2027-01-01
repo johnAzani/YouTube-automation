@@ -8,47 +8,47 @@
   "first_frame": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-29T06:10:10.168644+00:00",
+   "stamp": "2026-12-31T12:42:50.240704+00:00",
    "why": ""
   },
   "growth_score": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-29T06:10:08.521888+00:00",
+   "stamp": "2026-12-31T12:42:47.904449+00:00",
    "why": ""
   },
   "learning_audit": {
-   "age_hours": 16.5,
+   "age_hours": 5.7,
    "stale": false,
-   "stamp": "2026-12-28T13:40:23.496893+00:00",
+   "stamp": "2026-12-31T06:58:13.301828+00:00",
    "why": ""
   },
   "performance_feedback": {
-   "age_hours": 0.1,
+   "age_hours": 3.4,
    "stale": false,
-   "stamp": "2026-12-29T06:03:01.807305+00:00",
+   "stamp": "2026-12-31T09:20:33.219020+00:00",
    "why": ""
   },
   "shorts_supply": {
    "age_hours": 0.0,
    "stale": false,
-   "stamp": "2026-12-29T06:10:09.998590+00:00",
+   "stamp": "2026-12-31T12:42:50.031833+00:00",
    "why": ""
   },
   "thumbnail_campaign": {
-   "age_hours": 30.2,
+   "age_hours": 12.7,
    "stale": false,
-   "stamp": "2026-12-28",
+   "stamp": "2026-12-31",
    "why": ""
   }
  },
- "generated_at": "2026-12-29T06:10:10.487023+00:00",
+ "generated_at": "2026-12-31T12:42:50.716919+00:00",
  "loops": [
   {
    "channels_reordered": 0,
    "evidence": "Shorts are measured but no book or theme has enough of them to reorder",
    "loop": "shorts_steering",
-   "measured_shorts": 27,
+   "measured_shorts": 26,
    "owner": "pipeline/performance_feedback.py: rank_candidates",
    "state": "measuring",
    "what": "which passages and books the brain writes Shorts on next"
@@ -59,16 +59,16 @@
    "loop": "thumbnail_choice",
    "owner": "pipeline/thumbnail_campaign.py: live_concept",
    "state": "measuring",
-   "videos_assigned": 419,
+   "videos_assigned": 470,
    "what": "which of the three thumbnail concepts goes live"
   },
   {
    "decided": 3,
-   "evidence": "3 phrase(s) judged, 19 still under test",
+   "evidence": "3 phrase(s) judged, 20 still under test",
    "loop": "overlay_lessons",
    "owner": "pipeline/lessons.py: update / judge",
    "state": "acting",
-   "under_test": 19,
+   "under_test": 20,
    "what": "wording offered to the title and overlay writers"
   },
   {
@@ -92,7 +92,7 @@
   },
   {
    "compositions": 1,
-   "evidence": "one composition across 1428 Shorts, but 434 of them (30%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
+   "evidence": "one composition across 1438 Shorts, but 434 of them (30%) still open on a citation: the design has one level, and the citation-versus-need choice inside it has two",
    "loop": "first_frame_composition",
    "owner": "pipeline/first_frame.py + pipeline/first_frame_repair.py",
    "state": "measuring",

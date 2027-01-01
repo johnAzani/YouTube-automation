@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "EXODUS 12:42", "NIGHT OF DELIVERANCE", "STAND IN PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_4f082a896cac9149.mp4"
 thumbnail_backdrop_id: "url:c6a0abe3450743b62455bb29d7ff6131d0cb2a5aa22fab7e05d4b635336bdd7a"
+thumbnail_retry_after: "2027-01-07T23:45:25Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your long night of waiting ends here. It is a night to be much observed unto the LORD for bringing them out from the land of Egypt: this is that night of the LORD to be observed of all the children of Israel in their generations. Lord, in this midnight hour, we remember how You broke the chains of bondage while the world slept. You lead Your people out of dark seasons with a mighty hand. Break every hidden chain holding this heart bound tonight. Clear a pathway through the dark and set them free. Make this hour the moment old fears lose their power. Amen. Your long night of waiting ends here.

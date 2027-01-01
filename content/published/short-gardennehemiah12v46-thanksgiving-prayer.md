@@ -32,9 +32,9 @@ thumbnail_poster: ["THE ANCIENT SONG", "STILL ECHOES NOW", "A HEART OF THANKS", 
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_aecef10e4e30311c.mp4"
 thumbnail_backdrop_id: "url:ebdbeb7667e750d27c7628791eed6e851256977deab68075aab4d9f6ee4e8240"
-thumbnail_retry_after: "2026-12-30T21:17:07Z"
+thumbnail_retry_after: "2027-01-06T22:38:12Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That song trapped in your throat is ready. It feels heavy to hold onto a melody when the days turn gray and quiet. For in the days of David and Asaph of old there were chief of the singers, and songs of praise and thanksgiving unto God. Lord, teach me to lift my voice even when the path ahead is obscured by uncertainty. Let these songs of thanksgiving soften the sharp edges of my current struggle today. May the weight of this silence finally lift as I offer my heart back to You, that song trapped in your throat.

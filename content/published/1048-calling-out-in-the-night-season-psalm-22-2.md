@@ -82,10 +82,12 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 duration_seconds: 397.57
 thumbnail_pending: true
-thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 title_before: "Calling Out in the Night Season: Psalm 22:2 | The Midnight Watch"
 retitled_at: "2026-12-24"
 retitle_reason: "unwatched after 7 days or more"
+thumbnail_retry_after: "2027-01-07T22:09:21Z"
+thumbnail_retry_reason: "permission"
 ---
 
 ## Scene 1 — Rising at the Midnight Hour

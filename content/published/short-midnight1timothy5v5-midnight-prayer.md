@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["1 TIMOTHY 5:5 PRAYER", "1 TIMOTHY 5:5", "ONE EMPTY CHAIR", "AFTER THE HOUSE GOES QUIET"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_bf9ede344ba08535.mp4"
 thumbnail_backdrop_id: "url:cbd9bc7da22bea35357f7cd7750e7be2c9dde747bc1794408b99e35ca74fe296"
+thumbnail_retry_after: "2027-01-06T19:50:23Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The other chair is empty. Now she that is a widow indeed, and desolate, trusteth in God, and continueth in supplications and prayers night and day. This letter speaks about a widow who has no one to depend on. It also calls families to care. God, the quiet after supper can stretch a long way into the night. Be near to the person who still reaches for a second cup without thinking. Bring to mind someone I have stopped calling because I thought enough time had passed. When morning comes, help me offer company that lasts longer than a single polite visit. Amen.

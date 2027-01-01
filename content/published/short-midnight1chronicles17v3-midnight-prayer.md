@@ -32,9 +32,9 @@ thumbnail_poster: ["1 CHRONICLES 17:3", "GOD SPEAKS IN THE", "DARK", "MIDNIGHT B
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_51b7d6aacd7e52d1.mp4"
 thumbnail_backdrop_id: "url:f9a2dc6cb3469b351cba1e02e3f3a9ab9330582d83ad958b2d82af52bb4a3d7a"
-thumbnail_retry_after: "2026-12-31T00:40:47Z"
+thumbnail_retry_after: "2027-01-07T02:09:19Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The question hanging over your house tonight remains. Hear First Chronicles seventeen, verse three: And it came to pass the same night, that the word of God came to Nathan, saying, Lord, in the very night Nathan waited, Your clear answer came before morning. Speak into the quiet places of our heart where choices press upon us. We bring our uncertain decisions, unfinished plans, and silent waiting into Your presence. Grant us wisdom that calms our restless minds and light for our next step. Speak peace over every dwelling searching for Your will tonight. Amen. The question hanging over your house tonight remains.

@@ -1,0 +1,277 @@
+{
+  "key": "short-provisionjob8v7",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "FROM SMALL BEGINNINGS",
+    "GOD'S NEW YEAR PROMISE"
+  ],
+  "poster": [
+    "AS THE YEAR TURNS",
+    "THOUGH THY BEGINNING WAS SMALL",
+    "TRUST GOD FOR INCREASE",
+    "JOB 8:7 DAILY PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "sunlit mountain pass golden sunrise mist calm",
+    "peaceful river winding through valley golden light",
+    "sunlit stone sanctuary table warm light peaceful",
+    "golden sunlight over calm morning mountain lake",
+    "peaceful sunrise over quiet green valley valley view",
+    "golden light shining through quiet sunlit mountain trees"
+  ],
+  "scenes": [
+    {
+      "a": "As the year turns, your efforts feel small.",
+      "img": "short-provisionjob8v7-scene-01.jpg",
+      "kicker": "SMALL EFFORTS",
+      "sub": "AS THE YEAR TURNS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You look back over the season behind, counting humble starts and quiet work that seemed like so little today.",
+      "img": "short-provisionjob8v7-scene-02.jpg",
+      "kicker": "SEASON BEHIND",
+      "sub": "COUNTING HUMBLE STARTS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Hear the promise of God: Though thy beginning was small, yet thy latter end should greatly increase.",
+      "img": "short-provisionjob8v7-scene-03.jpg",
+      "kicker": "JOB 8:7",
+      "sub": "THOUGH THY BEGINNING WAS SMALL",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Heavenly Father, as we cross into this new year, we bring You the modest labor of our hands.",
+      "img": "short-provisionjob8v7-scene-04.jpg",
+      "kicker": "NEW YEAR PRAYER",
+      "sub": "WE BRING OUR MODEST LABOR",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Forgive our anxiety when progress feels slow. We yield our work, our decisions, and our daily needs to Your faithful care.",
+      "img": "short-provisionjob8v7-scene-05.jpg",
+      "kicker": "YIELDING ALL",
+      "sub": "TO YOUR FAITHFUL CARE",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Supply our daily bread and multiply what You have planted in our lives. Amen, as the year turns.",
+      "img": "short-provisionjob8v7-scene-06.jpg",
+      "kicker": "GREAT INCREASE",
+      "sub": "AS THE YEAR TURNS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "As the year turns, your efforts feel small."
+    ],
+    [
+      3,
+      9,
+      "You look back over the season behind, counting humble starts and quiet work that seemed like so little today."
+    ],
+    [
+      9,
+      15,
+      "Hear the promise of God: Though thy beginning was small, yet thy latter end should greatly increase."
+    ],
+    [
+      15,
+      21,
+      "Heavenly Father, as we cross into this new year, we bring You the modest labor of our hands."
+    ],
+    [
+      21,
+      27,
+      "Forgive our anxiety when progress feels slow. We yield our work, our decisions, and our daily needs to Your faithful care."
+    ],
+    [
+      27,
+      33,
+      "Supply our daily bread and multiply what You have planted in our lives. Amen, as the year turns."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "AS THE YEAR TURNS",
+        "YOUR EFFORTS",
+        "FEEL SMALL"
+      ],
+      [
+        "EFFORTS",
+        "SMALL"
+      ],
+      "JOB 8 : 7"
+    ],
+    [
+      3,
+      9,
+      [
+        "LOOK BACK OVER",
+        "THE SEASON BEHIND",
+        "COUNTING HUMBLE STARTS"
+      ],
+      [
+        "SEASON",
+        "HUMBLE"
+      ],
+      "JOB 8 : 7"
+    ],
+    [
+      9,
+      15,
+      [
+        "THOUGH THY BEGINNING",
+        "WAS SMALL YET THY LATTER END",
+        "SHOULD GREATLY INCREASE"
+      ],
+      [
+        "BEGINNING",
+        "INCREASE"
+      ],
+      "JOB 8 : 7"
+    ],
+    [
+      15,
+      21,
+      [
+        "AS WE CROSS",
+        "INTO THIS NEW YEAR",
+        "BRING MODEST LABOR"
+      ],
+      [
+        "NEW YEAR",
+        "LABOR"
+      ],
+      "JOB 8 : 7"
+    ],
+    [
+      21,
+      27,
+      [
+        "WE YIELD OUR WORK",
+        "DECISIONS AND DAILY NEEDS",
+        "TO YOUR FAITHFUL CARE"
+      ],
+      [
+        "YIELD",
+        "FAITHFUL"
+      ],
+      "JOB 8 : 7"
+    ],
+    [
+      27,
+      33,
+      [
+        "SUPPLY OUR DAILY BREAD",
+        "AND MULTIPLY WHAT YOU PLANTED",
+        "AMEN AS THE YEAR TURNS"
+      ],
+      [
+        "MULTIPLY",
+        "YEAR TURNS"
+      ],
+      "JOB 8 : 7"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "As the year turns, your efforts feel small.",
+      "kind": "phrase",
+      "words": [
+        "EFFORTS",
+        "SMALL"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "counting humble starts and quiet work",
+      "kind": "phrase",
+      "words": [
+        "HUMBLE",
+        "STARTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Though thy beginning was small, yet thy latter end should greatly increase.",
+      "kind": "phrase",
+      "words": [
+        "GREATLY",
+        "INCREASE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "as we cross into this new year,",
+      "kind": "phrase",
+      "words": [
+        "NEW",
+        "YEAR"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "We yield our work, our decisions, and our daily needs to Your faithful care.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "CARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen, as the year turns.",
+      "kind": "phrase",
+      "words": [
+        "YEAR",
+        "TURNS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Job 8:7",
+  "scripture_translation": "kjv"
+}

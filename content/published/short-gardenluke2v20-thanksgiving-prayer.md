@@ -32,9 +32,9 @@ thumbnail_poster: ["LUKE 2:20", "CHRISTMAS NIGHT", "PRAYER", "THE PRAISE GARDEN"
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_06a2f699fdba7ffa.mp4"
 thumbnail_backdrop_id: "url:b51726935ebd31f4fc0290371b9d11c14992240c94989275690d61bdc661077f"
-thumbnail_retry_after: "2027-01-01T00:53:17Z"
+thumbnail_retry_after: "2027-01-08T01:17:36Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Christmas noise fades, leaving you alone tonight. You wonder if the true grace of this holy day really reached your heart. Hear the word of God: "And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them." Heavenly Father, the shepherds went back to their ordinary dark fields praising You, because Christ the Savior was born. We thank You tonight for sending Your Son directly into our real, quiet lives. Fill this humble room with honest thanksgiving for all You have already done. Amen. May Your peace rest here as Christmas noise fades.

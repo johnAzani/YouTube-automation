@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GENESIS 1:16 PRAYER", "GENESIS 1:16", "A LIGHT FOR THE NIGHT", "A SHORT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_bc2db61b2f7cc750.mp4"
 thumbnail_backdrop_id: "url:9f862d52b1b0fe09f4a9a748f1063ba88b373eee48dd1e443eabf7a0c6b81c5d"
+thumbnail_retry_after: "2027-01-08T01:17:19Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 A light for the night The Midnight Watch reads: And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also. Creator, the moon outside my window is enough to show the shape of the trees. I keep wishing I could see as far tonight as I did at noon. Teach me to receive this softer light without asking it to be the sun. As the stars come into view, quiet the questions I cannot settle before morning. I leave the hours of darkness in Your care. Amen.

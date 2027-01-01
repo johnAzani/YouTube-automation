@@ -32,9 +32,9 @@ thumbnail_poster: ["STANDING FIRM", "WHEN CHANGE", "FEELS SUDDEN", "AND UNCERTAI
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_d701c4b119989ee2.mp4"
 thumbnail_backdrop_id: "url:f8a191f4a8d686b9807898e0ee62434f37140fb48bf414afb72ec4d9fee85645"
-thumbnail_retry_after: "2026-12-31T20:59:53Z"
+thumbnail_retry_after: "2027-01-07T23:45:34Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That loyalty inside your chest is still here. It aches because you are standing by your people. Listen to these ancient words for your commitment. And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God: Lord, give me that same quiet resolve today. Help me love my family with this steady, humble devotion that lasts through every shift in the wind. Amen. That loyalty inside your chest is still here.

@@ -1,6 +1,6 @@
 ---
 id: '2039'
-title: 'When Your Own Will Is Not Enough: Philippians 2:13 | The Midday Watch'
+title: "When Your Will Fails: Philippians 2:13 | The Midday Watch"
 slug: when-your-own-will-is-not-enough-philippians-2-13
 status: published
 channel: prayer3
@@ -88,6 +88,9 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_187dcb686dfcf826.mp4"
 thumbnail_backdrop_id: "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"
+title_before: "When Your Own Will Is Not Enough: Philippians 2:13 | The Midday Watch"
+retitled_at: "2026-12-30"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause and the Mid-Shift Burden

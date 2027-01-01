@@ -1,6 +1,6 @@
 ---
 id: '2040'
-title: 'When You Compare Your Work to Others: Galatians 6:4 | The Midday Watch'
+title: "When You Feel Behind Everyone Else: Galatians 6:4 | The Midday Watch"
 slug: when-you-compare-your-work-to-others-galatians-6-4-the-midday-watch
 status: published
 channel: prayer3
@@ -88,6 +88,9 @@ thumbnail_revision: "ctr-v3-cinema"
 thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_f4b46c4033cf18f9.mp4"
 thumbnail_backdrop_id: "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"
+title_before: "When You Compare Your Work to Others: Galatians 6:4 | The Midday Watch"
+retitled_at: "2026-12-31"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Noonday Pause and the Weight of Comparison

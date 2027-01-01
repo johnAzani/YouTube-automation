@@ -257,6 +257,18 @@
     "code_id": "f496019a67407b27",
     "result": "dispatched"
   },
+  "channel-analytics.yml@2026-12-30T03:37:00+00:00": {
+    "at": "2026-12-30T06:57:02.202071+00:00",
+    "attempts": 1,
+    "code_id": "f496019a67407b27",
+    "result": "dispatched"
+  },
+  "channel-analytics.yml@2026-12-31T03:37:00+00:00": {
+    "at": "2026-12-31T06:57:10.213821+00:00",
+    "attempts": 1,
+    "code_id": "f496019a67407b27",
+    "result": "dispatched"
+  },
   "comments.yml@2026-11-02T07:14:00+00:00": {
     "at": "2026-11-02T08:44:44.213375+00:00",
     "result": "dispatched"
@@ -873,6 +885,30 @@
     "code_id": "c7138505a25b6e30",
     "result": "dispatched"
   },
+  "comments.yml@2026-12-30T07:14:00+00:00": {
+    "at": "2026-12-30T09:27:51.260937+00:00",
+    "attempts": 1,
+    "code_id": "c7138505a25b6e30",
+    "result": "dispatched"
+  },
+  "comments.yml@2026-12-30T15:14:00+00:00": {
+    "at": "2026-12-30T17:13:44.355586+00:00",
+    "attempts": 1,
+    "code_id": "c7138505a25b6e30",
+    "result": "dispatched"
+  },
+  "comments.yml@2026-12-31T07:14:00+00:00": {
+    "at": "2026-12-31T09:32:30.608212+00:00",
+    "attempts": 1,
+    "code_id": "c7138505a25b6e30",
+    "result": "dispatched"
+  },
+  "comments.yml@2026-12-31T15:14:00+00:00": {
+    "at": "2026-12-31T17:27:59.874814+00:00",
+    "attempts": 1,
+    "code_id": "c7138505a25b6e30",
+    "result": "dispatched"
+  },
   "community.yml@2026-11-04T19:14:00+00:00": {
     "at": "2026-11-04T21:22:34.480686+00:00",
     "attempts": 3,
@@ -952,6 +988,12 @@
   },
   "community.yml@2026-12-23T19:14:00+00:00": {
     "at": "2026-12-23T20:53:46.150493+00:00",
+    "attempts": 1,
+    "code_id": "0afdfc5a486aa852",
+    "result": "dispatched"
+  },
+  "community.yml@2026-12-30T19:14:00+00:00": {
+    "at": "2026-12-30T21:38:29.195010+00:00",
     "attempts": 1,
     "code_id": "0afdfc5a486aa852",
     "result": "dispatched"
@@ -1288,7 +1330,19 @@
     "result": "dispatched"
   },
   "gemini_brain.yml@2026-12-29T03:14:00+00:00": {
-    "at": "2026-12-29T09:59:05.410148+00:00",
+    "at": "2026-12-29T12:54:43.533653+00:00",
+    "attempts": 4,
+    "code_id": "433118e3e1157e83",
+    "result": "dispatched"
+  },
+  "gemini_brain.yml@2026-12-30T03:14:00+00:00": {
+    "at": "2026-12-30T11:30:21.338275+00:00",
+    "attempts": 3,
+    "code_id": "433118e3e1157e83",
+    "result": "dispatched"
+  },
+  "gemini_brain.yml@2026-12-31T03:14:00+00:00": {
+    "at": "2026-12-31T07:22:09.851107+00:00",
     "attempts": 3,
     "code_id": "433118e3e1157e83",
     "result": "dispatched"
@@ -1580,6 +1634,24 @@
     "code_id": "5ff83e3a8d4c2d60",
     "result": "dispatched"
   },
+  "growth-autopilot.yml@2026-12-30T02:14:00+00:00": {
+    "at": "2026-12-30T06:57:02.202071+00:00",
+    "attempts": 1,
+    "code_id": "5ff83e3a8d4c2d60",
+    "result": "dispatched"
+  },
+  "growth-autopilot.yml@2026-12-31T02:14:00+00:00": {
+    "at": "2026-12-31T04:36:57.322813+00:00",
+    "attempts": 1,
+    "code_id": "5ff83e3a8d4c2d60",
+    "result": "dispatched"
+  },
+  "growth-autopilot.yml@2027-01-01T02:14:00+00:00": {
+    "at": "2027-01-01T03:46:58.375900+00:00",
+    "attempts": 1,
+    "code_id": "5ff83e3a8d4c2d60",
+    "result": "dispatched"
+  },
   "growth-score.yml@2026-11-24T04:37:00+00:00": {
     "at": "2026-11-24T08:38:16.596501+00:00",
     "attempts": 1,
@@ -1762,6 +1834,18 @@
   },
   "growth-score.yml@2026-12-29T04:37:00+00:00": {
     "at": "2026-12-29T06:09:30.101374+00:00",
+    "attempts": 1,
+    "code_id": "3244dd16540e48d8",
+    "result": "dispatched"
+  },
+  "growth-score.yml@2026-12-30T04:37:00+00:00": {
+    "at": "2026-12-30T06:57:02.202071+00:00",
+    "attempts": 1,
+    "code_id": "3244dd16540e48d8",
+    "result": "dispatched"
+  },
+  "growth-score.yml@2026-12-31T04:37:00+00:00": {
+    "at": "2026-12-31T06:57:10.213821+00:00",
     "attempts": 1,
     "code_id": "3244dd16540e48d8",
     "result": "dispatched"
@@ -4920,6 +5004,265 @@
     "code_id": "ba69f4172df5990f",
     "result": "dispatched prayer5, secret-place, prayer3, prayer6, prayer7"
   },
+  "produce.yml@2026-12-29T10:14:00+00:00": {
+    "at": "2026-12-29T12:54:43.533653+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer4",
+      "prayer6",
+      "prayer8",
+      "prayer9",
+      "prayer10"
+    ],
+    "attempts": 1,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched secret-place, prayer2, prayer4, prayer6, prayer8, prayer9, prayer10"
+  },
+  "produce.yml@2026-12-29T14:14:00+00:00": {
+    "at": "2026-12-29T18:38:03.657200+00:00",
+    "attempted_channels": [
+      "prayer2",
+      "prayer4",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10",
+      "prayer2",
+      "prayer4",
+      "prayer6",
+      "prayer7",
+      "prayer9",
+      "prayer10"
+    ],
+    "attempts": 5,
+    "code_id": "ba69f4172df5990f",
+    "result": "nothing dispatched: prayer6, prayer7, prayer10 already tried 2x for this slot"
+  },
+  "produce.yml@2026-12-29T19:14:00+00:00": {
+    "at": "2026-12-29T22:43:50.665948+00:00",
+    "attempted_channels": [
+      "prayer2",
+      "prayer3",
+      "prayer4",
+      "prayer5",
+      "prayer8",
+      "prayer9"
+    ],
+    "attempts": 1,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched prayer2, prayer3, prayer4, prayer5, prayer8, prayer9"
+  },
+  "produce.yml@2026-12-29T23:14:00+00:00": {
+    "at": "2026-12-29T23:50:41.369191+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer3",
+      "prayer4",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10"
+    ],
+    "attempts": 1,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched secret-place, prayer2, prayer3, prayer4, prayer6, prayer7, prayer8, prayer9, prayer10"
+  },
+  "produce.yml@2026-12-30T06:14:00+00:00": {
+    "at": "2026-12-30T09:27:51.260937+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer3",
+      "prayer4",
+      "prayer5",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10",
+      "prayer4"
+    ],
+    "attempts": 2,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched prayer4"
+  },
+  "produce.yml@2026-12-30T10:14:00+00:00": {
+    "at": "2026-12-30T11:30:21.338275+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer3",
+      "prayer5",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10"
+    ],
+    "attempts": 1,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched secret-place, prayer2, prayer3, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10"
+  },
+  "produce.yml@2026-12-30T14:14:00+00:00": {
+    "at": "2026-12-30T17:13:44.355586+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer3",
+      "prayer4",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10",
+      "prayer2",
+      "prayer4",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10"
+    ],
+    "attempts": 2,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched prayer2, prayer4, prayer7, prayer8, prayer9, prayer10"
+  },
+  "produce.yml@2026-12-30T19:14:00+00:00": {
+    "at": "2026-12-30T22:37:31.920238+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer3",
+      "prayer5",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10",
+      "prayer2",
+      "prayer3",
+      "prayer5",
+      "prayer8",
+      "prayer9"
+    ],
+    "attempts": 2,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched prayer2, prayer3, prayer5, prayer8, prayer9"
+  },
+  "produce.yml@2026-12-30T23:14:00+00:00": {
+    "at": "2026-12-31T04:44:08.612469+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer3",
+      "prayer4",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10",
+      "secret-place",
+      "prayer2",
+      "prayer6",
+      "prayer7",
+      "prayer10"
+    ],
+    "attempts": 5,
+    "code_id": "ba69f4172df5990f",
+    "result": "nothing dispatched: secret-place, prayer7, prayer10 already tried 2x for this slot"
+  },
+  "produce.yml@2026-12-31T06:14:00+00:00": {
+    "at": "2026-12-31T09:32:30.608212+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer3",
+      "prayer4",
+      "prayer5",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10",
+      "prayer3",
+      "prayer4",
+      "prayer6",
+      "prayer8",
+      "prayer10"
+    ],
+    "attempts": 2,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched prayer3, prayer4, prayer6, prayer8, prayer10"
+  },
+  "produce.yml@2026-12-31T10:14:00+00:00": {
+    "at": "2026-12-31T11:15:21.249037+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer5",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9"
+    ],
+    "attempts": 1,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched secret-place, prayer2, prayer5, prayer6, prayer7, prayer8, prayer9"
+  },
+  "produce.yml@2026-12-31T14:14:00+00:00": {
+    "at": "2026-12-31T17:27:59.874814+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer4",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10",
+      "prayer4",
+      "prayer7",
+      "prayer8",
+      "prayer10"
+    ],
+    "attempts": 2,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched prayer4, prayer7, prayer8, prayer10"
+  },
+  "produce.yml@2026-12-31T19:14:00+00:00": {
+    "at": "2026-12-31T22:09:23.673107+00:00",
+    "attempted_channels": [
+      "prayer2",
+      "prayer3",
+      "prayer4",
+      "prayer5",
+      "prayer8",
+      "prayer9"
+    ],
+    "attempts": 1,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched prayer2, prayer3, prayer4, prayer5, prayer8, prayer9"
+  },
+  "produce.yml@2026-12-31T23:14:00+00:00": {
+    "at": "2026-12-31T23:48:39.061410+00:00",
+    "attempted_channels": [
+      "secret-place",
+      "prayer2",
+      "prayer3",
+      "prayer4",
+      "prayer5",
+      "prayer6",
+      "prayer7",
+      "prayer8",
+      "prayer9",
+      "prayer10"
+    ],
+    "attempts": 1,
+    "code_id": "ba69f4172df5990f",
+    "result": "dispatched secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10"
+  },
   "reporting-jobs.yml@2026-11-15T05:47:00+00:00": {
     "at": "2026-11-15T09:26:59.051436+00:00",
     "attempts": 1,
@@ -5184,6 +5527,18 @@
     "code_id": "471a0c78480fd4c0",
     "result": "dispatched"
   },
+  "reporting-jobs.yml@2026-12-30T05:47:00+00:00": {
+    "at": "2026-12-30T07:17:48.936521+00:00",
+    "attempts": 1,
+    "code_id": "471a0c78480fd4c0",
+    "result": "dispatched"
+  },
+  "reporting-jobs.yml@2026-12-31T05:47:00+00:00": {
+    "at": "2026-12-31T07:22:09.851107+00:00",
+    "attempts": 1,
+    "code_id": "471a0c78480fd4c0",
+    "result": "dispatched"
+  },
   "tests-on-main.yml@2026-11-16T04:52:00+00:00": {
     "at": "2026-11-16T07:16:56.005221+00:00",
     "attempts": 2,
@@ -5413,8 +5768,20 @@
     "result": "dispatched"
   },
   "tests-on-main.yml@2026-12-29T04:52:00+00:00": {
-    "at": "2026-12-29T09:59:05.410148+00:00",
-    "attempts": 2,
+    "at": "2026-12-29T12:54:43.533653+00:00",
+    "attempts": 4,
+    "code_id": "be7c38f10bb6eeb6",
+    "result": "dispatched"
+  },
+  "tests-on-main.yml@2026-12-30T04:52:00+00:00": {
+    "at": "2026-12-30T11:30:21.338275+00:00",
+    "attempts": 3,
+    "code_id": "be7c38f10bb6eeb6",
+    "result": "dispatched"
+  },
+  "tests-on-main.yml@2026-12-31T04:52:00+00:00": {
+    "at": "2026-12-31T11:15:21.249037+00:00",
+    "attempts": 3,
     "code_id": "be7c38f10bb6eeb6",
     "result": "dispatched"
   },
@@ -5618,6 +5985,18 @@
   },
   "thumbnail-campaign.yml@2026-12-29T05:07:00+00:00": {
     "at": "2026-12-29T07:29:51.942823+00:00",
+    "attempts": 1,
+    "code_id": "6e7b2855ad17a035",
+    "result": "dispatched"
+  },
+  "thumbnail-campaign.yml@2026-12-30T05:07:00+00:00": {
+    "at": "2026-12-30T06:57:02.202071+00:00",
+    "attempts": 1,
+    "code_id": "6e7b2855ad17a035",
+    "result": "dispatched"
+  },
+  "thumbnail-campaign.yml@2026-12-31T05:07:00+00:00": {
+    "at": "2026-12-31T06:57:10.213821+00:00",
     "attempts": 1,
     "code_id": "6e7b2855ad17a035",
     "result": "dispatched"

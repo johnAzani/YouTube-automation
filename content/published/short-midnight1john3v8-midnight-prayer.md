@@ -32,9 +32,9 @@ thumbnail_poster: ["MIDNIGHT PRAYER", "1 JOHN 3:8", "CHRISTMAS BREAKTHROUGH", "S
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_bb596789eb26e49d.mp4"
 thumbnail_backdrop_id: "url:ce0a4b14d13a7883f155f2bd44b63cb2bd79aa203a845da7152dbc9a009bcab7"
-thumbnail_retry_after: "2026-12-31T10:43:04Z"
+thumbnail_retry_after: "2027-01-07T15:36:48Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Christmas midnight finds heavy chains binding your heart. The room is quiet, yet ancient light entered tonight. Hear God's word: He that committeth sin is of the devil; for the devil sinneth from the beginning. For this purpose the Son of God was manifested, that he might destroy the works of the devil. Lord Jesus, on this Christmas night, break every hidden trap of darkness. Shatter the fears keeping us awake, and set our spirit free. You came to destroy enemy works; establish your peace in this room. Amen. Stand watchful tonight, even when Christmas midnight finds heavy chains binding your heart.

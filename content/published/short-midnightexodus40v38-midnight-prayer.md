@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN THE WAY", "SEEMS LOST", "HIS FIRE LEADS", "EXODUS 40:38"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_e4df7911f0c8f80e.mp4"
 thumbnail_backdrop_id: "url:110dc47a03b3bd19e98e89ea27e4fdaff361c5c3540760151945e13c7564673f"
+thumbnail_retry_after: "2027-01-07T23:45:27Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The darkness ahead feels impossible to cross. Yet even in the wilderness, His guiding light never failed. Scripture says, For the cloud of the LORD was upon the tabernacle by day, and fire was on it by night, in the sight of all the house of Israel, throughout all their journeys. Lord, be our pillar of fire in this midnight watch. When the road vanishes and our strength grows thin, remind us that Your presence surrounds every step. Lead us through the unknown until morning breaks. Give peace where dread once lingered, and guard this quiet hour. Amen. Though the darkness ahead feels impossible to cross.

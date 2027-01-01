@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["1 THESSALONIANS 3:10", "PRAYER", "1 THESSALONIANS 3:10", "FAR FROM HOME", "MISSING A FACE"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_6a87ae1884d293d5.mp4"
 thumbnail_backdrop_id: "url:df4d28bb80412746aa4ed139cf1e27ef5c6b68a6d0c51ee04aedc4b5b9a65ddd"
+thumbnail_retry_after: "2027-01-06T19:50:22Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Whose face do you miss tonight? Night and day praying exceedingly that we might see your face, and might perfect that which is lacking in your faith? There is a distance a message cannot cross. Paul wanted to sit with these people again. Lord, tonight I remember a laugh I know so well that I can almost hear it here. You see the days we have missed together and the questions that are hard to ask from far away. Keep our care for each other alive between visits, even when there is little news. Until we share a room again, let me remember this dear face in prayer. Amen.

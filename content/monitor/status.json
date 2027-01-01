@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:27:02.308904+00:00",
+  "generated_at": "2027-01-01T03:47:47.712921+00:00",
   "healthy": false,
   "automations": [
     {
@@ -8,17 +8,17 @@
       "crons": [
         "14 20 * * *"
       ],
-      "last_run": "2026-12-29T06:00:16+00:00",
-      "last_conclusion": "failure",
-      "last_success": "2026-12-26T13:13:06+00:00",
+      "last_run": "2027-01-01T03:45:56+00:00",
+      "last_conclusion": null,
+      "last_success": "2026-12-29T11:39:50+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-19T12:02:52+00:00",
-      "last_slot": "2026-12-28T20:14:00+00:00",
+      "last_slot": "2026-12-31T20:14:00+00:00",
       "missed_slots": 0,
-      "failures_5": 5,
+      "failures_5": 4,
       "effect": "reports and files stalls",
       "verdict": "SELF-REPORT",
-      "detail": "this is the check itself; its previous run ended failure 1.4h ago, which is its own verdict and not independent evidence",
+      "detail": "its red runs are the verdicts below, not failures of it",
       "severity": "info"
     },
     {
@@ -27,17 +27,17 @@
       "crons": [
         "37 3 * * *"
       ],
-      "last_run": "2026-12-29T06:01:45+00:00",
+      "last_run": "2026-12-31T11:28:29+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-29T06:01:45+00:00",
+      "last_success": "2026-12-31T11:28:29+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-19T04:46:42+00:00",
-      "last_slot": "2026-12-29T03:37:00+00:00",
+      "last_slot": "2027-01-01T03:37:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "writes content/analytics/ \u2014 where each channel stands",
       "verdict": "OK",
-      "detail": "last success 1.4h ago",
+      "detail": "last success 16.3h ago",
       "severity": "ok"
     },
     {
@@ -48,17 +48,17 @@
         "14 15 * * *",
         "14 19 * * *"
       ],
-      "last_run": "2026-12-29T02:23:46+00:00",
+      "last_run": "2027-01-01T00:33:08+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-29T02:23:46+00:00",
+      "last_success": "2027-01-01T00:33:08+00:00",
       "runs_14d": 20,
       "last_edited": "2026-11-20T08:07:29+00:00",
-      "last_slot": "2026-12-29T07:14:00+00:00",
+      "last_slot": "2026-12-31T19:14:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "posts replies and records them in content/comments/replied.json",
       "verdict": "OK",
-      "detail": "last success 5.1h ago",
+      "detail": "last success 3.2h ago",
       "severity": "ok"
     },
     {
@@ -67,17 +67,17 @@
       "crons": [
         "14 19 * * 0,3"
       ],
-      "last_run": "2026-12-27T22:52:28+00:00",
+      "last_run": "2026-12-31T00:28:16+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-27T22:52:28+00:00",
+      "last_success": "2026-12-31T00:28:16+00:00",
       "runs_14d": 6,
       "last_edited": "2026-11-14T22:27:44+00:00",
-      "last_slot": "2026-12-27T19:14:00+00:00",
+      "last_slot": "2026-12-30T19:14:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "writes content/community/<id>-READY.md",
       "verdict": "OK",
-      "detail": "last success 32.6h ago",
+      "detail": "last success 27.3h ago",
       "severity": "ok"
     },
     {
@@ -86,17 +86,17 @@
       "crons": [
         "14 3 * * *"
       ],
-      "last_run": "2026-12-29T06:01:43+00:00",
+      "last_run": "2026-12-31T10:50:53+00:00",
       "last_conclusion": "failure",
-      "last_success": "2026-12-26T08:49:15+00:00",
+      "last_success": null,
       "runs_14d": 20,
       "last_edited": "2026-12-19T17:06:34+00:00",
-      "last_slot": "2026-12-29T03:14:00+00:00",
+      "last_slot": "2027-01-01T03:14:00+00:00",
       "missed_slots": 0,
       "failures_5": 5,
       "effect": "writes content/queue/ or content/shorts-scripts/",
       "verdict": "FAILING",
-      "detail": "failed 1.4h ago and nothing was changed since; the next slot will fail the same way",
+      "detail": "failed 17.0h ago and nothing was changed since; the next slot will fail the same way",
       "severity": "blocking"
     },
     {
@@ -105,17 +105,17 @@
       "crons": [
         "14 2 * * *"
       ],
-      "last_run": "2026-12-29T06:01:41+00:00",
-      "last_conclusion": "success",
-      "last_success": "2026-12-29T06:01:41+00:00",
+      "last_run": "2027-01-01T03:47:06+00:00",
+      "last_conclusion": null,
+      "last_success": "2026-12-31T09:19:09+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-04T02:04:57+00:00",
-      "last_slot": "2026-12-29T02:14:00+00:00",
+      "last_slot": "2027-01-01T02:14:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "",
       "verdict": "OK",
-      "detail": "last success 1.4h ago",
+      "detail": "last success 18.5h ago",
       "severity": "ok"
     },
     {
@@ -124,17 +124,17 @@
       "crons": [
         "37 4 * * *"
       ],
-      "last_run": "2026-12-29T06:09:36+00:00",
+      "last_run": "2026-12-31T12:41:57+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-29T06:09:36+00:00",
+      "last_success": "2026-12-31T12:41:57+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-19T15:15:39+00:00",
-      "last_slot": "2026-12-29T04:37:00+00:00",
+      "last_slot": "2026-12-31T04:37:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "writes content/research/growth_score.json: where the counted watch hours come from and the length a release should be built to",
       "verdict": "OK",
-      "detail": "last success 1.3h ago",
+      "detail": "last success 15.1h ago",
       "severity": "ok"
     },
     {
@@ -153,7 +153,7 @@
       "failures_5": 0,
       "effect": "re-arms scheduled workflows",
       "verdict": "OK",
-      "detail": "last success 19.6h ago",
+      "detail": "last success 87.9h ago",
       "severity": "ok"
     },
     {
@@ -162,9 +162,9 @@
       "crons": [
         "41 18 * * 5"
       ],
-      "last_run": "2026-12-29T06:00:16+00:00",
-      "last_conclusion": "success",
-      "last_success": "2026-12-29T06:00:16+00:00",
+      "last_run": "2027-01-01T03:45:56+00:00",
+      "last_conclusion": null,
+      "last_success": "2027-01-01T01:16:08+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-04T02:04:57+00:00",
       "last_slot": "2026-12-25T18:41:00+00:00",
@@ -172,7 +172,7 @@
       "failures_5": 0,
       "effect": "writes content/metrics.csv and opens a snapshot issue",
       "verdict": "OK",
-      "detail": "last success 1.4h ago",
+      "detail": "last success 2.5h ago",
       "severity": "ok"
     },
     {
@@ -181,12 +181,12 @@
       "crons": [
         "23 */3 * * *"
       ],
-      "last_run": "2026-12-29T07:25:36+00:00",
+      "last_run": "2027-01-01T03:45:56+00:00",
       "last_conclusion": null,
       "last_success": null,
       "runs_14d": 20,
       "last_edited": "2026-12-05T06:53:17+00:00",
-      "last_slot": "2026-12-29T06:23:00+00:00",
+      "last_slot": "2027-01-01T03:23:00+00:00",
       "missed_slots": 0,
       "failures_5": 4,
       "effect": "this report",
@@ -204,17 +204,17 @@
         "14 19 * * *",
         "14 23 * * *"
       ],
-      "last_run": "2026-12-29T04:37:45+00:00",
+      "last_run": "2027-01-01T03:45:25+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-29T04:37:45+00:00",
+      "last_success": "2027-01-01T03:45:25+00:00",
       "runs_14d": 20,
       "last_edited": "2026-12-19T05:10:15+00:00",
-      "last_slot": "2026-12-29T06:14:00+00:00",
+      "last_slot": "2026-12-31T23:14:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "publishes a video: content/published/ gains a receipt with a video id",
       "verdict": "OK",
-      "detail": "last success 2.8h ago",
+      "detail": "last success 0.0h ago",
       "severity": "ok"
     },
     {
@@ -223,17 +223,17 @@
       "crons": [
         "47 5 * * *"
       ],
-      "last_run": "2026-12-28T14:51:37+00:00",
+      "last_run": "2026-12-31T13:29:25+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-28T14:51:37+00:00",
+      "last_success": "2026-12-31T13:29:25+00:00",
       "runs_14d": 20,
       "last_edited": "2026-11-14T16:30:10+00:00",
-      "last_slot": "2026-12-29T05:47:00+00:00",
+      "last_slot": "2026-12-31T05:47:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "",
       "verdict": "OK",
-      "detail": "last success 16.6h ago",
+      "detail": "last success 14.3h ago",
       "severity": "ok"
     },
     {
@@ -242,17 +242,17 @@
       "crons": [
         "47 0,3,6,9,12,15,18,21 * * *"
       ],
-      "last_run": "2026-12-29T06:08:19+00:00",
+      "last_run": "2027-01-01T03:45:56+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-29T06:08:19+00:00",
+      "last_success": "2027-01-01T03:45:56+00:00",
       "runs_14d": 20,
       "last_edited": "2026-11-07T19:31:06+00:00",
-      "last_slot": "2026-12-29T06:47:00+00:00",
+      "last_slot": "2027-01-01T03:47:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "",
       "verdict": "OK",
-      "detail": "last success 1.3h ago",
+      "detail": "last success 0.0h ago",
       "severity": "ok"
     },
     {
@@ -261,18 +261,18 @@
       "crons": [
         "52 4 * * *"
       ],
-      "last_run": "2026-12-28T13:43:33+00:00",
-      "last_conclusion": "failure",
+      "last_run": "2026-12-31T12:45:17+00:00",
+      "last_conclusion": "cancelled",
       "last_success": null,
       "runs_14d": 20,
       "last_edited": "2026-11-23T08:33:22+00:00",
-      "last_slot": "2026-12-29T04:52:00+00:00",
+      "last_slot": "2026-12-31T04:52:00+00:00",
       "missed_slots": 0,
-      "failures_5": 3,
+      "failures_5": 0,
       "effect": "proves main still passes its own unit tests (queue and publish commits skip them)",
-      "verdict": "FAILING",
-      "detail": "failed 17.7h ago and nothing was changed since; the next slot will fail the same way",
-      "severity": "blocking"
+      "verdict": "OK",
+      "detail": "last success 15.0h ago",
+      "severity": "ok"
     },
     {
       "workflow": "thumbnail-campaign.yml",
@@ -280,99 +280,99 @@
       "crons": [
         "7 5 * * *"
       ],
-      "last_run": "2026-12-28T14:04:56+00:00",
+      "last_run": "2026-12-31T12:58:23+00:00",
       "last_conclusion": "success",
-      "last_success": "2026-12-28T14:04:56+00:00",
+      "last_success": "2026-12-31T12:58:23+00:00",
       "runs_14d": 20,
       "last_edited": "2026-11-26T09:32:26+00:00",
-      "last_slot": "2026-12-29T05:07:00+00:00",
+      "last_slot": "2026-12-31T05:07:00+00:00",
       "missed_slots": 0,
       "failures_5": 0,
       "effect": "writes content/research/thumbnail_campaign.json: which thumbnail concept earns the click",
       "verdict": "OK",
-      "detail": "last success 17.4h ago",
+      "detail": "last success 14.8h ago",
       "severity": "ok"
     }
   ],
   "outcomes": [
     {
       "outcome": "last upload",
-      "detail": "2026-12-29 (1h ago)",
+      "detail": "2027-01-01 (3h ago)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (secret-place)",
-      "detail": "The Secret Place: 2026-12-29 (2h ago \u2014 2001-when-the-earth-rests-isaiah-14-7.md)",
+      "detail": "The Secret Place: 2026-12-31 (4h ago \u2014 short-hebrews13v8-pre-sleep-prayer.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer2)",
-      "detail": "The Morning Altar: 2026-12-28 (8h ago \u2014 1123-an-early-cry-for-help-psalm-143-1.md)",
+      "detail": "The Morning Altar: 2026-12-31 (4h ago \u2014 short-morningisaiah42v9-sunrise-prayer.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer3)",
-      "detail": "The Midday Watch: 2026-12-29 (6h ago \u2014 2049-faithfulness-toward-strangers-3-john-1-5-the-midday-watch.md)",
+      "detail": "The Midday Watch: 2027-01-01 (4h ago \u2014 short-middayjoshua1v9-midday-prayer.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer4)",
-      "detail": "The Midnight Watch: 2026-12-29 (7h ago \u2014 2055-eyes-open-toward-the-temple-1-kings-8-29-midnight-watch.md)",
+      "detail": "The Midnight Watch: 2027-01-01 (3h ago \u2014 2064-questions-after-dark-john-3-2-the-midnight-watch.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer5)",
-      "detail": "The Family Altar: 2026-12-28 (14h ago \u2014 2070-honouring-family-who-stayed-behind-ruth-2-11.md)",
+      "detail": "The Family Altar: 2026-12-31 (4h ago \u2014 short-familydeuteronomy7v9-household-prayer.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer6)",
-      "detail": "The Healing Balm: 2026-12-29 (1h ago \u2014 2098-when-you-have-to-leave-a-friend-behind-2-timothy-4-20.md)",
+      "detail": "The Healing Balm: 2027-01-01 (4h ago \u2014 short-healingezekiel36v26-restoration-prayer.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer7)",
-      "detail": "The Provision Table: 2026-12-29 (2h ago \u2014 2105-sharing-the-fruit-of-honest-labour-ruth-218.md)",
+      "detail": "The Provision Table: 2027-01-01 (4h ago \u2014 short-provisionjob8v7-stewardship-prayer.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer8)",
-      "detail": "The Covenant Shield: 2026-12-29 (7h ago \u2014 0682-covered-in-the-cleft-exodus-33-22.md)",
+      "detail": "The Covenant Shield: 2027-01-01 (3h ago \u2014 0690-when-escape-seems-unlikely-1-samuel-19-12-the-covenant-shield.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer9)",
-      "detail": "The Praise Garden: 2026-12-28 (9h ago \u2014 0774-telling-what-god-has-done-psalm-66-16.md)",
+      "detail": "The Praise Garden: 2027-01-01 (4h ago \u2014 short-gardenpsalm126v3-thanksgiving-prayer.md)",
       "severity": "ok"
     },
     {
       "outcome": "last upload (prayer10)",
-      "detail": "The Guided Path: 2026-12-28 (9h ago \u2014 0874-when-you-need-to-listen-to-wise-counsel-exodus-18-24-the-guided-path.md)",
+      "detail": "The Guided Path: 2027-01-01 (4h ago \u2014 short-guidedjob23v10-guidance-prayer.md)",
       "severity": "ok"
     },
     {
       "outcome": "publish instant",
-      "detail": "long-forms go public a median 280 min after their slot (0 of 22 within 30 min, 15 over 3h; worst 720 min on prayer4); scheduling is off (lead 0 min), so no video lands on its slot minute",
+      "detail": "long-forms go public a median 159 min after their slot (1 of 26 within 30 min, 12 over 3h; worst 708 min on prayer7); scheduling is off (lead 0 min), so no video lands on its slot minute",
       "severity": "ok"
     },
     {
       "outcome": "api budget",
-      "detail": "the last 7 days priced from the receipts: 285 uploads spending ~87325 units (306 each); 154 caption track(s) at 400 are 61600 of that, 20 replies 50 apiece are 1000 \u2014 the shared pool is 10000 units a day and an upload is one unit of a separate 100-a-day allowance; 285 first comment(s) at 50",
+      "detail": "the last 7 days priced from the receipts: 235 uploads spending ~42775 units (182 each); 54 caption track(s) at 400 are 21600 of that, 14 replies 50 apiece are 700 \u2014 the shared pool is 10000 units a day and an upload is one unit of a separate 100-a-day allowance; 235 first comment(s) at 50",
       "severity": "ok"
     },
     {
       "outcome": "publishable runway",
-      "detail": "199 of 214 approved script(s) over the 850-word floor (230 in queue)",
+      "detail": "124 of 135 approved script(s) over the 850-word floor (150 in queue)",
       "severity": "ok"
     },
     {
       "outcome": "authored Short specs",
-      "detail": "1428 spec(s)",
+      "detail": "1438 spec(s)",
       "severity": "ok"
     },
     {
       "outcome": "replies recorded",
-      "detail": "269 live repl(ies), 270 row(s)",
+      "detail": "280 live repl(ies), 281 row(s)",
       "severity": "ok"
     }
   ]

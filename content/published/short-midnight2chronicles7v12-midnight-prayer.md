@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GOD HEARS YOUR", "MIDNIGHT PRAYER", "2 CHRONICLES 7:12", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_b20a5a5b1647c8a2.jpg"
 thumbnail_backdrop_id: "url:a53eb6ec41a3e4db490ccff064d93f7e76a34bd8d0c671a54e51cda5d3f676cf"
+thumbnail_retry_after: "2027-01-06T22:37:54Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That silent whisper in the dark was heard. You wonder if your quiet cries ever leave this room. God meets you in the midnight hour with his promise. And the LORD appeared to Solomon by night, and said unto him, I have heard thy prayer, and have chosen this place to myself for an house of sacrifice. Lord, we bring our weary hearts before you right now. Make this quiet room a holy altar where heavy burdens are laid down. Receive our honest prayer, silence every fear, and fill us with your abiding peace. We trust that you answer us in the quiet. Amen. That silent whisper in the dark was heard.

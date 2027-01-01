@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["WHEN YOU STAND", "ALONE", "THE LORD STANDS WITH", "YOU", "MIDNIGHT BREAKTHROUGH", "2 TIMOTHY 4:17"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-14T12:59:49Z"
+thumbnail_retry_after: "2027-01-06T23:48:32Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You stand alone in this quiet, heavy hour. When every voice fades and pressure mounts, hear Second Timothy chapter four, verse seventeen: Notwithstanding the Lord stood with me, and strengthened me; that by me the preaching might be fully known, and that all the Gentiles might hear: and I was delivered out of the mouth of the lion. Lord, step into this isolated night. When fear roars and support vanishes, stand beside us. Supply your strength where ours has failed, and deliver this weary heart from every threat. Be our shield until the dawn breaks. Amen. You stand alone in this quiet, heavy hour.

@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN YOU FEEL", "UNNOTICED", "GOD SENDS SINCERE", "CARE", "T
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_82a52652ca943d11.mp4"
 thumbnail_backdrop_id: "url:bf3911fc151fbb2bfb5bf580d3f868cd76ced9ed5463af75cfce0e2312cfb1c3"
-thumbnail_retry_after: "2026-12-29T16:41:40Z"
+thumbnail_retry_after: "2027-01-05T17:26:56Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You wonder if anyone genuinely cares for you. When labor feels unnoticed, God places earnest concern in another heart for your sake. Second Corinthians eight verse sixteen says, But thanks be to God, which put the same earnest care into the heart of Titus for you. Father, thank You for placing sincere care into the lives of those who walk beside us. When our strength runs thin, remind us that Your grace raises quiet helpers in our daily trouble. Teach us to praise You for every gentle hand and faithful heart You send our way. Amen. We thank You when someone genuinely cares for us.

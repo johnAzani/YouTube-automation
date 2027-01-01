@@ -32,9 +32,9 @@ thumbnail_poster: ["COVER YOUR HOME", "IN PRAYER WITH", "LUKE 2:51", "THE FAMILY
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_c81ce3874ed88f9c.mp4"
 thumbnail_backdrop_id: "url:8ea461bf087e6fe8b585eceae5b5c25f08e6f0d6307022b836c735fc40657918"
-thumbnail_retry_after: "2026-12-30T01:10:35Z"
+thumbnail_retry_after: "2027-01-06T01:14:53Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The kitchen is quiet now. You sit with the long day behind you and wonder if the unseen labor of raising your family truly matters. Scripture reminds us of ordinary obedience in a quiet home. And he went down with them, and came to Nazareth, and was subject unto them: but his mother kept all these sayings in her heart. Lord, give us grace to honor the quiet places you have placed us. Help us treasure what matters most as we keep walking in your truth. Amen. The kitchen is quiet now.

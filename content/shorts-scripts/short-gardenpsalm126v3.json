@@ -1,0 +1,341 @@
+{
+  "key": "short-gardenpsalm126v3",
+  "channel": "prayer9",
+  "psalm": 126,
+  "title": [
+    "ENTERING A NEW YEAR",
+    "PRAYER OF THANKSGIVING"
+  ],
+  "poster": [
+    "CROSSING INTO",
+    "THE NEW YEAR",
+    "GREAT THINGS HE HATH DONE",
+    "PSALM 126:3"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit mountain meadow at dawn",
+    "misty forest river in golden morning light",
+    "golden sunrise over quiet pine valley",
+    "peaceful winding river through autumn hills",
+    "warm morning sun breaking through forest canopy",
+    "serene lake reflection at twilight sunrise",
+    "gentle river flowing through peaceful sunlit countryside",
+    "calm mountain lake under golden first light"
+  ],
+  "scenes": [
+    {
+      "a": "You stand between two changing years tonight.",
+      "img": "short-gardenpsalm126v3-scene-01.jpg",
+      "kicker": "CHANGING YEARS",
+      "sub": "STANDING AT THE THRESHOLD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Looking back across every trial and quiet mercy of the past months, we remember the promise of Scripture:",
+      "img": "short-gardenpsalm126v3-scene-02.jpg",
+      "kicker": "LOOKING BACK",
+      "sub": "REMEMBERING HIS MERCIES",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The LORD hath done great things for us; whereof we are glad.",
+      "img": "short-gardenpsalm126v3-scene-03.jpg",
+      "kicker": "GREAT THINGS DONE",
+      "sub": "PSALM 126:3",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, thank You for carrying us safely through every valley and hidden storm of this departing year.",
+      "img": "short-gardenpsalm126v3-scene-04.jpg",
+      "kicker": "CARRIED THROUGH",
+      "sub": "THANKFUL FOR EVERY VALLEY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Where our own strength faltered, Your steady hand sustained our footing day after day.",
+      "img": "short-gardenpsalm126v3-scene-05.jpg",
+      "kicker": "STEADY HAND",
+      "sub": "HE SUSTAINED OUR FOOTING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Now, as we cross this threshold into untrodden days, we commit our future entirely into Your faithful keeping.",
+      "img": "short-gardenpsalm126v3-scene-06.jpg",
+      "kicker": "UNFINISHED DAYS",
+      "sub": "COMMITTING TOMORROW TO HIM",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Anchor our souls in gratitude, guide our path with Your peace, and renew our hope for every morning ahead.",
+      "img": "short-gardenpsalm126v3-scene-07.jpg",
+      "kicker": "RENEWED HOPE",
+      "sub": "PEACE FOR THE MORNING AHEAD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. You stand between two changing years tonight.",
+      "img": "short-gardenpsalm126v3-scene-08.jpg",
+      "kicker": "HE REMAINS",
+      "sub": "ENTERING THE NEW SEASON",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You stand between two changing years tonight."
+    ],
+    [
+      3,
+      10,
+      "Looking back across every trial and quiet mercy of the past months, we remember the promise of Scripture:"
+    ],
+    [
+      10,
+      17,
+      "The LORD hath done great things for us; whereof we are glad."
+    ],
+    [
+      17,
+      26,
+      "Father, thank You for carrying us safely through every valley and hidden storm of this departing year."
+    ],
+    [
+      26,
+      34,
+      "Where our own strength faltered, Your steady hand sustained our footing day after day."
+    ],
+    [
+      34,
+      43,
+      "Now, as we cross this threshold into untrodden days, we commit our future entirely into Your faithful keeping."
+    ],
+    [
+      43,
+      52,
+      "Anchor our souls in gratitude, guide our path with Your peace, and renew our hope for every morning ahead."
+    ],
+    [
+      52,
+      57,
+      "Amen. You stand between two changing years tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU STAND BETWEEN",
+        "TWO CHANGING YEARS TONIGHT."
+      ],
+      [
+        "CHANGING",
+        "YEARS"
+      ],
+      "PSALM 126 : 3"
+    ],
+    [
+      3,
+      10,
+      [
+        "LOOKING BACK ACROSS EVERY TRIAL",
+        "AND QUIET MERCY OF THE PAST",
+        "MONTHS, WE REMEMBER THE",
+        "PROMISE OF SCRIPTURE:"
+      ],
+      [
+        "QUIET",
+        "MERCY"
+      ],
+      "PSALM 126 : 3"
+    ],
+    [
+      10,
+      17,
+      [
+        "THE LORD HATH DONE",
+        "GREAT THINGS FOR US;",
+        "WHEREOF WE ARE GLAD."
+      ],
+      [
+        "GREAT",
+        "THINGS"
+      ],
+      "PSALM 126 : 3"
+    ],
+    [
+      17,
+      26,
+      [
+        "FATHER, THANK YOU FOR",
+        "CARRYING US SAFELY THROUGH",
+        "EVERY VALLEY AND HIDDEN STORM",
+        "OF THIS DEPARTING YEAR."
+      ],
+      [
+        "CARRYING",
+        "SAFELY"
+      ],
+      "PSALM 126 : 3"
+    ],
+    [
+      26,
+      34,
+      [
+        "WHERE OUR OWN STRENGTH FALTERED,",
+        "YOUR STEADY HAND SUSTAINED",
+        "OUR FOOTING DAY AFTER DAY."
+      ],
+      [
+        "STEADY",
+        "HAND"
+      ],
+      "PSALM 126 : 3"
+    ],
+    [
+      34,
+      43,
+      [
+        "NOW, AS WE CROSS THIS",
+        "THRESHOLD INTO UNTRODDEN DAYS,",
+        "WE COMMIT OUR FUTURE ENTIRELY",
+        "INTO YOUR FAITHFUL KEEPING."
+      ],
+      [
+        "FAITHFUL",
+        "KEEPING"
+      ],
+      "PSALM 126 : 3"
+    ],
+    [
+      43,
+      52,
+      [
+        "ANCHOR OUR SOULS IN GRATITUDE,",
+        "GUIDE OUR PATH WITH YOUR PEACE,",
+        "AND RENEW OUR HOPE FOR",
+        "EVERY MORNING AHEAD."
+      ],
+      [
+        "RENEW",
+        "HOPE"
+      ],
+      "PSALM 126 : 3"
+    ],
+    [
+      52,
+      57,
+      [
+        "AMEN. YOU STAND BETWEEN",
+        "TWO CHANGING YEARS TONIGHT."
+      ],
+      [
+        "CHANGING",
+        "YEARS"
+      ],
+      "PSALM 126 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "between two changing years",
+      "kind": "phrase",
+      "words": [
+        "CHANGING",
+        "YEARS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The LORD hath done great things for us; whereof we are glad.",
+      "kind": "quote",
+      "words": [
+        "GREAT",
+        "THINGS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "carrying us safely",
+      "kind": "phrase",
+      "words": [
+        "CARRIED",
+        "SAFELY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your steady hand",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "HAND"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "untrodden days",
+      "kind": "phrase",
+      "words": [
+        "UNFINISHED",
+        "DAYS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "renew our hope",
+      "kind": "phrase",
+      "words": [
+        "RENEWED",
+        "HOPE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 126:3",
+  "scripture_translation": "kjv"
+}

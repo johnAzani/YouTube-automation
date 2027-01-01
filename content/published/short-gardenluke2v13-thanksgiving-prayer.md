@@ -32,9 +32,9 @@ thumbnail_poster: ["GLORY TO GOD", "IN THE HIGHEST", "PEACE ON EARTH", "LUKE 2:1
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_4bb05930b2fac7d0.mp4"
 thumbnail_backdrop_id: "url:cec6498762f2c3ff149c7d0b4a037aebb33afa308ef549dfdd2703c8b0b86919"
-thumbnail_retry_after: "2026-12-31T00:41:26Z"
+thumbnail_retry_after: "2027-01-07T02:09:58Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Christmas night has come to your quiet room. You carry a quiet weariness into this hour, yet heaven stills the noise with unexpected praise. And suddenly there was with the angel a multitude of the heavenly host praising God, and saying, Glory to God in the highest, and on earth peace, good will toward men. Lord, thank You for sending Jesus to walk among us. Where our spirits feel heavy, let the joy of Your angels break through. We rest in Your favor, trusting Your promise of peace for every soul tonight. Amen. Christmas night has come to your quiet room.

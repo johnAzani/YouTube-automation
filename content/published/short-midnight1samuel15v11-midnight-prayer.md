@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN SOMEONE", "YOU PRAYED FOR", "WALKS AWAY", "MIDNIGHT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_03e1d69143e9065d.mp4"
 thumbnail_backdrop_id: "url:a60afc53f84df51b2954c641ae78ae06b6b7ab90d76a1fb6a28ee2f0ac60515c"
+thumbnail_retry_after: "2027-01-06T15:10:06Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Someone you prayed for walked away. In First Samuel fifteen, verse eleven, the Lord reveals: It repenteth me that I have set up Saul to be king: for he is turned back from following me, and hath not performed my commandments. And it grieved Samuel; and he cried unto the LORD all night. Lord, when broken promises keep us awake, hear our cry in this quiet hour. Take the ache of our disappointment and turn it into faithful prayer tonight. Hold what we cannot fix, and keep our weary spirits steady in Your love. Amen. Peace covers you, even when someone you prayed for walked away.

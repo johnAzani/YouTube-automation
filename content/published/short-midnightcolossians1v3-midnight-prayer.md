@@ -32,9 +32,9 @@ thumbnail_poster: ["MIDNIGHT WATCH", "COLOSSIANS 1:3", "ALWAYS PRAYING", "FOR YO
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_0d3b60336b8d277b.mp4"
 thumbnail_backdrop_id: "url:e4dba437d358b1e03cd9984a217dca552dd622ce42c6081e68d7ff2008d818e9"
-thumbnail_retry_after: "2026-12-15T00:52:16Z"
+thumbnail_retry_after: "2027-01-07T17:23:51Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 A quiet prayer carries your name tonight. In this quiet midnight hour, when heavy burdens weigh upon your heart, remember that you are never forgotten by God. As written in Colossians 1:3, We give thanks to God and the Father of our Lord Jesus Christ, praying always for you, Father, we give thanks tonight for every weary soul who is seeking Your peace in the darkness. Strengthen their heart, lift their quiet sorrow, and let Your steadfast love surround them completely. May deep thanksgiving replace all anxiety as they rest in Your unfailing presence. Amen. A quiet prayer carries your name tonight.

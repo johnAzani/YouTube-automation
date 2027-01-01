@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN GOD ASKS WHAT", "YOU NEED", "PRAY FOR AN", "UNDERSTANDING", "HEART", "MIDNIGHT PRAYER ON 1 KINGS 3:5", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_79982dd68abacb4b.jpg"
 thumbnail_backdrop_id: "url:b258a2c5aff73d8957f8d909a1a649836d1159018f949a52f3f2c5cd4a6b1e15"
+thumbnail_retry_after: "2027-01-06T06:53:20Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your quiet request still waits in the dark. In Gibeon the LORD appeared to Solomon in a dream by night: and God said, Ask what I shall give thee. Lord, when the room is silent and choices press heavy, give us wisdom instead of panic. We lay down our restless ambition and seek your guidance for the road ahead. Teach us to desire an understanding heart that honors your truth above all else. Quiet every anxious thought with your sovereign peace in this still midnight watch. Guard our mind until dawn, for your quiet request still waits in the dark.

@@ -32,9 +32,9 @@ thumbnail_poster: ["THE MASTER", "HAS COME", "AND CALLS", "FOR YOU"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "photo:pixabay_cd3fcbe303009410.jpg"
 thumbnail_backdrop_id: "url:cebc38f42a9022e36cfd82dddcea3023119f190a1ce2b31f1944f5978f16669f"
-thumbnail_retry_after: "2026-12-29T16:41:23Z"
+thumbnail_retry_after: "2027-01-05T17:26:40Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Sorrow keeps you sitting in this quiet room. When grief settles over your household, the silence can feel unbearable, yet Christ draws near. And when she had so said, she went her way, and called Mary her sister secretly, saying, The Master is come, and calleth for thee. Lord Jesus, step into the quiet places of our home where tears fall without words. You know each burden carried in secret, and You call our weary hearts toward Your enduring peace. Hold our family together through this valley, and anchor our faith in Your gentle love. Give this house strength, even while sorrow keeps you sitting in this quiet room. Amen.

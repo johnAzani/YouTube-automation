@@ -1,6 +1,6 @@
 ---
 id: '0763'
-title: 'Calling Upon His Name in Every Season: Psalm 105:1-5'
+title: "When You Need to Give Thanks: Psalm 105:1-5 | The Praise Garden"
 slug: calling-upon-his-name-psalm-105-1-5
 status: published
 channel: prayer9
@@ -87,8 +87,11 @@ narration_voice: "Charon"
 duration_seconds: 582.15
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2026-12-30T21:17:06Z"
+thumbnail_retry_after: "2027-01-06T22:38:11Z"
 thumbnail_retry_reason: "permission"
+title_before: "Calling Upon His Name in Every Season: Psalm 105:1-5"
+retitled_at: "2026-12-30"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
