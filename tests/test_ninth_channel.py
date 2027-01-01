@@ -114,7 +114,9 @@ class TestNinthChannelIdentityAndVisuals(unittest.TestCase):
         ids = [entry["id"] for entry in PRAISE_GARDEN_ROADMAP]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(ids[0], "0700")
-        self.assertTrue(all(i.startswith("07") for i in ids))
+        # 07xx is the home band; from 1 January 2027 the Garden also uses a
+        # 27xx thousands band, as the Shield uses 26xx alongside 06xx.
+        self.assertTrue(all(i.startswith(("07", "27")) for i in ids))
         self.assertEqual(PRAISE_GARDEN_ROADMAP[0]["scripture"], "Psalm 100:4")
         self.assertEqual(PRAISE_GARDEN_ROADMAP[1]["scripture"], "Psalm 103:1-5")
         scriptures = [entry["scripture"] for entry in PRAISE_GARDEN_ROADMAP]

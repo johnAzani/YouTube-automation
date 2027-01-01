@@ -1,0 +1,328 @@
+{
+  "key": "short-guidedpsalm111v10",
+  "channel": "prayer10",
+  "psalm": 111,
+  "title": [
+    "PSALM 111:10 PRAYER",
+    "BEGINNING OF WISDOM"
+  ],
+  "poster": [
+    "PSALM 111:10 PRAYER",
+    "PSALM 111:10",
+    "FEAR OF LORD BEGINNING",
+    "A SHORT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "golden hour light over calm water peaceful",
+    "sunset clouds over quiet hills silhouette",
+    "warm evening light through window curtains",
+    "still lake at dusk with soft reflections",
+    "long shadows across an empty field at sunset",
+    "quiet room lit by low evening light",
+    "sky turning amber over distant mountains"
+  ],
+  "scenes": [
+    {
+      "a": "The fear of the Lord begins wisdom",
+      "img": "short-guidedpsalm111v10-scene-01.jpg",
+      "kicker": "WISDOM",
+      "sub": "THE FEAR OF THE LORD BEGINS WISDOM",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "The Guided Path reads: The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.",
+      "img": "short-guidedpsalm111v10-scene-02.jpg",
+      "kicker": "PSALM 111:10",
+      "sub": "THE FEAR OF THE LORD IS THE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, we begin where wisdom begins, with reverent fear of You.",
+      "img": "short-guidedpsalm111v10-scene-03.jpg",
+      "kicker": "REVERENT",
+      "sub": "LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Give good understanding to all who do Your commandments, not only to clever minds.",
+      "img": "short-guidedpsalm111v10-scene-04.jpg",
+      "kicker": "UNDERSTANDING",
+      "sub": "GIVE GOOD UNDERSTANDING TO ALL",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let obedience teach us what argument alone could never settle in us.",
+      "img": "short-guidedpsalm111v10-scene-05.jpg",
+      "kicker": "OBEDIENCE",
+      "sub": "LET OBEDIENCE TEACH US WHAT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Your praise endures for ever, so our learning rests on something lasting.",
+      "img": "short-guidedpsalm111v10-scene-06.jpg",
+      "kicker": "SOMETHING",
+      "sub": "YOUR PRAISE ENDURES FOR EVER",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. The fear of the LORD is the beginning of wisdom; teach us to pray it.",
+      "img": "short-guidedpsalm111v10-scene-07.jpg",
+      "kicker": "BEGINNING",
+      "sub": "AMEN. THE FEAR OF THE LORD IS THE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The fear of the Lord begins wisdom"
+    ],
+    [
+      3,
+      12,
+      "The Guided Path reads: The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever."
+    ],
+    [
+      12,
+      17,
+      "Lord, we begin where wisdom begins, with reverent fear of You."
+    ],
+    [
+      17,
+      22,
+      "Give good understanding to all who do Your commandments, not only to clever minds."
+    ],
+    [
+      22,
+      27,
+      "Let obedience teach us what argument alone could never settle in us."
+    ],
+    [
+      27,
+      32,
+      "Your praise endures for ever, so our learning rests on something lasting."
+    ],
+    [
+      32,
+      38,
+      "Amen. The fear of the LORD is the beginning of wisdom; teach us to pray it."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE FEAR OF THE LORD",
+        "BEGINS WISDOM"
+      ],
+      [
+        "WISDOM",
+        "BEGINS"
+      ],
+      "PSALM 111:10"
+    ],
+    [
+      3,
+      12,
+      [
+        "THE GUIDED PATH READS",
+        "THE FEAR OF THE LORD",
+        "IS THE BEGINNING OF",
+        "WISDOM A GOOD"
+      ],
+      [
+        "BEGINNING"
+      ],
+      "PSALM 111:10"
+    ],
+    [
+      12,
+      17,
+      [
+        "LORD WE BEGIN WHERE",
+        "WISDOM BEGINS WITH",
+        "REVERENT FEAR OF YOU"
+      ],
+      [
+        "REVERENT",
+        "BEGINS",
+        "WISDOM"
+      ],
+      "PSALM 111:10"
+    ],
+    [
+      17,
+      22,
+      [
+        "GIVE GOOD",
+        "UNDERSTANDING TO ALL",
+        "WHO DO YOUR",
+        "COMMANDMENTS NOT ONLY"
+      ],
+      [
+        "UNDERSTANDING",
+        "COMMANDMENTS"
+      ],
+      "PSALM 111:10"
+    ],
+    [
+      22,
+      27,
+      [
+        "LET OBEDIENCE TEACH US",
+        "WHAT ARGUMENT ALONE",
+        "COULD NEVER SETTLE IN",
+        "US"
+      ],
+      [
+        "OBEDIENCE",
+        "ARGUMENT",
+        "SETTLE"
+      ],
+      "PSALM 111:10"
+    ],
+    [
+      27,
+      32,
+      [
+        "YOUR PRAISE ENDURES",
+        "FOR EVER SO OUR",
+        "LEARNING RESTS ON",
+        "SOMETHING LASTING"
+      ],
+      [
+        "SOMETHING",
+        "LEARNING",
+        "LASTING"
+      ],
+      "PSALM 111:10"
+    ],
+    [
+      32,
+      38,
+      [
+        "AMEN THE FEAR OF THE",
+        "LORD IS THE BEGINNING",
+        "OF WISDOM TEACH US TO",
+        "PRAY IT"
+      ],
+      [
+        "BEGINNING",
+        "WISDOM",
+        "TEACH"
+      ],
+      "PSALM 111:10"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The fear of the Lord begins wisdom",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "BEGINS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The Guided Path reads: The fear of the LORD is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.",
+      "kind": "phrase",
+      "words": [
+        "BEGINNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, we begin where wisdom begins, with reverent fear of You.",
+      "kind": "phrase",
+      "words": [
+        "REVERENT",
+        "BEGINS",
+        "WISDOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Give good understanding to all who do Your commandments, not only to clever minds.",
+      "kind": "phrase",
+      "words": [
+        "UNDERSTANDING",
+        "COMMANDMENTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let obedience teach us what argument alone could never settle in us.",
+      "kind": "phrase",
+      "words": [
+        "OBEDIENCE",
+        "ARGUMENT",
+        "SETTLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Your praise endures for ever, so our learning rests on something lasting.",
+      "kind": "phrase",
+      "words": [
+        "SOMETHING",
+        "LEARNING",
+        "LASTING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. The fear of the LORD is the beginning of wisdom; teach us to pray it.",
+      "kind": "phrase",
+      "words": [
+        "BEGINNING",
+        "WISDOM",
+        "TEACH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 111:10",
+  "authored_by": "editorial"
+}

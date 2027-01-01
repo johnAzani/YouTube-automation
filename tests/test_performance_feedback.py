@@ -196,6 +196,24 @@ def test_ministry_title_matches_do_not_claim_passages(reference):
     ("The Great Physician and the Balm of Gilead: Jeremiah 8:22", "healing_recovery"),
     ("When You Talk of His Wondrous Works: 1 Chronicles 16:8-10", "thanksgiving_praise"),
     ("The Standard Lifted Against the Flood: Isaiah 59:19", "midnight_vigil"),
+    # Published since the last ranking pass; each is its own channel's subject,
+    # checked against the whole catalogue before its words were added.
+    ("Stopping the Busy Cycle of Your Mind: Exodus 20:11 | The Secret Place", "peace_rest"),
+    ("Morning Provision in the Wilderness: Genesis 21:14 | The Morning Altar", "morning_mercy_renewal"),
+    ("The Discipline of Remaining Steadfast: 1 Corinthians 16:13", "midnight_vigil"),
+    ("When the World Feels Stronger Than Your Faith: 1 John 5:4", "midnight_vigil"),
+    ("When God Calls Your Name in the Dark: Genesis 46:2", "midnight_vigil"),
+    ("Longing to See a Loved One Again: 1 Thessalonians 3:10", "midnight_vigil"),
+    ("Joy in Your Marriage Under the Sun: Ecclesiastes 9:9", "family_household"),
+    ("The Faithful Work of Raising Children: 1 Samuel 2:19", "family_household"),
+    ("Honoring the Mothers Who Nurture Beyond Blood: Romans 16:13", "family_household"),
+    ("Finding Comfort When No One Understands: Psalm 69:20", "healing_recovery"),
+    ("When You Need a Friend Beside You: 2 Corinthians 7:6", "healing_recovery"),
+    ("Finding a Way Through When Friends Carry You: Mark 2:4", "healing_recovery"),
+    ("Supplying the Need Through Faithful Service: 2 Corinthians 9:12", "provision_work"),
+    ("The Forgotten Sheaf and God's Bounty: Deuteronomy 24:19", "provision_work"),
+    ("Offering Firstfruits in Honest Labour: 2 Kings 4:42", "provision_work"),
+    ("Finding Harmony When Voices Differ: 2 Chronicles 5:13", "thanksgiving_praise"),
 ])
 def test_new_published_titles_are_ranked(title, expected):
     assert classify_theme(title) == expected

@@ -55,6 +55,11 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "psalm 23", "psalm 4", "psalm 121", "peace", "rest", "shepherd",
         "still waters", "lie down", "sleep", "restore my soul", "keeper",
         "slumber", "green pastures",
+        # "And God blessed the seventh day, and sanctified it: because that
+        # in it he had rested from all his work" (Exodus 20:11) — the rest
+        # God kept, named by its verse. Checked against the whole catalogue:
+        # only The Secret Place's titles carry the reference.
+        "exodus 20:11",
     ],
     "stillness_refuge": [
         "psalm 46", "be still", "refuge", "strength", "god is our refuge",
@@ -177,6 +182,15 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # channel's title carries the phrase, so it claims this channel's
         # ministry and no other.
         "fourth watch",
+        # The Midnight Watch's own published subjects since: discipline held
+        # through the watches, a faith the world feels stronger than, God's
+        # call in the dark, and longing for a loved one (1 Corinthians
+        # 16:13; 1 John 5:4; Genesis 46:2; 1 Thessalonians 3:10). Each
+        # checked against the whole catalogue: no other channel's title
+        # carries them. (The plain word "steadfast" is NOT here: The Midday
+        # Watch and The Family Altar use it too.)
+        "discipline", "world feels stronger than your faith",
+        "calls your name in the dark", "see a loved one again",
     ],
     "family_household": [
         "family prayer", "family altar", "the family altar",
@@ -185,6 +199,11 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # The Family Altar's own subject matter, exclusive to this channel.
         "generation", "generations", "legacy", "covenant blessing",
         "blessing for every", "words we leave", "leave our children",
+        # Marriage, the raising of children, and mothers honoured beyond
+        # blood (Ecclesiastes 9:9; 1 Samuel 2:19; Romans 16:13) — this
+        # altar's own subjects. Checked against the whole catalogue:
+        # "marriage" appears in this channel's titles only.
+        "marriage", "raising children", "beyond blood",
     ],
     "provision_work": [
         "he that tilleth his land",
@@ -202,6 +221,11 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # titles already use. Checked against the whole catalogue: no other
         # channel's title carries these phrases.
         "that which is good", "goodness", "abundance",
+        # Supplying the need, the forgotten sheaf left for the poor, and
+        # firstfruits offered in honest labour (2 Corinthians 9:12;
+        # Deuteronomy 24:19; 2 Kings 4:42) — this table's own occasions.
+        # Checked against the whole catalogue.
+        "supplying the need", "forgotten sheaf", "firstfruits",
     ],
     "thanksgiving_praise": [
         "prayer of thanksgiving", "thanksgiving prayer", "praise garden",
@@ -213,6 +237,10 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # own titles already use. Checked against the whole catalogue: no
         # other channel's title carries these phrases.
         "unspeakable gift", "gift beyond", "all words",
+        # "Finding harmony when voices differ" (2 Chronicles 5:13 — the
+        # singers with one voice, praising). Checked against the whole
+        # catalogue: no other channel's title carries "harmony".
+        "harmony",
     ],
     "healing_recovery": [
         "stand by the bier of your hopes",
@@ -224,6 +252,13 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         "when you have seen great and sore troubles",
         "healing every sickness and every disease",
         "the great physician and the balm of gilead",
+        # Comfort when no one understands, a friend beside you, and friends
+        # who carry you through (Psalm 69:20; 2 Corinthians 7:6; Mark 2:4)
+        # — recovery by companionship, in this channel's own titles. The
+        # bare word "comfort" is NOT here: other channels use it too,
+        # checked against the whole catalogue.
+        "comfort when no one understands", "a friend beside you",
+        "friends carry you",
     ],
 }
 
@@ -276,6 +311,13 @@ def classify_theme(title: str, tags: Iterable[str] = ()) -> str:
     if "prayer for divine protection" in hay:
         return "protection"
     if "the morning altar" in hay and "your daily work" in hay:
+        return "morning_mercy_renewal"
+    # The Morning Altar's wilderness video carries The Provision Table's own
+    # word in its title ("Morning Provision in the Wilderness: Genesis
+    # 21:14"). The video is this channel's — it names the morning altar in
+    # its own title — so the ministry words below must not claim it for
+    # another channel.
+    if "morning provision in the wilderness" in hay:
         return "morning_mercy_renewal"
     for theme in MINISTRY_THEMES:
         for kw in THEME_KEYWORDS[theme]:

@@ -114,7 +114,9 @@ class TestTenthChannelIdentityAndVisuals(unittest.TestCase):
         ids = [entry["id"] for entry in GUIDED_PATH_ROADMAP]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(ids[0], "0800")
-        self.assertTrue(all(i.startswith("08") for i in ids))
+        # 08xx is the home band; from 1 January 2027 the Path also uses a
+        # 28xx thousands band, as the Shield uses 26xx alongside 06xx.
+        self.assertTrue(all(i.startswith(("08", "28")) for i in ids))
         self.assertEqual(GUIDED_PATH_ROADMAP[0]["scripture"], "Proverbs 3:5-6")
         self.assertEqual(GUIDED_PATH_ROADMAP[1]["scripture"], "James 1:5")
         scriptures = [entry["scripture"] for entry in GUIDED_PATH_ROADMAP]

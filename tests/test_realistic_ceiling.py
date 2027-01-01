@@ -102,6 +102,32 @@ def test_the_real_repository_reports_its_own_distance():
     assert report["verdict"]["times_the_pace_must_rise"] > 1
 
 
+def test_a_reach_file_without_clicks_reports_no_rate_rather_than_zero(tmp_path):
+    """A reach file whose click rate could not be settled records none.
+
+    Summing the missing clicks as zero reported a measured 0% click rate —
+    and left the verdict with no pace to compare against the threshold.
+    """
+    (tmp_path / "secret-place.reach.json").write_text(json.dumps(
+        {"window": {"impressions": 1200, "clicks": None, "days": 30}}), encoding="utf-8")
+    reach = rc.read_reach(directory=tmp_path)
+    assert reach["impressions_a_day"] == 40.0
+    assert reach["click_rate_percent"] is None
+    assert reach["sufficient"] is False
+
+
+def test_the_pace_falls_back_to_measured_watch_hours_without_a_click_rate():
+    reach = _reach()
+    reach["click_rate_percent"] = None  # the reach file records no clicks
+    watch = _watch()
+    watch["hours_a_day"] = 1.56  # watch hours a day, measured directly
+    report = rc.build_model(reach, watch, today=date(2026, 11, 21))
+    assert report["levers"][0]["hours_a_day"] == 1.56
+    assert "no click rate" in report["levers"][0]["note"]
+    assert report["verdict"]["times_the_pace_must_rise"] > 1
+    assert "Too few impressions" not in report["verdict"]["sentence"]
+
+
 def test_the_daily_job_writes_the_model():
     import yaml
 

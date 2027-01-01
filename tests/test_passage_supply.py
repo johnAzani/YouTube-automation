@@ -45,6 +45,11 @@ from scripts.continuous_research import ROADMAPS, roadmap_for_channel  # noqa: E
 #: seven; the Shield, the Garden and the Path keep to their own hundreds.
 #: The Path's band grew to 0867 on 1 December 2026 when it was refilled above
 #: the headroom floor, so the three rows added then still count as new.
+#: The 1 January 2027 block likewise counts, in full: channels one to seven
+#: take 2400 and up, the Shield's 26xx band, the Garden's 27xx band and the
+#: Path's 28xx band are all at or above FIRST_NEW_ID, and only the last free
+#: ids in the Garden's and Path's home hundreds (0795-0799, 0899) need naming
+#: in `is_new` below.
 FIRST_NEW_ID = 988
 OWNED_RANGES = {"prayer8": ("0645", "0664"), "prayer9": ("0745", "0764"), "prayer10": ("0845", "0867")}
 
@@ -57,7 +62,11 @@ def is_new(channel: str, row_id: str) -> bool:
         return True
     if channel == "prayer9" and "0786" <= row_id <= "0794":
         return True
+    if channel == "prayer9" and "0795" <= row_id <= "0799":
+        return True
     if channel == "prayer10" and "0890" <= row_id <= "0898":
+        return True
+    if channel == "prayer10" and row_id == "0899":
         return True
     return bool(span) and span[0] <= row_id <= span[1]
 
@@ -150,7 +159,8 @@ def test_every_channel_got_at_least_sixteen_rows_and_the_ids_are_new(new_rows):
         assert sum(1 for owner, row in new_rows if owner == channel) >= 16, channel
         span = OWNED_RANGES.get(channel)
         if span:  # the Shield, the Garden and the Path: every id in its own hundreds
-            prefixes = ("06", "26") if channel == "prayer8" else (span[0][:2],)
+            prefixes = {"prayer8": ("06", "26"), "prayer9": ("07", "27"),
+                        "prayer10": ("08", "28")}.get(channel, (span[0][:2],))
             assert all(row["id"].startswith(prefixes) for row in roadmap_for_channel(channel)), channel
             assert not any(row["id"].startswith(prefixes) for owner, row in _every_row()
                            if owner != channel), channel
@@ -600,6 +610,37 @@ def test_eight_channel_refill_fits_both_formats():
            for n in range(start, start + count)}
     rows = {int(row['id']): (channel, row) for channel, row in _every_row()}
     assert len({rows[n][0] for n in ids}) == 8
+    for n in sorted(ids):
+        channel, row = rows[n]
+        size, dropped = hero_fit(row['hook'])
+        assert size >= MIN_HERO_PX and not dropped, row['hook']
+        ref = row['scripture']
+        spec = validate_spec(build_spec(channel, ref))
+        assert not spec.problems, (ref, spec.problems)
+        assert not authoring_defects(spec), ref
+        assert not st.quote_problems(spec.narration_text, ref), ref
+
+
+def test_january_refill_fits_both_formats():
+    """The 1 January 2027 block: twenty-five further rows on every channel.
+
+    Same shape as the December refill test above, wider: every new row's
+    hook must fit the thumbnail hero text, and every new passage must build
+    a Short spec with no problems, no authoring defects and no quote
+    problems, on its own channel.
+    """
+    from pipeline.passage_short import build_spec
+    from pipeline.short_script import authoring_defects, validate_spec
+    from pipeline.thumbnail_ctr import hero_fit, MIN_HERO_PX
+
+    ids = {n for start, count in [(2400, 175), (2604, 25), (795, 5),
+                                  (2700, 20), (899, 1), (2800, 24)]
+           for n in range(start, start + count)}
+    rows = {int(row['id']): (channel, row) for channel, row in _every_row()}
+    assert len(ids) == 250
+    assert len({rows[n][0] for n in ids}) == 10
+    for channel in scheduled_channels():
+        assert sum(1 for n in ids if rows[n][0] == channel) == 25, channel
     for n in sorted(ids):
         channel, row = rows[n]
         size, dropped = hero_fit(row['hook'])

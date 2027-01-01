@@ -23,7 +23,7 @@ set +e
 python -m pytest -q --tb=short -n auto --dist loadfile 2>&1 | tee pytest.log
 rc=${PIPESTATUS[0]}
 if [ "$rc" -eq 1 ]; then
-  split_failures="$(grep -E '^(FAILED|ERROR) ' pytest.log | awk '{print $2}' | head -n 20 | tr '\n' ' ')"
+  split_failures="$(grep -E '^(FAILED|SUBFAILED|ERROR) ' pytest.log | awk '{print $2}' | head -n 20 | tr '\n' ' ')"
   echo "Running the failed tests again in one process: ${split_failures}"
   python -m pytest -q --tb=short --last-failed --last-failed-no-failures none 2>&1 | tee pytest-alone.log
   rc=${PIPESTATUS[0]}
@@ -35,7 +35,7 @@ if [ "$rc" -eq 1 ]; then
 fi
 set -e
 if [ "$rc" -ne 0 ]; then
-  summary="$(grep -E '^(FAILED|ERROR|E )' pytest.log | head -n 20 | tr '\n' ' ')"
+  summary="$(grep -E '^(FAILED|SUBFAILED|ERROR|E )' pytest.log | head -n 20 | tr '\n' ' ')"
   echo "::error title=Unit test failure::${summary:-see pytest.log}"
   exit "$rc"
 fi

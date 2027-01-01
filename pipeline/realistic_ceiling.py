@@ -74,6 +74,7 @@ def read_reach(channel: str | None = None, directory: Path | None = None) -> dic
     if channel:
         files = [path for path in files if path.name.startswith(f"{channel}.")]
     impressions = clicks = days = 0
+    clicks_measured = True
     for path in files:
         try:
             payload = json.loads(path.read_text(encoding="utf-8")) or {}
@@ -81,6 +82,12 @@ def read_reach(channel: str | None = None, directory: Path | None = None) -> dic
             continue
         window = payload.get("window") or {}
         impressions += int(_num(window.get("impressions")))
+        if window.get("clicks") is None:
+            # The reach file records impressions but no clicks: its click-rate
+            # unit could not be settled, so the writer left the rate out.
+            # Adding the missing figure up as zero would report a measured
+            # 0% click rate that nobody measured.
+            clicks_measured = False
         clicks += int(_num(window.get("clicks")))
         days = max(days, int(_num(window.get("days"))))
     if days <= 0 or impressions <= 0:
@@ -89,12 +96,13 @@ def read_reach(channel: str | None = None, directory: Path | None = None) -> dic
                 "sufficient": False}
     return {
         "impressions": impressions,
-        "clicks": clicks,
+        "clicks": clicks if clicks_measured else None,
         "days": days,
         "impressions_a_day": round(impressions / days, 1),
-        "clicks_a_day": round(clicks / days, 2),
-        "click_rate_percent": round(100.0 * clicks / impressions, 2),
-        "sufficient": impressions >= MIN_IMPRESSIONS,
+        "clicks_a_day": round(clicks / days, 2) if clicks_measured else None,
+        "click_rate_percent": (round(100.0 * clicks / impressions, 2)
+                               if clicks_measured else None),
+        "sufficient": impressions >= MIN_IMPRESSIONS and clicks_measured,
     }
 
 
@@ -107,7 +115,8 @@ def read_watch(channel: str | None = None, directory: Path | None = None) -> dic
     if channel:
         channels = {key: value for key, value in channels.items() if key == channel}
     if not channels:
-        return {"watch_seconds": None, "views_a_day": None, "sufficient": False}
+        return {"watch_seconds": None, "views_a_day": None, "hours_a_day": None,
+                "sufficient": False}
     lengths = growth_score.video_lengths()
     from . import viewer_length
 
@@ -120,10 +129,14 @@ def read_watch(channel: str | None = None, directory: Path | None = None) -> dic
         days += len(kept)
         views += sum(day["views"] for day in kept.values())
     reading = viewer_length.read(rows)
+    pace = growth_score.pace(channels, growth_score.shared_days(channels))
     return {
         "watch_seconds": round(reading.median_seconds, 1) if reading else None,
         "videos_measured": reading.videos if reading else 0,
         "views_a_day": round(views / days, 1) if days else None,
+        # Watch hours a day as they stand, read straight from the daily
+        # figures — the one pace measure that needs no click rate.
+        "hours_a_day": pace["hours_a_day"] or None,
         "sufficient": bool(reading and reading.videos >= viewer_length.MIN_VIDEOS_TO_CUT),
     }
 
@@ -153,6 +166,13 @@ def build_model(reach: dict | None = None, watch: dict | None = None,
 
     now_hours = hours_a_day_from(reach.get("impressions_a_day"),
                                  reach.get("click_rate_percent"), watch.get("watch_seconds"))
+    now_note = "the measured impressions, click rate and watch time"
+    if now_hours is None and watch.get("hours_a_day"):
+        # The reach file records no click rate, so the pace the impressions
+        # lever starts from cannot be modelled. The watch hours the channels
+        # already produce can: they are measured, not modelled.
+        now_hours = watch["hours_a_day"]
+        now_note = "the measured watch hours a day (no click rate recorded)"
     good_hours = hours_a_day_from(reach.get("impressions_a_day"),
                                   GOOD_CTR_PERCENT, watch.get("watch_seconds"))
     # The watch-time lever cannot invent attention: it is capped at the measured
@@ -183,7 +203,7 @@ def build_model(reach: dict | None = None, watch: dict | None = None,
         },
         "levers": [
             {"lever": "as it stands", "hours_a_day": now_hours,
-             "note": "the measured impressions, click rate and watch time"},
+             "note": now_note},
             {"lever": f"click rate to {GOOD_CTR_PERCENT:.0f}%",
              "hours_a_day": good_hours,
              "note": "the bottom of the 4-8% band prayer and sleep channels report"},

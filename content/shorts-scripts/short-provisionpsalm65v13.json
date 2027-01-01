@@ -1,0 +1,335 @@
+{
+  "key": "short-provisionpsalm65v13",
+  "channel": "prayer7",
+  "psalm": 65,
+  "title": [
+    "PSALM 65:13 PRAYER",
+    "VALLEYS SING FOR CORN"
+  ],
+  "poster": [
+    "PSALM 65:13 PRAYER",
+    "PSALM 65:13",
+    "VALLEYS SHOUT AND SING",
+    "A SHORT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "golden hour light over calm water peaceful",
+    "sunset clouds over quiet hills silhouette",
+    "warm evening light through window curtains",
+    "still lake at dusk with soft reflections",
+    "long shadows across an empty field at sunset",
+    "quiet room lit by low evening light",
+    "sky turning amber over distant mountains"
+  ],
+  "scenes": [
+    {
+      "a": "Valleys covered with corn shout for joy",
+      "img": "short-provisionpsalm65v13-scene-01.jpg",
+      "kicker": "DIVINE WISDOM",
+      "sub": "VALLEYS COVERED WITH CORN SHOUT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "The Provision Table reads: The pastures are clothed with flocks; the valleys also are covered over with corn; they shout for joy, they also sing.",
+      "img": "short-provisionpsalm65v13-scene-02.jpg",
+      "kicker": "PSALM 65:13",
+      "sub": "THE PASTURES ARE CLOTHED WITH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, the pastures are clothed with flocks, and the valleys stand covered with corn.",
+      "img": "short-provisionpsalm65v13-scene-03.jpg",
+      "kicker": "PASTURES",
+      "sub": "LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We hear their shouting in Your harvest and join with thankful voices.",
+      "img": "short-provisionpsalm65v13-scene-04.jpg",
+      "kicker": "SHOUTING",
+      "sub": "WE HEAR THEIR SHOUTING IN YOUR",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let our table praise the hand that clothed valleys we never saw.",
+      "img": "short-provisionpsalm65v13-scene-05.jpg",
+      "kicker": "CLOTHED",
+      "sub": "LET OUR TABLE PRAISE THE HAND",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Singing farmers and singing children alike receive from Your open hand.",
+      "img": "short-provisionpsalm65v13-scene-06.jpg",
+      "kicker": "CHILDREN",
+      "sub": "SINGING FARMERS AND SINGING",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Valleys shout for joy, and we sing with thanks to You.",
+      "img": "short-provisionpsalm65v13-scene-07.jpg",
+      "kicker": "VALLEYS",
+      "sub": "AMEN. VALLEYS SHOUT FOR JOY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Valleys covered with corn shout for joy"
+    ],
+    [
+      3,
+      12,
+      "The Provision Table reads: The pastures are clothed with flocks; the valleys also are covered over with corn; they shout for joy, they also sing."
+    ],
+    [
+      12,
+      17,
+      "Lord, the pastures are clothed with flocks, and the valleys stand covered with corn."
+    ],
+    [
+      17,
+      22,
+      "We hear their shouting in Your harvest and join with thankful voices."
+    ],
+    [
+      22,
+      27,
+      "Let our table praise the hand that clothed valleys we never saw."
+    ],
+    [
+      27,
+      32,
+      "Singing farmers and singing children alike receive from Your open hand."
+    ],
+    [
+      32,
+      37,
+      "Amen. Valleys shout for joy, and we sing with thanks to You."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "VALLEYS COVERED WITH",
+        "CORN SHOUT FOR JOY"
+      ],
+      [
+        "COVERED",
+        "VALLEYS",
+        "SHOUT"
+      ],
+      "PSALM 65:13"
+    ],
+    [
+      3,
+      12,
+      [
+        "THE PROVISION TABLE",
+        "READS THE PASTURES ARE",
+        "CLOTHED WITH FLOCKS",
+        "THE VALLEYS ALSO ARE"
+      ],
+      [
+        "PROVISION",
+        "PASTURES",
+        "CLOTHED"
+      ],
+      "PSALM 65:13"
+    ],
+    [
+      12,
+      17,
+      [
+        "LORD THE PASTURES ARE",
+        "CLOTHED WITH FLOCKS",
+        "AND THE VALLEYS STAND",
+        "COVERED WITH CORN"
+      ],
+      [
+        "PASTURES",
+        "CLOTHED",
+        "VALLEYS"
+      ],
+      "PSALM 65:13"
+    ],
+    [
+      17,
+      22,
+      [
+        "WE HEAR THEIR SHOUTING",
+        "IN YOUR HARVEST AND",
+        "JOIN WITH THANKFUL",
+        "VOICES"
+      ],
+      [
+        "SHOUTING",
+        "THANKFUL",
+        "HARVEST"
+      ],
+      "PSALM 65:13"
+    ],
+    [
+      22,
+      27,
+      [
+        "LET OUR TABLE PRAISE",
+        "THE HAND THAT CLOTHED",
+        "VALLEYS WE NEVER SAW"
+      ],
+      [
+        "CLOTHED",
+        "VALLEYS",
+        "PRAISE"
+      ],
+      "PSALM 65:13"
+    ],
+    [
+      27,
+      32,
+      [
+        "SINGING FARMERS AND",
+        "SINGING CHILDREN ALIKE",
+        "RECEIVE FROM YOUR OPEN",
+        "HAND"
+      ],
+      [
+        "CHILDREN",
+        "FARMERS",
+        "SINGING"
+      ],
+      "PSALM 65:13"
+    ],
+    [
+      32,
+      37,
+      [
+        "AMEN VALLEYS SHOUT FOR",
+        "JOY AND WE SING WITH",
+        "THANKS TO YOU"
+      ],
+      [
+        "VALLEYS",
+        "THANKS",
+        "SHOUT"
+      ],
+      "PSALM 65:13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Valleys covered with corn shout for joy",
+      "kind": "phrase",
+      "words": [
+        "COVERED",
+        "VALLEYS",
+        "SHOUT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The Provision Table reads: The pastures are clothed with flocks; the valleys also are covered over with corn; they shout for joy, they also sing.",
+      "kind": "phrase",
+      "words": [
+        "PROVISION",
+        "PASTURES",
+        "CLOTHED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, the pastures are clothed with flocks, and the valleys stand covered with corn.",
+      "kind": "phrase",
+      "words": [
+        "PASTURES",
+        "CLOTHED",
+        "VALLEYS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We hear their shouting in Your harvest and join with thankful voices.",
+      "kind": "phrase",
+      "words": [
+        "SHOUTING",
+        "THANKFUL",
+        "HARVEST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let our table praise the hand that clothed valleys we never saw.",
+      "kind": "phrase",
+      "words": [
+        "CLOTHED",
+        "VALLEYS",
+        "PRAISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Singing farmers and singing children alike receive from Your open hand.",
+      "kind": "phrase",
+      "words": [
+        "CHILDREN",
+        "FARMERS",
+        "SINGING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Valleys shout for joy, and we sing with thanks to You.",
+      "kind": "phrase",
+      "words": [
+        "VALLEYS",
+        "THANKS",
+        "SHOUT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 65:13",
+  "authored_by": "editorial"
+}
