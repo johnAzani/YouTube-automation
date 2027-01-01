@@ -2,7 +2,7 @@
 id: '2219'
 title: "Prayer for Someone Who Is Sick: Luke 7:2 | The Healing Balm"
 slug: when-someone-you-love-is-sick-luke-7-2-the-healing-balm
-status: approved
+status: published
 channel: prayer6
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T08:12:55Z"
+youtube_video_id: "tXgQnNUYe7I"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17ea8987d5335857ae5646069f34eaf138986ec409b32bfba34ad393020b5cd4", "sha256:52f98485b60312c632cc6e9598c71d6bdf4a5c0f0265c7fa1b7d293dbee56fc9", "sha256:ab9c38d1817f74b6981fdb2abb210d90f5156ad03487b2a2aa404701ef07cd08", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:b58bd5edb97eba46c8a0382ba7bf5fa1d116d6c25db810f6ef038eaa49002a9a", "sha256:dd1d33f96f186e6c4e809c89536e6d191da2909da5459954a5599ebd120aab79", "url:404afd52812739ad7228a4e8a6203f10542ebb6ac047a6062f240c170e2a0f23", "url:4f3ec39394546ddd175aa65585bf45dce81857544c5e897893a0ad46f96f8f9b", "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6", "url:5a068be8de546464b42259f13b99f19ee2a3084bed4de98afb4c751c8c905cb0", "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 779.39
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_57b3389d0c5214fd.mp4"
+thumbnail_backdrop_id: "url:7a3ee394d16334b9934c6f6dcd0e8bdadc44721d86554ad7a48025e66c269d70"
 ---
 
 ## Scene 1 — Approaching the Great Physician in Faith

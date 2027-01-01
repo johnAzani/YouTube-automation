@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:49:56Z",
+  "generated_at": "2027-01-01T08:14:12Z",
   "monitor_generated_at": "2027-01-01T07:18:24.874976+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2351,
-    "published_longform": 911,
+    "published_total": 2352,
+    "published_longform": 912,
     "published_shorts": 1440,
-    "public_total": 2349,
-    "queued_longform": 132,
+    "public_total": 2350,
+    "queued_longform": 131,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -343,28 +343,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 231,
-        "published_longform": 93,
+        "published_total": 232,
+        "published_longform": 94,
         "published_shorts": 138,
         "thumbnail_pending": 0,
-        "public_total": 231,
-        "queued_longform": 7,
+        "public_total": 232,
+        "queued_longform": 6,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-HEALINGEZEKIEL36V26",
-        "title": "Pray This Ezekiel 36:26 Healing Prayer for Peace & Strength | Removing The Stony Heart #Shorts",
-        "format": "short",
-        "youtube_video_id": "G65fn1dmugg",
-        "watch_url": "https://www.youtube.com/shorts/G65fn1dmugg",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T00:03:00Z"
-      },
-      "next_queued_longform": {
         "id": "2219",
         "title": "Prayer for Someone Who Is Sick: Luke 7:2 | The Healing Balm",
-        "words": 1840,
+        "format": "longform",
+        "youtube_video_id": "tXgQnNUYe7I",
+        "watch_url": "https://youtu.be/tXgQnNUYe7I",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T08:12:55Z"
+      },
+      "next_queued_longform": {
+        "id": "2220",
+        "title": "Comfort When Faith Travels Both Ways: 1 Thessalonians 3:7",
+        "words": 1228,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2219",
+      "slug": "when-someone-you-love-is-sick-luke-7-2-the-healing-balm",
+      "file": "2219-when-someone-you-love-is-sick-luke-7-2-the-healing-balm.md",
+      "title": "Prayer for Someone Who Is Sick: Luke 7:2 | The Healing Balm",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T08:12:55Z",
+      "youtube_video_id": "tXgQnNUYe7I",
+      "watch_url": "https://youtu.be/tXgQnNUYe7I",
+      "youtu_be_url": "https://youtu.be/tXgQnNUYe7I",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/tXgQnNUYe7I/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tXgQnNUYe7I/hqdefault.jpg",
+      "thumb_text": "DEAR TO HIM",
+      "thumbnail_pending": false,
+      "duration_label": "12m 59s",
+      "words": 1840
+    },
     {
       "id": "2081",
       "slug": "when-your-child-is-lost-luke-2-48",
@@ -58097,19 +58121,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1299
-      },
-      {
-        "id": "2219",
-        "slug": "when-someone-you-love-is-sick-luke-7-2-the-healing-balm",
-        "file": "2219-when-someone-you-love-is-sick-luke-7-2-the-healing-balm.md",
-        "title": "Prayer for Someone Who Is Sick: Luke 7:2 | The Healing Balm",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1840
       },
       {
         "id": "2220",
