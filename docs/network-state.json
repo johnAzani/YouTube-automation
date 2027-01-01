@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:15:59Z",
+  "generated_at": "2027-01-01T00:40:43Z",
   "monitor_generated_at": "2026-12-31T23:45:56.339363+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2344,
-    "published_longform": 906,
-    "published_shorts": 1438,
-    "public_total": 2342,
-    "queued_longform": 137,
-    "queued_shorts": 2,
+    "published_total": 2346,
+    "published_longform": 907,
+    "published_shorts": 1439,
+    "public_total": 2344,
+    "queued_longform": 136,
+    "queued_shorts": 1,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -222,36 +222,31 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 235,
-        "published_longform": 91,
-        "published_shorts": 144,
-        "thumbnail_pending": 234,
-        "public_total": 235,
-        "queued_longform": 11,
+        "published_total": 237,
+        "published_longform": 92,
+        "published_shorts": 145,
+        "thumbnail_pending": 236,
+        "public_total": 237,
+        "queued_longform": 10,
         "queued_other": 1,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2063",
-        "title": "Finding Strength in the Night: Genesis 1:16 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "XbMIJ25ChWU",
-        "watch_url": "https://youtu.be/XbMIJ25ChWU",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T18:59:59Z"
-      },
-      "next_queued_longform": {
         "id": "2064",
         "title": "Questions After Dark: John 3:2 | The Midnight Watch",
-        "words": 1022,
+        "format": "longform",
+        "youtube_video_id": "hs-BYfFUseo",
+        "watch_url": "https://youtu.be/hs-BYfFUseo",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T00:39:13Z"
+      },
+      "next_queued_longform": {
+        "id": "2065",
+        "title": "Courage to Step Into the Dark: Judges 7:9 | The Midnight Watch",
+        "words": 1293,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-midnightdeuteronomy28v13",
-        "scripture": "Deuteronomy 28:13",
-        "target_window_utc": "23:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-31",
@@ -642,6 +637,30 @@
   ],
   "videos": [
     {
+      "id": "2064",
+      "slug": "questions-after-dark-john-3-2-the-midnight-watch",
+      "file": "2064-questions-after-dark-john-3-2-the-midnight-watch.md",
+      "title": "Questions After Dark: John 3:2 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T00:39:13Z",
+      "youtube_video_id": "hs-BYfFUseo",
+      "watch_url": "https://youtu.be/hs-BYfFUseo",
+      "youtu_be_url": "https://youtu.be/hs-BYfFUseo",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/hs-BYfFUseo/edit",
+      "thumb_url": "https://i.ytimg.com/vi/hs-BYfFUseo/hqdefault.jpg",
+      "thumb_text": "QUESTIONS AFTER DARK",
+      "thumbnail_pending": true,
+      "duration_label": "6m 34s",
+      "words": 1022
+    },
+    {
       "id": "SHORT-GUIDEDJOB23V10",
       "slug": "short-guidedjob23v10-guidance-prayer",
       "file": "short-guidedjob23v10-guidance-prayer.md",
@@ -808,6 +827,30 @@
       "thumbnail_pending": true,
       "duration_label": "53s",
       "words": 627
+    },
+    {
+      "id": "SHORT-MIDNIGHTDEUTERONOMY28V13",
+      "slug": "short-midnightdeuteronomy28v13-midnight-prayer",
+      "file": "short-midnightdeuteronomy28v13-midnight-prayer.md",
+      "title": "Pray This Deuteronomy 28:13 Midnight Prayer | Burdens Carried At Midnight #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2026-12-31",
+      "published_at": "2026-12-31T23:56:25Z",
+      "youtube_video_id": "Xe2F13FAi7k",
+      "watch_url": "https://www.youtube.com/shorts/Xe2F13FAi7k",
+      "youtu_be_url": "https://youtu.be/Xe2F13FAi7k",
+      "shorts_url": "https://www.youtube.com/shorts/Xe2F13FAi7k",
+      "studio_url": "https://studio.youtube.com/video/Xe2F13FAi7k/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Xe2F13FAi7k/hqdefault.jpg",
+      "thumb_text": "MIDNIGHT PRAYER \u00b7 CROSSOVER NIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "44s",
+      "words": 633
     },
     {
       "id": "SHORT-MORNINGISAIAH42V9",
@@ -57785,19 +57828,6 @@
         "words": 838
       },
       {
-        "id": "2064",
-        "slug": "questions-after-dark-john-3-2-the-midnight-watch",
-        "file": "2064-questions-after-dark-john-3-2-the-midnight-watch.md",
-        "title": "Questions After Dark: John 3:2 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1022
-      },
-      {
         "id": "2065",
         "slug": "courage-to-step-into-the-dark-judges-7-9-the-midnight-watch",
         "file": "2065-courage-to-step-into-the-dark-judges-7-9-the-midnight-watch.md",
@@ -58683,17 +58713,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-midnightdeuteronomy28v13",
-        "file": "0000-short-midnightdeuteronomy28v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Deuteronomy 28:13",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
-      },
       {
         "short": "short-shieldexodus23v20",
         "file": "0000-short-shieldexodus23v20.yml",

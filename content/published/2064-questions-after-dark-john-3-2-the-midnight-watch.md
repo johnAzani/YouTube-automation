@@ -2,7 +2,7 @@
 id: '2064'
 title: 'Questions After Dark: John 3:2 | The Midnight Watch'
 slug: questions-after-dark-john-3-2-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T00:39:13Z"
+youtube_video_id: "hs-BYfFUseo"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:160023f2552ad720aed40488e70998b1dd79b7bac9b5354201887ac99953641b", "sha256:4f00f2e72352d53188941e0a8ead900c8cf6d63771878f1ac0f61de2abfd11b7", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:79ac00e8c5e368fa0bd23f1aeda783b24aeb2eed212d504552f313bf6afe83c1", "sha256:a0c9b15509e951259993d7da57a7b309bdc8d9f05f2de74118cb4e08c5a8f48f", "sha256:f50b79c2e56397f2e6844db03287e2268dbf54b418f324e6f03f8db2f7bb9ef5", "url:2240315a220872c53f01847859fe51ff7c40b45d90ebfaa0915a9a97287c89ae", "url:24e90370615b104b8745accbd8dd3aa3544feb1885fd09676ac68d92852d00b1", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:83f4cac6f79bdfa571732cb0a6bba996efb9db0330349f0854601dbf18b1ad23", "url:aecd580e3a77fff4d1dceef4487f97a96bc4bf857ff1670c09e52f427c3af8c7", "url:d935e1bf557b1d0c7cbdc26cdb48af0f896cca299b0f020c4b7663e53f84b4a8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 393.87
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Footsteps of the Midnight Watch
