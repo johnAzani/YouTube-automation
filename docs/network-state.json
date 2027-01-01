@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:16:57Z",
+  "generated_at": "2027-01-01T08:22:29Z",
   "monitor_generated_at": "2027-01-01T07:18:24.874976+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2353,
-    "published_longform": 913,
+    "published_total": 2354,
+    "published_longform": 914,
     "published_shorts": 1440,
-    "public_total": 2351,
-    "queued_longform": 130,
+    "public_total": 2352,
+    "queued_longform": 129,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -401,23 +401,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 231,
-        "published_longform": 88,
+        "published_total": 232,
+        "published_longform": 89,
         "published_shorts": 143,
         "thumbnail_pending": 0,
-        "public_total": 231,
-        "queued_longform": 12,
+        "public_total": 232,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONJOB8V7",
-        "title": "Pray This Job 8:7 Prayer for Open Doors & Provision | As The Year Turns #Shorts",
-        "format": "short",
-        "youtube_video_id": "uGqPEV0G7t0",
-        "watch_url": "https://www.youtube.com/shorts/uGqPEV0G7t0",
+        "id": "2116",
+        "title": "The Silent Work of Generosity: Acts 9:36 | The Provision Table",
+        "format": "longform",
+        "youtube_video_id": "fNTqZqJixNE",
+        "watch_url": "https://youtu.be/fNTqZqJixNE",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T00:05:04Z"
+        "published_at": "2027-01-01T08:21:23Z"
       },
       "next_queued_longform": {
         "id": "2108",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2116",
+      "slug": "the-silent-work-of-generosity-acts-9-36",
+      "file": "2116-the-silent-work-of-generosity-acts-9-36.md",
+      "title": "The Silent Work of Generosity: Acts 9:36 | The Provision Table",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T08:21:23Z",
+      "youtube_video_id": "fNTqZqJixNE",
+      "watch_url": "https://youtu.be/fNTqZqJixNE",
+      "youtu_be_url": "https://youtu.be/fNTqZqJixNE",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/fNTqZqJixNE/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fNTqZqJixNE/hqdefault.jpg",
+      "thumb_text": "DORCAS SEWS",
+      "thumbnail_pending": false,
+      "duration_label": "8m 56s",
+      "words": 1247
+    },
     {
       "id": "2022",
       "slug": "walking-at-sunrise-mark-16-2",
@@ -58054,19 +58078,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "2116",
-        "slug": "the-silent-work-of-generosity-acts-9-36",
-        "file": "2116-the-silent-work-of-generosity-acts-9-36.md",
-        "title": "The Silent Work of Generosity: Acts 9:36 | The Provision Table",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1247
       },
       {
         "id": "2208",

@@ -2,7 +2,7 @@
 id: '2116'
 title: 'The Silent Work of Generosity: Acts 9:36 | The Provision Table'
 slug: the-silent-work-of-generosity-acts-9-36
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T08:21:23Z"
+youtube_video_id: "fNTqZqJixNE"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:170a91da51c617a6e456f42c27d0a7ef49231099812d0342d348e72ba35851cd", "sha256:3641025c4f161c8f011cc5062a03fed7ddb605c91de5f9f6d5ee376bd63fcaa1", "sha256:5e2c6055ccd7e767314d6293b1c7cdb46606e094ea39fcd8bd17045fed6fb9af", "sha256:60f4287e978330aa098d269331960edecb2a29c4e86a7758d0e07a5aee49136c", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:cae2b03aa768a69d10dc95115ff24e702eebd85a7afb8224810bea9a1e1e9db2", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:26bda9f9f66f0d59ee762433923d5bc41e05e6aa0292b62aee11a30546d9cc6e", "url:2a60c84e1f3fc6513d2a68f66ec2721123dab283cdc63ef32927229bd1bbb718", "url:4096c569ec8022d1c02a39c28e06c0c21a79c0363086449c2e6c56c72a5d2fc8", "url:58ece783a941fe33b77baa13f952f62cb4cc68efff457828a2510a3719742547", "url:f6476f186d6b31a9136859463a9174e94cf8e45493c024d5f5f14bb0d29dc188"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 535.76
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_a33075f18da27d7b.mp4"
+thumbnail_backdrop_id: "url:2a60c84e1f3fc6513d2a68f66ec2721123dab283cdc63ef32927229bd1bbb718"
 ---
 
 ## Scene 1 — The Needle and the Almsdeeds
