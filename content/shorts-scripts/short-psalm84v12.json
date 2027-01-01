@@ -1,0 +1,197 @@
+{
+  "key": "short-psalm84v12",
+  "channel": "secret-place",
+  "psalm": 84,
+  "title": [
+    "BLESSED IS",
+    "THE MAN"
+  ],
+  "poster": [
+    "TRUSTING",
+    "THE LORD",
+    "OF HOSTS",
+    "IN PEACE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "soft moonlight through pines",
+    "gentle river under stars",
+    "quiet forest mist night",
+    "starlit ocean waves calm",
+    "night sky over still water",
+    "peaceful dark valley night"
+  ],
+  "scenes": [
+    {
+      "a": "The ceiling holds",
+      "img": "short-psalm84v12-scene-01.jpg",
+      "kicker": "THE BEDROOM CEILING",
+      "sub": "THE HOURS DRIFT BY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "when every fix",
+      "img": "short-psalm84v12-scene-02.jpg",
+      "kicker": "QUIET HOURS",
+      "sub": "REST YOUR WEARY MIND",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "O LORD of hosts",
+      "img": "short-psalm84v12-scene-03.jpg",
+      "kicker": "SCRIPTURE",
+      "sub": "PSALM EIGHTY FOUR TWELVE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "We lean into",
+      "img": "short-psalm84v12-scene-04.jpg",
+      "kicker": "TRUST",
+      "sub": "REST IN HIS CARE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "When tomorrow asks",
+      "img": "short-psalm84v12-scene-05.jpg",
+      "kicker": "STRENGTH",
+      "sub": "PEACE FOR TOMORROW",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Quiet the noise",
+      "img": "short-psalm84v12-scene-06.jpg",
+      "kicker": "STILLNESS",
+      "sub": "SLEEP IN GRACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The ceiling holds",
+      "img": "short-psalm84v12-scene-07.jpg",
+      "kicker": "AMEN",
+      "sub": "THE CEILING HOLDS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The ceiling holds your gaze tonight."
+    ],
+    [
+      3,
+      17,
+      "When every fix you planned has slipped away and tomorrow feels too heavy to face alone, remember this truth from Scripture. O LORD of hosts, blessed is the man that trusteth in thee."
+    ],
+    [
+      17,
+      30,
+      "We lean into that strength right now, Father. Quiet the noise in this room and help us let go of the control we tried to keep today. When tomorrow asks more than we have, let this trust anchor our souls in deep peace until morning comes again. Amen. The ceiling holds your gaze tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CEILING",
+        "HOLDS YOUR",
+        "GAZE NIGHT"
+      ],
+      [
+        "GAZE"
+      ],
+      "PSALM 84:12"
+    ],
+    [
+      3,
+      17,
+      [
+        "O LORD OF HOSTS",
+        "BLESSED IS THE MAN",
+        "THAT TRUSTETH IN THEE"
+      ],
+      [
+        "BLESSED"
+      ],
+      "PSALM 84:12"
+    ],
+    [
+      17,
+      30,
+      [
+        "WE LEAN",
+        "INTO THAT STRENGTH",
+        "UNTIL MORNING COMES",
+        "THE CEILING HOLDS"
+      ],
+      [
+        "STRENGTH"
+      ],
+      "PSALM 84:12"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The ceiling holds",
+      "kind": "phrase",
+      "words": [
+        "THE CEILING HOLDS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "O LORD of hosts",
+      "kind": "phrase",
+      "words": [
+        "O LORD OF HOSTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We lean into",
+      "kind": "phrase",
+      "words": [
+        "WE LEAN INTO"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 84:12",
+  "scripture_translation": "kjv"
+}
