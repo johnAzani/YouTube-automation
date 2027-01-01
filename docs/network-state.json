@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:13:11Z",
+  "generated_at": "2027-01-01T00:15:39Z",
   "monitor_generated_at": "2026-12-31T23:45:56.339363+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2342,
+    "published_total": 2343,
     "published_longform": 906,
-    "published_shorts": 1436,
-    "public_total": 2340,
+    "published_shorts": 1437,
+    "public_total": 2341,
     "queued_longform": 137,
-    "queued_shorts": 4,
+    "queued_shorts": 3,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -595,23 +595,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 215,
+        "published_total": 216,
         "published_longform": 82,
-        "published_shorts": 133,
+        "published_shorts": 134,
         "thumbnail_pending": 0,
-        "public_total": 215,
+        "public_total": 216,
         "queued_longform": 16,
         "queued_other": 1,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "0883",
-        "title": "Recognising a New Direction: Acts 16:10 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "Yjx6355swVI",
-        "watch_url": "https://youtu.be/Yjx6355swVI",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T19:15:21Z"
+        "id": "SHORT-GUIDEDJOB23V10",
+        "title": "Pray This Job 23:10 Prayer for God's Guidance | Trust His Guidance #Shorts",
+        "format": "short",
+        "youtube_video_id": "os0IEGaU6Ls",
+        "watch_url": "https://www.youtube.com/shorts/os0IEGaU6Ls",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T00:14:15Z"
       },
       "next_queued_longform": {
         "id": "0881",
@@ -619,12 +619,7 @@
         "words": 803,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-guidedjob23v10",
-        "scripture": "Job 23:10",
-        "target_window_utc": "18:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-31",
@@ -651,6 +646,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDJOB23V10",
+      "slug": "short-guidedjob23v10-guidance-prayer",
+      "file": "short-guidedjob23v10-guidance-prayer.md",
+      "title": "Pray This Job 23:10 Prayer for God's Guidance | Trust His Guidance #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T00:14:15Z",
+      "youtube_video_id": "os0IEGaU6Ls",
+      "watch_url": "https://www.youtube.com/shorts/os0IEGaU6Ls",
+      "youtu_be_url": "https://youtu.be/os0IEGaU6Ls",
+      "shorts_url": "https://www.youtube.com/shorts/os0IEGaU6Ls",
+      "studio_url": "https://studio.youtube.com/video/os0IEGaU6Ls/edit",
+      "thumb_url": "https://i.ytimg.com/vi/os0IEGaU6Ls/hqdefault.jpg",
+      "thumb_text": "WHEN THE OLD YEAR \u00b7 ENDS AND UNKNOWN",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 598
+    },
     {
       "id": "SHORT-GARDENPSALM126V3",
       "slug": "short-gardenpsalm126v3-thanksgiving-prayer",
@@ -58645,17 +58664,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-guidedjob23v10",
-        "file": "0000-short-guidedjob23v10.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 23:10",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
-      },
       {
         "short": "short-middayjoshua1v9",
         "file": "0000-short-middayjoshua1v9.yml",
