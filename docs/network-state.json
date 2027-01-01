@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:45:18Z",
+  "generated_at": "2027-01-01T07:45:43Z",
   "monitor_generated_at": "2027-01-01T07:18:24.874976+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2349,
-    "published_longform": 909,
+    "published_total": 2350,
+    "published_longform": 910,
     "published_shorts": 1440,
-    "public_total": 2347,
-    "queued_longform": 134,
+    "public_total": 2348,
+    "queued_longform": 133,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -159,23 +159,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 243,
-        "published_longform": 97,
+        "published_total": 244,
+        "published_longform": 98,
         "published_shorts": 146,
         "thumbnail_pending": 0,
-        "public_total": 243,
-        "queued_longform": 10,
+        "public_total": 244,
+        "queued_longform": 9,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYJOSHUA1V9",
-        "title": "Say This Joshua 1:9 Prayer for Strength at Noon | Crossing Over #Shorts",
-        "format": "short",
-        "youtube_video_id": "GJLYCZ5mnQA",
-        "watch_url": "https://www.youtube.com/shorts/GJLYCZ5mnQA",
+        "id": "2207",
+        "title": "Beyond My Own Task List: Philippians 2:4 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "O3RMiO1ne6o",
+        "watch_url": "https://youtu.be/O3RMiO1ne6o",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T00:13:49Z"
+        "published_at": "2027-01-01T07:44:24Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2207",
+      "slug": "beyond-my-own-task-list-philippians-2-4",
+      "file": "2207-beyond-my-own-task-list-philippians-2-4.md",
+      "title": "Beyond My Own Task List: Philippians 2:4 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T07:44:24Z",
+      "youtube_video_id": "O3RMiO1ne6o",
+      "watch_url": "https://youtu.be/O3RMiO1ne6o",
+      "youtu_be_url": "https://youtu.be/O3RMiO1ne6o",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/O3RMiO1ne6o/edit",
+      "thumb_url": "https://i.ytimg.com/vi/O3RMiO1ne6o/hqdefault.jpg",
+      "thumb_text": "LOOK TO OTHERS",
+      "thumbnail_pending": false,
+      "duration_label": "7m 17s",
+      "words": 1173
+    },
     {
       "id": "2010",
       "slug": "finding-rest-when-the-journey-stops-numbers-10-36",
@@ -57997,19 +58021,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1247
-      },
-      {
-        "id": "2207",
-        "slug": "beyond-my-own-task-list-philippians-2-4",
-        "file": "2207-beyond-my-own-task-list-philippians-2-4.md",
-        "title": "Beyond My Own Task List: Philippians 2:4 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1173
       },
       {
         "id": "2208",

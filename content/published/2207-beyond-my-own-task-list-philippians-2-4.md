@@ -2,7 +2,7 @@
 id: '2207'
 title: 'Beyond My Own Task List: Philippians 2:4 | The Midday Watch'
 slug: beyond-my-own-task-list-philippians-2-4
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T07:44:24Z"
+youtube_video_id: "O3RMiO1ne6o"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:14658588743518f688ba75c54a9223449359693952c7d7c7b754db29b4502530", "sha256:5a420c4db6183adae564d62528297a77c0782281c9affcbbd10dff4de84453db", "sha256:6deb633fa377da34ae467d7abd4fc8035933fd493731834ea030178b45b7b8ed", "sha256:ccad712cde3f342af1685e23a8d576ac48bad6b673d126fa77f26cca13cfbc01", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "sha256:fa5514f377f4512b30c5ab3004bcfd979e9142785d036ed4027fa4315d750acb", "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:8a30d6be56d8e64b4ae57abf7073a1b359dedccb93f34f81c9b18c0c993d2ee6", "url:9ea9f88c5ff784264892302f0d166893b1af4d7a50b73dd1035124a2378aca52", "url:a103f31f1baf9631b655a61941e5aff481f860c8953fa8cdbcf8da990b4ac271", "url:f9ee8e6ce2345889f91c96efd036b3ea6ad0479e0abaa4c299a90ac0feccad14"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 437.47
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_e680dc6e6f8f17dc.jpg"
+thumbnail_backdrop_id: "url:2137e7f4fcbcc921b35771f90ccf7cffb2f771ac6fca77f6686f673fbcb3be1d"
 ---
 
 ## Scene 1 — The Noonday Pause
