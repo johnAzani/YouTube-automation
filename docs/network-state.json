@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:04:20Z",
+  "generated_at": "2027-01-01T00:06:38Z",
   "monitor_generated_at": "2026-12-31T23:45:56.339363+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2340,
+    "published_total": 2341,
     "published_longform": 906,
-    "published_shorts": 1434,
-    "public_total": 2338,
+    "published_shorts": 1435,
+    "public_total": 2339,
     "queued_longform": 137,
-    "queued_shorts": 6,
+    "queued_shorts": 5,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -411,23 +411,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 230,
+        "published_total": 231,
         "published_longform": 88,
-        "published_shorts": 142,
+        "published_shorts": 143,
         "thumbnail_pending": 0,
-        "public_total": 230,
+        "public_total": 231,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2115",
-        "title": "The Hand That Shares God's Bounty: 1 John 3:17 | The Provision Table",
-        "format": "longform",
-        "youtube_video_id": "kU9mPK-w9zc",
-        "watch_url": "https://youtu.be/kU9mPK-w9zc",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T21:43:56Z"
+        "id": "SHORT-PROVISIONJOB8V7",
+        "title": "Pray This Job 8:7 Prayer for Open Doors & Provision | As The Year Turns #Shorts",
+        "format": "short",
+        "youtube_video_id": "uGqPEV0G7t0",
+        "watch_url": "https://www.youtube.com/shorts/uGqPEV0G7t0",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T00:05:04Z"
       },
       "next_queued_longform": {
         "id": "2108",
@@ -435,12 +435,7 @@
         "words": 787,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-provisionjob8v7",
-        "scripture": "Job 8:7",
-        "target_window_utc": "10:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-31",
@@ -661,6 +656,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONJOB8V7",
+      "slug": "short-provisionjob8v7-stewardship-prayer",
+      "file": "short-provisionjob8v7-stewardship-prayer.md",
+      "title": "Pray This Job 8:7 Prayer for Open Doors & Provision | As The Year Turns #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T00:05:04Z",
+      "youtube_video_id": "uGqPEV0G7t0",
+      "watch_url": "https://www.youtube.com/shorts/uGqPEV0G7t0",
+      "youtu_be_url": "https://youtu.be/uGqPEV0G7t0",
+      "shorts_url": "https://www.youtube.com/shorts/uGqPEV0G7t0",
+      "studio_url": "https://studio.youtube.com/video/uGqPEV0G7t0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uGqPEV0G7t0/hqdefault.jpg",
+      "thumb_text": "AS THE YEAR TURNS \u00b7 THOUGH THY",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 601
+    },
     {
       "id": "SHORT-HEALINGEZEKIEL36V26",
       "slug": "short-healingezekiel36v26-restoration-prayer",
@@ -58650,17 +58669,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-provisionjob8v7",
-        "file": "0000-short-provisionjob8v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 8:7",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-shieldexodus23v20",
