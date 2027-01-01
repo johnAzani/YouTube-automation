@@ -2,7 +2,7 @@
 id: '2010'
 title: 'Finding Rest When the Journey Stops: Numbers 10:36 | The Secret Place'
 slug: finding-rest-when-the-journey-stops-numbers-10-36
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -73,6 +73,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T07:43:54Z"
+youtube_video_id: "xNRE4kPrNjg"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:17ea8987d5335857ae5646069f34eaf138986ec409b32bfba34ad393020b5cd4", "sha256:1d391e3122fa69140b733cf9cecdd55c03bc624105fd0b44f323a2951e136a0c", "sha256:2f524a7655c679e52d5efa80d103693a96086015adba47d5ad2a911f5b0ed665", "sha256:b04e58ba467a0d29c7fb514a1598317b95f068dc0e0f09317beefb62cdd8f61e", "sha256:ea9f0a6ffcc3fac96ccbd2827bab8540a20c584033f0bba91e6dda484b4e71cf", "sha256:f678837e9439e2c8e9bdfcd3476fa00df7814f76fe33918e65a727c3162747bc", "url:22f5784d130cd138931fa89747290b2056fbcb6d569394fa51d68c1cb05e0633", "url:53509e8240b3f79b5077008cd3729be6be1e85d7c793c426c604aab00324c1c5", "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6", "url:e352808ffc90d448cb875cb18bcd6694d3bc24b2224eb24ac9967a353854e07c", "url:edf5188834546815c92ad87b9ff46d85f74d9b1b2870b0ff8ffec115ab7daf03", "url:f0941d8192cfec15b434f9dd53f2483ed06251d0e4e1b67ff31fdd52ab6e22f3"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 625.04
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_3d4737a0d8ba70a9.mp4"
+thumbnail_backdrop_id: "url:edf5188834546815c92ad87b9ff46d85f74d9b1b2870b0ff8ffec115ab7daf03"
 ---
 
 ## Scene 1 — The Evening Halt and the Quiet Room

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:20:07Z",
+  "generated_at": "2027-01-01T07:45:18Z",
   "monitor_generated_at": "2027-01-01T07:18:24.874976+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2348,
-    "published_longform": 908,
+    "published_total": 2349,
+    "published_longform": 909,
     "published_shorts": 1440,
-    "public_total": 2346,
-    "queued_longform": 135,
+    "public_total": 2347,
+    "queued_longform": 134,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 255,
-        "published_longform": 97,
+        "published_total": 256,
+        "published_longform": 98,
         "published_shorts": 158,
         "thumbnail_pending": 1,
-        "public_total": 254,
-        "queued_longform": 17,
+        "public_total": 255,
+        "queued_longform": 16,
         "queued_other": 5,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-HEBREWS13V8",
-        "title": "Say This Hebrews 13:8 Prayer Before You Sleep | As You Lie Awake Tonight #Shorts",
-        "format": "short",
-        "youtube_video_id": "KayknN6dkiI",
-        "watch_url": "https://www.youtube.com/shorts/KayknN6dkiI",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T23:56:45Z"
+        "id": "2010",
+        "title": "Finding Rest When the Journey Stops: Numbers 10:36 | The Secret Place",
+        "format": "longform",
+        "youtube_video_id": "xNRE4kPrNjg",
+        "watch_url": "https://youtu.be/xNRE4kPrNjg",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T07:43:54Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2010",
+      "slug": "finding-rest-when-the-journey-stops-numbers-10-36",
+      "file": "2010-finding-rest-when-the-journey-stops-numbers-10-36.md",
+      "title": "Finding Rest When the Journey Stops: Numbers 10:36 | The Secret Place",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T07:43:54Z",
+      "youtube_video_id": "xNRE4kPrNjg",
+      "watch_url": "https://youtu.be/xNRE4kPrNjg",
+      "youtu_be_url": "https://youtu.be/xNRE4kPrNjg",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/xNRE4kPrNjg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/xNRE4kPrNjg/hqdefault.jpg",
+      "thumb_text": "REST IN HIS PRESENCE",
+      "thumbnail_pending": false,
+      "duration_label": "10m 25s",
+      "words": 1561
+    },
     {
       "id": "0690",
       "slug": "when-escape-seems-unlikely-1-samuel-19-12-the-covenant-shield",
@@ -57544,19 +57568,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 830
-      },
-      {
-        "id": "2010",
-        "slug": "finding-rest-when-the-journey-stops-numbers-10-36",
-        "file": "2010-finding-rest-when-the-journey-stops-numbers-10-36.md",
-        "title": "Finding Rest When the Journey Stops: Numbers 10:36 | The Secret Place",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1561
       },
       {
         "id": "2011",
