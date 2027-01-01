@@ -2,7 +2,7 @@
 id: 0690
 title: "Blocked by Opposition: 1 Samuel 19:12 | The Covenant Shield"
 slug: when-escape-seems-unlikely-1-samuel-19-12-the-covenant-shield
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -76,6 +76,19 @@ originality:
   source_notes: true
 title_before: "When Escape Seems Unlikely: 1 Samuel 19:12 | The Covenant Shield"
 queue_title_fixed_at: "2026-12-27"
+published_on: "2027-01-01"
+published_at: "2027-01-01T01:13:47Z"
+youtube_video_id: "T8rN0zOTQ8Q"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:247aa567fa9866af2d5b19dd98b0ee2695febf1a6d6fe2a3211bd304fb646545", "sha256:6add373c00570c6b4ec745bf9e0f14b56ea9165bbff5b770ebde32f335c98365", "sha256:88fdeb272151a1949c240eccc74e1c36ae3f8540b3c5c6bcbc9d229b80a5f923", "sha256:e5dca9bf709568285d34a7f1133008a0ec6e6a8b3c9703ab59b4f36da6381f1b", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "sha256:facf07b08a1a0036d54417c53fd0bd2f45ee5c923d43f74ed4104976677685ff", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:4b81248fde6a2a9d88f5f4f028d066f02cfbb194f2589215b7c7ac8fdc0da929", "url:a988d3074096abd6499f3e83e4a5fb0cc3de105573cf1c2025b727331a1d3560", "url:b3ed20d450dcdf629e7aa920c5de85fe906db137623be7fcd8201736bd9f6c06", "url:c46e8c3291198d41880771e85f3e49bd84f4f319441710dd8fe5eb9380062382", "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 588.75
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_f4b46c4033cf18f9.mp4"
+thumbnail_backdrop_id: "url:fb1e96af784e20c83d45d0d63b122a5ff148aa9846cd17040ee47cff053c805f"
 ---
 
 ## Scene 1 — The Narrow Wall and the Closed House
