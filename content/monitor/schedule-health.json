@@ -56,17 +56,10 @@
       "ran_at": "2027-01-01T06:48:22+00:00",
       "slot": "2027-01-01T04:37:00+00:00",
       "workflow": "growth-score.yml"
-    },
-    {
-      "late_minutes": 126,
-      "name": "Produce video",
-      "ran_at": "2027-01-01T21:20:26+00:00",
-      "slot": "2027-01-01T19:14:00+00:00",
-      "workflow": "produce.yml"
     }
   ],
-  "generated_at": "2027-01-01T22:32:07.962930+00:00",
-  "last_run_at": "2027-01-01T22:31:12+00:00",
+  "generated_at": "2027-01-01T23:56:49.790698+00:00",
+  "last_run_at": "2027-01-01T23:55:52+00:00",
   "on_time": [
     {
       "late_minutes": 93,
