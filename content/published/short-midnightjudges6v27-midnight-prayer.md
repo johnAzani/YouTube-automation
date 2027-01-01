@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "BEYOND THE FEAR", "A SILENT VIGIL", "PRAYING JUDGES 6:27"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_03496b6be3d632f6.jpg"
 thumbnail_backdrop_id: "url:38b1a5e992b1ab2eb87064c2ae570a8afad4567b6c091c5f6f7e2b1838c042f3"
+thumbnail_retry_after: "2027-01-08T10:13:07Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That task you hide is waiting here. Sometimes the courage to obey comes under the cloak of deep, midnight shadows. Then Gideon took ten men of his servants, and did as the LORD had said unto him: and so it was, because he feared his father’s household, and the men of the city, that he could not do it by day, that he did it by night. Lord, grant the strength to step forward even when human eyes are closed in sleep. When the world demands compliance, let your quiet conviction hold firm against the current. Your secret obedience is seen by you alone, Amen, that task you hide is waiting here.
