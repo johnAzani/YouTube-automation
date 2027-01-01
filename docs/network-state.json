@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:58:29Z",
+  "generated_at": "2027-01-01T00:04:20Z",
   "monitor_generated_at": "2026-12-31T23:45:56.339363+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2339,
+    "published_total": 2340,
     "published_longform": 906,
-    "published_shorts": 1433,
-    "public_total": 2337,
+    "published_shorts": 1434,
+    "public_total": 2338,
     "queued_longform": 137,
-    "queued_shorts": 7,
+    "queued_shorts": 6,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -353,23 +353,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 230,
+        "published_total": 231,
         "published_longform": 93,
-        "published_shorts": 137,
+        "published_shorts": 138,
         "thumbnail_pending": 0,
-        "public_total": 230,
+        "public_total": 231,
         "queued_longform": 7,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2218",
-        "title": "Rest for a Heart That Worries: Philippians 2:26 | The Healing Balm",
-        "format": "longform",
-        "youtube_video_id": "ATFFVw5sw-s",
-        "watch_url": "https://youtu.be/ATFFVw5sw-s",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T22:06:23Z"
+        "id": "SHORT-HEALINGEZEKIEL36V26",
+        "title": "Pray This Ezekiel 36:26 Healing Prayer for Peace & Strength | Removing The Stony Heart #Shorts",
+        "format": "short",
+        "youtube_video_id": "G65fn1dmugg",
+        "watch_url": "https://www.youtube.com/shorts/G65fn1dmugg",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T00:03:00Z"
       },
       "next_queued_longform": {
         "id": "2219",
@@ -377,12 +377,7 @@
         "words": 1840,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-healingezekiel36v26",
-        "scripture": "Ezekiel 36:26",
-        "target_window_utc": "15:44",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2026-12-31",
@@ -666,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGEZEKIEL36V26",
+      "slug": "short-healingezekiel36v26-restoration-prayer",
+      "file": "short-healingezekiel36v26-restoration-prayer.md",
+      "title": "Pray This Ezekiel 36:26 Healing Prayer for Peace & Strength | Removing The Stony Heart #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T00:03:00Z",
+      "youtube_video_id": "G65fn1dmugg",
+      "watch_url": "https://www.youtube.com/shorts/G65fn1dmugg",
+      "youtu_be_url": "https://youtu.be/G65fn1dmugg",
+      "shorts_url": "https://www.youtube.com/shorts/G65fn1dmugg",
+      "studio_url": "https://studio.youtube.com/video/G65fn1dmugg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/G65fn1dmugg/hqdefault.jpg",
+      "thumb_text": "A NEW HEART \u00b7 FOR THE",
+      "thumbnail_pending": false,
+      "duration_label": "46s",
+      "words": 610
+    },
     {
       "id": "SHORT-HEBREWS13V8",
       "slug": "short-hebrews13v8-pre-sleep-prayer",
@@ -58609,17 +58628,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingezekiel36v26",
-        "file": "0000-short-healingezekiel36v26.yml",
-        "companion_longform_id": "",
-        "scripture": "Ezekiel 36:26",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-middayjoshua1v9",
