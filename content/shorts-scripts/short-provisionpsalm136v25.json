@@ -1,0 +1,357 @@
+{
+  "key": "short-provisionpsalm136v25",
+  "channel": "prayer7",
+  "psalm": 136,
+  "title": [
+    "DAILY PROVISION",
+    "WHEN RESOURCES RUN THIN"
+  ],
+  "poster": [
+    "GOD PROVIDES",
+    "YOUR DAILY BREAD",
+    "PSALM 136:25",
+    "WALK IN HIS MERCY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "calm rustic wooden table sunlit window morning light",
+    "sunlit golden wheat field peaceful valley",
+    "majestic green mountain valley warm sunlight",
+    "peaceful flowing river golden sunset light",
+    "sunlit sanctuary stone table mountain view",
+    "bright open mountain pass sun rays morning",
+    "serene mountain lake calm water sunset glow"
+  ],
+  "scenes": [
+    {
+      "a": "Your empty pantry feels heavy right now.",
+      "img": "short-provisionpsalm136v25-scene-01.jpg",
+      "kicker": "EMPTY PANTRY",
+      "sub": "WHEN DAILY PROVISION FEELS THIN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "resources run thin.",
+      "img": "short-provisionpsalm136v25-scene-02.jpg",
+      "kicker": "UNCERTAIN DAYS",
+      "sub": "TRUSTING GOD FOR DAILY BREAD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Who giveth food to all flesh: for his mercy endureth for ever.",
+      "img": "short-provisionpsalm136v25-scene-03.jpg",
+      "kicker": "PSALM 136:25",
+      "sub": "HIS MERCY ENDURETH FOR EVER",
+      "cam": "push_in",
+      "focus": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "a": "you nourish every living creature upon the earth.",
+      "img": "short-provisionpsalm136v25-scene-04.jpg",
+      "kicker": "THE LORD PROVIDES",
+      "sub": "NOURISHING ALL CREATION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "We yield our daily needs and small provisions into your hands today.",
+      "img": "short-provisionpsalm136v25-scene-05.jpg",
+      "kicker": "YIELDING ALL",
+      "sub": "COMMIT YOUR WORK UNTO HIM",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "open doors of honest work, and quiet our anxious hearts.",
+      "img": "short-provisionpsalm136v25-scene-06.jpg",
+      "kicker": "OPEN DOORS",
+      "sub": "PEACE FOR THE DAYS AHEAD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "We rest in your faithful supply, Amen.",
+      "img": "short-provisionpsalm136v25-scene-07.jpg",
+      "kicker": "FAITHFUL SUPPLY",
+      "sub": "WALK IN DAILY PROVISION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your empty pantry feels heavy right now."
+    ],
+    [
+      3,
+      9,
+      "You wonder how next week's meals will come together when resources run thin."
+    ],
+    [
+      9,
+      14,
+      "Hear the word of God in Psalm 136 verse 25:"
+    ],
+    [
+      14,
+      21,
+      "Who giveth food to all flesh: for his mercy endureth for ever."
+    ],
+    [
+      21,
+      28,
+      "Father, Lord of every harvest, you nourish every living creature upon the earth."
+    ],
+    [
+      28,
+      35,
+      "We yield our daily needs and small provisions into your hands today."
+    ],
+    [
+      35,
+      43,
+      "Supply our daily bread, open doors of honest work, and quiet our anxious hearts."
+    ],
+    [
+      43,
+      51,
+      "Help us steward every small portion with gratitude, knowing your mercy never fails."
+    ],
+    [
+      51,
+      58,
+      "We rest in your faithful supply, Amen. Your empty pantry feels heavy right now."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR EMPTY PANTRY",
+        "FEELS HEAVY RIGHT NOW"
+      ],
+      [
+        "EMPTY",
+        "HEAVY"
+      ],
+      "PSALM 136:25"
+    ],
+    [
+      3,
+      9,
+      [
+        "WHEN RESOURCES",
+        "RUN THIN THIS WEEK"
+      ],
+      [
+        "RESOURCES",
+        "THIN"
+      ],
+      "PSALM 136:25"
+    ],
+    [
+      9,
+      14,
+      [
+        "HEAR THE WORD OF GOD",
+        "IN PSALM 136"
+      ],
+      [
+        "WORD",
+        "GOD"
+      ],
+      "PSALM 136:25"
+    ],
+    [
+      14,
+      21,
+      [
+        "WHO GIVETH FOOD TO ALL FLESH",
+        "FOR HIS MERCY ENDURETH FOR EVER"
+      ],
+      [
+        "FOOD",
+        "MERCY"
+      ],
+      "PSALM 136:25"
+    ],
+    [
+      21,
+      28,
+      [
+        "FATHER LORD OF EVERY HARVEST",
+        "YOU NOURISH EVERY CREATURE"
+      ],
+      [
+        "HARVEST",
+        "NOURISH"
+      ],
+      "PSALM 136:25"
+    ],
+    [
+      28,
+      35,
+      [
+        "WE YIELD OUR DAILY NEEDS",
+        "INTO YOUR HANDS TODAY"
+      ],
+      [
+        "DAILY",
+        "HANDS"
+      ],
+      "PSALM 136:25"
+    ],
+    [
+      35,
+      43,
+      [
+        "SUPPLY OUR DAILY BREAD",
+        "OPEN DOORS OF HONEST WORK"
+      ],
+      [
+        "DAILY",
+        "OPEN DOORS"
+      ],
+      "PSALM 136:25"
+    ],
+    [
+      43,
+      51,
+      [
+        "STEWARD EVERY SMALL PORTION",
+        "YOUR MERCY NEVER FAILS"
+      ],
+      [
+        "STEWARD",
+        "MERCY"
+      ],
+      "PSALM 136:25"
+    ],
+    [
+      51,
+      58,
+      [
+        "WE REST IN YOUR SUPPLY",
+        "YOUR EMPTY PANTRY FEELS HEAVY"
+      ],
+      [
+        "REST",
+        "SUPPLY"
+      ],
+      "PSALM 136:25"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your empty pantry feels heavy right now.",
+      "kind": "phrase",
+      "words": [
+        "EMPTY",
+        "PANTRY",
+        "HEAVY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "resources run thin.",
+      "kind": "phrase",
+      "words": [
+        "RESOURCES",
+        "RUN",
+        "THIN"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Who giveth food to all flesh: for his mercy endureth for ever.",
+      "kind": "phrase",
+      "words": [
+        "FOOD",
+        "ALL",
+        "FLESH",
+        "MERCY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "you nourish every living creature upon the earth.",
+      "kind": "phrase",
+      "words": [
+        "NOURISH",
+        "EVERY",
+        "CREATURE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "We yield our daily needs and small provisions into your hands today.",
+      "kind": "phrase",
+      "words": [
+        "YIELD",
+        "DAILY",
+        "NEEDS",
+        "HANDS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "open doors of honest work, and quiet our anxious hearts.",
+      "kind": "phrase",
+      "words": [
+        "OPEN",
+        "DOORS",
+        "HONEST",
+        "WORK"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "We rest in your faithful supply, Amen.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "FAITHFUL",
+        "SUPPLY"
+      ],
+      "hi": 2,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 136:25",
+  "scripture_translation": "kjv"
+}

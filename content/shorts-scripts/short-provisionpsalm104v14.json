@@ -1,0 +1,362 @@
+{
+  "key": "short-provisionpsalm104v14",
+  "channel": "prayer7",
+  "psalm": 104,
+  "title": [
+    "FOOD FROM THE EARTH",
+    "PRAYER FOR DAILY PROVISION"
+  ],
+  "poster": [
+    "WHEN PANTRY NEEDS",
+    "FEEL HEAVY TODAY",
+    "GOD BRINGS FORTH",
+    "DAILY PROVISION"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "green valley sunrise sun rays field",
+    "sunlit agricultural field morning harvest",
+    "lush green pasture rolling hills gold sunlight",
+    "peaceful river flowing through sunlit meadow",
+    "mountain valley golden hour calm landscape",
+    "sunlit stone rustic bench outdoors nature",
+    "golden wheat field sunlight gentle wind",
+    "calm mountain lake sun rays forest morning"
+  ],
+  "scenes": [
+    {
+      "a": "Your empty pantry feels heavier than usual.",
+      "img": "short-provisionpsalm104v14-scene-01.jpg",
+      "kicker": "DAILY PANTRY",
+      "sub": "WHEN DAILY NEEDS FEEL HEAVY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "When worries about daily bread press upon your mind, hear the Lord:",
+      "img": "short-provisionpsalm104v14-scene-02.jpg",
+      "kicker": "HEAR HIS WORD",
+      "sub": "GOD REMEMBERS YOUR HOUSEHOLD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "He causeth the grass to grow for the cattle, and herb for the service of man: that he may bring forth food out of the earth;",
+      "img": "short-provisionpsalm104v14-scene-03.jpg",
+      "kicker": "PSALM 104:14",
+      "sub": "FOOD OUT OF THE EARTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Father, You order creation so that no creature is forgotten.",
+      "img": "short-provisionpsalm104v14-scene-04.jpg",
+      "kicker": "CREATOR OF ALL",
+      "sub": "NO CREATURE IS FORGOTTEN",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "We bring our daily needs and small ledgers into Your hands.",
+      "img": "short-provisionpsalm104v14-scene-05.jpg",
+      "kicker": "COMMITTING WORK",
+      "sub": "BRINGING NEEDS TO GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Open doors of honest provision and give strength for daily labor.",
+      "img": "short-provisionpsalm104v14-scene-06.jpg",
+      "kicker": "OPEN DOORS",
+      "sub": "STRENGTH FOR DAILY LABOR",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Grant us thankful hearts for the bread You supply today.",
+      "img": "short-provisionpsalm104v14-scene-07.jpg",
+      "kicker": "DAILY BREAD",
+      "sub": "THANKFUL FOR HIS SUPPLY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen, even when your empty pantry feels heavier than usual.",
+      "img": "short-provisionpsalm104v14-scene-08.jpg",
+      "kicker": "FAITHFUL CARE",
+      "sub": "TRUSTING GOD FOR DAILY PROVISION",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your empty pantry feels heavier than usual."
+    ],
+    [
+      3,
+      7,
+      "When worries about daily bread press upon your mind, hear the Lord:"
+    ],
+    [
+      7,
+      16,
+      "He causeth the grass to grow for the cattle, and herb for the service of man: that he may bring forth food out of the earth;"
+    ],
+    [
+      16,
+      20,
+      "Father, You order creation so that no creature is forgotten."
+    ],
+    [
+      20,
+      24,
+      "We bring our daily needs and small ledgers into Your hands."
+    ],
+    [
+      24,
+      28,
+      "Open doors of honest provision and give strength for daily labor."
+    ],
+    [
+      28,
+      32,
+      "Grant us thankful hearts for the bread You supply today."
+    ],
+    [
+      32,
+      36,
+      "Amen, even when your empty pantry feels heavier than usual."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR EMPTY PANTRY",
+        "FEELS HEAVIER TODAY"
+      ],
+      [
+        "EMPTY",
+        "PANTRY"
+      ],
+      "PSALM 104 : 14"
+    ],
+    [
+      3,
+      7,
+      [
+        "WHEN DAILY BREAD",
+        "WORRIES PRESS UPON YOU"
+      ],
+      [
+        "WORRIES",
+        "PRESS"
+      ],
+      "PSALM 104 : 14"
+    ],
+    [
+      7,
+      16,
+      [
+        "HE CAUSETH THE GRASS",
+        "TO GROW FOR CATTLE",
+        "AND HERB FOR MAN"
+      ],
+      [
+        "GRASS",
+        "FOOD"
+      ],
+      "PSALM 104 : 14"
+    ],
+    [
+      16,
+      20,
+      [
+        "YOU ORDER CREATION",
+        "NO CREATURE FORGOTTEN"
+      ],
+      [
+        "CREATION",
+        "FORGOTTEN"
+      ],
+      "PSALM 104 : 14"
+    ],
+    [
+      20,
+      24,
+      [
+        "WE BRING OUR NEEDS",
+        "INTO YOUR HANDS"
+      ],
+      [
+        "NEEDS",
+        "HANDS"
+      ],
+      "PSALM 104 : 14"
+    ],
+    [
+      24,
+      28,
+      [
+        "OPEN DOORS OF PROVISION",
+        "STRENGTH FOR LABOR"
+      ],
+      [
+        "OPEN",
+        "PROVISION"
+      ],
+      "PSALM 104 : 14"
+    ],
+    [
+      28,
+      32,
+      [
+        "THANKFUL HEARTS FOR",
+        "BREAD YOU SUPPLY"
+      ],
+      [
+        "THANKFUL",
+        "SUPPLY"
+      ],
+      "PSALM 104 : 14"
+    ],
+    [
+      32,
+      36,
+      [
+        "AMEN, EVEN WHEN YOUR",
+        "PANTRY FEELS HEAVY"
+      ],
+      [
+        "AMEN",
+        "PANTRY"
+      ],
+      "PSALM 104 : 14"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your empty pantry",
+      "kind": "phrase",
+      "words": [
+        "EMPTY",
+        "PANTRY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "daily bread",
+      "kind": "phrase",
+      "words": [
+        "DAILY",
+        "BREAD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "He causeth the grass to grow",
+      "kind": "phrase",
+      "words": [
+        "GRASS",
+        "GROW"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "food out of the earth",
+      "kind": "phrase",
+      "words": [
+        "FOOD",
+        "EARTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "no creature is forgotten",
+      "kind": "phrase",
+      "words": [
+        "CREATURE",
+        "FORGOTTEN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "small ledgers",
+      "kind": "phrase",
+      "words": [
+        "SMALL",
+        "LEDGERS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Open doors of honest provision",
+      "kind": "phrase",
+      "words": [
+        "OPEN",
+        "DOORS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "bread You supply today",
+      "kind": "phrase",
+      "words": [
+        "BREAD",
+        "SUPPLY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen, even when your empty pantry feels heavier than usual.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "PANTRY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 104:14",
+  "scripture_translation": "kjv"
+}
