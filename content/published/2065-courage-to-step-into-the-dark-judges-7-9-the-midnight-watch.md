@@ -2,7 +2,7 @@
 id: '2065'
 title: 'Courage to Step Into the Dark: Judges 7:9 | The Midnight Watch'
 slug: courage-to-step-into-the-dark-judges-7-9-the-midnight-watch
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T10:12:08Z"
+youtube_video_id: "UjvVrSj26w4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:12e11f43451b395b017904f124d4a75cf7074af72c77a4add8804909ebbb508b", "sha256:2677e1265c82fff9f5a189a18bc07d3b31571f56ed48fbe0c1265c7fcd796e1b", "sha256:7270bcfb3a2adead7559456d12a8f01511cedc2d5937c8c7b16e3f797a8804a1", "sha256:82f48e7a289659c3bcd2124be85018549f53c559d61f0ad2a7a3a56777940bc4", "sha256:858bef24e5390f7ff4a357d77318f4b0015692635b71ec2d4a6b60fd2ee5fa05", "sha256:d50a1734f440397ce8eba22a81a02c4a40aa72c135b0e926fd2793237e3953f6", "url:16d446f67e8a42092ec96d8799d070257670115c96878390ec335fda5094cb9e", "url:18050cea18f204ce787d451d4f094a59e259e4f665c67d367a97b6df92d77c8f", "url:2197c6224d26329a8d95086505691f5af667bdb1a2e9ec958c5edac692bc41b6", "url:5dcb0c2116eecd3dfb9938927454f22052eabd67f3c956adbaa44ed6c14ea391", "url:93c802e1d1e2eba0e996b5e4c2da1f337ea88dd29eb2420d6615382d3912bfd5", "url:9684da069295ce00c4e5640953c7a17dade5b6dc2ae11a5821f3732c341beeec"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 497.73
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Midnight Hour and the Watchman's Post

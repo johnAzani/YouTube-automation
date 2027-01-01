@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:48:58Z",
+  "generated_at": "2027-01-01T10:13:32Z",
   "monitor_generated_at": "2027-01-01T09:47:19.264916+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2356,
-    "published_longform": 916,
+    "published_total": 2357,
+    "published_longform": 917,
     "published_shorts": 1440,
-    "public_total": 2354,
-    "queued_longform": 127,
+    "public_total": 2355,
+    "queued_longform": 126,
     "queued_shorts": 0,
     "automations_ok": 12,
     "automations_total": 15,
@@ -222,28 +222,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 237,
-        "published_longform": 92,
+        "published_total": 238,
+        "published_longform": 93,
         "published_shorts": 145,
-        "thumbnail_pending": 236,
-        "public_total": 237,
-        "queued_longform": 10,
+        "thumbnail_pending": 237,
+        "public_total": 238,
+        "queued_longform": 9,
         "queued_other": 1,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "2064",
-        "title": "Questions After Dark: John 3:2 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "hs-BYfFUseo",
-        "watch_url": "https://youtu.be/hs-BYfFUseo",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T00:39:13Z"
-      },
-      "next_queued_longform": {
         "id": "2065",
         "title": "Courage to Step Into the Dark: Judges 7:9 | The Midnight Watch",
-        "words": 1293,
+        "format": "longform",
+        "youtube_video_id": "UjvVrSj26w4",
+        "watch_url": "https://youtu.be/UjvVrSj26w4",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T10:12:08Z"
+      },
+      "next_queued_longform": {
+        "id": "2066",
+        "title": "Trusting the Promise of the Night: Jeremiah 33:20 | The Midnight Watch",
+        "words": 1715,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -430,11 +430,11 @@
         "available": true,
         "as_of": "2027-01-01",
         "measured_longform_videos": 0,
-        "total_longform_videos": 24,
+        "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 21,
+            "videos": 22,
             "top_scripture": ""
           },
           {
@@ -551,11 +551,11 @@
         "available": true,
         "as_of": "2027-01-01",
         "measured_longform_videos": 1,
-        "total_longform_videos": 22,
+        "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 21,
+            "videos": 22,
             "top_scripture": "Isaiah 61"
           },
           {
@@ -609,7 +609,7 @@
         "available": true,
         "as_of": "2027-01-01",
         "measured_longform_videos": 1,
-        "total_longform_videos": 23,
+        "total_longform_videos": 24,
         "top_themes": [
           {
             "theme": "daily_guidance_wisdom",
@@ -623,7 +623,7 @@
           },
           {
             "theme": "peace_rest",
-            "videos": 2,
+            "videos": 3,
             "top_scripture": ""
           }
         ]
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2065",
+      "slug": "courage-to-step-into-the-dark-judges-7-9-the-midnight-watch",
+      "file": "2065-courage-to-step-into-the-dark-judges-7-9-the-midnight-watch.md",
+      "title": "Courage to Step Into the Dark: Judges 7:9 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T10:12:08Z",
+      "youtube_video_id": "UjvVrSj26w4",
+      "watch_url": "https://youtu.be/UjvVrSj26w4",
+      "youtu_be_url": "https://youtu.be/UjvVrSj26w4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/UjvVrSj26w4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/UjvVrSj26w4/hqdefault.jpg",
+      "thumb_text": "HEAR HIS VOICE",
+      "thumbnail_pending": true,
+      "duration_label": "8m 18s",
+      "words": 1293
+    },
     {
       "id": "0884",
       "slug": "prayer-for-peace-and-edification-romans-14-19",
@@ -6179,7 +6203,7 @@
       "id": "0765",
       "slug": "gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden",
       "file": "0765-gladness-in-the-assembly-2-chronicles-29-30-the-praise-garden.md",
-      "title": "Gladness in the Assembly: 2 Chronicles 29:30 | The Praise Garden",
+      "title": "Finding Gladness in Worship: 2 Chronicles 29:30 | The Praise Garden",
       "channel": "prayer9",
       "channel_name": "The Praise Garden",
       "channel_handle": "@ThePraiseGardenDaily",
@@ -57996,19 +58020,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 838
-      },
-      {
-        "id": "2065",
-        "slug": "courage-to-step-into-the-dark-judges-7-9-the-midnight-watch",
-        "file": "2065-courage-to-step-into-the-dark-judges-7-9-the-midnight-watch.md",
-        "title": "Courage to Step Into the Dark: Judges 7:9 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1293
       },
       {
         "id": "2066",
