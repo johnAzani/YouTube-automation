@@ -32,9 +32,9 @@ thumbnail_poster: ["UNFINISHED PROMISES", "OFFER UNTO GOD", "THANKSGIVING", "PSA
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_ea5af8761a6f7c2b.mp4"
 thumbnail_backdrop_id: "url:16d446f67e8a42092ec96d8799d070257670115c96878390ec335fda5094cb9e"
-thumbnail_retry_after: "2027-01-01T17:25:10Z"
+thumbnail_retry_after: "2027-01-08T18:39:49Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Unfinished promises pull at your mind tonight. You rush to settle debts and finish what you started, yet the soul feels hurried. Hear what Scripture asks first in Psalm 50, verse 14: Offer unto God thanksgiving; and pay thy vows unto the most High: Lord, before we strive to fix everything, we bring our genuine gratitude. We thank You for sustained breath, daily mercy, and shelter through every trial. Teach us to honor the promises we made to You with glad and faithful hearts. Quiet our striving now, and receive our honest praise in this evening hour. Amen. Lay down unfinished promises tonight.
