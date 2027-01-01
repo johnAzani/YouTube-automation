@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:52:01.664112+00:00",
+  "generated_at": "2027-01-01T09:45:48.839540+00:00",
   "as_of": "2027-01-01",
   "sufficient_data": false,
   "measured_longform_videos": 0,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "midnight_vigil",
-      "videos": 18,
+      "videos": 19,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -26,7 +26,7 @@
     },
     {
       "theme": "general_prayer",
-      "videos": 5,
+      "videos": 4,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -53,9 +53,9 @@
     "measured_shorts": 24,
     "total_shorts": 25,
     "sufficient_data": true,
-    "avg_views": 156.1,
+    "avg_views": 156.3,
     "median_views": 96,
-    "total_views": 3746,
+    "total_views": 3751,
     "minimum_age_days": 2,
     "by_book": {
       "1 chronicles": {
@@ -66,7 +66,7 @@
       "1 corinthians": {
         "shorts": 1,
         "avg_views": 224.0,
-        "ratio": 1.145
+        "ratio": 1.144
       },
       "1 john": {
         "shorts": 1,
@@ -76,12 +76,12 @@
       "1 kings": {
         "shorts": 3,
         "avg_views": 346.0,
-        "ratio": 1.73
+        "ratio": 1.728
       },
       "1 thessalonians": {
         "shorts": 1,
         "avg_views": 96.0,
-        "ratio": 0.872
+        "ratio": 0.871
       },
       "1 timothy": {
         "shorts": 1,
@@ -96,17 +96,17 @@
       "2 timothy": {
         "shorts": 1,
         "avg_views": 349.0,
-        "ratio": 1.412
+        "ratio": 1.411
       },
       "acts": {
         "shorts": 1,
         "avg_views": 246.0,
-        "ratio": 1.192
+        "ratio": 1.191
       },
       "exodus": {
         "shorts": 4,
-        "avg_views": 114.0,
-        "ratio": 0.82
+        "avg_views": 115.2,
+        "ratio": 0.825
       },
       "genesis": {
         "shorts": 2,
@@ -121,12 +121,12 @@
       "jeremiah": {
         "shorts": 1,
         "avg_views": 231.0,
-        "ratio": 1.16
+        "ratio": 1.159
       },
       "john": {
         "shorts": 2,
         "avg_views": 84.5,
-        "ratio": 0.771
+        "ratio": 0.77
       },
       "judges": {
         "shorts": 2,
@@ -142,7 +142,7 @@
     "by_theme": {
       "midnight_vigil": {
         "shorts": 24,
-        "avg_views": 156.1,
+        "avg_views": 156.3,
         "ratio": 1.0
       }
     },
