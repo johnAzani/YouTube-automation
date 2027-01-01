@@ -44,8 +44,8 @@
       "workflow": "growth-score.yml"
     }
   ],
-  "generated_at": "2027-01-01T09:50:08.713980+00:00",
-  "last_run_at": "2027-01-01T09:49:04+00:00",
+  "generated_at": "2027-01-01T10:14:28.471921+00:00",
+  "last_run_at": "2027-01-01T10:12:13+00:00",
   "on_time": [
     {
       "late_minutes": 114,
@@ -76,13 +76,6 @@
       "workflow": "monitor.yml"
     },
     {
-      "late_minutes": 34,
-      "name": "Produce video",
-      "ran_at": "2027-01-01T06:48:36+00:00",
-      "slot": "2027-01-01T06:14:00+00:00",
-      "workflow": "produce.yml"
-    },
-    {
       "late_minutes": 94,
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "ran_at": "2027-01-01T07:21:22+00:00",
@@ -111,6 +104,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 1,
+  "silence_minutes": 2,
   "warn_minutes": 120
 }
