@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T12:42:47.904449+00:00",
-  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01T06:49:00.603807+00:00",
+  "as_of": "2027-01-01",
   "window": {
     "first_day": "2026-12-03",
     "last_day": "2026-12-28",
@@ -155,10 +155,10 @@
       "threshold_hours": 4000,
       "counted_hours_365d": 90.82,
       "remaining_hours": 3909.18,
-      "days_until_the_threshold_doubles": 31,
-      "hours_a_day_needed": 126.1,
+      "days_until_the_threshold_doubles": 30,
+      "hours_a_day_needed": 130.31,
       "hours_a_day_now": 1.56,
-      "times_the_pace_must_rise": 80.8,
+      "times_the_pace_must_rise": 83.5,
       "note": "counted hours are long-form and live only; Shorts-feed hours do not count. Only channels with the Analytics grant are in this figure."
     },
     "held_percent_median": 15.8
