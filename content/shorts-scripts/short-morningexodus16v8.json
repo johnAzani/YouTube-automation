@@ -1,0 +1,271 @@
+{
+  "key": "short-morningexodus16v8",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "HEARING YOUR",
+    "QUIET COMPLAINTS"
+  ],
+  "poster": [
+    "THE WEIGHT",
+    "OF UNMET",
+    "NEEDS IN",
+    "THE DAWN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "golden hour sunrise over calm lake",
+    "soft morning light hitting wooden table",
+    "dews on morning grass at sunrise",
+    "mist rising from a quiet forest floor",
+    "sunlight filtering through curtains",
+    "soft focus waves on shore at dawn",
+    "birds flying over hazy mountain range"
+  ],
+  "scenes": [
+    {
+      "a": "Your heavy heart is reaching for relief.",
+      "img": "short-morningexodus16v8-scene-01.jpg",
+      "kicker": "HEAVY HEART",
+      "sub": "REACHING FOR RELIEF",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It feels like nothing will ever change.",
+      "img": "short-morningexodus16v8-scene-02.jpg",
+      "kicker": "FEELING STUCK",
+      "sub": "NOTHING WILL EVER CHANGE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The scripture says, And Moses said, This shall be, when the LORD shall give you in the evening flesh to eat, and in the morning bread to the full; for that the LORD heareth your murmurings which ye murmur against him: and what are we? your murmurings are not against us, but against the LORD.",
+      "img": "short-morningexodus16v8-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "EXODUS 16:8",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, the frustrations I hide are known to You.",
+      "img": "short-morningexodus16v8-scene-04.jpg",
+      "kicker": "HIDDEN FRUSTRATIONS",
+      "sub": "KNOWN TO GOD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Turn my restless spirit toward Your quiet truth today.",
+      "img": "short-morningexodus16v8-scene-05.jpg",
+      "kicker": "RESTLESS SPIRIT",
+      "sub": "YOUR QUIET TRUTH",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I trust that You hear every silent word spoken.",
+      "img": "short-morningexodus16v8-scene-06.jpg",
+      "kicker": "SILENT WORDS",
+      "sub": "YOU HEAR EVERYTHING",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your heavy heart is reaching for relief.",
+      "img": "short-morningexodus16v8-scene-07.jpg",
+      "kicker": "STILL REACHING",
+      "sub": "THE MORNING ALTAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your heavy heart is reaching for relief."
+    ],
+    [
+      3,
+      10,
+      "It feels like nothing will ever change."
+    ],
+    [
+      10,
+      35,
+      "The scripture says, And Moses said, This shall be, when the LORD shall give you in the evening flesh to eat, and in the morning bread to the full; for that the LORD heareth your murmurings which ye murmur against him: and what are we? your murmurings are not against us, but against the LORD."
+    ],
+    [
+      35,
+      55,
+      "Lord, the frustrations I hide are known to You."
+    ],
+    [
+      55,
+      75,
+      "Turn my restless spirit toward Your quiet truth today."
+    ],
+    [
+      75,
+      95,
+      "I trust that You hear every silent word spoken."
+    ],
+    [
+      95,
+      105,
+      "Amen. Your heavy heart is reaching for relief."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR HEAVY HEART",
+        "IS REACHING",
+        "FOR RELIEF"
+      ],
+      [
+        "REACHING"
+      ],
+      "EXODUS 16 : 8"
+    ],
+    [
+      3,
+      10,
+      [
+        "NOTHING",
+        "WILL EVER",
+        "CHANGE"
+      ],
+      [
+        "NOTHING"
+      ],
+      "EXODUS 16 : 8"
+    ],
+    [
+      10,
+      35,
+      [
+        "LORD HEARETH",
+        "YOUR",
+        "MURMURINGS"
+      ],
+      [
+        "HEARETH"
+      ],
+      "EXODUS 16 : 8"
+    ],
+    [
+      35,
+      55,
+      [
+        "FRUSTRATIONS",
+        "I HIDE",
+        "ARE KNOWN"
+      ],
+      [
+        "KNOWN"
+      ],
+      "EXODUS 16 : 8"
+    ],
+    [
+      55,
+      75,
+      [
+        "RESTLESS SPIRIT",
+        "TOWARD YOUR",
+        "QUIET TRUTH"
+      ],
+      [
+        "TRUTH"
+      ],
+      "EXODUS 16 : 8"
+    ],
+    [
+      75,
+      95,
+      [
+        "HEAR EVERY",
+        "SILENT WORD",
+        "SPOKEN"
+      ],
+      [
+        "HEAR"
+      ],
+      "EXODUS 16 : 8"
+    ],
+    [
+      95,
+      105,
+      [
+        "AMEN",
+        "HEAVY HEART",
+        "REACHING"
+      ],
+      [
+        "AMEN"
+      ],
+      "EXODUS 16 : 8"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your heavy heart is reaching for relief.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, the frustrations I hide are known to You.",
+      "kind": "phrase",
+      "words": [
+        "FRUSTRATIONS",
+        "KNOWN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your heavy heart is reaching for relief.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "REACHING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Exodus 16:8",
+  "scripture_translation": "kjv"
+}

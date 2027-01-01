@@ -1,0 +1,468 @@
+{
+  "key": "short-morninggenesis1v3",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "LIGHT IN THE DARK",
+    "A MORNING PRAYER"
+  ],
+  "poster": [
+    "WHEN THE ROOM",
+    "FEELS HEAVY",
+    "LET THERE BE",
+    "GOD'S LIGHT"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "dark bedroom window dawn sky",
+    "sunrise golden light over mountains",
+    "calm dawn lake morning mist",
+    "sunbeam breaking through morning clouds",
+    "soft morning sunbeam through window",
+    "peaceful dawn horizon sky"
+  ],
+  "scenes": [
+    {
+      "a": "The darkness in your room feels heavy today.",
+      "img": "short-morninggenesis1v3-scene-01.jpg",
+      "kicker": "HEAVY SHADOWS",
+      "sub": "THE ROOM FEELS DARK TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "hear the word written in Genesis chapter one, verse three:",
+      "img": "short-morninggenesis1v3-scene-02.jpg",
+      "kicker": "THE SPOKEN WORD",
+      "sub": "GOD COMMANDS THE LIGHT",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, speak across the quiet shadows of this heart.",
+      "img": "short-morninggenesis1v3-scene-03.jpg",
+      "kicker": "QUIET SHADOWS",
+      "sub": "SPEAK WARMTH INTO THIS HEART",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "one word from You commands the dawn.",
+      "img": "short-morninggenesis1v3-scene-04.jpg",
+      "kicker": "COMMAND THE DAWN",
+      "sub": "ONE WORD CHANGES EVERYTHING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Drive away the dark thoughts that pressed upon this mind before sunrise.",
+      "img": "short-morninggenesis1v3-scene-05.jpg",
+      "kicker": "CLEAR THE MIND",
+      "sub": "DRIVE AWAY THE DARK THOUGHTS",
+      "cam": "pull_out",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. Even when the darkness in your room feels heavy.",
+      "img": "short-morninggenesis1v3-scene-06.jpg",
+      "kicker": "SUNRISE PEACE",
+      "sub": "BEGIN THIS DAY IN HIS LIGHT",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The darkness in your room feels heavy today."
+    ],
+    [
+      3,
+      7,
+      "Before your hands reach for the morning work,"
+    ],
+    [
+      7,
+      11,
+      "hear the word written in Genesis chapter one, verse three:"
+    ],
+    [
+      11,
+      16,
+      "And God said, Let there be light: and there was light."
+    ],
+    [
+      16,
+      20,
+      "Lord, speak across the quiet shadows of this heart."
+    ],
+    [
+      20,
+      26,
+      "Where confusion or cold fear has lingered through the night,"
+    ],
+    [
+      26,
+      31,
+      "let Your spoken word bring warmth and clarity."
+    ],
+    [
+      31,
+      36,
+      "You do not need hours to change a room;"
+    ],
+    [
+      36,
+      40,
+      "one word from You commands the dawn."
+    ],
+    [
+      40,
+      44,
+      "Drive away the dark thoughts that pressed upon this mind before sunrise."
+    ],
+    [
+      44,
+      49,
+      "Fill this quiet hour with Your truth,"
+    ],
+    [
+      49,
+      53,
+      "and guide every step taken into this morning."
+    ],
+    [
+      53,
+      58,
+      "Amen. Even when the darkness in your room feels heavy."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE DARKNESS IN YOUR ROOM",
+        "FEELS HEAVY TODAY"
+      ],
+      [
+        "DARKNESS",
+        "HEAVY"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      3,
+      7,
+      [
+        "BEFORE YOUR HANDS REACH",
+        "FOR MORNING WORK"
+      ],
+      [
+        "REACH",
+        "WORK"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      7,
+      11,
+      [
+        "HEAR THE WORD WRITTEN IN",
+        "GENESIS ONE VERSE THREE"
+      ],
+      [
+        "GENESIS",
+        "THREE"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      11,
+      16,
+      [
+        "AND GOD SAID",
+        "LET THERE BE LIGHT",
+        "AND THERE WAS LIGHT"
+      ],
+      [
+        "GOD",
+        "LIGHT"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      16,
+      20,
+      [
+        "LORD SPEAK ACROSS THE",
+        "QUIET SHADOWS OF THIS HEART"
+      ],
+      [
+        "SPEAK",
+        "HEART"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      20,
+      26,
+      [
+        "WHERE CONFUSION OR FEAR",
+        "LINGERED THROUGH NIGHT"
+      ],
+      [
+        "FEAR",
+        "NIGHT"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      26,
+      31,
+      [
+        "LET YOUR SPOKEN WORD",
+        "BRING WARMTH AND CLARITY"
+      ],
+      [
+        "SPOKEN",
+        "WARMTH"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      31,
+      36,
+      [
+        "YOU DO NOT NEED HOURS",
+        "TO CHANGE A ROOM"
+      ],
+      [
+        "HOURS",
+        "ROOM"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      36,
+      40,
+      [
+        "ONE WORD FROM YOU",
+        "COMMANDS THE DAWN"
+      ],
+      [
+        "WORD",
+        "DAWN"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      40,
+      44,
+      [
+        "DRIVE AWAY DARK THOUGHTS",
+        "PRESSED BEFORE SUNRISE"
+      ],
+      [
+        "DRIVE",
+        "SUNRISE"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      44,
+      49,
+      [
+        "FILL THIS QUIET HOUR",
+        "WITH YOUR TRUTH"
+      ],
+      [
+        "QUIET",
+        "TRUTH"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      49,
+      53,
+      [
+        "GUIDE EVERY STEP TAKEN",
+        "INTO THIS MORNING"
+      ],
+      [
+        "STEP",
+        "MORNING"
+      ],
+      "GENESIS 1 : 3"
+    ],
+    [
+      53,
+      58,
+      [
+        "AMEN EVEN WHEN DARKNESS",
+        "IN YOUR ROOM FEELS HEAVY"
+      ],
+      [
+        "AMEN",
+        "HEAVY"
+      ],
+      "GENESIS 1 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The darkness in your room feels heavy today.",
+      "kind": "phrase",
+      "words": [
+        "DARKNESS",
+        "HEAVY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Before your hands reach for the morning work,",
+      "kind": "phrase",
+      "words": [
+        "BEFORE",
+        "WORK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "hear the word written in Genesis chapter one, verse three:",
+      "kind": "phrase",
+      "words": [
+        "GENESIS",
+        "THREE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "And God said, Let there be light: and there was light.",
+      "kind": "phrase",
+      "words": [
+        "GOD",
+        "LIGHT"
+      ],
+      "hi": 3,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, speak across the quiet shadows of this heart.",
+      "kind": "phrase",
+      "words": [
+        "LORD",
+        "SPEAK"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Where confusion or cold fear has lingered through the night,",
+      "kind": "phrase",
+      "words": [
+        "CONFUSION",
+        "FEAR"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "let Your spoken word bring warmth and clarity.",
+      "kind": "phrase",
+      "words": [
+        "WARMTH",
+        "CLARITY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You do not need hours to change a room;",
+      "kind": "phrase",
+      "words": [
+        "CHANGE",
+        "ROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "one word from You commands the dawn.",
+      "kind": "phrase",
+      "words": [
+        "COMMANDS",
+        "DAWN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Drive away the dark thoughts that pressed upon this mind before sunrise.",
+      "kind": "phrase",
+      "words": [
+        "DRIVE",
+        "SUNRISE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Fill this quiet hour with Your truth,",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "TRUTH"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "and guide every step taken into this morning.",
+      "kind": "phrase",
+      "words": [
+        "GUIDE",
+        "MORNING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Even when the darkness in your room feels heavy.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Genesis 1:3",
+  "scripture_translation": "kjv"
+}
