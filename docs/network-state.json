@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:23:46Z",
+  "generated_at": "2027-01-01T14:31:22Z",
   "monitor_generated_at": "2027-01-01T11:06:46.571158+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2361,
+    "published_total": 2362,
     "published_longform": 918,
-    "published_shorts": 1443,
-    "public_total": 2359,
+    "published_shorts": 1444,
+    "public_total": 2360,
     "queued_longform": 125,
-    "queued_shorts": 54,
+    "queued_shorts": 53,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": true
@@ -562,23 +562,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 218,
+        "published_total": 219,
         "published_longform": 83,
-        "published_shorts": 135,
-        "thumbnail_pending": 218,
-        "public_total": 218,
+        "published_shorts": 136,
+        "thumbnail_pending": 219,
+        "public_total": 219,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "0782",
-        "title": "Leading Thanksgiving in the Assembly: Nehemiah 11:17",
-        "format": "longform",
-        "youtube_video_id": "LVqIbIC0FBI",
-        "watch_url": "https://youtu.be/LVqIbIC0FBI",
+        "id": "SHORT-GARDEN1CHRONICLES29V20",
+        "title": "Pray This 1 Chronicles 29:20 Prayer of Thanksgiving | It Still Pulls At You #Shorts",
+        "format": "short",
+        "youtube_video_id": "fYq8ICUjjF0",
+        "watch_url": "https://www.youtube.com/shorts/fYq8ICUjjF0",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T08:31:57Z"
+        "published_at": "2027-01-01T14:29:52Z"
       },
       "next_queued_longform": {
         "id": "0783",
@@ -587,8 +587,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden1chronicles29v20",
-        "scripture": "1 Chronicles 29:20",
+        "short": "short-garden1peter4v13",
+        "scripture": "1 Peter 4:13",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN1CHRONICLES29V20",
+      "slug": "short-garden1chronicles29v20-thanksgiving-prayer",
+      "file": "short-garden1chronicles29v20-thanksgiving-prayer.md",
+      "title": "Pray This 1 Chronicles 29:20 Prayer of Thanksgiving | It Still Pulls At You #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T14:29:52Z",
+      "youtube_video_id": "fYq8ICUjjF0",
+      "watch_url": "https://www.youtube.com/shorts/fYq8ICUjjF0",
+      "youtu_be_url": "https://youtu.be/fYq8ICUjjF0",
+      "shorts_url": "https://www.youtube.com/shorts/fYq8ICUjjF0",
+      "studio_url": "https://studio.youtube.com/video/fYq8ICUjjF0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/fYq8ICUjjF0/hqdefault.jpg",
+      "thumb_text": "A HEART \u00b7 OF",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 606
+    },
     {
       "id": "SHORT-1THESSALONIANS5V10",
       "slug": "short-1thessalonians5v10-pre-sleep-prayer",
@@ -59073,17 +59097,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden1chronicles29v20",
-        "file": "0000-short-garden1chronicles29v20.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Chronicles 29:20",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-garden1peter4v13",
