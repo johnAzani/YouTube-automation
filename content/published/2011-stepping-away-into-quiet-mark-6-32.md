@@ -2,7 +2,7 @@
 id: '2011'
 title: 'Stepping Away Into Quiet: Mark 6:32 | The Secret Place'
 slug: stepping-away-into-quiet-mark-6-32
-status: approved
+status: published
 channel: secret-place
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T22:29:33Z"
+youtube_video_id: "nw34bUMTtGc"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:2f5688071a0db6df2a1eff2981354d1ab1c675ee82848d80fe3899650062baa1", "sha256:418c70715a8bd90c12f33f386ba0a018a482e7c76a2f9ad04d5e1c48f7783217", "sha256:643476585dc70081d3f832603bd2dbf15c5acca026acf32187d0f9d50cd32a93", "sha256:a40cf10cff0d8054632f02ac45c01768a5f983a5459f104daa598dcd6e4165a3", "sha256:b64e3b854165bfe428826aa5eca66a7ab77d0c78988bac1203f7daf6e5ca7b07", "sha256:ca1da250be6706f22179dbbafe0e77432c07f3fdc9f7eb4f99d2d7bb404803a6", "url:1531fc669fcb07040631362964ab1cf373c4a67c8d37bb6e090732dde2f6121e", "url:16eca915a6757998cdd17decb273b2ed14456afedf5337093dbc1437ada67657", "url:6f0e93ef493927c1333d6f43a4ccdc8946ba15d5b5d79450efe100d4573723d2", "url:a4a756f276faa7bf9f836cc374df435ba45905ec3231a21c5f74725b07e3b595", "url:c12b0934432d646f992f06c558d83efd347d7c979c877ca0fd6c570b56afc5fe", "url:fd9de32609ad6421ee3e49f8c9e665c35646ca211ec14d5e2ccd77981549c489"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 683.89
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_274b60625c594be3.mp4"
+thumbnail_backdrop_id: "url:a4a756f276faa7bf9f836cc374df435ba45905ec3231a21c5f74725b07e3b595"
 ---
 
 ## Scene 1 — The Evening Shore and the Need for Withdrawal
