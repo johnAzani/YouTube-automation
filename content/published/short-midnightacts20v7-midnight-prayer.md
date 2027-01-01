@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["LAMP LIGHT", "FIRST DAY", "LONG SPEECH", "MIDNIGHT HOUR"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_51b7d6aacd7e52d1.mp4"
 thumbnail_backdrop_id: "url:f9a2dc6cb3469b351cba1e02e3f3a9ab9330582d83ad958b2d82af52bb4a3d7a"
+thumbnail_retry_after: "2027-01-08T22:32:07Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That stubborn question keeps you awake. You are pacing through the late hours while the house remains silent. And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight. Lord, help me find strength in this long wait. When the world feels ready to leave, let me be found at your table. Give me peace in this stillness, and keep my heart watchful through the dark night, amen. That stubborn question.

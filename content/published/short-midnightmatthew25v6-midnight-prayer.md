@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["MIDNIGHT WATCH", "MATTHEW 25:6", "THE CRY IN THE DARK", "STAND READY TONIGHT"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-13T23:11:31Z"
+thumbnail_retry_after: "2027-01-08T22:32:08Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your lamp is still burning tonight. In this quiet room, when exhaustion tells you that nothing will ever change, your faithful waiting is not in vain. Hear the words of Scripture: And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him. Lord, when the darkness feels long and our eyes grow heavy, wake our spirits to your sudden arrival. Trim the flickering wicks of our faith, quiet our restless doubts, and give us boldness to step out into your presence. You are moving even in the midnight silence. Amen. Your lamp is still burning tonight.

@@ -32,6 +32,7 @@ thumbnail_poster: ["HEBREWS 4:11", "LABOR TO REST", "BEDTIME PRAYER", "THE SECRE
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_b5062e90c9294c69.mp4"
 thumbnail_backdrop_id: "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your hands are still working in the dark. You carry every unsolved problem into your pillow, trying to fix what only God can hold. Scripture reminds us in Hebrews 4:11, Let us labor therefore to enter into that rest, lest any man fall after the same example of unbelief. Lord, we lay down our endless striving tonight. Forgive us for believing everything depends on our own strength. Give our weary heart the grace to quiet down and truly trust your care. We surrender every unanswered thought into your peaceful hands. Amen. Rest easy tonight, even when your hands are still working in the dark.

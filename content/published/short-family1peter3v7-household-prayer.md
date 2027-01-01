@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A PRAYER FOR", "MARRIAGE & PEACE", "IN YOUR HOME", "1 PETER 3:7"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_86d9edb4ffeb5202.mp4"
 thumbnail_backdrop_id: "url:2ccf81d088b9bbc3dfa1e2292fe155f707dd33fb0d2a64cc49809a76b17d02ef"
+thumbnail_retry_after: "2027-01-08T22:32:15Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Sharp words left a quiet distance tonight. You sit in the same quiet room, but a wall stands between your hearts. Scripture reminds us in First Peter three, verse seven: Likewise, ye husbands, dwell with them according to knowledge, giving honor unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered. Lord, break through the quiet tension in our household and soften our speech toward each other. Help us honor one another as joint heirs of your grace, protecting the unity of our prayers. Amen. Lord, heal the quiet distance between us tonight.

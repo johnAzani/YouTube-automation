@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN TRIALS ACHE", "PARTAKERS OF CHRIST", "GLORY REVEALED", "EXCEEDING JOY"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_319ff89e94a41831.mp4"
 thumbnail_backdrop_id: "url:99b108019c0cd7d518716ae882d01f717cbc69351050afb1f77e6ceceb4eaed0"
+thumbnail_retry_after: "2027-01-08T22:32:29Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 When trials leave a quiet ache within you. Hear the scripture in First Peter chapter four, verse thirteen: 'But rejoice, inasmuch as ye are partakers of Christ’s sufferings; that, when his glory shall be revealed, ye may be glad also with exceeding joy.' Heavenly Father, we thank You that our hardest struggles are never wasted in Your hands. When pain feels heavy, remind us that sharing in Christ’s suffering prepares our hearts for His eternal glory. Fill our spirits with steady hope and honest thanksgiving today, knowing Your promise of exceeding joy will surely stand. Amen. When trials leave a quiet ache within you.
