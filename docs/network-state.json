@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:29:18Z",
+  "generated_at": "2027-01-01T21:29:36Z",
   "monitor_generated_at": "2027-01-01T18:40:00.237369+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2372,
+    "published_total": 2373,
     "published_longform": 920,
-    "published_shorts": 1452,
-    "public_total": 2370,
+    "published_shorts": 1453,
+    "public_total": 2371,
     "queued_longform": 124,
-    "queued_shorts": 91,
+    "queued_shorts": 89,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 246,
+        "published_total": 247,
         "published_longform": 99,
-        "published_shorts": 147,
+        "published_shorts": 148,
         "thumbnail_pending": 0,
-        "public_total": 246,
+        "public_total": 247,
         "queued_longform": 9,
         "queued_other": 0,
-        "queued_shorts": 3
+        "queued_shorts": 1
       },
       "latest_video": {
-        "id": "2208",
-        "title": "Hope Amid Reproach: 1 Timothy 4:10 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "qYnL39h0a6s",
-        "watch_url": "https://youtu.be/qYnL39h0a6s",
+        "id": "SHORT-MIDDAYPROVERBS10V4",
+        "title": "Say This Proverbs 10:4 Prayer for Strength at Noon | Bless The Diligence Of My Hands #Shorts",
+        "format": "short",
+        "youtube_video_id": "djSN7wLaVlw",
+        "watch_url": "https://www.youtube.com/shorts/djSN7wLaVlw",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T15:03:15Z"
+        "published_at": "2027-01-01T21:28:00Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-middayproverbs10v4",
-        "scripture": "Proverbs 10:4",
+        "short": "short-middayproverbs15v2",
+        "scripture": "Proverbs 15:2",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPROVERBS10V4",
+      "slug": "short-middayproverbs10v4-midday-prayer",
+      "file": "short-middayproverbs10v4-midday-prayer.md",
+      "title": "Say This Proverbs 10:4 Prayer for Strength at Noon | Bless The Diligence Of My Hands #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T21:28:00Z",
+      "youtube_video_id": "djSN7wLaVlw",
+      "watch_url": "https://www.youtube.com/shorts/djSN7wLaVlw",
+      "youtu_be_url": "https://youtu.be/djSN7wLaVlw",
+      "shorts_url": "https://www.youtube.com/shorts/djSN7wLaVlw",
+      "studio_url": "https://studio.youtube.com/video/djSN7wLaVlw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/djSN7wLaVlw/hqdefault.jpg",
+      "thumb_text": "PROVERBS 10:4 PRAYER \u00b7 PROVERBS 10:4",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 602
+    },
     {
       "id": "SHORT-MORNINGEXODUS16V8",
       "slug": "short-morningexodus16v8-sunrise-prayer",
@@ -59689,17 +59713,6 @@
         "target_window_utc": "14:14"
       },
       {
-        "short": "short-middayproverbs10v4",
-        "file": "0000-short-middayproverbs10v4.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 10:4",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
-      },
-      {
         "short": "short-middayproverbs15v2",
         "file": "0000-short-middayproverbs15v2.yml",
         "companion_longform_id": "",
@@ -60215,17 +60228,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "08:44"
-      },
-      {
-        "short": "short-middayhebrews12v12",
-        "file": "2450-short-middayhebrews12v12.yml",
-        "companion_longform_id": "2450",
-        "scripture": "Hebrews 12:12",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       }
     ]
   },
