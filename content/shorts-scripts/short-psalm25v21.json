@@ -1,0 +1,353 @@
+{
+  "key": "short-psalm25v21",
+  "channel": "secret-place",
+  "psalm": 25,
+  "title": [
+    "LET INTEGRITY",
+    "PRESERVE ME"
+  ],
+  "poster": [
+    "LET",
+    "INTEGRITY",
+    "AND",
+    "UPRIGHTNESS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "gentle river current dusk",
+    "pine forest mist evening",
+    "starlight over dark water",
+    "dusk light on quiet trees",
+    "shadows fading on a lake",
+    "night wind through pines",
+    "peaceful water at twilight"
+  ],
+  "scenes": [
+    {
+      "a": "The clock face glows in the quiet room.",
+      "img": "short-psalm25v21-scene-01.jpg",
+      "kicker": "THE QUIET ROOM",
+      "sub": "THE CLOCK FACE GLOWS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You are still awake while the hours slip past.",
+      "img": "short-psalm25v21-scene-02.jpg",
+      "kicker": "STILL AWAKE",
+      "sub": "HOURS SLIP PAST",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let integrity and uprightness preserve me; for I wait on thee.",
+      "img": "short-psalm25v21-scene-03.jpg",
+      "kicker": "PSALM TWENTY-FIVE",
+      "sub": "A PRAYER IN THE DARK",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when my choices feel tangled and my hands are tired, keep my heart steady.",
+      "img": "short-psalm25v21-scene-04.jpg",
+      "kicker": "KEEP MY HEART",
+      "sub": "STEADY IN YOU",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Guard my motives from fear and pride.",
+      "img": "short-psalm25v21-scene-05.jpg",
+      "kicker": "GUARD MY MOTIVES",
+      "sub": "FAR FROM FEAR",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Let truth shape the quiet places of my mind where no one else can see.",
+      "img": "short-psalm25v21-scene-06.jpg",
+      "kicker": "QUIET PLACES",
+      "sub": "SHAPED BY TRUTH",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "a": "I wait on you tonight, trusting your grace to cover my failures.",
+      "img": "short-psalm25v21-scene-07.jpg",
+      "kicker": "I WAIT ON YOU",
+      "sub": "YOUR GRACE COVERS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let integrity hold me close as I rest, until the clock face glows again.",
+      "img": "short-psalm25v21-scene-08.jpg",
+      "kicker": "UNTIL MORNING",
+      "sub": "REST IN INTEGRITY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The clock face glows in the quiet room."
+    ],
+    [
+      3,
+      7,
+      "You are still awake while the hours slip past."
+    ],
+    [
+      7,
+      17,
+      "Let integrity and uprightness preserve me; for I wait on thee."
+    ],
+    [
+      17,
+      27,
+      "Lord, when my choices feel tangled and my hands are tired, keep my heart steady."
+    ],
+    [
+      27,
+      36,
+      "Guard my motives from fear and pride."
+    ],
+    [
+      36,
+      47,
+      "Let truth shape the quiet places of my mind where no one else can see."
+    ],
+    [
+      47,
+      57,
+      "I wait on you tonight, trusting your grace to cover my failures."
+    ],
+    [
+      57,
+      68,
+      "Let integrity hold me close as I rest, until the clock face glows again."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CLOCK FACE",
+        "GLOWS IN THE",
+        "QUIET ROOM."
+      ],
+      [
+        "GLOWS"
+      ],
+      "PSALM 25 : 21"
+    ],
+    [
+      3,
+      7,
+      [
+        "STILL AWAKE",
+        "WHILE THE",
+        "HOURS SLIP PAST."
+      ],
+      [
+        "AWAKE"
+      ],
+      "PSALM 25 : 21"
+    ],
+    [
+      7,
+      17,
+      [
+        "LET INTEGRITY",
+        "AND UPRIGHTNESS",
+        "PRESERVE ME",
+        "I WAIT ON THEE"
+      ],
+      [
+        "INTEGRITY",
+        "PRESERVE"
+      ],
+      "PSALM 25 : 21"
+    ],
+    [
+      17,
+      27,
+      [
+        "CHOICES TANGLED",
+        "HANDS ARE TIRED",
+        "KEEP MY HEART"
+      ],
+      [
+        "STEADY"
+      ],
+      "PSALM 25 : 21"
+    ],
+    [
+      27,
+      36,
+      [
+        "GUARD MY MOTIVES",
+        "FAR FROM",
+        "FEAR AND PRIDE"
+      ],
+      [
+        "GUARD"
+      ],
+      "PSALM 25 : 21"
+    ],
+    [
+      36,
+      47,
+      [
+        "LET TRUTH SHAPE",
+        "THE QUIET PLACES",
+        "OF MY MIND"
+      ],
+      [
+        "TRUTH"
+      ],
+      "PSALM 25 : 21"
+    ],
+    [
+      47,
+      57,
+      [
+        "I WAIT ON YOU",
+        "TRUSTING YOUR GRACE",
+        "TO COVER FAILURES"
+      ],
+      [
+        "GRACE"
+      ],
+      "PSALM 25 : 21"
+    ],
+    [
+      57,
+      68,
+      [
+        "HOLD ME CLOSE",
+        "AS I REST",
+        "CLOCK FACE GLOWS"
+      ],
+      [
+        "REST"
+      ],
+      "PSALM 25 : 21"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The clock face glows in the quiet room.",
+      "kind": "phrase",
+      "words": [
+        "CLOCK",
+        "ROOM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You are still awake while the hours slip past.",
+      "kind": "phrase",
+      "words": [
+        "STILL",
+        "AWAKE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Let integrity and uprightness preserve me; for I wait on thee.",
+      "kind": "phrase",
+      "words": [
+        "INTEGRITY",
+        "PRESERVE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when my choices feel tangled and my hands are tired, keep my heart steady.",
+      "kind": "phrase",
+      "words": [
+        "TANGLED",
+        "STEADY"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Guard my motives from fear and pride.",
+      "kind": "phrase",
+      "words": [
+        "GUARD",
+        "PRIDE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Let truth shape the quiet places of my mind where no one else can see.",
+      "kind": "phrase",
+      "words": [
+        "TRUTH",
+        "QUIET"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "I wait on you tonight, trusting your grace to cover my failures.",
+      "kind": "phrase",
+      "words": [
+        "WAIT",
+        "GRACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Let integrity hold me close as I rest, until the clock face glows again.",
+      "kind": "phrase",
+      "words": [
+        "INTEGRITY",
+        "REST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 25:21",
+  "scripture_translation": "kjv"
+}

@@ -1,0 +1,280 @@
+{
+  "key": "short-psalm22v5",
+  "channel": "secret-place",
+  "psalm": 22,
+  "title": [
+    "WHEN FEAR SAYS",
+    "YOU WILL BE SHAMED"
+  ],
+  "poster": [
+    "THEY CRIED",
+    "AND WERE",
+    "DELIVERED",
+    "PSALM 22:5"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "single candle burning dark quiet room night",
+    "calm mountain lake dark night reflection",
+    "distant lantern glowing pine forest fog night",
+    "gentle ocean waves dark night moonlight",
+    "soft misty forest moonlight night peaceful",
+    "warm window glow quiet night dark exterior"
+  ],
+  "scenes": [
+    {
+      "a": "Tonight, fear says you were forgotten.",
+      "img": "short-psalm22v5-scene-01.jpg",
+      "kicker": "FEAR OF FAILURE",
+      "sub": "WHEN UNCERTAINTY KEEPS YOU AWAKE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "uncertainty keeps your chest tight",
+      "img": "short-psalm22v5-scene-02.jpg",
+      "kicker": "LATE NIGHT WORRY",
+      "sub": "AS THE WHOLE HOUSE GROWS STILL",
+      "cam": "pan_right",
+      "focus": [
+        0.48,
+        0.52
+      ]
+    },
+    {
+      "a": "they trusted in thee, and were not confounded.",
+      "img": "short-psalm22v5-scene-03.jpg",
+      "kicker": "DELIVERED FROM SHAME",
+      "sub": "PSALM TWENTY-TWO VERSE FIVE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "lift the heavy dread of tomorrow",
+      "img": "short-psalm22v5-scene-04.jpg",
+      "kicker": "HEAVY SHOULDERS",
+      "sub": "LAYING DOWN TOMORROW'S DREAD",
+      "cam": "pull_out",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "never once turned away",
+      "img": "short-psalm22v5-scene-05.jpg",
+      "kicker": "FAITHFUL PROMISE",
+      "sub": "HE HEARS EVERY HUMBLE PLEA",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "anchor my soul in Your stillness.",
+      "img": "short-psalm22v5-scene-06.jpg",
+      "kicker": "SLEEP SAFELY",
+      "sub": "RESTING IN HIS UNFAILING PEACE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Tonight, fear says you were forgotten."
+    ],
+    [
+      3,
+      11,
+      "You gave everything you had today, yet uncertainty keeps your chest tight while the whole house grows still and cold."
+    ],
+    [
+      11,
+      20,
+      "Receive the ancient truth of Scripture: They cried unto thee, and were delivered: they trusted in thee, and were not confounded."
+    ],
+    [
+      20,
+      27,
+      "Lord, quiet my racing thoughts tonight, and lift the heavy dread of tomorrow from my tired shoulders."
+    ],
+    [
+      27,
+      35,
+      "You listened to every humble plea in generations past, and You never once turned away from their honest cries."
+    ],
+    [
+      35,
+      45,
+      "Guard my rest tonight, and anchor my soul in Your stillness. Amen. Rest safe, even when fear whispers you were forgotten."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "TONIGHT, FEAR SAYS",
+        "YOU WERE FORGOTTEN."
+      ],
+      [
+        "FORGOTTEN"
+      ],
+      "PSALM 22 : 5"
+    ],
+    [
+      3,
+      11,
+      [
+        "YOU GAVE EVERYTHING YOU HAD TODAY,",
+        "YET UNCERTAINTY KEEPS YOUR CHEST TIGHT",
+        "WHILE THE WHOLE HOUSE",
+        "GROWS STILL AND COLD."
+      ],
+      [
+        "UNCERTAINTY",
+        "STILL"
+      ],
+      "PSALM 22 : 5"
+    ],
+    [
+      11,
+      20,
+      [
+        "RECEIVE THE ANCIENT TRUTH OF SCRIPTURE:",
+        "THEY CRIED UNTO THEE,",
+        "AND WERE DELIVERED:",
+        "THEY TRUSTED IN THEE,",
+        "AND WERE NOT CONFOUNDED."
+      ],
+      [
+        "DELIVERED",
+        "NOT CONFOUNDED"
+      ],
+      "PSALM 22 : 5"
+    ],
+    [
+      20,
+      27,
+      [
+        "LORD, QUIET MY RACING THOUGHTS TONIGHT,",
+        "AND LIFT THE HEAVY DREAD",
+        "OF TOMORROW FROM MY TIRED SHOULDERS."
+      ],
+      [
+        "QUIET",
+        "HEAVY DREAD"
+      ],
+      "PSALM 22 : 5"
+    ],
+    [
+      27,
+      35,
+      [
+        "YOU LISTENED TO EVERY HUMBLE PLEA",
+        "IN GENERATIONS PAST, AND YOU",
+        "NEVER ONCE TURNED AWAY",
+        "FROM THEIR HONEST CRIES."
+      ],
+      [
+        "LISTENED",
+        "HONEST CRIES"
+      ],
+      "PSALM 22 : 5"
+    ],
+    [
+      35,
+      45,
+      [
+        "GUARD MY REST TONIGHT, AND ANCHOR",
+        "MY SOUL IN YOUR STILLNESS.",
+        "AMEN. REST SAFE, EVEN WHEN",
+        "FEAR WHISPERS YOU WERE FORGOTTEN."
+      ],
+      [
+        "ANCHOR",
+        "REST SAFE"
+      ],
+      "PSALM 22 : 5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Tonight, fear says you were forgotten.",
+      "kind": "phrase",
+      "words": [
+        "FEAR",
+        "FORGOTTEN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "uncertainty keeps your chest tight",
+      "kind": "phrase",
+      "words": [
+        "UNCERTAINTY",
+        "TIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "they trusted in thee, and were not confounded.",
+      "kind": "phrase",
+      "words": [
+        "TRUSTED",
+        "NOT CONFOUNDED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "lift the heavy dread of tomorrow",
+      "kind": "phrase",
+      "words": [
+        "LIFT",
+        "HEAVY DREAD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "never once turned away",
+      "kind": "phrase",
+      "words": [
+        "NEVER",
+        "TURNED AWAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "anchor my soul in Your stillness.",
+      "kind": "phrase",
+      "words": [
+        "ANCHOR",
+        "STILLNESS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 22:5",
+  "scripture_translation": "kjv"
+}
