@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["LUKE 2:37 PRAYER", "LUKE 2:37", "ANNA KEPT WATCH", "WHO PRAYS AT NIGHT?"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_af160f398d6b1a3a.mp4"
 thumbnail_backdrop_id: "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"
+thumbnail_retry_after: "2027-01-08T11:03:12Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Some prayers outlast entire seasons. And she was a widow of about fourscore and four years, which departed not from the temple, but served God with fastings and prayers night and day. Anna had known the loss of her husband. Luke remembers the life of worship she continued to live. God, I think of those whose prayers have gone unheard by everyone except you. One of them may be awake in the room next door, whispering the names of grandchildren. Thank you for years of faithfulness that never made a sound beyond a bedroom wall. In the stillness of this watch, I join my small prayer to theirs. Amen.
