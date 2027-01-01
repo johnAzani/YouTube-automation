@@ -9,6 +9,20 @@
       "workflow": "metrics.yml"
     },
     {
+      "late_minutes": 214,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2027-01-01T06:48:19+00:00",
+      "slot": "2027-01-01T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 191,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2027-01-01T06:48:21+00:00",
+      "slot": "2027-01-01T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
+    },
+    {
       "late_minutes": 178,
       "name": "Keepalive",
       "ran_at": "2026-12-28T06:21:02+00:00",
@@ -23,6 +37,13 @@
       "workflow": "community.yml"
     },
     {
+      "late_minutes": 131,
+      "name": "Growth score (where the watch hours come from)",
+      "ran_at": "2027-01-01T06:48:22+00:00",
+      "slot": "2027-01-01T04:37:00+00:00",
+      "workflow": "growth-score.yml"
+    },
+    {
       "late_minutes": 130,
       "name": "Autonomous Comment Replies",
       "ran_at": "2026-12-31T21:24:33+00:00",
@@ -30,8 +51,8 @@
       "workflow": "comments.yml"
     }
   ],
-  "generated_at": "2027-01-01T06:48:04.250924+00:00",
-  "last_run_at": "2027-01-01T06:47:09+00:00",
+  "generated_at": "2027-01-01T06:52:11.221211+00:00",
+  "last_run_at": "2027-01-01T06:51:08+00:00",
   "on_time": [
     {
       "late_minutes": 114,
@@ -55,13 +76,34 @@
       "workflow": "monitor.yml"
     },
     {
+      "late_minutes": 34,
+      "name": "Produce video",
+      "ran_at": "2027-01-01T06:48:36+00:00",
+      "slot": "2027-01-01T06:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 0,
       "name": "Scheduler supervisor",
       "ran_at": "2027-01-01T06:47:09+00:00",
       "slot": "2027-01-01T06:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
+    },
+    {
+      "late_minutes": 116,
+      "name": "Tests on main (daily)",
+      "ran_at": "2027-01-01T06:48:24+00:00",
+      "slot": "2027-01-01T04:52:00+00:00",
+      "workflow": "tests-on-main.yml"
+    },
+    {
+      "late_minutes": 101,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2027-01-01T06:48:25+00:00",
+      "slot": "2027-01-01T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
