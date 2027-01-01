@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GOD STAYS FAITHFUL", "THROUGH THE DARKEST", "HOUR", "JEREMIAH 33:20", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_113585a005ca5cf9.jpg"
 thumbnail_backdrop_id: "url:8edaf7c38a6e26e622ca3dbf41c232b0d60509b0ca8ba3d884221b9c26d68bcd"
+thumbnail_retry_after: "2027-01-08T09:00:07Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The question keeping you awake stays unanswered tonight. Jeremiah thirty-three twenty says, Thus saith the LORD; If ye can break my covenant of the day, and my covenant of the night, and that there should not be day and night in their season; Lord, as darkness turns to day, keep your steady hold on this heart. When worry feels endless, anchor our spirit in your unbroken word. You rule the seasons of night and morning, so we place every heavy thought in your care. Bring quiet rest to this dark room. Amen. The question keeping you awake stays unanswered tonight.

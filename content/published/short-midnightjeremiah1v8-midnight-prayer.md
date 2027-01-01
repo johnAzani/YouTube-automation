@@ -31,9 +31,9 @@ thumbnail_error: "HttpError: The authenticated user doesn't have permissions to 
 thumbnail_poster: ["JEREMIAH 1:8", "BE NOT AFRAID", "GOD DELIVERS YOU", "MIDNIGHT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "short-prayer-cover-poster.jpg"
-thumbnail_retry_after: "2026-12-13T18:00:59Z"
+thumbnail_retry_after: "2027-01-08T09:00:05Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The fear of facing them keeps you awake. In this quiet room, human disapproval weighs heavily on your spirit tonight. Hear the Lord in Jeremiah chapter one verse eight: Be not afraid of their faces: for I am with thee to deliver thee, saith the LORD. Father God, when hostile scrutiny threatens to break our spirit, remind us that your presence surrounds us. Deliver us from the dread of human judgment, and anchor our hearts in your defense. Grant us quiet courage for tomorrow, knowing you stand between us and every opposing force. Amen. Receive peace tonight, when the fear of facing them keeps you awake.

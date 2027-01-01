@@ -32,9 +32,9 @@ thumbnail_poster: ["JEREMIAH 32:16", "SURRENDER YOUR", "OBEDIENCE", "THE MIDNIGH
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_ddaa6fda7b70c7e5.mp4"
 thumbnail_backdrop_id: "url:4b2d87cd1b16241d952962d595393c59eb3ab8dd76a1f44540001e1a3473b909"
-thumbnail_retry_after: "2026-12-16T22:21:15Z"
+thumbnail_retry_after: "2027-01-08T09:00:07Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You took the faithful step, yet doubt lingers. In the book of Jeremiah, chapter thirty-two, verse sixteen: Now when I had delivered the evidence of the purchase unto Baruch the son of Neriah, I prayed unto the LORD, saying, Lord, we bring every costly step of obedience taken in faith when the future seemed uncertain. We handed over the evidence of our trust, yet fear still questions what comes next. Establish Your eternal promise over everything we surrendered into Your hands tonight. Anchor our quiet souls in steady rest through this midnight watch. Amen. You took the faithful step, yet doubt lingers.
