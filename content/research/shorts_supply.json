@@ -1,160 +1,209 @@
 {
  "channels": [
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "secret-place",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "1 Thessalonians 5:10",
+    "Hebrews 4:11",
+    "Isaiah 32:17",
+    "Psalm 84:12",
+    "Psalm 63:8"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer2",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "Genesis 1:3",
+    "Genesis 1:18",
+    "Genesis 1:14",
+    "Exodus 14:27",
+    "Exodus 16:8"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer3",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "Proverbs 15:2",
+    "Luke 10:2",
+    "Revelation 2:19",
+    "2 Timothy 2:7",
+    "John 4:38"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer4",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "Luke 12:35",
+    "Luke 12:36",
+    "Luke 12:37",
+    "Luke 12:38",
+    "John 6:20"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer5",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "Acts 10:2",
+    "Acts 11:14",
+    "1 Corinthians 7:14",
+    "1 Timothy 3:4",
+    "Titus 1:6"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer6",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "Psalm 39:13",
+    "Psalm 90:15",
+    "Luke 18:42",
+    "Psalm 41:10",
+    "Psalm 6:8"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer7",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "Ecclesiastes 11:2",
+    "Psalm 68:10",
+    "Psalm 72:16",
+    "Psalm 104:14",
+    "Psalm 136:25"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer8",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "Psalm 86:7",
+    "Psalm 119:117",
+    "Psalm 60:11",
+    "Psalm 71:5",
+    "Psalm 124:1"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer9",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "2 Corinthians 2:14",
+    "Jeremiah 31:7",
+    "Isaiah 51:11",
+    "1 Peter 4:13",
+    "Jeremiah 20:13"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   },
   {
-   "binding": "no passage and no companion: this channel cannot make another Short",
+   "binding": "minimum met but less than one day ready",
    "channel": "prayer10",
    "companion_longforms": 0,
    "full_days": 0,
-   "needed_for_day": 5,
-   "needed_for_target": 10,
-   "ready": 0,
-   "sources": 0,
-   "standalone_examples": [],
-   "standalone_passages": 0,
-   "verdict": "dry"
+   "needed_for_day": 3,
+   "needed_for_target": 8,
+   "ready": 2,
+   "sources": 23,
+   "standalone_examples": [
+    "Proverbs 3:19",
+    "Proverbs 19:8",
+    "Proverbs 14:33",
+    "Proverbs 17:24",
+    "Proverbs 1:7"
+   ],
+   "standalone_passages": 23,
+   "verdict": "enough"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "daily_slots": 5,
- "dry": [
-  "secret-place",
-  "prayer2",
-  "prayer3",
-  "prayer4",
-  "prayer5",
-  "prayer6",
-  "prayer7",
-  "prayer8",
-  "prayer9",
-  "prayer10"
- ],
- "generated_at": "2027-01-01T06:49:02.118032+00:00",
- "needed_for_target": 100,
+ "dry": [],
+ "generated_at": "2027-01-01T10:54:51.663765+00:00",
+ "needed_for_target": 80,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "ready_target": 10,
  "schema": 1,
- "sentence": "secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 are below the floor of 2 ready Shorts; and secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10 cannot make another Short at all: no standalone passage is free and no queued long-form is waiting for its companion. Less than one full day ready: secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10. Additional Shorts needed for the two-day target: 100.",
- "total_sources": 0,
+ "sentence": "Every channel holds at least 2 ready Shorts. Less than one full day ready: secret-place, prayer2, prayer3, prayer4, prayer5, prayer6, prayer7, prayer8, prayer9, prayer10. Additional Shorts needed for the two-day target: 80.",
+ "total_sources": 230,
  "under_day": [
   "secret-place",
   "prayer2",
@@ -167,16 +216,5 @@
   "prayer9",
   "prayer10"
  ],
- "under_floor": [
-  "secret-place",
-  "prayer2",
-  "prayer3",
-  "prayer4",
-  "prayer5",
-  "prayer6",
-  "prayer7",
-  "prayer8",
-  "prayer9",
-  "prayer10"
- ]
+ "under_floor": []
 }
