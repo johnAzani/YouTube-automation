@@ -1,6 +1,6 @@
 ---
 id: '2601'
-title: 'When Trust Was Placed Where It Should Not Be: 1 Samuel 12:10'
+title: "Turning Your Heart Back to God: 1 Samuel 12:10 | The Covenant Shield"
 slug: when-trust-was-placed-where-it-should-not-be-1-samuel-12-10-the-covenant-shield
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When Trust Was Placed Where It Should Not Be: 1 Samuel 12:10"
+queue_title_fixed_at: "2027-01-01"
 ---
 
 ## Scene 1 — The Heavy Weight of Misplaced Confidence

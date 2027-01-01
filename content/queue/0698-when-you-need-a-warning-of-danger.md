@@ -1,6 +1,6 @@
 ---
 id: 0698
-title: 'When You Need a Warning of Danger: 1 Samuel 19:2 | The Covenant Shield'
+title: "Guidance for Every Uncertain Path: 1 Samuel 19:2 | The Covenant Shield"
 slug: when-you-need-a-warning-of-danger
 status: approved
 channel: prayer8
@@ -74,6 +74,8 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+title_before: "When You Need a Warning of Danger: 1 Samuel 19:2 | The Covenant Shield"
+queue_title_fixed_at: "2027-01-01"
 ---
 
 ## Scene 1 — Seeking the Keeper’s Vigilance
