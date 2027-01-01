@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -177,6 +178,71 @@ def _normalize_short_lookup_key(raw: str) -> str:
     return s
 
 
+def _dir_fingerprint(directory: Path, skip_prefix: str | None = None) -> tuple:
+    """(name, size, mtime) per markdown file — the cache key for a directory scan.
+
+    Statting the catalogue costs milliseconds; parsing it costs seconds. When
+    a receipt is written, published or queued, its size or mtime changes and
+    the fingerprint moves with it, so a cached scan is never served stale.
+    """
+    entries = []
+    if not directory.is_dir():
+        return ()
+    for path in directory.glob("*.md"):
+        if skip_prefix and path.name.startswith(skip_prefix):
+            continue
+        try:
+            st = path.stat()
+        except OSError:
+            continue
+        entries.append((path.name, st.st_size, st.st_mtime_ns))
+    return tuple(sorted(entries))
+
+
+@lru_cache(maxsize=4)
+def _published_longform_scan(directory: str, fingerprint: tuple) -> tuple:
+    """Every published long-form receipt: (doc, video id, scripture reference).
+
+    Parsed once per directory state, not once per Short resolved against it:
+    enriching a whole catalogue of Shorts used to re-parse every receipt for
+    every Short — minutes of repeated work for one answer each.
+    """
+    from .gemini_brain import extract_scripture_reference
+    from .script_doc import parse_script
+
+    docs = []
+    for path in sorted(Path(directory).glob("*.md")):
+        if path.name.startswith("short-"):
+            continue
+        try:
+            doc = parse_script(path)
+        except Exception:  # noqa: BLE001
+            continue
+        if str(doc.meta.get("youtube_status", "")).strip() == "deleted_or_missing":
+            continue
+        vid = str(doc.meta.get("youtube_video_id", "")).strip()
+        if not vid:
+            continue
+        docs.append((doc, vid, extract_scripture_reference(doc)))
+    return tuple(docs)
+
+
+@lru_cache(maxsize=4)
+def _queued_longform_scan(directory: str, fingerprint: tuple) -> tuple:
+    """Every queued long-form script: (doc, scripture reference). See above."""
+    from .gemini_brain import extract_scripture_reference
+    from .script_doc import parse_script
+
+    docs = []
+    for path in sorted(Path(directory).glob("*.md")):
+        try:
+            doc = parse_script(path)
+        except Exception:  # noqa: BLE001
+            continue
+        docs.append((doc, extract_scripture_reference(doc)))
+    return tuple(docs)
+
+
 def _dynamic_counterpart_from_repo(
     short_key_or_title: str,
     channel_id: str | None = None,
@@ -200,22 +266,12 @@ def _dynamic_counterpart_from_repo(
         else channel_for_short_key(short_key_or_title)
     )
 
-    pub_docs = []
-    for p in sorted(PUBLISHED_DIR.glob("*.md")):
-        if p.name.startswith("short-"):
-            continue
-        try:
-            doc = parse_script(p)
-        except Exception:  # noqa: BLE001
-            continue
-        if inferred_cid and doc.channel != inferred_cid:
-            continue
-        if str(doc.meta.get("youtube_status", "")).strip() == "deleted_or_missing":
-            continue
-        vid = str(doc.meta.get("youtube_video_id", "")).strip()
-        if not vid:
-            continue
-        pub_docs.append((doc, vid, extract_scripture_reference(doc)))
+    pub_docs = [
+        entry
+        for entry in _published_longform_scan(
+            str(PUBLISHED_DIR), _dir_fingerprint(PUBLISHED_DIR, skip_prefix="short-"))
+        if not inferred_cid or entry[0].channel == inferred_cid
+    ]
 
     # Pass 1: exact Short-key match on published long-form receipts
     for doc, vid, ref in pub_docs:
@@ -249,15 +305,11 @@ def _dynamic_counterpart_from_repo(
                 "minutes": minutes_on_record(doc.path),
             }
 
-    queue_docs = []
-    for p in sorted(QUEUE_DIR.glob("*.md")):
-        try:
-            doc = parse_script(p)
-        except Exception:  # noqa: BLE001
-            continue
-        if inferred_cid and doc.channel != inferred_cid:
-            continue
-        queue_docs.append((doc, extract_scripture_reference(doc)))
+    queue_docs = [
+        entry
+        for entry in _queued_longform_scan(str(QUEUE_DIR), _dir_fingerprint(QUEUE_DIR))
+        if not inferred_cid or entry[0].channel == inferred_cid
+    ]
 
     for exact_only in (True, False):
         for doc, ref in queue_docs:

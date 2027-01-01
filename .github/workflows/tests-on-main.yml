@@ -38,11 +38,9 @@ jobs:
   tests:
     name: Unit tests on main
     runs-on: ubuntu-latest
-    # The suite took up to 26 minutes in one process in November 2026 and
-    # about 4 split across the runner's processors. By the end of December
-    # 2026 the catalogue scans had outgrown the old 35-minute limit (runs
-    # 53099906931, 53112651159); the limit is now 60 minutes.
-    timeout-minutes: 60
+    # The suite takes about 4 minutes split across the runner's processors, and
+    # took up to 26 in one process. The limit covers the slow case.
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
