@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T03:54:41.931834+00:00",
+  "generated_at": "2027-01-01T09:47:52.676535+00:00",
   "as_of": "2027-01-01",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 23,
+  "total_longform_videos": 24,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 231,
+    "receipt_video_ids": 232,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 23,
+    "longform_below_view_threshold": 24,
     "longform_missing_view_count": 0,
-    "longform_too_young_or_undated": 6,
+    "longform_too_young_or_undated": 7,
     "minimum_views": 25,
     "minimum_age_days": 3
   },
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "healing_recovery",
-      "videos": 20,
+      "videos": 21,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -34,12 +34,12 @@
     }
   ],
   "shorts": {
-    "measured_shorts": 26,
-    "total_shorts": 27,
+    "measured_shorts": 25,
+    "total_shorts": 26,
     "sufficient_data": true,
     "avg_views": 1.8,
     "median_views": 1,
-    "total_views": 47,
+    "total_views": 46,
     "minimum_age_days": 2,
     "by_book": {
       "1 thessalonians": {
@@ -47,15 +47,10 @@
         "avg_views": 0.0,
         "ratio": 0.667
       },
-      "2 corinthians": {
-        "shorts": 1,
-        "avg_views": 1.0,
-        "ratio": 0.851
-      },
       "acts": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 1.191
+        "ratio": 1.179
       },
       "hebrews": {
         "shorts": 1,
@@ -65,58 +60,58 @@
       "job": {
         "shorts": 3,
         "avg_views": 1.0,
-        "ratio": 0.732
+        "ratio": 0.726
       },
       "john": {
         "shorts": 2,
         "avg_views": 1.0,
-        "ratio": 0.777
+        "ratio": 0.772
       },
       "luke": {
         "shorts": 3,
         "avg_views": 2.7,
-        "ratio": 1.285
+        "ratio": 1.27
       },
       "mark": {
         "shorts": 4,
         "avg_views": 1.5,
-        "ratio": 0.887
+        "ratio": 0.877
       },
       "matthew": {
         "shorts": 2,
         "avg_views": 2.5,
-        "ratio": 1.191
+        "ratio": 1.179
       },
       "philippians": {
         "shorts": 1,
         "avg_views": 7.0,
-        "ratio": 1.957
+        "ratio": 1.935
       },
       "proverbs": {
         "shorts": 2,
         "avg_views": 0.5,
-        "ratio": 0.638
+        "ratio": 0.636
       },
       "psalm": {
         "shorts": 3,
         "avg_views": 2.7,
-        "ratio": 1.285
+        "ratio": 1.27
       },
       "romans": {
         "shorts": 1,
         "avg_views": 1.0,
-        "ratio": 0.851
+        "ratio": 0.848
       }
     },
     "by_theme": {
       "healing_recovery": {
-        "shorts": 26,
+        "shorts": 25,
         "avg_views": 1.8,
         "ratio": 1.0
       }
     },
     "guidance": [
-      "Shorts: Psalm runs 1.3x this channel's average Short (2 views over 26 Shorts); its passages are written first."
+      "Shorts: Psalm runs 1.3x this channel's average Short (2 views over 25 Shorts); its passages are written first."
     ]
   },
   "guidance": [
