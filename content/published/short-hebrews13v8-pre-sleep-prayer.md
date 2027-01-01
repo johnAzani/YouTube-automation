@@ -32,6 +32,7 @@ thumbnail_poster: ["CROSSOVER NIGHT", "PRAYER", "HEBREWS 13:8", "REST IN HIS UNC
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "photo:pixabay_113585a005ca5cf9.jpg"
 thumbnail_backdrop_id: "url:8edaf7c38a6e26e622ca3dbf41c232b0d60509b0ca8ba3d884221b9c26d68bcd"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The year turns while you lie quietly awake. Another season ends tonight, carrying its joys, heartaches, and unseen heavy burdens into the past. Yet your weary heart can rest in the quiet promise of Hebrews chapter thirteen, verse eight: Jesus Christ the same yesterday, and to day, and for ever. Lord, as one year closes and a new year opens before us, we thank you that your love never changes. Hold every unknown tomorrow in your perfect, everlasting peace. Keep this home safe through the quiet dark, and grant us restful sleep as we place the coming days in your hands. Amen. The year turns while you lie quietly awake.

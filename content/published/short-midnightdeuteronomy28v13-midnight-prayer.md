@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["MIDNIGHT PRAYER", "CROSSOVER NIGHT", "DEUTERONOMY 28:13", "THE MIDNIGHT WATCH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_cacc75e2f0f9842a.mp4"
 thumbnail_backdrop_id: "url:17e9cd561f58fea30d196cde81bdb65b4d0a371bc4d39bb942be65bc6afd99ac"
+thumbnail_retry_after: "2027-01-08T01:17:17Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You cross into this new year carrying burdens. As the year turns at midnight, hear Deuteronomy 28:13: "And the LORD shall make thee the head, and not the tail; and thou shalt be above only, and thou shalt not be beneath; if that thou hearken unto the commandments of the LORD thy God, which I command thee this day, to observe and to do them:" Lord, thank you for bringing us safely past the old year. Lift us above our fears as this new year begins. Guide our steps to walk faithfully in your word tonight. Amen. You cross into this new year carrying burdens.

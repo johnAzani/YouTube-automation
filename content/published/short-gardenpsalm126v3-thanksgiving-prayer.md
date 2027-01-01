@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["CROSSING INTO", "THE NEW YEAR", "GREAT THINGS HE HATH DONE", "PSALM 126:3"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_fd0cea2470d65e6e.mp4"
 thumbnail_backdrop_id: "url:d9b23dd41deb8c7164a8a3222b4b68a9f29ff02c1f350efb3febe9bf5afa397c"
+thumbnail_retry_after: "2027-01-08T01:17:38Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You stand between two changing years tonight. Looking back across every trial and quiet mercy of the past months, we remember the promise of Scripture: The LORD hath done great things for us; whereof we are glad. Father, thank You for carrying us safely through every valley and hidden storm of this departing year. Where our own strength faltered, Your steady hand sustained our footing day after day. Now, as we cross this threshold into untrodden days, we commit our future entirely into Your faithful keeping. Anchor our souls in gratitude, guide our path with Your peace, and renew our hope for every morning ahead. Amen. You stand between two changing years tonight.

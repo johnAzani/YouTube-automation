@@ -32,9 +32,9 @@ thumbnail_poster: ["THIS MATTER", "BELONGS TO YOU", "BE OF GOOD COURAGE", "MIDNI
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_6b5e4abf0cc3b1d7.mp4"
 thumbnail_backdrop_id: "url:b19d38c31afc7b9e9cb6d87115840dae229000beb03e74aefee8ea87784ea5df"
-thumbnail_retry_after: "2026-12-15T23:24:43Z"
+thumbnail_retry_after: "2027-01-08T01:17:18Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 The task before you will not wait. You lie awake counting what feels impossible, wondering if you have the strength to take the first step. Hear the word of Scripture in Ezra chapter ten, verse four: Arise; for this matter belongeth unto thee: we also will be with thee: be of good courage, and do it. Lord, in this quiet midnight hour, grant us courage to stand. Where fear bids us hesitate, steady our hearts to take action and trust Your hand. Strengthen the weary for the duty set before them tonight. Amen. The task before you will not wait.

@@ -32,9 +32,9 @@ thumbnail_poster: ["THE MIDNIGHT HOUR", "STANDING IN THE", "WATCH", "PRAYING THR
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_a0b059177c3ef9e6.jpg"
 thumbnail_backdrop_id: "url:a31d4d77152b58b0a0b59d8e7744c6840f9899263647c81e2259bf061cd0f39c"
-thumbnail_retry_after: "2026-12-17T14:37:54Z"
+thumbnail_retry_after: "2027-01-08T01:17:17Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 That restless waiting inside your chest is known. It feels like a door that will not open. Listen to the word of the Lord tonight. An end is come, the end is come: it watcheth for thee; behold, it is come. Lord, when the conclusion of a season feels heavy, grant me the courage to see your hand. Quiet my spirit to accept what is finished so I may walk into your new path. Let your peace rest upon this restlessness, for you are the author of every beginning. Amen. That restless waiting inside your chest is known.

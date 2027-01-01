@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["CROSSOVER NIGHT", "A PRAYER FOR", "THE NEW YEAR", "DEUTERONOMY 7:9"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "photo:pixabay_113585a005ca5cf9.jpg"
 thumbnail_backdrop_id: "url:8edaf7c38a6e26e622ca3dbf41c232b0d60509b0ca8ba3d884221b9c26d68bcd"
+thumbnail_retry_after: "2027-01-08T01:17:24Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You carry the old year into the new. Looking back, you see quiet mercies and answered prayers that sustained your household through every season. Scripture promises: Know therefore that the LORD thy God, he is God, the faithful God, which keepeth covenant and mercy with them that love him and keep his commandments to a thousand generations; Lord, we thank you for every trial overcome and every quiet blessing of the year behind us. We place the year ahead into your hands, trusting your promise over our children and our home. Keep our family faithful in love, anchored in your unfailing grace. Amen. You carry the old year into the new.
