@@ -32,6 +32,7 @@ thumbnail_poster: ["BEDTIME PRAYER", "FOR ANXIOUS NIGHTS", "1 THESSALONIANS 5:10
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "photo:pixabay_d553376ac7ac21b7.jpg"
 thumbnail_backdrop_id: "url:2a01c6faa44869de5019e43f80e74faf99d9bea106031a76cdf61e658b2899b1"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your mind refuses to rest tonight. You wonder if sleep will even come while the dark grows quiet around you. Hear the promise recorded in First Thessalonians chapter five, verse ten: Who died for us, that, whether we wake or sleep, we should live together with him. Lord Jesus, you gave your life so that we might never be alone in the night. Whether our eyes stay open or finally close in quiet rest, we are held safely in your grace. Take this heavy burden from our hearts and grant us your perfect peace. Keep our souls near you until the morning light breaks. Amen. Rest peacefully tonight, even when your mind refuses to rest tonight.

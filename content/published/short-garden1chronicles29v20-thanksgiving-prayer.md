@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A HEART", "OF", "SACRED", "THANKS"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_7ccad61fefa77eac.mp4"
 thumbnail_backdrop_id: "url:bd4f04a824030342d91b19cf9e87b7e61c2ee14d92f49e22579552efeacf254e"
+thumbnail_retry_after: "2027-01-08T17:38:23Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 That sharp anxiety still pulls at you. You feel the tightness in your chest. 1 Chronicles 29:20 gives us this wisdom. And David said to all the congregation, Now bless the LORD your God. And all the congregation blessed the LORD God of their fathers, and bowed down their heads, and worshipped the LORD, and the king. Lord, help me bow my own heavy heart before Your throne. I offer You this weight, trusting Your grace to sustain me through the day. Amen. That sharp anxiety still pulls at you.

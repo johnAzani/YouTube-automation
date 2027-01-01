@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["1 THESSALONIANS 5:2", "PRAYER", "1 THESSALONIANS 5:2", "AS A THIEF IN THE NIGHT", "A SHORT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_91306b0af1ee19d9.mp4"
 thumbnail_backdrop_id: "url:eef1f44461cc5f1ac8fa1c2eceea566041f4f4524113cd5ad934c39eeac7e191"
+thumbnail_retry_after: "2027-01-08T17:37:39Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 His day comes as a thief by night The Midnight Watch reads: For yourselves know perfectly that the day of the Lord so cometh as a thief in the night. Lord, You told us plainly, so the night does not need to frighten us. We know perfectly that Your day comes as a thief in the night. Keep us awake and sober, not swallowed by sleep or sudden alarm tonight. Let readiness be our rest, because we belong to the coming day. Amen. Tonight I stay awake in trust, watching for Your day.

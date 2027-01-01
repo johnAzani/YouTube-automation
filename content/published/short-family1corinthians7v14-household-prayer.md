@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["YOUR QUIET FAITH", "COVERS YOUR HOME", "PRAYER FOR YOUR LOVED ONES", "1 CORINTHIANS 7:14"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_1445b2815e7d9412.mp4"
 thumbnail_backdrop_id: "url:8638df26564425c3a124d808d74af56fee57d18fec3d2cbaacc8e9ef5115faef"
+thumbnail_retry_after: "2027-01-08T17:38:03Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your quiet faith covers your whole house today. When you pray alone for a spouse or child whose heart feels far off, God hears every word. Scripture reminds us in 1 Corinthians 7:14: For the unbelieving husband is sanctified by the wife, and the unbelieving wife is sanctified by the husband: else were your children unclean; but now are they holy. Lord, bring grace into our living room, sanctify our marriage, and keep our children holy in Your truth. Hold our family steady in Your peace when doubts grow heavy. Protect our home with Your presence. Amen, your quiet faith covers your whole house today.

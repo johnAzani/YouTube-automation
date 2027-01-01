@@ -84,7 +84,7 @@ narration_voice: "Charon"
 duration_seconds: 450.64
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2027-01-01T14:51:15Z"
+thumbnail_retry_after: "2027-01-08T17:38:22Z"
 thumbnail_retry_reason: "permission"
 title_before: "Gladness in the Assembly: 2 Chronicles 29:30 | The Praise Garden"
 retitled_at: "2027-01-01"
