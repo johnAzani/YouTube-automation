@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["GENESIS 46:2 PRAYER", "GENESIS 46:2", "JACOB HEARS GOD", "BEFORE A BIG CHANGE"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_9fcf21dbfe3fd632.mp4"
 thumbnail_backdrop_id: "url:d04275a57dc9bf675b6b074d559d7020bedf2f2b5a0f39125a51f924329eec44"
+thumbnail_retry_after: "2027-01-08T03:47:16Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 My name in the dark. And God spake unto Israel in the visions of the night, and said, Jacob, Jacob. And he said, Here am I. Jacob was preparing for a journey to Egypt. In the night he heard his own name twice. God of Jacob, I am awake with a change I cannot picture clearly yet. I have packed and unpacked tomorrow in my thoughts, imagining every turn in the road. Here I am, with the questions I was too busy to feel in daylight. Let the sound of my own worries grow quieter as I remember who travels with me. Amen.

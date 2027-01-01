@@ -32,9 +32,9 @@ thumbnail_poster: ["FEAR NOT", "GOD IS WITH YOU", "GENESIS 26:24", "THE MIDNIGHT
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_fe7717f2486c027a.mp4"
 thumbnail_backdrop_id: "url:2a2f7c9b3f3ece1118530ca318ab1c33248977365b8de27b3f986229f1761ef5"
-thumbnail_retry_after: "2026-12-16T08:48:28Z"
+thumbnail_retry_after: "2027-01-08T03:47:14Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Fear of starting over keeps you awake tonight. You dug the wells, yet conflict followed every step. Hear what God spoke in the quiet hours: And the LORD appeared unto him the same night, and said, I am the God of Abraham thy father: fear not, for I am with thee, and will bless thee, and multiply thy seed for my servant Abraham’s sake. Lord, in this late hour when past struggles crowd our thoughts, meet us as You met Isaac. Quiet every dread of tomorrow. Stand with us, bless the work of our hands, and give us peace. Amen. Fear of starting over keeps you awake tonight.
