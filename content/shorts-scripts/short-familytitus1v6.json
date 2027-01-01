@@ -1,0 +1,277 @@
+{
+  "key": "short-familytitus1v6",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "LEADING YOUR HOME",
+    "IN QUIET INTEGRITY"
+  ],
+  "poster": [
+    "A PRAYER FOR",
+    "THE FATHER",
+    "AND THE HOME",
+    "AS IT GROWS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamp lit wooden table with open bible",
+    "soft sunlight through window onto kitchen table",
+    "olive branches in glass vase on table",
+    "peaceful countryside home exterior at dusk",
+    "empty wooden chair in sunlit room",
+    "soft focus interior of home library"
+  ],
+  "scenes": [
+    {
+      "a": "The confusion in your home",
+      "img": "short-familytitus1v6-scene-01.jpg",
+      "kicker": "THE CONFUSION",
+      "sub": "THE CONFUSION IN YOUR HOME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "lingers as a heavy shadow",
+      "img": "short-familytitus1v6-scene-02.jpg",
+      "kicker": "HEAVY SHADOW",
+      "sub": "LINGERS AS A HEAVY SHADOW",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Titus 1:6",
+      "img": "short-familytitus1v6-scene-03.jpg",
+      "kicker": "SCRIPTURE",
+      "sub": "TITUS 1:6",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "If any be blameless",
+      "img": "short-familytitus1v6-scene-04.jpg",
+      "kicker": "THE WORD",
+      "sub": "THE STANDARD OF FAITH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord please strengthen the heart",
+      "img": "short-familytitus1v6-scene-05.jpg",
+      "kicker": "A PRAYER",
+      "sub": "STRENGTHENING THE HEART",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The confusion in your home",
+      "img": "short-familytitus1v6-scene-06.jpg",
+      "kicker": "STILL HERE",
+      "sub": "STILL HERE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The confusion in your home lingers."
+    ],
+    [
+      3,
+      8,
+      "It feels like a heavy, dark shadow."
+    ],
+    [
+      8,
+      14,
+      "Listen to the wisdom of Titus 1:6."
+    ],
+    [
+      14,
+      25,
+      "If any be blameless, the husband of one wife, having faithful children not accused of riot or unruly."
+    ],
+    [
+      25,
+      34,
+      "Lord, please strengthen the heart of this father as he seeks to lead with quiet, steady integrity."
+    ],
+    [
+      34,
+      42,
+      "Give him the grace to cultivate a home built on your truth and your enduring love."
+    ],
+    [
+      42,
+      50,
+      "May his children walk in the light, and may your peace silence the confusion in your home."
+    ],
+    [
+      50,
+      54,
+      "Amen, the confusion in your home."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CONFUSION",
+        "IN YOUR HOME",
+        "LINGERS"
+      ],
+      [
+        "CONFUSION"
+      ],
+      "TITUS 1:6"
+    ],
+    [
+      3,
+      8,
+      [
+        "A HEAVY",
+        "DARK SHADOW",
+        "STAYS"
+      ],
+      [
+        "SHADOW"
+      ],
+      "TITUS 1:6"
+    ],
+    [
+      8,
+      14,
+      [
+        "HEAR THE",
+        "WISDOM OF",
+        "TITUS 1:6"
+      ],
+      [
+        "WISDOM"
+      ],
+      "TITUS 1:6"
+    ],
+    [
+      14,
+      25,
+      [
+        "IF ANY BE",
+        "BLAMELESS",
+        "FAITHFUL CHILDREN"
+      ],
+      [
+        "BLAMELESS"
+      ],
+      "TITUS 1:6"
+    ],
+    [
+      25,
+      34,
+      [
+        "STRENGTHEN",
+        "THE HEART",
+        "OF THE FATHER"
+      ],
+      [
+        "STRENGTHEN"
+      ],
+      "TITUS 1:6"
+    ],
+    [
+      34,
+      42,
+      [
+        "CULTIVATE A HOME",
+        "BUILT ON",
+        "YOUR TRUTH"
+      ],
+      [
+        "TRUTH"
+      ],
+      "TITUS 1:6"
+    ],
+    [
+      42,
+      50,
+      [
+        "MAY CHILDREN",
+        "WALK IN",
+        "THE LIGHT"
+      ],
+      [
+        "LIGHT"
+      ],
+      "TITUS 1:6"
+    ],
+    [
+      50,
+      54,
+      [
+        "AMEN",
+        "THE CONFUSION",
+        "STILL LINGERS"
+      ],
+      [
+        "AMEN"
+      ],
+      "TITUS 1:6"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The confusion in your home",
+      "kind": "phrase",
+      "words": [
+        "CONFUSION",
+        "HOME"
+      ],
+      "hi": 0,
+      "slot": "A"
+    },
+    {
+      "a": "Titus 1:6",
+      "kind": "phrase",
+      "words": [
+        "TITUS",
+        "1:6"
+      ],
+      "hi": 0,
+      "slot": "B"
+    },
+    {
+      "a": "Lord please strengthen the heart",
+      "kind": "phrase",
+      "words": [
+        "STRENGTHEN",
+        "HEART"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Titus 1:6",
+  "scripture_translation": "kjv"
+}
