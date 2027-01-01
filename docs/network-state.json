@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:41:40Z",
+  "generated_at": "2027-01-01T21:28:29Z",
   "monitor_generated_at": "2027-01-01T18:40:00.237369+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,10 +8,10 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2370,
+    "published_total": 2371,
     "published_longform": 920,
-    "published_shorts": 1450,
-    "public_total": 2368,
+    "published_shorts": 1451,
+    "public_total": 2369,
     "queued_longform": 124,
     "queued_shorts": 92,
     "automations_ok": 12,
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 239,
+        "published_total": 240,
         "published_longform": 93,
-        "published_shorts": 146,
-        "thumbnail_pending": 238,
-        "public_total": 239,
+        "published_shorts": 147,
+        "thumbnail_pending": 239,
+        "public_total": 240,
         "queued_longform": 9,
         "queued_other": 1,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHT1THESSALONIANS5V2",
-        "title": "Pray This 1 Thessalonians 5:2 Midnight Prayer | His Day Comes As A Thief By Night #Shorts",
+        "id": "SHORT-MIDNIGHTACTS20V7",
+        "title": "Pray This Acts 20:7 Midnight Prayer | Midnight Hour #Shorts",
         "format": "short",
-        "youtube_video_id": "mc2d-pcDLeY",
-        "watch_url": "https://www.youtube.com/shorts/mc2d-pcDLeY",
+        "youtube_video_id": "Vtz9lBFs8Jw",
+        "watch_url": "https://www.youtube.com/shorts/Vtz9lBFs8Jw",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T14:21:47Z"
+        "published_at": "2027-01-01T21:26:59Z"
       },
       "next_queued_longform": {
         "id": "2066",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightacts20v7",
-        "scripture": "Acts 20:7",
+        "short": "short-midnightacts5v19",
+        "scripture": "Acts 5:19",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -632,7 +632,7 @@
         "public_total": 218,
         "queued_longform": 15,
         "queued_other": 1,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-GUIDEDJOB12V13",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTACTS20V7",
+      "slug": "short-midnightacts20v7-midnight-prayer",
+      "file": "short-midnightacts20v7-midnight-prayer.md",
+      "title": "Pray This Acts 20:7 Midnight Prayer | Midnight Hour #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T21:26:59Z",
+      "youtube_video_id": "Vtz9lBFs8Jw",
+      "watch_url": "https://www.youtube.com/shorts/Vtz9lBFs8Jw",
+      "youtu_be_url": "https://youtu.be/Vtz9lBFs8Jw",
+      "shorts_url": "https://www.youtube.com/shorts/Vtz9lBFs8Jw",
+      "studio_url": "https://studio.youtube.com/video/Vtz9lBFs8Jw/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Vtz9lBFs8Jw/hqdefault.jpg",
+      "thumb_text": "LAMP LIGHT \u00b7 FIRST DAY",
+      "thumbnail_pending": true,
+      "duration_label": "42s",
+      "words": 619
+    },
     {
       "id": "SHORT-SHIELDDEUTERONOMY20V4",
       "slug": "short-shielddeuteronomy20v4-protection-prayer",
@@ -59487,6 +59511,17 @@
         "target_window_utc": "18:44"
       },
       {
+        "short": "short-guidedproverbs7v4",
+        "file": "0000-short-guidedproverbs7v4.yml",
+        "companion_longform_id": "",
+        "scripture": "Proverbs 7:4",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
         "short": "short-guidedpsalm111v10",
         "file": "0000-short-guidedpsalm111v10.yml",
         "companion_longform_id": "",
@@ -59650,17 +59685,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightacts20v7",
-        "file": "0000-short-midnightacts20v7.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 20:7",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightacts5v19",
