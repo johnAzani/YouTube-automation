@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:29:36Z",
+  "generated_at": "2027-01-01T21:30:07Z",
   "monitor_generated_at": "2027-01-01T18:40:00.237369+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2373,
+    "published_total": 2374,
     "published_longform": 920,
-    "published_shorts": 1453,
-    "public_total": 2371,
+    "published_shorts": 1454,
+    "public_total": 2372,
     "queued_longform": 124,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 230,
+        "published_total": 231,
         "published_longform": 94,
-        "published_shorts": 136,
-        "thumbnail_pending": 230,
-        "public_total": 230,
+        "published_shorts": 137,
+        "thumbnail_pending": 231,
+        "public_total": 231,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "2082",
-        "title": "A Sister Calls Quietly: John 11:28 | The Family Altar",
-        "format": "longform",
-        "youtube_video_id": "zrO8L4sOt2Q",
-        "watch_url": "https://youtu.be/zrO8L4sOt2Q",
+        "id": "SHORT-FAMILY1PETER3V7",
+        "title": "Pray This 1 Peter 3:7 Family Prayer Over Your Home | When Tension Separates Your Home #Shorts",
+        "format": "short",
+        "youtube_video_id": "AR7GT_mRvuY",
+        "watch_url": "https://www.youtube.com/shorts/AR7GT_mRvuY",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T14:47:12Z"
+        "published_at": "2027-01-01T21:27:59Z"
       },
       "next_queued_longform": {
         "id": "2078",
@@ -330,8 +330,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family1peter3v7",
-        "scripture": "1 Peter 3:7",
+        "short": "short-family1timothy3v4",
+        "scripture": "1 Timothy 3:4",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -704,6 +704,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 602
+    },
+    {
+      "id": "SHORT-FAMILY1PETER3V7",
+      "slug": "short-family1peter3v7-household-prayer",
+      "file": "short-family1peter3v7-household-prayer.md",
+      "title": "Pray This 1 Peter 3:7 Family Prayer Over Your Home | When Tension Separates Your Home #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T21:27:59Z",
+      "youtube_video_id": "AR7GT_mRvuY",
+      "watch_url": "https://www.youtube.com/shorts/AR7GT_mRvuY",
+      "youtu_be_url": "https://youtu.be/AR7GT_mRvuY",
+      "shorts_url": "https://www.youtube.com/shorts/AR7GT_mRvuY",
+      "studio_url": "https://studio.youtube.com/video/AR7GT_mRvuY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/AR7GT_mRvuY/hqdefault.jpg",
+      "thumb_text": "A PRAYER FOR \u00b7 MARRIAGE & PEACE",
+      "thumbnail_pending": true,
+      "duration_label": "48s",
+      "words": 634
     },
     {
       "id": "SHORT-MORNINGEXODUS16V8",
@@ -59250,17 +59274,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-family1peter3v7",
-        "file": "0000-short-family1peter3v7.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Peter 3:7",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-family1timothy3v4",
         "file": "0000-short-family1timothy3v4.yml",
