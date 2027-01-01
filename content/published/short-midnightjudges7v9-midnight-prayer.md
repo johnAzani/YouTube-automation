@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["JUDGES 7:9 PRAYER", "JUDGES 7:9", "DREADING TOMORROW\u2019S TASK?", "A SHORT PRAYER"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_c62b6a46c7391d7f.mp4"
 thumbnail_backdrop_id: "url:1c8ead5ac0d8f54032d3bcc247bcdaaf9d7c81be804d82dc2cd5a03ada77b249"
+thumbnail_retry_after: "2027-01-08T10:55:13Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Dreading tomorrow’s task? The Midnight Watch reads: And it came to pass the same night, that the LORD said unto him, Arise, get thee down unto the host; for I have delivered it into thine hand. God of Gideon, You knew the size of the camp below him that night. You know the conversation I have rehearsed a dozen times since the lights went out. Keep me from mistaking my own predictions for words You have spoken. Give me courage to tell the truth tomorrow and kindness to hear the other person. For now, let the rehearsal end and my tired body rest. Amen.
