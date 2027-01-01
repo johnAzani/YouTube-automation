@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:38:15Z",
+  "generated_at": "2027-01-01T14:39:58Z",
   "monitor_generated_at": "2027-01-01T11:06:46.571158+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2364,
+    "published_total": 2365,
     "published_longform": 918,
-    "published_shorts": 1446,
-    "public_total": 2362,
+    "published_shorts": 1447,
+    "public_total": 2363,
     "queued_longform": 125,
-    "queued_shorts": 52,
+    "queued_shorts": 51,
     "automations_ok": 11,
     "automations_total": 15,
     "network_healthy": true
@@ -625,23 +625,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 217,
+        "published_total": 218,
         "published_longform": 83,
-        "published_shorts": 134,
+        "published_shorts": 135,
         "thumbnail_pending": 0,
-        "public_total": 217,
+        "public_total": 218,
         "queued_longform": 15,
         "queued_other": 1,
-        "queued_shorts": 3
+        "queued_shorts": 2
       },
       "latest_video": {
-        "id": "0884",
-        "title": "Prayer for Peace and Edification: Romans 14:19 | The Guided Path",
-        "format": "longform",
-        "youtube_video_id": "yBvGjmpwiwk",
-        "watch_url": "https://youtu.be/yBvGjmpwiwk",
+        "id": "SHORT-GUIDEDJOB12V13",
+        "title": "Pray This Job 12:13 Prayer for God's Guidance | We Do Not Ask For Only One Of #Shorts",
+        "format": "short",
+        "youtube_video_id": "wEcGSM-lvGs",
+        "watch_url": "https://www.youtube.com/shorts/wEcGSM-lvGs",
         "published_on": "2027-01-01",
-        "published_at": "2027-01-01T08:47:27Z"
+        "published_at": "2027-01-01T14:38:32Z"
       },
       "next_queued_longform": {
         "id": "0881",
@@ -650,8 +650,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedjob12v13",
-        "scripture": "Job 12:13",
+        "short": "short-guidedproverbs3v19",
+        "scripture": "Proverbs 3:19",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDJOB12V13",
+      "slug": "short-guidedjob12v13-guidance-prayer",
+      "file": "short-guidedjob12v13-guidance-prayer.md",
+      "title": "Pray This Job 12:13 Prayer for God's Guidance | We Do Not Ask For Only One Of #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T14:38:32Z",
+      "youtube_video_id": "wEcGSM-lvGs",
+      "watch_url": "https://www.youtube.com/shorts/wEcGSM-lvGs",
+      "youtu_be_url": "https://youtu.be/wEcGSM-lvGs",
+      "shorts_url": "https://www.youtube.com/shorts/wEcGSM-lvGs",
+      "studio_url": "https://studio.youtube.com/video/wEcGSM-lvGs/edit",
+      "thumb_url": "https://i.ytimg.com/vi/wEcGSM-lvGs/hqdefault.jpg",
+      "thumb_text": "JOB 12:13 PRAYER \u00b7 JOB 12:13",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 592
+    },
     {
       "id": "SHORT-HEALINGMATTHEW10V8",
       "slug": "short-healingmatthew10v8-restoration-prayer",
@@ -59233,17 +59257,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedjob12v13",
-        "file": "0000-short-guidedjob12v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 12:13",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs3v19",
