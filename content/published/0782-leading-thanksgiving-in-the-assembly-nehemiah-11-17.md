@@ -2,7 +2,7 @@
 id: 0782
 title: 'Leading Thanksgiving in the Assembly: Nehemiah 11:17'
 slug: leading-thanksgiving-in-the-assembly-nehemiah-11-17
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T08:31:57Z"
+youtube_video_id: "LVqIbIC0FBI"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:0e37ddc8a3da3a26f3cbabcf48f12849323d0f3e75da0bd1291055df2ccca1b0", "sha256:120096dd341c7f6fc2316b67d39a60c3bb5a0f4af2063bbd9a47d5693eade312", "sha256:3be6c6650ba792d6cdbcb494d672a4caee4a541f85b6edb93e3133559005e0d7", "sha256:8121ca650376246bc75ec72792036d58ffab528a5df0e5b4dd32143acf79f47c", "sha256:99d14c25964fcab7d028e7e49106ebae53a1bdd5ee38155d4ea5fe8c8d8cf423", "sha256:e913df91b77761496fbd9dfe1f02dcd59e48088919e00e71c4623ada6191eb38", "url:408d5bf498ce97e3528800b70db465a2a58c7b922b6255d33f32281d0d1b3d2d", "url:7742994b346cd2231fa8496bcbd0e5c11e3b41727b1b5ede5785f0728eaf8483", "url:889c139f6b983e532c4644a92b9f9d1d68e85ddf8327ac22b8ee0e9fa896dacd", "url:970448acd9d67fef29c065be2853b4c0c4b0ec24923072e1419430f8f93af1e5", "url:a0dc8b4da18d6de0214cba3bd4b854f62f18cbe3f9b0a709ce7225f4a3a0e29c", "url:b025cc518b657a69ccf0104012e11b35030aea3e38d3d93c16901800f39ee4f1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 446.48
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving

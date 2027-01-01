@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:22:29Z",
+  "generated_at": "2027-01-01T08:33:24Z",
   "monitor_generated_at": "2027-01-01T07:18:24.874976+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2354,
-    "published_longform": 914,
+    "published_total": 2355,
+    "published_longform": 915,
     "published_shorts": 1440,
-    "public_total": 2352,
-    "queued_longform": 129,
+    "public_total": 2353,
+    "queued_longform": 128,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -522,28 +522,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 217,
-        "published_longform": 82,
+        "published_total": 218,
+        "published_longform": 83,
         "published_shorts": 135,
-        "thumbnail_pending": 217,
-        "public_total": 217,
-        "queued_longform": 13,
+        "thumbnail_pending": 218,
+        "public_total": 218,
+        "queued_longform": 12,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-GARDENPSALM126V3",
-        "title": "Pray This Psalm 126:3 Prayer of Thanksgiving | Standing At The Threshold #Shorts",
-        "format": "short",
-        "youtube_video_id": "Y79dCx6rtHE",
-        "watch_url": "https://www.youtube.com/shorts/Y79dCx6rtHE",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T00:11:46Z"
-      },
-      "next_queued_longform": {
         "id": "0782",
         "title": "Leading Thanksgiving in the Assembly: Nehemiah 11:17",
-        "words": 1159,
+        "format": "longform",
+        "youtube_video_id": "LVqIbIC0FBI",
+        "watch_url": "https://youtu.be/LVqIbIC0FBI",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T08:31:57Z"
+      },
+      "next_queued_longform": {
+        "id": "0783",
+        "title": "Songs Across the Years: Nehemiah 12:46 | The Praise Garden",
+        "words": 1216,
         "status": "approved"
       },
       "next_queued_short": null,
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0782",
+      "slug": "leading-thanksgiving-in-the-assembly-nehemiah-11-17",
+      "file": "0782-leading-thanksgiving-in-the-assembly-nehemiah-11-17.md",
+      "title": "Leading Thanksgiving in the Assembly: Nehemiah 11:17",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T08:31:57Z",
+      "youtube_video_id": "LVqIbIC0FBI",
+      "watch_url": "https://youtu.be/LVqIbIC0FBI",
+      "youtu_be_url": "https://youtu.be/LVqIbIC0FBI",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/LVqIbIC0FBI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/LVqIbIC0FBI/hqdefault.jpg",
+      "thumb_text": "BEGIN THE THANKS",
+      "thumbnail_pending": true,
+      "duration_label": "7m 26s",
+      "words": 1159
+    },
     {
       "id": "2116",
       "slug": "the-silent-work-of-generosity-acts-9-36",
@@ -57259,19 +57283,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1574
-      },
-      {
-        "id": "0782",
-        "slug": "leading-thanksgiving-in-the-assembly-nehemiah-11-17",
-        "file": "0782-leading-thanksgiving-in-the-assembly-nehemiah-11-17.md",
-        "title": "Leading Thanksgiving in the Assembly: Nehemiah 11:17",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1159
       },
       {
         "id": "0783",
