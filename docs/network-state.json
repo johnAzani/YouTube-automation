@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:45:43Z",
+  "generated_at": "2027-01-01T07:49:56Z",
   "monitor_generated_at": "2027-01-01T07:18:24.874976+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2350,
-    "published_longform": 910,
+    "published_total": 2351,
+    "published_longform": 911,
     "published_shorts": 1440,
-    "public_total": 2348,
-    "queued_longform": 133,
+    "public_total": 2349,
+    "queued_longform": 132,
     "queued_shorts": 0,
     "automations_ok": 11,
     "automations_total": 15,
@@ -285,23 +285,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 227,
-        "published_longform": 92,
+        "published_total": 228,
+        "published_longform": 93,
         "published_shorts": 135,
-        "thumbnail_pending": 227,
-        "public_total": 227,
-        "queued_longform": 12,
+        "thumbnail_pending": 228,
+        "public_total": 228,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-FAMILYDEUTERONOMY7V9",
-        "title": "Pray This Deuteronomy 7:9 Family Prayer Over Your Home | Quiet Mercies In Every Season #Shorts",
-        "format": "short",
-        "youtube_video_id": "iurtynsaDyA",
-        "watch_url": "https://www.youtube.com/shorts/iurtynsaDyA",
-        "published_on": "2026-12-31",
-        "published_at": "2026-12-31T23:56:26Z"
+        "id": "2081",
+        "title": "When Your Child Is Lost: Luke 2:48 | The Family Altar",
+        "format": "longform",
+        "youtube_video_id": "JEEnxsOoev8",
+        "watch_url": "https://youtu.be/JEEnxsOoev8",
+        "published_on": "2027-01-01",
+        "published_at": "2027-01-01T07:48:30Z"
       },
       "next_queued_longform": {
         "id": "2078",
@@ -631,6 +631,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2081",
+      "slug": "when-your-child-is-lost-luke-2-48",
+      "file": "2081-when-your-child-is-lost-luke-2-48.md",
+      "title": "When Your Child Is Lost: Luke 2:48 | The Family Altar",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-01",
+      "published_at": "2027-01-01T07:48:30Z",
+      "youtube_video_id": "JEEnxsOoev8",
+      "watch_url": "https://youtu.be/JEEnxsOoev8",
+      "youtu_be_url": "https://youtu.be/JEEnxsOoev8",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/JEEnxsOoev8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/JEEnxsOoev8/hqdefault.jpg",
+      "thumb_text": "WHEN YOU SEARCH",
+      "thumbnail_pending": true,
+      "duration_label": "11m 02s",
+      "words": 1674
+    },
     {
       "id": "2207",
       "slug": "beyond-my-own-task-list-philippians-2-4",
@@ -57930,19 +57954,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 843
-      },
-      {
-        "id": "2081",
-        "slug": "when-your-child-is-lost-luke-2-48",
-        "file": "2081-when-your-child-is-lost-luke-2-48.md",
-        "title": "When Your Child Is Lost: Luke 2:48 | The Family Altar",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1674
       },
       {
         "id": "2082",

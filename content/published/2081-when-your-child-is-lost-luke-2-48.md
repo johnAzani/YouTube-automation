@@ -2,7 +2,7 @@
 id: '2081'
 title: 'When Your Child Is Lost: Luke 2:48 | The Family Altar'
 slug: when-your-child-is-lost-luke-2-48
-status: approved
+status: published
 channel: prayer5
 privacy: public
 format: longform
@@ -74,6 +74,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-01"
+published_at: "2027-01-01T07:48:30Z"
+youtube_video_id: "JEEnxsOoev8"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:ad3f65d6161d17c490bf64d4c22114f6cd3d45718074cbd6e9a27c494bf2ecc8", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:deb9fc5b541a7c11690c0212123da82a4a1bb988fcb5491c20120a1e0d1cc1df", "sha256:ebc38eb47d7eebf24c66f5ad38221f7c559ffd11597a7802b78a8d0c27504c23", "sha256:fa17634d979cb94ac6eafacb265c2469fa7669e6107fcd2b34b703160cf6ba46", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:3ee24d0805a1afe9cbba334b70ba06a2de19b76a8bb717401a19fc98350487fa", "url:96560ada6fa591bb9153b0b4e9a0135d10c5bb5aabc2e1b037d2cf74cb5415aa", "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7", "url:c82f2d9894375cc40631588d2486448a9f43cb7eb7a1652dc89e48304d54474b", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 661.57
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Heavy Weight of an Empty Room
