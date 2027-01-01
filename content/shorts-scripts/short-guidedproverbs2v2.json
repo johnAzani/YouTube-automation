@@ -1,0 +1,333 @@
+{
+  "key": "short-guidedproverbs2v2",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "INCLINE YOUR EAR",
+    "TO GOD'S WISDOM TODAY"
+  ],
+  "poster": [
+    "SEEKING DIRECTION",
+    "WHEN DECISIONS PRESS",
+    "WISDOM FROM PROVERBS",
+    "THE GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "misty mountain pass at dawn peaceful trail",
+    "quiet river flowing through pine forest early morning",
+    "foggy alpine valley calm sunlight",
+    "still lake surrounded by mountains morning light",
+    "sunlight breaking through forest canopy peaceful path",
+    "calm mountain landscape dusk soft blue light"
+  ],
+  "scenes": [
+    {
+      "a": "Your next step needs more than human advice.",
+      "img": "short-guidedproverbs2v2-scene-01.jpg",
+      "kicker": "DECISION AHEAD",
+      "sub": "SEEK GOD BEFORE YOU ACT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "So that thou incline thine ear unto wisdom, and apply thine heart to understanding;",
+      "img": "short-guidedproverbs2v2-scene-02.jpg",
+      "kicker": "PROVERBS 2:2",
+      "sub": "INCLINE YOUR EAR TO WISDOM",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, turn our ears away from loud opinions and quiet our restless thoughts today.",
+      "img": "short-guidedproverbs2v2-scene-03.jpg",
+      "kicker": "QUIET THE NOISE",
+      "sub": "LISTEN FOR HIS STILL VOICE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Give us willing hearts to yield to Your truth before we make another move.",
+      "img": "short-guidedproverbs2v2-scene-04.jpg",
+      "kicker": "YIELD TO TRUTH",
+      "sub": "SURRENDER YOUR OWN PLANS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach us to listen closely and choose what brings real honor to You in every decision.",
+      "img": "short-guidedproverbs2v2-scene-05.jpg",
+      "kicker": "HONOR GOD FIRST",
+      "sub": "CHOOSE UNDERSTANDING TODAY",
+      "cam": "pan_left",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Steady our minds, grant us true spiritual discernment, and show us the clear path ahead.",
+      "img": "short-guidedproverbs2v2-scene-06.jpg",
+      "kicker": "DIVINE GUIDANCE",
+      "sub": "HE WILL STEER YOUR FEET",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your next step needs more than human advice."
+    ],
+    [
+      3,
+      6,
+      "In Proverbs chapter two, verse two, God's Word calls us:"
+    ],
+    [
+      6,
+      12,
+      "So that thou incline thine ear unto wisdom, and apply thine heart to understanding;"
+    ],
+    [
+      12,
+      17,
+      "Lord, turn our ears away from loud opinions and quiet our restless thoughts today."
+    ],
+    [
+      17,
+      22,
+      "Give us willing hearts to yield to Your truth before we make another move."
+    ],
+    [
+      22,
+      27,
+      "Teach us to listen closely and choose what brings real honor to You in every decision."
+    ],
+    [
+      27,
+      32,
+      "Steady our minds, grant us true spiritual discernment, and show us the clear path ahead."
+    ],
+    [
+      32,
+      36,
+      "Amen. Your next step needs more than human advice."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR NEXT STEP",
+        "NEEDS MORE THAN",
+        "HUMAN ADVICE."
+      ],
+      [
+        "MORE",
+        "HUMAN"
+      ],
+      "PROVERBS 2 : 2"
+    ],
+    [
+      3,
+      6,
+      [
+        "IN PROVERBS 2:2",
+        "GOD'S WORD CALLS US"
+      ],
+      [
+        "GOD'S",
+        "WORD"
+      ],
+      "PROVERBS 2 : 2"
+    ],
+    [
+      6,
+      12,
+      [
+        "INCLINE THINE EAR",
+        "UNTO WISDOM",
+        "APPLY THINE HEART"
+      ],
+      [
+        "WISDOM",
+        "UNDERSTANDING"
+      ],
+      "PROVERBS 2 : 2"
+    ],
+    [
+      12,
+      17,
+      [
+        "TURN OUR EARS",
+        "FROM LOUD OPINIONS",
+        "QUIET OUR THOUGHTS"
+      ],
+      [
+        "QUIET",
+        "THOUGHTS"
+      ],
+      "PROVERBS 2 : 2"
+    ],
+    [
+      17,
+      22,
+      [
+        "GIVE US WILLING HEARTS",
+        "TO YIELD TO YOUR TRUTH"
+      ],
+      [
+        "WILLING",
+        "TRUTH"
+      ],
+      "PROVERBS 2 : 2"
+    ],
+    [
+      22,
+      27,
+      [
+        "TEACH US TO LISTEN",
+        "AND CHOOSE WHAT",
+        "BRINGS REAL HONOR"
+      ],
+      [
+        "HONOR",
+        "DECISION"
+      ],
+      "PROVERBS 2 : 2"
+    ],
+    [
+      27,
+      32,
+      [
+        "GRANT US TRUE",
+        "SPIRITUAL DISCERNMENT",
+        "SHOW US THE PATH"
+      ],
+      [
+        "DISCERNMENT",
+        "PATH"
+      ],
+      "PROVERBS 2 : 2"
+    ],
+    [
+      32,
+      36,
+      [
+        "AMEN.",
+        "YOUR NEXT STEP",
+        "NEEDS GOD'S WISDOM."
+      ],
+      [
+        "GOD'S",
+        "WISDOM"
+      ],
+      "PROVERBS 2 : 2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your next step needs more than human advice.",
+      "kind": "phrase",
+      "words": [
+        "HUMAN",
+        "ADVICE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "In Proverbs chapter two, verse two, God's Word calls us:",
+      "kind": "phrase",
+      "words": [
+        "PROVERBS",
+        "WORD"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "So that thou incline thine ear unto wisdom, and apply thine heart to understanding;",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "UNDERSTANDING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, turn our ears away from loud opinions and quiet our restless thoughts today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Give us willing hearts to yield to Your truth before we make another move.",
+      "kind": "phrase",
+      "words": [
+        "YIELD",
+        "TRUTH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Teach us to listen closely and choose what brings real honor to You in every decision.",
+      "kind": "phrase",
+      "words": [
+        "HONOR",
+        "DECISION"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Steady our minds, grant us true spiritual discernment, and show us the clear path ahead.",
+      "kind": "phrase",
+      "words": [
+        "DISCERNMENT",
+        "PATH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your next step needs more than human advice.",
+      "kind": "phrase",
+      "words": [
+        "HUMAN",
+        "ADVICE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Proverbs 2:2",
+  "scripture_translation": "kjv"
+}
