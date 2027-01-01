@@ -1,0 +1,391 @@
+{
+  "key": "short-familypsalm128v6",
+  "channel": "prayer5",
+  "psalm": 128,
+  "title": [
+    "GENERTIONAL PEACE",
+    "PRAYER FOR YOUR CHILDREN"
+  ],
+  "poster": [
+    "SMALL SHOES",
+    "IN THE HALLWAY",
+    "PSALM 128:6",
+    "FAMILY PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm rustic hallway soft evening lamp light peaceful home",
+    "warm lit living room family bible open on wooden table",
+    "olive branch resting on open vintage scripture page",
+    "sunlight through window onto open bible on table",
+    "peaceful country porch twilight gentle glow warm house",
+    "cozy family dining table candle warm evening atmosphere",
+    "soft sunlight filtering through window onto wooden floor",
+    "peaceful countryside home warm lights dusk calm sky",
+    "cozy hallway evening warm lamp soft shadows peace"
+  ],
+  "scenes": [
+    {
+      "a": "Small shoes line your hallway tonight.",
+      "img": "short-familypsalm128v6-scene-01.jpg",
+      "kicker": "HALLWAY NIGHT",
+      "sub": "SMALL SHOES IN THE EVENING",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "As evening quiet settles over your home, you wonder what world your family will grow into.",
+      "img": "short-familypsalm128v6-scene-02.jpg",
+      "kicker": "EVENING QUIET",
+      "sub": "A FAMILY GROWING UP",
+      "cam": "pan_left",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "Take comfort in God's eternal covenant over your household.",
+      "img": "short-familypsalm128v6-scene-03.jpg",
+      "kicker": "ETERNAL COVENANT",
+      "sub": "GOD WATCHES YOUR HOUSEHOLD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Hear the promise of Psalm 128:6:",
+      "img": "short-familypsalm128v6-scene-04.jpg",
+      "kicker": "PSALM 128:6",
+      "sub": "GENERATIONAL PROMISE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Yea, thou shalt see thy children’s children, and peace upon Israel.",
+      "img": "short-familypsalm128v6-scene-05.jpg",
+      "kicker": "PEACE UPON ISRAEL",
+      "sub": "CHILDREN'S CHILDREN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Father, establish Your grace across every generation of this home.",
+      "img": "short-familypsalm128v6-scene-06.jpg",
+      "kicker": "ESTABLISH GRACE",
+      "sub": "EVERY GENERATION COVERED",
+      "cam": "pan_right",
+      "focus": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "a": "Protect our children, guide their steps, and cover their futures with Your peace.",
+      "img": "short-familypsalm128v6-scene-07.jpg",
+      "kicker": "PROTECT THEIR STEPS",
+      "sub": "COVER THEIR FUTURES IN PEACE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Grant us steady faith to nurture them well, and let Your divine hand shield our entire family line for years to come.",
+      "img": "short-familypsalm128v6-scene-08.jpg",
+      "kicker": "FAMILY LINE SHIELD",
+      "sub": "FAITH FOR YEARS TO COME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. Small shoes line your hallway tonight.",
+      "img": "short-familypsalm128v6-scene-09.jpg",
+      "kicker": "REST TONIGHT",
+      "sub": "SMALL SHOES IN THE HALLWAY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Small shoes line your hallway tonight."
+    ],
+    [
+      3,
+      7,
+      "As evening quiet settles over your home, you wonder what world your family will grow into."
+    ],
+    [
+      7,
+      11,
+      "Take comfort in God's eternal covenant over your household."
+    ],
+    [
+      11,
+      14,
+      "Hear the promise of Psalm 128:6:"
+    ],
+    [
+      14,
+      20,
+      "Yea, thou shalt see thy children’s children, and peace upon Israel."
+    ],
+    [
+      20,
+      25,
+      "Father, establish Your grace across every generation of this home."
+    ],
+    [
+      25,
+      30,
+      "Protect our children, guide their steps, and cover their futures with Your peace."
+    ],
+    [
+      30,
+      36,
+      "Grant us steady faith to nurture them well, and let Your divine hand shield our entire family line for years to come."
+    ],
+    [
+      36,
+      40,
+      "Amen. Small shoes line your hallway tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "SMALL SHOES LINE",
+        "YOUR HALLWAY TONIGHT"
+      ],
+      [
+        "HALLWAY"
+      ],
+      "PSALM 128 : 6"
+    ],
+    [
+      3,
+      7,
+      [
+        "EVENING QUIET SETTLES",
+        "OVER YOUR HOME"
+      ],
+      [
+        "QUIET"
+      ],
+      "PSALM 128 : 6"
+    ],
+    [
+      7,
+      11,
+      [
+        "GOD'S ETERNAL COVENANT",
+        "OVER YOUR HOUSEHOLD"
+      ],
+      [
+        "COVENANT"
+      ],
+      "PSALM 128 : 6"
+    ],
+    [
+      11,
+      14,
+      [
+        "HEAR THE PROMISE OF",
+        "PSALM 128:6"
+      ],
+      [
+        "PROMISE"
+      ],
+      "PSALM 128 : 6"
+    ],
+    [
+      14,
+      20,
+      [
+        "THOU SHALT SEE THY",
+        "CHILDREN'S CHILDREN",
+        "AND PEACE UPON ISRAEL"
+      ],
+      [
+        "PEACE"
+      ],
+      "PSALM 128 : 6"
+    ],
+    [
+      20,
+      25,
+      [
+        "ESTABLISH YOUR GRACE",
+        "ACROSS EVERY GENERATION"
+      ],
+      [
+        "GRACE"
+      ],
+      "PSALM 128 : 6"
+    ],
+    [
+      25,
+      30,
+      [
+        "PROTECT OUR CHILDREN",
+        "GUIDE THEIR STEPS"
+      ],
+      [
+        "PROTECT"
+      ],
+      "PSALM 128 : 6"
+    ],
+    [
+      30,
+      36,
+      [
+        "SHIELD OUR ENTIRE",
+        "FAMILY LINE FOR YEARS"
+      ],
+      [
+        "SHIELD"
+      ],
+      "PSALM 128 : 6"
+    ],
+    [
+      36,
+      40,
+      [
+        "SMALL SHOES LINE",
+        "YOUR HALLWAY TONIGHT"
+      ],
+      [
+        "TONIGHT"
+      ],
+      "PSALM 128 : 6"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Small shoes line your hallway tonight.",
+      "kind": "phrase",
+      "words": [
+        "SMALL",
+        "SHOES",
+        "HALLWAY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "As evening quiet settles over your home, you wonder what world your family will grow into.",
+      "kind": "phrase",
+      "words": [
+        "EVENING",
+        "QUIET",
+        "SETTLES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Take comfort in God's eternal covenant over your household.",
+      "kind": "phrase",
+      "words": [
+        "ETERNAL",
+        "COVENANT",
+        "HOUSEHOLD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Hear the promise of Psalm 128:6:",
+      "kind": "phrase",
+      "words": [
+        "PROMISE",
+        "PSALM"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Yea, thou shalt see thy children’s children, and peace upon Israel.",
+      "kind": "phrase",
+      "words": [
+        "CHILDREN'S",
+        "CHILDREN",
+        "PEACE"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Father, establish Your grace across every generation of this home.",
+      "kind": "phrase",
+      "words": [
+        "ESTABLISH",
+        "GRACE",
+        "GENERATION"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Protect our children, guide their steps, and cover their futures with Your peace.",
+      "kind": "phrase",
+      "words": [
+        "PROTECT",
+        "GUIDE",
+        "FUTURES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Grant us steady faith to nurture them well, and let Your divine hand shield our entire family line for years to come.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "FAITH",
+        "SHIELD"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Small shoes line your hallway tonight.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "HALLWAY",
+        "TONIGHT"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 128:6",
+  "scripture_translation": "kjv"
+}
