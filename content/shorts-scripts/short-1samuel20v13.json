@@ -1,0 +1,241 @@
+{
+  "key": "short-1samuel20v13",
+  "channel": "secret-place",
+  "psalm": null,
+  "title": [
+    "PEACE IN THE",
+    "UNSETTLED NIGHT"
+  ],
+  "poster": [
+    "FINDING PEACE",
+    "IN THE DARK",
+    "A PRAYER FOR",
+    "THE RESTLESS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Secret Place — prayers every day"
+  ],
+  "stock_queries": [
+    "calm mountain lake night",
+    "dimly lit room with candle",
+    "soft moonlight over forest",
+    "slow moving clouds at night",
+    "glowing embers in fireplace",
+    "stars over silent horizon"
+  ],
+  "scenes": [
+    {
+      "a": "The restless thought remains heavy tonight.",
+      "img": "short-1samuel20v13-scene-01.jpg",
+      "kicker": "THE RESTLESS THOUGHT",
+      "sub": "HEAVY IN THE NIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "It sits in the silence waiting for rest.",
+      "img": "short-1samuel20v13-scene-02.jpg",
+      "kicker": "WAITING FOR REST",
+      "sub": "SILENCE IN THE ROOM",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The LORD do so and much more to Jonathan: but if it please my father to do thee evil, then I will show it thee, and send thee away, that thou mayest go in peace: and the LORD be with thee, as he hath been with my father.",
+      "img": "short-1samuel20v13-scene-03.jpg",
+      "kicker": "SCRIPTURE",
+      "sub": "1 SAMUEL 20:13",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Lord, in this quiet place, grant me that same peace as I release these concerns.",
+      "img": "short-1samuel20v13-scene-04.jpg",
+      "kicker": "GRANTING PEACE",
+      "sub": "RELEASE YOUR CONCERNS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "a": "You are the shepherd who watches over my path even when my mind wanders.",
+      "img": "short-1samuel20v13-scene-05.jpg",
+      "kicker": "YOU ARE THE SHEPHERD",
+      "sub": "WATCHING OVER MY PATH",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let Your presence be the anchor that holds me steady through the coming dark.",
+      "img": "short-1samuel20v13-scene-06.jpg",
+      "kicker": "STEADY ANCHOR",
+      "sub": "HOLDING ME FAST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The restless thought remains heavy tonight."
+    ],
+    [
+      3,
+      7,
+      "It sits in the silence waiting for rest."
+    ],
+    [
+      7,
+      25,
+      "The LORD do so and much more to Jonathan: but if it please my father to do thee evil, then I will show it thee, and send thee away, that thou mayest go in peace: and the LORD be with thee, as he hath been with my father."
+    ],
+    [
+      25,
+      34,
+      "Lord, in this quiet place, grant me that same peace as I release these concerns."
+    ],
+    [
+      34,
+      43,
+      "You are the shepherd who watches over my path even when my mind wanders."
+    ],
+    [
+      43,
+      52,
+      "Let Your presence be the anchor that holds me steady through the coming dark."
+    ],
+    [
+      52,
+      60,
+      "Amen. The restless thought remains heavy tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE RESTLESS",
+        "THOUGHT REMAINS",
+        "HEAVY TONIGHT"
+      ],
+      [
+        "HEAVY"
+      ],
+      "1 SAMUEL 20:13"
+    ],
+    [
+      3,
+      7,
+      [
+        "SITS IN",
+        "THE SILENCE",
+        "WAITING FOR",
+        "REST"
+      ],
+      [
+        "REST"
+      ],
+      "1 SAMUEL 20:13"
+    ],
+    [
+      7,
+      25,
+      [
+        "THE LORD",
+        "DO SO",
+        "AND MUCH MORE",
+        "GO IN PEACE"
+      ],
+      [
+        "PEACE"
+      ],
+      "1 SAMUEL 20:13"
+    ],
+    [
+      25,
+      34,
+      [
+        "GRANT ME",
+        "THAT SAME",
+        "PEACE"
+      ],
+      [
+        "PEACE"
+      ],
+      "1 SAMUEL 20:13"
+    ],
+    [
+      34,
+      43,
+      [
+        "YOU ARE",
+        "THE SHEPHERD",
+        "WATCHES OVER"
+      ],
+      [
+        "SHEPHERD"
+      ],
+      "1 SAMUEL 20:13"
+    ],
+    [
+      43,
+      52,
+      [
+        "YOUR PRESENCE",
+        "THE ANCHOR",
+        "HOLDS ME"
+      ],
+      [
+        "ANCHOR"
+      ],
+      "1 SAMUEL 20:13"
+    ],
+    [
+      52,
+      60,
+      [
+        "AMEN",
+        "RESTLESS THOUGHT",
+        "HEAVY"
+      ],
+      [
+        "HEAVY"
+      ],
+      "1 SAMUEL 20:13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The restless thought remains heavy tonight.",
+      "kind": "phrase",
+      "words": [
+        "RESTLESS",
+        "HEAVY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "1 Samuel 20:13",
+  "scripture_translation": "kjv"
+}
