@@ -1,0 +1,318 @@
+{
+  "key": "short-healinghosea11v3",
+  "channel": "prayer6",
+  "psalm": null,
+  "title": [
+    "HEALING IN",
+    "THE QUIET"
+  ],
+  "poster": [
+    "WHEN YOU",
+    "WALK ALONE",
+    "HE HOLDS",
+    "YOUR ARM"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Healing Balm — receive God's healing peace"
+  ],
+  "stock_queries": [
+    "tranquil turquoise living waters river stream",
+    "warm golden sanctuary morning light pouring through window",
+    "peaceful white dove resting on ancient stone wall",
+    "gentle morning light over quiet misty meadow grass",
+    "soft amber sunlight through tall forest trees",
+    "calm river water reflecting morning sky and trees",
+    "peaceful golden hour light on tranquil lake surface"
+  ],
+  "scenes": [
+    {
+      "a": "That heavy step in the quiet hallway.",
+      "img": "short-healinghosea11v3-scene-01.jpg",
+      "kicker": "HEAVY STEP",
+      "sub": "THAT QUIET HALLWAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You wonder if anyone notices the way you lean on grace just to make it through the afternoon.",
+      "img": "short-healinghosea11v3-scene-02.jpg",
+      "kicker": "WEARY LEAN",
+      "sub": "EACH PASSING HOUR",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture tells us in Hosea eleven three,",
+      "img": "short-healinghosea11v3-scene-03.jpg",
+      "kicker": "HIS WORD",
+      "sub": "HOSEA ELEVEN THREE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "I taught Ephraim also to go, taking them by their arms; but they knew not that I healed them.",
+      "img": "short-healinghosea11v3-scene-04.jpg",
+      "kicker": "TAKEN BY THE ARM",
+      "sub": "UNNOTICED HEALING",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when we miss your gentle guidance while carrying our daily burdens, open our eyes to feel your steady grip.",
+      "img": "short-healinghosea11v3-scene-05.jpg",
+      "kicker": "STEADY GRIP",
+      "sub": "PRAYER FOR GRACE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Hold us close when our strength fails, and remind our tired hearts that you have been sustaining us all along.",
+      "img": "short-healinghosea11v3-scene-06.jpg",
+      "kicker": "STRENGTH FAILS",
+      "sub": "SUSTAINED BY LOVE",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That heavy step in the quiet hallway.",
+      "img": "short-healinghosea11v3-scene-07.jpg",
+      "kicker": "REST",
+      "sub": "HIS GENTLE CARE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That heavy step in the quiet hallway."
+    ],
+    [
+      3,
+      12,
+      "You wonder if anyone notices the way you lean on grace just to make it through the afternoon."
+    ],
+    [
+      12,
+      18,
+      "Scripture tells us in Hosea eleven three,"
+    ],
+    [
+      18,
+      30,
+      "I taught Ephraim also to go, taking them by their arms; but they knew not that I healed them."
+    ],
+    [
+      30,
+      42,
+      "Lord, when we miss your gentle guidance while carrying our daily burdens, open our eyes to feel your steady grip."
+    ],
+    [
+      42,
+      52,
+      "Hold us close when our strength fails, and remind our tired hearts that you have been sustaining us all along."
+    ],
+    [
+      52,
+      60,
+      "Amen. That heavy step in the quiet hallway."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT HEAVY STEP",
+        "IN THE",
+        "QUIET HALLWAY"
+      ],
+      [
+        "HEAVY",
+        "STEP"
+      ],
+      "HOSEA 11 : 3"
+    ],
+    [
+      3,
+      12,
+      [
+        "YOU WONDER IF",
+        "ANYONE NOTICES",
+        "THE WAY YOU LEAN"
+      ],
+      [
+        "WONDER",
+        "NOTICES"
+      ],
+      "HOSEA 11 : 3"
+    ],
+    [
+      12,
+      18,
+      [
+        "SCRIPTURE TELLS US",
+        "IN HOSEA",
+        "ELEVEN THREE"
+      ],
+      [
+        "SCRIPTURE",
+        "TELLS"
+      ],
+      "HOSEA 11 : 3"
+    ],
+    [
+      18,
+      30,
+      [
+        "TAKING THEM",
+        "BY THEIR ARMS",
+        "I HEALED THEM"
+      ],
+      [
+        "ARMS",
+        "HEALED"
+      ],
+      "HOSEA 11 : 3"
+    ],
+    [
+      30,
+      42,
+      [
+        "OPEN OUR EYES",
+        "TO FEEL YOUR",
+        "STEADY GRIP"
+      ],
+      [
+        "EYES",
+        "STEADY"
+      ],
+      "HOSEA 11 : 3"
+    ],
+    [
+      42,
+      52,
+      [
+        "HOLD US CLOSE",
+        "WHEN OUR",
+        "STRENGTH FAILS"
+      ],
+      [
+        "CLOSE",
+        "STRENGTH"
+      ],
+      "HOSEA 11 : 3"
+    ],
+    [
+      52,
+      60,
+      [
+        "AMEN",
+        "THAT HEAVY STEP",
+        "IN THE HALLWAY"
+      ],
+      [
+        "AMEN",
+        "HEAVY"
+      ],
+      "HOSEA 11 : 3"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That heavy step in the quiet hallway.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "STEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You wonder if anyone notices the way you lean on grace just to make it through the afternoon.",
+      "kind": "phrase",
+      "words": [
+        "WONDER",
+        "NOTICES"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture tells us in Hosea eleven three,",
+      "kind": "phrase",
+      "words": [
+        "SCRIPTURE",
+        "TELLS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "I taught Ephraim also to go, taking them by their arms; but they knew not that I healed them.",
+      "kind": "phrase",
+      "words": [
+        "TAKING",
+        "HEALED"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, when we miss your gentle guidance while carrying our daily burdens, open our eyes to feel your steady grip.",
+      "kind": "phrase",
+      "words": [
+        "GUIDANCE",
+        "STEADY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Hold us close when our strength fails, and remind our tired hearts that you have been sustaining us all along.",
+      "kind": "phrase",
+      "words": [
+        "STRENGTH",
+        "SUSTAINING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That heavy step in the quiet hallway.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "HALLWAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Hosea 11:3",
+  "scripture_translation": "kjv"
+}
