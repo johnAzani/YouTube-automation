@@ -72,9 +72,23 @@
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2027-01-02T10:58:42.792701+00:00",
-  "last_run_at": "2027-01-02T10:57:41+00:00",
+  "generated_at": "2027-01-02T13:52:34.109273+00:00",
+  "last_run_at": "2027-01-02T13:51:11+00:00",
   "on_time": [
+    {
+      "late_minutes": 88,
+      "name": "Automation monitor",
+      "ran_at": "2027-01-02T13:51:11+00:00",
+      "slot": "2027-01-02T12:23:00+00:00",
+      "workflow": "monitor.yml"
+    },
+    {
+      "late_minutes": 45,
+      "name": "Produce video",
+      "ran_at": "2027-01-02T10:59:16+00:00",
+      "slot": "2027-01-02T10:14:00+00:00",
+      "workflow": "produce.yml"
+    },
     {
       "late_minutes": 116,
       "name": "YouTube reporting jobs (thumbnail impressions)",
@@ -83,10 +97,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 70,
+      "late_minutes": 64,
       "name": "Scheduler supervisor",
-      "ran_at": "2027-01-02T10:57:41+00:00",
-      "slot": "2027-01-02T09:47:00+00:00",
+      "ran_at": "2027-01-02T13:51:11+00:00",
+      "slot": "2027-01-02T12:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
