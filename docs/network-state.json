@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:53:35Z",
+  "generated_at": "2027-01-02T08:58:56Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2402,
-    "published_longform": 926,
-    "published_shorts": 1476,
-    "public_total": 2400,
-    "queued_longform": 124,
-    "queued_shorts": 82,
+    "published_total": 2404,
+    "published_longform": 927,
+    "published_shorts": 1477,
+    "public_total": 2402,
+    "queued_longform": 123,
+    "queued_shorts": 81,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -547,33 +547,33 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 221,
-        "published_longform": 83,
-        "published_shorts": 138,
-        "thumbnail_pending": 221,
-        "public_total": 221,
-        "queued_longform": 12,
+        "published_total": 223,
+        "published_longform": 84,
+        "published_shorts": 139,
+        "thumbnail_pending": 223,
+        "public_total": 223,
+        "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GARDEN2CORINTHIANS2V14",
-        "title": "Pray This 2 Corinthians 2:14 Prayer of Thanksgiving | When Defeat Feels Close Today #Shorts",
-        "format": "short",
-        "youtube_video_id": "Qyt3dkbzfzU",
-        "watch_url": "https://www.youtube.com/shorts/Qyt3dkbzfzU",
-        "published_on": "2027-01-02",
-        "published_at": "2027-01-02T01:27:49Z"
-      },
-      "next_queued_longform": {
         "id": "0783",
         "title": "Songs Across the Years: Nehemiah 12:46 | The Praise Garden",
-        "words": 1216,
+        "format": "longform",
+        "youtube_video_id": "A2MMx38AD_U",
+        "watch_url": "https://youtu.be/A2MMx38AD_U",
+        "published_on": "2027-01-02",
+        "published_at": "2027-01-02T08:57:21Z"
+      },
+      "next_queued_longform": {
+        "id": "0784",
+        "title": "Offering Thanks When Gratitude Is Hard: Psalm 50:14",
+        "words": 1300,
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenisaiah51v11",
-        "scripture": "Isaiah 51:11",
+        "short": "short-gardenjeremiah20v13",
+        "scripture": "Jeremiah 20:13",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -662,6 +662,30 @@
   ],
   "videos": [
     {
+      "id": "0783",
+      "slug": "songs-across-the-years-nehemiah-12-46-the-praise-garden",
+      "file": "0783-songs-across-the-years-nehemiah-12-46-the-praise-garden.md",
+      "title": "Songs Across the Years: Nehemiah 12:46 | The Praise Garden",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T08:57:21Z",
+      "youtube_video_id": "A2MMx38AD_U",
+      "watch_url": "https://youtu.be/A2MMx38AD_U",
+      "youtu_be_url": "https://youtu.be/A2MMx38AD_U",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/A2MMx38AD_U/edit",
+      "thumb_url": "https://i.ytimg.com/vi/A2MMx38AD_U/hqdefault.jpg",
+      "thumb_text": "ANCIENT SONGS OF THANKS",
+      "thumbnail_pending": true,
+      "duration_label": "8m 06s",
+      "words": 1216
+    },
+    {
       "id": "2209",
       "slug": "when-you-are-tired-of-chasing-more",
       "file": "2209-when-you-are-tired-of-chasing-more.md",
@@ -732,6 +756,30 @@
       "thumbnail_pending": false,
       "duration_label": "44s",
       "words": 601
+    },
+    {
+      "id": "SHORT-GARDENISAIAH51V11",
+      "slug": "short-gardenisaiah51v11-thanksgiving-prayer",
+      "file": "short-gardenisaiah51v11-thanksgiving-prayer.md",
+      "title": "Pray This Isaiah 51:11 Prayer of Thanksgiving | Your Troubled Heart #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T08:14:49Z",
+      "youtube_video_id": "mxy0eJndPfY",
+      "watch_url": "https://www.youtube.com/shorts/mxy0eJndPfY",
+      "youtu_be_url": "https://youtu.be/mxy0eJndPfY",
+      "shorts_url": "https://www.youtube.com/shorts/mxy0eJndPfY",
+      "studio_url": "https://studio.youtube.com/video/mxy0eJndPfY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/mxy0eJndPfY/hqdefault.jpg",
+      "thumb_text": "THE BURDEN \u00b7 YOU CANNOT",
+      "thumbnail_pending": true,
+      "duration_label": "45s",
+      "words": 615
     },
     {
       "id": "SHORT-SHIELDISAIAH43V16",
@@ -58417,19 +58465,6 @@
         "words": 1574
       },
       {
-        "id": "0783",
-        "slug": "songs-across-the-years-nehemiah-12-46-the-praise-garden",
-        "file": "0783-songs-across-the-years-nehemiah-12-46-the-praise-garden.md",
-        "title": "Songs Across the Years: Nehemiah 12:46 | The Praise Garden",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1216
-      },
-      {
         "id": "0784",
         "slug": "offering-thanks-when-gratitude-is-hard-psalm-50-14",
         "file": "0784-offering-thanks-when-gratitude-is-hard-psalm-50-14.md",
@@ -60024,17 +60059,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenisaiah51v11",
-        "file": "0000-short-gardenisaiah51v11.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 51:11",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenjeremiah20v13",

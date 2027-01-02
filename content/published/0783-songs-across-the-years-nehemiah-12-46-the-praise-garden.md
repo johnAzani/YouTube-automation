@@ -2,7 +2,7 @@
 id: 0783
 title: 'Songs Across the Years: Nehemiah 12:46 | The Praise Garden'
 slug: songs-across-the-years-nehemiah-12-46-the-praise-garden
-status: approved
+status: published
 channel: prayer9
 privacy: public
 format: longform
@@ -73,6 +73,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-02"
+published_at: "2027-01-02T08:57:21Z"
+youtube_video_id: "A2MMx38AD_U"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:05ebc22efbdc56f8ef47ee61692306bc5949c05a2827d773cc4c8faa05242bca", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:742d9529f80cad7d3bbf6f0cf83cf86825afb199f5333e16e054a597cba651aa", "sha256:7d6d9c88aea44ebffecbd23a6f26c2959f847aa8fbd8483e3aa7502ca1091306", "sha256:9a4f5f7a14b31e57ef2a595abd1d80a02968b16a04daddad27604f2a7240173e", "sha256:db0a51bf52145f2843f2d6cb8291725f397f2b2775005cd23a38d61968b73db8", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:5c142aafff27ab55bdf981c4494cfed5a26100aeeb306041500894fe5f11da77", "url:77097f24670208eb59bbe7fdcc7303741830fddc9c1c9090cda00b6dc67c3f7e", "url:7833a0ad58d9e1f7120a91e0ec9c8bfd7e04eda78c56330c3976c63d94c8fff4", "url:7945635316b157869decdcb8ab5f9752be8f70161ce4c45411a9d385bfab7b3c", "url:ac4fd3f38a5583004596072c3509dd91d443ab2a83479f32c7e3a70b6a517d9a"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 485.6
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
