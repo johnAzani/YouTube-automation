@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:19:25Z",
+  "generated_at": "2027-01-02T01:22:37Z",
   "monitor_generated_at": "2027-01-01T23:53:56.487684+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2388,
+    "published_total": 2389,
     "published_longform": 924,
-    "published_shorts": 1464,
-    "public_total": 2386,
-    "queued_longform": 122,
-    "queued_shorts": 78,
+    "published_shorts": 1465,
+    "public_total": 2387,
+    "queued_longform": 124,
+    "queued_shorts": 77,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 247,
+        "published_total": 248,
         "published_longform": 99,
-        "published_shorts": 148,
+        "published_shorts": 149,
         "thumbnail_pending": 0,
-        "public_total": 247,
-        "queued_longform": 11,
+        "public_total": 248,
+        "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 1
+        "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPROVERBS10V4",
-        "title": "Say This Proverbs 10:4 Prayer for Strength at Noon | Bless The Diligence Of My Hands #Shorts",
+        "id": "SHORT-MIDDAYPROVERBS15V2",
+        "title": "Say This Proverbs 15:2 Prayer for Strength at Noon | Careless Words At Midday #Shorts",
         "format": "short",
-        "youtube_video_id": "djSN7wLaVlw",
-        "watch_url": "https://www.youtube.com/shorts/djSN7wLaVlw",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T21:28:00Z"
+        "youtube_video_id": "my7x2FivLVI",
+        "watch_url": "https://www.youtube.com/shorts/my7x2FivLVI",
+        "published_on": "2027-01-02",
+        "published_at": "2027-01-02T01:21:07Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -193,12 +193,7 @@
         "words": 833,
         "status": "approved"
       },
-      "next_queued_short": {
-        "short": "short-middayproverbs15v2",
-        "scripture": "Proverbs 15:2",
-        "target_window_utc": "12:14",
-        "status": "approved"
-      },
+      "next_queued_short": null,
       "feedback": {
         "available": true,
         "as_of": "2027-01-01",
@@ -681,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAYPROVERBS15V2",
+      "slug": "short-middayproverbs15v2-midday-prayer",
+      "file": "short-middayproverbs15v2-midday-prayer.md",
+      "title": "Say This Proverbs 15:2 Prayer for Strength at Noon | Careless Words At Midday #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T01:21:07Z",
+      "youtube_video_id": "my7x2FivLVI",
+      "watch_url": "https://www.youtube.com/shorts/my7x2FivLVI",
+      "youtu_be_url": "https://youtu.be/my7x2FivLVI",
+      "shorts_url": "https://www.youtube.com/shorts/my7x2FivLVI",
+      "studio_url": "https://studio.youtube.com/video/my7x2FivLVI/edit",
+      "thumb_url": "https://i.ytimg.com/vi/my7x2FivLVI/hqdefault.jpg",
+      "thumb_text": "CARELESS WORDS \u00b7 STING AT MIDDAY",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 607
+    },
     {
       "id": "SHORT-HEALINGLUKE18V42",
       "slug": "short-healingluke18v42-restoration-prayer",
@@ -59531,6 +59550,32 @@
         "words": 784
       },
       {
+        "id": "2453",
+        "slug": "guarding-your-words-in-a-busy-afternoon-proverbs-15-2-the-midday-watch",
+        "file": "2453-guarding-your-words-in-a-busy-afternoon-proverbs-15-2-the-midday-watch.md",
+        "title": "Guarding Your Words in a Busy Afternoon: Proverbs 15:2",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1737
+      },
+      {
+        "id": "2454",
+        "slug": "honest-labor-in-the-midday-hours-proverbs-14-23",
+        "file": "2454-honest-labor-in-the-midday-hours-proverbs-14-23.md",
+        "title": "Honest Labor in the Midday Hours: Proverbs 14:23 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1618
+      },
+      {
         "id": "2600",
         "slug": "where-trust-belongs-2-kings-17-39-the-covenant-shield",
         "file": "2600-where-trust-belongs-2-kings-17-39-the-covenant-shield.md",
@@ -59957,17 +60002,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-middayproverbs15v2",
-        "file": "0000-short-middayproverbs15v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Proverbs 15:2",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-midnightacts5v19",
