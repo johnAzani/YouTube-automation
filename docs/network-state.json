@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:59:58Z",
+  "generated_at": "2027-01-02T13:50:57Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2414,
+    "published_total": 2415,
     "published_longform": 929,
-    "published_shorts": 1485,
-    "public_total": 2412,
+    "published_shorts": 1486,
+    "public_total": 2413,
     "queued_longform": 121,
-    "queued_shorts": 88,
+    "queued_shorts": 87,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -552,23 +552,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 223,
+        "published_total": 224,
         "published_longform": 84,
-        "published_shorts": 139,
-        "thumbnail_pending": 223,
-        "public_total": 223,
+        "published_shorts": 140,
+        "thumbnail_pending": 224,
+        "public_total": 224,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "0783",
-        "title": "Songs Across the Years: Nehemiah 12:46 | The Praise Garden",
-        "format": "longform",
-        "youtube_video_id": "A2MMx38AD_U",
-        "watch_url": "https://youtu.be/A2MMx38AD_U",
+        "id": "SHORT-GARDENJEREMIAH20V13",
+        "title": "Pray This Jeremiah 20:13 Prayer of Thanksgiving | No Help Will Reach You #Shorts",
+        "format": "short",
+        "youtube_video_id": "g7AQVADK-Us",
+        "watch_url": "https://www.youtube.com/shorts/g7AQVADK-Us",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T08:57:21Z"
+        "published_at": "2027-01-02T13:49:30Z"
       },
       "next_queued_longform": {
         "id": "0784",
@@ -577,8 +577,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-gardenjeremiah20v13",
-        "scripture": "Jeremiah 20:13",
+        "short": "short-gardenjeremiah31v7",
+        "scripture": "Jeremiah 31:7",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDENJEREMIAH20V13",
+      "slug": "short-gardenjeremiah20v13-thanksgiving-prayer",
+      "file": "short-gardenjeremiah20v13-thanksgiving-prayer.md",
+      "title": "Pray This Jeremiah 20:13 Prayer of Thanksgiving | No Help Will Reach You #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T13:49:30Z",
+      "youtube_video_id": "g7AQVADK-Us",
+      "watch_url": "https://www.youtube.com/shorts/g7AQVADK-Us",
+      "youtu_be_url": "https://youtu.be/g7AQVADK-Us",
+      "shorts_url": "https://www.youtube.com/shorts/g7AQVADK-Us",
+      "studio_url": "https://studio.youtube.com/video/g7AQVADK-Us/edit",
+      "thumb_url": "https://i.ytimg.com/vi/g7AQVADK-Us/hqdefault.jpg",
+      "thumb_text": "SING UNTO THE LORD \u00b7 HE DELIVERS THE POOR",
+      "thumbnail_pending": true,
+      "duration_label": "46s",
+      "words": 630
+    },
     {
       "id": "0885",
       "slug": "listening-while-worshipping-acts-13-2",
@@ -60278,17 +60302,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-gardenjeremiah20v13",
-        "file": "0000-short-gardenjeremiah20v13.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 20:13",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenjeremiah31v7",
