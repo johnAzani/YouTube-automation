@@ -18,17 +18,33 @@ from scripts import scheduler_supervisor as sup
 UTC = timezone.utc
 
 
+_MODULE_PATCHERS = []
+
+
 def setUpModule():
     # These are schedule/dispatch fixtures, not tests of today's production
     # queues or quota ledger. Using live content here made every simulated pass
     # repeatedly parse the whole repository and changed results as queues changed.
     # Supply and quota behavior have their own dedicated tests.
+    #
+    # Stopped in tearDownModule below, explicitly. unittest.addModuleCleanup
+    # is not run by pytest when a module ends, so a patch started here would
+    # outlive this file and answer for every later file sharing the worker
+    # process — active_quota_cooldown stuck answering None, which is how three
+    # quota-cooldown tests in other files failed only while the suite was
+    # split (each passed alone, all winter, via the alone-rerun).
     for patcher in (
         mock.patch("scripts.automation_monitor.active_quota_cooldown", return_value=None),
         mock.patch.object(sup, "_channel_has_supply", return_value=True),
     ):
         patcher.start()
-        unittest.addModuleCleanup(patcher.stop)
+        _MODULE_PATCHERS.append(patcher)
+
+
+def tearDownModule():
+    for patcher in reversed(_MODULE_PATCHERS):
+        patcher.stop()
+    _MODULE_PATCHERS.clear()
 
 
 def run(workflow, when, status="completed", conclusion="success"):

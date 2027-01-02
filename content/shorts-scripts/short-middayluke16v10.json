@@ -1,0 +1,335 @@
+{
+  "key": "short-middayluke16v10",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "LUKE 16:10 PRAYER",
+    "FAITHFUL IN LEAST"
+  ],
+  "poster": [
+    "LUKE 16:10 PRAYER",
+    "LUKE 16:10",
+    "FAITHFUL IN THE LEAST",
+    "A SHORT PRAYER"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "Pray with us again tomorrow"
+  ],
+  "stock_queries": [
+    "bright midday sun over open field calm",
+    "sunlit path through green trees midday",
+    "clear blue sky above quiet hillside",
+    "afternoon light on still water peaceful",
+    "warm sunlight across an open meadow",
+    "shade of a large tree at noon quiet",
+    "distant mountains under a bright sky"
+  ],
+  "scenes": [
+    {
+      "a": "At midday, faithful in the least things",
+      "img": "short-middayluke16v10-scene-01.jpg",
+      "kicker": "NOONDAY STRENGTH",
+      "sub": "AT MIDDAY, FAITHFUL IN THE LEAST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "The Midday Watch reads: He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much.",
+      "img": "short-middayluke16v10-scene-02.jpg",
+      "kicker": "LUKE 16:10",
+      "sub": "HE THAT IS FAITHFUL IN THAT WHICH",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, the middle of the day is made of small faithfulnesses nobody applauds.",
+      "img": "short-middayluke16v10-scene-03.jpg",
+      "kicker": "FAITHFULNESSES",
+      "sub": "LORD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Keep me true in the least things: the honest reply, the finished task, the kept word.",
+      "img": "short-middayluke16v10-scene-04.jpg",
+      "kicker": "FINISHED",
+      "sub": "KEEP ME TRUE IN THE LEAST THINGS",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Where I cut corners this morning, forgive me and set my hand right again.",
+      "img": "short-middayluke16v10-scene-05.jpg",
+      "kicker": "CORNERS",
+      "sub": "WHERE I CUT CORNERS THIS MORNING",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach me that much faithfulness is only least faithfulness, repeated until evening.",
+      "img": "short-middayluke16v10-scene-06.jpg",
+      "kicker": "FAITHFULNESS",
+      "sub": "TEACH ME THAT MUCH FAITHFULNESS",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Faithful in the least, Lord, faithful also in much, by Thy grace.",
+      "img": "short-middayluke16v10-scene-07.jpg",
+      "kicker": "FAITHFUL",
+      "sub": "AMEN. FAITHFUL IN THE LEAST",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "At midday, faithful in the least things"
+    ],
+    [
+      3,
+      12,
+      "The Midday Watch reads: He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much."
+    ],
+    [
+      12,
+      17,
+      "Lord, the middle of the day is made of small faithfulnesses nobody applauds."
+    ],
+    [
+      17,
+      23,
+      "Keep me true in the least things: the honest reply, the finished task, the kept word."
+    ],
+    [
+      23,
+      28,
+      "Where I cut corners this morning, forgive me and set my hand right again."
+    ],
+    [
+      28,
+      33,
+      "Teach me that much faithfulness is only least faithfulness, repeated until evening."
+    ],
+    [
+      33,
+      38,
+      "Amen. Faithful in the least, Lord, faithful also in much, by Thy grace."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "AT MIDDAY FAITHFUL IN",
+        "THE LEAST THINGS"
+      ],
+      [
+        "FAITHFUL",
+        "MIDDAY",
+        "THINGS"
+      ],
+      "LUKE 16:10"
+    ],
+    [
+      3,
+      12,
+      [
+        "THE MIDDAY WATCH READS",
+        "HE THAT IS FAITHFUL IN",
+        "THAT WHICH IS LEAST IS",
+        "FAITHFUL ALSO IN MUCH"
+      ],
+      [
+        "FAITHFUL",
+        "MIDDAY"
+      ],
+      "LUKE 16:10"
+    ],
+    [
+      12,
+      17,
+      [
+        "LORD THE MIDDLE OF THE",
+        "DAY IS MADE OF SMALL",
+        "FAITHFULNESSES NOBODY",
+        "APPLAUDS"
+      ],
+      [
+        "FAITHFULNESSES",
+        "APPLAUDS",
+        "MIDDLE"
+      ],
+      "LUKE 16:10"
+    ],
+    [
+      17,
+      23,
+      [
+        "KEEP ME TRUE IN THE",
+        "LEAST THINGS THE",
+        "HONEST REPLY THE",
+        "FINISHED TASK THE KEPT"
+      ],
+      [
+        "FINISHED",
+        "HONEST",
+        "THINGS"
+      ],
+      "LUKE 16:10"
+    ],
+    [
+      23,
+      28,
+      [
+        "WHERE I CUT CORNERS",
+        "THIS MORNING FORGIVE",
+        "ME AND SET MY HAND",
+        "RIGHT AGAIN"
+      ],
+      [
+        "MORNING",
+        "FORGIVE",
+        "CORNERS"
+      ],
+      "LUKE 16:10"
+    ],
+    [
+      28,
+      33,
+      [
+        "TEACH ME THAT MUCH",
+        "FAITHFULNESS IS ONLY",
+        "LEAST FAITHFULNESS",
+        "REPEATED UNTIL EVENING"
+      ],
+      [
+        "FAITHFULNESS",
+        "REPEATED",
+        "EVENING"
+      ],
+      "LUKE 16:10"
+    ],
+    [
+      33,
+      38,
+      [
+        "AMEN FAITHFUL IN THE",
+        "LEAST LORD FAITHFUL",
+        "ALSO IN MUCH BY THY",
+        "GRACE"
+      ],
+      [
+        "FAITHFUL",
+        "GRACE",
+        "LEAST"
+      ],
+      "LUKE 16:10"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "At midday, faithful in the least things",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "MIDDAY",
+        "THINGS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The Midday Watch reads: He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "MIDDAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, the middle of the day is made of small faithfulnesses nobody applauds.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFULNESSES",
+        "APPLAUDS",
+        "MIDDLE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Keep me true in the least things: the honest reply, the finished task, the kept word.",
+      "kind": "phrase",
+      "words": [
+        "FINISHED",
+        "HONEST",
+        "THINGS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Where I cut corners this morning, forgive me and set my hand right again.",
+      "kind": "phrase",
+      "words": [
+        "MORNING",
+        "FORGIVE",
+        "CORNERS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Teach me that much faithfulness is only least faithfulness, repeated until evening.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFULNESS",
+        "REPEATED",
+        "EVENING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Faithful in the least, Lord, faithful also in much, by Thy grace.",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "GRACE",
+        "LEAST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Luke 16:10",
+  "authored_by": "editorial"
+}

@@ -259,6 +259,10 @@ THEME_KEYWORDS: dict[str, list[str]] = {
         # checked against the whole catalogue.
         "comfort when no one understands", "a friend beside you",
         "friends carry you",
+        # Comfort carried both ways — ours to God in prayer and His to us
+        # through a brother's faith (1 Thessalonians 3:7). Checked against
+        # the whole catalogue: no other channel's title carries the phrase.
+        "faith travels both ways",
     ],
 }
 

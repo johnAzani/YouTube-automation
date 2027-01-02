@@ -76,6 +76,23 @@ class TheSuiteIsSplitAcrossProcessors(unittest.TestCase):
         self.assertNotIn("python -m pytest", run,
                          "a second copy of the test command would drift from the shared one")
 
+    def test_no_module_cleanup_registrations_outlive_their_file(self):
+        # unittest.addModuleCleanup callbacks are run by unittest's own suite
+        # machinery; pytest never runs them when a module ends. A patcher
+        # registered that way in a split worker keeps answering for every
+        # later file in the process: test_scheduler_supervisor stubbed
+        # active_quota_cooldown to None for its whole module, the stub never
+        # stopped, and three quota-cooldown tests in other files failed only
+        # while split — green alone, red in the split run, every run. Stop
+        # module patchers in tearDownModule, which pytest does run.
+        offenders = [
+            str(path.relative_to(ROOT))
+            for path in sorted((ROOT / "tests").glob("test_*.py"))
+            if path.name != Path(__file__).name
+            and "addModuleCleanup(" in path.read_text(encoding="utf-8")
+        ]
+        self.assertEqual(offenders, [])
+
     def test_the_limit_still_fits_a_run_in_one_process(self):
         self.assertGreaterEqual(_workflow("dry-run.yml")["jobs"]["checks"]["timeout-minutes"], 30)
 

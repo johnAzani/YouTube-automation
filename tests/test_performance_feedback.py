@@ -214,6 +214,7 @@ def test_ministry_title_matches_do_not_claim_passages(reference):
     ("The Forgotten Sheaf and God's Bounty: Deuteronomy 24:19", "provision_work"),
     ("Offering Firstfruits in Honest Labour: 2 Kings 4:42", "provision_work"),
     ("Finding Harmony When Voices Differ: 2 Chronicles 5:13", "thanksgiving_praise"),
+    ("Comfort When Faith Travels Both Ways: 1 Thessalonians 3:7", "healing_recovery"),
 ])
 def test_new_published_titles_are_ranked(title, expected):
     assert classify_theme(title) == expected
