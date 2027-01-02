@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:09:26Z",
+  "generated_at": "2027-01-02T11:15:44Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2409,
+    "published_total": 2410,
     "published_longform": 927,
-    "published_shorts": 1482,
-    "public_total": 2407,
+    "published_shorts": 1483,
+    "public_total": 2408,
     "queued_longform": 123,
-    "queued_shorts": 91,
+    "queued_shorts": 90,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -363,23 +363,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 237,
+        "published_total": 238,
         "published_longform": 95,
-        "published_shorts": 142,
+        "published_shorts": 143,
         "thumbnail_pending": 0,
-        "public_total": 237,
+        "public_total": 238,
         "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-HEALINGHOSEA11V3",
-        "title": "Pray This Hosea 11:3 Healing Prayer for Peace & Strength | Your Arm #Shorts",
+        "id": "SHORT-HEALINGLUKE6V19",
+        "title": "Pray This Luke 6:19 Healing Prayer for Peace & Strength | When Your Body Feels Heavy #Shorts",
         "format": "short",
-        "youtube_video_id": "VgBhzpvNPP0",
-        "watch_url": "https://www.youtube.com/shorts/VgBhzpvNPP0",
+        "youtube_video_id": "o8RHiSqcXSY",
+        "watch_url": "https://www.youtube.com/shorts/o8RHiSqcXSY",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T08:07:42Z"
+        "published_at": "2027-01-02T11:13:57Z"
       },
       "next_queued_longform": {
         "id": "2221",
@@ -388,8 +388,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingluke6v19",
-        "scripture": "Luke 6:19",
+        "short": "short-healingmark10v52",
+        "scripture": "Mark 10:52",
         "target_window_utc": "15:44",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-HEALINGLUKE6V19",
+      "slug": "short-healingluke6v19-restoration-prayer",
+      "file": "short-healingluke6v19-restoration-prayer.md",
+      "title": "Pray This Luke 6:19 Healing Prayer for Peace & Strength | When Your Body Feels Heavy #Shorts",
+      "channel": "prayer6",
+      "channel_name": "The Healing Balm",
+      "channel_handle": "@TheHealingBalmDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T11:13:57Z",
+      "youtube_video_id": "o8RHiSqcXSY",
+      "watch_url": "https://www.youtube.com/shorts/o8RHiSqcXSY",
+      "youtu_be_url": "https://youtu.be/o8RHiSqcXSY",
+      "shorts_url": "https://www.youtube.com/shorts/o8RHiSqcXSY",
+      "studio_url": "https://studio.youtube.com/video/o8RHiSqcXSY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/o8RHiSqcXSY/hqdefault.jpg",
+      "thumb_text": "TOUCH HIM AND BE \u00b7 HEALED",
+      "thumbnail_pending": false,
+      "duration_label": "49s",
+      "words": 619
+    },
     {
       "id": "SHORT-MIDDAY2TIMOTHY2V7",
       "slug": "short-midday2timothy2v7-midday-prayer",
@@ -60404,17 +60428,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "18:44"
-      },
-      {
-        "short": "short-healingluke6v19",
-        "file": "0000-short-healingluke6v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Luke 6:19",
-        "channel": "prayer6",
-        "channel_name": "The Healing Balm",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "15:44"
       },
       {
         "short": "short-healingmark10v52",
