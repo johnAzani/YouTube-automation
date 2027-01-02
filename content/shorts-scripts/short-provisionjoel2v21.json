@@ -1,0 +1,268 @@
+{
+  "key": "short-provisionjoel2v21",
+  "channel": "prayer7",
+  "psalm": null,
+  "title": [
+    "FEAR NOT O LAND",
+    "REJOICE IN PROVISION"
+  ],
+  "poster": [
+    "THE PROVISION TABLE",
+    "A QUIET STEWARDSHIP",
+    "JOEL TWO TWENTY ONE",
+    "DAILY PROVISION"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Provision Table — walk in God's daily provision"
+  ],
+  "stock_queries": [
+    "misty morning valley sunrise",
+    "ancient stone table in garden",
+    "golden sunlight through oak leaves",
+    "peaceful flowing river at dawn",
+    "mountain pass under soft light",
+    "warm rays over wheat fields"
+  ],
+  "scenes": [
+    {
+      "a": "That lingering anxiety about",
+      "img": "short-provisionjoel2v21-scene-01.jpg",
+      "kicker": "LINGERING ANXIETY",
+      "sub": "ABOUT TOMORROW'S SUPPLY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Joel 2:21",
+      "img": "short-provisionjoel2v21-scene-02.jpg",
+      "kicker": "THE WORD",
+      "sub": "PROMISE OF PROVISION",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "a": "Fear not O land",
+      "img": "short-provisionjoel2v21-scene-03.jpg",
+      "kicker": "DIVINE CALM",
+      "sub": "LET THE HEART REST",
+      "cam": "pan_left",
+      "focus": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "a": "for the LORD will do great things",
+      "img": "short-provisionjoel2v21-scene-04.jpg",
+      "kicker": "HIS WORK",
+      "sub": "STEWARDING THE GIFT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "a": "Lord I commit",
+      "img": "short-provisionjoel2v21-scene-05.jpg",
+      "kicker": "MY STEWARDSHIP",
+      "sub": "ALL LABOR TO YOU",
+      "cam": "pan_right",
+      "focus": [
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "a": "That lingering anxiety about",
+      "img": "short-provisionjoel2v21-scene-06.jpg",
+      "kicker": "RESTING NOW",
+      "sub": "IN HIS DAILY HAND",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That lingering anxiety about tomorrow's supply."
+    ],
+    [
+      3,
+      10,
+      "Hear the word of the Lord in Joel 2:21."
+    ],
+    [
+      10,
+      25,
+      "Fear not, O land; be glad and rejoice: for the LORD will do great things."
+    ],
+    [
+      25,
+      42,
+      "Lord, I commit this day, my work, and my decisions into your capable hands today."
+    ],
+    [
+      42,
+      60,
+      "I trust that your provision meets every need I hold, even when the path is unclear."
+    ],
+    [
+      60,
+      78,
+      "Help me to steward what you give with a spirit of gratitude and quiet hope."
+    ],
+    [
+      78,
+      92,
+      "Let my life reflect your goodness in every season, amen."
+    ],
+    [
+      92,
+      108,
+      "That lingering anxiety about tomorrow's supply fades under your grace."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "LINGERING ANXIETY",
+        "ABOUT",
+        "TOMORROW'S SUPPLY"
+      ],
+      [
+        "ANXIETY"
+      ],
+      "JOEL 2:21"
+    ],
+    [
+      3,
+      10,
+      [
+        "HEAR THE WORD",
+        "OF THE LORD",
+        "IN JOEL 2:21"
+      ],
+      [
+        "WORD"
+      ],
+      "JOEL 2:21"
+    ],
+    [
+      10,
+      25,
+      [
+        "FEAR NOT O LAND",
+        "BE GLAD AND REJOICE",
+        "FOR THE LORD",
+        "WILL DO GREAT THINGS"
+      ],
+      [
+        "GREAT THINGS"
+      ],
+      "JOEL 2:21"
+    ],
+    [
+      25,
+      42,
+      [
+        "LORD I COMMIT",
+        "THIS DAY MY WORK",
+        "INTO YOUR HANDS"
+      ],
+      [
+        "COMMIT"
+      ],
+      "JOEL 2:21"
+    ],
+    [
+      42,
+      60,
+      [
+        "I TRUST YOUR PROVISION",
+        "MEETS EVERY NEED",
+        "EVEN NOW"
+      ],
+      [
+        "PROVISION"
+      ],
+      "JOEL 2:21"
+    ],
+    [
+      60,
+      78,
+      [
+        "STEWARD WHAT YOU GIVE",
+        "WITH GRATITUDE",
+        "AND QUIET HOPE"
+      ],
+      [
+        "STEWARD"
+      ],
+      "JOEL 2:21"
+    ],
+    [
+      78,
+      92,
+      [
+        "LET MY LIFE",
+        "REFLECT YOUR GOODNESS",
+        "AMEN"
+      ],
+      [
+        "GOODNESS"
+      ],
+      "JOEL 2:21"
+    ],
+    [
+      92,
+      108,
+      [
+        "LINGERING ANXIETY",
+        "FADES",
+        "UNDER YOUR GRACE"
+      ],
+      [
+        "GRACE"
+      ],
+      "JOEL 2:21"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That lingering anxiety about",
+      "kind": "phrase",
+      "words": [
+        "LINGERING",
+        "ANXIETY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Fear not O land",
+      "kind": "phrase",
+      "words": [
+        "FEAR",
+        "NOT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Joel 2:21",
+  "scripture_translation": "kjv"
+}
