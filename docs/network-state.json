@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:55:46Z",
+  "generated_at": "2027-01-02T00:08:47Z",
   "monitor_generated_at": "2027-01-01T23:53:56.487684+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -12,7 +12,7 @@
     "published_longform": 922,
     "published_shorts": 1460,
     "public_total": 2380,
-    "queued_longform": 122,
+    "queued_longform": 124,
     "queued_shorts": 82,
     "automations_ok": 12,
     "automations_total": 15,
@@ -174,7 +174,7 @@
         "published_shorts": 148,
         "thumbnail_pending": 0,
         "public_total": 247,
-        "queued_longform": 9,
+        "queued_longform": 11,
         "queued_other": 0,
         "queued_shorts": 1
       },
@@ -59385,6 +59385,32 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1758
+      },
+      {
+        "id": "2451",
+        "slug": "when-work-feels-weighty-proverbs-10-4",
+        "file": "2451-when-work-feels-weighty-proverbs-10-4.md",
+        "title": "When Afternoon Work Drags On: Proverbs 10:4 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 997
+      },
+      {
+        "id": "2452",
+        "slug": "diligent-hands-in-an-overwhelming-day-proverbs-12-24",
+        "file": "2452-diligent-hands-in-an-overwhelming-day-proverbs-12-24.md",
+        "title": "Diligent Hands in an Overwhelming Day: Proverbs 12:24",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 784
       },
       {
         "id": "2600",
