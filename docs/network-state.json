@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:08:47Z",
+  "generated_at": "2027-01-02T00:57:54Z",
   "monitor_generated_at": "2027-01-01T23:53:56.487684+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2382,
-    "published_longform": 922,
+    "published_total": 2383,
+    "published_longform": 923,
     "published_shorts": 1460,
-    "public_total": 2380,
-    "queued_longform": 124,
+    "public_total": 2381,
+    "queued_longform": 123,
     "queued_shorts": 82,
     "automations_ok": 12,
     "automations_total": 15,
@@ -494,23 +494,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 232,
-        "published_longform": 84,
+        "published_total": 233,
+        "published_longform": 85,
         "published_shorts": 148,
         "thumbnail_pending": 0,
-        "public_total": 232,
-        "queued_longform": 13,
+        "public_total": 233,
+        "queued_longform": 12,
         "queued_other": 8,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELDISAIAH33V16",
-        "title": "Pray This Isaiah 33:16 Prayer for Divine Protection | Sure Defence #Shorts",
-        "format": "short",
-        "youtube_video_id": "gQdasHA3CBk",
-        "watch_url": "https://www.youtube.com/shorts/gQdasHA3CBk",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T21:37:32Z"
+        "id": "0692",
+        "title": "Finding Escape Through a Hidden Door: Acts 9:25 | The Covenant Shield",
+        "format": "longform",
+        "youtube_video_id": "yJfrkDgBnB4",
+        "watch_url": "https://youtu.be/yJfrkDgBnB4",
+        "published_on": "2027-01-02",
+        "published_at": "2027-01-02T00:56:08Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0692",
+      "slug": "finding-escape-through-a-hidden-door-acts-9-25-the Covenant Shield",
+      "file": "0692-finding-escape-through-a-hidden-door-acts-9-25-the Covenant Shield.md",
+      "title": "Finding Escape Through a Hidden Door: Acts 9:25 | The Covenant Shield",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T00:56:08Z",
+      "youtube_video_id": "yJfrkDgBnB4",
+      "watch_url": "https://youtu.be/yJfrkDgBnB4",
+      "youtu_be_url": "https://youtu.be/yJfrkDgBnB4",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/yJfrkDgBnB4/edit",
+      "thumb_url": "https://i.ytimg.com/vi/yJfrkDgBnB4/hqdefault.jpg",
+      "thumb_text": "LOWERED IN A BASKET",
+      "thumbnail_pending": false,
+      "duration_label": "7m 47s",
+      "words": 1121
+    },
     {
       "id": "2011",
       "slug": "stepping-away-into-quiet-mark-6-32",
@@ -57864,19 +57888,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 1090
-      },
-      {
-        "id": "0692",
-        "slug": "finding-escape-through-a-hidden-door-acts-9-25-the Covenant Shield",
-        "file": "0692-finding-escape-through-a-hidden-door-acts-9-25-the Covenant Shield.md",
-        "title": "Finding Escape Through a Hidden Door: Acts 9:25 | The Covenant Shield",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1121
       },
       {
         "id": "0693",

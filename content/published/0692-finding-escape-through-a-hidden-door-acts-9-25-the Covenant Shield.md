@@ -2,7 +2,7 @@
 id: 0692
 title: 'Finding Escape Through a Hidden Door: Acts 9:25 | The Covenant Shield'
 slug: finding-escape-through-a-hidden-door-acts-9-25-the Covenant Shield
-status: approved
+status: published
 channel: prayer8
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-02"
+published_at: "2027-01-02T00:56:08Z"
+youtube_video_id: "yJfrkDgBnB4"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:2f5688071a0db6df2a1eff2981354d1ab1c675ee82848d80fe3899650062baa1", "sha256:9f68396496b386d195fc9ee0654f47777d1dd20b9429d0fa92a0b7c02e40adb2", "sha256:a0f67cee745078f7464e1fe8121325aff5a70df4918b133751a874659a07c3e0", "sha256:ad6c92b5d7a115d731074130888d329c506da9d8ceeb5e7defa9d3eb882fe103", "sha256:c5af78b9c88a5c8f4378549bfe84b8d2ce57681ae81441b3df745a0490c05653", "url:1531fc669fcb07040631362964ab1cf373c4a67c8d37bb6e090732dde2f6121e", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:845272050787ef34e831c1fec0e21b80bbe12b6eb058a82ff60a65c7e1466133", "url:8d26efa2e3ba8a89a3a335608447bfc8a5776d2ef2e0d3b0508f498a82b24c8a", "url:b2d17c73c2bddca9263689f514cee35b2052d3ecde9732fc063a8ba9001fbd71", "url:d36b37186849beca2be744baf498c753723131857f3a829ae54a8b4aeed5d522"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 466.72
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_ff3e5cd7c4bc6013.jpg"
+thumbnail_backdrop_id: "url:845272050787ef34e831c1fec0e21b80bbe12b6eb058a82ff60a65c7e1466133"
 ---
 
 ## Scene 1 — Running Into the Strong Tower of the LORD
