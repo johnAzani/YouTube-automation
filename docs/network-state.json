@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:26:03Z",
+  "generated_at": "2027-01-02T01:26:17Z",
   "monitor_generated_at": "2027-01-01T23:53:56.487684+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2390,
+    "published_total": 2391,
     "published_longform": 924,
-    "published_shorts": 1466,
-    "public_total": 2388,
+    "published_shorts": 1467,
+    "public_total": 2389,
     "queued_longform": 124,
-    "queued_shorts": 76,
+    "queued_shorts": 75,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -426,23 +426,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 234,
+        "published_total": 235,
         "published_longform": 89,
-        "published_shorts": 145,
+        "published_shorts": 146,
         "thumbnail_pending": 0,
-        "public_total": 234,
+        "public_total": 235,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONISAIAH41V17",
-        "title": "Pray This Isaiah 41:17 Prayer for Open Doors & Provision | Feeling The Thirst #Shorts",
+        "id": "SHORT-PROVISIONISAIAH41V18",
+        "title": "Pray This Isaiah 41:18 Prayer for Open Doors & Provision | Streams In Barren Ground #Shorts",
         "format": "short",
-        "youtube_video_id": "-Rd_qrFS1PI",
-        "watch_url": "https://www.youtube.com/shorts/-Rd_qrFS1PI",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T21:37:29Z"
+        "youtube_video_id": "6X-v3yCXuYg",
+        "watch_url": "https://www.youtube.com/shorts/6X-v3yCXuYg",
+        "published_on": "2027-01-02",
+        "published_at": "2027-01-02T01:24:42Z"
       },
       "next_queued_longform": {
         "id": "2108",
@@ -451,8 +451,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionisaiah41v18",
-        "scripture": "Isaiah 41:18",
+        "short": "short-provisionproverbs19v17",
+        "scripture": "Proverbs 19:17",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -699,6 +699,30 @@
       "thumbnail_pending": false,
       "duration_label": "49s",
       "words": 615
+    },
+    {
+      "id": "SHORT-PROVISIONISAIAH41V18",
+      "slug": "short-provisionisaiah41v18-stewardship-prayer",
+      "file": "short-provisionisaiah41v18-stewardship-prayer.md",
+      "title": "Pray This Isaiah 41:18 Prayer for Open Doors & Provision | Streams In Barren Ground #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T01:24:42Z",
+      "youtube_video_id": "6X-v3yCXuYg",
+      "watch_url": "https://www.youtube.com/shorts/6X-v3yCXuYg",
+      "youtu_be_url": "https://youtu.be/6X-v3yCXuYg",
+      "shorts_url": "https://www.youtube.com/shorts/6X-v3yCXuYg",
+      "studio_url": "https://studio.youtube.com/video/6X-v3yCXuYg/edit",
+      "thumb_url": "https://i.ytimg.com/vi/6X-v3yCXuYg/hqdefault.jpg",
+      "thumb_text": "UNEXPECTED \u00b7 PROVISION IN",
+      "thumbnail_pending": false,
+      "duration_label": "55s",
+      "words": 622
     },
     {
       "id": "SHORT-MIDDAYPROVERBS15V2",
@@ -60202,17 +60226,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionisaiah41v18",
-        "file": "0000-short-provisionisaiah41v18.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 41:18",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionproverbs19v17",
