@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:00:35Z",
+  "generated_at": "2027-01-02T08:00:49Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2393,
+    "published_total": 2394,
     "published_longform": 924,
-    "published_shorts": 1469,
-    "public_total": 2391,
+    "published_shorts": 1470,
+    "public_total": 2392,
     "queued_longform": 126,
-    "queued_shorts": 89,
+    "queued_shorts": 88,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -232,23 +232,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 241,
+        "published_total": 242,
         "published_longform": 94,
-        "published_shorts": 147,
-        "thumbnail_pending": 240,
-        "public_total": 241,
+        "published_shorts": 148,
+        "thumbnail_pending": 241,
+        "public_total": 242,
         "queued_longform": 8,
         "queued_other": 1,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "2066",
-        "title": "Trusting the Promise of the Night: Jeremiah 33:20 | The Midnight Watch",
-        "format": "longform",
-        "youtube_video_id": "qaoJGjMdvmk",
-        "watch_url": "https://youtu.be/qaoJGjMdvmk",
+        "id": "SHORT-MIDNIGHTACTS5V19",
+        "title": "Pray This Acts 5:19 Midnight Prayer | Midnight Breakthrough #Shorts",
+        "format": "short",
+        "youtube_video_id": "TKN6c_0CfeY",
+        "watch_url": "https://www.youtube.com/shorts/TKN6c_0CfeY",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T01:08:21Z"
+        "published_at": "2027-01-02T07:59:06Z"
       },
       "next_queued_longform": {
         "id": "2320",
@@ -257,8 +257,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightacts5v19",
-        "scripture": "Acts 5:19",
+        "short": "short-midnightjohn6v20",
+        "scripture": "John 6:20",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -661,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTACTS5V19",
+      "slug": "short-midnightacts5v19-midnight-prayer",
+      "file": "short-midnightacts5v19-midnight-prayer.md",
+      "title": "Pray This Acts 5:19 Midnight Prayer | Midnight Breakthrough #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T07:59:06Z",
+      "youtube_video_id": "TKN6c_0CfeY",
+      "watch_url": "https://www.youtube.com/shorts/TKN6c_0CfeY",
+      "youtu_be_url": "https://youtu.be/TKN6c_0CfeY",
+      "shorts_url": "https://www.youtube.com/shorts/TKN6c_0CfeY",
+      "studio_url": "https://studio.youtube.com/video/TKN6c_0CfeY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/TKN6c_0CfeY/hqdefault.jpg",
+      "thumb_text": "THE MIDNIGHT WATCH \u00b7 ANGEL OPENS PRISON",
+      "thumbnail_pending": true,
+      "duration_label": "50s",
+      "words": 625
+    },
     {
       "id": "SHORT-1SAMUEL20V13",
       "slug": "short-1samuel20v13-pre-sleep-prayer",
@@ -60186,17 +60210,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midnightacts5v19",
-        "file": "0000-short-midnightacts5v19.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 5:19",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightjohn6v20",
