@@ -85,7 +85,7 @@ narration_voice: "Charon"
 duration_seconds: 423.85
 thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
-thumbnail_retry_after: "2027-01-02T03:02:34Z"
+thumbnail_retry_after: "2027-01-09T03:26:15Z"
 thumbnail_retry_reason: "permission"
 ---
 

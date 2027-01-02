@@ -32,9 +32,9 @@ thumbnail_poster: ["RUTH 4:16", "NAOMI CARES FOR THE", "CHILD", "GOD RESTORES TH
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_5e391372dc4a406e.mp4"
 thumbnail_backdrop_id: "url:95fdb0f346dda68712f45c5d66c0f0f77213c57ef936cd2e90a6d99f162ce588"
-thumbnail_retry_after: "2027-01-01T20:53:35Z"
+thumbnail_retry_after: "2027-01-09T03:26:06Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Holding a tired child brings quiet joy today. In times of renewal, God restores the empty places of a home. Scripture says, And Naomi took the child, and laid it in her bosom, and became nurse unto it. Lord, bless every pair of arms holding a child, every grandmother caring for a home, and every quiet act of love. Give strength to those who nurture life behind closed doors, wrapping the next generation in tender faith. May your peace rest softly on every family line and fill this household with steady hope. Amen. Holding a tired child brings quiet joy today.
