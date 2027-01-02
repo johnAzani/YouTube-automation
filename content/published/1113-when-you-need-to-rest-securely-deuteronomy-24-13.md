@@ -1,6 +1,6 @@
 ---
 id: '1113'
-title: "When Your Heart Seeks Rest: Deuteronomy 24:13 | The Secret Place"
+title: "When Sleep Evades You: Deuteronomy 24:13 | The Secret Place"
 slug: when-you-need-to-rest-securely-deuteronomy-24-13
 status: published
 channel: secret-place
@@ -78,7 +78,7 @@ originality:
 published_on: "2026-12-26"
 published_at: "2026-12-26T21:01:58Z"
 youtube_video_id: "-dfRaBJdFUU"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:17ea8987d5335857ae5646069f34eaf138986ec409b32bfba34ad393020b5cd4", "sha256:601e2cff54581513990473e9676ce607ac3d62477d37b1adbe567ec8b81931af", "sha256:643476585dc70081d3f832603bd2dbf15c5acca026acf32187d0f9d50cd32a93", "sha256:648c90b9cfaac3ebe5ac7992b0e6717eeca80760cf8f847f5147394dd21cf0c1", "sha256:79ac00e8c5e368fa0bd23f1aeda783b24aeb2eed212d504552f313bf6afe83c1", "sha256:cc67656129e80bf8570119af63fab1e28b3b24ae1dd1c79fa2f5ee51437bea5d", "url:1be3d55d88d121c503fa3287675ad7caaecd796db0e2cca0fb2c324d6d3fedf7", "url:575134c5dc3e09007f5e4d7b02e7ba534c538aba161f3a73586a040c2466f7c6", "url:83f4cac6f79bdfa571732cb0a6bba996efb9db0330349f0854601dbf18b1ad23", "url:dab64144bc46408fe1aa4da0eb25d2046e8ee4b31af5aeb6c74910f43c40caf6", "url:e4d13c433982e24c78966f659210dfff80b21d6b0b8566575b4c22ca2990eb81", "url:fd9de32609ad6421ee3e49f8c9e665c35646ca211ec14d5e2ccd77981549c489"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -89,6 +89,9 @@ thumbnail_concept: "hook"
 thumbnail_backdrop: "video:pixabay_3f3c8bd756e23813.mp4"
 thumbnail_backdrop_id: "url:1be3d55d88d121c503fa3287675ad7caaecd796db0e2cca0fb2c324d6d3fedf7"
 live_handle: "@SecretPlaceSanctuary"
+title_before: "When Your Heart Seeks Rest: Deuteronomy 24:13 | The Secret Place"
+retitled_at: "2027-01-02"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — The Quiet Room at Day's End
