@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN STRENGTH FAILS", "WAIT UPON THE LORD", "HE IS YOUR SHIE
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_e12d880cee5e5510.mp4"
 thumbnail_backdrop_id: "url:620a64483f597ce30bd0f31981abbd2f79e754fa64402b16cf7a8b4fefeb20fb"
-thumbnail_retry_after: "2026-12-18T12:11:16Z"
+thumbnail_retry_after: "2027-01-09T06:49:44Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 You ran out of strength hours ago. Now, in this deep midnight stillness, you are trying to hold tomorrow together all alone. Hear what the psalmist proclaimed: Our soul waiteth for the LORD: he is our help and our shield. Lord, we cease fighting battles that belong only in your sovereign hands. Stand watch over this restless mind while these quiet hours pass. Be our impenetrable shield against every creeping anxiety that knocks at the door tonight. We lay down our exhausting striving and wait patiently upon your promised deliverance. Amen. Rest secure, even when you ran out of strength hours ago.
