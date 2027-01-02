@@ -1,6 +1,6 @@
 ---
 id: '0767'
-title: 'Let the Nations Be Glad: Psalm 67:4 | The Praise Garden'
+title: "When Your Heart Longs to Worship: Psalm 67:4 | The Praise Garden"
 slug: let-the-nations-be-glad-psalm-67-4-the-praise-garden
 status: published
 channel: prayer9
@@ -76,7 +76,7 @@ originality:
 published_on: "2026-12-26"
 published_at: "2026-12-26T10:49:42Z"
 youtube_video_id: "Y193k6ENhpA"
-metadata_revision: "selar-seo-v1"
+metadata_revision: "retitle-pending"
 longform_visual_fingerprints: ["sha256:2c91caefce0d8310e24dcb8d212306b49b66ed6dfb5b3c978ce451ac981f0e68", "sha256:517153253497335591d870c2fbe66267a1e8f5edaf3be1c932f9c51369fc1011", "sha256:742d9529f80cad7d3bbf6f0cf83cf86825afb199f5333e16e054a597cba651aa", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "url:03bc6a6d83aab0e4b0cd415637fcfa2817930f9cb22062af14595125ee258e08", "url:7945635316b157869decdcb8ab5f9752be8f70161ce4c45411a9d385bfab7b3c", "url:8bf7b4514a4ff7b77c50bbcc23ce388486edeb5c8ae832b9f66daf97804d5bd0", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9"]
 top_comment: "ok"
 narration_engine: "gemini-3.8-flash-tts"
@@ -86,6 +86,9 @@ thumbnail_pending: true
 thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_retry_after: "2027-01-02T13:14:47Z"
 thumbnail_retry_reason: "permission"
+title_before: "Let the Nations Be Glad: Psalm 67:4 | The Praise Garden"
+retitled_at: "2027-01-02"
+retitle_reason: "unwatched after 7 days or more"
 ---
 
 ## Scene 1 — Entering His Gates With Thanksgiving
