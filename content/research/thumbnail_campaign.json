@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "concepts": [
     {
       "concept": "hook",
-      "videos": 409,
+      "videos": 413,
       "impressions": 7177,
       "clicks": 0,
       "click_rate_percent": 0.0,
@@ -30,7 +30,7 @@
   "leader": "hook",
   "leader_click_rate_percent": 0.0,
   "min_impressions": 300,
-  "videos_assigned": 494,
+  "videos_assigned": 498,
   "videos_in_reach": 68,
   "channels_with_reach": [
     "secret-place"
