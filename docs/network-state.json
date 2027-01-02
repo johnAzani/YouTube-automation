@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:43:38Z",
+  "generated_at": "2027-01-02T08:53:35Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2401,
-    "published_longform": 925,
+    "published_total": 2402,
+    "published_longform": 926,
     "published_shorts": 1476,
-    "public_total": 2399,
-    "queued_longform": 125,
+    "public_total": 2400,
+    "queued_longform": 124,
     "queued_shorts": 82,
     "automations_ok": 12,
     "automations_total": 15,
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 248,
-        "published_longform": 99,
+        "published_total": 249,
+        "published_longform": 100,
         "published_shorts": 149,
         "thumbnail_pending": 0,
-        "public_total": 248,
-        "queued_longform": 14,
+        "public_total": 249,
+        "queued_longform": 13,
         "queued_other": 0,
         "queued_shorts": 0
       },
       "latest_video": {
-        "id": "SHORT-MIDDAYPROVERBS15V2",
-        "title": "Say This Proverbs 15:2 Prayer for Strength at Noon | Careless Words At Midday #Shorts",
-        "format": "short",
-        "youtube_video_id": "my7x2FivLVI",
-        "watch_url": "https://www.youtube.com/shorts/my7x2FivLVI",
+        "id": "2209",
+        "title": "When You Are Tired of Chasing More: Proverbs 23:4 | The Midday Watch",
+        "format": "longform",
+        "youtube_video_id": "b2F3z5mcmYk",
+        "watch_url": "https://youtu.be/b2F3z5mcmYk",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T01:21:07Z"
+        "published_at": "2027-01-02T08:52:24Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -661,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2209",
+      "slug": "when-you-are-tired-of-chasing-more",
+      "file": "2209-when-you-are-tired-of-chasing-more.md",
+      "title": "When You Are Tired of Chasing More: Proverbs 23:4 | The Midday Watch",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T08:52:24Z",
+      "youtube_video_id": "b2F3z5mcmYk",
+      "watch_url": "https://youtu.be/b2F3z5mcmYk",
+      "youtu_be_url": "https://youtu.be/b2F3z5mcmYk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/b2F3z5mcmYk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/b2F3z5mcmYk/hqdefault.jpg",
+      "thumb_text": "ENOUGH FOR TODAY",
+      "thumbnail_pending": false,
+      "duration_label": "11m 27s",
+      "words": 1742
+    },
     {
       "id": "2023",
       "slug": "spices-at-first-light-luke-24-1",
@@ -59119,19 +59143,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 792
-      },
-      {
-        "id": "2209",
-        "slug": "when-you-are-tired-of-chasing-more",
-        "file": "2209-when-you-are-tired-of-chasing-more.md",
-        "title": "When You Are Tired of Chasing More: Proverbs 23:4 | The Midday Watch",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1742
       },
       {
         "id": "2210",

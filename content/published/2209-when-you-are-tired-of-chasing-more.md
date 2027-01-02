@@ -2,7 +2,7 @@
 id: '2209'
 title: 'When You Are Tired of Chasing More: Proverbs 23:4 | The Midday Watch'
 slug: when-you-are-tired-of-chasing-more
-status: approved
+status: published
 channel: prayer3
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-02"
+published_at: "2027-01-02T08:52:24Z"
+youtube_video_id: "b2F3z5mcmYk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1860792c0cf8653cecf73f4db2a9e742422b0cef2aaf96932333145b3416cab5", "sha256:38e26816a3a278229ac03015d28e772d2f7f90a5662d775881db1ae2eb29838c", "sha256:64f17bbc8ea4f5e3a1718b804ea30b486415848aef00ddc0c8f03a26c1aca22e", "sha256:c8071a430ac8d67d7a0580ca47f91c9793cb164d3e6e0f398361d2729276c36e", "sha256:d8d7c022d80111c53a82ac7905a8282456d6f80894bc8654f7d56b54a8aae9b9", "sha256:f26a28e648bb0f43507ad4e3bca8c7a73c37858ff2db052153e29b416297bffe", "url:4f9f7b1d0516d0bfcbb8da9cfac2a641f3c5073fdcb788d7cd8ac5f0313ab48a", "url:6beeba5a3a0789c3885b1b532637fe66a73d170f74f6598a2f644a53b6fbe0c3", "url:86ab3546f3bf89dd68d332e4939790ad97ae2ea9d98d431747283756570825c5", "url:a3f9308c33a7f9aeb8c8ec17ee45dfaebaea290a3dd5ea443d1dda03e6b83dd5", "url:ca2f1668182876e505eeb3008902fe53e8a680d0857191ca1760e80d02983652", "url:d84a9159c795c1ecebc4f6a38e98e2ba1086517f05c8f2a8d46d6f15558a0df4"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 686.89
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_bc7e3c4727a01427.mp4"
+thumbnail_backdrop_id: "url:6beeba5a3a0789c3885b1b532637fe66a73d170f74f6598a2f644a53b6fbe0c3"
 ---
 
 ## Scene 1 — The Pause at High Sun
