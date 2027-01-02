@@ -1,0 +1,270 @@
+{
+  "key": "short-guidedmicah4v2",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "SEEKING GOD'S WAYS",
+    "THE GUIDED PATH"
+  ],
+  "poster": [
+    "WALKING IN HIS PATHS",
+    "MICAH 4:2",
+    "WISDOM AND GUIDANCE",
+    "THE GUIDED PATH"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "peaceful mountain pass morning mist",
+    "quiet alpine valley early light",
+    "serene mountain path sunrise",
+    "calm river winding through hills at dawn",
+    "quiet mountain trail early morning",
+    "peaceful valley with rising mist"
+  ],
+  "scenes": [
+    {
+      "a": "That map on your desk",
+      "img": "short-guidedmicah4v2-scene-01.jpg",
+      "kicker": "THE MAP",
+      "sub": "THAT UNCERTAIN ROAD AHEAD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Father, we want to walk in Your ways",
+      "img": "short-guidedmicah4v2-scene-02.jpg",
+      "kicker": "HIS WAYS",
+      "sub": "TEACH US LORD",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "And many nations shall come",
+      "img": "short-guidedmicah4v2-scene-03.jpg",
+      "kicker": "THE WORD",
+      "sub": "FROM JERUSALEM",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "and he will teach us of his ways",
+      "img": "short-guidedmicah4v2-scene-04.jpg",
+      "kicker": "HIS GUIDANCE",
+      "sub": "WALK IN HIS PATHS",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "give us the wisdom to take the next step",
+      "img": "short-guidedmicah4v2-scene-05.jpg",
+      "kicker": "WISDOM",
+      "sub": "FOR EVERY DECISION",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. That map on your desk.",
+      "img": "short-guidedmicah4v2-scene-06.jpg",
+      "kicker": "REST",
+      "sub": "WALKING FORWARD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "That map on your desk remains blank."
+    ],
+    [
+      3,
+      8,
+      "Father, we want to walk in Your ways today."
+    ],
+    [
+      8,
+      17,
+      "And many nations shall come, and say, Come, and let us go up to the mountain of the LORD, and to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths: for the law shall go forth of Zion, and the word of the LORD from Jerusalem."
+    ],
+    [
+      17,
+      23,
+      "Lord, when the road divides and we cannot see the destination, give us the wisdom to take the next step in Your truth."
+    ],
+    [
+      23,
+      28,
+      "Teach our hearts to listen for Your voice above every competing noise around us."
+    ],
+    [
+      28,
+      34,
+      "Amen. That map on your desk."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THAT MAP",
+        "ON YOUR DESK",
+        "REMAINS BLANK"
+      ],
+      [
+        "BLANK"
+      ],
+      "MICAH 4 : 2"
+    ],
+    [
+      3,
+      8,
+      [
+        "FATHER WE WANT",
+        "TO WALK IN",
+        "YOUR WAYS TODAY"
+      ],
+      [
+        "WAYS"
+      ],
+      "MICAH 4 : 2"
+    ],
+    [
+      8,
+      17,
+      [
+        "AND MANY NATIONS",
+        "SHALL COME AND SAY",
+        "TO THE MOUNTAIN OF THE LORD"
+      ],
+      [
+        "MOUNTAIN"
+      ],
+      "MICAH 4 : 2"
+    ],
+    [
+      17,
+      23,
+      [
+        "GIVE US WISDOM",
+        "FOR THE NEXT STEP",
+        "IN YOUR TRUTH"
+      ],
+      [
+        "WISDOM"
+      ],
+      "MICAH 4 : 2"
+    ],
+    [
+      23,
+      28,
+      [
+        "TEACH OUR HEARTS",
+        "TO LISTEN",
+        "FOR YOUR VOICE"
+      ],
+      [
+        "VOICE"
+      ],
+      "MICAH 4 : 2"
+    ],
+    [
+      28,
+      34,
+      [
+        "AMEN THAT MAP",
+        "ON YOUR DESK"
+      ],
+      [
+        "DESK"
+      ],
+      "MICAH 4 : 2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "That map on your desk",
+      "kind": "phrase",
+      "words": [
+        "MAP",
+        "BLANK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Father, we want to walk in Your ways",
+      "kind": "phrase",
+      "words": [
+        "WALK",
+        "WAYS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "And many nations shall come",
+      "kind": "phrase",
+      "words": [
+        "NATIONS",
+        "COME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "and he will teach us of his ways",
+      "kind": "phrase",
+      "words": [
+        "TEACH",
+        "PATHS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "give us the wisdom to take the next step",
+      "kind": "phrase",
+      "words": [
+        "WISDOM",
+        "STEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. That map on your desk.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "MAP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Micah 4:2",
+  "scripture_translation": "kjv"
+}

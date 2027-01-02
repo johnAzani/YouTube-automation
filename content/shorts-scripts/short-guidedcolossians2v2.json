@@ -1,0 +1,274 @@
+{
+  "key": "short-guidedcolossians2v2",
+  "channel": "prayer10",
+  "psalm": null,
+  "title": [
+    "FINDING CLEAR DIRECTION",
+    "THROUGH DIVINE WISDOM"
+  ],
+  "poster": [
+    "CLARITY IN THE MIST",
+    "SEEKING HIS UNDERSTANDING",
+    "A HEART HELD STEADY",
+    "PRAYER FOR GUIDANCE"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Guided Path — seek God's wisdom for every step"
+  ],
+  "stock_queries": [
+    "calm mountain lake at dawn",
+    "misty alpine valley landscape",
+    "sunlight breaking through forest canopy",
+    "quiet river at twilight",
+    "distant snowy mountain peaks",
+    "peaceful rolling meadow in fog"
+  ],
+  "scenes": [
+    {
+      "a": "The confusion clouding your next step",
+      "img": "short-guidedcolossians2v2-scene-01.jpg",
+      "kicker": "CLOUDY DIRECTION",
+      "sub": "THE UNCERTAINTY YOU HOLD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "That frustration remains in your mind",
+      "img": "short-guidedcolossians2v2-scene-02.jpg",
+      "kicker": "PERSISTENT DOUBT",
+      "sub": "THE QUESTIONS LINGERING STILL",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Colossians 2:2",
+      "img": "short-guidedcolossians2v2-scene-03.jpg",
+      "kicker": "SCRIPTURE",
+      "sub": "TRUTH FOR THE HEART",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "a": "Lord, grant me that full assurance",
+      "img": "short-guidedcolossians2v2-scene-04.jpg",
+      "kicker": "HEAVENLY PETITION",
+      "sub": "A PRAYER FOR CLARITY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "Help me to acknowledge Your mystery",
+      "img": "short-guidedcolossians2v2-scene-05.jpg",
+      "kicker": "DIVINE GUIDANCE",
+      "sub": "WALKING IN THE LIGHT",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "The confusion clouding your next step",
+      "img": "short-guidedcolossians2v2-scene-06.jpg",
+      "kicker": "STEADY FAITH",
+      "sub": "AMEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The confusion clouding your next step."
+    ],
+    [
+      3,
+      8,
+      "That frustration remains in your mind."
+    ],
+    [
+      8,
+      20,
+      "Colossians 2:2 says: That their hearts might be comforted, being knit together in love, and unto all riches of the full assurance of understanding, to the acknowledgement of the mystery of God, and of the Father, and of Christ."
+    ],
+    [
+      20,
+      30,
+      "Lord, grant me that full assurance of understanding when my path feels hidden."
+    ],
+    [
+      30,
+      42,
+      "Help me to acknowledge Your mystery in the quiet moments of today, trusting Your hand to lead me forward."
+    ],
+    [
+      42,
+      50,
+      "Amen. The confusion clouding your next step."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE CONFUSION CLOUDING",
+        "YOUR NEXT STEP"
+      ],
+      [
+        "CONFUSION"
+      ],
+      "COLOSSIANS 2:2"
+    ],
+    [
+      3,
+      8,
+      [
+        "THAT FRUSTRATION",
+        "REMAINS IN",
+        "YOUR MIND"
+      ],
+      [
+        "FRUSTRATION"
+      ],
+      "COLOSSIANS 2:2"
+    ],
+    [
+      8,
+      20,
+      [
+        "HEARTS COMFORTED",
+        "KNIT IN LOVE",
+        "FULL ASSURANCE",
+        "ACKNOWLEDGEMENT OF",
+        "THE MYSTERY"
+      ],
+      [
+        "FULL ASSURANCE"
+      ],
+      "COLOSSIANS 2:2"
+    ],
+    [
+      20,
+      30,
+      [
+        "GRANT ME",
+        "FULL ASSURANCE",
+        "WHEN PATH",
+        "FEELS HIDDEN"
+      ],
+      [
+        "FULL ASSURANCE"
+      ],
+      "COLOSSIANS 2:2"
+    ],
+    [
+      30,
+      42,
+      [
+        "ACKNOWLEDGE YOUR MYSTERY",
+        "IN QUIET MOMENTS",
+        "TRUSTING YOUR HAND"
+      ],
+      [
+        "ACKNOWLEDGE"
+      ],
+      "COLOSSIANS 2:2"
+    ],
+    [
+      42,
+      50,
+      [
+        "AMEN",
+        "THE CONFUSION CLOUDING",
+        "YOUR NEXT STEP"
+      ],
+      [
+        "AMEN"
+      ],
+      "COLOSSIANS 2:2"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The confusion clouding your next step",
+      "kind": "phrase",
+      "words": [
+        "CONFUSION",
+        "CLOUDING"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "That frustration remains in your mind",
+      "kind": "phrase",
+      "words": [
+        "FRUSTRATION",
+        "REMAINS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Colossians 2:2",
+      "kind": "phrase",
+      "words": [
+        "COLOSSIANS",
+        "2:2"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, grant me that full assurance",
+      "kind": "phrase",
+      "words": [
+        "FULL",
+        "ASSURANCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Help me to acknowledge Your mystery",
+      "kind": "phrase",
+      "words": [
+        "ACKNOWLEDGE",
+        "MYSTERY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "The confusion clouding your next step",
+      "kind": "phrase",
+      "words": [
+        "CONFUSION",
+        "NEXT",
+        "STEP"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Colossians 2:2",
+  "scripture_translation": "kjv"
+}
