@@ -2,6 +2,27 @@
   "alarm_minutes": 240,
   "delivered_late": [
     {
+      "late_minutes": 278,
+      "name": "Growth autopilot",
+      "ran_at": "2027-01-02T06:52:47+00:00",
+      "slot": "2027-01-02T02:14:00+00:00",
+      "workflow": "growth-autopilot.yml"
+    },
+    {
+      "late_minutes": 218,
+      "name": "Gemini Brain Autonomous Queue Replenishment",
+      "ran_at": "2027-01-02T06:52:49+00:00",
+      "slot": "2027-01-02T03:14:00+00:00",
+      "workflow": "gemini_brain.yml"
+    },
+    {
+      "late_minutes": 195,
+      "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
+      "ran_at": "2027-01-02T06:52:50+00:00",
+      "slot": "2027-01-02T03:37:00+00:00",
+      "workflow": "channel-analytics.yml"
+    },
+    {
       "late_minutes": 189,
       "name": "Weekly metrics snapshot",
       "ran_at": "2027-01-01T21:50:59+00:00",
@@ -35,10 +56,24 @@
       "ran_at": "2027-01-01T22:31:12+00:00",
       "slot": "2027-01-01T20:14:00+00:00",
       "workflow": "automation-health.yml"
+    },
+    {
+      "late_minutes": 135,
+      "name": "Growth score (where the watch hours come from)",
+      "ran_at": "2027-01-02T06:52:52+00:00",
+      "slot": "2027-01-02T04:37:00+00:00",
+      "workflow": "growth-score.yml"
+    },
+    {
+      "late_minutes": 120,
+      "name": "Tests on main (daily)",
+      "ran_at": "2027-01-02T06:52:53+00:00",
+      "slot": "2027-01-02T04:52:00+00:00",
+      "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2027-01-02T06:52:36.960498+00:00",
-  "last_run_at": "2027-01-02T06:51:49+00:00",
+  "generated_at": "2027-01-02T07:08:36.308476+00:00",
+  "last_run_at": "2027-01-02T07:07:42+00:00",
   "on_time": [
     {
       "late_minutes": 25,
@@ -48,11 +83,25 @@
       "workflow": "monitor.yml"
     },
     {
+      "late_minutes": 39,
+      "name": "Produce video",
+      "ran_at": "2027-01-02T06:53:03+00:00",
+      "slot": "2027-01-02T06:14:00+00:00",
+      "workflow": "produce.yml"
+    },
+    {
       "late_minutes": 4,
       "name": "Scheduler supervisor",
       "ran_at": "2027-01-02T06:51:49+00:00",
       "slot": "2027-01-02T06:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
+    },
+    {
+      "late_minutes": 105,
+      "name": "Thumbnail campaign (which concept earns the click)",
+      "ran_at": "2027-01-02T06:52:55+00:00",
+      "slot": "2027-01-02T05:07:00+00:00",
+      "workflow": "thumbnail-campaign.yml"
     }
   ],
   "silence_minutes": 0,
