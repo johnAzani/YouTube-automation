@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:08:21Z",
+  "generated_at": "2027-01-02T11:08:48Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2406,
+    "published_total": 2407,
     "published_longform": 927,
-    "published_shorts": 1479,
-    "public_total": 2404,
+    "published_shorts": 1480,
+    "public_total": 2405,
     "queued_longform": 123,
-    "queued_shorts": 94,
+    "queued_shorts": 93,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -237,23 +237,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 242,
+        "published_total": 243,
         "published_longform": 94,
-        "published_shorts": 148,
-        "thumbnail_pending": 241,
-        "public_total": 242,
+        "published_shorts": 149,
+        "thumbnail_pending": 242,
+        "public_total": 243,
         "queued_longform": 8,
         "queued_other": 1,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTACTS5V19",
-        "title": "Pray This Acts 5:19 Midnight Prayer | Midnight Breakthrough #Shorts",
+        "id": "SHORT-MIDNIGHTJOB30V17",
+        "title": "Pray This Job 30:17 Midnight Prayer | When Your Body Finds No Rest #Shorts",
         "format": "short",
-        "youtube_video_id": "TKN6c_0CfeY",
-        "watch_url": "https://www.youtube.com/shorts/TKN6c_0CfeY",
+        "youtube_video_id": "z_kUC0gqqCc",
+        "watch_url": "https://www.youtube.com/shorts/z_kUC0gqqCc",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T07:59:06Z"
+        "published_at": "2027-01-02T11:06:44Z"
       },
       "next_queued_longform": {
         "id": "2320",
@@ -262,8 +262,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midnightjob30v17",
-        "scripture": "Job 30:17",
+        "short": "short-midnightjohn6v20",
+        "scripture": "John 6:20",
         "target_window_utc": "23:14",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDNIGHTJOB30V17",
+      "slug": "short-midnightjob30v17-midnight-prayer",
+      "file": "short-midnightjob30v17-midnight-prayer.md",
+      "title": "Pray This Job 30:17 Midnight Prayer | When Your Body Finds No Rest #Shorts",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T11:06:44Z",
+      "youtube_video_id": "z_kUC0gqqCc",
+      "watch_url": "https://www.youtube.com/shorts/z_kUC0gqqCc",
+      "youtu_be_url": "https://youtu.be/z_kUC0gqqCc",
+      "shorts_url": "https://www.youtube.com/shorts/z_kUC0gqqCc",
+      "studio_url": "https://studio.youtube.com/video/z_kUC0gqqCc/edit",
+      "thumb_url": "https://i.ytimg.com/vi/z_kUC0gqqCc/hqdefault.jpg",
+      "thumb_text": "WHEN REST \u00b7 WILL NOT COME",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 626
+    },
     {
       "id": "SHORT-MORNINGGENESIS1V18",
       "slug": "short-morninggenesis1v18-sunrise-prayer",
@@ -60497,17 +60521,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "12:14"
-      },
-      {
-        "short": "short-midnightjob30v17",
-        "file": "0000-short-midnightjob30v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Job 30:17",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "23:14"
       },
       {
         "short": "short-midnightjohn6v20",
