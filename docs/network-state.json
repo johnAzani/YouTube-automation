@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:00:49Z",
+  "generated_at": "2027-01-02T08:01:11Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2394,
+    "published_total": 2395,
     "published_longform": 924,
-    "published_shorts": 1470,
-    "public_total": 2392,
+    "published_shorts": 1471,
+    "public_total": 2393,
     "queued_longform": 126,
-    "queued_shorts": 88,
+    "queued_shorts": 87,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -300,23 +300,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 232,
+        "published_total": 233,
         "published_longform": 94,
-        "published_shorts": 138,
-        "thumbnail_pending": 232,
-        "public_total": 232,
+        "published_shorts": 139,
+        "thumbnail_pending": 233,
+        "public_total": 233,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILY1TIMOTHY3V4",
-        "title": "Pray This 1 Timothy 3:4 Family Prayer Over Your Home | Quiet Faithfulness At Home #Shorts",
+        "id": "SHORT-FAMILYACTS10V2",
+        "title": "Pray This Acts 10:2 Family Prayer Over Your Home | Your Hidden Devotion Matters #Shorts",
         "format": "short",
-        "youtube_video_id": "AEWEAFtWAEI",
-        "watch_url": "https://www.youtube.com/shorts/AEWEAFtWAEI",
+        "youtube_video_id": "ckN_-NW96w0",
+        "watch_url": "https://www.youtube.com/shorts/ckN_-NW96w0",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T01:15:52Z"
+        "published_at": "2027-01-02T07:58:56Z"
       },
       "next_queued_longform": {
         "id": "2078",
@@ -325,8 +325,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-familyacts10v2",
-        "scripture": "Acts 10:2",
+        "short": "short-familyacts11v14",
+        "scripture": "Acts 11:14",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -708,6 +708,30 @@
       "thumbnail_pending": false,
       "duration_label": "53s",
       "words": 623
+    },
+    {
+      "id": "SHORT-FAMILYACTS10V2",
+      "slug": "short-familyacts10v2-household-prayer",
+      "file": "short-familyacts10v2-household-prayer.md",
+      "title": "Pray This Acts 10:2 Family Prayer Over Your Home | Your Hidden Devotion Matters #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T07:58:56Z",
+      "youtube_video_id": "ckN_-NW96w0",
+      "watch_url": "https://www.youtube.com/shorts/ckN_-NW96w0",
+      "youtu_be_url": "https://youtu.be/ckN_-NW96w0",
+      "shorts_url": "https://www.youtube.com/shorts/ckN_-NW96w0",
+      "studio_url": "https://studio.youtube.com/video/ckN_-NW96w0/edit",
+      "thumb_url": "https://i.ytimg.com/vi/ckN_-NW96w0/hqdefault.jpg",
+      "thumb_text": "A DEVOUT HOUSEHOLD \u00b7 FAITHFUL IN PRAYER",
+      "thumbnail_pending": true,
+      "duration_label": "47s",
+      "words": 638
     },
     {
       "id": "SHORT-GARDEN2CORINTHIANS2V14",
@@ -59760,17 +59784,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-familyacts10v2",
-        "file": "0000-short-familyacts10v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Acts 10:2",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyacts11v14",
         "file": "0000-short-familyacts11v14.yml",
