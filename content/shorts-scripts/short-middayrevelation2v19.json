@@ -1,0 +1,277 @@
+{
+  "key": "short-middayrevelation2v19",
+  "channel": "prayer3",
+  "psalm": null,
+  "title": [
+    "WHEN UNSEEN LABOR",
+    "IS KNOWN BY GOD"
+  ],
+  "poster": [
+    "REVELATION 2:19",
+    "GOD SEES YOUR WORK",
+    "MIDDAY WATCH",
+    "PAUSE AND PRAY"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midday Watch — pause and pray at noon"
+  ],
+  "stock_queries": [
+    "sunlight shining on empty wooden desk room window midday",
+    "bright midday light over open field quiet country",
+    "warm sunlight on quiet room interior shadow midday",
+    "high midday sun illuminating calm valley landscape",
+    "sunbeams filtering through forest canopy midday",
+    "calm mountain lake midday clear blue sky"
+  ],
+  "scenes": [
+    {
+      "a": "Your quiet labor feels completely unseen today.",
+      "img": "short-middayrevelation2v19-scene-01.jpg",
+      "kicker": "UNSEEN LABOR",
+      "sub": "WHEN YOUR EFFORT FEELS HIDDEN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "I know thy works, and charity, and service",
+      "img": "short-middayrevelation2v19-scene-02.jpg",
+      "kicker": "REVELATION 2:19",
+      "sub": "GOD KNOWS YOUR PATIENCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "remember every silent task we carry.",
+      "img": "short-middayrevelation2v19-scene-03.jpg",
+      "kicker": "MIDDAY PRAYER",
+      "sub": "OFFERING OUR EFFORT TO GOD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "grant us steady patience when progress seems invisible.",
+      "img": "short-middayrevelation2v19-scene-04.jpg",
+      "kicker": "STEADY FAITH",
+      "sub": "STRENGTH FOR THE LONG WORK",
+      "cam": "pan_right",
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "a": "so our last work is greater than where we began.",
+      "img": "short-middayrevelation2v19-scene-05.jpg",
+      "kicker": "GROWING GRACE",
+      "sub": "THE LAST MORE THAN THE FIRST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Amen. God sees your quiet labor.",
+      "img": "short-middayrevelation2v19-scene-06.jpg",
+      "kicker": "GOD SEES YOU",
+      "sub": "PAUSE AND PRAY AT NOON",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your quiet labor feels completely unseen today."
+    ],
+    [
+      3,
+      13,
+      "Scripture declares in Revelation 2:19, I know thy works, and charity, and service, and faith, and thy patience, and thy works; and the last to be more than the first."
+    ],
+    [
+      13,
+      19,
+      "Lord, at this noon hour, when daily routine masks our effort, remember every silent task we carry."
+    ],
+    [
+      19,
+      25,
+      "Renew our faith when weary hands grow heavy, and grant us steady patience when progress seems invisible."
+    ],
+    [
+      25,
+      30,
+      "Help us keep serving with love, so our last work is greater than where we began."
+    ],
+    [
+      30,
+      36,
+      "We rest our humble efforts in your faithful care. Amen. God sees your quiet labor."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR QUIET LABOR",
+        "FEELS UNSEEN TODAY"
+      ],
+      [
+        "UNSEEN"
+      ],
+      "REVELATION 2 : 19"
+    ],
+    [
+      3,
+      13,
+      [
+        "I KNOW THY WORKS",
+        "AND CHARITY AND SERVICE",
+        "AND FAITH AND PATIENCE",
+        "THE LAST MORE THAN FIRST"
+      ],
+      [
+        "WORKS",
+        "FAITH",
+        "PATIENCE"
+      ],
+      "REVELATION 2 : 19"
+    ],
+    [
+      13,
+      19,
+      [
+        "AT THIS NOON HOUR",
+        "WHEN ROUTINE MASKS EFFORT",
+        "REMEMBER EVERY SILENT TASK"
+      ],
+      [
+        "REMEMBER",
+        "SILENT"
+      ],
+      "REVELATION 2 : 19"
+    ],
+    [
+      19,
+      25,
+      [
+        "RENEW OUR FAITH",
+        "WHEN WEARY HANDS GROW HEAVY",
+        "GRANT US STEADY PATIENCE"
+      ],
+      [
+        "RENEW",
+        "STEADY"
+      ],
+      "REVELATION 2 : 19"
+    ],
+    [
+      25,
+      30,
+      [
+        "HELP US KEEP SERVING",
+        "WITH NOBLE LOVE",
+        "OUR LAST WORK GREATER"
+      ],
+      [
+        "SERVING",
+        "GREATER"
+      ],
+      "REVELATION 2 : 19"
+    ],
+    [
+      30,
+      36,
+      [
+        "REST OUR HUMBLE EFFORTS",
+        "IN FAITHFUL CARE",
+        "GOD SEES YOUR LABOR"
+      ],
+      [
+        "FAITHFUL",
+        "SEES"
+      ],
+      "REVELATION 2 : 19"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your quiet labor feels completely unseen today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "UNSEEN"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "I know thy works, and charity, and service, and faith, and thy patience, and thy works; and the last to be more than the first.",
+      "kind": "phrase",
+      "words": [
+        "WORKS",
+        "PATIENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "remember every silent task we carry.",
+      "kind": "phrase",
+      "words": [
+        "SILENT",
+        "TASK"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "grant us steady patience when progress seems invisible.",
+      "kind": "phrase",
+      "words": [
+        "STEADY",
+        "PATIENCE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "so our last work is greater than where we began.",
+      "kind": "phrase",
+      "words": [
+        "LAST",
+        "GREATER"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. God sees your quiet labor.",
+      "kind": "phrase",
+      "words": [
+        "GOD",
+        "SEES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Revelation 2:19",
+  "scripture_translation": "kjv"
+}
