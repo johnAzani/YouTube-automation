@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN REST", "WILL NOT COME", "STAND IN PRAYER", "AT MIDNIGHT"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_f7f90262a8e8555d.mp4"
 thumbnail_backdrop_id: "url:2b2c3e561689fe7ef0e42b8a17a7f0eecf5c128bf6bd05e8e03566ca46ef9f82"
+thumbnail_retry_after: "2027-01-09T13:52:19Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Your aching body gives you no peace tonight. You lie awake while pain throbs through the darkness. Job wrote, My bones are pierced in me in the night season: and my sinews take no rest. Lord, in this quiet watch, we bring You the deep anguish that refuses to yield. When rest feels far and every nerve carries torment, be our silent strength. Anchor our heart when pain steals sleep, and grant comfort to our weary frame. Sustain us through every hour of dark until the morning breaks. Amen. Your aching body gives you no peace tonight.

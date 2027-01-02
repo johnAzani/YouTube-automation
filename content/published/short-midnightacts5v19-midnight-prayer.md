@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eli"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; auth_channel_title=The Midnight Watch; long_uploads_status=eligible; video_channel_id=UChZpBvg4Bh9xD7wYsSCJIBg; video_channel_title=The Midnight Watch; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE MIDNIGHT WATCH", "ANGEL OPENS PRISON", "DOORS", "ACTS 5:19 PRAYER", "MIDNIGHT BREAKTHROUGH"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "video:pixabay_9c1c88152621f096.mp4"
 thumbnail_backdrop_id: "url:b5fedce0a45326d9103f46f7cf28eb1fe221bda0771844cec2b147b9c288e3ac"
+thumbnail_retry_after: "2027-01-09T13:52:18Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Locked doors cannot keep out your deliverance tonight. As it is written: But the angel of the Lord by night opened the prison doors, and brought them forth, and said, Lord, in this dark hour, step into every place where fear has locked a heart away. You move through heavy gates and silent chains without a sound. Break open the hidden prisons of our minds, release us from the weight of quiet sorrow, and lead us out into your freedom. Give us faith to step forward into the liberty you provide tonight. Amen. Locked doors cannot keep out your deliverance.

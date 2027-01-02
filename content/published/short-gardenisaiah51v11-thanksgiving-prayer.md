@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["THE BURDEN", "YOU CANNOT", "PUT DOWN", "IS SEEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_9c2e9ab907825dd1.mp4"
 thumbnail_backdrop_id: "url:6aa7cdff6794e33bee751a58e04a9db629455c34964c260e8953607c9c3937bb"
+thumbnail_retry_after: "2027-01-09T13:52:56Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 The burden you cannot put down is seen. It feels heavy against your tired hands. Therefore the redeemed of the LORD shall return, and come with singing unto Zion; and everlasting joy shall be upon their head: they shall obtain gladness and joy; and sorrow and mourning shall flee away. Father, thank You for the truth that mourning is not the final word. Even now, as this weight lingers, I choose to hope for the joy You promise. Amen. May this heavy burden finally find rest in Your grace today.

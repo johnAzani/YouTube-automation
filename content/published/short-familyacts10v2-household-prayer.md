@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["A DEVOUT HOUSEHOLD", "FAITHFUL IN PRAYER", "ACTS 10:2", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_9112d26fb7e7bf2e.mp4"
 thumbnail_backdrop_id: "url:0713d865232d58aee9c4e7cf98bc203a99d998deaffd6064104e366bf31e8941"
+thumbnail_retry_after: "2027-01-09T13:52:36Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You wonder if your daily prayers count. Acts ten verse two describes a devout man, and one that feared God with all his house, which gave much alms to the people, and prayed to God alway. Lord, when we pray behind closed doors for our family, remember us. Teach us to lead our home in quiet reverence and generosity every day. Strengthen our hands to give and our hearts to seek You without ceasing. Cover every room under our roof with Your steady peace. Hear our heart's cry for those we love today. Amen. You wonder if your daily prayers count.

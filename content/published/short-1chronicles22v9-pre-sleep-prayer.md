@@ -32,6 +32,7 @@ thumbnail_poster: ["PEACE", "ON EVERY", "SIDE", "TONIGHT"]
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_9fc763b7c4f23d21.mp4"
 thumbnail_backdrop_id: "url:bf12d38f479b7d0d80a0a213f426b0fe9fa96dc4e3f9592e99b73ccdb0861189"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Tonight your thoughts are still bracing for battle. You carried struggle through every hour of this long day. Hear God's ancient promise: Behold, a son shall be born to thee, who shall be a man of rest; and I will give him rest from all his enemies round about: for his name shall be Solomon, and I will give peace and quietness unto Israel in his days. Lord, quiet every fight that followed me into this dark room. Silence the strife and grant Your deep peace tonight. Protect my sleep, give rest on every side, and quiet my soul until morning. Amen. Stop bracing for battle.

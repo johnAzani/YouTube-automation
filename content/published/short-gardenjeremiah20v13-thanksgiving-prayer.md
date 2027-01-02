@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["SING UNTO THE LORD", "HE DELIVERS THE POOR", "JEREMIAH 20:13", "THE PRAISE GARDEN"]
 thumbnail_kicker: ""
 thumbnail_plate: "video:pixabay_367301a8b7c30905.mp4"
 thumbnail_backdrop_id: "url:2ec3794374b66a36544a32cae30a6c831889cd05881440ac1f67598b42f0ca3b"
+thumbnail_retry_after: "2027-01-09T13:52:57Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Fear says no help will reach you. Yet the prophet declares, Sing unto the LORD, praise ye the LORD: for he hath delivered the soul of the poor from the hand of evildoers. Lord, we thank you for pulling us out of places we could not escape on our own. When unfair words or hidden malice surround us, you stand as our fortress and shield. We offer honest praise right now, trusting that your deliverance is already at work in our quiet struggle. Keep our heart anchored in your strength when trouble presses hard. Amen. Even when fear says no help will reach you.

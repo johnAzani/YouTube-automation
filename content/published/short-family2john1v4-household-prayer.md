@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligi"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; auth_channel_title=The Family Altar; long_uploads_status=eligible; video_channel_id=UCxBoxqN7pCUFMxJwZH6CRGQ; video_channel_title=The Family Altar; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOUR CHILD", "CHOOSES TRUTH", "A PRAYER FOR YOUR FAMILY", "THE FAMILY ALTAR"]
 thumbnail_kicker: "BLESS THIS HOME IN PRAYER"
 thumbnail_plate: "video:pixabay_6b5e4abf0cc3b1d7.mp4"
 thumbnail_backdrop_id: "url:b19d38c31afc7b9e9cb6d87115840dae229000beb03e74aefee8ea87784ea5df"
+thumbnail_retry_after: "2027-01-09T13:52:35Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 Seeing your child walk in truth brings joy. Second John 1, verse 4 declares, I rejoiced greatly that I found of thy children walking in truth, as we have received a commandment from the Father. Father, guard the hearts of the children growing under our roof today. Teach them to treasure Your eternal truth and follow Your ways with courage. Give us daily wisdom to guide them with patience, humility, and steady love. Protect them from subtle lies and draw them near to Your presence. May our household shine as a refuge of peace and faithful worship. Amen. We rejoice in Your faithful care, seeing your child walk in truth.

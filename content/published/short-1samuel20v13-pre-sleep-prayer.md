@@ -32,6 +32,7 @@ thumbnail_poster: ["FINDING PEACE", "IN THE DARK", "A PRAYER FOR THE RESTLESS", 
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_973590d9cc12eee2.mp4"
 thumbnail_backdrop_id: "url:3905c1c2b7acfa65a90b0663274258438ee0b6aede3790c5f40c9d765c9a315f"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 The restless thought remains heavy tonight. It sits in the silence waiting for rest. The LORD do so and much more to Jonathan: but if it please my father to do thee evil, then I will show it thee, and send thee away, that thou mayest go in peace: and the LORD be with thee, as he hath been with my father. Lord, in this quiet place, grant me that same peace as I release these concerns. You are the shepherd who watches over my path even when my mind wanders. Let Your presence be the anchor that holds me steady through the coming dark. Amen. The restless thought remains heavy tonight.
