@@ -2,7 +2,7 @@
 id: 0885
 title: 'Listening While Worshipping: Acts 13:2 | The Guided Path'
 slug: listening-while-worshipping-acts-13-2
-status: approved
+status: published
 channel: prayer10
 privacy: public
 format: longform
@@ -74,6 +74,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-02"
+published_at: "2027-01-02T11:58:25Z"
+youtube_video_id: "Fy3q5sH0tGY"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:1642212ae8f0903b758d2a224e19f218d6f480b955e786a120bff449ccc5bfde", "sha256:3e6290082c8450d52003607f4d2fe1723441f3389e00bd35e9bc843db2c750c3", "sha256:8325a9776d65e6026f15e0274a43eb2f9badf30fdddfb753b68f6b7d1daf39ec", "sha256:c3b84b51581fc1217ea890359ca190f0a52051df343e5f58168562330add350f", "sha256:cefb5d2b8970c3733f4a3e8aa348cd0f0de28c69c2bc0f955f390aa3f9f64e87", "sha256:fa17634d979cb94ac6eafacb265c2469fa7669e6107fcd2b34b703160cf6ba46", "url:17dbb38ac44defad9fe169e980b583581dc78bb1ff943470ec66a17101a7c1f5", "url:4a63bb27be10dc54e890b203f38d462e1c87c0ea1345d1d6ce6923996dfeb5b8", "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7", "url:b4c87f775b9b9cc2d62170ef798c268a66a84e63ff84916477d6dbcc74933d8c", "url:cb2b14a565e6fb1e279bc8b91685f47c096824a46c91eef59c452113a38069b9", "url:f8b85862c6b99da59fac5f6a1aa9831bd528063e0a666b075a24c2a0ec801dc9"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 414.6
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_fc20f19614085fe1.mp4"
+thumbnail_backdrop_id: "url:a0089fa52496d48e5b02627e306f581748e7f761d921e8a55ada1765fe71ffa7"
 ---
 
 ## Scene 1 — Bringing the Decision to the Lord
