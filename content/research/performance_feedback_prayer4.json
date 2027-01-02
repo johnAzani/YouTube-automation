@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-02T06:57:54.189650+00:00",
+  "generated_at": "2027-01-02T09:06:52.500079+00:00",
   "as_of": "2027-01-02",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 27,
+  "total_longform_videos": 26,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 241,
+    "receipt_video_ids": 242,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 27,
+    "longform_below_view_threshold": 26,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 6,
     "minimum_views": 25,
@@ -18,7 +18,7 @@
   "themes": [
     {
       "theme": "midnight_vigil",
-      "videos": 25,
+      "videos": 24,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -43,11 +43,11 @@
   ],
   "shorts": {
     "measured_shorts": 21,
-    "total_shorts": 23,
+    "total_shorts": 24,
     "sufficient_data": true,
     "avg_views": 172.0,
     "median_views": 132,
-    "total_views": 3612,
+    "total_views": 3613,
     "minimum_age_days": 2,
     "by_book": {
       "1 corinthians": {
@@ -88,12 +88,12 @@
       "deuteronomy": {
         "shorts": 1,
         "avg_views": 163.0,
-        "ratio": 0.983
+        "ratio": 0.982
       },
       "exodus": {
         "shorts": 2,
-        "avg_views": 145.0,
-        "ratio": 0.922
+        "avg_views": 145.5,
+        "ratio": 0.923
       },
       "genesis": {
         "shorts": 2,
