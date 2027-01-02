@@ -59,29 +59,22 @@
     },
     {
       "late_minutes": 120,
+      "name": "Autonomous Comment Replies",
+      "ran_at": "2027-01-02T09:14:23+00:00",
+      "slot": "2027-01-02T07:14:00+00:00",
+      "workflow": "comments.yml"
+    },
+    {
+      "late_minutes": 120,
       "name": "Tests on main (daily)",
       "ran_at": "2027-01-02T06:52:53+00:00",
       "slot": "2027-01-02T04:52:00+00:00",
       "workflow": "tests-on-main.yml"
     }
   ],
-  "generated_at": "2027-01-02T07:46:30.792918+00:00",
-  "last_run_at": "2027-01-02T07:45:37+00:00",
+  "generated_at": "2027-01-02T10:58:42.792701+00:00",
+  "last_run_at": "2027-01-02T10:57:41+00:00",
   "on_time": [
-    {
-      "late_minutes": 25,
-      "name": "Automation monitor",
-      "ran_at": "2027-01-02T06:48:19+00:00",
-      "slot": "2027-01-02T06:23:00+00:00",
-      "workflow": "monitor.yml"
-    },
-    {
-      "late_minutes": 39,
-      "name": "Produce video",
-      "ran_at": "2027-01-02T06:53:03+00:00",
-      "slot": "2027-01-02T06:14:00+00:00",
-      "workflow": "produce.yml"
-    },
     {
       "late_minutes": 116,
       "name": "YouTube reporting jobs (thumbnail impressions)",
@@ -90,10 +83,10 @@
       "workflow": "reporting-jobs.yml"
     },
     {
-      "late_minutes": 4,
+      "late_minutes": 70,
       "name": "Scheduler supervisor",
-      "ran_at": "2027-01-02T06:51:49+00:00",
-      "slot": "2027-01-02T06:47:00+00:00",
+      "ran_at": "2027-01-02T10:57:41+00:00",
+      "slot": "2027-01-02T09:47:00+00:00",
       "workflow": "scheduler-supervisor.yml"
     },
     {
@@ -104,6 +97,6 @@
       "workflow": "thumbnail-campaign.yml"
     }
   ],
-  "silence_minutes": 0,
+  "silence_minutes": 1,
   "warn_minutes": 120
 }
