@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-02T07:02:34.700013+00:00",
+  "generated_at": "2027-01-02T09:10:55.070844+00:00",
   "as_of": "2027-01-02",
   "sufficient_data": false,
   "measured_longform_videos": 0,
-  "total_longform_videos": 26,
+  "total_longform_videos": 25,
   "input_diagnostics": {
     "snapshot_video_ids": 50,
-    "receipt_video_ids": 233,
+    "receipt_video_ids": 234,
     "matched_video_ids": 50,
-    "longform_below_view_threshold": 26,
+    "longform_below_view_threshold": 25,
     "longform_missing_view_count": 0,
     "longform_too_young_or_undated": 6,
     "minimum_views": 25,
@@ -19,14 +19,6 @@
     {
       "theme": "protection",
       "videos": 22,
-      "measured_videos": 0,
-      "avg_score": 0.0,
-      "avg_engagement": 0.0,
-      "top_scripture": ""
-    },
-    {
-      "theme": "light_courage",
-      "videos": 1,
       "measured_videos": 0,
       "avg_score": 0.0,
       "avg_engagement": 0.0,
@@ -51,7 +43,7 @@
   ],
   "shorts": {
     "measured_shorts": 21,
-    "total_shorts": 24,
+    "total_shorts": 25,
     "sufficient_data": true,
     "avg_views": 99.4,
     "median_views": 111,
