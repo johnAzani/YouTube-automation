@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:26:17Z",
+  "generated_at": "2027-01-02T01:29:41Z",
   "monitor_generated_at": "2027-01-01T23:53:56.487684+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2391,
+    "published_total": 2392,
     "published_longform": 924,
-    "published_shorts": 1467,
-    "public_total": 2389,
+    "published_shorts": 1468,
+    "public_total": 2390,
     "queued_longform": 124,
-    "queued_shorts": 75,
+    "queued_shorts": 74,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -557,23 +557,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 220,
+        "published_total": 221,
         "published_longform": 83,
-        "published_shorts": 137,
-        "thumbnail_pending": 220,
-        "public_total": 220,
+        "published_shorts": 138,
+        "thumbnail_pending": 221,
+        "public_total": 221,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-GARDEN1PETER4V13",
-        "title": "Pray This 1 Peter 4:13 Prayer of Thanksgiving | Exceeding Joy #Shorts",
+        "id": "SHORT-GARDEN2CORINTHIANS2V14",
+        "title": "Pray This 2 Corinthians 2:14 Prayer of Thanksgiving | When Defeat Feels Close Today #Shorts",
         "format": "short",
-        "youtube_video_id": "5CjT8SCf2mE",
-        "watch_url": "https://www.youtube.com/shorts/5CjT8SCf2mE",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T21:38:37Z"
+        "youtube_video_id": "Qyt3dkbzfzU",
+        "watch_url": "https://www.youtube.com/shorts/Qyt3dkbzfzU",
+        "published_on": "2027-01-02",
+        "published_at": "2027-01-02T01:27:49Z"
       },
       "next_queued_longform": {
         "id": "0783",
@@ -582,8 +582,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-garden2corinthians2v14",
-        "scripture": "2 Corinthians 2:14",
+        "short": "short-gardenisaiah51v11",
+        "scripture": "Isaiah 51:11",
         "target_window_utc": "09:44",
         "status": "approved"
       },
@@ -676,6 +676,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GARDEN2CORINTHIANS2V14",
+      "slug": "short-garden2corinthians2v14-thanksgiving-prayer",
+      "file": "short-garden2corinthians2v14-thanksgiving-prayer.md",
+      "title": "Pray This 2 Corinthians 2:14 Prayer of Thanksgiving | When Defeat Feels Close Today #Shorts",
+      "channel": "prayer9",
+      "channel_name": "The Praise Garden",
+      "channel_handle": "@ThePraiseGardenDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T01:27:49Z",
+      "youtube_video_id": "Qyt3dkbzfzU",
+      "watch_url": "https://www.youtube.com/shorts/Qyt3dkbzfzU",
+      "youtu_be_url": "https://youtu.be/Qyt3dkbzfzU",
+      "shorts_url": "https://www.youtube.com/shorts/Qyt3dkbzfzU",
+      "studio_url": "https://studio.youtube.com/video/Qyt3dkbzfzU/edit",
+      "thumb_url": "https://i.ytimg.com/vi/Qyt3dkbzfzU/hqdefault.jpg",
+      "thumb_text": "WHEN YOU FEEL \u00b7 DEFEATED",
+      "thumbnail_pending": true,
+      "duration_label": "51s",
+      "words": 627
+    },
     {
       "id": "SHORT-GUIDEDPROVERBS17V24",
       "slug": "short-guidedproverbs17v24-guidance-prayer",
@@ -59764,17 +59788,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "17:14"
-      },
-      {
-        "short": "short-garden2corinthians2v14",
-        "file": "0000-short-garden2corinthians2v14.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Corinthians 2:14",
-        "channel": "prayer9",
-        "channel_name": "The Praise Garden",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "09:44"
       },
       {
         "short": "short-gardenisaiah51v11",
