@@ -1,0 +1,361 @@
+{
+  "key": "short-familypsalm103v13",
+  "channel": "prayer5",
+  "psalm": 103,
+  "title": [
+    "WHEN PARENTING FEELS",
+    "BEYOND YOUR STRENGTH"
+  ],
+  "poster": [
+    "A FATHER'S",
+    "COMPASSION",
+    "FOR WEARY",
+    "PARENTS"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm lamplit wooden table open holy bible soft evening light rustic room",
+    "steaming mug warm candle on farmhouse table evening window olive branch",
+    "ancient open scripture pages warm candlelight olive branches wooden desk",
+    "cozy living room warm golden lamp light quiet country cottage interior",
+    "warm glow lamp on rustic bedside table olive sprig peaceful home evening",
+    "warm lantern light glowing through cottage window quiet rural night",
+    "open bible wooden table soft candlelight warm shadows peaceful home",
+    "warm glowing oil lamp resting on rustic wooden table peaceful evening"
+  ],
+  "scenes": [
+    {
+      "a": "You feel inadequate for your own home.",
+      "img": "short-familypsalm103v13-scene-01.jpg",
+      "kicker": "WEARY PARENT",
+      "sub": "WHEN YOUR STRENGTH RUNS LOW",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You look at the daily needs of your family",
+      "img": "short-familypsalm103v13-scene-02.jpg",
+      "kicker": "HEAVY BURDEN",
+      "sub": "WONDERING IF LOVE IS ENOUGH",
+      "cam": "pan_right",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "Like as a father pitieth his children",
+      "img": "short-familypsalm103v13-scene-03.jpg",
+      "kicker": "PSALM 103:13",
+      "sub": "A FATHER'S TENDER PITY",
+      "cam": "pull_out",
+      "focus": [
+        0.48,
+        0.5
+      ]
+    },
+    {
+      "a": "Heavenly Father, look upon this household",
+      "img": "short-familypsalm103v13-scene-04.jpg",
+      "kicker": "TENDER MERCY",
+      "sub": "LOOK UPON OUR HOUSEHOLD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "a": "Where our human patience falls short",
+      "img": "short-familypsalm103v13-scene-05.jpg",
+      "kicker": "GENTLE GRACE",
+      "sub": "MEET OUR CHILDREN WITH PEACE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "a": "Forgive our quick frustration",
+      "img": "short-familypsalm103v13-scene-06.jpg",
+      "kicker": "QUIET PEACE",
+      "sub": "STEADY EVERY WEARY HEART",
+      "cam": "pan_left",
+      "focus": [
+        0.46,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach us to rest deeply in Your fatherly care",
+      "img": "short-familypsalm103v13-scene-07.jpg",
+      "kicker": "FATHERLY CARE",
+      "sub": "REST WHEN HANDS FEEL WEAK",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.48
+      ]
+    },
+    {
+      "a": "Amen. Find rest tonight",
+      "img": "short-familypsalm103v13-scene-08.jpg",
+      "kicker": "REST TONIGHT",
+      "sub": "COVER YOUR HOME IN PRAYER",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "You feel inadequate for your own home."
+    ],
+    [
+      3,
+      10,
+      "You look at the daily needs of your family and wonder if your love is strong enough."
+    ],
+    [
+      10,
+      18,
+      "Like as a father pitieth his children, so the LORD pitieth them that fear him."
+    ],
+    [
+      18,
+      26,
+      "Heavenly Father, look upon this household tonight with that same tender and enduring mercy."
+    ],
+    [
+      26,
+      34,
+      "Where our human patience falls short, meet our sons and daughters with Your gentle grace."
+    ],
+    [
+      34,
+      42,
+      "Forgive our quick frustration, steady our weary hearts, and wrap our living rooms in quiet peace."
+    ],
+    [
+      42,
+      50,
+      "Teach us to rest deeply in Your fatherly care when our own hands feel weak."
+    ],
+    [
+      50,
+      56,
+      "Amen. Find rest tonight, even when you feel inadequate."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOU FEEL INADEQUATE",
+        "FOR YOUR OWN HOME"
+      ],
+      [
+        "INADEQUATE"
+      ],
+      "PSALM 103:13"
+    ],
+    [
+      3,
+      10,
+      [
+        "YOU LOOK AT THE DAILY NEEDS",
+        "OF YOUR FAMILY",
+        "AND WONDER IF YOUR LOVE",
+        "IS STRONG ENOUGH"
+      ],
+      [
+        "DAILY NEEDS",
+        "STRONG ENOUGH"
+      ],
+      "PSALM 103:13"
+    ],
+    [
+      10,
+      18,
+      [
+        "LIKE AS A FATHER",
+        "PITIETH HIS CHILDREN",
+        "SO THE LORD PITIETH",
+        "THEM THAT FEAR HIM"
+      ],
+      [
+        "FATHER PITIETH",
+        "THE LORD"
+      ],
+      "PSALM 103:13"
+    ],
+    [
+      18,
+      26,
+      [
+        "HEAVENLY FATHER LOOK UPON",
+        "THIS HOUSEHOLD TONIGHT",
+        "WITH THAT SAME TENDER",
+        "AND ENDURING MERCY"
+      ],
+      [
+        "HOUSEHOLD",
+        "ENDURING MERCY"
+      ],
+      "PSALM 103:13"
+    ],
+    [
+      26,
+      34,
+      [
+        "WHERE OUR HUMAN PATIENCE",
+        "FALLS SHORT MEET OUR",
+        "SONS AND DAUGHTERS",
+        "WITH YOUR GENTLE GRACE"
+      ],
+      [
+        "FALLS SHORT",
+        "GENTLE GRACE"
+      ],
+      "PSALM 103:13"
+    ],
+    [
+      34,
+      42,
+      [
+        "FORGIVE OUR QUICK FRUSTRATION",
+        "STEADY OUR WEARY HEARTS",
+        "AND WRAP OUR LIVING ROOMS",
+        "IN QUIET PEACE"
+      ],
+      [
+        "STEADY",
+        "QUIET PEACE"
+      ],
+      "PSALM 103:13"
+    ],
+    [
+      42,
+      50,
+      [
+        "TEACH US TO REST DEEPLY",
+        "IN YOUR FATHERLY CARE",
+        "WHEN OUR OWN HANDS FEEL WEAK"
+      ],
+      [
+        "REST DEEPLY",
+        "FATHERLY CARE"
+      ],
+      "PSALM 103:13"
+    ],
+    [
+      50,
+      56,
+      [
+        "AMEN FIND REST TONIGHT",
+        "EVEN WHEN YOU FEEL INADEQUATE"
+      ],
+      [
+        "FIND REST",
+        "INADEQUATE"
+      ],
+      "PSALM 103:13"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "inadequate for your own home",
+      "kind": "phrase",
+      "words": [
+        "INADEQUATE",
+        "HOME"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "strong enough",
+      "kind": "phrase",
+      "words": [
+        "STRONG",
+        "ENOUGH"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "pitieth his children",
+      "kind": "phrase",
+      "words": [
+        "PITIETH",
+        "CHILDREN"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "tender and enduring mercy",
+      "kind": "phrase",
+      "words": [
+        "ENDURING",
+        "MERCY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "gentle grace",
+      "kind": "phrase",
+      "words": [
+        "GENTLE",
+        "GRACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "quiet peace",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "PEACE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "fatherly care",
+      "kind": "phrase",
+      "words": [
+        "FATHERLY",
+        "CARE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "feel inadequate",
+      "kind": "phrase",
+      "words": [
+        "FEEL",
+        "INADEQUATE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 103:13",
+  "scripture_translation": "kjv"
+}

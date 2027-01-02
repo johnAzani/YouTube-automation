@@ -1,0 +1,306 @@
+{
+  "key": "short-familydeuteronomy15v20",
+  "channel": "prayer5",
+  "psalm": null,
+  "title": [
+    "PRAYER FOR YOUR",
+    "FAMILY TABLE"
+  ],
+  "poster": [
+    "WHEN THE TABLE",
+    "FEELS QUIET",
+    "A PRAYER FOR YOUR",
+    "FAMILY HOUSEHOLD"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Family Altar — cover your home in prayer"
+  ],
+  "stock_queries": [
+    "warm rustic dining table lit by soft ambient golden lantern light peaceful evening home",
+    "wooden dining table with open holy bible olive branch peaceful rustic interior lighting",
+    "peaceful countryside family dining room warmly lit no people evening light",
+    "cozy lit dining room table with fresh bread vintage wooden home setting",
+    "warm home fireplace hearth with soft glow peaceful family living space",
+    "golden hour sunlight shining through window onto quiet wooden table",
+    "warm peaceful countryside cottage lit at night soft window light"
+  ],
+  "scenes": [
+    {
+      "a": "Your table feels a bit too quiet today.",
+      "img": "short-familydeuteronomy15v20-scene-01.jpg",
+      "kicker": "QUIET TABLE",
+      "sub": "YOUR TABLE FEELS TOO QUIET TODAY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You carry the quiet hope of seeing your family gathered in unity and joy.",
+      "img": "short-familydeuteronomy15v20-scene-02.jpg",
+      "kicker": "FAMILY GATHERED",
+      "sub": "GATHERED IN UNITY AND JOY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Scripture promises, Thou shalt eat it before the LORD thy God year by year in the place which the LORD shall choose, thou and thy household.",
+      "img": "short-familydeuteronomy15v20-scene-03.jpg",
+      "kicker": "YEAR BY YEAR",
+      "sub": "BEFORE THE LORD THY GOD",
+      "cam": "pan_right",
+      "focus": [
+        0.48,
+        0.52
+      ]
+    },
+    {
+      "a": "Lord, preserve our home in your grace through every passing season.",
+      "img": "short-familydeuteronomy15v20-scene-04.jpg",
+      "kicker": "PASSING SEASONS",
+      "sub": "PRESERVE OUR HOME IN GRACE",
+      "cam": "push_in",
+      "focus": [
+        0.52,
+        0.48
+      ]
+    },
+    {
+      "a": "Bless the bread on our table and draw every heart close to you.",
+      "img": "short-familydeuteronomy15v20-scene-05.jpg",
+      "kicker": "DAILY BREAD",
+      "sub": "DRAW EVERY HEART CLOSE TO GOD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Unite our family in faith, cover our children with peace, and anchor us in your love year after year.",
+      "img": "short-familydeuteronomy15v20-scene-06.jpg",
+      "kicker": "UNITED IN FAITH",
+      "sub": "ANCHOR US IN LOVE YEAR AFTER YEAR",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Amen. Even when your table feels a bit too quiet today.",
+      "img": "short-familydeuteronomy15v20-scene-07.jpg",
+      "kicker": "REST IN HOPE",
+      "sub": "GOD REMEMBERS YOUR HOUSEHOLD",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your table feels a bit too quiet today."
+    ],
+    [
+      3,
+      7,
+      "You carry the quiet hope of seeing your family gathered in unity and joy."
+    ],
+    [
+      7,
+      16,
+      "Scripture promises, Thou shalt eat it before the LORD thy God year by year in the place which the LORD shall choose, thou and thy household."
+    ],
+    [
+      16,
+      21,
+      "Lord, preserve our home in your grace through every passing season."
+    ],
+    [
+      21,
+      26,
+      "Bless the bread on our table and draw every heart close to you."
+    ],
+    [
+      26,
+      33,
+      "Unite our family in faith, cover our children with peace, and anchor us in your love year after year."
+    ],
+    [
+      33,
+      38,
+      "Amen. Even when your table feels a bit too quiet today."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR TABLE FEELS",
+        "A BIT TOO QUIET TODAY"
+      ],
+      [
+        "QUIET"
+      ],
+      "DEUTERONOMY 15 : 20"
+    ],
+    [
+      3,
+      7,
+      [
+        "YOU CARRY THE QUIET HOPE",
+        "OF SEEING YOUR FAMILY GATHERED"
+      ],
+      [
+        "HOPE"
+      ],
+      "DEUTERONOMY 15 : 20"
+    ],
+    [
+      7,
+      16,
+      [
+        "THOU SHALT EAT IT BEFORE",
+        "THE LORD THY GOD YEAR BY YEAR",
+        "THOU AND THY HOUSEHOLD"
+      ],
+      [
+        "HOUSEHOLD"
+      ],
+      "DEUTERONOMY 15 : 20"
+    ],
+    [
+      16,
+      21,
+      [
+        "LORD PRESERVE OUR HOME",
+        "THROUGH EVERY PASSING SEASON"
+      ],
+      [
+        "SEASON"
+      ],
+      "DEUTERONOMY 15 : 20"
+    ],
+    [
+      21,
+      26,
+      [
+        "BLESS THE BREAD ON OUR TABLE",
+        "AND DRAW EVERY HEART CLOSE"
+      ],
+      [
+        "HEART"
+      ],
+      "DEUTERONOMY 15 : 20"
+    ],
+    [
+      26,
+      33,
+      [
+        "UNITE OUR FAMILY IN FAITH",
+        "COVER OUR CHILDREN WITH PEACE",
+        "YEAR AFTER YEAR"
+      ],
+      [
+        "FAITH"
+      ],
+      "DEUTERONOMY 15 : 20"
+    ],
+    [
+      33,
+      38,
+      [
+        "AMEN EVEN WHEN YOUR TABLE",
+        "FEELS A BIT TOO QUIET TODAY"
+      ],
+      [
+        "AMEN"
+      ],
+      "DEUTERONOMY 15 : 20"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your table feels a bit too quiet today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "TODAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You carry the quiet hope of seeing your family gathered in unity and joy.",
+      "kind": "phrase",
+      "words": [
+        "FAMILY",
+        "GATHERED"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Scripture promises, Thou shalt eat it before the LORD thy God year by year in the place which the LORD shall choose, thou and thy household.",
+      "kind": "phrase",
+      "words": [
+        "THOU",
+        "HOUSEHOLD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, preserve our home in your grace through every passing season.",
+      "kind": "phrase",
+      "words": [
+        "PASSING",
+        "SEASON"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Bless the bread on our table and draw every heart close to you.",
+      "kind": "phrase",
+      "words": [
+        "HEART",
+        "CLOSE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Unite our family in faith, cover our children with peace, and anchor us in your love year after year.",
+      "kind": "phrase",
+      "words": [
+        "LOVE",
+        "YEAR"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Even when your table feels a bit too quiet today.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "TODAY"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Deuteronomy 15:20",
+  "scripture_translation": "kjv"
+}
