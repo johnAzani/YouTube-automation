@@ -1,0 +1,367 @@
+{
+  "key": "short-midnightjob30v17",
+  "channel": "prayer4",
+  "psalm": null,
+  "title": [
+    "PIERCED IN THE NIGHT",
+    "A MIDNIGHT PRAYER FOR PAIN"
+  ],
+  "poster": [
+    "WHEN REST",
+    "WILL NOT COME",
+    "STAND IN PRAYER",
+    "AT MIDNIGHT"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Midnight Watch — stand in prayer at midnight"
+  ],
+  "stock_queries": [
+    "stone watchtower silhouette midnight starry sky",
+    "dimly lit sanctuary candle flickering in night",
+    "ancient stone altar oil lamp burning quietly",
+    "dark midnight sky glowing stars serene vigil",
+    "lone burning candle flame in dark stone room",
+    "calm midnight lake reflecting faint starlight",
+    "pre dawn horizon light quiet mountain ridge",
+    "midnight watchtower silhouette deep starry heavens"
+  ],
+  "scenes": [
+    {
+      "a": "Your aching body gives you no peace tonight.",
+      "img": "short-midnightjob30v17-scene-01.jpg",
+      "kicker": "SLEEPLESS PAIN",
+      "sub": "WHEN YOUR BODY FINDS NO REST",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "You lie awake while pain throbs through the darkness. Job wrote,",
+      "img": "short-midnightjob30v17-scene-02.jpg",
+      "kicker": "THE NIGHT WATCH",
+      "sub": "IN THE MIDST OF SUFFERING",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "My bones are pierced in me in the night season: and my sinews take no rest.",
+      "img": "short-midnightjob30v17-scene-03.jpg",
+      "kicker": "JOB 30:17",
+      "sub": "THE NIGHT SEASON OF PAIN",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "Lord, in this quiet watch, we bring You the deep anguish that refuses to yield.",
+      "img": "short-midnightjob30v17-scene-04.jpg",
+      "kicker": "MIDNIGHT CRY",
+      "sub": "BRINGING ANGUISH TO GOD",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "When rest feels far and every nerve carries torment, be our silent strength.",
+      "img": "short-midnightjob30v17-scene-05.jpg",
+      "kicker": "SILENT STRENGTH",
+      "sub": "HEAR OUR EVENING PETITION",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Anchor our heart when pain steals sleep, and grant comfort to our weary frame.",
+      "img": "short-midnightjob30v17-scene-06.jpg",
+      "kicker": "ANCHOR OF SOULS",
+      "sub": "PEACE FOR THE WEARY FRAME",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Sustain us through every hour of dark until the morning breaks.",
+      "img": "short-midnightjob30v17-scene-07.jpg",
+      "kicker": "WAITING FOR DAWN",
+      "sub": "SUSTAINED THROUGH THE DARK",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Amen. Your aching body gives you no peace tonight.",
+      "img": "short-midnightjob30v17-scene-08.jpg",
+      "kicker": "STILL WATCHING",
+      "sub": "YOUR ACHING BODY FINDS PEACE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.55
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Your aching body gives you no peace tonight."
+    ],
+    [
+      3,
+      6,
+      "You lie awake while pain throbs through the darkness. Job wrote,"
+    ],
+    [
+      6,
+      11,
+      "My bones are pierced in me in the night season: and my sinews take no rest."
+    ],
+    [
+      11,
+      15,
+      "Lord, in this quiet watch, we bring You the deep anguish that refuses to yield."
+    ],
+    [
+      15,
+      19,
+      "When rest feels far and every nerve carries torment, be our silent strength."
+    ],
+    [
+      19,
+      24,
+      "Anchor our heart when pain steals sleep, and grant comfort to our weary frame."
+    ],
+    [
+      24,
+      28,
+      "Sustain us through every hour of dark until the morning breaks."
+    ],
+    [
+      28,
+      32,
+      "Amen. Your aching body gives you no peace tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "YOUR ACHING BODY",
+        "GIVES YOU NO PEACE",
+        "TONIGHT"
+      ],
+      [
+        "ACHING",
+        "PEACE"
+      ],
+      "JOB 30:17"
+    ],
+    [
+      3,
+      6,
+      [
+        "YOU LIE AWAKE",
+        "WHILE PAIN THROBS",
+        "THROUGH THE DARKNESS"
+      ],
+      [
+        "THROBS",
+        "DARKNESS"
+      ],
+      "JOB 30:17"
+    ],
+    [
+      6,
+      11,
+      [
+        "MY BONES ARE PIERCED",
+        "IN THE NIGHT SEASON",
+        "MY SINEWS TAKE NO REST"
+      ],
+      [
+        "PIERCED",
+        "REST"
+      ],
+      "JOB 30:17"
+    ],
+    [
+      11,
+      15,
+      [
+        "LORD IN THIS QUIET WATCH",
+        "WE BRING YOU DEEP ANGUISH",
+        "THAT REFUSES TO YIELD"
+      ],
+      [
+        "ANGUISH",
+        "YIELD"
+      ],
+      "JOB 30:17"
+    ],
+    [
+      15,
+      19,
+      [
+        "WHEN REST FEELS FAR",
+        "BE OUR SILENT STRENGTH"
+      ],
+      [
+        "SILENT",
+        "STRENGTH"
+      ],
+      "JOB 30:17"
+    ],
+    [
+      19,
+      24,
+      [
+        "ANCHOR OUR HEART",
+        "GRANT COMFORT TO OUR",
+        "WEARY FRAME"
+      ],
+      [
+        "ANCHOR",
+        "COMFORT"
+      ],
+      "JOB 30:17"
+    ],
+    [
+      24,
+      28,
+      [
+        "SUSTAIN US THROUGH",
+        "EVERY HOUR OF DARK",
+        "UNTIL MORNING BREAKS"
+      ],
+      [
+        "SUSTAIN",
+        "MORNING"
+      ],
+      "JOB 30:17"
+    ],
+    [
+      28,
+      32,
+      [
+        "AMEN YOUR ACHING BODY",
+        "GIVES YOU NO PEACE",
+        "TONIGHT"
+      ],
+      [
+        "ACHING",
+        "PEACE"
+      ],
+      "JOB 30:17"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Your aching body gives you no peace tonight.",
+      "kind": "phrase",
+      "words": [
+        "ACHING",
+        "BODY",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You lie awake while pain throbs through the darkness. Job wrote,",
+      "kind": "phrase",
+      "words": [
+        "PAIN",
+        "THROBS",
+        "DARKNESS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "My bones are pierced in me in the night season: and my sinews take no rest.",
+      "kind": "phrase",
+      "words": [
+        "BONES",
+        "PIERCED",
+        "NIGHT",
+        "SEASON"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Lord, in this quiet watch, we bring You the deep anguish that refuses to yield.",
+      "kind": "phrase",
+      "words": [
+        "QUIET",
+        "WATCH",
+        "ANGUISH"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "When rest feels far and every nerve carries torment, be our silent strength.",
+      "kind": "phrase",
+      "words": [
+        "REST",
+        "SILENT",
+        "STRENGTH"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "Anchor our heart when pain steals sleep, and grant comfort to our weary frame.",
+      "kind": "phrase",
+      "words": [
+        "ANCHOR",
+        "HEART",
+        "COMFORT"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Sustain us through every hour of dark until the morning breaks.",
+      "kind": "phrase",
+      "words": [
+        "SUSTAIN",
+        "MORNING",
+        "BREAKS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Amen. Your aching body gives you no peace tonight.",
+      "kind": "phrase",
+      "words": [
+        "AMEN",
+        "ACHING",
+        "PEACE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Job 30:17",
+  "scripture_translation": "kjv"
+}
