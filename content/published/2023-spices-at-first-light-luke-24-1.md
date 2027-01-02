@@ -2,7 +2,7 @@
 id: '2023'
 title: 'Spices at First Light: Luke 24:1 | The Morning Altar'
 slug: spices-at-first-light-luke-24-1
-status: approved
+status: published
 channel: prayer2
 privacy: public
 format: longform
@@ -72,6 +72,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-02"
+published_at: "2027-01-02T08:42:20Z"
+youtube_video_id: "QqAGrrEwO50"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:057c9beb571590947f68900c4bd5455d44a6e08d119a718aed1c61987b17b7ad", "sha256:20cfee7960052028dd620c08c77aa77478c40560a58d43dc429551c16cb6bc3e", "sha256:23510a0f2931e64eb26a459c32a908cba5d6a5369c13fa23086ca5fc0c441ab9", "sha256:37ddcbdb8b38896c36fc1a001f79559a570a6e02097ada9f3b14c02b747a7917", "sha256:49592f1cdb04e70cbffce6b52566eebc3cbbf6229e0699b70460c2b82b4cbb9b", "sha256:8121ca650376246bc75ec72792036d58ffab528a5df0e5b4dd32143acf79f47c", "url:30bd3c46108696f1956ef3dab3f1fd52d948a08d7637fa0c3b53844b48ead5c3", "url:30cb0917a1b13ce800b9505291156dbf87db694d36cbe2c96aa1575d110d02f2", "url:5426ecc5453f925dd36ca813703efaa412e9d2adf04fbf674208474b1fb5515d", "url:562fe2242ec95f02f607db9c16efa2a78c64d2ad4a7d3e0302bc207ac99e0ac3", "url:7dd690c9b6258ad0bf1ef4fbcd797ed60bf963bd7262fca46f9c3b3f1e402bab", "url:b025cc518b657a69ccf0104012e11b35030aea3e38d3d93c16901800f39ee4f1"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 543.76
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "photo:pixabay_d0784123c2078152.jpg"
+thumbnail_backdrop_id: "url:7dd690c9b6258ad0bf1ef4fbcd797ed60bf963bd7262fca46f9c3b3f1e402bab"
 ---
 
 ## Scene 1 — The Early Hour and the Path
