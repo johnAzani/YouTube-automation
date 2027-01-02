@@ -27,11 +27,14 @@ narration_engine: "gemini-3.8-flash-tts"
 narration_voice: "Charon"
 caption_track: "ok"
 thumbnail_pending: true
-thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=elig"
+thumbnail_error: "HttpError: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden] | auth_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; auth_channel_title=The Praise Garden; long_uploads_status=eligible; video_channel_id=UCE2WeyVETD9sg-Nu9fsjeZg; video_channel_title=The Praise Garden; video_privacy=public; upload_status=processed; same_channel=True"
 thumbnail_poster: ["WHEN YOU FEEL", "DEFEATED", "GOD LEADS IN TRIUMPH", "2 CORINTHIANS 2:14", "THE PRAISE GARDEN"]
 thumbnail_kicker: "O GIVE THANKS UNTO THE LORD"
 thumbnail_plate: "video:pixabay_ee7a4eeb94aefdaf.mp4"
 thumbnail_backdrop_id: "url:6b073d22677fb094b325668800fc463314fcf568cefe4c75e7b589d4ae16bf12"
+thumbnail_retry_after: "2027-01-09T01:31:48Z"
+thumbnail_retry_reason: "permission"
+thumbnail_attempts: 1
 ---
 
 You feel defeated by today's quiet disappointment. Yet God works deeply in places where you see no victory. His word declares: Now thanks be unto God, which always causeth us to triumph in Christ, and maketh manifest the savour of his knowledge by us in every place. Father, thank you that our victory rests in Christ and not in our own weary striving. Even in this quiet hour, let the sweet fragrance of your presence fill our home with honest praise. Guide our steps with steady grace wherever you place us today. In Jesus' name, Amen. You feel defeated by today's quiet disappointment.

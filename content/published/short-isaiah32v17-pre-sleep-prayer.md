@@ -32,6 +32,7 @@ thumbnail_poster: ["ISAIAH 32:17", "A BEDTIME PRAYER FOR", "PEACE", "THE SECRET 
 thumbnail_kicker: "PRAYER BEFORE SLEEP"
 thumbnail_plate: "video:pixabay_f64288a521117b38.mp4"
 thumbnail_backdrop_id: "url:f2568fcea17fe56afc1a1e41100a4bd25b23a72fcb8ae14492969ac8829de131"
+live_handle: "@SecretPlaceSanctuary"
 ---
 
 Your hands are weary from carrying everything today. Isaiah 32 verse 17 says: And the work of righteousness shall be peace; and the effect of righteousness quietness and assurance for ever. Lord, we bring You the unfinished business, the unanswered questions, and the lingering tension in our chest. You do not ask us to fix tomorrow tonight. Your righteousness grounds us, bringing a quietness that no worry can disturb. Give this quiet mind sleep tonight, wrapped in Your steady promise. Let Your peace perform its work in this room right now. Amen. Your hands are weary from carrying everything today.

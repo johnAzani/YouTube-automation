@@ -32,9 +32,9 @@ thumbnail_poster: ["WHEN SLEEP", "WILL NOT COME", "STAND VIGIL", "PSALM 132:4"]
 thumbnail_kicker: "RISE AND PRAY AT MIDNIGHT"
 thumbnail_plate: "photo:pixabay_9b7cd7db57fa7467.jpg"
 thumbnail_backdrop_id: "url:fad3ceb55e17441e42166d4944f2060b4c8ded177324088ccf38adeb95c188d2"
-thumbnail_retry_after: "2026-12-15T07:43:34Z"
+thumbnail_retry_after: "2027-01-09T01:31:13Z"
 thumbnail_retry_reason: "permission"
-thumbnail_attempts: 1
+thumbnail_attempts: 2
 ---
 
 Your eyes remain wide open in the dark. You lie awake tonight, refusing to surrender to sleep until God meets you here. Holy Scripture records, I will not give sleep to mine eyes, or slumber to mine eyelids, Lord, when quiet rest feels impossible tonight, we turn this midnight sleeplessness into an altar of prayer. Take this relentless burden from our thoughts and quiet every racing fear. Build a sanctuary of peace within our weary heart before the morning light breaks. We place our full trust in Your unyielding presence tonight, Amen. Your eyes remain wide open in the dark.
