@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:01:11Z",
+  "generated_at": "2027-01-02T08:08:15Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2395,
+    "published_total": 2396,
     "published_longform": 924,
-    "published_shorts": 1471,
-    "public_total": 2393,
+    "published_shorts": 1472,
+    "public_total": 2394,
     "queued_longform": 126,
-    "queued_shorts": 87,
+    "queued_shorts": 86,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -421,23 +421,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 235,
+        "published_total": 236,
         "published_longform": 89,
-        "published_shorts": 146,
+        "published_shorts": 147,
         "thumbnail_pending": 0,
-        "public_total": 235,
+        "public_total": 236,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-PROVISIONISAIAH41V18",
-        "title": "Pray This Isaiah 41:18 Prayer for Open Doors & Provision | Streams In Barren Ground #Shorts",
+        "id": "SHORT-PROVISIONJOEL2V21",
+        "title": "Pray This Joel 2:21 Prayer for Open Doors & Provision | Daily Provision #Shorts",
         "format": "short",
-        "youtube_video_id": "6X-v3yCXuYg",
-        "watch_url": "https://www.youtube.com/shorts/6X-v3yCXuYg",
+        "youtube_video_id": "uwdSzSXAjYY",
+        "watch_url": "https://www.youtube.com/shorts/uwdSzSXAjYY",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T01:24:42Z"
+        "published_at": "2027-01-02T08:06:45Z"
       },
       "next_queued_longform": {
         "id": "2108",
@@ -446,8 +446,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionjoel2v21",
-        "scripture": "Joel 2:21",
+        "short": "short-provisionjoel2v27",
+        "scripture": "Joel 2:27",
         "target_window_utc": "10:44",
         "status": "approved"
       },
@@ -661,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-PROVISIONJOEL2V21",
+      "slug": "short-provisionjoel2v21-stewardship-prayer",
+      "file": "short-provisionjoel2v21-stewardship-prayer.md",
+      "title": "Pray This Joel 2:21 Prayer for Open Doors & Provision | Daily Provision #Shorts",
+      "channel": "prayer7",
+      "channel_name": "The Provision Table",
+      "channel_handle": "@TheProvisionTableDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T08:06:45Z",
+      "youtube_video_id": "uwdSzSXAjYY",
+      "watch_url": "https://www.youtube.com/shorts/uwdSzSXAjYY",
+      "youtu_be_url": "https://youtu.be/uwdSzSXAjYY",
+      "shorts_url": "https://www.youtube.com/shorts/uwdSzSXAjYY",
+      "studio_url": "https://studio.youtube.com/video/uwdSzSXAjYY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/uwdSzSXAjYY/hqdefault.jpg",
+      "thumb_text": "THE PROVISION TABLE \u00b7 A QUIET STEWARDSHIP",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 610
+    },
     {
       "id": "SHORT-MIDNIGHTACTS5V19",
       "slug": "short-midnightacts5v19-midnight-prayer",
@@ -60432,17 +60456,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
-      },
-      {
-        "short": "short-provisionjoel2v21",
-        "file": "0000-short-provisionjoel2v21.yml",
-        "companion_longform_id": "",
-        "scripture": "Joel 2:21",
-        "channel": "prayer7",
-        "channel_name": "The Provision Table",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionjoel2v27",
