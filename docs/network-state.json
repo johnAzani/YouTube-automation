@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:18:51Z",
+  "generated_at": "2027-01-02T01:19:01Z",
   "monitor_generated_at": "2027-01-01T23:53:56.487684+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2386,
+    "published_total": 2387,
     "published_longform": 924,
-    "published_shorts": 1462,
-    "public_total": 2384,
+    "published_shorts": 1463,
+    "public_total": 2385,
     "queued_longform": 122,
-    "queued_shorts": 80,
+    "queued_shorts": 79,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -101,23 +101,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 265,
+        "published_total": 266,
         "published_longform": 103,
-        "published_shorts": 162,
+        "published_shorts": 163,
         "thumbnail_pending": 0,
-        "public_total": 264,
+        "public_total": 265,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "SHORT-MORNINGEXODUS16V8",
-        "title": "Say This Exodus 16:8 Prayer for Fresh Start at Sunrise | The Dawn #Shorts",
+        "id": "SHORT-MORNINGGENESIS1V14",
+        "title": "Say This Genesis 1:14 Prayer for Fresh Start at Sunrise | When Time Feels Still #Shorts",
         "format": "short",
-        "youtube_video_id": "4lHcgSWzv4E",
-        "watch_url": "https://www.youtube.com/shorts/4lHcgSWzv4E",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T21:27:46Z"
+        "youtube_video_id": "3Zcf0CQyuCA",
+        "watch_url": "https://www.youtube.com/shorts/3Zcf0CQyuCA",
+        "published_on": "2027-01-02",
+        "published_at": "2027-01-02T01:17:19Z"
       },
       "next_queued_longform": {
         "id": "1012",
@@ -126,8 +126,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morninggenesis1v14",
-        "scripture": "Genesis 1:14",
+        "short": "short-morninggenesis1v18",
+        "scripture": "Genesis 1:18",
         "target_window_utc": "06:14",
         "status": "approved"
       },
@@ -704,6 +704,30 @@
       "thumbnail_pending": false,
       "duration_label": "51s",
       "words": 618
+    },
+    {
+      "id": "SHORT-MORNINGGENESIS1V14",
+      "slug": "short-morninggenesis1v14-sunrise-prayer",
+      "file": "short-morninggenesis1v14-sunrise-prayer.md",
+      "title": "Say This Genesis 1:14 Prayer for Fresh Start at Sunrise | When Time Feels Still #Shorts",
+      "channel": "prayer2",
+      "channel_name": "The Morning Altar",
+      "channel_handle": "@TheMorningAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T01:17:19Z",
+      "youtube_video_id": "3Zcf0CQyuCA",
+      "watch_url": "https://www.youtube.com/shorts/3Zcf0CQyuCA",
+      "youtu_be_url": "https://youtu.be/3Zcf0CQyuCA",
+      "shorts_url": "https://www.youtube.com/shorts/3Zcf0CQyuCA",
+      "studio_url": "https://studio.youtube.com/video/3Zcf0CQyuCA/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3Zcf0CQyuCA/hqdefault.jpg",
+      "thumb_text": "GENESIS 1:14 \u00b7 WHEN DAYS BLUR",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 613
     },
     {
       "id": "SHORT-FAMILY1TIMOTHY3V4",
@@ -60030,17 +60054,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
-      },
-      {
-        "short": "short-morninggenesis1v14",
-        "file": "0000-short-morninggenesis1v14.yml",
-        "companion_longform_id": "",
-        "scripture": "Genesis 1:14",
-        "channel": "prayer2",
-        "channel_name": "The Morning Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "06:14"
       },
       {
         "short": "short-morninggenesis1v18",
