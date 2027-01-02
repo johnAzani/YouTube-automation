@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:11:00Z",
+  "generated_at": "2027-01-02T08:16:36Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2398,
+    "published_total": 2399,
     "published_longform": 924,
-    "published_shorts": 1474,
-    "public_total": 2396,
+    "published_shorts": 1475,
+    "public_total": 2397,
     "queued_longform": 126,
-    "queued_shorts": 84,
+    "queued_shorts": 83,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -605,23 +605,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 220,
+        "published_total": 221,
         "published_longform": 83,
-        "published_shorts": 137,
+        "published_shorts": 138,
         "thumbnail_pending": 0,
-        "public_total": 220,
+        "public_total": 221,
         "queued_longform": 15,
         "queued_other": 1,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-GUIDEDPROVERBS17V24",
-        "title": "Pray This Proverbs 17:24 Prayer for God's Guidance | Right In Front Of You #Shorts",
+        "id": "SHORT-GUIDEDCOLOSSIANS2V2",
+        "title": "Pray This Colossians 2:2 Prayer for God's Guidance | The Uncertainty You Hold #Shorts",
         "format": "short",
-        "youtube_video_id": "fLXB14DYWIA",
-        "watch_url": "https://www.youtube.com/shorts/fLXB14DYWIA",
+        "youtube_video_id": "tmklbbS0Qqk",
+        "watch_url": "https://www.youtube.com/shorts/tmklbbS0Qqk",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T01:24:43Z"
+        "published_at": "2027-01-02T08:15:14Z"
       },
       "next_queued_longform": {
         "id": "0881",
@@ -630,8 +630,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedcolossians2v2",
-        "scripture": "Colossians 2:2",
+        "short": "short-guidedmicah4v2",
+        "scripture": "Micah 4:2",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -661,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-GUIDEDCOLOSSIANS2V2",
+      "slug": "short-guidedcolossians2v2-guidance-prayer",
+      "file": "short-guidedcolossians2v2-guidance-prayer.md",
+      "title": "Pray This Colossians 2:2 Prayer for God's Guidance | The Uncertainty You Hold #Shorts",
+      "channel": "prayer10",
+      "channel_name": "The Guided Path",
+      "channel_handle": "@TheGuidedPathPrayer",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T08:15:14Z",
+      "youtube_video_id": "tmklbbS0Qqk",
+      "watch_url": "https://www.youtube.com/shorts/tmklbbS0Qqk",
+      "youtu_be_url": "https://youtu.be/tmklbbS0Qqk",
+      "shorts_url": "https://www.youtube.com/shorts/tmklbbS0Qqk",
+      "studio_url": "https://studio.youtube.com/video/tmklbbS0Qqk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/tmklbbS0Qqk/hqdefault.jpg",
+      "thumb_text": "CLARITY IN THE MIST \u00b7 SEEKING HIS",
+      "thumbnail_pending": false,
+      "duration_label": "44s",
+      "words": 601
+    },
     {
       "id": "SHORT-SHIELDISAIAH43V16",
       "slug": "short-shieldisaiah43v16-protection-prayer",
@@ -60064,17 +60088,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
-      },
-      {
-        "short": "short-guidedcolossians2v2",
-        "file": "0000-short-guidedcolossians2v2.yml",
-        "companion_longform_id": "",
-        "scripture": "Colossians 2:2",
-        "channel": "prayer10",
-        "channel_name": "The Guided Path",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedmicah4v2",
