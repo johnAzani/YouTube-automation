@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:08:48Z",
+  "generated_at": "2027-01-02T11:09:13Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2407,
+    "published_total": 2408,
     "published_longform": 927,
-    "published_shorts": 1480,
-    "public_total": 2405,
+    "published_shorts": 1481,
+    "public_total": 2406,
     "queued_longform": 123,
-    "queued_shorts": 93,
+    "queued_shorts": 92,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -305,23 +305,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 233,
+        "published_total": 234,
         "published_longform": 94,
-        "published_shorts": 139,
-        "thumbnail_pending": 233,
-        "public_total": 233,
+        "published_shorts": 140,
+        "thumbnail_pending": 234,
+        "public_total": 234,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-FAMILYACTS10V2",
-        "title": "Pray This Acts 10:2 Family Prayer Over Your Home | Your Hidden Devotion Matters #Shorts",
+        "id": "SHORT-FAMILY2JOHN1V4",
+        "title": "Pray This 2 John 1:4 Family Prayer Over Your Home | When Your Child Chooses Right #Shorts",
         "format": "short",
-        "youtube_video_id": "ckN_-NW96w0",
-        "watch_url": "https://www.youtube.com/shorts/ckN_-NW96w0",
+        "youtube_video_id": "pP7po5hSe2w",
+        "watch_url": "https://www.youtube.com/shorts/pP7po5hSe2w",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T07:58:56Z"
+        "published_at": "2027-01-02T11:07:46Z"
       },
       "next_queued_longform": {
         "id": "2078",
@@ -330,8 +330,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-family2john1v4",
-        "scripture": "2 John 1:4",
+        "short": "short-familyacts11v14",
+        "scripture": "Acts 11:14",
         "target_window_utc": "17:14",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-FAMILY2JOHN1V4",
+      "slug": "short-family2john1v4-household-prayer",
+      "file": "short-family2john1v4-household-prayer.md",
+      "title": "Pray This 2 John 1:4 Family Prayer Over Your Home | When Your Child Chooses Right #Shorts",
+      "channel": "prayer5",
+      "channel_name": "The Family Altar",
+      "channel_handle": "@TheFamilyAltarDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T11:07:46Z",
+      "youtube_video_id": "pP7po5hSe2w",
+      "watch_url": "https://www.youtube.com/shorts/pP7po5hSe2w",
+      "youtu_be_url": "https://youtu.be/pP7po5hSe2w",
+      "shorts_url": "https://www.youtube.com/shorts/pP7po5hSe2w",
+      "studio_url": "https://studio.youtube.com/video/pP7po5hSe2w/edit",
+      "thumb_url": "https://i.ytimg.com/vi/pP7po5hSe2w/hqdefault.jpg",
+      "thumb_text": "WHEN YOUR CHILD \u00b7 CHOOSES TRUTH",
+      "thumbnail_pending": true,
+      "duration_label": "55s",
+      "words": 654
+    },
     {
       "id": "SHORT-MIDNIGHTJOB30V17",
       "slug": "short-midnightjob30v17-midnight-prayer",
@@ -60038,17 +60062,6 @@
       }
     ],
     "shorts": [
-      {
-        "short": "short-family2john1v4",
-        "file": "0000-short-family2john1v4.yml",
-        "companion_longform_id": "",
-        "scripture": "2 John 1:4",
-        "channel": "prayer5",
-        "channel_name": "The Family Altar",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "17:14"
-      },
       {
         "short": "short-familyacts11v14",
         "file": "0000-short-familyacts11v14.yml",
