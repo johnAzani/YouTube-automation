@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:15:44Z",
+  "generated_at": "2027-01-02T11:17:55Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2410,
+    "published_total": 2411,
     "published_longform": 927,
-    "published_shorts": 1483,
-    "public_total": 2408,
+    "published_shorts": 1484,
+    "public_total": 2409,
     "queued_longform": 123,
-    "queued_shorts": 90,
+    "queued_shorts": 89,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -484,23 +484,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 234,
+        "published_total": 235,
         "published_longform": 85,
-        "published_shorts": 149,
+        "published_shorts": 150,
         "thumbnail_pending": 0,
-        "public_total": 234,
+        "public_total": 235,
         "queued_longform": 12,
         "queued_other": 8,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-SHIELDISAIAH43V16",
-        "title": "Pray This Isaiah 43:16 Prayer for Divine Protection | When The Surging Waters Rise #Shorts",
+        "id": "SHORT-SHIELDJEREMIAH6V27",
+        "title": "Pray This Jeremiah 6:27 Prayer for Divine Protection | Stand Unshaken Today #Shorts",
         "format": "short",
-        "youtube_video_id": "2IrB3GQ3G4A",
-        "watch_url": "https://www.youtube.com/shorts/2IrB3GQ3G4A",
+        "youtube_video_id": "z_yUJKriOZk",
+        "watch_url": "https://www.youtube.com/shorts/z_yUJKriOZk",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T08:09:31Z"
+        "published_at": "2027-01-02T11:15:55Z"
       },
       "next_queued_longform": {
         "id": "0634",
@@ -509,8 +509,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldjeremiah6v27",
-        "scripture": "Jeremiah 6:27",
+        "short": "short-shieldjob10v12",
+        "scripture": "Job 10:12",
         "target_window_utc": "08:44",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-SHIELDJEREMIAH6V27",
+      "slug": "short-shieldjeremiah6v27-protection-prayer",
+      "file": "short-shieldjeremiah6v27-protection-prayer.md",
+      "title": "Pray This Jeremiah 6:27 Prayer for Divine Protection | Stand Unshaken Today #Shorts",
+      "channel": "prayer8",
+      "channel_name": "The Covenant Shield",
+      "channel_handle": "@TheCovenantShieldDaily",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T11:15:55Z",
+      "youtube_video_id": "z_yUJKriOZk",
+      "watch_url": "https://www.youtube.com/shorts/z_yUJKriOZk",
+      "youtu_be_url": "https://youtu.be/z_yUJKriOZk",
+      "shorts_url": "https://www.youtube.com/shorts/z_yUJKriOZk",
+      "studio_url": "https://studio.youtube.com/video/z_yUJKriOZk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/z_yUJKriOZk/hqdefault.jpg",
+      "thumb_text": "THE COVENANT SHIELD \u00b7 JEREMIAH 6:27",
+      "thumbnail_pending": false,
+      "duration_label": "48s",
+      "words": 599
+    },
     {
       "id": "SHORT-HEALINGLUKE6V19",
       "slug": "short-healingluke6v19-restoration-prayer",
@@ -60956,17 +60980,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-shieldjeremiah6v27",
-        "file": "0000-short-shieldjeremiah6v27.yml",
-        "companion_longform_id": "",
-        "scripture": "Jeremiah 6:27",
-        "channel": "prayer8",
-        "channel_name": "The Covenant Shield",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "08:44"
       },
       {
         "short": "short-shieldjob10v12",
