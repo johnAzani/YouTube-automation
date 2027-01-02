@@ -6,17 +6,17 @@
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 5,
-   "ready": 5,
-   "sources": 20,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 14,
    "standalone_examples": [
-    "Isaiah 32:17",
-    "Psalm 63:8",
-    "Psalm 22:5",
-    "Psalm 25:21",
-    "Psalm 86:2"
+    "Judges 18:6",
+    "1 Samuel 20:13",
+    "1 Chronicles 22:9",
+    "Psalm 13:3",
+    "Hosea 12:6"
    ],
-   "standalone_passages": 20,
+   "standalone_passages": 14,
    "verdict": "enough"
   },
   {
@@ -25,27 +25,27 @@
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 1,
-   "ready": 9,
-   "sources": 16,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 14,
    "standalone_examples": [
-    "Psalm 40:10",
-    "Nehemiah 9:19",
     "Nehemiah 9:27",
     "2 Chronicles 13:11",
-    "Psalm 51:12"
+    "Psalm 51:12",
+    "Psalm 59:17",
+    "Psalm 95:6"
    ],
-   "standalone_passages": 16,
+   "standalone_passages": 14,
    "verdict": "enough"
   },
   {
-   "binding": "minimum met but less than one day ready",
+   "binding": "sources available; authoring still required",
    "channel": "prayer3",
-   "companion_longforms": 0,
+   "companion_longforms": 2,
    "full_days": 0,
-   "needed_for_day": 2,
-   "needed_for_target": 7,
-   "ready": 3,
+   "needed_for_day": 5,
+   "needed_for_target": 10,
+   "ready": 0,
    "sources": 22,
    "standalone_examples": [
     "Luke 10:2",
@@ -54,8 +54,8 @@
     "John 4:38",
     "Acts 20:35"
    ],
-   "standalone_passages": 22,
-   "verdict": "enough"
+   "standalone_passages": 20,
+   "verdict": "can author"
   },
   {
    "binding": "one day covered; below the two-day target",
@@ -65,15 +65,15 @@
    "needed_for_day": 0,
    "needed_for_target": 1,
    "ready": 9,
-   "sources": 16,
+   "sources": 14,
    "standalone_examples": [
-    "Revelation 3:20",
-    "Revelation 2:10",
     "Psalm 42:3",
     "Job 30:17",
-    "Jeremiah 9:1"
+    "Jeremiah 9:1",
+    "Genesis 31:49",
+    "Isaiah 21:8"
    ],
-   "standalone_passages": 16,
+   "standalone_passages": 14,
    "verdict": "enough"
   },
   {
@@ -82,135 +82,132 @@
    "companion_longforms": 0,
    "full_days": 1,
    "needed_for_day": 0,
-   "needed_for_target": 1,
-   "ready": 9,
-   "sources": 16,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 14,
    "standalone_examples": [
-    "Psalm 128:6",
-    "Isaiah 38:19",
     "Psalm 103:13",
     "Deuteronomy 15:20",
-    "2 John 1:4"
+    "2 John 1:4",
+    "1 John 2:1",
+    "Matthew 7:11"
    ],
-   "standalone_passages": 16,
+   "standalone_passages": 14,
    "verdict": "enough"
   },
   {
-   "binding": "minimum met but less than one day ready",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer6",
    "companion_longforms": 0,
-   "full_days": 0,
-   "needed_for_day": 1,
-   "needed_for_target": 6,
-   "ready": 4,
-   "sources": 21,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 14,
    "standalone_examples": [
-    "Luke 18:42",
-    "Psalm 41:10",
-    "Psalm 6:8",
-    "Luke 6:19",
-    "Psalm 43:5"
+    "Hosea 11:3",
+    "Mark 10:52",
+    "Nahum 1:9",
+    "Ezekiel 16:6",
+    "John 5:14"
    ],
-   "standalone_passages": 21,
+   "standalone_passages": 14,
    "verdict": "enough"
   },
   {
-   "binding": "minimum met but less than one day ready",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer7",
    "companion_longforms": 0,
-   "full_days": 0,
-   "needed_for_day": 3,
-   "needed_for_target": 8,
-   "ready": 2,
-   "sources": 23,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 14,
    "standalone_examples": [
-    "Ecclesiastes 11:2",
-    "Psalm 68:10",
-    "Psalm 72:16",
-    "Psalm 104:14",
-    "Psalm 136:25"
+    "Joel 2:21",
+    "Joel 2:27",
+    "Amos 9:13",
+    "Amos 9:14",
+    "Acts 2:44"
    ],
-   "standalone_passages": 23,
+   "standalone_passages": 14,
    "verdict": "enough"
   },
   {
-   "binding": "minimum met but less than one day ready",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer8",
    "companion_longforms": 0,
-   "full_days": 0,
-   "needed_for_day": 3,
-   "needed_for_target": 8,
-   "ready": 2,
-   "sources": 23,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 1,
+   "ready": 9,
+   "sources": 14,
    "standalone_examples": [
-    "Psalm 86:7",
-    "Psalm 119:117",
-    "Psalm 60:11",
-    "Psalm 71:5",
-    "Psalm 124:1"
+    "Isaiah 43:16",
+    "Jeremiah 6:27",
+    "Jeremiah 15:21",
+    "Jeremiah 20:11",
+    "Ezekiel 34:11"
    ],
-   "standalone_passages": 23,
+   "standalone_passages": 14,
    "verdict": "enough"
   },
   {
-   "binding": "minimum met but less than one day ready",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer9",
    "companion_longforms": 0,
-   "full_days": 0,
-   "needed_for_day": 3,
-   "needed_for_target": 8,
-   "ready": 2,
-   "sources": 23,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 14,
    "standalone_examples": [
-    "2 Corinthians 2:14",
-    "Jeremiah 31:7",
-    "Isaiah 51:11",
-    "1 Peter 4:13",
-    "Jeremiah 20:13"
+    "Psalm 32:11",
+    "Psalm 63:5",
+    "Psalm 57:9",
+    "Psalm 9:11",
+    "Psalm 47:7"
    ],
-   "standalone_passages": 23,
+   "standalone_passages": 14,
    "verdict": "enough"
   },
   {
-   "binding": "minimum met but less than one day ready",
+   "binding": "one day covered; below the two-day target",
    "channel": "prayer10",
    "companion_longforms": 0,
-   "full_days": 0,
-   "needed_for_day": 3,
-   "needed_for_target": 8,
-   "ready": 2,
-   "sources": 23,
+   "full_days": 1,
+   "needed_for_day": 0,
+   "needed_for_target": 2,
+   "ready": 8,
+   "sources": 14,
    "standalone_examples": [
-    "Proverbs 3:19",
-    "Proverbs 19:8",
-    "Proverbs 14:33",
-    "Proverbs 17:24",
-    "Proverbs 1:7"
+    "Colossians 2:2",
+    "Micah 4:2",
+    "Proverbs 15:14",
+    "Proverbs 17:27",
+    "Isaiah 33:6"
    ],
-   "standalone_passages": 23,
+   "standalone_passages": 14,
    "verdict": "enough"
   }
  ],
  "cost_lock": "$0.00 / month (docs/ZERO_DOLLAR_LOCK.md)",
  "daily_slots": 5,
  "dry": [],
- "generated_at": "2027-01-01T13:10:44.441884+00:00",
- "needed_for_target": 53,
+ "generated_at": "2027-01-02T06:53:32.831820+00:00",
+ "needed_for_target": 26,
  "not_claimed": [
   "that more passages would produce more views. The supply reading says what can be authored, not what will be watched."
  ],
  "ready_floor": 2,
  "ready_target": 10,
  "schema": 1,
- "sentence": "Every channel holds at least 2 ready Shorts. Less than one full day ready: prayer3, prayer6, prayer7, prayer8, prayer9, prayer10. Additional Shorts needed for the two-day target: 53.",
- "total_sources": 203,
+ "sentence": "prayer3 is below the floor of 2 ready Shorts; but it has passages to author from; replenishment is not guaranteed. Less than one full day ready: prayer3. Additional Shorts needed for the two-day target: 26.",
+ "total_sources": 148,
  "under_day": [
-  "prayer3",
-  "prayer6",
-  "prayer7",
-  "prayer8",
-  "prayer9",
-  "prayer10"
+  "prayer3"
  ],
- "under_floor": []
+ "under_floor": [
+  "prayer3"
+ ]
 }
