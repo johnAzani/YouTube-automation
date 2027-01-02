@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:19:01Z",
+  "generated_at": "2027-01-02T01:19:25Z",
   "monitor_generated_at": "2027-01-01T23:53:56.487684+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2387,
+    "published_total": 2388,
     "published_longform": 924,
-    "published_shorts": 1463,
-    "public_total": 2385,
+    "published_shorts": 1464,
+    "public_total": 2386,
     "queued_longform": 122,
-    "queued_shorts": 79,
+    "queued_shorts": 78,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": false
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 259,
+        "published_total": 260,
         "published_longform": 99,
-        "published_shorts": 160,
+        "published_shorts": 161,
         "thumbnail_pending": 1,
-        "public_total": 258,
+        "public_total": 259,
         "queued_longform": 15,
         "queued_other": 5,
-        "queued_shorts": 9
+        "queued_shorts": 8
       },
       "latest_video": {
-        "id": "2011",
-        "title": "Stepping Away Into Quiet: Mark 6:32 | The Secret Place",
-        "format": "longform",
-        "youtube_video_id": "nw34bUMTtGc",
-        "watch_url": "https://youtu.be/nw34bUMTtGc",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T22:29:33Z"
+        "id": "SHORT-ISAIAH32V17",
+        "title": "Say This Isaiah 32:17 Prayer Before You Sleep | Nightly Devotional #Shorts",
+        "format": "short",
+        "youtube_video_id": "3PNp44SADDY",
+        "watch_url": "https://www.youtube.com/shorts/3PNp44SADDY",
+        "published_on": "2027-01-02",
+        "published_at": "2027-01-02T01:17:06Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-isaiah32v17",
-        "scripture": "Isaiah 32:17",
+        "short": "short-psalm125v1",
+        "scripture": "Psalm 125:1",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -728,6 +728,30 @@
       "thumbnail_pending": false,
       "duration_label": "54s",
       "words": 613
+    },
+    {
+      "id": "SHORT-ISAIAH32V17",
+      "slug": "short-isaiah32v17-pre-sleep-prayer",
+      "file": "short-isaiah32v17-pre-sleep-prayer.md",
+      "title": "Say This Isaiah 32:17 Prayer Before You Sleep | Nightly Devotional #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T01:17:06Z",
+      "youtube_video_id": "3PNp44SADDY",
+      "watch_url": "https://www.youtube.com/shorts/3PNp44SADDY",
+      "youtu_be_url": "https://youtu.be/3PNp44SADDY",
+      "shorts_url": "https://www.youtube.com/shorts/3PNp44SADDY",
+      "studio_url": "https://studio.youtube.com/video/3PNp44SADDY/edit",
+      "thumb_url": "https://i.ytimg.com/vi/3PNp44SADDY/hqdefault.jpg",
+      "thumb_text": "ISAIAH 32:17 \u00b7 A BEDTIME PRAYER FOR",
+      "thumbnail_pending": false,
+      "duration_label": "54s",
+      "words": 609
     },
     {
       "id": "SHORT-FAMILY1TIMOTHY3V4",
@@ -59933,17 +59957,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "15:44"
-      },
-      {
-        "short": "short-isaiah32v17",
-        "file": "0000-short-isaiah32v17.yml",
-        "companion_longform_id": "",
-        "scripture": "Isaiah 32:17",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
       },
       {
         "short": "short-middayproverbs15v2",
