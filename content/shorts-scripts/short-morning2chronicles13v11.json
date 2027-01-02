@@ -1,0 +1,221 @@
+{
+  "key": "short-morning2chronicles13v11",
+  "channel": "prayer2",
+  "psalm": null,
+  "title": [
+    "FAITHFUL SERVICE",
+    "THROUGH THE DAWN"
+  ],
+  "poster": [
+    "THE MORNING ALTAR",
+    "SACRIFICE OF PRAISE",
+    "FAITHFUL MORNINGS",
+    "2 CHRONICLES 13:11"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Morning Altar — begin every sunrise in prayer"
+  ],
+  "stock_queries": [
+    "soft golden sunrise over mountain peaks",
+    "empty wooden church altar with morning light",
+    "close up of burning incense smoke rising",
+    "glowing gold lamp in dim morning light",
+    "still mountain lake at dawn reflection",
+    "peaceful sun rays breaking through clouds"
+  ],
+  "scenes": [
+    {
+      "a": "The worry sits heavy on your chest.",
+      "img": "short-morning2chronicles13v11-scene-01.jpg",
+      "kicker": "WAKING HEAVY",
+      "sub": "THE WORRY SITS HEAVY",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "It keeps you from the stillness.",
+      "img": "short-morning2chronicles13v11-scene-02.jpg",
+      "kicker": "STILLNESS NEEDED",
+      "sub": "FINDING YOUR STILLNESS",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "And they burn unto the LORD every morning and every evening burnt sacrifices and sweet incense: the shewbread also set they in order upon the pure table; and the candlestick of gold with the lamps thereof, to burn every evening: for we keep the charge of the LORD our God; but ye have forsaken him.",
+      "img": "short-morning2chronicles13v11-scene-03.jpg",
+      "kicker": "THE DAILY CHARGE",
+      "sub": "KEEPING THE SACRED CHARGE",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, help me to hold this sacred rhythm today.",
+      "img": "short-morning2chronicles13v11-scene-04.jpg",
+      "kicker": "SACRED RHYTHM",
+      "sub": "PRAYING FOR CONSTANCY",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "May my actions be an offering that remains steady when the world is not.",
+      "img": "short-morning2chronicles13v11-scene-05.jpg",
+      "kicker": "STEADY OFFERING",
+      "sub": "OFFERING ALL TO GOD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let my life show the faithfulness of my God, amen, the worry sits heavy on your chest.",
+      "img": "short-morning2chronicles13v11-scene-06.jpg",
+      "kicker": "THE WORRY",
+      "sub": "HIS FAITHFULNESS REMAINS",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "The worry sits heavy on your chest."
+    ],
+    [
+      3,
+      7,
+      "It keeps you from the stillness."
+    ],
+    [
+      7,
+      28,
+      "And they burn unto the LORD every morning and every evening burnt sacrifices and sweet incense: the shewbread also set they in order upon the pure table; and the candlestick of gold with the lamps thereof, to burn every evening: for we keep the charge of the LORD our God; but ye have forsaken him."
+    ],
+    [
+      28,
+      35,
+      "Lord, help me to hold this sacred rhythm today."
+    ],
+    [
+      35,
+      42,
+      "May my actions be an offering that remains steady when the world is not."
+    ],
+    [
+      42,
+      50,
+      "Let my life show the faithfulness of my God, amen, the worry sits heavy on your chest."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "THE WORRY",
+        "SITS HEAVY",
+        "ON YOUR CHEST"
+      ],
+      [
+        "HEAVY"
+      ],
+      "2 CHRONICLES 13:11"
+    ],
+    [
+      3,
+      7,
+      [
+        "IT KEEPS YOU",
+        "FROM THE",
+        "STILLNESS"
+      ],
+      [
+        "STILLNESS"
+      ],
+      "2 CHRONICLES 13:11"
+    ],
+    [
+      7,
+      28,
+      [
+        "BURN UNTO THE LORD",
+        "EVERY MORNING",
+        "AND EVENING"
+      ],
+      [
+        "BURN"
+      ],
+      "2 CHRONICLES 13:11"
+    ],
+    [
+      28,
+      35,
+      [
+        "HELP ME",
+        "HOLD THIS",
+        "SACRED RHYTHM"
+      ],
+      [
+        "SACRED"
+      ],
+      "2 CHRONICLES 13:11"
+    ],
+    [
+      35,
+      42,
+      [
+        "AN OFFERING",
+        "THAT REMAINS",
+        "STEADY"
+      ],
+      [
+        "STEADY"
+      ],
+      "2 CHRONICLES 13:11"
+    ],
+    [
+      42,
+      50,
+      [
+        "SHOW THE",
+        "FAITHFULNESS",
+        "OF MY GOD"
+      ],
+      [
+        "FAITHFULNESS"
+      ],
+      "2 CHRONICLES 13:11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "The worry sits heavy on your chest.",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "CHEST"
+      ],
+      "hi": 0,
+      "slot": "C"
+    }
+  ],
+  "scripture": "2 Chronicles 13:11",
+  "scripture_translation": "kjv"
+}
