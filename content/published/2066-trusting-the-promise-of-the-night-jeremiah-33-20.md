@@ -2,7 +2,7 @@
 id: '2066'
 title: 'Trusting the Promise of the Night: Jeremiah 33:20 | The Midnight Watch'
 slug: trusting-the-promise-of-the-night-jeremiah-33-20
-status: approved
+status: published
 channel: prayer4
 privacy: public
 format: longform
@@ -72,6 +72,17 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-02"
+published_at: "2027-01-02T01:08:21Z"
+youtube_video_id: "qaoJGjMdvmk"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:18cc1c72069ccdb2da44e329c02620239165ca12d925e784ab3a22d062678814", "sha256:289ef890b9270388c1f83af804a84681c9e58b407dc5c3f310c000f1e3c5ea65", "sha256:635fd62a347f8dc7887cf06b86ebcbde03fb1c610d74b97e85886611530525af", "sha256:885fbd34f5d75cc88f9bc9adc07612dd7adaba058094439e5107ca1ad19e2c3a", "sha256:e92097d3a05f048648e157c8d38b7e330b762e3cb23dca732da1965525188f29", "sha256:f769340c63d0e656a716a81234b6f9cb5a54d1b292eeb8040fd3be4ac1dd7e08", "url:0b9e804112f6be43e85c88446108073166dd2bcdc22a7a28f6383fb981f1bfbd", "url:3d93fd3c459faf72799af62cf29d6e7651c70744b8b18d8fe074f28d86c54f49", "url:6d3cb67776f29c660a3660d9c56960853c9458fdcef5525d49c35700ce1c6c9b", "url:7a04b27fbb1eaaf6dd1c6cd1519518cabf3803e5b693987a340792e9eec3ac5f", "url:eb5bdb19e25c74a114d680c53d2cc6530030cb07b9ce7bbfcc5e676ea4e2646a", "url:eef1f44461cc5f1ac8fa1c2eceea566041f4f4524113cd5ad934c39eeac7e191"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 710.68
+thumbnail_pending: true
+thumbnail_error: "failed: The authenticated user doesn't have permissions to upload and set custom video thumbnails. [forbidden]"
 ---
 
 ## Scene 1 — The Quiet Hour of the Watch

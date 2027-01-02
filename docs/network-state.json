@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:57:54Z",
+  "generated_at": "2027-01-02T01:09:44Z",
   "monitor_generated_at": "2027-01-01T23:53:56.487684+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,11 +8,11 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2383,
-    "published_longform": 923,
+    "published_total": 2384,
+    "published_longform": 924,
     "published_shorts": 1460,
-    "public_total": 2381,
-    "queued_longform": 123,
+    "public_total": 2382,
+    "queued_longform": 122,
     "queued_shorts": 82,
     "automations_ok": 12,
     "automations_total": 15,
@@ -237,28 +237,28 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 240,
-        "published_longform": 93,
+        "published_total": 241,
+        "published_longform": 94,
         "published_shorts": 147,
-        "thumbnail_pending": 239,
-        "public_total": 240,
-        "queued_longform": 9,
+        "thumbnail_pending": 240,
+        "public_total": 241,
+        "queued_longform": 8,
         "queued_other": 1,
         "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-MIDNIGHTACTS20V7",
-        "title": "Pray This Acts 20:7 Midnight Prayer | Midnight Hour #Shorts",
-        "format": "short",
-        "youtube_video_id": "Vtz9lBFs8Jw",
-        "watch_url": "https://www.youtube.com/shorts/Vtz9lBFs8Jw",
-        "published_on": "2027-01-01",
-        "published_at": "2027-01-01T21:26:59Z"
-      },
-      "next_queued_longform": {
         "id": "2066",
         "title": "Trusting the Promise of the Night: Jeremiah 33:20 | The Midnight Watch",
-        "words": 1715,
+        "format": "longform",
+        "youtube_video_id": "qaoJGjMdvmk",
+        "watch_url": "https://youtu.be/qaoJGjMdvmk",
+        "published_on": "2027-01-02",
+        "published_at": "2027-01-02T01:08:21Z"
+      },
+      "next_queued_longform": {
+        "id": "2320",
+        "title": "Receiving God's Word in the Dark: 1 Chronicles 17:3",
+        "words": 1090,
         "status": "approved"
       },
       "next_queued_short": {
@@ -681,6 +681,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "2066",
+      "slug": "trusting-the-promise-of-the-night-jeremiah-33-20",
+      "file": "2066-trusting-the-promise-of-the-night-jeremiah-33-20.md",
+      "title": "Trusting the Promise of the Night: Jeremiah 33:20 | The Midnight Watch",
+      "channel": "prayer4",
+      "channel_name": "The Midnight Watch",
+      "channel_handle": "@TheMidnightWatchDaily",
+      "format": "longform",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T01:08:21Z",
+      "youtube_video_id": "qaoJGjMdvmk",
+      "watch_url": "https://youtu.be/qaoJGjMdvmk",
+      "youtu_be_url": "https://youtu.be/qaoJGjMdvmk",
+      "shorts_url": "",
+      "studio_url": "https://studio.youtube.com/video/qaoJGjMdvmk/edit",
+      "thumb_url": "https://i.ytimg.com/vi/qaoJGjMdvmk/hqdefault.jpg",
+      "thumb_text": "DAY AND NIGHT",
+      "thumbnail_pending": true,
+      "duration_label": "11m 51s",
+      "words": 1715
+    },
     {
       "id": "0692",
       "slug": "finding-escape-through-a-hidden-door-acts-9-25-the Covenant Shield",
@@ -58655,19 +58679,6 @@
         "publishable": true,
         "target_minutes": 6,
         "words": 838
-      },
-      {
-        "id": "2066",
-        "slug": "trusting-the-promise-of-the-night-jeremiah-33-20",
-        "file": "2066-trusting-the-promise-of-the-night-jeremiah-33-20.md",
-        "title": "Trusting the Promise of the Night: Jeremiah 33:20 | The Midnight Watch",
-        "channel": "prayer4",
-        "channel_name": "The Midnight Watch",
-        "status": "approved",
-        "niche": "faith and prayer",
-        "publishable": true,
-        "target_minutes": 6,
-        "words": 1715
       },
       {
         "id": "2078",
