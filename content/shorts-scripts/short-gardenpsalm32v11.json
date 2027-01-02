@@ -1,0 +1,358 @@
+{
+  "key": "short-gardenpsalm32v11",
+  "channel": "prayer9",
+  "psalm": 32,
+  "title": [
+    "SHOUT FOR JOY",
+    "PRAISE IN HIS MERCY"
+  ],
+  "poster": [
+    "BE GLAD IN THE LORD",
+    "REJOICE YE RIGHTEOUS",
+    "A PRAYER OF THANKSGIVING",
+    "THE PRAISE GARDEN"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "sunlit forest glade with soft morning light",
+    "misty countryside valley in golden hour light",
+    "calm river flowing through peaceful green forest",
+    "sunbeams breaking through tall pine trees",
+    "golden meadow landscape at calm sunset",
+    "tranquil lake reflecting quiet twilight sky",
+    "sunlit woodland path in misty sunlight",
+    "peaceful mountain stream at evening light"
+  ],
+  "scenes": [
+    {
+      "a": "Heavy thoughts still crowd your mind tonight.",
+      "img": "short-gardenpsalm32v11-scene-01.jpg",
+      "kicker": "HEAVY THOUGHTS",
+      "sub": "CROWDING YOUR MIND TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "a": "Psalm 32 verse 11 says,",
+      "img": "short-gardenpsalm32v11-scene-02.jpg",
+      "kicker": "HOLY SCRIPTURE",
+      "sub": "BE GLAD IN THE LORD",
+      "cam": "pan_right",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Be glad in the LORD, and rejoice, ye righteous: and shout for joy, all ye that are upright in heart.",
+      "img": "short-gardenpsalm32v11-scene-03.jpg",
+      "kicker": "REJOICE IN HIM",
+      "sub": "SHOUT FOR JOY ALL YE UPRIGHT",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Lord, when quiet burdens weigh down our spirit, remind us of Your deep mercy.",
+      "img": "short-gardenpsalm32v11-scene-04.jpg",
+      "kicker": "QUIET BURDENS",
+      "sub": "REMIND US OF YOUR MERCY",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "We thank You that true joy rests in Your faithful presence, not in our own strength.",
+      "img": "short-gardenpsalm32v11-scene-05.jpg",
+      "kicker": "FAITHFUL PRESENCE",
+      "sub": "RESTING IN HIS STRENGTH",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "You have forgiven our failures and restored our hope.",
+      "img": "short-gardenpsalm32v11-scene-06.jpg",
+      "kicker": "FORGIVEN FAILURES",
+      "sub": "RESTORED HOPE IN HIS GRACE",
+      "cam": "pan_left",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Teach us to praise You freely right now, giving thanks for the peace You offer even when the hour is late.",
+      "img": "short-gardenpsalm32v11-scene-07.jpg",
+      "kicker": "GIVING THANKS",
+      "sub": "PEACE EVEN WHEN LATE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "Let our hearts rejoice because You are good. Amen. Heavy thoughts still crowd your mind tonight.",
+      "img": "short-gardenpsalm32v11-scene-08.jpg",
+      "kicker": "HEARTS REJOICE",
+      "sub": "HEAVY THOUGHTS STILL CROWD",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Heavy thoughts still crowd your mind tonight."
+    ],
+    [
+      3,
+      8,
+      "Psalm 32 verse 11 says,"
+    ],
+    [
+      8,
+      18,
+      "Be glad in the LORD, and rejoice, ye righteous: and shout for joy, all ye that are upright in heart."
+    ],
+    [
+      18,
+      26,
+      "Lord, when quiet burdens weigh down our spirit, remind us of Your deep mercy."
+    ],
+    [
+      26,
+      34,
+      "We thank You that true joy rests in Your faithful presence, not in our own strength."
+    ],
+    [
+      34,
+      41,
+      "You have forgiven our failures and restored our hope."
+    ],
+    [
+      41,
+      50,
+      "Teach us to praise You freely right now, giving thanks for the peace You offer even when the hour is late."
+    ],
+    [
+      50,
+      57,
+      "Let our hearts rejoice because You are good. Amen. Heavy thoughts still crowd your mind tonight."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "HEAVY THOUGHTS STILL CROWD",
+        "YOUR MIND TONIGHT"
+      ],
+      [
+        "HEAVY",
+        "THOUGHTS"
+      ],
+      "PSALM 32 : 11"
+    ],
+    [
+      3,
+      8,
+      [
+        "PSALM 32",
+        "VERSE 11 SAYS"
+      ],
+      [
+        "PSALM"
+      ],
+      "PSALM 32 : 11"
+    ],
+    [
+      8,
+      18,
+      [
+        "BE GLAD IN THE LORD",
+        "AND REJOICE YE RIGHTEOUS",
+        "AND SHOUT FOR JOY",
+        "ALL YE THAT ARE UPRIGHT IN HEART"
+      ],
+      [
+        "REJOICE",
+        "JOY"
+      ],
+      "PSALM 32 : 11"
+    ],
+    [
+      18,
+      26,
+      [
+        "LORD WHEN QUIET BURDENS",
+        "WEIGH DOWN OUR SPIRIT",
+        "REMIND US OF YOUR MERCY"
+      ],
+      [
+        "BURDENS",
+        "MERCY"
+      ],
+      "PSALM 32 : 11"
+    ],
+    [
+      26,
+      34,
+      [
+        "WE THANK YOU THAT TRUE JOY",
+        "RESTS IN YOUR FAITHFUL PRESENCE",
+        "NOT IN OUR OWN STRENGTH"
+      ],
+      [
+        "FAITHFUL",
+        "PRESENCE"
+      ],
+      "PSALM 32 : 11"
+    ],
+    [
+      34,
+      41,
+      [
+        "YOU HAVE FORGIVEN OUR FAILURES",
+        "AND RESTORED OUR HOPE"
+      ],
+      [
+        "FORGIVEN",
+        "HOPE"
+      ],
+      "PSALM 32 : 11"
+    ],
+    [
+      41,
+      50,
+      [
+        "TEACH US TO PRAISE YOU",
+        "FREELY RIGHT NOW GIVING THANKS",
+        "FOR THE PEACE YOU OFFER",
+        "EVEN WHEN THE HOUR IS LATE"
+      ],
+      [
+        "PRAISE",
+        "PEACE"
+      ],
+      "PSALM 32 : 11"
+    ],
+    [
+      50,
+      57,
+      [
+        "LET OUR HEARTS REJOICE",
+        "BECAUSE YOU ARE GOOD AMEN",
+        "HEAVY THOUGHTS STILL CROWD",
+        "YOUR MIND TONIGHT"
+      ],
+      [
+        "REJOICE",
+        "GOOD"
+      ],
+      "PSALM 32 : 11"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Heavy thoughts still crowd",
+      "kind": "phrase",
+      "words": [
+        "HEAVY",
+        "THOUGHTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Psalm 32 verse 11",
+      "kind": "phrase",
+      "words": [
+        "PSALM",
+        "VERSE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "Be glad in the LORD",
+      "kind": "phrase",
+      "words": [
+        "BE",
+        "GLAD"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "remind us of Your deep mercy",
+      "kind": "phrase",
+      "words": [
+        "DEEP",
+        "MERCY"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "in Your faithful presence",
+      "kind": "phrase",
+      "words": [
+        "FAITHFUL",
+        "PRESENCE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "restored our hope",
+      "kind": "phrase",
+      "words": [
+        "RESTORED",
+        "HOPE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "giving thanks for the peace",
+      "kind": "phrase",
+      "words": [
+        "GIVING",
+        "THANKS"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "Let our hearts rejoice",
+      "kind": "phrase",
+      "words": [
+        "HEARTS",
+        "REJOICE"
+      ],
+      "hi": 1,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 32:11",
+  "scripture_translation": "kjv"
+}

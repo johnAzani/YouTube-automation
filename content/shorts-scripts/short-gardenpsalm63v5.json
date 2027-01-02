@@ -1,0 +1,344 @@
+{
+  "key": "short-gardenpsalm63v5",
+  "channel": "prayer9",
+  "psalm": 63,
+  "title": [
+    "WHEN NOTHING SATISFIES",
+    "FIND FULLNESS IN GOD"
+  ],
+  "poster": [
+    "WHEN THE DAY",
+    "FEELS EMPTY",
+    "HE SATISFIES",
+    "YOUR SOUL"
+  ],
+  "end": [
+    "SUBSCRIBE",
+    "The Praise Garden — enter His gates with thanksgiving"
+  ],
+  "stock_queries": [
+    "golden mist over calm river sunrise",
+    "sunlit pine forest glade soft morning light",
+    "quiet countryside brook flowing through green meadow",
+    "warm sunset light over peaceful rolling hills",
+    "gentle stream in quiet woodland soft sunbeams",
+    "still mountain lake reflecting amber evening sky",
+    "misty green valley at dawn golden rays"
+  ],
+  "scenes": [
+    {
+      "a": "Nothing you chased today",
+      "img": "short-gardenpsalm63v5-scene-01.jpg",
+      "kicker": "EMPTY PURSUITS",
+      "sub": "WHEN NOTHING TRULY SATISFIES",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "a": "My soul shall be satisfied",
+      "img": "short-gardenpsalm63v5-scene-02.jpg",
+      "kicker": "PSALM 63:5",
+      "sub": "SATISFIED IN HIS PRESENCE",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "deepest thirst is quenched",
+      "img": "short-gardenpsalm63v5-scene-03.jpg",
+      "kicker": "LIVING WATER",
+      "sub": "RESTING IN GENTLE GRACE",
+      "cam": "pan_right",
+      "focus": [
+        0.45,
+        0.55
+      ]
+    },
+    {
+      "a": "restore our weary hearts",
+      "img": "short-gardenpsalm63v5-scene-04.jpg",
+      "kicker": "HEART RESTORATION",
+      "sub": "TURNING FROM DRY GROUND",
+      "cam": "tilt_up",
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "a": "unseen mercies",
+      "img": "short-gardenpsalm63v5-scene-05.jpg",
+      "kicker": "FAITHFUL HAND",
+      "sub": "PRAISE FOR UNSEEN MERCIES",
+      "cam": "pan_left",
+      "focus": [
+        0.55,
+        0.45
+      ]
+    },
+    {
+      "a": "Fill our souls with wonder",
+      "img": "short-gardenpsalm63v5-scene-06.jpg",
+      "kicker": "ABUNDANT PEACE",
+      "sub": "QUIET WONDER TONIGHT",
+      "cam": "push_in",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "a": "You remain our portion",
+      "img": "short-gardenpsalm63v5-scene-07.jpg",
+      "kicker": "OUR TRUE PORTION",
+      "sub": "HE ALONE SATISFIES",
+      "cam": "pull_out",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      3,
+      "Nothing you chased today truly satisfied you."
+    ],
+    [
+      3,
+      11,
+      "In this quiet hour, we hold to Your truth: My soul shall be satisfied as with marrow and fatness; and my mouth shall praise thee with joyful lips:"
+    ],
+    [
+      11,
+      18,
+      "Lord, we thank You that our deepest thirst is quenched by Your gentle presence alone."
+    ],
+    [
+      18,
+      26,
+      "Forgive us for searching in barren places, and restore our weary hearts with Your lavish peace."
+    ],
+    [
+      26,
+      34,
+      "We praise You for unseen mercies, trusting Your faithful hand to sustain us through every season."
+    ],
+    [
+      34,
+      41,
+      "Fill our souls with wonder as we rest in Your unfailing love tonight."
+    ],
+    [
+      41,
+      48,
+      "Amen. For when nothing here satisfies, You remain our portion."
+    ]
+  ],
+  "kinetic_phrases": [
+    [
+      0,
+      3,
+      [
+        "NOTHING YOU CHASED",
+        "TODAY TRULY SATISFIED YOU"
+      ],
+      [
+        "SATISFIED"
+      ],
+      "PSALM 63 : 5"
+    ],
+    [
+      3,
+      11,
+      [
+        "IN THIS QUIET HOUR WE HOLD",
+        "TO YOUR TRUTH MY SOUL",
+        "SHALL BE SATISFIED AS WITH",
+        "MARROW AND FATNESS AND MY MOUTH",
+        "SHALL PRAISE THEE WITH JOYFUL LIPS"
+      ],
+      [
+        "SATISFIED",
+        "JOYFUL",
+        "LIPS"
+      ],
+      "PSALM 63 : 5"
+    ],
+    [
+      11,
+      18,
+      [
+        "LORD WE THANK YOU THAT",
+        "OUR DEEPEST THIRST IS QUENCHED",
+        "BY YOUR GENTLE PRESENCE ALONE"
+      ],
+      [
+        "DEEPEST",
+        "THIRST",
+        "QUENCHED"
+      ],
+      "PSALM 63 : 5"
+    ],
+    [
+      18,
+      26,
+      [
+        "FORGIVE US FOR SEARCHING",
+        "IN BARREN PLACES AND RESTORE",
+        "OUR WEARY HEARTS WITH",
+        "YOUR LAVISH PEACE"
+      ],
+      [
+        "RESTORE",
+        "LAVISH",
+        "PEACE"
+      ],
+      "PSALM 63 : 5"
+    ],
+    [
+      26,
+      34,
+      [
+        "WE PRAISE YOU FOR UNSEEN MERCIES",
+        "TRUSTING YOUR FAITHFUL HAND",
+        "TO SUSTAIN US THROUGH",
+        "EVERY SEASON"
+      ],
+      [
+        "UNSEEN",
+        "MERCIES",
+        "SUSTAIN"
+      ],
+      "PSALM 63 : 5"
+    ],
+    [
+      34,
+      41,
+      [
+        "FILL OUR SOULS WITH WONDER",
+        "AS WE REST IN YOUR",
+        "UNFAILING LOVE TONIGHT"
+      ],
+      [
+        "WONDER",
+        "UNFAILING",
+        "LOVE"
+      ],
+      "PSALM 63 : 5"
+    ],
+    [
+      41,
+      48,
+      [
+        "AMEN FOR WHEN NOTHING",
+        "HERE SATISFIES YOU REMAIN",
+        "OUR PORTION"
+      ],
+      [
+        "SATISFIES",
+        "OUR",
+        "PORTION"
+      ],
+      "PSALM 63 : 5"
+    ]
+  ],
+  "beats": [
+    {
+      "a": "Nothing you chased today",
+      "kind": "phrase",
+      "words": [
+        "NOTHING",
+        "TRULY",
+        "SATISFIED"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "My soul shall be satisfied",
+      "kind": "phrase",
+      "words": [
+        "MY",
+        "SOUL",
+        "SHALL",
+        "BE",
+        "SATISFIED"
+      ],
+      "hi": 4,
+      "slot": "C"
+    },
+    {
+      "a": "joyful lips",
+      "kind": "phrase",
+      "words": [
+        "JOYFUL",
+        "LIPS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "deepest thirst is quenched",
+      "kind": "phrase",
+      "words": [
+        "DEEPEST",
+        "THIRST",
+        "QUENCHED"
+      ],
+      "hi": 2,
+      "slot": "C"
+    },
+    {
+      "a": "restore our weary hearts",
+      "kind": "phrase",
+      "words": [
+        "RESTORE",
+        "WEARY",
+        "HEARTS"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "unseen mercies",
+      "kind": "phrase",
+      "words": [
+        "UNSEEN",
+        "MERCIES"
+      ],
+      "hi": 1,
+      "slot": "C"
+    },
+    {
+      "a": "rest in Your unfailing love",
+      "kind": "phrase",
+      "words": [
+        "UNFAILING",
+        "LOVE"
+      ],
+      "hi": 0,
+      "slot": "C"
+    },
+    {
+      "a": "You remain our portion",
+      "kind": "phrase",
+      "words": [
+        "YOU",
+        "REMAIN",
+        "OUR",
+        "PORTION"
+      ],
+      "hi": 3,
+      "slot": "C"
+    }
+  ],
+  "scripture": "Psalm 63:5",
+  "scripture_translation": "kjv"
+}
