@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:09:13Z",
+  "generated_at": "2027-01-02T11:09:26Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2408,
+    "published_total": 2409,
     "published_longform": 927,
-    "published_shorts": 1481,
-    "public_total": 2406,
+    "published_shorts": 1482,
+    "public_total": 2407,
     "queued_longform": 123,
-    "queued_shorts": 92,
+    "queued_shorts": 91,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -169,23 +169,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 249,
+        "published_total": 250,
         "published_longform": 100,
-        "published_shorts": 149,
+        "published_shorts": 150,
         "thumbnail_pending": 0,
-        "public_total": 249,
+        "public_total": 250,
         "queued_longform": 13,
         "queued_other": 0,
-        "queued_shorts": 6
+        "queued_shorts": 5
       },
       "latest_video": {
-        "id": "2209",
-        "title": "When You Are Tired of Chasing More: Proverbs 23:4 | The Midday Watch",
-        "format": "longform",
-        "youtube_video_id": "b2F3z5mcmYk",
-        "watch_url": "https://youtu.be/b2F3z5mcmYk",
+        "id": "SHORT-MIDDAY2TIMOTHY2V7",
+        "title": "Say This 2 Timothy 2:7 Prayer for Strength at Noon | When Clarity Feels Far Away #Shorts",
+        "format": "short",
+        "youtube_video_id": "9fclcHLi-b8",
+        "watch_url": "https://www.youtube.com/shorts/9fclcHLi-b8",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T08:52:24Z"
+        "published_at": "2027-01-02T11:08:01Z"
       },
       "next_queued_longform": {
         "id": "0958",
@@ -194,8 +194,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-midday2timothy2v7",
-        "scripture": "2 Timothy 2:7",
+        "short": "short-middayjohn4v38",
+        "scripture": "John 4:38",
         "target_window_utc": "12:14",
         "status": "approved"
       },
@@ -666,6 +666,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-MIDDAY2TIMOTHY2V7",
+      "slug": "short-midday2timothy2v7-midday-prayer",
+      "file": "short-midday2timothy2v7-midday-prayer.md",
+      "title": "Say This 2 Timothy 2:7 Prayer for Strength at Noon | When Clarity Feels Far Away #Shorts",
+      "channel": "prayer3",
+      "channel_name": "The Midday Watch",
+      "channel_handle": "@TheMiddayWatch",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T11:08:01Z",
+      "youtube_video_id": "9fclcHLi-b8",
+      "watch_url": "https://www.youtube.com/shorts/9fclcHLi-b8",
+      "youtu_be_url": "https://youtu.be/9fclcHLi-b8",
+      "shorts_url": "https://www.youtube.com/shorts/9fclcHLi-b8",
+      "studio_url": "https://studio.youtube.com/video/9fclcHLi-b8/edit",
+      "thumb_url": "https://i.ytimg.com/vi/9fclcHLi-b8/hqdefault.jpg",
+      "thumb_text": "A TANGLED DECISION \u00b7 SEEKING GOD'S",
+      "thumbnail_pending": false,
+      "duration_label": "56s",
+      "words": 622
+    },
     {
       "id": "SHORT-FAMILY2JOHN1V4",
       "slug": "short-family2john1v4-household-prayer",
@@ -60501,17 +60525,6 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "14:14"
-      },
-      {
-        "short": "short-midday2timothy2v7",
-        "file": "0000-short-midday2timothy2v7.yml",
-        "companion_longform_id": "",
-        "scripture": "2 Timothy 2:7",
-        "channel": "prayer3",
-        "channel_name": "The Midday Watch",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "12:14"
       },
       {
         "short": "short-middayjohn4v38",
