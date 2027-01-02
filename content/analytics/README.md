@@ -37,8 +37,8 @@ Written by `pipeline/thumbnail_campaign.py`. The pack renders three concepts; a 
 
 | Concept | Videos | Impressions | Click rate |
 | :--- | ---: | ---: | ---: |
-| hook | 402 | 6,929 | 0% |
-| quiet | 58 | 1,074 | 0% |
+| hook | 409 | 7,177 | 0% |
+| quiet | 58 | 1,075 | 0% |
 | poster | 27 | 701 | 0% |
 
 Leader: **hook** at 0% click rate.
@@ -56,16 +56,16 @@ Written by `pipeline/realistic_ceiling.py`. Every figure below is measured or is
 | Lever | Hours a day |
 | :--- | ---: |
 | as it stands | 1.4 |
-| click rate to 4% | 2.8 |
-| watch time to 3 minutes and a 4% click rate | 2.8 |
+| click rate to 4% | 2.7 |
+| watch time to 3 minutes and a 4% click rate | 2.7 |
 
-The threshold asks 133.33 hours a day; the channels produce 1.44. With both format levers at their documented levels it would be 2.845. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 22,770 impressions a day where it serves 485. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
+The threshold asks 133.33 hours a day; the channels produce 1.44. With both format levers at their documented levels it would be 2.703. To reach the threshold at a 4% click rate and the measured watch time, YouTube would have to serve 22,770 impressions a day where it serves 461. Impressions are chosen by YouTube's recommendation system from how viewers respond, so that is the honest distance: it is reach, not metadata.
 
 ## Toward the Partner Program
 
 | Channel | Subscribers (need 1,000) | Watch hours, 365 days (need 4,000) | Shorts views, 90 days (need 10,000,000) | Long-form hours a day, last 28 days (need 11) | Read |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| The Secret Place | 1,320 | 91 | 15,701 | 0.34 | 2027-01-01 |
+| The Secret Place | 1,330 | 91 | 15,711 | 0.33 | 2027-01-02 |
 
 Ads need the subscribers and either the watch hours or the Shorts views. Watch hours counted here are long-form and live only: time watched in the Shorts feed does not count. A year of the daily figure in the last column is what the 365-day total becomes. YouTube Studio's Earn page holds the official count.
 
@@ -73,17 +73,17 @@ Not granted Analytics access yet: The Morning Altar, The Midday Watch, The Midni
 
 ## The Secret Place
 
-Last 28 days (2026-12-04 to 2027-01-01): 8,619 views, 37.7 watch hours (9.4 long-form and live, 28.3 Shorts). Over 365 days: 91 hours long-form and live, 110 hours Shorts.
+Last 28 days (2026-12-05 to 2027-01-02): 7,609 views, 35.1 watch hours (9.2 long-form and live, 25.9 Shorts). Over 365 days: 91 hours long-form and live, 110 hours Shorts.
 
 Where viewers came from, last 28 days:
 
 | Source | Views | Watch hours |
 | :--- | ---: | ---: |
-| Shorts feed | 8,032 | 27.1 |
-| YouTube search | 332 | 1.2 |
-| Suggested videos | 129 | 6.9 |
-| Other YouTube pages | 57 | 0.98 |
-| Home and subscriptions | 37 | 0.85 |
+| Shorts feed | 7,060 | 24.8 |
+| YouTube search | 297 | 1.2 |
+| Suggested videos | 130 | 6.7 |
+| Other YouTube pages | 52 | 0.97 |
+| Home and subscriptions | 38 | 0.85 |
 | Other sites and apps | 20 | 0.1 |
 | Direct or unknown | 6 | 0.17 |
 | Channel page | 2 | 0.1 |
@@ -197,7 +197,7 @@ Of 11,142 plays across the 50 most-viewed videos, **3,585 were engaged views** â
 Only matched public Shorts in the top lists. Age, topic and selection can skew these results. A dash means unavailable, not zero.
 Too few examples to compare: wait for at least 10 Shorts per opening.
 
-Thumbnails, 2026-10-23 to 2026-12-30 (67 days of YouTube's daily reach files): shown 30,930 times; the click rate could not be settled from the file.
+Thumbnails, 2026-10-23 to 2026-12-31 (65 days of YouTube's daily reach files): shown 31,125 times; the click rate could not be settled from the file.
 A thumbnail is counted where YouTube shows one (search, home, suggested, the channel page). The Shorts feed shows none, so Shorts watched there are not in these figures.
 
 Videos by times shown (up to 25):
@@ -215,20 +215,20 @@ Videos by times shown (up to 25):
 | [Bedtime Prayer to Let Go of Worry: 1 Peter 5:7 / The Secret Place](https://youtu.be/mzA1qTbk1Kc) | 748 | not known | not known |
 | [Psalm 91:11-12 Night Prayer / Angels Guard Your Home & Sleep](https://youtu.be/dgvGl0EZyYE) | 596 | not known | not known |
 | [Resting in the Presence of God: Psalm 134:1-3 / The Secret Place](https://youtu.be/3b3lIx6_5rE) | 363 | not known | not known |
-| [Counting Your Blessings Before You Sleep: Psalm 103:1-5](https://youtu.be/KD-wvpqKaD4) | 338 | not known | not known |
-| [Light in the Dark When You Are Alone: Exodus 13:21 / The Secret Place](https://youtu.be/vgtedtN7U-c) | 328 | not known | not known |
+| [Counting Your Blessings Before You Sleep: Psalm 103:1-5](https://youtu.be/KD-wvpqKaD4) | 339 | not known | not known |
+| [Light in the Dark When You Are Alone: Exodus 13:21 / The Secret Place](https://youtu.be/vgtedtN7U-c) | 329 | not known | not known |
 | [The Promise That Never Breaks: Hebrews 13:5-6 / The Secret Place](https://youtu.be/iZCi2rjW-xI) | 293 | not known | not known |
 | [Say This Psalm 121 Prayer Before You Sleep / He Who Keeps You #Shorts](https://youtu.be/xkpfupurX-0) | 287 | not known | not known |
 | [Release What You Cannot Carry: Psalm 62:8 / The Secret Place](https://youtu.be/_RTlOit5oEQ) | 277 | not known | not known |
 | [Secure in the Dark: Job 11:18 / The Secret Place](https://youtu.be/SDvB3FJQjGY) | 262 | not known | not known |
 | [The Presence of God in the Quiet Hour: 2 Corinthians 13:11](https://youtu.be/n5ZCy0kkRbI) | 252 | not known | not known |
 | [When Your Soul Is Exhausted: Psalm 23 / The Secret Place](https://youtu.be/LFFs7Nwy_p0) | 238 | not known | not known |
+| [Stopping the Busy Cycle of Your Mind: Exodus 20:11 / The Secret Place](https://youtu.be/Hj6Mn1Ynfs8) | 232 | not known | not known |
 | [Heart Overwhelmed at Bedtime: Psalm 61:2-4 / The Secret Place](https://youtu.be/srqA20HQhko) | 223 | not known | not known |
 | [Psalm 91 Night Prayer for Protection While You Sleep (Full KJV)](https://youtu.be/n9-rm8KCtEk) | 222 | not known | not known |
 | [Safe in the Shadow of His Wings: Psalm 17:8 / The Secret Place](https://youtu.be/cA1314itcP8) | 215 | not known | not known |
 | [Psalm 37:7 Bedtime Prayer / Rest in the Lord & Fret Not](https://youtu.be/sAyMduXhoeQ) | 208 | not known | not known |
-| [Return Unto Thy Rest: Psalm 116:7 / The Secret Place](https://youtu.be/x5k-dNPB00A) | 198 | not known | not known |
-| [When the Earth Rests: Isaiah 14:7 / The Secret Place](https://youtu.be/LEsDHdIlnLg) | 195 | not known | not known |
+| [Rest From Every Enemy Round About: Deuteronomy 12:10](https://youtu.be/OejSI9moULU) | 200 | not known | not known |
 
 ## What each channel is trying in its titles
 
