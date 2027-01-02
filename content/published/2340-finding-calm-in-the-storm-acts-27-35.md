@@ -2,7 +2,7 @@
 id: '2340'
 title: 'Finding Calm in the Storm: Acts 27:35 | The Provision Table'
 slug: finding-calm-in-the-storm-acts-27-35
-status: approved
+status: published
 channel: prayer7
 privacy: public
 format: longform
@@ -75,6 +75,19 @@ originality:
   unique_structure: true
   no_ai_persona: true
   source_notes: true
+published_on: "2027-01-02"
+published_at: "2027-01-02T11:51:22Z"
+youtube_video_id: "kI3bxP3oGHU"
+metadata_revision: "selar-seo-v1"
+longform_visual_fingerprints: ["sha256:26eb279b8a9c337d6ff5c73062d49e2e796afc14381e69e3af3004e8060145e6", "sha256:292e6975b34dd4ca69d0a933cc24aa4bd74406cf6a8fe547b41208fb6252d25e", "sha256:49d46fcb90d97aac45ee1a97331c68156a766018aad84ed31c541c2a99622063", "sha256:bb37ad001ab4b18c9d13a9ca7969de89e0a7d9f81e6a00267321d8b35e86e25e", "sha256:c050e948f3b90ce586e7cb11f2c55238a05b2d0eeba5951615961214a2c3500d", "sha256:ebc66729ff6b4e695125dcf0e6f8dfc9ef9d279c9e16df52e88a0303f6cce9ce", "url:3905c1c2b7acfa65a90b0663274258438ee0b6aede3790c5f40c9d765c9a315f", "url:5490751e6dce69c292e2f64d98ef756542d33c6a141d54fbe3e70d9f3fb3e839", "url:848d52e6cc6c78049091ea424c13fb5809f78aec563f2b667020c4f36186669b", "url:a9b1faf880f9403edac30919779854bc0c8e36566a49f31603b29cd745c76e8a", "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59", "url:ebc57256028bc897d6043b59ebe070e31c8ef594a785341b2af33d220818fef8"]
+top_comment: "ok"
+narration_engine: "gemini-3.8-flash-tts"
+narration_voice: "Charon"
+duration_seconds: 386.87
+thumbnail_revision: "ctr-v3-cinema"
+thumbnail_concept: "hook"
+thumbnail_backdrop: "video:pixabay_187dcb686dfcf826.mp4"
+thumbnail_backdrop_id: "url:c97a5e050f61b402512b7ebd033f1f2b23e02e7525e13f5398b6b97d20423a59"
 ---
 
 ## Scene 1 — Approaching the Prepared Table in the Storm
