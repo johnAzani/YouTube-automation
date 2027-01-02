@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:45:30Z",
+  "generated_at": "2027-01-02T08:00:35Z",
   "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
@@ -8,12 +8,12 @@
     "channels_total": 10
   },
   "totals": {
-    "published_total": 2392,
+    "published_total": 2393,
     "published_longform": 924,
-    "published_shorts": 1468,
-    "public_total": 2390,
+    "published_shorts": 1469,
+    "public_total": 2391,
     "queued_longform": 126,
-    "queued_shorts": 86,
+    "queued_shorts": 89,
     "automations_ok": 12,
     "automations_total": 15,
     "network_healthy": true
@@ -33,23 +33,23 @@
       "default_privacy": "public",
       "supply_target": 6,
       "counts": {
-        "published_total": 260,
+        "published_total": 261,
         "published_longform": 99,
-        "published_shorts": 161,
+        "published_shorts": 162,
         "thumbnail_pending": 1,
-        "public_total": 259,
+        "public_total": 260,
         "queued_longform": 15,
         "queued_other": 5,
-        "queued_shorts": 10
+        "queued_shorts": 9
       },
       "latest_video": {
-        "id": "SHORT-ISAIAH32V17",
-        "title": "Say This Isaiah 32:17 Prayer Before You Sleep | Nightly Devotional #Shorts",
+        "id": "SHORT-1SAMUEL20V13",
+        "title": "Say This 1 Samuel 20:13 Prayer Before You Sleep | The Restless #Shorts",
         "format": "short",
-        "youtube_video_id": "3PNp44SADDY",
-        "watch_url": "https://www.youtube.com/shorts/3PNp44SADDY",
+        "youtube_video_id": "zGVSJU2u05M",
+        "watch_url": "https://www.youtube.com/shorts/zGVSJU2u05M",
         "published_on": "2027-01-02",
-        "published_at": "2027-01-02T01:17:06Z"
+        "published_at": "2027-01-02T07:59:06Z"
       },
       "next_queued_longform": {
         "id": "0997",
@@ -58,8 +58,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-1samuel20v13",
-        "scripture": "1 Samuel 20:13",
+        "short": "short-judges18v6",
+        "scripture": "Judges 18:6",
         "target_window_utc": "14:14",
         "status": "approved"
       },
@@ -554,7 +554,7 @@
         "public_total": 221,
         "queued_longform": 12,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-GARDEN2CORINTHIANS2V14",
@@ -612,7 +612,7 @@
         "public_total": 220,
         "queued_longform": 15,
         "queued_other": 1,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-GUIDEDPROVERBS17V24",
@@ -630,8 +630,8 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-guidedproverbs19v8",
-        "scripture": "Proverbs 19:8",
+        "short": "short-guidedcolossians2v2",
+        "scripture": "Colossians 2:2",
         "target_window_utc": "18:44",
         "status": "approved"
       },
@@ -661,6 +661,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "SHORT-1SAMUEL20V13",
+      "slug": "short-1samuel20v13-pre-sleep-prayer",
+      "file": "short-1samuel20v13-pre-sleep-prayer.md",
+      "title": "Say This 1 Samuel 20:13 Prayer Before You Sleep | The Restless #Shorts",
+      "channel": "secret-place",
+      "channel_name": "The Secret Place",
+      "channel_handle": "@SecretPlaceSanctuary",
+      "format": "short",
+      "niche": "faith and prayer",
+      "privacy": "public",
+      "published_on": "2027-01-02",
+      "published_at": "2027-01-02T07:59:06Z",
+      "youtube_video_id": "zGVSJU2u05M",
+      "watch_url": "https://www.youtube.com/shorts/zGVSJU2u05M",
+      "youtu_be_url": "https://youtu.be/zGVSJU2u05M",
+      "shorts_url": "https://www.youtube.com/shorts/zGVSJU2u05M",
+      "studio_url": "https://studio.youtube.com/video/zGVSJU2u05M/edit",
+      "thumb_url": "https://i.ytimg.com/vi/zGVSJU2u05M/hqdefault.jpg",
+      "thumb_text": "FINDING PEACE \u00b7 IN THE DARK",
+      "thumbnail_pending": false,
+      "duration_label": "53s",
+      "words": 623
+    },
     {
       "id": "SHORT-GARDEN2CORINTHIANS2V14",
       "slug": "short-garden2corinthians2v14-thanksgiving-prayer",
@@ -59713,17 +59737,6 @@
     ],
     "shorts": [
       {
-        "short": "short-1samuel20v13",
-        "file": "0000-short-1samuel20v13.yml",
-        "companion_longform_id": "",
-        "scripture": "1 Samuel 20:13",
-        "channel": "secret-place",
-        "channel_name": "The Secret Place",
-        "status": "approved",
-        "publishable": true,
-        "target_window_utc": "14:14"
-      },
-      {
         "short": "short-familyacts10v2",
         "file": "0000-short-familyacts10v2.yml",
         "companion_longform_id": "",
@@ -59889,6 +59902,28 @@
         "target_window_utc": "09:44"
       },
       {
+        "short": "short-gardenpsalm32v11",
+        "file": "0000-short-gardenpsalm32v11.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 32:11",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-gardenpsalm63v5",
+        "file": "0000-short-gardenpsalm63v5.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 63:5",
+        "channel": "prayer9",
+        "channel_name": "The Praise Garden",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "09:44"
+      },
+      {
         "short": "short-gardenpsalm68v32",
         "file": "0000-short-gardenpsalm68v32.yml",
         "companion_longform_id": "",
@@ -59920,6 +59955,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "09:44"
+      },
+      {
+        "short": "short-guidedcolossians2v2",
+        "file": "0000-short-guidedcolossians2v2.yml",
+        "companion_longform_id": "",
+        "scripture": "Colossians 2:2",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
+      },
+      {
+        "short": "short-guidedmicah4v2",
+        "file": "0000-short-guidedmicah4v2.yml",
+        "companion_longform_id": "",
+        "scripture": "Micah 4:2",
+        "channel": "prayer10",
+        "channel_name": "The Guided Path",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "18:44"
       },
       {
         "short": "short-guidedproverbs19v8",
