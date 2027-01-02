@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T06:51:42Z",
-  "monitor_generated_at": "2027-01-02T06:50:03.117649+00:00",
+  "generated_at": "2027-01-02T07:45:30Z",
+  "monitor_generated_at": "2027-01-02T07:43:37.180221+00:00",
   "cost_lock": {
     "monthly_cost_usd": 0.0,
     "paid_tiers": 0,
@@ -12,11 +12,11 @@
     "published_longform": 924,
     "published_shorts": 1468,
     "public_total": 2390,
-    "queued_longform": 124,
-    "queued_shorts": 74,
-    "automations_ok": 10,
+    "queued_longform": 126,
+    "queued_shorts": 86,
+    "automations_ok": 12,
     "automations_total": 15,
-    "network_healthy": false
+    "network_healthy": true
   },
   "channels": [
     {
@@ -40,7 +40,7 @@
         "public_total": 259,
         "queued_longform": 15,
         "queued_other": 5,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-ISAIAH32V17",
@@ -58,30 +58,30 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-psalm125v1",
-        "scripture": "Psalm 125:1",
+        "short": "short-1samuel20v13",
+        "scripture": "1 Samuel 20:13",
         "target_window_utc": "14:14",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 0,
-        "total_longform_videos": 25,
+        "total_longform_videos": 26,
         "top_themes": [
           {
             "theme": "peace_rest",
-            "videos": 20,
-            "top_scripture": ""
-          },
-          {
-            "theme": "general_prayer",
-            "videos": 1,
+            "videos": 22,
             "top_scripture": ""
           },
           {
             "theme": "trust_surrender",
             "videos": 1,
+            "top_scripture": ""
+          },
+          {
+            "theme": "midday_strength_endurance",
+            "videos": 3,
             "top_scripture": ""
           }
         ]
@@ -108,7 +108,7 @@
         "public_total": 265,
         "queued_longform": 23,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-MORNINGGENESIS1V14",
@@ -126,20 +126,20 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-morninggenesis1v18",
-        "scripture": "Genesis 1:18",
+        "short": "short-morning2chronicles13v11",
+        "scripture": "2 Chronicles 13:11",
         "target_window_utc": "06:14",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 2,
         "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "morning_mercy_renewal",
-            "videos": 18,
+            "videos": 19,
             "top_scripture": "Psalm 141"
           },
           {
@@ -148,7 +148,7 @@
             "top_scripture": ""
           },
           {
-            "theme": "provision_work",
+            "theme": "midday_strength_endurance",
             "videos": 1,
             "top_scripture": ""
           }
@@ -174,7 +174,7 @@
         "published_shorts": 149,
         "thumbnail_pending": 0,
         "public_total": 248,
-        "queued_longform": 13,
+        "queued_longform": 14,
         "queued_other": 0,
         "queued_shorts": 0
       },
@@ -196,23 +196,23 @@
       "next_queued_short": null,
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 0,
-        "total_longform_videos": 21,
+        "total_longform_videos": 22,
         "top_themes": [
           {
             "theme": "midday_strength_endurance",
-            "videos": 17,
-            "top_scripture": ""
-          },
-          {
-            "theme": "anxiety_peace",
-            "videos": 2,
+            "videos": 18,
             "top_scripture": ""
           },
           {
             "theme": "trust_surrender",
             "videos": 1,
+            "top_scripture": ""
+          },
+          {
+            "theme": "anxiety_peace",
+            "videos": 2,
             "top_scripture": ""
           }
         ]
@@ -239,7 +239,7 @@
         "public_total": 241,
         "queued_longform": 8,
         "queued_other": 1,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "2066",
@@ -264,22 +264,22 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 0,
-        "total_longform_videos": 25,
+        "total_longform_videos": 27,
         "top_themes": [
           {
             "theme": "midnight_vigil",
-            "videos": 19,
-            "top_scripture": ""
-          },
-          {
-            "theme": "general_prayer",
-            "videos": 4,
+            "videos": 25,
             "top_scripture": ""
           },
           {
             "theme": "light_courage",
+            "videos": 1,
+            "top_scripture": ""
+          },
+          {
+            "theme": "stillness_refuge",
             "videos": 1,
             "top_scripture": ""
           }
@@ -307,7 +307,7 @@
         "public_total": 232,
         "queued_longform": 10,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-FAMILY1TIMOTHY3V4",
@@ -332,18 +332,13 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 0,
         "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "family_household",
-            "videos": 22,
-            "top_scripture": ""
-          },
-          {
-            "theme": "general_prayer",
-            "videos": 3,
+            "videos": 25,
             "top_scripture": ""
           }
         ]
@@ -368,9 +363,9 @@
         "published_shorts": 141,
         "thumbnail_pending": 0,
         "public_total": 236,
-        "queued_longform": 5,
+        "queued_longform": 6,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-HEALINGLUKE18V42",
@@ -388,25 +383,25 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-healingluke6v19",
-        "scripture": "Luke 6:19",
+        "short": "short-healinghosea11v3",
+        "scripture": "Hosea 11:3",
         "target_window_utc": "15:44",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 0,
         "total_longform_videos": 24,
         "top_themes": [
           {
             "theme": "healing_recovery",
-            "videos": 21,
+            "videos": 23,
             "top_scripture": ""
           },
           {
             "theme": "general_prayer",
-            "videos": 3,
+            "videos": 1,
             "top_scripture": ""
           }
         ]
@@ -433,7 +428,7 @@
         "public_total": 235,
         "queued_longform": 11,
         "queued_other": 0,
-        "queued_shorts": 8
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "SHORT-PROVISIONISAIAH41V18",
@@ -451,25 +446,20 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-provisionproverbs19v17",
-        "scripture": "Proverbs 19:17",
+        "short": "short-provisionjoel2v21",
+        "scripture": "Joel 2:21",
         "target_window_utc": "10:44",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 0,
         "total_longform_videos": 25,
         "top_themes": [
           {
             "theme": "provision_work",
-            "videos": 22,
-            "top_scripture": ""
-          },
-          {
-            "theme": "general_prayer",
-            "videos": 3,
+            "videos": 25,
             "top_scripture": ""
           }
         ]
@@ -496,7 +486,7 @@
         "public_total": 233,
         "queued_longform": 12,
         "queued_other": 8,
-        "queued_shorts": 9
+        "queued_shorts": 10
       },
       "latest_video": {
         "id": "0692",
@@ -514,20 +504,20 @@
         "status": "approved"
       },
       "next_queued_short": {
-        "short": "short-shieldjob10v12",
-        "scripture": "Job 10:12",
+        "short": "short-shieldisaiah43v16",
+        "scripture": "Isaiah 43:16",
         "target_window_utc": "08:44",
         "status": "approved"
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 0,
-        "total_longform_videos": 24,
+        "total_longform_videos": 26,
         "top_themes": [
           {
             "theme": "protection",
-            "videos": 20,
+            "videos": 22,
             "top_scripture": ""
           },
           {
@@ -589,19 +579,14 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 1,
         "total_longform_videos": 23,
         "top_themes": [
           {
             "theme": "thanksgiving_praise",
-            "videos": 22,
+            "videos": 23,
             "top_scripture": "Isaiah 61"
-          },
-          {
-            "theme": "general_prayer",
-            "videos": 1,
-            "top_scripture": ""
           }
         ]
       }
@@ -652,7 +637,7 @@
       },
       "feedback": {
         "available": true,
-        "as_of": "2027-01-01",
+        "as_of": "2027-01-02",
         "measured_longform_videos": 1,
         "total_longform_videos": 24,
         "top_themes": [
@@ -5696,7 +5681,7 @@
       "id": "2091",
       "slug": "taking-her-by-the-hand-mark-1-31-the-healing-balm",
       "file": "2091-taking-her-by-the-hand-mark-1-31-the-healing-balm.md",
-      "title": "Taking Her by the Hand: Mark 1:31 | The Healing Balm",
+      "title": "Prayer for Recovery After Surgery: Mark 1:31 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -5720,7 +5705,7 @@
       "id": "1113",
       "slug": "when-you-need-to-rest-securely-deuteronomy-24-13",
       "file": "1113-when-you-need-to-rest-securely-deuteronomy-24-13.md",
-      "title": "When Your Heart Seeks Rest: Deuteronomy 24:13 | The Secret Place",
+      "title": "When Sleep Evades You: Deuteronomy 24:13 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -5792,7 +5777,7 @@
       "id": "0768",
       "slug": "counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden",
       "file": "0768-counting-blessings-when-memory-fails-isaiah-63-7-the-praise-garden.md",
-      "title": "Counting Blessings When Memory Fails: Isaiah 63:7 | The Praise Garden",
+      "title": "When You Want to Count Your Blessings: Isaiah 63:7 | The Praise Garden",
       "channel": "prayer9",
       "channel_name": "The Praise Garden",
       "channel_handle": "@ThePraiseGardenDaily",
@@ -5864,7 +5849,7 @@
       "id": "1112",
       "slug": "when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place",
       "file": "1112-when-your-flesh-shall-rest-in-hope-acts-2-26-the-secret-place.md",
-      "title": "When Your Flesh Shall Rest in Hope: Acts 2:26 | The Secret Place",
+      "title": "When Your Body and Mind Are Exhausted: Acts 2:26 | The Secret Place",
       "channel": "secret-place",
       "channel_name": "The Secret Place",
       "channel_handle": "@SecretPlaceSanctuary",
@@ -5912,7 +5897,7 @@
       "id": "1152",
       "slug": "the-discipline-of-remaining-steadfast",
       "file": "1152-the-discipline-of-remaining-steadfast.md",
-      "title": "The Discipline of Remaining Steadfast: 1 Corinthians 16:13",
+      "title": "When Your Faith Feels Weary: 1 Corinthians 16:13 | The Midnight Watch",
       "channel": "prayer4",
       "channel_name": "The Midnight Watch",
       "channel_handle": "@TheMidnightWatchDaily",
@@ -5960,7 +5945,7 @@
       "id": "2090",
       "slug": "comfort-for-the-hospital-room",
       "file": "2090-comfort-for-the-hospital-room.md",
-      "title": "Comfort for the Hospital Room: Matthew 25:36 | The Healing Balm",
+      "title": "Peace for a Quiet Hospital Room: Matthew 25:36 | The Healing Balm",
       "channel": "prayer6",
       "channel_name": "The Healing Balm",
       "channel_handle": "@TheHealingBalmDaily",
@@ -6104,7 +6089,7 @@
       "id": "0868",
       "slug": "finding-wisdom-for-daily-work-exodus-35-31-the-guided path",
       "file": "0868-finding-wisdom-for-daily-work-exodus-35-31-the-guided path.md",
-      "title": "Prayer for Peace During Difficult Work: Exodus 35:31 | The Guided Path",
+      "title": "Seeking God in Your Daily Labor: Exodus 35:31 | The Guided Path",
       "channel": "prayer10",
       "channel_name": "The Guided Path",
       "channel_handle": "@TheGuidedPathPrayer",
@@ -6152,7 +6137,7 @@
       "id": "0674",
       "slug": "preserved-wherever-you-go-1-chronicles-18-6",
       "file": "0674-preserved-wherever-you-go-1-chronicles-18-6.md",
-      "title": "Preserved Wherever You Go: 1 Chronicles 18:6 | The Covenant Shield",
+      "title": "Safe Travel on Every Road: 1 Chronicles 18:6 | The Covenant Shield",
       "channel": "prayer8",
       "channel_name": "The Covenant Shield",
       "channel_handle": "@TheCovenantShieldDaily",
@@ -6176,7 +6161,7 @@
       "id": "1169",
       "slug": "securing-a-future-for-your-household-numbers-27-8",
       "file": "1169-securing-a-future-for-your-household-numbers-27-8.md",
-      "title": "Securing a Future for Your Household: Numbers 27:8 | The Family Altar",
+      "title": "Praying for Your Children's Future: Numbers 27:8 | The Family Altar",
       "channel": "prayer5",
       "channel_name": "The Family Altar",
       "channel_handle": "@TheFamilyAltarDaily",
@@ -59648,6 +59633,32 @@
         "words": 1618
       },
       {
+        "id": "2455",
+        "slug": "the-fields-white-and-the-laborers-few-luke-10-2-the-midday-watch",
+        "file": "2455-the-fields-white-and-the-laborers-few-luke-10-2-the-midday-watch.md",
+        "title": "The Fields White and the Laborers Few: Luke 10:2 | The Midday Watch",
+        "channel": "prayer3",
+        "channel_name": "The Midday Watch",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1531
+      },
+      {
+        "id": "2525",
+        "slug": "mercy-that-pardons-every-wound-micah-7-18-the-healing-balm",
+        "file": "2525-mercy-that-pardons-every-wound-micah-7-18-the-healing-balm.md",
+        "title": "Mercy That Pardons Every Wound: Micah 7:18 | The Healing Balm",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "niche": "faith and prayer",
+        "publishable": true,
+        "target_minutes": 6,
+        "words": 1547
+      },
+      {
         "id": "2600",
         "slug": "where-trust-belongs-2-kings-17-39-the-covenant-shield",
         "file": "2600-where-trust-belongs-2-kings-17-39-the-covenant-shield.md",
@@ -59702,6 +59713,17 @@
     ],
     "shorts": [
       {
+        "short": "short-1samuel20v13",
+        "file": "0000-short-1samuel20v13.yml",
+        "companion_longform_id": "",
+        "scripture": "1 Samuel 20:13",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
         "short": "short-familyacts10v2",
         "file": "0000-short-familyacts10v2.yml",
         "companion_longform_id": "",
@@ -59717,6 +59739,17 @@
         "file": "0000-short-familyacts11v14.yml",
         "companion_longform_id": "",
         "scripture": "Acts 11:14",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-familydeuteronomy15v20",
+        "file": "0000-short-familydeuteronomy15v20.yml",
+        "companion_longform_id": "",
+        "scripture": "Deuteronomy 15:20",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -59750,6 +59783,17 @@
         "file": "0000-short-familyjeremiah32v39.yml",
         "companion_longform_id": "",
         "scripture": "Jeremiah 32:39",
+        "channel": "prayer5",
+        "channel_name": "The Family Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "17:14"
+      },
+      {
+        "short": "short-familypsalm103v13",
+        "file": "0000-short-familypsalm103v13.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 103:13",
         "channel": "prayer5",
         "channel_name": "The Family Altar",
         "status": "approved",
@@ -59966,10 +60010,32 @@
         "target_window_utc": "18:44"
       },
       {
+        "short": "short-healinghosea11v3",
+        "file": "0000-short-healinghosea11v3.yml",
+        "companion_longform_id": "",
+        "scripture": "Hosea 11:3",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
         "short": "short-healingluke6v19",
         "file": "0000-short-healingluke6v19.yml",
         "companion_longform_id": "",
         "scripture": "Luke 6:19",
+        "channel": "prayer6",
+        "channel_name": "The Healing Balm",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "15:44"
+      },
+      {
+        "short": "short-healingmatthew20v34",
+        "file": "0000-short-healingmatthew20v34.yml",
+        "companion_longform_id": "",
+        "scripture": "Matthew 20:34",
         "channel": "prayer6",
         "channel_name": "The Healing Balm",
         "status": "approved",
@@ -60054,6 +60120,17 @@
         "target_window_utc": "15:44"
       },
       {
+        "short": "short-judges18v6",
+        "file": "0000-short-judges18v6.yml",
+        "companion_longform_id": "",
+        "scripture": "Judges 18:6",
+        "channel": "secret-place",
+        "channel_name": "The Secret Place",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "14:14"
+      },
+      {
         "short": "short-midnightacts5v19",
         "file": "0000-short-midnightacts5v19.yml",
         "companion_longform_id": "",
@@ -60131,6 +60208,17 @@
         "target_window_utc": "23:14"
       },
       {
+        "short": "short-midnightpsalm42v3",
+        "file": "0000-short-midnightpsalm42v3.yml",
+        "companion_longform_id": "",
+        "scripture": "Psalm 42:3",
+        "channel": "prayer4",
+        "channel_name": "The Midnight Watch",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "23:14"
+      },
+      {
         "short": "short-midnightrevelation2v10",
         "file": "0000-short-midnightrevelation2v10.yml",
         "companion_longform_id": "",
@@ -60151,6 +60239,17 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "23:14"
+      },
+      {
+        "short": "short-morning2chronicles13v11",
+        "file": "0000-short-morning2chronicles13v11.yml",
+        "companion_longform_id": "",
+        "scripture": "2 Chronicles 13:11",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
       },
       {
         "short": "short-morninggenesis1v18",
@@ -60190,6 +60289,17 @@
         "file": "0000-short-morningnehemiah9v19.yml",
         "companion_longform_id": "",
         "scripture": "Nehemiah 9:19",
+        "channel": "prayer2",
+        "channel_name": "The Morning Altar",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-morningnehemiah9v27",
+        "file": "0000-short-morningnehemiah9v27.yml",
+        "companion_longform_id": "",
+        "scripture": "Nehemiah 9:27",
         "channel": "prayer2",
         "channel_name": "The Morning Altar",
         "status": "approved",
@@ -60239,6 +60349,28 @@
         "status": "approved",
         "publishable": true,
         "target_window_utc": "06:14"
+      },
+      {
+        "short": "short-provisionjoel2v21",
+        "file": "0000-short-provisionjoel2v21.yml",
+        "companion_longform_id": "",
+        "scripture": "Joel 2:21",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
+      },
+      {
+        "short": "short-provisionjoel2v27",
+        "file": "0000-short-provisionjoel2v27.yml",
+        "companion_longform_id": "",
+        "scripture": "Joel 2:27",
+        "channel": "prayer7",
+        "channel_name": "The Provision Table",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "10:44"
       },
       {
         "short": "short-provisionproverbs19v17",
@@ -60417,6 +60549,17 @@
         "target_window_utc": "14:14"
       },
       {
+        "short": "short-shieldisaiah43v16",
+        "file": "0000-short-shieldisaiah43v16.yml",
+        "companion_longform_id": "",
+        "scripture": "Isaiah 43:16",
+        "channel": "prayer8",
+        "channel_name": "The Covenant Shield",
+        "status": "approved",
+        "publishable": true,
+        "target_window_utc": "08:44"
+      },
+      {
         "short": "short-shieldjob10v12",
         "file": "0000-short-shieldjob10v12.yml",
         "companion_longform_id": "",
@@ -60523,7 +60666,7 @@
       "name": "automation-health",
       "verdict": "SELF-REPORT",
       "severity": "info",
-      "detail": "this is the check itself; its previous run ended failure 3.4h ago, which is its own verdict and not independent evidence",
+      "detail": "this is the check itself; its previous run ended failure 4.3h ago, which is its own verdict and not independent evidence",
       "last_conclusion": "failure",
       "last_run": "2027-01-02T03:24:30+00:00",
       "last_success": "2027-01-01T10:54:13+00:00",
@@ -60535,14 +60678,14 @@
     {
       "workflow": "channel-analytics.yml",
       "name": "Channel analytics (watch hours, sources, retention, thumbnails)",
-      "verdict": "MISSED SLOT",
-      "severity": "blocking",
-      "detail": "was due Sat 02 Jan 04:37 WAT and did not run; last run 19.1h ago",
+      "verdict": "OK",
+      "severity": "ok",
+      "detail": "last success 0.8h ago",
       "last_conclusion": "success",
-      "last_run": "2027-01-01T11:44:07+00:00",
-      "last_success": "2027-01-01T11:44:07+00:00",
+      "last_run": "2027-01-02T06:52:50+00:00",
+      "last_success": "2027-01-02T06:52:50+00:00",
       "runs_14d": 20,
-      "missed_slots": 1,
+      "missed_slots": 0,
       "failures_5": 0,
       "effect": "writes content/analytics/ \u2014 where each channel stands"
     },
@@ -60551,7 +60694,7 @@
       "name": "Autonomous Comment Replies",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 6.1h ago",
+      "detail": "last success 7.0h ago",
       "last_conclusion": "success",
       "last_run": "2027-01-02T00:41:54+00:00",
       "last_success": "2027-01-02T00:41:54+00:00",
@@ -60565,7 +60708,7 @@
       "name": "Autonomous Community Tab Automation",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 54.4h ago",
+      "detail": "last success 55.3h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-31T00:28:16+00:00",
       "last_success": "2026-12-31T00:28:16+00:00",
@@ -60577,28 +60720,28 @@
     {
       "workflow": "gemini_brain.yml",
       "name": "Gemini Brain Autonomous Queue Replenishment",
-      "verdict": "FAILING",
-      "severity": "blocking",
-      "detail": "failed 12.2h ago and nothing was changed since; the next slot will fail the same way",
-      "last_conclusion": "failure",
-      "last_run": "2027-01-01T18:39:29+00:00",
+      "verdict": "FLAKY",
+      "severity": "warning",
+      "detail": "4 of its last 5 runs failed",
+      "last_conclusion": "",
+      "last_run": "2027-01-02T06:52:49+00:00",
       "last_success": "",
       "runs_14d": 20,
-      "missed_slots": 1,
-      "failures_5": 5,
+      "missed_slots": 0,
+      "failures_5": 4,
       "effect": "writes content/queue/ or content/shorts-scripts/"
     },
     {
       "workflow": "growth-autopilot.yml",
       "name": "Growth autopilot",
-      "verdict": "MISSED SLOT",
-      "severity": "blocking",
-      "detail": "was due Sat 02 Jan 03:14 WAT and did not run; last run 21.2h ago",
+      "verdict": "OK",
+      "severity": "ok",
+      "detail": "last success 0.9h ago",
       "last_conclusion": "success",
-      "last_run": "2027-01-01T09:40:48+00:00",
-      "last_success": "2027-01-01T09:40:48+00:00",
+      "last_run": "2027-01-02T06:52:47+00:00",
+      "last_success": "2027-01-02T06:52:47+00:00",
       "runs_14d": 20,
-      "missed_slots": 1,
+      "missed_slots": 0,
       "failures_5": 0,
       "effect": ""
     },
@@ -60607,10 +60750,10 @@
       "name": "Growth score (where the watch hours come from)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 17.7h ago",
+      "detail": "last success 0.8h ago",
       "last_conclusion": "success",
-      "last_run": "2027-01-01T13:10:05+00:00",
-      "last_success": "2027-01-01T13:10:05+00:00",
+      "last_run": "2027-01-02T06:52:52+00:00",
+      "last_success": "2027-01-02T06:52:52+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -60621,7 +60764,7 @@
       "name": "Keepalive",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 114.9h ago",
+      "detail": "last success 115.8h ago",
       "last_conclusion": "success",
       "last_run": "2026-12-28T11:53:28+00:00",
       "last_success": "2026-12-28T11:53:28+00:00",
@@ -60635,7 +60778,7 @@
       "name": "Weekly metrics snapshot",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 3.4h ago",
+      "detail": "last success 4.3h ago",
       "last_conclusion": "success",
       "last_run": "2027-01-02T03:24:30+00:00",
       "last_success": "2027-01-02T03:24:30+00:00",
@@ -60651,7 +60794,7 @@
       "severity": "info",
       "detail": "its red runs are the verdicts below, not failures of it",
       "last_conclusion": "",
-      "last_run": "2027-01-02T06:48:19+00:00",
+      "last_run": "2027-01-02T07:42:15+00:00",
       "last_success": "",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -60663,9 +60806,9 @@
       "name": "Produce video",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 3.4h ago",
-      "last_conclusion": "success",
-      "last_run": "2027-01-02T03:24:02+00:00",
+      "detail": "last success 4.3h ago",
+      "last_conclusion": "",
+      "last_run": "2027-01-02T06:53:03+00:00",
       "last_success": "2027-01-02T03:24:02+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -60677,9 +60820,9 @@
       "name": "YouTube reporting jobs (thumbnail impressions)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 16.9h ago",
-      "last_conclusion": "success",
-      "last_run": "2027-01-01T13:57:56+00:00",
+      "detail": "last success 17.8h ago",
+      "last_conclusion": "",
+      "last_run": "2027-01-02T07:43:19+00:00",
       "last_success": "2027-01-01T13:57:56+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -60691,10 +60834,10 @@
       "name": "Scheduler supervisor",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 3.3h ago",
+      "detail": "last success 0.0h ago",
       "last_conclusion": "success",
-      "last_run": "2027-01-02T03:33:08+00:00",
-      "last_success": "2027-01-02T03:33:08+00:00",
+      "last_run": "2027-01-02T07:42:15+00:00",
+      "last_success": "2027-01-02T07:42:15+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
@@ -60705,9 +60848,9 @@
       "name": "Tests on main (daily)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 17.6h ago",
-      "last_conclusion": "success",
-      "last_run": "2027-01-01T13:15:08+00:00",
+      "detail": "last success 18.5h ago",
+      "last_conclusion": "",
+      "last_run": "2027-01-02T07:43:18+00:00",
       "last_success": "2027-01-01T13:15:08+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
@@ -60719,10 +60862,10 @@
       "name": "Thumbnail campaign (which concept earns the click)",
       "verdict": "OK",
       "severity": "ok",
-      "detail": "last success 17.3h ago",
+      "detail": "last success 0.8h ago",
       "last_conclusion": "success",
-      "last_run": "2027-01-01T13:32:08+00:00",
-      "last_success": "2027-01-01T13:32:08+00:00",
+      "last_run": "2027-01-02T06:52:55+00:00",
+      "last_success": "2027-01-02T06:52:55+00:00",
       "runs_14d": 20,
       "missed_slots": 0,
       "failures_5": 0,
